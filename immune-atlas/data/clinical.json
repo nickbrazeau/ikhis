@@ -811,5 +811,18 @@
       "melanoma-infection",
       "ipi-cd4"
     ]
+  },
+  {
+    "id": "hlh-treatment",
+    "name": "Infection at diagnosis and during HLH therapy",
+    "entry": "hlh-activation",
+    "start": "Was infection present at diagnosis, or recorded during follow-up?",
+    "reading": "The two counts come from different populations. The trial composite and laboratory classifications also have different denominators.",
+    "observations": [
+      "real-hlh-initial",
+      "ema-safety",
+      "ema-all",
+      "real-hlh-ferritin"
+    ]
   }
 ]

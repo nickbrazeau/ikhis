@@ -246,8 +246,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_external_concepts_are_qualified(self):
         mapped = [t for t in self.terms.values() if t["mappings"]]
-        self.assertEqual(len(mapped), 308)
-        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 365)
+        self.assertEqual(len(mapped), 310)
+        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 368)
         for term in self.terms.values():
             if term["type"] in ("cell or cell state", "tissue or compartment"):
                 self.assertTrue(term["mappings"])
@@ -296,13 +296,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (206, 1146, 628, 939))
+                         (207, 1153, 632, 944))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 541, "PATHOGEN": 494, "CONTEXT": 111})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 205)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 300)
-        self.assertEqual(len(self.data["registrations"]), 172)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 208)
+                         {"HOST": 546, "PATHOGEN": 496, "CONTEXT": 111})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 206)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 301)
+        self.assertEqual(len(self.data["registrations"]), 175)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 211)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):
@@ -503,7 +503,7 @@ class AtlasTests(unittest.TestCase):
         found = re.findall(r"\]\(EVIDENCE.md#([a-z0-9.-]+)\)", index)
         expected = [k.lower() for k, v in self.obs.items() if v["arm"] == "PATHOGEN"]
         self.assertCountEqual(found, expected)
-        self.assertEqual(len(self.data["clinical"]), 60)
+        self.assertEqual(len(self.data["clinical"]), 61)
         for route in self.data["clinical"]:
             ids = route["observations"]
             self.assertEqual(self.obs[ids[0]]["arm"], "PATHOGEN")

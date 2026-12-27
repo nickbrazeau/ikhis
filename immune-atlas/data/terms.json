@@ -4469,9 +4469,9 @@
   },
   {
     "id": "read.plasma-cytokine",
-    "label": "Circulating cytokine concentration",
+    "label": "Plasma cytokine concentration",
     "definition": "Amount of a signaling protein per volume of plasma at a specified visit.",
-    "apart": "Concentration depends on production, distribution and removal. It differs from the response of cells to a defined stimulus.",
+    "apart": "Record the blood fraction explicitly. A serum result and a stimulated whole-blood response measure different material.",
     "type": "host measurement",
     "aliases": [
       "Plasma cytokine"
@@ -6523,6 +6523,60 @@
     "aliases": [
       "PSI",
       "Polyfunctionality strength index"
+    ]
+  },
+  {
+    "id": "drug.emapalumab",
+    "label": "Emapalumab",
+    "definition": "An antibody that binds interferon gamma, studied in people with severe dysregulation of inflammation.",
+    "apart": "The primary HLH trial also used dexamethasone. The contribution of each treatment is not isolated.",
+    "type": "perturbation",
+    "aliases": [
+      "Anti-interferon gamma antibody",
+      "NI-0501"
+    ]
+  },
+  {
+    "id": "mol.cxcl9",
+    "label": "C-X-C motif chemokine 9",
+    "definition": "A chemokine measured in blood as a readout of interferon-gamma signaling in studies of hyperinflammation.",
+    "apart": "The circulating concentration, production of interferon gamma and activity in an individual tissue are separate quantities.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CXCL9",
+      "MIG chemokine"
+    ]
+  },
+  {
+    "id": "read.hlh-response",
+    "label": "Overall response in primary HLH",
+    "definition": "A trial category combining complete response, partial response or qualifying improvement in clinical and laboratory features of hemophagocytic lymphohistiocytosis.",
+    "apart": "Check the required features and time window. This composite differs from normalization of one laboratory result and from survival.",
+    "type": "host measurement",
+    "aliases": [
+      "HLH improvement",
+      "HLH response"
+    ]
+  },
+  {
+    "id": "read.lab-normal",
+    "label": "Laboratory normalization",
+    "definition": "The first or any recorded time a measurement meets the study definition of returning to a specified range.",
+    "apart": "A clinician’s assessment, a prespecified cutoff and a relative decline can classify the same person differently. The first recorded result may not persist.",
+    "type": "host measurement",
+    "aliases": [
+      "Normalization of a laboratory marker"
+    ]
+  },
+  {
+    "id": "read.serum-cytokine",
+    "label": "Serum cytokine concentration",
+    "definition": "Amount of a signaling protein in serum at a specified visit. A change can also be expressed relative to the original concentration.",
+    "apart": "Serum and plasma can differ even when collected during the same visit. A concentration in either fraction does not measure how much an isolated cell produces.",
+    "type": "host measurement",
+    "aliases": [
+      "Serum cytokine",
+      "Circulating cytokine in serum"
     ]
   }
 ]

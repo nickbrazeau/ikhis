@@ -3995,6 +3995,19 @@
     "access": "Abstract"
   },
   {
+    "title": "Emapalumab in Children with Primary Hemophagocytic Lymphohistiocytosis.",
+    "author": "Locatelli",
+    "year": "2020",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1911326",
+    "pmc": "",
+    "id": "32374962",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32374962/",
+    "access": "Abstract",
+    "notice": "The trial paper and initial NCT01818492 response results use the same July 2017 cutoff. P values in the abstract and the one-sided exact tests posted in the register differ. Use the registered intervals with the corresponding analysis sets.",
+    "notice_url": "https://clinicaltrials.gov/study/NCT01818492?tab=results"
+  },
+  {
     "title": "Human Term Pregnancy Decidual NK Cells Generate Distinct Cytotoxic Responses.",
     "author": "de Mendonça Vieira",
     "year": "2020",
@@ -4763,6 +4776,19 @@
     "id": "34917633",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34917633/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Emapalumab in primary haemophagocytic lymphohistiocytosis and the pathogenic role of interferon gamma: A pharmacometric model-based approach.",
+    "author": "Jacqmin",
+    "year": "2022",
+    "journal": "Br J Clin Pharmacol",
+    "doi": "10.1111/bcp.15133",
+    "pmc": "PMC9305196",
+    "id": "34935183",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34935183/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9305196/",
+    "notice": "The biomarker graph comes from the pediatric trial NI-0501-04. Other analyses in the article include a follow-up cohort and adult volunteers. The volunteer data are not counted as clinical responses."
   },
   {
     "title": "Respiratory symptoms and lung function in patients treated for pulmonary tuberculosis in Malawi: a prospective cohort study.",
@@ -5851,6 +5877,19 @@
     "id": "38364841",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38364841/",
     "access": "Abstract"
+  },
+  {
+    "title": "Real-world treatment patterns and outcomes in patients with primary hemophagocytic lymphohistiocytosis treated with emapalumab.",
+    "author": "Chandrakasan",
+    "year": "2024",
+    "journal": "Blood Adv",
+    "doi": "10.1182/bloodadvances.2023012217",
+    "pmc": "PMC11117018",
+    "id": "38429096",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38429096/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11117018/",
+    "notice": "The age summary follows Table 1. The text describes 39 children as under two years, but the table defines that group as under 12 and gives a range through age ten. The study also reports two definitions for ferritin normalization."
   },
   {
     "title": "Blockade of interleukin-13 signalling improves skin barrier function and biology in patients with moderate-to-severe atopic dermatitis.",
@@ -7079,6 +7118,18 @@
     "pmc": "",
     "reading": "https://www.fda.gov/media/151234/download#page=9",
     "catalog_note": "The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts."
+  },
+  {
+    "id": "NCT01818492",
+    "title": "Response to emapalumab in children with primary hemophagocytic lymphohistiocytosis",
+    "author": "NI-0501-04",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT01818492?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results",
+    "catalog_note": "The 27 participants previously given conventional therapy are included in the 34 treated by the initial cutoff. The registry has additional later analyses. See PMID 32374962 for the clinical report."
   },
   {
     "id": "NCT01912456",

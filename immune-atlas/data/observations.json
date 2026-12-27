@@ -3147,7 +3147,8 @@
       "site.blood",
       "read.adjuvant",
       "mol.il6",
-      "mol.tnf"
+      "mol.tnf",
+      "read.serum-cytokine"
     ],
     "id": "adjuvant-signal",
     "arm": "HOST",
@@ -12049,7 +12050,10 @@
       "site.blood",
       "fn.limit-damage",
       "mol.chemokine",
-      "read.circulating-protein"
+      "read.circulating-protein",
+      "read.serum-cytokine",
+      "mol.cxcl9",
+      "mol.cxcl10"
     ],
     "id": "metcovid-signals",
     "arm": "HOST",
@@ -13931,7 +13935,8 @@
       "cell.pdc",
       "fn.release-mediators",
       "mol.ifna",
-      "read.ifngs"
+      "read.ifngs",
+      "read.serum-cytokine"
     ],
     "id": "lilac-rna",
     "arm": "HOST",
@@ -13960,7 +13965,8 @@
       "cell.pdc",
       "fn.release-mediators",
       "mol.ifna",
-      "read.ifngs"
+      "read.ifngs",
+      "read.serum-cytokine"
     ],
     "id": "lilac-correlation",
     "arm": "CONTEXT",
@@ -24169,7 +24175,8 @@
       "og.sepsis",
       "mol.il10",
       "mol.il6",
-      "hm.blister-fluid-mediators"
+      "hm.blister-fluid-mediators",
+      "read.serum-cytokine"
     ],
     "id": "oulu-signals",
     "arm": "CONTEXT",
@@ -25778,7 +25785,7 @@
       "site.blood",
       "mol.il10",
       "mol.tnf",
-      "read.plasma-cytokine"
+      "read.serum-cytokine"
     ],
     "id": "mott-serum",
     "arm": "CONTEXT",
@@ -25905,7 +25912,8 @@
       "event.postoperative",
       "mol.tnf",
       "read.plasma-cytokine",
-      "hm.stimulated-cytokine-production"
+      "hm.stimulated-cytokine-production",
+      "mol.il6"
     ],
     "id": "periop-illness",
     "arm": "PATHOGEN",
@@ -29903,5 +29911,187 @@
     "uncertainty": "No interval in Table 2. The groups are small and some patients contributed multiple courses.",
     "qualification": "Included in the overall treatment total. Adverse events required attribution to treatment. Differences in previous illness, discontinuation and time observed preclude a direct comparison of the drugs.",
     "locator": "Table 2, Infection row, Azacitidine column and footnotes"
+  },
+  {
+    "source": "NCT01818492",
+    "study": "NCT01818492",
+    "setting": "Immunomodulatory therapy",
+    "population": "Children diagnosed with primary hemophagocytic lymphohistiocytosis (HLH) and treated with emapalumab plus dexamethasone.",
+    "design": "Single-group open-label trial",
+    "compartment": "Clinical and laboratory measurements",
+    "denominator": "27 children who had previously received conventional treatment",
+    "contrast": "Complete response, partial response or protocol-defined improvement versus a prespecified 40% reference",
+    "window": "End of the initial treatment period, 20 July 2017 cutoff",
+    "terms": [
+      "is.haemophagocytic-lymphohistiocytosis",
+      "drug.emapalumab",
+      "pt.interferon-gamma-blockade",
+      "drug.dexamethasone",
+      "read.hlh-response"
+    ],
+    "id": "ema-previous",
+    "arm": "HOST",
+    "role": "Composite response",
+    "outcome": "Overall response after prior treatment",
+    "estimate": "63.0% met the trial response criterion.",
+    "uncertainty": "95% CI 42.4% to 80.6%. The reference is a fixed benchmark without concurrent controls.",
+    "qualification": "Primary analysis set. Earlier therapies and current co-treatment limit causal attribution.",
+    "locator": "Posted results, primary outcome 1, initial cutoff and confidence interval"
+  },
+  {
+    "source": "NCT01818492",
+    "study": "NCT01818492",
+    "setting": "Immunomodulatory therapy",
+    "population": "Children diagnosed with primary hemophagocytic lymphohistiocytosis (HLH) and treated with emapalumab plus dexamethasone.",
+    "design": "Single-group open-label trial",
+    "compartment": "Clinical and laboratory measurements",
+    "denominator": "34 treated children, including the 27 previously treated and seven others",
+    "contrast": "Complete response, partial response or protocol-defined improvement versus a prespecified 40% reference",
+    "window": "End of the initial treatment period, 20 July 2017 cutoff",
+    "terms": [
+      "is.haemophagocytic-lymphohistiocytosis",
+      "drug.emapalumab",
+      "pt.interferon-gamma-blockade",
+      "drug.dexamethasone",
+      "read.hlh-response"
+    ],
+    "id": "ema-all",
+    "arm": "HOST",
+    "role": "Composite response",
+    "outcome": "Overall response in the initial treated group",
+    "estimate": "64.7% met the trial response criterion.",
+    "uncertainty": "95% CI 46.5% to 80.3%. The reference is a fixed benchmark without concurrent controls.",
+    "qualification": "These children include the primary group. Similar percentages are not evidence for replication in a second cohort.",
+    "locator": "Posted results, primary outcome 2, initial cutoff and confidence interval"
+  },
+  {
+    "source": "32374962",
+    "study": "NCT01818492",
+    "setting": "Immunomodulatory therapy",
+    "population": "Children diagnosed with primary hemophagocytic lymphohistiocytosis (HLH) and treated with emapalumab plus dexamethasone.",
+    "design": "Single-group open-label trial",
+    "compartment": "Clinical follow-up",
+    "denominator": "34 treated children by the initial cutoff, 26 of whom completed the study",
+    "contrast": "Reported during treatment without a concurrent comparison group",
+    "window": "Treatment period, planned for eight weeks but variable with timing of transplantation",
+    "terms": [
+      "is.haemophagocytic-lymphohistiocytosis",
+      "drug.emapalumab",
+      "pt.interferon-gamma-blockade",
+      "drug.dexamethasone",
+      "ev.serious-or-severe-infection"
+    ],
+    "id": "ema-safety",
+    "arm": "PATHOGEN",
+    "role": "Treatment-period event",
+    "outcome": "Children with severe infections",
+    "estimate": "Ten patients developed severe infections during treatment.",
+    "uncertainty": "The abstract does not give a rate per unit of time or a confidence interval.",
+    "qualification": "The trial combined therapies in children with active disease. No table relating an individual biomarker response to infection is available in the abstract.",
+    "locator": "Abstract, Methods and Results, safety paragraph"
+  },
+  {
+    "source": "34935183",
+    "study": "NCT01818492",
+    "setting": "Immunomodulatory therapy",
+    "population": "Children diagnosed with primary hemophagocytic lymphohistiocytosis (HLH) and treated with emapalumab plus dexamethasone.",
+    "design": "Single-group open-label trial",
+    "compartment": "Serum",
+    "denominator": "Pediatric trial participants with repeat samples. The figure legend gives no separate paired assay count.",
+    "contrast": "Measured concentrations during treatment versus entry",
+    "window": "From entry through last treatment or transplantation",
+    "terms": [
+      "is.haemophagocytic-lymphohistiocytosis",
+      "drug.emapalumab",
+      "pt.interferon-gamma-blockade",
+      "mol.cxcl9",
+      "mol.ifng",
+      "read.serum-cytokine"
+    ],
+    "id": "ema-marker",
+    "arm": "HOST",
+    "role": "Circulating marker",
+    "outcome": "Change in circulating CXCL9 during treatment",
+    "estimate": "The authors report a fall in CXCL9 after treatment relative to baseline.",
+    "uncertainty": "The graph shows individual trajectories. No single numerical contrast with confidence limits is given in the accompanying text.",
+    "qualification": "This result describes measured concentrations in the trial. An analysis elsewhere in the paper combines additional people for a pharmacokinetic model.",
+    "locator": "Results, CXCL9 response and Figure 4, NI-0501-04 only"
+  },
+  {
+    "source": "38429096",
+    "study": "REAL-HLH",
+    "setting": "Immunomodulatory therapy",
+    "population": "US hospital records from the REAL-HLH study. The investigators classified 46 people with primary HLH, ranging in age from infancy to young adulthood.",
+    "design": "Retrospective record review across 33 US hospitals",
+    "compartment": "Clinical history",
+    "denominator": "46 people meeting the study criteria for primary HLH",
+    "contrast": "Recorded infection at the time of diagnosis among people later or concurrently receiving emapalumab",
+    "window": "At primary HLH diagnosis",
+    "terms": [
+      "is.haemophagocytic-lymphohistiocytosis",
+      "event.concurrent"
+    ],
+    "id": "real-hlh-initial",
+    "arm": "PATHOGEN",
+    "role": "At diagnosis",
+    "outcome": "Infection documented when primary HLH was diagnosed",
+    "estimate": "25/46 (54.3%) had a documented infection. The authors classified 18 of those 25 as viral.",
+    "uncertainty": "No person-time or comparison group. A proportion at diagnosis is different from a rate during care.",
+    "qualification": "This is the presentation of a selected population. Co-occurrence cannot identify an infection as a trigger, and the diagnosis-time count must not be attributed to treatment.",
+    "locator": "Table 1, Patients with infection at diagnosis and corresponding footnote"
+  },
+  {
+    "source": "38429096",
+    "study": "REAL-HLH",
+    "setting": "Immunomodulatory therapy",
+    "population": "US hospital records from the REAL-HLH study. The investigators classified 46 people with primary HLH, ranging in age from infancy to young adulthood.",
+    "design": "Retrospective record review across 33 US hospitals",
+    "compartment": "Blood",
+    "denominator": "45 of 46 people with a ferritin assessment",
+    "contrast": "Recorded normalization versus the authors’ alternative rule using a value below 2000 ng/mL or at least an 80% fall from initial concentration. The Results section specifies the lower target.",
+    "window": "Treatment initiation to end of follow-up",
+    "terms": [
+      "is.haemophagocytic-lymphohistiocytosis",
+      "drug.emapalumab",
+      "pt.interferon-gamma-blockade",
+      "read.lab-normal",
+      "mol.ferritin",
+      "hm.systemic-inflammation-marker"
+    ],
+    "id": "real-hlh-ferritin",
+    "arm": "HOST",
+    "role": "Laboratory response",
+    "outcome": "Ferritin normalization under two definitions",
+    "estimate": "Normalization was recorded for 20/45 (44.4%). The alternative rule classified 39/45 (86.7%).",
+    "uncertainty": "No paired cross-tabulation or confidence interval for the difference.",
+    "qualification": "Both summaries concern the same measured group. The alternative rule allows a response based on improvement from an initially high value.",
+    "locator": "Methods, secondary outcomes and Results, laboratory normalization, Figure 3B and accompanying text"
+  },
+  {
+    "source": "38429096",
+    "study": "REAL-HLH",
+    "setting": "Immunomodulatory therapy",
+    "population": "US hospital records from the REAL-HLH study. The investigators classified 46 people with primary HLH, ranging in age from infancy to young adulthood.",
+    "design": "Retrospective record review across 33 US hospitals",
+    "compartment": "Blood",
+    "denominator": "33 of the 46 people had data for this marker",
+    "contrast": "People with recorded normalization among those measured",
+    "window": "Treatment initiation to end of follow-up",
+    "terms": [
+      "is.haemophagocytic-lymphohistiocytosis",
+      "drug.emapalumab",
+      "pt.interferon-gamma-blockade",
+      "mol.cxcl9",
+      "read.lab-normal",
+      "read.circulating-protein"
+    ],
+    "id": "real-hlh-chemokine",
+    "arm": "HOST",
+    "role": "Laboratory response",
+    "outcome": "Recorded return of CXCL9 to the study reference range",
+    "estimate": "24/33 (72.7%) had recorded normalization. Median time to first normalization was 28.5 days.",
+    "uncertainty": "Reported time range 4 to 84 days. Sampling varied during clinical care.",
+    "qualification": "Different numbers of people contributed to the chemokine and ferritin analyses. First normalization does not show whether the change persisted.",
+    "locator": "Results, normalization of laboratory parameters and Figure 3"
   }
 ]

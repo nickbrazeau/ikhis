@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-206 questions across 12 families · 1146 observations · 628 source records · 939 terms
+207 questions across 12 families · 1153 observations · 632 source records · 944 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 628 source records, 205 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 632 source records, 206 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -24,7 +24,7 @@ Of the 628 source records, 205 rely on abstracts alone. Shared study populations
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Two vaccine probes during treatment](#tralo-vaccines) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
-| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
+| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Measures of response in primary HLH](#hlh-activation) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
 ## How the observations connect
@@ -1390,7 +1390,7 @@ Follow-up · [Cord blood and the first year of life](FOLLOWUP.md#ureca) · [Bloo
 
 **Limits** — The participants, ages, readouts and case definitions differ. Neither analysis estimates how changing an infant’s measurement would change clinical illness. Neither establishes an individual prediction rule.
 
-Dictionary · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) · [Circulating cytokine concentration](DICTIONARY.md#read.plasma-cytokine) · [Induced transcript response](DICTIONARY.md#read.induced-rna) · [Age series](DICTIONARY.md#design.age-series) · [Umbilical cord blood](DICTIONARY.md#site.cord) · [Symptomatic RSV lower respiratory infection in infancy](DICTIONARY.md#event.infant-lri)
+Dictionary · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) · [Plasma cytokine concentration](DICTIONARY.md#read.plasma-cytokine) · [Induced transcript response](DICTIONARY.md#read.induced-rna) · [Age series](DICTIONARY.md#design.age-series) · [Umbilical cord blood](DICTIONARY.md#site.cord) · [Symptomatic RSV lower respiratory infection in infancy](DICTIONARY.md#event.infant-lri)
 
 Related questions · [Blood responses in critical illness](#blood-responsiveness) · [Antigen display and recognition](#antigen-display) · [Passive antibody in infancy](#infant-antibody)
 
@@ -1512,7 +1512,7 @@ Supporting context · [Pre-illness correlates of a blood expression score](EVIDE
 
 **Limits** — The studies differ in illness, measurement and symptom selection. The observed lags do not establish that one tissue drove the response in another.
 
-Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Respiratory tract](DICTIONARY.md#site.airway) · [Peripheral blood](DICTIONARY.md#site.blood) · [Inflammatory protein in nasal fluid](DICTIONARY.md#read.nasal-mediator) · [Circulating cytokine concentration](DICTIONARY.md#read.plasma-cytokine)
+Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Respiratory tract](DICTIONARY.md#site.airway) · [Peripheral blood](DICTIONARY.md#site.blood) · [Inflammatory protein in nasal fluid](DICTIONARY.md#read.nasal-mediator) · [Plasma cytokine concentration](DICTIONARY.md#read.plasma-cytokine)
 
 Related questions · [Early inflammatory signals](#early-signals) · [Inflammation in the bronchial wall](#airway-inflammation) · [Antibody timing during influenza](#respiratory-secretion) · [Who returns for follow-up?](#post-illness-selection)
 
@@ -1666,7 +1666,7 @@ Follow-up · [Blood sampled before bypass](FOLLOWUP.md#bypass) · [Signals measu
 
 **Limits** — The pre-bypass sample precedes postoperative infection. Timing is less clear for the later tests. Days, age groups, procedures and observation periods differ. The day-one counts in the pediatric paper do not reconcile.
 
-Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Interleukin-10](DICTIONARY.md#mol.il10) · [Cardiac surgery with cardiopulmonary bypass](DICTIONARY.md#pt.cardiac-bypass) · [Circulating cytokine concentration](DICTIONARY.md#read.plasma-cytokine) · [Cytokine production by stimulated blood cells](DICTIONARY.md#hm.stimulated-cytokine-production) · [Infection after surgery](DICTIONARY.md#event.postoperative)
+Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Interleukin-10](DICTIONARY.md#mol.il10) · [Cardiac surgery with cardiopulmonary bypass](DICTIONARY.md#pt.cardiac-bypass) · [Plasma cytokine concentration](DICTIONARY.md#read.plasma-cytokine) · [Cytokine production by stimulated blood cells](DICTIONARY.md#hm.stimulated-cytokine-production) · [Infection after surgery](DICTIONARY.md#event.postoperative) · [Serum cytokine concentration](DICTIONARY.md#read.serum-cytokine)
 
 Related questions · [Responses after tissue injury](#surgery-response) · [Variation across people](#response-spread) · [Blood responses in critical illness](#blood-responsiveness)
 
@@ -3107,7 +3107,7 @@ Supporting context · [Protein profiles of blood and decidual innate lymphoid ce
 
 Dictionary · [Release cytotoxic granules](DICTIONARY.md#fn.release-granule) · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Perforin](DICTIONARY.md#mol.perforin) · [CD107a](DICTIONARY.md#mol.cd107) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Target cell lysis](DICTIONARY.md#read.lysis)
 
-Related questions · [Natural killer cell recovery](#nk-recovery) · [Activity after ingestion](#after-engulfment) · [From enzyme activity to later illness](#cellular-readouts)
+Related questions · [Natural killer cell recovery](#nk-recovery) · [Activity after ingestion](#after-engulfment) · [From enzyme activity to later illness](#cellular-readouts) · [Measures of response in primary HLH](#hlh-activation)
 
 [Back to Cellular control](#f08) · [All questions](ATLAS.md)
 
@@ -5068,6 +5068,31 @@ Follow-up · [Treatment courses and patients](FOLLOWUP.md#vexas-uk)
 Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [VEXAS syndrome](DICTIONARY.md#state.vexas) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Response among people continuing treatment](DICTIONARY.md#read.on-treatment) · [Treatment episode](DICTIONARY.md#da.treatment-episode) · [Infectious event in safety reporting](DICTIONARY.md#event.safety-record)
 
 Related questions · [When the observation period begins](#inflammation-intervals) · [Control of inflammatory flares](#fever-control) · [Recovery after severe anemia](#anemia-recovery)
+
+[Back to Regulation](#f11) · [All questions](ATLAS.md)
+
+<a id="hlh-activation"></a>
+### Measures of response in primary HLH
+
+**How much does a response estimate depend on the chosen marker, rule and time point?**
+
+**HOST** — A trial combined examination and laboratory results. Its 27 previously treated children are included in the full group of 34. In a separate clinical series two definitions of a ferritin response classified 20 and 39 of the same 45 people.
+
+Evidence · [Overall response after prior treatment](EVIDENCE.md#ema-previous) · [Overall response in the initial treated group](EVIDENCE.md#ema-all) · [Change in circulating CXCL9 during treatment](EVIDENCE.md#ema-marker) · [Ferritin normalization under two definitions](EVIDENCE.md#real-hlh-ferritin) · [Recorded return of CXCL9 to the study reference range](EVIDENCE.md#real-hlh-chemokine)
+
+**PATHOGEN** — In the hospital series 25 of 46 had infection recorded at diagnosis. The trial documented severe infections during treatment in ten children. The counts describe different people at different stages of illness.
+
+Evidence · [Children with severe infections](EVIDENCE.md#ema-safety) · [Infection documented when primary HLH was diagnosed](EVIDENCE.md#real-hlh-initial)
+
+Shared study labels · NCT01818492 · REAL-HLH
+
+**Shared trial** — Normalization depends on the initial value, threshold and sampling schedule. A change in a marker of inflammation cannot distinguish concurrent illness from successful recovery in every person.
+
+**Limits** — There was no untreated comparison. Concurrent medication, severity, timing of transplant and missing measurements limit interpretation. Clinical classification as primary HLH does not identify a single molecular cause.
+
+Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Haemophagocytic lymphohistiocytosis](DICTIONARY.md#is.haemophagocytic-lymphohistiocytosis) · [Emapalumab](DICTIONARY.md#drug.emapalumab) · [Interferon gamma blockade](DICTIONARY.md#pt.interferon-gamma-blockade) · [C-X-C motif chemokine 9](DICTIONARY.md#mol.cxcl9) · [Ferritin](DICTIONARY.md#mol.ferritin)
+
+Related questions · [Delivery and target loss](#granule-release) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [When the observation period begins](#inflammation-intervals)
 
 [Back to Regulation](#f11) · [All questions](ATLAS.md)
 

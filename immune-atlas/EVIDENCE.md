@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-541 HOST · 494 PATHOGEN · 111 CONTEXT
+546 HOST · 496 PATHOGEN · 111 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -11386,6 +11386,116 @@ Questions · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-cou
 
 [Measurement index and dictionary terms](MEASURES.md#ipi-multiple)
 
+<a id="ema-previous"></a>
+### ema-previous · Overall response after prior treatment
+
+**63.0% met the trial response criterion.** 95% CI 42.4% to 80.6%. The reference is a fixed benchmark without concurrent controls.
+
+- Single-group open-label trial · Children diagnosed with primary hemophagocytic lymphohistiocytosis (HLH) and treated with emapalumab plus dexamethasone. · Clinical and laboratory measurements
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Blood with paired assessment
+- Comparison — Complete response, partial response or protocol-defined improvement versus a prespecified 40% reference
+- Denominator — 27 children who had previously received conventional treatment
+- Window — End of the initial treatment period, 20 July 2017 cutoff
+- Limits — Primary analysis set. Earlier therapies and current co-treatment limit causal attribution.
+
+[NI-0501-04](SOURCES.md#nct01818492) · NCT01818492 · [NCT01818492](https://clinicaltrials.gov/study/NCT01818492?tab=results)
+
+Registry results · Posted results, primary outcome 1, initial cutoff and confidence interval
+
+> Catalog note · The 27 participants previously given conventional therapy are included in the 34 treated by the initial cutoff. The registry has additional later analyses. See PMID 32374962 for the clinical report.
+
+Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
+
+[Measurement index and dictionary terms](MEASURES.md#ema-previous)
+
+<a id="ema-all"></a>
+### ema-all · Overall response in the initial treated group
+
+**64.7% met the trial response criterion.** 95% CI 46.5% to 80.3%. The reference is a fixed benchmark without concurrent controls.
+
+- Single-group open-label trial · Children diagnosed with primary hemophagocytic lymphohistiocytosis (HLH) and treated with emapalumab plus dexamethasone. · Clinical and laboratory measurements
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Blood with paired assessment
+- Comparison — Complete response, partial response or protocol-defined improvement versus a prespecified 40% reference
+- Denominator — 34 treated children, including the 27 previously treated and seven others
+- Window — End of the initial treatment period, 20 July 2017 cutoff
+- Limits — These children include the primary group. Similar percentages are not evidence for replication in a second cohort.
+
+[NI-0501-04](SOURCES.md#nct01818492) · NCT01818492 · [NCT01818492](https://clinicaltrials.gov/study/NCT01818492?tab=results)
+
+Registry results · Posted results, primary outcome 2, initial cutoff and confidence interval
+
+> Catalog note · The 27 participants previously given conventional therapy are included in the 34 treated by the initial cutoff. The registry has additional later analyses. See PMID 32374962 for the clinical report.
+
+Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
+
+[Measurement index and dictionary terms](MEASURES.md#ema-all)
+
+<a id="ema-marker"></a>
+### ema-marker · Change in circulating CXCL9 during treatment
+
+**The authors report a fall in CXCL9 after treatment relative to baseline.** The graph shows individual trajectories. No single numerical contrast with confidence limits is given in the accompanying text.
+
+- Single-group open-label trial · Children diagnosed with primary hemophagocytic lymphohistiocytosis (HLH) and treated with emapalumab plus dexamethasone. · Serum
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Soluble marker · Blood or serum
+- Comparison — Measured concentrations during treatment versus entry
+- Denominator — Pediatric trial participants with repeat samples. The figure legend gives no separate paired assay count.
+- Window — From entry through last treatment or transplantation
+- Limits — This result describes measured concentrations in the trial. An analysis elsewhere in the paper combines additional people for a pharmacokinetic model.
+
+[Jacqmin 2022](SOURCES.md#34935183) · NCT01818492 · [PMID 34935183](https://pubmed.ncbi.nlm.nih.gov/34935183/)
+
+Article results and figures · Results, CXCL9 response and Figure 4, NI-0501-04 only
+
+> Source note · The biomarker graph comes from the pediatric trial NI-0501-04. Other analyses in the article include a follow-up cohort and adult volunteers. The volunteer data are not counted as clinical responses.
+
+Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
+
+[Measurement index and dictionary terms](MEASURES.md#ema-marker)
+
+<a id="real-hlh-ferritin"></a>
+### real-hlh-ferritin · Ferritin normalization under two definitions
+
+**Normalization was recorded for 20/45 (44.4%). The alternative rule classified 39/45 (86.7%).** No paired cross-tabulation or confidence interval for the difference.
+
+- Retrospective record review across 33 US hospitals · US hospital records from the REAL-HLH study. The investigators classified 46 people with primary HLH, ranging in age from infancy to young adulthood. · Blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Response classification · Blood or serum
+- Comparison — Recorded normalization versus the authors’ alternative rule using a value below 2000 ng/mL or at least an 80% fall from initial concentration. The Results section specifies the lower target.
+- Denominator — 45 of 46 people with a ferritin assessment
+- Window — Treatment initiation to end of follow-up
+- Limits — Both summaries concern the same measured group. The alternative rule allows a response based on improvement from an initially high value.
+
+[Chandrakasan 2024](SOURCES.md#38429096) · REAL-HLH · [PMID 38429096](https://pubmed.ncbi.nlm.nih.gov/38429096/)
+
+Article and tables · Methods, secondary outcomes and Results, laboratory normalization, Figure 3B and accompanying text
+
+> Source note · The age summary follows Table 1. The text describes 39 children as under two years, but the table defines that group as under 12 and gives a range through age ten. The study also reports two definitions for ferritin normalization.
+
+Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
+
+[Measurement index and dictionary terms](MEASURES.md#real-hlh-ferritin)
+
+<a id="real-hlh-chemokine"></a>
+### real-hlh-chemokine · Recorded return of CXCL9 to the study reference range
+
+**24/33 (72.7%) had recorded normalization. Median time to first normalization was 28.5 days.** Reported time range 4 to 84 days. Sampling varied during clinical care.
+
+- Retrospective record review across 33 US hospitals · US hospital records from the REAL-HLH study. The investigators classified 46 people with primary HLH, ranging in age from infancy to young adulthood. · Blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Response classification · Blood or serum
+- Comparison — People with recorded normalization among those measured
+- Denominator — 33 of the 46 people had data for this marker
+- Window — Treatment initiation to end of follow-up
+- Limits — Different numbers of people contributed to the chemokine and ferritin analyses. First normalization does not show whether the change persisted.
+
+[Chandrakasan 2024](SOURCES.md#38429096) · REAL-HLH · [PMID 38429096](https://pubmed.ncbi.nlm.nih.gov/38429096/)
+
+Article and tables · Results, normalization of laboratory parameters and Figure 3
+
+> Source note · The age summary follows Table 1. The text describes 39 children as under two years, but the table defines that group as under 12 and gives a range through age ten. The study also reports two definitions for ferritin normalization.
+
+Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
+
+[Measurement index and dictionary terms](MEASURES.md#real-hlh-chemokine)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -13610,7 +13720,7 @@ Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 
 Abstract · Abstract, family history and concurrent infections
 
-Clinical setting · [Familial hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
+Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
@@ -13632,7 +13742,7 @@ Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
 Abstract · Abstract, timing of infection
 
-Clinical setting · [Familial hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
+Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
@@ -13654,7 +13764,7 @@ Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
 Abstract · Abstract, cause of death
 
-Clinical setting · [Familial hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
+Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
@@ -22853,6 +22963,54 @@ Clinical setting · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas)
 Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
 
 [Measurement index and dictionary terms](MEASURES.md#vexas-azacitidine)
+
+<a id="ema-safety"></a>
+### ema-safety · Children with severe infections
+
+**Ten patients developed severe infections during treatment.** The abstract does not give a rate per unit of time or a confidence interval.
+
+- Single-group open-label trial · Children diagnosed with primary hemophagocytic lymphohistiocytosis (HLH) and treated with emapalumab plus dexamethasone. · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Reported during treatment without a concurrent comparison group
+- Denominator — 34 treated children by the initial cutoff, 26 of whom completed the study
+- Window — Treatment period, planned for eight weeks but variable with timing of transplantation
+- Limits — The trial combined therapies in children with active disease. No table relating an individual biomarker response to infection is available in the abstract.
+
+[Locatelli 2020](SOURCES.md#32374962) · NCT01818492 · [PMID 32374962](https://pubmed.ncbi.nlm.nih.gov/32374962/)
+
+Abstract · Abstract, Methods and Results, safety paragraph
+
+> [Source notice](https://clinicaltrials.gov/study/NCT01818492?tab=results) · The trial paper and initial NCT01818492 response results use the same July 2017 cutoff. P values in the abstract and the one-sided exact tests posted in the register differ. Use the registered intervals with the corresponding analysis sets.
+
+Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
+
+Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
+
+[Measurement index and dictionary terms](MEASURES.md#ema-safety)
+
+<a id="real-hlh-initial"></a>
+### real-hlh-initial · Infection documented when primary HLH was diagnosed
+
+**25/46 (54.3%) had a documented infection. The authors classified 18 of those 25 as viral.** No person-time or comparison group. A proportion at diagnosis is different from a rate during care.
+
+- Retrospective record review across 33 US hospitals · US hospital records from the REAL-HLH study. The investigators classified 46 people with primary HLH, ranging in age from infancy to young adulthood. · Clinical history
+- Index · Immunomodulatory therapy · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Clinical history or selected cases · Selected cases
+- Comparison — Recorded infection at the time of diagnosis among people later or concurrently receiving emapalumab
+- Denominator — 46 people meeting the study criteria for primary HLH
+- Window — At primary HLH diagnosis
+- Limits — This is the presentation of a selected population. Co-occurrence cannot identify an infection as a trigger, and the diagnosis-time count must not be attributed to treatment.
+
+[Chandrakasan 2024](SOURCES.md#38429096) · REAL-HLH · [PMID 38429096](https://pubmed.ncbi.nlm.nih.gov/38429096/)
+
+Article and tables · Table 1, Patients with infection at diagnosis and corresponding footnote
+
+> Source note · The age summary follows Table 1. The text describes 39 children as under two years, but the table defines that group as under 12 and gives a range through age ten. The study also reports two definitions for ferritin normalization.
+
+Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
+
+Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
+
+[Measurement index and dictionary terms](MEASURES.md#real-hlh-initial)
 
 ## CONTEXT
 

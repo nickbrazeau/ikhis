@@ -1722,7 +1722,8 @@
       "pt.cardiac-bypass",
       "read.plasma-cytokine",
       "hm.stimulated-cytokine-production",
-      "event.postoperative"
+      "event.postoperative",
+      "read.serum-cytokine"
     ],
     "host": "In children having cardiac surgery, induced TNF production differed before bypass. After surgery, the group with low production had more IL-10 in serum. Other surgical series also distinguished circulating concentrations from activity in a test.",
     "clinical": "In the pediatric study 16 children met a culture and treatment definition during admission. In the pooled studies, those with infection had higher circulating TNF on day one but lower induced TNF on day three.",
@@ -3289,7 +3290,8 @@
     "related": [
       "nk-recovery",
       "after-engulfment",
-      "cellular-readouts"
+      "cellular-readouts",
+      "hlh-activation"
     ]
   },
   {
@@ -5501,6 +5503,39 @@
       "inflammation-intervals",
       "fever-control",
       "anemia-recovery"
+    ]
+  },
+  {
+    "id": "hlh-activation",
+    "family": "F11",
+    "name": "Measures of response in primary HLH",
+    "question": "How much does a response estimate depend on the chosen marker, rule and time point?",
+    "link": "Shared trial",
+    "observations": [
+      "ema-previous",
+      "ema-all",
+      "ema-marker",
+      "ema-safety",
+      "real-hlh-initial",
+      "real-hlh-ferritin",
+      "real-hlh-chemokine"
+    ],
+    "terms": [
+      "fn.limit-activation",
+      "is.haemophagocytic-lymphohistiocytosis",
+      "drug.emapalumab",
+      "pt.interferon-gamma-blockade",
+      "mol.cxcl9",
+      "mol.ferritin"
+    ],
+    "host": "A trial combined examination and laboratory results. Its 27 previously treated children are included in the full group of 34. In a separate clinical series two definitions of a ferritin response classified 20 and 39 of the same 45 people.",
+    "clinical": "In the hospital series 25 of 46 had infection recorded at diagnosis. The trial documented severe infections during treatment in ten children. The counts describe different people at different stages of illness.",
+    "reading": "Normalization depends on the initial value, threshold and sampling schedule. A change in a marker of inflammation cannot distinguish concurrent illness from successful recovery in every person.",
+    "boundary": "There was no untreated comparison. Concurrent medication, severity, timing of transplant and missing measurements limit interpretation. Clinical classification as primary HLH does not identify a single molecular cause.",
+    "related": [
+      "granule-release",
+      "vexas-course",
+      "inflammation-intervals"
     ]
   },
   {

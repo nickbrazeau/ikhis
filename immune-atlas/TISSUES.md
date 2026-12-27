@@ -71,7 +71,7 @@ Continue with [If recovery of one intestinal probe changes, what can we conclude
 
 In The Gambia, 608 infants supplied an initial blood sample and one later sample. Circulating proteins changed in different directions over the first week. A Belgian series compared surface responses in three cell populations. Agreement with the adult measurement at three months depended on which cell was counted.
 
-[Umbilical cord blood](DICTIONARY.md#site.cord) · [Peripheral blood](DICTIONARY.md#site.blood) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Circulating cytokine concentration](DICTIONARY.md#read.plasma-cytokine) · [Age series](DICTIONARY.md#design.age-series)
+[Umbilical cord blood](DICTIONARY.md#site.cord) · [Peripheral blood](DICTIONARY.md#site.blood) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Plasma cytokine concentration](DICTIONARY.md#read.plasma-cytokine) · [Age series](DICTIONARY.md#design.age-series)
 
 | Observation | Specimen and comparison | Who contributed | Report |
 |---|---|---|---|

@@ -176,7 +176,7 @@ Failure to restrain inflammation, altered killing by immune cells and antibodies
 
 - HOST · [Granule release in different familial forms](EVIDENCE.md#hlh-release) · PMID-22294731
 - PATHOGEN · [Identified infection at onset and significant illness during therapy](EVIDENCE.md#hlh-timing) · PMID-11595993
-- Population · [Familial hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
+- Population · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
 [All indexed observations](DICTIONARY.md#state.hlh) · 2 HOST · 3 PATHOGEN · 0 context
 

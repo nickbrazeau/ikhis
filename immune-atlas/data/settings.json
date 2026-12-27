@@ -125,18 +125,22 @@
   },
   {
     "id": "cytotoxic-disorders",
-    "name": "Familial hemophagocytic syndromes",
+    "name": "Familial and primary hemophagocytic syndromes",
     "group": "Primary immune disorders and related conditions",
     "observations": [
       "hlh-concurrent",
       "hlh-timing",
-      "hlh-fatal"
+      "hlh-fatal",
+      "ema-safety",
+      "real-hlh-initial"
     ],
     "terms": [
       "state.hlh",
-      "is.haemophagocytic-lymphohistiocytosis"
+      "is.haemophagocytic-lymphohistiocytosis",
+      "drug.emapalumab",
+      "pt.interferon-gamma-blockade"
     ],
-    "who": "The series concern inherited forms of severe immune dysregulation. A clinical syndrome alone does not establish inherited disease.",
+    "who": "Referral and treatment cohorts include familial and clinically classified primary HLH. A syndrome label alone does not confirm a particular inherited diagnosis.",
     "comparison": "Check whether infection was documented at presentation or later in the course. Compare the clinical timing with tests of cell activity and granule release.",
     "limit": "Detection near a flare cannot by itself establish a trigger. Later findings may also reflect critical illness, treatment and more intensive surveillance."
   },

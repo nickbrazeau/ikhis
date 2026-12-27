@@ -54,6 +54,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT01446289 | [26942345](#26942345) · [29374589](#29374589) |
 | NCT01552369 | [39099206](#39099206) · [32286644](#32286644) |
 | NCT01590095 | [30963177](#30963177) · [29396217](#29396217) |
+| NCT01818492 | [NCT01818492](#nct01818492) · [32374962](#32374962) · [34935183](#34935183) |
 | NCT01912456 | [28328347](#28328347) · [NCT01912456](#nct01912456) |
 | NCT01964989 | [NCT01964989](#nct01964989) · [29631857](#29631857) |
 | NCT01979016 | [NCT01979016](#nct01979016) · [30194992](#30194992) · [31252032](#31252032) |
@@ -1041,6 +1042,20 @@ Front Immunol · [PMID 37705978](https://pubmed.ncbi.nlm.nih.gov/37705978/) · [
 Cochrane Database Syst Rev · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43152433/) · [DOI](https://doi.org/10.1002/14651858.cd015719.pub2) · Abstract
 
 - Study · COCHRANE-2026-HAEM · [People with at least one documented or serious infection](EVIDENCE.md#ig-meta-current) · [People with documented infection after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant)
+
+<a id="38429096"></a>
+### Chandrakasan 2024 · 38429096
+
+**Real-world treatment patterns and outcomes in patients with primary hemophagocytic lymphohistiocytosis treated with emapalumab.**
+
+Blood Adv · [PMID 38429096](https://pubmed.ncbi.nlm.nih.gov/38429096/) · [DOI](https://doi.org/10.1182/bloodadvances.2023012217) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11117018/) · Article and tables
+
+> Source note · The age summary follows Table 1. The text describes 39 children as under two years, but the table defines that group as under 12 and gives a range through age ten. The study also reports two definitions for ferritin normalization.
+
+- Study · REAL-HLH · [Infection documented when primary HLH was diagnosed](EVIDENCE.md#real-hlh-initial) · [Ferritin normalization under two definitions](EVIDENCE.md#real-hlh-ferritin) · [Recorded return of CXCL9 to the study reference range](EVIDENCE.md#real-hlh-chemokine)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Young Adult
 
 <a id="40246083"></a>
 ### Chang 2025 · 40246083
@@ -3198,6 +3213,20 @@ Int J Surg · [PMID 41718478](https://pubmed.ncbi.nlm.nih.gov/41718478/) · [DOI
 
 - Study · SURGICAL-POOL-JACOBS · [Plasma cytokines alongside induced cytokine production](EVIDENCE.md#periop-paired) · [Postoperative infection in relation to circulating and induced signals](EVIDENCE.md#periop-illness)
 
+<a id="34935183"></a>
+### Jacqmin 2022 · 34935183
+
+**Emapalumab in primary haemophagocytic lymphohistiocytosis and the pathogenic role of interferon gamma: A pharmacometric model-based approach.**
+
+Br J Clin Pharmacol · [PMID 34935183](https://pubmed.ncbi.nlm.nih.gov/34935183/) · [DOI](https://doi.org/10.1111/bcp.15133) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9305196/) · Article results and figures
+
+> Source note · The biomarker graph comes from the pediatric trial NI-0501-04. Other analyses in the article include a follow-up cohort and adult volunteers. The volunteer data are not counted as clinical responses.
+
+- Study · NCT01818492 · [Change in circulating CXCL9 during treatment](EVIDENCE.md#ema-marker)
+- Participant groups · Children and adolescents, Adults (study description)
+- PubMed age headings · Child, Preschool
+- Registered studies · [NCT01818492](#reg-nct01818492) · [NCT02069899](#reg-nct02069899) · [NCT01459562](#reg-nct01459562)
+
 <a id="35355994"></a>
 ### Jahnmatz 2022 · 35355994
 
@@ -4088,6 +4117,20 @@ MedComm (2020) · [PMID 42928785](https://pubmed.ncbi.nlm.nih.gov/42928785/) · 
 - Study · NCT05624112 · [Median basal water loss in lesional skin](EVIDENCE.md#bali-china)
 - Reported setting · China
 - Registered studies · [NCT05624112](#reg-nct05624112)
+
+<a id="32374962"></a>
+### Locatelli 2020 · 32374962
+
+**Emapalumab in Children with Primary Hemophagocytic Lymphohistiocytosis.**
+
+N Engl J Med · [PMID 32374962](https://pubmed.ncbi.nlm.nih.gov/32374962/) · [DOI](https://doi.org/10.1056/nejmoa1911326) · Abstract
+
+> [Source notice](https://clinicaltrials.gov/study/NCT01818492?tab=results) · The trial paper and initial NCT01818492 response results use the same July 2017 cutoff. P values in the abstract and the one-sided exact tests posted in the register differ. Use the registered intervals with the corresponding analysis sets.
+
+- Study · NCT01818492 · [Children with severe infections](EVIDENCE.md#ema-safety)
+- Participant groups · Infants and toddlers, Children and adolescents (registry baseline)
+- PubMed age headings · Adolescent · Child · Child, Preschool · Infant
+- Registered studies · [NCT01818492](#reg-nct01818492) · [NCT02069899](#reg-nct02069899)
 
 <a id="29346149"></a>
 ### Lockmann 2018 · 29346149
@@ -5003,6 +5046,19 @@ PLoS One · [PMID 20442853](https://pubmed.ncbi.nlm.nih.gov/20442853/) · [DOI](
 - Participant groups · Infants and toddlers, Adults (study description)
 - Reported setting · Belgium
 - PubMed age headings · Adult · Child · Infant
+
+<a id="nct01818492"></a>
+### NI-0501-04 · NCT01818492
+
+**Response to emapalumab in children with primary hemophagocytic lymphohistiocytosis**
+
+ClinicalTrials.gov · [NCT01818492](https://clinicaltrials.gov/study/NCT01818492?tab=results) · Registry results
+
+> Catalog note · The 27 participants previously given conventional therapy are included in the 34 treated by the initial cutoff. The registry has additional later analyses. See PMID 32374962 for the clinical report.
+
+- Study · NCT01818492 · [Overall response after prior treatment](EVIDENCE.md#ema-previous) · [Overall response in the initial treated group](EVIDENCE.md#ema-all)
+- Participant groups · Infants and toddlers, Children and adolescents (registry baseline)
+- Registered studies · [NCT01818492](#reg-nct01818492)
 
 <a id="nct00329784"></a>
 ### NIAID · NCT00329784
@@ -8203,6 +8259,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [26942345](#26942345) · [29374589](#29374589)
 
+<a id="reg-nct01459562"></a>
+### [NCT01459562](https://clinicaltrials.gov/study/NCT01459562) · First in Human Study of an Anti-IFN Gamma Monoclonal Antibody in Healthy Volunteers
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 50 Years
+- Registry location summary · United Kingdom
+- Linked reports · [34935183](#34935183)
+
 <a id="reg-nct01548404"></a>
 ### [NCT01548404](https://clinicaltrials.gov/study/NCT01548404) · Study of Dupilumab in Adult Patients With Extrinsic Moderate-to-Severe Atopic Dermatitis
 
@@ -8258,6 +8322,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · United States
 - Linked reports · [25474535](#25474535)
+
+<a id="reg-nct01818492"></a>
+### [NCT01818492](https://clinicaltrials.gov/study/NCT01818492) · Study to Investigate Safety, Efficacy of an Anti-IFNγ mAb in Children With Primary Haemophagocytic Lymphohistiocytosis
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [32374962](#32374962) · [34935183](#34935183) · [NCT01818492](#nct01818492)
 
 <a id="reg-nct01859988"></a>
 ### [NCT01859988](https://clinicaltrials.gov/study/NCT01859988) · Study of Dupilumab Administered to Adult Patients With Moderate-to-Severe Atopic Dermatitis
@@ -8321,6 +8393,13 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Registry location summary · Multi-country
 - Linked reports · [41346295](#41346295)
+
+<a id="reg-nct02069899"></a>
+### [NCT02069899](https://clinicaltrials.gov/study/NCT02069899) · A Study for Long-term Follow-up of Hemophagocytic Lymphohistiocytosis (HLH) Participants Who Received Treatment With Emapalumab (NI-0501), an Anti-interferon Gamma Monoclonal Antibody
+
+- Register · ClinicalTrials.gov
+- Registry location summary · Multi-country
+- Linked reports · [32374962](#32374962) · [34935183](#34935183)
 
 <a id="reg-nct02103270"></a>
 ### [NCT02103270](https://clinicaltrials.gov/study/NCT02103270) · The Peanut Oral Immunotherapy Study: Safety, Efficacy and Discovery

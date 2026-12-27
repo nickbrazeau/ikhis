@@ -1145,3 +1145,10 @@ ipi-combo-records	-	-	Clinical follow-up	Serious or severe illness	Records, regi
 vexas-tocilizumab	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
 vexas-anakinra	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
 vexas-azacitidine	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+ema-previous	Assigned treatment or comparison	Response classification	Blood with paired assessment	-	-	-	-	-
+ema-all	Assigned treatment or comparison	Response classification	Blood with paired assessment	-	-	-	-	-
+ema-safety	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	One series or uncontrolled exposure
+ema-marker	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+real-hlh-initial	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Clinical history or selected cases	Selected cases
+real-hlh-ferritin	Treatment in clinical care	Response classification	Blood or serum	-	-	-	-	-
+real-hlh-chemokine	Treatment in clinical care	Response classification	Blood or serum	-	-	-	-	-

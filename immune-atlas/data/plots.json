@@ -768,5 +768,16 @@
       "28.5",
       "30.7"
     ]
+  },
+  "real-hlh-ferritin": {
+    "label": "Same group classified under two rules (%)",
+    "groups": [
+      "Recorded",
+      "Alternative rule"
+    ],
+    "values": [
+      "44.4",
+      "86.7"
+    ]
   }
 }

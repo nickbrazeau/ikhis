@@ -12,7 +12,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Primary immune disorders and related conditions
 
-[22q11.2 deletion and earlier illness](#deletion-22q) · [CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Congenital absence of the spleen](#congenital-asplenia) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim) · [Wiskott–Aldrich syndrome before and after transplant](#wiskott)
+[22q11.2 deletion and earlier illness](#deletion-22q) · [CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Congenital absence of the spleen](#congenital-asplenia) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial and primary hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim) · [Wiskott–Aldrich syndrome before and after transplant](#wiskott)
 
 ## Acquired immune changes
 
@@ -163,21 +163,23 @@ Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Cla
 - LUM-MHCII · [Significant infections at survivor follow-up](EVIDENCE.md#mhc-survivors)
 
 <a id="cytotoxic-disorders"></a>
-### Familial hemophagocytic syndromes
+### Familial and primary hemophagocytic syndromes
 
-The series concern inherited forms of severe immune dysregulation. A clinical syndrome alone does not establish inherited disease.
+Referral and treatment cohorts include familial and clinically classified primary HLH. A syndrome label alone does not confirm a particular inherited diagnosis.
 
 **Comparison** — Check whether infection was documented at presentation or later in the course. Compare the clinical timing with tests of cell activity and granule release.
 
 **Limits** — Detection near a flare cannot by itself establish a trigger. Later findings may also reflect critical illness, treatment and more intensive surveillance.
 
-Dictionary · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Haemophagocytic lymphohistiocytosis](DICTIONARY.md#is.haemophagocytic-lymphohistiocytosis)
+Dictionary · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Haemophagocytic lymphohistiocytosis](DICTIONARY.md#is.haemophagocytic-lymphohistiocytosis) · [Emapalumab](DICTIONARY.md#drug.emapalumab) · [Interferon gamma blockade](DICTIONARY.md#pt.interferon-gamma-blockade)
 
-Questions · [Delivery and target loss](ATLAS.md#granule-release)
+Questions · [Delivery and target loss](ATLAS.md#granule-release) · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
 
 - PMID-8391350 · [Clinical or laboratory signs of infection at presentation](EVIDENCE.md#hlh-concurrent)
 - PMID-11595993 · [Identified infection at onset and significant illness during therapy](EVIDENCE.md#hlh-timing)
 - PMID-11595993 · [Fatal invasive infection among deaths](EVIDENCE.md#hlh-fatal)
+- NCT01818492 · [Children with severe infections](EVIDENCE.md#ema-safety)
+- REAL-HLH · [Infection documented when primary HLH was diagnosed](EVIDENCE.md#real-hlh-initial)
 
 <a id="fanconi"></a>
 ### Fanconi anemia and marrow failure

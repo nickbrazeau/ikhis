@@ -1686,7 +1686,7 @@ Also indexed under · Marker of inflammation; of T-cell activation
 
 Source wording · COSTOP: the substudy's labels for IL-6, TNF-α and CRP \[C2-O3\]
 
-Evidence · [step-proteins](EVIDENCE.md#step-proteins) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [swibreg-crp](EVIDENCE.md#swibreg-crp) · [vexas-crp-il6](EVIDENCE.md#vexas-crp-il6) · [vexas-crp-il1](EVIDENCE.md#vexas-crp-il1) · [vexas-japan-marker](EVIDENCE.md#vexas-japan-marker) · [caps-registry-crp](EVIDENCE.md#caps-registry-crp)
+Evidence · [step-proteins](EVIDENCE.md#step-proteins) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [swibreg-crp](EVIDENCE.md#swibreg-crp) · [vexas-crp-il6](EVIDENCE.md#vexas-crp-il6) · [vexas-crp-il1](EVIDENCE.md#vexas-crp-il1) · [vexas-japan-marker](EVIDENCE.md#vexas-japan-marker) · [caps-registry-crp](EVIDENCE.md#caps-registry-crp) · [real-hlh-ferritin](EVIDENCE.md#real-hlh-ferritin)
 
 Prior inventory · [C2-O3](INVENTORY.md#c2-o3)
 
@@ -1808,6 +1808,24 @@ Also indexed under · CRP
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers) · [When the observation period begins](ATLAS.md#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course) · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
 Evidence · [fmf-control](EVIDENCE.md#fmf-control) · [mkd-control](EVIDENCE.md#mkd-control) · [traps-control](EVIDENCE.md#traps-control) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [step-proteins](EVIDENCE.md#step-proteins) · [swibreg-crp](EVIDENCE.md#swibreg-crp) · [vexas-crp-il6](EVIDENCE.md#vexas-crp-il6) · [vexas-crp-il1](EVIDENCE.md#vexas-crp-il1) · [vexas-continuing](EVIDENCE.md#vexas-continuing) · [vexas-japan-marker](EVIDENCE.md#vexas-japan-marker) · [caps-registry-crp](EVIDENCE.md#caps-registry-crp)
+
+<a id="mol.cxcl9"></a>
+### C-X-C motif chemokine 9
+
+*Molecule or complex · Atlas draft* · `mol.cxcl9`
+
+A chemokine measured in blood as a readout of interferon-gamma signaling in studies of hyperinflammation.
+
+**Distinguish** — The circulating concentration, production of interferon gamma and activity in an individual tissue are separate quantities.
+
+Also indexed under · CXCL9 · MIG chemokine
+
+- Encoding gene · [HGNC:7098](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7098) · CXCL9 (UniProtKB cross-reference, checked 2026-12-27) · paired with UniProtKB:Q07325
+- Human protein · [UniProtKB:Q07325](https://www.uniprot.org/uniprotkb/Q07325/entry) · C-X-C motif chemokine 9 (Reviewed human record, checked 2026-12-27) · paired with HGNC:7098
+
+Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
+
+Evidence · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [ema-marker](EVIDENCE.md#ema-marker) · [real-hlh-chemokine](EVIDENCE.md#real-hlh-chemokine)
 
 <a id="ev.c-difficile-coded-term"></a>
 ### C. difficile adverse-event or diagnosis code
@@ -2654,21 +2672,6 @@ Questions · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response)
 
 Evidence · [mast-inducible](EVIDENCE.md#mast-inducible) · [mast-spontaneous](EVIDENCE.md#mast-spontaneous) · [mast-events](EVIDENCE.md#mast-events) · [mast-phase2](EVIDENCE.md#mast-phase2)
 
-<a id="read.plasma-cytokine"></a>
-### Circulating cytokine concentration
-
-*Host measurement · Atlas draft* · `read.plasma-cytokine`
-
-Amount of a signaling protein per volume of plasma at a specified visit.
-
-**Distinguish** — Concentration depends on production, distribution and removal. It differs from the response of cells to a defined stimulus.
-
-Also indexed under · Plasma cytokine
-
-Questions · [Signals in early infancy](ATLAS.md#neonatal-response) · [Local and circulating responses](ATLAS.md#airway-timing) · [Blood signals around surgery](ATLAS.md#signals-surgery)
-
-Evidence · [gluten-il2](EVIDENCE.md#gluten-il2) · [neonatal-plasma](EVIDENCE.md#neonatal-plasma) · [flu27-fluid](EVIDENCE.md#flu27-fluid) · [mott-serum](EVIDENCE.md#mott-serum) · [periop-paired](EVIDENCE.md#periop-paired) · [periop-illness](EVIDENCE.md#periop-illness)
-
 <a id="cell.ctfh"></a>
 ### Circulating follicular helper-like T cell
 
@@ -2712,7 +2715,7 @@ The level of a specified protein in serum, plasma or another blood fraction at a
 
 **Distinguish** — A blood measurement combines contributions from different tissues, distribution and clearance. It cannot reliably identify the producing cell on its own.
 
-Evidence · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [metcovid-injury](EVIDENCE.md#metcovid-injury) · [step-proteins](EVIDENCE.md#step-proteins) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [iron-markers](EVIDENCE.md#iron-markers)
+Evidence · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [metcovid-injury](EVIDENCE.md#metcovid-injury) · [step-proteins](EVIDENCE.md#step-proteins) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [iron-markers](EVIDENCE.md#iron-markers) · [real-hlh-chemokine](EVIDENCE.md#real-hlh-chemokine)
 
 <a id="read.terminal-complex"></a>
 ### Circulating terminal complement complex
@@ -3612,7 +3615,7 @@ Also indexed under · IP-10
 - Encoding gene · [HGNC:10637](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:10637) · CXCL10 (UniProtKB cross-reference, checked 2026-12-27) · paired with UniProtKB:P02778
 - Human protein · [UniProtKB:P02778](https://www.uniprot.org/uniprotkb/P02778/entry) · C-X-C motif chemokine 10 (Reviewed human record, checked 2026-12-27) · paired with HGNC:10637
 
-Evidence · [neonatal-plasma](EVIDENCE.md#neonatal-plasma)
+Evidence · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [neonatal-plasma](EVIDENCE.md#neonatal-plasma)
 
 <a id="is.cyclic-neutropenia"></a>
 ### Cyclic neutropenia
@@ -3962,7 +3965,7 @@ Clinical settings · [Acute respiratory illness and later function](SETTINGS.md#
 
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
-Evidence · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [meningitis-fluid](EVIDENCE.md#meningitis-fluid) · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-audio](EVIDENCE.md#meningitis-audio) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi)
+Evidence · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [meningitis-fluid](EVIDENCE.md#meningitis-fluid) · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-audio](EVIDENCE.md#meningitis-audio) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi) · [ema-previous](EVIDENCE.md#ema-previous) · [ema-all](EVIDENCE.md#ema-all) · [ema-safety](EVIDENCE.md#ema-safety)
 
 <a id="state.diabetic-wound"></a>
 ### Diabetes with a foot ulcer
@@ -4376,6 +4379,25 @@ Evidence · [french-episodes](EVIDENCE.md#french-episodes) · [elane-graft-count
 
 Prior inventory · [P01-P4](INVENTORY.md#p01-p4), [P01-P9](INVENTORY.md#p01-p9)
 
+<a id="drug.emapalumab"></a>
+### Emapalumab
+
+*Perturbation · Atlas draft* · `drug.emapalumab`
+
+An antibody that binds interferon gamma, studied in people with severe dysregulation of inflammation.
+
+**Distinguish** — The primary HLH trial also used dexamethasone. The contribution of each treatment is not isolated.
+
+Also indexed under · Anti-interferon gamma antibody · NI-0501
+
+- Ingredient · [RxNorm:2104604](https://rxnav.nlm.nih.gov/REST/rxcui/2104604/properties.json) · emapalumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Clinical settings · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
+
+Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
+
+Evidence · [ema-previous](EVIDENCE.md#ema-previous) · [ema-all](EVIDENCE.md#ema-all) · [ema-safety](EVIDENCE.md#ema-safety) · [ema-marker](EVIDENCE.md#ema-marker) · [real-hlh-ferritin](EVIDENCE.md#real-hlh-ferritin) · [real-hlh-chemokine](EVIDENCE.md#real-hlh-chemokine)
+
 <a id="read.crohn-ulcers"></a>
 ### Endoscopic absence of ulcers
 
@@ -4622,7 +4644,7 @@ Clinical or laboratory evidence of infection around the time another condition i
 
 **Distinguish** — Timing alone cannot identify which condition came first. A positive test can have several interpretations.
 
-Evidence · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [checkpoint-overlap](EVIDENCE.md#checkpoint-overlap)
+Evidence · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [checkpoint-overlap](EVIDENCE.md#checkpoint-overlap) · [real-hlh-initial](EVIDENCE.md#real-hlh-initial)
 
 <a id="pt.ex-vivo-microbial-stimulation"></a>
 ### Ex vivo stimulation with a microbial preparation
@@ -4773,7 +4795,7 @@ Broader concept · [Haemophagocytic lymphohistiocytosis](#is.haemophagocytic-lym
 
 IUIS 2026 · [Immune dysregulation](CONDITIONS.md#dx-state.hlh)
 
-Clinical settings · [Familial hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
+Clinical settings · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
@@ -4892,7 +4914,9 @@ An iron storage protein. Circulating concentrations can reflect both iron stores
 
 - Broader category · [GO:0070288](https://www.ebi.ac.uk/QuickGO/term/GO:0070288) · ferritin complex (2026-07-26, checked 2026-12-27) · The atlas considers human ferritin, including circulating measurements.
 
-Evidence · [iron-markers](EVIDENCE.md#iron-markers)
+Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
+
+Evidence · [iron-markers](EVIDENCE.md#iron-markers) · [real-hlh-ferritin](EVIDENCE.md#real-hlh-ferritin)
 
 <a id="ev.fever"></a>
 ### Fever
@@ -5535,9 +5559,11 @@ A syndrome of extreme immune activation with uncontrolled activity of macrophage
 
 - Concept · [MONDO:0015540](https://purl.obolibrary.org/obo/MONDO_0015540) · hemophagocytic syndrome (2026-12-01, checked 2026-12-27) · The syndrome alone does not identify an inherited etiology.
 
-Clinical settings · [Familial hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
+Clinical settings · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
-Evidence · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [hlh-timing](EVIDENCE.md#hlh-timing) · [hlh-fatal](EVIDENCE.md#hlh-fatal)
+Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
+
+Evidence · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [hlh-timing](EVIDENCE.md#hlh-timing) · [hlh-fatal](EVIDENCE.md#hlh-fatal) · [ema-previous](EVIDENCE.md#ema-previous) · [ema-all](EVIDENCE.md#ema-all) · [ema-safety](EVIDENCE.md#ema-safety) · [ema-marker](EVIDENCE.md#ema-marker) · [real-hlh-initial](EVIDENCE.md#real-hlh-initial) · [real-hlh-ferritin](EVIDENCE.md#real-hlh-ferritin) · [real-hlh-chemokine](EVIDENCE.md#real-hlh-chemokine)
 
 Prior inventory · [C3-O4](INVENTORY.md#c3-o4)
 
@@ -6964,6 +6990,12 @@ A drug that neutralizes interferon gamma.
 
 Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
 
+Clinical settings · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
+
+Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
+
+Evidence · [ema-previous](EVIDENCE.md#ema-previous) · [ema-all](EVIDENCE.md#ema-all) · [ema-safety](EVIDENCE.md#ema-safety) · [ema-marker](EVIDENCE.md#ema-marker) · [real-hlh-ferritin](EVIDENCE.md#real-hlh-ferritin) · [real-hlh-chemokine](EVIDENCE.md#real-hlh-chemokine)
+
 Prior inventory · [C3-O4](INVENTORY.md#c3-o4)
 
 <a id="hm.ifn-gamma-elispot"></a>
@@ -7044,7 +7076,7 @@ Also indexed under · IFN-γ · IFNG · Interferon gamma
 
 Questions · [From effector to memory state](ATLAS.md#effector-memory) · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
-Evidence · [nk-release](EVIDENCE.md#nk-release) · [nk-cytokine](EVIDENCE.md#nk-cytokine) · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [cross-skin](EVIDENCE.md#cross-skin) · [mhc-recognition](EVIDENCE.md#mhc-recognition) · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal) · [tb-controls](EVIDENCE.md#tb-controls) · [tb-screens](EVIDENCE.md#tb-screens) · [cmv-action](EVIDENCE.md#cmv-action) · [renal-recall](EVIDENCE.md#renal-recall) · [pandemic-cells](EVIDENCE.md#pandemic-cells) · [pandemic-illness](EVIDENCE.md#pandemic-illness) · [neonatal-plasma](EVIDENCE.md#neonatal-plasma) · [ureca-transcript](EVIDENCE.md#ureca-transcript) · [ureca-colds](EVIDENCE.md#ureca-colds) · [infant-treg-activity](EVIDENCE.md#infant-treg-activity) · [icu-secretion-division](EVIDENCE.md#icu-secretion-division) · [icu-combined-course](EVIDENCE.md#icu-combined-course) · [thymic-cellular](EVIDENCE.md#thymic-cellular)
+Evidence · [nk-release](EVIDENCE.md#nk-release) · [nk-cytokine](EVIDENCE.md#nk-cytokine) · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [cross-skin](EVIDENCE.md#cross-skin) · [mhc-recognition](EVIDENCE.md#mhc-recognition) · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal) · [tb-controls](EVIDENCE.md#tb-controls) · [tb-screens](EVIDENCE.md#tb-screens) · [cmv-action](EVIDENCE.md#cmv-action) · [renal-recall](EVIDENCE.md#renal-recall) · [pandemic-cells](EVIDENCE.md#pandemic-cells) · [pandemic-illness](EVIDENCE.md#pandemic-illness) · [neonatal-plasma](EVIDENCE.md#neonatal-plasma) · [ureca-transcript](EVIDENCE.md#ureca-transcript) · [ureca-colds](EVIDENCE.md#ureca-colds) · [infant-treg-activity](EVIDENCE.md#infant-treg-activity) · [icu-secretion-division](EVIDENCE.md#icu-secretion-division) · [icu-combined-course](EVIDENCE.md#icu-combined-course) · [thymic-cellular](EVIDENCE.md#thymic-cellular) · [ema-marker](EVIDENCE.md#ema-marker)
 
 <a id="mol.il1"></a>
 ### Interleukin-1
@@ -7203,7 +7235,7 @@ Also indexed under · IL-6 · IL6
 
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
 
-Evidence · [costop-inflammation](EVIDENCE.md#costop-inflammation) · [icu-output](EVIDENCE.md#icu-output) · [resection-il6](EVIDENCE.md#resection-il6) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [activate-immune](EVIDENCE.md#activate-immune) · [bcg-responses](EVIDENCE.md#bcg-responses) · [phosp-proteins](EVIDENCE.md#phosp-proteins) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [neonatal-plasma](EVIDENCE.md#neonatal-plasma) · [skin-late-proteins](EVIDENCE.md#skin-late-proteins) · [oulu-signals](EVIDENCE.md#oulu-signals) · [icu-combined-course](EVIDENCE.md#icu-combined-course)
+Evidence · [costop-inflammation](EVIDENCE.md#costop-inflammation) · [icu-output](EVIDENCE.md#icu-output) · [resection-il6](EVIDENCE.md#resection-il6) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [activate-immune](EVIDENCE.md#activate-immune) · [bcg-responses](EVIDENCE.md#bcg-responses) · [phosp-proteins](EVIDENCE.md#phosp-proteins) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [neonatal-plasma](EVIDENCE.md#neonatal-plasma) · [skin-late-proteins](EVIDENCE.md#skin-late-proteins) · [oulu-signals](EVIDENCE.md#oulu-signals) · [periop-illness](EVIDENCE.md#periop-illness) · [icu-combined-course](EVIDENCE.md#icu-combined-course)
 
 <a id="site.crypt"></a>
 ### Intestinal crypt
@@ -7484,6 +7516,19 @@ Also indexed under · PCR positivity · Positive swab
 Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
 Evidence · [airway-swabs](EVIDENCE.md#airway-swabs) · [pad-swabs](EVIDENCE.md#pad-swabs) · [uc-detection](EVIDENCE.md#uc-detection) · [community-followup](EVIDENCE.md#community-followup) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-breakthrough](EVIDENCE.md#nkr-breakthrough) · [cvid-viral](EVIDENCE.md#cvid-viral) · [cvid-bacteria](EVIDENCE.md#cvid-bacteria) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [checkpoint-cdi](EVIDENCE.md#checkpoint-cdi) · [pdmc-status](EVIDENCE.md#pdmc-status) · [maled-length](EVIDENCE.md#maled-length) · [mali-detection](EVIDENCE.md#mali-detection) · [copd-exacerbation](EVIDENCE.md#copd-exacerbation) · [asthma-households](EVIDENCE.md#asthma-households) · [pcd-baseline](EVIDENCE.md#pcd-baseline) · [pcd-state](EVIDENCE.md#pcd-state) · [pcd-ever](EVIDENCE.md#pcd-ever) · [pcd-detections](EVIDENCE.md#pcd-detections) · [promise-samples](EVIDENCE.md#promise-samples) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection)
+
+<a id="read.lab-normal"></a>
+### Laboratory normalization
+
+*Host measurement · Atlas draft* · `read.lab-normal`
+
+The first or any recorded time a measurement meets the study definition of returning to a specified range.
+
+**Distinguish** — A clinician’s assessment, a prespecified cutoff and a relative decline can classify the same person differently. The first recorded result may not persist.
+
+Also indexed under · Normalization of a laboratory marker
+
+Evidence · [real-hlh-ferritin](EVIDENCE.md#real-hlh-ferritin) · [real-hlh-chemokine](EVIDENCE.md#real-hlh-chemokine)
 
 <a id="read.ldh"></a>
 ### Lactate dehydrogenase
@@ -9594,6 +9639,19 @@ Evidence · [P06-H2](EVIDENCE.md#p06-h2) · [flu27-groups](EVIDENCE.md#flu27-gro
 
 Prior inventory · [P06-H1](INVENTORY.md#p06-h1), [P06-H2](INVENTORY.md#p06-h2), [P06-H3](INVENTORY.md#p06-h3), [P06-H4](INVENTORY.md#p06-h4), [P06-H5](INVENTORY.md#p06-h5), [P06-H6](INVENTORY.md#p06-h6), [P06-H7](INVENTORY.md#p06-h7)
 
+<a id="read.hlh-response"></a>
+### Overall response in primary HLH
+
+*Host measurement · Atlas draft* · `read.hlh-response`
+
+A trial category combining complete response, partial response or qualifying improvement in clinical and laboratory features of hemophagocytic lymphohistiocytosis.
+
+**Distinguish** — Check the required features and time window. This composite differs from normalization of one laboratory result and from survival.
+
+Also indexed under · HLH improvement · HLH response
+
+Evidence · [ema-previous](EVIDENCE.md#ema-previous) · [ema-all](EVIDENCE.md#ema-all)
+
 <a id="hm.own-antibody-production"></a>
 ### Own antibody production
 
@@ -10137,6 +10195,21 @@ A circulating amino acid used in some treatment cohorts as an indirect measure o
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
 Evidence · [gut-citrulline](EVIDENCE.md#gut-citrulline) · [gut-bloodstream](EVIDENCE.md#gut-bloodstream) · [bsi-class](EVIDENCE.md#bsi-class) · [bsi-duration](EVIDENCE.md#bsi-duration)
+
+<a id="read.plasma-cytokine"></a>
+### Plasma cytokine concentration
+
+*Host measurement · Atlas draft* · `read.plasma-cytokine`
+
+Amount of a signaling protein per volume of plasma at a specified visit.
+
+**Distinguish** — Record the blood fraction explicitly. A serum result and a stimulated whole-blood response measure different material.
+
+Also indexed under · Plasma cytokine
+
+Questions · [Signals in early infancy](ATLAS.md#neonatal-response) · [Local and circulating responses](ATLAS.md#airway-timing) · [Blood signals around surgery](ATLAS.md#signals-surgery)
+
+Evidence · [gluten-il2](EVIDENCE.md#gluten-il2) · [neonatal-plasma](EVIDENCE.md#neonatal-plasma) · [flu27-fluid](EVIDENCE.md#flu27-fluid) · [periop-paired](EVIDENCE.md#periop-paired) · [periop-illness](EVIDENCE.md#periop-illness)
 
 <a id="hm.hcap-18"></a>
 ### Plasma hCAP-18 (pro-LL-37) level
@@ -11782,7 +11855,7 @@ Broader concept · [F11](ATLAS.md#f11)
 
 - Related process · [GO:0050728](https://www.ebi.ac.uk/QuickGO/term/GO:0050728) · negative regulation of inflammatory response (2026-07-26, checked 2026-12-27) · A reduction in activity need not identify the process responsible for it.
 
-Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course) · [Control of inflammatory flares](ATLAS.md#fever-control) · [Inflammation during preventive care](ATLAS.md#inflammation-followup) · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course) · [Measures of response in primary HLH](ATLAS.md#hlh-activation) · [Control of inflammatory flares](ATLAS.md#fever-control) · [Inflammation during preventive care](ATLAS.md#inflammation-followup) · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
 
 Evidence · [caps-activity](EVIDENCE.md#caps-activity)
 
@@ -12272,7 +12345,7 @@ Broader concept · [Any infection](#ev.infection-any)
 
 Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
 
-Evidence · [ms-ig](EVIDENCE.md#ms-ig) · [fmf-infections](EVIDENCE.md#fmf-infections) · [mkd-infections](EVIDENCE.md#mkd-infections) · [traps-infections](EVIDENCE.md#traps-infections) · [fingolimod-synthesis](EVIDENCE.md#fingolimod-synthesis) · [cgd-repeats](EVIDENCE.md#cgd-repeats) · [eliana-late](EVIDENCE.md#eliana-late) · [myeloma-serious](EVIDENCE.md#myeloma-serious) · [ra-air](EVIDENCE.md#ra-air) · [rheum-igg](EVIDENCE.md#rheum-igg) · [myeloma-cohort-stage](EVIDENCE.md#myeloma-cohort-stage) · [melanoma-infection](EVIDENCE.md#melanoma-infection) · [subclass-severe](EVIDENCE.md#subclass-severe) · [ms-ig-classes](EVIDENCE.md#ms-ig-classes) · [cord-infection](EVIDENCE.md#cord-infection) · [french-episodes](EVIDENCE.md#french-episodes) · [french-adults](EVIDENCE.md#french-adults) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [cll-before-after](EVIDENCE.md#cll-before-after) · [ig-meta-earlier](EVIDENCE.md#ig-meta-earlier) · [ig-meta-current](EVIDENCE.md#ig-meta-current) · [lad2-lifetime](EVIDENCE.md#lad2-lifetime) · [c1q-prehistory](EVIDENCE.md#c1q-prehistory) · [deletion-history](EVIDENCE.md#deletion-history) · [was-infections](EVIDENCE.md#was-infections) · [was-mortality](EVIDENCE.md#was-mortality) · [caps-registry-serious](EVIDENCE.md#caps-registry-serious) · [fcas-registry-serious](EVIDENCE.md#fcas-registry-serious) · [ipi-alone-records](EVIDENCE.md#ipi-alone-records) · [ipi-combo-records](EVIDENCE.md#ipi-combo-records)
+Evidence · [ms-ig](EVIDENCE.md#ms-ig) · [fmf-infections](EVIDENCE.md#fmf-infections) · [mkd-infections](EVIDENCE.md#mkd-infections) · [traps-infections](EVIDENCE.md#traps-infections) · [fingolimod-synthesis](EVIDENCE.md#fingolimod-synthesis) · [cgd-repeats](EVIDENCE.md#cgd-repeats) · [eliana-late](EVIDENCE.md#eliana-late) · [myeloma-serious](EVIDENCE.md#myeloma-serious) · [ra-air](EVIDENCE.md#ra-air) · [rheum-igg](EVIDENCE.md#rheum-igg) · [myeloma-cohort-stage](EVIDENCE.md#myeloma-cohort-stage) · [melanoma-infection](EVIDENCE.md#melanoma-infection) · [subclass-severe](EVIDENCE.md#subclass-severe) · [ms-ig-classes](EVIDENCE.md#ms-ig-classes) · [cord-infection](EVIDENCE.md#cord-infection) · [french-episodes](EVIDENCE.md#french-episodes) · [french-adults](EVIDENCE.md#french-adults) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [cll-before-after](EVIDENCE.md#cll-before-after) · [ig-meta-earlier](EVIDENCE.md#ig-meta-earlier) · [ig-meta-current](EVIDENCE.md#ig-meta-current) · [lad2-lifetime](EVIDENCE.md#lad2-lifetime) · [c1q-prehistory](EVIDENCE.md#c1q-prehistory) · [deletion-history](EVIDENCE.md#deletion-history) · [was-infections](EVIDENCE.md#was-infections) · [was-mortality](EVIDENCE.md#was-mortality) · [caps-registry-serious](EVIDENCE.md#caps-registry-serious) · [fcas-registry-serious](EVIDENCE.md#fcas-registry-serious) · [ipi-alone-records](EVIDENCE.md#ipi-alone-records) · [ipi-combo-records](EVIDENCE.md#ipi-combo-records) · [ema-safety](EVIDENCE.md#ema-safety)
 
 Prior inventory · [P01-P4](INVENTORY.md#p01-p4), [P01-P10](INVENTORY.md#p01-p10), [P02-P11](INVENTORY.md#p02-p11), [P05-P5](INVENTORY.md#p05-p5), [P05-P7](INVENTORY.md#p05-p7), [P05-P11](INVENTORY.md#p05-p11), [P05-P13](INVENTORY.md#p05-p13), [P05-P14](INVENTORY.md#p05-p14), [P05-P15](INVENTORY.md#p05-p15)
 
@@ -12329,6 +12402,21 @@ A blood measurement influenced by kidney filtration, muscle mass and other facto
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
 Evidence · [graft-mild](EVIDENCE.md#graft-mild) · [graft-acute](EVIDENCE.md#graft-acute) · [graft-course](EVIDENCE.md#graft-course) · [falciparum-creatinine](EVIDENCE.md#falciparum-creatinine) · [falciparum-aki](EVIDENCE.md#falciparum-aki) · [knowlesi-creatinine](EVIDENCE.md#knowlesi-creatinine) · [knowlesi-aki](EVIDENCE.md#knowlesi-aki) · [sepsis-creatinine](EVIDENCE.md#sepsis-creatinine)
+
+<a id="read.serum-cytokine"></a>
+### Serum cytokine concentration
+
+*Host measurement · Atlas draft* · `read.serum-cytokine`
+
+Amount of a signaling protein in serum at a specified visit. A change can also be expressed relative to the original concentration.
+
+**Distinguish** — Serum and plasma can differ even when collected during the same visit. A concentration in either fraction does not measure how much an isolated cell produces.
+
+Also indexed under · Serum cytokine · Circulating cytokine in serum
+
+Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
+
+Evidence · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [lilac-rna](EVIDENCE.md#lilac-rna) · [lilac-correlation](EVIDENCE.md#lilac-correlation) · [oulu-signals](EVIDENCE.md#oulu-signals) · [mott-serum](EVIDENCE.md#mott-serum) · [ema-marker](EVIDENCE.md#ema-marker)
 
 <a id="hm.serum-immunoglobulin-concentration"></a>
 ### Serum immunoglobulin concentration
