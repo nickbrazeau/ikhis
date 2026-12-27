@@ -424,6 +424,8 @@
     "uses": {
       "Reported finding": [
         "asthma-households",
+        "cf-cough",
+        "cf-treated-visits",
         "copd-exacerbation",
         "prose-illness"
       ],
@@ -1346,6 +1348,10 @@
         "xphactor-other"
       ],
       "Defines comparison groups": [
+        "cf-cough",
+        "cf-paired",
+        "cf-prompt",
+        "cf-treated-visits",
         "copd-exacerbation",
         "pcd-detections"
       ]
@@ -1948,6 +1954,8 @@
         "dara-virus",
         "dub-people",
         "eliana-early",
+        "felty-quarters",
+        "felty-smaller",
         "fingolimod-synthesis",
         "fmf-infections",
         "french-adults",
@@ -1982,6 +1990,10 @@
         "pmcc-windows",
         "props-cases",
         "props-later",
+        "sera-arthritis",
+        "sera-recurrent",
+        "sera-timing",
+        "seville-episodes",
         "siga-registry",
         "spleen-ica-history",
         "step-later",
@@ -2337,6 +2349,7 @@
         "mhc-initial",
         "mhc-pneumonia",
         "mhc-survivors",
+        "scn-prior",
         "siga-broad",
         "siga-defined",
         "siga-history",
@@ -2424,6 +2437,7 @@
         "ra-air",
         "rheum-igg",
         "seavue-serious",
+        "seville-episodes",
         "sip-line",
         "subclass-severe",
         "tractiss-events",
@@ -2581,6 +2595,11 @@
         "bowel-quiescent",
         "bowel-silent",
         "bowel-tested",
+        "cf-cough",
+        "cf-detected",
+        "cf-paired",
+        "cf-prompt",
+        "cf-treated-visits",
         "checkpoint-cdi",
         "community-continuous",
         "community-followup",

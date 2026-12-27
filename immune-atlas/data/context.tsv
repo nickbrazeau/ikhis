@@ -1735,3 +1735,22 @@ freiburg-immune	-	-	Clinical follow-up	Serious or severe illness	Adjudicated out
 freiburg-health	-	-	Clinical follow-up	Serious or severe illness	Adjudicated outcome	Broad infection grouping	Established immune alteration	Observational groups
 paris-invasive	-	-	Clinical follow-up	Serious or severe illness	Clinical and laboratory criteria	Bacterial	Established immune alteration	Descriptive follow-up
 paris-age	-	-	Clinical follow-up	Serious or severe illness	Clinical and laboratory criteria	Bacterial	Established immune alteration	Observational groups
+cf-prompt	-	-	Airway	Detection or carriage	Laboratory detection	Viral	Established immune alteration	Observational groups
+cf-paired	-	-	Airway	Detection or carriage	Laboratory detection	Viral	Established immune alteration	Within-person change
+cf-detected	-	-	Airway	Detection or carriage	Laboratory detection	Viral	Established immune alteration	Descriptive follow-up
+cf-treated-visits	-	-	Airway	Detection or carriage	Laboratory detection	Viral	Established immune alteration	Observational groups
+cf-cough	-	-	Airway	Detection or carriage	Laboratory detection	Viral	Established immune alteration	Observational groups
+elane-migration	Functional test on a sample	Movement or uptake	Blood or serum	-	-	-	-	-
+elane-plasma	Treatment in clinical care	Soluble marker	Blood or serum	-	-	-	-	-
+scn-bleeding	Rehabilitation or supportive care	Symptoms or reactivity	Oral or salivary	-	-	-	-	-
+scn-peptide	Rehabilitation or supportive care	Soluble marker	Oral or salivary	-	-	-	-	-
+scn-prior	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Clinical history or selected cases	Within-person change
+felty-quarters	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Established immune alteration	Marker-defined groups
+felty-smaller	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Established immune alteration	Marker-defined groups
+sera-arthritis	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Disease cohort under follow-up	Marker-defined groups
+sera-recurrent	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Disease cohort under follow-up	Marker-defined groups
+sera-timing	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Timing uncertain	Descriptive follow-up
+seville-episodes	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Timing uncertain	Descriptive follow-up
+opera-ligand	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+opera-score	Assigned treatment or comparison	Multiple readouts	Blood with paired assessment	-	-	-	-	-
+opera-boolean	Assigned treatment or comparison	Response classification	Blood with paired assessment	-	-	-	-	-

@@ -61,7 +61,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT00329784 | [25705822](#25705822) · [33592205](#33592205) · [29097103](#29097103) · [NCT00329784](#nct00329784) |
 | NCT00505375 | [21719096](#21719096) · [23962535](#23962535) |
 | NCT00574288 | [NCT00574288](#nct00574288) · [31558675](#31558675) |
-| NCT00660647 | [23434570](#23434570) · [24412895](#24412895) |
+| NCT00660647 | [23434570](#23434570) · [24412895](#24412895) · [25359291](#25359291) |
 | NCT00715104 | [25255802](#25255802) · [NCT00715104](#nct00715104) · [27216195](#27216195) |
 | NCT00744263 | [29017280](#29017280) · [25785969](#25785969) |
 | NCT00866619 | [28878775](#28878775) · [25913272](#25913272) |
@@ -1112,6 +1112,28 @@ Int Arch Allergy Appl Immunol · [PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/
 - Participant groups · Adults (study description)
 - PubMed age headings · Adolescent · Adult · Middle Aged
 
+<a id="3579444"></a>
+### Breedveld 1987 · 3579444
+
+**Factors influencing the incidence of infections in Felty's syndrome.**
+
+Arch Intern Med · [PMID 3579444](https://pubmed.ncbi.nlm.nih.gov/3579444/) · [DOI](https://doi.org/10.1001/archinte.1987.00370050111019) · Abstract
+
+> Source note · The same investigators also reported on a smaller series with Felty syndrome (PMID 3378123). Participant overlap is unclear. Treat the two series as potentially dependent.
+
+- Study · PMID-3579444 · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-quarters)
+
+<a id="3378123"></a>
+### Breedveld 1988 · 3378123
+
+**Neutropenia and infections in Felty's syndrome.**
+
+Br J Rheumatol · [PMID 3378123](https://pubmed.ncbi.nlm.nih.gov/3378123/) · [DOI](https://doi.org/10.1093/rheumatology/27.3.191) · Abstract
+
+> Source note · Possible overlap with the larger series from these investigators (PMID 3579444).
+
+- Study · PMID-3378123 · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-smaller)
+
 <a id="7516191"></a>
 ### Brons 1994 · 7516191
 
@@ -1176,6 +1198,18 @@ Leukemia · [PMID 31772297](https://pubmed.ncbi.nlm.nih.gov/31772297/) · [DOI](
 
 - Study · PMID-31772297 · [Association of clinical history with receptor diversity](EVIDENCE.md#graft-cmv-diversity)
 - PubMed age headings · Adolescent · Adult · Aged · Child · Child, Preschool · Infant · Infant, Newborn · Middle Aged · Young Adult
+
+<a id="21955319"></a>
+### Burns 2012 · 21955319
+
+**Respiratory viruses in children with cystic fibrosis: viral detection and clinical findings.**
+
+Influenza Other Respir Viruses · [PMID 21955319](https://pubmed.ncbi.nlm.nih.gov/21955319/) · [DOI](https://doi.org/10.1111/j.1750-2659.2011.00292.x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4941093/) · Article and tables
+
+- Study · SEATTLE-CF-VISITS · [Participants and visits with any respiratory virus detected](EVIDENCE.md#cf-detected) · [Rhinovirus detection during respiratory illness requiring antibiotics](EVIDENCE.md#cf-treated-visits) · [Increased cough and concurrent rhinovirus detection](EVIDENCE.md#cf-cough)
+- Participant groups · Children and adolescents (study description)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Child
 
 <a id="28855902"></a>
 ### Burny 2017 · 28855902
@@ -3139,6 +3173,19 @@ Neurol Neuroimmunol Neuroinflamm · [PMID 31511330](https://pubmed.ncbi.nlm.nih.
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT00731692](#reg-nct00731692)
 
+<a id="30402267"></a>
+### Fragoulis 2018 · 30402267
+
+**Neutropaenia in early rheumatoid arthritis: frequency, predicting factors, natural history and outcome.**
+
+RMD Open · [PMID 30402267](https://pubmed.ncbi.nlm.nih.gov/30402267/) · [DOI](https://doi.org/10.1136/rmdopen-2018-000739) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6203094/) · Article and tables
+
+> Catalog note · For the infection rate in patients with neutropenia, Table 2 gives a 95% upper limit of 9.66 while the results paragraph gives 9.96. Both use 4.43 infections per 1,000 person-months. The table is used below, with the alternate limit shown.
+
+- Study · SERA-EARLY-RA · [Infection rate with and without recorded neutropenia](EVIDENCE.md#sera-arthritis) · [Infection rates by recurrence of low counts](EVIDENCE.md#sera-recurrent) · [Infections recorded near a low count](EVIDENCE.md#sera-timing)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United Kingdom
+
 <a id="23950550"></a>
 ### Francis 2014 · 23950550
 
@@ -3299,6 +3346,18 @@ Immunity · [PMID 40532705](https://pubmed.ncbi.nlm.nih.gov/40532705/) · [DOI](
 
 - Study · SOM · [Discrimination of bacterial illness severity at presentation](EVIDENCE.md#p06-c2) · [Pre-illness correlates of a blood expression score](EVIDENCE.md#som-source-collection)
 - PubMed age headings · Adult · Aged · Middle Aged
+
+<a id="24637444"></a>
+### Gangell 2014 · 24637444
+
+**Feasibility of parental collected nasal swabs for virus detection in young children with cystic fibrosis.**
+
+J Cyst Fibros · [PMID 24637444](https://pubmed.ncbi.nlm.nih.gov/24637444/) · [DOI](https://doi.org/10.1016/j.jcf.2014.02.009) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7105194/) · Article and tables
+
+- Study · AU-CF-HOME · [Respiratory virus detection by reason for testing](EVIDENCE.md#cf-prompt) · [Change in detection as symptoms resolve](EVIDENCE.md#cf-paired)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Australia
+- PubMed age headings · Child, Preschool · Infant
 
 <a id="19733298"></a>
 ### Gao 2009 · 19733298
@@ -5167,6 +5226,21 @@ AIDS · [PMID 19487908](https://pubmed.ncbi.nlm.nih.gov/19487908/) · [DOI](http
 - Participant groups · Adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adult · Young Adult
+
+<a id="25359291"></a>
+### Laustsen 2014 · 25359291
+
+**Soluble OX40L is associated with presence of autoantibodies in early rheumatoid arthritis.**
+
+Arthritis Res Ther · [PMID 25359291](https://pubmed.ncbi.nlm.nih.gov/25359291/) · [DOI](https://doi.org/10.1186/s13075-014-0474-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4230735/) · Article and tables
+
+> Catalog note · This subset of 76 comes from the 180 randomized in OPERA. Table 1 identifies a baseline imbalance in autoantibodies. The reported remission criterion is Boolean. The table calls its summaries medians with SD but prints two bounds. We do not assign a dispersion type to those bounds.
+
+- Study · NCT00660647 · [Soluble OX40 ligand over time](EVIDENCE.md#opera-ligand) · [Clinical disease activity score in the plasma study](EVIDENCE.md#opera-score) · [Boolean remission in the plasma analysis subset](EVIDENCE.md#opera-boolean)
+- Participant groups · Adults (study description)
+- Reported setting · Denmark
+- PubMed age headings · Adult · Aged · Middle Aged
+- Registered studies · [NCT00660647](#reg-nct00660647)
 
 <a id="35028536"></a>
 ### Law 2022 · 35028536
@@ -7790,6 +7864,19 @@ Clin Exp Immunol · [PMID 2702775](https://pubmed.ncbi.nlm.nih.gov/2702775/) · 
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult
 
+<a id="39768600"></a>
+### Rodas Flores 2024 · 39768600
+
+**Neutropenia and Felty Syndrome in the Twenty-First Century: Redefining Ancient Concepts in Rheumatoid Arthritis Patients.**
+
+J Clin Med · [PMID 39768600](https://pubmed.ncbi.nlm.nih.gov/39768600/) · [DOI](https://doi.org/10.3390/jcm13247677) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11678567/) · Article and tables
+
+> Catalog note · The text places 1.8% next to five of 50. Five is 10% of the 50 with neutropenia and about 1.9% of all 270 reviewed. Only one met the paper’s classic Felty syndrome description. The infection analysis counts episodes.
+
+- Study · SEVILLE-RA · [Reported infections near episodes of neutropenia](EVIDENCE.md#seville-episodes)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Spain
+
 <a id="30044224"></a>
 ### Rodriguez-Barraquer 2018 · 30044224
 
@@ -9399,6 +9486,18 @@ J Allergy Clin Immunol · [PMID 28689794](https://pubmed.ncbi.nlm.nih.gov/286897
 - PubMed age headings · Child · Child, Preschool
 - Registered studies · [NCT01061203](#reg-nct01061203) · [EUDRACT-2009-011235-12](#reg-eudract-2009-011235-12)
 
+<a id="20803142"></a>
+### van de Vosse 2011 · 20803142
+
+**Severe congenital neutropenia in a multigenerational family with a novel neutrophil elastase (ELANE) mutation.**
+
+Ann Hematol · [PMID 20803142](https://pubmed.ncbi.nlm.nih.gov/20803142/) · [DOI](https://doi.org/10.1007/s00277-010-1056-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3018258/) · Article and tables
+
+> Catalog note · Nine relatives were affected. The treatment text and Table 3 differ on one participant identifier and on the overall lower end of the count range. The text gives 0.6 while Table 3 includes 0.4 × 10⁹/L. The two assay comparisons here use named subjects from the results.
+
+- Study · ELANE-FAMILY · [Directed movement of neutrophils](EVIDENCE.md#elane-migration) · [Change in circulating elastase during growth factor treatment](EVIDENCE.md#elane-plasma)
+- Participant groups · Adults (study description)
+
 <a id="19242513"></a>
 ### van den Boorn 2009 · 19242513
 
@@ -10274,6 +10373,18 @@ JCI Insight · [PMID 39099206](https://pubmed.ncbi.nlm.nih.gov/39099206/) · [DO
 - PubMed age headings · Adult · Aged · Middle Aged
 - Registered studies · [NCT01552369](#reg-nct01552369)
 
+<a id="32026584"></a>
+### Zaura 2020 · 32026584
+
+**Dysbiosis of the Oral Ecosystem in Severe Congenital Neutropenia Patients.**
+
+Proteomics Clin Appl · [PMID 32026584](https://pubmed.ncbi.nlm.nih.gov/32026584/) · [DOI](https://doi.org/10.1002/prca.201900058) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7317524/) · Article and tables
+
+- Study · SCN-TURKEY-ORAL · [Bleeding on probing and plaque after hygiene care](EVIDENCE.md#scn-bleeding) · [Concentrations of salivary peptides after oral hygiene care](EVIDENCE.md#scn-peptide) · [Reported infections before and during growth factor treatment](EVIDENCE.md#scn-prior)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Turkey
+- PubMed age headings · Adolescent · Child · Young Adult
+
 <a id="26228813"></a>
 ### Zeiser 2015 · 26228813
 
@@ -10872,7 +10983,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Age eligibility · From 18 Years
 - Registry location summary · Denmark
-- Linked reports · [23434570](#23434570) · [24412895](#24412895)
+- Linked reports · [23434570](#23434570) · [24412895](#24412895) · [25359291](#25359291)
 
 <a id="reg-nct00685373"></a>
 ### [NCT00685373](https://clinicaltrials.gov/study/NCT00685373) · Efficacy and Safety of ACZ885 in Patients With the Following Cryopyrin-associated Periodic Syndromes: Familial Cold Autoinflammatory Syndrome, Muckle-Wells Syndrome, or Neonatal Onset Multisystem Inflammatory Disease

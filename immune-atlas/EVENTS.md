@@ -703,11 +703,17 @@ Definitions · [Rhinovirus](DICTIONARY.md#og.rhinovirus)
 
 Related · [Respiratory detection and duration](#respiratory-detection) · [Respiratory illness and exacerbations](#airway)
 
-### Reported finding · 3
+### Reported finding · 5
 
 - **PMID-11897281** · [Detection across nasal samples and adjusted infection odds](EVIDENCE.md#asthma-households) · Laboratory detection
   - Matched · [Rhinovirus](DICTIONARY.md#og.rhinovirus)
   - Both arms · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
+- **SEATTLE-CF-VISITS** · [Increased cough and concurrent rhinovirus detection](EVIDENCE.md#cf-cough) · Laboratory detection
+  - Matched · [Rhinovirus](DICTIONARY.md#og.rhinovirus)
+  - Both arms · [Airway clearance](ATLAS.md#airway-clearance)
+- **SEATTLE-CF-VISITS** · [Rhinovirus detection during respiratory illness requiring antibiotics](EVIDENCE.md#cf-treated-visits) · Laboratory detection
+  - Matched · [Rhinovirus](DICTIONARY.md#og.rhinovirus)
+  - Both arms · [Airway clearance](ATLAS.md#airway-clearance)
 - **PMID-24627537** · [Respiratory samples with rhinovirus detection](EVIDENCE.md#copd-exacerbation) · Laboratory detection
   - Matched · [Rhinovirus](DICTIONARY.md#og.rhinovirus)
   - Both arms · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
@@ -2164,8 +2170,20 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Lowe
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
   - Both arms · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
 
-### Defines comparison groups · 2
+### Defines comparison groups · 6
 
+- **SEATTLE-CF-VISITS** · [Increased cough and concurrent rhinovirus detection](EVIDENCE.md#cf-cough) · Laboratory detection
+  - Matched · [Reported respiratory symptoms](DICTIONARY.md#event.respiratory-symptoms)
+  - Both arms · [Airway clearance](ATLAS.md#airway-clearance)
+- **AU-CF-HOME** · [Change in detection as symptoms resolve](EVIDENCE.md#cf-paired) · Laboratory detection
+  - Matched · [Reported respiratory symptoms](DICTIONARY.md#event.respiratory-symptoms)
+  - Both arms · [Airway clearance](ATLAS.md#airway-clearance)
+- **AU-CF-HOME** · [Respiratory virus detection by reason for testing](EVIDENCE.md#cf-prompt) · Laboratory detection
+  - Matched · [Reported respiratory symptoms](DICTIONARY.md#event.respiratory-symptoms)
+  - Both arms · [Airway clearance](ATLAS.md#airway-clearance)
+- **SEATTLE-CF-VISITS** · [Rhinovirus detection during respiratory illness requiring antibiotics](EVIDENCE.md#cf-treated-visits) · Laboratory detection
+  - Matched · [Reported respiratory symptoms](DICTIONARY.md#event.respiratory-symptoms)
+  - Both arms · [Airway clearance](ATLAS.md#airway-clearance)
 - **PMID-24627537** · [Respiratory samples with rhinovirus detection](EVIDENCE.md#copd-exacerbation) · Laboratory detection
   - Matched · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation)
   - Both arms · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
@@ -3130,7 +3148,7 @@ Definitions · [Any infection](DICTIONARY.md#ev.infection-any) · [Infection-rel
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Severity scales and lower-grade events](#clinical-score) · [Coded encounters and hospital records](#coding)
 
-### Reported finding · 83
+### Reported finding · 89
 
 - **DALE1993-SCN-RCT** · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · Defined study endpoint
   - Matched · [Infection-related event](DICTIONARY.md#ev.infection-related-event)
@@ -3234,6 +3252,12 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **ELIANA-ENSIGN** · [Participants with a reported infection in each interval](EVIDENCE.md#eliana-early) · Trial adverse event
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Early remission and later follow-up](ATLAS.md#target-remission)
+- **PMID-3579444** · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-quarters) · Defined study endpoint
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+- **PMID-3378123** · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-smaller) · Defined study endpoint
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 - **SYNTHESIS-FINGOLIMOD-2021** · [Relative risk of infection across randomized trials](EVIDENCE.md#fingolimod-synthesis) · Pooled or reviewed reports
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
@@ -3336,6 +3360,18 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **PROPS-II** · [Systemic pneumococcal infection after earlier prophylaxis](EVIDENCE.md#props-later) · Clinical and laboratory criteria
   - Matched · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
   - Both arms · [Prevention at different ages](ATLAS.md#spleen-prevention)
+- **SERA-EARLY-RA** · [Infection rate with and without recorded neutropenia](EVIDENCE.md#sera-arthritis) · Records, registry or codes
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+- **SERA-EARLY-RA** · [Infection rates by recurrence of low counts](EVIDENCE.md#sera-recurrent) · Records, registry or codes
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+- **SERA-EARLY-RA** · [Infections recorded near a low count](EVIDENCE.md#sera-timing) · Records, registry or codes
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+- **SEVILLE-RA** · [Reported infections near episodes of neutropenia](EVIDENCE.md#seville-episodes) · Records, registry or codes
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 - **SWEDEN-IGA** · [At least one coded infection in hospital care](EVIDENCE.md#siga-registry) · Records, registry or codes
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Variation within IgA deficiency](ATLAS.md#selective-iga)
@@ -4039,7 +4075,7 @@ Definitions · [Infection history](DICTIONARY.md#ev.reported-history) · [Infect
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Repeat clinical episodes](#repeat)
 
-### Reported finding · 36
+### Reported finding · 37
 
 - **AID-SIBLINGS** · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
@@ -4116,6 +4152,9 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Re
 - **LUM-MHCII** · [Significant infections at survivor follow-up](EVIDENCE.md#mhc-survivors) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
+- **SCN-TURKEY-ORAL** · [Reported infections before and during growth factor treatment](EVIDENCE.md#scn-prior) · Recorded clinical history
+  - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
+  - Both arms · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
 - **AIRWAY-IGA-1987** · [Broad history of repeated upper respiratory illness](EVIDENCE.md#siga-broad) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Variation within IgA deficiency](ATLAS.md#selective-iga)
@@ -4165,7 +4204,7 @@ Definitions · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-
 
 Related · [Severity scales and lower-grade events](#clinical-score) · [Infections in safety reports](#safety) · [Hospital and intensive care use](#admissions)
 
-### Reported finding · 60
+### Reported finding · 61
 
 - **GEMINI programme** · [Serious infection of any type](EVIDENCE.md#p02-p12) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
@@ -4326,6 +4365,9 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
 - **NCT03464136** · [Participants with serious infections during trial treatment](EVIDENCE.md#seavue-serious) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy)
+- **SEVILLE-RA** · [Reported infections near episodes of neutropenia](EVIDENCE.md#seville-episodes) · Records, registry or codes
+  - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+  - Both arms · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 - **NCT00065442** · [Serious events recorded under catheter-related terms](EVIDENCE.md#sip-line) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [From a cell product to a response in blood](ATLAS.md#cellular-product)
@@ -4603,7 +4645,7 @@ Definitions · [Laboratory detection](DICTIONARY.md#read.detection) · [Organism
 
 Related · [Respiratory detection and duration](#respiratory-detection) · [Suspected and clinically defined episodes](#case-definitions)
 
-### Reported finding · 53
+### Reported finding · 58
 
 - **AIID-HEALTH-WORKERS** · [Recalled B-cell response by subsequent reported infection](EVIDENCE.md#aiid-cell-groups) · Participant report of test
   - Matched · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
@@ -4644,6 +4686,21 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Susp
 - **XU-XIE-UC** · [Positive tests and symptomatic C. difficile infection in tested patients](EVIDENCE.md#bowel-tested) · Clinical and laboratory criteria
   - Matched · [Colonization or carriage](DICTIONARY.md#ev.colonization-or-carriage)
   - Both arms · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
+- **SEATTLE-CF-VISITS** · [Increased cough and concurrent rhinovirus detection](EVIDENCE.md#cf-cough) · Laboratory detection
+  - Matched · [Laboratory detection](DICTIONARY.md#read.detection) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+  - Both arms · [Airway clearance](ATLAS.md#airway-clearance)
+- **SEATTLE-CF-VISITS** · [Participants and visits with any respiratory virus detected](EVIDENCE.md#cf-detected) · Laboratory detection
+  - Matched · [Laboratory detection](DICTIONARY.md#read.detection) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+  - Both arms · [Airway clearance](ATLAS.md#airway-clearance)
+- **AU-CF-HOME** · [Change in detection as symptoms resolve](EVIDENCE.md#cf-paired) · Laboratory detection
+  - Matched · [Laboratory detection](DICTIONARY.md#read.detection) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+  - Both arms · [Airway clearance](ATLAS.md#airway-clearance)
+- **AU-CF-HOME** · [Respiratory virus detection by reason for testing](EVIDENCE.md#cf-prompt) · Laboratory detection
+  - Matched · [Laboratory detection](DICTIONARY.md#read.detection) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+  - Both arms · [Airway clearance](ATLAS.md#airway-clearance)
+- **SEATTLE-CF-VISITS** · [Rhinovirus detection during respiratory illness requiring antibiotics](EVIDENCE.md#cf-treated-visits) · Laboratory detection
+  - Matched · [Laboratory detection](DICTIONARY.md#read.detection) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+  - Both arms · [Airway clearance](ATLAS.md#airway-clearance)
 - **MSK-CHECKPOINT-DIARRHEA** · [Positive C. difficile nucleic acid test at presentation with diarrhea](EVIDENCE.md#checkpoint-cdi) · Laboratory detection
   - Matched · [Laboratory detection](DICTIONARY.md#read.detection)
   - Both arms · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)

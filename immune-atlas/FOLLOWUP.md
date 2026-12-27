@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 95 comparisons trace who was measured and who contributed an event. In 51, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 96 comparisons trace who was measured and who contributed an event. In 51, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -46,11 +46,11 @@ The study related test results to outcomes in individuals, but the timing leaves
 
 [Illness among exposed household contacts](#household) · [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order) · [Citrulline around the onset of fever](#gut-fever) · [Antibody at day 14 and test reports during follow-up](#aiid-titer) · [Order of the cellular signal and blood DNA detection](#essen-detection)
 
-## Group results only · 22
+## Group results only · 23
 
 The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event.
 
-[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection) · [Immune recovery and recurrent malaria during pediatric HIV care](#promote-groups) · [Vaccine response and six confirmed cases](#bcg-testing) · [A six-month count inside the illness window](#postsurgical-thymus) · [A precise serum difference and few subtype cases](#older-h1) · [Serological response and clinical outcomes in dialysis](#dialysis-desmyter) · [Survival and ability to report recovery](#sepsis-rehab) · [Monocyte recovery and secondary infections](#gm-illness)
+[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection) · [Immune recovery and recurrent malaria during pediatric HIV care](#promote-groups) · [Vaccine response and six confirmed cases](#bcg-testing) · [A six-month count inside the illness window](#postsurgical-thymus) · [A precise serum difference and few subtype cases](#older-h1) · [Serological response and clinical outcomes in dialysis](#dialysis-desmyter) · [Survival and ability to report recovery](#sepsis-rehab) · [Monocyte recovery and secondary infections](#gm-illness) · [Earlier infections and later periodontal assessments](#scn-oral)
 
 <a id="themba"></a>
 ### CD4 count at viral suppression
@@ -1571,3 +1571,19 @@ Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 - PATHOGEN · [Pneumococcal bacteremia in the antibody case series](EVIDENCE.md#props-cases)
 
 Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
+
+<a id="scn-oral"></a>
+### Earlier infections and later periodontal assessments
+
+**Group results only** · SCN-TURKEY-ORAL
+
+**Who and when** — The Turkish cohort described infections before and during growth factor treatment. Only the dental assessments were repeated after oral care.
+
+**Finding** — The authors describe a lower median historical infection frequency on treatment and a reduction in bleeding after hygiene care.
+
+**Limits** — The interventions and periods differ. The individual histories cannot be linked to each person’s later change in bleeding from the reported summaries.
+
+- HOST · [Bleeding on probing and plaque after hygiene care](EVIDENCE.md#scn-bleeding)
+- PATHOGEN · [Reported infections before and during growth factor treatment](EVIDENCE.md#scn-prior)
+
+Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)

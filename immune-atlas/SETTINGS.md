@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 127 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 128 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -16,7 +16,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Acquired immune changes
 
-[Chronic lymphocytic leukemia](#cll) · [Clinical history after measles](#post-measles) · [Community assessment in adults with HIV](#cortis-hiv) · [Continuing prevention during antiretroviral therapy](#hiv-prevention) · [Felty syndrome and prior illness](#felty) · [Good syndrome and thymic epithelial tumors](#thymic-tumors) · [HIV and inpatient diagnostic assessment](#stamp-admission) · [HIV care and malaria follow-up in Uganda](#hiv-malaria) · [HIV status in a household contact study](#matlosana) · [HIV treatment and cell recovery](#hiv-count) · [Kidney failure and dialysis](#renal-replacement) · [Myeloma and broader blood cancer studies](#myeloma) · [Thymus removal during cardiac surgery](#thymus-surgery) · [VEXAS and concurrent marrow disease](#vexas) · [Vaccination in people living with HIV](#hiv-vaccine)
+[Chronic lymphocytic leukemia](#cll) · [Clinical history after measles](#post-measles) · [Community assessment in adults with HIV](#cortis-hiv) · [Continuing prevention during antiretroviral therapy](#hiv-prevention) · [Felty syndrome and symptomatic infection](#felty) · [Good syndrome and thymic epithelial tumors](#thymic-tumors) · [HIV and inpatient diagnostic assessment](#stamp-admission) · [HIV care and malaria follow-up in Uganda](#hiv-malaria) · [HIV status in a household contact study](#matlosana) · [HIV treatment and cell recovery](#hiv-count) · [Kidney failure and dialysis](#renal-replacement) · [Low neutrophil counts in rheumatoid arthritis](#arthritis-neutropenia) · [Myeloma and broader blood cancer studies](#myeloma) · [Thymus removal during cardiac surgery](#thymus-surgery) · [VEXAS and concurrent marrow disease](#vexas) · [Vaccination in people living with HIV](#hiv-vaccine)
 
 ## Transplantation and cell therapy
 
@@ -173,6 +173,7 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply) · [Neutropen
 - SWEDEN-SCN · [Periodontal disease with a normal reported blood count](EVIDENCE.md#scn-dental)
 - SWEDEN-SCN · [Periodontal status and history of tooth loss](EVIDENCE.md#scn-exam)
 - FRENCH-SCN-REGISTRY · [Deaths after transplantation](EVIDENCE.md#elane-graft-course)
+- SCN-TURKEY-ORAL · [Reported infections before and during growth factor treatment](EVIDENCE.md#scn-prior)
 
 <a id="presentation"></a>
 ### Deficient expression of MHC class II
@@ -620,19 +621,21 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 - COSTOP · [Clinical malaria episodes with fever and microscopy evidence](EVIDENCE.md#costop-malaria)
 
 <a id="felty"></a>
-### Felty syndrome and prior illness
+### Felty syndrome and symptomatic infection
 
-A clinical series evaluated the size and movement of neutrophil populations in people with Felty syndrome.
+One investigation examined the movement of cells in people with rheumatoid arthritis and Felty syndrome. Two prospective series related circulating counts to infections.
 
-**Comparison** — A history of symptomatic infection was compared with cell recovery at a skin site during assessment.
+**Comparison** — Compare illness history against the skin measurement, then compare the prospective infection frequencies across blood count groups.
 
-**Limits** — The abstract does not report counts by history or establish a uniform interval for earlier illness. This series did not test future events.
+**Limits** — Personal histories and follow-up rates answer different questions. Participant overlap between the two prospective series is unknown. Their severe count abnormalities differ from those seen in early arthritis.
 
 Dictionary · [Felty syndrome](DICTIONARY.md#state.felty) · [Infection history](DICTIONARY.md#ev.reported-history)
 
 Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
 - JOYCE1980-FELTY · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history)
+- PMID-3579444 · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-quarters)
+- PMID-3378123 · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-smaller)
 
 <a id="thymic-tumors"></a>
 ### Good syndrome and thymic epithelial tumors
@@ -757,6 +760,24 @@ Questions · [Complement during dialysis](ATLAS.md#complement-circulation) · [A
 - DIALYSIS-DESMYTER · [Hepatitis with detectable hepatitis B surface antigen](EVIDENCE.md#dialysis-hepatitis)
 - PMID-26445218 · [People with at least one infection-related admission](EVIDENCE.md#home-people)
 - PMID-26445218 · [Infection-related admission rate](EVIDENCE.md#home-rate)
+
+<a id="arthritis-neutropenia"></a>
+### Low neutrophil counts in rheumatoid arthritis
+
+Two cohorts identified low blood counts during care for rheumatoid arthritis. Scotland enrolled early disease. The Spanish cohort included patients with long treatment histories.
+
+**Comparison** — One study compared person-time in groups defined over follow-up. Both counted infections near episodes of neutropenia.
+
+**Limits** — An episode window can include earlier illness. Different thresholds, treatments and eligibility rules limit comparison. Felty syndrome is described separately.
+
+Dictionary · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Neutropenia](DICTIONARY.md#state.neutropenia) · [Blood absolute neutrophil count](DICTIONARY.md#hm.absolute-neutrophil-count)
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+- SERA-EARLY-RA · [Infection rate with and without recorded neutropenia](EVIDENCE.md#sera-arthritis)
+- SERA-EARLY-RA · [Infections recorded near a low count](EVIDENCE.md#sera-timing)
+- SERA-EARLY-RA · [Infection rates by recurrence of low counts](EVIDENCE.md#sera-recurrent)
+- SEVILLE-RA · [Reported infections near episodes of neutropenia](EVIDENCE.md#seville-episodes)
 
 <a id="myeloma"></a>
 ### Myeloma and broader blood cancer studies
@@ -1918,6 +1939,11 @@ Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Ciliary transport
 - LIVING-WITH-PCD · [Samples reported positive for Pseudomonas aeruginosa](EVIDENCE.md#pcd-detections)
 - NCT04038047 · [Repeatedly negative Pseudomonas aeruginosa cultures after a positive baseline](EVIDENCE.md#promise-persistence)
 - PMID-36807558 · [Respiratory cultures positive for two bacterial species](EVIDENCE.md#iowa-detection)
+- AU-CF-HOME · [Respiratory virus detection by reason for testing](EVIDENCE.md#cf-prompt)
+- AU-CF-HOME · [Change in detection as symptoms resolve](EVIDENCE.md#cf-paired)
+- SEATTLE-CF-VISITS · [Participants and visits with any respiratory virus detected](EVIDENCE.md#cf-detected)
+- SEATTLE-CF-VISITS · [Rhinovirus detection during respiratory illness requiring antibiotics](EVIDENCE.md#cf-treated-visits)
+- SEATTLE-CF-VISITS · [Increased cough and concurrent rhinovirus detection](EVIDENCE.md#cf-cough)
 
 <a id="gout-matched"></a>
 ### Gout in UK primary care

@@ -122,7 +122,8 @@
       "french-adults",
       "scn-dental",
       "scn-exam",
-      "elane-graft-course"
+      "elane-graft-course",
+      "scn-prior"
     ],
     "terms": [
       "is.severe-chronic-neutropenia",
@@ -591,18 +592,20 @@
   },
   {
     "id": "felty",
-    "name": "Felty syndrome and prior illness",
+    "name": "Felty syndrome and symptomatic infection",
     "group": "Acquired immune changes",
     "observations": [
-      "felty-history"
+      "felty-history",
+      "felty-quarters",
+      "felty-smaller"
     ],
     "terms": [
       "state.felty",
       "ev.reported-history"
     ],
-    "who": "A clinical series evaluated the size and movement of neutrophil populations in people with Felty syndrome.",
-    "comparison": "A history of symptomatic infection was compared with cell recovery at a skin site during assessment.",
-    "limit": "The abstract does not report counts by history or establish a uniform interval for earlier illness. This series did not test future events."
+    "who": "One investigation examined the movement of cells in people with rheumatoid arthritis and Felty syndrome. Two prospective series related circulating counts to infections.",
+    "comparison": "Compare illness history against the skin measurement, then compare the prospective infection frequencies across blood count groups.",
+    "limit": "Personal histories and follow-up rates answer different questions. Participant overlap between the two prospective series is unknown. Their severe count abnormalities differ from those seen in early arthritis."
   },
   {
     "id": "thymic-tumors",
@@ -736,6 +739,25 @@
     "who": "Participants were receiving long-term dialysis. The collection spans home hemodialysis, vaccine studies and repeated blood sampling during routine treatment.",
     "comparison": "Read admissions related to vascular access separately from infection surveillance. For vaccination, distinguish assigned prevention, a measured response before diagnosis and an observed vaccination history.",
     "limit": "The screening schedule, calendar period, treatment site and opportunity for exposure can all differ. Blood samples obtained during care are available only while patients remain under observation."
+  },
+  {
+    "id": "arthritis-neutropenia",
+    "name": "Low neutrophil counts in rheumatoid arthritis",
+    "group": "Acquired immune changes",
+    "observations": [
+      "sera-arthritis",
+      "sera-timing",
+      "sera-recurrent",
+      "seville-episodes"
+    ],
+    "terms": [
+      "state.ra",
+      "state.neutropenia",
+      "hm.absolute-neutrophil-count"
+    ],
+    "who": "Two cohorts identified low blood counts during care for rheumatoid arthritis. Scotland enrolled early disease. The Spanish cohort included patients with long treatment histories.",
+    "comparison": "One study compared person-time in groups defined over follow-up. Both counted infections near episodes of neutropenia.",
+    "limit": "An episode window can include earlier illness. Different thresholds, treatments and eligibility rules limit comparison. Felty syndrome is described separately."
   },
   {
     "id": "myeloma",
@@ -1984,7 +2006,12 @@
       "pcd-ever",
       "pcd-detections",
       "promise-persistence",
-      "iowa-detection"
+      "iowa-detection",
+      "cf-prompt",
+      "cf-paired",
+      "cf-detected",
+      "cf-treated-visits",
+      "cf-cough"
     ],
     "terms": [
       "state.cf",

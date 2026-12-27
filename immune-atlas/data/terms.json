@@ -8425,5 +8425,89 @@
       "Mathematical coupling",
       "Shared measurement"
     ]
+  },
+  {
+    "id": "mol.elastase",
+    "label": "Neutrophil elastase",
+    "definition": "An enzyme in the granules of neutrophils. Studies of inherited neutropenia may measure circulating protein or identify a change in its gene.",
+    "apart": "Plasma amount does not indicate enzyme activity inside a cell, release in the gums or how many cells reached that tissue.",
+    "type": "molecule or complex",
+    "aliases": [
+      "ELANE",
+      "Neutrophil elastase protein"
+    ]
+  },
+  {
+    "id": "read.elastase",
+    "label": "Plasma neutrophil elastase",
+    "definition": "Concentration of neutrophil elastase measured in plasma.",
+    "apart": "Distinguish concentration from enzymatic activity and from the absolute neutrophil count.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.bleeding",
+    "label": "Bleeding on periodontal probing",
+    "definition": "Bleeding observed when a clinician examines the gum margin, often summarized across tooth sites.",
+    "apart": "Inflammation at examination and cumulative loss of tissue attachment need not agree.",
+    "type": "host measurement",
+    "aliases": [
+      "Bleeding on probing",
+      "Full mouth bleeding score"
+    ]
+  },
+  {
+    "id": "read.oral-peptide",
+    "label": "Peptide concentration in saliva",
+    "definition": "An amount of a specified peptide in a volume of saliva. A study may measure several related peptides together.",
+    "apart": "A salivary measurement of LL-37 is different from the concentration of its precursor hCAP-18 in plasma.",
+    "type": "host measurement",
+    "aliases": [
+      "Salivary LL-37"
+    ]
+  },
+  {
+    "id": "state.neutropenia",
+    "label": "Neutropenia",
+    "definition": "A circulating neutrophil count below a specified lower limit. The index can be a single measurement or a low count sustained over time.",
+    "apart": "The threshold depends on the study and population. One low value does not establish the cause, how long it persisted or how many cells reached tissue.",
+    "type": "immune state",
+    "aliases": [
+      "Low neutrophil count",
+      "Neutropaenia"
+    ]
+  },
+  {
+    "id": "mol.ox40l",
+    "label": "OX40 ligand",
+    "definition": "A protein also called TNFSF4 that binds the OX40 receptor. In studies of arthritis it has been measured in plasma in a soluble form.",
+    "apart": "A soluble concentration is distinct from the amount on a cell surface and from receptor signaling.",
+    "type": "molecule or complex",
+    "aliases": [
+      "TNFSF4",
+      "OX40L",
+      "CD252"
+    ]
+  },
+  {
+    "id": "read.sox40l",
+    "label": "Soluble OX40 ligand in plasma",
+    "definition": "The circulating concentration of the soluble form of OX40 ligand.",
+    "apart": "It is a separate measurement from soluble OX40 receptor and from a clinical arthritis score.",
+    "type": "host measurement",
+    "aliases": [
+      "sOX40L"
+    ]
+  },
+  {
+    "id": "read.das28",
+    "label": "Disease activity score in 28 joints",
+    "definition": "A composite rheumatoid arthritis assessment incorporating the joint examination, a blood inflammatory marker and usually a patient assessment.",
+    "apart": "The continuous value, low activity threshold and different definitions of remission are separate outcomes.",
+    "type": "host measurement",
+    "aliases": [
+      "DAS28",
+      "DAS28-CRP"
+    ]
   }
 ]

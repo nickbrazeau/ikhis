@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-285 questions across 12 families · 1736 observations · 837 source records · 1122 terms
+285 questions across 12 families · 1755 observations · 846 source records · 1130 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 837 source records, 217 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 846 source records, 219 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -188,21 +188,23 @@ Related questions · [Circulating neutrophils](#neutrophil-supply) · [Neutrophi
 
 **What does a normal count tell us about the gums?**
 
-**HOST** — One study measured cell migration. Another compared a plasma granule protein across diagnoses. The people with the lowest median protein concentration did not have the lowest median blood count.
+**HOST** — Two relatives had normal cell movement in a small family study. In a Turkish cohort, periodontal bleeding improved after oral care without a clear change in salivary LL-37. The plasma study measured its precursor in another group.
 
-Evidence · [Directed cell migration](EVIDENCE.md#p01-h6)
+Evidence · [Directed cell migration](EVIDENCE.md#p01-h6) · [Directed movement of neutrophils](EVIDENCE.md#elane-migration) · [Change in circulating elastase during growth factor treatment](EVIDENCE.md#elane-plasma) · [Bleeding on probing and plaque after hygiene care](EVIDENCE.md#scn-bleeding) · [Concentrations of salivary peptides after oral hygiene care](EVIDENCE.md#scn-peptide)
 
-**PATHOGEN** — Three relatives had gum disease despite normal reported counts. In a larger series, four of the five with active periodontitis had low counts at examination.
+**PATHOGEN** — Three relatives in a Swedish report had gum disease despite normal reported counts. In a larger series four of five with active periodontitis had low counts at examination. The Turkish series also collected earlier infection histories.
 
-Evidence · [Periodontal disease with a normal reported blood count](EVIDENCE.md#scn-dental) · [Periodontal status and history of tooth loss](EVIDENCE.md#scn-exam)
+Evidence · [Periodontal disease with a normal reported blood count](EVIDENCE.md#scn-dental) · [Periodontal status and history of tooth loss](EVIDENCE.md#scn-exam) · [Reported infections before and during growth factor treatment](EVIDENCE.md#scn-prior)
 
 Supporting context · [Plasma concentration of the neutrophil granule protein hCAP-18](EVIDENCE.md#scn-plasma)
 
-> HOST relies on abstracts alone for this question.
+Shared study labels · SCN-TURKEY-ORAL
 
-**Separate studies** — A blood test describes one time point. The examination can show tissue damage accumulated over years. The two case series can both be accurate.
+Follow-up · [Earlier infections and later periodontal assessments](FOLLOWUP.md#scn-oral)
 
-**Limits** — The plasma comparison did not follow the people in the dental series to determine who developed disease. Family membership and possible overlap between the reports limit generalization.
+**Shared cohort** — A blood count, migration in a laboratory, bleeding at examination and accumulated gum damage measure different things. A change in one can occur without a parallel change in another.
+
+**Limits** — The Turkish infection histories cover all sites and a different period from the dental visits. They cannot show that the oral changes explained fewer infections. Possible overlap among the Swedish reports limits replication.
 
 Dictionary · [Maintain the supply of circulating neutrophils](DICTIONARY.md#fn.maintain-neutrophil-supply) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Plasma hCAP-18 (pro-LL-37) level](DICTIONARY.md#hm.hcap-18) · [Periodontitis](DICTIONARY.md#ev.periodontitis)
 
@@ -379,17 +381,15 @@ Related questions · [Circulating neutrophils](#neutrophil-supply) · [Recruitme
 
 Evidence · [Size and transit of the postmitotic pool](EVIDENCE.md#marrow-pool) · [Estimated transit after the last division](EVIDENCE.md#marrow-transit) · [First circulating labeled cells during G-CSF](EVIDENCE.md#marrow-emergence) · [Labeled granulocytes appearing in blood](EVIDENCE.md#marrow-anemia) · [Neutrophil release and peripheral half-life](EVIDENCE.md#marrow-lung) · [Transit after division during GM-CSF](EVIDENCE.md#marrow-gm) · [Neutrophils recovered from a skin chamber](EVIDENCE.md#marrow-gm-skin) · [Release, disappearance and marrow reserve](EVIDENCE.md#felty-marrow)
 
-**PATHOGEN** — In Felty syndrome, low counts coexisted with rapid release and disappearance. A history of illness also varied with the number of cells reaching a skin site, although the report gives only a qualitative comparison.
+**PATHOGEN** — In Felty syndrome, low blood counts coexisted with rapid release and disappearance. Two prospective series linked very low counts to more infections. In early Scottish arthritis without Felty syndrome most low counts were mild and the rate comparison was inconclusive.
 
-Evidence · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history)
-
-> PATHOGEN relies on abstracts alone for this question.
+Evidence · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history) · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-quarters) · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-smaller) · [Infection rate with and without recorded neutropenia](EVIDENCE.md#sera-arthritis) · [Infections recorded near a low count](EVIDENCE.md#sera-timing) · [Infection rates by recurrence of low counts](EVIDENCE.md#sera-recurrent) · [Reported infections near episodes of neutropenia](EVIDENCE.md#seville-episodes)
 
 Shared study labels · JOYCE1980-FELTY
 
 **Shared cohort** — Blood counts sum several processes. Even in healthy volunteers whose counts rose, fewer cells reached the test chamber in skin. The direction of a blood change cannot stand in for the local result.
 
-**Limits** — Different growth factors, study populations and definitions of transit prevent a pooled estimate. The historical comparison in Felty syndrome cannot validate a prospective marker.
+**Limits** — The skin comparison in Felty syndrome used earlier illness. The arthritis cohorts used different thresholds and could count infections before the low blood count. These comparisons cannot identify a defect in cell movement from illness rates.
 
 Dictionary · [Release cells from marrow](DICTIONARY.md#fn.release-marrow) · [Marrow release time](DICTIONARY.md#read.release-time) · [Neutrophil kinetics in vivo](DICTIONARY.md#hm.neutrophil-kinetics) · [Felty syndrome](DICTIONARY.md#state.felty)
 
@@ -942,15 +942,13 @@ Related questions · [Eczema in children and adolescents](#child-eczema) · [Ski
 
 Evidence · [One-hour mucus clearance](EVIDENCE.md#airway-transport)
 
-**PATHOGEN** — A separate study found respiratory viruses in 86 of 193 routine samples from 19 young children. A longer trial in older participants counted pulmonary exacerbations, with a different comparator.
+**PATHOGEN** — In Copenhagen 86 of 193 routine samples were positive. In Seattle 41/44 participants had a virus detected at least once, but only 108/359 visits had a positive sample. In Australia a positive sample could precede or follow symptom resolution.
 
-Evidence · [Respiratory viral detection on routine sampling](EVIDENCE.md#airway-swabs)
+Evidence · [Respiratory viral detection on routine sampling](EVIDENCE.md#airway-swabs) · [Respiratory virus detection by reason for testing](EVIDENCE.md#cf-prompt) · [Change in detection as symptoms resolve](EVIDENCE.md#cf-paired) · [Participants and visits with any respiratory virus detected](EVIDENCE.md#cf-detected) · [Rhinovirus detection during respiratory illness requiring antibiotics](EVIDENCE.md#cf-treated-visits) · [Increased cough and concurrent rhinovirus detection](EVIDENCE.md#cf-cough)
 
 Supporting context · [Proportion free of pulmonary exacerbation](EVIDENCE.md#airway-flare) · [Cellular composition of airway samples](EVIDENCE.md#airway-cell-map)
 
-> PATHOGEN relies on abstracts alone for this question.
-
-**Separate studies** — The transport assay measures movement along an airway surface. Repeated swabs reveal detection, while flare criteria capture a change in clinical condition.
+**Separate studies** — The same Seattle cohort yielded a clearer association with increased cough than with antibiotic-treated illness. A separate clinical trial counted exacerbations without requiring an infectious cause. None linked an individual’s mucus transport to viral detection.
 
 **Limits** — The designs differ in age, comparison and time. A positive sample can occur without symptoms. A flare may have several causes. Cystic fibrosis is included here for its inherited barrier physiology.
 
@@ -7431,19 +7429,17 @@ Related questions · [Different signs of improvement in arthritis](#anakinra-art
 
 **Can less inflammation in an early arthritis trial explain different disease rates in national records?**
 
-**HOST** — Low activity and remission gave different answers in the same randomized trial. The imaging subset also distinguished change over time in the whole group from a treatment comparison.
+**HOST** — In OPERA, a low disease activity target and a stricter remission threshold gave different answers. The 76-person plasma study used a Boolean remission rule. Soluble OX40 ligand fell and then rose again while joint scores stayed low.
 
-Evidence · [Low disease activity by DAS28-CRP below 3.2](EVIDENCE.md#opera-low) · [Remission by DAS28-CRP below 2.6](EVIDENCE.md#opera-remission) · [Inflammation around the tendons on hand MRI](EVIDENCE.md#opera-imaging) · [Change in hand synovitis on MRI](EVIDENCE.md#opera-synovitis)
+Evidence · [Low disease activity by DAS28-CRP below 3.2](EVIDENCE.md#opera-low) · [Remission by DAS28-CRP below 2.6](EVIDENCE.md#opera-remission) · [Inflammation around the tendons on hand MRI](EVIDENCE.md#opera-imaging) · [Change in hand synovitis on MRI](EVIDENCE.md#opera-synovitis) · [Soluble OX40 ligand over time](EVIDENCE.md#opera-ligand) · [Clinical disease activity score in the plasma study](EVIDENCE.md#opera-score) · [Boolean remission in the plasma analysis subset](EVIDENCE.md#opera-boolean)
 
 **PATHOGEN** — Two insurance analyses of mycobacterial diagnoses gave different point estimates. One started untreated observation at arthritis diagnosis. The other used treated comparison patients on matched dates. A third study asked about arthritis itself.
 
 Evidence · [First principal diagnosis code for nontuberculous mycobacterial infection](EVIDENCE.md#nhis-index-ntm) · [First recorded nontuberculous mycobacterial infection using the A31 code family](EVIDENCE.md#nhis-same-date) · [Pulmonary nontuberculous mycobacterial disease by repeated diagnoses](EVIDENCE.md#nhis-arthritis) · [Pulmonary disease claims in two arthritis groups against a common reference](EVIDENCE.md#nhis-serology)
 
-> HOST relies on abstracts alone for this question.
-
 **Separate studies** — A treatment effect on joint inflammation and a disease association during treatment are separate findings. Both the outcome threshold and the point at which follow-up begins matter.
 
-**Limits** — The two treatment estimates have overlapping intervals. Calendar time, prior therapy, lung disease and clinical observation may differ. The Korean analyses may include some of the same people. There is no basis for a pooled drug effect.
+**Limits** — The plasma study, imaging study and original trial overlap. No participant-level link to infection appears in those comparisons. Differences in prescribing, observation start, lung disease and testing can affect the national comparisons.
 
 Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Low disease activity by DAS28-CRP](DICTIONARY.md#read.ra-low) · [Remission by an arthritis activity index](DICTIONARY.md#read.ra-remission) · [Joint inflammation on imaging](DICTIONARY.md#read.joint-image) · [Start of observation](DICTIONARY.md#design.index-date) · [Non-tuberculous mycobacterial infection or disease](DICTIONARY.md#ev.ntm-infection-or-disease)
 

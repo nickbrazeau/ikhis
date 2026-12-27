@@ -1342,5 +1342,19 @@
     "sequence": "Serum measurements preceded later illness. Table V describes five children with bacteremia from the six systemic infections reported in PROPS II.",
     "finding": "Four had less than a twofold rise in antibody to type 6B. Two of these four subsequently had disease from a different type. The fifth child had a twofold rise against 23F.",
     "limit": "The authors report individual responses among cases. The larger antibody comparison by randomized group does not supply follow-up denominators by response. Neither analysis measures splenic filtration."
+  },
+  {
+    "id": "scn-oral",
+    "name": "Earlier infections and later periodontal assessments",
+    "questions": [
+      "neutrophil-oral"
+    ],
+    "measurement": "scn-bleeding",
+    "clinical": "scn-prior",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The Turkish cohort described infections before and during growth factor treatment. Only the dental assessments were repeated after oral care.",
+    "finding": "The authors describe a lower median historical infection frequency on treatment and a reduction in bleeding after hygiene care.",
+    "limit": "The interventions and periods differ. The individual histories cannot be linked to each person’s later change in bleeding from the reported summaries."
   }
 ]

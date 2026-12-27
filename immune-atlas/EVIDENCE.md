@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-816 HOST · 805 PATHOGEN · 115 CONTEXT
+823 HOST · 817 PATHOGEN · 115 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -17400,6 +17400,158 @@ Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
 [Measurement index and dictionary terms](MEASURES.md#props-five)
 
+<a id="elane-migration"></a>
+### elane-migration · Directed movement of neutrophils
+
+**The authors described movement as normal in both tested relatives.** Individual numerical results and reference intervals were not shown.
+
+- Family study with small laboratory subgroups · Relatives with inherited neutropenia in a family spanning four generations · Blood cells tested outside the body
+- Index · Inborn disorder · Functional test on a sample · Movement or uptake · Blood or serum
+- Comparison — One relative with severe and one with milder neutropenia
+- Denominator — Two relatives selected from a family with nine affected members
+- Window — Laboratory assessment without a stated clinical follow-up interval
+- Limits — A response by available circulating cells does not tell us how many cells reached the gums. This comparison was not reported as a paired treatment effect.
+
+[van de Vosse 2011](SOURCES.md#20803142) · ELANE-FAMILY · [PMID 20803142](https://pubmed.ncbi.nlm.nih.gov/20803142/)
+
+Article and tables · Neutrophil migration and function.
+
+> Catalog note · Nine relatives were affected. The treatment text and Table 3 differ on one participant identifier and on the overall lower end of the count range. The text gives 0.6 while Table 3 includes 0.4 × 10⁹/L. The two assay comparisons here use named subjects from the results.
+
+Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
+
+[Measurement index and dictionary terms](MEASURES.md#elane-migration)
+
+<a id="elane-plasma"></a>
+### elane-plasma · Change in circulating elastase during growth factor treatment
+
+**Plasma elastase changed from 14.3 to 25.7 to 28.6 ng/mL in the first period and from 22.5 to 35.1 to 37.4 ng/mL in the second.** A single individual with repeated tests. No interval estimate.
+
+- Family study with small laboratory subgroups · Relatives with inherited neutropenia in a family spanning four generations · Plasma
+- Index · Inborn disorder · Treatment in clinical care · Soluble marker · Blood or serum
+- Comparison — Each of two treatment observations against its own baseline
+- Denominator — One affected adult in the family study
+- Window — Before treatment, one day and two days later. The observations began three weeks apart.
+- Limits — The treatment periods differed and had different starting values. The measurements do not describe local activity at the gum surface or clinical recovery.
+
+[van de Vosse 2011](SOURCES.md#20803142) · ELANE-FAMILY · [PMID 20803142](https://pubmed.ncbi.nlm.nih.gov/20803142/)
+
+Article and tables · Response to G-CSF treatment, patient III-3.
+
+> Catalog note · Nine relatives were affected. The treatment text and Table 3 differ on one participant identifier and on the overall lower end of the count range. The text gives 0.6 while Table 3 includes 0.4 × 10⁹/L. The two assay comparisons here use named subjects from the results.
+
+Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
+
+[Measurement index and dictionary terms](MEASURES.md#elane-plasma)
+
+<a id="scn-bleeding"></a>
+### scn-bleeding · Bleeding on probing and plaque after hygiene care
+
+**Both the fraction of sites bleeding on probing and the plaque index decreased. Baseline comparisons with controls did not show a clear difference.** Figure 1 marks paired differences at P &lt; .05. The text reports P > .05 at baseline.
+
+- Oral examination study with six-month follow-up after dental care in the patient group · Young people with severe congenital neutropenia receiving G-CSF in Turkey, ages 5–23, and controls aged 5–22 · Gingiva
+- Index · Inborn disorder · Rehabilitation or supportive care · Symptoms or reactivity · Oral or salivary
+- Comparison — Patients at follow-up vs their own baseline after an oral hygiene intervention
+- Denominator — Ten patients and 12 controls at entry. Follow-up concerns the patient group.
+- Window — Clinical examinations at entry and six months
+- Limits — The children and young adults received several kinds of care, including antibiotic prophylaxis around examinations. Controls did not provide a concurrent untreated six-month comparison.
+
+[Zaura 2020](SOURCES.md#32026584) · SCN-TURKEY-ORAL · [PMID 32026584](https://pubmed.ncbi.nlm.nih.gov/32026584/)
+
+Article and tables · Clinical results, Figure 1A–B and oral examination methods.
+
+Follow-up · [Earlier infections and later periodontal assessments](FOLLOWUP.md#scn-oral)
+
+Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
+
+[Measurement index and dictionary terms](MEASURES.md#scn-bleeding)
+
+<a id="scn-peptide"></a>
+### scn-peptide · Concentrations of salivary peptides after oral hygiene care
+
+**No clear difference in salivary defensins 1–3 or LL-37 was reported by group or over time.** No interval estimates in the main text. A small study cannot establish equal levels.
+
+- Oral examination study with six-month follow-up after dental care in the patient group · Young people with severe congenital neutropenia receiving G-CSF in Turkey, ages 5–23, and controls aged 5–22 · Saliva
+- Index · Inborn disorder · Rehabilitation or supportive care · Soluble marker · Oral or salivary
+- Comparison — Patient group before and after care and against controls at entry
+- Denominator — Ten patients entered with 12 controls. Per-assay denominators are unclear in the main text.
+- Window — Baseline to six months in the patient group
+- Limits — The protein, sample and scale differ from the plasma precursor measurement in a separate cohort. Less bleeding may occur without a measurable change in this readout.
+
+[Zaura 2020](SOURCES.md#32026584) · SCN-TURKEY-ORAL · [PMID 32026584](https://pubmed.ncbi.nlm.nih.gov/32026584/)
+
+Article and tables · Results on salivary peptides, discussion of supplemental Table S3.
+
+Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
+
+[Measurement index and dictionary terms](MEASURES.md#scn-peptide)
+
+<a id="opera-ligand"></a>
+### opera-ligand · Soluble OX40 ligand over time
+
+**Median 18.30 ng/mL at baseline, 3.06 at three months and 15.10 at 12 months.** Three-month change P &lt; .05. Interquartile ranges 2.59–57.54, 1.16–28.26 and 2.09–61.61 ng/mL.
+
+- Longitudinal sample subset of the randomized OPERA study · Participants with early rheumatoid arthritis selected from OPERA for serial plasma analysis · Plasma
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Soluble marker · Blood or serum
+- Comparison — Both randomized groups together over time, with methotrexate in both
+- Denominator — 39 assigned adalimumab and 37 placebo among 76 participants with serial samples
+- Window — At baseline and after three and 12 months of treatment
+- Limits — The authors describe no clear treatment-group difference but do not show those estimates. A fall in the combined groups cannot be attributed to adalimumab.
+
+[Laustsen 2014](SOURCES.md#25359291) · NCT00660647 · [PMID 25359291](https://pubmed.ncbi.nlm.nih.gov/25359291/)
+
+Article and tables · Results, soluble plasma proteins, Figure 1B and legend.
+
+> Catalog note · This subset of 76 comes from the 180 randomized in OPERA. Table 1 identifies a baseline imbalance in autoantibodies. The reported remission criterion is Boolean. The table calls its summaries medians with SD but prints two bounds. We do not assign a dispersion type to those bounds.
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+[Measurement index and dictionary terms](MEASURES.md#opera-ligand)
+
+<a id="opera-score"></a>
+### opera-score · Clinical disease activity score in the plasma study
+
+**Group medians were 5.4 vs 5.6 at baseline, 2.0 vs 2.3 at three months and 1.9 vs 2.2 at 12 months.** Descriptive summaries. The accompanying bounds are ambiguously labeled.
+
+- Longitudinal sample subset of the randomized OPERA study · Participants with early rheumatoid arthritis selected from OPERA for serial plasma analysis · Joint examination and blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Multiple readouts · Blood with paired assessment
+- Comparison — Adalimumab vs placebo with background therapy in both groups
+- Denominator — 39 assigned adalimumab and 37 placebo among 76 participants with serial samples
+- Window — At baseline and after three and 12 months of treatment
+- Limits — A difference of medians over visits need not be the median within-person change. Plasma availability selected the sample.
+
+[Laustsen 2014](SOURCES.md#25359291) · NCT00660647 · [PMID 25359291](https://pubmed.ncbi.nlm.nih.gov/25359291/)
+
+Article and tables · Table 1, DAS28 rows and footnote.
+
+> Catalog note · This subset of 76 comes from the 180 randomized in OPERA. Table 1 identifies a baseline imbalance in autoantibodies. The reported remission criterion is Boolean. The table calls its summaries medians with SD but prints two bounds. We do not assign a dispersion type to those bounds.
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+[Measurement index and dictionary terms](MEASURES.md#opera-score)
+
+<a id="opera-boolean"></a>
+### opera-boolean · Boolean remission in the plasma analysis subset
+
+**52% vs 56% met the Boolean remission criterion.** No treatment effect interval reported here. Endpoint-specific sample sizes are unclear.
+
+- Longitudinal sample subset of the randomized OPERA study · Participants with early rheumatoid arthritis selected from OPERA for serial plasma analysis · Joint examination and blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Blood with paired assessment
+- Comparison — Adalimumab vs placebo with background therapy in both groups
+- Denominator — 39 assigned adalimumab and 37 placebo among 76 participants with serial samples
+- Window — 12 months
+- Limits — The parent trial also reports a different score-based remission definition. Changing the analysis sample and the definition together prevents attributing the different percentages to either change alone.
+
+[Laustsen 2014](SOURCES.md#25359291) · NCT00660647 · [PMID 25359291](https://pubmed.ncbi.nlm.nih.gov/25359291/)
+
+Article and tables · Table 1, Remission and Boolean criterion footnote.
+
+> Catalog note · This subset of 76 comes from the 180 randomized in OPERA. Table 1 identifies a baseline imbalance in autoantibodies. The reported remission criterion is Boolean. The table calls its summaries medians with SD but prints two bounds. We do not assign a dispersion type to those bounds.
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+[Measurement index and dictionary terms](MEASURES.md#opera-boolean)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -34084,7 +34236,7 @@ Questions · [Who contributes to late follow-up?](ATLAS.md#care-late)
 
 Abstract · Abstract, infection history and skin exudate cellularity
 
-Clinical setting · [Felty syndrome and prior illness](SETTINGS.md#felty)
+Clinical setting · [Felty syndrome and symptomatic infection](SETTINGS.md#felty)
 
 [Reported infection histories](EVENTS.md#history) · Reported finding
 
@@ -38923,6 +39075,322 @@ Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
 Questions · [Splenic filtration](ATLAS.md#splenic-filter) · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
 [Measurement index and dictionary terms](MEASURES.md#paris-age)
+
+<a id="cf-prompt"></a>
+### cf-prompt · Respiratory virus detection by reason for testing
+
+**At least one virus was detected in 37/96 (38.5%) symptom-prompted samples vs 66/313 (21.1%) routine samples.** Sample proportions with repeated observations per child. No interval for this contrast.
+
+- Observational cohort with planned and symptom-prompted assessments · Children younger than three years at recruitment to three Australian cystic fibrosis centers · Airway
+- Index · Inborn disorder · Airway · Detection or carriage · Laboratory detection · Viral · Established immune alteration · Observational groups
+- Comparison — Visits prompted by symptoms vs routine assessments
+- Denominator — 409 samples from 54 children in the cross-sectional analysis
+- Window — Mean 5.3 months of observation in this analysis
+- Limits — The 409 samples form one analysis set. Twenty other children with longer participation contributed to a separate longitudinal analysis. A scheduled test can coincide with symptoms.
+
+[Gangell 2014](SOURCES.md#24637444) · AU-CF-HOME · [PMID 24637444](https://pubmed.ncbi.nlm.nih.gov/24637444/)
+
+Article and tables · Results §3.2, Table 2 and Figure 1.
+
+Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Defines comparison groups
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
+Questions · [Airway clearance](ATLAS.md#airway-clearance)
+
+[Measurement index and dictionary terms](MEASURES.md#cf-prompt)
+
+<a id="cf-paired"></a>
+### cf-paired · Change in detection as symptoms resolve
+
+**A virus was detected only at the first visit in eight pairs, only at the second in three, at both in five and at neither in 21.** Descriptive counts. Children could contribute multiple pairs.
+
+- Observational cohort with planned and symptom-prompted assessments · Children younger than three years at recruitment to three Australian cystic fibrosis centers · Airway
+- Index · Inborn disorder · Airway · Detection or carriage · Laboratory detection · Viral · Established immune alteration · Within-person change
+- Comparison — A symptomatic assessment followed by one without symptoms
+- Denominator — 37 pairs of visits in 23 children
+- Window — Mean 18 days between visits, SD eight days
+- Limits — Pairs require a second visit and symptom resolution. Two positive assessments need not identify the same virus. These data do not measure a rate of clearance.
+
+[Gangell 2014](SOURCES.md#24637444) · AU-CF-HOME · [PMID 24637444](https://pubmed.ncbi.nlm.nih.gov/24637444/)
+
+Article and tables · Table 3, first four rows and preceding results.
+
+Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Defines comparison groups
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
+Questions · [Airway clearance](ATLAS.md#airway-clearance)
+
+[Measurement index and dictionary terms](MEASURES.md#cf-paired)
+
+<a id="cf-detected"></a>
+### cf-detected · Participants and visits with any respiratory virus detected
+
+**41/44 participants (93.2%) had a virus detected on at least one occasion. At the visit level 108/359 samples (30.1%) were positive.** Participants supplied 5–14 samples each. No interval for these proportions.
+
+- Prospective observational cohort with scheduled and exacerbation visits · Children and adolescents with cystic fibrosis in Seattle, ages 6–18 eligible · Airway
+- Index · Inborn disorder · Airway · Detection or carriage · Laboratory detection · Viral · Established immune alteration · Descriptive follow-up
+- Comparison — One or more detections per person vs all samples during follow-up
+- Denominator — 44 participants, 359 visits
+- Window — Up to two years
+- Limits — A longer series gives more opportunities for detection. Some visits occurred because of illness. These percentages cannot be compared as if the sampling units were the same.
+
+[Burns 2012](SOURCES.md#21955319) · SEATTLE-CF-VISITS · [PMID 21955319](https://pubmed.ncbi.nlm.nih.gov/21955319/)
+
+Article and tables · Results, Viral detection in upper airway samples and Table 2.
+
+Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
+Questions · [Airway clearance](ATLAS.md#airway-clearance)
+
+[Measurement index and dictionary terms](MEASURES.md#cf-detected)
+
+<a id="cf-treated-visits"></a>
+### cf-treated-visits · Rhinovirus detection during respiratory illness requiring antibiotics
+
+**Rhinovirus was detected at 35/130 (26.9%) vs 43/199 (21.6%) visits. Odds ratio 1.4.** 95% CI 0.9–2.1, P = .17.
+
+- Prospective observational cohort with scheduled and exacerbation visits · Children and adolescents with cystic fibrosis in Seattle, ages 6–18 eligible · Airway
+- Index · Inborn disorder · Airway · Detection or carriage · Laboratory detection · Viral · Established immune alteration · Observational groups
+- Comparison — Illness requiring antibiotics vs other visits
+- Denominator — 329 visits with only rhinovirus or with no virus detected
+- Window — Concurrent assessment at the visit
+- Limits — The comparison excludes other viruses and codetections. Treatment reflects clinical decisions and may have another indication within the spectrum of respiratory illness. The result does not attribute the episode to rhinovirus.
+
+[Burns 2012](SOURCES.md#21955319) · SEATTLE-CF-VISITS · [PMID 21955319](https://pubmed.ncbi.nlm.nih.gov/21955319/)
+
+Article and tables · Results, rhinovirus and antibiotic-treated respiratory illness, before Table 3.
+
+Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
+
+[Rhinovirus](EVENTS.md#rhinovirus) · Reported finding
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Defines comparison groups
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
+Questions · [Airway clearance](ATLAS.md#airway-clearance)
+
+[Measurement index and dictionary terms](MEASURES.md#cf-treated-visits)
+
+<a id="cf-cough"></a>
+### cf-cough · Increased cough and concurrent rhinovirus detection
+
+**Odds ratio for detection 2.2 with increased cough.** 95% CI 1.4–3.3, P = .0003. Model adjusted for age with repeated visits accounted for.
+
+- Prospective observational cohort with scheduled and exacerbation visits · Children and adolescents with cystic fibrosis in Seattle, ages 6–18 eligible · Airway
+- Index · Inborn disorder · Airway · Detection or carriage · Laboratory detection · Viral · Established immune alteration · Observational groups
+- Comparison — Increased cough vs no reported increase in cough
+- Denominator — 326 of 329 eligible visits had symptom data
+- Window — Concurrent assessment during follow-up
+- Limits — Cough and receipt of antibiotics define different groups. Symptoms were examined in separate models without correction for multiple comparisons. No temporal ordering is established.
+
+[Burns 2012](SOURCES.md#21955319) · SEATTLE-CF-VISITS · [PMID 21955319](https://pubmed.ncbi.nlm.nih.gov/21955319/)
+
+Article and tables · Table 3, increased cough and footnote. Statistical analysis.
+
+Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
+
+[Rhinovirus](EVENTS.md#rhinovirus) · Reported finding
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Defines comparison groups
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
+Questions · [Airway clearance](ATLAS.md#airway-clearance)
+
+[Measurement index and dictionary terms](MEASURES.md#cf-cough)
+
+<a id="scn-prior"></a>
+### scn-prior · Reported infections before and during growth factor treatment
+
+**Median six infections per year before and two per year after treatment began.** Reported ranges 4–8 and 0–4 per year. No paired difference interval.
+
+- Oral examination study with six-month follow-up after dental care in the patient group · Young people with severe congenital neutropenia receiving G-CSF in Turkey, ages 5–23, and controls aged 5–22 · Clinical history
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Clinical history or selected cases · Within-person change
+- Comparison — Reported frequency before vs after beginning G-CSF
+- Denominator — Ten patients reporting recurrent infections
+- Window — Historical annual frequencies, separate from the six-month oral examination study
+- Limits — Infections were not limited to the mouth. The comparison is recalled history without random allocation. The two medians do not give a median individual reduction.
+
+[Zaura 2020](SOURCES.md#32026584) · SCN-TURKEY-ORAL · [PMID 32026584](https://pubmed.ncbi.nlm.nih.gov/32026584/)
+
+Article and tables · Patient characteristics preceding Table 1.
+
+Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+Follow-up · [Earlier infections and later periodontal assessments](FOLLOWUP.md#scn-oral)
+
+Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
+
+[Measurement index and dictionary terms](MEASURES.md#scn-prior)
+
+<a id="felty-quarters"></a>
+### felty-quarters · Clinical infections in relation to circulating granulocyte counts
+
+**An association with more infections was reported for counts below 0.1 × 10⁹/L. Above this level the authors found no clear association between the count and incidence.** No infection counts by stratum or contrast interval in the abstract.
+
+- Prospective observational series · Patients with Felty syndrome · Clinical follow-up
+- Index · Acquired immune change · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Established immune alteration · Marker-defined groups
+- Comparison — Periods or patients grouped by peripheral blood count
+- Denominator — 46 people with Felty syndrome contributing 431 three-month intervals
+- Window — Three-month periods during prospective follow-up
+- Limits — A participant could contribute several periods. Disability, skin ulcers and glucocorticoid exposure also tracked infections. The study does not validate a threshold for a new patient.
+
+[Breedveld 1987](SOURCES.md#3579444) · PMID-3579444 · [PMID 3579444](https://pubmed.ncbi.nlm.nih.gov/3579444/)
+
+Abstract · Abstract, blood counts and clinical infections.
+
+> Source note · The same investigators also reported on a smaller series with Felty syndrome (PMID 3378123). Participant overlap is unclear. Treat the two series as potentially dependent.
+
+Clinical setting · [Felty syndrome and symptomatic infection](SETTINGS.md#felty)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#felty-quarters)
+
+<a id="felty-smaller"></a>
+### felty-smaller · Clinical infections in relation to circulating granulocyte counts
+
+**More recurrent infections were reported in patients with very low circulating cell counts. Marrow results also varied in this group.** No infection counts by stratum or contrast interval in the abstract.
+
+- Prospective observational series · Patients with Felty syndrome · Clinical follow-up
+- Index · Acquired immune change · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Established immune alteration · Marker-defined groups
+- Comparison — Periods or patients grouped by peripheral blood count
+- Denominator — 15 people with Felty syndrome
+- Window — Three years of prospective study
+- Limits — The marrow and blood findings were correlated. The authors did not show added predictive value of the marrow tests. Participants may overlap with the larger series.
+
+[Breedveld 1988](SOURCES.md#3378123) · PMID-3378123 · [PMID 3378123](https://pubmed.ncbi.nlm.nih.gov/3378123/)
+
+Abstract · Abstract, blood counts and clinical infections.
+
+> Source note · Possible overlap with the larger series from these investigators (PMID 3579444).
+
+Clinical setting · [Felty syndrome and symptomatic infection](SETTINGS.md#felty)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#felty-smaller)
+
+<a id="sera-arthritis"></a>
+### sera-arthritis · Infection rate with and without recorded neutropenia
+
+**4.43 vs 3.87 infections per 1,000 person-months.** Table 2 gives 95% CIs 1.62–9.66 vs 2.92–5.04. The text gives 9.96 for the first upper limit. P = .878.
+
+- Prospective cohort, classified by whether neutropenia was ever observed · Patients in a Scottish inception cohort with new rheumatoid arthritis and repeated laboratory results · Clinical follow-up
+- Index · Rheumatic disease · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Disease cohort under follow-up · Marker-defined groups
+- Comparison — At least one low count vs none over follow-up
+- Denominator — 58 with and 713 without neutropenia among 771 of 913 people with laboratory follow-up
+- Window — Median 18 months in each group
+- Limits — None of the 58 had Felty syndrome and only two had grade 3–4 neutropenia. Classification used the whole follow-up. Infection could precede the first low count.
+
+[Fragoulis 2018](SOURCES.md#30402267) · SERA-EARLY-RA · [PMID 30402267](https://pubmed.ncbi.nlm.nih.gov/30402267/)
+
+Article and tables · Results, infection rates. Table 2 and Methods.
+
+> Catalog note · For the infection rate in patients with neutropenia, Table 2 gives a 95% upper limit of 9.66 while the results paragraph gives 9.96. Both use 4.43 infections per 1,000 person-months. The table is used below, with the alternate limit shown.
+
+Clinical setting · [Low neutrophil counts in rheumatoid arthritis](SETTINGS.md#arthritis-neutropenia)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#sera-arthritis)
+
+<a id="sera-recurrent"></a>
+### sera-recurrent · Infection rates by recurrence of low counts
+
+**3.07 vs 7.89 infections per 1,000 person-months.** 95% CIs 0.62–9.02 vs 1.58–23.1. P = .443.
+
+- Prospective cohort, classified by whether neutropenia was ever observed · Patients in a Scottish inception cohort with new rheumatoid arthritis and repeated laboratory results · Clinical follow-up
+- Index · Rheumatic disease · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Disease cohort under follow-up · Marker-defined groups
+- Comparison — One vs more than one recorded low count
+- Denominator — 44 of the 58 had one recorded low count, leaving 14 with repeated low counts
+- Window — Full recorded follow-up, median 18 months for those ever neutropenic
+- Limits — Repeated testing, length of observation and intercurrent illness can change who enters the recurrent group. The wide intervals preclude a conclusion about equivalence.
+
+[Fragoulis 2018](SOURCES.md#30402267) · SERA-EARLY-RA · [PMID 30402267](https://pubmed.ncbi.nlm.nih.gov/30402267/)
+
+Article and tables · Results, infection rates. Table 2 and Methods.
+
+> Catalog note · For the infection rate in patients with neutropenia, Table 2 gives a 95% upper limit of 9.66 while the results paragraph gives 9.96. Both use 4.43 infections per 1,000 person-months. The table is used below, with the alternate limit shown.
+
+Clinical setting · [Low neutrophil counts in rheumatoid arthritis](SETTINGS.md#arthritis-neutropenia)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#sera-recurrent)
+
+<a id="sera-timing"></a>
+### sera-timing · Infections recorded near a low count
+
+**Three of 77 episodes (3.9%) had an infection recorded in that window.** Descriptive episode proportion.
+
+- Prospective cohort, classified by whether neutropenia was ever observed · Patients in a Scottish inception cohort with new rheumatoid arthritis and repeated laboratory results · Clinical follow-up
+- Index · Rheumatic disease · Clinical follow-up · Any infection · Records, registry or codes · Broad infection grouping · Timing uncertain · Descriptive follow-up
+- Comparison — Recorded infection near an episode, no unexposed window
+- Denominator — 77 episodes in 58 people
+- Window — Within three months before or after the observed low count
+- Limits — This is a two-sided window around an abnormal result. An earlier infection might contribute to a later low count. Repeated low counts in the same patient can share observation time.
+
+[Fragoulis 2018](SOURCES.md#30402267) · SERA-EARLY-RA · [PMID 30402267](https://pubmed.ncbi.nlm.nih.gov/30402267/)
+
+Article and tables · Results, infection rates. Table 2 and Methods.
+
+> Catalog note · For the infection rate in patients with neutropenia, Table 2 gives a 95% upper limit of 9.66 while the results paragraph gives 9.96. Both use 4.43 infections per 1,000 person-months. The table is used below, with the alternate limit shown.
+
+Clinical setting · [Low neutrophil counts in rheumatoid arthritis](SETTINGS.md#arthritis-neutropenia)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#sera-timing)
+
+<a id="seville-episodes"></a>
+### seville-episodes · Reported infections near episodes of neutropenia
+
+**Infection was reported for 12 episodes (12%), including two severe infections.** No concurrent group without neutropenia for this comparison.
+
+- Retrospective review of a random sample of clinic patients, 2014–2022 · Adults treated for rheumatoid arthritis at a tertiary center in Spain · Clinical follow-up
+- Index · Rheumatic disease · Clinical follow-up · Any infection · Records, registry or codes · Broad infection grouping · Timing uncertain · Descriptive follow-up
+- Comparison — Events around low counts in a treated arthritis cohort
+- Denominator — 99 episodes in 50 of 270 adults reviewed, from a clinic population of 858
+- Window — Within three months of a detected episode as defined in Methods
+- Limits — The study used a lower count threshold than the Scottish study and included longer-standing arthritis. Most patients did not have classic Felty syndrome. An episode is the unit, and the direction of the time window is unclear.
+
+[Rodas Flores 2024](SOURCES.md#39768600) · SEVILLE-RA · [PMID 39768600](https://pubmed.ncbi.nlm.nih.gov/39768600/)
+
+Article and tables · Methods, definitions. Results §3.2, neutropenia episodes.
+
+> Catalog note · The text places 1.8% next to five of 50. Five is 10% of the 50 with neutropenia and about 1.9% of all 270 reviewed. Only one met the paper’s classic Felty syndrome description. The infection analysis counts episodes.
+
+Clinical setting · [Low neutrophil counts in rheumatoid arthritis](SETTINGS.md#arthritis-neutropenia)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#seville-episodes)
 
 ## CONTEXT
 

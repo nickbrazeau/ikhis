@@ -1203,5 +1203,27 @@
       "2.5",
       "33.62"
     ]
+  },
+  "cf-prompt": {
+    "label": "Samples positive for a virus (%)",
+    "groups": [
+      "Symptoms",
+      "Routine"
+    ],
+    "values": [
+      "38.5",
+      "21.1"
+    ]
+  },
+  "cf-treated-visits": {
+    "label": "Visits positive for rhinovirus (%)",
+    "groups": [
+      "Treated illness",
+      "Other visits"
+    ],
+    "values": [
+      "26.9",
+      "21.6"
+    ]
   }
 }

@@ -69,12 +69,17 @@
     "family": "F01",
     "name": "Neutrophils and the mouth",
     "question": "What does a normal count tell us about the gums?",
-    "link": "Separate studies",
+    "link": "Shared cohort",
     "observations": [
       "P01-H6",
       "scn-plasma",
       "scn-dental",
-      "scn-exam"
+      "scn-exam",
+      "elane-migration",
+      "elane-plasma",
+      "scn-bleeding",
+      "scn-peptide",
+      "scn-prior"
     ],
     "terms": [
       "fn.maintain-neutrophil-supply",
@@ -83,10 +88,10 @@
       "hm.hcap-18",
       "ev.periodontitis"
     ],
-    "host": "One study measured cell migration. Another compared a plasma granule protein across diagnoses. The people with the lowest median protein concentration did not have the lowest median blood count.",
-    "clinical": "Three relatives had gum disease despite normal reported counts. In a larger series, four of the five with active periodontitis had low counts at examination.",
-    "reading": "A blood test describes one time point. The examination can show tissue damage accumulated over years. The two case series can both be accurate.",
-    "boundary": "The plasma comparison did not follow the people in the dental series to determine who developed disease. Family membership and possible overlap between the reports limit generalization.",
+    "host": "Two relatives had normal cell movement in a small family study. In a Turkish cohort, periodontal bleeding improved after oral care without a clear change in salivary LL-37. The plasma study measured its precursor in another group.",
+    "clinical": "Three relatives in a Swedish report had gum disease despite normal reported counts. In a larger series four of five with active periodontitis had low counts at examination. The Turkish series also collected earlier infection histories.",
+    "reading": "A blood count, migration in a laboratory, bleeding at examination and accumulated gum damage measure different things. A change in one can occur without a parallel change in another.",
+    "boundary": "The Turkish infection histories cover all sites and a different period from the dental visits. They cannot show that the oral changes explained fewer infections. Possible overlap among the Swedish reports limits replication.",
     "related": [
       "neutropenia-course",
       "salivary-flow",
@@ -312,7 +317,13 @@
       "marrow-gm",
       "marrow-gm-skin",
       "felty-marrow",
-      "felty-history"
+      "felty-history",
+      "felty-quarters",
+      "felty-smaller",
+      "sera-arthritis",
+      "sera-timing",
+      "sera-recurrent",
+      "seville-episodes"
     ],
     "terms": [
       "fn.release-marrow",
@@ -321,9 +332,9 @@
       "state.felty"
     ],
     "host": "Tracer studies distinguish transit in marrow from survival in blood. With GM-CSF, three patients with refractory anemia showed earlier release. A lung cancer study found the usual release times but longer persistence in blood.",
-    "clinical": "In Felty syndrome, low counts coexisted with rapid release and disappearance. A history of illness also varied with the number of cells reaching a skin site, although the report gives only a qualitative comparison.",
+    "clinical": "In Felty syndrome, low blood counts coexisted with rapid release and disappearance. Two prospective series linked very low counts to more infections. In early Scottish arthritis without Felty syndrome most low counts were mild and the rate comparison was inconclusive.",
     "reading": "Blood counts sum several processes. Even in healthy volunteers whose counts rose, fewer cells reached the test chamber in skin. The direction of a blood change cannot stand in for the local result.",
-    "boundary": "Different growth factors, study populations and definitions of transit prevent a pooled estimate. The historical comparison in Felty syndrome cannot validate a prospective marker.",
+    "boundary": "The skin comparison in Felty syndrome used earlier illness. The arthritis cohorts used different thresholds and could count infections before the low blood count. These comparisons cannot identify a defect in cell movement from illness rates.",
     "related": [
       "marrow-release",
       "cell-turnover",
@@ -938,7 +949,12 @@
       "airway-transport",
       "airway-swabs",
       "airway-flare",
-      "airway-cell-map"
+      "airway-cell-map",
+      "cf-prompt",
+      "cf-paired",
+      "cf-detected",
+      "cf-treated-visits",
+      "cf-cough"
     ],
     "terms": [
       "read.mucus",
@@ -949,8 +965,8 @@
       "fn.clear-surfaces"
     ],
     "host": "In a small randomized cystic fibrosis study, one-hour mucus clearance was 14% versus 7% under two pretreatments. Both groups received hypertonic saline.",
-    "clinical": "A separate study found respiratory viruses in 86 of 193 routine samples from 19 young children. A longer trial in older participants counted pulmonary exacerbations, with a different comparator.",
-    "reading": "The transport assay measures movement along an airway surface. Repeated swabs reveal detection, while flare criteria capture a change in clinical condition.",
+    "clinical": "In Copenhagen 86 of 193 routine samples were positive. In Seattle 41/44 participants had a virus detected at least once, but only 108/359 visits had a positive sample. In Australia a positive sample could precede or follow symptom resolution.",
+    "reading": "The same Seattle cohort yielded a clearer association with increased cough than with antibiotic-treated illness. A separate clinical trial counted exacerbations without requiring an infectious cause. None linked an individual’s mucus transport to viral detection.",
     "boundary": "The designs differ in age, comparison and time. A positive sample can occur without symptoms. A flare may have several causes. Cystic fibrosis is included here for its inherited barrier physiology.",
     "related": [
       "antibody-response",
@@ -8494,6 +8510,9 @@
       "opera-remission",
       "opera-imaging",
       "opera-synovitis",
+      "opera-ligand",
+      "opera-score",
+      "opera-boolean",
       "nhis-index-ntm",
       "nhis-same-date",
       "nhis-arthritis",
@@ -8509,10 +8528,10 @@
       "design.index-date",
       "ev.ntm-infection-or-disease"
     ],
-    "host": "Low activity and remission gave different answers in the same randomized trial. The imaging subset also distinguished change over time in the whole group from a treatment comparison.",
+    "host": "In OPERA, a low disease activity target and a stricter remission threshold gave different answers. The 76-person plasma study used a Boolean remission rule. Soluble OX40 ligand fell and then rose again while joint scores stayed low.",
     "clinical": "Two insurance analyses of mycobacterial diagnoses gave different point estimates. One started untreated observation at arthritis diagnosis. The other used treated comparison patients on matched dates. A third study asked about arthritis itself.",
     "reading": "A treatment effect on joint inflammation and a disease association during treatment are separate findings. Both the outcome threshold and the point at which follow-up begins matter.",
-    "boundary": "The two treatment estimates have overlapping intervals. Calendar time, prior therapy, lung disease and clinical observation may differ. The Korean analyses may include some of the same people. There is no basis for a pooled drug effect.",
+    "boundary": "The plasma study, imaging study and original trial overlap. No participant-level link to infection appears in those comparisons. Differences in prescribing, observation start, lung disease and testing can affect the national comparisons.",
     "related": [
       "synovial-cellularity",
       "toci-arthritis",

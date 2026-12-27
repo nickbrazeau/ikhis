@@ -238,7 +238,7 @@ The number of circulating cells gives a different answer from a test of movement
 - PATHOGEN · [Periodontal disease with a normal reported blood count](EVIDENCE.md#scn-dental) · SWEDEN-SCN
 - Population · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
-[All indexed observations](DICTIONARY.md#is.severe-congenital-neutropenia) · 2 HOST · 5 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#is.severe-congenital-neutropenia) · 6 HOST · 6 PATHOGEN · 1 context
 
 <a id="dx-is.elane-related-neutropenia"></a>
 ### ELANE-related neutropenia
@@ -249,7 +249,7 @@ The number of circulating cells gives a different answer from a test of movement
 - PATHOGEN · [Deaths after transplantation](EVIDENCE.md#elane-graft-course) · FRENCH-SCN-REGISTRY
 - Population · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
-[All indexed observations](DICTIONARY.md#is.elane-related-neutropenia) · 1 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#is.elane-related-neutropenia) · 3 HOST · 2 PATHOGEN · 0 context
 
 <a id="dx-state.lad"></a>
 ### Leukocyte adhesion deficiency type I

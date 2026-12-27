@@ -1476,6 +1476,19 @@
     "reading": "https://www.kidney-international.org/article/S0085253815546620/pdf"
   },
   {
+    "title": "Severe congenital neutropenia in a multigenerational family with a novel neutrophil elastase (ELANE) mutation.",
+    "author": "van de Vosse",
+    "year": "2011",
+    "journal": "Ann Hematol",
+    "doi": "10.1007/s00277-010-1056-4",
+    "pmc": "PMC3018258",
+    "id": "20803142",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20803142/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3018258/",
+    "catalog_note": "Nine relatives were affected. The treatment text and Table 3 differ on one participant identifier and on the overall lower end of the count range. The text gives 0.6 while Table 3 includes 0.4 × 10⁹/L. The two assay comparisons here use named subjects from the results."
+  },
+  {
     "title": "Regulatory T cell defect in APECED patients is associated with loss of naive FOXP3(+) precursors and impaired activated population.",
     "author": "Laakso",
     "year": "2010",
@@ -1835,6 +1848,18 @@
     "id": "21908031",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21908031/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Respiratory viruses in children with cystic fibrosis: viral detection and clinical findings.",
+    "author": "Burns",
+    "year": "2012",
+    "journal": "Influenza Other Respir Viruses",
+    "doi": "10.1111/j.1750-2659.2011.00292.x",
+    "pmc": "PMC4941093",
+    "id": "21955319",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21955319/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4941093/"
   },
   {
     "title": "Clinical implications and molecular mechanisms of immunoparalysis after cardiopulmonary bypass.",
@@ -2612,6 +2637,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Feasibility of parental collected nasal swabs for virus detection in young children with cystic fibrosis.",
+    "author": "Gangell",
+    "year": "2014",
+    "journal": "J Cyst Fibros",
+    "doi": "10.1016/j.jcf.2014.02.009",
+    "pmc": "PMC7105194",
+    "id": "24637444",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24637444/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7105194/"
+  },
+  {
     "title": "Incidence of TB and HIV in prospectively followed household contacts of TB index patients in South Africa.",
     "author": "van Schalkwyk",
     "year": "2014",
@@ -2795,6 +2832,19 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/25354103/",
     "access": "Article and tables",
     "catalog_note": "The randomized population numbered 224. The infection summary covers 220 transplant recipients. The article reports combined infection counts and describes the group comparison separately."
+  },
+  {
+    "title": "Soluble OX40L is associated with presence of autoantibodies in early rheumatoid arthritis.",
+    "author": "Laustsen",
+    "year": "2014",
+    "journal": "Arthritis Res Ther",
+    "doi": "10.1186/s13075-014-0474-4",
+    "pmc": "PMC4230735",
+    "id": "25359291",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25359291/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4230735/",
+    "catalog_note": "This subset of 76 comes from the 180 randomized in OPERA. Table 1 identifies a baseline imbalance in autoantibodies. The reported remission criterion is Boolean. The table calls its summaries medians with SD but prints two bounds. We do not assign a dispersion type to those bounds."
   },
   {
     "title": "Randomized, placebo-controlled trial of acetaminophen for the reduction of oxidative injury in severe sepsis: the Acetaminophen for the Reduction of Oxidative Injury in Severe Sepsis trial.",
@@ -4626,6 +4676,19 @@
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6764150/"
   },
   {
+    "title": "Neutropaenia in early rheumatoid arthritis: frequency, predicting factors, natural history and outcome.",
+    "author": "Fragoulis",
+    "year": "2018",
+    "journal": "RMD Open",
+    "doi": "10.1136/rmdopen-2018-000739",
+    "pmc": "PMC6203094",
+    "id": "30402267",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30402267/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6203094/",
+    "catalog_note": "For the infection rate in patients with neutropenia, Table 2 gives a 95% upper limit of 9.66 while the results paragraph gives 9.96. Both use 4.43 infections per 1,000 person-months. The table is used below, with the alternate limit shown."
+  },
+  {
     "title": "Impact and longevity of measles-associated immune suppression: a matched cohort study using data from the THIN general practice database in the UK.",
     "author": "Gadroen",
     "year": "2018",
@@ -5300,6 +5363,18 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/32023374/",
     "access": "Article and tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7101242/"
+  },
+  {
+    "title": "Dysbiosis of the Oral Ecosystem in Severe Congenital Neutropenia Patients.",
+    "author": "Zaura",
+    "year": "2020",
+    "journal": "Proteomics Clin Appl",
+    "doi": "10.1002/prca.201900058",
+    "pmc": "PMC7317524",
+    "id": "32026584",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32026584/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7317524/"
   },
   {
     "title": "Patient outcomes associated with post-tuberculosis lung damage in Malawi: a prospective cohort study.",
@@ -6059,6 +6134,18 @@
       "NCT00731692"
     ],
     "notice": "Includes the INFORMS trial. Participant totals differ between enrollment and the infection analysis. See the observation for scope."
+  },
+  {
+    "title": "Neutropenia and infections in Felty's syndrome.",
+    "author": "Breedveld",
+    "year": "1988",
+    "journal": "Br J Rheumatol",
+    "doi": "10.1093/rheumatology/27.3.191",
+    "pmc": "",
+    "id": "3378123",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3378123/",
+    "access": "Abstract",
+    "notice": "Possible overlap with the larger series from these investigators (PMID 3579444)."
   },
   {
     "title": "Human Papillomavirus Oral- and Sero- Positivity in Fanconi Anemia.",
@@ -7045,6 +7132,18 @@
     "id": "35778692",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35778692/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Factors influencing the incidence of infections in Felty's syndrome.",
+    "author": "Breedveld",
+    "year": "1987",
+    "journal": "Arch Intern Med",
+    "doi": "10.1001/archinte.1987.00370050111019",
+    "pmc": "",
+    "id": "3579444",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3579444/",
+    "access": "Abstract",
+    "notice": "The same investigators also reported on a smaller series with Felty syndrome (PMID 3378123). Participant overlap is unclear. Treat the two series as potentially dependent."
   },
   {
     "title": "Specifically Increased Rate of Infections in Children Post Measles in a High Resource Setting.",
@@ -8518,6 +8617,19 @@
     "includes": [
       "NCT04424316"
     ]
+  },
+  {
+    "title": "Neutropenia and Felty Syndrome in the Twenty-First Century: Redefining Ancient Concepts in Rheumatoid Arthritis Patients.",
+    "author": "Rodas Flores",
+    "year": "2024",
+    "journal": "J Clin Med",
+    "doi": "10.3390/jcm13247677",
+    "pmc": "PMC11678567",
+    "id": "39768600",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39768600/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678567/",
+    "catalog_note": "The text places 1.8% next to five of 50. Five is 10% of the 50 with neutropenia and about 1.9% of all 270 reviewed. Only one met the paper’s classic Felty syndrome description. The infection analysis counts episodes."
   },
   {
     "title": "Induced pluripotent stem-cell-derived CD19-directed chimeric antigen receptor natural killer cells in B-cell lymphoma: a phase 1, first-in-human trial.",
