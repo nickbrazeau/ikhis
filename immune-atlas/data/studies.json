@@ -4305,6 +4305,18 @@
     "notice": "The French registry also contributed to the clinical histories reported under PMID 34340247. The transplant cohort is a selected subset."
   },
   {
+    "title": "Use of CAR-Transduced Natural Killer Cells in CD19-Positive Lymphoid Tumors.",
+    "author": "Liu",
+    "year": "2020",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1910607",
+    "pmc": "PMC7101242",
+    "id": "32023374",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32023374/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7101242/"
+  },
+  {
     "title": "Patient outcomes associated with post-tuberculosis lung damage in Malawi: a prospective cohort study.",
     "author": "Meghji",
     "year": "2020",
@@ -6446,6 +6458,18 @@
     "catalog_note": "The article reports the 2022–23 season, with 8,058 randomized infants. The registry and publication have different totals and event counts. The registry is a second report of the trial, not a replication."
   },
   {
+    "title": "Safety, efficacy and determinants of response of allogeneic CD19-specific CAR-NK cells in CD19<sup>+</sup> B cell tumors: a phase 1/2 trial.",
+    "author": "Marin",
+    "year": "2024",
+    "journal": "Nat Med",
+    "doi": "10.1038/s41591-023-02785-8",
+    "pmc": "PMC10957466",
+    "id": "38238616",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38238616/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10957466/"
+  },
+  {
     "title": "Effect of a 2-week interruption in methotrexate treatment on COVID-19 vaccine response in people with immune-mediated inflammatory diseases (VROOM study): a randomised, open label, superiority trial.",
     "author": "Abhishek",
     "year": "2024",
@@ -6984,6 +7008,18 @@
     "includes": [
       "NCT04424316"
     ]
+  },
+  {
+    "title": "Induced pluripotent stem-cell-derived CD19-directed chimeric antigen receptor natural killer cells in B-cell lymphoma: a phase 1, first-in-human trial.",
+    "author": "Ghobadi",
+    "year": "2025",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(24)02462-0",
+    "pmc": "PMC11827677",
+    "id": "39798981",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39798981/",
+    "access": "Author manuscript",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11827677/"
   },
   {
     "title": "Langerhans Cells Directly Interact with Resident T Cells in the Human Epidermis.",
@@ -8149,6 +8185,17 @@
     "url": "https://clinicaltrials.gov/study/NCT02847598?tab=results",
     "doi": "",
     "pmc": ""
+  },
+  {
+    "id": "NCT03056339",
+    "title": "Cord blood CAR-NK therapy | Response categories at day 30 and reported infections through day 40",
+    "author": "CAR-NK registry",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT03056339?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results"
   },
   {
     "id": "NCT03107793",

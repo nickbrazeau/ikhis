@@ -666,6 +666,24 @@
     "limit": "The series have no contemporaneous untreated group. Prior chemotherapy, disease status, intensive care and supportive interventions can also affect recorded illness."
   },
   {
+    "id": "car-nk",
+    "name": "CD19-directed natural killer cell therapy",
+    "group": "Transplantation and cell therapy",
+    "observations": [
+      "carnk-early",
+      "carnk-registered-events",
+      "ft-events"
+    ],
+    "terms": [
+      "pt.cd19-care",
+      "cell.carnk",
+      "mol.cd19"
+    ],
+    "who": "Two early trials enrolled people with previously treated B-cell cancers. In one trial both the registry and the expanded paper report early events.",
+    "comparison": "Keep the registry and publication counts for the same trial side by side. The other study pools recipients with and without a companion antibody for its safety analysis.",
+    "limit": "This is follow-up after several interventions. A prior low B-cell count, treatment marker and later infection are not individually connected here."
+  },
+  {
     "id": "hct-cmv",
     "name": "CMV follow-up after donor cell transplantation",
     "group": "Transplantation and cell therapy",

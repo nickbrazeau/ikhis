@@ -4790,7 +4790,8 @@
       "cell.memory-b",
       "site.blood",
       "mol.iga",
-      "fn.switch-class"
+      "fn.switch-class",
+      "mol.cd19"
     ],
     "id": "switch-transcripts",
     "arm": "CONTEXT",
@@ -6576,7 +6577,8 @@
       "drug.tisa",
       "cell.cart",
       "read.mrd",
-      "fn.kill-cell"
+      "fn.kill-cell",
+      "mol.cd19"
     ],
     "id": "eliana-response",
     "arm": "HOST",
@@ -6602,7 +6604,8 @@
       "drug.tisa",
       "cell.cart",
       "read.aplasia",
-      "cell.b"
+      "cell.b",
+      "mol.cd19"
     ],
     "id": "eliana-aplasia",
     "arm": "HOST",
@@ -6626,7 +6629,8 @@
     "terms": [
       "state.ball",
       "drug.tisa",
-      "read.mrd"
+      "read.mrd",
+      "mol.cd19"
     ],
     "id": "eliana-relapse",
     "arm": "HOST",
@@ -6651,7 +6655,8 @@
       "state.ball",
       "drug.tisa",
       "cell.cart",
-      "ev.infection-any"
+      "ev.infection-any",
+      "mol.cd19"
     ],
     "id": "eliana-early",
     "arm": "PATHOGEN",
@@ -6676,7 +6681,8 @@
       "state.ball",
       "drug.tisa",
       "cell.cart",
-      "ev.serious-or-severe-infection"
+      "ev.serious-or-severe-infection",
+      "mol.cd19"
     ],
     "id": "eliana-late",
     "arm": "PATHOGEN",
@@ -7568,7 +7574,8 @@
       "cell.cart",
       "cell.b",
       "read.aplasia",
-      "site.blood"
+      "site.blood",
+      "mol.cd19"
     ],
     "id": "cart-b-loss",
     "arm": "HOST",
@@ -7597,7 +7604,8 @@
       "read.aplasia",
       "mol.igm",
       "mol.iga",
-      "fn.secrete"
+      "fn.secrete",
+      "mol.cd19"
     ],
     "id": "cart-isotypes",
     "arm": "HOST",
@@ -7626,7 +7634,8 @@
       "read.aplasia",
       "site.saliva",
       "mol.iga",
-      "fn.local-antibody"
+      "fn.local-antibody",
+      "mol.cd19"
     ],
     "id": "cart-saliva",
     "arm": "HOST",
@@ -7653,7 +7662,8 @@
       "cell.cart",
       "cell.b",
       "read.aplasia",
-      "ev.infection-any"
+      "ev.infection-any",
+      "mol.cd19"
     ],
     "id": "cart-infections-early",
     "arm": "PATHOGEN",
@@ -7682,7 +7692,8 @@
       "read.aplasia",
       "ev.infection-requiring-hospitalization",
       "og.pneumonia",
-      "og.meningitis-or-encephalitis"
+      "og.meningitis-or-encephalitis",
+      "mol.cd19"
     ],
     "id": "cart-infections-late",
     "arm": "PATHOGEN",
@@ -7711,7 +7722,8 @@
       "read.aplasia",
       "fn.secrete",
       "mol.igg",
-      "mol.iga"
+      "mol.iga",
+      "mol.cd19"
     ],
     "id": "cart-residual",
     "arm": "HOST",
@@ -7824,7 +7836,8 @@
       "pt.toxoid",
       "hm.humoral-vaccine-response",
       "read.vaccine-antibody",
-      "pt.methotrexate"
+      "pt.methotrexate",
+      "mol.cd20"
     ],
     "id": "ra-tetanus",
     "arm": "HOST",
@@ -7853,7 +7866,8 @@
       "pt.pneumococcal-polysaccharide-vaccine",
       "hm.humoral-vaccine-response",
       "read.vaccine-antibody",
-      "pt.methotrexate"
+      "pt.methotrexate",
+      "mol.cd20"
     ],
     "id": "ra-capsule",
     "arm": "HOST",
@@ -7881,7 +7895,8 @@
       "cell.b",
       "pt.new-antigen-vaccination",
       "read.vaccine-antibody",
-      "pt.methotrexate"
+      "pt.methotrexate",
+      "mol.cd20"
     ],
     "id": "ra-new",
     "arm": "HOST",
@@ -7907,7 +7922,8 @@
       "state.ra",
       "mol.igg",
       "ev.serious-or-severe-infection",
-      "design.odds"
+      "design.odds",
+      "mol.cd20"
     ],
     "id": "ra-air",
     "arm": "PATHOGEN",
@@ -7933,7 +7949,8 @@
       "state.ra",
       "mol.igg",
       "is.hypogammaglobulinaemia",
-      "ev.serious-or-severe-infection"
+      "ev.serious-or-severe-infection",
+      "mol.cd20"
     ],
     "id": "rheum-igg",
     "arm": "PATHOGEN",
@@ -7960,7 +7977,8 @@
       "mol.igg",
       "is.hypogammaglobulinaemia",
       "pt.diagnostic-vaccine-challenge",
-      "read.vaccine-antibody"
+      "read.vaccine-antibody",
+      "mol.cd20"
     ],
     "id": "rheum-challenge",
     "arm": "HOST",
@@ -9606,7 +9624,8 @@
       "cell.b",
       "fn.persist",
       "hm.binding-antibody-concentration",
-      "read.serum-trajectory"
+      "read.serum-trajectory",
+      "mol.cd20"
     ],
     "id": "trialnet-existing",
     "arm": "HOST",
@@ -9633,7 +9652,8 @@
       "pt.toxoid",
       "cell.b",
       "fn.recall-b",
-      "read.boost"
+      "read.boost",
+      "mol.cd20"
     ],
     "id": "trialnet-recall",
     "arm": "HOST",
@@ -9661,7 +9681,8 @@
       "cell.b",
       "fn.recall-b",
       "site.blood",
-      "hm.blood-leukocyte-subset-counts"
+      "hm.blood-leukocyte-subset-counts",
+      "mol.cd20"
     ],
     "id": "trialnet-b-count",
     "arm": "HOST",
@@ -19271,7 +19292,8 @@
       "drug.rituximab",
       "read.fatigue-dryness",
       "read.oral-dryness",
-      "design.odds"
+      "design.odds",
+      "mol.cd20"
     ],
     "id": "tractiss-response",
     "arm": "HOST",
@@ -19296,7 +19318,8 @@
       "state.sjogren",
       "drug.rituximab",
       "read.oral-dryness",
-      "site.mouth"
+      "site.mouth",
+      "mol.cd20"
     ],
     "id": "tractiss-dryness",
     "arm": "HOST",
@@ -19322,7 +19345,8 @@
       "drug.rituximab",
       "fn.secrete-surface",
       "site.saliva",
-      "read.saliva"
+      "read.saliva",
+      "mol.cd20"
     ],
     "id": "tractiss-flow",
     "arm": "HOST",
@@ -19346,7 +19370,8 @@
     "terms": [
       "state.sjogren",
       "drug.rituximab",
-      "read.essdai"
+      "read.essdai",
+      "mol.cd20"
     ],
     "id": "tractiss-systemic",
     "arm": "HOST",
@@ -19370,7 +19395,8 @@
     "terms": [
       "state.sjogren",
       "drug.rituximab",
-      "ev.serious-infection-adverse-event"
+      "ev.serious-infection-adverse-event",
+      "mol.cd20"
     ],
     "id": "tractiss-events",
     "arm": "PATHOGEN",
@@ -28227,7 +28253,8 @@
       "cell.b",
       "cell.memory-b",
       "site.blood",
-      "hm.blood-leukocyte-subset-counts"
+      "hm.blood-leukocyte-subset-counts",
+      "mol.cd19"
     ],
     "id": "cd19-memory",
     "arm": "CONTEXT",
@@ -28252,7 +28279,8 @@
       "state.cd19",
       "pt.rabies-vaccine",
       "mol.igg",
-      "hm.binding-antibody-concentration"
+      "hm.binding-antibody-concentration",
+      "mol.cd19"
     ],
     "id": "cd19-recall",
     "arm": "HOST",
@@ -28276,7 +28304,8 @@
     "terms": [
       "state.cd19",
       "pt.rabies-vaccine",
-      "read.avidity"
+      "read.avidity",
+      "mol.cd19"
     ],
     "id": "cd19-avidity",
     "arm": "HOST",
@@ -28301,7 +28330,8 @@
       "state.cd19",
       "is.hypogammaglobulinaemia",
       "ev.reported-history",
-      "pt.immunoglobulin-replacement"
+      "pt.immunoglobulin-replacement",
+      "mol.cd19"
     ],
     "id": "cd19-history",
     "arm": "PATHOGEN",
@@ -36095,5 +36125,320 @@
     "uncertainty": "P = 0.842. No interval in the results paragraph.",
     "qualification": "Three participants already met a titer criterion at baseline. Published percentages cannot be reconstructed reliably from the overall group sizes.",
     "locator": "Vaccine response results and Figure 3C–D"
+  },
+  {
+    "source": "32023374",
+    "study": "NCT03056339",
+    "setting": "Immunomodulatory therapy",
+    "population": "First 11 treated participants with relapsed or refractory B-cell cancers",
+    "design": "Single-center clinical trial of cord blood CAR-NK cells with preceding chemotherapy",
+    "compartment": "Disease assessments",
+    "denominator": "First 11 treated patients",
+    "contrast": "Complete or partial clinical response in the initial group",
+    "window": "April 2019 cutoff, median follow-up 13.8 months",
+    "terms": [
+      "cell.nk",
+      "cell.carnk",
+      "pt.cd19-care",
+      "mol.cd19",
+      "fn.recognize-cell",
+      "read.tumor-response",
+      "design.repeat-report"
+    ],
+    "id": "carnk-initial",
+    "arm": "HOST",
+    "role": "Early report",
+    "outcome": "Objective response in the first treated cohort",
+    "estimate": "8 of 11 (73%) had an objective response, including 7 complete responses.",
+    "uncertainty": "Small series. No concurrent treatment group.",
+    "qualification": "These 11 were included in the later report of 37. The early response summary and later fixed-visit outcome differ.",
+    "locator": "Results, patient characteristics and Figure 1"
+  },
+  {
+    "source": "32023374",
+    "study": "NCT03056339",
+    "setting": "Immunomodulatory therapy",
+    "population": "First 11 treated participants with relapsed or refractory B-cell cancers",
+    "design": "Single-center clinical trial of cord blood CAR-NK cells with preceding chemotherapy",
+    "compartment": "Peripheral blood",
+    "denominator": "Initial 11 treated patients, available samples by time",
+    "contrast": "Early peak and later detection after infusion",
+    "window": "Through at least 12 months where assessed",
+    "terms": [
+      "cell.nk",
+      "cell.carnk",
+      "pt.cd19-care",
+      "mol.cd19",
+      "fn.recognize-cell",
+      "read.car-signal"
+    ],
+    "id": "carnk-signal",
+    "arm": "HOST",
+    "role": "Cell tracking",
+    "outcome": "Detection of a therapy-specific DNA signal",
+    "estimate": "Peak copy number occurred between days 3 and 14. A low signal was still detectable at least 12 months after treatment.",
+    "uncertainty": "No claim that all 11 had measurable values at one year.",
+    "qualification": "The study tracked a molecular signal. It does not measure continuous target-cell killing by the detected cells.",
+    "locator": "Persistence of CAR-NK cells, Figure 2A"
+  },
+  {
+    "source": "38238616",
+    "study": "NCT03056339",
+    "setting": "Immunomodulatory therapy",
+    "population": "First 11 and 26 additional recipients of CD19-directed CAR-NK cells",
+    "design": "Single-center clinical trial of cord blood CAR-NK cells with preceding chemotherapy",
+    "compartment": "Disease assessment",
+    "denominator": "37 treated participants including the initial 11",
+    "contrast": "Response at each of two visits",
+    "window": "Days 30 and 100",
+    "terms": [
+      "cell.nk",
+      "cell.carnk",
+      "pt.cd19-care",
+      "mol.cd19",
+      "fn.recognize-cell",
+      "read.tumor-response",
+      "design.repeat-report"
+    ],
+    "id": "carnk-days",
+    "arm": "HOST",
+    "role": "Expanded cohort",
+    "outcome": "Alive and in at least partial remission at a fixed visit",
+    "estimate": "18 of 37 (48.6%) met the response criterion at each visit. Complete responses numbered 10 at day 30 and 11 at day 100.",
+    "uncertainty": "95% CI for each overall proportion 31.9% to 65.6%.",
+    "qualification": "Matching totals do not establish that every individual remained in the same response category.",
+    "locator": "Results on efficacy, Table 3 and Figure 1"
+  },
+  {
+    "source": "38238616",
+    "study": "NCT03056339",
+    "setting": "Immunomodulatory therapy",
+    "population": "First 11 and 26 additional recipients of CD19-directed CAR-NK cells",
+    "design": "Single-center clinical trial of cord blood CAR-NK cells with preceding chemotherapy",
+    "compartment": "Blood",
+    "denominator": "37 treated. IgG analysis restricted to available measurements.",
+    "contrast": "Before infusion and subsequent visits",
+    "window": "Enrollment and follow-up, IgG assessed within 90 days",
+    "terms": [
+      "cell.nk",
+      "cell.carnk",
+      "pt.cd19-care",
+      "mol.cd19",
+      "fn.recognize-cell",
+      "read.aplasia",
+      "hm.blood-leukocyte-subset-counts",
+      "cell.b",
+      "mol.igg",
+      "hm.serum-immunoglobulin-concentration"
+    ],
+    "id": "carnk-bcells",
+    "arm": "HOST",
+    "role": "Background cell loss",
+    "outcome": "Peripheral B cells before and after treatment",
+    "estimate": "31 of 37 already had low B-cell counts at entry. B cells became nearly undetectable after infusion and rose gradually in most patients. One third with IgG testing had low concentrations.",
+    "uncertainty": "The IgG paragraph gives no uniform denominator for that subset.",
+    "qualification": "Low B-cell counts predated this therapy in most patients. Blood counts do not capture tissue plasma cells or their output.",
+    "locator": "Exploratory B-cell aplasia analysis and Extended Data Figure 4C"
+  },
+  {
+    "source": "38238616",
+    "study": "NCT03056339",
+    "setting": "Immunomodulatory therapy",
+    "population": "First 11 and 26 additional recipients of CD19-directed CAR-NK cells",
+    "design": "Single-center clinical trial of cord blood CAR-NK cells with preceding chemotherapy",
+    "compartment": "Trial adverse-event records",
+    "denominator": "37 treated in this publication",
+    "contrast": "Separate reported bacterial and viral categories",
+    "window": "Infusion through day 40",
+    "terms": [
+      "cell.nk",
+      "cell.carnk",
+      "pt.cd19-care",
+      "mol.cd19",
+      "fn.recognize-cell",
+      "ev.infection-adverse-event",
+      "ev.serious-infection-adverse-event",
+      "design.repeat-report"
+    ],
+    "id": "carnk-early",
+    "arm": "PATHOGEN",
+    "role": "Early safety window",
+    "outcome": "Bacterial and viral adverse reactions by severity grade",
+    "estimate": "Bacterial entries numbered 3 at grades 1–2 and 1 at grade 3. Viral entries numbered 4 and 3, respectively. Neither row showed grade 4.",
+    "uncertainty": "Descriptive table counts. No unique patient total across categories.",
+    "qualification": "Table 2 includes events regardless of attribution. The two categories can overlap. Febrile neutropenia had a separate row.",
+    "locator": "Table 2, infection rows, grade columns and table footnote"
+  },
+  {
+    "source": "NCT03056339",
+    "study": "NCT03056339",
+    "setting": "Immunomodulatory therapy",
+    "population": "Registry population across four reporting groups in the same cell therapy trial",
+    "design": "Single-center clinical trial of cord blood CAR-NK cells with preceding chemotherapy",
+    "compartment": "Disease assessments",
+    "denominator": "49 participants across four groups of 3, 6, 23 and 17",
+    "contrast": "Counts in the reported complete, partial and unevaluable categories",
+    "window": "Day 30",
+    "terms": [
+      "cell.nk",
+      "cell.carnk",
+      "pt.cd19-care",
+      "mol.cd19",
+      "fn.recognize-cell",
+      "read.tumor-response",
+      "design.repeat-report"
+    ],
+    "id": "carnk-registry",
+    "arm": "HOST",
+    "role": "Registry population",
+    "outcome": "Day 30 tumor response categories",
+    "estimate": "Across the four groups, 13 were classified with complete response and 8 with partial response. Eleven were classified as not evaluable.",
+    "uncertainty": "Counts summed within mutually exclusive registry response categories over the four groups.",
+    "qualification": "The registry covers a larger population than the publication. The trial identifier does not resolve the individual overlap or make the 11 unevaluable participants into nonresponders.",
+    "locator": "Registry outcome 2, Complete Response, Partial Response and Not Evaluable"
+  },
+  {
+    "source": "NCT03056339",
+    "study": "NCT03056339",
+    "setting": "Immunomodulatory therapy",
+    "population": "Registry population across four reporting groups in the same cell therapy trial",
+    "design": "Single-center clinical trial of cord blood CAR-NK cells with preceding chemotherapy",
+    "compartment": "Registry adverse-event table",
+    "denominator": "Four reporting groups with 3, 6, 23 and 17 participants",
+    "contrast": "Counts by registry group in displayed order",
+    "window": "Infusion through day 40",
+    "terms": [
+      "cell.nk",
+      "cell.carnk",
+      "pt.cd19-care",
+      "mol.cd19",
+      "fn.recognize-cell",
+      "ev.infection-adverse-event",
+      "design.repeat-report"
+    ],
+    "id": "carnk-registered-events",
+    "arm": "PATHOGEN",
+    "role": "Registry coding",
+    "outcome": "Participants with the nonserious adverse-event term for infections and infestations",
+    "estimate": "2 of 3, 3 of 6, 4 of 23 and 1 of 17 had the broad coded term.",
+    "uncertainty": "No pooled rate. Groups were not randomized against one another.",
+    "qualification": "The register also lists individual diagnostic terms. Adding those rows could duplicate people. The publication instead separates severity and cause.",
+    "locator": "Registry adverse events, Other, infections and infestations row"
+  },
+  {
+    "source": "39798981",
+    "study": "NCT04245722",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with previously treated B-cell lymphoma at nine US centers",
+    "design": "Single-arm phase 1 cohorts receiving FT596 with or without rituximab after conditioning",
+    "compartment": "Peripheral blood",
+    "denominator": "89 enrolled, 86 treated, 73 with longitudinal B-cell counts",
+    "contrast": "Pretreatment counts and later assessments during therapy",
+    "window": "Baseline and subsequent visits",
+    "terms": [
+      "cell.nk",
+      "cell.carnk",
+      "pt.cd19-care",
+      "mol.cd19",
+      "fn.recognize-cell",
+      "is.lymphoma",
+      "cell.b",
+      "read.aplasia",
+      "hm.blood-leukocyte-subset-counts"
+    ],
+    "id": "ft-bcells",
+    "arm": "HOST",
+    "role": "Starting population",
+    "outcome": "B-cell abundance in longitudinal blood samples",
+    "estimate": "65 of 73 already had B-cell lymphopenia at baseline. Counts became nearly undetectable for most during treatment.",
+    "uncertainty": "The text does not give visit-specific percentages.",
+    "qualification": "Both regimens are represented and one included rituximab. Malignancy and earlier treatments also affect B-cell numbers.",
+    "locator": "Results, patient disposition and Biomarkers, Figure S8 reference"
+  },
+  {
+    "source": "39798981",
+    "study": "NCT04245722",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with previously treated B-cell lymphoma at nine US centers",
+    "design": "Single-arm phase 1 cohorts receiving FT596 with or without rituximab after conditioning",
+    "compartment": "Blood",
+    "denominator": "86 treated across both regimens. Available pharmacokinetic samples.",
+    "contrast": "Early measurements and later detectability",
+    "window": "Serial post-infusion measurements",
+    "terms": [
+      "cell.nk",
+      "cell.carnk",
+      "pt.cd19-care",
+      "mol.cd19",
+      "fn.recognize-cell",
+      "is.lymphoma",
+      "read.car-signal"
+    ],
+    "id": "ft-marker",
+    "arm": "HOST",
+    "role": "Circulating marker",
+    "outcome": "Time to peak and duration of a therapy-specific marker",
+    "estimate": "The median time to peak was one day and the signal was detectable for up to 15 days. No definitive association with clinical activity was observed.",
+    "uncertainty": "Peak timing ranged from 1 to 15 days. No uniform analytic denominator supplied in the results paragraph.",
+    "qualification": "The assay and clinical follow-up schedules differ from the cord blood study. These two studies do not assign people between products.",
+    "locator": "Results, CAR-NK expansion and persistence, Figure 4"
+  },
+  {
+    "source": "39798981",
+    "study": "NCT04245722",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with previously treated B-cell lymphoma at nine US centers",
+    "design": "Single-arm phase 1 cohorts receiving FT596 with or without rituximab after conditioning",
+    "compartment": "Investigator disease assessment",
+    "denominator": "68 in regimen B receiving FT596 with rituximab, including 32 with large B-cell lymphoma and 13 with follicular lymphoma",
+    "contrast": "Best response among patients receiving the combination",
+    "window": "Study follow-up, median 7.3 months across the trial",
+    "terms": [
+      "cell.nk",
+      "cell.carnk",
+      "pt.cd19-care",
+      "mol.cd19",
+      "fn.recognize-cell",
+      "is.lymphoma",
+      "read.tumor-response",
+      "drug.rituximab",
+      "mol.cd20"
+    ],
+    "id": "ft-response",
+    "arm": "HOST",
+    "role": "Regimen-specific assessment",
+    "outcome": "Best objective tumor response",
+    "estimate": "37 of 68 (54%) had an objective response and 25 of 68 (37%) a complete response.",
+    "uncertainty": "Descriptive best response. No randomized contrast with the other regimen.",
+    "qualification": "Best observed response can include a response outside a particular visit. The assessment here excludes 18 treated in regimen A.",
+    "locator": "Investigator assessment of best overall response, Table 5 in the author manuscript"
+  },
+  {
+    "source": "39798981",
+    "study": "NCT04245722",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with previously treated B-cell lymphoma at nine US centers",
+    "design": "Single-arm phase 1 cohorts receiving FT596 with or without rituximab after conditioning",
+    "compartment": "Safety records",
+    "denominator": "86 treated, 18 without rituximab and 68 with it",
+    "contrast": "Combined safety population for both regimens",
+    "window": "Study safety follow-up, including some who received a second cycle",
+    "terms": [
+      "cell.nk",
+      "cell.carnk",
+      "pt.cd19-care",
+      "mol.cd19",
+      "fn.recognize-cell",
+      "is.lymphoma",
+      "ev.serious-infection-adverse-event"
+    ],
+    "id": "ft-events",
+    "arm": "PATHOGEN",
+    "role": "All exposed participants",
+    "outcome": "Participants with an infection of grade 3 or higher",
+    "estimate": "17 of 86 (20%) had an infection of grade 3 or higher.",
+    "uncertainty": "No regimen-specific contrast in the cited result.",
+    "qualification": "These 86 are not the subset with serial B-cell counts or the 68 in the combination response table. The summary cannot isolate an effect of rituximab.",
+    "locator": "Safety results, paragraph citing Table S2 and discussion of cycle 2"
   }
 ]

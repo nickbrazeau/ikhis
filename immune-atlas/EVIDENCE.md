@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-674 HOST · 582 PATHOGEN · 113 CONTEXT
+682 HOST · 585 PATHOGEN · 113 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -14192,6 +14192,168 @@ Questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#mye
 
 [Measurement index and dictionary terms](MEASURES.md#dara-hib)
 
+<a id="carnk-initial"></a>
+### carnk-initial · Objective response in the first treated cohort
+
+**8 of 11 (73%) had an objective response, including 7 complete responses.** Small series. No concurrent treatment group.
+
+- Single-center clinical trial of cord blood CAR-NK cells with preceding chemotherapy · First 11 treated participants with relapsed or refractory B-cell cancers · Disease assessments
+- Index · Immunomodulatory therapy · Treatment in clinical care · Response classification · Whole person
+- Comparison — Complete or partial clinical response in the initial group
+- Denominator — First 11 treated patients
+- Window — April 2019 cutoff, median follow-up 13.8 months
+- Limits — These 11 were included in the later report of 37. The early response summary and later fixed-visit outcome differ.
+
+[Liu 2020](SOURCES.md#32023374) · NCT03056339 · [PMID 32023374](https://pubmed.ncbi.nlm.nih.gov/32023374/)
+
+Article and tables · Results, patient characteristics and Figure 1
+
+Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#carnk-initial)
+
+<a id="carnk-signal"></a>
+### carnk-signal · Detection of a therapy-specific DNA signal
+
+**Peak copy number occurred between days 3 and 14. A low signal was still detectable at least 12 months after treatment.** No claim that all 11 had measurable values at one year.
+
+- Single-center clinical trial of cord blood CAR-NK cells with preceding chemotherapy · First 11 treated participants with relapsed or refractory B-cell cancers · Peripheral blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Multiple readouts · Blood or serum
+- Comparison — Early peak and later detection after infusion
+- Denominator — Initial 11 treated patients, available samples by time
+- Window — Through at least 12 months where assessed
+- Limits — The study tracked a molecular signal. It does not measure continuous target-cell killing by the detected cells.
+
+[Liu 2020](SOURCES.md#32023374) · NCT03056339 · [PMID 32023374](https://pubmed.ncbi.nlm.nih.gov/32023374/)
+
+Article and tables · Persistence of CAR-NK cells, Figure 2A
+
+Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup) · [Tracking treatment and patient response](ATLAS.md#carnk-denominators)
+
+[Measurement index and dictionary terms](MEASURES.md#carnk-signal)
+
+<a id="carnk-days"></a>
+### carnk-days · Alive and in at least partial remission at a fixed visit
+
+**18 of 37 (48.6%) met the response criterion at each visit. Complete responses numbered 10 at day 30 and 11 at day 100.** 95% CI for each overall proportion 31.9% to 65.6%.
+
+- Single-center clinical trial of cord blood CAR-NK cells with preceding chemotherapy · First 11 and 26 additional recipients of CD19-directed CAR-NK cells · Disease assessment
+- Index · Immunomodulatory therapy · Treatment in clinical care · Response classification · Whole person
+- Comparison — Response at each of two visits
+- Denominator — 37 treated participants including the initial 11
+- Window — Days 30 and 100
+- Limits — Matching totals do not establish that every individual remained in the same response category.
+
+[Marin 2024](SOURCES.md#38238616) · NCT03056339 · [PMID 38238616](https://pubmed.ncbi.nlm.nih.gov/38238616/)
+
+Article and tables · Results on efficacy, Table 3 and Figure 1
+
+Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#carnk-days)
+
+<a id="carnk-bcells"></a>
+### carnk-bcells · Peripheral B cells before and after treatment
+
+**31 of 37 already had low B-cell counts at entry. B cells became nearly undetectable after infusion and rose gradually in most patients. One third with IgG testing had low concentrations.** The IgG paragraph gives no uniform denominator for that subset.
+
+- Single-center clinical trial of cord blood CAR-NK cells with preceding chemotherapy · First 11 and 26 additional recipients of CD19-directed CAR-NK cells · Blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Multiple readouts · Blood or serum
+- Comparison — Before infusion and subsequent visits
+- Denominator — 37 treated. IgG analysis restricted to available measurements.
+- Window — Enrollment and follow-up, IgG assessed within 90 days
+- Limits — Low B-cell counts predated this therapy in most patients. Blood counts do not capture tissue plasma cells or their output.
+
+[Marin 2024](SOURCES.md#38238616) · NCT03056339 · [PMID 38238616](https://pubmed.ncbi.nlm.nih.gov/38238616/)
+
+Article and tables · Exploratory B-cell aplasia analysis and Extended Data Figure 4C
+
+Follow-up · [B-cell counts and early reports in a cellular therapy trial](FOLLOWUP.md#carnk-cells)
+
+Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup) · [Tracking treatment and patient response](ATLAS.md#carnk-denominators)
+
+[Measurement index and dictionary terms](MEASURES.md#carnk-bcells)
+
+<a id="carnk-registry"></a>
+### carnk-registry · Day 30 tumor response categories
+
+**Across the four groups, 13 were classified with complete response and 8 with partial response. Eleven were classified as not evaluable.** Counts summed within mutually exclusive registry response categories over the four groups.
+
+- Single-center clinical trial of cord blood CAR-NK cells with preceding chemotherapy · Registry population across four reporting groups in the same cell therapy trial · Disease assessments
+- Index · Immunomodulatory therapy · Treatment in clinical care · Response classification · Whole person
+- Comparison — Counts in the reported complete, partial and unevaluable categories
+- Denominator — 49 participants across four groups of 3, 6, 23 and 17
+- Window — Day 30
+- Limits — The registry covers a larger population than the publication. The trial identifier does not resolve the individual overlap or make the 11 unevaluable participants into nonresponders.
+
+[CAR-NK registry](SOURCES.md#nct03056339) · NCT03056339 · [NCT03056339](https://clinicaltrials.gov/study/NCT03056339?tab=results)
+
+Registry results · Registry outcome 2, Complete Response, Partial Response and Not Evaluable
+
+Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#carnk-registry)
+
+<a id="ft-bcells"></a>
+### ft-bcells · B-cell abundance in longitudinal blood samples
+
+**65 of 73 already had B-cell lymphopenia at baseline. Counts became nearly undetectable for most during treatment.** The text does not give visit-specific percentages.
+
+- Single-arm phase 1 cohorts receiving FT596 with or without rituximab after conditioning · Adults with previously treated B-cell lymphoma at nine US centers · Peripheral blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Pretreatment counts and later assessments during therapy
+- Denominator — 89 enrolled, 86 treated, 73 with longitudinal B-cell counts
+- Window — Baseline and subsequent visits
+- Limits — Both regimens are represented and one included rituximab. Malignancy and earlier treatments also affect B-cell numbers.
+
+[Ghobadi 2025](SOURCES.md#39798981) · NCT04245722 · [PMID 39798981](https://pubmed.ncbi.nlm.nih.gov/39798981/)
+
+Author manuscript · Results, patient disposition and Biomarkers, Figure S8 reference
+
+Questions · [Tracking treatment and patient response](ATLAS.md#carnk-denominators)
+
+[Measurement index and dictionary terms](MEASURES.md#ft-bcells)
+
+<a id="ft-marker"></a>
+### ft-marker · Time to peak and duration of a therapy-specific marker
+
+**The median time to peak was one day and the signal was detectable for up to 15 days. No definitive association with clinical activity was observed.** Peak timing ranged from 1 to 15 days. No uniform analytic denominator supplied in the results paragraph.
+
+- Single-arm phase 1 cohorts receiving FT596 with or without rituximab after conditioning · Adults with previously treated B-cell lymphoma at nine US centers · Blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Multiple readouts · Blood or serum
+- Comparison — Early measurements and later detectability
+- Denominator — 86 treated across both regimens. Available pharmacokinetic samples.
+- Window — Serial post-infusion measurements
+- Limits — The assay and clinical follow-up schedules differ from the cord blood study. These two studies do not assign people between products.
+
+[Ghobadi 2025](SOURCES.md#39798981) · NCT04245722 · [PMID 39798981](https://pubmed.ncbi.nlm.nih.gov/39798981/)
+
+Author manuscript · Results, CAR-NK expansion and persistence, Figure 4
+
+Questions · [Tracking treatment and patient response](ATLAS.md#carnk-denominators)
+
+[Measurement index and dictionary terms](MEASURES.md#ft-marker)
+
+<a id="ft-response"></a>
+### ft-response · Best objective tumor response
+
+**37 of 68 (54%) had an objective response and 25 of 68 (37%) a complete response.** Descriptive best response. No randomized contrast with the other regimen.
+
+- Single-arm phase 1 cohorts receiving FT596 with or without rituximab after conditioning · Adults with previously treated B-cell lymphoma at nine US centers · Investigator disease assessment
+- Index · Immunomodulatory therapy · Treatment in clinical care · Response classification · Whole person
+- Comparison — Best response among patients receiving the combination
+- Denominator — 68 in regimen B receiving FT596 with rituximab, including 32 with large B-cell lymphoma and 13 with follicular lymphoma
+- Window — Study follow-up, median 7.3 months across the trial
+- Limits — Best observed response can include a response outside a particular visit. The assessment here excludes 18 treated in regimen A.
+
+[Ghobadi 2025](SOURCES.md#39798981) · NCT04245722 · [PMID 39798981](https://pubmed.ncbi.nlm.nih.gov/39798981/)
+
+Author manuscript · Investigator assessment of best overall response, Table 5 in the author manuscript
+
+Questions · [Tracking treatment and patient response](ATLAS.md#carnk-denominators)
+
+[Measurement index and dictionary terms](MEASURES.md#ft-response)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -27713,6 +27875,74 @@ Clinical setting · [Elotuzumab combinations in myeloma](SETTINGS.md#myeloma-elo
 Questions · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.md#myeloma-slamf7)
 
 [Measurement index and dictionary terms](MEASURES.md#elo-pneumonia)
+
+<a id="carnk-early"></a>
+### carnk-early · Bacterial and viral adverse reactions by severity grade
+
+**Bacterial entries numbered 3 at grades 1–2 and 1 at grade 3. Viral entries numbered 4 and 3, respectively. Neither row showed grade 4.** Descriptive table counts. No unique patient total across categories.
+
+- Single-center clinical trial of cord blood CAR-NK cells with preceding chemotherapy · First 11 and 26 additional recipients of CD19-directed CAR-NK cells · Trial adverse-event records
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Several specified classes · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Separate reported bacterial and viral categories
+- Denominator — 37 treated in this publication
+- Window — Infusion through day 40
+- Limits — Table 2 includes events regardless of attribution. The two categories can overlap. Febrile neutropenia had a separate row.
+
+[Marin 2024](SOURCES.md#38238616) · NCT03056339 · [PMID 38238616](https://pubmed.ncbi.nlm.nih.gov/38238616/)
+
+Article and tables · Table 2, infection rows, grade columns and table footnote
+
+Clinical setting · [CD19-directed natural killer cell therapy](SETTINGS.md#car-nk)
+
+Follow-up · [B-cell counts and early reports in a cellular therapy trial](FOLLOWUP.md#carnk-cells)
+
+Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup) · [Tracking treatment and patient response](ATLAS.md#carnk-denominators)
+
+[Measurement index and dictionary terms](MEASURES.md#carnk-early)
+
+<a id="carnk-registered-events"></a>
+### carnk-registered-events · Participants with the nonserious adverse-event term for infections and infestations
+
+**2 of 3, 3 of 6, 4 of 23 and 1 of 17 had the broad coded term.** No pooled rate. Groups were not randomized against one another.
+
+- Single-center clinical trial of cord blood CAR-NK cells with preceding chemotherapy · Registry population across four reporting groups in the same cell therapy trial · Registry adverse-event table
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Counts by registry group in displayed order
+- Denominator — Four reporting groups with 3, 6, 23 and 17 participants
+- Window — Infusion through day 40
+- Limits — The register also lists individual diagnostic terms. Adding those rows could duplicate people. The publication instead separates severity and cause.
+
+[CAR-NK registry](SOURCES.md#nct03056339) · NCT03056339 · [NCT03056339](https://clinicaltrials.gov/study/NCT03056339?tab=results)
+
+Registry results · Registry adverse events, Other, infections and infestations row
+
+Clinical setting · [CD19-directed natural killer cell therapy](SETTINGS.md#car-nk)
+
+Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#carnk-registered-events)
+
+<a id="ft-events"></a>
+### ft-events · Participants with an infection of grade 3 or higher
+
+**17 of 86 (20%) had an infection of grade 3 or higher.** No regimen-specific contrast in the cited result.
+
+- Single-arm phase 1 cohorts receiving FT596 with or without rituximab after conditioning · Adults with previously treated B-cell lymphoma at nine US centers · Safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Combined safety population for both regimens
+- Denominator — 86 treated, 18 without rituximab and 68 with it
+- Window — Study safety follow-up, including some who received a second cycle
+- Limits — These 86 are not the subset with serial B-cell counts or the 68 in the combination response table. The summary cannot isolate an effect of rituximab.
+
+[Ghobadi 2025](SOURCES.md#39798981) · NCT04245722 · [PMID 39798981](https://pubmed.ncbi.nlm.nih.gov/39798981/)
+
+Author manuscript · Safety results, paragraph citing Table S2 and discussion of cycle 2
+
+Clinical setting · [CD19-directed natural killer cell therapy](SETTINGS.md#car-nk)
+
+Questions · [Tracking treatment and patient response](ATLAS.md#carnk-denominators)
+
+[Measurement index and dictionary terms](MEASURES.md#ft-events)
 
 ## CONTEXT
 

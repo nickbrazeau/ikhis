@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 56 comparisons trace who was measured and who contributed an event. In 36, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 57 comparisons trace who was measured and who contributed an event. In 36, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -34,11 +34,11 @@ The study related test results to outcomes in individuals, but the timing leaves
 
 [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus)
 
-## Group results only · 11
+## Group results only · 12
 
 The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event.
 
-[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden)
+[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells)
 
 <a id="themba"></a>
 ### CD4 count at viral suppression
@@ -935,3 +935,19 @@ Questions · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
 - PATHOGEN · [CMV and EBV infection as reported in the study](EVIDENCE.md#dara-virus)
 
 Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
+
+<a id="carnk-cells"></a>
+### B-cell counts and early reports in a cellular therapy trial
+
+**Group results only** · NCT03056339
+
+**Who and when** — The publication describes low B cells at enrollment in 31 of 37, further changes after infusion and adverse reactions through day 40.
+
+**Finding** — Both types of information concern the 37 treated people in the expanded report.
+
+**Limits** — The report does not link the onset of each infection to a preceding test in that person. The larger registry population cannot supply that link.
+
+- HOST · [Peripheral B cells before and after treatment](EVIDENCE.md#carnk-bcells)
+- PATHOGEN · [Bacterial and viral adverse reactions by severity grade](EVIDENCE.md#carnk-early)
+
+Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup)

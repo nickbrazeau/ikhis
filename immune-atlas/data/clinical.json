@@ -1015,5 +1015,19 @@
       "elo-infection",
       "elo-release"
     ]
+  },
+  {
+    "id": "car-nk-window",
+    "name": "Early infection reports in two cell therapy studies",
+    "entry": "carnk-denominators",
+    "start": "Start with all treated patients in the safety population.",
+    "reading": "Read the counts in the response and blood-monitoring subsets, then compare their time windows with the early trial of cord blood cells.",
+    "observations": [
+      "ft-events",
+      "ft-bcells",
+      "ft-response",
+      "carnk-early",
+      "carnk-signal"
+    ]
   }
 ]

@@ -483,7 +483,7 @@ The vaccine comparison added rituximab to methotrexate. The registry compared pa
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 - IDSA · Supplementary Table 2, row 119 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.rituximab) · 11 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.rituximab) · 12 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-pt.vedolizumab"></a>
 ### Vedolizumab (anti-α4β7 integrin)
@@ -1083,7 +1083,7 @@ The marrow study examined plasma cell persistence. A separate series included ca
   - Children and young adults with acute lymphoblastic leukemia receiving CD19-directed cellular therapy · Observed events without an untreated comparison
 - Population · [CD19-directed cellular therapy](SETTINGS.md#cart)
 
-[All indexed observations](DICTIONARY.md#pt.cd19-care) · 4 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.cd19-care) · 12 HOST · 5 PATHOGEN · 0 context
 
 <a id="tx-pt.dc-immunotherapy"></a>
 ### Dendritic cell immunotherapy

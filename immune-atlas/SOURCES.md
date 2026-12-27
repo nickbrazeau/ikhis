@@ -79,6 +79,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT02635776 | [30449234](#30449234) · [NCT02635776](#nct02635776) |
 | NCT02730299 | [NCT02730299](#nct02730299) · [34157093](#34157093) |
 | NCT02847598-A | [40488251](#40488251) · [36069871](#36069871) · [NCT02847598](#nct02847598) |
+| NCT03056339 | [32023374](#32023374) · [38238616](#38238616) · [NCT03056339](#nct03056339) |
 | NCT03107793 | [35120656](#35120656) · [NCT03107793](#nct03107793) |
 | NCT03464136 | [35691323](#35691323) · [NCT03464136](#nct03464136) |
 | NCT03562377 | [NCT03562377](#nct03562377) · [33744356](#33744356) |
@@ -1084,6 +1085,17 @@ Sci Immunol · [PMID 38640252](https://pubmed.ncbi.nlm.nih.gov/38640252/) · [DO
 
 - Study · MOUNT-SINAI-VDZ · [Naive and total B-cell frequencies in paired colon biopsies](EVIDENCE.md#bowel-b-cells)
 - Reported setting · Multi-country
+
+<a id="nct03056339"></a>
+### CAR-NK registry · NCT03056339
+
+**Cord blood CAR-NK therapy \| Response categories at day 30 and reported infections through day 40**
+
+ClinicalTrials.gov · [NCT03056339](https://clinicaltrials.gov/study/NCT03056339?tab=results) · Registry results
+
+- Study · NCT03056339 · [Day 30 tumor response categories](EVIDENCE.md#carnk-registry) · [Participants with the nonserious adverse-event term for infections and infestations](EVIDENCE.md#carnk-registered-events)
+- Participant groups · Adults, Older adults (registry baseline)
+- Registered studies · [NCT03056339](#reg-nct03056339)
 
 <a id="16584360"></a>
 ### Carlsson 2006 · 16584360
@@ -2862,6 +2874,19 @@ Eur Respir J · [PMID 24627537](https://pubmed.ncbi.nlm.nih.gov/24627537/) · [D
 
 - Study · PMID-24627537 · [Respiratory samples with rhinovirus detection](EVIDENCE.md#copd-exacerbation)
 - PubMed age headings · Aged · Middle Aged
+
+<a id="39798981"></a>
+### Ghobadi 2025 · 39798981
+
+**Induced pluripotent stem-cell-derived CD19-directed chimeric antigen receptor natural killer cells in B-cell lymphoma: a phase 1, first-in-human trial.**
+
+Lancet · [PMID 39798981](https://pubmed.ncbi.nlm.nih.gov/39798981/) · [DOI](https://doi.org/10.1016/s0140-6736%2824%2902462-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11827677/) · Author manuscript
+
+- Study · NCT04245722 · [B-cell abundance in longitudinal blood samples](EVIDENCE.md#ft-bcells) · [Time to peak and duration of a therapy-specific marker](EVIDENCE.md#ft-marker) · [Best objective tumor response](EVIDENCE.md#ft-response) · [Participants with an infection of grade 3 or higher](EVIDENCE.md#ft-events)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult · Aged · Middle Aged
+- Registered studies · [NCT04245722](#reg-nct04245722)
 
 <a id="32941801"></a>
 ### Giamarellos-Bourboulis 2020 · 32941801
@@ -4661,6 +4686,19 @@ J Clin Immunol · [PMID 22289994](https://pubmed.ncbi.nlm.nih.gov/22289994/) · 
 - Participant groups · Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Adult · Young Adult
 
+<a id="32023374"></a>
+### Liu 2020 · 32023374
+
+**Use of CAR-Transduced Natural Killer Cells in CD19-Positive Lymphoid Tumors.**
+
+N Engl J Med · [PMID 32023374](https://pubmed.ncbi.nlm.nih.gov/32023374/) · [DOI](https://doi.org/10.1056/nejmoa1910607) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7101242/) · Article and tables
+
+- Study · NCT03056339 · [Objective response in the first treated cohort](EVIDENCE.md#carnk-initial) · [Detection of a therapy-specific DNA signal](EVIDENCE.md#carnk-signal)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
+- PubMed age headings · Aged · Middle Aged
+- Registered studies · [NCT03056339](#reg-nct03056339)
+
 <a id="39729995"></a>
 ### Liu 2025 · 39729995
 
@@ -4988,6 +5026,18 @@ J Allergy Clin Immunol · [PMID 28528201](https://pubmed.ncbi.nlm.nih.gov/285282
 
 - Study · CARRIER-CGD · [Percentage of neutrophils with a detectable oxidative response](EVIDENCE.md#carrier-dhr) · [Illness history in relation to the proportion of responsive cells](EVIDENCE.md#carrier-history)
 - PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Middle Aged · Child · Child, Preschool · Infant · Young Adult
+
+<a id="38238616"></a>
+### Marin 2024 · 38238616
+
+**Safety, efficacy and determinants of response of allogeneic CD19-specific CAR-NK cells in CD19&lt;sup>+&lt;/sup> B cell tumors: a phase 1/2 trial.**
+
+Nat Med · [PMID 38238616](https://pubmed.ncbi.nlm.nih.gov/38238616/) · [DOI](https://doi.org/10.1038/s41591-023-02785-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10957466/) · Article and tables
+
+- Study · NCT03056339 · [Alive and in at least partial remission at a fixed visit](EVIDENCE.md#carnk-days) · [Peripheral B cells before and after treatment](EVIDENCE.md#carnk-bcells) · [Bacterial and viral adverse reactions by severity grade](EVIDENCE.md#carnk-early)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
+- Registered studies · [NCT03056339](#reg-nct03056339)
 
 <a id="34362576"></a>
 ### Markert 2022 · 34362576
@@ -9955,6 +10005,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [31693077](#31693077) · [35083774](#35083774)
 
+<a id="reg-nct03056339"></a>
+### [NCT03056339](https://clinicaltrials.gov/study/NCT03056339) · Umbilical &amp; Cord Blood (CB) Derived CAR-Engineered NK Cells for B Lymphoid Malignancies
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 7 Years – 80 Years
+- Registry location summary · United States
+- Linked reports · [32023374](#32023374) · [38238616](#38238616) · [NCT03056339](#nct03056339)
+
 <a id="reg-nct03056391"></a>
 ### [NCT03056391](https://clinicaltrials.gov/study/NCT03056391) · Effect of Paracetamol on Renal Function in Plasmodium Knowlesi Malaria
 
@@ -10250,6 +10308,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 18 Years – 55 Years
 - Registry location summary · United Kingdom
 - Linked reports · [42387215](#42387215)
+
+<a id="reg-nct04245722"></a>
+### [NCT04245722](https://clinicaltrials.gov/study/NCT04245722) · FT596 as a Monotherapy and in Combination With Anti-CD20 Monoclonal Antibodies
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · United States
+- Linked reports · [39798981](#39798981)
 
 <a id="reg-nct04291508"></a>
 ### [NCT04291508](https://clinicaltrials.gov/study/NCT04291508) · Acetaminophen and Ascorbate in Sepsis: Targeted Therapy to Enhance Recovery

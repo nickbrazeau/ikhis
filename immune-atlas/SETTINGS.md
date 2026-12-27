@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 98 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 99 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -20,7 +20,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Transplantation and cell therapy
 
-[Blood-forming cell transplantation](#hematopoietic) · [CD19-directed cellular therapy](#cart) · [CMV follow-up after donor cell transplantation](#hct-cmv) · [CMV prevention after kidney, liver or lung transplantation](#organ-cmv) · [Cell therapy for chronic granulomatous disease](#cgd-recovery) · [Cellular immunotherapy for melanoma and prostate cancer](#cell-product) · [Early preventive care after transplantation](#hct-prevent) · [Kidney graft regimens and the definition of infection](#transform) · [Kidney recipients after COVID-19 diagnosis](#kidney-course) · [Maintenance therapy and CMV after kidney transplantation](#organ-regimen) · [Maintenance treatment after kidney transplantation](#kidney-care) · [Mucosal injury during intensive treatment](#conditioning) · [Solid organ transplantation and respiratory illness](#organ) · [Treatment of graft-versus-host disease](#gvhd) · [Vaccination during recovery from transplantation](#hct-vaccination)
+[Blood-forming cell transplantation](#hematopoietic) · [CD19-directed cellular therapy](#cart) · [CD19-directed natural killer cell therapy](#car-nk) · [CMV follow-up after donor cell transplantation](#hct-cmv) · [CMV prevention after kidney, liver or lung transplantation](#organ-cmv) · [Cell therapy for chronic granulomatous disease](#cgd-recovery) · [Cellular immunotherapy for melanoma and prostate cancer](#cell-product) · [Early preventive care after transplantation](#hct-prevent) · [Kidney graft regimens and the definition of infection](#transform) · [Kidney recipients after COVID-19 diagnosis](#kidney-course) · [Maintenance therapy and CMV after kidney transplantation](#organ-regimen) · [Maintenance treatment after kidney transplantation](#kidney-care) · [Mucosal injury during intensive treatment](#conditioning) · [Solid organ transplantation and respiratory illness](#organ) · [Treatment of graft-versus-host disease](#gvhd) · [Vaccination during recovery from transplantation](#hct-vaccination)
 
 ## Immune-directed treatment
 
@@ -681,6 +681,23 @@ Questions · [Early remission and later follow-up](ATLAS.md#target-remission) ·
 - ELIANA-ENSIGN · [Grade 3 or 4 infections at least a year after infusion without leukemia relapse](EVIDENCE.md#eliana-late)
 - BARCELONA-CART19 · [Participants with an infection early after treatment](EVIDENCE.md#cart-infections-early)
 - BARCELONA-CART19 · [Participants with subsequent infection during ongoing response](EVIDENCE.md#cart-infections-late)
+
+<a id="car-nk"></a>
+### CD19-directed natural killer cell therapy
+
+Two early trials enrolled people with previously treated B-cell cancers. In one trial both the registry and the expanded paper report early events.
+
+**Comparison** — Keep the registry and publication counts for the same trial side by side. The other study pools recipients with and without a companion antibody for its safety analysis.
+
+**Limits** — This is follow-up after several interventions. A prior low B-cell count, treatment marker and later infection are not individually connected here.
+
+Dictionary · [CD19-directed cellular therapy](DICTIONARY.md#pt.cd19-care) · [CAR natural killer cell](DICTIONARY.md#cell.carnk) · [CD19](DICTIONARY.md#mol.cd19)
+
+Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup) · [Tracking treatment and patient response](ATLAS.md#carnk-denominators)
+
+- NCT03056339 · [Bacterial and viral adverse reactions by severity grade](EVIDENCE.md#carnk-early)
+- NCT03056339 · [Participants with the nonserious adverse-event term for infections and infestations](EVIDENCE.md#carnk-registered-events)
+- NCT04245722 · [Participants with an infection of grade 3 or higher](EVIDENCE.md#ft-events)
 
 <a id="hct-cmv"></a>
 ### CMV follow-up after donor cell transplantation

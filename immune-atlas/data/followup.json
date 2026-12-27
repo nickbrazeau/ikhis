@@ -785,5 +785,19 @@
     "sequence": "Among 53 receiving daratumumab, infections occurred at a median of 27 days. Cell counts were compared at one and two months.",
     "finding": "Patients with a recorded viral event had lower counts in several populations at month one.",
     "limit": "An event or its management could have changed the count. The comparison of treated and untreated regimens has additional differences in disease history."
+  },
+  {
+    "id": "carnk-cells",
+    "name": "B-cell counts and early reports in a cellular therapy trial",
+    "questions": [
+      "carnk-followup"
+    ],
+    "measurement": "carnk-bcells",
+    "clinical": "carnk-early",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The publication describes low B cells at enrollment in 31 of 37, further changes after infusion and adverse reactions through day 40.",
+    "finding": "Both types of information concern the 37 treated people in the expanded report.",
+    "limit": "The report does not link the onset of each infection to a preceding test in that person. The larger registry population cannot supply that link."
   }
 ]

@@ -3,6 +3,7 @@ cell.alveolar	Concept	CL:0000583	alveolar macrophage	2026-12-22	2026-12-27	-	-
 cell.apc	Concept	CL:0000145	professional antigen presenting cell	2026-12-22	2026-12-27	-	-
 cell.b	Concept	CL:0000236	B cell	2026-12-22	2026-12-27	-	-
 cell.basophil	Concept	CL:0000767	basophil	2026-12-22	2026-12-27	-	-
+cell.carnk	Broader category	CL:0000623	natural killer cell	2026-12-22	2026-12-27	The class also covers natural killer cells without an engineered receptor.	-
 cell.cart	Broader category	CL:0000084	T cell	2026-12-22	2026-12-27	The ontology class includes T cells without an engineered receptor.	-
 cell.cd4	Example	CL:0000624	CD4-positive, alpha-beta T cell	2026-12-22	2026-12-27	The ontology term specifies an alpha-beta T-cell receptor. The atlas label alone does not require receptor typing.	-
 cell.cd8	Example	CL:0000625	CD8-positive, alpha-beta T cell	2026-12-22	2026-12-27	The ontology term specifies an alpha-beta T-cell receptor. The atlas label alone does not require receptor typing.	-
@@ -207,12 +208,18 @@ mol.cd16	Example protein	UniProtKB:O75015	Low affinity immunoglobulin gamma Fc r
 mol.cd16	Example protein	UniProtKB:P08637	Low affinity immunoglobulin gamma Fc region receptor III-A	Reviewed human record	2026-12-27	One form of CD16. General staining does not by itself identify a specific gene product.	HGNC:3619
 mol.cd18	Encoding gene	HGNC:6155	ITGB2	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P05107
 mol.cd18	Human protein	UniProtKB:P05107	Integrin beta-2	Reviewed human record	2026-12-27	-	HGNC:6155
+mol.cd19	Encoding gene	HGNC:1633	CD19	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P15391
+mol.cd19	Human protein	UniProtKB:P15391	B-lymphocyte antigen CD19	Reviewed human record	2026-12-27	-	HGNC:1633
+mol.cd20	Encoding gene	HGNC:7315	MS4A1	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P11836
+mol.cd20	Human protein	UniProtKB:P11836	B-lymphocyte antigen CD20	Reviewed human record	2026-12-27	-	HGNC:7315
 mol.cd28	Encoding gene	HGNC:1653	CD28	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P10747
 mol.cd28	Human protein	UniProtKB:P10747	T-cell-specific surface glycoprotein CD28	Reviewed human record	2026-12-27	-	HGNC:1653
 mol.cd38	Encoding gene	HGNC:1667	CD38	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P28907
 mol.cd38	Human protein	UniProtKB:P28907	ADP-ribosyl cyclase/cyclic ADP-ribose hydrolase 1	Reviewed human record	2026-12-27	-	HGNC:1667
 mol.cd40l	Encoding gene	HGNC:11935	CD40LG	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P29965
 mol.cd40l	Human protein	UniProtKB:P29965	CD40 ligand	Reviewed human record	2026-12-27	-	HGNC:11935
+mol.cd56	Encoding gene	HGNC:7656	NCAM1	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P13591
+mol.cd56	Human protein	UniProtKB:P13591	Neural cell adhesion molecule 1	Reviewed human record	2026-12-27	-	HGNC:7656
 mol.cd86	Encoding gene	HGNC:1705	CD86	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P42081
 mol.cd86	Human protein	UniProtKB:P42081	T-lymphocyte activation antigen CD86	Reviewed human record	2026-12-27	-	HGNC:1705
 mol.cfb	Encoding gene	HGNC:1037	CFB	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P00751
@@ -290,6 +297,8 @@ mol.inflammasome	Example	GO:0061702	canonical inflammasome complex	2026-07-26	20
 mol.integrin	Concept	GO:0008305	integrin complex	2026-07-26	2026-12-27	-	-
 mol.mhci	Concept	GO:0042612	MHC class I protein complex	2026-07-26	2026-12-27	-	-
 mol.mhcii	Concept	GO:0042613	MHC class II protein complex	2026-07-26	2026-12-27	-	-
+mol.nkg2c	Encoding gene	HGNC:6375	KLRC2	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P26717
+mol.nkg2c	Human protein	UniProtKB:P26717	NKG2-C type II integral membrane protein	Reviewed human record	2026-12-27	-	HGNC:6375
 mol.oxidase	Broader category	GO:0043020	NADPH oxidase complex	2026-07-26	2026-12-27	The atlas entry specifies a phagocyte complex.	-
 mol.pct	Example gene	HGNC:1437	CALCA	UniProtKB cross-reference	2026-12-27	Encodes the linked example P01258.	UniProtKB:P01258
 mol.pct	Example protein	UniProtKB:P01258	Calcitonin	Reviewed human record	2026-12-27	This reviewed entry includes the calcitonin precursor. A procalcitonin test differs from an assay of processed calcitonin.	HGNC:1437

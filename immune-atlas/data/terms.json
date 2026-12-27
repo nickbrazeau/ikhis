@@ -7458,5 +7458,79 @@
       "overall response rate",
       "objective response rate"
     ]
+  },
+  {
+    "id": "cell.carnk",
+    "label": "CAR natural killer cell",
+    "definition": "A natural killer cell used in cellular therapy with a chimeric antigen receptor that directs recognition toward a particular antigen.",
+    "apart": "Natural killer and T cells are distinct cell types even when products share a named target. Product detection does not establish functional persistence.",
+    "type": "cell or cell state",
+    "aliases": [
+      "CAR NK cell",
+      "CAR-NK",
+      "CAR-NK cell"
+    ]
+  },
+  {
+    "id": "read.car-signal",
+    "label": "Cell therapy marker in blood",
+    "definition": "A laboratory signal used to track material specific to a cellular therapy in a participant’s sample over time.",
+    "apart": "Detectable DNA and numbers of viable cells with retained function need not coincide. Sample timing and assay sensitivity shape apparent persistence.",
+    "type": "host measurement",
+    "aliases": [
+      "CAR copy number",
+      "CAR transgene detection"
+    ]
+  },
+  {
+    "id": "design.repeat-report",
+    "label": "Overlapping reports from a trial",
+    "definition": "A trial may report different groups at several stages, including an early cohort, a subsequent expansion and registry results.",
+    "apart": "An analysis can specify a different visit, endpoint or set of evaluable patients in every report. Repeated publication does not supply new independent participants.",
+    "type": "design or analysis term",
+    "aliases": [
+      "cohort expansion",
+      "multiple reports"
+    ]
+  },
+  {
+    "id": "mol.cd19",
+    "label": "CD19",
+    "definition": "A surface protein used to identify many B cells and as a target in some cellular therapies.",
+    "apart": "Inherited deficiency, loss of a circulating population and absent surface staining in a tumor have different meanings.",
+    "type": "molecule or complex",
+    "aliases": [
+      "B-lymphocyte antigen CD19"
+    ]
+  },
+  {
+    "id": "mol.cd20",
+    "label": "CD20",
+    "definition": "A surface protein present on many stages of mature B-cell development. Several therapeutic antibodies recognize it.",
+    "apart": "Measurements based on a different surface marker need not count exactly the same cells.",
+    "type": "molecule or complex",
+    "aliases": [
+      "MS4A1"
+    ]
+  },
+  {
+    "id": "mol.cd56",
+    "label": "CD56",
+    "definition": "A cell adhesion molecule often used with other markers to enumerate natural killer cells.",
+    "apart": "It is also found on other cell types. A count defined with CD56 can differ from a count defined with CD16.",
+    "type": "molecule or complex",
+    "aliases": [
+      "NCAM1"
+    ]
+  },
+  {
+    "id": "mol.nkg2c",
+    "label": "NKG2C",
+    "definition": "A receptor used to identify a subset of natural killer cells in studies of immune recovery.",
+    "apart": "In these records the name marks a population. Expansion during follow-up does not establish what the cells recognized.",
+    "type": "molecule or complex",
+    "aliases": [
+      "KLRC2"
+    ]
   }
 ]

@@ -319,8 +319,9 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar macrophage](DICTIONARY.md#cell.alveolar) | 2 | 2 | 2 |
-| [B cell](DICTIONARY.md#cell.b) | 32 | 2 | 11 |
+| [B cell](DICTIONARY.md#cell.b) | 34 | 2 | 11 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
+| [CAR natural killer cell](DICTIONARY.md#cell.carnk) | 8 | 3 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
 | [CD4 T cell](DICTIONARY.md#cell.cd4) | 51 | 8 | 8 |
 | [CD8 T cell](DICTIONARY.md#cell.cd8) | 17 | 2 | 4 |
@@ -354,7 +355,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 0 | 0 | 2 |
 | [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) | 1 | 1 | 1 |
 | [Naive T cell](DICTIONARY.md#cell.naive) | 11 | 0 | 2 |
-| [Natural killer cell](DICTIONARY.md#cell.nk) | 17 | 2 | 3 |
+| [Natural killer cell](DICTIONARY.md#cell.nk) | 25 | 5 | 3 |
 | [Neutrophil](DICTIONARY.md#cell.neutrophil) | 47 | 12 | 6 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 3 | 0 | 0 |

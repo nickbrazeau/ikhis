@@ -4042,6 +4042,77 @@
     "related": [
       "granule-release",
       "class-ii-recovery",
+      "antibody-after-cart",
+      "carnk-followup"
+    ]
+  },
+  {
+    "id": "carnk-followup",
+    "family": "F08",
+    "name": "One cell therapy trial, three reports",
+    "question": "How much of a reported change in response reflects a different study population?",
+    "link": "Shared trial",
+    "observations": [
+      "carnk-initial",
+      "carnk-signal",
+      "carnk-days",
+      "carnk-bcells",
+      "carnk-early",
+      "carnk-registry",
+      "carnk-registered-events"
+    ],
+    "terms": [
+      "fn.recognize-cell",
+      "cell.carnk",
+      "mol.cd19",
+      "pt.cd19-care",
+      "read.car-signal",
+      "read.aplasia",
+      "read.tumor-response",
+      "design.repeat-report"
+    ],
+    "host": "An initial report described 11 recipients. An expansion included those 11 among 37. Registry results cover 49 people and explicitly identify 11 unevaluable for day 30 response. Most participants in the expanded paper had low B-cell counts at baseline.",
+    "clinical": "Both the expanded paper and the registry report infections through day 40. One tabulates bacterial and viral categories by severity. The other lists broader and narrower terms.",
+    "reading": "Use the trial identifier to recognize overlapping reports and the visit definition to interpret each one. The change in reported proportions is not a response trajectory in 11 people.",
+    "boundary": "The summaries do not identify which people appear in every analysis or whether early infection coincided with a particular B-cell count. Prior treatment matters.",
+    "related": [
+      "target-remission",
+      "antibody-after-cart",
+      "nk-recovery",
+      "carnk-denominators"
+    ]
+  },
+  {
+    "id": "carnk-denominators",
+    "family": "F08",
+    "name": "Tracking treatment and patient response",
+    "question": "Do persistence of a cellular therapy marker and a tumor response have the same time course?",
+    "link": "Shared trial",
+    "observations": [
+      "ft-marker",
+      "ft-bcells",
+      "ft-response",
+      "ft-events",
+      "carnk-signal",
+      "carnk-bcells",
+      "carnk-early"
+    ],
+    "terms": [
+      "fn.recognize-cell",
+      "cell.carnk",
+      "read.car-signal",
+      "read.tumor-response",
+      "read.aplasia",
+      "pt.cd19-care",
+      "is.lymphoma"
+    ],
+    "host": "The FT596 report found brief detection of its marker, whereas an earlier cord blood trial detected a signal months later. Both studies documented low B-cell counts before treatment.",
+    "clinical": "The FT596 safety analysis included 86 recipients, including 18 outside the main response table. The cord blood report described a 40-day safety period.",
+    "reading": "Duration of a laboratory signal, best response, normal B-cell recovery and clinical events each use their own clock. They may also describe different patients.",
+    "boundary": "Patient histories, assays, products and accompanying care differed. The studies cannot compare efficacy, exposure duration or infection frequency head to head.",
+    "related": [
+      "carnk-followup",
+      "target-remission",
       "antibody-after-cart"
     ]
   },

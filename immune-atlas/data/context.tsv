@@ -1368,3 +1368,14 @@ elo-upper	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome with
 elo-infection	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized regimens or strategies
 elo-pneumonia	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized regimens or strategies
 dara-hib	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+carnk-initial	Treatment in clinical care	Response classification	Whole person	-	-	-	-	-
+carnk-signal	Treatment in clinical care	Multiple readouts	Blood or serum	-	-	-	-	-
+carnk-days	Treatment in clinical care	Response classification	Whole person	-	-	-	-	-
+carnk-bcells	Treatment in clinical care	Multiple readouts	Blood or serum	-	-	-	-	-
+carnk-early	-	-	Clinical follow-up	Any infection	Trial adverse event	Several specified classes	Therapy or care strategy	One series or uncontrolled exposure
+carnk-registry	Treatment in clinical care	Response classification	Whole person	-	-	-	-	-
+carnk-registered-events	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	One series or uncontrolled exposure
+ft-bcells	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+ft-marker	Treatment in clinical care	Multiple readouts	Blood or serum	-	-	-	-	-
+ft-response	Treatment in clinical care	Response classification	Whole person	-	-	-	-	-
+ft-events	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	One series or uncontrolled exposure

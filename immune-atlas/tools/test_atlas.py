@@ -161,7 +161,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 56)
+        self.assertEqual(len(pairs), 57)
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
         self.assertEqual(len(eligible), 36)
         questions = {k for x in eligible for k in x["questions"] if self.obs[x["measurement"]]["arm"] == "HOST"}
@@ -281,8 +281,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_external_concepts_are_qualified(self):
         mapped = [t for t in self.terms.values() if t["mappings"]]
-        self.assertEqual(len(mapped), 352)
-        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 420)
+        self.assertEqual(len(mapped), 357)
+        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 429)
         for term in self.terms.values():
             if term["type"] in ("cell or cell state", "tissue or compartment"):
                 self.assertTrue(term["mappings"])
@@ -331,13 +331,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (246, 1369, 715, 1031))
+                         (248, 1380, 719, 1038))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 674, "PATHOGEN": 582, "CONTEXT": 113})
+                         {"HOST": 682, "PATHOGEN": 585, "CONTEXT": 113})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 224)
         self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 325)
-        self.assertEqual(len(self.data["registrations"]), 219)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 273)
+        self.assertEqual(len(self.data["registrations"]), 221)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 277)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):
@@ -538,7 +538,7 @@ class AtlasTests(unittest.TestCase):
         found = re.findall(r"\]\(EVIDENCE.md#([a-z0-9.-]+)\)", index)
         expected = [k.lower() for k, v in self.obs.items() if v["arm"] == "PATHOGEN"]
         self.assertCountEqual(found, expected)
-        self.assertEqual(len(self.data["clinical"]), 76)
+        self.assertEqual(len(self.data["clinical"]), 77)
         for route in self.data["clinical"]:
             ids = route["observations"]
             self.assertEqual(self.obs[ids[0]]["arm"], "PATHOGEN")
