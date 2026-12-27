@@ -354,6 +354,15 @@
           "icu-output",
           "icu-secondary"
         ]
+      },
+      {
+        "heading": "Small can still be organized",
+        "text": "Tonsils from children with recurrent illness had smaller germinal centers than those removed for sleep apnea in one cohort. The light and dark zones remained visible. A separate study found larger centers in enlarged tonsils than in children without an infection history. The comparator matters.",
+        "observations": [
+          "tonsil-episodes",
+          "tonsil-area-one",
+          "tonsil-hypertrophy"
+        ]
       }
     ]
   },
@@ -515,6 +524,27 @@
           "tcell-state",
           "pandemic-cells",
           "pandemic-illness"
+        ]
+      },
+      {
+        "heading": "A tissue sample after illness",
+        "text": "Two surgical cohorts found fewer germinal center helper cells as a share of CD4 cells in children with a history of recurrent tonsillitis. The B-cell comparison was less consistent. The history came first, so these findings cannot establish whether cell selection differed before illness.",
+        "observations": [
+          "tonsil-episodes",
+          "tonsil-helper-one",
+          "tonsil-b-one",
+          "tonsil-helper-two",
+          "tonsil-b-two"
+        ]
+      },
+      {
+        "heading": "A visible center and its output",
+        "text": "Each of ten patients with antibody deficiency and enlarged nodes had some normal-looking centers. Eight biopsies had few class-switched plasma cells. Separate blood studies show why the timing of a response matters, but they do not track the cells leaving those particular nodes.",
+        "observations": [
+          "node-cvid-structure",
+          "node-cvid-plasma",
+          "cvid-memory",
+          "node-two-years"
         ]
       }
     ]

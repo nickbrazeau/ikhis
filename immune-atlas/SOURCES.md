@@ -68,7 +68,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT04424316 | [39746212](#39746212) · [37018474](#37018474) |
 | NCT04718870 | [41611123](#41611123) · [NCT04718870](#nct04718870) |
 | OULU-SKIN | [19552820](#19552820) · [26032240](#26032240) · [27514616](#27514616) · [20484539](#20484539) |
-| QIV-2018-NODE | [32866963](#32866963) · [38935072](#38935072) · [34787567](#34787567) |
+| QIV-2018-NODE | [32866963](#32866963) · [38935072](#38935072) · [34787567](#34787567) · [39164477](#39164477) |
 | SCNIR | [20456363](#20456363) · [35476051](#35476051) · [27841775](#27841775) · [29211670](#29211670) |
 | SHINGLES-PREVENTION | [18419349](#18419349) · [15930418](#15930418) · [19712037](#19712037) |
 | SWEDEN-SCN | [26119962](#26119962) · [21796505](#21796505) · [16584360](#16584360) |
@@ -1215,6 +1215,19 @@ Blood Adv · [PMID 35476051](https://pubmed.ncbi.nlm.nih.gov/35476051/) · [DOI]
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · United States
 
+<a id="30728285"></a>
+### Dan 2019 · 30728285
+
+**Recurrent group A Streptococcus tonsillitis is an immunosusceptibility disease involving antibody deficiency and aberrant T(FH) cells.**
+
+Sci Transl Med · [PMID 30728285](https://pubmed.ncbi.nlm.nih.gov/30728285/) · [DOI](https://doi.org/10.1126/scitranslmed.aau3776) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6561727/) · Article and tables
+
+- Study · SD-TONSIL-1 · [Total number of previous tonsillitis episodes](EVIDENCE.md#tonsil-episodes) · [Germinal center helper T cells among tonsillar CD4 T cells](EVIDENCE.md#tonsil-helper-one) · [Germinal center B cells among tonsillar B cells in the first cohort](EVIDENCE.md#tonsil-b-one) · [Area of individual germinal centers in sections](EVIDENCE.md#tonsil-area-one)
+- Study · SD-TONSIL-2 · [Recurrent tonsillitis as the indication for surgery](EVIDENCE.md#tonsil-history-two) · [Germinal center helper cells among tonsillar CD4 T cells in the second cohort](EVIDENCE.md#tonsil-helper-two) · [Germinal center B cells among tonsillar B cells in the second cohort](EVIDENCE.md#tonsil-b-two)
+- Participant groups · Children and adolescents (study description)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Child
+
 <a id="34950923"></a>
 ### Davidson 2022 · 34950923
 
@@ -2112,6 +2125,17 @@ Br J Dermatol · [PMID 37950894](https://pubmed.ncbi.nlm.nih.gov/37950894/) · [
 
 - Study · BE-BRIGHT-POOL · [Exposure-adjusted oral candidiasis reports](EVIDENCE.md#psoriasis-long) · [Reported exposure-adjusted serious infection incidence across sites](EVIDENCE.md#psoriasis-serious)
 
+<a id="10214789"></a>
+### Gorfien 1999 · 10214789
+
+**Quantitative study of germinal center area in normal and diseased tonsils using image analysis.**
+
+Ann Otol Rhinol Laryngol · [PMID 10214789](https://pubmed.ncbi.nlm.nih.gov/10214789/) · [DOI](https://doi.org/10.1177/000348949910800414) · Abstract
+
+- Study · PMID-10214789 · [Germinal center area in enlarged tonsils](EVIDENCE.md#tonsil-hypertrophy)
+- Participant groups · Children and adolescents (study description)
+- PubMed age headings · Adolescent · Child · Child, Preschool
+
 <a id="20506353"></a>
 ### Gottenberg 2010 · 20506353
 
@@ -2348,6 +2372,18 @@ N Engl J Med · [PMID 12097537](https://pubmed.ncbi.nlm.nih.gov/12097537/) · [D
 
 - Study · Hata 2002 · [Zoster by pre-event CD4 proliferation index](EVIDENCE.md#p04-h7) · [Zoster by assignment in Hata trial](EVIDENCE.md#p04-p10)
 - PubMed age headings · Adult · Middle Aged
+
+<a id="31958451"></a>
+### Havenar-Daughton 2020 · 31958451
+
+**Normal human lymph node T follicular helper cells and germinal center B cells accessed via fine needle aspirations.**
+
+J Immunol Methods · [PMID 31958451](https://pubmed.ncbi.nlm.nih.gov/31958451/) · [DOI](https://doi.org/10.1016/j.jim.2020.112746) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7200018/) · Article and tables
+
+- Study · PMID-31958451 · [Germinal center cells in a reference series](EVIDENCE.md#node-superficial)
+- Participant groups · Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult · Middle Aged · Young Adult
 
 <a id="36103621"></a>
 ### Havervall 2022 · 36103621
@@ -5266,6 +5302,18 @@ Lancet · [PMID 8102428](https://pubmed.ncbi.nlm.nih.gov/8102428/) · [DOI](http
 - Reported setting · Switzerland
 - PubMed age headings · Adolescent · Child · Child, Preschool · Infant
 
+<a id="39164477"></a>
+### Schattgen 2024 · 39164477
+
+**Influenza vaccination stimulates maturation of the human T follicular helper cell response.**
+
+Nat Immunol · [PMID 39164477](https://pubmed.ncbi.nlm.nih.gov/39164477/) · [DOI](https://doi.org/10.1038/s41590-024-01926-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11362011/) · Article results and figures
+
+- Study · QIV-2018-NODE · [Germinal center helper T cells as a share of lymph node CD4 cells](EVIDENCE.md#node-two-years) · [Helper T-cell receptor groups shared across blood and node samples](EVIDENCE.md#node-t-overlap)
+- Participant groups · Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult · Middle Aged · Young Adult
+
 <a id="23967126"></a>
 ### Schlaudecker 2013 · 23967126
 
@@ -5862,6 +5910,16 @@ Nature · [PMID 34182569](https://pubmed.ncbi.nlm.nih.gov/34182569/) · [DOI](ht
 - Study · TURNER-MRNA-NODE · [Spike-binding germinal center B cells](EVIDENCE.md#mrna-node)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Aged · Middle Aged
+
+<a id="24789743"></a>
+### Unger 2014 · 24789743
+
+**Ill-defined germinal centers and severely reduced plasma cells are histological hallmarks of lymphadenopathy in patients with common variable immunodeficiency.**
+
+J Clin Immunol · [PMID 24789743](https://pubmed.ncbi.nlm.nih.gov/24789743/) · [DOI](https://doi.org/10.1007/s10875-014-0052-1) · Abstract
+
+- Study · PMID-24789743 · [Variation among germinal centers in one lymph node](EVIDENCE.md#node-cvid-structure) · [Class-switched plasma cells in the same biopsies](EVIDENCE.md#node-cvid-plasma) · [Evidence of viral infection in sampled lymph nodes](EVIDENCE.md#node-cvid-detection)
+- PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
 
 <a id="nct01254630"></a>
 ### V212-011 · NCT01254630

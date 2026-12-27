@@ -177,9 +177,8 @@
     "definition": "A lymph node receiving lymph from the region under study. A response can differ from that in an opposite-side node.",
     "apart": "Blood measurements cannot determine all events in one node.",
     "aliases": [
-      "Lymph node",
       "Draining node",
-      "LN"
+      "Draining LN"
     ]
   },
   {
@@ -5784,6 +5783,68 @@
     "type": "clinical event",
     "aliases": [
       "Treated CMV reactivation"
+    ]
+  },
+  {
+    "id": "read.gc-area",
+    "label": "Germinal center area",
+    "definition": "The area inside a germinal center boundary on a tissue section. A single tonsil may contribute many profiles.",
+    "apart": "A two-dimensional area cannot give the number of centers in the whole organ or the rate at which cells leave.",
+    "type": "host measurement",
+    "aliases": [
+      "GC area"
+    ]
+  },
+  {
+    "id": "read.gc-appearance",
+    "label": "Germinal center appearance",
+    "definition": "The pathologist’s assessment of whether centers are visible and whether their boundaries and internal regions can be distinguished.",
+    "apart": "Well-defined and poorly defined centers can appear in the same specimen. Appearance alone cannot measure antibody production.",
+    "type": "host measurement",
+    "aliases": [
+      "Germinal center morphology"
+    ]
+  },
+  {
+    "id": "read.tonsil-fraction",
+    "label": "Cell frequency in a tonsil",
+    "definition": "A percentage of a defined cell population in a sample of tonsil tissue. The reference population can be all CD4 T cells or all B cells.",
+    "apart": "The whole organ can differ in size between surgical groups. A small fraction need not mean fewer cells in the entire tonsil.",
+    "type": "host measurement",
+    "aliases": [
+      "Tonsillar cell frequency"
+    ]
+  },
+  {
+    "id": "event.tonsillitis-history",
+    "label": "Prior episodes of tonsillitis",
+    "definition": "Episodes recorded before evaluation of the tonsils. The history can contribute to a decision to operate.",
+    "apart": "Total episodes before surgery differ from prospectively observed infections per child-year. Clinical histories may have different levels of documentation.",
+    "type": "clinical event",
+    "aliases": [
+      "Recurrent tonsillitis",
+      "Recurrent throat infection"
+    ]
+  },
+  {
+    "id": "event.node-virus",
+    "label": "Viral detection in a lymph node",
+    "definition": "Evidence of a virus in a sampled lymph node. The result pertains to that specimen and the test used.",
+    "apart": "Detection alone does not date infection or show that the virus caused the tissue changes.",
+    "type": "clinical event",
+    "aliases": [
+      "Lymph node viral detection"
+    ]
+  },
+  {
+    "id": "site.lymph-node",
+    "label": "Lymph node",
+    "definition": "An organized lymphoid organ along lymphatic vessels where immune cells can meet. A biopsy samples a small part of its structure.",
+    "apart": "A superficial node in a reference series may have no known relation to a particular vaccination or site of illness.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Lymph gland",
+      "LN"
     ]
   }
 ]

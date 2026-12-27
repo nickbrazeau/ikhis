@@ -233,6 +233,7 @@ site.jejunum	Concept	UBERON:0002115	jejunum	2026-11-05	2026-12-27	-	-
 site.kidney	Concept	UBERON:0002113	kidney	2026-11-05	2026-12-27	-	-
 site.liver	Concept	UBERON:0002107	liver	2026-11-05	2026-12-27	-	-
 site.lung	Concept	UBERON:0002048	lung	2026-11-05	2026-12-27	-	-
+site.lymph-node	Concept	UBERON:0000029	lymph node	2026-11-05	2026-12-27	-	-
 site.lymphatic	Concept	UBERON:0001473	lymphatic vessel	2026-11-05	2026-12-27	-	-
 site.marrow	Concept	UBERON:0002371	bone marrow	2026-11-05	2026-12-27	-	-
 site.milk	Broader category	UBERON:0001913	milk	2026-11-05	2026-12-27	The atlas is restricted to human milk.	-

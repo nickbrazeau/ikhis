@@ -946,3 +946,17 @@ allo-first	-	-	Clinical follow-up	Reactivation	Clinical and laboratory criteria	
 allo-repeat	-	-	Clinical follow-up	Recurrence or reinfection	Clinical and laboratory criteria	Viral	Course in diagnosed cases	Descriptive follow-up
 allo-disease	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Viral	Care after immune reconstitution	Descriptive follow-up
 allo-later-cells	Response linked to later events	Cellular activity	Blood or serum	-	-	-	-	-
+node-two-years	Vaccine probe	Cell abundance	Lymph node	-	-	-	-	-
+node-t-overlap	Vaccine probe	Clonal composition	Blood with paired assessment	-	-	-	-	-
+node-superficial	-	Cell abundance	Lymph node	-	-	-	-	-
+node-cvid-structure	-	Tissue structure	Lymph node	-	-	-	-	-
+node-cvid-plasma	-	Cell abundance	Lymph node	-	-	-	-	-
+node-cvid-detection	-	-	Lymph node	Detection or carriage	Laboratory detection	Viral	Clinical history or selected cases	Selected cases
+tonsil-episodes	-	-	Tonsil	Clinical history	Recorded clinical history	Bacterial	Clinical history or selected cases	Selected cases
+tonsil-helper-one	-	Cell abundance	Tonsil	-	-	-	-	-
+tonsil-b-one	-	Cell abundance	Tonsil	-	-	-	-	-
+tonsil-area-one	-	Tissue structure	Tonsil	-	-	-	-	-
+tonsil-history-two	-	-	Tonsil	Clinical history	Recorded clinical history	Bacterial	Clinical history or selected cases	Selected cases
+tonsil-helper-two	-	Cell abundance	Tonsil	-	-	-	-	-
+tonsil-b-two	-	Cell abundance	Tonsil	-	-	-	-	-
+tonsil-hypertrophy	-	Tissue structure	Tonsil	-	-	-	-	-

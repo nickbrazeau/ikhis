@@ -75,7 +75,7 @@ function home() {
       <a class="anchor" href="#clinical">All ${clinical.length} clinical examples ${icon("arrow")}</a></div>
       <aside><h2>How to read an entry</h2>
         <p>Each question keeps the experimental response, clinical observation and interpretation separate. Check who was measured, when and against what comparison.</p>
-        <p>${entries.filter(q=>q.link==="HOST only").length} questions have a host experiment without a corresponding clinical record. A shared study can still involve different participants.</p>
+        <p>In <a href="#questions?link=Individual+follow-up">${entries.filter(q=>q.link==="Individual follow-up").length} questions</a>, a measurement preceded follow-up in the same people. Even a shared trial can report tests and events for different participants.</p>
         <a class="anchor" href="#coverage">Coverage, limitations and downloads ${icon("arrow")}</a></aside>
     </section></div>`;
 }

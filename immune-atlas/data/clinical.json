@@ -542,5 +542,37 @@
       "cmv-format",
       "cmv-format-course"
     ]
+  },
+  {
+    "id": "recurrent-throat",
+    "name": "Repeated tonsillitis before surgery",
+    "entry": "tonsil-recurrence",
+    "start": "Who supplied the histories, and who supplied the tissue?",
+    "reading": "The first study group included 65 children. Episode counts were available for 34 and the tissue-area comparison used 37 tonsils. The helper-cell comparison used all 65 and its direction recurred in a second group of 81. The B-cell finding was less consistent. Laboratory evidence from separate samples illustrates what a functional test can add.",
+    "observations": [
+      "tonsil-episodes",
+      "tonsil-area-one",
+      "tonsil-helper-one",
+      "tonsil-b-one",
+      "tonsil-history-two",
+      "tonsil-helper-two",
+      "tonsil-b-two",
+      "tfr-igg"
+    ]
+  },
+  {
+    "id": "node-biopsy",
+    "name": "A positive test in an enlarged lymph node",
+    "entry": "node-output",
+    "start": "Does viral detection in tissue explain the tissue appearance or the later clinical course?",
+    "reading": "Two biopsies contained evidence of Epstein–Barr virus. The investigators also described germinal centers and plasma cells, but the summary does not say how those findings were distributed between positive and negative nodes. The vaccine responses and the respiratory swabs came from other groups.",
+    "observations": [
+      "node-cvid-detection",
+      "node-cvid-structure",
+      "node-cvid-plasma",
+      "cvid-blasts",
+      "cvid-memory",
+      "cvid-viral"
+    ]
   }
 ]

@@ -280,7 +280,7 @@ function coverage() {
     ${populationTable()}
     <h2>What links the observations?</h2>
     <p>A shared drug, disease or paper does not by itself establish a mechanism. The labels describe the main comparison in a question. Additional studies can have other designs.</p>
-    ${join(Object.entries(edition.links),([kind,note])=>rowLink("questions?link="+encodeURIComponent(kind),
+    ${join(Object.entries(edition.links).filter(([kind])=>entries.some(q=>q.link===kind)),([kind,note])=>rowLink("questions?link="+encodeURIComponent(kind),
       kind+" · "+entries.filter(q=>q.link===kind).length,note))}
     <h2>Source access</h2>
     <p>Each source is a publication or a registry record. One trial can have several sources. Abstract-only readings may omit denominators, case definitions and timing.</p>
@@ -297,7 +297,7 @@ function coverage() {
     ${rowLink("inventory?mapped=no","Definitions, guidance and product labels · "+(inventory.length-mapped.size))}
     ${rowLink("inventory","All earlier inventory records · "+inventory.length)}
     ${rowLink("context","Supporting context · "+count(observations,"CONTEXT"))}
-    ${rowLink("questions?link=HOST+only","Questions without clinical follow-up here")}
+    ${rowLink("questions?link=Related+observations","Where the evidence leaves a gap","Compare settings and outcomes that cannot support a joint estimate.")}
     <h2>Withheld reports</h2>
     ${join(data.review,withheld)}
     ${guidance()}${referenceGuide()}

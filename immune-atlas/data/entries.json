@@ -1621,7 +1621,7 @@
     "family": "F04",
     "name": "Organization of a follicle",
     "question": "What shows that cells are in a position to communicate, and what tests their function?",
-    "link": "HOST only",
+    "link": "Related observations",
     "observations": [
       "node-yield",
       "node-b-yield",
@@ -1629,7 +1629,12 @@
       "hiv-node-change",
       "tfr-location",
       "tfr-igg",
-      "tonsil-border"
+      "tonsil-border",
+      "tonsil-episodes",
+      "tonsil-helper-one",
+      "tonsil-area-one",
+      "tonsil-helper-two",
+      "tonsil-hypertrophy"
     ],
     "terms": [
       "fn.organize-contact",
@@ -1640,15 +1645,16 @@
       "cell.b"
     ],
     "host": "Paired node samples locate a vaccine response. Imaging describes the network where cells might meet. A separate experiment measured how regulatory cells affected antibody secretion.",
-    "clinical": "Some participants had HIV. These particular studies contributed immune measurements and no follow-up of new infections for this question.",
-    "reading": "The physical location, the response of isolated cells and the change after immunization each answer part of the question. A blood count alone misses the tissue organization.",
-    "boundary": "Needle samples lose spatial information. Images preserve location but cannot by themselves demonstrate functional exchange or its clinical consequences.",
+    "clinical": "Children operated on for recurrent tonsillitis had smaller germinal centers than children operated on for sleep apnea in one series. The centers still had distinct zones. Tissue was sampled after the illnesses.",
+    "reading": "Images reveal structure. The cell comparison tests antibody secretion. In the surgical series, area differed between clinical groups even when internal zones remained visible.",
+    "boundary": "The laboratory comparison does not measure signaling in the children. The choice of comparison tissue matters because enlargement itself can accompany larger centers.",
     "related": [
       "b-cell-selection",
       "resident-cells",
       "influenza-hiv",
       "node-immunization",
-      "older-influenza"
+      "older-influenza",
+      "tonsil-recurrence"
     ]
   },
   {
@@ -2089,18 +2095,21 @@
     "family": "F06",
     "name": "Selection in a lymph node",
     "question": "How much of a lymph-node response can we see in blood?",
-    "link": "HOST only",
+    "link": "Related observations",
     "observations": [
       "node-tfh",
       "node-binding",
       "node-overlap",
       "node-persistence",
       "node-affinity",
-      "node-yield",
-      "node-b-yield",
       "node-all-lineages",
       "node-evolution",
-      "tonsil-border"
+      "node-superficial",
+      "node-two-years",
+      "node-t-overlap",
+      "node-cvid-structure",
+      "node-cvid-detection",
+      "cvid-memory"
     ],
     "terms": [
       "site.node",
@@ -2111,15 +2120,91 @@
       "read.clone",
       "fn.select-clones"
     ],
-    "host": "Helper cell counts and activation differed between vaccine-draining and opposite nodes. In a second study, 12% to 88% of the vaccine-binding sequences in nodes were related to early blood plasmablasts in the three people with clonal analysis.",
-    "clinical": "No infection follow-up in these records links a sampled clone or the duration of a node response to later illness.",
-    "reading": "An early blood sample captured only part of the node response. A highlighted lineage showed stronger binding later, while the wider comparison across 13 lineages found no clear overall change.",
-    "boundary": "The two influenza B-cell reports extend one cohort of eight volunteers. Seven provided analyzable node samples, three contributed to the overlap comparison and two to the longer lineage analysis.",
+    "host": "In three volunteers, 12% to 88% of vaccine-binding B-cell sequences from nodes were related to early blood plasmablasts. The same research group found shared helper T-cell sequences in blood and node in one volunteer and none in two others.",
+    "clinical": "In common variable immunodeficiency a blood B-cell fraction tracked the fraction of poorly defined centers. Epstein–Barr virus was detected in two of ten nodes. No study here linked a sampled clone to subsequent illness.",
+    "reading": "Blood captured part of a node response. Neither sequence overlap nor a blood count can describe the whole tissue.",
+    "boundary": "Four reports reuse the eight-person WU321 cohort. Only two people contributed to longer B-cell lineage follow-up. The clinical biopsies came from a separate series.",
     "related": [
       "antibody-response",
       "b-cell-memory",
       "antigen-display",
-      "follicular-contact"
+      "follicular-contact",
+      "tonsil-recurrence",
+      "node-output"
+    ]
+  },
+  {
+    "id": "tonsil-recurrence",
+    "family": "F06",
+    "name": "Selection after recurrent tonsillitis",
+    "question": "Which tissue differences recurred across two cohorts of children having surgery for tonsillitis or sleep apnea?",
+    "link": "Related observations",
+    "observations": [
+      "tonsil-episodes",
+      "tonsil-helper-one",
+      "tonsil-b-one",
+      "tonsil-area-one",
+      "tonsil-history-two",
+      "tonsil-helper-two",
+      "tonsil-b-two",
+      "tonsil-hypertrophy",
+      "node-two-years",
+      "tfr-igg"
+    ],
+    "terms": [
+      "fn.select-clones",
+      "site.tonsil",
+      "site.gc",
+      "cell.b",
+      "cell.tfh",
+      "read.tonsil-fraction",
+      "event.tonsillitis-history"
+    ],
+    "host": "Seasonal vaccination showed that the helper fraction can vary over time in a lymph node. In separate human cell assays, adding follicular regulatory cells changed the amount of antibody secreted.",
+    "clinical": "Two pediatric surgery cohorts compared children with recurrent tonsillitis and children with sleep apnea. Prior episode counts came from only 34 children in the first cohort. The tissue comparisons included more children.",
+    "reading": "Both cohorts found a lower germinal center helper fraction in the recurrent group. The first also found a lower germinal center B-cell fraction. The second B-cell comparison was inconclusive.",
+    "boundary": "The clinical history preceded the tissue sample. The series cannot show that these differences were present before illness. A second cohort under the same enrollment criteria shares the same potential selection bias.",
+    "related": [
+      "follicular-contact",
+      "b-cell-selection",
+      "node-immunization"
+    ]
+  },
+  {
+    "id": "node-output",
+    "family": "F06",
+    "name": "Structure and output in antibody deficiency",
+    "question": "If germinal centers are present, what evidence is there that their products reach the blood?",
+    "link": "Related observations",
+    "observations": [
+      "node-cvid-structure",
+      "node-cvid-plasma",
+      "node-cvid-detection",
+      "cvid-blasts",
+      "cvid-memory",
+      "cvid-viral",
+      "node-binding",
+      "node-overlap"
+    ],
+    "terms": [
+      "fn.select-clones",
+      "is.common-variable-immunodeficiency",
+      "cell.plasma",
+      "cell.plasmablast",
+      "site.lymph-node",
+      "site.gc",
+      "site.blood",
+      "read.gc-appearance"
+    ],
+    "host": "In one vaccination study, only one participant with common variable immunodeficiency showed a plasmablast response. In another, some people had detectable antigen-specific memory responses at week eight but fewer did at week sixteen.",
+    "clinical": "Biopsies from ten patients with enlarged nodes contained recognizable centers, yet eight had very few class-switched plasma cells. Detection of a virus in a node and detection in a respiratory swab during illness were measured in separate clinical series.",
+    "reading": "The presence of a center does not determine how many antibody-secreting cells will appear in tissue or blood. Normal-looking and poorly defined centers could coexist in the same node.",
+    "boundary": "The blood assays, selected biopsies and respiratory episodes do not describe a single sequence in the same people. The data do not localize a failure of cell production, movement or survival.",
+    "related": [
+      "b-cell-selection",
+      "b-cell-memory",
+      "antibody-response",
+      "antibody-function"
     ]
   },
   {
@@ -3803,7 +3888,8 @@
       "antibody-response",
       "zoster-recall",
       "secretion-persistence",
-      "rsv-memory"
+      "rsv-memory",
+      "node-output"
     ]
   },
   {

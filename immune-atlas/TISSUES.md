@@ -276,10 +276,10 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Colon](DICTIONARY.md#site.colon) | 5 | 1 | 2 |
 | [Decidua](DICTIONARY.md#site.decidua) | 1 | 0 | 3 |
 | [Dermis](DICTIONARY.md#site.dermis) | 1 | 0 | 1 |
-| [Draining lymph node](DICTIONARY.md#site.node) | 14 | 0 | 4 |
+| [Draining lymph node](DICTIONARY.md#site.node) | 16 | 0 | 4 |
 | [Epidermis](DICTIONARY.md#site.epidermis) | 12 | 0 | 1 |
 | [Femoral head marrow](DICTIONARY.md#site.femur) | 0 | 0 | 1 |
-| [Germinal center](DICTIONARY.md#site.gc) | 13 | 0 | 2 |
+| [Germinal center](DICTIONARY.md#site.gc) | 14 | 1 | 11 |
 | [Human milk](DICTIONARY.md#site.milk) | 2 | 1 | 0 |
 | [Intestinal crypt](DICTIONARY.md#site.crypt) | 0 | 0 | 1 |
 | [Intestinal mucosa](DICTIONARY.md#site.intestine) | 10 | 17 | 11 |
@@ -287,11 +287,12 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Kidney](DICTIONARY.md#site.kidney) | 3 | 5 | 0 |
 | [Liver](DICTIONARY.md#site.liver) | 1 | 2 | 4 |
 | [Lung](DICTIONARY.md#site.lung) | 3 | 8 | 4 |
+| [Lymph node](DICTIONARY.md#site.lymph-node) | 0 | 1 | 3 |
 | [Lymphatic vessel](DICTIONARY.md#site.lymphatic) | 1 | 0 | 0 |
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 11 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 135 | 9 | 25 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 136 | 9 | 26 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 16 | 45 | 8 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
@@ -303,7 +304,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Thymic cortex](DICTIONARY.md#site.thymic-cortex) | 0 | 0 | 2 |
 | [Thymic medulla](DICTIONARY.md#site.thymic-medulla) | 0 | 0 | 2 |
 | [Thymus](DICTIONARY.md#site.thymus) | 8 | 5 | 3 |
-| [Tonsil](DICTIONARY.md#site.tonsil) | 2 | 0 | 1 |
+| [Tonsil](DICTIONARY.md#site.tonsil) | 2 | 2 | 7 |
 | [Umbilical cord blood](DICTIONARY.md#site.cord) | 6 | 3 | 0 |
 | [Wound edge](DICTIONARY.md#site.edge) | 1 | 0 | 0 |
 
@@ -315,13 +316,13 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar macrophage](DICTIONARY.md#cell.alveolar) | 0 | 0 | 1 |
-| [B cell](DICTIONARY.md#cell.b) | 29 | 2 | 4 |
+| [B cell](DICTIONARY.md#cell.b) | 29 | 2 | 9 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
-| [CD4 T cell](DICTIONARY.md#cell.cd4) | 39 | 4 | 4 |
+| [CD4 T cell](DICTIONARY.md#cell.cd4) | 40 | 4 | 7 |
 | [CD8 T cell](DICTIONARY.md#cell.cd8) | 13 | 1 | 4 |
 | [Central memory T cell](DICTIONARY.md#cell.tcm) | 1 | 0 | 0 |
-| [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 2 | 0 | 0 |
+| [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 3 | 0 | 0 |
 | [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) | 2 | 1 | 0 |
 | [Decidual natural killer cell](DICTIONARY.md#cell.dnk) | 1 | 0 | 3 |
 | [Dendritic cell](DICTIONARY.md#cell.dc) | 6 | 0 | 3 |
@@ -330,7 +331,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Epithelial cell](DICTIONARY.md#cell.epithelium) | 7 | 0 | 3 |
 | [Fibroblast](DICTIONARY.md#cell.fibroblast) | 1 | 0 | 0 |
 | [Follicular dendritic cell](DICTIONARY.md#cell.fdc) | 0 | 0 | 1 |
-| [Follicular helper T cell](DICTIONARY.md#cell.tfh) | 7 | 0 | 3 |
+| [Follicular helper T cell](DICTIONARY.md#cell.tfh) | 9 | 0 | 7 |
 | [Follicular regulatory T cell](DICTIONARY.md#cell.tfr) | 1 | 0 | 1 |
 | [Gamma delta T cell](DICTIONARY.md#cell.gd) | 0 | 0 | 1 |
 | [Goblet cell](DICTIONARY.md#cell.goblet) | 0 | 0 | 1 |
@@ -353,7 +354,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Neutrophil](DICTIONARY.md#cell.neutrophil) | 32 | 10 | 4 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 3 | 0 | 0 |
-| [Plasma cell](DICTIONARY.md#cell.plasma) | 7 | 0 | 3 |
+| [Plasma cell](DICTIONARY.md#cell.plasma) | 7 | 0 | 4 |
 | [Plasmablast](DICTIONARY.md#cell.plasmablast) | 10 | 0 | 1 |
 | [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) | 4 | 0 | 3 |
 | [Red blood cell](DICTIONARY.md#cell.red) | 6 | 0 | 0 |

@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-173 questions across 12 families · 947 observations · 543 source records · 869 terms
+175 questions across 12 families · 961 observations · 548 source records · 875 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 543 source records, 174 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 548 source records, 176 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -19,7 +19,7 @@ Of the 543 source records, 174 rely on abstracts alone. Shared study populations
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Test agreement and later illness](#cmv-assay-pairs) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
-| [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
+| [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
@@ -1291,6 +1291,12 @@ Repeated cells help describe each donor. They leave the number of donors unchang
 
 Read the comparisons · [People contributing to each side of a paired expression study](EVIDENCE.md#ifnb-donors) · [Spread of cytokine measurements across volunteers](EVIDENCE.md#hfgp-spread) · [Stimulated production of TNF-α, IL-1β and IL-6](EVIDENCE.md#icu-output) · [Acquisition of an infection during intensive care](EVIDENCE.md#icu-secondary)
 
+**Small can still be organized**
+
+Tonsils from children with recurrent illness had smaller germinal centers than those removed for sleep apnea in one cohort. The light and dark zones remained visible. A separate study found larger centers in enlarged tonsils than in children without an infection history. The comparator matters.
+
+Read the comparisons · [Total number of previous tonsillitis episodes](EVIDENCE.md#tonsil-episodes) · [Area of individual germinal centers in sections](EVIDENCE.md#tonsil-area-one) · [Germinal center area in enlarged tonsils](EVIDENCE.md#tonsil-hypertrophy)
+
 **Open question** — When a signal in blood changes with treatment, does the affected tissue change first, in parallel, or independently?
 
 Start here · [Recruitment into tissue](#cell-recruitment) · Across families · [Resolving sterile inflammation](#skin-resolution)
@@ -1554,17 +1560,19 @@ Related questions · [Responses to oral and injected antigens](#gut-vaccines) ·
 
 Evidence · [Follicular helper cells recovered in needle biopsies](EVIDENCE.md#node-yield) · [Germinal center B-cell yield in the two nodes](EVIDENCE.md#node-b-yield) · [Follicular helper T-cell frequency after vaccination](EVIDENCE.md#hiv-node-change) · [IgG secretion by B cells receiving helper T-cell support](EVIDENCE.md#tfr-igg)
 
-**PATHOGEN** — Some participants had HIV. These particular studies contributed immune measurements and no follow-up of new infections for this question.
+**PATHOGEN** — Children operated on for recurrent tonsillitis had smaller germinal centers than children operated on for sleep apnea in one series. The centers still had distinct zones. Tissue was sampled after the illnesses.
 
-Supporting context · [Relationship between the follicular stromal network and helper T cells](EVIDENCE.md#hiv-follicle) · [Regulatory cells within and outside germinal centers](EVIDENCE.md#tfr-location) · [Follicular helper T-cell states in tonsil](EVIDENCE.md#tonsil-border)
+Evidence · [Total number of previous tonsillitis episodes](EVIDENCE.md#tonsil-episodes)
 
-**HOST only** — The physical location, the response of isolated cells and the change after immunization each answer part of the question. A blood count alone misses the tissue organization.
+Supporting context · [Relationship between the follicular stromal network and helper T cells](EVIDENCE.md#hiv-follicle) · [Regulatory cells within and outside germinal centers](EVIDENCE.md#tfr-location) · [Follicular helper T-cell states in tonsil](EVIDENCE.md#tonsil-border) · [Germinal center helper T cells among tonsillar CD4 T cells](EVIDENCE.md#tonsil-helper-one) · [Area of individual germinal centers in sections](EVIDENCE.md#tonsil-area-one) · [Germinal center helper cells among tonsillar CD4 T cells in the second cohort](EVIDENCE.md#tonsil-helper-two) · [Germinal center area in enlarged tonsils](EVIDENCE.md#tonsil-hypertrophy)
 
-**Limits** — Needle samples lose spatial information. Images preserve location but cannot by themselves demonstrate functional exchange or its clinical consequences.
+**Related observations** — Images reveal structure. The cell comparison tests antibody secretion. In the surgical series, area differed between clinical groups even when internal zones remained visible.
+
+**Limits** — The laboratory comparison does not measure signaling in the children. The choice of comparison tissue matters because enlargement itself can accompany larger centers.
 
 Dictionary · [Bring potential partners together in tissue](DICTIONARY.md#fn.organize-contact) · [Germinal center](DICTIONARY.md#site.gc) · [Follicular regulatory T cell](DICTIONARY.md#cell.tfr) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Follicular dendritic cell](DICTIONARY.md#cell.fdc) · [B cell](DICTIONARY.md#cell.b)
 
-Related questions · [Selection in a lymph node](#b-cell-selection) · [Persistence in skin](#resident-cells) · [Vaccination in adults living with HIV](#influenza-hiv) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza)
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Persistence in skin](#resident-cells) · [Vaccination in adults living with HIV](#influenza-hiv) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) · [Selection after recurrent tonsillitis](#tonsil-recurrence)
 
 [Back to Coordination](#f04) · [All questions](ATLAS.md)
 
@@ -2003,6 +2011,18 @@ A receptor sequence can identify relatives of an early responding cell in a late
 
 Read the comparisons · [Detection of early responding clonotypes in later memory samples](EVIDENCE.md#tcell-memory-share) · [Cell states within tracked T-cell clones](EVIDENCE.md#tcell-state) · [Phenotype of responding CD8 T cells in the pre-illness sample](EVIDENCE.md#pandemic-cells) · [Association of an earlier CD8 response with symptoms during subsequent influenza](EVIDENCE.md#pandemic-illness)
 
+**A tissue sample after illness**
+
+Two surgical cohorts found fewer germinal center helper cells as a share of CD4 cells in children with a history of recurrent tonsillitis. The B-cell comparison was less consistent. The history came first, so these findings cannot establish whether cell selection differed before illness.
+
+Read the comparisons · [Total number of previous tonsillitis episodes](EVIDENCE.md#tonsil-episodes) · [Germinal center helper T cells among tonsillar CD4 T cells](EVIDENCE.md#tonsil-helper-one) · [Germinal center B cells among tonsillar B cells in the first cohort](EVIDENCE.md#tonsil-b-one) · [Germinal center helper cells among tonsillar CD4 T cells in the second cohort](EVIDENCE.md#tonsil-helper-two) · [Germinal center B cells among tonsillar B cells in the second cohort](EVIDENCE.md#tonsil-b-two)
+
+**A visible center and its output**
+
+Each of ten patients with antibody deficiency and enlarged nodes had some normal-looking centers. Eight biopsies had few class-switched plasma cells. Separate blood studies show why the timing of a response matters, but they do not track the cells leaving those particular nodes.
+
+Read the comparisons · [Variation among germinal centers in one lymph node](EVIDENCE.md#node-cvid-structure) · [Class-switched plasma cells in the same biopsies](EVIDENCE.md#node-cvid-plasma) · [Influenza-specific IgG-secreting cells in a blood memory B-cell assay](EVIDENCE.md#cvid-memory) · [Germinal center helper T cells as a share of lymph node CD4 cells](EVIDENCE.md#node-two-years)
+
 **Open question** — Which changes observed in a sampled lineage also hold across participants, and which persist long enough to matter during follow-up?
 
 Start here · [Selection in a lymph node](#b-cell-selection) · Across families · [Persistence in blood](#b-cell-memory)
@@ -2012,21 +2032,73 @@ Start here · [Selection in a lymph node](#b-cell-selection) · Across families 
 
 **How much of a lymph-node response can we see in blood?**
 
-**HOST** — Helper cell counts and activation differed between vaccine-draining and opposite nodes. In a second study, 12% to 88% of the vaccine-binding sequences in nodes were related to early blood plasmablasts in the three people with clonal analysis.
+**HOST** — In three volunteers, 12% to 88% of vaccine-binding B-cell sequences from nodes were related to early blood plasmablasts. The same research group found shared helper T-cell sequences in blood and node in one volunteer and none in two others.
 
-Evidence · [CD38 signal on germinal center follicular helper T cells](EVIDENCE.md#node-tfh) · [Detection of vaccine-binding germinal center B cells](EVIDENCE.md#node-binding) · [Shared clones between node B cells and early circulating plasmablasts](EVIDENCE.md#node-overlap) · [Persistence of antigen-specific germinal center B cells](EVIDENCE.md#node-persistence) · [Antibody binding within a persisting clonal lineage](EVIDENCE.md#node-affinity) · [Follicular helper cells recovered in needle biopsies](EVIDENCE.md#node-yield) · [Germinal center B-cell yield in the two nodes](EVIDENCE.md#node-b-yield) · [Binding strength across lineages measured by half-maximal binding concentration](EVIDENCE.md#node-all-lineages) · [Lineages with measurable changes in antibody sequences over time](EVIDENCE.md#node-evolution)
+Evidence · [CD38 signal on germinal center follicular helper T cells](EVIDENCE.md#node-tfh) · [Detection of vaccine-binding germinal center B cells](EVIDENCE.md#node-binding) · [Shared clones between node B cells and early circulating plasmablasts](EVIDENCE.md#node-overlap) · [Persistence of antigen-specific germinal center B cells](EVIDENCE.md#node-persistence) · [Antibody binding within a persisting clonal lineage](EVIDENCE.md#node-affinity) · [Binding strength across lineages measured by half-maximal binding concentration](EVIDENCE.md#node-all-lineages) · [Lineages with measurable changes in antibody sequences over time](EVIDENCE.md#node-evolution) · [Germinal center helper T cells as a share of lymph node CD4 cells](EVIDENCE.md#node-two-years) · [Helper T-cell receptor groups shared across blood and node samples](EVIDENCE.md#node-t-overlap) · [Influenza-specific IgG-secreting cells in a blood memory B-cell assay](EVIDENCE.md#cvid-memory)
 
-**PATHOGEN** — No infection follow-up in these records links a sampled clone or the duration of a node response to later illness.
+**PATHOGEN** — In common variable immunodeficiency a blood B-cell fraction tracked the fraction of poorly defined centers. Epstein–Barr virus was detected in two of ten nodes. No study here linked a sampled clone to subsequent illness.
 
-Supporting context · [Follicular helper T-cell states in tonsil](EVIDENCE.md#tonsil-border)
+Evidence · [Evidence of viral infection in sampled lymph nodes](EVIDENCE.md#node-cvid-detection)
 
-**HOST only** — An early blood sample captured only part of the node response. A highlighted lineage showed stronger binding later, while the wider comparison across 13 lineages found no clear overall change.
+Supporting context · [Germinal center cells in a reference series](EVIDENCE.md#node-superficial) · [Variation among germinal centers in one lymph node](EVIDENCE.md#node-cvid-structure)
 
-**Limits** — The two influenza B-cell reports extend one cohort of eight volunteers. Seven provided analyzable node samples, three contributed to the overlap comparison and two to the longer lineage analysis.
+**Related observations** — Blood captured part of a node response. Neither sequence overlap nor a blood count can describe the whole tissue.
+
+**Limits** — Four reports reuse the eight-person WU321 cohort. Only two people contributed to longer B-cell lineage follow-up. The clinical biopsies came from a separate series.
 
 Dictionary · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Clonal overlap](DICTIONARY.md#read.clone) · [Select responding clones](DICTIONARY.md#fn.select-clones)
 
-Related questions · [Responses in antibody deficiency](#antibody-response) · [Persistence in blood](#b-cell-memory) · [Antigen display and recognition](#antigen-display) · [Organization of a follicle](#follicular-contact)
+Related questions · [Responses in antibody deficiency](#antibody-response) · [Persistence in blood](#b-cell-memory) · [Antigen display and recognition](#antigen-display) · [Organization of a follicle](#follicular-contact) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output)
+
+[Back to Selection](#f06) · [All questions](ATLAS.md)
+
+<a id="tonsil-recurrence"></a>
+### Selection after recurrent tonsillitis
+
+**Which tissue differences recurred across two cohorts of children having surgery for tonsillitis or sleep apnea?**
+
+**HOST** — Seasonal vaccination showed that the helper fraction can vary over time in a lymph node. In separate human cell assays, adding follicular regulatory cells changed the amount of antibody secreted.
+
+Evidence · [Germinal center helper T cells as a share of lymph node CD4 cells](EVIDENCE.md#node-two-years) · [IgG secretion by B cells receiving helper T-cell support](EVIDENCE.md#tfr-igg)
+
+**PATHOGEN** — Two pediatric surgery cohorts compared children with recurrent tonsillitis and children with sleep apnea. Prior episode counts came from only 34 children in the first cohort. The tissue comparisons included more children.
+
+Evidence · [Total number of previous tonsillitis episodes](EVIDENCE.md#tonsil-episodes) · [Recurrent tonsillitis as the indication for surgery](EVIDENCE.md#tonsil-history-two)
+
+Supporting context · [Germinal center helper T cells among tonsillar CD4 T cells](EVIDENCE.md#tonsil-helper-one) · [Germinal center B cells among tonsillar B cells in the first cohort](EVIDENCE.md#tonsil-b-one) · [Area of individual germinal centers in sections](EVIDENCE.md#tonsil-area-one) · [Germinal center helper cells among tonsillar CD4 T cells in the second cohort](EVIDENCE.md#tonsil-helper-two) · [Germinal center B cells among tonsillar B cells in the second cohort](EVIDENCE.md#tonsil-b-two) · [Germinal center area in enlarged tonsils](EVIDENCE.md#tonsil-hypertrophy)
+
+**Related observations** — Both cohorts found a lower germinal center helper fraction in the recurrent group. The first also found a lower germinal center B-cell fraction. The second B-cell comparison was inconclusive.
+
+**Limits** — The clinical history preceded the tissue sample. The series cannot show that these differences were present before illness. A second cohort under the same enrollment criteria shares the same potential selection bias.
+
+Dictionary · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Tonsil](DICTIONARY.md#site.tonsil) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Cell frequency in a tonsil](DICTIONARY.md#read.tonsil-fraction) · [Prior episodes of tonsillitis](DICTIONARY.md#event.tonsillitis-history)
+
+Related questions · [Organization of a follicle](#follicular-contact) · [Selection in a lymph node](#b-cell-selection) · [Vaccination in different immune states](#node-immunization)
+
+[Back to Selection](#f06) · [All questions](ATLAS.md)
+
+<a id="node-output"></a>
+### Structure and output in antibody deficiency
+
+**If germinal centers are present, what evidence is there that their products reach the blood?**
+
+**HOST** — In one vaccination study, only one participant with common variable immunodeficiency showed a plasmablast response. In another, some people had detectable antigen-specific memory responses at week eight but fewer did at week sixteen.
+
+Evidence · [Rise in circulating plasmablasts](EVIDENCE.md#cvid-blasts) · [Influenza-specific IgG-secreting cells in a blood memory B-cell assay](EVIDENCE.md#cvid-memory) · [Detection of vaccine-binding germinal center B cells](EVIDENCE.md#node-binding) · [Shared clones between node B cells and early circulating plasmablasts](EVIDENCE.md#node-overlap)
+
+**PATHOGEN** — Biopsies from ten patients with enlarged nodes contained recognizable centers, yet eight had very few class-switched plasma cells. Detection of a virus in a node and detection in a respiratory swab during illness were measured in separate clinical series.
+
+Evidence · [Evidence of viral infection in sampled lymph nodes](EVIDENCE.md#node-cvid-detection) · [Respiratory viral detection during illness](EVIDENCE.md#cvid-viral)
+
+Supporting context · [Variation among germinal centers in one lymph node](EVIDENCE.md#node-cvid-structure) · [Class-switched plasma cells in the same biopsies](EVIDENCE.md#node-cvid-plasma)
+
+**Related observations** — The presence of a center does not determine how many antibody-secreting cells will appear in tissue or blood. Normal-looking and poorly defined centers could coexist in the same node.
+
+**Limits** — The blood assays, selected biopsies and respiratory episodes do not describe a single sequence in the same people. The data do not localize a failure of cell production, movement or survival.
+
+Dictionary · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Lymph node](DICTIONARY.md#site.lymph-node) · [Germinal center](DICTIONARY.md#site.gc) · [Peripheral blood](DICTIONARY.md#site.blood) · [Germinal center appearance](DICTIONARY.md#read.gc-appearance)
+
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Persistence in blood](#b-cell-memory) · [Responses in antibody deficiency](#antibody-response) · [Antibody concentration and function](#antibody-function)
 
 [Back to Selection](#f06) · [All questions](ATLAS.md)
 
@@ -3558,7 +3630,7 @@ Supporting context · [Respiratory exacerbations recorded in diaries](EVIDENCE.m
 
 Dictionary · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Antibody-secreting cell ELISpot](DICTIONARY.md#read.elispot) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Recall an antibody response](DICTIONARY.md#fn.recall-b)
 
-Related questions · [Selection in a lymph node](#b-cell-selection) · [Responses in antibody deficiency](#antibody-response) · [Recall after transplantation](#zoster-recall) · [Sustaining antibody production](#secretion-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory)
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Responses in antibody deficiency](#antibody-response) · [Recall after transplantation](#zoster-recall) · [Sustaining antibody production](#secretion-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Structure and output in antibody deficiency](#node-output)
 
 [Back to Memory](#f10) · [All questions](ATLAS.md)
 

@@ -1,5 +1,16 @@
 [
   {
+    "title": "Quantitative study of germinal center area in normal and diseased tonsils using image analysis.",
+    "author": "Gorfien",
+    "year": "1999",
+    "journal": "Ann Otol Rhinol Laryngol",
+    "doi": "10.1177/000348949910800414",
+    "pmc": "",
+    "id": "10214789",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10214789/",
+    "access": "Abstract"
+  },
+  {
     "title": "The effect of two different dosages of intravenous immunoglobulin on the incidence of recurrent infections in patients with primary hypogammaglobulinemia. A randomized, double-blind, multicenter crossover trial.",
     "author": "Eijkhout",
     "year": "2001",
@@ -1666,6 +1677,17 @@
     "access": "Abstract and prior registry extraction"
   },
   {
+    "title": "Ill-defined germinal centers and severely reduced plasma cells are histological hallmarks of lymphadenopathy in patients with common variable immunodeficiency.",
+    "author": "Unger",
+    "year": "2014",
+    "journal": "J Clin Immunol",
+    "doi": "10.1007/s10875-014-0052-1",
+    "pmc": "",
+    "id": "24789743",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24789743/",
+    "access": "Abstract"
+  },
+  {
     "title": "Efficacy of high-dose versus standard-dose influenza vaccine in older adults.",
     "author": "DiazGranados",
     "year": "2014",
@@ -3064,6 +3086,18 @@
     "access": "Article results"
   },
   {
+    "title": "Recurrent group A Streptococcus tonsillitis is an immunosusceptibility disease involving antibody deficiency and aberrant T(FH) cells.",
+    "author": "Dan",
+    "year": "2019",
+    "journal": "Sci Transl Med",
+    "doi": "10.1126/scitranslmed.aau3776",
+    "pmc": "PMC6561727",
+    "id": "30728285",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30728285/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6561727/"
+  },
+  {
     "title": "Precipitation of Soluble Uric Acid Is Necessary for In Vitro Activation of the NLRP3 Inflammasome in Primary Human Monocytes.",
     "author": "Alberts",
     "year": "2019",
@@ -3386,6 +3420,18 @@
     "id": "31932845",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31932845/",
     "access": "Abstract"
+  },
+  {
+    "title": "Normal human lymph node T follicular helper cells and germinal center B cells accessed via fine needle aspirations.",
+    "author": "Havenar-Daughton",
+    "year": "2020",
+    "journal": "J Immunol Methods",
+    "doi": "10.1016/j.jim.2020.112746",
+    "pmc": "PMC7200018",
+    "id": "31958451",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31958451/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7200018/"
   },
   {
     "title": "Distinctive phenotypes and functions of innate lymphoid cells in human decidua during early pregnancy.",
@@ -5230,6 +5276,18 @@
     "id": "39099206",
     "url": "https://pubmed.ncbi.nlm.nih.gov/39099206/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Influenza vaccination stimulates maturation of the human T follicular helper cell response.",
+    "author": "Schattgen",
+    "year": "2024",
+    "journal": "Nat Immunol",
+    "doi": "10.1038/s41590-024-01926-6",
+    "pmc": "PMC11362011",
+    "id": "39164477",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39164477/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11362011/"
   },
   {
     "title": "Functional dependence following intensive care unit-treated sepsis: three-year follow-up results from the prospective Mid-German Sepsis Cohort (MSC).",

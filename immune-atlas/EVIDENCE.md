@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-453 HOST · 406 PATHOGEN · 88 CONTEXT
+455 HOST · 409 PATHOGEN · 97 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -478,7 +478,7 @@ Article and tables · Results, Figure 2 and extended data on aspirate quality
 
 > Source note · Seven of eight volunteers contributed usable lymph node aspirates. The 2021 sequence reanalysis and 2024 extended follow-up use the same 2018 cohort.
 
-Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Structure and output in antibody deficiency](ATLAS.md#node-output)
 
 [Measurement index and dictionary terms](MEASURES.md#node-binding)
 
@@ -500,7 +500,7 @@ Article and tables · Figure 3B and Extended Data Figure 3D
 
 > Source note · Seven of eight volunteers contributed usable lymph node aspirates. The 2021 sequence reanalysis and 2024 extended follow-up use the same 2018 cohort.
 
-Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Structure and output in antibody deficiency](ATLAS.md#node-output)
 
 [Measurement index and dictionary terms](MEASURES.md#node-overlap)
 
@@ -802,7 +802,7 @@ Abstract · Abstract, results
 
 [Earlier record · P05-H3](INVENTORY.md#p05-h3)
 
-Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Antibody concentration and function](ATLAS.md#antibody-function) · [Persistence in blood](ATLAS.md#b-cell-memory)
+Questions · [Structure and output in antibody deficiency](ATLAS.md#node-output) · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Antibody concentration and function](ATLAS.md#antibody-function) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#cvid-blasts)
 
@@ -822,7 +822,7 @@ Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [
 
 Article and tables · Figure 4B, caption and accompanying results
 
-Questions · [Persistence in blood](ATLAS.md#b-cell-memory)
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Structure and output in antibody deficiency](ATLAS.md#node-output) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#cvid-memory)
 
@@ -2170,7 +2170,7 @@ Questions · [Costimulation and downstream response](ATLAS.md#costimulation)
 
 Article and tables · Figure 2A–B and results on helper cell counts
 
-Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
 
 [Measurement index and dictionary terms](MEASURES.md#node-yield)
 
@@ -2190,7 +2190,7 @@ Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selec
 
 Article and tables · Figure 2F–G and accompanying text
 
-Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
 
 [Measurement index and dictionary terms](MEASURES.md#node-b-yield)
 
@@ -2250,7 +2250,7 @@ Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
 
 Article and tables · Figure 2A–B
 
-Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
 
 [Measurement index and dictionary terms](MEASURES.md#tfr-igg)
 
@@ -9414,6 +9414,46 @@ Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
 
 [Measurement index and dictionary terms](MEASURES.md#allo-later-cells)
 
+<a id="node-two-years"></a>
+### node-two-years · Germinal center helper T cells as a share of lymph node CD4 cells
+
+**In the first year the share was 0.65% at baseline, 3.86% on day 12, 4.18% on day 60 and 1.05% on day 180. In year two it was 0.63% at baseline, 2.12% on day 7 and 4.24% on day 120.** One trajectory with no between-person interval.
+
+- Longitudinal tissue study within a previously reported vaccine cohort · Men aged 26–40 in the WU321 seasonal influenza vaccination study · Lymph node
+- Index · Healthy volunteers · Vaccine probe · Cell abundance · Lymph node
+- Comparison — Visits before and after each seasonal vaccination
+- Denominator — Eight volunteers in WU321, five included in this report and two studied in detail over two seasons. These values describe one of the two.
+- Window — Two successive seasons, with different visit days
+- Limits — Visits do not align across seasons. This fraction excludes other helper subsets and differs from a count of all helper cells.
+
+[Schattgen 2024](SOURCES.md#39164477) · QIV-2018-NODE · [PMID 39164477](https://pubmed.ncbi.nlm.nih.gov/39164477/)
+
+Article results and figures · Cohort 1 and methods on WU321, Figure 5a, participant 321-05
+
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
+
+[Measurement index and dictionary terms](MEASURES.md#node-two-years)
+
+<a id="node-t-overlap"></a>
+### node-t-overlap · Helper T-cell receptor groups shared across blood and node samples
+
+**In the paired series, 101 distinct helper T-cell clonotypes were detected in the node at baseline, 170 on day 5 and 388 on day 12. Some day 12 clonotypes were also present in blood before vaccination. The two other comparisons found no shared blood and node clonotypes.** Descriptive counts of sampled sequences grouped by clonotype. No population estimate.
+
+- Longitudinal tissue study within a previously reported vaccine cohort · Men aged 26–40 in the WU321 seasonal influenza vaccination study · Blood and lymph node
+- Index · Healthy volunteers · Vaccine probe · Clonal composition · Blood with paired assessment
+- Comparison — Blood before vaccination and node samples after vaccination in year one
+- Denominator — Five volunteers contributed material. One provided the serial paired blood and node samples, with additional comparisons in two others.
+- Window — Paired visits through day 60 in one volunteer
+- Limits — Shared receptor sequences cannot establish the path of a cell. Failure to observe overlap can reflect sparse sampling.
+
+[Schattgen 2024](SOURCES.md#39164477) · QIV-2018-NODE · [PMID 39164477](https://pubmed.ncbi.nlm.nih.gov/39164477/)
+
+Article results and figures · Methods on paired samples, Figure 6d and Extended Data Figure 6b–c
+
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#node-t-overlap)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -11886,7 +11926,7 @@ Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
 Article and tables · Figure 5 and virology results
 
-Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
+Questions · [Structure and output in antibody deficiency](ATLAS.md#node-output) · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#cvid-viral)
 
@@ -17888,6 +17928,66 @@ Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
 
 [Measurement index and dictionary terms](MEASURES.md#allo-disease)
 
+<a id="node-cvid-detection"></a>
+### node-cvid-detection · Evidence of viral infection in sampled lymph nodes
+
+**Epstein–Barr virus was detected in 2 of 10 lymph nodes and human herpesvirus 8 in none.** No interval or cross-tabulation with each histologic feature in the abstract.
+
+- Selected clinical biopsy series with blood measurements · People with common variable immunodeficiency and benign lymphoid enlargement · Lymph node biopsy
+- Index · Inborn antibody deficiency · Lymph node · Detection or carriage · Laboratory detection · Viral · Clinical history or selected cases · Selected cases
+- Comparison — Detection reported separately for Epstein–Barr virus and human herpesvirus 8
+- Denominator — 10 biopsies from patients with lymphoid enlargement
+- Window — At biopsy
+- Limits — Tissue detection in this selected group gives no incidence of symptomatic illness and cannot explain an individual biopsy.
+
+[Unger 2014](SOURCES.md#24789743) · PMID-24789743 · [PMID 24789743](https://pubmed.ncbi.nlm.nih.gov/24789743/)
+
+Abstract · Abstract, viral findings in the examined nodes
+
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Structure and output in antibody deficiency](ATLAS.md#node-output)
+
+[Measurement index and dictionary terms](MEASURES.md#node-cvid-detection)
+
+<a id="tonsil-episodes"></a>
+### tonsil-episodes · Total number of previous tonsillitis episodes
+
+**Children in the recurrent group had a mean of 12 episodes and those in the comparison group 0.4.** P = 0.0001 in the results text. No common observation period was reported.
+
+- Comparison of children selected by surgical indication · Children aged 5–18 having surgery for recurrent streptococcal tonsillitis or sleep apnea in San Diego · Clinical history before tonsil surgery
+- Index · Disease cohort · Tonsil · Clinical history · Recorded clinical history · Bacterial · Clinical history or selected cases · Selected cases
+- Comparison — Recurrent tonsillitis versus sleep apnea
+- Denominator — Cohort 1 included 26 and 39 children. Figure 1A includes 23 and 11 with episode counts.
+- Window — Cumulative history before surgery
+- Limits — The reason for surgery defined the groups. This is a description of the selected histories, with counts in only a subset, and no prospective rate comparison.
+
+[Dan 2019](SOURCES.md#30728285) · SD-TONSIL-1 · [PMID 30728285](https://pubmed.ncbi.nlm.nih.gov/30728285/)
+
+Article and tables · Table 1, Figure 1A and methods on surgical eligibility
+
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
+
+[Measurement index and dictionary terms](MEASURES.md#tonsil-episodes)
+
+<a id="tonsil-history-two"></a>
+### tonsil-history-two · Recurrent tonsillitis as the indication for surgery
+
+**Forty children had a history of recurrent illness and 41 had the comparison indication.** Counts reflect enrollment. A second mean episode count was not extracted.
+
+- Second surgical cohort from the same study and enrollment framework · A second group of children aged 5–18 undergoing tonsil surgery in San Diego · Clinical history before tonsil surgery
+- Index · Disease cohort · Tonsil · Clinical history · Recorded clinical history · Bacterial · Clinical history or selected cases · Selected cases
+- Comparison — Recurrent tonsillitis versus sleep apnea
+- Denominator — 81 children in the tissue comparison of cohort 2
+- Window — Before tissue collection
+- Limits — These numbers describe who contributed tissue. They provide no estimate of how often recurrent illness occurs among children generally.
+
+[Dan 2019](SOURCES.md#30728285) · SD-TONSIL-2 · [PMID 30728285](https://pubmed.ncbi.nlm.nih.gov/30728285/)
+
+Article and tables · Table 2, cohort 2 recruitment and Figure 2C
+
+Questions · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
+
+[Measurement index and dictionary terms](MEASURES.md#tonsil-history-two)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -19142,7 +19242,7 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Persis
 
 Article results and figures · Figures 1A and 2A–B, follicular helper T-cell states
 
-Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
 
 [Measurement index and dictionary terms](MEASURES.md#tonsil-border)
 
@@ -19695,3 +19795,183 @@ Abstract · Abstract, admission monocyte measurements
 Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 
 [Measurement index and dictionary terms](MEASURES.md#critical-monocytes)
+
+<a id="node-superficial"></a>
+### node-superficial · Germinal center cells in a reference series
+
+**Germinal center helper cells averaged 0.4% of CD4 cells and germinal center B cells averaged 0.7% of B cells.** Ranges 0.1–2.6% and 0.2–6%, respectively. The results text identifies the B-cell comparison in panel D, whose caption repeats the helper label.
+
+- Cross-sectional study of superficial lymph nodes · 23 healthy adults aged 19–58 · Superficial lymph nodes
+- Index · Healthy volunteers · Cell abundance · Lymph node
+- Comparison — Helper cells among CD4 T cells and germinal center B cells among B cells
+- Denominator — 73 sampling attempts in 23 people. Figure 5C–D describes 34 successful samples.
+- Window — At sampling, without a common scheduled vaccination
+- Limits — Several sites could come from one person. These values describe usable samples and cannot serve as a universal unvaccinated reference.
+
+[Havenar-Daughton 2020](SOURCES.md#31958451) · PMID-31958451 · [PMID 31958451](https://pubmed.ncbi.nlm.nih.gov/31958451/)
+
+Article and tables · Table 1, results on normal lymph nodes and Figure 5A–D
+
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#node-superficial)
+
+<a id="node-cvid-structure"></a>
+### node-cvid-structure · Variation among germinal centers in one lymph node
+
+**All 10 had some normal centers. In 9 of 10, enlarged centers with indistinct boundaries were also present. Their proportion correlated with the fraction of circulating B cells with low CD21 expression.** The abstract describes a significant correlation without the coefficient or interval.
+
+- Selected clinical biopsy series with blood measurements · People with common variable immunodeficiency and benign lymphoid enlargement · Lymph node biopsy and peripheral blood
+- Index · Inborn antibody deficiency · Tissue structure · Lymph node
+- Comparison — Normal and ill-defined areas in the same node, compared with a circulating B-cell subset
+- Denominator — Lymph node biopsies from 10 patients. The number with paired blood data is unspecified.
+- Window — Clinical investigation of lymphoid enlargement
+- Limits — Biopsies were selected for enlargement. The blood fraction cannot show the architecture of each center.
+
+[Unger 2014](SOURCES.md#24789743) · PMID-24789743 · [PMID 24789743](https://pubmed.ncbi.nlm.nih.gov/24789743/)
+
+Abstract · Abstract, histology and blood correlation results
+
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Structure and output in antibody deficiency](ATLAS.md#node-output)
+
+[Measurement index and dictionary terms](MEASURES.md#node-cvid-structure)
+
+<a id="node-cvid-plasma"></a>
+### node-cvid-plasma · Class-switched plasma cells in the same biopsies
+
+**Class-switched plasma cells were markedly reduced in 8 of 10 nodes despite the presence of germinal centers in all patients.** No quantitative threshold or interval appears in the abstract.
+
+- Selected clinical biopsy series with blood measurements · People with common variable immunodeficiency and benign lymphoid enlargement · Lymph node
+- Index · Inborn antibody deficiency · Cell abundance · Lymph node
+- Comparison — Pathology assessment of the plasma cell compartment
+- Denominator — 10 lymph node biopsies
+- Window — At biopsy
+- Limits — The pathology describes coexisting findings. It does not track a B cell from selection to antibody secretion.
+
+[Unger 2014](SOURCES.md#24789743) · PMID-24789743 · [PMID 24789743](https://pubmed.ncbi.nlm.nih.gov/24789743/)
+
+Abstract · Abstract, plasma cell findings
+
+Questions · [Structure and output in antibody deficiency](ATLAS.md#node-output)
+
+[Measurement index and dictionary terms](MEASURES.md#node-cvid-plasma)
+
+<a id="tonsil-helper-one"></a>
+### tonsil-helper-one · Germinal center helper T cells among tonsillar CD4 T cells
+
+**The recurrent group had a lower proportion of germinal center helper cells. The comparison for helpers outside these centers was less clear.** P = 0.0001 for germinal center helpers and P = 0.076 for mantle helpers. The center comparison remained evident with age as a covariate (P = 0.0032).
+
+- Comparison of children selected by surgical indication · Children aged 5–18 having surgery for recurrent streptococcal tonsillitis or sleep apnea in San Diego · Tonsil
+- Index · Disease cohort · Cell abundance · Tonsil
+- Comparison — Recurrent tonsillitis versus sleep apnea
+- Denominator — 26 children with recurrent illness and 39 with sleep apnea
+- Window — At surgery after the recorded history
+- Limits — The average ages differed, 11 versus 8.31 years. Group differences do not establish which came first.
+
+[Dan 2019](SOURCES.md#30728285) · SD-TONSIL-1 · [PMID 30728285](https://pubmed.ncbi.nlm.nih.gov/30728285/)
+
+Article and tables · Table 1, Figure 1B–D and results on supplementary Figure S1B
+
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
+
+[Measurement index and dictionary terms](MEASURES.md#tonsil-helper-one)
+
+<a id="tonsil-b-one"></a>
+### tonsil-b-one · Germinal center B cells among tonsillar B cells in the first cohort
+
+**The recurrent group had a lower germinal center B-cell fraction. There was no clear difference in the memory B-cell fraction.** P = 0.0005 for germinal center cells and P = 0.16 for memory cells.
+
+- Comparison of children selected by surgical indication · Children aged 5–18 having surgery for recurrent streptococcal tonsillitis or sleep apnea in San Diego · Tonsil
+- Index · Disease cohort · Cell abundance · Tonsil
+- Comparison — Recurrent tonsillitis versus sleep apnea
+- Denominator — Cohort 1 had 26 and 39 children. The panel caption does not give separate counts for this comparison.
+- Window — At surgery
+- Limits — Each percentage uses B cells as its denominator. A lower percentage does not measure absolute production or movement into blood.
+
+[Dan 2019](SOURCES.md#30728285) · SD-TONSIL-1 · [PMID 30728285](https://pubmed.ncbi.nlm.nih.gov/30728285/)
+
+Article and tables · Table 1, Figure 1E–G and results on supplementary Figure S1H
+
+Questions · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
+
+[Measurement index and dictionary terms](MEASURES.md#tonsil-b-one)
+
+<a id="tonsil-area-one"></a>
+### tonsil-area-one · Area of individual germinal centers in sections
+
+**Germinal centers were smaller in the recurrent group. Distinct light and dark zones were still visible.** The text reports P &lt; 0.002. The plotted points include multiple centers per tonsil.
+
+- Comparison of children selected by surgical indication · Children aged 5–18 having surgery for recurrent streptococcal tonsillitis or sleep apnea in San Diego · Tonsil sections
+- Index · Disease cohort · Tissue structure · Tonsil
+- Comparison — Recurrent tonsillitis versus sleep apnea
+- Denominator — 21 tonsils from the recurrent group and 16 from the comparison group. Each point in the size plot represents one center.
+- Window — At surgery
+- Limits — A field of tissue is a different unit from a child. This comparison uses a subset of the specimens and cannot establish a change from before the episodes.
+
+[Dan 2019](SOURCES.md#30728285) · SD-TONSIL-1 · [PMID 30728285](https://pubmed.ncbi.nlm.nih.gov/30728285/)
+
+Article and tables · Figure 1H–J, caption and histology results
+
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
+
+[Measurement index and dictionary terms](MEASURES.md#tonsil-area-one)
+
+<a id="tonsil-helper-two"></a>
+### tonsil-helper-two · Germinal center helper cells among tonsillar CD4 T cells in the second cohort
+
+**The second cohort also had a lower germinal center helper fraction in the recurrent group.** P &lt; 0.0001. Analyses including age or sex separately gave P = 0.00026 and P = 0.0002.
+
+- Second surgical cohort from the same study and enrollment framework · A second group of children aged 5–18 undergoing tonsil surgery in San Diego · Tonsil
+- Index · Disease cohort · Cell abundance · Tonsil
+- Comparison — Recurrent tonsillitis versus sleep apnea
+- Denominator — 40 children with recurrent illness and 41 comparison children
+- Window — At surgery
+- Limits — The direction recurred in a second group selected under the same criteria. The association may still reflect selection for surgery or prior disease.
+
+[Dan 2019](SOURCES.md#30728285) · SD-TONSIL-2 · [PMID 30728285](https://pubmed.ncbi.nlm.nih.gov/30728285/)
+
+Article and tables · Table 2, Figure 2C–D and results on supplementary Figure S2G
+
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
+
+[Measurement index and dictionary terms](MEASURES.md#tonsil-helper-two)
+
+<a id="tonsil-b-two"></a>
+### tonsil-b-two · Germinal center B cells among tonsillar B cells in the second cohort
+
+**In the second cohort the B-cell comparison did not clearly distinguish the groups.** P = 0.24. No equivalence margin was reported.
+
+- Second surgical cohort from the same study and enrollment framework · A second group of children aged 5–18 undergoing tonsil surgery in San Diego · Tonsil
+- Index · Disease cohort · Cell abundance · Tonsil
+- Comparison — Recurrent tonsillitis versus sleep apnea
+- Denominator — The tissue cohort included 40 and 41 children. The panel caption gives no separate B-cell count.
+- Window — At surgery
+- Limits — The less conclusive second comparison does not by itself show a difference between cohorts.
+
+[Dan 2019](SOURCES.md#30728285) · SD-TONSIL-2 · [PMID 30728285](https://pubmed.ncbi.nlm.nih.gov/30728285/)
+
+Article and tables · Table 2 and Figure 2E–F
+
+Questions · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
+
+[Measurement index and dictionary terms](MEASURES.md#tonsil-b-two)
+
+<a id="tonsil-hypertrophy"></a>
+### tonsil-hypertrophy · Germinal center area in enlarged tonsils
+
+**The reported area was larger in tonsils with hypertrophy than in control tissue.** P &lt; 0.002. An effect size is not given in the abstract.
+
+- Cross-sectional image analysis of tonsil specimens · Children with enlarged tonsils or recurrent illness and children with no history of ear, nose or throat infection · Tonsil sections
+- Index · Mixed populations · Tissue structure · Tonsil
+- Comparison — Children with tonsillar enlargement versus biopsied controls without that infection history
+- Denominator — Sample numbers are absent from the abstract.
+- Window — At tissue collection
+- Limits — The reported contrast concerns enlargement. It does not isolate the effect of recurrent tonsillitis or make a surgical comparator equivalent to a healthy reference.
+
+[Gorfien 1999](SOURCES.md#10214789) · PMID-10214789 · [PMID 10214789](https://pubmed.ncbi.nlm.nih.gov/10214789/)
+
+Abstract · Abstract, image analysis and comparison with controls
+
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
+
+[Measurement index and dictionary terms](MEASURES.md#tonsil-hypertrophy)

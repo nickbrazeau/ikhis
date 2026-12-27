@@ -803,14 +803,14 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
     kinds = Counter(q["link"] for q in questions.values())
     for k, v in data["edition"]["links"].items():
         out += [f"| {k} | {kinds[k]} | {md(v)} |"]
-    out += ["", "## Questions with one arm", "",
-            "No corresponding record in this edition means only that the comparison is missing "
-            "here. Some experiments address noninfectious responses. No complete literature "
-            "search or absence of clinical events is implied.", ""]
+    out += ["", "## Where the comparison remains open", "",
+            "A clinical observation and an experiment can illuminate the same function without "
+            "testing the same explanation. These questions use only related observations or "
+            "lack one arm. Each link opens the full comparison.", ""]
     for k, q in questions.items():
-        if q["link"] in ("HOST only", "Clinical only"):
-            missing = q["clinical" if q["link"] == "HOST only" else "host"]
-            out += ["- " + link("ATLAS.md", k, q["name"]) + " — " + md(missing)]
+        if q["link"] in ("Related observations", "HOST only", "Clinical only"):
+            field = {"HOST only": "clinical", "Clinical only": "host"}.get(q["link"], "boundary")
+            out += ["- " + link("ATLAS.md", k, q["name"]) + " — " + md(q[field])]
     out += ["", "## Observation context", "",
             "These labels describe one main feature per observation. Counts within a field "
             "sum to the number of applicable observations. The evidence text takes precedence "
