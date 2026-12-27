@@ -168,11 +168,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (178, 981, 556, 882))
+                         (180, 992, 561, 886))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 464, "PATHOGEN": 416, "CONTEXT": 101})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 178)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 254)
+                         {"HOST": 469, "PATHOGEN": 420, "CONTEXT": 103})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 182)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 261)
         self.assertEqual(len(self.data["registrations"]), 152)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 190)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
@@ -365,7 +365,7 @@ class AtlasTests(unittest.TestCase):
         found = re.findall(r"\]\(EVIDENCE.md#([a-z0-9.-]+)\)", index)
         expected = [k.lower() for k, v in self.obs.items() if v["arm"] == "PATHOGEN"]
         self.assertCountEqual(found, expected)
-        self.assertEqual(len(self.data["clinical"]), 44)
+        self.assertEqual(len(self.data["clinical"]), 45)
         for route in self.data["clinical"]:
             ids = route["observations"]
             self.assertEqual(self.obs[ids[0]]["arm"], "PATHOGEN")

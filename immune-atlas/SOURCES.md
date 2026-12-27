@@ -1066,6 +1066,20 @@ Lancet · [PMID 11897281](https://pubmed.ncbi.nlm.nih.gov/11897281/) · [DOI](ht
 - Study · PMID-11897281 · [Detection across nasal samples and adjusted infection odds](EVIDENCE.md#asthma-households) · [Lower respiratory involvement at the first detected rhinovirus infection](EVIDENCE.md#asthma-lower)
 - PubMed age headings · Adult · Middle Aged
 
+<a id="21996297"></a>
+### Cornell 2012 · 21996297
+
+**Clinical implications and molecular mechanisms of immunoparalysis after cardiopulmonary bypass.**
+
+J Thorac Cardiovasc Surg · [PMID 21996297](https://pubmed.ncbi.nlm.nih.gov/21996297/) · [DOI](https://doi.org/10.1016/j.jtcvs.2011.09.011) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3262077/) · Article and tables
+
+> Source note · In the day-one classification paragraph, the report says 69 assays but lists 12 children with infection and 54 without. Those groups total 66. No missing outcomes were assigned and test characteristics were not recalculated.
+
+- Study · MOTT-CPB · [Whole-blood TNF production before and after bypass](EVIDENCE.md#mott-output) · [Serum IL-10 in groups defined by the stimulated TNF result](EVIDENCE.md#mott-serum) · [A positive culture with at least five days of antibiotic treatment](EVIDENCE.md#mott-illness) · [First-day response classification by infection status](EVIDENCE.md#mott-day)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Child · Child, Preschool · Infant · Infant, Newborn
+
 <a id="18269927"></a>
 ### Corren 2008 · 18269927
 
@@ -2770,6 +2784,15 @@ Int J Exerc Sci · [PMID 36158229](https://pubmed.ncbi.nlm.nih.gov/36158229/) ·
 - Study · PMID-36158229 · [Immediate changes in circulating cell counts](EVIDENCE.md#exercise-lymphocytes) · [Change in the CD16-positive CD14-dim monocyte subset during recovery](EVIDENCE.md#exercise-monocytes)
 - Participant groups · Adults (study description)
 
+<a id="41718478"></a>
+### Jacobs 2026 · 41718478
+
+**Perioperative immune dynamics and infectious complications: a pooled-data analysis of prospective studies.**
+
+Int J Surg · [PMID 41718478](https://pubmed.ncbi.nlm.nih.gov/41718478/) · [DOI](https://doi.org/10.1097/js9.0000000000004977) · Abstract
+
+- Study · SURGICAL-POOL-JACOBS · [Plasma cytokines alongside induced cytokine production](EVIDENCE.md#periop-paired) · [Postoperative infection in relation to circulating and induced signals](EVIDENCE.md#periop-illness)
+
 <a id="35355994"></a>
 ### Jahnmatz 2022 · 35355994
 
@@ -2860,6 +2883,17 @@ BMJ Open Respir Res · [PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/
 
 - Study · JONES-RESECTION · [Stimulated monocyte TNF release normalized to protein content](EVIDENCE.md#resection-tnf) · [Share of tested neutrophils ingesting at least two particles](EVIDENCE.md#resection-uptake) · [Stimulated monocyte IL-6 release normalized to protein by later pneumonia status](EVIDENCE.md#resection-il6) · [New radiographic infiltrates together with at least two ancillary clinical, laboratory or culture findings](EVIDENCE.md#resection-pneumonia)
 - Participant groups · Adults (study description)
+
+<a id="28411047"></a>
+### Justus 2019 · 28411047
+
+**Immunodepression after CPB: Cytokine dynamics and clinics after pediatric cardiac surgery - A prospective trial.**
+
+Cytokine · [PMID 28411047](https://pubmed.ncbi.nlm.nih.gov/28411047/) · [DOI](https://doi.org/10.1016/j.cyto.2017.03.017) · Abstract
+
+- Study · PMID-28411047 · [Direction of multiple cytokine responses after bypass](EVIDENCE.md#cardiac-reversing)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- PubMed age headings · Child, Preschool · Infant
 
 <a id="20541246"></a>
 ### Kainulainen 2010 · 20541246
@@ -5719,6 +5753,16 @@ Nat Med · [PMID 24056771](https://pubmed.ncbi.nlm.nih.gov/24056771/) · [DOI](h
 - Reported setting · United Kingdom
 - PubMed age headings · Adult
 
+<a id="41321173"></a>
+### Sriphoosanaphan 2026 · 41321173
+
+**Patient Plasma-Induced Neutrophil Dysfunction Is Associated With Infection Risk and Mortality in Patients With Acute Decompensation of Cirrhosis.**
+
+Aliment Pharmacol Ther · [PMID 41321173](https://pubmed.ncbi.nlm.nih.gov/41321173/) · [DOI](https://doi.org/10.1111/apt.70480) · Abstract
+
+- Study · PMID-41321173 · [Uptake and oxidative activity measured in donor neutrophils](EVIDENCE.md#liver-plasma-assay) · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasma-followup)
+- PubMed age headings · Adult · Aged · Middle Aged
+
 <a id="25237196"></a>
 ### Stadtmauer 2014 · 25237196
 
@@ -5903,6 +5947,16 @@ Arthritis Res Ther · [PMID 17425783](https://pubmed.ncbi.nlm.nih.gov/17425783/)
 - Participant groups · Adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged
+
+<a id="25060167"></a>
+### Taylor 2014 · 25060167
+
+**The severity of circulating neutrophil dysfunction in patients with cirrhosis is associated with 90-day and 1-year mortality.**
+
+Aliment Pharmacol Ther · [PMID 25060167](https://pubmed.ncbi.nlm.nih.gov/25060167/) · [DOI](https://doi.org/10.1111/apt.12886) · Abstract
+
+- Study · PMID-25060167 · [Neutrophil uptake in participants with cirrhosis](EVIDENCE.md#liver-patient-uptake) · [Survival in relation to phagocytic capacity](EVIDENCE.md#liver-uptake-course)
+- PubMed age headings · Adult · Middle Aged
 
 <a id="36385701"></a>
 ### Terhorst-Molawi 2023 · 36385701

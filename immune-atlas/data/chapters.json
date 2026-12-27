@@ -385,6 +385,16 @@
           "tonsil-area-one",
           "tonsil-hypertrophy"
         ]
+      },
+      {
+        "heading": "Blood in the body and blood in a test",
+        "text": "Children who later met an infection definition already differed in stimulated cytokine production before cardiac bypass. In a larger pooled analysis of surgery, circulating and induced signals could differ in direction. The timing, the material tested and the clinical definition all matter.",
+        "observations": [
+          "mott-output",
+          "mott-illness",
+          "periop-paired",
+          "periop-illness"
+        ]
       }
     ]
   },
@@ -649,6 +659,15 @@
           "gbs-matched-b",
           "gbs-six",
           "gbs-surveillance"
+        ]
+      },
+      {
+        "heading": "Who provided the cell?",
+        "text": "In one study people with cirrhosis contributed neutrophils. In another they contributed plasma, and the cells came from healthy donors. Clinical follow-up in the second series concerned the plasma contributor. The readout linked to infection was oxidative activity, which differs from the amount of material ingested.",
+        "observations": [
+          "liver-patient-uptake",
+          "liver-plasma-assay",
+          "liver-plasma-followup"
         ]
       }
     ]

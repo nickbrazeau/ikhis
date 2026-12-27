@@ -5922,5 +5922,49 @@
     "aliases": [
       "Infection incidence density"
     ]
+  },
+  {
+    "id": "read.particle-uptake",
+    "label": "Particle uptake by phagocytes",
+    "definition": "A measure of how much test material cells ingest, or what fraction of cells meet a defined uptake criterion. Some studies summarize uptake with a score.",
+    "apart": "Uptake of particles, removal of dying cells and the ability to degrade material after uptake are separate measurements.",
+    "type": "host measurement",
+    "aliases": [
+      "Particle ingestion",
+      "Phagocytic capacity",
+      "Phagocytosis score"
+    ]
+  },
+  {
+    "id": "state.cirrhosis",
+    "label": "Cirrhosis",
+    "definition": "A chronic condition with scarring and reorganization of liver tissue. Clinical series distinguish stable disease from an episode of acute deterioration.",
+    "apart": "Acute deterioration and acute-on-chronic liver failure are different study categories. Blood tests in these groups are not direct measurements of the liver.",
+    "type": "immune state",
+    "aliases": [
+      "Liver cirrhosis",
+      "Decompensated cirrhosis"
+    ]
+  },
+  {
+    "id": "pt.cardiac-bypass",
+    "label": "Cardiac surgery with cardiopulmonary bypass",
+    "definition": "A care setting in which blood circulation is supported outside the body during cardiac surgery. Studies compare immune measurements before and after the procedure.",
+    "apart": "Concurrent changes can reflect the operation, the underlying condition, medications and time in intensive care.",
+    "type": "perturbation",
+    "aliases": [
+      "Cardiopulmonary bypass",
+      "CPB"
+    ]
+  },
+  {
+    "id": "event.postoperative",
+    "label": "Infection after surgery",
+    "definition": "An infection counted between a surgical procedure and the end of a defined observation period. Some studies require both a laboratory finding and treatment.",
+    "apart": "A definition that requires culture and treatment depends on when clinicians order tests, how they interpret the results and how long patients remain under observation.",
+    "type": "clinical event",
+    "aliases": [
+      "Postoperative infection"
+    ]
   }
 ]

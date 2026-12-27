@@ -6,21 +6,21 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-178 questions across 12 families · 981 observations · 556 source records · 882 terms
+180 questions across 12 families · 992 observations · 561 source records · 886 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 556 source records, 178 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 561 source records, 182 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
 | [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
-| [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
+| [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Test agreement and later illness](#cmv-assay-pairs) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
-| [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Antibody function at birth](#cord-function) |
+| [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
@@ -1112,9 +1112,9 @@ Shared study labels · JONES-RESECTION
 
 **Limits** — The comparisons cannot separate tissue damage from other effects of surgery or incipient illness. The clinical definition also captures some noninfectious inflammation.
 
-Dictionary · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury) · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+Dictionary · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury) · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) · [Particle uptake by phagocytes](DICTIONARY.md#read.particle-uptake) · [Pneumonia](DICTIONARY.md#og.pneumonia)
 
-Related questions · [Blood responses in critical illness](#blood-responsiveness) · [Removal of dying cells](#clearing-debris) · [Wound repair](#wound-repair) · [Cell responses after injury](#trauma-response)
+Related questions · [Blood responses in critical illness](#blood-responsiveness) · [Removal of dying cells](#clearing-debris) · [Wound repair](#wound-repair) · [Cell responses after injury](#trauma-response) · [Patient cells and donor cells](#cirrhosis-uptake) · [Blood signals around surgery](#signals-surgery)
 
 [Back to Sensing](#f03) · [All questions](ATLAS.md)
 
@@ -1361,6 +1361,12 @@ Tonsils from children with recurrent illness had smaller germinal centers than t
 
 Read the comparisons · [Total number of previous tonsillitis episodes](EVIDENCE.md#tonsil-episodes) · [Area of individual germinal centers in sections](EVIDENCE.md#tonsil-area-one) · [Germinal center area in enlarged tonsils](EVIDENCE.md#tonsil-hypertrophy)
 
+**Blood in the body and blood in a test**
+
+Children who later met an infection definition already differed in stimulated cytokine production before cardiac bypass. In a larger pooled analysis of surgery, circulating and induced signals could differ in direction. The timing, the material tested and the clinical definition all matter.
+
+Read the comparisons · [Whole-blood TNF production before and after bypass](EVIDENCE.md#mott-output) · [A positive culture with at least five days of antibiotic treatment](EVIDENCE.md#mott-illness) · [Plasma cytokines alongside induced cytokine production](EVIDENCE.md#periop-paired) · [Postoperative infection in relation to circulating and induced signals](EVIDENCE.md#periop-illness)
+
 **Open question** — When a signal in blood changes with treatment, does the affected tissue change first, in parallel, or independently?
 
 Start here · [Recruitment into tissue](#cell-recruitment) · Across families · [Resolving sterile inflammation](#skin-resolution)
@@ -1484,7 +1490,34 @@ Shared study labels · DREWRY-SEPSIS · VAN-VUGHT-ICU
 
 Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Inter-individual variability](DICTIONARY.md#da.inter-individual-variability) · [Cytokine production by stimulated blood cells](DICTIONARY.md#hm.stimulated-cytokine-production) · [Single-cell RNA expression](DICTIONARY.md#hm.single-cell-rna-expression)
 
-Related questions · [Cell-specific signal reception](#interferon-response) · [Blood responses in critical illness](#blood-responsiveness) · [Early inflammatory signals](#early-signals)
+Related questions · [Cell-specific signal reception](#interferon-response) · [Blood responses in critical illness](#blood-responsiveness) · [Early inflammatory signals](#early-signals) · [Blood signals around surgery](#signals-surgery)
+
+[Back to Coordination](#f04) · [All questions](ATLAS.md)
+
+<a id="signals-surgery"></a>
+### Blood signals around surgery
+
+**Can a high circulating signal coexist with low production in a blood test?**
+
+**HOST** — In children having cardiac surgery, induced TNF production differed before bypass. After surgery, the group with low production had more IL-10 in serum. Other surgical series also distinguished circulating concentrations from activity in a test.
+
+Evidence · [Whole-blood TNF production before and after bypass](EVIDENCE.md#mott-output) · [Direction of multiple cytokine responses after bypass](EVIDENCE.md#cardiac-reversing) · [Plasma cytokines alongside induced cytokine production](EVIDENCE.md#periop-paired)
+
+**PATHOGEN** — In the pediatric study 16 children met a culture and treatment definition during admission. In the pooled studies, those with infection had higher circulating TNF on day one but lower induced TNF on day three.
+
+Evidence · [A positive culture with at least five days of antibiotic treatment](EVIDENCE.md#mott-illness) · [First-day response classification by infection status](EVIDENCE.md#mott-day) · [Postoperative infection in relation to circulating and induced signals](EVIDENCE.md#periop-illness)
+
+Supporting context · [Serum IL-10 in groups defined by the stimulated TNF result](EVIDENCE.md#mott-serum)
+
+Shared study labels · MOTT-CPB · SURGICAL-POOL-JACOBS
+
+**Individual follow-up** — A concentration in blood and the capacity of a sample to respond are distinct. Blood can contain more of a signal while cells produce less in a separate test.
+
+**Limits** — The pre-bypass sample precedes postoperative infection. Timing is less clear for the later tests. Days, age groups, procedures and observation periods differ. The day-one counts in the pediatric paper do not reconcile.
+
+Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Interleukin-10](DICTIONARY.md#mol.il10) · [Cardiac surgery with cardiopulmonary bypass](DICTIONARY.md#pt.cardiac-bypass) · [Circulating cytokine concentration](DICTIONARY.md#read.plasma-cytokine) · [Cytokine production by stimulated blood cells](DICTIONARY.md#hm.stimulated-cytokine-production) · [Infection after surgery](DICTIONARY.md#event.postoperative)
+
+Related questions · [Responses after tissue injury](#surgery-response) · [Variation across people](#response-spread) · [Blood responses in critical illness](#blood-responsiveness)
 
 [Back to Coordination](#f04) · [All questions](ATLAS.md)
 
@@ -2370,6 +2403,12 @@ A maternal immunization study found higher antibody-supported phagocyte activity
 
 Read the comparisons · [Antibody-supported phagocyte activity in maternal and cord serum](EVIDENCE.md#gbs-activity) · [Antibody at birth in infants with or without subsequent serotype Ia disease](EVIDENCE.md#gbs-matched-a) · [Antibody at birth in infants with or without subsequent serotype III disease](EVIDENCE.md#gbs-matched-b) · [Maternal response and transfer after a six-valent vaccine](EVIDENCE.md#gbs-six) · [Prospectively observed and retrospectively recruited invasive disease](EVIDENCE.md#gbs-surveillance)
 
+**Who provided the cell?**
+
+In one study people with cirrhosis contributed neutrophils. In another they contributed plasma, and the cells came from healthy donors. Clinical follow-up in the second series concerned the plasma contributor. The readout linked to infection was oxidative activity, which differs from the amount of material ingested.
+
+Read the comparisons · [Neutrophil uptake in participants with cirrhosis](EVIDENCE.md#liver-patient-uptake) · [Uptake and oxidative activity measured in donor neutrophils](EVIDENCE.md#liver-plasma-assay) · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasma-followup)
+
 **Open question** — Which step in clearance accounts for the difference between an early blood measurement and a later organ or clinical outcome?
 
 Start here · [Immune complex handling](#complex-clearance) · Across families · [Antibodies and effector cells](#antibody-effector)
@@ -2614,7 +2653,34 @@ Shared study labels · CGD-IFNG
 
 Dictionary · [Process material after engulfment](DICTIONARY.md#fn.after-uptake) · [Phagocyte](DICTIONARY.md#cell.phagocyte) · [Oxidative burst](DICTIONARY.md#read.burst) · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Phagocyte NADPH oxidase](DICTIONARY.md#mol.oxidase)
 
-Related questions · [Coating and engulfment](#coat-and-ingest) · [Circulating neutrophils](#neutrophil-supply)
+Related questions · [Coating and engulfment](#coat-and-ingest) · [Circulating neutrophils](#neutrophil-supply) · [Patient cells and donor cells](#cirrhosis-uptake)
+
+[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+
+<a id="cirrhosis-uptake"></a>
+### Patient cells and donor cells
+
+**What can a blood test distinguish about a cell and the fluid around it?**
+
+**HOST** — One cirrhosis study tested patients’ cells. Another examined donor neutrophils in the presence of plasma from different people. Both reported differences in uptake.
+
+Evidence · [Neutrophil uptake in participants with cirrhosis](EVIDENCE.md#liver-patient-uptake) · [Uptake and oxidative activity measured in donor neutrophils](EVIDENCE.md#liver-plasma-assay) · [Share of tested neutrophils ingesting at least two particles](EVIDENCE.md#resection-uptake)
+
+**PATHOGEN** — The second study linked an oxidative readout in donor cells to later infection in the person who contributed plasma. In the first, the specific outcome reported with uptake was survival.
+
+Evidence · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasma-followup) · [New radiographic infiltrates together with at least two ancillary clinical, laboratory or culture findings](EVIDENCE.md#resection-pneumonia)
+
+Supporting context · [Survival in relation to phagocytic capacity](EVIDENCE.md#liver-uptake-course)
+
+Shared study labels · JONES-RESECTION · PMID-41321173
+
+**Individual follow-up** — The person followed clinically and the source of the cells need not be identical. The plasma comparison shows that the environment of a cell matters to the result.
+
+**Limits** — The two series used different populations and outcomes. The follow-up abstract gives no infection counts or duration. In a separate surgical cohort, uptake changed without clearly separating pneumonia groups.
+
+Dictionary · [Ingest material into a cell](DICTIONARY.md#fn.engulf) · [Process material after engulfment](DICTIONARY.md#fn.after-uptake) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Cirrhosis](DICTIONARY.md#state.cirrhosis) · [Particle uptake by phagocytes](DICTIONARY.md#read.particle-uptake) · [Oxidative burst](DICTIONARY.md#read.burst)
+
+Related questions · [Activity after ingestion](#after-engulfment) · [Removal of dying cells](#clearing-debris) · [Responses after tissue injury](#surgery-response)
 
 [Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
 

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-464 HOST · 416 PATHOGEN · 101 CONTEXT
+469 HOST · 420 PATHOGEN · 103 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -1384,7 +1384,7 @@ Questions · [Responses after tissue injury](ATLAS.md#surgery-response)
 
 Article and tables · Results, phagocytosis and pneumonia associations
 
-Questions · [Responses after tissue injury](ATLAS.md#surgery-response)
+Questions · [Responses after tissue injury](ATLAS.md#surgery-response) · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
 
 [Measurement index and dictionary terms](MEASURES.md#resection-uptake)
 
@@ -9642,6 +9642,108 @@ Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
 
 [Measurement index and dictionary terms](MEASURES.md#graft-early-function)
 
+<a id="liver-patient-uptake"></a>
+### liver-patient-uptake · Neutrophil uptake in participants with cirrhosis
+
+**The investigators reported lower phagocytic activity and capacity in the cirrhosis group.** The abstract does not give a group difference or an interval for uptake.
+
+- Prospective clinical series with measurements on participants’ own circulating cells · People with stable cirrhosis or acute-on-chronic liver failure and healthy comparison participants · Peripheral blood
+- Index · Acquired dysfunction · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Patients and healthy comparators
+- Denominator — 62 patients, including 49 with stable disease and 13 with acute-on-chronic liver failure, and 11 healthy controls
+- Window — At entry and selected later clinical assessments
+- Limits — The cells and their circulating environment varied together. These observations cannot attribute the result to an intrinsic cell property.
+
+[Taylor 2014](SOURCES.md#25060167) · PMID-25060167 · [PMID 25060167](https://pubmed.ncbi.nlm.nih.gov/25060167/)
+
+Abstract · Abstract, cohort and uptake results
+
+Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#liver-patient-uptake)
+
+<a id="liver-plasma-assay"></a>
+### liver-plasma-assay · Uptake and oxidative activity measured in donor neutrophils
+
+**Plasma from patients with acute deterioration was associated with lower phagocytic capacity in the donor-cell comparison. Resting and stimulated oxidative measurements did not all move in the same direction.** Group magnitudes and confidence intervals are absent from the abstract.
+
+- Prospective clinical cohort linked to a study of the effect of patient plasma on donor cells · People with acute deterioration of cirrhosis, with comparison samples from people with stable cirrhosis and healthy volunteers · Blood plasma and donor cells
+- Index · Acquired dysfunction · Cell or tissue assay · Multiple readouts · Human cells or tissue
+- Comparison — Donor-cell readouts by the clinical source of the plasma
+- Denominator — 160 patients with acute deterioration, 74 with stable cirrhosis and 21 healthy controls. The number of cell donors is unspecified.
+- Window — During clinical assessment
+- Limits — The study varied the source of plasma. The readouts describe donor cells and do not measure each patient’s own neutrophil activity.
+
+[Sriphoosanaphan 2026](SOURCES.md#41321173) · PMID-41321173 · [PMID 41321173](https://pubmed.ncbi.nlm.nih.gov/41321173/)
+
+Abstract · Abstract, study groups and functional findings
+
+Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#liver-plasma-assay)
+
+<a id="mott-output"></a>
+### mott-output · Whole-blood TNF production before and after bypass
+
+**The infection group had lower stimulated TNF production in the pre-bypass sample and at the day-one visit.** P = 0.045 before bypass and P = 0.004 at day one. The plot includes available samples at each visit.
+
+- Prospective cohort with a preoperative blood test and hospital follow-up · Children undergoing cardiac surgery with cardiopulmonary bypass at a US children’s hospital in 2005–2009 · Peripheral blood
+- Index · Disease cohort · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Children who later met the postoperative infection definition versus those who did not
+- Denominator — 92 children in the clinical cohort. Samples were missing at some visits.
+- Window — Before bypass and on the first postoperative day
+- Limits — The pre-bypass difference preceded surgery. Day-one classification totals differ within the report. A group contrast cannot be attributed to bypass alone.
+
+[Cornell 2012](SOURCES.md#21996297) · MOTT-CPB · [PMID 21996297](https://pubmed.ncbi.nlm.nih.gov/21996297/)
+
+Article and tables · Table 1, Figures 1 and 2, results on the timing of whole-blood assays
+
+> Source note · In the day-one classification paragraph, the report says 69 assays but lists 12 children with infection and 54 without. Those groups total 66. No missing outcomes were assigned and test characteristics were not recalculated.
+
+Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
+
+[Measurement index and dictionary terms](MEASURES.md#mott-output)
+
+<a id="cardiac-reversing"></a>
+### cardiac-reversing · Direction of multiple cytokine responses after bypass
+
+**The authors describe marked suppression of induced TNF and several other responses. IL-10 and two other mediators remained measurable.** The abstract gives no group concentrations or intervals for these contrasts.
+
+- Prospective repeated-measures cohort · Pediatric patients undergoing surgery for a congenital ventricular septal defect · Peripheral blood
+- Index · Disease cohort · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Preoperative versus immediate postoperative and early follow-up samples
+- Denominator — 20 children with a median age of 4.9 months and range 2.3–38.2 months
+- Window — Before, immediately after and four hours after bypass
+- Limits — This short series concerns early recovery of stimulated responses. It gives no later infection comparison in the abstract.
+
+[Justus 2019](SOURCES.md#28411047) · PMID-28411047 · [PMID 28411047](https://pubmed.ncbi.nlm.nih.gov/28411047/)
+
+Abstract · Abstract, participant ages and repeated cytokine measurements
+
+Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
+
+[Measurement index and dictionary terms](MEASURES.md#cardiac-reversing)
+
+<a id="periop-paired"></a>
+### periop-paired · Plasma cytokines alongside induced cytokine production
+
+**Circulating IL-6 and IL-10 increased early while stimulated TNF and IL-1β production declined. The decline lasted longer after colorectal than after breast surgery.** Descriptive results. No effect interval was given in the abstract.
+
+- Pooled analysis of clinical measurements before and after surgery · Participants in six prospective studies of different surgical procedures · Plasma and blood assays
+- Index · Mixed populations · Functional test on a sample · Multiple readouts · Blood or serum
+- Comparison — Changes around surgery across procedure types
+- Denominator — 487 participants across six studies. Visit-specific sample sizes are absent from the abstract.
+- Window — Early measurements through postoperative day three
+- Limits — Plasma and ex vivo responses were assessed in the same program, but the number of complete pairs is unknown. The procedure groups differ in more than the type of surgery.
+
+[Jacobs 2026](SOURCES.md#41718478) · SURGICAL-POOL-JACOBS · [PMID 41718478](https://pubmed.ncbi.nlm.nih.gov/41718478/)
+
+Abstract · Abstract, repeated plasma and whole-blood findings
+
+Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
+
+[Measurement index and dictionary terms](MEASURES.md#periop-paired)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -10726,7 +10828,7 @@ Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness
 
 Article and tables · Methods, definition of postoperative pneumonia, and Results preceding Table 4
 
-Questions · [Responses after tissue injury](ATLAS.md#surgery-response)
+Questions · [Responses after tissue injury](ATLAS.md#surgery-response) · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
 
 [Measurement index and dictionary terms](MEASURES.md#resection-pneumonia)
 
@@ -18328,6 +18430,90 @@ Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
 
 [Measurement index and dictionary terms](MEASURES.md#graft-early-illness)
 
+<a id="liver-plasma-followup"></a>
+### liver-plasma-followup · Infection recorded after the plasma sample
+
+**One oxidative readout was associated with later infection in the entire group and the subgroup without acute-on-chronic liver failure. There was no clear association reported in the smaller group with liver failure.** P = 0.043 and 0.013, respectively. No effect size or interval was reported in the abstract.
+
+- Prospective clinical cohort linked to a study of the effect of patient plasma on donor cells · People with acute deterioration of cirrhosis, with comparison samples from people with stable cirrhosis and healthy volunteers · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · New event · Defined study endpoint · Broad infection grouping · Earlier immune marker · Marker association
+- Comparison — Association of a donor-cell oxidative response with later infection in the plasma contributor
+- Denominator — 160 people with acute deterioration, 117 without and 43 with acute-on-chronic liver failure. Numbers of subsequent infections are absent from the abstract.
+- Window — Subsequent follow-up. The infection window is not specified in the abstract.
+- Limits — These are overlapping groups. A different level of statistical evidence is not a test of a subgroup difference. The association refers to oxidative activity, not the separate uptake finding.
+
+[Sriphoosanaphan 2026](SOURCES.md#41321173) · PMID-41321173 · [PMID 41321173](https://pubmed.ncbi.nlm.nih.gov/41321173/)
+
+Abstract · Abstract, subsequent infection results
+
+Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#liver-plasma-followup)
+
+<a id="mott-illness"></a>
+### mott-illness · A positive culture with at least five days of antibiotic treatment
+
+**16 of 92 children met the study definition. Median age was 0.87 months in this group versus 13.5 months in the remaining 76. Median hospital stays were 33 and 7 days.** Age interquartile ranges 0.2–5.3 and 4–36 months. Hospital stay ranges between quartiles were 16–48 and 5–11 days.
+
+- Prospective cohort with a preoperative blood test and hospital follow-up · Children undergoing cardiac surgery with cardiopulmonary bypass at a US children’s hospital in 2005–2009 · Hospital course
+- Index · Disease cohort · Clinical follow-up · New event · Clinical and laboratory criteria · Broad infection grouping · Earlier immune marker · Observational groups
+- Comparison — Postoperative cases and other surgical patients
+- Denominator — 92 children, excluding active infection documented before surgery
+- Window — During admission through discharge
+- Limits — Care teams decided when to test. Age, surgical complexity and time in hospital differed. A long admission offers more opportunity for detection and can also follow illness.
+
+[Cornell 2012](SOURCES.md#21996297) · MOTT-CPB · [PMID 21996297](https://pubmed.ncbi.nlm.nih.gov/21996297/)
+
+Article and tables · Methods on clinical data collection, Table 1 and infection results
+
+> Source note · In the day-one classification paragraph, the report says 69 assays but lists 12 children with infection and 54 without. Those groups total 66. No missing outcomes were assigned and test characteristics were not recalculated.
+
+Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
+
+[Measurement index and dictionary terms](MEASURES.md#mott-illness)
+
+<a id="mott-day"></a>
+### mott-day · First-day response classification by infection status
+
+**The authors list 5 of 12 children with infection and 4 of 54 without infection in the low response category.** These are counts by outcome. The discrepancy prevents independent reconstruction of the full table from the text.
+
+- Prospective cohort with a preoperative blood test and hospital follow-up · Children undergoing cardiac surgery with cardiopulmonary bypass at a US children’s hospital in 2005–2009 · Blood test and hospital course
+- Index · Disease cohort · Blood with paired assessment · New event · Clinical and laboratory criteria · Broad infection grouping · Clinical history or selected cases · Observational groups
+- Comparison — Low stimulated TNF classification among children with and without postoperative infection
+- Denominator — The text says 69 children had day-one tests. The two reported outcome groups total 66.
+- Window — First postoperative day and the admission as a whole
+- Limits — The order of each infection and the day-one test is unspecified. The counts are not risks of infection by marker category.
+
+[Cornell 2012](SOURCES.md#21996297) · MOTT-CPB · [PMID 21996297](https://pubmed.ncbi.nlm.nih.gov/21996297/)
+
+Article and tables · Results paragraph following Figure 2, day-one classification
+
+> Source note · In the day-one classification paragraph, the report says 69 assays but lists 12 children with infection and 54 without. Those groups total 66. No missing outcomes were assigned and test characteristics were not recalculated.
+
+Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
+
+[Measurement index and dictionary terms](MEASURES.md#mott-day)
+
+<a id="periop-illness"></a>
+### periop-illness · Postoperative infection in relation to circulating and induced signals
+
+**The infection group had higher circulating IL-6 and TNF on day one and lower induced TNF production on day three.** No effect size or interval available in the abstract.
+
+- Pooled analysis of clinical measurements before and after surgery · Participants in six prospective studies of different surgical procedures · Blood measurements and clinical follow-up
+- Index · Mixed populations · Blood with paired assessment · New event · Defined study endpoint · Broad infection grouping · Clinical history or selected cases · Pooled or mixed designs
+- Comparison — Participants with versus without postoperative infections
+- Denominator — 487 participants overall. Numbers classified as infected or infection-free are not supplied in the abstract.
+- Window — Day-one plasma and day-three response, with postoperative events
+- Limits — The case definition and order of individual events relative to day three cannot be verified from the summary. The six studies contribute one pooled comparison here.
+
+[Jacobs 2026](SOURCES.md#41718478) · SURGICAL-POOL-JACOBS · [PMID 41718478](https://pubmed.ncbi.nlm.nih.gov/41718478/)
+
+Abstract · Abstract, postoperative infection results
+
+Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
+
+[Measurement index and dictionary terms](MEASURES.md#periop-illness)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -20395,3 +20581,45 @@ Article and tables · Five-year results on work status and methods on weighted l
 Questions · [Recovery years after transplantation](ATLAS.md#graft-survivors)
 
 [Measurement index and dictionary terms](MEASURES.md#bmt0201-work)
+
+<a id="liver-uptake-course"></a>
+### liver-uptake-course · Survival in relation to phagocytic capacity
+
+**The study reported a difference in phagocytic capacity by survival at both times.** P = 0.01 at 90 days and P &lt; 0.001 at one year. Event counts were not in the abstract.
+
+- Prospective clinical series with measurements on participants’ own circulating cells · People with stable cirrhosis or acute-on-chronic liver failure and healthy comparison participants · Clinical follow-up
+- Index · Acquired dysfunction · Clinical association · Clinical follow-up
+- Comparison — Survivors versus nonsurvivors
+- Denominator — 49 participants in the stable disease group. The analytic count at each time point is not supplied.
+- Window — 90 days and one year
+- Limits — The association concerns all-cause survival. The abstract does not report an infection-specific effect size for the uptake comparison.
+
+[Taylor 2014](SOURCES.md#25060167) · PMID-25060167 · [PMID 25060167](https://pubmed.ncbi.nlm.nih.gov/25060167/)
+
+Abstract · Abstract, survival results for stable disease
+
+Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#liver-uptake-course)
+
+<a id="mott-serum"></a>
+### mott-serum · Serum IL-10 in groups defined by the stimulated TNF result
+
+**Mean serum IL-10 was 14.3 versus 6.0 pg/mL. Serum TNF and several other measured cytokines did not clearly differ between the two response groups.** P = 0.01 for IL-10. No interval for the group difference was extracted.
+
+- Prospective cohort with a preoperative blood test and hospital follow-up · Children undergoing cardiac surgery with cardiopulmonary bypass at a US children’s hospital in 2005–2009 · Serum
+- Index · Disease cohort · Soluble marker · Blood or serum
+- Comparison — Low induced TNF group versus other children in the assay comparison
+- Denominator — The report identifies 56 children with both blood measurements on day one, 9 with infection and 47 without. The figure does not give separate sizes for the response groups.
+- Window — Day one after surgery
+- Limits — Circulating concentrations and the amount produced in a blood assay have different denominators. The groups for this comparison are defined by the functional test, not by infection.
+
+[Cornell 2012](SOURCES.md#21996297) · MOTT-CPB · [PMID 21996297](https://pubmed.ncbi.nlm.nih.gov/21996297/)
+
+Article and tables · Figure 3A–B and text on paired serum and whole-blood measurements
+
+> Source note · In the day-one classification paragraph, the report says 69 assays but lists 12 children with infection and 54 without. Those groups total 66. No missing outcomes were assigned and test characteristics were not recalculated.
+
+Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
+
+[Measurement index and dictionary terms](MEASURES.md#mott-serum)

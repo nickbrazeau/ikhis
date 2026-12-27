@@ -1103,7 +1103,7 @@
     "terms": [
       "fn.sense-injury",
       "fn.sense-microbial",
-      "read.uptake",
+      "read.particle-uptake",
       "og.pneumonia"
     ],
     "host": "Over two days stimulated monocyte TNF output rose while neutrophil particle uptake fell slightly. The assays sample different cells and activities.",
@@ -1114,7 +1114,9 @@
       "blood-responsiveness",
       "clearing-debris",
       "wound-repair",
-      "trauma-response"
+      "trauma-response",
+      "cirrhosis-uptake",
+      "signals-surgery"
     ]
   },
   {
@@ -1526,7 +1528,42 @@
     "related": [
       "interferon-response",
       "blood-responsiveness",
-      "early-signals"
+      "early-signals",
+      "signals-surgery"
+    ]
+  },
+  {
+    "id": "signals-surgery",
+    "family": "F04",
+    "name": "Blood signals around surgery",
+    "question": "Can a high circulating signal coexist with low production in a blood test?",
+    "link": "Individual follow-up",
+    "observations": [
+      "mott-output",
+      "mott-illness",
+      "mott-day",
+      "mott-serum",
+      "cardiac-reversing",
+      "periop-paired",
+      "periop-illness"
+    ],
+    "terms": [
+      "fn.release-mediators",
+      "mol.tnf",
+      "mol.il10",
+      "pt.cardiac-bypass",
+      "read.plasma-cytokine",
+      "hm.stimulated-cytokine-production",
+      "event.postoperative"
+    ],
+    "host": "In children having cardiac surgery, induced TNF production differed before bypass. After surgery, the group with low production had more IL-10 in serum. Other surgical series also distinguished circulating concentrations from activity in a test.",
+    "clinical": "In the pediatric study 16 children met a culture and treatment definition during admission. In the pooled studies, those with infection had higher circulating TNF on day one but lower induced TNF on day three.",
+    "reading": "A concentration in blood and the capacity of a sample to respond are distinct. Blood can contain more of a signal while cells produce less in a separate test.",
+    "boundary": "The pre-bypass sample precedes postoperative infection. Timing is less clear for the later tests. Days, age groups, procedures and observation periods differ. The day-one counts in the pediatric paper do not reconcile.",
+    "related": [
+      "surgery-response",
+      "response-spread",
+      "blood-responsiveness"
     ]
   },
   {
@@ -2792,7 +2829,40 @@
     "boundary": "The cohorts may overlap. Overall survival and infection-related admissions have different causes. The trial does not identify the mediator of benefit.",
     "related": [
       "coat-and-ingest",
-      "neutrophil-supply"
+      "neutrophil-supply",
+      "cirrhosis-uptake"
+    ]
+  },
+  {
+    "id": "cirrhosis-uptake",
+    "family": "F07",
+    "name": "Patient cells and donor cells",
+    "question": "What can a blood test distinguish about a cell and the fluid around it?",
+    "link": "Individual follow-up",
+    "observations": [
+      "liver-patient-uptake",
+      "liver-uptake-course",
+      "liver-plasma-assay",
+      "liver-plasma-followup",
+      "resection-uptake",
+      "resection-pneumonia"
+    ],
+    "terms": [
+      "fn.engulf",
+      "fn.after-uptake",
+      "cell.neutrophil",
+      "state.cirrhosis",
+      "read.particle-uptake",
+      "read.burst"
+    ],
+    "host": "One cirrhosis study tested patients’ cells. Another examined donor neutrophils in the presence of plasma from different people. Both reported differences in uptake.",
+    "clinical": "The second study linked an oxidative readout in donor cells to later infection in the person who contributed plasma. In the first, the specific outcome reported with uptake was survival.",
+    "reading": "The person followed clinically and the source of the cells need not be identical. The plasma comparison shows that the environment of a cell matters to the result.",
+    "boundary": "The two series used different populations and outcomes. The follow-up abstract gives no infection counts or duration. In a separate surgical cohort, uptake changed without clearly separating pneumonia groups.",
+    "related": [
+      "after-engulfment",
+      "clearing-debris",
+      "surgery-response"
     ]
   },
   {

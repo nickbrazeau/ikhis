@@ -603,5 +603,18 @@
       "bmt0201-count",
       "bmt0201-lineages"
     ]
+  },
+  {
+    "id": "after-bypass",
+    "name": "A positive culture after heart surgery",
+    "entry": "signals-surgery",
+    "start": "Which blood tests clearly came before the illness?",
+    "reading": "The study required both a positive culture and at least five days of antibiotics. A group difference was visible before bypass. Some children lacked follow-up samples and the day-one group counts do not account for every reported test.",
+    "observations": [
+      "mott-illness",
+      "mott-output",
+      "mott-day",
+      "mott-serum"
+    ]
   }
 ]

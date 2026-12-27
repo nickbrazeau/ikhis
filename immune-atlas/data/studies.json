@@ -1232,6 +1232,19 @@
     "access": "Article and tables"
   },
   {
+    "title": "Clinical implications and molecular mechanisms of immunoparalysis after cardiopulmonary bypass.",
+    "author": "Cornell",
+    "year": "2012",
+    "journal": "J Thorac Cardiovasc Surg",
+    "doi": "10.1016/j.jtcvs.2011.09.011",
+    "pmc": "PMC3262077",
+    "id": "21996297",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21996297/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3262077/",
+    "notice": "In the day-one classification paragraph, the report says 69 assays but lists 12 children with infection and 54 without. Those groups total 66. No missing outcomes were assigned and test characteristics were not recalculated."
+  },
+  {
     "title": "Low neonatal Toll-like receptor 4-mediated interleukin-10 production is associated with subsequent atopic dermatitis.",
     "author": "Belderbos",
     "year": "2012",
@@ -1745,6 +1758,17 @@
     "pmc": "PMC4180368",
     "id": "24982459",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24982459/",
+    "access": "Abstract"
+  },
+  {
+    "title": "The severity of circulating neutrophil dysfunction in patients with cirrhosis is associated with 90-day and 1-year mortality.",
+    "author": "Taylor",
+    "year": "2014",
+    "journal": "Aliment Pharmacol Ther",
+    "doi": "10.1111/apt.12886",
+    "pmc": "",
+    "id": "25060167",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25060167/",
     "access": "Abstract"
   },
   {
@@ -2566,6 +2590,17 @@
     "id": "28400115",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28400115/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Immunodepression after CPB: Cytokine dynamics and clinics after pediatric cardiac surgery - A prospective trial.",
+    "author": "Justus",
+    "year": "2019",
+    "journal": "Cytokine",
+    "doi": "10.1016/j.cyto.2017.03.017",
+    "pmc": "",
+    "id": "28411047",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28411047/",
+    "access": "Abstract"
   },
   {
     "title": "Infections in Hematopoietic Cell Transplant Recipients: Results From the Organ Transplant Infection Project, a Multicenter, Prospective, Cohort Study.",
@@ -5667,6 +5702,17 @@
     "access": "Prior full-text extraction"
   },
   {
+    "title": "Patient Plasma-Induced Neutrophil Dysfunction Is Associated With Infection Risk and Mortality in Patients With Acute Decompensation of Cirrhosis.",
+    "author": "Sriphoosanaphan",
+    "year": "2026",
+    "journal": "Aliment Pharmacol Ther",
+    "doi": "10.1111/apt.70480",
+    "pmc": "",
+    "id": "41321173",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41321173/",
+    "access": "Abstract"
+  },
+  {
     "title": "Effectiveness and Impact of Maternal RSV Immunization and Nirsevimab on Medically Attended RSV in US Children.",
     "author": "Moline",
     "year": "2026",
@@ -5728,6 +5774,17 @@
     "id": "41710775",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41710775/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Perioperative immune dynamics and infectious complications: a pooled-data analysis of prospective studies.",
+    "author": "Jacobs",
+    "year": "2026",
+    "journal": "Int J Surg",
+    "doi": "10.1097/js9.0000000000004977",
+    "pmc": "",
+    "id": "41718478",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41718478/",
+    "access": "Abstract"
   },
   {
     "title": "Randomized dose-finding study of anti-KIT barzolvolimab in patients with chronic spontaneous urticaria.",

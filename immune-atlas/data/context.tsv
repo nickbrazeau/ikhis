@@ -980,3 +980,14 @@ bmt0201-work	-	Daily function or performance	Whole person	-	-	-	-	-
 graft-early-cells	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
 graft-early-function	Assigned treatment or comparison	Multiple readouts	Blood or serum	-	-	-	-	-
 graft-early-illness	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Care after immune reconstitution	Randomized groups
+liver-patient-uptake	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+liver-uptake-course	-	Clinical association	Clinical follow-up	-	-	-	-	-
+liver-plasma-assay	Cell or tissue assay	Multiple readouts	Human cells or tissue	-	-	-	-	-
+liver-plasma-followup	-	-	Clinical follow-up	New event	Defined study endpoint	Broad infection grouping	Earlier immune marker	Marker association
+mott-output	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+mott-serum	-	Soluble marker	Blood or serum	-	-	-	-	-
+mott-illness	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Broad infection grouping	Earlier immune marker	Observational groups
+mott-day	-	-	Blood with paired assessment	New event	Clinical and laboratory criteria	Broad infection grouping	Clinical history or selected cases	Observational groups
+cardiac-reversing	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+periop-paired	Functional test on a sample	Multiple readouts	Blood or serum	-	-	-	-	-
+periop-illness	-	-	Blood with paired assessment	New event	Defined study endpoint	Broad infection grouping	Clinical history or selected cases	Pooled or mixed designs
