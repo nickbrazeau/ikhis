@@ -1160,5 +1160,33 @@
       "iron-severity",
       "iron-recovery"
     ]
+  },
+  {
+    "id": "malaria-return",
+    "name": "Another malaria diagnosis after treatment",
+    "entry": "malaria-return",
+    "start": "Look first at how recurrent events were classified and which children were eligible for that analysis.",
+    "reading": "The proportion of classified events, treatment history and CD4 measurements answer different questions. The additional cohorts compare HIV status rather than assigned treatment.",
+    "observations": [
+      "promote-class",
+      "promote-first-count",
+      "promote-recurrence",
+      "kamya-cause",
+      "historical-malaria"
+    ]
+  },
+  {
+    "id": "malaria-tests",
+    "name": "A positive malaria test without symptoms",
+    "entry": "malaria-detection",
+    "start": "Start with participants who felt well at a scheduled immune assessment.",
+    "reading": "Compare the test definition with selection by symptoms. Then check how the denominator changed between the models for later detection and for later illness.",
+    "observations": [
+      "prism-positive",
+      "prism-cd4",
+      "prism-any",
+      "prism-symptoms",
+      "surveys-fever"
+    ]
   }
 ]

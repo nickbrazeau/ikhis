@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-271 questions across 12 families · 1518 observations · 780 source records · 1079 terms
+275 questions across 12 families · 1542 observations · 788 source records · 1084 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 780 source records, 245 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 788 source records, 247 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
-| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [Marrow release and circulating supply](#marrow-release) · [From marrow to blood and skin](#marrow-egress) · [Blood and marrow in WHIM syndrome](#whim-mobilization) · [Two active treatments for WHIM syndrome](#whim-crossover) · [Supply during chemotherapy](#chemotherapy-recovery) · [Counting fever during neutropenia](#fever-comparators) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Normal B cells during leukemia treatment](#cll-recovery) · [Recovery after a second treatment assignment](#cll-strata) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor) |
+| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [CD4 recovery and recurrent illness during HIV care](#promote-recovery) · [Interpreting a return of malaria](#malaria-return) · [Marrow release and circulating supply](#marrow-release) · [From marrow to blood and skin](#marrow-egress) · [Blood and marrow in WHIM syndrome](#whim-mobilization) · [Two active treatments for WHIM syndrome](#whim-crossover) · [Supply during chemotherapy](#chemotherapy-recovery) · [Counting fever during neutropenia](#fever-comparators) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Normal B cells during leukemia treatment](#cll-recovery) · [Recovery after a second treatment assignment](#cll-strata) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Water loss, skin RNA and treated infections](#skin-il13) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Bronchial inflammation and epithelial integrity](#airway-cells) · [Airway signals, asthma attacks and respiratory illness](#airway-attacks) · [Airflow early and late in an allergic response](#allergen-time) · [Peak symptoms and the full response](#nasal-time) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Adhesion markers after treatment](#adhesion-restoration) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
@@ -24,8 +24,8 @@ Of the 780 source records, 245 rely on abstracts alone. Shared study populations
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Counting cells before and after a CMV episode](#nk-cmv-order) · [First detection, persistence and immune recovery](#cmv-central-memory) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell numbers and antibody-dependent killing](#myeloma-nk) · [Reconstructing a pooled myeloma analysis](#myeloma-pool) · [Response to regimens sharing a therapeutic antibody](#myeloma-isatuximab) · [Antibody engagement, marrow recovery and clinical exposure](#myeloma-slamf7) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [One cell therapy trial, three reports](#carnk-followup) · [Tracking treatment and patient response](#carnk-denominators) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [Pretransplant function and later antigen binding](#liver-polyfunction) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Antibody recovery and overlapping illness](#cll-iga) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Antibody response after changes in cell populations](#care-vaccine) · [Existing antibody and a new vaccine response](#baff-vaccine) · [Serious infections in lupus trials and clinical care](#baff-safety) · [Two vaccine probes during treatment](#tralo-vaccines) · [Two vaccine probes during IL-6 receptor treatment](#visara) · [Starting treatment and interrupting treatment](#jak-timing) · [Which definition makes someone a responder?](#jak-responses) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibodies against the graft](#transplant-dsa) · [One trial, several CMV definitions](#transplant-reporting) · [Detection and injury in the graft](#bk-organ) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [Normal plasma cells and vaccination during treatment](#myeloma-vaccines) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Two measures of recall in leukemia](#rzv-cll) · [A randomized comparison among treated patients](#improve-booster) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Vaccine responses after an organ transplant](#organ-flu) · [When does the booster comparison start?](#organ-booster) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [A cell count, a first response and recall](#transplant-probes) · [A treatment name across three transplant studies](#graft-regimen) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [A vaccine comparison and an antibody comparison](#kilifi-titer) · [First episodes and cumulative burden](#kilifi-years) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
-| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Measures of response in primary HLH](#hlh-activation) · [Control of acute graft-versus-host disease](#acute-gvhd) · [Whose assessment, and which visit?](#chronic-gvhd) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Different signs of improvement in arthritis](#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](#toci-arthritis) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
-| [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Regaining the sense of smell](#nasal-course) · [Recovery after severe anemia](#anemia-recovery) · [Iron status and malaria during recovery](#iron-long) · [Iron incorporation and later illness](#iron-uptake) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
+| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Measures of response in primary HLH](#hlh-activation) · [Control of acute graft-versus-host disease](#acute-gvhd) · [Whose assessment, and which visit?](#chronic-gvhd) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Cellular responses and symptoms at positive visits](#prism-response) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Different signs of improvement in arthritis](#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](#toci-arthritis) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
+| [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Regaining the sense of smell](#nasal-course) · [Recovery after severe anemia](#anemia-recovery) · [Iron status and malaria during recovery](#iron-long) · [Iron incorporation and later illness](#iron-uptake) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [Parasite detection and symptoms](#malaria-detection) · [A wound, a limb and a person](#infected-wound) |
 
 ## How the observations connect
 
@@ -273,7 +273,59 @@ Follow-up · [CD4 count at viral suppression](FOLLOWUP.md#themba) · [CD4 gains 
 
 Dictionary · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Absolute CD4 T-cell count](DICTIONARY.md#read.cd4) · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [New AIDS-defining condition](DICTIONARY.md#event.aids-condition) · [Landmark analysis](DICTIONARY.md#design.landmark)
 
-Related questions · [CD4 recovery and clinical benefit](#cd4-restoration) · [When a higher count includes regulatory cells](#expansion-regulation) · [Rebuilding the adult T-cell pool](#adult-renewal)
+Related questions · [CD4 recovery and clinical benefit](#cd4-restoration) · [When a higher count includes regulatory cells](#expansion-regulation) · [Rebuilding the adult T-cell pool](#adult-renewal) · [CD4 recovery and recurrent illness during HIV care](#promote-recovery)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
+<a id="promote-recovery"></a>
+### CD4 recovery and recurrent illness during HIV care
+
+**Did the difference in malaria burden parallel the recovery of CD4 cells?**
+
+**HOST** — Children starting therapy gained CD4 cells in both groups. Among children with prior treatment, absolute counts and percentages moved in different directions. The study compared suppression of HIV separately.
+
+Evidence · [CD4 recovery among children new to treatment](EVIDENCE.md#promote-first-count) · [CD4 change among previously treated children](EVIDENCE.md#promote-prior-count)
+
+**PATHOGEN** — The malaria report found a clearer contrast in total illness and recurrence after treatment than in first episodes. The investigators classified all evaluable recurrences after early clearance as new infections.
+
+Evidence · [Plasma HIV RNA below the trial threshold](EVIDENCE.md#promote-rna) · [Incident malaria episodes during HIV therapy](EVIDENCE.md#promote-malaria) · [Six-month risk of a first malaria episode](EVIDENCE.md#promote-first-malaria) · [Recurrent parasitemia](EVIDENCE.md#promote-parasites) · [Recurrent clinical malaria](EVIDENCE.md#promote-recurrence) · [New infection versus return of the initial infection](EVIDENCE.md#promote-class)
+
+Shared study labels · NCT00978068
+
+Follow-up · [Immune recovery and recurrent malaria during pediatric HIV care](FOLLOWUP.md#promote-groups)
+
+**Shared trial** — CD4 changes do not mirror the clinical contrast. The authors also documented differences in exposure to the medicine used to treat malaria. A regimen can affect later illness through more than one route.
+
+**Limits** — Treatment was randomized, but having a first malaria episode was not. The populations in the two reports differ. Neither report demonstrates that a particular change in CD4 count explains later illness.
+
+Dictionary · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [Antiretroviral therapy for HIV](DICTIONARY.md#pt.art) · [Absolute CD4 T-cell count](DICTIONARY.md#read.cd4) · [CD4 T-cell percentage](DICTIONARY.md#read.cd4-fraction) · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Reinfection](DICTIONARY.md#ev.reinfection)
+
+Related questions · [Recovery by six months](#cd4-landmark) · [Interpreting a return of malaria](#malaria-return) · [Inflammation during preventive care](#inflammation-followup)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
+<a id="malaria-return"></a>
+### Interpreting a return of malaria
+
+**Is recurrent illness in people with HIV evidence that an earlier infection persisted?**
+
+**HOST** — A pediatric treatment comparison tracked the recovery of CD4 cells. This measurement cannot classify a second infection or describe immune recovery in a different adult cohort.
+
+Evidence · [CD4 recovery among children new to treatment](EVIDENCE.md#promote-first-count) · [CD4 change among previously treated children](EVIDENCE.md#promote-prior-count)
+
+**PATHOGEN** — In the seven-site report, separating new infections from recrudescences changed the interpretation of treatment failure. A study using earlier controls found a different pattern in people over five.
+
+Evidence · [Recurrent clinical malaria](EVIDENCE.md#promote-recurrence) · [New infection versus return of the initial infection](EVIDENCE.md#promote-class) · [Clinical treatment failure in adults](EVIDENCE.md#kamya-total) · [Classification of treatment failure in adults](EVIDENCE.md#kamya-cause) · [Treatment failure by HIV status above age five](EVIDENCE.md#historical-malaria)
+
+Shared study labels · NCT00978068
+
+**Related observations** — A recurrent event alone leaves its cause open. The two HIV-status comparisons also used different ages, care histories and comparison groups. They cannot be read as two estimates of a single treatment effect.
+
+**Limits** — The new infection and recrudescence estimates are imprecise. Neither study assigned HIV status. No clinical recommendation follows from comparing these historical regimens.
+
+Dictionary · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [Established HIV infection](DICTIONARY.md#state.hiv) · [Absolute CD4 T-cell count](DICTIONARY.md#read.cd4) · [Recrudescence](DICTIONARY.md#ev.recrudescence) · [Reinfection](DICTIONARY.md#ev.reinfection)
+
+Related questions · [CD4 recovery and recurrent illness during HIV care](#promote-recovery) · [Illness at a given infection burden](#disease-tolerance) · [Inflammation during preventive care](#inflammation-followup)
 
 [Back to Renewal](#f01) · [All questions](ATLAS.md)
 
@@ -6687,7 +6739,34 @@ Shared study labels · COSTOP
 
 Dictionary · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Co-trimoxazole prophylaxis](DICTIONARY.md#pt.cotrimoxazole-prophylaxis) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria) · [Interleukin-6](DICTIONARY.md#mol.il6) · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Blood marker of intestinal barrier damage](DICTIONARY.md#hm.intestinal-barrier-damage-marker) · [Intestinal fatty acid-binding protein](DICTIONARY.md#mol.fabp2)
 
-Related questions · [Intestinal inflammation](#gut-regulation) · [Vaccination in adults living with HIV](#influenza-hiv)
+Related questions · [Intestinal inflammation](#gut-regulation) · [Vaccination in adults living with HIV](#influenza-hiv) · [CD4 recovery and recurrent illness during HIV care](#promote-recovery) · [Cellular responses and symptoms at positive visits](#prism-response)
+
+[Back to Regulation](#f11) · [All questions](ATLAS.md)
+
+<a id="prism-response"></a>
+### Cellular responses and symptoms at positive visits
+
+**Did the same CD4 measurement track the chance of detecting malaria parasites and the chance of illness when detected?**
+
+**HOST** — An assay of blood cells distinguished combinations of three cytokines. The balance changed with age, and the response at sampling related to parasite density in earlier infections.
+
+Evidence · [Cytokine combinations among responding CD4 T cells](EVIDENCE.md#prism-cd4) · [Cells producing both IL-10 and interferon gamma](EVIDENCE.md#prism-age) · [Recent parasite density and an IL-10 response](EVIDENCE.md#prism-prior)
+
+**PATHOGEN** — Over the next year there was little separation on detection by the measured single-cytokine frequencies. Among smear-positive visits, two cell subsets had associations with symptoms in opposite directions.
+
+Evidence · [Asymptomatic infection during the immune assessment](EVIDENCE.md#prism-positive) · [Later parasite detection with or without symptoms](EVIDENCE.md#prism-any) · [Clinical illness at smear-positive visits](EVIDENCE.md#prism-symptoms)
+
+Shared study labels · PRISM-NAGONGERA-2013
+
+Follow-up · [A blood response before routine infection surveillance](FOLLOWUP.md#prism-detect) · [Symptoms among children with a later positive smear](FOLLOWUP.md#prism-condition)
+
+**Individual follow-up** — A response that tracks illness among positive visits need not track how often parasites were detected. Measurements can also reflect preceding infection.
+
+**Limits** — The symptom analysis selected positive smears and did not compare a fixed parasite density. The associations are exploratory, with multiple cell subsets, limited adjustment and no assignment of cytokine responses.
+
+Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Cytokine combinations in individual cells](DICTIONARY.md#read.cytokine-pattern) · [Interleukin-10](DICTIONARY.md#mol.il10) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Comparison conditional on a positive test](DICTIONARY.md#design.positive-only)
+
+Related questions · [Illness at a given infection burden](#disease-tolerance) · [Parasite detection and symptoms](#malaria-detection) · [Inflammation during preventive care](#inflammation-followup)
 
 [Back to Regulation](#f11) · [All questions](ATLAS.md)
 
@@ -7769,7 +7848,34 @@ Shared study labels · NCT00866619
 
 Dictionary · [Preserve health at a given burden of infection](DICTIONARY.md#fn.disease-tolerance) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Blood parasite density](DICTIONARY.md#read.parasite-density) · [Measured body temperature](DICTIONARY.md#read.temperature) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
 
-Related questions · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Organ injury during acute illness](#kidney-injury) · [Specificity of oral tolerance](#food-tolerance) · [Skin circulation and clinical course](#sepsis-perfusion)
+Related questions · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Organ injury during acute illness](#kidney-injury) · [Specificity of oral tolerance](#food-tolerance) · [Skin circulation and clinical course](#sepsis-perfusion) · [Cellular responses and symptoms at positive visits](#prism-response) · [Parasite detection and symptoms](#malaria-detection)
+
+[Back to Recovery](#f12) · [All questions](ATLAS.md)
+
+<a id="malaria-detection"></a>
+### Parasite detection and symptoms
+
+**Does a positive molecular test with a negative smear mean the person felt well?**
+
+**HOST** — The cellular substudy rescheduled blood draws after recent clinical malaria. Some participants nevertheless had detectable parasites without symptoms when the samples were taken.
+
+Evidence · [Cytokine combinations among responding CD4 T cells](EVIDENCE.md#prism-cd4)
+
+**PATHOGEN** — More sensitive testing increased detection at routine visits. Fever sometimes accompanied a molecular-only result. In a different study children had to be asymptomatic at entry, and later illness was the outcome.
+
+Evidence · [Asymptomatic infection during the immune assessment](EVIDENCE.md#prism-positive) · [Later parasite detection with or without symptoms](EVIDENCE.md#prism-any) · [Clinical illness at smear-positive visits](EVIDENCE.md#prism-symptoms) · [How ascertainment changed measured prevalence in children](EVIDENCE.md#surveys-children) · [How ascertainment changed measured prevalence in adults](EVIDENCE.md#surveys-adults) · [Detection below the microscopy threshold](EVIDENCE.md#surveys-tororo) · [Fever with a negative smear in children](EVIDENCE.md#surveys-fever) · [Fever by detection category in adults](EVIDENCE.md#surveys-adult-fever) · [Positive tests in asymptomatic children](EVIDENCE.md#kampala-quiet) · [Subsequent symptomatic malaria by initial test pattern](EVIDENCE.md#kampala-illness)
+
+Shared study labels · PRISM-NAGONGERA-2013
+
+Follow-up · [A blood response before routine infection surveillance](FOLLOWUP.md#prism-detect) · [Symptoms among children with a later positive smear](FOLLOWUP.md#prism-condition)
+
+**Shared cohort** — One label describes the detection method and the other describes the person. The same visit can fit either, both or neither. The cellular study supplies one example of both.
+
+**Limits** — A positive test does not establish the cause of a fever. The surveillance reports share settings and may share observations. Differences between reports do not estimate the effect of changing tests.
+
+Dictionary · [Preserve health at a given burden of infection](DICTIONARY.md#fn.disease-tolerance) · [Submicroscopic malaria infection](DICTIONARY.md#ev.submicroscopic-malaria-infection) · [Asymptomatic parasitaemia](DICTIONARY.md#ev.asymptomatic-parasitaemia) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Comparison conditional on a positive test](DICTIONARY.md#design.positive-only)
+
+Related questions · [Cellular responses and symptoms at positive visits](#prism-response) · [Illness at a given infection burden](#disease-tolerance) · [First episodes and cumulative burden](#kilifi-years)
 
 [Back to Recovery](#f12) · [All questions](ATLAS.md)
 

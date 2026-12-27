@@ -967,5 +967,49 @@
     "sequence": "Stored plasma covered a selection from the same 447 participants followed for clinical events.",
     "finding": "Persistent differences between groups in IgG coexisted with an imprecise difference in recurrent episodes.",
     "limit": "These reports did not link the individual IgG curve in the sampled subset to the episode count for that child."
+  },
+  {
+    "id": "promote-groups",
+    "name": "Immune recovery and recurrent malaria during pediatric HIV care",
+    "questions": [
+      "promote-recovery"
+    ],
+    "measurement": "promote-first-count",
+    "clinical": "promote-recurrence",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "One report measured CD4 change in children starting treatment. The other began recurrence follow-up after a child had already experienced malaria.",
+    "finding": "The regimens differed more clearly for recurrence than for average CD4 recovery in treatment-naive children.",
+    "limit": "The papers give different enrollment and analysis sets. A 48-week measurement can also follow the clinical event."
+  },
+  {
+    "id": "prism-detect",
+    "name": "A blood response before routine infection surveillance",
+    "questions": [
+      "prism-response",
+      "malaria-detection"
+    ],
+    "measurement": "prism-cd4",
+    "clinical": "prism-any",
+    "association": "prism-any",
+    "timing": "Earlier measurement",
+    "sequence": "The investigators measured responses before a year of quarterly visits. They modeled the frequencies of defined subsets of CD4 cells for each child.",
+    "finding": "Neither of two single-cytokine frequencies clearly separated the odds of later detection after adjustment.",
+    "limit": "The detection analysis can include people with no symptoms. Exposure and concurrent infection at the blood draw entered the adjusted model."
+  },
+  {
+    "id": "prism-condition",
+    "name": "Symptoms among children with a later positive smear",
+    "questions": [
+      "prism-response",
+      "malaria-detection"
+    ],
+    "measurement": "prism-cd4",
+    "clinical": "prism-symptoms",
+    "association": "prism-symptoms",
+    "timing": "Among later cases",
+    "sequence": "The assay came first. The symptom model then included only visits with a positive smear in the next year.",
+    "finding": "The clinical associations went in different directions for two measured response patterns.",
+    "limit": "The denominator here excludes negative visits and molecular-only detections. This comparison cannot determine whether a response prevented infection."
   }
 ]

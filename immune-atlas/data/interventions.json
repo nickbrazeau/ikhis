@@ -887,6 +887,15 @@
     "clinical_role": "Direct comparison"
   },
   {
+    "id": "pt.art",
+    "group": "Infection prevention and monitoring",
+    "note": "The pediatric trial compared antiretroviral regimens in children living with HIV. The reports of CD4 recovery and recurrent malaria used different analysis populations. In other studies the treatment was part of background care.",
+    "host": "promote-first-count",
+    "host_role": "Regimen comparison",
+    "clinical": "promote-recurrence",
+    "clinical_role": "Regimen comparison"
+  },
+  {
     "id": "pt.antiviral-prophylaxis",
     "group": "Infection prevention and monitoring",
     "note": "Routine prophylaxis was the comparator in a liver transplant trial. The timing and monitoring of treatment differed between strategies.",

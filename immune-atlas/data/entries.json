@@ -194,7 +194,74 @@
     "related": [
       "cd4-restoration",
       "expansion-regulation",
-      "adult-renewal"
+      "adult-renewal",
+      "promote-recovery"
+    ]
+  },
+  {
+    "id": "promote-recovery",
+    "family": "F01",
+    "name": "CD4 recovery and recurrent illness during HIV care",
+    "question": "Did the difference in malaria burden parallel the recovery of CD4 cells?",
+    "link": "Shared trial",
+    "observations": [
+      "promote-first-count",
+      "promote-prior-count",
+      "promote-rna",
+      "promote-malaria",
+      "promote-first-malaria",
+      "promote-parasites",
+      "promote-recurrence",
+      "promote-class"
+    ],
+    "terms": [
+      "fn.rebuild-lymphocytes",
+      "pt.art",
+      "read.cd4",
+      "read.cd4-fraction",
+      "is.treated-hiv-infection",
+      "ev.reinfection"
+    ],
+    "host": "Children starting therapy gained CD4 cells in both groups. Among children with prior treatment, absolute counts and percentages moved in different directions. The study compared suppression of HIV separately.",
+    "clinical": "The malaria report found a clearer contrast in total illness and recurrence after treatment than in first episodes. The investigators classified all evaluable recurrences after early clearance as new infections.",
+    "reading": "CD4 changes do not mirror the clinical contrast. The authors also documented differences in exposure to the medicine used to treat malaria. A regimen can affect later illness through more than one route.",
+    "boundary": "Treatment was randomized, but having a first malaria episode was not. The populations in the two reports differ. Neither report demonstrates that a particular change in CD4 count explains later illness.",
+    "related": [
+      "cd4-landmark",
+      "malaria-return",
+      "inflammation-followup"
+    ]
+  },
+  {
+    "id": "malaria-return",
+    "family": "F01",
+    "name": "Interpreting a return of malaria",
+    "question": "Is recurrent illness in people with HIV evidence that an earlier infection persisted?",
+    "link": "Related observations",
+    "observations": [
+      "promote-first-count",
+      "promote-prior-count",
+      "promote-recurrence",
+      "promote-class",
+      "kamya-total",
+      "kamya-cause",
+      "historical-malaria"
+    ],
+    "terms": [
+      "fn.rebuild-lymphocytes",
+      "state.hiv",
+      "read.cd4",
+      "ev.recrudescence",
+      "ev.reinfection"
+    ],
+    "host": "A pediatric treatment comparison tracked the recovery of CD4 cells. This measurement cannot classify a second infection or describe immune recovery in a different adult cohort.",
+    "clinical": "In the seven-site report, separating new infections from recrudescences changed the interpretation of treatment failure. A study using earlier controls found a different pattern in people over five.",
+    "reading": "A recurrent event alone leaves its cause open. The two HIV-status comparisons also used different ages, care histories and comparison groups. They cannot be read as two estimates of a single treatment effect.",
+    "boundary": "The new infection and recrudescence estimates are imprecise. Neither study assigned HIV status. No clinical recommendation follows from comparing these historical regimens.",
+    "related": [
+      "promote-recovery",
+      "disease-tolerance",
+      "inflammation-followup"
     ]
   },
   {
@@ -7620,7 +7687,41 @@
     "boundary": "The prevention strategy can affect clinical events independently of the biomarkers. No analysis here tests whether the marker in a given person preceded or mediated a later event.",
     "related": [
       "gut-regulation",
-      "influenza-hiv"
+      "influenza-hiv",
+      "promote-recovery",
+      "prism-response"
+    ]
+  },
+  {
+    "id": "prism-response",
+    "family": "F11",
+    "name": "Cellular responses and symptoms at positive visits",
+    "question": "Did the same CD4 measurement track the chance of detecting malaria parasites and the chance of illness when detected?",
+    "link": "Individual follow-up",
+    "observations": [
+      "prism-cd4",
+      "prism-age",
+      "prism-prior",
+      "prism-positive",
+      "prism-any",
+      "prism-symptoms"
+    ],
+    "terms": [
+      "fn.limit-activation",
+      "cell.cd4",
+      "read.cytokine-pattern",
+      "mol.il10",
+      "mol.tnf",
+      "design.positive-only"
+    ],
+    "host": "An assay of blood cells distinguished combinations of three cytokines. The balance changed with age, and the response at sampling related to parasite density in earlier infections.",
+    "clinical": "Over the next year there was little separation on detection by the measured single-cytokine frequencies. Among smear-positive visits, two cell subsets had associations with symptoms in opposite directions.",
+    "reading": "A response that tracks illness among positive visits need not track how often parasites were detected. Measurements can also reflect preceding infection.",
+    "boundary": "The symptom analysis selected positive smears and did not compare a fixed parasite density. The associations are exploratory, with multiple cell subsets, limited adjustment and no assignment of cytokine responses.",
+    "related": [
+      "disease-tolerance",
+      "malaria-detection",
+      "inflammation-followup"
     ]
   },
   {
@@ -8979,7 +9080,45 @@
       "malaria-memory-cohort",
       "kidney-injury",
       "food-tolerance",
-      "sepsis-perfusion"
+      "sepsis-perfusion",
+      "prism-response",
+      "malaria-detection"
+    ]
+  },
+  {
+    "id": "malaria-detection",
+    "family": "F12",
+    "name": "Parasite detection and symptoms",
+    "question": "Does a positive molecular test with a negative smear mean the person felt well?",
+    "link": "Shared cohort",
+    "observations": [
+      "prism-cd4",
+      "prism-positive",
+      "prism-any",
+      "prism-symptoms",
+      "surveys-children",
+      "surveys-adults",
+      "surveys-tororo",
+      "surveys-fever",
+      "surveys-adult-fever",
+      "kampala-quiet",
+      "kampala-illness"
+    ],
+    "terms": [
+      "fn.disease-tolerance",
+      "ev.submicroscopic-malaria-infection",
+      "ev.asymptomatic-parasitaemia",
+      "og.plasmodium",
+      "design.positive-only"
+    ],
+    "host": "The cellular substudy rescheduled blood draws after recent clinical malaria. Some participants nevertheless had detectable parasites without symptoms when the samples were taken.",
+    "clinical": "More sensitive testing increased detection at routine visits. Fever sometimes accompanied a molecular-only result. In a different study children had to be asymptomatic at entry, and later illness was the outcome.",
+    "reading": "One label describes the detection method and the other describes the person. The same visit can fit either, both or neither. The cellular study supplies one example of both.",
+    "boundary": "A positive test does not establish the cause of a fever. The surveillance reports share settings and may share observations. Differences between reports do not estimate the effect of changing tests.",
+    "related": [
+      "prism-response",
+      "disease-tolerance",
+      "kilifi-years"
     ]
   },
   {

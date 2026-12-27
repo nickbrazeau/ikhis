@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 69 comparisons trace who was measured and who contributed an event. In 39, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 72 comparisons trace who was measured and who contributed an event. In 41, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
-## Earlier measurement · 29
+## Earlier measurement · 30
 
 People had a measurement before the recorded outcome or before follow-up for it began. Some analyses use only those with a sample or a previous episode.
 
-[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly)
+[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly) · [A blood response before routine infection surveillance](#prism-detect)
 
 ## Updated measurement · 4
 
@@ -22,11 +22,11 @@ The analysis changes a person’s measurement or response status as new results 
 
 [Vaccination and infection in kidney recipients](#norway) · [Cellular response measured over time](#hata) · [Updated binding results and zoster](#v212) · [Updated cell counts during CMV surveillance](#utrecht-nk)
 
-## Among later cases · 6
+## Among later cases · 7
 
 The measurement preceded the event. The analysis concerns a subset such as people later infected or people who died. It cannot supply the event rate among everyone enrolled.
 
-[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness among exposed household contacts](#household) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Lysis before and during CMV in kidney recipients](#kidney-peaks)
+[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness among exposed household contacts](#household) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Lysis before and during CMV in kidney recipients](#kidney-peaks) · [Symptoms among children with a later positive smear](#prism-condition)
 
 ## Illness before testing · 1
 
@@ -40,11 +40,11 @@ The study related test results to outcomes in individuals, but the timing leaves
 
 [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model)
 
-## Group results only · 15
+## Group results only · 16
 
 The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event.
 
-[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection)
+[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection) · [Immune recovery and recurrent malaria during pediatric HIV care](#promote-groups)
 
 <a id="themba"></a>
 ### CD4 count at viral suppression
@@ -1149,3 +1149,51 @@ Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-t
 - PATHOGEN · [Repeated episodes during extended follow-up](EVIDENCE.md#kilifi-seven-all)
 
 Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
+
+<a id="promote-groups"></a>
+### Immune recovery and recurrent malaria during pediatric HIV care
+
+**Group results only** · NCT00978068
+
+**Who and when** — One report measured CD4 change in children starting treatment. The other began recurrence follow-up after a child had already experienced malaria.
+
+**Finding** — The regimens differed more clearly for recurrence than for average CD4 recovery in treatment-naive children.
+
+**Limits** — The papers give different enrollment and analysis sets. A 48-week measurement can also follow the clinical event.
+
+- HOST · [CD4 recovery among children new to treatment](EVIDENCE.md#promote-first-count)
+- PATHOGEN · [Recurrent clinical malaria](EVIDENCE.md#promote-recurrence)
+
+Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery)
+
+<a id="prism-detect"></a>
+### A blood response before routine infection surveillance
+
+**Earlier measurement** · PRISM-NAGONGERA-2013
+
+**Who and when** — The investigators measured responses before a year of quarterly visits. They modeled the frequencies of defined subsets of CD4 cells for each child.
+
+**Finding** — Neither of two single-cytokine frequencies clearly separated the odds of later detection after adjustment.
+
+**Limits** — The detection analysis can include people with no symptoms. Exposure and concurrent infection at the blood draw entered the adjusted model.
+
+- HOST · [Cytokine combinations among responding CD4 T cells](EVIDENCE.md#prism-cd4)
+- PATHOGEN · [Later parasite detection with or without symptoms](EVIDENCE.md#prism-any) · Association reported here
+
+Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism-response) · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
+
+<a id="prism-condition"></a>
+### Symptoms among children with a later positive smear
+
+**Among later cases** · PRISM-NAGONGERA-2013
+
+**Who and when** — The assay came first. The symptom model then included only visits with a positive smear in the next year.
+
+**Finding** — The clinical associations went in different directions for two measured response patterns.
+
+**Limits** — The denominator here excludes negative visits and molecular-only detections. This comparison cannot determine whether a response prevented infection.
+
+- HOST · [Cytokine combinations among responding CD4 T cells](EVIDENCE.md#prism-cd4)
+- PATHOGEN · [Clinical illness at smear-positive visits](EVIDENCE.md#prism-symptoms) · Association reported here
+
+Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism-response) · [Parasite detection and symptoms](ATLAS.md#malaria-detection)

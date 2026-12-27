@@ -1080,5 +1080,38 @@
       "16.5",
       "7.9"
     ]
+  },
+  "promote-first-malaria": {
+    "label": "Estimated first episode risk by six months (%)",
+    "groups": [
+      "Lopinavir–ritonavir",
+      "NNRTI"
+    ],
+    "values": [
+      "40.7",
+      "52.5"
+    ]
+  },
+  "promote-recurrence": {
+    "label": "Estimated recurrence by day 63 (%)",
+    "groups": [
+      "Lopinavir–ritonavir",
+      "NNRTI"
+    ],
+    "values": [
+      "28.1",
+      "54.2"
+    ]
+  },
+  "kampala-quiet": {
+    "label": "Positive at entry (%)",
+    "groups": [
+      "Microscopy",
+      "PCR"
+    ],
+    "values": [
+      "17",
+      "47"
+    ]
   }
 }

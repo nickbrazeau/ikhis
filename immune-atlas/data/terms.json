@@ -7975,5 +7975,60 @@
       "Post hoc subgroup",
       "Exploratory time window"
     ]
+  },
+  {
+    "id": "pt.art",
+    "label": "Antiretroviral therapy for HIV",
+    "definition": "Drug regimens used to control HIV replication. Reports can compare regimens, starting or continuing therapy, or people already receiving it.",
+    "apart": "Treatment status, suppression of circulating HIV RNA and recovery of CD4 T cells describe different aspects of care.",
+    "type": "perturbation",
+    "aliases": [
+      "ART for HIV",
+      "Combination antiretroviral therapy",
+      "cART"
+    ]
+  },
+  {
+    "id": "event.hiv-suppression",
+    "label": "Virologic suppression of HIV",
+    "definition": "Plasma HIV RNA below a study threshold at a particular assessment or through a prespecified interval.",
+    "apart": "A single visit does not establish durable suppression, recovery of immune function or elimination of infection.",
+    "type": "clinical event",
+    "aliases": [
+      "HIV RNA suppression"
+    ]
+  },
+  {
+    "id": "read.cd4-fraction",
+    "label": "CD4 T-cell percentage",
+    "definition": "Share of a specified lymphocyte population counted as CD4 T cells in peripheral blood.",
+    "apart": "The absolute count and the percentage can move in different directions if the total lymphocyte count changes.",
+    "type": "host measurement",
+    "aliases": [
+      "CD4 percentage",
+      "CD4%"
+    ]
+  },
+  {
+    "id": "read.cytokine-pattern",
+    "label": "Cytokine combinations in individual cells",
+    "definition": "Share of cells with a particular combination of cytokines detected in the same cell after a defined test. The denominator may be all CD4 T cells or only responding cells.",
+    "apart": "A cell positive for only one member of the panel may have other unmeasured functions. A soluble cytokine concentration gives no count of producing cells.",
+    "type": "host measurement",
+    "aliases": [
+      "Single-positive cells",
+      "Cytokine coexpression"
+    ]
+  },
+  {
+    "id": "design.positive-only",
+    "label": "Comparison conditional on a positive test",
+    "definition": "A study asks about symptoms or outcomes among visits or people who meet a stated detection criterion.",
+    "apart": "Any change in who is detected can change this group. The comparison cannot supply the risk of becoming infected in the full population.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Conditional on infection",
+      "Among positive visits"
+    ]
   }
 ]

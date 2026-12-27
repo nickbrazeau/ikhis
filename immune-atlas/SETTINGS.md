@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 115 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 117 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -16,7 +16,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Acquired immune changes
 
-[Chronic lymphocytic leukemia](#cll) · [Clinical history after measles](#post-measles) · [Continuing prevention during antiretroviral therapy](#hiv-prevention) · [Felty syndrome and prior illness](#felty) · [Good syndrome and thymic epithelial tumors](#thymic-tumors) · [HIV treatment and cell recovery](#hiv-count) · [Kidney failure and dialysis](#renal-replacement) · [Myeloma and broader blood cancer studies](#myeloma) · [Thymus removal during cardiac surgery](#thymus-surgery) · [VEXAS and concurrent marrow disease](#vexas) · [Vaccination in people living with HIV](#hiv-vaccine)
+[Chronic lymphocytic leukemia](#cll) · [Clinical history after measles](#post-measles) · [Continuing prevention during antiretroviral therapy](#hiv-prevention) · [Felty syndrome and prior illness](#felty) · [Good syndrome and thymic epithelial tumors](#thymic-tumors) · [HIV care and malaria follow-up in Uganda](#hiv-malaria) · [HIV treatment and cell recovery](#hiv-count) · [Kidney failure and dialysis](#renal-replacement) · [Myeloma and broader blood cancer studies](#myeloma) · [Thymus removal during cardiac surgery](#thymus-surgery) · [VEXAS and concurrent marrow disease](#vexas) · [Vaccination in people living with HIV](#hiv-vaccine)
 
 ## Transplantation and cell therapy
 
@@ -32,7 +32,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Prevention and community follow-up
 
-[Booster vaccination during leukemia treatment](#improve) · [Childhood vaccination against varicella](#varicella) · [Clinical endpoints in prevention trials among older adults](#prevention-older) · [Early invasive disease and maternal antibody](#newborn-illness) · [Enteric illness and growth in early life](#growth) · [Exercise and reported respiratory illness](#physical-activity) · [Health care work and community screening](#work-outbreak) · [Household and community influenza surveillance](#influenza-exposure) · [Immune measurements at birth or in infancy](#newborn-response) · [Infant passive immunization](#infant-passive) · [Longer observation after vaccination](#vaccine-time) · [Malaria follow-up in community studies](#seasonal-malaria) · [Respiratory surveillance at different ages](#rsv-course) · [Seasonal vaccination across age groups](#influenza-vaccine) · [Shingles vaccination in leukemia](#cll-zoster) · [Two vaccine sites and one continuing cohort](#kilifi) · [Vaccination in pregnancy and early life](#maternal) · [Zoster prevention in later adulthood](#zoster-age)
+[Booster vaccination during leukemia treatment](#improve) · [Childhood vaccination against varicella](#varicella) · [Clinical endpoints in prevention trials among older adults](#prevention-older) · [Early invasive disease and maternal antibody](#newborn-illness) · [Enteric illness and growth in early life](#growth) · [Exercise and reported respiratory illness](#physical-activity) · [Health care work and community screening](#work-outbreak) · [Household and community influenza surveillance](#influenza-exposure) · [Immune measurements at birth or in infancy](#newborn-response) · [Infant passive immunization](#infant-passive) · [Longer observation after vaccination](#vaccine-time) · [Malaria follow-up in community studies](#seasonal-malaria) · [Respiratory surveillance at different ages](#rsv-course) · [Scheduled surveys and clinical illness in Uganda](#uganda-surveys) · [Seasonal vaccination across age groups](#influenza-vaccine) · [Shingles vaccination in leukemia](#cll-zoster) · [Two vaccine sites and one continuing cohort](#kilifi) · [Vaccination in pregnancy and early life](#maternal) · [Zoster prevention in later adulthood](#zoster-age)
 
 ## Course during or after illness
 
@@ -624,6 +624,29 @@ Questions · [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody) 
 - NAPLES-TET-44 · [COVID-19 during vaccination follow-up](EVIDENCE.md#thymic-cases)
 - NAPLES-TET-44 · [Hospitalization or oxygen support among participants with COVID-19](EVIDENCE.md#thymic-support)
 - NAPLES-TET-47 · [Moderate or greater clinical severity among documented cases](EVIDENCE.md#good-clinical)
+
+<a id="hiv-malaria"></a>
+### HIV care and malaria follow-up in Uganda
+
+A pediatric trial assigned two approaches to antiretroviral therapy. Separate studies compared people with and without HIV during malaria treatment.
+
+**Comparison** — Start with the specific comparator. The pediatric trial changed the regimen. The observational studies compared HIV status, with one using an earlier control population.
+
+**Limits** — Only children who had malaria could enter the recurrence analysis. Reported group sizes for CD4 recovery differ from those in the malaria paper. The treatment strategies and background care are historical.
+
+Dictionary · [Antiretroviral therapy for HIV](DICTIONARY.md#pt.art) · [Established HIV infection](DICTIONARY.md#state.hiv) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Uncomplicated malaria](DICTIONARY.md#ev.uncomplicated-malaria) · [Reinfection](DICTIONARY.md#ev.reinfection)
+
+Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery) · [Interpreting a return of malaria](ATLAS.md#malaria-return)
+
+- NCT00978068 · [Plasma HIV RNA below the trial threshold](EVIDENCE.md#promote-rna)
+- NCT00978068 · [Incident malaria episodes during HIV therapy](EVIDENCE.md#promote-malaria)
+- NCT00978068 · [Six-month risk of a first malaria episode](EVIDENCE.md#promote-first-malaria)
+- NCT00978068 · [Recurrent parasitemia](EVIDENCE.md#promote-parasites)
+- NCT00978068 · [Recurrent clinical malaria](EVIDENCE.md#promote-recurrence)
+- NCT00978068 · [New infection versus return of the initial infection](EVIDENCE.md#promote-class)
+- KAMYA2006-UGANDA · [Clinical treatment failure in adults](EVIDENCE.md#kamya-total)
+- KAMYA2006-UGANDA · [Classification of treatment failure in adults](EVIDENCE.md#kamya-cause)
+- BYAKIKA2007-UGANDA · [Treatment failure by HIV status above age five](EVIDENCE.md#historical-malaria)
 
 <a id="hiv-count"></a>
 ### HIV treatment and cell recovery
@@ -2029,6 +2052,30 @@ Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memor
 - KILIFI-RSV · [Severe lower respiratory illness among identified infections](EVIDENCE.md#kilifi-severe)
 - NCT03621930 · [Seasonal RSV illness by symptomatic PCR testing or seroconversion](EVIDENCE.md#rsv-older-cases)
 - NCT03621930 · [Admissions or deaths attributed to RSV in the observed seasons](EVIDENCE.md#rsv-older-hospital)
+
+<a id="uganda-surveys"></a>
+### Scheduled surveys and clinical illness in Uganda
+
+Household cohorts included repeated visits by children and adult caregivers. A nested study in Nagongera linked one immune assessment to the following year. Another Kampala cohort enrolled only children without symptoms.
+
+**Comparison** — A scheduled test, fever at that visit and later clinical malaria have different denominators. One analysis included only smear-positive visits.
+
+**Limits** — The Nagongera series may reuse households and visits across publications. Age, recent illness and testing methods change which infections enter the comparison.
+
+Dictionary · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Submicroscopic malaria infection](DICTIONARY.md#ev.submicroscopic-malaria-infection) · [Asymptomatic parasitaemia](DICTIONARY.md#ev.asymptomatic-parasitaemia)
+
+Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism-response) · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
+
+- PRISM-NAGONGERA-2013 · [Asymptomatic infection during the immune assessment](EVIDENCE.md#prism-positive)
+- PRISM-NAGONGERA-2013 · [Later parasite detection with or without symptoms](EVIDENCE.md#prism-any)
+- PRISM-NAGONGERA-2013 · [Clinical illness at smear-positive visits](EVIDENCE.md#prism-symptoms)
+- REK2016-THREE-SITES · [How ascertainment changed measured prevalence in children](EVIDENCE.md#surveys-children)
+- REK2016-THREE-SITES · [How ascertainment changed measured prevalence in adults](EVIDENCE.md#surveys-adults)
+- KATRAK2018-NAGONGERA · [Detection below the microscopy threshold](EVIDENCE.md#surveys-tororo)
+- KATRAK2018-NAGONGERA · [Fever with a negative smear in children](EVIDENCE.md#surveys-fever)
+- KATRAK2018-NAGONGERA · [Fever by detection category in adults](EVIDENCE.md#surveys-adult-fever)
+- NSOBYA2004-KAMPALA · [Positive tests in asymptomatic children](EVIDENCE.md#kampala-quiet)
+- NSOBYA2004-KAMPALA · [Subsequent symptomatic malaria by initial test pattern](EVIDENCE.md#kampala-illness)
 
 <a id="influenza-vaccine"></a>
 ### Seasonal vaccination across age groups

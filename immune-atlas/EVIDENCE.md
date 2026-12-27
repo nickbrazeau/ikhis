@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-754 HOST · 650 PATHOGEN · 114 CONTEXT
+759 HOST · 669 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -15852,6 +15852,120 @@ Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
 
 [Measurement index and dictionary terms](MEASURES.md#kilifi-control)
 
+<a id="promote-first-count"></a>
+### promote-first-count · CD4 recovery among children new to treatment
+
+**Mean CD4 counts rose by 405 vs 426 cells/µL. Mean CD4 percentages rose by 11.8 vs 13.3 percentage points.** SD 324 vs 498 cells/µL, P = .70. Percentage-point SD 7.4 vs 7.1, P = .27.
+
+- Open-label randomized comparison of antiretroviral regimens · Children with HIV in Tororo, Uganda, either starting antiretroviral treatment or already receiving it · Peripheral blood
+- Index · Acquired immune change · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
+- Comparison — Lopinavir–ritonavir based vs nonnucleoside reverse transcriptase inhibitor based treatment among those new to therapy
+- Denominator — 64 vs 65 at baseline in Table 1. The text reports 131 treatment-naive children among all enrolled. Numbers at week 48 may be smaller.
+- Window — Baseline to week 48
+- Limits — These contrasts concern children beginning therapy. Absolute and relative counts are two measurements of the same population.
+
+[Ruel 2014](SOURCES.md#24326597) · NCT00978068 · [PMID 24326597](https://pubmed.ncbi.nlm.nih.gov/24326597/)
+
+Article and tables · Table 1, immunologic results and Figure 3
+
+> Catalog note · This report describes 185 enrolled, with 183 included in the baseline table. It references the earlier malaria comparison from the same registration. The reports do not establish an exact participant crosswalk. Baseline subgroup counts here come from Table 1.
+
+Follow-up · [Immune recovery and recurrent malaria during pediatric HIV care](FOLLOWUP.md#promote-groups)
+
+Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery) · [Interpreting a return of malaria](ATLAS.md#malaria-return)
+
+[Measurement index and dictionary terms](MEASURES.md#promote-first-count)
+
+<a id="promote-prior-count"></a>
+### promote-prior-count · CD4 change among previously treated children
+
+**Mean CD4 counts changed by −296 vs −5.8 cells/µL while mean percentages rose by 0.5 vs 3.5 percentage points.** Count SD 610 vs 733, P = .13. Percentage-point SD 8.8 vs 9.5, P = .23.
+
+- Open-label randomized comparison of antiretroviral regimens · Children with HIV in Tororo, Uganda, either starting antiretroviral treatment or already receiving it · Peripheral blood
+- Index · Acquired immune change · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
+- Comparison — Lopinavir–ritonavir based vs nonnucleoside reverse transcriptase inhibitor based treatment among children with prior treatment
+- Denominator — 27 vs 27 in the previously treated baseline groups. The text does not give the number at week 48.
+- Window — Baseline to week 48
+- Limits — These children began with higher counts than those starting treatment. A lower absolute count need not mean a smaller share of lymphocytes.
+
+[Ruel 2014](SOURCES.md#24326597) · NCT00978068 · [PMID 24326597](https://pubmed.ncbi.nlm.nih.gov/24326597/)
+
+Article and tables · Table 1, immunologic results in treatment-experienced children and Figure 3
+
+> Catalog note · This report describes 185 enrolled, with 183 included in the baseline table. It references the earlier malaria comparison from the same registration. The reports do not establish an exact participant crosswalk. Baseline subgroup counts here come from Table 1.
+
+Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery) · [Interpreting a return of malaria](ATLAS.md#malaria-return)
+
+[Measurement index and dictionary terms](MEASURES.md#promote-prior-count)
+
+<a id="prism-cd4"></a>
+### prism-cd4 · Cytokine combinations among responding CD4 T cells
+
+**Each child had a detectable response. Among responding cells the reported means were 58% producing one, 36% producing two and 4% producing all three measured cytokines.** Rounded means reported by the authors. They do not sum to 100%.
+
+- Single immune assessment nested in a prospective household cohort · Children from households in Nagongera, Uganda, followed before and after an immune assessment · Peripheral blood cells
+- Index · Community cohort · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Responses to a malaria antigen test, classified by the number of measured cytokines per cell
+- Denominator — 265 of 270 enrolled children at the time of sampling
+- Window — One blood sample per child, January–April 2013
+- Limits — These percentages use responders as the denominator. Infection models used subsets as percentages of all CD4 cells. The assay covered IL-10, TNF and interferon gamma.
+
+[Boyle 2017](SOURCES.md#29097996) · PRISM-NAGONGERA-2013 · [PMID 29097996](https://pubmed.ncbi.nlm.nih.gov/29097996/)
+
+Article and tables · Methods, study participants, and Results, Figure 1A–B
+
+> Catalog note · Individual associations use the published supplement, Table 1.DOCX, tables 3 and 4. The log scale applies to frequency among CD4 cells. Percentages within responding cells are a separate analysis. Nagongera households can recur across area reports.
+
+Follow-up · [A blood response before routine infection surveillance](FOLLOWUP.md#prism-detect) · [Symptoms among children with a later positive smear](FOLLOWUP.md#prism-condition)
+
+Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism-response) · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#prism-cd4)
+
+<a id="prism-age"></a>
+### prism-age · Cells producing both IL-10 and interferon gamma
+
+**The proportion declined with age, Spearman correlation −0.29. Total frequencies responding with each measured cytokine did not differ clearly across age groups.** P &lt; .001 for the rank correlation.
+
+- Single immune assessment nested in a prospective household cohort · Children from households in Nagongera, Uganda, followed before and after an immune assessment · Peripheral blood cells
+- Index · Community cohort · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Share making IL-10 among interferon gamma positive CD4 cells across age
+- Denominator — 46, 121 and 98 children in the three age groups, 265 total
+- Window — One blood assessment per child
+- Limits — This comparison spans children of different ages and exposure histories. It does not describe an individual child changing over time.
+
+[Boyle 2017](SOURCES.md#29097996) · PRISM-NAGONGERA-2013 · [PMID 29097996](https://pubmed.ncbi.nlm.nih.gov/29097996/)
+
+Article and tables · Figure 2A and C and accompanying Results
+
+> Catalog note · Individual associations use the published supplement, Table 1.DOCX, tables 3 and 4. The log scale applies to frequency among CD4 cells. Percentages within responding cells are a separate analysis. Nagongera households can recur across area reports.
+
+Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism-response)
+
+[Measurement index and dictionary terms](MEASURES.md#prism-age)
+
+<a id="prism-prior"></a>
+### prism-prior · Recent parasite density and an IL-10 response
+
+**The Spearman correlation between earlier density and later response frequency was 0.35.** P &lt; .0001.
+
+- Single immune assessment nested in a prospective household cohort · Children from households in Nagongera, Uganda, followed before and after an immune assessment · Earlier blood results paired to cellular readouts
+- Index · Community cohort · Cell or tissue assay · Clinical association · Blood with paired assessment
+- Comparison — Density at the most recent infection in relation to the later frequency of IL-10-positive CD4 cells
+- Denominator — 213 children with an infection during the prior three months
+- Window — Up to three months before the immune assessment
+- Limits — This association runs from recorded exposure to a later response. It cannot show that the response determined the earlier burden.
+
+[Boyle 2017](SOURCES.md#29097996) · PRISM-NAGONGERA-2013 · [PMID 29097996](https://pubmed.ncbi.nlm.nih.gov/29097996/)
+
+Article and tables · Figure 3A and caption, most recent infection
+
+> Catalog note · Individual associations use the published supplement, Table 1.DOCX, tables 3 and 4. The log scale applies to frequency among CD4 cells. Percentages within responding cells are a separate analysis. Nagongera households can recur across area reports.
+
+Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism-response)
+
+[Measurement index and dictionary terms](MEASURES.md#prism-prior)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -30941,6 +31055,458 @@ Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#ki
 Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
 
 [Measurement index and dictionary terms](MEASURES.md#kilifi-fifth)
+
+<a id="promote-rna"></a>
+### promote-rna · Plasma HIV RNA below the trial threshold
+
+**67/84 vs 59/78 had RNA below 400 copies/mL, a difference of 4.1 percentage points. The wider analysis gave 67/91 vs 60/92, a difference of 8.4 points.** 95% CIs −8.7 to 17 and −4.9 to 22 points. The protocol margin was −11 points.
+
+- Open-label randomized comparison of antiretroviral regimens · Children with HIV in Tororo, Uganda, either starting antiretroviral treatment or already receiving it · Blood and clinical follow-up
+- Index · Acquired immune change · Blood or serum · Response to treatment · Laboratory detection · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Lopinavir–ritonavir based vs nonnucleoside reverse transcriptase inhibitor based treatment
+- Denominator — 84 vs 78 in the protocol analysis, 91 vs 92 in the modified intention-to-treat analysis
+- Window — Week 48
+- Limits — The noninferiority analysis concerned viral suppression. Neither this margin nor the denominator belongs to the malaria comparison.
+
+[Ruel 2014](SOURCES.md#24326597) · NCT00978068 · [PMID 24326597](https://pubmed.ncbi.nlm.nih.gov/24326597/)
+
+Article and tables · Results on week 48 virologic suppression and statistical analysis
+
+> Catalog note · This report describes 185 enrolled, with 183 included in the baseline table. It references the earlier malaria comparison from the same registration. The reports do not establish an exact participant crosswalk. Baseline subgroup counts here come from Table 1.
+
+Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
+
+Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#promote-rna)
+
+<a id="promote-malaria"></a>
+### promote-malaria · Incident malaria episodes during HIV therapy
+
+**109 vs 176 episodes, or 1.32 vs 2.25 per person-year at risk. Incidence rate ratio 0.59.** 95% CI 0.36–0.97, P = .04.
+
+- Malaria follow-up of the randomized antiretroviral comparison · Children with HIV in Tororo, Uganda, either starting antiretroviral treatment or already receiving it · Clinical surveillance
+- Index · Acquired immune change · Clinical follow-up · Burden or frequency · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Lopinavir–ritonavir based vs nonnucleoside reverse transcriptase inhibitor based treatment
+- Denominator — 87 vs 89 randomized, 84 vs 86 began study treatment. Table 2 gives 82.3 vs 78.2 person-years at risk.
+- Window — Median follow-up 366 days
+- Limits — Cases required current or recent fever and a positive smear. The first 14 days after an incident episode were excluded from time at risk. Both groups also received cotrimoxazole.
+
+[Achan 2012](SOURCES.md#23190222) · NCT00978068 · [PMID 23190222](https://pubmed.ncbi.nlm.nih.gov/23190222/)
+
+Article and tables · Table 2, all episodes, and Methods on time at risk
+
+> Catalog note · In this PROMOTE-pediatrics report 176 children were randomized and 170 began therapy. The cell-count paper in the same registration uses larger enrollment and analysis sets. The person-time in the Results narrative is 162 person-years. Table 2 allocates 82.3 and 78.2 years at risk to the two groups. Rates here follow Table 2.
+
+Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
+
+Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#promote-malaria)
+
+<a id="promote-first-malaria"></a>
+### promote-first-malaria · Six-month risk of a first malaria episode
+
+**33 vs 42 events. Estimated risks were 40.7% vs 52.5%, hazard ratio 0.71.** 95% CI 0.45–1.12, P = .14.
+
+- Malaria follow-up of the randomized antiretroviral comparison · Children with HIV in Tororo, Uganda, either starting antiretroviral treatment or already receiving it · Clinical surveillance
+- Index · Acquired immune change · Clinical follow-up · New event · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Lopinavir–ritonavir based vs nonnucleoside reverse transcriptase inhibitor based treatment
+- Denominator — 87 vs 89 randomized, 84 vs 86 began study treatment
+- Window — First six months
+- Limits — Seven vs ten children were censored before six months. The cumulative risks are time-to-event estimates. The study separated first episodes from episodes after malaria treatment.
+
+[Achan 2012](SOURCES.md#23190222) · NCT00978068 · [PMID 23190222](https://pubmed.ncbi.nlm.nih.gov/23190222/)
+
+Article and tables · Table 2 with footnote on first events, Figure 2A
+
+> Catalog note · In this PROMOTE-pediatrics report 176 children were randomized and 170 began therapy. The cell-count paper in the same registration uses larger enrollment and analysis sets. The person-time in the Results narrative is 162 person-years. Table 2 allocates 82.3 and 78.2 years at risk to the two groups. Rates here follow Table 2.
+
+Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
+
+Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#promote-first-malaria)
+
+<a id="promote-parasites"></a>
+### promote-parasites · Recurrent parasitemia
+
+**Estimated risks were 14.0% vs 40.8%, hazard ratio 0.31.** 95% CI 0.14–0.68, P = .004.
+
+- Malaria follow-up of the randomized antiretroviral comparison · Children with HIV in Tororo, Uganda, either starting antiretroviral treatment or already receiving it · Blood and clinical follow-up
+- Index · Acquired immune change · Clinical follow-up · Detection or carriage · Laboratory detection · Parasitic · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Lopinavir–ritonavir based vs nonnucleoside reverse transcriptase inhibitor based treatment
+- Denominator — 107 vs 174 treated episodes of uncomplicated malaria
+- Window — 28 days after malaria treatment
+- Limits — A child can contribute several episodes. Eligibility required an earlier episode, and exposure to the antimalarial treatment could differ with the antiretroviral regimen.
+
+[Achan 2012](SOURCES.md#23190222) · NCT00978068 · [PMID 23190222](https://pubmed.ncbi.nlm.nih.gov/23190222/)
+
+Article and tables · Table 2, cumulative risk and recurrence footnote, and statistical methods
+
+> Catalog note · In this PROMOTE-pediatrics report 176 children were randomized and 170 began therapy. The cell-count paper in the same registration uses larger enrollment and analysis sets. The person-time in the Results narrative is 162 person-years. Table 2 allocates 82.3 and 78.2 years at risk to the two groups. Rates here follow Table 2.
+
+Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
+
+Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#promote-parasites)
+
+<a id="promote-recurrence"></a>
+### promote-recurrence · Recurrent clinical malaria
+
+**Estimated risks were 28.1% vs 54.2%, hazard ratio 0.41.** 95% CI 0.22–0.76, P = .004.
+
+- Malaria follow-up of the randomized antiretroviral comparison · Children with HIV in Tororo, Uganda, either starting antiretroviral treatment or already receiving it · Blood and clinical follow-up
+- Index · Acquired immune change · Clinical follow-up · Recurrence or reinfection · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Lopinavir–ritonavir based vs nonnucleoside reverse transcriptase inhibitor based treatment
+- Denominator — 107 vs 174 treated episodes of uncomplicated malaria
+- Window — 63 days after malaria treatment
+- Limits — A child can contribute several episodes. Eligibility required an earlier episode, and exposure to the antimalarial treatment could differ with the antiretroviral regimen.
+
+[Achan 2012](SOURCES.md#23190222) · NCT00978068 · [PMID 23190222](https://pubmed.ncbi.nlm.nih.gov/23190222/)
+
+Article and tables · Table 2, cumulative risk and recurrence footnote, and statistical methods
+
+> Catalog note · In this PROMOTE-pediatrics report 176 children were randomized and 170 began therapy. The cell-count paper in the same registration uses larger enrollment and analysis sets. The person-time in the Results narrative is 162 person-years. Table 2 allocates 82.3 and 78.2 years at risk to the two groups. Rates here follow Table 2.
+
+Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
+
+Follow-up · [Immune recovery and recurrent malaria during pediatric HIV care](FOLLOWUP.md#promote-groups)
+
+Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery) · [Interpreting a return of malaria](ATLAS.md#malaria-return)
+
+[Measurement index and dictionary terms](MEASURES.md#promote-recurrence)
+
+<a id="promote-class"></a>
+### promote-class · New infection versus return of the initial infection
+
+**All 107 evaluable episodes were classified as new infections. Four recurrences lacked a successful classification.** Descriptive count among classified episodes.
+
+- Malaria follow-up of the randomized antiretroviral comparison · Children with HIV in Tororo, Uganda, either starting antiretroviral treatment or already receiving it · Paired laboratory classification of recurrent episodes
+- Index · Acquired immune change · Clinical follow-up · Recurrence or reinfection · Clinical and laboratory criteria · Parasitic · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Classified recurrent cases from both treatment groups
+- Denominator — 111 recurrences after documented early clearance, 107 successfully classified
+- Window — Within 63 days after treatment
+- Limits — The denominator excludes unresolved episodes. This classification does not determine why clinical recurrences differed between regimens.
+
+[Achan 2012](SOURCES.md#23190222) · NCT00978068 · [PMID 23190222](https://pubmed.ncbi.nlm.nih.gov/23190222/)
+
+Article and tables · Results following Table 2, recurrent malaria among children with documented clearance
+
+> Catalog note · In this PROMOTE-pediatrics report 176 children were randomized and 170 began therapy. The cell-count paper in the same registration uses larger enrollment and analysis sets. The person-time in the Results narrative is 162 person-years. Table 2 allocates 82.3 and 78.2 years at risk to the two groups. Rates here follow Table 2.
+
+Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
+
+Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery) · [Interpreting a return of malaria](ATLAS.md#malaria-return)
+
+[Measurement index and dictionary terms](MEASURES.md#promote-class)
+
+<a id="kamya-total"></a>
+### kamya-total · Clinical treatment failure in adults
+
+**The reported hazard ratio was 3.28. The authors did not find the same pattern in children.** 95% CI 1.25–8.59 for the adult estimate.
+
+- HIV status compared within trials assigning antimalarial treatment · Patients with uncomplicated malaria at seven sites in Uganda · Clinical treatment follow-up
+- Index · Acquired immune change · Clinical follow-up · Response to treatment · Clinical and laboratory criteria · Parasitic · Established immune alteration · Observational groups
+- Comparison — Adults with HIV vs without HIV during malaria treatment
+- Denominator — 163 adults, of whom 31% had HIV. The full study also included 1,802 people under 18.
+- Window — 28 days after treatment
+- Limits — The trial randomized malaria therapy. HIV status was an observational comparison, and the abstract does not give subgroup event counts.
+
+[Kamya 2006](SOURCES.md#16323126) · KAMYA2006-UGANDA · [PMID 16323126](https://pubmed.ncbi.nlm.nih.gov/16323126/)
+
+Abstract · Publisher abstract, Methods and Results by age and cause of failure
+
+Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
+
+Questions · [Interpreting a return of malaria](ATLAS.md#malaria-return)
+
+[Measurement index and dictionary terms](MEASURES.md#kamya-total)
+
+<a id="kamya-cause"></a>
+### kamya-cause · Classification of treatment failure in adults
+
+**The hazard ratio for clinical failure attributed to a new infection was 6.35. For recrudescence it was 1.51.** 95% CIs 1.64–24.5 and 0.27–8.58.
+
+- HIV status compared within trials assigning antimalarial treatment · Patients with uncomplicated malaria at seven sites in Uganda · Clinical treatment follow-up
+- Index · Acquired immune change · Clinical follow-up · Recurrence or reinfection · Clinical and laboratory criteria · Parasitic · Established immune alteration · Observational groups
+- Comparison — Adults with HIV vs without HIV during malaria treatment
+- Denominator — 163 adults, of whom 31% had HIV. The full study also included 1,802 people under 18.
+- Window — 28 days after treatment
+- Limits — These intervals are wide. The two estimates cannot establish an interaction without a direct comparison. The summary does not give antiretroviral or prophylaxis strata.
+
+[Kamya 2006](SOURCES.md#16323126) · KAMYA2006-UGANDA · [PMID 16323126](https://pubmed.ncbi.nlm.nih.gov/16323126/)
+
+Abstract · Publisher abstract, Methods and Results by age and cause of failure
+
+Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
+
+Questions · [Interpreting a return of malaria](ATLAS.md#malaria-return)
+
+[Measurement index and dictionary terms](MEASURES.md#kamya-cause)
+
+<a id="historical-malaria"></a>
+### historical-malaria · Treatment failure by HIV status above age five
+
+**The reported risk ratio for treatment failure was 0.59 among patients older than five. The authors reported no clear difference in children younger than five.** 95% CI 0.4–0.8 for the older group.
+
+- Clinical treatment cohort compared with an earlier series · Ugandan patients treated for uncomplicated malaria, with historical controls · Clinical follow-up
+- Index · Acquired immune change · Clinical follow-up · Response to treatment · Defined study endpoint · Parasitic · Established immune alteration · Observational groups
+- Comparison — HIV-positive vs historical HIV-negative patients older than five
+- Denominator — 98 with HIV vs 193 historical controls without HIV overall. The abstract does not give the number above five.
+- Window — 28 days after treatment
+- Limits — The HIV group was older, prophylaxis varied, and controls came from a different period. This endpoint and age split differ from the adult comparison in the seven-site report.
+
+[Byakika-Kibwika 2007](SOURCES.md#17594285) · BYAKIKA2007-UGANDA · [PMID 17594285](https://pubmed.ncbi.nlm.nih.gov/17594285/)
+
+Article result excerpt · Abstract and Discussion, historical cohort and age differences
+
+Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
+
+Questions · [Interpreting a return of malaria](ATLAS.md#malaria-return)
+
+[Measurement index and dictionary terms](MEASURES.md#historical-malaria)
+
+<a id="prism-positive"></a>
+### prism-positive · Asymptomatic infection during the immune assessment
+
+**106/265 (40%) had detectable infection without symptoms. Of these, 77 had a positive smear and 29 were PCR positive with a negative smear.** Descriptive counts without a comparison interval.
+
+- Single immune assessment nested in a prospective household cohort · Children from households in Nagongera, Uganda, followed before and after an immune assessment · Blood
+- Index · Community cohort · Blood or serum · Detection or carriage · Laboratory detection · Parasitic · Community or other follow-up · Descriptive follow-up
+- Comparison — Positive smear or PCR, with study categories for detection method
+- Denominator — 265 children tested at the blood draw
+- Window — At the immune assessment
+- Limits — Children with current clinical malaria or a recent episode had the draw rescheduled. The estimate is conditional on this sampling rule.
+
+[Boyle 2017](SOURCES.md#29097996) · PRISM-NAGONGERA-2013 · [PMID 29097996](https://pubmed.ncbi.nlm.nih.gov/29097996/)
+
+Article and tables · Table 1, infection at blood draw, footnote a, and Methods on rescheduling
+
+> Catalog note · Individual associations use the published supplement, Table 1.DOCX, tables 3 and 4. The log scale applies to frequency among CD4 cells. Percentages within responding cells are a separate analysis. Nagongera households can recur across area reports.
+
+Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
+
+Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism-response) · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#prism-positive)
+
+<a id="prism-any"></a>
+### prism-any · Later parasite detection with or without symptoms
+
+**Adjusted odds ratios for any positive smear or molecular test were 0.91 for cells producing IL-10 alone and 0.90 for cells producing TNF alone.** 95% CIs 0.66–1.25 and 0.66–1.22, respectively.
+
+- Single immune assessment nested in a prospective household cohort · Children from households in Nagongera, Uganda, followed before and after an immune assessment · Blood at routine visits
+- Index · Community cohort · Clinical follow-up · Detection or carriage · Laboratory detection · Parasitic · Earlier immune marker · Marker association
+- Comparison — One log₁₀ unit higher frequency of the indicated cells as a percentage of all CD4 T cells
+- Denominator — 265 assessed, median four routine visits per child in the next year, range zero to five
+- Window — Quarterly assessments for one year after the blood draw
+- Limits — Models account for baseline infection, age and a household exposure measure. The results do not show clear separation on detection.
+
+[Boyle 2017](SOURCES.md#29097996) · PRISM-NAGONGERA-2013 · [PMID 29097996](https://pubmed.ncbi.nlm.nih.gov/29097996/)
+
+Article and tables · Figure 5A and Supplementary Table 3, multivariable log frequency rows
+
+> Catalog note · Individual associations use the published supplement, Table 1.DOCX, tables 3 and 4. The log scale applies to frequency among CD4 cells. Percentages within responding cells are a separate analysis. Nagongera households can recur across area reports.
+
+Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
+
+Follow-up · [A blood response before routine infection surveillance](FOLLOWUP.md#prism-detect)
+
+Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism-response) · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#prism-any)
+
+<a id="prism-symptoms"></a>
+### prism-symptoms · Clinical illness at smear-positive visits
+
+**For symptoms given a positive smear, the adjusted odds ratios were 0.66 for cells producing IL-10 alone and 1.64 for cells producing TNF alone.** 95% CIs 0.43–0.99 and 1.08–2.49. Nominal P = .05 and .02 among multiple cell comparisons.
+
+- Single immune assessment nested in a prospective household cohort · Children from households in Nagongera, Uganda, followed before and after an immune assessment · Illness assessment with positive blood smear
+- Index · Community cohort · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Parasitic · Earlier immune marker · Marker association
+- Comparison — One log₁₀ unit higher frequency of the indicated cells as a percentage of all CD4 T cells
+- Denominator — Only smear-positive visits among 265 tested children. Table S4 gives no separate number of visits.
+- Window — Quarterly assessments for one year after the blood draw
+- Limits — The models accounted for age and baseline infection. They selected positive visits and did not hold parasite density constant. Neither contrast isolates an effect of a cytokine.
+
+[Boyle 2017](SOURCES.md#29097996) · PRISM-NAGONGERA-2013 · [PMID 29097996](https://pubmed.ncbi.nlm.nih.gov/29097996/)
+
+Article and tables · Figure 5B and Supplementary Table 4, multivariable log frequency rows
+
+> Catalog note · Individual associations use the published supplement, Table 1.DOCX, tables 3 and 4. The log scale applies to frequency among CD4 cells. Percentages within responding cells are a separate analysis. Nagongera households can recur across area reports.
+
+Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
+
+Follow-up · [Symptoms among children with a later positive smear](FOLLOWUP.md#prism-condition)
+
+Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism-response) · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#prism-symptoms)
+
+<a id="surveys-children"></a>
+### surveys-children · How ascertainment changed measured prevalence in children
+
+**Visit positivity was 7.4%, 9.4% and 28.8% by microscopy. With both methods it was 21.3%, 31.8% and 69.0%.** Descriptive percentages. Table 1 gives no interval for the increase within each site.
+
+- Repeated household cohort surveys at three sites · Participants from Walukuba, Kihihi and Nagongera in Uganda · Blood at routine visits
+- Index · Community cohort · Blood or serum · Detection or carriage · Laboratory detection · Parasitic · Community or other follow-up · Descriptive follow-up
+- Comparison — Microscopy alone vs microscopy supplemented with a molecular test, in site order
+- Denominator — 283, 336 and 311 children at the three sites. The percentages use visits.
+- Window — Routine visits between August 2011 and September 2013
+- Limits — Routine visits could include children or adults who felt unwell. The combined measure includes smear positives and cannot be added to them.
+
+[Rek 2016](SOURCES.md#27628178) · REK2016-THREE-SITES · [PMID 27628178](https://pubmed.ncbi.nlm.nih.gov/27628178/)
+
+Article and tables · Table 1, parasite prevalence by microscopy and by microscopy plus LAMP, and Methods
+
+> Catalog note · The three-site cohort includes Nagongera. Some of its routine visits can overlap the longer report from that site and the three-site modeling paper. Do not count reports as independent cohorts.
+
+Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
+
+Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#surveys-children)
+
+<a id="surveys-adults"></a>
+### surveys-adults · How ascertainment changed measured prevalence in adults
+
+**Visit positivity was 3.1%, 3.0% and 5.2% by microscopy. With both methods it was 18.8%, 24.2% and 53.5%.** Descriptive percentages. Table 1 gives no interval for the increase within each site.
+
+- Repeated household cohort surveys at three sites · Participants from Walukuba, Kihihi and Nagongera in Uganda · Blood at routine visits
+- Index · Community cohort · Blood or serum · Detection or carriage · Laboratory detection · Parasitic · Community or other follow-up · Descriptive follow-up
+- Comparison — Microscopy alone vs microscopy supplemented with a molecular test, in site order
+- Denominator — 114, 95 and 106 adults at the three sites. The percentages use visits.
+- Window — Routine visits between August 2011 and September 2013
+- Limits — Routine visits could include children or adults who felt unwell. The combined measure includes smear positives and cannot be added to them. Most participating adults were female caregivers.
+
+[Rek 2016](SOURCES.md#27628178) · REK2016-THREE-SITES · [PMID 27628178](https://pubmed.ncbi.nlm.nih.gov/27628178/)
+
+Article and tables · Table 1, parasite prevalence by microscopy and by microscopy plus LAMP, and Methods
+
+> Catalog note · The three-site cohort includes Nagongera. Some of its routine visits can overlap the longer report from that site and the three-site modeling paper. Do not count reports as independent cohorts.
+
+Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
+
+Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#surveys-adults)
+
+<a id="surveys-tororo"></a>
+### surveys-tororo · Detection below the microscopy threshold
+
+**In children, 1,895 visits (25.8%) were positive only by the added test and 1,843 (25.1%) by smear. In adults the counts were 679 (39.2%) and 106 (6.1%).** Descriptive visit percentages with repeated observations per person.
+
+- Repeated routine visits over five years in a household cohort · Children and adults in Nagongera, Uganda · Blood at scheduled visits
+- Index · Community cohort · Blood or serum · Detection or carriage · Laboratory detection · Parasitic · Community or other follow-up · Descriptive follow-up
+- Comparison — Positive molecular test with negative smear vs positive smear
+- Denominator — 364 children contributing 7,342 visits and 106 adults contributing 1,733 visits
+- Window — August 2011 to June 2016
+- Limits — The categories here are disjoint. A low-density result describes detection and does not classify symptoms. Earlier visits may also appear in the three-site study.
+
+[Katrak 2018](SOURCES.md#29402282) · KATRAK2018-NAGONGERA · [PMID 29402282](https://pubmed.ncbi.nlm.nih.gov/29402282/)
+
+Article and tables · Results, Figure 1 and classification in Methods
+
+> Catalog note · The adult submicroscopic fever comparison in Table 1 prints a point estimate outside the stated confidence interval. The adult record gives observed counts only. The longer Nagongera follow-up may include visits from the earlier three-site series.
+
+Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
+
+Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#surveys-tororo)
+
+<a id="surveys-fever"></a>
+### surveys-fever · Fever with a negative smear in children
+
+**At ages 2 to under 5, fever occurred at 59/508 vs 88/1,158 visits. At ages 5–10 the counts were 93/1,267 vs 86/2,153.** Risk ratios adjusted for repeated observations were 1.42 (95% CI 1.03–1.98) and 2.01 (1.49–2.71), respectively.
+
+- Repeated routine visits over five years in a household cohort · Children and adults in Nagongera, Uganda · Symptoms and temperature at routine assessment
+- Index · Community cohort · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Parasitic · Community or other follow-up · Observational groups
+- Comparison — Molecular detection alone vs no detectable parasites
+- Denominator — Visits at ages 2 to under 5 and 5–10 among 364 children
+- Window — Same routine visit, including fever reported in prior 24 hours
+- Limits — A fever with parasite material present need not have been caused by malaria. These are same-visit associations, without control for every other illness.
+
+[Katrak 2018](SOURCES.md#29402282) · KATRAK2018-NAGONGERA · [PMID 29402282](https://pubmed.ncbi.nlm.nih.gov/29402282/)
+
+Article and tables · Table 1, fever by parasite category and age, including footnotes a and b
+
+> Catalog note · The adult submicroscopic fever comparison in Table 1 prints a point estimate outside the stated confidence interval. The adult record gives observed counts only. The longer Nagongera follow-up may include visits from the earlier three-site series.
+
+Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
+
+Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#surveys-fever)
+
+<a id="surveys-adult-fever"></a>
+### surveys-adult-fever · Fever by detection category in adults
+
+**Fever occurred at 50/948, 48/679 and 8/106 visits respectively.** Counts only. The printed confidence interval for the adult molecular-only comparison excludes its own point estimate.
+
+- Repeated routine visits over five years in a household cohort · Children and adults in Nagongera, Uganda · Clinical assessments with blood testing
+- Index · Community cohort · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Parasitic · Community or other follow-up · Observational groups
+- Comparison — No parasites detected, molecular test alone positive, or positive smear
+- Denominator — 1,733 visits by 106 adult participants
+- Window — At each routine visit with recent or measured fever assessed
+- Limits — The unit is a visit and repeated assessments are correlated. These counts cannot resolve the inconsistent uncertainty estimate.
+
+[Katrak 2018](SOURCES.md#29402282) · KATRAK2018-NAGONGERA · [PMID 29402282](https://pubmed.ncbi.nlm.nih.gov/29402282/)
+
+Article and tables · Table 1, adults at least 18 years old, first set of comparisons
+
+> Catalog note · The adult submicroscopic fever comparison in Table 1 prints a point estimate outside the stated confidence interval. The adult record gives observed counts only. The longer Nagongera follow-up may include visits from the earlier three-site series.
+
+Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
+
+Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#surveys-adult-fever)
+
+<a id="kampala-quiet"></a>
+### kampala-quiet · Positive tests in asymptomatic children
+
+**Prevalence was 17% by microscopy and 47% by PCR.** No confidence intervals reported in the abstract.
+
+- Prospective follow-up with two baseline detection methods · Children without symptoms at enrollment in Kampala, Uganda · Blood at entry
+- Index · Community cohort · Blood or serum · Detection or carriage · Laboratory detection · Parasitic · Community or other follow-up · Descriptive follow-up
+- Comparison — Microscopy vs PCR at enrollment
+- Denominator — 314 children with no symptoms
+- Window — Initial assessment
+- Limits — The same children contributed to both tests. No symptoms was an enrollment condition here, unlike the later routine-visit surveys.
+
+[Nsobya 2004](SOURCES.md#15181569) · NSOBYA2004-KAMPALA · [PMID 15181569](https://pubmed.ncbi.nlm.nih.gov/15181569/)
+
+Abstract · Abstract, study population and prevalence
+
+Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
+
+Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#kampala-quiet)
+
+<a id="kampala-illness"></a>
+### kampala-illness · Subsequent symptomatic malaria by initial test pattern
+
+**The authors reported about five times the later symptomatic rate in children positive by microscopy. They described similar rates for PCR-only positives and children without detection.** No interval or exact rate for the PCR-only contrast in the abstract.
+
+- Prospective follow-up with two baseline detection methods · Children without symptoms at enrollment in Kampala, Uganda · Blood and later clinical visits
+- Index · Community cohort · Clinical follow-up · Symptomatic illness · Defined study endpoint · Parasitic · Community or other follow-up · Observational groups
+- Comparison — Microscopy positive or PCR alone positive vs neither detected at entry
+- Denominator — 314 children at entry, subgroup sizes not supplied in the abstract
+- Window — Subsequent follow-up, including the first three months
+- Limits — Subsequent illness differs from fever on the test day. Episodes can also arise from infections persisting since enrollment.
+
+[Nsobya 2004](SOURCES.md#15181569) · NSOBYA2004-KAMPALA · [PMID 15181569](https://pubmed.ncbi.nlm.nih.gov/15181569/)
+
+Abstract · Abstract, subsequent symptomatic malaria and persistence
+
+Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
+
+Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#kampala-illness)
 
 ## CONTEXT
 

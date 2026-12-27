@@ -65,6 +65,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT00920218 | [25237196](#25237196) · [NCT00920218](#nct00920218) |
 | NCT00967785 | [21890643](#21890643) · [24523241](#24523241) |
 | NCT00973154 | [34031890](#34031890) · [25608756](#25608756) · [38082273](#38082273) |
+| NCT00978068 | [24326597](#24326597) · [23190222](#23190222) |
 | NCT01057771 | [24096366](#24096366) · [22778122](#22778122) |
 | NCT01061203 | [28689794](#28689794) · [EUDRACT-2009-011235-12](#eudract-2009-011235-12) |
 | NCT01093989 | [26843153](#26843153) · [32005992](#32005992) · [32403115](#32403115) |
@@ -171,6 +172,21 @@ NIHR Journals Library, Efficacy and Mechanism Evaluation · [PMID 40327760](http
 - Study · VROOM · ISRCTN11442263 · [New infection by anti-nucleocapsid serology](EVIDENCE.md#vroom-infections)
 - Participant groups · Adults (study description)
 - Reported setting · United Kingdom
+
+<a id="23190222"></a>
+### Achan 2012 · 23190222
+
+**Antiretroviral agents and prevention of malaria in HIV-infected Ugandan children.**
+
+N Engl J Med · [PMID 23190222](https://pubmed.ncbi.nlm.nih.gov/23190222/) · [DOI](https://doi.org/10.1056/nejmoa1200501) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3664297/) · Article and tables
+
+> Catalog note · In this PROMOTE-pediatrics report 176 children were randomized and 170 began therapy. The cell-count paper in the same registration uses larger enrollment and analysis sets. The person-time in the Results narrative is 162 person-years. Table 2 allocates 82.3 and 78.2 years at risk to the two groups. Rates here follow Table 2.
+
+- Study · NCT00978068 · [Incident malaria episodes during HIV therapy](EVIDENCE.md#promote-malaria) · [Six-month risk of a first malaria episode](EVIDENCE.md#promote-first-malaria) · [Recurrent parasitemia](EVIDENCE.md#promote-parasites) · [Recurrent clinical malaria](EVIDENCE.md#promote-recurrence) · [New infection versus return of the initial infection](EVIDENCE.md#promote-class)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Uganda
+- PubMed age headings · Child, Preschool · Infant
+- Registered studies · [NCT00978068](#reg-nct00978068)
 
 <a id="nct03389893"></a>
 ### ADRN-09 · NCT03389893
@@ -978,6 +994,19 @@ Arthritis Rheumatol · [PMID 28296257](https://pubmed.ncbi.nlm.nih.gov/28296257/
 - PubMed age headings · Adult · Aged · Middle Aged
 - Registered studies · [ISRCTN65360827](#reg-isrctn65360827) · [EUDRACT-2010-021430-64](#reg-eudract-2010-021430-64)
 
+<a id="29097996"></a>
+### Boyle 2017 · 29097996
+
+**The Development of Plasmodium falciparum-Specific IL10 CD4 T Cells and Protection from Malaria in Children in an Area of High Malaria Transmission.**
+
+Front Immunol · [PMID 29097996](https://pubmed.ncbi.nlm.nih.gov/29097996/) · [DOI](https://doi.org/10.3389/fimmu.2017.01329) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5653696/) · Article and tables
+
+> Catalog note · Individual associations use the published supplement, Table 1.DOCX, tables 3 and 4. The log scale applies to frequency among CD4 cells. Percentages within responding cells are a separate analysis. Nagongera households can recur across area reports.
+
+- Study · PRISM-NAGONGERA-2013 · [Cytokine combinations among responding CD4 T cells](EVIDENCE.md#prism-cd4) · [Cells producing both IL-10 and interferon gamma](EVIDENCE.md#prism-age) · [Recent parasite density and an IL-10 response](EVIDENCE.md#prism-prior) · [Asymptomatic infection during the immune assessment](EVIDENCE.md#prism-positive) · [Later parasite detection with or without symptoms](EVIDENCE.md#prism-any) · [Clinical illness at smear-positive visits](EVIDENCE.md#prism-symptoms)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Uganda
+
 <a id="3570518"></a>
 ### Brandtzaeg 1987 · 3570518
 
@@ -1078,6 +1107,18 @@ J Clin Immunol · [PMID 39470951](https://pubmed.ncbi.nlm.nih.gov/39470951/) · 
 - Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Young Adult
+
+<a id="17594285"></a>
+### Byakika-Kibwika 2007 · 17594285
+
+**Effect of HIV-1 infection on malaria treatment outcome in Ugandan patients.**
+
+Afr Health Sci · [PMID 17594285](https://pubmed.ncbi.nlm.nih.gov/17594285/) · [DOI](https://doi.org/10.5555/afhs.2007.7.2.86) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1925269/) · Article result excerpt
+
+- Study · BYAKIKA2007-UGANDA · [Treatment failure by HIV status above age five](EVIDENCE.md#historical-malaria)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · Uganda
+- PubMed age headings · Child · Child, Preschool
 
 <a id="34310172"></a>
 ### Byrd 2021 · 34310172
@@ -4224,6 +4265,18 @@ N Engl J Med · [PMID 37018474](https://pubmed.ncbi.nlm.nih.gov/37018474/) · [D
 - PubMed age headings · Infant · Infant, Newborn · Pregnancy
 - Registered studies · [NCT04424316](#reg-nct04424316)
 
+<a id="16323126"></a>
+### Kamya 2006 · 16323126
+
+**Effect of HIV-1 infection on antimalarial treatment outcomes in Uganda: a population-based study.**
+
+J Infect Dis · [PMID 16323126](https://pubmed.ncbi.nlm.nih.gov/16323126/) · [DOI](https://doi.org/10.1086/498577) · [Reviewed copy](https://doi.org/10.1086/498577) · Abstract
+
+- Study · KAMYA2006-UGANDA · [Clinical treatment failure in adults](EVIDENCE.md#kamya-total) · [Classification of treatment failure in adults](EVIDENCE.md#kamya-cause)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Uganda
+- PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Child · Child, Preschool · Infant
+
 <a id="29227470"></a>
 ### Kang 2018 · 29227470
 
@@ -4281,6 +4334,20 @@ Chest · [PMID 41796938](https://pubmed.ncbi.nlm.nih.gov/41796938/) · [DOI](htt
 - Reported setting · Uganda
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [ISRCTN18256843](#reg-isrctn18256843)
+
+<a id="29402282"></a>
+### Katrak 2018 · 29402282
+
+**Clinical consequences of submicroscopic malaria parasitaemia in Uganda.**
+
+Malar J · [PMID 29402282](https://pubmed.ncbi.nlm.nih.gov/29402282/) · [DOI](https://doi.org/10.1186/s12936-018-2221-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5800031/) · Article and tables
+
+> Catalog note · The adult submicroscopic fever comparison in Table 1 prints a point estimate outside the stated confidence interval. The adult record gives observed counts only. The longer Nagongera follow-up may include visits from the earlier three-site series.
+
+- Study · KATRAK2018-NAGONGERA · [Detection below the microscopy threshold](EVIDENCE.md#surveys-tororo) · [Fever with a negative smear in children](EVIDENCE.md#surveys-fever) · [Fever by detection category in adults](EVIDENCE.md#surveys-adult-fever)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · Uganda
+- PubMed age headings · Adult · Middle Aged · Child · Child, Preschool · Infant · Young Adult
 
 <a id="29452372"></a>
 ### Katz 2018 · 29452372
@@ -6324,6 +6391,18 @@ Can J Neurol Sci · [PMID 38343112](https://pubmed.ncbi.nlm.nih.gov/38343112/) �
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · Canada
 
+<a id="15181569"></a>
+### Nsobya 2004 · 15181569
+
+**Molecular evaluation of the natural history of asymptomatic parasitemia in Ugandan children.**
+
+J Infect Dis · [PMID 15181569](https://pubmed.ncbi.nlm.nih.gov/15181569/) · [DOI](https://doi.org/10.1086/421281) · Abstract
+
+- Study · NSOBYA2004-KAMPALA · [Positive tests in asymptomatic children](EVIDENCE.md#kampala-quiet) · [Subsequent symptomatic malaria by initial test pattern](EVIDENCE.md#kampala-illness)
+- Participant groups · Children and adolescents (study description)
+- Reported setting · Uganda
+- PubMed age headings · Child, Preschool · Infant
+
 <a id="23059788"></a>
 ### Ohuma 2012 · 23059788
 
@@ -7078,6 +7157,20 @@ N Engl J Med · [PMID 33891380](https://pubmed.ncbi.nlm.nih.gov/33891380/) · [D
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT03536884](#reg-nct03536884)
 
+<a id="27628178"></a>
+### Rek 2016 · 27628178
+
+**Characterizing microscopic and submicroscopic malaria parasitaemia at three sites with varied transmission intensity in Uganda.**
+
+Malar J · [PMID 27628178](https://pubmed.ncbi.nlm.nih.gov/27628178/) · [DOI](https://doi.org/10.1186/s12936-016-1519-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5024471/) · Article and tables
+
+> Catalog note · The three-site cohort includes Nagongera. Some of its routine visits can overlap the longer report from that site and the three-site modeling paper. Do not count reports as independent cohorts.
+
+- Study · REK2016-THREE-SITES · [How ascertainment changed measured prevalence in children](EVIDENCE.md#surveys-children) · [How ascertainment changed measured prevalence in adults](EVIDENCE.md#surveys-adults)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · Uganda
+- PubMed age headings · Adult · Middle Aged · Child · Child, Preschool · Infant
+
 <a id="33276124"></a>
 ### Renner 2021 · 33276124
 
@@ -7357,6 +7450,21 @@ Sci Transl Med · [PMID 36322629](https://pubmed.ncbi.nlm.nih.gov/36322629/) · 
 
 - Study · MS-RUDER-AUTO · [Overlap of effector memory CD4 receptor repertoires with the earlier sample](EVIDENCE.md#adult-overlap)
 - Participant groups · Adults (study description)
+
+<a id="24326597"></a>
+### Ruel 2014 · 24326597
+
+**Virologic and immunologic outcomes of HIV-infected Ugandan children randomized to lopinavir/ritonavir or nonnucleoside reverse transcriptase inhibitor therapy.**
+
+J Acquir Immune Defic Syndr · [PMID 24326597](https://pubmed.ncbi.nlm.nih.gov/24326597/) · [DOI](https://doi.org/10.1097/qai.0000000000000071) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3999287/) · Article and tables
+
+> Catalog note · This report describes 185 enrolled, with 183 included in the baseline table. It references the earlier malaria comparison from the same registration. The reports do not establish an exact participant crosswalk. Baseline subgroup counts here come from Table 1.
+
+- Study · NCT00978068 · [CD4 recovery among children new to treatment](EVIDENCE.md#promote-first-count) · [CD4 change among previously treated children](EVIDENCE.md#promote-prior-count) · [Plasma HIV RNA below the trial threshold](EVIDENCE.md#promote-rna)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Uganda
+- PubMed age headings · Child, Preschool · Infant
+- Registered studies · [NCT00978068](#reg-nct00978068)
 
 <a id="36920087"></a>
 ### Russell 2023 · 36920087
@@ -10091,6 +10199,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · Switzerland
 - Linked reports · [25608756](#25608756) · [34031890](#34031890) · [38082273](#38082273)
+
+<a id="reg-nct00978068"></a>
+### [NCT00978068](https://clinicaltrials.gov/study/NCT00978068) · HIV Protease Inhibitors for the Prevention of Malaria in Ugandan Children
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 2 Months – 10 Years
+- Registry location summary · Uganda
+- Linked reports · [23190222](#23190222) · [24326597](#24326597)
 
 <a id="reg-nct01034254"></a>
 ### [NCT01034254](https://clinicaltrials.gov/study/NCT01034254) · Field Trial of Maternal Influenza Immunization in Asia

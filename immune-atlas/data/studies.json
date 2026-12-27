@@ -356,6 +356,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Molecular evaluation of the natural history of asymptomatic parasitemia in Ugandan children.",
+    "author": "Nsobya",
+    "year": "2004",
+    "journal": "J Infect Dis",
+    "doi": "10.1086/421281",
+    "pmc": "",
+    "id": "15181569",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15181569/",
+    "access": "Abstract"
+  },
+  {
     "title": "Pneumococcal vaccine response in psoriatic arthritis patients during treatment with etanercept.",
     "author": "Mease",
     "year": "2004",
@@ -536,6 +547,18 @@
     "id": "16221232",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16221232/",
     "access": "Abstract"
+  },
+  {
+    "title": "Effect of HIV-1 infection on antimalarial treatment outcomes in Uganda: a population-based study.",
+    "author": "Kamya",
+    "year": "2006",
+    "journal": "J Infect Dis",
+    "doi": "10.1086/498577",
+    "pmc": "",
+    "id": "16323126",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16323126/",
+    "access": "Abstract",
+    "reading": "https://doi.org/10.1086/498577"
   },
   {
     "title": "Immune response to influenza vaccine is maintained in patients with multiple sclerosis receiving interferon beta-1a.",
@@ -812,6 +835,18 @@
     "access": "Article and tables",
     "reading": "https://www.amjtransplant.org/article/S160061352212592X/pdf",
     "catalog_note": "The influenza results give fewer controls with a qualifying titer to any antigen than with one to H3N2 alone. The discordant totals and the all-three comparison are kept separate."
+  },
+  {
+    "title": "Effect of HIV-1 infection on malaria treatment outcome in Ugandan patients.",
+    "author": "Byakika-Kibwika",
+    "year": "2007",
+    "journal": "Afr Health Sci",
+    "doi": "10.5555/afhs.2007.7.2.86",
+    "pmc": "PMC1925269",
+    "id": "17594285",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17594285/",
+    "access": "Article result excerpt",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1925269/"
   },
   {
     "title": "Impact of zinc supplementation on subsequent morbidity and growth in Bangladeshi children with persistent diarrhoea.",
@@ -1940,6 +1975,19 @@
     "access": "Abstract"
   },
   {
+    "title": "Antiretroviral agents and prevention of malaria in HIV-infected Ugandan children.",
+    "author": "Achan",
+    "year": "2012",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1200501",
+    "pmc": "PMC3664297",
+    "id": "23190222",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23190222/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3664297/",
+    "catalog_note": "In this PROMOTE-pediatrics report 176 children were randomized and 170 began therapy. The cell-count paper in the same registration uses larger enrollment and analysis sets. The person-time in the Results narrative is 162 person-years. Table 2 allocates 82.3 and 78.2 years at risk to the two groups. Rates here follow Table 2."
+  },
+  {
     "title": "In a high-dose melphalan setting, palifermin compared with placebo had no effect on oral mucositis or related patient's burden.",
     "author": "Blijlevens",
     "year": "2013",
@@ -2200,6 +2248,19 @@
     "access": "Article and tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3944909/",
     "notice": "The paper prints a shortened trial number. Its NCI protocol 02-C-0052 identifies the same inherited marrow failure cohort as PMID 25963299. Individuals with samples before and after vaccination contribute to both group descriptions."
+  },
+  {
+    "title": "Virologic and immunologic outcomes of HIV-infected Ugandan children randomized to lopinavir/ritonavir or nonnucleoside reverse transcriptase inhibitor therapy.",
+    "author": "Ruel",
+    "year": "2014",
+    "journal": "J Acquir Immune Defic Syndr",
+    "doi": "10.1097/qai.0000000000000071",
+    "pmc": "PMC3999287",
+    "id": "24326597",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24326597/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3999287/",
+    "catalog_note": "This report describes 185 enrolled, with 183 included in the baseline table. It references the earlier malaria comparison from the same registration. The reports do not establish an exact participant crosswalk. Baseline subgroup counts here come from Table 1."
   },
   {
     "title": "A three-dimensional atlas of human dermal leukocytes, lymphatics, and blood vessels.",
@@ -3244,6 +3305,19 @@
     "access": "Abstract"
   },
   {
+    "title": "Characterizing microscopic and submicroscopic malaria parasitaemia at three sites with varied transmission intensity in Uganda.",
+    "author": "Rek",
+    "year": "2016",
+    "journal": "Malar J",
+    "doi": "10.1186/s12936-016-1519-8",
+    "pmc": "PMC5024471",
+    "id": "27628178",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27628178/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5024471/",
+    "catalog_note": "The three-site cohort includes Nagongera. Some of its routine visits can overlap the longer report from that site and the three-site modeling paper. Do not count reports as independent cohorts."
+  },
+  {
     "title": "Long-term outcomes of 176 patients with X-linked hyper-IgM syndrome treated with or without hematopoietic cell transplantation.",
     "author": "de la Morena",
     "year": "2017",
@@ -3727,6 +3801,19 @@
     ]
   },
   {
+    "title": "The Development of Plasmodium falciparum-Specific IL10 CD4 T Cells and Protection from Malaria in Children in an Area of High Malaria Transmission.",
+    "author": "Boyle",
+    "year": "2017",
+    "journal": "Front Immunol",
+    "doi": "10.3389/fimmu.2017.01329",
+    "pmc": "PMC5653696",
+    "id": "29097996",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29097996/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5653696/",
+    "catalog_note": "Individual associations use the published supplement, Table 1.DOCX, tables 3 and 4. The log scale applies to frequency among CD4 cells. Percentages within responding cells are a separate analysis. Nagongera households can recur across area reports."
+  },
+  {
     "title": "Antibody-Dependent Cellular Cytotoxicity Responses to Seasonal Influenza Vaccination in Older Adults.",
     "author": "Vanderven",
     "year": "2017",
@@ -3843,6 +3930,19 @@
     "id": "29396217",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29396217/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Clinical consequences of submicroscopic malaria parasitaemia in Uganda.",
+    "author": "Katrak",
+    "year": "2018",
+    "journal": "Malar J",
+    "doi": "10.1186/s12936-018-2221-9",
+    "pmc": "PMC5800031",
+    "id": "29402282",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29402282/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5800031/",
+    "catalog_note": "The adult submicroscopic fever comparison in Table 1 prints a point estimate outside the stated confidence interval. The adult record gives observed counts only. The longer Nagongera follow-up may include visits from the earlier three-site series."
   },
   {
     "title": "Pilocarpine and artificial saliva for the treatment of xerostomia and xerophthalmia in Sjögren syndrome: a double-blind randomized controlled trial.",

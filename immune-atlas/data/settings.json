@@ -596,6 +596,32 @@
     "limit": "The definition of the syndrome varies. Symptoms can trigger testing, and some clinical events preceded vaccination. The Naples reports have overlapping recruitment windows."
   },
   {
+    "id": "hiv-malaria",
+    "name": "HIV care and malaria follow-up in Uganda",
+    "group": "Acquired immune changes",
+    "observations": [
+      "promote-rna",
+      "promote-malaria",
+      "promote-first-malaria",
+      "promote-parasites",
+      "promote-recurrence",
+      "promote-class",
+      "kamya-total",
+      "kamya-cause",
+      "historical-malaria"
+    ],
+    "terms": [
+      "pt.art",
+      "state.hiv",
+      "og.plasmodium",
+      "ev.uncomplicated-malaria",
+      "ev.reinfection"
+    ],
+    "who": "A pediatric trial assigned two approaches to antiretroviral therapy. Separate studies compared people with and without HIV during malaria treatment.",
+    "comparison": "Start with the specific comparator. The pediatric trial changed the regimen. The observational studies compared HIV status, with one using an earlier control population.",
+    "limit": "Only children who had malaria could enter the recurrence analysis. Reported group sizes for CD4 recovery differ from those in the malaria paper. The treatment strategies and background care are historical."
+  },
+  {
     "id": "hiv-count",
     "name": "HIV treatment and cell recovery",
     "group": "Acquired immune changes",
@@ -2091,6 +2117,31 @@
     "who": "A birth cohort followed children through repeated episodes. A separate community study followed adults aged 60 and older.",
     "comparison": "Distinguish second detection in an already observed child from the first illness meeting a seasonal definition in an older adult.",
     "limit": "Swab frequency, earlier exposure and reasons for seeking care differ. The two populations cannot be used to estimate an isolated effect of age."
+  },
+  {
+    "id": "uganda-surveys",
+    "name": "Scheduled surveys and clinical illness in Uganda",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "prism-positive",
+      "prism-any",
+      "prism-symptoms",
+      "surveys-children",
+      "surveys-adults",
+      "surveys-tororo",
+      "surveys-fever",
+      "surveys-adult-fever",
+      "kampala-quiet",
+      "kampala-illness"
+    ],
+    "terms": [
+      "og.plasmodium",
+      "ev.submicroscopic-malaria-infection",
+      "ev.asymptomatic-parasitaemia"
+    ],
+    "who": "Household cohorts included repeated visits by children and adult caregivers. A nested study in Nagongera linked one immune assessment to the following year. Another Kampala cohort enrolled only children without symptoms.",
+    "comparison": "A scheduled test, fever at that visit and later clinical malaria have different denominators. One analysis included only smear-positive visits.",
+    "limit": "The Nagongera series may reuse households and visits across publications. Age, recent illness and testing methods change which infections enter the comparison."
   },
   {
     "id": "influenza-vaccine",

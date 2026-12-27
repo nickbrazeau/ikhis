@@ -1517,3 +1517,27 @@ kilifi-igg	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 kilifi-igm	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 kilifi-subclass	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 kilifi-control	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+promote-first-count	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+promote-prior-count	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+promote-rna	-	-	Blood or serum	Response to treatment	Laboratory detection	Viral	Therapy or care strategy	Randomized regimens or strategies
+promote-malaria	-	-	Clinical follow-up	Burden or frequency	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized regimens or strategies
+promote-first-malaria	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized regimens or strategies
+promote-parasites	-	-	Clinical follow-up	Detection or carriage	Laboratory detection	Parasitic	Therapy or care strategy	Randomized regimens or strategies
+promote-recurrence	-	-	Clinical follow-up	Recurrence or reinfection	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized regimens or strategies
+promote-class	-	-	Clinical follow-up	Recurrence or reinfection	Clinical and laboratory criteria	Parasitic	Course in diagnosed cases	Descriptive follow-up
+kamya-total	-	-	Clinical follow-up	Response to treatment	Clinical and laboratory criteria	Parasitic	Established immune alteration	Observational groups
+kamya-cause	-	-	Clinical follow-up	Recurrence or reinfection	Clinical and laboratory criteria	Parasitic	Established immune alteration	Observational groups
+historical-malaria	-	-	Clinical follow-up	Response to treatment	Defined study endpoint	Parasitic	Established immune alteration	Observational groups
+prism-cd4	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+prism-age	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+prism-prior	Cell or tissue assay	Clinical association	Blood with paired assessment	-	-	-	-	-
+prism-positive	-	-	Blood or serum	Detection or carriage	Laboratory detection	Parasitic	Community or other follow-up	Descriptive follow-up
+prism-any	-	-	Clinical follow-up	Detection or carriage	Laboratory detection	Parasitic	Earlier immune marker	Marker association
+prism-symptoms	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Earlier immune marker	Marker association
+surveys-children	-	-	Blood or serum	Detection or carriage	Laboratory detection	Parasitic	Community or other follow-up	Descriptive follow-up
+surveys-adults	-	-	Blood or serum	Detection or carriage	Laboratory detection	Parasitic	Community or other follow-up	Descriptive follow-up
+surveys-tororo	-	-	Blood or serum	Detection or carriage	Laboratory detection	Parasitic	Community or other follow-up	Descriptive follow-up
+surveys-fever	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Community or other follow-up	Observational groups
+surveys-adult-fever	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Community or other follow-up	Observational groups
+kampala-quiet	-	-	Blood or serum	Detection or carriage	Laboratory detection	Parasitic	Community or other follow-up	Descriptive follow-up
+kampala-illness	-	-	Clinical follow-up	Symptomatic illness	Defined study endpoint	Parasitic	Community or other follow-up	Observational groups
