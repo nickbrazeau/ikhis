@@ -5004,12 +5004,12 @@
     "source": "42999988",
     "study": "PMID-42999988",
     "setting": "Acquired dysfunction",
-    "population": "Neonates having cardiac surgery by sternotomy in 2015–2024",
-    "design": "Retrospective comparison by surgical extent",
+    "population": "Neonates who survived beyond day 90 after first cardiac surgery by sternotomy in 2015–2024 and met follow-up criteria",
+    "design": "Retrospective surgical comparison. At least six months of institutional follow-up or a recorded death after day 90 was required.",
     "compartment": "Blood",
-    "denominator": "78 with total and 27 with partial removal. Separate exploratory biomarker cohorts excluded here.",
-    "contrast": "Total versus partial thymectomy",
-    "window": "Recovery at six months",
+    "denominator": "Paired counts for 46 of 105 children, 34 with total or subtotal and 12 with partial removal",
+    "contrast": "Total or subtotal vs partial thymectomy",
+    "window": "Near surgery to the visit closest to six months, within three weeks of that time",
     "terms": [
       "site.thymus",
       "fn.select-thymus",
@@ -5021,21 +5021,21 @@
     "arm": "HOST",
     "role": "Cell count",
     "outcome": "Median change in lymphocyte count",
-    "estimate": "−0.8 versus +0.9 × 10³ cells/µL",
-    "uncertainty": "P = 0.011.",
-    "qualification": "The abstract does not specify how many had paired blood counts. Total lymphocytes include several cell types.",
-    "locator": "Abstract, recovery at six months"
+    "estimate": "Median change was −0.8 vs +0.9 × 10³ cells/µL.",
+    "uncertainty": "Interquartile ranges −2.4 to 0.2 and −0.2 to 2.6, respectively. P = 0.011.",
+    "qualification": "These were available clinical counts in a subset. Total lymphocytes include several populations. The follow-up sample occurred within the infection observation period.",
+    "locator": "Methods, hematologic assessment. Table 3 and Figure 5, absolute lymphocytes"
   },
   {
     "source": "42999988",
     "study": "PMID-42999988",
     "setting": "Acquired dysfunction",
-    "population": "Neonates having cardiac surgery by sternotomy in 2015–2024",
-    "design": "Retrospective comparison by surgical extent",
+    "population": "Neonates who survived beyond day 90 after first cardiac surgery by sternotomy in 2015–2024 and met follow-up criteria",
+    "design": "Retrospective surgical comparison. At least six months of institutional follow-up or a recorded death after day 90 was required.",
     "compartment": "Clinical records",
-    "denominator": "78 with total and 27 with partial removal. Separate exploratory biomarker cohorts excluded here.",
-    "contrast": "Total versus partial thymectomy",
-    "window": "Postoperative records. Exact infection observation period unspecified in the abstract.",
+    "denominator": "78 with total or subtotal and 27 with partial removal. Bypass duration available in 100 for adjustment.",
+    "contrast": "Total or subtotal vs partial thymectomy",
+    "window": "From postoperative day 90 through 12 months",
     "terms": [
       "site.thymus",
       "fn.select-thymus",
@@ -5046,11 +5046,11 @@
     "id": "neonate-thymus-illness",
     "arm": "PATHOGEN",
     "role": "Multiple infections",
-    "outcome": "Patients with multiple recorded infections",
-    "estimate": "23/78 (30%) versus 2/27 (7%). Adjusted odds ratio 2.99.",
+    "outcome": "At least two clinically distinct infections",
+    "estimate": "23/78 (30%) vs 2/27 (7%) had at least two distinct infections. Adjusted odds ratio 2.99.",
     "uncertainty": "Unadjusted P = 0.02. After adjustment for bypass duration and surgical era, 95% CI 0.82–15.85 and P = 0.10.",
-    "qualification": "The comparator had two events. Surgical complexity and follow-up remain important, and the adjusted interval includes a wide range of effects.",
-    "locator": "Abstract, adjusted infection analysis"
+    "qualification": "Separate episodes with the same organism counted. Only two children met the criterion in the partial group. Surgery and testing varied, and the adjusted estimate is imprecise.",
+    "locator": "Table 2, multiple infections. Infection outcomes and adjusted analysis."
   },
   {
     "source": "42842170",
@@ -10971,7 +10971,7 @@
     "population": "Rheumatology patients beginning biological or targeted synthetic disease-modifying therapy",
     "design": "Observational clinical cohort grouped by screening approach",
     "compartment": "Blood and skin",
-    "denominator": "217 patients, 121 tested by one method and 96 by two",
+    "denominator": "94 definitive pairs among 96 dual-tested patients, out of 217 in the cohort",
     "contrast": "Paired blood and skin tests within the dual-testing group",
     "window": "Before targeted therapy",
     "terms": [
@@ -10984,10 +10984,10 @@
     "arm": "HOST",
     "role": "Assay agreement",
     "outcome": "Agreement of blood and skin screening tests",
-    "estimate": "74.4% agreement, Cohen’s kappa 0.413. Agreement was lower in those receiving prednisolone.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Neither test is a reference standard for subsequent disease. Agreement also depends on the prevalence of positive tests.",
-    "locator": "Abstract, paired result"
+    "estimate": "70/94 pairs agreed, 17 both positive and 53 both negative. Among 24 discordant pairs, 18 were positive only on skin testing and 6 only on blood testing.",
+    "uncertainty": "Cohen’s kappa 0.413 overall, 0.378 with prednisolone (49 people) and 0.417 without (45). No direct subgroup test here.",
+    "qualification": "The two tests did not resolve infection status for each other. Agreement depends on the frequency of positives. The two patients without definitive pairs remain in the clinical group.",
+    "locator": "Results on agreement and Table 6, all dual-tested patients with definitive results"
   },
   {
     "source": "32245912",
@@ -10996,9 +10996,9 @@
     "population": "Rheumatology patients beginning biological or targeted synthetic disease-modifying therapy",
     "design": "Observational clinical cohort grouped by screening approach",
     "compartment": "Clinical follow-up",
-    "denominator": "217 patients, 121 tested by one method and 96 by two",
+    "denominator": "121 with a single test and 96 with dual testing, including the two without a definitive pair",
     "contrast": "Single versus dual screening strategies",
-    "window": "At least six months of follow-up",
+    "window": "After therapy started, mean follow-up 72.2 months (SD 35.5) vs 38.7 months (SD 28.0)",
     "terms": [
       "read.igra",
       "read.tst",
@@ -11010,10 +11010,10 @@
     "arm": "PATHOGEN",
     "role": "Incident disease",
     "outcome": "Tuberculosis diagnosed during rheumatology follow-up",
-    "estimate": "9 of 121 (7.4%) after one test versus 1 of 96 (1.0%) after two tests.",
-    "uncertainty": "Crude P = 0.045. The log-rank comparison allowing for follow-up time was not significant.",
-    "qualification": "Testing was associated with preventive treatment. Clinical selection, time under observation and choice of subsequent therapy limit attribution to testing.",
-    "locator": "Abstract, incident tuberculosis and time-to-event comparison"
+    "estimate": "9/121 (7.4%) vs 1/96 (1.0%) developed tuberculosis.",
+    "uncertainty": "Crude P = 0.04 in Table 2 and 0.045 in the abstract. Log-rank P = 0.059.",
+    "qualification": "The single-test group was followed for nearly twice as long on average. Testing and preventive care changed together. The time-to-event comparison cannot remove differences in treatment selection.",
+    "locator": "Tables 1–2, crude proportions and duration of follow-up. Kaplan–Meier figure."
   },
   {
     "source": "15934089",
@@ -14995,22 +14995,25 @@
     "population": "Adults aged at least 65 enrolled at 126 US and Canadian centers across the 2011–12 and 2012–13 seasons",
     "design": "Randomized double-blind active-comparator trial",
     "compartment": "Serum",
-    "denominator": "31,989 enrolled, 15,991 versus 15,998. The abstract does not give a separate immune analysis count.",
+    "denominator": "5,254 participant-seasons per arm with at least one assay result. By season, 2,375 vs 2,382 and 2,879 vs 2,872.",
     "contrast": "High-dose versus standard-dose inactivated influenza vaccine",
-    "window": "After immunization in each study season",
+    "window": "Day 28 after vaccination in each season",
     "terms": [
       "pt.influenza-vaccine",
       "event.influenza",
-      "read.hai"
+      "read.hai",
+      "design.person-season",
+      "pt.enhanced-flu",
+      "design.gmt-ratio"
     ],
     "id": "flu-age-serum",
     "arm": "HOST",
     "role": "Antibody response",
-    "outcome": "Hemagglutination inhibition and proportion reaching the prespecified titer",
-    "estimate": "The higher-antigen vaccine group had higher titers and larger proportions reaching the titer criterion.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The immune analysis does not establish a person-level pathway from the earlier cellular observations to clinical protection.",
-    "locator": "Abstract, results"
+    "outcome": "Serum hemagglutination inhibition titer for the common A/H1N1 component",
+    "estimate": "Geometric mean titers were 439.2 vs 246.6. The ratio was 1.8.",
+    "uncertainty": "95% CI 1.7–1.9 for the ratio.",
+    "qualification": "Approximately one third were randomly selected for this assessment. Only the H1N1 component was the same across both seasons. A group mean cannot show how a person’s titer related to their illness.",
+    "locator": "Immunogenicity methods and Table 4, combined A/H1N1 results and footnotes"
   },
   {
     "source": "25119609",
@@ -15019,22 +15022,25 @@
     "population": "Adults aged at least 65 enrolled at 126 US and Canadian centers across the 2011–12 and 2012–13 seasons",
     "design": "Randomized double-blind active-comparator trial",
     "compartment": "Illness surveillance",
-    "denominator": "31,989 enrolled, 15,991 versus 15,998",
+    "denominator": "Full analysis of 31,983 vaccinated participant-seasons by assignment, from 31,989 randomized enrollments",
     "contrast": "High-dose versus standard-dose inactivated influenza vaccine",
-    "window": "Surveillance during the 2011–12 and 2012–13 seasons",
+    "window": "At least 14 days after vaccination, 2011–12 and 2012–13",
     "terms": [
       "pt.influenza-vaccine",
       "event.influenza",
-      "ev.organism-confirmed-infection"
+      "ev.organism-confirmed-infection",
+      "design.person-season",
+      "pt.enhanced-flu",
+      "design.analysis-set"
     ],
     "id": "flu-age-illness",
     "arm": "PATHOGEN",
     "role": "Laboratory-confirmed illness",
     "outcome": "Protocol-defined influenza-like illness with laboratory-confirmed influenza",
-    "estimate": "228/15,991 (1.4%) versus 301/15,998 (1.9%). Relative efficacy 24.2%.",
-    "uncertainty": "95% CI 9.7% to 36.5% for relative efficacy.",
-    "qualification": "The reference group received an active vaccine. Relative efficacy is a proportional change, not a 24-point absolute difference.",
-    "locator": "Abstract, results"
+    "estimate": "228/15,990 (1.4%) vs 301/15,993 (1.9%). Relative efficacy 24.2%.",
+    "uncertainty": "95% CI 9.7–36.5% for relative efficacy.",
+    "qualification": "Both groups received vaccine. The difference is relative to the standard formulation. The primary endpoint combined viral types and subtypes. Some people contributed in both years.",
+    "locator": "Participant disposition, Figure 1 and Table 2, protocol-defined influenza-like illness"
   },
   {
     "source": "26212007",
@@ -15043,13 +15049,15 @@
     "population": "Participants aged at least 65 in the same US and Canadian influenza vaccine trial",
     "design": "Secondary assessment of reported serious adverse events",
     "compartment": "Clinical follow-up",
-    "denominator": "31,989 participants in the parent trial, 15,991 versus 15,998",
+    "denominator": "Parent trial randomized 15,991 vs 15,998 participant-seasons, including repeat participants",
     "contrast": "High-dose versus standard-dose inactivated influenza vaccine",
     "window": "Six to eight months after vaccination",
     "terms": [
       "pt.influenza-vaccine",
       "og.pneumonia",
-      "ev.serious-infection-adverse-event"
+      "ev.serious-infection-adverse-event",
+      "design.person-season",
+      "pt.enhanced-flu"
     ],
     "id": "flu-age-pneumonia",
     "arm": "PATHOGEN",
@@ -15057,7 +15065,7 @@
     "outcome": "Serious pneumonia classified during review of adverse events",
     "estimate": "Reported relative efficacy 39.8%.",
     "uncertainty": "95% CI 19.3% to 55.1%.",
-    "qualification": "Serious pneumonia does not require laboratory confirmation of influenza. This secondary report reuses the trial participants.",
+    "qualification": "Serious pneumonia did not require confirmed influenza. The analysis reused the trial population. The abstract gives enrollment totals and does not identify these as separate people across seasons.",
     "locator": "Abstract, results"
   },
   {
@@ -42258,5 +42266,110 @@
     "uncertainty": "Descriptive counts. No interval in the abstract.",
     "qualification": "Samples, people and episodes of clinical disease count different things. Repeated detection could involve different species. These patients were selected for existing lung disease.",
     "locator": "Abstract, patients, specimens and repeat detections"
+  },
+  {
+    "source": "42999988",
+    "study": "PMID-42999988",
+    "setting": "Acquired dysfunction",
+    "population": "Neonates who survived beyond day 90 after first cardiac surgery by sternotomy in 2015–2024 and met follow-up criteria",
+    "design": "Retrospective surgical comparison. At least six months of institutional follow-up or a recorded death after day 90 was required.",
+    "compartment": "Clinical records",
+    "denominator": "105 children, 78 with total or subtotal and 27 with partial removal",
+    "contrast": "Total or subtotal vs partial thymectomy",
+    "window": "From postoperative day 90 through 12 months",
+    "terms": [
+      "site.thymus",
+      "pt.thymectomy",
+      "ev.infection-any"
+    ],
+    "id": "neonate-thymus-any",
+    "arm": "PATHOGEN",
+    "role": "First qualifying illness",
+    "outcome": "Any documented infection after the initial 90 days",
+    "estimate": "33/78 (42%) vs 9/27 (33%) had at least one infection.",
+    "uncertainty": "Unadjusted P = 0.50. No interval in Table 2.",
+    "qualification": "Classification used clinical documentation plus bacterial or fungal culture or viral PCR. Deaths before eligibility were excluded. Children with repeated infections also count here.",
+    "locator": "Eligibility and outcomes, Figure 1 and Table 2, any infection"
+  },
+  {
+    "source": "25119609",
+    "study": "NCT01427309",
+    "setting": "Vaccinated cohort",
+    "population": "Adults aged at least 65 enrolled at 126 US and Canadian centers across the 2011–12 and 2012–13 seasons",
+    "design": "Randomized vaccine trial, additional analysis by subtype",
+    "compartment": "Airway surveillance",
+    "denominator": "15,990 vs 15,993 vaccinated participant-seasons by assignment",
+    "contrast": "High-dose versus standard-dose inactivated influenza vaccine",
+    "window": "At least 14 days after vaccination, 2011–12 and 2012–13",
+    "terms": [
+      "pt.influenza-vaccine",
+      "pt.enhanced-flu",
+      "event.influenza",
+      "ev.organism-confirmed-infection",
+      "design.analysis-set",
+      "design.person-season"
+    ],
+    "id": "flu-age-h1",
+    "arm": "PATHOGEN",
+    "role": "Clinical subtype",
+    "outcome": "Confirmed A/H1N1 with protocol-defined illness",
+    "estimate": "8 vs 9 qualifying illnesses. Relative efficacy was 11.1%.",
+    "uncertainty": "95% CI −159.6% to 70.2%.",
+    "qualification": "This is a small subset of the primary endpoint. The wide interval permits differences in either direction despite the precise group comparison for serum titers. The individual samples and illnesses are not linked here.",
+    "locator": "Table 2, protocol-defined illness, A/H1N1 row"
+  },
+  {
+    "source": "25119609",
+    "study": "NCT01427309",
+    "setting": "Vaccinated cohort",
+    "population": "Adults aged at least 65 enrolled at 126 US and Canadian centers across the 2011–12 and 2012–13 seasons",
+    "design": "Randomized vaccine trial, additional analysis by subtype",
+    "compartment": "Airway surveillance",
+    "denominator": "15,990 vs 15,993 vaccinated participant-seasons by assignment",
+    "contrast": "High-dose versus standard-dose inactivated influenza vaccine",
+    "window": "At least 14 days after vaccination, 2011–12 and 2012–13",
+    "terms": [
+      "pt.influenza-vaccine",
+      "pt.enhanced-flu",
+      "event.influenza",
+      "ev.organism-confirmed-infection",
+      "design.analysis-set",
+      "design.person-season"
+    ],
+    "id": "flu-age-h3",
+    "arm": "PATHOGEN",
+    "role": "Clinical subtype",
+    "outcome": "Confirmed A/H3N2 with protocol-defined illness",
+    "estimate": "171 vs 223 qualifying illnesses. Relative efficacy was 23.3%.",
+    "uncertainty": "95% CI 6.0–37.5%.",
+    "qualification": "This subtype contributed many more cases than A/H1N1. The corresponding vaccine component differed between years, so the immunogenicity report kept the seasons separate.",
+    "locator": "Table 2, protocol-defined illness, A/H3N2 row"
+  },
+  {
+    "source": "NCT01427309",
+    "study": "NCT01427309",
+    "setting": "Vaccinated cohort",
+    "population": "Adults aged at least 65 enrolled at 126 US and Canadian centers across the 2011–12 and 2012–13 seasons",
+    "design": "Randomized vaccine trial, additional analysis by subtype",
+    "compartment": "Airway surveillance",
+    "denominator": "31,803 participant-seasons meeting the per-protocol criteria, including eligibility, assigned vaccination and successful contact",
+    "contrast": "High-dose versus standard-dose inactivated influenza vaccine",
+    "window": "At least 14 days after vaccination, 2011–12 and 2012–13",
+    "terms": [
+      "pt.influenza-vaccine",
+      "pt.enhanced-flu",
+      "event.influenza",
+      "ev.organism-confirmed-infection",
+      "design.analysis-set",
+      "design.person-season"
+    ],
+    "id": "flu-age-protocol",
+    "arm": "PATHOGEN",
+    "role": "Alternative analysis set",
+    "outcome": "Confirmed influenza with protocol-defined illness by study year",
+    "estimate": "Year one had 23/7,209 vs 42/7,207. Year two had 204/8,683 vs 258/8,704.",
+    "uncertainty": "The registry reports the four group counts. No pooled effect calculated here.",
+    "qualification": "The two years share some participants. This selected set comes from the same trial as the full analysis and cannot be added to it.",
+    "locator": "Results, outcome 1, per-protocol population and year-specific counts"
   }
 ]

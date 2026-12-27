@@ -731,7 +731,8 @@ Dictionary · [Thymectomy](DICTIONARY.md#pt.thymectomy)
 Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
 - PMID-23312343 · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission)
-- PMID-42999988 · [Patients with multiple recorded infections](EVIDENCE.md#neonate-thymus-illness)
+- PMID-42999988 · [At least two clinically distinct infections](EVIDENCE.md#neonate-thymus-illness)
+- PMID-42999988 · [Any documented infection after the initial 90 days](EVIDENCE.md#neonate-thymus-any)
 
 <a id="vexas"></a>
 ### VEXAS and concurrent marrow disease
@@ -2162,6 +2163,9 @@ Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [E
 - NCT02297542 · [Laboratory-confirmed influenza during four seasons](EVIDENCE.md#four-season-illness)
 - NCT02297542 · [Odds of subsequent A/H3N2 illness in relation to the four-week titer](EVIDENCE.md#four-season-cases)
 - NCT02297542 · [Change in granzyme B activity in relation to later influenza](EVIDENCE.md#four-season-granzyme)
+- NCT01427309 · [Confirmed A/H1N1 with protocol-defined illness](EVIDENCE.md#flu-age-h1)
+- NCT01427309 · [Confirmed A/H3N2 with protocol-defined illness](EVIDENCE.md#flu-age-h3)
+- NCT01427309 · [Confirmed influenza with protocol-defined illness by study year](EVIDENCE.md#flu-age-protocol)
 
 <a id="cll-zoster"></a>
 ### Shingles vaccination in leukemia

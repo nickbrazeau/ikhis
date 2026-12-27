@@ -308,7 +308,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Tendon sheath](DICTIONARY.md#site.tendon-sheath) | 1 | 0 | 0 |
 | [Thymic cortex](DICTIONARY.md#site.thymic-cortex) | 0 | 0 | 2 |
 | [Thymic medulla](DICTIONARY.md#site.thymic-medulla) | 0 | 0 | 2 |
-| [Thymus](DICTIONARY.md#site.thymus) | 8 | 5 | 3 |
+| [Thymus](DICTIONARY.md#site.thymus) | 8 | 6 | 3 |
 | [Tonsil](DICTIONARY.md#site.tonsil) | 3 | 2 | 7 |
 | [Umbilical cord blood](DICTIONARY.md#site.cord) | 6 | 3 | 0 |
 | [Wound edge](DICTIONARY.md#site.edge) | 1 | 0 | 0 |

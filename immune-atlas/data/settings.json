@@ -700,7 +700,8 @@
     "group": "Acquired immune changes",
     "observations": [
       "infant-thymus-admission",
-      "neonate-thymus-illness"
+      "neonate-thymus-illness",
+      "neonate-thymus-any"
     ],
     "terms": [
       "pt.thymectomy"
@@ -2223,7 +2224,10 @@
       "granzyme-later",
       "four-season-illness",
       "four-season-cases",
-      "four-season-granzyme"
+      "four-season-granzyme",
+      "flu-age-h1",
+      "flu-age-h3",
+      "flu-age-protocol"
     ],
     "terms": [
       "pt.influenza-vaccine",

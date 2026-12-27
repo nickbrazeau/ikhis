@@ -981,7 +981,12 @@ class Book:
         section = "Part III   /   Questions"
         for k, q in self.Q.items():
             f = q["family"]
-            for size in (10.75, 10.35, 10, 9.7, 9.35, 9.1):
+            # Keep a readable minimum. Long questions get a facing list of
+            # evidence and terms with a link in each direction.
+            for size in (10.75, 10.35, 10, 9.7, 9.35, 9.1, None):
+                split = size is None
+                if split:
+                    size = 10.75
                 page = Page(section, f + "   /   " + self.F[f]["name"] + "   /   " + self.question_codes[k])
                 if k == next(iter(self.Q)):
                     page.mark("questions", "III. Questions", 0)
@@ -1031,7 +1036,21 @@ class Book:
                     row.line("q." + other, self.question_codes[other] + "   " + self.Q[other]["name"],
                              SANS, size * .9, SUB, after=1.8)
                 rows.append(row)
-                page.distribute(rows, minimum=5.5, maximum=21)
+                if split:
+                    refs = Page(section, self.question_codes[k] + "   /   Evidence and terms")
+                    refs.mark("qrefs." + k)
+                    refs.heading(self.question_codes[k] + "   /   Evidence and terms", q["name"])
+                    refs.line("q." + k, "Return to the question and interpretation", BOLD, 10,
+                              GREEN, after=16)
+                    refs.distribute(rows[-2:], minimum=10, maximum=30)
+                    forward = Panel()
+                    forward.line("qrefs." + k, "Observations, dictionary terms and related questions",
+                                 BOLD, 10, GREEN)
+                    page.distribute(rows[:-2] + [forward], minimum=6, maximum=26)
+                    self.store(page)
+                    page = refs
+                else:
+                    page.distribute(rows, minimum=5.5, maximum=21)
                 if page.h <= BODY + .01:
                     break
             self.store(page)

@@ -2583,7 +2583,9 @@
     "pmc": "",
     "id": "25119609",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25119609/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "reading": "https://www.nejm.org/doi/full/10.1056/NEJMoa1315727",
+    "catalog_note": "Enrollment, yearly assignment and Tables 2 and 4 were checked against indexed journal text and table extracts. Across two seasons 7,645 participants returned and were assigned again. The paper reports 31,989 enrollments, 31,983 vaccinated participant-seasons in the full analysis and 31,803 in the per-protocol analysis."
   },
   {
     "title": "Relationship of preexisting influenza hemagglutination inhibition, complement-dependent lytic, and antibody-dependent cellular cytotoxicity antibodies to the development of clinical illness in a prospective study of A(H1N1)pdm09 Influenza in children.",
@@ -4991,7 +4993,9 @@
     "pmc": "",
     "id": "32245912",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32245912/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.hkmj.org/system/files/hkmj198165.pdf",
+    "catalog_note": "Table 6 gives 94 definitive test pairs from 96 dual-tested people. The abstract and Table 2 report the crude P value at different precision. The stated total of 71 for positive tests with treatment does not reconcile with the two treatment counts of 35 and 44 in Table 2. The atlas does not infer a treatment total."
   },
   {
     "title": "Blocking elevated p38 MAPK restores efferocytosis and inflammatory resolution in the elderly.",
@@ -8622,7 +8626,9 @@
     "pmc": "",
     "id": "42999988",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42999988/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "reading": "https://www.ahajournals.org/doi/full/10.1161/JAHA.126.055490",
+    "catalog_note": "Tables 2 and 3, Figures 1 and 5 and the description of eligibility and outcome assessment were checked in indexed extracts from the journal. Subtotal procedures were grouped with total removal. The separate exploratory biomarker cohorts do not supply these clinical counts."
   },
   {
     "title": "Immunoglobulin replacement to prevent infections in people with haematological malignancies and haematopoietic stem cell transplantation.",
@@ -9052,6 +9058,18 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results"
+  },
+  {
+    "id": "NCT01427309",
+    "title": "High-dose and standard-dose influenza vaccine in older adults, efficacy by season",
+    "author": "Influenza vaccine trial",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT01427309?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results",
+    "catalog_note": "Outcome 1 uses the per-protocol population. Its four denominators total 31,803. The publication reports the larger full analysis set for the primary comparison. The same adults could participate both years."
   },
   {
     "id": "NCT01610414",

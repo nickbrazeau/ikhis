@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 74 comparisons trace who was measured and who contributed an event. In 41, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 76 comparisons trace who was measured and who contributed an event. In 41, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -40,11 +40,11 @@ The study related test results to outcomes in individuals, but the timing leaves
 
 [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order)
 
-## Group results only · 17
+## Group results only · 19
 
 The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event.
 
-[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection) · [Immune recovery and recurrent malaria during pediatric HIV care](#promote-groups) · [Vaccine response and six confirmed cases](#bcg-testing)
+[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection) · [Immune recovery and recurrent malaria during pediatric HIV care](#promote-groups) · [Vaccine response and six confirmed cases](#bcg-testing) · [A six-month count inside the illness window](#postsurgical-thymus) · [A precise serum difference and few subtype cases](#older-h1)
 
 <a id="themba"></a>
 ### CD4 count at viral suppression
@@ -1229,3 +1229,35 @@ Questions · [Revaccination and persistent blood-test responses](ATLAS.md#bcg-co
 - PATHOGEN · [Active tuberculosis by conversion status](EVIDENCE.md#kim-disease) · Association reported here
 
 Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
+
+<a id="postsurgical-thymus"></a>
+### A six-month count inside the illness window
+
+**Group results only** · PMID-42999988
+
+**Who and when** — The neonatal surgical series counted infections from day 90 to month 12. Routine blood counts were paired around surgery and six months in 46 of the 105 eligible children.
+
+**Finding** — The group with more extensive surgery had a lower median change in lymphocyte counts and a larger crude proportion with multiple infections. The adjusted interval crossed one.
+
+**Limits** — A child could have been ill before the follow-up blood sample. These two group summaries cannot show whether that child’s six-month count predicted subsequent illness.
+
+- HOST · [Median change in lymphocyte count](EVIDENCE.md#neonate-thymus-count)
+- PATHOGEN · [At least two clinically distinct infections](EVIDENCE.md#neonate-thymus-illness)
+
+Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
+
+<a id="older-h1"></a>
+### A precise serum difference and few subtype cases
+
+**Group results only** · NCT01427309
+
+**Who and when** — The trial counted illness beginning 14 days after vaccination and measured serum at day 28 in a subset. Adults could participate again in year two.
+
+**Finding** — The day-28 H1N1 titer ratio was 1.8. The same trial recorded eight versus nine H1N1 illnesses in the full analysis.
+
+**Limits** — No separate outcome analysis for people with a day-28 specimen is used here. The two group comparisons cannot establish a titer threshold or an individual time sequence.
+
+- HOST · [Serum hemagglutination inhibition titer for the common A/H1N1 component](EVIDENCE.md#flu-age-serum)
+- PATHOGEN · [Confirmed A/H1N1 with protocol-defined illness](EVIDENCE.md#flu-age-h1)
+
+Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)

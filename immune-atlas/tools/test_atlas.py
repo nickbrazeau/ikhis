@@ -96,6 +96,28 @@ class AtlasTests(unittest.TestCase):
             for row in rows:
                 self.assertEqual(len([t for t in row["terms"] if t.startswith("ev.")]), 1)
 
+    def test_clinical_and_measured_subsets_remain_separate(self):
+        self.assertIn("46 of 105", self.obs["neonate-thymus-count"]["denominator"])
+        self.assertIn("90 through 12 months", self.obs["neonate-thymus-any"]["window"])
+        self.assertIn("100 for adjustment", self.obs["neonate-thymus-illness"]["denominator"])
+        self.assertIn("94 definitive pairs", self.obs["tb-pair"]["denominator"])
+        self.assertIn("72.2 months", self.obs["tb-incident"]["window"])
+        self.assertIn("38.7 months", self.obs["tb-incident"]["window"])
+        for key in ("pcd-baseline", "pcd-state"):
+            self.assertEqual(self.obs[key]["context"]["ascertainment"], "Clinical and laboratory criteria")
+
+    def test_older_adult_trial_counts_seasons_in_three_analysis_sets(self):
+        for key, count in (("flu-age-serum", "5,254"), ("flu-age-illness", "31,983"),
+                           ("flu-age-protocol", "31,803")):
+            row = self.obs[key]
+            self.assertEqual(row["study"], "NCT01427309")
+            self.assertIn("design.person-season", row["terms"])
+            self.assertIn(count, row["denominator"])
+        self.assertIn("228/15,990", self.obs["flu-age-illness"]["estimate"])
+        self.assertIn("301/15,993", self.obs["flu-age-illness"]["estimate"])
+        self.assertIn("7,645", self.sources["25119609"]["catalog_note"])
+        self.assertEqual(self.obs["flu-age-protocol"]["source"], "NCT01427309")
+
     def test_prior_extractions_preserved(self):
         old = build.table("pilot-v2/results/evidence.csv")
         self.assertEqual(len(old), 24)
@@ -204,7 +226,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 74)
+        self.assertEqual(len(pairs), 76)
         self.assertEqual(tuple(self.data["edition"]["earlier"]), build.FOLLOWUP)
         self.assertEqual(build.index(pairs)["rzv-cll-time"]["timing"], "Illness before testing")
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
@@ -376,13 +398,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (280, 1590, 806, 1095))
+                         (280, 1594, 807, 1095))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 783, "PATHOGEN": 693, "CONTEXT": 114})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 258)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 385)
+                         {"HOST": 783, "PATHOGEN": 697, "CONTEXT": 114})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 255)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 379)
         self.assertEqual(len(self.data["registrations"]), 252)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 319)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 320)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):

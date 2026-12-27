@@ -71,7 +71,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT01061203 | [28689794](#28689794) · [EUDRACT-2009-011235-12](#eudract-2009-011235-12) |
 | NCT01093989 | [26843153](#26843153) · [32005992](#32005992) · [32403115](#32403115) |
 | NCT01405963 | [24846652](#24846652) · [NCT01405963](#nct01405963) |
-| NCT01427309 | [25119609](#25119609) · [26212007](#26212007) |
+| NCT01427309 | [25119609](#25119609) · [26212007](#26212007) · [NCT01427309](#nct01427309) |
 | NCT01430403 | [28870461](#28870461) · [28608756](#28608756) |
 | NCT01446289 | [26942345](#26942345) · [29374589](#29374589) |
 | NCT01552369 | [39099206](#39099206) · [32286644](#32286644) |
@@ -2277,9 +2277,11 @@ J Clin Invest · [PMID 10411546](https://pubmed.ncbi.nlm.nih.gov/10411546/) · [
 
 **Efficacy of high-dose versus standard-dose influenza vaccine in older adults.**
 
-N Engl J Med · [PMID 25119609](https://pubmed.ncbi.nlm.nih.gov/25119609/) · [DOI](https://doi.org/10.1056/nejmoa1315727) · Abstract
+N Engl J Med · [PMID 25119609](https://pubmed.ncbi.nlm.nih.gov/25119609/) · [DOI](https://doi.org/10.1056/nejmoa1315727) · [Reviewed copy](https://www.nejm.org/doi/full/10.1056/NEJMoa1315727) · Article and table excerpts
 
-- Study · NCT01427309 · [Hemagglutination inhibition and proportion reaching the prespecified titer](EVIDENCE.md#flu-age-serum) · [Protocol-defined influenza-like illness with laboratory-confirmed influenza](EVIDENCE.md#flu-age-illness)
+> Catalog note · Enrollment, yearly assignment and Tables 2 and 4 were checked against indexed journal text and table extracts. Across two seasons 7,645 participants returned and were assigned again. The paper reports 31,989 enrollments, 31,983 vaccinated participant-seasons in the full analysis and 31,803 in the per-protocol analysis.
+
+- Study · NCT01427309 · [Serum hemagglutination inhibition titer for the common A/H1N1 component](EVIDENCE.md#flu-age-serum) · [Protocol-defined influenza-like illness with laboratory-confirmed influenza](EVIDENCE.md#flu-age-illness) · [Confirmed A/H1N1 with protocol-defined illness](EVIDENCE.md#flu-age-h1) · [Confirmed A/H3N2 with protocol-defined illness](EVIDENCE.md#flu-age-h3)
 - Participant groups · Older adults (study description)
 - Reported setting · Canada and the United States
 - PubMed age headings · Aged
@@ -3993,6 +3995,20 @@ ClinicalTrials.gov · [NCT00065442](https://clinicaltrials.gov/study/NCT00065442
 - Participant groups · Adults, Older adults (registry baseline)
 - Reported setting · Multi-country
 - Registered studies · [NCT00065442](#reg-nct00065442)
+
+<a id="nct01427309"></a>
+### Influenza vaccine trial · NCT01427309
+
+**High-dose and standard-dose influenza vaccine in older adults, efficacy by season**
+
+ClinicalTrials.gov · [NCT01427309](https://clinicaltrials.gov/study/NCT01427309?tab=results) · Registry results
+
+> Catalog note · Outcome 1 uses the per-protocol population. Its four denominators total 31,803. The publication reports the larger full analysis set for the primary comparison. The same adults could participate both years.
+
+- Study · NCT01427309 · [Confirmed influenza with protocol-defined illness by study year](EVIDENCE.md#flu-age-protocol)
+- Participant groups · Older adults (registry baseline)
+- Reported setting · Canada and the United States
+- Registered studies · [NCT01427309](#reg-nct01427309)
 
 <a id="26019815"></a>
 ### Inoshita 2012 · 26019815
@@ -7421,9 +7437,11 @@ Blood · [PMID 21217080](https://pubmed.ncbi.nlm.nih.gov/21217080/) · [DOI](htt
 
 **Thymectomy Extent, Immune Recovery, and Infectious Burden After Neonatal Cardiac Surgery.**
 
-J Am Heart Assoc · [PMID 42999988](https://pubmed.ncbi.nlm.nih.gov/42999988/) · [DOI](https://doi.org/10.1161/jaha.126.055490) · Abstract
+J Am Heart Assoc · [PMID 42999988](https://pubmed.ncbi.nlm.nih.gov/42999988/) · [DOI](https://doi.org/10.1161/jaha.126.055490) · [Reviewed copy](https://www.ahajournals.org/doi/full/10.1161/JAHA.126.055490) · Article and table excerpts
 
-- Study · PMID-42999988 · [Median change in lymphocyte count](EVIDENCE.md#neonate-thymus-count) · [Patients with multiple recorded infections](EVIDENCE.md#neonate-thymus-illness)
+> Catalog note · Tables 2 and 3, Figures 1 and 5 and the description of eligibility and outcome assessment were checked in indexed extracts from the journal. Subtotal procedures were grouped with total removal. The separate exploratory biomarker cohorts do not supply these clinical counts.
+
+- Study · PMID-42999988 · [Median change in lymphocyte count](EVIDENCE.md#neonate-thymus-count) · [At least two clinically distinct infections](EVIDENCE.md#neonate-thymus-illness) · [Any documented infection after the initial 90 days](EVIDENCE.md#neonate-thymus-any)
 - Participant groups · Infants and toddlers (study description)
 - PubMed age headings · Infant, Newborn
 
@@ -8626,9 +8644,13 @@ J Int AIDS Soc · [PMID 24594114](https://pubmed.ncbi.nlm.nih.gov/24594114/) · 
 
 **Comparison of single and dual latent tuberculosis screening strategies before biologic and targeted therapy in patients with rheumatic diseases: a retrospective cohort study.**
 
-Hong Kong Med J · [PMID 32245912](https://pubmed.ncbi.nlm.nih.gov/32245912/) · [DOI](https://doi.org/10.12809/hkmj198165) · Abstract
+Hong Kong Med J · [PMID 32245912](https://pubmed.ncbi.nlm.nih.gov/32245912/) · [DOI](https://doi.org/10.12809/hkmj198165) · [Reviewed copy](https://www.hkmj.org/system/files/hkmj198165.pdf) · Article and tables
+
+> Catalog note · Table 6 gives 94 definitive test pairs from 96 dual-tested people. The abstract and Table 2 report the crude P value at different precision. The stated total of 71 for positive tests with treatment does not reconcile with the two treatment counts of 35 and 44 in Table 2. The atlas does not infer a treatment total.
 
 - Study · RHEUM-SCREEN · [Agreement of blood and skin screening tests](EVIDENCE.md#tb-pair) · [Tuberculosis diagnosed during rheumatology follow-up](EVIDENCE.md#tb-incident)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Hong Kong
 - PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="27261067"></a>
@@ -10650,7 +10672,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 
 - Register · ClinicalTrials.gov
 - Age eligibility · From 65 Years
-- Linked reports · [25119609](#25119609) · [26212007](#26212007)
+- Linked reports · [25119609](#25119609) · [26212007](#26212007) · [NCT01427309](#nct01427309)
 
 <a id="reg-nct01430403"></a>
 ### [NCT01430403](https://clinicaltrials.gov/study/NCT01430403) · Preventative Omalizumab or Step-up Therapy for Severe Fall Exacerbations

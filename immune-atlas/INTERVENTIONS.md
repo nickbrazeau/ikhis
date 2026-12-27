@@ -1256,7 +1256,7 @@ Removal varied during cardiac surgery. Anatomy and the complexity of surgery cou
   - Infants undergoing surgery for congenital cardiac disease before three months of age · Complete, partial or no thymic removal at cardiac surgery
 - Population · [Thymus removal during cardiac surgery](SETTINGS.md#thymus-surgery)
 
-[All indexed observations](DICTIONARY.md#pt.thymectomy) · 4 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.thymectomy) · 4 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-pt.thymus-graft"></a>
 ### Thymus tissue implantation
@@ -1434,15 +1434,15 @@ The hemodialysis study compared two vaccine products for antibody response but c
 <a id="tx-pt.enhanced-flu"></a>
 ### High-dose influenza vaccine
 
-Transplant recipients received the same initial vaccine. The trial tested a second vaccination. Only some illness reports had laboratory confirmation.
+The older-adult trial compared two formulations in each season. Serum was measured in a subset. A separate transplant trial asked about a second vaccination after both groups received a high-dose formulation.
 
-- **HOST** · Direct comparison · [Change in antibody titers over the entire observation period](EVIDENCE.md#sot-boost-primary) · NCT05663463
-  - Adults with solid organ transplants in a University of Minnesota study during the 2023–2024 and 2024–2025 influenza seasons. · Second high-dose vaccine versus placebo after the same initial vaccine in both groups
-- **PATHOGEN** · Direct comparison · [Reports of influenza-like illness and laboratory confirmation](EVIDENCE.md#sot-boost-illness) · NCT05663463
-  - Adults with solid organ transplants in a University of Minnesota study during the 2023–2024 and 2024–2025 influenza seasons. · Symptom reports and confirmations after booster versus placebo
-- Population · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
+- **HOST** · Direct comparison · [Serum hemagglutination inhibition titer for the common A/H1N1 component](EVIDENCE.md#flu-age-serum) · NCT01427309
+  - Adults aged at least 65 enrolled at 126 US and Canadian centers across the 2011–12 and 2012–13 seasons · High-dose versus standard-dose inactivated influenza vaccine
+- **PATHOGEN** · Direct comparison · [Protocol-defined influenza-like illness with laboratory-confirmed influenza](EVIDENCE.md#flu-age-illness) · NCT01427309
+  - Adults aged at least 65 enrolled at 126 US and Canadian centers across the 2011–12 and 2012–13 seasons · High-dose versus standard-dose inactivated influenza vaccine
+- Population · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
 
-[All indexed observations](DICTIONARY.md#pt.enhanced-flu) · 4 HOST · 5 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.enhanced-flu) · 5 HOST · 10 PATHOGEN · 0 context
 
 <a id="tx-pt.maternal-flu"></a>
 ### Maternal influenza vaccination
@@ -1518,7 +1518,7 @@ The trial in adults with HIV distinguished responses to individual vaccine compo
   - Adults living with HIV in the Johannesburg vaccine trial · Inactivated influenza vaccine vs saline
 - Population · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
-[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 55 HOST · 20 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 55 HOST · 23 PATHOGEN · 1 context
 
 
 ## Vaccines against bacterial disease

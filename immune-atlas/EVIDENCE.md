@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-783 HOST · 693 PATHOGEN · 114 CONTEXT
+783 HOST · 697 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -2423,18 +2423,22 @@ Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 <a id="neonate-thymus-count"></a>
 ### neonate-thymus-count · Median change in lymphocyte count
 
-**−0.8 versus +0.9 × 10³ cells/µL** P = 0.011.
+**Median change was −0.8 vs +0.9 × 10³ cells/µL.** Interquartile ranges −2.4 to 0.2 and −0.2 to 2.6, respectively. P = 0.011.
 
-- Retrospective comparison by surgical extent · Neonates having cardiac surgery by sternotomy in 2015–2024 · Blood
+- Retrospective surgical comparison. At least six months of institutional follow-up or a recorded death after day 90 was required. · Neonates who survived beyond day 90 after first cardiac surgery by sternotomy in 2015–2024 and met follow-up criteria · Blood
 - Index · Acquired dysfunction · Treatment in clinical care · Cell abundance · Blood or serum
-- Comparison — Total versus partial thymectomy
-- Denominator — 78 with total and 27 with partial removal. Separate exploratory biomarker cohorts excluded here.
-- Window — Recovery at six months
-- Limits — The abstract does not specify how many had paired blood counts. Total lymphocytes include several cell types.
+- Comparison — Total or subtotal vs partial thymectomy
+- Denominator — Paired counts for 46 of 105 children, 34 with total or subtotal and 12 with partial removal
+- Window — Near surgery to the visit closest to six months, within three weeks of that time
+- Limits — These were available clinical counts in a subset. Total lymphocytes include several populations. The follow-up sample occurred within the infection observation period.
 
 [Rojas 2026](SOURCES.md#42999988) · PMID-42999988 · [PMID 42999988](https://pubmed.ncbi.nlm.nih.gov/42999988/)
 
-Abstract · Abstract, recovery at six months
+Article and table excerpts · Methods, hematologic assessment. Table 3 and Figure 5, absolute lymphocytes
+
+> Catalog note · Tables 2 and 3, Figures 1 and 5 and the description of eligibility and outcome assessment were checked in indexed extracts from the journal. Subtotal procedures were grouped with total removal. The separate exploratory biomarker cohorts do not supply these clinical counts.
+
+Follow-up · [A six-month count inside the illness window](FOLLOWUP.md#postsurgical-thymus)
 
 Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
@@ -4859,18 +4863,20 @@ Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-conte
 <a id="tb-pair"></a>
 ### tb-pair · Agreement of blood and skin screening tests
 
-**74.4% agreement, Cohen’s kappa 0.413. Agreement was lower in those receiving prednisolone.** No contrast interval reported in the abstract.
+**70/94 pairs agreed, 17 both positive and 53 both negative. Among 24 discordant pairs, 18 were positive only on skin testing and 6 only on blood testing.** Cohen’s kappa 0.413 overall, 0.378 with prednisolone (49 people) and 0.417 without (45). No direct subgroup test here.
 
 - Observational clinical cohort grouped by screening approach · Rheumatology patients beginning biological or targeted synthetic disease-modifying therapy · Blood and skin
 - Index · Immunomodulatory therapy · Functional test on a sample · Response classification · Blood with paired assessment
 - Comparison — Paired blood and skin tests within the dual-testing group
-- Denominator — 217 patients, 121 tested by one method and 96 by two
+- Denominator — 94 definitive pairs among 96 dual-tested patients, out of 217 in the cohort
 - Window — Before targeted therapy
-- Limits — Neither test is a reference standard for subsequent disease. Agreement also depends on the prevalence of positive tests.
+- Limits — The two tests did not resolve infection status for each other. Agreement depends on the frequency of positives. The two patients without definitive pairs remain in the clinical group.
 
 [Tang 2020](SOURCES.md#32245912) · RHEUM-SCREEN · [PMID 32245912](https://pubmed.ncbi.nlm.nih.gov/32245912/)
 
-Abstract · Abstract, paired result
+Article and tables · Results on agreement and Table 6, all dual-tested patients with definitive results
+
+> Catalog note · Table 6 gives 94 definitive test pairs from 96 dual-tested people. The abstract and Table 2 report the crude P value at different precision. The stated total of 71 for positive tests with treatment does not reconcile with the two treatment counts of 35 and 44 in Table 2. The atlas does not infer a treatment total.
 
 Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context) · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
@@ -6395,20 +6401,24 @@ Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 [Measurement index and dictionary terms](MEASURES.md#flu-age-clones)
 
 <a id="flu-age-serum"></a>
-### flu-age-serum · Hemagglutination inhibition and proportion reaching the prespecified titer
+### flu-age-serum · Serum hemagglutination inhibition titer for the common A/H1N1 component
 
-**The higher-antigen vaccine group had higher titers and larger proportions reaching the titer criterion.** No contrast interval reported in the abstract.
+**Geometric mean titers were 439.2 vs 246.6. The ratio was 1.8.** 95% CI 1.7–1.9 for the ratio.
 
 - Randomized double-blind active-comparator trial · Adults aged at least 65 enrolled at 126 US and Canadian centers across the 2011–12 and 2012–13 seasons · Serum
 - Index · Vaccinated cohort · Vaccine probe · Antibody activity · Blood or serum
 - Comparison — High-dose versus standard-dose inactivated influenza vaccine
-- Denominator — 31,989 enrolled, 15,991 versus 15,998. The abstract does not give a separate immune analysis count.
-- Window — After immunization in each study season
-- Limits — The immune analysis does not establish a person-level pathway from the earlier cellular observations to clinical protection.
+- Denominator — 5,254 participant-seasons per arm with at least one assay result. By season, 2,375 vs 2,382 and 2,879 vs 2,872.
+- Window — Day 28 after vaccination in each season
+- Limits — Approximately one third were randomly selected for this assessment. Only the H1N1 component was the same across both seasons. A group mean cannot show how a person’s titer related to their illness.
 
 [DiazGranados 2014](SOURCES.md#25119609) · NCT01427309 · [PMID 25119609](https://pubmed.ncbi.nlm.nih.gov/25119609/)
 
-Abstract · Abstract, results
+Article and table excerpts · Immunogenicity methods and Table 4, combined A/H1N1 results and footnotes
+
+> Catalog note · Enrollment, yearly assignment and Tables 2 and 4 were checked against indexed journal text and table extracts. Across two seasons 7,645 participants returned and were assigned again. The paper reports 31,989 enrollments, 31,983 vaccinated participant-seasons in the full analysis and 31,803 in the per-protocol analysis.
+
+Follow-up · [A precise serum difference and few subtype cases](FOLLOWUP.md#older-h1)
 
 Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
@@ -18086,7 +18096,7 @@ Article and tables · Table 1 and paragraph on initial manifestations
 
 Clinical setting · [Deficient expression of MHC class II](SETTINGS.md#presentation)
 
-Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
+Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#mhc-initial)
 
@@ -18293,22 +18303,26 @@ Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 [Measurement index and dictionary terms](MEASURES.md#infant-thymus-admission)
 
 <a id="neonate-thymus-illness"></a>
-### neonate-thymus-illness · Patients with multiple recorded infections
+### neonate-thymus-illness · At least two clinically distinct infections
 
-**23/78 (30%) versus 2/27 (7%). Adjusted odds ratio 2.99.** Unadjusted P = 0.02. After adjustment for bypass duration and surgical era, 95% CI 0.82–15.85 and P = 0.10.
+**23/78 (30%) vs 2/27 (7%) had at least two distinct infections. Adjusted odds ratio 2.99.** Unadjusted P = 0.02. After adjustment for bypass duration and surgical era, 95% CI 0.82–15.85 and P = 0.10.
 
-- Retrospective comparison by surgical extent · Neonates having cardiac surgery by sternotomy in 2015–2024 · Clinical records
-- Index · Acquired dysfunction · Clinical follow-up · Recurrence or reinfection · Records, registry or codes · Broad infection grouping · Established immune alteration · Observational groups
-- Comparison — Total versus partial thymectomy
-- Denominator — 78 with total and 27 with partial removal. Separate exploratory biomarker cohorts excluded here.
-- Window — Postoperative records. Exact infection observation period unspecified in the abstract.
-- Limits — The comparator had two events. Surgical complexity and follow-up remain important, and the adjusted interval includes a wide range of effects.
+- Retrospective surgical comparison. At least six months of institutional follow-up or a recorded death after day 90 was required. · Neonates who survived beyond day 90 after first cardiac surgery by sternotomy in 2015–2024 and met follow-up criteria · Clinical records
+- Index · Acquired dysfunction · Clinical follow-up · Recurrence or reinfection · Clinical and laboratory criteria · Several specified classes · Established immune alteration · Observational groups
+- Comparison — Total or subtotal vs partial thymectomy
+- Denominator — 78 with total or subtotal and 27 with partial removal. Bypass duration available in 100 for adjustment.
+- Window — From postoperative day 90 through 12 months
+- Limits — Separate episodes with the same organism counted. Only two children met the criterion in the partial group. Surgery and testing varied, and the adjusted estimate is imprecise.
 
 [Rojas 2026](SOURCES.md#42999988) · PMID-42999988 · [PMID 42999988](https://pubmed.ncbi.nlm.nih.gov/42999988/)
 
-Abstract · Abstract, adjusted infection analysis
+Article and table excerpts · Table 2, multiple infections. Infection outcomes and adjusted analysis.
+
+> Catalog note · Tables 2 and 3, Figures 1 and 5 and the description of eligibility and outcome assessment were checked in indexed extracts from the journal. Subtotal procedures were grouped with total removal. The separate exploratory biomarker cohorts do not supply these clinical counts.
 
 Clinical setting · [Thymus removal during cardiac surgery](SETTINGS.md#thymus-surgery)
+
+Follow-up · [A six-month count inside the illness window](FOLLOWUP.md#postsurgical-thymus)
 
 Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
@@ -20441,18 +20455,20 @@ Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-reg
 <a id="tb-incident"></a>
 ### tb-incident · Tuberculosis diagnosed during rheumatology follow-up
 
-**9 of 121 (7.4%) after one test versus 1 of 96 (1.0%) after two tests.** Crude P = 0.045. The log-rank comparison allowing for follow-up time was not significant.
+**9/121 (7.4%) vs 1/96 (1.0%) developed tuberculosis.** Crude P = 0.04 in Table 2 and 0.045 in the abstract. Log-rank P = 0.059.
 
 - Observational clinical cohort grouped by screening approach · Rheumatology patients beginning biological or targeted synthetic disease-modifying therapy · Clinical follow-up
-- Index · Immunomodulatory therapy · Clinical follow-up · New event · Clinical assessment · Mycobacterial · Therapy or care strategy · Observational groups
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Records, registry or codes · Mycobacterial · Therapy or care strategy · Observational groups
 - Comparison — Single versus dual screening strategies
-- Denominator — 217 patients, 121 tested by one method and 96 by two
-- Window — At least six months of follow-up
-- Limits — Testing was associated with preventive treatment. Clinical selection, time under observation and choice of subsequent therapy limit attribution to testing.
+- Denominator — 121 with a single test and 96 with dual testing, including the two without a definitive pair
+- Window — After therapy started, mean follow-up 72.2 months (SD 35.5) vs 38.7 months (SD 28.0)
+- Limits — The single-test group was followed for nearly twice as long on average. Testing and preventive care changed together. The time-to-event comparison cannot remove differences in treatment selection.
 
 [Tang 2020](SOURCES.md#32245912) · RHEUM-SCREEN · [PMID 32245912](https://pubmed.ncbi.nlm.nih.gov/32245912/)
 
-Abstract · Abstract, incident tuberculosis and time-to-event comparison
+Article and tables · Tables 1–2, crude proportions and duration of follow-up. Kaplan–Meier figure.
+
+> Catalog note · Table 6 gives 94 definitive test pairs from 96 dual-tested people. The abstract and Table 2 report the crude P value at different precision. The stated total of 71 for positive tests with treatment does not reconcile with the two treatment counts of 35 and 44 in Table 2. The atlas does not infer a treatment total.
 
 Clinical setting · [Testing before immunomodulatory therapy](SETTINGS.md#screening)
 
@@ -21805,18 +21821,20 @@ Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimu
 <a id="flu-age-illness"></a>
 ### flu-age-illness · Protocol-defined influenza-like illness with laboratory-confirmed influenza
 
-**228/15,991 (1.4%) versus 301/15,998 (1.9%). Relative efficacy 24.2%.** 95% CI 9.7% to 36.5% for relative efficacy.
+**228/15,990 (1.4%) vs 301/15,993 (1.9%). Relative efficacy 24.2%.** 95% CI 9.7–36.5% for relative efficacy.
 
 - Randomized double-blind active-comparator trial · Adults aged at least 65 enrolled at 126 US and Canadian centers across the 2011–12 and 2012–13 seasons · Illness surveillance
 - Index · Vaccinated cohort · Airway · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized regimens or strategies
 - Comparison — High-dose versus standard-dose inactivated influenza vaccine
-- Denominator — 31,989 enrolled, 15,991 versus 15,998
-- Window — Surveillance during the 2011–12 and 2012–13 seasons
-- Limits — The reference group received an active vaccine. Relative efficacy is a proportional change, not a 24-point absolute difference.
+- Denominator — Full analysis of 31,983 vaccinated participant-seasons by assignment, from 31,989 randomized enrollments
+- Window — At least 14 days after vaccination, 2011–12 and 2012–13
+- Limits — Both groups received vaccine. The difference is relative to the standard formulation. The primary endpoint combined viral types and subtypes. Some people contributed in both years.
 
 [DiazGranados 2014](SOURCES.md#25119609) · NCT01427309 · [PMID 25119609](https://pubmed.ncbi.nlm.nih.gov/25119609/)
 
-Abstract · Abstract, results
+Article and table excerpts · Participant disposition, Figure 1 and Table 2, protocol-defined influenza-like illness
+
+> Catalog note · Enrollment, yearly assignment and Tables 2 and 4 were checked against indexed journal text and table extracts. Across two seasons 7,645 participants returned and were assigned again. The paper reports 31,989 enrollments, 31,983 vaccinated participant-seasons in the full analysis and 31,803 in the per-protocol analysis.
 
 Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
 
@@ -21832,9 +21850,9 @@ Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 - Secondary assessment of reported serious adverse events · Participants aged at least 65 in the same US and Canadian influenza vaccine trial · Clinical follow-up
 - Index · Vaccinated cohort · Lung · Serious or severe illness · Adjudicated outcome · Syndrome without specified cause · Assigned prevention or vaccine · Randomized regimens or strategies
 - Comparison — High-dose versus standard-dose inactivated influenza vaccine
-- Denominator — 31,989 participants in the parent trial, 15,991 versus 15,998
+- Denominator — Parent trial randomized 15,991 vs 15,998 participant-seasons, including repeat participants
 - Window — Six to eight months after vaccination
-- Limits — Serious pneumonia does not require laboratory confirmation of influenza. This secondary report reuses the trial participants.
+- Limits — Serious pneumonia did not require confirmed influenza. The analysis reused the trial population. The abstract gives enrollment totals and does not identify these as separate people across seasons.
 
 [DiazGranados 2015](SOURCES.md#26212007) · NCT01427309 · [PMID 26212007](https://pubmed.ncbi.nlm.nih.gov/26212007/)
 
@@ -32593,6 +32611,104 @@ Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#p
 Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
 [Measurement index and dictionary terms](MEASURES.md#jun-ntm)
+
+<a id="neonate-thymus-any"></a>
+### neonate-thymus-any · Any documented infection after the initial 90 days
+
+**33/78 (42%) vs 9/27 (33%) had at least one infection.** Unadjusted P = 0.50. No interval in Table 2.
+
+- Retrospective surgical comparison. At least six months of institutional follow-up or a recorded death after day 90 was required. · Neonates who survived beyond day 90 after first cardiac surgery by sternotomy in 2015–2024 and met follow-up criteria · Clinical records
+- Index · Acquired dysfunction · Clinical follow-up · Any infection · Clinical and laboratory criteria · Several specified classes · Established immune alteration · Observational groups
+- Comparison — Total or subtotal vs partial thymectomy
+- Denominator — 105 children, 78 with total or subtotal and 27 with partial removal
+- Window — From postoperative day 90 through 12 months
+- Limits — Classification used clinical documentation plus bacterial or fungal culture or viral PCR. Deaths before eligibility were excluded. Children with repeated infections also count here.
+
+[Rojas 2026](SOURCES.md#42999988) · PMID-42999988 · [PMID 42999988](https://pubmed.ncbi.nlm.nih.gov/42999988/)
+
+Article and table excerpts · Eligibility and outcomes, Figure 1 and Table 2, any infection
+
+> Catalog note · Tables 2 and 3, Figures 1 and 5 and the description of eligibility and outcome assessment were checked in indexed extracts from the journal. Subtotal procedures were grouped with total removal. The separate exploratory biomarker cohorts do not supply these clinical counts.
+
+Clinical setting · [Thymus removal during cardiac surgery](SETTINGS.md#thymus-surgery)
+
+Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#neonate-thymus-any)
+
+<a id="flu-age-h1"></a>
+### flu-age-h1 · Confirmed A/H1N1 with protocol-defined illness
+
+**8 vs 9 qualifying illnesses. Relative efficacy was 11.1%.** 95% CI −159.6% to 70.2%.
+
+- Randomized vaccine trial, additional analysis by subtype · Adults aged at least 65 enrolled at 126 US and Canadian centers across the 2011–12 and 2012–13 seasons · Airway surveillance
+- Index · Vaccinated cohort · Airway · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized regimens or strategies
+- Comparison — High-dose versus standard-dose inactivated influenza vaccine
+- Denominator — 15,990 vs 15,993 vaccinated participant-seasons by assignment
+- Window — At least 14 days after vaccination, 2011–12 and 2012–13
+- Limits — This is a small subset of the primary endpoint. The wide interval permits differences in either direction despite the precise group comparison for serum titers. The individual samples and illnesses are not linked here.
+
+[DiazGranados 2014](SOURCES.md#25119609) · NCT01427309 · [PMID 25119609](https://pubmed.ncbi.nlm.nih.gov/25119609/)
+
+Article and table excerpts · Table 2, protocol-defined illness, A/H1N1 row
+
+> Catalog note · Enrollment, yearly assignment and Tables 2 and 4 were checked against indexed journal text and table extracts. Across two seasons 7,645 participants returned and were assigned again. The paper reports 31,989 enrollments, 31,983 vaccinated participant-seasons in the full analysis and 31,803 in the per-protocol analysis.
+
+Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
+
+Follow-up · [A precise serum difference and few subtype cases](FOLLOWUP.md#older-h1)
+
+Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
+
+[Measurement index and dictionary terms](MEASURES.md#flu-age-h1)
+
+<a id="flu-age-h3"></a>
+### flu-age-h3 · Confirmed A/H3N2 with protocol-defined illness
+
+**171 vs 223 qualifying illnesses. Relative efficacy was 23.3%.** 95% CI 6.0–37.5%.
+
+- Randomized vaccine trial, additional analysis by subtype · Adults aged at least 65 enrolled at 126 US and Canadian centers across the 2011–12 and 2012–13 seasons · Airway surveillance
+- Index · Vaccinated cohort · Airway · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized regimens or strategies
+- Comparison — High-dose versus standard-dose inactivated influenza vaccine
+- Denominator — 15,990 vs 15,993 vaccinated participant-seasons by assignment
+- Window — At least 14 days after vaccination, 2011–12 and 2012–13
+- Limits — This subtype contributed many more cases than A/H1N1. The corresponding vaccine component differed between years, so the immunogenicity report kept the seasons separate.
+
+[DiazGranados 2014](SOURCES.md#25119609) · NCT01427309 · [PMID 25119609](https://pubmed.ncbi.nlm.nih.gov/25119609/)
+
+Article and table excerpts · Table 2, protocol-defined illness, A/H3N2 row
+
+> Catalog note · Enrollment, yearly assignment and Tables 2 and 4 were checked against indexed journal text and table extracts. Across two seasons 7,645 participants returned and were assigned again. The paper reports 31,989 enrollments, 31,983 vaccinated participant-seasons in the full analysis and 31,803 in the per-protocol analysis.
+
+Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
+
+Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
+
+[Measurement index and dictionary terms](MEASURES.md#flu-age-h3)
+
+<a id="flu-age-protocol"></a>
+### flu-age-protocol · Confirmed influenza with protocol-defined illness by study year
+
+**Year one had 23/7,209 vs 42/7,207. Year two had 204/8,683 vs 258/8,704.** The registry reports the four group counts. No pooled effect calculated here.
+
+- Randomized vaccine trial, additional analysis by subtype · Adults aged at least 65 enrolled at 126 US and Canadian centers across the 2011–12 and 2012–13 seasons · Airway surveillance
+- Index · Vaccinated cohort · Airway · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized regimens or strategies
+- Comparison — High-dose versus standard-dose inactivated influenza vaccine
+- Denominator — 31,803 participant-seasons meeting the per-protocol criteria, including eligibility, assigned vaccination and successful contact
+- Window — At least 14 days after vaccination, 2011–12 and 2012–13
+- Limits — The two years share some participants. This selected set comes from the same trial as the full analysis and cannot be added to it.
+
+[Influenza vaccine trial](SOURCES.md#nct01427309) · NCT01427309 · [NCT01427309](https://clinicaltrials.gov/study/NCT01427309?tab=results)
+
+Registry results · Results, outcome 1, per-protocol population and year-specific counts
+
+> Catalog note · Outcome 1 uses the per-protocol population. Its four denominators total 31,803. The publication reports the larger full analysis set for the primary comparison. The same adults could participate both years.
+
+Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
+
+Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
+
+[Measurement index and dictionary terms](MEASURES.md#flu-age-protocol)
 
 ## CONTEXT
 

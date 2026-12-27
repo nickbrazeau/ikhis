@@ -435,7 +435,7 @@ myeloma-cohort-stage	-	-	Clinical follow-up	Serious or severe illness	Clinical a
 myeloma-invasive	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Syndrome without specified cause	Assigned prevention or vaccine	Randomized groups
 myeloma-serious	-	-	Clinical follow-up	Serious or severe illness	Defined study endpoint	Broad infection grouping	Assigned prevention or vaccine	Randomized groups
 neonate-thymus-count	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
-neonate-thymus-illness	-	-	Clinical follow-up	Recurrence or reinfection	Records, registry or codes	Broad infection grouping	Established immune alteration	Observational groups
+neonate-thymus-illness	-	-	Clinical follow-up	Recurrence or reinfection	Clinical and laboratory criteria	Several specified classes	Established immune alteration	Observational groups
 nepal-cord	Vaccine probe	Antibody activity	Maternal and infant blood	-	-	-	-	-
 nepal-flu	-	-	Airway	Symptomatic illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized groups
 neutrophil-acute-turnover	Physiology or tracer study	Model or inferred quantity	Blood or serum	-	-	-	-	-
@@ -619,7 +619,7 @@ switch-test	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 switch-transcripts	-	Clonal composition	Blood or serum	-	-	-	-	-
 tb-controls	Functional test on a sample	Response classification	Blood or serum	-	-	-	-	-
 tb-era	-	-	Clinical follow-up	Burden or frequency	Surveillance	Mycobacterial	Therapy or care strategy	Observational groups
-tb-incident	-	-	Clinical follow-up	New event	Clinical assessment	Mycobacterial	Therapy or care strategy	Observational groups
+tb-incident	-	-	Clinical follow-up	New event	Records, registry or codes	Mycobacterial	Therapy or care strategy	Observational groups
 tb-pair	Functional test on a sample	Response classification	Blood with paired assessment	-	-	-	-	-
 tb-screens	Functional test on a sample	Response classification	Blood with paired assessment	-	-	-	-	-
 tc-admit	-	-	Clinical follow-up	Health care use	Records, registry or codes	Syndrome without specified cause	Therapy or care strategy	Randomized groups
@@ -1589,3 +1589,7 @@ kp-rate-tb	-	-	Clinical follow-up	New event	Records, registry or codes	Mycobacte
 yoo-ntm	-	-	Clinical follow-up	New event	Clinical assessment	Mycobacterial	Therapy or care strategy	One series or uncontrolled exposure
 yoo-tb	-	-	Clinical follow-up	New event	Clinical assessment	Mycobacterial	Therapy or care strategy	One series or uncontrolled exposure
 jun-ntm	-	-	Airway	Detection or carriage	Laboratory detection	Mycobacterial	Course in diagnosed cases	Descriptive follow-up
+neonate-thymus-any	-	-	Clinical follow-up	Any infection	Clinical and laboratory criteria	Several specified classes	Established immune alteration	Observational groups
+flu-age-h1	-	-	Airway	Symptomatic illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized regimens or strategies
+flu-age-h3	-	-	Airway	Symptomatic illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized regimens or strategies
+flu-age-protocol	-	-	Airway	Symptomatic illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized regimens or strategies

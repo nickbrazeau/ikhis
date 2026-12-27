@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-280 questions across 12 families · 1590 observations · 806 source records · 1095 terms
+280 questions across 12 families · 1594 observations · 807 source records · 1095 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 806 source records, 258 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 807 source records, 255 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -2257,19 +2257,19 @@ Start here · [Antigen display and recognition](#antigen-display) · Across fami
 
 Evidence · [Activation of gluten-reactive T cells](EVIDENCE.md#gut-activation) · [Circulating CD4 T cells recognizing selected gluten–HLA complexes](EVIDENCE.md#gluten-tetramer) · [Induced surface HLA-DR on three blood cell populations](EVIDENCE.md#neonatal-display)
 
-**PATHOGEN** — In a separate multicenter series of inherited MHC class II deficiency, 29 of 35 patients had a history of pneumonia. The history describes a syndrome across a selected group.
+**PATHOGEN** — In Türkiye, a multicenter series of people with inherited MHC class II deficiency recorded a history of pneumonia in 29/35. One center documented pneumonia at presentation in 19/22. Presentation and any prior illness cover different periods.
 
-Evidence · [History of pneumonia](EVIDENCE.md#mhc-pneumonia)
+Evidence · [History of pneumonia](EVIDENCE.md#mhc-pneumonia) · [Pneumonia as an initial manifestation](EVIDENCE.md#mhc-initial)
 
 Supporting context · [Detection of a specific gluten peptide–HLA complex](EVIDENCE.md#gut-display) · [MHC class II expression on intestinal plasma cells](EVIDENCE.md#gut-machinery) · [CD8 T-cell and dendritic-cell fractions by region](EVIDENCE.md#bowel-immune)
 
 **Related observations** — The two gut findings can coexist. Expressing presentation machinery, carrying a specific peptide and activating another cell require different measurements.
 
-**Limits** — The clinical series concerns a systemic disorder and a different organ. It cannot assign pneumonia to a particular gut cell or resolve which cell is most effective in living tissue.
+**Limits** — The two clinical series may include the same patients. They concern a systemic disorder and a different organ. Neither can assign pneumonia to a particular gut cell or rank the effectiveness of presenting cells in living tissue.
 
 Dictionary · [Functional antigen presentation](DICTIONARY.md#read.presentation) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [MHC class II](DICTIONARY.md#mol.mhcii) · [Dendritic cell](DICTIONARY.md#cell.dc) · [Plasma cell](DICTIONARY.md#cell.plasma) · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display)
 
-Related questions · [Selection in a lymph node](#b-cell-selection) · [Intestinal inflammation](#gut-regulation) · [Recognizing a dietary antigen](#gluten-recognition)
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Intestinal inflammation](#gut-regulation) · [Recognizing a dietary antigen](#gluten-recognition) · [Class II function after transplantation](#class-ii-recovery)
 
 [Back to Presentation](#f05) · [All questions](ATLAS.md)
 
@@ -3012,21 +3012,23 @@ Related questions · [A blood response and an oral test](#fanconi-antibodies) ·
 
 **How does early removal of thymic tissue relate to later immune function?**
 
-**HOST** — Shorter studies reported lower lymphocyte numbers and differences in some vaccine responses. A separate later study found lower markers of thymic output in children and adults.
+**HOST** — Short studies reported differences in lymphocyte numbers and some vaccine responses. In the neonatal series with 105 eligible children, only 46 had paired counts. A separate late study measured markers of thymic output.
 
 Evidence · [Changes in circulating T cells and B cells](EVIDENCE.md#infant-thymus-count) · [Vaccine antibody titers and broad T-cell proliferation](EVIDENCE.md#infant-thymus-antibody) · [Median change in lymphocyte count](EVIDENCE.md#neonate-thymus-count) · [T-cell receptor excision circles in adults and children](EVIDENCE.md#thymus-late)
 
-**PATHOGEN** — One series described more infection-related admissions. In a later cohort the crude comparison for multiple infections weakened after accounting for surgical era and bypass duration.
+**PATHOGEN** — One series described more admissions related to infection. In the 105 neonates, counting any infection gave a smaller difference than counting at least two. The adjusted comparison for multiple episodes was imprecise.
 
-Evidence · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission) · [Patients with multiple recorded infections](EVIDENCE.md#neonate-thymus-illness)
+Evidence · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission) · [Any documented infection after the initial 90 days](EVIDENCE.md#neonate-thymus-any) · [At least two clinically distinct infections](EVIDENCE.md#neonate-thymus-illness)
 
 Supporting context · [Distribution of immature CD4 and CD8 lineage cells](EVIDENCE.md#thymus-lineages) · [Distribution of epithelial states in cortex and medulla](EVIDENCE.md#thymus-epithelium)
 
 Shared study labels · PMID-23312343 · PMID-42999988
 
+Follow-up · [A six-month count inside the illness window](FOLLOWUP.md#postsurgical-thymus)
+
 **Shared cohort** — The natural experiment addresses the contribution of thymic tissue. The data distinguish output and function but cannot tell which developing T cells were retained or eliminated.
 
-**Limits** — Removal was not randomized. Severity, bypass, co-interventions and the small number of events in the partial-removal group limit causal interpretation.
+**Limits** — Removal was not randomized. Early deaths, surgical complexity, bypass and subsequent care matter. Infections were counted from day 90 to 12 months, so some could precede the six-month blood test.
 
 Dictionary · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Naive T cell](DICTIONARY.md#cell.naive) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output)
 
@@ -3097,19 +3099,21 @@ Related questions · [Selection in a lymph node](#b-cell-selection) · [Organiza
 
 **HOST** — An activated subset increased while the broader circulating helper-like population changed little. Early plasmablast and serum differences were more evident than later memory differences. A separate study tracked recalled T-cell sequences.
 
-Evidence · [Change in frequency of circulating helper-like cells expressing ICOS](EVIDENCE.md#flu-age-activated) · [Plasmablast rise and subsequent memory B-cell responses](EVIDENCE.md#flu-age-plasma) · [Serum antibody responses at four weeks and one year](EVIDENCE.md#flu-age-persist) · [Shared hemagglutinin-specific T-cell receptor sequences](EVIDENCE.md#flu-age-clones) · [Hemagglutination inhibition and proportion reaching the prespecified titer](EVIDENCE.md#flu-age-serum)
+Evidence · [Change in frequency of circulating helper-like cells expressing ICOS](EVIDENCE.md#flu-age-activated) · [Plasmablast rise and subsequent memory B-cell responses](EVIDENCE.md#flu-age-plasma) · [Serum antibody responses at four weeks and one year](EVIDENCE.md#flu-age-persist) · [Shared hemagglutinin-specific T-cell receptor sequences](EVIDENCE.md#flu-age-clones) · [Serum hemagglutination inhibition titer for the common A/H1N1 component](EVIDENCE.md#flu-age-serum)
 
-**PATHOGEN** — In the larger trial, laboratory-confirmed illness was less frequent with the higher-antigen formulation. A secondary analysis examined serious pneumonia using a broader clinical definition.
+**PATHOGEN** — Across two seasons the high-dose group had fewer confirmed symptomatic illnesses. Most influenza A cases involved H3N2. The H1N1 estimate was imprecise. The registry used a smaller analysis set, and a secondary report counted serious pneumonia.
 
-Evidence · [Protocol-defined influenza-like illness with laboratory-confirmed influenza](EVIDENCE.md#flu-age-illness) · [Serious pneumonia classified during review of adverse events](EVIDENCE.md#flu-age-pneumonia)
+Evidence · [Protocol-defined influenza-like illness with laboratory-confirmed influenza](EVIDENCE.md#flu-age-illness) · [Confirmed A/H1N1 with protocol-defined illness](EVIDENCE.md#flu-age-h1) · [Confirmed A/H3N2 with protocol-defined illness](EVIDENCE.md#flu-age-h3) · [Confirmed influenza with protocol-defined illness by study year](EVIDENCE.md#flu-age-protocol) · [Serious pneumonia classified during review of adverse events](EVIDENCE.md#flu-age-pneumonia)
 
 Shared study labels · NCT01427309
 
-**Shared trial** — The main clinical trial also reported serum responses. Smaller cellular studies illuminate different phases without establishing which cell response explained later clinical outcomes.
+Follow-up · [A precise serum difference and few subtype cases](FOLLOWUP.md#older-h1)
+
+**Shared trial** — H1N1 is the only component for which the paper combined serum results across seasons. Its precise titer comparison sits beside just 17 qualifying H1N1 illnesses. Evidence for the broad endpoint cannot establish how these antibody levels or particular cell populations contributed.
 
 **Limits** — Nashville reports may overlap and are grouped. The larger trial took place in different seasons. The UK sequencing cohort was selected by HLA type. None of the cellular studies independently replicates the clinical comparison.
 
-Dictionary · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Influenza](DICTIONARY.md#event.influenza) · [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Plasmablast](DICTIONARY.md#cell.plasmablast)
+Dictionary · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Influenza](DICTIONARY.md#event.influenza) · [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [High-dose influenza vaccine](DICTIONARY.md#pt.enhanced-flu) · [Person-season](DICTIONARY.md#design.person-season)
 
 Related questions · [Tracking T-cell clones](#tracking-clones) · [Cellular memory and symptoms](#influenza-recall) · [Organization of a follicle](#follicular-contact) · [Costimulation after kidney transplant](#transplant-costimulation) · [From enzyme activity to later illness](#cellular-readouts)
 
@@ -7156,7 +7160,7 @@ Related questions · [Fewer cells in a joint lining](#synovial-cellularity) · [
 
 Evidence · [Indeterminate interferon-gamma blood tests](EVIDENCE.md#tb-controls) · [Positive blood and skin tests in the screening population](EVIDENCE.md#tb-screens) · [Agreement of blood and skin screening tests](EVIDENCE.md#tb-pair)
 
-**PATHOGEN** — The paired-test cohort also measured later tuberculosis. A crude difference weakened when follow-up was considered. The Spanish registry observed a change across prevention eras.
+**PATHOGEN** — In Hong Kong, more tuberculosis was recorded after single testing. Mean follow-up was 72.2 months versus 38.7 months after dual testing. The time-to-event comparison was less conclusive. A Spanish registry compared prevention eras.
 
 Evidence · [Tuberculosis diagnosed during rheumatology follow-up](EVIDENCE.md#tb-incident) · [Active tuberculosis rate across prevention eras](EVIDENCE.md#tb-era)
 

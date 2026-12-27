@@ -959,10 +959,10 @@
   {
     "id": "pt.enhanced-flu",
     "group": "Influenza, COVID-19 and maternal vaccines",
-    "note": "Transplant recipients received the same initial vaccine. The trial tested a second vaccination. Only some illness reports had laboratory confirmation.",
-    "host": "sot-boost-primary",
+    "note": "The older-adult trial compared two formulations in each season. Serum was measured in a subset. A separate transplant trial asked about a second vaccination after both groups received a high-dose formulation.",
+    "host": "flu-age-serum",
     "host_role": "Direct comparison",
-    "clinical": "sot-boost-illness",
+    "clinical": "flu-age-illness",
     "clinical_role": "Direct comparison"
   },
   {

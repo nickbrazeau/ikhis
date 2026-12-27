@@ -429,7 +429,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 32023374	Adults|Older adults	Study description	United States	Aged|Middle Aged	NCT03056339
 32102951	Adults	Study description	Malawi	Adult|Young Adult	-
 32144074	-	-	-	Aged	-
-32245912	-	-	-	Adult|Aged|Middle Aged	-
+32245912	Adults|Older adults	Study description	Hong Kong	Adult|Aged|Middle Aged	-
 32251403	Adults|Older adults	Study description	-	Aged	-
 32258853	Adults|Older adults	Study description	Greece	-	-
 32283204	Adults	Study description	-	-	-
@@ -773,6 +773,7 @@ NCT00920218	Adults	Registry baseline	United States	-	NCT00920218
 NCT01163747	Adults	Registry baseline	United States	-	NCT01163747
 NCT01254630	Adults	Registry baseline	-	-	NCT01254630 EUDRACT-2010-023156-89
 NCT01405963	Adults	Registry baseline	Canada	-	NCT01405963
+NCT01427309	Older adults	Registry baseline	Canada and the United States	-	NCT01427309
 NCT01610414	Adults	Registry baseline	-	-	NCT01610414 EUDRACT-2012-000138-20
 NCT01818492	Infants and toddlers|Children and adolescents	Registry baseline	-	-	NCT01818492
 NCT01912456	Children and adolescents|Adults|Older adults	Registry baseline	-	-	NCT01912456

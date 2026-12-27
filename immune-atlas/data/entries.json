@@ -2422,6 +2422,7 @@
       "gut-display",
       "gut-machinery",
       "mhc-pneumonia",
+      "mhc-initial",
       "gluten-tetramer",
       "bowel-immune",
       "neonatal-display"
@@ -2436,13 +2437,14 @@
       "fn.display"
     ],
     "host": "In tissue from three people with untreated celiac disease, fractions enriched for dendritic cells elicited stronger T-cell responses than those enriched for macrophages. A separate study found B cells and plasma cells were the most abundant cells displaying the particular peptide–HLA complex it tested.",
-    "clinical": "In a separate multicenter series of inherited MHC class II deficiency, 29 of 35 patients had a history of pneumonia. The history describes a syndrome across a selected group.",
+    "clinical": "In Türkiye, a multicenter series of people with inherited MHC class II deficiency recorded a history of pneumonia in 29/35. One center documented pneumonia at presentation in 19/22. Presentation and any prior illness cover different periods.",
     "reading": "The two gut findings can coexist. Expressing presentation machinery, carrying a specific peptide and activating another cell require different measurements.",
-    "boundary": "The clinical series concerns a systemic disorder and a different organ. It cannot assign pneumonia to a particular gut cell or resolve which cell is most effective in living tissue.",
+    "boundary": "The two clinical series may include the same patients. They concern a systemic disorder and a different organ. Neither can assign pneumonia to a particular gut cell or rank the effectiveness of presenting cells in living tissue.",
     "related": [
       "b-cell-selection",
       "gut-regulation",
-      "gluten-recognition"
+      "gluten-recognition",
+      "class-ii-recovery"
     ]
   },
   {
@@ -3348,6 +3350,7 @@
       "infant-thymus-antibody",
       "infant-thymus-admission",
       "neonate-thymus-count",
+      "neonate-thymus-any",
       "neonate-thymus-illness",
       "thymus-late",
       "thymus-lineages",
@@ -3361,10 +3364,10 @@
       "cell.cd4",
       "fn.thymic-output"
     ],
-    "host": "Shorter studies reported lower lymphocyte numbers and differences in some vaccine responses. A separate later study found lower markers of thymic output in children and adults.",
-    "clinical": "One series described more infection-related admissions. In a later cohort the crude comparison for multiple infections weakened after accounting for surgical era and bypass duration.",
+    "host": "Short studies reported differences in lymphocyte numbers and some vaccine responses. In the neonatal series with 105 eligible children, only 46 had paired counts. A separate late study measured markers of thymic output.",
+    "clinical": "One series described more admissions related to infection. In the 105 neonates, counting any infection gave a smaller difference than counting at least two. The adjusted comparison for multiple episodes was imprecise.",
     "reading": "The natural experiment addresses the contribution of thymic tissue. The data distinguish output and function but cannot tell which developing T cells were retained or eliminated.",
-    "boundary": "Removal was not randomized. Severity, bypass, co-interventions and the small number of events in the partial-removal group limit causal interpretation.",
+    "boundary": "Removal was not randomized. Early deaths, surgical complexity, bypass and subsequent care matter. Infections were counted from day 90 to 12 months, so some could precede the six-month blood test.",
     "related": [
       "infant-reconstitution",
       "tracking-clones",
@@ -3453,6 +3456,9 @@
       "flu-age-clones",
       "flu-age-serum",
       "flu-age-illness",
+      "flu-age-h1",
+      "flu-age-h3",
+      "flu-age-protocol",
       "flu-age-pneumonia"
     ],
     "terms": [
@@ -3462,11 +3468,13 @@
       "event.influenza",
       "cell.ctfh",
       "cell.memory-b",
-      "cell.plasmablast"
+      "cell.plasmablast",
+      "pt.enhanced-flu",
+      "design.person-season"
     ],
     "host": "An activated subset increased while the broader circulating helper-like population changed little. Early plasmablast and serum differences were more evident than later memory differences. A separate study tracked recalled T-cell sequences.",
-    "clinical": "In the larger trial, laboratory-confirmed illness was less frequent with the higher-antigen formulation. A secondary analysis examined serious pneumonia using a broader clinical definition.",
-    "reading": "The main clinical trial also reported serum responses. Smaller cellular studies illuminate different phases without establishing which cell response explained later clinical outcomes.",
+    "clinical": "Across two seasons the high-dose group had fewer confirmed symptomatic illnesses. Most influenza A cases involved H3N2. The H1N1 estimate was imprecise. The registry used a smaller analysis set, and a secondary report counted serious pneumonia.",
+    "reading": "H1N1 is the only component for which the paper combined serum results across seasons. Its precise titer comparison sits beside just 17 qualifying H1N1 illnesses. Evidence for the broad endpoint cannot establish how these antibody levels or particular cell populations contributed.",
     "boundary": "Nashville reports may overlap and are grouped. The larger trial took place in different seasons. The UK sequencing cohort was selected by HLA type. None of the cellular studies independently replicates the clinical comparison.",
     "related": [
       "tracking-clones",
@@ -8273,7 +8281,7 @@
       "fn.limit-activation"
     ],
     "host": "A pretreatment study distinguished indeterminate blood tests from negative results. In another cohort, paired blood and skin testing showed incomplete agreement.",
-    "clinical": "The paired-test cohort also measured later tuberculosis. A crude difference weakened when follow-up was considered. The Spanish registry observed a change across prevention eras.",
+    "clinical": "In Hong Kong, more tuberculosis was recorded after single testing. Mean follow-up was 72.2 months versus 38.7 months after dual testing. The time-to-event comparison was less conclusive. A Spanish registry compared prevention eras.",
     "reading": "A screening test measures immune reactivity in a treatment context. It can also change subsequent care, which in turn affects how many cases will be observed.",
     "boundary": "Neither screening strategy was randomly assigned. The data cannot isolate the effect of testing from prevention, disease severity or co-therapy. Historical comparisons do not set current screening practice.",
     "related": [
