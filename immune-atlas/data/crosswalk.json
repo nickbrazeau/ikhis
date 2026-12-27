@@ -81,7 +81,8 @@
       "hm.histologic-remission",
       "da.exploratory-endpoint",
       "da.active-comparator-contrast",
-      "site.intestine"
+      "site.intestine",
+      "drug.adalimumab"
     ]
   },
   {
@@ -121,7 +122,8 @@
       "og.clostridioides-difficile",
       "da.adverse-event-listing-threshold",
       "da.active-comparator-contrast",
-      "site.intestine"
+      "site.intestine",
+      "drug.adalimumab"
     ]
   },
   {

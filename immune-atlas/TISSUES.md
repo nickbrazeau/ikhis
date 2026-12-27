@@ -273,7 +273,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Alveolar space](DICTIONARY.md#site.alveoli) | 0 | 0 | 1 |
 | [Bone marrow](DICTIONARY.md#site.marrow) | 8 | 0 | 4 |
 | [Cerebrospinal fluid](DICTIONARY.md#site.csf) | 1 | 0 | 0 |
-| [Colon](DICTIONARY.md#site.colon) | 5 | 1 | 2 |
+| [Colon](DICTIONARY.md#site.colon) | 8 | 1 | 2 |
 | [Decidua](DICTIONARY.md#site.decidua) | 1 | 0 | 3 |
 | [Dermis](DICTIONARY.md#site.dermis) | 1 | 0 | 1 |
 | [Draining lymph node](DICTIONARY.md#site.node) | 16 | 0 | 4 |
@@ -282,7 +282,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Germinal center](DICTIONARY.md#site.gc) | 14 | 1 | 11 |
 | [Human milk](DICTIONARY.md#site.milk) | 2 | 1 | 0 |
 | [Intestinal crypt](DICTIONARY.md#site.crypt) | 0 | 0 | 1 |
-| [Intestinal mucosa](DICTIONARY.md#site.intestine) | 10 | 18 | 12 |
+| [Intestinal mucosa](DICTIONARY.md#site.intestine) | 14 | 18 | 12 |
 | [Jejunum](DICTIONARY.md#site.jejunum) | 0 | 0 | 3 |
 | [Kidney](DICTIONARY.md#site.kidney) | 3 | 5 | 0 |
 | [Liver](DICTIONARY.md#site.liver) | 1 | 2 | 4 |

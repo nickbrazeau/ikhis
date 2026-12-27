@@ -1126,3 +1126,14 @@ tralo-tetanus	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 tralo-mening	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 tralo-trial-summary	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 tralo-urti	-	-	Clinical follow-up	Symptomatic illness	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+varsity-both	Assigned treatment or comparison	Multiple readouts	Intestine	-	-	-	-	-
+uniti-biopsy	Assigned treatment or comparison	Tissue structure	Intestine	-	-	-	-	-
+seavue-remission	Assigned treatment or comparison	Response classification	Whole person	-	-	-	-	-
+seavue-scope	Assigned treatment or comparison	Tissue structure	Intestine	-	-	-	-	-
+seavue-serious	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+stardust-response	Assigned treatment or comparison	Tissue structure	Intestine	-	-	-	-	-
+stardust-ulcers	Assigned treatment or comparison	Tissue structure	Intestine	-	-	-	-	-
+stardust-respiratory	-	-	Clinical follow-up	Symptomatic illness	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized regimens or strategies
+cal-ust-tnf	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
+cal-ust-vedo	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
+cal-vedo-tnf	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups

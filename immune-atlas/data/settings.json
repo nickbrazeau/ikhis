@@ -880,7 +880,12 @@
       "bowel-multinational",
       "bowel-sweden",
       "swibreg-first",
-      "swibreg-late"
+      "swibreg-late",
+      "seavue-serious",
+      "stardust-respiratory",
+      "cal-ust-tnf",
+      "cal-ust-vedo",
+      "cal-vedo-tnf"
     ],
     "terms": [
       "is.inflammatory-bowel-disease",
@@ -889,7 +894,8 @@
       "pt.vedolizumab",
       "pt.anti-tnf-therapy",
       "drug.infliximab",
-      "pt.ustekinumab"
+      "pt.ustekinumab",
+      "drug.adalimumab"
     ],
     "who": "The populations include ulcerative colitis, Crohn disease and combined groups. Some entered at an initial treatment decision. Others were already receiving therapy or undergoing stool testing.",
     "comparison": "Separate a positive test, symptomatic illness and admission for infection. The randomized trial, treatment registries and claims studies differ in comparator, previous treatment and follow-up.",

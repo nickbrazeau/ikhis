@@ -866,9 +866,9 @@ The populations include ulcerative colitis, Crohn disease and combined groups. S
 
 **Limits** — Disease activity can influence drug selection, steroid exposure, testing and the admission decision. An analysis limited to tested patients cannot give incidence among all who started treatment.
 
-Dictionary · [Inflammatory bowel disease](DICTIONARY.md#is.inflammatory-bowel-disease) · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Crohn's disease](DICTIONARY.md#is.crohns-disease) · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Infliximab](DICTIONARY.md#drug.infliximab) · [Ustekinumab (anti-IL-12/23)](DICTIONARY.md#pt.ustekinumab)
+Dictionary · [Inflammatory bowel disease](DICTIONARY.md#is.inflammatory-bowel-disease) · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Crohn's disease](DICTIONARY.md#is.crohns-disease) · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Infliximab](DICTIONARY.md#drug.infliximab) · [Ustekinumab (anti-IL-12/23)](DICTIONARY.md#pt.ustekinumab) · [Adalimumab](DICTIONARY.md#drug.adalimumab)
 
-Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection) · [Recognition of supplied fragments](ATLAS.md#peptide-readout) · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital) · [When the observation period begins](ATLAS.md#inflammation-intervals)
+Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection) · [Recognition of supplied fragments](ATLAS.md#peptide-readout) · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital) · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy) · [When the observation period begins](ATLAS.md#inflammation-intervals) · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 
 - Huang J 2026 cohort · [Incident clinical C. difficile infection](EVIDENCE.md#p02-p1)
 - Huang J 2026 cohort · [Positive C. difficile nucleic acid test regardless of symptoms](EVIDENCE.md#uc-detection)
@@ -887,6 +887,11 @@ Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses
 - SWEDEN-IBD · [Hospital infection diagnoses during matched treatment episodes](EVIDENCE.md#bowel-sweden)
 - SWIBREG-FIVE · [First infection requiring hospitalization in each treatment period](EVIDENCE.md#swibreg-first)
 - SWIBREG-FIVE · [First infection admission after longer exposure](EVIDENCE.md#swibreg-late)
+- NCT03464136 · [Participants with serious infections during trial treatment](EVIDENCE.md#seavue-serious)
+- NCT03107793 · [Participants with treatment-emergent nasopharyngitis](EVIDENCE.md#stardust-respiratory)
+- CA-IBD · [Infections requiring admission, excluding intra-abdominal and perianal abscesses](EVIDENCE.md#cal-ust-tnf)
+- CA-IBD · [Infections requiring admission, excluding intra-abdominal and perianal abscesses](EVIDENCE.md#cal-ust-vedo)
+- CA-IBD · [Infections requiring admission, excluding intra-abdominal and perianal abscesses](EVIDENCE.md#cal-vedo-tnf)
 
 <a id="checkpoint"></a>
 ### Cancer therapy and treatment of inflammatory complications

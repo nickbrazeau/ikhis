@@ -6441,5 +6441,67 @@
     "aliases": [
       "Meningococcal vaccine"
     ]
+  },
+  {
+    "id": "drug.adalimumab",
+    "label": "Adalimumab",
+    "definition": "A monoclonal antibody directed against tumor necrosis factor. Some studies use this drug as the active comparator.",
+    "apart": "A result against one named agent need not apply to all TNF inhibitors or to comparison with placebo.",
+    "type": "perturbation",
+    "aliases": [
+      "Anti-TNF antibody adalimumab"
+    ]
+  },
+  {
+    "id": "read.ses-cd",
+    "label": "Simple Endoscopic Score for Crohn’s Disease",
+    "definition": "A summary of visible changes across intestinal segments that incorporates ulcer size, ulcerated area, affected area and narrowing.",
+    "apart": "A proportional decline, a low final score and the disappearance of ulcers use different rules.",
+    "type": "host measurement",
+    "aliases": [
+      "SES-CD",
+      "Simple Endoscopic Score for Crohn disease"
+    ]
+  },
+  {
+    "id": "read.crohn-ulcers",
+    "label": "Endoscopic absence of ulcers",
+    "definition": "No visible mucosal ulcers in the ileum or colon as specified by the study. Some reports call this mucosal healing.",
+    "apart": "This definition does not require a microscopic assessment. In other studies the same phrase refers to a combined histologic and endoscopic result.",
+    "type": "host measurement",
+    "aliases": [
+      "Absence of mucosal ulcerations"
+    ]
+  },
+  {
+    "id": "read.crohn-biopsy",
+    "label": "Histologic activity in Crohn’s disease",
+    "definition": "A microscopic score for inflammation and injury in sampled intestinal tissue, summarized across biopsy sites.",
+    "apart": "A complete endoscopic examination evaluates a different area. Neither score identifies which participants subsequently developed an infection.",
+    "type": "host measurement",
+    "aliases": [
+      "Global Histology Activity Score",
+      "GHAS"
+    ]
+  },
+  {
+    "id": "read.cdai",
+    "label": "Crohn’s Disease Activity Index",
+    "definition": "A clinical score combining symptoms, physical findings and other measurements in Crohn’s disease.",
+    "apart": "Improvement by a set number of points and remission below a threshold are different. Endoscopic response is assessed separately.",
+    "type": "host measurement",
+    "aliases": [
+      "CDAI"
+    ]
+  },
+  {
+    "id": "design.matched-therapy",
+    "label": "Propensity score matching",
+    "definition": "Comparing people with similar estimated probabilities of receiving a treatment based on measured characteristics.",
+    "apart": "Balance applies only to the measured variables, can be incomplete and may differ in each matched comparison.",
+    "type": "study distinction",
+    "aliases": [
+      "Propensity-matched cohort"
+    ]
   }
 ]

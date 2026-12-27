@@ -65,6 +65,8 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT02635776 | [30449234](#30449234) · [NCT02635776](#nct02635776) |
 | NCT02730299 | [NCT02730299](#nct02730299) · [34157093](#34157093) |
 | NCT02847598-A | [40488251](#40488251) · [36069871](#36069871) · [NCT02847598](#nct02847598) |
+| NCT03107793 | [35120656](#35120656) · [NCT03107793](#nct03107793) |
+| NCT03464136 | [35691323](#35691323) · [NCT03464136](#nct03464136) |
 | NCT03562377 | [NCT03562377](#nct03562377) · [33744356](#33744356) |
 | NCT04038047 | [37845149](#37845149) · [36976651](#36976651) |
 | NCT04193189 | [39616603](#39616603) · [40601334](#40601334) · [NCT04193189](#nct04193189) |
@@ -1498,6 +1500,20 @@ Sci Transl Med · [PMID 30728285](https://pubmed.ncbi.nlm.nih.gov/30728285/) · 
 - Participant groups · Children and adolescents (study description)
 - Reported setting · United States
 - PubMed age headings · Adolescent · Child
+
+<a id="35120656"></a>
+### Danese 2022 · 35120656
+
+**Treat to target versus standard of care for patients with Crohn's disease treated with ustekinumab (STARDUST): an open-label, multicentre, randomised phase 3b trial.**
+
+Lancet Gastroenterol Hepatol · [PMID 35120656](https://pubmed.ncbi.nlm.nih.gov/35120656/) · [DOI](https://doi.org/10.1016/s2468-1253%2821%2900474-x) · Abstract
+
+> Source note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.
+
+- Study · NCT03107793 · [At least 50% improvement in SES-CD from baseline](EVIDENCE.md#stardust-response) · [Participants with treatment-emergent nasopharyngitis](EVIDENCE.md#stardust-respiratory)
+- Participant groups · Adults (study description)
+- PubMed age headings · Adult
+- Registered studies · [NCT03107793](#reg-nct03107793)
 
 <a id="34950923"></a>
 ### Davidson 2022 · 34950923
@@ -3923,6 +3939,19 @@ Nat Med · [PMID 27376574](https://pubmed.ncbi.nlm.nih.gov/27376574/) · [DOI](h
 - Reported setting · Netherlands
 - PubMed age headings · Adult · Aged · Middle Aged · Young Adult
 
+<a id="31279870"></a>
+### Li 2019 · 31279870
+
+**Effects of Ustekinumab on Histologic Disease Activity in Patients With Crohn's Disease.**
+
+Gastroenterology · [PMID 31279870](https://pubmed.ncbi.nlm.nih.gov/31279870/) · [DOI](https://doi.org/10.1053/j.gastro.2019.06.037) · Abstract
+
+> Source note · The histology report combines samples from phase 3 studies and distinguishes randomized from pooled maintenance analyses. These stages share participants.
+
+- Study · UNITI-HISTOLOGY · [Microscopic activity during induction treatment](EVIDENCE.md#uniti-biopsy)
+- PubMed age headings · Adult · Middle Aged
+- Registered studies · [NCT01369329](#reg-nct01369329) · [NCT01369342](#reg-nct01369342) · [NCT01369355](#reg-nct01369355)
+
 <a id="37313314"></a>
 ### Li 2023 · 37313314
 
@@ -5306,7 +5335,7 @@ Sci Immunol · [PMID 31672862](https://pubmed.ncbi.nlm.nih.gov/31672862/) · [DO
 
 Gastroenterology · [PMID 34144047](https://pubmed.ncbi.nlm.nih.gov/34144047/) · [DOI](https://doi.org/10.1053/j.gastro.2021.06.015) · [Reviewed copy](https://www.gastrojournal.org/article/S0016508521031267/pdf#page=15) · Prior indexed extraction
 
-- Study · VARSITY · [Week 52 histologic remission, Geboes score below 2](EVIDENCE.md#p02-h2) · [Early histologic remission under two scoring rules](EVIDENCE.md#varsity-early)
+- Study · VARSITY · [Week 52 histologic remission, Geboes score below 2](EVIDENCE.md#p02-h2) · [Early histologic remission under two scoring rules](EVIDENCE.md#varsity-early) · [Mucosal healing requiring histologic and endoscopic improvement](EVIDENCE.md#varsity-both)
 - Participant groups · Adults (registry baseline)
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT02497469](#reg-nct02497469) · [EUDRACT-2015-000939-33](#reg-eudract-2015-000939-33)
@@ -5989,6 +6018,20 @@ N Engl J Med · [PMID 31553834](https://pubmed.ncbi.nlm.nih.gov/31553834/) · [D
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT02497469](#reg-nct02497469) · [EUDRACT-2015-000939-33](#reg-eudract-2015-000939-33)
 
+<a id="35691323"></a>
+### Sands 2022 · 35691323
+
+**Ustekinumab versus adalimumab for induction and maintenance therapy in biologic-naive patients with moderately to severely active Crohn's disease: a multicentre, randomised, double-blind, parallel-group, phase 3b trial.**
+
+Lancet · [PMID 35691323](https://pubmed.ncbi.nlm.nih.gov/35691323/) · [DOI](https://doi.org/10.1016/s0140-6736%2822%2900688-2) · Abstract
+
+> Source note · The SEAVUE register and publication concern the same trial. The secondary endoscopic outcome uses a restricted baseline score population.
+
+- Study · NCT03464136 · [Remission by Crohn’s Disease Activity Index below 150](EVIDENCE.md#seavue-remission) · [Participants with serious infections during trial treatment](EVIDENCE.md#seavue-serious)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT03464136](#reg-nct03464136)
+
 <a id="34147519"></a>
 ### Sasson 2021 · 34147519
 
@@ -6133,6 +6176,19 @@ Blood Adv · [PMID 39047210](https://pubmed.ncbi.nlm.nih.gov/39047210/) · [DOI]
 - Participant groups · Adults (study description)
 - Reported setting · Switzerland
 - PubMed age headings · Adult · Aged · Middle Aged · Young Adult
+
+<a id="nct03464136"></a>
+### SEAVUE · NCT03464136
+
+**SEAVUE trial of two active therapies for Crohn’s disease**
+
+ClinicalTrials.gov · [NCT03464136](https://clinicaltrials.gov/study/NCT03464136?tab=results) · Registry results
+
+> Catalog note · PMID 35691323 reports the clinical and safety outcomes. The posted endoscopy result uses baseline score eligibility and lists adalimumab first.
+
+- Study · NCT03464136 · [Remission by a low endoscopic score](EVIDENCE.md#seavue-scope)
+- Participant groups · Adults (registry baseline)
+- Registered studies · [NCT03464136](#reg-nct03464136)
 
 <a id="22560445"></a>
 ### Seneschal 2012 · 22560445
@@ -6326,6 +6382,20 @@ Clin Gastroenterol Hepatol · [PMID 33640480](https://pubmed.ncbi.nlm.nih.gov/33
 - Reported setting · United States
 - PubMed age headings · Adult · Middle Aged
 
+<a id="36343846"></a>
+### Singh 2023 · 36343846
+
+**Comparative Safety and Effectiveness of Biologic Therapy for Crohn's Disease: A CA-IBD Cohort Study.**
+
+Clin Gastroenterol Hepatol · [PMID 36343846](https://pubmed.ncbi.nlm.nih.gov/36343846/) · [DOI](https://doi.org/10.1016/j.cgh.2022.10.029) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12145724/) · Article and tables
+
+> Source note · CA-IBD used three separate matches within one health record cohort. The treatment groups from different matches cannot serve as independent arms or be used to reconstruct one three-arm trial.
+
+- Study · CA-IBD · [Infections requiring admission, excluding intra-abdominal and perianal abscesses](EVIDENCE.md#cal-ust-tnf) · [Infections requiring admission, excluding intra-abdominal and perianal abscesses](EVIDENCE.md#cal-ust-vedo) · [Infections requiring admission, excluding intra-abdominal and perianal abscesses](EVIDENCE.md#cal-vedo-tnf)
+- Participant groups · Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult
+
 <a id="33206257"></a>
 ### Smits 2021 · 33206257
 
@@ -6474,6 +6544,19 @@ Hum Vaccin Immunother · [PMID 34406911](https://pubmed.ncbi.nlm.nih.gov/3440691
 - Participant groups · Adults (study description)
 - Reported setting · Multi-country
 - Registered studies · [NCT01610414](#reg-nct01610414) · [EUDRACT-2012-000138-20](#reg-eudract-2012-000138-20)
+
+<a id="nct03107793"></a>
+### STARDUST · NCT03107793
+
+**STARDUST monitoring strategies during ustekinumab maintenance**
+
+ClinicalTrials.gov · [NCT03107793](https://clinicaltrials.gov/study/NCT03107793?tab=results) · Registry results
+
+> Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct.
+
+- Study · NCT03107793 · [No visible ulcer in any assessed ileal or colonic segment](EVIDENCE.md#stardust-ulcers)
+- Participant groups · Adults (registry baseline)
+- Registered studies · [NCT03107793](#reg-nct03107793)
 
 <a id="42319091"></a>
 ### Steinberg 2026 · 42319091
@@ -8049,6 +8132,30 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · United Kingdom
 - Linked reports · [26942922](#26942922)
 
+<a id="reg-nct01369329"></a>
+### [NCT01369329](https://clinicaltrials.gov/study/NCT01369329) · A Study to Evaluate the Safety and Efficacy of Ustekinumab in Patients With Moderately to Severely Active Crohn's Disease Who Have Failed or Are Intolerant to Tumor Necrosis Factor (TNF) Antagonist Therapy (UNITI-1)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [31279870](#31279870)
+
+<a id="reg-nct01369342"></a>
+### [NCT01369342](https://clinicaltrials.gov/study/NCT01369342) · A Study to Evaluate the Safety and Efficacy of Ustekinumab Induction Therapy in Patients With Moderately to Severely Active Crohn's Disease (UNITI-2)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 99 Years
+- Registry location summary · Multi-country
+- Linked reports · [31279870](#31279870)
+
+<a id="reg-nct01369355"></a>
+### [NCT01369355](https://clinicaltrials.gov/study/NCT01369355) · A Study to Evaluate the Safety and Efficacy of Ustekinumab Maintenance Therapy in Patients With Moderately to Severely Active Crohn's Disease (IM-UNITI)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 99 Years
+- Registry location summary · Multi-country
+- Linked reports · [31279870](#31279870)
+
 <a id="reg-nct01427309"></a>
 ### [NCT01427309](https://clinicaltrials.gov/study/NCT01427309) · A Study of Fluzone® High-Dose Vaccine Compared With Fluzone® Vaccine In Elderly Adults
 
@@ -8438,6 +8545,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Malaysia
 - Linked reports · [35180298](#35180298)
 
+<a id="reg-nct03107793"></a>
+### [NCT03107793](https://clinicaltrials.gov/study/NCT03107793) · Study of Treat to Target Versus Routine Care Maintenance Strategies in Crohn's Disease Patients Treated With Ustekinumab
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [35120656](#35120656) · [NCT03107793](#nct03107793)
+
 <a id="reg-nct03123627"></a>
 ### [NCT03123627](https://clinicaltrials.gov/study/NCT03123627) · Randomized Clinical Trial, Open, Multicenter Parallel, no Suspension Inferiority Prophylactic Treatment With Valganciclovir in Kidney Transplant CMV-seropositive Cellular Immunity to Develop CD8 + CMV-specific Treatment After Induction Thym...
 
@@ -8525,6 +8640,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · Multi-country
 - Linked reports · [41321121](#41321121)
+
+<a id="reg-nct03464136"></a>
+### [NCT03464136](https://clinicaltrials.gov/study/NCT03464136) · Safety and Efficacy of Adalimumab Versus Ustekinumab for One Year
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [35691323](#35691323) · [NCT03464136](#nct03464136)
 
 <a id="reg-nct03525444"></a>
 ### [NCT03525444](https://clinicaltrials.gov/study/NCT03525444) · A Phase 3 Study of VX-445 Combination Therapy in Subjects With Cystic Fibrosis Heterozygous for the F508del Mutation and a Minimal Function Mutation (F/MF)

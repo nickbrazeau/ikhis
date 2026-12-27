@@ -746,5 +746,27 @@
       "2.6",
       "5.5"
     ]
+  },
+  "stardust-ulcers": {
+    "label": "No visible mucosal ulcers at week 48 (%)",
+    "groups": [
+      "Treat to target",
+      "Routine care"
+    ],
+    "values": [
+      "14.2",
+      "16.7"
+    ]
+  },
+  "seavue-scope": {
+    "label": "Endoscopic remission at week 52 (%)",
+    "groups": [
+      "Ustekinumab",
+      "Adalimumab"
+    ],
+    "values": [
+      "28.5",
+      "30.7"
+    ]
   }
 }

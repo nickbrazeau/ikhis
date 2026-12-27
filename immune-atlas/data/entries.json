@@ -5274,6 +5274,7 @@
       "varsity-early",
       "P02-H2",
       "varsity-scope",
+      "varsity-both",
       "varsity-remission",
       "varsity-withdrawal",
       "varsity-adverse",
@@ -5294,7 +5295,75 @@
       "gut-regulation",
       "gut-trafficking",
       "checkpoint-colitis",
+      "bowel-hospital",
+      "crohn-therapy",
+      "crohn-monitoring"
+    ]
+  },
+  {
+    "id": "crohn-therapy",
+    "family": "F11",
+    "name": "Clinical and endoscopic remission in Crohn’s disease",
+    "question": "How do a symptom score, endoscopy and hospital records change a treatment comparison?",
+    "link": "Shared trial",
+    "observations": [
+      "seavue-remission",
+      "seavue-scope",
+      "uniti-biopsy",
+      "seavue-serious",
+      "cal-ust-tnf",
+      "cal-ust-vedo",
+      "cal-vedo-tnf",
+      "bowel-crohn"
+    ],
+    "terms": [
+      "fn.regulate-intestinal-inflammation",
+      "is.crohns-disease",
+      "read.cdai",
+      "read.ses-cd",
+      "pt.ustekinumab",
+      "drug.adalimumab",
+      "site.intestine"
+    ],
+    "host": "In SEAVUE, clinical remission was more frequent than endoscopic remission with either drug. Endoscopy used a restricted baseline group. A separate trial program measured microscopic changes during induction.",
+    "clinical": "SEAVUE recorded four versus five people with serious infections. California investigators compared coded hospital admissions among separately matched treatment groups. A Chinese cohort used a specific stool test and clinical criteria.",
+    "reading": "A small event count in a randomized trial can coexist with a larger association in health records. The clinical populations, comparator drugs and definitions of serious illness differ.",
+    "boundary": "The active trial excluded prior biologic use. Matching in the records left some imbalance. None of the comparisons tests whether the people with mucosal improvement were the people who avoided admission.",
+    "related": [
+      "bowel-remission",
+      "crohn-monitoring",
+      "bowel-detection",
       "bowel-hospital"
+    ]
+  },
+  {
+    "id": "crohn-monitoring",
+    "family": "F11",
+    "name": "What counts as mucosal healing?",
+    "question": "Does a large improvement in an endoscopic score mean all ulcers have disappeared?",
+    "link": "Shared trial",
+    "observations": [
+      "stardust-response",
+      "stardust-ulcers",
+      "varsity-both",
+      "stardust-respiratory"
+    ],
+    "terms": [
+      "fn.regulate-intestinal-inflammation",
+      "is.crohns-disease",
+      "pt.ustekinumab",
+      "read.ses-cd",
+      "read.crohn-ulcers",
+      "hm.mucosal-healing-composite"
+    ],
+    "host": "In STARDUST, more people met the definition of endoscopic response than had no visible ulcers. In a separate trial in ulcerative colitis, the phrase mucosal healing required both microscopic and endoscopic improvement.",
+    "clinical": "Investigators recorded nasopharyngitis in 29 people in each STARDUST strategy group. The totals do not say who also met the endoscopic criteria.",
+    "reading": "A fall of half in a score can leave visible lesions. A visually healed segment can still lack the tissue evidence required by another definition. Check the disease, site and scoring rule.",
+    "boundary": "Only early clinical responders entered the strategy comparison. Follow-up differed by design and both groups received the same drug. The trial cannot isolate an infection effect of that drug.",
+    "related": [
+      "crohn-therapy",
+      "bowel-remission",
+      "gut-regulation"
     ]
   },
   {
@@ -5328,7 +5397,8 @@
       "bowel-remission",
       "gut-trafficking",
       "checkpoint-colitis",
-      "bowel-hospital"
+      "bowel-hospital",
+      "crohn-therapy"
     ]
   },
   {

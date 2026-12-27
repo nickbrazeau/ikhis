@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-533 HOST · 483 PATHOGEN · 111 CONTEXT
+539 HOST · 488 PATHOGEN · 111 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -11212,6 +11212,136 @@ Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
 
 [Measurement index and dictionary terms](MEASURES.md#tralo-trial-summary)
 
+<a id="varsity-both"></a>
+### varsity-both · Mucosal healing requiring histologic and endoscopic improvement
+
+**With the Geboes index 25.6% versus 6.7% met the combined criterion. With the Robarts index 30.5% versus 14.5% did.** No intervals for these combined outcomes in the abstract.
+
+- Randomized active-comparator trial · Adults with ulcerative colitis in the VARSITY trial. · Colonic biopsy and endoscopy
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Multiple readouts · Intestine
+- Comparison — Vedolizumab versus adalimumab, combining the endoscopic assessment with either the Geboes or Robarts index
+- Denominator — 383 versus 386 treated participants. Component-specific sample counts are unavailable in the abstract.
+- Window — Week 52
+- Limits — The two scoring rules describe the same trial. Improvement assessed at endoscopy alone and absence of ulcers in another study are different endpoints.
+
+[Peyrin-Biroulet 2021](SOURCES.md#34144047) · VARSITY · [PMID 34144047](https://pubmed.ncbi.nlm.nih.gov/34144047/)
+
+Abstract · Abstract, Results, week 52 composite outcomes
+
+Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
+
+[Measurement index and dictionary terms](MEASURES.md#varsity-both)
+
+<a id="uniti-biopsy"></a>
+### uniti-biopsy · Microscopic activity during induction treatment
+
+**Mean Global Histology Activity Score fell from 10.4 to 7.1 in the active group and from 9.2 to 7.8 with placebo.** The authors give P &lt; 0.001 for change during active treatment. The abstract gives no interval comparing the two changes.
+
+- Biopsy substudy of randomized trials · People with Crohn’s disease who contributed tissue to the UNITI program. · Ileum and colon biopsies
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Intestine
+- Comparison — Baseline to week 8 in ustekinumab and placebo groups
+- Denominator — 251 participants in the histology analysis. Exact induction counts by group are absent from the abstract.
+- Window — Induction through week 8
+- Limits — Testing change in each group separately cannot establish the size or precision of a between-group difference. Later maintenance cohorts have different selection criteria.
+
+[Li 2019](SOURCES.md#31279870) · UNITI-HISTOLOGY · [PMID 31279870](https://pubmed.ncbi.nlm.nih.gov/31279870/)
+
+Abstract · Abstract, Methods and Results, induction analysis
+
+> Source note · The histology report combines samples from phase 3 studies and distinguishes randomized from pooled maintenance analyses. These stages share participants.
+
+Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy)
+
+[Measurement index and dictionary terms](MEASURES.md#uniti-biopsy)
+
+<a id="seavue-remission"></a>
+### seavue-remission · Remission by Crohn’s Disease Activity Index below 150
+
+**124/191 (65%) versus 119/195 (61%) reached clinical remission. Difference 4 percentage points.** 95% CI −6 to 14 percentage points, P = 0.42.
+
+- Double-blind active-comparator trial · Adults with active Crohn’s disease, an endoscopically documented ulcer and no previous biologic therapy, recruited at 121 sites in 18 countries. · Clinical assessment
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
+- Comparison — Ustekinumab versus adalimumab
+- Denominator — 191 versus 195 randomly assigned participants
+- Window — Week 52
+- Limits — The primary test found no clear difference. The interval still allows differences in either direction. Clinical remission does not establish microscopic recovery.
+
+[Sands 2022](SOURCES.md#35691323) · NCT03464136 · [PMID 35691323](https://pubmed.ncbi.nlm.nih.gov/35691323/)
+
+Abstract · Abstract, Methods and Findings, primary outcome
+
+> Source note · The SEAVUE register and publication concern the same trial. The secondary endoscopic outcome uses a restricted baseline score population.
+
+Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy)
+
+[Measurement index and dictionary terms](MEASURES.md#seavue-remission)
+
+<a id="seavue-scope"></a>
+### seavue-scope · Remission by a low endoscopic score
+
+**28.5% versus 30.7% met the endoscopic remission definition.** No confidence interval in the posted outcome table.
+
+- Double-blind active-comparator trial · Adults with active Crohn’s disease, an endoscopically documented ulcer and no previous biologic therapy, recruited at 121 sites in 18 countries. · Ileum and colon
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Intestine
+- Comparison — Ustekinumab versus adalimumab. Final SES-CD of 3 or less, requiring zero for those entering at 3.
+- Denominator — 179 in each group with eligible endoscopic scores at baseline
+- Window — Week 52
+- Limits — The register displays adalimumab first. The atlas aligns both groups with the publication order. Baseline eligibility differs from the clinical remission analysis.
+
+[SEAVUE](SOURCES.md#nct03464136) · NCT03464136 · [NCT03464136](https://clinicaltrials.gov/study/NCT03464136?tab=results)
+
+Registry results · Posted results, outcome measure 6, endoscopic remission at week 52
+
+> Catalog note · PMID 35691323 reports the clinical and safety outcomes. The posted endoscopy result uses baseline score eligibility and lists adalimumab first.
+
+Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy)
+
+[Measurement index and dictionary terms](MEASURES.md#seavue-scope)
+
+<a id="stardust-response"></a>
+### stardust-response · At least 50% improvement in SES-CD from baseline
+
+**83/219 (38%) versus 66/221 (30%) had an endoscopic response.** P = 0.087 for the primary comparison.
+
+- Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy. · Ileum and colon
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Intestine
+- Comparison — A strategy incorporating endoscopy, biomarkers and symptoms versus routine symptom-driven care
+- Denominator — 219 assigned to targeted follow-up and 221 to routine care, from 498 initially treated
+- Window — Week 48, after randomization at week 16
+- Limits — Both groups received ustekinumab. Randomization concerns the maintenance strategy among people who already improved by a clinical score.
+
+[Danese 2022](SOURCES.md#35120656) · NCT03107793 · [PMID 35120656](https://pubmed.ncbi.nlm.nih.gov/35120656/)
+
+Abstract and registry results · Abstract, Methods and Findings, primary endpoint. Definition in the registered primary outcome.
+
+> Source note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.
+
+Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
+
+[Measurement index and dictionary terms](MEASURES.md#stardust-response)
+
+<a id="stardust-ulcers"></a>
+### stardust-ulcers · No visible ulcer in any assessed ileal or colonic segment
+
+**14.2% versus 16.7% met the absence-of-ulcers criterion.** 95% CIs 9.8 to 19.5% and 12.1 to 22.3%, respectively.
+
+- Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy. · Ileum and colon
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Intestine
+- Comparison — A strategy incorporating endoscopy, biomarkers and symptoms versus routine symptom-driven care
+- Denominator — 219 assigned to targeted follow-up and 221 to routine care, from 498 initially treated
+- Window — Observed week 48 row
+- Limits — Use the week 48 row rather than the separate last-observation-carried-forward analysis. This study’s definition of mucosal healing does not require histology.
+
+[STARDUST](SOURCES.md#nct03107793) · NCT03107793 · [NCT03107793](https://clinicaltrials.gov/study/NCT03107793?tab=results)
+
+Registry results · Posted results, outcome measure 7, mucosal healing at week 48
+
+> Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct.
+
+Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
+
+[Measurement index and dictionary terms](MEASURES.md#stardust-ulcers)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -18478,7 +18608,7 @@ Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS
 
 [Earlier record · P02-C2](INVENTORY.md#p02-c2)
 
-Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
+Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
 [Measurement index and dictionary terms](MEASURES.md#bowel-crohn)
 
@@ -22413,6 +22543,126 @@ Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczem
 Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
 
 [Measurement index and dictionary terms](MEASURES.md#tralo-urti)
+
+<a id="seavue-serious"></a>
+### seavue-serious · Participants with serious infections during trial treatment
+
+**4/191 versus 5/195 had serious infections.** Nine affected participants in total. The abstract gives no interval for the between-group difference.
+
+- Double-blind active-comparator trial · Adults with active Crohn’s disease, an endoscopically documented ulcer and no previous biologic therapy, recruited at 121 sites in 18 countries. · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Ustekinumab versus adalimumab
+- Denominator — 191 versus 195 allocated to treatment
+- Window — Trial safety reporting alongside the 52-week analysis. The abstract does not give the exact cutoff for infections.
+- Limits — The primary outcome was clinical remission. These counts give little precision for a safety comparison, and treatment discontinuation differed between groups.
+
+[Sands 2022](SOURCES.md#35691323) · NCT03464136 · [PMID 35691323](https://pubmed.ncbi.nlm.nih.gov/35691323/)
+
+Abstract · Abstract, Findings, serious infections
+
+> Source note · The SEAVUE register and publication concern the same trial. The secondary endoscopic outcome uses a restricted baseline score population.
+
+Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy)
+
+[Measurement index and dictionary terms](MEASURES.md#seavue-serious)
+
+<a id="stardust-respiratory"></a>
+### stardust-respiratory · Participants with treatment-emergent nasopharyngitis
+
+**29/219 versus 29/221 had nasopharyngitis.** 13% in each group after rounding. No confidence interval for the contrast in the abstract.
+
+- Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy. · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Symptomatic illness · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — A strategy incorporating endoscopy, biomarkers and symptoms versus routine symptom-driven care
+- Denominator — 219 assigned to targeted follow-up and 221 to routine care, from 498 initially treated
+- Window — Maintenance analysis reported at week 48
+- Limits — The frequency of this adverse event does not identify its cause or the number of repeat episodes. Monitoring and reporting could differ between the open-label strategies.
+
+[Danese 2022](SOURCES.md#35120656) · NCT03107793 · [PMID 35120656](https://pubmed.ncbi.nlm.nih.gov/35120656/)
+
+Abstract · Abstract, Findings, treatment-emergent adverse events
+
+> Source note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.
+
+Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
+
+[Measurement index and dictionary terms](MEASURES.md#stardust-respiratory)
+
+<a id="cal-ust-tnf"></a>
+### cal-ust-tnf · Infections requiring admission, excluding intra-abdominal and perianal abscesses
+
+**One-year estimates were 2.5% versus 6.9%. Adjusted hazard ratio 0.36.** 95% CI 0.20 to 0.64.
+
+- Electronic health records with separate propensity score matches · Adults with Crohn’s disease starting a biologic in five California health systems from 2010 to 2017. · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Ustekinumab versus a TNF antagonist
+- Denominator — 515 ustekinumab recipients matched to 1030 TNF antagonist recipients
+- Window — First year after treatment initiation
+- Limits — Prior exposure to another biologic remained more common with ustekinumab. The analysis adjusted for this difference. The three comparisons draw from the same underlying cohort.
+
+[Singh 2023](SOURCES.md#36343846) · CA-IBD · [PMID 36343846](https://pubmed.ncbi.nlm.nih.gov/36343846/)
+
+Article and tables · Methods, safety outcome. Table 1 and Results accompanying Figure 1A
+
+> Source note · CA-IBD used three separate matches within one health record cohort. The treatment groups from different matches cannot serve as independent arms or be used to reconstruct one three-arm trial.
+
+Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy)
+
+[Measurement index and dictionary terms](MEASURES.md#cal-ust-tnf)
+
+<a id="cal-ust-vedo"></a>
+### cal-ust-vedo · Infections requiring admission, excluding intra-abdominal and perianal abscesses
+
+**One-year estimates were 1.8% versus 8.6%. Hazard ratio 0.20.** 95% CI 0.07 to 0.60.
+
+- Electronic health records with separate propensity score matches · Adults with Crohn’s disease starting a biologic in five California health systems from 2010 to 2017. · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Ustekinumab versus vedolizumab
+- Denominator — 221 participants per matched group
+- Window — First year after treatment initiation
+- Limits — More vedolizumab recipients were over 60 after matching. This comparison selects a different ustekinumab group from the one matched against TNF antagonists. The three comparisons draw from the same underlying cohort.
+
+[Singh 2023](SOURCES.md#36343846) · CA-IBD · [PMID 36343846](https://pubmed.ncbi.nlm.nih.gov/36343846/)
+
+Article and tables · Methods, safety outcome. Table 2 and Results accompanying Figure 2A
+
+> Source note · CA-IBD used three separate matches within one health record cohort. The treatment groups from different matches cannot serve as independent arms or be used to reconstruct one three-arm trial.
+
+Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy)
+
+[Measurement index and dictionary terms](MEASURES.md#cal-ust-vedo)
+
+<a id="cal-vedo-tnf"></a>
+### cal-vedo-tnf · Infections requiring admission, excluding intra-abdominal and perianal abscesses
+
+**The adjusted hazard ratio for serious infection was 1.53.** 95% CI 0.84 to 2.78.
+
+- Electronic health records with separate propensity score matches · Adults with Crohn’s disease starting a biologic in five California health systems from 2010 to 2017. · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Vedolizumab versus a TNF antagonist
+- Denominator — 221 vedolizumab recipients matched to 442 TNF antagonist recipients
+- Window — First year after treatment initiation
+- Limits — The paper lists unadjusted one-year figures of 3.2% and 5.0%. The adjusted hazard ratio points in the other direction. The analysis also accounts for baseline steroid exposure. Avoid a directional conclusion. The three comparisons draw from the same underlying cohort.
+
+[Singh 2023](SOURCES.md#36343846) · CA-IBD · [PMID 36343846](https://pubmed.ncbi.nlm.nih.gov/36343846/)
+
+Article and tables · Methods, safety outcome. Table 3 and Results accompanying Figure 3A
+
+> Source note · CA-IBD used three separate matches within one health record cohort. The treatment groups from different matches cannot serve as independent arms or be used to reconstruct one three-arm trial.
+
+Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy)
+
+[Measurement index and dictionary terms](MEASURES.md#cal-vedo-tnf)
 
 ## CONTEXT
 

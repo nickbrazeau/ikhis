@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-203 questions across 12 families · 1127 observations · 621 source records · 931 terms
+205 questions across 12 families · 1138 observations · 627 source records · 937 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 621 source records, 202 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 627 source records, 205 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -24,7 +24,7 @@ Of the 621 source records, 202 rely on abstracts alone. Shared study populations
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Two vaccine probes during treatment](#tralo-vaccines) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
-| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
+| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
 ## How the observations connect
@@ -4899,7 +4899,7 @@ Related questions · [Antigen display and recognition](#antigen-display) · [Res
 
 **HOST** — The same trial measured microscopic inflammation, endoscopic appearance and a clinical score. The group difference in clinical remission favored vedolizumab. In baseline steroid users the estimate for remission off steroids went the other way.
 
-Evidence · [Early histologic remission under two scoring rules](EVIDENCE.md#varsity-early) · [Week 52 histologic remission, Geboes score below 2](EVIDENCE.md#p02-h2) · [Mayo endoscopic subscore 0 or 1](EVIDENCE.md#varsity-scope) · [Clinical remission by the complete Mayo score](EVIDENCE.md#varsity-remission) · [Clinical remission after discontinuing oral corticosteroids](EVIDENCE.md#varsity-withdrawal)
+Evidence · [Early histologic remission under two scoring rules](EVIDENCE.md#varsity-early) · [Week 52 histologic remission, Geboes score below 2](EVIDENCE.md#p02-h2) · [Mayo endoscopic subscore 0 or 1](EVIDENCE.md#varsity-scope) · [Mucosal healing requiring histologic and endoscopic improvement](EVIDENCE.md#varsity-both) · [Clinical remission by the complete Mayo score](EVIDENCE.md#varsity-remission) · [Clinical remission after discontinuing oral corticosteroids](EVIDENCE.md#varsity-withdrawal)
 
 **PATHOGEN** — The two groups also contributed infection events per patient-year. The registry lists people with specific serious adverse events, including a single coded event in one group.
 
@@ -4913,7 +4913,57 @@ Shared study labels · VARSITY
 
 Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intestinal-inflammation) · [Clinical remission in ulcerative colitis](DICTIONARY.md#read.mayo-remission) · [Histologic remission](DICTIONARY.md#hm.histologic-remission) · [Endoscopic improvement](DICTIONARY.md#hm.endoscopic-improvement) · [Colon](DICTIONARY.md#site.colon)
 
-Related questions · [Intestinal inflammation](#gut-regulation) · [Immune cells in the colon](#gut-trafficking) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Hospital records and infection](#bowel-hospital)
+Related questions · [Intestinal inflammation](#gut-regulation) · [Immune cells in the colon](#gut-trafficking) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Hospital records and infection](#bowel-hospital) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring)
+
+[Back to Regulation](#f11) · [All questions](ATLAS.md)
+
+<a id="crohn-therapy"></a>
+### Clinical and endoscopic remission in Crohn’s disease
+
+**How do a symptom score, endoscopy and hospital records change a treatment comparison?**
+
+**HOST** — In SEAVUE, clinical remission was more frequent than endoscopic remission with either drug. Endoscopy used a restricted baseline group. A separate trial program measured microscopic changes during induction.
+
+Evidence · [Remission by Crohn’s Disease Activity Index below 150](EVIDENCE.md#seavue-remission) · [Remission by a low endoscopic score](EVIDENCE.md#seavue-scope) · [Microscopic activity during induction treatment](EVIDENCE.md#uniti-biopsy)
+
+**PATHOGEN** — SEAVUE recorded four versus five people with serious infections. California investigators compared coded hospital admissions among separately matched treatment groups. A Chinese cohort used a specific stool test and clinical criteria.
+
+Evidence · [Participants with serious infections during trial treatment](EVIDENCE.md#seavue-serious) · [Infections requiring admission, excluding intra-abdominal and perianal abscesses](EVIDENCE.md#cal-ust-tnf) · [Infections requiring admission, excluding intra-abdominal and perianal abscesses](EVIDENCE.md#cal-ust-vedo) · [Infections requiring admission, excluding intra-abdominal and perianal abscesses](EVIDENCE.md#cal-vedo-tnf) · [Clinical illness within the broader group testing positive for C. difficile](EVIDENCE.md#bowel-crohn)
+
+Shared study labels · NCT03464136
+
+**Shared trial** — A small event count in a randomized trial can coexist with a larger association in health records. The clinical populations, comparator drugs and definitions of serious illness differ.
+
+**Limits** — The active trial excluded prior biologic use. Matching in the records left some imbalance. None of the comparisons tests whether the people with mucosal improvement were the people who avoided admission.
+
+Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intestinal-inflammation) · [Crohn's disease](DICTIONARY.md#is.crohns-disease) · [Crohn’s Disease Activity Index](DICTIONARY.md#read.cdai) · [Simple Endoscopic Score for Crohn’s Disease](DICTIONARY.md#read.ses-cd) · [Ustekinumab (anti-IL-12/23)](DICTIONARY.md#pt.ustekinumab) · [Adalimumab](DICTIONARY.md#drug.adalimumab) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
+
+Related questions · [Definitions of remission](#bowel-remission) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital)
+
+[Back to Regulation](#f11) · [All questions](ATLAS.md)
+
+<a id="crohn-monitoring"></a>
+### What counts as mucosal healing?
+
+**Does a large improvement in an endoscopic score mean all ulcers have disappeared?**
+
+**HOST** — In STARDUST, more people met the definition of endoscopic response than had no visible ulcers. In a separate trial in ulcerative colitis, the phrase mucosal healing required both microscopic and endoscopic improvement.
+
+Evidence · [At least 50% improvement in SES-CD from baseline](EVIDENCE.md#stardust-response) · [No visible ulcer in any assessed ileal or colonic segment](EVIDENCE.md#stardust-ulcers) · [Mucosal healing requiring histologic and endoscopic improvement](EVIDENCE.md#varsity-both)
+
+**PATHOGEN** — Investigators recorded nasopharyngitis in 29 people in each STARDUST strategy group. The totals do not say who also met the endoscopic criteria.
+
+Evidence · [Participants with treatment-emergent nasopharyngitis](EVIDENCE.md#stardust-respiratory)
+
+Shared study labels · NCT03107793
+
+**Shared trial** — A fall of half in a score can leave visible lesions. A visually healed segment can still lack the tissue evidence required by another definition. Check the disease, site and scoring rule.
+
+**Limits** — Only early clinical responders entered the strategy comparison. Follow-up differed by design and both groups received the same drug. The trial cannot isolate an infection effect of that drug.
+
+Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intestinal-inflammation) · [Crohn's disease](DICTIONARY.md#is.crohns-disease) · [Ustekinumab (anti-IL-12/23)](DICTIONARY.md#pt.ustekinumab) · [Simple Endoscopic Score for Crohn’s Disease](DICTIONARY.md#read.ses-cd) · [Endoscopic absence of ulcers](DICTIONARY.md#read.crohn-ulcers) · [Mucosal healing, histologic plus endoscopic composite](DICTIONARY.md#hm.mucosal-healing-composite)
+
+Related questions · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [Definitions of remission](#bowel-remission) · [Intestinal inflammation](#gut-regulation)
 
 [Back to Regulation](#f11) · [All questions](ATLAS.md)
 
@@ -4936,7 +4986,7 @@ Evidence · [Carriage of toxigenic C. difficile in remission](EVIDENCE.md#bowel-
 
 Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intestinal-inflammation) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [C. difficile test positivity](DICTIONARY.md#ev.c-difficile-test-positivity) · [Clostridioides difficile infection](DICTIONARY.md#ev.c-difficile-infection) · [Colon](DICTIONARY.md#site.colon)
 
-Related questions · [Definitions of remission](#bowel-remission) · [Immune cells in the colon](#gut-trafficking) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Hospital records and infection](#bowel-hospital)
+Related questions · [Definitions of remission](#bowel-remission) · [Immune cells in the colon](#gut-trafficking) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Hospital records and infection](#bowel-hospital) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy)
 
 [Back to Regulation](#f11) · [All questions](ATLAS.md)
 

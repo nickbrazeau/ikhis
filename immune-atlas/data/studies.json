@@ -3600,6 +3600,18 @@
     "access": "Article results and figures"
   },
   {
+    "title": "Effects of Ustekinumab on Histologic Disease Activity in Patients With Crohn's Disease.",
+    "author": "Li",
+    "year": "2019",
+    "journal": "Gastroenterology",
+    "doi": "10.1053/j.gastro.2019.06.037",
+    "pmc": "",
+    "id": "31279870",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31279870/",
+    "access": "Abstract",
+    "notice": "The histology report combines samples from phase 3 studies and distinguishes randomized from pooled maintenance analyses. These stages share participants."
+  },
+  {
     "title": "Effect of Recombinant Zoster Vaccine on Incidence of Herpes Zoster After Autologous Stem Cell Transplantation: A Randomized Clinical Trial.",
     "author": "Bastidas",
     "year": "2019",
@@ -4826,6 +4838,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Treat to target versus standard of care for patients with Crohn's disease treated with ustekinumab (STARDUST): an open-label, multicentre, randomised phase 3b trial.",
+    "author": "Danese",
+    "year": "2022",
+    "journal": "Lancet Gastroenterol Hepatol",
+    "doi": "10.1016/s2468-1253(21)00474-x",
+    "pmc": "",
+    "id": "35120656",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35120656/",
+    "access": "Abstract",
+    "notice": "The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions."
+  },
+  {
     "title": "Evaluation of Specific Antibody Responses in Patients with Selective IgA Deficiency and Ataxia Telangiectasia.",
     "author": "Khanmohammadi",
     "year": "2022",
@@ -5030,6 +5054,18 @@
     "id": "35661156",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35661156/",
     "access": "Abstract"
+  },
+  {
+    "title": "Ustekinumab versus adalimumab for induction and maintenance therapy in biologic-naive patients with moderately to severely active Crohn's disease: a multicentre, randomised, double-blind, parallel-group, phase 3b trial.",
+    "author": "Sands",
+    "year": "2022",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(22)00688-2",
+    "pmc": "",
+    "id": "35691323",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35691323/",
+    "access": "Abstract",
+    "notice": "The SEAVUE register and publication concern the same trial. The secondary endoscopic outcome uses a restricted baseline score population."
   },
   {
     "title": "Immunohistochemical study of nasal mucosa in patients with selective IgA deficiency.",
@@ -5268,6 +5304,19 @@
     "id": "36322629",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36322629/",
     "access": "Abstract"
+  },
+  {
+    "title": "Comparative Safety and Effectiveness of Biologic Therapy for Crohn's Disease: A CA-IBD Cohort Study.",
+    "author": "Singh",
+    "year": "2023",
+    "journal": "Clin Gastroenterol Hepatol",
+    "doi": "10.1016/j.cgh.2022.10.029",
+    "pmc": "PMC12145724",
+    "id": "36343846",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36343846/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12145724/",
+    "notice": "CA-IBD used three separate matches within one health record cohort. The treatment groups from different matches cannot serve as independent arms or be used to reconstruct one three-arm trial."
   },
   {
     "title": "Anti-KIT antibody, barzolvolimab, reduces skin mast cells and disease activity in chronic inducible urticaria.",
@@ -7118,6 +7167,18 @@
     "pmc": ""
   },
   {
+    "id": "NCT03107793",
+    "title": "STARDUST monitoring strategies during ustekinumab maintenance",
+    "author": "STARDUST",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT03107793?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results",
+    "catalog_note": "The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct."
+  },
+  {
     "id": "NCT03345914",
     "title": "Childhood eczema severity with topical treatment",
     "author": "LIBERTY AD PEDS",
@@ -7138,6 +7199,18 @@
     "access": "Registry results",
     "doi": "",
     "pmc": ""
+  },
+  {
+    "id": "NCT03464136",
+    "title": "SEAVUE trial of two active therapies for Crohn’s disease",
+    "author": "SEAVUE",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT03464136?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results",
+    "catalog_note": "PMID 35691323 reports the clinical and safety outcomes. The posted endoscopy result uses baseline score eligibility and lists adalimumab first."
   },
   {
     "id": "NCT03562377",

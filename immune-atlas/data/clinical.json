@@ -786,5 +786,18 @@
       "ad-bioday",
       "tralo-tewl"
     ]
+  },
+  {
+    "id": "bowel-biologic",
+    "name": "Hospital admission in Crohn’s disease",
+    "entry": "crohn-therapy",
+    "start": "Can the admissions in an electronic health record study be compared directly with serious events in a randomized trial?",
+    "reading": "Trace one of three matched cohorts back to its source population, then check how the randomized trial defined its endoscopic and clinical analysis sets.",
+    "observations": [
+      "cal-ust-tnf",
+      "seavue-serious",
+      "seavue-remission",
+      "seavue-scope"
+    ]
   }
 ]
