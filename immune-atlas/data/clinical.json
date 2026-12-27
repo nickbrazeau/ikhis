@@ -680,12 +680,17 @@
     "name": "An infant admission and a second season",
     "entry": "infant-seasons",
     "start": "Was it a second year of observation or a first year in another group of infants?",
-    "reading": "The 2023 French cohort was followed for two years. A 2024 cohort provided a separate first-year estimate. A neutralization study measured antibody at one year in other children. No individual level in that study is linked here to the second-year admission.",
+    "reading": "The French and Italian investigators followed earlier birth cohorts into a second season and separately enrolled new infants. The Spanish study reported each season and both combined. A combined estimate cannot establish persistence. The serum measurements came from different children.",
     "observations": [
       "snds-second",
       "snds-one-year",
       "snds-next-birth",
-      "rsv-neutralization"
+      "rsv-neutralization",
+      "udine-first",
+      "udine-second",
+      "udine-new",
+      "spain-catchup",
+      "spain-birth"
     ]
   },
   {

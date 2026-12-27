@@ -19,7 +19,7 @@ In [severe chronic neutropenia](ATLAS.md#neutrophil-supply), the trial measured 
 | [97 clinical readings](CLINICAL.md) and [63 outcome topics](EVENTS.md) | Start with an infection, test result, complication or recovery. Identify whether the finding was measured directly or included in a broader outcome. |
 | [129 clinical settings](SETTINGS.md) and [35 immune disorders](CONDITIONS.md) | Look up the population at risk, clinical definition and method of finding cases. The disorder guide contains selected examples in each of the 11 IUIS groups. |
 | [153 interventions](INTERVENTIONS.md) | Distinguish treatments being compared from background therapy and interventions used to measure a response. |
-| [124 follow-up comparisons](FOLLOWUP.md) | Trace who was measured, when an event occurred and whether the study linked those records within individuals. |
+| [126 follow-up comparisons](FOLLOWUP.md) | Trace who was measured, when an event occurred and whether the study linked those records within individuals. |
 | [Dictionary](DICTIONARY.md) and [observation ledger](EVIDENCE.md) | Check the definition and original wording. Open the result for its actual denominator, units, time window, estimate, uncertainty and source location. |
 | [Source register](SOURCES.md) and [coverage](COVERAGE.md) | Check reading depth, overlapping reports, registrations, correction notices and remaining gaps. |
 
@@ -31,17 +31,17 @@ The [blueprint](../research/BLUEPRINT.md) organizes the atlas by immune function
 - **PATHOGEN** records naturally occurring events during treatment or in people with inborn or acquired changes in immunity. Exposure can be natural even in a randomized treatment trial. Detection, illness, complications and recovery require different denominators.
 - **Context** includes supporting findings such as an unperturbed tissue comparison or a flare without a defined infection.
 
-The edition contains **1,822 distinct observations** (846 HOST, 858 PATHOGEN, 118 context), **859 source records** and **1,137 terms**. A result can appear in several questions. Several reports can describe one study, and study labels alone cannot establish independent cohorts. The 123 charts illustrate selected comparisons. Compare values within a chart and read the accompanying uncertainty.
+The edition contains **1,834 distinct observations** (851 HOST, 865 PATHOGEN, 118 context), **861 source records** and **1,138 terms**. A result can appear in several questions. Several reports can describe one study, and study labels alone cannot establish independent cohorts. The 123 charts illustrate selected comparisons. Compare values within a chart and read the accompanying uncertainty.
 
 All 286 questions include both arms. The main connection is a shared trial in 117 questions, a shared cohort in 47, separate studies in 43, related observations in 39, individual follow-up in 33 and overlapping trials in seven. A question can include additional comparisons. The highlighted pair has its own description of how the results relate.
 
-The [timing guide](FOLLOWUP.md) distinguishes 49 comparisons with earlier measurements, 9 restricted to later cases and five that update the measurement during follow-up. An updated value can fall on the day of the event. Another 30 comparisons report only group results. The rest involve illness before or during testing, or uncertain timing. Timing alone cannot establish a causal mechanism.
+The [timing guide](FOLLOWUP.md) distinguishes 49 comparisons with earlier measurements, 10 restricted to later cases and five that update the measurement during follow-up. An updated value can fall on the day of the event. Another 30 comparisons report only group results. The rest involve illness before or during testing, or uncertain timing. Timing alone cannot establish a causal mechanism.
 
 ## What this edition can support
 
 This is a **descriptive collection of selected public human research**. It has no systematic-search denominator. The [coverage report](COVERAGE.md) gives family and question counts and identifies evidence drawn from trial safety reporting, cohorts of diagnosed cases and abstracts. An abstract may omit information available in the paper. A paper with detailed results for one endpoint can still have an abstract-only reading for another. Check the reading basis on the individual observation.
 
-The [evidence review](VERIFICATION.md) revisits all 245 observations supported only by abstracts in v0.2.0. We checked 69 in articles or author manuscripts and 64 against additional material. The remaining 112 still depend on abstracts, including 10 results in 8 of the original 14 highlighted pairs. An excerpt, thesis, trial registry or assessment can clarify a result while leaving some estimates or intervals available only in the abstract. Evidence access and certainty are separate judgments.
+The [evidence review](VERIFICATION.md) revisits all 245 observations supported only by abstracts in v0.2.0. We checked 70 in articles or author manuscripts and 75 against additional material. The remaining 100 still depend on abstracts, including 5 results in 4 of the original 14 highlighted pairs. An excerpt, thesis, trial registry or assessment can clarify a result while leaving some estimates or intervals available only in the abstract. Evidence access and certainty are separate judgments.
 
 Open **Coverage** to inspect the results by arm or family. Use **Review of v0.2.0** in the observation filters for the fixed set. The CSV includes the current access label, a `recheck` category for that set and a `corroboration` field where a later check supplements preserved pilot wording. Blank review fields mean that the record falls outside that check. The [original record list](data/evidence_baseline.json) and [comparison notes](data/evidence_notes.json) feed the reader, Markdown and print editions.
 

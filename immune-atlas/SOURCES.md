@@ -1641,13 +1641,13 @@ Blood Adv · [PMID 38429096](https://pubmed.ncbi.nlm.nih.gov/38429096/) · [DOI]
 
 **Abrocitinib versus dupilumab: Impact on skin barrier function and proteomics in atopic dermatitis.**
 
-J Am Acad Dermatol · [PMID 40246083](https://pubmed.ncbi.nlm.nih.gov/40246083/) · [DOI](https://doi.org/10.1016/j.jaad.2025.04.027) · [Reviewed copy](https://data.mendeley.com/datasets/h7pn2t35pg/2) · Article supplement
+J Am Acad Dermatol · [PMID 40246083](https://pubmed.ncbi.nlm.nih.gov/40246083/) · [DOI](https://doi.org/10.1016/j.jaad.2025.04.027) · [Reviewed copy](https://data.mendeley.com/datasets/h7pn2t35pg/2) · Article results
 
-> Catalog note · Supplemental Figure 1 confirms that 16 participants per group completed testing on nonlesional skin. Supplemental Table 2 reports baseline measurements. Figure 4G reports within-group correlations. The between-group change and P value remain abstract-only.
+> Catalog note · Results on page 408 distinguish lesional and nonlesional measurements. Figure 2 on page 410 reports sample sizes by site. The searchable text preserves the magnitude of each decrease but loses some minus signs. Decreases are stated as positive magnitudes. Figure 4G in the supplement concerns a within-group correlation.
 
-> Checked against · [Published study excerpt on recruitment and clinical scores](https://www.sciencedirect.com/science/article/pii/S0190962225006218)
+> Checked against · [Published study excerpt on recruitment and clinical scores](https://www.sciencedirect.com/science/article/pii/S0190962225006218) · [Chang et al., indexed journal results on p. 408 and Figure 2 on p. 410](https://www.scribd.com/document/1059650308/TAP-03)
 
-- Study · PMID-40246083 · [Water loss on nonlesional skin during two treatments](EVIDENCE.md#barrier-active) · [Water loss at an apparently unaffected skin site before treatment](EVIDENCE.md#barrier-start) · [Change in peak itch score and reduction in water loss on nonlesional skin](EVIDENCE.md#barrier-itch)
+- Study · PMID-40246083 · [Water loss on nonlesional skin during two treatments](EVIDENCE.md#barrier-active) · [Water loss at an apparently unaffected skin site before treatment](EVIDENCE.md#barrier-start) · [Change in peak itch score and reduction in water loss on nonlesional skin](EVIDENCE.md#barrier-itch) · [Decrease in water loss at an affected skin site](EVIDENCE.md#barrier-lesional)
 - Participant groups · Adults (study description)
 - Reported setting · China
 - PubMed age headings · Adult · Middle Aged · Young Adult
@@ -2032,11 +2032,13 @@ Lancet Rheumatol · [PMID 41576971](https://pubmed.ncbi.nlm.nih.gov/41576971/) �
 
 **Two Doses of Inactivated Influenza Vaccine Improve Immune Response in Solid Organ Transplant Recipients: Results of TRANSGRIPE 1-2, a Randomized Controlled Clinical Trial.**
 
-Clin Infect Dis · [PMID 28362949](https://pubmed.ncbi.nlm.nih.gov/28362949/) · [DOI](https://doi.org/10.1093/cid/ciw855) · Abstract
+Clin Infect Dis · [PMID 28362949](https://pubmed.ncbi.nlm.nih.gov/28362949/) · [DOI](https://doi.org/10.1093/cid/ciw855) · [Reviewed copy](https://academic.oup.com/cid/article/64/7/829/3052411) · Article and tables
 
-> [Source notice](https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-003243-21/results) · The EC register reports control before booster and labels 213 and 211 analyzed participants for the week 10 titer outcome. Its seroconversion table does not specify an exact visit. Do not substitute those table values for per-protocol rates in the article.
+> [Source notice](https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-003243-21/results) · The EU register places the control arm first. Its 213 and 211 participants are the modified intention-to-treat groups. Its week 10 threshold rates agree with Table 2. The register gives no exact visit for its conversion table.
 
-- Study · TRANSGRIPE-1-2 · [Seroconversion to individual influenza vaccine antigens](EVIDENCE.md#sot-tran-response)
+> Catalog note · Figure 1 shows why the 424 people in the modified intention-to-treat analysis and the 429 in the per-protocol analysis cannot be treated as nested groups. Table 3 reports one adjusted conversion interval above one, for influenza B, despite the broader summary in the Discussion. The antigen-specific per-protocol percentages come from the abstract. Supplementary tables were not verified.
+
+- Study · TRANSGRIPE-1-2 · [Seroconversion to individual influenza vaccine antigens](EVIDENCE.md#sot-tran-response) · [Change in antibody classification at ten weeks](EVIDENCE.md#sot-tran-model) · [Antibody response relative to baseline one year later](EVIDENCE.md#sot-tran-year) · [Confirmed influenza during symptom-based follow-up](EVIDENCE.md#sot-tran-cases) · [Unadjusted conversion at ten weeks](EVIDENCE.md#sot-tran-crude)
 - Participant groups · Adults (registry baseline)
 - Reported setting · Spain
 - PubMed age headings · Middle Aged
@@ -3122,11 +3124,11 @@ Am J Respir Crit Care Med · [PMID 28608756](https://pubmed.ncbi.nlm.nih.gov/286
 
 Pediatr Infect Dis J · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/) · [DOI](https://doi.org/10.1097/inf.0000000000000964) · Abstract and secondary assessment tables
 
-> Catalog note · The intersociety review describes ages 2–25 and defines clinical improvement at three months. Its table reports 96%. The exact counts, prior conjugate subgroup and 12 discordant classifications come from the study abstract. We retain the original report’s identification of the 23-valent vaccine as polysaccharide.
+> Catalog note · The intersociety review gives ages 2–25 and a clinical definition at three months. Pimentel et al. discuss 60 serologic and 69 clinical responses among the 72 patients in reference 24. Their own 390 records describe a separate Brazilian cohort. Only Estrada’s abstract gives the 12 discordant classifications and prior conjugate subgroup. The longer follow-up in the later discussion differs from the abstract’s visits and is not used here.
 
-> Checked against · [Intersociety review, pneumococcal vaccination, reference 83](https://pmc.ncbi.nlm.nih.gov/articles/PMC8543868/) · [Italian consensus, clinical endpoint on pages 166, 170 and 173](https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173)
+> Checked against · [Intersociety review, pneumococcal vaccination, reference 83](https://pmc.ncbi.nlm.nih.gov/articles/PMC8543868/) · [Italian consensus, clinical endpoint on pages 166, 170 and 173](https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173) · [Pimentel et al., Discussion, reference 24, on the 72-person series](https://www.mdpi.com/2313-5786/5/2/21)
 
-- Study · PMID-26517331 · [Serologic response in children classified as clinically improved](EVIDENCE.md#subclass-early) · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical)
+- Study · PMID-26517331 · [Serologic response in children classified as clinically improved](EVIDENCE.md#subclass-early) · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical) · [Serologic response in the full series](EVIDENCE.md#subclass-margins)
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Young Adult
@@ -3541,13 +3543,13 @@ Arthritis Rheumatol · [PMID 40488251](https://pubmed.ncbi.nlm.nih.gov/40488251/
 
 **First- and Second-Year Outcomes After Nirsevimab Immunization.**
 
-JAMA Pediatr · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/) · [DOI](https://doi.org/10.1001/jamapediatrics.2026.3384) · [Reviewed copy](https://jamanetwork.com/journals/jamapediatrics/article-abstract/2852670) · Abstract
+JAMA Pediatr · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/) · [DOI](https://doi.org/10.1001/jamapediatrics.2026.3384) · [Reviewed copy](https://jamanetwork.com/journals/jamapediatrics/article-abstract/2852670) · Abstract and secondary review
 
 > Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · PubMed lists a future PubMed Central release for PMC13458943 on 10 August 2027. The archive identifier provides no additional results for this edition. The figure captions confirm population sizes and distinguish matching from subsequent weighting. They do not provide the event counts, effect estimates or confidence intervals recorded from the abstract.
+> Catalog note · The public figure captions give 37,336 pairs in 2023 and 37,320 pairs in year two. Valent et al. cite this study in their introduction and give the year-two estimate and interval. Their own Italian cohort was separate. The coauthor summary corroborates first-year directions but does not replace the underlying tables. First-year event totals remain abstract-based. Public release of PMC13458943 is listed for August 2027.
 
-> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811)
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ)
 
 - Study · FR-SNDS-RSV-2023 · [Hospitalization for RSV-associated lower respiratory illness during a full year](EVIDENCE.md#snds-one-year) · [RSV-related lower respiratory admission during year two](EVIDENCE.md#snds-second)
 - Study · FR-SNDS-RSV-2024 · [First-year hospitalization for RSV lower respiratory illness in a new annual cohort](EVIDENCE.md#snds-next-birth) · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-other)
@@ -5449,12 +5451,17 @@ Scand J Infect Dis · [PMID 1465581](https://pubmed.ncbi.nlm.nih.gov/1465581/) �
 
 **Two-year results from an open-label, multicentre, phase III study evaluating the safety and efficacy of canakinumab in patients with cryopyrin-associated periodic syndrome across different severity phenotypes.**
 
-Ann Rheum Dis · [PMID 21859692](https://pubmed.ncbi.nlm.nih.gov/21859692/) · [DOI](https://doi.org/10.1136/ard.2011.152728) · Abstract
+Ann Rheum Dis · [PMID 21859692](https://pubmed.ncbi.nlm.nih.gov/21859692/) · [DOI](https://doi.org/10.1136/ard.2011.152728) · [Reviewed copy](https://portal.dimdi.de/data/ctr/O-0618_01-2-1-27D7D0-20151109145057.pdf) · Abstract and trial results
 
-- Study · PMID-21859692 · [Infection adverse events](EVIDENCE.md#caps-followup)
-- Participant groups · Children and adolescents, Adults (study description)
+> Catalog note · The trial report, NCT00685373 and the EU record share protocol CACZ885D2306. The French registration specifies age four or older at screening. The US record and observed range start at three. Page 8 identifies 24 participants from A2102, 33 from D2304 and 109 previously untreated. These groups overlap earlier reports. The separate count of 109 people with infection events is for the full safety cohort.
+
+> Checked against · [D2306 trial results, safety set on pages 13 and 15](https://portal.dimdi.de/data/ctr/O-0618_01-2-1-27D7D0-20151109145057.pdf#page=13) · [French protocol record, sections A.4.1 and E.3](https://www.clinicaltrialsregister.eu/ctr-search/trial/2007-004367-22/FR) · [Systematic review, Table 2, reference 24](https://pmc.ncbi.nlm.nih.gov/articles/PMC7722275/)
+
+- Study · PMID-21859692 · [Infection adverse events](EVIDENCE.md#caps-followup) · [Serious events classified as infections or infestations](EVIDENCE.md#caps-extension-serious)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
+- Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Aged · Child · Child, Preschool · Middle Aged · Young Adult
-- Registered studies · [NCT00685373](#reg-nct00685373)
+- Registered studies · [NCT00685373](#reg-nct00685373) · [EUDRACT-2007-004367-22](#reg-eudract-2007-004367-22)
 
 <a id="21190454"></a>
 ### Kuhns 2010 · 21190454
@@ -7455,6 +7462,19 @@ J Infect Dis · [PMID 15181569](https://pubmed.ncbi.nlm.nih.gov/15181569/) · [D
 - Reported setting · Uganda
 - PubMed age headings · Child, Preschool · Infant
 
+<a id="41788029"></a>
+### Núñez 2026 · 41788029
+
+**Two-season effectiveness of a single nirsevimab dose against RSV hospitalisation in healthy term-born infants: a population-based case-control study, Spain, October 2023 to March 2025.**
+
+Euro Surveill · [PMID 41788029](https://pubmed.ncbi.nlm.nih.gov/41788029/) · [DOI](https://doi.org/10.2807/1560-7917.ES.2026.31.9.2500593) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13074286/) · Article and tables
+
+> Catalog note · The study selected matched sets in 16 regions, with four regions excluded from the catch-up analysis. Eligibility excluded birth before 35 weeks and specified comorbidities. The first season overlaps earlier work by this team. Tables 3 and 4 show numbers for each estimator. The per-protocol models use weighted copies of participants remaining under observation at the comparison date.
+
+- Study · SPAIN-2023-RSV · [First hospital admission meeting clinical and laboratory criteria for RSV](EVIDENCE.md#spain-catchup) · [First qualifying admission with a positive RSV test around hospitalization](EVIDENCE.md#spain-birth)
+- Participant groups · Infants and toddlers (study description)
+- Reported setting · Spain
+
 <a id="23059788"></a>
 ### Ohuma 2012 · 23059788
 
@@ -8311,11 +8331,13 @@ ClinicalTrials.gov · [NCT03112603](https://clinicaltrials.gov/study/NCT03112603
 
 **Abatacept inhibits inflammation and onset of rheumatoid arthritis in individuals at high risk (ARIAA): a randomised, international, multicentre, double-blind, placebo-controlled trial.**
 
-Lancet · [PMID 38364841](https://pubmed.ncbi.nlm.nih.gov/38364841/) · [DOI](https://doi.org/10.1016/s0140-6736%2823%2902650-8) · [Reviewed copy](https://www.sciencedirect.com/science/article/pii/S0140673623026508) · Abstract
+Lancet · [PMID 38364841](https://pubmed.ncbi.nlm.nih.gov/38364841/) · [DOI](https://doi.org/10.1016/s0140-6736%2823%2902650-8) · [Reviewed copy](https://www.sciencedirect.com/science/article/pii/S0140673623026508) · Article excerpts and secondary report
 
-> Catalog note · The published Results excerpt gives 139 screened, 50 per group randomized and one exclusion per group. The endpoint comparison still comes from the abstract.
+> Catalog note · The article preview supplies participant flow. The APIPPRA report cites the separate ARIAA trial in its Discussion and gives the endpoint definition, group sizes and counts. No APIPPRA participant is added to ARIAA.
 
-- Study · ARIAA · [Improvement in MRI findings before clinical arthritis](EVIDENCE.md#ariaa-mri)
+> Checked against · [APIPPRA Discussion, ARIAA paragraph and reference 20](https://pure.manchester.ac.uk/ws/portalfiles/portal/357037824/APIPPRA_Lancet.pdf#page=10)
+
+- Study · ARIAA · [Improvement in at least one MRI measure of synovitis, tenosynovitis or osteitis](EVIDENCE.md#ariaa-mri)
 - Participant groups · Adults (study description)
 - Reported setting · Czechia, Germany and Spain
 - PubMed age headings · Adolescent · Adult
@@ -8386,11 +8408,12 @@ Malar J · [PMID 27628178](https://pubmed.ncbi.nlm.nih.gov/27628178/) · [DOI](h
 
 Clin Immunol · [PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/) · [DOI](https://doi.org/10.1016/j.clim.2020.108638) · Abstract
 
-> Catalog note · A coauthor’s thesis summarizes these results on pages 17 and 19. It describes some later antibody levels in the normal range despite reduced class switching. The thesis omits the paper’s tables, so this remains an abstract-level reading.
+> Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis.
 
-> Checked against · [Krätz thesis, summaries on pages 17 and 19](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf)
+> Checked against · [Krätz thesis, summaries on pages 17 and 19](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Publisher, Subjects and reference to Table 1](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
 
 - Study · PMID-33276124 · [Memory phenotype in activation-induced deaminase deficiency](EVIDENCE.md#switch-phenotype) · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant
 
 <a id="11007475"></a>
@@ -8969,11 +8992,11 @@ JAMA · [PMID 28196255](https://pubmed.ncbi.nlm.nih.gov/28196255/) · [DOI](http
 
 **Dexamethasone therapy for bacterial meningitis in children. Swiss Meningitis Study Group.**
 
-Lancet · [PMID 8102428](https://pubmed.ncbi.nlm.nih.gov/8102428/) · [DOI](https://doi.org/10.1016/0140-6736%2893%2991592-a) · Abstract
+Lancet · [PMID 8102428](https://pubmed.ncbi.nlm.nih.gov/8102428/) · [DOI](https://doi.org/10.1016/0140-6736%2893%2991592-a) · Abstract and secondary review
 
-> Catalog note · Cochrane confirms the group sizes. It reports hearing and other neurological outcomes separately. Neither the complete combined endpoint nor the early fluid comparison was verified in those separate tables.
+> Catalog note · Kornelisse and colleagues reproduce the combined endpoint in the Schaad trial row of Table 2. The next row pools trials. Jacqz-Aigrain and Guillonneau confirm the 24-hour direction and the combined counts but call the latter significant. The original interval crosses one, and Kornelisse marks that row nonsignificant.
 
-> Checked against · [Cochrane, trial characteristics and analyses 1.5, 2.2 and 2.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6491272/)
+> Checked against · [Cochrane, trial characteristics and analyses 1.5, 2.2 and 2.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6491272/) · [Kornelisse et al., p. 90, Table 2, Schaad trial row](https://repub.eur.nl/pub/65851/REPUB_65851_OA.pdf#page=6) · [Jacqz-Aigrain and Guillonneau, 1996, discussion of Schaad, reference 16](https://www.academia.edu/91180953/Place_des_cortico%C3%AFdes_dans_les_m%C3%A9ningites_purulentes_de_lenfant)
 
 - Study · SWISS-MENINGITIS · [Change in cerebrospinal fluid glucose](EVIDENCE.md#meningitis-fluid) · [At least one neurological or hearing consequence](EVIDENCE.md#meningitis-late)
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
@@ -9472,11 +9495,11 @@ ClinicalTrials.gov · [NCT01985126](https://clinicaltrials.gov/study/NCT01985126
 
 **Tumor necrosis factor alpha blockade reduces the synovial cell infiltrate early after initiation of treatment, but apparently not by induction of apoptosis in synovial tissue.**
 
-Arthritis Rheum · [PMID 12905468](https://pubmed.ncbi.nlm.nih.gov/12905468/) · [DOI](https://doi.org/10.1002/art.11098) · Abstract
+Arthritis Rheum · [PMID 12905468](https://pubmed.ncbi.nlm.nih.gov/12905468/) · [DOI](https://doi.org/10.1002/art.11098) · Abstract and secondary review
 
-> Catalog note · Smeets, Kraan and Tak reported the same 12 vs 12 allocation, 48-hour assessment and day 28 extension at a meeting before the main article. The meeting abstract supplies the changes. Both reports are abstract-level sources for these results and the trial counts once.
+> Catalog note · The meeting abstract and final article describe the same trial. Two reviews support the early fall in lining macrophages. Vieira-Sousa and colleagues also report similar cell death in the groups. Their coauthor Tak worked on the trial. The numerical changes and standard errors still rely on the meeting abstract.
 
-> Checked against · [Earlier meeting abstract, results on cell counts](https://pmc.ncbi.nlm.nih.gov/articles/PMC2833625/)
+> Checked against · [Earlier meeting abstract, results on cell counts](https://pmc.ncbi.nlm.nih.gov/articles/PMC2833625/) · [Vieira-Sousa et al., TNF antagonists, reference 32](https://www.openrheumatologyjournal.com/VOLUME/5/PAGE/115/FULLTEXT/) · [Orr et al., 24-person synovial biopsy trial](https://www.academia.edu/96873724/Synovial_tissue_research_a_state_of_the_art_review)
 
 - Study · SMEETS2003-SYNOVIUM · [Macrophages in the lining of an inflamed joint](EVIDENCE.md#synovial-macrophages) · [Evidence of programmed cell death in joint tissue](EVIDENCE.md#synovial-death)
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
@@ -9718,11 +9741,11 @@ J Neurol · [PMID 32583052](https://pubmed.ncbi.nlm.nih.gov/32583052/) · [DOI](
 
 **Hepatitis B vaccine in patients receiving hemodialysis. Immunogenicity and efficacy.**
 
-N Engl J Med · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/) · [DOI](https://doi.org/10.1056/nejm198408233110803) · Abstract
+N Engl J Med · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/) · [DOI](https://doi.org/10.1056/nejm198408233110803) · [Reviewed copy](https://doi.org/10.1056/NEJM198408233110803) · Abstract and secondary review
 
-> Catalog note · The review (PMID 15266500) gives assignment counts and separate classifications. Its counts do not reproduce all percentages in the abstract. The two reports concern the same trial.
+> Catalog note · The review (PMID 15266500) gives assignment counts and separate classifications. Its counts do not reproduce all percentages in the abstract. The two reports concern the same trial. The CDC’s 2001 review cites this trial as reference 62. It identifies three cases after a response to the primary series. The journal abstract counts four after an apparent response. Whether different response definitions explain the discrepancy is unclear. McDermott’s thesis confirms the 50% response summary. Its age-specific percentage under 40 refers to a different subset.
 
-> Checked against · [Cochrane, Stevens 1984 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/)
+> Checked against · [Cochrane, Stevens 1984 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [CDC evidence review, Vaccine efficacy and Duration of vaccine-induced immunity, reference 62](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm) · [McDermott, Ohio State thesis, 1987, pp. 25–26, review of Stevens et al.](https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1751472482956618&disposition=inline)
 
 - Study · PMID-6235453 · [Measured antibody positivity versus inferred vaccine response](EVIDENCE.md#dialysis-passive) · [Hepatitis B infection during follow-up](EVIDENCE.md#dialysis-hbv) · [History of antibody response among patients with infection](EVIDENCE.md#stevens-cases)
 - Reported setting · United States
@@ -10082,6 +10105,8 @@ EU Clinical Trials Register · [EUDRACT-2011-003243-21](https://www.clinicaltria
 
 > Catalog note · The public study code and enrollment link this report with NCT01761435 and PMID 28362949. Group labels have been checked against the article. This is one trial.
 
+> Checked against · [Cordero et al., Figure 1 and Table 2 on the same participants](https://academic.oup.com/cid/article/64/7/829/3052411)
+
 - Study · TRANSGRIPE-1-2 · [Attainment of a titer criterion by influenza antigen](EVIDENCE.md#sot-tran-threshold)
 - Participant groups · Adults (registry baseline)
 - Reported setting · Spain
@@ -10195,6 +10220,20 @@ Ann Intern Med · [PMID 20855800](https://pubmed.ncbi.nlm.nih.gov/20855800/) · 
 - Reported setting · United States
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Young Adult
 - Registered studies · [NCT00267046](#reg-nct00267046)
+
+<a id="43083805"></a>
+### Valent 2026 · 43083805
+
+**Does the Effectiveness of the Nirsevimab Immunization Programs Decline from One RSV Season to the Next? Real-World Evidence from Northeastern Italy.**
+
+Vaccines (Basel) · [PMID 43083805](https://pubmed.ncbi.nlm.nih.gov/43083805/) · [DOI](https://doi.org/10.3390/vaccines14110975) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · Article and tables
+
+> Catalog note · The second campaign in Udine covered a new birth cohort. The separate analysis of the previous birth cohort counts six admissions in its second season. Reference 17 summarizes the French study and is not a new analysis of those infants.
+
+- Study · UDINE-2024 · [Hospital admission coded for RSV during the first campaign](EVIDENCE.md#udine-first) · [RSV-coded admission in the same birth cohort during the following season](EVIDENCE.md#udine-second)
+- Study · UDINE-2025 · [First-season RSV-coded hospitalization during a second annual campaign](EVIDENCE.md#udine-new)
+- Participant groups · Infants and toddlers (study description)
+- Reported setting · Italy
 
 <a id="31763042"></a>
 ### Valkenburg 2019 · 31763042
@@ -11295,6 +11334,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · Germany
 - Linked reports · [39308983](#39308983)
+
+<a id="reg-eudract-2007-004367-22"></a>
+### [EUDRACT-2007-004367-22](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2007-004367-22) · D2306 · Long-term canakinumab follow-up in cryopyrin-associated periodic syndromes
+
+- Register · EU Clinical Trials Register
+- Age eligibility · From 4 Years in the French record
+- Registry location summary · Multi-country
+- Linked reports · [21859692](#21859692)
 
 <a id="reg-eudract-2008-000367-42"></a>
 ### [EUDRACT-2008-000367-42](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2008-000367-42) · ZOE-50 · Prevention of zoster from age 50

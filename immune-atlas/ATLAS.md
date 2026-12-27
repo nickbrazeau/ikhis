@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 1822 observations · 859 source records · 1137 terms
+286 questions across 12 families · 1834 observations · 861 source records · 1138 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 859 source records, 76 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 861 source records, 69 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -1404,9 +1404,9 @@ Related questions · [Skin gene expression and clinical recovery](#skin-transcri
 
 **How do skin measurements in randomized groups compare with observations in routine care?**
 
-**HOST** — In the randomized comparison, 16 people per group completed testing on unaffected skin. The abstract reports a difference in water loss. The supplement gives starting levels and shows little correlation with itch relief within one group. The separate clinical series describes changes from baseline.
+**HOST** — At week four the reported decline in water loss on affected skin was 19.5 versus 10.4 g/m²/h with abrocitinib and dupilumab. The trial also found a difference on unaffected skin, assessed in 16 people per group.
 
-Evidence · [Water loss on nonlesional skin during two treatments](EVIDENCE.md#barrier-active) · [Water loss at an apparently unaffected skin site before treatment](EVIDENCE.md#barrier-start) · [Change in peak itch score and reduction in water loss on nonlesional skin](EVIDENCE.md#barrier-itch) · [Mean basal water loss over an eczematous lesion](EVIDENCE.md#barrier-granada) · [Median basal water loss in lesional skin](EVIDENCE.md#bali-china)
+Evidence · [Water loss on nonlesional skin during two treatments](EVIDENCE.md#barrier-active) · [Decrease in water loss at an affected skin site](EVIDENCE.md#barrier-lesional) · [Water loss at an apparently unaffected skin site before treatment](EVIDENCE.md#barrier-start) · [Change in peak itch score and reduction in water loss on nonlesional skin](EVIDENCE.md#barrier-itch) · [Mean basal water loss over an eczematous lesion](EVIDENCE.md#barrier-granada) · [Median basal water loss in lesional skin](EVIDENCE.md#bali-china)
 
 **PATHOGEN** — The Dutch registry counted recurrent events during treatment episodes. An electronic-record study compared patients starting treatment in matched pairs. They used different definitions of infection.
 
@@ -1414,10 +1414,10 @@ Evidence · [Recurrent skin infections including herpetic events](EVIDENCE.md#ad
 
 **Two results in detail** · Different study labels
 
-- **HOST** · [Water loss on nonlesional skin during two treatments](EVIDENCE.md#barrier-active) · [Chang 2025](SOURCES.md#40246083) · Abstract
+- **HOST** · [Water loss on nonlesional skin during two treatments](EVIDENCE.md#barrier-active) · [Chang 2025](SOURCES.md#40246083) · Article results
 - **PATHOGEN** · [Recurrent skin infections including herpetic events](EVIDENCE.md#ad-bioday) · [van der Gang 2025](SOURCES.md#40176741) · Article results and figures
 
-The randomized study obtained nonlesional measurements from 16 people per group. Its reported difference has no identified visit or effect size in the abstract. The registry follows treatment courses, and one person can contribute several.
+The trial’s P = .0168 refers to the treatment comparison on unaffected skin. The numerical changes at weeks four and twelve are within one group. The registry instead follows treatment courses. One person can contribute several.
 
 **What would change this reading?** Similar results in first treatment courses with comparable pretreatment severity and surveillance would make treatment selection less persuasive.
 
@@ -1784,7 +1784,7 @@ Evidence · [Onset of symptoms after cold exposure](EVIDENCE.md#cold-symptoms) �
 
 **PATHOGEN** — An international treatment registry recorded a serious infection in one of 42 people with familial cold autoinflammatory syndrome. They form part of the wider CAPS cohort. The registry did not classify illness by response to cold.
 
-Evidence · [Infection adverse events](EVIDENCE.md#caps-followup) · [Reported serious infection in the familial cold syndrome subgroup](EVIDENCE.md#fcas-registry-serious) · [Reported serious infections during registry follow-up](EVIDENCE.md#caps-registry-serious)
+Evidence · [Infection adverse events](EVIDENCE.md#caps-followup) · [Reported serious infection in the familial cold syndrome subgroup](EVIDENCE.md#fcas-registry-serious) · [Reported serious infections during registry follow-up](EVIDENCE.md#caps-registry-serious) · [Serious events classified as infections or infestations](EVIDENCE.md#caps-extension-serious)
 
 **Two results in detail** · Different study labels
 
@@ -2648,10 +2648,10 @@ Evidence · [Nontuberculous mycobacterial disease at entry and during treatment]
 
 **Two results in detail** · Different study labels
 
-- **HOST** · [Macrophages in the lining of an inflamed joint](EVIDENCE.md#synovial-macrophages) · [Smeets 2003](SOURCES.md#12905468) · Abstract
+- **HOST** · [Macrophages in the lining of an inflamed joint](EVIDENCE.md#synovial-macrophages) · [Smeets 2003](SOURCES.md#12905468) · Abstract and secondary review
 - **PATHOGEN** · [Nontuberculous mycobacterial disease at entry and during treatment](EVIDENCE.md#yoo-ntm) · [Yoo 2014](SOURCES.md#25102962) · Article result excerpt
 
-Macrophages fell within a treated group, with no direct treatment contrast reported. The clinical series includes cases at screening and on treatment. Neither establishes where the cells went.
+Macrophages fell in the lining of the treated joints. The change underneath the lining was less certain. No direct test comparing changes was verified. Infection histories from a separate clinical series cannot establish where the cells went.
 
 **What would change this reading?** Evidence of reduced cell entry alongside unchanged local cell death would help explain the fall. Biopsy timing can miss a transient change.
 
@@ -3927,7 +3927,7 @@ Supporting context · [Memory phenotype in activation-induced deaminase deficien
 - **HOST** · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test) · [Renner 2021](SOURCES.md#33276124) · Abstract
 - **PATHOGEN** · [Presenting respiratory infection and severe infection history](EVIDENCE.md#cd40-history) · [Du 2019](SOURCES.md#31179555) · Article and tables
 
-A new-antigen response can reveal failure to change antibody class. The clinical series describes patients with several consequences of altered CD40 signaling. A broad memory count misses those distinctions.
+The 17 participants represent six diagnoses. The immunization summary covers only three groups. The separate clinical series includes several consequences of altered CD40 signaling, so a broad memory count cannot explain the infection histories.
 
 **What would change this reading?** Class-specific responses in people with similar total memory counts would more directly assess whether the total conceals impaired switching.
 
@@ -6890,22 +6890,22 @@ Related questions · [Replacement antibodies](#replacement) · [Responses in ant
 
 Evidence · [Serum RSV neutralizing antibody relative to baseline](EVIDENCE.md#rsv-neutralization)
 
-**PATHOGEN** — A trial and surveillance studies found fewer RSV admissions during early follow-up. In French records two birth cohorts showed a first-year association. The second year of the earlier cohort was inconclusive.
+**PATHOGEN** — In France, two birth cohorts had fewer first-year RSV admissions after immunization. In Italy, the second campaign recorded 20 admissions in new infants and six in the older cohort. In Spain the second-season estimates were imprecise.
 
-Evidence · [Hospital admission for RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-admissions) · [RSV-associated hospital admission in surveillance data](EVIDENCE.md#rsv-surveillance) · [Hospitalization attributed to lower respiratory illness with RSV](EVIDENCE.md#snds-rsv) · [RSV-related lower respiratory admission requiring additional support](EVIDENCE.md#snds-care) · [Hospitalization for RSV-associated lower respiratory illness during a full year](EVIDENCE.md#snds-one-year) · [RSV-related lower respiratory admission during year two](EVIDENCE.md#snds-second) · [First-year hospitalization for RSV lower respiratory illness in a new annual cohort](EVIDENCE.md#snds-next-birth) · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-other)
+Evidence · [Hospital admission for RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-admissions) · [RSV-associated hospital admission in surveillance data](EVIDENCE.md#rsv-surveillance) · [Hospitalization attributed to lower respiratory illness with RSV](EVIDENCE.md#snds-rsv) · [RSV-related lower respiratory admission requiring additional support](EVIDENCE.md#snds-care) · [Hospitalization for RSV-associated lower respiratory illness during a full year](EVIDENCE.md#snds-one-year) · [RSV-related lower respiratory admission during year two](EVIDENCE.md#snds-second) · [First-year hospitalization for RSV lower respiratory illness in a new annual cohort](EVIDENCE.md#snds-next-birth) · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-other) · [Hospital admission coded for RSV during the first campaign](EVIDENCE.md#udine-first) · [RSV-coded admission in the same birth cohort during the following season](EVIDENCE.md#udine-second) · [First-season RSV-coded hospitalization during a second annual campaign](EVIDENCE.md#udine-new) · [First hospital admission meeting clinical and laboratory criteria for RSV](EVIDENCE.md#spain-catchup) · [First qualifying admission with a positive RSV test around hospitalization](EVIDENCE.md#spain-birth)
 
 **Two results in detail** · Different study labels
 
 - **HOST** · [Serum RSV neutralizing antibody relative to baseline](EVIDENCE.md#rsv-neutralization) · [Wilkins 2023](SOURCES.md#37095249) · Article and tables
-- **PATHOGEN** · [RSV-related lower respiratory admission during year two](EVIDENCE.md#snds-second) · [Gabet 2026](SOURCES.md#42573985) · Abstract
+- **PATHOGEN** · [RSV-related lower respiratory admission during year two](EVIDENCE.md#snds-second) · [Gabet 2026](SOURCES.md#42573985) · Abstract and secondary review
 
 The second year included 37,320 matched pairs from the 2023 cohort. The weighted interval allows both fewer and more admissions. The antibody measurements came from different infants.
 
 **What would change this reading?** Late serum results linked to subsequent admissions in those same children would test the connection with persistence.
 
-**Separate studies** — A new season can involve new infants or the same children a year older. The evidence differs for these two comparisons. The other admission categories cannot be combined with RSV illness.
+**Separate studies** — A second annual campaign, a second year of life and a summary across two seasons answer different questions. The Spanish estimates suggest fewer admissions across both seasons combined. The second-season effect alone remained uncertain in each group.
 
-**Limits** — The studies did not link an infant’s late serum measurement to admission. Confirmation rules differ. The French reports may share infants. The 2023 pair count in Figure 1 agrees with the overall and sex-specific totals, unlike the abstract’s pair count.
+**Limits** — The serum and admission studies concern different children. The French reports may overlap. The Italian comparison used hospital codes, while the Spanish study required a positive test and sampled cases in season two. Their estimates are not interchangeable.
 
 Dictionary · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize) · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
 
@@ -7270,22 +7270,24 @@ Related questions · [Responses in antibody deficiency](#antibody-response) · [
 
 **HOST** — Seven of 19 children who met an age-specific response criterion at day 45 fell below it by one year. The eighth child below it at one year was already below it at day 45. In a separate series, clinical improvement and the serologic criterion did not always coincide.
 
-Evidence · [Serologic response in children classified as clinically improved](EVIDENCE.md#subclass-early) · [Children meeting age-specific definitions at two time points](EVIDENCE.md#subclass-late) · [Mean trough IgG while receiving replacement](EVIDENCE.md#subclass-igg)
+Evidence · [Serologic response in children classified as clinically improved](EVIDENCE.md#subclass-early) · [Children meeting age-specific definitions at two time points](EVIDENCE.md#subclass-late) · [Mean trough IgG while receiving replacement](EVIDENCE.md#subclass-igg) · [Serologic response in the full series](EVIDENCE.md#subclass-margins)
 
 **PATHOGEN** — The review defines clinical response as a halving or resolution of episodes at three months. The series lacked an untreated group. A randomized crossover study in a broader population found no clear difference in overall or severe infections between the two treatment periods.
 
 Evidence · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical) · [Infections per participant-year](EVIDENCE.md#subclass-crossover) · [Severe infections per participant-year](EVIDENCE.md#subclass-severe)
 
-**Two results in detail** · Same study
+**Two results in detail** · [Uncertain order](FOLLOWUP.md#estrada-response)
 
 - **HOST** · [Serologic response in children classified as clinically improved](EVIDENCE.md#subclass-early) · [Estrada 2016](SOURCES.md#26517331) · Abstract
 - **PATHOGEN** · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical) · [Estrada 2016](SOURCES.md#26517331) · Abstract and secondary assessment tables
 
-Twelve participants met the reported clinical improvement criterion despite an inadequate laboratory response. Improvement may also follow age, prior vaccination or regression from a period of frequent illness.
+The two totals allow 9 to 12 people to have improved clinically despite an inadequate antibody response, assuming complete classification. The exact count of 12 comes from the original abstract.
 
 **What would change this reading?** The full table of measured responses and clinical outcomes by prior vaccine history would establish how often the two classifications disagreed.
 
 Shared study labels · PMID-26517331 · SMITS-CROSSOVER
+
+Follow-up · [Antibody classification and simultaneous clinical follow-up](FOLLOWUP.md#estrada-response)
 
 **Shared cohort** — The retrospective series documents disagreement within patients. The crossover study addresses clinical strategies and a different range of antibody disorders. The two results address distinct clinical questions.
 
@@ -7802,13 +7804,13 @@ Related questions · [When does the booster comparison start?](#organ-booster) �
 
 **How do the reference visit and analysis population affect the answer after transplant?**
 
-**HOST** — In Spain, the per-protocol comparison differed from the broader analysis. In Minnesota, a four-month comparison from baseline was inconclusive. An exploratory comparison starting at the second visit favored a booster for most strains.
+**HOST** — In Spain the two analyses excluded different people. Per-protocol comparisons favored the booster at week 10. The adjusted results in the other analysis varied by antigen. In Minnesota, changing the reference visit altered the comparison.
 
-Evidence · [Seroconversion to individual influenza vaccine antigens](EVIDENCE.md#sot-tran-response) · [Attainment of a titer criterion by influenza antigen](EVIDENCE.md#sot-tran-threshold) · [Change in antibody titers over the entire observation period](EVIDENCE.md#sot-boost-primary) · [Change in antibody titers after the randomization visit](EVIDENCE.md#sot-boost-later)
+Evidence · [Seroconversion to individual influenza vaccine antigens](EVIDENCE.md#sot-tran-response) · [Unadjusted conversion at ten weeks](EVIDENCE.md#sot-tran-crude) · [Change in antibody classification at ten weeks](EVIDENCE.md#sot-tran-model) · [Attainment of a titer criterion by influenza antigen](EVIDENCE.md#sot-tran-threshold) · [Antibody response relative to baseline one year later](EVIDENCE.md#sot-tran-year) · [Change in antibody titers over the entire observation period](EVIDENCE.md#sot-boost-primary) · [Change in antibody titers after the randomization visit](EVIDENCE.md#sot-boost-later)
 
-**PATHOGEN** — In Minnesota, six of 16 people reporting influenza-like symptoms underwent viral testing. Both confirmed cases occurred in the group that received placebo at the second visit.
+**PATHOGEN** — In Spain, three of five later influenza cases had met the week 10 titer criterion. In Minnesota, six of 16 people with symptoms were tested. Both confirmed cases occurred in the group that received placebo at the second visit.
 
-Evidence · [Reports of influenza-like illness and laboratory confirmation](EVIDENCE.md#sot-boost-illness)
+Evidence · [Confirmed influenza during symptom-based follow-up](EVIDENCE.md#sot-tran-cases) · [Reports of influenza-like illness and laboratory confirmation](EVIDENCE.md#sot-boost-illness)
 
 **Two results in detail** · Same study
 
@@ -7819,11 +7821,13 @@ The primary change includes the shared first vaccination. An exploratory compari
 
 **What would change this reading?** Complete testing during symptomatic illness with individual antibody results would show whether the additional response tracked illness.
 
-Shared study labels · NCT05663463
+Shared study labels · NCT05663463 · TRANSGRIPE-1-2
 
-**Shared trial** — A reference sample after the first vaccination estimates the additional response from that point. It is a different question from change across the full study. The same samples contribute to both analyses.
+Follow-up · [Week 10 antibody status among later influenza cases](FOLLOWUP.md#transgripe-cases)
 
-**Limits** — The Spanish and Minnesota studies used different vaccines and response measures. Two detected infections and incomplete testing cannot resolve a difference in clinical protection.
+**Shared trial** — One analysis in Spain excluded a whole site and retained 424 people. The other excluded protocol deviations and missing samples and retained 429. In Minnesota, measuring change from the second visit isolates the period after the shared first vaccination.
+
+**Limits** — The trials used different vaccines and response measurements. Both detected few infections. The earlier status of five cases cannot establish how often people who met a titer criterion became ill.
 
 Dictionary · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [Solid organ transplantation](DICTIONARY.md#state.sot) · [Additional vaccine dose](DICTIONARY.md#pt.booster) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Analysis population](DICTIONARY.md#design.analysis-set)
 
@@ -8612,16 +8616,16 @@ Related questions · [New T cells in infancy](#infant-reconstitution) · [Recall
 
 Evidence · [Measured antibody positivity versus inferred vaccine response](EVIDENCE.md#dialysis-passive) · [Patients developing hepatitis B surface antibody](EVIDENCE.md#dialysis-antibody) · [Anti-HBs of at least 10 mIU/mL in the total-cohort analysis](EVIDENCE.md#dialysis-as04) · [Anti-HBs of at least 10 mIU/mL in the per-protocol extension](EVIDENCE.md#dialysis-as04-atp) · [Anti-HBs of at least 100 mIU/mL in the total-cohort analysis](EVIDENCE.md#dialysis-as04-high) · [Proportions above two anti-HBs cutoffs in the long-term analysis](EVIDENCE.md#dialysis-as02) · [Anti-HBs at least 10 mIU/mL](EVIDENCE.md#dialysis-attrition) · [Surface antibody after a recorded decline and vaccination](EVIDENCE.md#hillel-response) · [Regaining surface antibody with earlier core antibody present](EVIDENCE.md#hillel-core) · [Stevens 1984 · surface antibody seroconversion by assigned group](EVIDENCE.md#stevens-review-response) · [Desmyter 1983 · surface antibody seroconversion by assigned group](EVIDENCE.md#desmyter-review-response)
 
-**PATHOGEN** — The US trial described four cases after apparent response. A separate trial reported no evidence of vaccine-derived antibody among cases. In Israel, eight of 386 initially core-negative adults developed core antibody. The subgroup already positive for core antibody had no new surface antigen detected.
+**PATHOGEN** — The US report counts four cases after apparent response. The CDC later described three cases after response to the primary series in that trial. A second trial found no evidence of vaccine-derived antibody in cases. In Israel, eight of 386 initially core-negative adults developed core antibody.
 
 Evidence · [Hepatitis B infection during follow-up](EVIDENCE.md#dialysis-hbv) · [All recorded hepatitis B infections](EVIDENCE.md#dialysis-desmyter) · [Hepatitis with detectable hepatitis B surface antigen](EVIDENCE.md#dialysis-hepatitis) · [Reported new hepatitis B infections](EVIDENCE.md#dialysis-incident) · [History of antibody response among patients with infection](EVIDENCE.md#stevens-cases) · [History of antibody response among patients with infection](EVIDENCE.md#desmyter-cases) · [New core antibody detection](EVIDENCE.md#hillel-new) · [New surface antigen among people with prior core antibody](EVIDENCE.md#hillel-antigen) · [Stevens 1984 · hepatitis B infections by assigned group](EVIDENCE.md#stevens-review-infection) · [Desmyter 1983 · hepatitis B infections by assigned group](EVIDENCE.md#desmyter-review-infection)
 
 **Two results in detail** · [Among later cases](FOLLOWUP.md#stevens-cases)
 
-- **HOST** · [Measured antibody positivity versus inferred vaccine response](EVIDENCE.md#dialysis-passive) · [Stevens 1984](SOURCES.md#6235453) · Abstract
-- **PATHOGEN** · [History of antibody response among patients with infection](EVIDENCE.md#stevens-cases) · [Stevens 1984](SOURCES.md#6235453) · Abstract
+- **HOST** · [Measured antibody positivity versus inferred vaccine response](EVIDENCE.md#dialysis-passive) · [Stevens 1984](SOURCES.md#6235453) · Abstract and secondary review
+- **PATHOGEN** · [History of antibody response among patients with infection](EVIDENCE.md#stevens-cases) · [Stevens 1984](SOURCES.md#6235453) · Abstract and secondary review
 
-Accounting for possible passive antibody after transfusion reduced the classified response from 63% to 50%. Four later cases after apparent response provide histories without a denominator for each circumstance.
+The trial classified 50% as responders after allowing for transfusions, compared with 63% antibody-positive. The CDC describes three histories. It is unclear how these relate to the four apparent responders in the abstract.
 
 **What would change this reading?** Subsequent cases and person-time in each response group with transfusion history documented would clarify the effect of classification.
 
@@ -8629,7 +8633,7 @@ Shared study labels · DIALYSIS-DESMYTER · HILLEL-YAFFE-DIALYSIS · PMID-321440
 
 Follow-up · [Serological response and clinical outcomes in dialysis](FOLLOWUP.md#dialysis-desmyter) · [Hepatitis after an apparent vaccine response](FOLLOWUP.md#stevens-cases) · [Which antibody was absent among cases?](FOLLOWUP.md#desmyter-cases) · [Surface antigen testing after low baseline antibody](FOLLOWUP.md#hillel-retest)
 
-**Individual follow-up** — The review shows why the antibody endpoint can change with the response definition and the denominator. It reuses the two trials. Its assigned-group counts cannot identify the later risk for the individuals who responded.
+**Individual follow-up** — Response definitions and denominators matter. The CDC and Cochrane reviews reuse the original trials. Neither identifies all four apparent responders after accounting for transfusions.
 
 **Limits** — Only case descriptions connect earlier antibody responses to subsequent events in the US report. Different background incidence, tests and vaccine histories preclude a single protective threshold.
 
@@ -9204,7 +9208,7 @@ Evidence · [Recurrence of inflammatory disease activity](EVIDENCE.md#caps-activ
 
 **PATHOGEN** — Investigators suspected infection in 10 of 15 continuing treatment versus 4 of 16 receiving placebo. A broader safety coding category included 12 versus 9. In a longer registry, 43 serious infections occurred in 32 people.
 
-Evidence · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected) · [Any coded infectious adverse event during withdrawal](EVIDENCE.md#caps-infection-code) · [Infection adverse events](EVIDENCE.md#caps-followup) · [Reported serious infections during registry follow-up](EVIDENCE.md#caps-registry-serious)
+Evidence · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected) · [Any coded infectious adverse event during withdrawal](EVIDENCE.md#caps-infection-code) · [Infection adverse events](EVIDENCE.md#caps-followup) · [Reported serious infections during registry follow-up](EVIDENCE.md#caps-registry-serious) · [Serious events classified as infections or infestations](EVIDENCE.md#caps-extension-serious)
 
 **Two results in detail** · Same study
 
@@ -9666,7 +9670,7 @@ Related questions · [Costimulation and downstream response](#costimulation) · 
 
 **HOST** — Short-term imaging changes and longer-term differences in arthritis-free time came from two distinct trials. In the longer study, 143 of 213 participants enrolled in the extension. All 213 contributed to the analysis.
 
-Evidence · [Improvement in MRI findings before clinical arthritis](EVIDENCE.md#ariaa-mri) · [Clinical synovitis in at least three joints or rheumatoid arthritis by study criteria](EVIDENCE.md#apippra-primary) · [Difference in restricted mean time free of the expanded arthritis endpoint at four years](EVIDENCE.md#apippra-alto)
+Evidence · [Improvement in at least one MRI measure of synovitis, tenosynovitis or osteitis](EVIDENCE.md#ariaa-mri) · [Clinical synovitis in at least three joints or rheumatoid arthritis by study criteria](EVIDENCE.md#apippra-primary) · [Difference in restricted mean time free of the expanded arthritis endpoint at four years](EVIDENCE.md#apippra-alto)
 
 **PATHOGEN** — Comparative infection admissions were studied separately in people already receiving care for rheumatoid arthritis. The estimated differences depended on the active comparator.
 

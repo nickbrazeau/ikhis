@@ -184,7 +184,7 @@ A blood concentration, binding strength, response to a vaccine and illness recor
 - PATHOGEN · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical) · PMID-26517331
 - Population · [IgG subclass and specific antibody deficiencies](SETTINGS.md#subclasses)
 
-[All indexed observations](DICTIONARY.md#state.sad) · 3 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#state.sad) · 4 HOST · 3 PATHOGEN · 0 context
 
 <a id="dx-state.aid"></a>
 ### AID deficiency
@@ -358,7 +358,7 @@ Read the definitions of inflammatory attacks and suspected infections side by si
 - PATHOGEN · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected) · PMID-19494217
 - Population · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
-[All indexed observations](DICTIONARY.md#state.caps) · 5 HOST · 5 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#state.caps) · 5 HOST · 6 PATHOGEN · 0 context
 
 <a id="dx-state.fcas"></a>
 ### Familial cold autoinflammatory syndrome

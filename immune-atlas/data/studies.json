@@ -289,12 +289,20 @@
     "pmc": "",
     "id": "12905468",
     "url": "https://pubmed.ncbi.nlm.nih.gov/12905468/",
-    "access": "Abstract",
-    "catalog_note": "Smeets, Kraan and Tak reported the same 12 vs 12 allocation, 48-hour assessment and day 28 extension at a meeting before the main article. The meeting abstract supplies the changes. Both reports are abstract-level sources for these results and the trial counts once.",
+    "access": "Abstract and secondary review",
+    "catalog_note": "The meeting abstract and final article describe the same trial. Two reviews support the early fall in lining macrophages. Vieira-Sousa and colleagues also report similar cell death in the groups. Their coauthor Tak worked on the trial. The numerical changes and standard errors still rely on the meeting abstract.",
     "checks": [
       {
         "label": "Earlier meeting abstract, results on cell counts",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2833625/"
+      },
+      {
+        "label": "Vieira-Sousa et al., TNF antagonists, reference 32",
+        "url": "https://www.openrheumatologyjournal.com/VOLUME/5/PAGE/115/FULLTEXT/"
+      },
+      {
+        "label": "Orr et al., 24-person synovial biopsy trial",
+        "url": "https://www.academia.edu/96873724/Synovial_tissue_research_a_state_of_the_art_review"
       }
     ]
   },
@@ -2012,7 +2020,23 @@
     "pmc": "",
     "id": "21859692",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21859692/",
-    "access": "Abstract"
+    "access": "Abstract and trial results",
+    "catalog_note": "The trial report, NCT00685373 and the EU record share protocol CACZ885D2306. The French registration specifies age four or older at screening. The US record and observed range start at three. Page 8 identifies 24 participants from A2102, 33 from D2304 and 109 previously untreated. These groups overlap earlier reports. The separate count of 109 people with infection events is for the full safety cohort.",
+    "reading": "https://portal.dimdi.de/data/ctr/O-0618_01-2-1-27D7D0-20151109145057.pdf",
+    "checks": [
+      {
+        "label": "D2306 trial results, safety set on pages 13 and 15",
+        "url": "https://portal.dimdi.de/data/ctr/O-0618_01-2-1-27D7D0-20151109145057.pdf#page=13"
+      },
+      {
+        "label": "French protocol record, sections A.4.1 and E.3",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2007-004367-22/FR"
+      },
+      {
+        "label": "Systematic review, Table 2, reference 24",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7722275/"
+      }
+    ]
   },
   {
     "title": "A prospective study of influenza vaccination and a comparison of immunologic parameters in children and adults with chromosome 22q11.2 deletion syndrome (digeorge syndrome/velocardiofacial syndrome).",
@@ -3675,7 +3699,7 @@
     "id": "26517331",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26517331/",
     "access": "Abstract and secondary assessment tables",
-    "catalog_note": "The intersociety review describes ages 2–25 and defines clinical improvement at three months. Its table reports 96%. The exact counts, prior conjugate subgroup and 12 discordant classifications come from the study abstract. We retain the original report’s identification of the 23-valent vaccine as polysaccharide.",
+    "catalog_note": "The intersociety review gives ages 2–25 and a clinical definition at three months. Pimentel et al. discuss 60 serologic and 69 clinical responses among the 72 patients in reference 24. Their own 390 records describe a separate Brazilian cohort. Only Estrada’s abstract gives the 12 discordant classifications and prior conjugate subgroup. The longer follow-up in the later discussion differs from the abstract’s visits and is not used here.",
     "checks": [
       {
         "label": "Intersociety review, pneumococcal vaccination, reference 83",
@@ -3684,6 +3708,10 @@
       {
         "label": "Italian consensus, clinical endpoint on pages 166, 170 and 173",
         "url": "https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173"
+      },
+      {
+        "label": "Pimentel et al., Discussion, reference 24, on the 72-person series",
+        "url": "https://www.mdpi.com/2313-5786/5/2/21"
       }
     ]
   },
@@ -4263,9 +4291,11 @@
     "pmc": "",
     "id": "28362949",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28362949/",
-    "access": "Abstract",
-    "notice": "The EC register reports control before booster and labels 213 and 211 analyzed participants for the week 10 titer outcome. Its seroconversion table does not specify an exact visit. Do not substitute those table values for per-protocol rates in the article.",
-    "notice_url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-003243-21/results"
+    "access": "Article and tables",
+    "notice": "The EU register places the control arm first. Its 213 and 211 participants are the modified intention-to-treat groups. Its week 10 threshold rates agree with Table 2. The register gives no exact visit for its conversion table.",
+    "notice_url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-003243-21/results",
+    "reading": "https://academic.oup.com/cid/article/64/7/829/3052411",
+    "catalog_note": "Figure 1 shows why the 424 people in the modified intention-to-treat analysis and the 429 in the per-protocol analysis cannot be treated as nested groups. Table 3 reports one adjusted conversion interval above one, for influenza B, despite the broader summary in the Discussion. The antigen-specific per-protocol percentages come from the abstract. Supplementary tables were not verified."
   },
   {
     "title": "Thymus transplantation for complete DiGeorge syndrome: European experience.",
@@ -6503,9 +6533,13 @@
       {
         "label": "Krätz thesis, summaries on pages 17 and 19",
         "url": "https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf"
+      },
+      {
+        "label": "Publisher, Subjects and reference to Table 1",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981"
       }
     ],
-    "catalog_note": "A coauthor’s thesis summarizes these results on pages 17 and 19. It describes some later antibody levels in the normal range despite reduced class switching. The thesis omits the paper’s tables, so this remains an abstract-level reading."
+    "catalog_note": "The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis."
   },
   {
     "title": "Association of Group B Streptococcus (GBS) Serum Serotype-Specific Anticapsular Immunoglobulin G Concentration and Risk Reduction for Invasive GBS Disease in South African Infants: An Observational Birth-Cohort, Matched Case-Control Study.",
@@ -8783,9 +8817,15 @@
     "pmc": "",
     "id": "38364841",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38364841/",
-    "access": "Abstract",
-    "catalog_note": "The published Results excerpt gives 139 screened, 50 per group randomized and one exclusion per group. The endpoint comparison still comes from the abstract.",
-    "reading": "https://www.sciencedirect.com/science/article/pii/S0140673623026508"
+    "access": "Article excerpts and secondary report",
+    "catalog_note": "The article preview supplies participant flow. The APIPPRA report cites the separate ARIAA trial in its Discussion and gives the endpoint definition, group sizes and counts. No APIPPRA participant is added to ARIAA.",
+    "reading": "https://www.sciencedirect.com/science/article/pii/S0140673623026508",
+    "checks": [
+      {
+        "label": "APIPPRA Discussion, ARIAA paragraph and reference 20",
+        "url": "https://pure.manchester.ac.uk/ws/portalfiles/portal/357037824/APIPPRA_Lancet.pdf#page=10"
+      }
+    ]
   },
   {
     "title": "Adjuvant dendritic cell therapy in stage IIIB/C melanoma: the MIND-DC randomized phase III trial.",
@@ -9470,13 +9510,17 @@
     "pmc": "",
     "id": "40246083",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40246083/",
-    "access": "Article supplement",
-    "catalog_note": "Supplemental Figure 1 confirms that 16 participants per group completed testing on nonlesional skin. Supplemental Table 2 reports baseline measurements. Figure 4G reports within-group correlations. The between-group change and P value remain abstract-only.",
+    "access": "Article results",
+    "catalog_note": "Results on page 408 distinguish lesional and nonlesional measurements. Figure 2 on page 410 reports sample sizes by site. The searchable text preserves the magnitude of each decrease but loses some minus signs. Decreases are stated as positive magnitudes. Figure 4G in the supplement concerns a within-group correlation.",
     "reading": "https://data.mendeley.com/datasets/h7pn2t35pg/2",
     "checks": [
       {
         "label": "Published study excerpt on recruitment and clinical scores",
         "url": "https://www.sciencedirect.com/science/article/pii/S0190962225006218"
+      },
+      {
+        "label": "Chang et al., indexed journal results on p. 408 and Figure 2 on p. 410",
+        "url": "https://www.scribd.com/document/1059650308/TAP-03"
       }
     ]
   },
@@ -10046,10 +10090,10 @@
     "pmc": "",
     "id": "42573985",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42573985/",
-    "access": "Abstract",
+    "access": "Abstract and secondary review",
     "notice": "The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.",
     "reading": "https://jamanetwork.com/journals/jamapediatrics/article-abstract/2852670",
-    "catalog_note": "PubMed lists a future PubMed Central release for PMC13458943 on 10 August 2027. The archive identifier provides no additional results for this edition. The figure captions confirm population sizes and distinguish matching from subsequent weighting. They do not provide the event counts, effect estimates or confidence intervals recorded from the abstract.",
+    "catalog_note": "The public figure captions give 37,336 pairs in 2023 and 37,320 pairs in year two. Valent et al. cite this study in their introduction and give the year-two estimate and interval. Their own Italian cohort was separate. The coauthor summary corroborates first-year directions but does not replace the underlying tables. First-year event totals remain abstract-based. Public release of PMC13458943 is listed for August 2027.",
     "checks": [
       {
         "label": "Figure 1, year-one matched cohorts and weighting",
@@ -10058,6 +10102,14 @@
       {
         "label": "Figure 2, year-two matched cohort and dates",
         "url": "https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811"
+      },
+      {
+        "label": "Valent et al., Introduction, reference 17, second-year result",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/"
+      },
+      {
+        "label": "Study coauthor’s overview of both years in French",
+        "url": "https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ"
       }
     ]
   },
@@ -10214,14 +10266,23 @@
     "pmc": "",
     "id": "6235453",
     "url": "https://pubmed.ncbi.nlm.nih.gov/6235453/",
-    "access": "Abstract",
+    "access": "Abstract and secondary review",
     "checks": [
       {
         "label": "Cochrane, Stevens 1984 study table and analyses 1.1–1.3",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/"
+      },
+      {
+        "label": "CDC evidence review, Vaccine efficacy and Duration of vaccine-induced immunity, reference 62",
+        "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm"
+      },
+      {
+        "label": "McDermott, Ohio State thesis, 1987, pp. 25–26, review of Stevens et al.",
+        "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1751472482956618&disposition=inline"
       }
     ],
-    "catalog_note": "The review (PMID 15266500) gives assignment counts and separate classifications. Its counts do not reproduce all percentages in the abstract. The two reports concern the same trial."
+    "catalog_note": "The review (PMID 15266500) gives assignment counts and separate classifications. Its counts do not reproduce all percentages in the abstract. The two reports concern the same trial. The CDC’s 2001 review cites this trial as reference 62. It identifies three cases after a response to the primary series. The journal abstract counts four after an apparent response. Whether different response definitions explain the discrepancy is unclear. McDermott’s thesis confirms the 50% response summary. Its age-specific percentage under 40 refers to a different subset.",
+    "reading": "https://doi.org/10.1056/NEJM198408233110803"
   },
   {
     "title": "Neutrophil kinetics in acute bacterial infection. A clinical study.",
@@ -10442,14 +10503,22 @@
     "pmc": "",
     "id": "8102428",
     "url": "https://pubmed.ncbi.nlm.nih.gov/8102428/",
-    "access": "Abstract",
+    "access": "Abstract and secondary review",
     "checks": [
       {
         "label": "Cochrane, trial characteristics and analyses 1.5, 2.2 and 2.3",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6491272/"
+      },
+      {
+        "label": "Kornelisse et al., p. 90, Table 2, Schaad trial row",
+        "url": "https://repub.eur.nl/pub/65851/REPUB_65851_OA.pdf#page=6"
+      },
+      {
+        "label": "Jacqz-Aigrain and Guillonneau, 1996, discussion of Schaad, reference 16",
+        "url": "https://www.academia.edu/91180953/Place_des_cortico%C3%AFdes_dans_les_m%C3%A9ningites_purulentes_de_lenfant"
       }
     ],
-    "catalog_note": "Cochrane confirms the group sizes. It reports hearing and other neurological outcomes separately. Neither the complete combined endpoint nor the early fluid comparison was verified in those separate tables."
+    "catalog_note": "Kornelisse and colleagues reproduce the combined endpoint in the Schaad trial row of Table 2. The next row pools trials. Jacqz-Aigrain and Guillonneau confirm the 24-hour direction and the combined counts but call the latter significant. The original interval crosses one, and Kornelisse marks that row nonsignificant."
   },
   {
     "title": "Familial hemophagocytic lymphohistiocytosis and viral infections.",
@@ -10643,7 +10712,13 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results",
-    "catalog_note": "The public study code and enrollment link this report with NCT01761435 and PMID 28362949. Group labels have been checked against the article. This is one trial."
+    "catalog_note": "The public study code and enrollment link this report with NCT01761435 and PMID 28362949. Group labels have been checked against the article. This is one trial.",
+    "checks": [
+      {
+        "label": "Cordero et al., Figure 1 and Table 2 on the same participants",
+        "url": "https://academic.oup.com/cid/article/64/7/829/3052411"
+      }
+    ]
   },
   {
     "id": "NCT00065442",
@@ -11314,5 +11389,31 @@
     "access": "Article and tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1698415/",
     "catalog_note": "The text and Table 1 disagree on the graft types of the 13 cases. The text describes four autologous procedures and Table 1 lists three. The analysis here retains the combined sample only."
+  },
+  {
+    "id": "43083805",
+    "title": "Does the Effectiveness of the Nirsevimab Immunization Programs Decline from One RSV Season to the Next? Real-World Evidence from Northeastern Italy.",
+    "author": "Valent",
+    "journal": "Vaccines (Basel)",
+    "year": "2026",
+    "doi": "10.3390/vaccines14110975",
+    "pmc": "PMC13808247",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43083805/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/",
+    "catalog_note": "The second campaign in Udine covered a new birth cohort. The separate analysis of the previous birth cohort counts six admissions in its second season. Reference 17 summarizes the French study and is not a new analysis of those infants."
+  },
+  {
+    "id": "41788029",
+    "title": "Two-season effectiveness of a single nirsevimab dose against RSV hospitalisation in healthy term-born infants: a population-based case-control study, Spain, October 2023 to March 2025.",
+    "author": "Núñez",
+    "journal": "Euro Surveill",
+    "year": "2026",
+    "doi": "10.2807/1560-7917.ES.2026.31.9.2500593",
+    "pmc": "PMC13074286",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41788029/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13074286/",
+    "catalog_note": "The study selected matched sets in 16 regions, with four regions excluded from the catch-up analysis. Eligibility excluded birth before 35 weeks and specified comorbidities. The first season overlaps earlier work by this team. Tables 3 and 4 show numbers for each estimator. The per-protocol models use weighted copies of participants remaining under observation at the comparison date."
   }
 ]

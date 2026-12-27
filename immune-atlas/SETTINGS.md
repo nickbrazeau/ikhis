@@ -368,6 +368,7 @@ Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Contro
 - JIR-FRANCE · [Infection among adverse event reports for familial Mediterranean fever](EVIDENCE.md#jir-fmf)
 - JIR-FRANCE · [Infection among adverse event reports for mevalonate kinase deficiency](EVIDENCE.md#jir-mkd)
 - JIR-FRANCE · [Infection among adverse event reports for TNF receptor-associated periodic syndrome](EVIDENCE.md#jir-traps)
+- PMID-21859692 · [Serious events classified as infections or infestations](EVIDENCE.md#caps-extension-serious)
 
 <a id="adhesion"></a>
 ### Leukocyte adhesion disorders
@@ -1211,6 +1212,7 @@ Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and 
 - NCT03699839 · [Hospital admissions among the influenza outcomes](EVIDENCE.md#sot-flu-admit)
 - NCT05663463 · [Reports of influenza-like illness and laboratory confirmation](EVIDENCE.md#sot-boost-illness)
 - CAMBRIDGE-GRAFT-VACCINE · [Reported influenza in the following season](EVIDENCE.md#srl-flu-season)
+- TRANSGRIPE-1-2 · [Confirmed influenza during symptom-based follow-up](EVIDENCE.md#sot-tran-cases)
 
 <a id="gvhd"></a>
 ### Treatment of graft-versus-host disease
@@ -2282,6 +2284,11 @@ Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy
 - FR-SNDS-RSV-2023 · [RSV-related lower respiratory admission during year two](EVIDENCE.md#snds-second)
 - FR-SNDS-RSV-2024 · [First-year hospitalization for RSV lower respiratory illness in a new annual cohort](EVIDENCE.md#snds-next-birth)
 - FR-SNDS-RSV-2024 · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-other)
+- UDINE-2024 · [Hospital admission coded for RSV during the first campaign](EVIDENCE.md#udine-first)
+- UDINE-2024 · [RSV-coded admission in the same birth cohort during the following season](EVIDENCE.md#udine-second)
+- UDINE-2025 · [First-season RSV-coded hospitalization during a second annual campaign](EVIDENCE.md#udine-new)
+- SPAIN-2023-RSV · [First hospital admission meeting clinical and laboratory criteria for RSV](EVIDENCE.md#spain-catchup)
+- SPAIN-2023-RSV · [First qualifying admission with a positive RSV test around hospitalization](EVIDENCE.md#spain-birth)
 
 <a id="vaccine-time"></a>
 ### Longer observation after vaccination

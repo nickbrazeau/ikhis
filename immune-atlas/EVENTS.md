@@ -478,7 +478,7 @@ Definitions · [Influenza](DICTIONARY.md#event.influenza)
 
 Related · [Influenza-like illness](#flu-like) · [Respiratory detection and duration](#respiratory-detection)
 
-### Reported finding · 30
+### Reported finding · 31
 
 - **FI-KT** · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1) · Laboratory detection
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
@@ -564,6 +564,9 @@ Related · [Influenza-like illness](#flu-like) · [Respiratory detection and dur
 - **NCT03699839** · [Participants with symptomatic influenza](EVIDENCE.md#sot-flu-symptoms) · Clinical and laboratory criteria
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
+- **TRANSGRIPE-1-2** · [Confirmed influenza during symptom-based follow-up](EVIDENCE.md#sot-tran-cases) · Clinical and laboratory criteria
+  - Matched · [Influenza](DICTIONARY.md#event.influenza)
+  - Both arms · [When does the booster comparison start?](ATLAS.md#organ-booster)
 - **CAMBRIDGE-GRAFT-VACCINE** · [Reported influenza in the following season](EVIDENCE.md#srl-flu-season) · Recorded clinical history
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine)
@@ -667,7 +670,7 @@ Definitions · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Repeat
 
 Related · [Lower respiratory illness in adults and infants](#lower-airway) · [Respiratory detection and duration](#respiratory-detection)
 
-### Reported finding · 17
+### Reported finding · 22
 
 - **KILIFI-RSV** · [Adjusted incidence of a second RSV infection in the first six months after a first](EVIDENCE.md#kilifi-repeat) · Surveillance
   - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Repeat RSV infection](DICTIONARY.md#event.repeat-rsv)
@@ -718,6 +721,21 @@ Related · [Lower respiratory illness in adults and infants](#lower-airway) · [
   - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
   - Both arms · [Infancy and the next season](ATLAS.md#infant-seasons)
 - **FR-SNDS-RSV-2023** · [RSV-related lower respiratory admission during year two](EVIDENCE.md#snds-second) · Records, registry or codes
+  - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
+  - Both arms · [Infancy and the next season](ATLAS.md#infant-seasons)
+- **SPAIN-2023-RSV** · [First qualifying admission with a positive RSV test around hospitalization](EVIDENCE.md#spain-birth) · Clinical and laboratory criteria
+  - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
+  - Both arms · [Infancy and the next season](ATLAS.md#infant-seasons)
+- **SPAIN-2023-RSV** · [First hospital admission meeting clinical and laboratory criteria for RSV](EVIDENCE.md#spain-catchup) · Clinical and laboratory criteria
+  - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
+  - Both arms · [Infancy and the next season](ATLAS.md#infant-seasons)
+- **UDINE-2024** · [Hospital admission coded for RSV during the first campaign](EVIDENCE.md#udine-first) · Records, registry or codes
+  - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
+  - Both arms · [Infancy and the next season](ATLAS.md#infant-seasons)
+- **UDINE-2025** · [First-season RSV-coded hospitalization during a second annual campaign](EVIDENCE.md#udine-new) · Records, registry or codes
+  - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
+  - Both arms · [Infancy and the next season](ATLAS.md#infant-seasons)
+- **UDINE-2024** · [RSV-coded admission in the same birth cohort during the following season](EVIDENCE.md#udine-second) · Records, registry or codes
   - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
   - Both arms · [Infancy and the next season](ATLAS.md#infant-seasons)
 
@@ -2104,9 +2122,12 @@ Related · [Respiratory illness and exacerbations](#airway) · [Rhinovirus](#rhi
   - Matched · [Respiratory virus detection during symptoms](DICTIONARY.md#ev.respiratory-virus-detection)
   - Both arms · [Signals in early infancy](ATLAS.md#neonatal-response)
 
-### Part of a broader result · 2
+### Part of a broader result · 3
 
 - **NCT05663463** · [Reports of influenza-like illness and laboratory confirmation](EVIDENCE.md#sot-boost-illness) · Clinical and laboratory criteria
+  - Matched · [Respiratory virus detection during symptoms](DICTIONARY.md#ev.respiratory-virus-detection)
+  - Both arms · [When does the booster comparison start?](ATLAS.md#organ-booster)
+- **TRANSGRIPE-1-2** · [Confirmed influenza during symptom-based follow-up](EVIDENCE.md#sot-tran-cases) · Clinical and laboratory criteria
   - Matched · [Respiratory virus detection during symptoms](DICTIONARY.md#ev.respiratory-virus-detection)
   - Both arms · [When does the booster comparison start?](ATLAS.md#organ-booster)
 - **TURKU-HYPOGAMMA** · [Acute respiratory illnesses and detections during episodes](EVIDENCE.md#turku-respiratory) · Symptoms or diary
@@ -3655,7 +3676,7 @@ Definitions · [Infection requiring hospital admission](DICTIONARY.md#ev.infecti
 
 Related · [Serious and severe infection](#severe) · [Coded encounters and hospital records](#coding) · [Organ support, discharge and clinical stability](#support)
 
-### Reported finding · 45
+### Reported finding · 50
 
 - **CHEN-MARKETSCAN** · [First infection-related hospitalization during treatment](EVIDENCE.md#abatacept-admissions) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
@@ -3777,12 +3798,27 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **NCT03699839** · [Hospital admissions among the influenza outcomes](EVIDENCE.md#sot-flu-admit) · Clinical assessment
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
+- **SPAIN-2023-RSV** · [First qualifying admission with a positive RSV test around hospitalization](EVIDENCE.md#spain-birth) · Clinical and laboratory criteria
+  - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+  - Both arms · [Infancy and the next season](ATLAS.md#infant-seasons)
+- **SPAIN-2023-RSV** · [First hospital admission meeting clinical and laboratory criteria for RSV](EVIDENCE.md#spain-catchup) · Clinical and laboratory criteria
+  - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+  - Both arms · [Infancy and the next season](ATLAS.md#infant-seasons)
 - **SWIBREG-FIVE** · [First infection requiring hospitalization in each treatment period](EVIDENCE.md#swibreg-first) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [When the observation period begins](ATLAS.md#inflammation-intervals)
 - **SWIBREG-FIVE** · [First infection admission after longer exposure](EVIDENCE.md#swibreg-late) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [When the observation period begins](ATLAS.md#inflammation-intervals)
+- **UDINE-2024** · [Hospital admission coded for RSV during the first campaign](EVIDENCE.md#udine-first) · Records, registry or codes
+  - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+  - Both arms · [Infancy and the next season](ATLAS.md#infant-seasons)
+- **UDINE-2025** · [First-season RSV-coded hospitalization during a second annual campaign](EVIDENCE.md#udine-new) · Records, registry or codes
+  - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+  - Both arms · [Infancy and the next season](ATLAS.md#infant-seasons)
+- **UDINE-2024** · [RSV-coded admission in the same birth cohort during the following season](EVIDENCE.md#udine-second) · Records, registry or codes
+  - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+  - Both arms · [Infancy and the next season](ATLAS.md#infant-seasons)
 - **ISA-UK-24** · [Total time in hospital attributed to infections](EVIDENCE.md#uk-isa-admit) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab)
@@ -3874,7 +3910,7 @@ Definitions · [Infection reported as an adverse event](DICTIONARY.md#ev.infecti
 
 Related · [Serious and severe infection](#severe) · [Coded encounters and hospital records](#coding) · [Severity scales and lower-grade events](#clinical-score)
 
-### Reported finding · 102
+### Reported finding · 103
 
 - **VARSITY** · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
@@ -3933,6 +3969,9 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **CAPTIVATE-MRD** · [Complete resolution of upper respiratory tract infection](EVIDENCE.md#cap-resolve) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Recovery after a second treatment assignment](ATLAS.md#cll-strata)
+- **PMID-21859692** · [Serious events classified as infections or infestations](EVIDENCE.md#caps-extension-serious) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event) · [Infectious event in safety reporting](DICTIONARY.md#event.safety-record)
+  - Both arms · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Control of inflammatory flares](ATLAS.md#fever-control)
 - **PMID-21859692** · [Infection adverse events](EVIDENCE.md#caps-followup) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event) · [Infectious event in safety reporting](DICTIONARY.md#event.safety-record)
   - Both arms · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Control of inflammatory flares](ATLAS.md#fever-control)
@@ -4041,6 +4080,12 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **NCT04538794** · [Participants with events coded under infections and infestations](EVIDENCE.md#mast-events) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response)
+- **NCT04145219** · [Children with reported nasopharyngitis](EVIDENCE.md#matic-nose) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
+- **NCT04145219** · [Children with reported upper respiratory tract infection](EVIDENCE.md#matic-upper) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
 - **NCT02993315** · [Wound infection within the apheresis reporting window](EVIDENCE.md#mind-safety) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [First response or recall?](ATLAS.md#new-antigen) · [Who had a measurable T-cell response?](ATLAS.md#melanoma-testing)
@@ -4176,12 +4221,6 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **NCT04851964** · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#waypoint-respiratory) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Regaining the sense of smell](ATLAS.md#nasal-course)
-- **NCT04145219** · [Children with reported nasopharyngitis](EVIDENCE.md#matic-nose) · Trial adverse event
-  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
-  - Both arms · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
-- **NCT04145219** · [Children with reported upper respiratory tract infection](EVIDENCE.md#matic-upper) · Trial adverse event
-  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
-  - Both arms · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
 
 <a id="opportunistic"></a>
 ## Opportunistic illness and related composites
@@ -4363,7 +4402,7 @@ Definitions · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-
 
 Related · [Severity scales and lower-grade events](#clinical-score) · [Infections in safety reports](#safety) · [Hospital and intensive care use](#admissions)
 
-### Reported finding · 62
+### Reported finding · 63
 
 - **GEMINI programme** · [Serious infection of any type](EVIDENCE.md#p02-p12) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
@@ -4419,6 +4458,9 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
 - **CADENZA** · [Participants with a serious infection event](EVIDENCE.md#cadenza-later) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [Complement consumption and recovery](ATLAS.md#cad-pathway)
+- **PMID-21859692** · [Serious events classified as infections or infestations](EVIDENCE.md#caps-extension-serious) · Trial adverse event
+  - Matched · [Infection meeting seriousness criteria](DICTIONARY.md#event.serious-report)
+  - Both arms · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Control of inflammatory flares](ATLAS.md#fever-control)
 - **BETA-CONFIDENT** · [Reported serious infections during registry follow-up](EVIDENCE.md#caps-registry-serious) · Spontaneous or safety reports
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Control of inflammatory flares](ATLAS.md#fever-control)

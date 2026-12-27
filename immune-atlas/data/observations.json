@@ -231,7 +231,7 @@
   {
     "source": "21859692",
     "arm": "PATHOGEN",
-    "design": "Open-label extension study",
+    "design": "Open-label follow-up of previously treated and newly treated participants at 33 centers in nine countries",
     "setting": "Immunomodulatory therapy",
     "population": "Adults and children with cryopyrin-associated periodic syndromes receiving canakinumab",
     "compartment": "Adverse event follow-up",
@@ -246,12 +246,13 @@
     "role": "Reported adverse event",
     "outcome": "Infection adverse events",
     "contrast": "Treated cohort without a concurrent comparator",
-    "denominator": "166 participants including previously treated patients",
+    "denominator": "166 treated participants aged 3–91 years, including 47 children. Of the 166, 151 completed the study and 15 discontinued.",
     "window": "Up to two years, median treatment duration 414 days",
-    "estimate": "Infections were reported in 65.7% of participants and were mostly mild or moderate.",
-    "uncertainty": "Descriptive finding. The abstract gives no interval.",
-    "qualification": "The cohort spans several phenotypes and may include people from earlier studies. A treated proportion does not estimate excess incidence.",
-    "locator": "Abstract, results"
+    "estimate": "109/166 (65.7%) had at least one adverse event classified under infections and infestations. Most events were mild or moderate.",
+    "uncertainty": "The safety table counts participants regardless of attribution to the drug. It gives no comparison interval.",
+    "qualification": "This is a treated proportion with variable follow-up. It cannot estimate excess incidence. The 33 participants from D2304 overlap the earlier trial, and the 109 previously untreated participants form a separate baseline category.",
+    "locator": "D2306, pp. 2, 7–8 and 13. Systematic review, Table 2, reference 24, for severity. Article abstract for median duration.",
+    "access": "Abstract and trial results"
   },
   {
     "source": "19494217",
@@ -4777,7 +4778,7 @@
     "population": "People with genetically different antibody class-switch disorders",
     "design": "Cell phenotyping and human diagnostic immunization",
     "compartment": "Blood B cells and serum",
-    "denominator": "Immunized subsets of three disorder groups. Counts unavailable in abstract.",
+    "denominator": "17 people across six diagnoses in the full cohort. The number immunized in each of the three groups is unclear.",
     "contrast": "Measured antibody response and class on re-exposure",
     "window": "Primary and repeat responses",
     "terms": [
@@ -4795,8 +4796,9 @@
     "outcome": "Response to diagnostic immunization with a new antigen",
     "estimate": "The authors reported weak antibody responses without the expected amplification or class switch in the immunized CD40 ligand, UNG and NEMO deficiency groups.",
     "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The AID phenotype result concerns a different group. Denominators for the immunization comparison are unavailable in the abstract.",
-    "locator": "Abstract, immunized groups"
+    "qualification": "The thesis describes some later antibody levels within the reference range despite reduced switching. It pools results and omits tested counts by diagnosis. The finding about AID concerns another subset.",
+    "locator": "Article abstract for the immunized groups. Subjects for the entire cohort. Krätz thesis, summaries on pp. 17 and 19.",
+    "access": "Abstract"
   },
   {
     "source": "24418477",
@@ -10901,11 +10903,12 @@
     "id": "ariaa-mri",
     "arm": "HOST",
     "role": "Tissue inflammation",
-    "outcome": "Improvement in MRI findings before clinical arthritis",
+    "outcome": "Improvement in at least one MRI measure of synovitis, tenosynovitis or osteitis",
     "estimate": "28 of 49 (57%) versus 15 of 49 (31%). Absolute difference 26.5 percentage points.",
     "uncertainty": "95% CI 5.9–45.6 percentage points.",
-    "qualification": "The trial selected people with subclinical imaging changes. Reduced inflammation on imaging differs from clinical disease prevention.",
-    "locator": "Abstract, MRI endpoint. Published Results excerpt, first paragraph, for participant flow."
+    "qualification": "Participants already had imaging evidence of inflammation. Improvement in any one feature is sufficient for this endpoint. Clinical arthritis was assessed separately.",
+    "locator": "Published Results excerpt for participant flow. APIPPRA Discussion, reference 20, for the ARIAA imaging definition and both counts. ARIAA abstract for the absolute difference and interval.",
+    "access": "Article excerpts and secondary report"
   },
   {
     "source": "38364839",
@@ -12662,7 +12665,7 @@
     "population": "Infants and children with acute bacterial meningitis in Switzerland",
     "design": "Randomized double-blind adjunctive treatment trial",
     "compartment": "Cerebrospinal fluid",
-    "denominator": "115 children, 60 versus 55",
+    "denominator": "60 assigned dexamethasone and 55 placebo. The number with a paired glucose measurement was not verified.",
     "contrast": "Adjunctive dexamethasone versus placebo with antibiotics in both arms",
     "window": "After 24 hours",
     "terms": [
@@ -12676,10 +12679,11 @@
     "arm": "HOST",
     "role": "Compartment response",
     "outcome": "Change in cerebrospinal fluid glucose",
-    "estimate": "Mean increase 63% versus 40%. Other measured inflammatory indices changed similarly between groups.",
+    "estimate": "Glucose rose more quickly with dexamethasone. The original abstract reports a mean increase of 63% versus 40%. Five other indices changed similarly.",
     "uncertainty": "P=0.008 for glucose.",
-    "qualification": "One indirect indicator differed among several measures. No hearing outcome can be read from the fluid measurement alone.",
-    "locator": "Abstract, results"
+    "qualification": "The review confirms the direction for glucose and the similar changes for the other measures. The numerical changes and P value rely on the abstract. This measurement alone cannot establish later hearing status.",
+    "locator": "Jacqz-Aigrain and Guillonneau, discussion of Schaad 1993, reference 16. Article abstract for percentages and P value.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "8102428",
@@ -12704,8 +12708,9 @@
     "outcome": "At least one neurological or hearing consequence",
     "estimate": "3/60 (5%) with dexamethasone and 9/55 (16%) with placebo. The reported relative risk of 3.27 compares placebo with dexamethasone.",
     "uncertainty": "95% CI 0.93 to 11.47, P=0.066.",
-    "qualification": "Only 12 children met the combined outcome. The interval includes no difference. The published risk ratio uses placebo first. Hearing and neurological counts in the review can overlap within a child.",
-    "locator": "Abstract, combined endpoint at three follow-up visits. The Cochrane Schaad 1993 rows concern separate outcomes."
+    "qualification": "Twelve children met the combined outcome. Its interval includes no difference. One later review describes a significant result, in conflict with the trial abstract and the Kornelisse trial row. The same child can meet both component outcomes.",
+    "locator": "Kornelisse et al., Table 2, p. 90, Schaad row C above the meta-analysis. Original abstract for the placebo-first relative risk, interval and P value.",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "7770303",
@@ -14492,10 +14497,10 @@
     "arm": "HOST",
     "role": "Specific antibody",
     "outcome": "Serologic response in children classified as clinically improved",
-    "estimate": "The clinical response group included 12 participants classified as having inadequate antibody responses.",
-    "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "The abstract does not give the complete cross-tabulation or the assay criteria. This overlap cannot yield a test-performance estimate.",
-    "locator": "Abstract, results",
+    "estimate": "The original abstract identifies 12 clinical responders whose serologic response was inadequate.",
+    "uncertainty": "No interval for this overlap was reported in the abstract.",
+    "qualification": "A later paper gives separate totals for each response. The exact overlap, assay cutoffs and breakdown by prior vaccination need the original cross-tabulation.",
+    "locator": "Estrada abstract, discordant outcomes and prior conjugate vaccination.",
     "access": "Abstract"
   },
   {
@@ -14521,8 +14526,8 @@
     "outcome": "Improvement in a group with recurrent respiratory illness",
     "estimate": "69/72 had a favorable clinical response by the authors’ assessment, including 42/45 previously given a conjugate vaccine.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "The review defines improvement as half as many episodes or resolution and reports 96% at three months. Only the abstract gives the prior-vaccine subgroup. Episodes had no specified cause. A before-and-after comparison cannot separate vaccination from changes over time.",
-    "locator": "Abstract, results. Intersociety consensus, pneumococcal vaccination, reference 83. Italian evidence assessment, p. 173.",
+    "qualification": "The later discussion confirms 69/72 but describes longer follow-up. Only the abstract gives the prior-vaccine subgroup. Episodes had no specified cause. Without an untreated group, changes with age or time remain possible.",
+    "locator": "Estrada abstract. Pimentel et al., Discussion, reference 24, for 69/72. Intersociety review, reference 83 and Italian evidence assessment, p. 173, for the clinical definition.",
     "access": "Abstract and secondary assessment tables"
   },
   {
@@ -14628,10 +14633,11 @@
     "arm": "HOST",
     "role": "Response definition",
     "outcome": "Measured antibody positivity versus inferred vaccine response",
-    "estimate": "63% of vaccine recipients had detectable antibody. After allowance for possible passive transfer through transfusions, 50% were classified as responders.",
+    "estimate": "The trial abstract reports detectable antibody in 63% and classifies 50% as responders after allowing for passive transfer through transfusions.",
     "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "These are classifications within the vaccine arm. The review’s 239/660 seroconversions use the assigned denominator and cannot verify the change attributed to passive transfer.",
-    "locator": "Abstract, immunogenicity results"
+    "qualification": "The thesis reports the 50% response. Its separate 63% refers to people under 40. Only the trial abstract provides the overall 63% and the transfusion adjustment. The review’s 239/660 uses the assigned denominator.",
+    "locator": "Trial abstract for both classifications and transfusion adjustment. McDermott, pp. 25–26, for 50% response. Cochrane, analysis 1.1, for the assigned groups.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "6235453",
@@ -14654,10 +14660,11 @@
     "arm": "PATHOGEN",
     "role": "Incident infection",
     "outcome": "Hepatitis B infection during follow-up",
-    "estimate": "6.4% versus 5.4%.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Incidence was lower than anticipated. The review uses 24 months and the assigned groups. Its counts cannot reconstruct these 25-month percentages or establish equivalence.",
-    "locator": "Abstract, infection follow-up"
+    "estimate": "The abstract reports infections in 6.4% versus 5.4%. The CDC review confirms that the trial did not demonstrate a reduction.",
+    "uncertainty": "The CDC review reports a decline of more than 60% from the annual incidence used in sample size planning. The study had limited power. No interval was given for the 25-month contrast.",
+    "qualification": "The separate Cochrane analysis uses 24 months and the assigned groups. Its counts cannot reconstruct the 25-month percentages. An inconclusive trial cannot establish equivalence.",
+    "locator": "Trial abstract for 25-month percentages. CDC 2001, Vaccine efficacy, reference 62. Cochrane, Stevens 1984 study table and infection comparison.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "16221232",
@@ -20913,7 +20920,7 @@
     "compartment": "Nonlesional epidermis",
     "denominator": "17 vs 16 randomized. One of the 17 had no unaffected test site. The flow diagram gives 16 vs 16 completing nonlesional barrier testing.",
     "contrast": "Abrocitinib vs dupilumab",
-    "window": "Visits at 4 and 12 weeks. The abstract does not assign its P value to one visit.",
+    "window": "Weeks 4 and 12 relative to baseline. The text gives a between-group test without assigning it to one visit.",
     "terms": [
       "is.atopic-dermatitis",
       "pt.dupilumab",
@@ -20930,12 +20937,12 @@
     "arm": "HOST",
     "role": "Skin permeability",
     "outcome": "Water loss on nonlesional skin during two treatments",
-    "estimate": "Both groups improved on barrier assessments. The fall in water loss at nonlesional sites was larger with abrocitinib.",
-    "uncertainty": "P = .0168 for the reported change. The abstract supplies neither effect size nor interval. The supplement does not assign this P value to a visit.",
-    "qualification": "The abstract reports the direction of change. The supplemental results describe starting values and within-group correlations. Neither resolves the size or timing of the between-group change.",
-    "locator": "Abstract for the treatment contrast. Supplemental Figure 1 for completion by site and Table 2 for baseline values.",
+    "estimate": "Water loss on nonlesional skin fell more with abrocitinib. In that group the reported decreases from baseline were 3.1 g/m²/h at week 4 and 4.3 g/m²/h at week 12.",
+    "uncertainty": "Between groups P = .0168. Within abrocitinib, the decreases had 95% CIs of 0.5–5.7 and 1.1–7.4 g/m²/h, with P = .0217 and .0124, respectively.",
+    "qualification": "The two decreases and their intervals describe only the abrocitinib group. The text does not give a visit-specific absolute difference between groups. The comparison for affected skin is separate.",
+    "locator": "Results, p. 408, and Figure 2C, p. 410. Supplemental Figure 1 for completion by site.",
     "prior": "P03-H9",
-    "access": "Abstract"
+    "access": "Article results"
   },
   {
     "source": "35743415",
@@ -27058,7 +27065,8 @@
     "estimate": "299 immunized and 899 unimmunized infants had a hospitalization. The weighted effectiveness estimate was 66%.",
     "uncertainty": "95% CI 61–70%.",
     "qualification": "The cohort uses a different length of follow-up and selection from the earlier French report. Both draw on 2023 national records. Individual overlap is unresolved.",
-    "locator": "Abstract for infants with admissions and effectiveness. Figure 1 caption for matched pairs and weighting."
+    "locator": "Abstract for infants with admissions and effectiveness. Figure 1 caption for matched pairs and weighting.",
+    "access": "Abstract"
   },
   {
     "source": "42573985",
@@ -27082,8 +27090,9 @@
     "outcome": "RSV-related lower respiratory admission during year two",
     "estimate": "The weighted hazard ratio was 1.03.",
     "uncertainty": "95% CI 0.73–1.43.",
-    "qualification": "This estimate leaves both lower and higher rates compatible with the data. It does not measure antibody concentration, establish equivalence or compare a second administration.",
-    "locator": "Abstract, second-year estimate and interval. Figure 2 caption for pairs, dates and inverse probability weighting."
+    "qualification": "The interval includes both lower and higher rates. The Italian article quotes the French result separately from its own data. The analysis did not measure antibody levels or compare repeat administration.",
+    "locator": "Abstract and Valent et al., Introduction, reference 17, for the estimate and interval. Figure 2 caption for pairs, dates and weighting.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "42573985",
@@ -27107,7 +27116,8 @@
     "estimate": "Hospitalization occurred in 456 versus 1,711 infants. Estimated effectiveness was 72%.",
     "uncertainty": "95% CI 69–75%.",
     "qualification": "A new first year after immunization differs from the second year in the previous cohort. Both annual analyses use the same health data system.",
-    "locator": "Abstract for infants with admissions and effectiveness. Figure 1 caption for the separate 2024 matched cohort."
+    "locator": "Abstract for infants with admissions and effectiveness. Figure 1 caption for the separate 2024 matched cohort.",
+    "access": "Abstract"
   },
   {
     "source": "42573985",
@@ -27131,7 +27141,8 @@
     "estimate": "For this additional outcome the weighted hazard ratio was 1.43.",
     "uncertainty": "95% CI 1.15–1.78.",
     "qualification": "Several additional outcomes were considered. Care-seeking behavior, coding and selection can differ. The association cannot establish an adverse effect or a mechanism.",
-    "locator": "Abstract, first-year ear, nose and throat result in 2024. Figure 1 caption for matching and weighting."
+    "locator": "Abstract, first-year ear, nose and throat result in 2024. Figure 1 caption for matching and weighting.",
+    "access": "Abstract"
   },
   {
     "source": "31832822",
@@ -30640,8 +30651,8 @@
     "population": "Solid organ recipients in the multicenter Spanish TRANSGRIPE trial.",
     "design": "Open-label randomized trial",
     "compartment": "Blood",
-    "denominator": "499 enrolled. The abstract does not give the antigen-specific per-protocol denominators.",
-    "contrast": "Booster versus standard schedule, comparison of analysis populations",
+    "denominator": "499 randomized in 12 hospitals. Figure 1 shows 202 booster and 227 control participants in the per-protocol analysis. Antigen-specific denominators are unverified.",
+    "contrast": "Booster versus control in the per-protocol population",
     "window": "Week 10",
     "terms": [
       "state.sot",
@@ -30655,10 +30666,11 @@
     "arm": "HOST",
     "role": "Serologic change",
     "outcome": "Seroconversion to individual influenza vaccine antigens",
-    "estimate": "The authors did not report a significant difference in the modified intention-to-treat analysis. In the per-protocol analysis, seroconversion was 53.8% versus 37.6%, 48.1% versus 32.3% and 90.7% versus 75.0% for the three antigens.",
-    "uncertainty": "Reported P < 0.05 for each per-protocol comparison. No corresponding intervals in the abstract.",
-    "qualification": "The abstract lists H1N1, H3N2 and B in that order. Restriction to protocol completers can change a randomized comparison. The posted conversion table lacks an exact visit label.",
-    "locator": "Abstract, Results, modified intention-to-treat and per-protocol analyses"
+    "estimate": "At week 10 the per-protocol seroconversion rates were 53.8% versus 37.6% for H1N1, 48.1% versus 32.3% for H3N2 and 90.7% versus 75.0% for B.",
+    "uncertainty": "P < .05 for each comparison in the abstract. The article reports adjusted associations for all three antigens in this analysis. The supplementary intervals were not verified.",
+    "qualification": "Thirteen people received a different schedule from the one assigned. A further 57 lacked paired samples. This analysis excluded those 70. The modified intention-to-treat analysis instead excluded a site with 75 participants.",
+    "locator": "Methods, Statistical Analysis and Figure 1. Results, Short-term Immunogenicity, paragraph on per-protocol findings. Abstract for the three pairs of percentages.",
+    "access": "Article results and abstract"
   },
   {
     "source": "EUDRACT-2011-003243-21",
@@ -30682,9 +30694,9 @@
     "role": "Antibody threshold",
     "outcome": "Attainment of a titer criterion by influenza antigen",
     "estimate": "The register reports 43.2% versus 54.0% for H1N1, 45.5% versus 56.9% for H3N2 and 71.8% versus 83.4% for B.",
-    "uncertainty": "No confidence intervals in the posted table. The article abstract reports P < 0.05.",
-    "qualification": "This is the table labelled seroprotection. It concerns titer attainment, a different outcome from seroconversion. Do not interpret the label as evidence of observed clinical protection.",
-    "locator": "EU registry v1, primary outcome 1, Seroprotection rate at 10 weeks"
+    "uncertainty": "Table 2 reports booster-versus-control odds ratios of 1.54 (95% CI 1.05–2.27), 1.58 (1.08–2.31) and 1.97 (1.23–3.16) in antigen order. The percentages here are control first.",
+    "qualification": "The article defines the threshold as a titer of at least 1:40. Table 2 confirms the registry rates. This lab criterion differs from a change in titer or freedom from illness.",
+    "locator": "EU registry v1, primary outcome 1, week 10 seroprotection. Cordero et al., Table 2, short-term seroprotection rows."
   },
   {
     "source": "42614627",
@@ -41845,10 +41857,11 @@
     "arm": "HOST",
     "role": "Early local response",
     "outcome": "Macrophages in the lining of an inflamed joint",
-    "estimate": "The earlier meeting report gives median changes of −49 vs +10 lining macrophages/mm² in the infliximab and placebo groups.",
+    "estimate": "Lining macrophages fell within the infliximab group at 48 hours. The meeting abstract reports median changes of −49 versus +10 cells/mm² for infliximab and placebo.",
     "uncertainty": "The reported standard errors are 67 and 54 cells/mm². P = .009 concerns the treated group. No direct contrast or interval is reported.",
-    "qualification": "The paper describes the change within the treated group. A difference in within-group significance does not show a treatment difference. The groups comprise 12 people each, with the evaluable tissue counts unclear.",
-    "locator": "Article abstract and Arthritis Research & Therapy 5, supplement 1, abstract 58, Results"
+    "qualification": "The reviews distinguish the fall in the lining from a less certain change beneath it. Significance within one group cannot establish a difference between groups. The number with evaluable tissue in each group is unclear.",
+    "locator": "Vieira-Sousa et al., TNF antagonists, reference 32, and Orr et al., 24-person study. Meeting abstract 58, Results, for the numerical changes and standard errors.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "12905468",
@@ -41871,10 +41884,11 @@
     "arm": "HOST",
     "role": "Cell fate",
     "outcome": "Evidence of programmed cell death in joint tissue",
-    "estimate": "The meeting abstract reports changes of −0.7 vs +6.9 for apoptotic cells at 48 hours. The authors detected no increase at that visit or on day 28.",
+    "estimate": "At 48 hours the groups had similar counts of cells showing signs of programmed death. The meeting abstract reports changes of −0.7 versus +6.9 and no increase at day 28.",
     "uncertainty": "The report prints ±13.6 and ±10.8 alongside the 48-hour changes and describes both as nonsignificant. The line gives no separate unit or contrast interval.",
     "qualification": "The day 28 assessment followed an extension in which the original placebo group also received treatment. Absence of a signal at the sampled visits does not exclude cell death at other times.",
-    "locator": "Article abstract and meeting abstract 58, last paragraph of Results"
+    "locator": "Vieira-Sousa et al., TNF antagonists, reference 32, for the microscopy findings at 48 hours. Article abstract and meeting abstract 58, Results, for later follow-up and numerical changes.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "18975323",
@@ -46811,7 +46825,7 @@
     "population": "US patients receiving hemodialysis in a historical trial",
     "design": "Double-blind randomized placebo-controlled vaccine trial",
     "compartment": "Laboratory and clinical follow-up",
-    "denominator": "1,311 randomized. The review lists 660 vaccine and 651 placebo recipients and 98 dropouts. Four later cases had an apparent response.",
+    "denominator": "1,311 randomized. The abstract describes four later cases after an apparent response. The CDC review describes three after a response to the primary series.",
     "contrast": "Reported antibody history among patients who developed hepatitis B",
     "window": "During the 25-month trial, with antibody measured before the reported antigen result",
     "terms": [
@@ -46825,10 +46839,11 @@
     "arm": "PATHOGEN",
     "role": "Cases in a prevention trial",
     "outcome": "History of antibody response among patients with infection",
-    "estimate": "Four people developed hepatitis B after apparently responding. Each had a low or undetectable antibody result before antigen detection or had received immunosuppression.",
-    "uncertainty": "No interval or response-stratified risk estimate in the abstract.",
-    "qualification": "The two circumstances may overlap. The abstract gives neither a denominator for these response categories nor case counts for each circumstance.",
-    "locator": "Abstract, antibody status of patients who developed hepatitis B."
+    "estimate": "The trial abstract reports low or absent antibody or immunosuppressive treatment in all four. The CDC review describes one recent kidney transplant and two people whose antibody had declined to borderline levels.",
+    "uncertainty": "No response-stratified risk estimate. The difference between the two case counts remains unexplained.",
+    "qualification": "Both accounts refer to the same trial. The CDC gives no participant crosswalk or individual transfusion histories. The three may overlap the four and cannot be added to them.",
+    "locator": "Abstract for the four apparent responders. CDC 2001, Duration of vaccine-induced immunity, reference 62 for three histories.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "6139668",
@@ -48545,5 +48560,330 @@
     "qualification": "These ratios use the same samples as the concentrations per liter. Total protein was lower during illness. The ratio describes a different quantity and supplies no independent replication.",
     "locator": "Gäddnäs dissertation, section 5.2, Table 13 (µg/g protein)",
     "access": "Dissertation results and table"
+  },
+  {
+    "source": "40246083",
+    "study": "PMID-40246083",
+    "setting": "Immunomodulatory therapy",
+    "population": "People with moderate to severe atopic dermatitis",
+    "design": "Randomized active comparator trial",
+    "compartment": "Lesional epidermis",
+    "denominator": "17 assigned abrocitinib and 16 dupilumab. Figure 2 lists all 33 for lesional skin.",
+    "contrast": "Abrocitinib versus dupilumab, change in affected skin",
+    "window": "Four weeks after starting treatment relative to baseline",
+    "terms": [
+      "is.atopic-dermatitis",
+      "pt.dupilumab",
+      "pt.jak-inhibitor",
+      "hm.tewl-basal",
+      "hm.skin-hydration",
+      "da.active-comparator-contrast",
+      "da.lesional-and-non-lesional-skin",
+      "site.skin",
+      "site.epidermis",
+      "drug.abrocitinib"
+    ],
+    "id": "barrier-lesional",
+    "arm": "HOST",
+    "role": "Skin permeability",
+    "outcome": "Decrease in water loss at an affected skin site",
+    "estimate": "At week four the reported decrease was 19.5 g/m²/h with abrocitinib versus 10.4 g/m²/h with dupilumab.",
+    "uncertainty": "95% CIs for the decreases were 13.5–25.6 and 3.4–17.4 g/m²/h. The comparison had P = .0438. No interval was given for the difference.",
+    "qualification": "The affected and unaffected sites were assessed in the same trial. The participant without an eligible unaffected site was included here. Site, visit and outcome matter in interpreting multiple comparisons.",
+    "locator": "Results, p. 408, and Figure 2A and legend, p. 410",
+    "access": "Article results"
+  },
+  {
+    "source": "43083805",
+    "study": "UDINE-2024",
+    "setting": "Passive immunization",
+    "population": "Infants born April 2024 through March 2025 in Udine, Italy",
+    "design": "Population-based birth cohort with linked records in the province of Udine",
+    "compartment": "Hospital discharge codes and immunization records",
+    "denominator": "2,611 infants including 2,051 immunized during the first campaign. There were 25 admissions.",
+    "contrast": "Immunized versus unimmunized infants, with a separate analysis updating exposure during follow-up",
+    "window": "2024–25, the first season for this birth cohort",
+    "terms": [
+      "drug.nirsevimab",
+      "event.rsv",
+      "ev.infection-requiring-hospitalization",
+      "design.hazard-ratio",
+      "design.odds"
+    ],
+    "id": "udine-first",
+    "arm": "PATHOGEN",
+    "role": "First season",
+    "outcome": "Hospital admission coded for RSV during the first campaign",
+    "estimate": "The adjusted odds ratio was 0.12. The sensitivity analysis gave a hazard ratio of 0.20. Across the cohort there were 9.57 admissions per 1,000 infants.",
+    "uncertainty": "95% CIs 0.05–0.29 for the odds ratio, 0.08–0.47 for the hazard ratio and 6.34–13.89 per 1,000 for the seasonal risk.",
+    "qualification": "Methods start the season in November and Results say October. Both end in April. The hazard model updated exposure during follow-up. The first campaign had been reported previously.",
+    "locator": "Methods 2.4–2.5. Results, first campaign and Table 2. The paragraph before Table 1 reports both models for the older cohort."
+  },
+  {
+    "source": "43083805",
+    "study": "UDINE-2024",
+    "setting": "Passive immunization",
+    "population": "Infants born April 2024 through March 2025 in Udine, Italy",
+    "design": "Population-based birth cohort with linked records in the province of Udine",
+    "compartment": "Hospital discharge codes and immunization records",
+    "denominator": "The original birth cohort contained 2,611 infants. Six children were hospitalized in their second season.",
+    "contrast": "History of first-season immunization among those hospitalized in season two",
+    "window": "November 2025 through April 2026, after the previous season’s campaign",
+    "terms": [
+      "drug.nirsevimab",
+      "event.rsv",
+      "ev.infection-requiring-hospitalization"
+    ],
+    "id": "udine-second",
+    "arm": "PATHOGEN",
+    "role": "Later admission",
+    "outcome": "RSV-coded admission in the same birth cohort during the following season",
+    "estimate": "All six children with an admission in their second season had received nirsevimab during the previous campaign.",
+    "uncertainty": "The article gives no stable comparative estimate or interval for these six cases.",
+    "qualification": "Most children in the birth cohort received nirsevimab. Six exposure histories cannot establish an increase or decrease in risk. The 20 admissions in the new infant cohort concern different children.",
+    "locator": "Methods, second-season analysis. Results, paragraph immediately preceding Table 2. Discussion, second year."
+  },
+  {
+    "source": "43083805",
+    "study": "UDINE-2025",
+    "setting": "Passive immunization",
+    "population": "Infants born April 2025 through March 2026 in Udine, Italy",
+    "design": "Population-based birth cohort with linked records in the province of Udine",
+    "compartment": "Hospital discharge codes and immunization records",
+    "denominator": "2,620 infants, of whom 2,293 received nirsevimab and 327 did not.",
+    "contrast": "Reported group counts and the separate analysis updating immunization status over time",
+    "window": "1 October 2025 to 30 April 2026 in Methods and Table 1, the first season for the new cohort",
+    "terms": [
+      "drug.nirsevimab",
+      "event.rsv",
+      "ev.infection-requiring-hospitalization",
+      "design.hazard-ratio",
+      "design.odds"
+    ],
+    "id": "udine-new",
+    "arm": "PATHOGEN",
+    "role": "New birth cohort",
+    "outcome": "First-season RSV-coded hospitalization during a second annual campaign",
+    "estimate": "Thirteen of 2,293 immunized infants and seven of 327 unimmunized infants were hospitalized. The adjusted odds ratio was 0.22. The sensitivity analysis gave a hazard ratio of 0.27.",
+    "uncertainty": "95% CIs 0.09–0.57 for the odds ratio and 0.11–0.69 for the hazard ratio. P = .0080 for the crude comparison.",
+    "qualification": "Results count admissions from November and date the first to December. Both models adjusted for age and sex. Only the hazard model updated immunization status during follow-up. The six admissions in the older birth cohort are separate.",
+    "locator": "Methods 2.4–2.5 and Table 1. Results, first two paragraphs and Table 2."
+  },
+  {
+    "source": "41788029",
+    "study": "SPAIN-2023-RSV",
+    "setting": "Passive immunization",
+    "population": "Children born from April 2023 until the regional campaign began, eligible for catch-up immunization in participating Spanish regions",
+    "design": "Matched case-control analysis emulating a trial in Spanish hospital records",
+    "compartment": "Hospital admission and laboratory confirmation",
+    "denominator": "In the per-protocol model, 241 case and 865 control records in season one, then 173 and 625 in season two. The first season initially included 235 cases and 905 controls after exclusions.",
+    "contrast": "Modeled per-protocol effectiveness of catch-up immunization versus no immunization, by season",
+    "window": "2023–24 and 2024–25 seasons, ending in March of each year",
+    "terms": [
+      "drug.nirsevimab",
+      "event.rsv",
+      "ev.infection-requiring-hospitalization",
+      "design.matched",
+      "design.emulation"
+    ],
+    "id": "spain-catchup",
+    "arm": "PATHOGEN",
+    "role": "Admission by season",
+    "outcome": "First hospital admission meeting clinical and laboratory criteria for RSV",
+    "estimate": "Estimated effectiveness was 77.6% in the first season and −7.7% in the second. The estimate across both seasons was 63.7%.",
+    "uncertainty": "95% CIs 69.6–83.5%, −87.9 to 38.3% and 52.4–72.2%, respectively.",
+    "qualification": "The model can represent one child under both strategies before follow-up diverges. Counts are analysis records. The second season sampled eligible cases by region. Its wide interval includes no difference.",
+    "locator": "Methods, enrollment and analysis. Figure 1 and Table 3, overall per-protocol row and footnote c."
+  },
+  {
+    "source": "41788029",
+    "study": "SPAIN-2023-RSV",
+    "setting": "Passive immunization",
+    "population": "Children born from the start of the regional campaign through March 2024 at participating Spanish hospitals",
+    "design": "Matched case-control analysis emulating a trial in Spanish hospital records",
+    "compartment": "Hospital admission and laboratory confirmation",
+    "denominator": "In the per-protocol model, 331 case and 1,238 control records in season one, then 324 and 1,237 in season two.",
+    "contrast": "Modeled per-protocol effectiveness of immunization around birth versus no immunization, by season",
+    "window": "2023–24 and 2024–25 seasons, ending in March of each year",
+    "terms": [
+      "drug.nirsevimab",
+      "event.rsv",
+      "ev.infection-requiring-hospitalization",
+      "design.matched",
+      "design.emulation"
+    ],
+    "id": "spain-birth",
+    "arm": "PATHOGEN",
+    "role": "Admission by season",
+    "outcome": "First qualifying admission with a positive RSV test around hospitalization",
+    "estimate": "Estimated effectiveness was 84.3% in the first season and 19.5% in the second. The estimate across both seasons was 67.4%.",
+    "uncertainty": "95% CIs 78.7–88.5%, −20.7 to 46.3% and 58.9–74.2%, respectively.",
+    "qualification": "The controls were sampled from children still at risk. These records cannot yield an absolute admission rate. The combined estimate cannot establish a benefit during the second season alone.",
+    "locator": "Methods, case definition and sampling. Figure 1 and Table 4, overall per-protocol row and footnote c."
+  },
+  {
+    "source": "26517331",
+    "study": "PMID-26517331",
+    "setting": "Disease cohort",
+    "population": "Young people with recurrent upper respiratory illness and low pre-existing antipneumococcal immunity. The review gives an age range of 2–25 years.",
+    "design": "Retrospective follow-up after polysaccharide vaccination without an untreated group",
+    "compartment": "Serum and clinical follow-up",
+    "denominator": "72 participants in the earlier series discussed by Pimentel and colleagues",
+    "contrast": "Number meeting each criterion in the same cohort",
+    "window": "During follow-up. The later discussion and the original report describe different observation windows.",
+    "terms": [
+      "pt.pneumococcal-polysaccharide-vaccine",
+      "state.sad",
+      "fn.bind",
+      "event.pneumococcus",
+      "read.vaccine-antibody"
+    ],
+    "id": "subclass-margins",
+    "arm": "HOST",
+    "role": "Response totals",
+    "outcome": "Serologic response in the full series",
+    "estimate": "Of 72 participants, 60 had a serologic response and 69 had a favorable clinical response.",
+    "uncertainty": "If everyone was classified on both measures, at least 9 and at most 12 improved clinically without a serologic response. This is a logical range, not a confidence interval.",
+    "qualification": "At most 60 of the 69 clinical responders could have met the serologic criterion. At most 12 of the 72 could have missed it. The two totals alone cannot identify the overlap or distinguish patients by vaccination history.",
+    "locator": "Pimentel et al., Discussion of the Estrada series, reference 24. The bounds are calculated here from the reported totals.",
+    "access": "Abstract and secondary review"
+  },
+  {
+    "source": "21859692",
+    "arm": "PATHOGEN",
+    "design": "Open-label follow-up of previously treated and newly treated participants at 33 centers in nine countries",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults and children with cryopyrin-associated periodic syndromes receiving canakinumab",
+    "compartment": "Adverse event follow-up",
+    "terms": [
+      "state.caps",
+      "drug.canakinumab",
+      "ev.infection-adverse-event",
+      "event.safety-record",
+      "event.serious-report"
+    ],
+    "study": "PMID-21859692",
+    "id": "caps-extension-serious",
+    "role": "Serious adverse events",
+    "outcome": "Serious events classified as infections or infestations",
+    "contrast": "Treated cohort without a concurrent comparator",
+    "denominator": "166 treated participants aged 3–91 years, including 47 children. Of the 166, 151 completed the study and 15 discontinued.",
+    "window": "Up to two years, median treatment duration 414 days",
+    "estimate": "8/166 (4.8%) had at least one serious infection or infestation event. Across all categories, 18/166 (10.8%) experienced a serious event.",
+    "uncertainty": "Participant counts without a concurrent comparison or an interval. Each person can appear in several categories.",
+    "qualification": "The eight are included in the wider infection category. The 18 include serious events outside that category. Neither count measures the number of episodes or establishes attribution to treatment.",
+    "locator": "D2306 trial report, p. 15, serious adverse events by organ class, safety set. Page 13 gives the wider category.",
+    "access": "Abstract and trial results"
+  },
+  {
+    "source": "28362949",
+    "study": "TRANSGRIPE-1-2",
+    "setting": "Vaccination",
+    "population": "Solid organ recipients in the multicenter Spanish TRANSGRIPE trial.",
+    "design": "Open-label randomized trial",
+    "compartment": "Blood",
+    "denominator": "211 booster and 213 control participants after excluding one site with 75 participants. Table 3 gives no model-specific denominators.",
+    "contrast": "Booster versus control in the modified intention-to-treat analysis",
+    "window": "Week 10",
+    "terms": [
+      "state.sot",
+      "pt.influenza-vaccine",
+      "pt.booster",
+      "read.seroconversion",
+      "design.analysis-set",
+      "design.odds"
+    ],
+    "id": "sot-tran-model",
+    "arm": "HOST",
+    "role": "Adjusted seroconversion",
+    "outcome": "Change in antibody classification at ten weeks",
+    "estimate": "The adjusted odds ratios were 1.91 for H1N1, 1.53 for H3N2 and 2.10 for influenza B.",
+    "uncertainty": "95% CIs 0.99–3.65, 0.86–2.72 and 1.01–4.40, respectively. Only the influenza B interval excludes one.",
+    "qualification": "The Discussion describes no independent association for the primary endpoint overall. Table 3 gives an exception for B. Adjusting the H1N1 analysis gave an interval that includes one.",
+    "locator": "Figure 1 and Tables 2–3, short-term seroconversion, study group row. Discussion of the primary endpoint.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "28362949",
+    "study": "TRANSGRIPE-1-2",
+    "setting": "Vaccination",
+    "population": "Solid organ recipients in the multicenter Spanish TRANSGRIPE trial.",
+    "design": "Open-label randomized trial",
+    "compartment": "Blood",
+    "denominator": "The published counts and percentages imply the same booster and control denominators as at week 10. These are 92 versus 101 for H1N1, 115 versus 126 for H3N2 and 83 versus 83 for B.",
+    "contrast": "Booster versus control in the modified intention-to-treat analysis",
+    "window": "One year after vaccination",
+    "terms": [
+      "state.sot",
+      "pt.influenza-vaccine",
+      "pt.booster",
+      "read.seroconversion",
+      "design.analysis-set",
+      "design.odds"
+    ],
+    "id": "sot-tran-year",
+    "arm": "HOST",
+    "role": "Later seroconversion",
+    "outcome": "Antibody response relative to baseline one year later",
+    "estimate": "H1N1 conversion occurred in 19 (20.7%) versus 20 (19.8%), H3N2 in 47 (40.9%) versus 57 (45.2%) and B in 53 (63.9%) versus 42 (50.6%).",
+    "uncertainty": "Odds ratios and 95% CIs were 1.05 (0.52–2.13), 0.84 (0.50–1.40) and 1.73 (0.93–3.21), respectively.",
+    "qualification": "Each interval includes one. Denominators were reconstructed from the published numerators and rounded percentages. Matching counts at both visits do not show which individuals retained a response.",
+    "locator": "Table 2, long-term seroconversion rows and Results, Long-term Immunogenicity.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "28362949",
+    "study": "TRANSGRIPE-1-2",
+    "setting": "Vaccination",
+    "population": "Solid organ recipients in the multicenter Spanish TRANSGRIPE trial.",
+    "design": "Open-label randomized study with symptom-triggered testing",
+    "compartment": "Clinical follow-up",
+    "denominator": "499 randomized, 252 to control and 247 to booster. The antibody history refers to the five later cases.",
+    "contrast": "Control versus booster for diagnosed illness, then prior antibody status among cases",
+    "window": "One year of follow-up. Diagnoses occurred at three to six months, after the week 10 blood measurement.",
+    "terms": [
+      "state.sot",
+      "pt.influenza-vaccine",
+      "pt.booster",
+      "event.influenza",
+      "ev.respiratory-virus-detection",
+      "hm.antibody-threshold-attainment"
+    ],
+    "id": "sot-tran-cases",
+    "arm": "PATHOGEN",
+    "role": "Subsequent diagnoses",
+    "outcome": "Confirmed influenza during symptom-based follow-up",
+    "estimate": "Five participants had confirmed influenza, all mild and without reported influenza complications. The rates were 0.8% for controls and 1.2% for booster recipients. Three of five had met the week 10 titer criterion.",
+    "uncertainty": "P > .05 for the comparison of clinical groups. The case count is too small to establish a difference in protection.",
+    "qualification": "Testing followed symptoms. The narrative gives no breakdown of later illness by antibody status for the whole cohort and does not establish that the earlier titer matched the infecting strain.",
+    "locator": "Methods, Follow-up Protocol and Clinical Efficacy. Figure 1 and Results, Clinical Cases of Influenza Infection.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "28362949",
+    "study": "TRANSGRIPE-1-2",
+    "setting": "Vaccination",
+    "population": "Solid organ recipients in the multicenter Spanish TRANSGRIPE trial.",
+    "design": "Open-label randomized trial",
+    "compartment": "Blood",
+    "denominator": "The modified analysis covers 211 booster and 213 control participants overall. The counts and percentages imply 92 versus 101 for H1N1, 115 versus 126 for H3N2 and 83 versus 83 for B.",
+    "contrast": "Booster versus control in the modified intention-to-treat analysis",
+    "window": "Week 10",
+    "terms": [
+      "state.sot",
+      "pt.influenza-vaccine",
+      "pt.booster",
+      "read.seroconversion",
+      "design.analysis-set",
+      "design.odds"
+    ],
+    "id": "sot-tran-crude",
+    "arm": "HOST",
+    "role": "Observed seroconversion",
+    "outcome": "Unadjusted conversion at ten weeks",
+    "estimate": "H1N1 conversion occurred in 43 (46.7%) versus 33 (32.7%), H3N2 in 45 (39.1%) versus 38 (30.2%) and B in 63 (75.9%) versus 53 (63.9%).",
+    "uncertainty": "Unadjusted odds ratios and 95% CIs were 1.81 (1.009–3.24), 1.49 (0.87–2.54) and 1.78 (0.91–3.50), respectively.",
+    "qualification": "We inferred each denominator from the numerator and rounded percentage in Table 2. Each has one integer solution within the group size. The trial reports different analyses for the adjusted models and per-protocol comparison.",
+    "locator": "Figure 1 and Table 2, short-term seroconversion rows, with the booster arm shown first here."
   }
 ]

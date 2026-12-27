@@ -1821,3 +1821,15 @@ sps-before-rash	Functional test on a sample	Cellular activity	Blood or serum	-	-
 sps-rash-groups	-	-	Clinical follow-up	Reactivation	Clinical and laboratory criteria	Viral	Earlier immune marker	Within a randomized group
 sps-serum-around-rash	-	Antibody amount or binding	Blood or serum	-	-	-	-	-
 oulu-protein-basis	-	Soluble marker	Skin	-	-	-	-	-
+barrier-lesional	Assigned treatment or comparison	Organ function	Skin	-	-	-	-	-
+udine-first	-	-	Clinical follow-up	Health care use	Records, registry or codes	Viral	Community or other follow-up	Observational groups
+udine-second	-	-	Clinical follow-up	Health care use	Records, registry or codes	Viral	Community or other follow-up	Descriptive follow-up
+udine-new	-	-	Clinical follow-up	Health care use	Records, registry or codes	Viral	Community or other follow-up	Observational groups
+spain-catchup	-	-	Clinical follow-up	Health care use	Clinical and laboratory criteria	Viral	Community or other follow-up	Observational groups
+spain-birth	-	-	Clinical follow-up	Health care use	Clinical and laboratory criteria	Viral	Community or other follow-up	Observational groups
+subclass-margins	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+caps-extension-serious	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	One series or uncontrolled exposure
+sot-tran-model	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+sot-tran-year	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+sot-tran-cases	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized groups
+sot-tran-crude	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-

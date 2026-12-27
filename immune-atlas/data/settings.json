@@ -320,7 +320,8 @@
       "caps-infection-code",
       "jir-fmf",
       "jir-mkd",
-      "jir-traps"
+      "jir-traps",
+      "caps-extension-serious"
     ],
     "terms": [
       "state.caps",
@@ -1219,7 +1220,8 @@
       "sot-flu-screen",
       "sot-flu-admit",
       "sot-boost-illness",
-      "srl-flu-season"
+      "srl-flu-season",
+      "sot-tran-cases"
     ],
     "terms": [
       "state.sot",
@@ -2351,7 +2353,12 @@
       "snds-one-year",
       "snds-second",
       "snds-next-birth",
-      "snds-other"
+      "snds-other",
+      "udine-first",
+      "udine-second",
+      "udine-new",
+      "spain-catchup",
+      "spain-birth"
     ],
     "terms": [
       "drug.nirsevimab",

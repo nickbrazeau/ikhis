@@ -124,7 +124,7 @@ The trial randomized initial responders to continue or withdraw therapy. The saf
 - Population · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 - IDSA · Supplementary Table 2, row 15 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.canakinumab) · 7 HOST · 13 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.canakinumab) · 7 HOST · 14 PATHOGEN · 0 context
 
 <a id="tx-pt.dupilumab"></a>
 ### Dupilumab (anti-IL-4 receptor α)
@@ -138,7 +138,7 @@ The eczema score combines several signs. Individual safety labels in the trial a
 - Population · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 - IDSA · Supplementary Table 2, row 21 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#pt.dupilumab) · 19 HOST · 23 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.dupilumab) · 20 HOST · 23 PATHOGEN · 0 context
 
 <a id="tx-drug.emapalumab"></a>
 ### Emapalumab
@@ -567,7 +567,7 @@ A small randomized study measured water loss on apparently unaffected skin. The 
 - Population · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 - IDSA · Supplementary Table 2, row 209 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.abrocitinib) · 3 HOST · 1 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.abrocitinib) · 4 HOST · 1 PATHOGEN · 0 context
 
 <a id="tx-drug.acalabrutinib"></a>
 ### Acalabrutinib
@@ -688,7 +688,7 @@ The water-loss study compared abrocitinib with dupilumab. The registry estimated
   - Dutch registry participants aged 12 or older receiving systemic eczema treatment · Each therapy compared with dupilumab
 - Population · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
-[All indexed observations](DICTIONARY.md#pt.jak-inhibitor) · 11 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.jak-inhibitor) · 12 HOST · 4 PATHOGEN · 0 context
 
 <a id="tx-drug.lenalidomide"></a>
 ### Lenalidomide
@@ -1041,7 +1041,7 @@ Infant serum measurements include passively acquired antibody. A separate random
   - Infants entering their first RSV season in France, Germany and the UK · Nirsevimab vs standard care
 - Population · [Infant passive immunization](SETTINGS.md#infant-passive)
 
-[All indexed observations](DICTIONARY.md#drug.nirsevimab) · 1 HOST · 9 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.nirsevimab) · 1 HOST · 14 PATHOGEN · 0 context
 
 <a id="tx-drug.omalizumab"></a>
 ### Omalizumab
@@ -1519,7 +1519,7 @@ The trial in adults with HIV distinguished responses to individual vaccine compo
   - Adults living with HIV in the Johannesburg vaccine trial · Inactivated influenza vaccine vs saline
 - Population · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
-[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 56 HOST · 26 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 59 HOST · 27 PATHOGEN · 1 context
 
 
 ## Vaccines against bacterial disease
@@ -1635,7 +1635,7 @@ The probe classified responders in two diagnostic groups. The highlighted clinic
   - Patients with selective IgA deficiency referred for evaluation in Tehran · Inadequate versus adequate antibody response
 - Population · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
-[All indexed observations](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · 25 HOST · 6 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · 26 HOST · 6 PATHOGEN · 0 context
 
 <a id="tx-pt.pneumococcal-vaccine"></a>
 ### Pneumococcal vaccine
@@ -1819,12 +1819,12 @@ Failure to detect an early clonotype in a later blood sample can reflect samplin
 Two transplant trials tested an additional influenza vaccination using different schedules and comparators. The choice of analysis population also affected how the first result was read.
 
 - **HOST** · Direct comparison · [Seroconversion to individual influenza vaccine antigens](EVIDENCE.md#sot-tran-response) · TRANSGRIPE-1-2
-  - Solid organ recipients in the multicenter Spanish TRANSGRIPE trial. · Booster versus standard schedule, comparison of analysis populations
+  - Solid organ recipients in the multicenter Spanish TRANSGRIPE trial. · Booster versus control in the per-protocol population
 - **PATHOGEN** · Direct comparison · [Reports of influenza-like illness and laboratory confirmation](EVIDENCE.md#sot-boost-illness) · NCT05663463
   - Adults with solid organ transplants in a University of Minnesota study during the 2023–2024 and 2024–2025 influenza seasons. · Symptom reports and confirmations after booster versus placebo
 - Population · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
-[All indexed observations](DICTIONARY.md#pt.booster) · 4 HOST · 1 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.booster) · 7 HOST · 2 PATHOGEN · 0 context
 
 <a id="tx-pt.diagnostic-vaccine-challenge"></a>
 ### Diagnostic vaccine challenge

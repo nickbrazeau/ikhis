@@ -8584,5 +8584,15 @@
       "Ataxia telangiectasia",
       "A-T"
     ]
+  },
+  {
+    "id": "design.emulation",
+    "label": "Target trial emulation",
+    "definition": "Investigators specify the trial that would address a question, then use observational data to approximate its eligibility rules, treatment strategies, start date, follow-up and comparison.",
+    "apart": "There is no random assignment. Differences in who receives care, which records remain observable and what the study can measure may affect the result.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Emulated target trial"
+    ]
   }
 ]

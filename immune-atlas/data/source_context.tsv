@@ -148,7 +148,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 21757615	-	-	-	Adult	-
 21790526	-	-	Singapore	Adolescent	-
 21796505	Children and adolescents|Adults	Study description	Sweden	Adolescent|Adult|Middle Aged|Child	-
-21859692	Children and adolescents|Adults	Study description	-	Adolescent|Adult|Aged|Child|Child, Preschool|Middle Aged|Young Adult	NCT00685373
+21859692	Children and adolescents|Adults|Older adults	Study description	Multi-country	Adolescent|Adult|Aged|Child|Child, Preschool|Middle Aged|Young Adult	NCT00685373 EUDRACT-2007-004367-22
 21863400	Infants and toddlers|Children and adolescents|Adults	Study description	United States	Adolescent|Adult|Child, Preschool|Infant	-
 21874399	Children and adolescents|Adults	Study description	Poland	Adolescent|Adult|Child|Child, Preschool|Young Adult	-
 21890643	Adults	Study description	United States	Adolescent|Adult|Aged|Aged, 80 and over|Middle Aged|Young Adult	NCT00967785
@@ -493,7 +493,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 33252189	Adults|Older adults	Study description	Finland	-	-
 33262343	-	-	-	-	-
 33264546	Infants and toddlers|Children and adolescents	Study description	Kenya and Uganda	Child, Preschool|Infant	NCT02671175
-33276124	-	-	-	Adolescent|Adult|Child|Child, Preschool|Infant	-
+33276124	Infants and toddlers|Children and adolescents|Adults	Study description	-	Adolescent|Adult|Child|Child, Preschool|Infant	-
 33341870	Pregnancy or postpartum|Infants and toddlers	Study description	South Africa	Infant|Infant, Newborn|Pregnancy	NCT02215226
 33387667	Adults	Study description	Multi-country	Adolescent	-
 33391282	Infants and toddlers|Children and adolescents	Study description	India	Adolescent|Child|Child, Preschool|Infant|Infant, Newborn	-
@@ -858,3 +858,5 @@ NCT04851964	Adults|Older adults	Registry baseline	Multi-country	-	NCT04851964
 26362566	-	-	-	-	-
 41807026	Children and adolescents	Study description	South Korea	-	-
 17035500	Children and adolescents|Adults|Older adults	Study description	Japan	-	-
+43083805	Infants and toddlers	Study description	Italy	-	-
+41788029	Infants and toddlers	Study description	Spain	-	-

@@ -319,6 +319,7 @@
         "sot-flu-any",
         "sot-flu-screen",
         "sot-flu-symptoms",
+        "sot-tran-cases",
         "srl-flu-season",
         "uptake-illness"
       ],
@@ -416,7 +417,12 @@
         "snds-next-birth",
         "snds-one-year",
         "snds-rsv",
-        "snds-second"
+        "snds-second",
+        "spain-birth",
+        "spain-catchup",
+        "udine-first",
+        "udine-new",
+        "udine-second"
       ]
     }
   },
@@ -1309,6 +1315,7 @@
       ],
       "Part of a broader result": [
         "sot-boost-illness",
+        "sot-tran-cases",
         "turku-respiratory"
       ],
       "Case or testing criterion": [
@@ -2167,8 +2174,13 @@
         "snds-rsv",
         "snds-second",
         "sot-flu-admit",
+        "spain-birth",
+        "spain-catchup",
         "swibreg-first",
         "swibreg-late",
+        "udine-first",
+        "udine-new",
+        "udine-second",
         "uk-isa-admit",
         "whim-cross-admissions",
         "zoe-admissions"
@@ -2249,6 +2261,7 @@
         "cap-inc",
         "cap-prev",
         "cap-resolve",
+        "caps-extension-serious",
         "caps-followup",
         "caps-infection-code",
         "caps-registry-serious",
@@ -2285,6 +2298,8 @@
         "lilac-infections",
         "lilac-registry",
         "mast-events",
+        "matic-nose",
+        "matic-upper",
         "mind-safety",
         "mkd-infections",
         "nav-illness",
@@ -2329,9 +2344,7 @@
         "vexas-uk-safety",
         "visara-sinus",
         "vitiligo-nose",
-        "waypoint-respiratory",
-        "matic-nose",
-        "matic-upper"
+        "waypoint-respiratory"
       ]
     }
   },
@@ -2458,6 +2471,7 @@
         "bsrbr-serious",
         "c1q-prehistory",
         "cadenza-later",
+        "caps-extension-serious",
         "caps-registry-serious",
         "care-serious",
         "carnk-early",

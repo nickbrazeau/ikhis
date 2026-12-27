@@ -412,7 +412,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 124)
+        self.assertEqual(len(pairs), 126)
         self.assertEqual(build.index(pairs)["graft-early"]["timing"], "Uncertain order")
         self.assertIn("14,131 and 15,537", self.obs["graft-early-illness"]["denominator"])
         self.assertIn("2/76 vs 2/56", self.obs["lilac-infections"]["estimate"])
@@ -420,7 +420,7 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(build.index(pairs)["rzv-cll-time"]["timing"], "Illness before testing")
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
         self.assertEqual(Counter(r["timing"] for r in eligible), {
-            "Earlier measurement": 49, "Among later cases": 9, "Updated measurement": 5})
+            "Earlier measurement": 49, "Among later cases": 10, "Updated measurement": 5})
         icu = build.index(pairs)["icu-changing-fraction"]
         self.assertEqual(icu["timing"], "Updated measurement")
         self.assertIn("two days before infection", icu["sequence"])
@@ -773,6 +773,84 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(self.obs["subclass-early"]["access"], "Abstract")
         self.assertNotEqual(self.obs["subclass-clinical"]["access"], "Abstract")
 
+    def test_responses_have_distinct_denominators_and_levels_of_support(self):
+        grades = self.data["verification"]["records"]
+        self.assertEqual(grades["switch-test"], "abstract")
+        self.assertIn("17 people across six diagnoses", self.obs["switch-test"]["denominator"])
+        self.assertIn("number immunized", self.obs["switch-test"]["denominator"])
+        self.assertEqual(grades["subclass-early"], "abstract")
+        margins = self.obs["subclass-margins"]
+        self.assertEqual(margins["study"], self.obs["subclass-early"]["study"])
+        self.assertIn("60 had a serologic response", margins["estimate"])
+        low, high = max(0, 69 - 60), min(69, 72 - 60)
+        self.assertIn(f"at least {low} and at most {high}", margins["uncertainty"])
+        for oid in ("synovial-macrophages", "synovial-death"):
+            self.assertEqual(grades[oid], "additional")
+            self.assertIn("meeting abstract", self.obs[oid]["locator"].lower())
+        self.assertIn("48 hours", self.obs["synovial-macrophages"]["estimate"])
+        self.assertIn("3/60", self.obs["meningitis-late"]["estimate"])
+        self.assertIn("0.93 to 11.47", self.obs["meningitis-late"]["uncertainty"])
+        self.assertIn("meta-analysis", self.obs["meningitis-late"]["locator"])
+
+    def test_analysis_sets_and_subsequent_illness_in_spain(self):
+        grades = self.data["verification"]["records"]
+        self.assertEqual(grades["sot-tran-response"], "additional")
+        self.assertIn("202 booster and 227 control", self.obs["sot-tran-response"]["denominator"])
+        model = self.obs["sot-tran-model"]
+        self.assertIn("211 booster and 213 control", model["denominator"])
+        self.assertIn("1.01–4.40", model["uncertainty"])
+        self.assertIn("Discussion", model["qualification"])
+        order = build.index(self.data["followup"])["transgripe-cases"]
+        self.assertEqual(order["timing"], "Among later cases")
+        self.assertEqual(order["measurement"], "sot-tran-threshold")
+        self.assertEqual(order["clinical"], "sot-tran-cases")
+        self.assertIn("Three of five", self.obs[order["clinical"]]["estimate"])
+        self.assertEqual(self.obs[order["measurement"]]["study"], model["study"])
+        self.assertNotEqual(self.obs[order["measurement"]]["source"], model["source"])
+        self.assertIn("0.8% for controls", self.obs[order["clinical"]]["estimate"])
+        for key in ("sot-tran-crude", "sot-tran-year"):
+            row = self.obs[key]
+            counts = re.findall(r"(\d+) \((\d+\.\d)%\)", row["estimate"])
+            self.assertEqual(len(counts), 6)
+            for group, (count, percent) in enumerate(counts):
+                # For each printed numerator and percentage, enumerate all
+                # compatible denominators at one decimal place.
+                n = int(count)
+                p = int(percent.replace(".", ""))
+                matches = [d for d in range(n, (211, 213)[group % 2] + 1)
+                           if abs(2000 * n - 2 * p * d) < d]
+                self.assertEqual(matches, [[92], [101], [115], [126], [83], [83]][group])
+            self.assertIn("92 versus 101", row["denominator"])
+
+    def test_adverse_events_and_case_counts_stay_distinct(self):
+        any_event = self.obs["caps-followup"]
+        serious = self.obs["caps-extension-serious"]
+        self.assertEqual(any_event["study"], serious["study"])
+        self.assertIn("109/166", any_event["estimate"])
+        self.assertIn("8/166", serious["estimate"])
+        self.assertIn("18/166", serious["estimate"])
+        self.assertIn("33 participants from D2304", any_event["qualification"])
+        self.assertEqual(set(self.sources[any_event["source"]]["registrations"]),
+                         {"NCT00685373", "EUDRACT-2007-004367-22"})
+        cases = self.obs["stevens-cases"]
+        self.assertIn("four later cases", cases["denominator"])
+        self.assertIn("three after", cases["denominator"])
+        self.assertIn("50%", self.obs["dialysis-passive"]["estimate"])
+
+    def test_birth_cohorts_and_seasons_stay_distinct(self):
+        new, first, second = (self.obs[k] for k in ("udine-new", "udine-first", "udine-second"))
+        self.assertEqual(first["study"], second["study"])
+        self.assertNotEqual(first["study"], new["study"])
+        self.assertIn("October 2025", new["window"])
+        self.assertIn("November 2025", second["window"])
+        for row, odds, hazard in [(first, "0.12", "0.20"), (new, "0.22", "0.27")]:
+            self.assertIn("odds ratio was " + odds, row["estimate"])
+            self.assertIn("sensitivity analysis gave a hazard ratio of " + hazard, row["estimate"])
+        self.assertIn("1,238 control records", self.obs["spain-birth"]["denominator"])
+        self.assertIn("−20.7 to 46.3%", self.obs["spain-birth"]["uncertainty"])
+        self.assertIn("0.73–1.43", self.obs["snds-second"]["uncertainty"])
+        self.assertIn("Between groups P = .0168", self.obs["barrier-active"]["uncertainty"])
+
     def test_recheck_retains_reported_and_inferred_counts(self):
         reading = self.data["verification"]["records"]
         for oid in ("siga-response", "siga-history"):
@@ -791,12 +869,12 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 1822, 859, 1137))
+                         (286, 1834, 861, 1138))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 846, "PATHOGEN": 858, "CONTEXT": 118})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 76)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 112)
-        self.assertEqual(len(self.data["registrations"]), 259)
+                         {"HOST": 851, "PATHOGEN": 865, "CONTEXT": 118})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 69)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 100)
+        self.assertEqual(len(self.data["registrations"]), 260)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 330)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 

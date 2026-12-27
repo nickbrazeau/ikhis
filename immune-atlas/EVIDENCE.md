@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-846 HOST · 858 PATHOGEN · 118 CONTEXT
+851 HOST · 865 PATHOGEN · 118 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -2442,17 +2442,17 @@ Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 - Cell phenotyping and human diagnostic immunization · People with genetically different antibody class-switch disorders · Blood B cells and serum
 - Index · Inborn disorder · Vaccine probe · Antibody amount or binding · Blood or serum
 - Comparison — Measured antibody response and class on re-exposure
-- Denominator — Immunized subsets of three disorder groups. Counts unavailable in abstract.
+- Denominator — 17 people across six diagnoses in the full cohort. The number immunized in each of the three groups is unclear.
 - Window — Primary and repeat responses
-- Limits — The AID phenotype result concerns a different group. Denominators for the immunization comparison are unavailable in the abstract.
+- Limits — The thesis describes some later antibody levels within the reference range despite reduced switching. It pools results and omits tested counts by diagnosis. The finding about AID concerns another subset.
 
 [Renner 2021](SOURCES.md#33276124) · PMID-33276124 · [PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/)
 
-Abstract · Abstract, immunized groups
+Abstract · Article abstract for the immunized groups. Subjects for the entire cohort. Krätz thesis, summaries on pp. 17 and 19.
 
-> Catalog note · A coauthor’s thesis summarizes these results on pages 17 and 19. It describes some later antibody levels in the normal range despite reduced class switching. The thesis omits the paper’s tables, so this remains an abstract-level reading.
+> Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis.
 
-> Checked against · [Krätz thesis, summaries on pages 17 and 19](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf)
+> Checked against · [Krätz thesis, summaries on pages 17 and 19](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Publisher, Subjects and reference to Table 1](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
@@ -4911,7 +4911,7 @@ Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-reg
 [Measurement index and dictionary terms](MEASURES.md#newdiabetes-tetanus)
 
 <a id="ariaa-mri"></a>
-### ariaa-mri · Improvement in MRI findings before clinical arthritis
+### ariaa-mri · Improvement in at least one MRI measure of synovitis, tenosynovitis or osteitis
 
 **28 of 49 (57%) versus 15 of 49 (31%). Absolute difference 26.5 percentage points.** 95% CI 5.9–45.6 percentage points.
 
@@ -4920,13 +4920,15 @@ Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-reg
 - Comparison — Abatacept versus placebo
 - Denominator — 139 screened, 50 vs 50 randomized and 49 vs 49 analyzed. One person declined treatment and one had an administration failure.
 - Window — Six months
-- Limits — The trial selected people with subclinical imaging changes. Reduced inflammation on imaging differs from clinical disease prevention.
+- Limits — Participants already had imaging evidence of inflammation. Improvement in any one feature is sufficient for this endpoint. Clinical arthritis was assessed separately.
 
 [Rech 2024](SOURCES.md#38364841) · ARIAA · [PMID 38364841](https://pubmed.ncbi.nlm.nih.gov/38364841/)
 
-Abstract · Abstract, MRI endpoint. Published Results excerpt, first paragraph, for participant flow.
+Article excerpts and secondary report · Published Results excerpt for participant flow. APIPPRA Discussion, reference 20, for the ARIAA imaging definition and both counts. ARIAA abstract for the absolute difference and interval.
 
-> Catalog note · The published Results excerpt gives 139 screened, 50 per group randomized and one exclusion per group. The endpoint comparison still comes from the abstract.
+> Catalog note · The article preview supplies participant flow. The APIPPRA report cites the separate ARIAA trial in its Discussion and gives the endpoint definition, group sizes and counts. No APIPPRA participant is added to ARIAA.
+
+> Checked against · [APIPPRA Discussion, ARIAA paragraph and reference 20](https://pure.manchester.ac.uk/ws/portalfiles/portal/357037824/APIPPRA_Lancet.pdf#page=10)
 
 Questions · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
 
@@ -5627,22 +5629,22 @@ Questions · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
 <a id="meningitis-fluid"></a>
 ### meningitis-fluid · Change in cerebrospinal fluid glucose
 
-**Mean increase 63% versus 40%. Other measured inflammatory indices changed similarly between groups.** P=0.008 for glucose.
+**Glucose rose more quickly with dexamethasone. The original abstract reports a mean increase of 63% versus 40%. Five other indices changed similarly.** P=0.008 for glucose.
 
 - Randomized double-blind adjunctive treatment trial · Infants and children with acute bacterial meningitis in Switzerland · Cerebrospinal fluid
 - Index · Disease cohort · Assigned treatment or comparison · Soluble marker · Cerebrospinal fluid
 - Comparison — Adjunctive dexamethasone versus placebo with antibiotics in both arms
-- Denominator — 115 children, 60 versus 55
+- Denominator — 60 assigned dexamethasone and 55 placebo. The number with a paired glucose measurement was not verified.
 - Window — After 24 hours
-- Limits — One indirect indicator differed among several measures. No hearing outcome can be read from the fluid measurement alone.
+- Limits — The review confirms the direction for glucose and the similar changes for the other measures. The numerical changes and P value rely on the abstract. This measurement alone cannot establish later hearing status.
 
 [Schaad 1993](SOURCES.md#8102428) · SWISS-MENINGITIS · [PMID 8102428](https://pubmed.ncbi.nlm.nih.gov/8102428/)
 
-Abstract · Abstract, results
+Abstract and secondary review · Jacqz-Aigrain and Guillonneau, discussion of Schaad 1993, reference 16. Article abstract for percentages and P value.
 
-> Catalog note · Cochrane confirms the group sizes. It reports hearing and other neurological outcomes separately. Neither the complete combined endpoint nor the early fluid comparison was verified in those separate tables.
+> Catalog note · Kornelisse and colleagues reproduce the combined endpoint in the Schaad trial row of Table 2. The next row pools trials. Jacqz-Aigrain and Guillonneau confirm the 24-hour direction and the combined counts but call the latter significant. The original interval crosses one, and Kornelisse marks that row nonsignificant.
 
-> Checked against · [Cochrane, trial characteristics and analyses 1.5, 2.2 and 2.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6491272/)
+> Checked against · [Cochrane, trial characteristics and analyses 1.5, 2.2 and 2.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6491272/) · [Kornelisse et al., p. 90, Table 2, Schaad trial row](https://repub.eur.nl/pub/65851/REPUB_65851_OA.pdf#page=6) · [Jacqz-Aigrain and Guillonneau, 1996, discussion of Schaad, reference 16](https://www.academia.edu/91180953/Place_des_cortico%C3%AFdes_dans_les_m%C3%A9ningites_purulentes_de_lenfant)
 
 Follow-up · [Early fluid change and later impairment](FOLLOWUP.md#swiss-sequelae)
 
@@ -6323,22 +6325,24 @@ Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclas
 <a id="subclass-early"></a>
 ### subclass-early · Serologic response in children classified as clinically improved
 
-**The clinical response group included 12 participants classified as having inadequate antibody responses.** Descriptive result. No interval was extracted.
+**The original abstract identifies 12 clinical responders whose serologic response was inadequate.** No interval for this overlap was reported in the abstract.
 
 - Retrospective follow-up after polysaccharide vaccination without an untreated group · Young people with recurrent upper respiratory illness and low pre-existing antipneumococcal immunity. The review gives an age range of 2–25 years. · Serum and clinical follow-up
 - Index · Disease cohort · Vaccine probe · Antibody amount or binding · Blood or serum
 - Comparison — Antibody response in relation to the clinical course
 - Denominator — 72 participants. 45 previously received a conjugate vaccine.
 - Window — Approximately one, three and six months after immunization
-- Limits — The abstract does not give the complete cross-tabulation or the assay criteria. This overlap cannot yield a test-performance estimate.
+- Limits — A later paper gives separate totals for each response. The exact overlap, assay cutoffs and breakdown by prior vaccination need the original cross-tabulation.
 
 [Estrada 2016](SOURCES.md#26517331) · PMID-26517331 · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/)
 
-Abstract · Abstract, results
+Abstract · Estrada abstract, discordant outcomes and prior conjugate vaccination.
 
-> Catalog note · The intersociety review describes ages 2–25 and defines clinical improvement at three months. Its table reports 96%. The exact counts, prior conjugate subgroup and 12 discordant classifications come from the study abstract. We retain the original report’s identification of the 23-valent vaccine as polysaccharide.
+> Catalog note · The intersociety review gives ages 2–25 and a clinical definition at three months. Pimentel et al. discuss 60 serologic and 69 clinical responses among the 72 patients in reference 24. Their own 390 records describe a separate Brazilian cohort. Only Estrada’s abstract gives the 12 discordant classifications and prior conjugate subgroup. The longer follow-up in the later discussion differs from the abstract’s visits and is not used here.
 
-> Checked against · [Intersociety review, pneumococcal vaccination, reference 83](https://pmc.ncbi.nlm.nih.gov/articles/PMC8543868/) · [Italian consensus, clinical endpoint on pages 166, 170 and 173](https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173)
+> Checked against · [Intersociety review, pneumococcal vaccination, reference 83](https://pmc.ncbi.nlm.nih.gov/articles/PMC8543868/) · [Italian consensus, clinical endpoint on pages 166, 170 and 173](https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173) · [Pimentel et al., Discussion, reference 24, on the 72-person series](https://www.mdpi.com/2313-5786/5/2/21)
+
+Follow-up · [Antibody classification and simultaneous clinical follow-up](FOLLOWUP.md#estrada-response)
 
 Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
@@ -6369,22 +6373,22 @@ Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclas
 <a id="dialysis-passive"></a>
 ### dialysis-passive · Measured antibody positivity versus inferred vaccine response
 
-**63% of vaccine recipients had detectable antibody. After allowance for possible passive transfer through transfusions, 50% were classified as responders.** No contrast interval reported in the abstract.
+**The trial abstract reports detectable antibody in 63% and classifies 50% as responders after allowing for passive transfer through transfusions.** No contrast interval reported in the abstract.
 
 - Double-blind randomized placebo-controlled vaccine trial · US patients receiving hemodialysis in a historical trial · Serum antibodies
 - Index · Acquired dysfunction · Vaccine probe · Response classification · Blood or serum
 - Comparison — Vaccinated group before and after accounting for passive antibody from transfusions
 - Denominator — 1,311 randomized. The review lists 660 vaccine and 651 placebo recipients and 98 dropouts. The tested denominator for the two percentages is unclear.
 - Window — Following the vaccination series
-- Limits — These are classifications within the vaccine arm. The review’s 239/660 seroconversions use the assigned denominator and cannot verify the change attributed to passive transfer.
+- Limits — The thesis reports the 50% response. Its separate 63% refers to people under 40. Only the trial abstract provides the overall 63% and the transfusion adjustment. The review’s 239/660 uses the assigned denominator.
 
 [Stevens 1984](SOURCES.md#6235453) · PMID-6235453 · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/)
 
-Abstract · Abstract, immunogenicity results
+Abstract and secondary review · Trial abstract for both classifications and transfusion adjustment. McDermott, pp. 25–26, for 50% response. Cochrane, analysis 1.1, for the assigned groups.
 
-> Catalog note · The review (PMID 15266500) gives assignment counts and separate classifications. Its counts do not reproduce all percentages in the abstract. The two reports concern the same trial.
+> Catalog note · The review (PMID 15266500) gives assignment counts and separate classifications. Its counts do not reproduce all percentages in the abstract. The two reports concern the same trial. The CDC’s 2001 review cites this trial as reference 62. It identifies three cases after a response to the primary series. The journal abstract counts four after an apparent response. Whether different response definitions explain the discrepancy is unclear. McDermott’s thesis confirms the 50% response summary. Its age-specific percentage under 40 refers to a different subset.
 
-> Checked against · [Cochrane, Stevens 1984 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/)
+> Checked against · [Cochrane, Stevens 1984 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [CDC evidence review, Vaccine efficacy and Duration of vaccine-induced immunity, reference 62](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm) · [McDermott, Ohio State thesis, 1987, pp. 25–26, review of Stevens et al.](https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1751472482956618&disposition=inline)
 
 Follow-up · [Hepatitis after an apparent vaccine response](FOLLOWUP.md#stevens-cases)
 
@@ -8549,22 +8553,22 @@ Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 <a id="barrier-active"></a>
 ### barrier-active · Water loss on nonlesional skin during two treatments
 
-**Both groups improved on barrier assessments. The fall in water loss at nonlesional sites was larger with abrocitinib.** P = .0168 for the reported change. The abstract supplies neither effect size nor interval. The supplement does not assign this P value to a visit.
+**Water loss on nonlesional skin fell more with abrocitinib. In that group the reported decreases from baseline were 3.1 g/m²/h at week 4 and 4.3 g/m²/h at week 12.** Between groups P = .0168. Within abrocitinib, the decreases had 95% CIs of 0.5–5.7 and 1.1–7.4 g/m²/h, with P = .0217 and .0124, respectively.
 
 - Randomized active comparator trial · People with moderate to severe atopic dermatitis · Nonlesional epidermis
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Skin
 - Comparison — Abrocitinib vs dupilumab
 - Denominator — 17 vs 16 randomized. One of the 17 had no unaffected test site. The flow diagram gives 16 vs 16 completing nonlesional barrier testing.
-- Window — Visits at 4 and 12 weeks. The abstract does not assign its P value to one visit.
-- Limits — The abstract reports the direction of change. The supplemental results describe starting values and within-group correlations. Neither resolves the size or timing of the between-group change.
+- Window — Weeks 4 and 12 relative to baseline. The text gives a between-group test without assigning it to one visit.
+- Limits — The two decreases and their intervals describe only the abrocitinib group. The text does not give a visit-specific absolute difference between groups. The comparison for affected skin is separate.
 
 [Chang 2025](SOURCES.md#40246083) · PMID-40246083 · [PMID 40246083](https://pubmed.ncbi.nlm.nih.gov/40246083/)
 
-Abstract · Abstract for the treatment contrast. Supplemental Figure 1 for completion by site and Table 2 for baseline values.
+Article results · Results, p. 408, and Figure 2C, p. 410. Supplemental Figure 1 for completion by site.
 
-> Catalog note · Supplemental Figure 1 confirms that 16 participants per group completed testing on nonlesional skin. Supplemental Table 2 reports baseline measurements. Figure 4G reports within-group correlations. The between-group change and P value remain abstract-only.
+> Catalog note · Results on page 408 distinguish lesional and nonlesional measurements. Figure 2 on page 410 reports sample sizes by site. The searchable text preserves the magnitude of each decrease but loses some minus signs. Decreases are stated as positive magnitudes. Figure 4G in the supplement concerns a within-group correlation.
 
-> Checked against · [Published study excerpt on recruitment and clinical scores](https://www.sciencedirect.com/science/article/pii/S0190962225006218)
+> Checked against · [Published study excerpt on recruitment and clinical scores](https://www.sciencedirect.com/science/article/pii/S0190962225006218) · [Chang et al., indexed journal results on p. 408 and Figure 2 on p. 410](https://www.scribd.com/document/1059650308/TAP-03)
 
 [Earlier record · P03-H9](INVENTORY.md#p03-h9)
 
@@ -11919,20 +11923,22 @@ Questions · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
 <a id="sot-tran-response"></a>
 ### sot-tran-response · Seroconversion to individual influenza vaccine antigens
 
-**The authors did not report a significant difference in the modified intention-to-treat analysis. In the per-protocol analysis, seroconversion was 53.8% versus 37.6%, 48.1% versus 32.3% and 90.7% versus 75.0% for the three antigens.** Reported P &lt; 0.05 for each per-protocol comparison. No corresponding intervals in the abstract.
+**At week 10 the per-protocol seroconversion rates were 53.8% versus 37.6% for H1N1, 48.1% versus 32.3% for H3N2 and 90.7% versus 75.0% for B.** P &lt; .05 for each comparison in the abstract. The article reports adjusted associations for all three antigens in this analysis. The supplementary intervals were not verified.
 
 - Open-label randomized trial · Solid organ recipients in the multicenter Spanish TRANSGRIPE trial. · Blood
 - Index · Vaccination · Vaccine probe · Response classification · Blood or serum
-- Comparison — Booster versus standard schedule, comparison of analysis populations
-- Denominator — 499 enrolled. The abstract does not give the antigen-specific per-protocol denominators.
+- Comparison — Booster versus control in the per-protocol population
+- Denominator — 499 randomized in 12 hospitals. Figure 1 shows 202 booster and 227 control participants in the per-protocol analysis. Antigen-specific denominators are unverified.
 - Window — Week 10
-- Limits — The abstract lists H1N1, H3N2 and B in that order. Restriction to protocol completers can change a randomized comparison. The posted conversion table lacks an exact visit label.
+- Limits — Thirteen people received a different schedule from the one assigned. A further 57 lacked paired samples. This analysis excluded those 70. The modified intention-to-treat analysis instead excluded a site with 75 participants.
 
 [Cordero 2017](SOURCES.md#28362949) · TRANSGRIPE-1-2 · [PMID 28362949](https://pubmed.ncbi.nlm.nih.gov/28362949/)
 
-Abstract · Abstract, Results, modified intention-to-treat and per-protocol analyses
+Article results and abstract · Methods, Statistical Analysis and Figure 1. Results, Short-term Immunogenicity, paragraph on per-protocol findings. Abstract for the three pairs of percentages.
 
-> [Source notice](https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-003243-21/results) · The EC register reports control before booster and labels 213 and 211 analyzed participants for the week 10 titer outcome. Its seroconversion table does not specify an exact visit. Do not substitute those table values for per-protocol rates in the article.
+> [Source notice](https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-003243-21/results) · The EU register places the control arm first. Its 213 and 211 participants are the modified intention-to-treat groups. Its week 10 threshold rates agree with Table 2. The register gives no exact visit for its conversion table.
+
+> Catalog note · Figure 1 shows why the 424 people in the modified intention-to-treat analysis and the 429 in the per-protocol analysis cannot be treated as nested groups. Table 3 reports one adjusted conversion interval above one, for influenza B, despite the broader summary in the Discussion. The antigen-specific per-protocol percentages come from the abstract. Supplementary tables were not verified.
 
 Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
 
@@ -11941,20 +11947,24 @@ Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
 <a id="sot-tran-threshold"></a>
 ### sot-tran-threshold · Attainment of a titer criterion by influenza antigen
 
-**The register reports 43.2% versus 54.0% for H1N1, 45.5% versus 56.9% for H3N2 and 71.8% versus 83.4% for B.** No confidence intervals in the posted table. The article abstract reports P &lt; 0.05.
+**The register reports 43.2% versus 54.0% for H1N1, 45.5% versus 56.9% for H3N2 and 71.8% versus 83.4% for B.** Table 2 reports booster-versus-control odds ratios of 1.54 (95% CI 1.05–2.27), 1.58 (1.08–2.31) and 1.97 (1.23–3.16) in antigen order. The percentages here are control first.
 
 - Open-label randomized trial · Solid organ recipients in the multicenter Spanish TRANSGRIPE trial. · Blood
 - Index · Vaccination · Vaccine probe · Response classification · Blood or serum
 - Comparison — Control versus booster, retaining the order of the EU results table
 - Denominator — 213 controls and 211 in the experimental group analyzed at the stated visit
 - Window — Week 10
-- Limits — This is the table labelled seroprotection. It concerns titer attainment, a different outcome from seroconversion. Do not interpret the label as evidence of observed clinical protection.
+- Limits — The article defines the threshold as a titer of at least 1:40. Table 2 confirms the registry rates. This lab criterion differs from a change in titer or freedom from illness.
 
 [TRANSGRIPE](SOURCES.md#eudract-2011-003243-21) · TRANSGRIPE-1-2 · [EUDRACT-2011-003243-21](https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-003243-21/results)
 
-Registry results · EU registry v1, primary outcome 1, Seroprotection rate at 10 weeks
+Registry results · EU registry v1, primary outcome 1, week 10 seroprotection. Cordero et al., Table 2, short-term seroprotection rows.
 
 > Catalog note · The public study code and enrollment link this report with NCT01761435 and PMID 28362949. Group labels have been checked against the article. This is one trial.
+
+> Checked against · [Cordero et al., Figure 1 and Table 2 on the same participants](https://academic.oup.com/cid/article/64/7/829/3052411)
+
+Follow-up · [Week 10 antibody status among later influenza cases](FOLLOWUP.md#transgripe-cases)
 
 Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
 
@@ -16763,22 +16773,22 @@ Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-rete
 <a id="synovial-macrophages"></a>
 ### synovial-macrophages · Macrophages in the lining of an inflamed joint
 
-**The earlier meeting report gives median changes of −49 vs +10 lining macrophages/mm² in the infliximab and placebo groups.** The reported standard errors are 67 and 54 cells/mm². P = .009 concerns the treated group. No direct contrast or interval is reported.
+**Lining macrophages fell within the infliximab group at 48 hours. The meeting abstract reports median changes of −49 versus +10 cells/mm² for infliximab and placebo.** The reported standard errors are 67 and 54 cells/mm². P = .009 concerns the treated group. No direct contrast or interval is reported.
 
 - Randomized placebo-controlled comparison before crossover · 24 people with active rheumatoid arthritis · Same joint before and after treatment
 - Index · Rheumatic disease · Assigned treatment or comparison · Cell abundance · Joint
 - Comparison — Change from baseline in the infliximab and placebo groups
 - Denominator — 12 assigned infliximab and 12 placebo. The abstract gives no separate counts of evaluable tissue.
 - Window — 48 hours, before crossover
-- Limits — The paper describes the change within the treated group. A difference in within-group significance does not show a treatment difference. The groups comprise 12 people each, with the evaluable tissue counts unclear.
+- Limits — The reviews distinguish the fall in the lining from a less certain change beneath it. Significance within one group cannot establish a difference between groups. The number with evaluable tissue in each group is unclear.
 
 [Smeets 2003](SOURCES.md#12905468) · SMEETS2003-SYNOVIUM · [PMID 12905468](https://pubmed.ncbi.nlm.nih.gov/12905468/)
 
-Abstract · Article abstract and Arthritis Research &amp; Therapy 5, supplement 1, abstract 58, Results
+Abstract and secondary review · Vieira-Sousa et al., TNF antagonists, reference 32, and Orr et al., 24-person study. Meeting abstract 58, Results, for the numerical changes and standard errors.
 
-> Catalog note · Smeets, Kraan and Tak reported the same 12 vs 12 allocation, 48-hour assessment and day 28 extension at a meeting before the main article. The meeting abstract supplies the changes. Both reports are abstract-level sources for these results and the trial counts once.
+> Catalog note · The meeting abstract and final article describe the same trial. Two reviews support the early fall in lining macrophages. Vieira-Sousa and colleagues also report similar cell death in the groups. Their coauthor Tak worked on the trial. The numerical changes and standard errors still rely on the meeting abstract.
 
-> Checked against · [Earlier meeting abstract, results on cell counts](https://pmc.ncbi.nlm.nih.gov/articles/PMC2833625/)
+> Checked against · [Earlier meeting abstract, results on cell counts](https://pmc.ncbi.nlm.nih.gov/articles/PMC2833625/) · [Vieira-Sousa et al., TNF antagonists, reference 32](https://www.openrheumatologyjournal.com/VOLUME/5/PAGE/115/FULLTEXT/) · [Orr et al., 24-person synovial biopsy trial](https://www.academia.edu/96873724/Synovial_tissue_research_a_state_of_the_art_review)
 
 Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity)
 
@@ -16787,7 +16797,7 @@ Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity)
 <a id="synovial-death"></a>
 ### synovial-death · Evidence of programmed cell death in joint tissue
 
-**The meeting abstract reports changes of −0.7 vs +6.9 for apoptotic cells at 48 hours. The authors detected no increase at that visit or on day 28.** The report prints ±13.6 and ±10.8 alongside the 48-hour changes and describes both as nonsignificant. The line gives no separate unit or contrast interval.
+**At 48 hours the groups had similar counts of cells showing signs of programmed death. The meeting abstract reports changes of −0.7 versus +6.9 and no increase at day 28.** The report prints ±13.6 and ±10.8 alongside the 48-hour changes and describes both as nonsignificant. The line gives no separate unit or contrast interval.
 
 - Randomized placebo-controlled comparison before crossover · 24 people with active rheumatoid arthritis · Synovial biopsy
 - Index · Rheumatic disease · Assigned treatment or comparison · Cell state or expression · Joint
@@ -16798,11 +16808,11 @@ Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity)
 
 [Smeets 2003](SOURCES.md#12905468) · SMEETS2003-SYNOVIUM · [PMID 12905468](https://pubmed.ncbi.nlm.nih.gov/12905468/)
 
-Abstract · Article abstract and meeting abstract 58, last paragraph of Results
+Abstract and secondary review · Vieira-Sousa et al., TNF antagonists, reference 32, for the microscopy findings at 48 hours. Article abstract and meeting abstract 58, Results, for later follow-up and numerical changes.
 
-> Catalog note · Smeets, Kraan and Tak reported the same 12 vs 12 allocation, 48-hour assessment and day 28 extension at a meeting before the main article. The meeting abstract supplies the changes. Both reports are abstract-level sources for these results and the trial counts once.
+> Catalog note · The meeting abstract and final article describe the same trial. Two reviews support the early fall in lining macrophages. Vieira-Sousa and colleagues also report similar cell death in the groups. Their coauthor Tak worked on the trial. The numerical changes and standard errors still rely on the meeting abstract.
 
-> Checked against · [Earlier meeting abstract, results on cell counts](https://pmc.ncbi.nlm.nih.gov/articles/PMC2833625/)
+> Checked against · [Earlier meeting abstract, results on cell counts](https://pmc.ncbi.nlm.nih.gov/articles/PMC2833625/) · [Vieira-Sousa et al., TNF antagonists, reference 32](https://www.openrheumatologyjournal.com/VOLUME/5/PAGE/115/FULLTEXT/) · [Orr et al., 24-person synovial biopsy trial](https://www.academia.edu/96873724/Synovial_tissue_research_a_state_of_the_art_review)
 
 Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity)
 
@@ -18206,9 +18216,9 @@ Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-t
 
 Article supplement · Supplemental Table 2, nonlesional water loss and Supplemental Figure 1
 
-> Catalog note · Supplemental Figure 1 confirms that 16 participants per group completed testing on nonlesional skin. Supplemental Table 2 reports baseline measurements. Figure 4G reports within-group correlations. The between-group change and P value remain abstract-only.
+> Catalog note · Results on page 408 distinguish lesional and nonlesional measurements. Figure 2 on page 410 reports sample sizes by site. The searchable text preserves the magnitude of each decrease but loses some minus signs. Decreases are stated as positive magnitudes. Figure 4G in the supplement concerns a within-group correlation.
 
-> Checked against · [Published study excerpt on recruitment and clinical scores](https://www.sciencedirect.com/science/article/pii/S0190962225006218)
+> Checked against · [Published study excerpt on recruitment and clinical scores](https://www.sciencedirect.com/science/article/pii/S0190962225006218) · [Chang et al., indexed journal results on p. 408 and Figure 2 on p. 410](https://www.scribd.com/document/1059650308/TAP-03)
 
 Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 
@@ -18230,9 +18240,9 @@ Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 
 Article supplement · Supplemental Figure 4G, both panels and legend. Supplemental Figure 1 for test completion.
 
-> Catalog note · Supplemental Figure 1 confirms that 16 participants per group completed testing on nonlesional skin. Supplemental Table 2 reports baseline measurements. Figure 4G reports within-group correlations. The between-group change and P value remain abstract-only.
+> Catalog note · Results on page 408 distinguish lesional and nonlesional measurements. Figure 2 on page 410 reports sample sizes by site. The searchable text preserves the magnitude of each decrease but loses some minus signs. Decreases are stated as positive magnitudes. Figure 4G in the supplement concerns a within-group correlation.
 
-> Checked against · [Published study excerpt on recruitment and clinical scores](https://www.sciencedirect.com/science/article/pii/S0190962225006218)
+> Checked against · [Published study excerpt on recruitment and clinical scores](https://www.sciencedirect.com/science/article/pii/S0190962225006218) · [Chang et al., indexed journal results on p. 408 and Figure 2 on p. 410](https://www.scribd.com/document/1059650308/TAP-03)
 
 Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 
@@ -18471,6 +18481,126 @@ Follow-up · [Before and after rash in the placebo group](FOLLOWUP.md#sps-rash)
 Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
 [Measurement index and dictionary terms](MEASURES.md#sps-before-rash)
+
+<a id="barrier-lesional"></a>
+### barrier-lesional · Decrease in water loss at an affected skin site
+
+**At week four the reported decrease was 19.5 g/m²/h with abrocitinib versus 10.4 g/m²/h with dupilumab.** 95% CIs for the decreases were 13.5–25.6 and 3.4–17.4 g/m²/h. The comparison had P = .0438. No interval was given for the difference.
+
+- Randomized active comparator trial · People with moderate to severe atopic dermatitis · Lesional epidermis
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Skin
+- Comparison — Abrocitinib versus dupilumab, change in affected skin
+- Denominator — 17 assigned abrocitinib and 16 dupilumab. Figure 2 lists all 33 for lesional skin.
+- Window — Four weeks after starting treatment relative to baseline
+- Limits — The affected and unaffected sites were assessed in the same trial. The participant without an eligible unaffected site was included here. Site, visit and outcome matter in interpreting multiple comparisons.
+
+[Chang 2025](SOURCES.md#40246083) · PMID-40246083 · [PMID 40246083](https://pubmed.ncbi.nlm.nih.gov/40246083/)
+
+Article results · Results, p. 408, and Figure 2A and legend, p. 410
+
+> Catalog note · Results on page 408 distinguish lesional and nonlesional measurements. Figure 2 on page 410 reports sample sizes by site. The searchable text preserves the magnitude of each decrease but loses some minus signs. Decreases are stated as positive magnitudes. Figure 4G in the supplement concerns a within-group correlation.
+
+> Checked against · [Published study excerpt on recruitment and clinical scores](https://www.sciencedirect.com/science/article/pii/S0190962225006218) · [Chang et al., indexed journal results on p. 408 and Figure 2 on p. 410](https://www.scribd.com/document/1059650308/TAP-03)
+
+Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#barrier-lesional)
+
+<a id="subclass-margins"></a>
+### subclass-margins · Serologic response in the full series
+
+**Of 72 participants, 60 had a serologic response and 69 had a favorable clinical response.** If everyone was classified on both measures, at least 9 and at most 12 improved clinically without a serologic response. This is a logical range, not a confidence interval.
+
+- Retrospective follow-up after polysaccharide vaccination without an untreated group · Young people with recurrent upper respiratory illness and low pre-existing antipneumococcal immunity. The review gives an age range of 2–25 years. · Serum and clinical follow-up
+- Index · Disease cohort · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Number meeting each criterion in the same cohort
+- Denominator — 72 participants in the earlier series discussed by Pimentel and colleagues
+- Window — During follow-up. The later discussion and the original report describe different observation windows.
+- Limits — At most 60 of the 69 clinical responders could have met the serologic criterion. At most 12 of the 72 could have missed it. The two totals alone cannot identify the overlap or distinguish patients by vaccination history.
+
+[Estrada 2016](SOURCES.md#26517331) · PMID-26517331 · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/)
+
+Abstract and secondary review · Pimentel et al., Discussion of the Estrada series, reference 24. The bounds are calculated here from the reported totals.
+
+> Catalog note · The intersociety review gives ages 2–25 and a clinical definition at three months. Pimentel et al. discuss 60 serologic and 69 clinical responses among the 72 patients in reference 24. Their own 390 records describe a separate Brazilian cohort. Only Estrada’s abstract gives the 12 discordant classifications and prior conjugate subgroup. The longer follow-up in the later discussion differs from the abstract’s visits and is not used here.
+
+> Checked against · [Intersociety review, pneumococcal vaccination, reference 83](https://pmc.ncbi.nlm.nih.gov/articles/PMC8543868/) · [Italian consensus, clinical endpoint on pages 166, 170 and 173](https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173) · [Pimentel et al., Discussion, reference 24, on the 72-person series](https://www.mdpi.com/2313-5786/5/2/21)
+
+Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
+
+[Measurement index and dictionary terms](MEASURES.md#subclass-margins)
+
+<a id="sot-tran-model"></a>
+### sot-tran-model · Change in antibody classification at ten weeks
+
+**The adjusted odds ratios were 1.91 for H1N1, 1.53 for H3N2 and 2.10 for influenza B.** 95% CIs 0.99–3.65, 0.86–2.72 and 1.01–4.40, respectively. Only the influenza B interval excludes one.
+
+- Open-label randomized trial · Solid organ recipients in the multicenter Spanish TRANSGRIPE trial. · Blood
+- Index · Vaccination · Vaccine probe · Response classification · Blood or serum
+- Comparison — Booster versus control in the modified intention-to-treat analysis
+- Denominator — 211 booster and 213 control participants after excluding one site with 75 participants. Table 3 gives no model-specific denominators.
+- Window — Week 10
+- Limits — The Discussion describes no independent association for the primary endpoint overall. Table 3 gives an exception for B. Adjusting the H1N1 analysis gave an interval that includes one.
+
+[Cordero 2017](SOURCES.md#28362949) · TRANSGRIPE-1-2 · [PMID 28362949](https://pubmed.ncbi.nlm.nih.gov/28362949/)
+
+Article and tables · Figure 1 and Tables 2–3, short-term seroconversion, study group row. Discussion of the primary endpoint.
+
+> [Source notice](https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-003243-21/results) · The EU register places the control arm first. Its 213 and 211 participants are the modified intention-to-treat groups. Its week 10 threshold rates agree with Table 2. The register gives no exact visit for its conversion table.
+
+> Catalog note · Figure 1 shows why the 424 people in the modified intention-to-treat analysis and the 429 in the per-protocol analysis cannot be treated as nested groups. Table 3 reports one adjusted conversion interval above one, for influenza B, despite the broader summary in the Discussion. The antigen-specific per-protocol percentages come from the abstract. Supplementary tables were not verified.
+
+Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#sot-tran-model)
+
+<a id="sot-tran-year"></a>
+### sot-tran-year · Antibody response relative to baseline one year later
+
+**H1N1 conversion occurred in 19 (20.7%) versus 20 (19.8%), H3N2 in 47 (40.9%) versus 57 (45.2%) and B in 53 (63.9%) versus 42 (50.6%).** Odds ratios and 95% CIs were 1.05 (0.52–2.13), 0.84 (0.50–1.40) and 1.73 (0.93–3.21), respectively.
+
+- Open-label randomized trial · Solid organ recipients in the multicenter Spanish TRANSGRIPE trial. · Blood
+- Index · Vaccination · Vaccine probe · Response classification · Blood or serum
+- Comparison — Booster versus control in the modified intention-to-treat analysis
+- Denominator — The published counts and percentages imply the same booster and control denominators as at week 10. These are 92 versus 101 for H1N1, 115 versus 126 for H3N2 and 83 versus 83 for B.
+- Window — One year after vaccination
+- Limits — Each interval includes one. Denominators were reconstructed from the published numerators and rounded percentages. Matching counts at both visits do not show which individuals retained a response.
+
+[Cordero 2017](SOURCES.md#28362949) · TRANSGRIPE-1-2 · [PMID 28362949](https://pubmed.ncbi.nlm.nih.gov/28362949/)
+
+Article and tables · Table 2, long-term seroconversion rows and Results, Long-term Immunogenicity.
+
+> [Source notice](https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-003243-21/results) · The EU register places the control arm first. Its 213 and 211 participants are the modified intention-to-treat groups. Its week 10 threshold rates agree with Table 2. The register gives no exact visit for its conversion table.
+
+> Catalog note · Figure 1 shows why the 424 people in the modified intention-to-treat analysis and the 429 in the per-protocol analysis cannot be treated as nested groups. Table 3 reports one adjusted conversion interval above one, for influenza B, despite the broader summary in the Discussion. The antigen-specific per-protocol percentages come from the abstract. Supplementary tables were not verified.
+
+Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#sot-tran-year)
+
+<a id="sot-tran-crude"></a>
+### sot-tran-crude · Unadjusted conversion at ten weeks
+
+**H1N1 conversion occurred in 43 (46.7%) versus 33 (32.7%), H3N2 in 45 (39.1%) versus 38 (30.2%) and B in 63 (75.9%) versus 53 (63.9%).** Unadjusted odds ratios and 95% CIs were 1.81 (1.009–3.24), 1.49 (0.87–2.54) and 1.78 (0.91–3.50), respectively.
+
+- Open-label randomized trial · Solid organ recipients in the multicenter Spanish TRANSGRIPE trial. · Blood
+- Index · Vaccination · Vaccine probe · Response classification · Blood or serum
+- Comparison — Booster versus control in the modified intention-to-treat analysis
+- Denominator — The modified analysis covers 211 booster and 213 control participants overall. The counts and percentages imply 92 versus 101 for H1N1, 115 versus 126 for H3N2 and 83 versus 83 for B.
+- Window — Week 10
+- Limits — We inferred each denominator from the numerator and rounded percentage in Table 2. Each has one integer solution within the group size. The trial reports different analyses for the adjusted models and per-protocol comparison.
+
+[Cordero 2017](SOURCES.md#28362949) · TRANSGRIPE-1-2 · [PMID 28362949](https://pubmed.ncbi.nlm.nih.gov/28362949/)
+
+Article and tables · Figure 1 and Table 2, short-term seroconversion rows, with the booster arm shown first here.
+
+> [Source notice](https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-003243-21/results) · The EU register places the control arm first. Its 213 and 211 participants are the modified intention-to-treat groups. Its week 10 threshold rates agree with Table 2. The register gives no exact visit for its conversion table.
+
+> Catalog note · Figure 1 shows why the 424 people in the modified intention-to-treat analysis and the 429 in the per-protocol analysis cannot be treated as nested groups. Table 3 reports one adjusted conversion interval above one, for influenza B, despite the broader summary in the Discussion. The antigen-specific per-protocol percentages come from the abstract. Supplementary tables were not verified.
+
+Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#sot-tran-crude)
 
 ## PATHOGEN
 
@@ -18893,18 +19023,22 @@ Questions · [Airway clearance](ATLAS.md#airway-clearance)
 <a id="caps-followup"></a>
 ### caps-followup · Infection adverse events
 
-**Infections were reported in 65.7% of participants and were mostly mild or moderate.** Descriptive finding. The abstract gives no interval.
+**109/166 (65.7%) had at least one adverse event classified under infections and infestations. Most events were mild or moderate.** The safety table counts participants regardless of attribution to the drug. It gives no comparison interval.
 
-- Open-label extension study · Adults and children with cryopyrin-associated periodic syndromes receiving canakinumab · Adverse event follow-up
+- Open-label follow-up of previously treated and newly treated participants at 33 centers in nine countries · Adults and children with cryopyrin-associated periodic syndromes receiving canakinumab · Adverse event follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · One series or uncontrolled exposure
 - Comparison — Treated cohort without a concurrent comparator
-- Denominator — 166 participants including previously treated patients
+- Denominator — 166 treated participants aged 3–91 years, including 47 children. Of the 166, 151 completed the study and 15 discontinued.
 - Window — Up to two years, median treatment duration 414 days
-- Limits — The cohort spans several phenotypes and may include people from earlier studies. A treated proportion does not estimate excess incidence.
+- Limits — This is a treated proportion with variable follow-up. It cannot estimate excess incidence. The 33 participants from D2304 overlap the earlier trial, and the 109 previously untreated participants form a separate baseline category.
 
 [Kuemmerle-Deschner 2011](SOURCES.md#21859692) · PMID-21859692 · [PMID 21859692](https://pubmed.ncbi.nlm.nih.gov/21859692/)
 
-Abstract · Abstract, results
+Abstract and trial results · D2306, pp. 2, 7–8 and 13. Systematic review, Table 2, reference 24, for severity. Article abstract for median duration.
+
+> Catalog note · The trial report, NCT00685373 and the EU record share protocol CACZ885D2306. The French registration specifies age four or older at screening. The US record and observed range start at three. Page 8 identifies 24 participants from A2102, 33 from D2304 and 109 previously untreated. These groups overlap earlier reports. The separate count of 109 people with infection events is for the full safety cohort.
+
+> Checked against · [D2306 trial results, safety set on pages 13 and 15](https://portal.dimdi.de/data/ctr/O-0618_01-2-1-27D7D0-20151109145057.pdf#page=13) · [French protocol record, sections A.4.1 and E.3](https://www.clinicaltrialsregister.eu/ctr-search/trial/2007-004367-22/FR) · [Systematic review, Table 2, reference 24](https://pmc.ncbi.nlm.nih.gov/articles/PMC7722275/)
 
 Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
@@ -23896,15 +24030,15 @@ Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific 
 - Comparison — Adjunctive dexamethasone versus placebo with antibiotics in both arms
 - Denominator — 115 children, 60 versus 55
 - Window — Visits at 3, 9 and 15 months after discharge
-- Limits — Only 12 children met the combined outcome. The interval includes no difference. The published risk ratio uses placebo first. Hearing and neurological counts in the review can overlap within a child.
+- Limits — Twelve children met the combined outcome. Its interval includes no difference. One later review describes a significant result, in conflict with the trial abstract and the Kornelisse trial row. The same child can meet both component outcomes.
 
 [Schaad 1993](SOURCES.md#8102428) · SWISS-MENINGITIS · [PMID 8102428](https://pubmed.ncbi.nlm.nih.gov/8102428/)
 
-Abstract · Abstract, combined endpoint at three follow-up visits. The Cochrane Schaad 1993 rows concern separate outcomes.
+Abstract and secondary assessment tables · Kornelisse et al., Table 2, p. 90, Schaad row C above the meta-analysis. Original abstract for the placebo-first relative risk, interval and P value.
 
-> Catalog note · Cochrane confirms the group sizes. It reports hearing and other neurological outcomes separately. Neither the complete combined endpoint nor the early fluid comparison was verified in those separate tables.
+> Catalog note · Kornelisse and colleagues reproduce the combined endpoint in the Schaad trial row of Table 2. The next row pools trials. Jacqz-Aigrain and Guillonneau confirm the 24-hour direction and the combined counts but call the latter significant. The original interval crosses one, and Kornelisse marks that row nonsignificant.
 
-> Checked against · [Cochrane, trial characteristics and analyses 1.5, 2.2 and 2.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6491272/)
+> Checked against · [Cochrane, trial characteristics and analyses 1.5, 2.2 and 2.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6491272/) · [Kornelisse et al., p. 90, Table 2, Schaad trial row](https://repub.eur.nl/pub/65851/REPUB_65851_OA.pdf#page=6) · [Jacqz-Aigrain and Guillonneau, 1996, discussion of Schaad, reference 16](https://www.academia.edu/91180953/Place_des_cortico%C3%AFdes_dans_les_m%C3%A9ningites_purulentes_de_lenfant)
 
 Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
 
@@ -24552,21 +24686,23 @@ Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver
 - Comparison — Antibody response in relation to the clinical course
 - Denominator — 72 participants. 45 previously received a conjugate vaccine.
 - Window — Visits at about one, three and six months. The review places its clinical assessment at three months.
-- Limits — The review defines improvement as half as many episodes or resolution and reports 96% at three months. Only the abstract gives the prior-vaccine subgroup. Episodes had no specified cause. A before-and-after comparison cannot separate vaccination from changes over time.
+- Limits — The later discussion confirms 69/72 but describes longer follow-up. Only the abstract gives the prior-vaccine subgroup. Episodes had no specified cause. Without an untreated group, changes with age or time remain possible.
 
 [Estrada 2016](SOURCES.md#26517331) · PMID-26517331 · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/)
 
-Abstract and secondary assessment tables · Abstract, results. Intersociety consensus, pneumococcal vaccination, reference 83. Italian evidence assessment, p. 173.
+Abstract and secondary assessment tables · Estrada abstract. Pimentel et al., Discussion, reference 24, for 69/72. Intersociety review, reference 83 and Italian evidence assessment, p. 173, for the clinical definition.
 
-> Catalog note · The intersociety review describes ages 2–25 and defines clinical improvement at three months. Its table reports 96%. The exact counts, prior conjugate subgroup and 12 discordant classifications come from the study abstract. We retain the original report’s identification of the 23-valent vaccine as polysaccharide.
+> Catalog note · The intersociety review gives ages 2–25 and a clinical definition at three months. Pimentel et al. discuss 60 serologic and 69 clinical responses among the 72 patients in reference 24. Their own 390 records describe a separate Brazilian cohort. Only Estrada’s abstract gives the 12 discordant classifications and prior conjugate subgroup. The longer follow-up in the later discussion differs from the abstract’s visits and is not used here.
 
-> Checked against · [Intersociety review, pneumococcal vaccination, reference 83](https://pmc.ncbi.nlm.nih.gov/articles/PMC8543868/) · [Italian consensus, clinical endpoint on pages 166, 170 and 173](https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173)
+> Checked against · [Intersociety review, pneumococcal vaccination, reference 83](https://pmc.ncbi.nlm.nih.gov/articles/PMC8543868/) · [Italian consensus, clinical endpoint on pages 166, 170 and 173](https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173) · [Pimentel et al., Discussion, reference 24, on the 72-person series](https://www.mdpi.com/2313-5786/5/2/21)
 
 Clinical setting · [IgG subclass and specific antibody deficiencies](SETTINGS.md#subclasses)
 
 [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Course during or after illness
 
 [Recovery and persistent effects](EVENTS.md#recovery) · Reported finding
+
+Follow-up · [Antibody classification and simultaneous clinical follow-up](FOLLOWUP.md#estrada-response)
 
 Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
@@ -24627,22 +24763,22 @@ Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclas
 <a id="dialysis-hbv"></a>
 ### dialysis-hbv · Hepatitis B infection during follow-up
 
-**6.4% versus 5.4%.** No contrast interval reported in the abstract.
+**The abstract reports infections in 6.4% versus 5.4%. The CDC review confirms that the trial did not demonstrate a reduction.** The CDC review reports a decline of more than 60% from the annual incidence used in sample size planning. The study had limited power. No interval was given for the 25-month contrast.
 
 - Double-blind randomized placebo-controlled vaccine trial · US patients receiving hemodialysis in a historical trial · Infection surveillance
 - Index · Acquired dysfunction · Clinical follow-up · New event · Surveillance · Viral · Assigned prevention or vaccine · Randomized groups
 - Comparison — Historical hepatitis B vaccine versus placebo
 - Denominator — 1,311 randomized. The review lists 660 vaccine and 651 placebo recipients and 98 dropouts. The 25-month analysis denominator is unclear.
 - Window — 25 months
-- Limits — Incidence was lower than anticipated. The review uses 24 months and the assigned groups. Its counts cannot reconstruct these 25-month percentages or establish equivalence.
+- Limits — The separate Cochrane analysis uses 24 months and the assigned groups. Its counts cannot reconstruct the 25-month percentages. An inconclusive trial cannot establish equivalence.
 
 [Stevens 1984](SOURCES.md#6235453) · PMID-6235453 · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/)
 
-Abstract · Abstract, infection follow-up
+Abstract and secondary review · Trial abstract for 25-month percentages. CDC 2001, Vaccine efficacy, reference 62. Cochrane, Stevens 1984 study table and infection comparison.
 
-> Catalog note · The review (PMID 15266500) gives assignment counts and separate classifications. Its counts do not reproduce all percentages in the abstract. The two reports concern the same trial.
+> Catalog note · The review (PMID 15266500) gives assignment counts and separate classifications. Its counts do not reproduce all percentages in the abstract. The two reports concern the same trial. The CDC’s 2001 review cites this trial as reference 62. It identifies three cases after a response to the primary series. The journal abstract counts four after an apparent response. Whether different response definitions explain the discrepancy is unclear. McDermott’s thesis confirms the 50% response summary. Its age-specific percentage under 40 refers to a different subset.
 
-> Checked against · [Cochrane, Stevens 1984 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/)
+> Checked against · [Cochrane, Stevens 1984 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [CDC evidence review, Vaccine efficacy and Duration of vaccine-induced immunity, reference 62](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm) · [McDermott, Ohio State thesis, 1987, pp. 25–26, review of Stevens et al.](https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1751472482956618&disposition=inline)
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
@@ -30504,9 +30640,9 @@ Abstract · Abstract for infants with admissions and effectiveness. Figure 1 cap
 
 > Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · PubMed lists a future PubMed Central release for PMC13458943 on 10 August 2027. The archive identifier provides no additional results for this edition. The figure captions confirm population sizes and distinguish matching from subsequent weighting. They do not provide the event counts, effect estimates or confidence intervals recorded from the abstract.
+> Catalog note · The public figure captions give 37,336 pairs in 2023 and 37,320 pairs in year two. Valent et al. cite this study in their introduction and give the year-two estimate and interval. Their own Italian cohort was separate. The coauthor summary corroborates first-year directions but does not replace the underlying tables. First-year event totals remain abstract-based. Public release of PMC13458943 is listed for August 2027.
 
-> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811)
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ)
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
@@ -30528,17 +30664,17 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 - Comparison — Infants who had received nirsevimab in 2023 versus matched comparators
 - Denominator — 37,320 matched pairs from the 2023 birth cohort in the second year, per Figure 2. They came from 37,336 pairs in year one.
 - Window — September 1, 2024 to August 31, 2025, the second follow-up year for the 2023 cohort
-- Limits — This estimate leaves both lower and higher rates compatible with the data. It does not measure antibody concentration, establish equivalence or compare a second administration.
+- Limits — The interval includes both lower and higher rates. The Italian article quotes the French result separately from its own data. The analysis did not measure antibody levels or compare repeat administration.
 
 [Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2023 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
 
-Abstract · Abstract, second-year estimate and interval. Figure 2 caption for pairs, dates and inverse probability weighting.
+Abstract and secondary review · Abstract and Valent et al., Introduction, reference 17, for the estimate and interval. Figure 2 caption for pairs, dates and weighting.
 
 > Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · PubMed lists a future PubMed Central release for PMC13458943 on 10 August 2027. The archive identifier provides no additional results for this edition. The figure captions confirm population sizes and distinguish matching from subsequent weighting. They do not provide the event counts, effect estimates or confidence intervals recorded from the abstract.
+> Catalog note · The public figure captions give 37,336 pairs in 2023 and 37,320 pairs in year two. Valent et al. cite this study in their introduction and give the year-two estimate and interval. Their own Italian cohort was separate. The coauthor summary corroborates first-year directions but does not replace the underlying tables. First-year event totals remain abstract-based. Public release of PMC13458943 is listed for August 2027.
 
-> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811)
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ)
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
@@ -30568,9 +30704,9 @@ Abstract · Abstract for infants with admissions and effectiveness. Figure 1 cap
 
 > Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · PubMed lists a future PubMed Central release for PMC13458943 on 10 August 2027. The archive identifier provides no additional results for this edition. The figure captions confirm population sizes and distinguish matching from subsequent weighting. They do not provide the event counts, effect estimates or confidence intervals recorded from the abstract.
+> Catalog note · The public figure captions give 37,336 pairs in 2023 and 37,320 pairs in year two. Valent et al. cite this study in their introduction and give the year-two estimate and interval. Their own Italian cohort was separate. The coauthor summary corroborates first-year directions but does not replace the underlying tables. First-year event totals remain abstract-based. Public release of PMC13458943 is listed for August 2027.
 
-> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811)
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ)
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
@@ -30600,9 +30736,9 @@ Abstract · Abstract, first-year ear, nose and throat result in 2024. Figure 1 c
 
 > Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · PubMed lists a future PubMed Central release for PMC13458943 on 10 August 2027. The archive identifier provides no additional results for this edition. The figure captions confirm population sizes and distinguish matching from subsequent weighting. They do not provide the event counts, effect estimates or confidence intervals recorded from the abstract.
+> Catalog note · The public figure captions give 37,336 pairs in 2023 and 37,320 pairs in year two. Valent et al. cite this study in their introduction and give the year-two estimate and interval. Their own Italian cohort was separate. The coauthor summary corroborates first-year directions but does not replace the underlying tables. First-year event totals remain abstract-based. Public release of PMC13458943 is listed for August 2027.
 
-> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811)
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ)
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
@@ -40747,22 +40883,22 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 <a id="stevens-cases"></a>
 ### stevens-cases · History of antibody response among patients with infection
 
-**Four people developed hepatitis B after apparently responding. Each had a low or undetectable antibody result before antigen detection or had received immunosuppression.** No interval or response-stratified risk estimate in the abstract.
+**The trial abstract reports low or absent antibody or immunosuppressive treatment in all four. The CDC review describes one recent kidney transplant and two people whose antibody had declined to borderline levels.** No response-stratified risk estimate. The difference between the two case counts remains unexplained.
 
 - Double-blind randomized placebo-controlled vaccine trial · US patients receiving hemodialysis in a historical trial · Laboratory and clinical follow-up
 - Index · Acquired dysfunction · Clinical follow-up · New event · Surveillance · Viral · Assigned prevention or vaccine · Selected cases
 - Comparison — Reported antibody history among patients who developed hepatitis B
-- Denominator — 1,311 randomized. The review lists 660 vaccine and 651 placebo recipients and 98 dropouts. Four later cases had an apparent response.
+- Denominator — 1,311 randomized. The abstract describes four later cases after an apparent response. The CDC review describes three after a response to the primary series.
 - Window — During the 25-month trial, with antibody measured before the reported antigen result
-- Limits — The two circumstances may overlap. The abstract gives neither a denominator for these response categories nor case counts for each circumstance.
+- Limits — Both accounts refer to the same trial. The CDC gives no participant crosswalk or individual transfusion histories. The three may overlap the four and cannot be added to them.
 
 [Stevens 1984](SOURCES.md#6235453) · PMID-6235453 · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/)
 
-Abstract · Abstract, antibody status of patients who developed hepatitis B.
+Abstract and secondary review · Abstract for the four apparent responders. CDC 2001, Duration of vaccine-induced immunity, reference 62 for three histories.
 
-> Catalog note · The review (PMID 15266500) gives assignment counts and separate classifications. Its counts do not reproduce all percentages in the abstract. The two reports concern the same trial.
+> Catalog note · The review (PMID 15266500) gives assignment counts and separate classifications. Its counts do not reproduce all percentages in the abstract. The two reports concern the same trial. The CDC’s 2001 review cites this trial as reference 62. It identifies three cases after a response to the primary series. The journal abstract counts four after an apparent response. Whether different response definitions explain the discrepancy is unclear. McDermott’s thesis confirms the 50% response summary. Its age-specific percentage under 40 refers to a different subset.
 
-> Checked against · [Cochrane, Stevens 1984 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/)
+> Checked against · [Cochrane, Stevens 1984 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [CDC evidence review, Vaccine efficacy and Duration of vaccine-induced immunity, reference 62](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm) · [McDermott, Ohio State thesis, 1987, pp. 25–26, review of Stevens et al.](https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1751472482956618&disposition=inline)
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
@@ -41878,6 +42014,208 @@ Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
 [Measurement index and dictionary terms](MEASURES.md#sps-rash-groups)
 
+<a id="udine-first"></a>
+### udine-first · Hospital admission coded for RSV during the first campaign
+
+**The adjusted odds ratio was 0.12. The sensitivity analysis gave a hazard ratio of 0.20. Across the cohort there were 9.57 admissions per 1,000 infants.** 95% CIs 0.05–0.29 for the odds ratio, 0.08–0.47 for the hazard ratio and 6.34–13.89 per 1,000 for the seasonal risk.
+
+- Population-based birth cohort with linked records in the province of Udine · Infants born April 2024 through March 2025 in Udine, Italy · Hospital discharge codes and immunization records
+- Index · Passive immunization · Clinical follow-up · Health care use · Records, registry or codes · Viral · Community or other follow-up · Observational groups
+- Comparison — Immunized versus unimmunized infants, with a separate analysis updating exposure during follow-up
+- Denominator — 2,611 infants including 2,051 immunized during the first campaign. There were 25 admissions.
+- Window — 2024–25, the first season for this birth cohort
+- Limits — Methods start the season in November and Results say October. Both end in April. The hazard model updated exposure during follow-up. The first campaign had been reported previously.
+
+[Valent 2026](SOURCES.md#43083805) · UDINE-2024 · [PMID 43083805](https://pubmed.ncbi.nlm.nih.gov/43083805/)
+
+Article and tables · Methods 2.4–2.5. Results, first campaign and Table 2. The paragraph before Table 1 reports both models for the older cohort.
+
+> Catalog note · The second campaign in Udine covered a new birth cohort. The separate analysis of the previous birth cohort counts six admissions in its second season. Reference 17 summarizes the French study and is not a new analysis of those infants.
+
+Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
+Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
+
+[Measurement index and dictionary terms](MEASURES.md#udine-first)
+
+<a id="udine-second"></a>
+### udine-second · RSV-coded admission in the same birth cohort during the following season
+
+**All six children with an admission in their second season had received nirsevimab during the previous campaign.** The article gives no stable comparative estimate or interval for these six cases.
+
+- Population-based birth cohort with linked records in the province of Udine · Infants born April 2024 through March 2025 in Udine, Italy · Hospital discharge codes and immunization records
+- Index · Passive immunization · Clinical follow-up · Health care use · Records, registry or codes · Viral · Community or other follow-up · Descriptive follow-up
+- Comparison — History of first-season immunization among those hospitalized in season two
+- Denominator — The original birth cohort contained 2,611 infants. Six children were hospitalized in their second season.
+- Window — November 2025 through April 2026, after the previous season’s campaign
+- Limits — Most children in the birth cohort received nirsevimab. Six exposure histories cannot establish an increase or decrease in risk. The 20 admissions in the new infant cohort concern different children.
+
+[Valent 2026](SOURCES.md#43083805) · UDINE-2024 · [PMID 43083805](https://pubmed.ncbi.nlm.nih.gov/43083805/)
+
+Article and tables · Methods, second-season analysis. Results, paragraph immediately preceding Table 2. Discussion, second year.
+
+> Catalog note · The second campaign in Udine covered a new birth cohort. The separate analysis of the previous birth cohort counts six admissions in its second season. Reference 17 summarizes the French study and is not a new analysis of those infants.
+
+Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
+Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
+
+[Measurement index and dictionary terms](MEASURES.md#udine-second)
+
+<a id="udine-new"></a>
+### udine-new · First-season RSV-coded hospitalization during a second annual campaign
+
+**Thirteen of 2,293 immunized infants and seven of 327 unimmunized infants were hospitalized. The adjusted odds ratio was 0.22. The sensitivity analysis gave a hazard ratio of 0.27.** 95% CIs 0.09–0.57 for the odds ratio and 0.11–0.69 for the hazard ratio. P = .0080 for the crude comparison.
+
+- Population-based birth cohort with linked records in the province of Udine · Infants born April 2025 through March 2026 in Udine, Italy · Hospital discharge codes and immunization records
+- Index · Passive immunization · Clinical follow-up · Health care use · Records, registry or codes · Viral · Community or other follow-up · Observational groups
+- Comparison — Reported group counts and the separate analysis updating immunization status over time
+- Denominator — 2,620 infants, of whom 2,293 received nirsevimab and 327 did not.
+- Window — 1 October 2025 to 30 April 2026 in Methods and Table 1, the first season for the new cohort
+- Limits — Results count admissions from November and date the first to December. Both models adjusted for age and sex. Only the hazard model updated immunization status during follow-up. The six admissions in the older birth cohort are separate.
+
+[Valent 2026](SOURCES.md#43083805) · UDINE-2025 · [PMID 43083805](https://pubmed.ncbi.nlm.nih.gov/43083805/)
+
+Article and tables · Methods 2.4–2.5 and Table 1. Results, first two paragraphs and Table 2.
+
+> Catalog note · The second campaign in Udine covered a new birth cohort. The separate analysis of the previous birth cohort counts six admissions in its second season. Reference 17 summarizes the French study and is not a new analysis of those infants.
+
+Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
+Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
+
+[Measurement index and dictionary terms](MEASURES.md#udine-new)
+
+<a id="spain-catchup"></a>
+### spain-catchup · First hospital admission meeting clinical and laboratory criteria for RSV
+
+**Estimated effectiveness was 77.6% in the first season and −7.7% in the second. The estimate across both seasons was 63.7%.** 95% CIs 69.6–83.5%, −87.9 to 38.3% and 52.4–72.2%, respectively.
+
+- Matched case-control analysis emulating a trial in Spanish hospital records · Children born from April 2023 until the regional campaign began, eligible for catch-up immunization in participating Spanish regions · Hospital admission and laboratory confirmation
+- Index · Passive immunization · Clinical follow-up · Health care use · Clinical and laboratory criteria · Viral · Community or other follow-up · Observational groups
+- Comparison — Modeled per-protocol effectiveness of catch-up immunization versus no immunization, by season
+- Denominator — In the per-protocol model, 241 case and 865 control records in season one, then 173 and 625 in season two. The first season initially included 235 cases and 905 controls after exclusions.
+- Window — 2023–24 and 2024–25 seasons, ending in March of each year
+- Limits — The model can represent one child under both strategies before follow-up diverges. Counts are analysis records. The second season sampled eligible cases by region. Its wide interval includes no difference.
+
+[Núñez 2026](SOURCES.md#41788029) · SPAIN-2023-RSV · [PMID 41788029](https://pubmed.ncbi.nlm.nih.gov/41788029/)
+
+Article and tables · Methods, enrollment and analysis. Figure 1 and Table 3, overall per-protocol row and footnote c.
+
+> Catalog note · The study selected matched sets in 16 regions, with four regions excluded from the catch-up analysis. Eligibility excluded birth before 35 weeks and specified comorbidities. The first season overlaps earlier work by this team. Tables 3 and 4 show numbers for each estimator. The per-protocol models use weighted copies of participants remaining under observation at the comparison date.
+
+Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
+Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
+
+[Measurement index and dictionary terms](MEASURES.md#spain-catchup)
+
+<a id="spain-birth"></a>
+### spain-birth · First qualifying admission with a positive RSV test around hospitalization
+
+**Estimated effectiveness was 84.3% in the first season and 19.5% in the second. The estimate across both seasons was 67.4%.** 95% CIs 78.7–88.5%, −20.7 to 46.3% and 58.9–74.2%, respectively.
+
+- Matched case-control analysis emulating a trial in Spanish hospital records · Children born from the start of the regional campaign through March 2024 at participating Spanish hospitals · Hospital admission and laboratory confirmation
+- Index · Passive immunization · Clinical follow-up · Health care use · Clinical and laboratory criteria · Viral · Community or other follow-up · Observational groups
+- Comparison — Modeled per-protocol effectiveness of immunization around birth versus no immunization, by season
+- Denominator — In the per-protocol model, 331 case and 1,238 control records in season one, then 324 and 1,237 in season two.
+- Window — 2023–24 and 2024–25 seasons, ending in March of each year
+- Limits — The controls were sampled from children still at risk. These records cannot yield an absolute admission rate. The combined estimate cannot establish a benefit during the second season alone.
+
+[Núñez 2026](SOURCES.md#41788029) · SPAIN-2023-RSV · [PMID 41788029](https://pubmed.ncbi.nlm.nih.gov/41788029/)
+
+Article and tables · Methods, case definition and sampling. Figure 1 and Table 4, overall per-protocol row and footnote c.
+
+> Catalog note · The study selected matched sets in 16 regions, with four regions excluded from the catch-up analysis. Eligibility excluded birth before 35 weeks and specified comorbidities. The first season overlaps earlier work by this team. Tables 3 and 4 show numbers for each estimator. The per-protocol models use weighted copies of participants remaining under observation at the comparison date.
+
+Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
+Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
+
+[Measurement index and dictionary terms](MEASURES.md#spain-birth)
+
+<a id="caps-extension-serious"></a>
+### caps-extension-serious · Serious events classified as infections or infestations
+
+**8/166 (4.8%) had at least one serious infection or infestation event. Across all categories, 18/166 (10.8%) experienced a serious event.** Participant counts without a concurrent comparison or an interval. Each person can appear in several categories.
+
+- Open-label follow-up of previously treated and newly treated participants at 33 centers in nine countries · Adults and children with cryopyrin-associated periodic syndromes receiving canakinumab · Adverse event follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Treated cohort without a concurrent comparator
+- Denominator — 166 treated participants aged 3–91 years, including 47 children. Of the 166, 151 completed the study and 15 discontinued.
+- Window — Up to two years, median treatment duration 414 days
+- Limits — The eight are included in the wider infection category. The 18 include serious events outside that category. Neither count measures the number of episodes or establishes attribution to treatment.
+
+[Kuemmerle-Deschner 2011](SOURCES.md#21859692) · PMID-21859692 · [PMID 21859692](https://pubmed.ncbi.nlm.nih.gov/21859692/)
+
+Abstract and trial results · D2306 trial report, p. 15, serious adverse events by organ class, safety set. Page 13 gives the wider category.
+
+> Catalog note · The trial report, NCT00685373 and the EU record share protocol CACZ885D2306. The French registration specifies age four or older at screening. The US record and observed range start at three. Page 8 identifies 24 participants from A2102, 33 from D2304 and 109 previously untreated. These groups overlap earlier reports. The separate count of 109 people with infection events is for the full safety cohort.
+
+> Checked against · [D2306 trial results, safety set on pages 13 and 15](https://portal.dimdi.de/data/ctr/O-0618_01-2-1-27D7D0-20151109145057.pdf#page=13) · [French protocol record, sections A.4.1 and E.3](https://www.clinicaltrialsregister.eu/ctr-search/trial/2007-004367-22/FR) · [Systematic review, Table 2, reference 24](https://pmc.ncbi.nlm.nih.gov/articles/PMC7722275/)
+
+Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Control of inflammatory flares](ATLAS.md#fever-control)
+
+[Measurement index and dictionary terms](MEASURES.md#caps-extension-serious)
+
+<a id="sot-tran-cases"></a>
+### sot-tran-cases · Confirmed influenza during symptom-based follow-up
+
+**Five participants had confirmed influenza, all mild and without reported influenza complications. The rates were 0.8% for controls and 1.2% for booster recipients. Three of five had met the week 10 titer criterion.** P > .05 for the comparison of clinical groups. The case count is too small to establish a difference in protection.
+
+- Open-label randomized study with symptom-triggered testing · Solid organ recipients in the multicenter Spanish TRANSGRIPE trial. · Clinical follow-up
+- Index · Vaccination · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Control versus booster for diagnosed illness, then prior antibody status among cases
+- Denominator — 499 randomized, 252 to control and 247 to booster. The antibody history refers to the five later cases.
+- Window — One year of follow-up. Diagnoses occurred at three to six months, after the week 10 blood measurement.
+- Limits — Testing followed symptoms. The narrative gives no breakdown of later illness by antibody status for the whole cohort and does not establish that the earlier titer matched the infecting strain.
+
+[Cordero 2017](SOURCES.md#28362949) · TRANSGRIPE-1-2 · [PMID 28362949](https://pubmed.ncbi.nlm.nih.gov/28362949/)
+
+Article and tables · Methods, Follow-up Protocol and Clinical Efficacy. Figure 1 and Results, Clinical Cases of Influenza Infection.
+
+> [Source notice](https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-003243-21/results) · The EU register places the control arm first. Its 213 and 211 participants are the modified intention-to-treat groups. Its week 10 threshold rates agree with Table 2. The register gives no exact visit for its conversion table.
+
+> Catalog note · Figure 1 shows why the 424 people in the modified intention-to-treat analysis and the 429 in the per-protocol analysis cannot be treated as nested groups. Table 3 reports one adjusted conversion interval above one, for influenza B, despite the broader summary in the Discussion. The antigen-specific per-protocol percentages come from the abstract. Supplementary tables were not verified.
+
+Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+[Respiratory detection and duration](EVENTS.md#respiratory-detection) · Part of a broader result
+
+Follow-up · [Week 10 antibody status among later influenza cases](FOLLOWUP.md#transgripe-cases)
+
+Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#sot-tran-cases)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -42242,9 +42580,9 @@ Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
 
 Abstract · Abstract, AID group
 
-> Catalog note · A coauthor’s thesis summarizes these results on pages 17 and 19. It describes some later antibody levels in the normal range despite reduced class switching. The thesis omits the paper’s tables, so this remains an abstract-level reading.
+> Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis.
 
-> Checked against · [Krätz thesis, summaries on pages 17 and 19](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf)
+> Checked against · [Krätz thesis, summaries on pages 17 and 19](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Publisher, Subjects and reference to Table 1](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 

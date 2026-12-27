@@ -241,7 +241,7 @@
     "id": "skin-comparators",
     "host": "barrier-active",
     "clinical": "ad-bioday",
-    "reading": "The randomized study obtained nonlesional measurements from 16 people per group. Its reported difference has no identified visit or effect size in the abstract. The registry follows treatment courses, and one person can contribute several.",
+    "reading": "The trial’s P = .0168 refers to the treatment comparison on unaffected skin. The numerical changes at weeks four and twelve are within one group. The registry instead follows treatment courses. One person can contribute several.",
     "change": "Similar results in first treatment courses with comparable pretreatment severity and surveillance would make treatment selection less persuasive."
   },
   {
@@ -458,7 +458,7 @@
     "id": "synovial-cellularity",
     "host": "synovial-macrophages",
     "clinical": "yoo-ntm",
-    "reading": "Macrophages fell within a treated group, with no direct treatment contrast reported. The clinical series includes cases at screening and on treatment. Neither establishes where the cells went.",
+    "reading": "Macrophages fell in the lining of the treated joints. The change underneath the lining was less certain. No direct test comparing changes was verified. Infection histories from a separate clinical series cannot establish where the cells went.",
     "change": "Evidence of reduced cell entry alongside unchanged local cell death would help explain the fall. Biopsy timing can miss a transient change."
   },
   {
@@ -682,7 +682,7 @@
     "id": "switch-selection",
     "host": "switch-test",
     "clinical": "cd40-history",
-    "reading": "A new-antigen response can reveal failure to change antibody class. The clinical series describes patients with several consequences of altered CD40 signaling. A broad memory count misses those distinctions.",
+    "reading": "The 17 participants represent six diagnoses. The immunization summary covers only three groups. The separate clinical series includes several consequences of altered CD40 signaling, so a broad memory count cannot explain the infection histories.",
     "change": "Class-specific responses in people with similar total memory counts would more directly assess whether the total conceals impaired switching."
   },
   {
@@ -1305,7 +1305,7 @@
     "id": "subclass-response",
     "host": "subclass-early",
     "clinical": "subclass-clinical",
-    "reading": "Twelve participants met the reported clinical improvement criterion despite an inadequate laboratory response. Improvement may also follow age, prior vaccination or regression from a period of frequent illness.",
+    "reading": "The two totals allow 9 to 12 people to have improved clinically despite an inadequate antibody response, assuming complete classification. The exact count of 12 comes from the original abstract.",
     "change": "The full table of measured responses and clinical outcomes by prior vaccine history would establish how often the two classifications disagreed."
   },
   {
@@ -1557,7 +1557,7 @@
     "id": "dialysis-persistence",
     "host": "dialysis-passive",
     "clinical": "stevens-cases",
-    "reading": "Accounting for possible passive antibody after transfusion reduced the classified response from 63% to 50%. Four later cases after apparent response provide histories without a denominator for each circumstance.",
+    "reading": "The trial classified 50% as responders after allowing for transfusions, compared with 63% antibody-positive. The CDC describes three histories. It is unclear how these relate to the four apparent responders in the abstract.",
     "change": "Subsequent cases and person-time in each response group with transfusion history documented would clarify the effect of classification."
   },
   {

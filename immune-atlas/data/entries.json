@@ -1140,6 +1140,7 @@
     "link": "Separate studies",
     "observations": [
       "barrier-active",
+      "barrier-lesional",
       "barrier-start",
       "barrier-itch",
       "barrier-granada",
@@ -1154,7 +1155,7 @@
       "design.hazard-ratio",
       "site.skin"
     ],
-    "host": "In the randomized comparison, 16 people per group completed testing on unaffected skin. The abstract reports a difference in water loss. The supplement gives starting levels and shows little correlation with itch relief within one group. The separate clinical series describes changes from baseline.",
+    "host": "At week four the reported decline in water loss on affected skin was 19.5 versus 10.4 g/m²/h with abrocitinib and dupilumab. The trial also found a difference on unaffected skin, assessed in 16 people per group.",
     "clinical": "The Dutch registry counted recurrent events during treatment episodes. An electronic-record study compared patients starting treatment in matched pairs. They used different definitions of infection.",
     "reading": "The barrier result concerns a measurement at a skin site. The registry follows a person across treatment episodes. The studies do not estimate the same effect.",
     "boundary": "Within-group changes do not compare treatments. Registry and record-based comparisons can reflect differences in why a therapy was selected and how events were recorded.",
@@ -1446,7 +1447,8 @@
       "cold-secretion",
       "caps-followup",
       "fcas-registry-serious",
-      "caps-registry-serious"
+      "caps-registry-serious",
+      "caps-extension-serious"
     ],
     "terms": [
       "state.fcas",
@@ -5960,7 +5962,12 @@
       "snds-one-year",
       "snds-second",
       "snds-next-birth",
-      "snds-other"
+      "snds-other",
+      "udine-first",
+      "udine-second",
+      "udine-new",
+      "spain-catchup",
+      "spain-birth"
     ],
     "terms": [
       "fn.neutralize",
@@ -5970,9 +5977,9 @@
       "ev.infection-requiring-hospitalization"
     ],
     "host": "Serum neutralizing activity rose after passive immunization and the measured rise was smaller by day 361. The assay includes the antibody that was given.",
-    "clinical": "A trial and surveillance studies found fewer RSV admissions during early follow-up. In French records two birth cohorts showed a first-year association. The second year of the earlier cohort was inconclusive.",
-    "reading": "A new season can involve new infants or the same children a year older. The evidence differs for these two comparisons. The other admission categories cannot be combined with RSV illness.",
-    "boundary": "The studies did not link an infant’s late serum measurement to admission. Confirmation rules differ. The French reports may share infants. The 2023 pair count in Figure 1 agrees with the overall and sex-specific totals, unlike the abstract’s pair count.",
+    "clinical": "In France, two birth cohorts had fewer first-year RSV admissions after immunization. In Italy, the second campaign recorded 20 admissions in new infants and six in the older cohort. In Spain the second-season estimates were imprecise.",
+    "reading": "A second annual campaign, a second year of life and a summary across two seasons answer different questions. The Spanish estimates suggest fewer admissions across both seasons combined. The second-season effect alone remained uncertain in each group.",
+    "boundary": "The serum and admission studies concern different children. The French reports may overlap. The Italian comparison used hospital codes, while the Spanish study required a positive test and sampled cases in season two. Their estimates are not interchangeable.",
     "related": [
       "infant-antibody",
       "placental-rsv",
@@ -6342,7 +6349,8 @@
       "subclass-late",
       "subclass-igg",
       "subclass-crossover",
-      "subclass-severe"
+      "subclass-severe",
+      "subclass-margins"
     ],
     "terms": [
       "fn.bind",
@@ -6770,7 +6778,11 @@
     "link": "Shared trial",
     "observations": [
       "sot-tran-response",
+      "sot-tran-crude",
+      "sot-tran-model",
       "sot-tran-threshold",
+      "sot-tran-cases",
+      "sot-tran-year",
       "sot-boost-primary",
       "sot-boost-later",
       "sot-boost-illness"
@@ -6783,10 +6795,10 @@
       "read.neutralization",
       "design.analysis-set"
     ],
-    "host": "In Spain, the per-protocol comparison differed from the broader analysis. In Minnesota, a four-month comparison from baseline was inconclusive. An exploratory comparison starting at the second visit favored a booster for most strains.",
-    "clinical": "In Minnesota, six of 16 people reporting influenza-like symptoms underwent viral testing. Both confirmed cases occurred in the group that received placebo at the second visit.",
-    "reading": "A reference sample after the first vaccination estimates the additional response from that point. It is a different question from change across the full study. The same samples contribute to both analyses.",
-    "boundary": "The Spanish and Minnesota studies used different vaccines and response measures. Two detected infections and incomplete testing cannot resolve a difference in clinical protection.",
+    "host": "In Spain the two analyses excluded different people. Per-protocol comparisons favored the booster at week 10. The adjusted results in the other analysis varied by antigen. In Minnesota, changing the reference visit altered the comparison.",
+    "clinical": "In Spain, three of five later influenza cases had met the week 10 titer criterion. In Minnesota, six of 16 people with symptoms were tested. Both confirmed cases occurred in the group that received placebo at the second visit.",
+    "reading": "One analysis in Spain excluded a whole site and retained 424 people. The other excluded protocol deviations and missing samples and retained 429. In Minnesota, measuring change from the second visit isolates the period after the shared first vaccination.",
+    "boundary": "The trials used different vaccines and response measurements. Both detected few infections. The earlier status of five cases cannot establish how often people who met a titer criterion became ill.",
     "related": [
       "organ-flu",
       "influenza-recall",
@@ -7571,8 +7583,8 @@
       "event.hbv"
     ],
     "host": "In one trial, allowing for antibody transferred by transfusion changed the responder fraction from 63% to 50%. In a later cohort, 209 of 239 who fell below the study threshold crossed it again after documented vaccination.",
-    "clinical": "The US trial described four cases after apparent response. A separate trial reported no evidence of vaccine-derived antibody among cases. In Israel, eight of 386 initially core-negative adults developed core antibody. The subgroup already positive for core antibody had no new surface antigen detected.",
-    "reading": "The review shows why the antibody endpoint can change with the response definition and the denominator. It reuses the two trials. Its assigned-group counts cannot identify the later risk for the individuals who responded.",
+    "clinical": "The US report counts four cases after apparent response. The CDC later described three cases after response to the primary series in that trial. A second trial found no evidence of vaccine-derived antibody in cases. In Israel, eight of 386 initially core-negative adults developed core antibody.",
+    "reading": "Response definitions and denominators matter. The CDC and Cochrane reviews reuse the original trials. Neither identifies all four apparent responders after accounting for transfusions.",
     "boundary": "Only case descriptions connect earlier antibody responses to subsequent events in the US report. Different background incidence, tests and vaccine histories preclude a single protective threshold.",
     "related": [
       "adjuvant-response",
@@ -8041,7 +8053,8 @@
       "caps-infection-code",
       "caps-followup",
       "caps-registry-crp",
-      "caps-registry-serious"
+      "caps-registry-serious",
+      "caps-extension-serious"
     ],
     "terms": [
       "state.caps",
