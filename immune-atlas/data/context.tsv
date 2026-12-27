@@ -699,7 +699,7 @@ wound-program	Noninfectious challenge	Gene expression	Multiple sites	-	-	-	-	-
 wound-time	Noninfectious challenge	Organ function	Skin	-	-	-	-	-
 xhigm-parasite	-	-	Clinical follow-up	Detection or carriage	Records, registry or codes	Parasitic	Clinical history or selected cases	Descriptive follow-up
 xhigm-pneumocystis	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Fungal	Clinical history or selected cases	Descriptive follow-up
-xla-followup	-	-	Clinical follow-up	Any infection	Clinical assessment	Broad infection grouping	Established immune alteration	Observational groups
+xla-followup	-	-	Clinical follow-up	Composite or mixed endpoints	Clinical assessment	Broad infection grouping	Established immune alteration	Observational groups
 xla-periods	-	-	Clinical follow-up	Clinical history	Clinical assessment	Bacterial	Established immune alteration	Descriptive follow-up
 xla-pneumonia	-	-	Lung	Symptomatic illness	Clinical assessment	Syndrome without specified cause	Established immune alteration	Within-person change
 xla-response	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-

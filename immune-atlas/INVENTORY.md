@@ -251,7 +251,7 @@ The left column identifies the earlier source and arm. The right column links to
 | Earlier record | Earlier measurement | Current observations |
 |---|---|---|
 | <a id="p05-p1"></a>[P05-P1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10354121/) · PATHOGEN | infection history | [PATHOGEN · Ever having a recorded infection and reported sites](EVIDENCE.md#xla-usid) |
-| <a id="p05-p2"></a>[P05-P2](https://pubmed.ncbi.nlm.nih.gov/21365217/) · PATHOGEN | pneumonia | [PATHOGEN · Participants with no reported infection during the study](EVIDENCE.md#xla-followup)<br>[PATHOGEN · Pneumonia during replacement follow-up](EVIDENCE.md#xla-pneumonia) |
+| <a id="p05-p2"></a>[P05-P2](https://pubmed.ncbi.nlm.nih.gov/21365217/) · PATHOGEN | pneumonia | [PATHOGEN · Participants without the study-defined major respiratory complications](EVIDENCE.md#xla-followup)<br>[PATHOGEN · Pneumonia during replacement follow-up](EVIDENCE.md#xla-pneumonia) |
 | <a id="p05-p3"></a>[P05-P3](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185402/) · PATHOGEN | symptomatic illness | [CONTEXT · Respiratory exacerbations recorded in diaries](EVIDENCE.md#cvid-diary) |
 | <a id="p05-p4"></a>[P05-P4](https://pmc.ncbi.nlm.nih.gov/articles/PMC7112312/) · PATHOGEN | symptomatic illness | [PATHOGEN · Acute respiratory illnesses and detections during episodes](EVIDENCE.md#turku-respiratory) |
 | <a id="p05-p5"></a>[P05-P5](https://pmc.ncbi.nlm.nih.gov/articles/PMC6652801/) · PATHOGEN | replacement decision | [CONTEXT · Offer or approval of immunoglobulin replacement](EVIDENCE.md#nz-decision)<br>[PATHOGEN · Recorded pneumonia in groups defined by symptoms and subsequent care](EVIDENCE.md#nz-pneumonia) |

@@ -1966,7 +1966,7 @@ Related · [Lower respiratory illness in adults and infants](#lower-airway) · [
   - Matched · [Pneumonia](DICTIONARY.md#og.pneumonia)
   - Both arms · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
-### Part of a broader result · 11
+### Part of a broader result · 12
 
 - **BARCELONA-CART19** · [Participants with subsequent infection during ongoing response](EVIDENCE.md#cart-infections-late) · Clinical assessment
   - Matched · [Pneumonia](DICTIONARY.md#og.pneumonia)
@@ -1998,6 +1998,9 @@ Related · [Lower respiratory illness in adults and infants](#lower-airway) · [
 - **US-XLA-2006** · [Initial presentation and lifetime infection history](EVIDENCE.md#xla-earlier) · Recorded clinical history
   - Matched · [Pneumonia](DICTIONARY.md#og.pneumonia)
   - Both arms · [Clinical history and later care](ATLAS.md#antibody-histories)
+- **ITALY-IG** · [Participants without the study-defined major respiratory complications](EVIDENCE.md#xla-followup) · Clinical assessment
+  - Matched · [Pneumonia](DICTIONARY.md#og.pneumonia)
+  - Both arms · [Antibody concentration and function](ATLAS.md#antibody-function) · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 - **USIDNET-XLA** · [Ever having a recorded infection and reported sites](EVIDENCE.md#xla-usid) · Records, registry or codes
   - Matched · [Pneumonia](DICTIONARY.md#og.pneumonia)
   - Both arms · [Clinical history and later care](ATLAS.md#antibody-histories)
@@ -2410,7 +2413,7 @@ Related · [Respiratory illness and exacerbations](#airway) · [Oral infections 
   - Matched · [Otitis media](DICTIONARY.md#og.otitis-media)
   - Both arms · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
 
-### Part of a broader result · 13
+### Part of a broader result · 14
 
 - **NCT02237196** · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#cat-respiratory) · Trial adverse event
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis)
@@ -2448,6 +2451,9 @@ Related · [Respiratory illness and exacerbations](#airway) · [Oral infections 
 - **US-XLA-2006** · [Initial presentation and lifetime infection history](EVIDENCE.md#xla-earlier) · Recorded clinical history
   - Matched · [Otitis media](DICTIONARY.md#og.otitis-media) · [Sinusitis](DICTIONARY.md#og.sinusitis)
   - Both arms · [Clinical history and later care](ATLAS.md#antibody-histories)
+- **ITALY-IG** · [Participants without the study-defined major respiratory complications](EVIDENCE.md#xla-followup) · Clinical assessment
+  - Matched · [Sinusitis](DICTIONARY.md#og.sinusitis)
+  - Both arms · [Antibody concentration and function](ATLAS.md#antibody-function) · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 - **XPHACTOR-SYMPTOMS** · [Other diagnoses in people evaluated for tuberculosis](EVIDENCE.md#xphactor-other) · Clinical assessment
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
   - Both arms · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
@@ -3453,8 +3459,8 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **NCT00967785** · [Infections in six-month periods](EVIDENCE.md#whim-six-clinical) · Records, registry or codes
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
-- **ITALY-IG** · [Participants with no reported infection during the study](EVIDENCE.md#xla-followup) · Clinical assessment
-  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+- **ITALY-IG** · [Participants without the study-defined major respiratory complications](EVIDENCE.md#xla-followup) · Clinical assessment
+  - Matched · [Infection-related event](DICTIONARY.md#ev.infection-related-event)
   - Both arms · [Antibody concentration and function](ATLAS.md#antibody-function) · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
 ### Part of a broader result · 4

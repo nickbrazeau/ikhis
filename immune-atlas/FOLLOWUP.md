@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Of 103 comparisons, 43 use an earlier measurement, 7 focus on people who later became cases and 4 update measurements during follow-up. An updated measurement can fall on the day of the event. Another 24 report group results only. The rest involve illness before or during testing, or unclear timing. One study can contribute several comparisons.
+Of 104 comparisons, 43 use an earlier measurement, 7 focus on people who later became cases and 5 update measurements during follow-up. An updated measurement can fall on the day of the event. Another 24 report group results only. The rest involve illness before or during testing, or unclear timing. One study can contribute several comparisons.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -16,11 +16,11 @@ People had a measurement before the recorded outcome or before follow-up for it 
 
 [CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived donations before rash onset](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly) · [A blood response before routine infection surveillance](#prism-detect) · [Disease present at testing and later diagnoses](#cortis-episodes) · [Blood response and disease after screening](#predict-blood) · [Skin classification and later tuberculosis](#predict-skin) · [Serum binding and later symptoms](#serum-screen) · [Mucosal IgA alongside serum IgG](#joint-screen) · [Uptake and subsequent infection in a plasma donor](#plasma-uptake) · [Before the booster and before the test report](#aiid-entry) · [Response at day 14 and later reported tests](#aiid-later) · [Estimated cell mixture and the next three months](#pmcc-count) · [Stimulated response at separate visits](#pmcc-panel) · [When the earlier measurement also helps define illness](#four-season-serology) · [Inhibitor concentration and discharge disability](#luanda-impairment) · [Restriction to children alive for repeat assessment](#luanda-survival)
 
-## Updated measurement · 4
+## Updated measurement · 5
 
 The model updates the test result or response status during follow-up. Check each study’s rule for measurements made on the day of an event.
 
-[Vaccination and infection in kidney recipients](#norway) · [Cellular response measured over time](#hata) · [Updated binding results and zoster](#v212) · [Updated cell counts during CMV surveillance](#utrecht-nk)
+[Vaccination and infection in kidney recipients](#norway) · [Cellular response measured over time](#hata) · [Updated binding results and zoster](#v212) · [A cell fraction that changed during intensive care](#icu-changing-fraction) · [Updated cell counts during CMV surveillance](#utrecht-nk)
 
 ## Among later cases · 7
 
@@ -769,6 +769,22 @@ Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
 
 - HOST · [T-cell division in the presence of a myeloid population](EVIDENCE.md#icu-myeloid-assay)
 - PATHOGEN · [Hospital-acquired infection by the course of the blood-cell fraction](EVIDENCE.md#icu-myeloid-illness)
+
+Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+
+<a id="icu-changing-fraction"></a>
+### A cell fraction that changed during intensive care
+
+**Updated measurement** · PMID-23756248
+
+**Who and when** — Among 95 patients, investigators updated a blood cell classification as measurements became available. They excluded measurements in the two days before infection. Of 37 people who met the study criterion, 26 had been below it at admission.
+
+**Finding** — Thirty-three patients developed a new infection. The authors reported a hazard ratio of 2.4 (95% CI 1.1–5.4) for the updated regulatory cell category.
+
+**Limits** — The investigators selected the threshold at an interim analysis. A changing fraction of cells in blood does not measure their suppressive function. The comparison cannot establish the performance of a single admission test.
+
+- CONTEXT · [Fraction of T cells with regulatory features](EVIDENCE.md#icu-regulatory-first)
+- PATHOGEN · [Infections during single-center follow-up](EVIDENCE.md#icu-regulatory-first-cases) · Association reported here
 
 Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 

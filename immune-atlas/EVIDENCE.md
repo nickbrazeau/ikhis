@@ -9343,18 +9343,18 @@ Questions · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
 <a id="grass-pediatric"></a>
 ### grass-pediatric · Daily combined nasal and eye symptom score
 
-**The mean difference on a 0–15 scale was −0.08 points.** 95% CI −0.66 to 0.50. P = .78.
+**The adjusted mean daily score was 3.2 with immunotherapy and 3.3 with placebo. The estimated difference was −0.08 points on a 0–15 scale.** 95% CI −0.66 to 0.50, P = .778.
 
 - Randomized double-blind primary care trial · Children and adolescents aged 6–18 with hay fever recruited from general practice · Nasal and ocular symptoms
 - Index · Disease cohort · Assigned treatment or comparison · Symptoms or reactivity · Whole person
 - Comparison — Grass pollen immunotherapy vs placebo
-- Denominator — 204 randomized. The published intention-to-treat analysis included 91 vs 77.
-- Window — Second treatment year, May through August
-- Limits — The abstract does not account for each of the 36 people outside the analysis. The children reported symptoms during exposure to seasonal pollen, a different outcome from a supervised nasal assessment.
+- Denominator — 204 randomized (108 active, 96 placebo). Symptom analysis included 91 and 77. The two arms excluded 13 and 15 for missing diaries and four in each arm for insufficient entries.
+- Window — May through August of year two. An adequate first-year diary could replace a missing or incomplete second-year diary.
+- Limits — The paper calls this intention-to-treat. Requiring diary information left 36 randomized children out. Seasonal symptoms and a supervised nasal assessment measure different outcomes.
 
 [Röder 2007](SOURCES.md#17321581) · PMID-17321581 · [PMID 17321581](https://pubmed.ncbi.nlm.nih.gov/17321581/)
 
-Abstract · Abstract, Methods and Results
+Article and tables · Outcome measures, Figure 1 and Table III, total group adjusted treatment coefficient
 
 Questions · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
 
@@ -21293,22 +21293,28 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 [Measurement index and dictionary terms](MEASURES.md#siga-registry)
 
 <a id="xla-followup"></a>
-### xla-followup · Participants with no reported infection during the study
+### xla-followup · Participants without the study-defined major respiratory complications
 
-**21% with common variable immunodeficiency and 24% with X-linked agammaglobulinemia remained free of reported infections.** No contrast interval reported in the abstract.
+**42/201 (21%) with CVID and 24/101 (24%) with XLA fell outside the major complication group.** Table I reports 159 and 77 patients with the grouped complications. These complementary counts do not give an infection rate.
 
 - Multicenter prospective cohort on antibody replacement · People with common variable immunodeficiency or X-linked agammaglobulinemia in specialist care · Clinical follow-up
-- Index · Inborn disorder · Clinical follow-up · Any infection · Clinical assessment · Broad infection grouping · Established immune alteration · Observational groups
+- Index · Inborn disorder · Clinical follow-up · Composite or mixed endpoints · Clinical assessment · Broad infection grouping · Established immune alteration · Observational groups
 - Comparison — Diagnosis groups during follow-up
-- Denominator — 201 with CVID and 101 with X-linked agammaglobulinemia, contributing 1,365 patient-years
+- Denominator — 201 with common variable immunodeficiency (CVID) and 101 with X-linked agammaglobulinemia (XLA). The cohorts contributed 778 and 587 patient-years respectively.
 - Window — Five years
-- Limits — The observation combines infection types and does not measure an effect of influenza vaccination. Disease history and replacement treatment differ across participants.
+- Limits — The study grouped pneumonia, acute sinusitis and chronic lung disease with bronchiectasis. The designation does not rule out milder infections. No effect of influenza vaccination was estimated.
 
 [Quinti 2011](SOURCES.md#21365217) · ITALY-IG · [PMID 21365217](https://pubmed.ncbi.nlm.nih.gov/21365217/)
 
-Abstract · Abstract, overall infection burden
+Article and tables · Results on major infectious complications, Table I, first two columns within each diagnosis
+
+> Catalog note · The abstract calls two subgroups free of infection. The clinical grouping in Table I and its accompanying text uses major respiratory complications, including bronchiectasis. It cannot exclude milder infections.
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
+
+[Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
 
 [Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
@@ -21321,18 +21327,20 @@ Questions · [Antibody concentration and function](ATLAS.md#antibody-function) �
 <a id="xla-pneumonia"></a>
 ### xla-pneumonia · Pneumonia during replacement follow-up
 
-**Episodes decreased after replacement began. Levels of trough IgG generally did not distinguish those with pneumonia, except among people with persistently very low concentrations.** No contrast interval reported in the abstract.
+**41/201 with CVID and 25/101 with XLA had pneumonia during prospective follow-up. Of these, 16 and 12 respectively had more than one episode.** Separately, prevalence before vs after starting replacement fell from 39.4% to 22.3% in CVID (P &lt; .0001) and 38.5% to 25.7% in XLA (P = .037).
 
 - Multicenter prospective cohort on antibody replacement · People with common variable immunodeficiency or X-linked agammaglobulinemia in specialist care · Clinical follow-up
 - Index · Inborn disorder · Lung · Symptomatic illness · Clinical assessment · Syndrome without specified cause · Established immune alteration · Within-person change
 - Comparison — Before and after replacement and by trough antibody during care
-- Denominator — 201 with CVID and 101 with X-linked agammaglobulinemia, contributing 1,365 patient-years
+- Denominator — 201 with CVID and 101 with XLA in the Italian replacement cohort
 - Window — Five years
-- Limits — This accounts for the same cohort as the overall infection summary. Before-and-after comparisons are affected by changes in clinical care.
+- Limits — The before-and-after percentages and the later five-year counts cover different periods. Overlap with the major complication groups precludes counting them twice. Changes in care also affected follow-up.
 
 [Quinti 2011](SOURCES.md#21365217) · ITALY-IG · [PMID 21365217](https://pubmed.ncbi.nlm.nih.gov/21365217/)
 
-Abstract · Abstract, pneumonia incidence
+Article and tables · Pneumonia results, Table I and Figure 1, five-year prospective period
+
+> Catalog note · The abstract calls two subgroups free of infection. The clinical grouping in Table I and its accompanying text uses major respiratory complications, including bronchiectasis. It cannot exclude milder infections.
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
@@ -24581,18 +24589,18 @@ Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 <a id="iowa-detection"></a>
 ### iowa-detection · Respiratory cultures positive for two bacterial species
 
-**Pseudomonas aeruginosa positivity was approximately 54% before and 30% after treatment, a reported decrease of 24.2 percentage points. Methicillin-susceptible Staphylococcus aureus positivity was about 33% and 32%.** Paired P &lt; .0001 and P = 1.00 respectively. No contrast intervals in the abstract.
+**Pseudomonas aeruginosa positivity fell from 67/124 (54.0%) to 37/124 (29.8%). Among the 39 with paired sputum cultures it fell from 26/39 to 17/39. Methicillin-susceptible Staphylococcus aureus was detected in 41/124 and 40/124.** Paired P &lt; .0001 for the first comparison, P = .0039 for the sputum subset and P = 1.00 for the staphylococcal comparison. No contrast interval extracted.
 
 - Retrospective, single-center review of paired periods · People aged at least 12 with cystic fibrosis at the University of Iowa receiving triple CFTR modulation for at least one year · Sputum or throat
 - Index · Inborn disorder · Airway · Detection or carriage · Laboratory detection · Bacterial · Therapy or care strategy · Within-person change
 - Comparison — Before versus after starting triple modulation
-- Denominator — 124 eligible people
-- Window — At least 12 months of treatment required for inclusion
-- Limits — The predominant source changed from sputum (70.2% before) to the throat (66.1% after). A shift in sample type can change detection. There was no concurrent comparison group.
+- Denominator — 124 people each contributed one culture before treatment and one after at least 12 months. Only 39 contributed sputum at both visits.
+- Window — The two cultures were about 17 months apart on average (SD 3.7 months).
+- Limits — Sputum accounted for 87/124 samples before and 42/124 after treatment. The remainder were throat cultures. Sampling changed, the paired sputum subset was selected and there was no concurrent comparator. Detection does not establish clinical illness.
 
 [Beck 2023](SOURCES.md#36807558) · PMID-36807558 · [PMID 36807558](https://pubmed.ncbi.nlm.nih.gov/36807558/)
 
-Abstract · Abstract, results
+Article and tables · Methods, Results and Tables 1–2
 
 Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
 
@@ -27585,18 +27593,18 @@ Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 <a id="ch-sot-burden"></a>
 ### ch-sot-burden · Hospital admission rate for respiratory viral infections
 
-**17.9 admissions per 1,000 patient-years for respiratory viral infections.** 95% CI 15.7–20.5.
+**221/646 community-acquired episodes led to admission (34.2%). The cohort rate was 17.9 admissions per 1,000 person-years, 71.6 in lung and 12.7 in other organ recipients.** 95% CIs per 1,000 person-years were 15.7–20.5 overall, 56.7–89.3 after lung and 10.7–14.9 after other transplants.
 
 - Prospective cohort with routine clinical ascertainment · Consecutive solid organ transplant recipients in Switzerland · Hospital records
 - Index · Acquired dysfunction · Clinical follow-up · Health care use · Clinical and laboratory criteria · Viral · Established immune alteration · Descriptive follow-up
 - Comparison — Follow-up of the transplant cohort across respiratory virus seasons
-- Denominator — 3,294 recipients. The rate uses person-time across the cohort.
+- Denominator — 3,294 recipients. Fifty hospital-acquired episodes were excluded when counting admissions, leaving 646 community-acquired episodes. The rate uses cohort person-time.
 - Window — Enrolled May 2008 to December 2015, median follow-up 3.4 years (IQR 1.61–5.56)
-- Limits — Several viruses contributed. The rate does not estimate the proportion of detected cases admitted or the rate for influenza alone.
+- Limits — The fraction of episodes requiring admission and the rate per person-year answer different questions. The rate includes several viruses.
 
 [Mombelli 2021](SOURCES.md#33131188) · CH-SOT · [PMID 33131188](https://pubmed.ncbi.nlm.nih.gov/33131188/)
 
-Abstract · Abstract, Results on hospital admissions
+Article and tables · Table 2, hospital admission row and footnote, Results on hospital and intensive care use
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
@@ -27611,18 +27619,18 @@ Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 <a id="ch-sot-people"></a>
 ### ch-sot-people · People with at least one diagnosed respiratory viral infection
 
-**The 696 diagnosed episodes occurred in 151 of 334 lung recipients and 265 of 2,960 other recipients.** Counts by group. The paper also reports separate cumulative incidence estimates.
+**The study found 696 episodes in 416 recipients. At least one episode was recorded in 151/334 lung recipients and 265/2,960 other recipients.** Incidence rates were 320.0 (95% CI 287.5–355.2) vs 30.6 (27.4–34.0) episodes per 1,000 person-years.
 
 - Prospective cohort with routine clinical ascertainment · Consecutive solid organ transplant recipients in Switzerland · Clinical follow-up
 - Index · Acquired dysfunction · Clinical follow-up · Any infection · Clinical and laboratory criteria · Viral · Established immune alteration · Observational groups
 - Comparison — Recipients recorded with infection by organ group
 - Denominator — 334 lung and 2,960 other organ recipients
 - Window — Median follow-up 3.4 years
-- Limits — People may contribute multiple episodes. Clinical testing varies between groups. These counts alone do not isolate an effect of organ type.
+- Limits — A person could have several episodes. Follow-up time and clinical testing differed. The crude fractions use all recipients and do not account for censoring or competing events.
 
 [Mombelli 2021](SOURCES.md#33131188) · CH-SOT · [PMID 33131188](https://pubmed.ncbi.nlm.nih.gov/33131188/)
 
-Abstract · Abstract, Results on episodes and recipients
+Article and tables · Table 1, epidemiology results and Figure 1A, with organ group totals in the summary
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
@@ -27635,18 +27643,18 @@ Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 <a id="ch-sot-icu"></a>
 ### ch-sot-icu · Intensive care admission during a respiratory viral infection
 
-**27 of 691 episodes required intensive care (4%).** No interval reported in the abstract.
+**27/691 episodes (3.9%) required intensive care.** The count is by episode. No interval accompanies the overall percentage in Table 2.
 
 - Prospective cohort with routine clinical ascertainment · Consecutive solid organ transplant recipients in Switzerland · Hospital records
 - Index · Acquired dysfunction · Clinical follow-up · Health care use · Clinical and laboratory criteria · Viral · Course in diagnosed cases · Descriptive follow-up
 - Comparison — Patients with a diagnosed episode evaluated for intensive care use
-- Denominator — 691 episodes in the intensive care analysis
+- Denominator — 691 of 696 confirmed episodes. Five began during an intensive care stay and were ineligible for this admission outcome.
 - Window — During the illness episode
-- Limits — The abstract does not explain the five-episode difference from the mortality denominator. A single person may have more than one episode.
+- Limits — A person could have several episodes. The hospital admission analysis instead excludes 50 hospital-acquired episodes. Mortality uses all 696.
 
 [Mombelli 2021](SOURCES.md#33131188) · CH-SOT · [PMID 33131188](https://pubmed.ncbi.nlm.nih.gov/33131188/)
 
-Abstract · Abstract, Results on intensive care
+Article and tables · Table 2, intensive care row and footnote, Results on admissions
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
@@ -27661,18 +27669,18 @@ Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 <a id="ch-sot-deaths"></a>
 ### ch-sot-deaths · Death within 30 days of a respiratory viral infection
 
-**Six deaths in 696 episodes (0.9%).** No interval reported in the abstract.
+**Six deaths correspond to 0.9% of the 696 episodes and 0.18% of all 3,294 recipients.** The report provides both crude percentages. The two fractions share the same six deaths.
 
 - Prospective cohort with routine clinical ascertainment · Consecutive solid organ transplant recipients in Switzerland · Clinical follow-up
 - Index · Acquired dysfunction · Clinical follow-up · Death or survival · Clinical and laboratory criteria · Viral · Course in diagnosed cases · Descriptive follow-up
 - Comparison — All-cause case fatality among episodes
-- Denominator — 696 diagnosed illness episodes across several respiratory viruses
+- Denominator — 696 confirmed respiratory viral episodes in a cohort of 3,294 recipients
 - Window — 30 days after diagnosis
-- Limits — This outcome includes deaths of any cause. It has a different time origin, follow-up period and denominator from mortality after hospital admission in Finland.
+- Limits — The outcome includes deaths of any cause. Follow-up starts with diagnosed infection, while the Finnish study starts with hospital admission.
 
 [Mombelli 2021](SOURCES.md#33131188) · CH-SOT · [PMID 33131188](https://pubmed.ncbi.nlm.nih.gov/33131188/)
 
-Abstract · Abstract, Results on case fatality
+Article and tables · Table 2 and Results, 30-day all-cause mortality and case fatality
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
@@ -29059,22 +29067,24 @@ Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 <a id="icu-regulatory-first-cases"></a>
 ### icu-regulatory-first-cases · Infections during single-center follow-up
 
-**33 patients (35%) developed hospital-acquired infection. The authors reported an association with a change in the regulatory T-cell measure.** The reported adjusted hazard ratio for the regulatory cell comparison was 2.4, 95% CI 1.1–5.4.
+**33/95 (35%) developed an infection in intensive care, 26 confirmed and seven probable. Median time before infection was six days.** Interquartile range 5–7 days. The adjusted hazard ratio for the updated regulatory cell category was 2.4 (95% CI 1.1–5.4, P = .026).
 
 - Single-center prospective cohort with serial cell phenotyping · Critically ill people in a teaching hospital intensive care unit · Intensive care follow-up
 - Index · Acquired dysfunction · Clinical follow-up · New event · Defined study endpoint · Broad infection grouping · Community or other follow-up · Marker association
-- Comparison — Cases identified with prespecified clinical criteria
-- Denominator — 95 analyzed patients
-- Window — During the intensive care study
-- Limits — The abstract does not establish a single fixed sampling day for that contrast. The later multicenter study redefined the marker categories.
+- Comparison — Serial regulatory cell status in a time-dependent model of new infection
+- Denominator — 95 patients. Of the 37 who crossed the study threshold before an endpoint, 26 were below it on admission.
+- Window — From study entry to infection, death or discharge from intensive care
+- Limits — The investigators selected the threshold during an interim analysis. They excluded the last two days before infection when classifying the marker. This exploratory association cannot be read as an admission test.
 
 [Conway Morris 2013](SOURCES.md#23756248) · PMID-23756248 · [PMID 23756248](https://pubmed.ncbi.nlm.nih.gov/23756248/)
 
-Abstract · Abstract, infection count and time-adjusted model
+Article and tables · Recruitment, immune dysfunction classification, Figure 1 and Tables 3–4
 
 Clinical setting · [New infections during intensive care](SETTINGS.md#secondary)
 
 [Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
+
+Follow-up · [A cell fraction that changed during intensive care](FOLLOWUP.md#icu-changing-fraction)
 
 Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 
@@ -37533,18 +37543,18 @@ Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secre
 <a id="brazil-ms-events"></a>
 ### brazil-ms-events · People with infection and total episodes during monthly follow-up
 
-**29 of 44 (65.9%) experienced 47 episodes. The report describes three hospitalizations and no deaths.** Descriptive counts. No interval extracted.
+**29/44 (65.9%) had 47 episodes. Three episodes required hospitalization, 44 did not and no deaths were reported.** Descriptive counts with unequal follow-up. No interval extracted.
 
 - Retrospective analysis of a prospectively maintained monthly clinical database · 44 people with multiple sclerosis receiving a first course of alemtuzumab at a Brazilian public hospital · Clinical follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
 - Comparison — People reporting at least one episode and the total number of episodes
-- Denominator — 44 first-course recipients
-- Window — First courses from February 2023 to August 2024. Individual lengths of follow-up were not given in the abstract.
-- Limits — Several illnesses can occur in the same person. The abstract gives no person-time denominator or concurrent comparator.
+- Denominator — All 44 first-course recipients completed six months and 39 completed twelve months.
+- Window — Monthly follow-up through twelve months, the next treatment course or censoring
+- Limits — Several illnesses could occur in one person. The three hospitalizations are a subset of the 47 episodes. The series has no concurrent comparator.
 
 [Tejo 2026](SOURCES.md#42173025) · MS-BRAZIL-FIRST · [PMID 42173025](https://pubmed.ncbi.nlm.nih.gov/42173025/)
 
-Abstract · Abstract, Methods and Results
+Article and tables · Methods, follow-up and Results, Tables 1–2
 
 Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
 
@@ -37561,18 +37571,18 @@ Questions · [Populations that return at different times](ATLAS.md#care-recovery
 <a id="brazil-ms-count"></a>
 ### brazil-ms-count · Odds of infection during the same month as a blood count
 
-**Month-adjusted odds ratio 3.69 for infection in the same interval. The authors reported no clear association for total leukocyte or neutrophil counts.** 95% CI 1.70–7.98. P = .0009. Repeated measurements were analyzed with generalized estimating equations.
+**Month-adjusted odds ratio 3.69 for infection in the same interval. The authors reported no clear association for total leukocyte or neutrophil counts.** 95% CI 1.70–7.98. P = .0009. The model accounted for repeated measurements within patients. Finer count categories had imprecise estimates without a consistent gradient.
 
 - Retrospective analysis of a prospectively maintained monthly clinical database · 44 people with multiple sclerosis receiving a first course of alemtuzumab at a Brazilian public hospital · Clinical follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Records, registry or codes · Broad infection grouping · Timing uncertain · Marker-defined groups
 - Comparison — Lower absolute lymphocyte category vs the remaining monthly counts in the study model
-- Denominator — 44 recipients in the cohort. The number of paired person-months is missing from the abstract.
+- Denominator — 44 recipients contributed follow-up. The model excluded observations missing an infection assessment or cell count. The exact number of complete person-months was not identified.
 - Window — Monthly assessments after the first treatment course
-- Limits — This analysis uses an absolute lymphocyte category. The count may follow symptom onset. It does not isolate B-cell memory, test a vaccine response or compare treatment strategies.
+- Limits — The blood count may follow symptom onset within the month. The study does not validate a forecast, isolate B-cell memory or compare treatment strategies.
 
 [Tejo 2026](SOURCES.md#42173025) · MS-BRAZIL-FIRST · [PMID 42173025](https://pubmed.ncbi.nlm.nih.gov/42173025/)
 
-Abstract · Abstract, Methods and Results
+Article and tables · Statistical analysis and Results, primary repeated-measures model and Figure 1
 
 Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
 
@@ -38281,7 +38291,7 @@ Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
 <a id="uk-isa-all"></a>
 ### uk-isa-all · Episodes of grade 2–5 infection
 
-**The authors counted 31 episodes. Table 4 lists 24 affected people and 23.4%.** 24 of 107 is about 22.4%. The discrepancy with 23.4% remains unresolved.
+**The authors counted 31 episodes. Table 4 lists 24 affected people and 23.4%.** 24 of 107 is about 22.4%. The overlapping analysis reports 25/107 (23.4%). Its numerator fits the percentage but cannot resolve the original table.
 
 - Retrospective multicenter clinical cohort · People with relapsed or refractory myeloma receiving isatuximab, pomalidomide and dexamethasone at 24 UK centers · Clinical follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
@@ -38335,20 +38345,20 @@ Questions · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myel
 <a id="uk-isa-admit"></a>
 ### uk-isa-admit · Total time in hospital attributed to infections
 
-**Hospital stays for infection totaled 159 days. Median time to a first episode was 29 days.** Interquartile range for time to first episode 16–75 days. No interval for the total.
+**19/107 people had an infection leading to admission. Infection accounted for 159 of 207 hospital days attributed to adverse events. Median stay per hospitalized patient was eight days. Median time to first infection was 29 days among those with timing data.** Hospital days per affected patient ranged from 2 to 17. The interquartile range for time to first infection was 16–75 days.
 
 - Retrospective multicenter clinical cohort · People with relapsed or refractory myeloma receiving isatuximab, pomalidomide and dexamethasone at 24 UK centers · Clinical follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
 - Comparison — Cumulative hospital use and reported time to first infection
-- Denominator — 107 recipients at 24 centers. The abstract does not give the number of people admitted.
-- Window — Median four cycles, interquartile range 2–8
-- Limits — Cumulative days cannot be divided by the 31 episodes to obtain length of stay among admissions. The two publications are treated as overlapping.
+- Denominator — 107 people at 24 sites. The authors had dates for 23 of 31 episodes in 17 patients.
+- Window — During treatment, with a median follow-up of 3.7 months (interquartile range 0.5–12.4)
+- Limits — This paper reports 25 people with 31 episodes. The overlapping report lists 24 people with 31 episodes. Both give 23.4%. The reports cannot be counted as two cohorts.
 
 [Djebbari 2022](SOURCES.md#35666686) · ISA-UK-24 · [PMID 35666686](https://pubmed.ncbi.nlm.nih.gov/35666686/)
 
-Abstract · Abstract, Results on clinical burden
+Article and tables · Results, infection episodes and hospitalizations, Tables 1–2 and 5
 
-> Catalog note · The 107 people, 24 centers, combination regimen and episode counts match PMID 35651713. Treat these as overlapping reports of one cohort, with no claim that each person was matched across papers.
+> Catalog note · The 107 people, 24 centers, combination regimen and episode counts match PMID 35651713. Treat these as overlapping reports of one cohort, with no claim that each person was matched across papers. This analysis gives 25 people with infection (23.4%). Table 4 of PMID 35651713 gives 24 and the same percentage.
 
 Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
 
@@ -39669,18 +39679,18 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 <a id="luanda-death-or-impairment"></a>
 ### luanda-death-or-impairment · Death or severe neurological sequelae
 
-**340/723 (47%) died or had severe neurological impairment.** Described as similarly distributed across groups. No primary contrast interval in the abstract.
+**340/723 (47%) died or had severe neurological impairment. There were 272 deaths and 68/451 survivors with severe sequelae.** Against the bolus plus placebo group, odds ratios (95% CI) were 0.97 (0.64–1.47) for infusion plus paracetamol, 1.09 (0.72–1.66) for infusion plus placebo and 1.20 (0.79–1.81) for bolus plus paracetamol.
 
 - Randomized factorial trial · Children aged two months to 13 years with meningitis in Luanda · Clinical follow-up
 - Index · Course of infection · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Bacterial · Course in diagnosed cases · Descriptive follow-up
-- Comparison — Published totals for all four groups combined
-- Denominator — 723 children randomized across four groups
-- Window — Trial outcome assessment. Exact timing is not specified in the abstract.
-- Limits — This combines outcomes with different meanings. A result in the full trial cannot be assigned to the subset with paired laboratory samples.
+- Comparison — All four groups combined, with the randomized group contrasts reported separately
+- Denominator — 723 randomized children across four groups, including 451 survivors.
+- Window — Death in hospital or severe neurological sequelae at discharge
+- Limits — The combined outcome includes both mortality and disability. The full trial and the subset with paired laboratory specimens answer different questions.
 
 [Pelkonen 2011](SOURCES.md#21550313) · ISRCTN62824827 · [PMID 21550313](https://pubmed.ncbi.nlm.nih.gov/21550313/)
 
-Abstract · Abstract, two primary endpoints.
+Article and tables · Endpoints and statistical analysis, Results and Tables 2–3
 
 > Catalog note · The abstract reports trial number ISRCTN62824827. The later fluid analysis (PMID 25903567) cites this parent trial as reference 8. Hearing, clinical and laboratory analyses used different subsets.
 
@@ -39697,18 +39707,18 @@ Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 <a id="luanda-tested"></a>
 ### luanda-tested · Deafness among tested children
 
-**45/374 (12%) of those tested had deafness.** No primary contrast interval reported in the abstract.
+**45/374 (12%) met the deafness definition. Counts were 13/102, 11/94, 10/88 and 11/90 in table order.** Against bolus plus placebo, odds ratios (95% CI) were 1.05 (0.45–2.48) for infusion plus paracetamol, 0.95 (0.39–2.32) for infusion plus placebo and 0.92 (0.37–2.29) for bolus plus paracetamol.
 
 - Randomized factorial trial · Children aged two months to 13 years with meningitis in Luanda · Clinical follow-up
 - Index · Course of infection · Clinical follow-up · Recovery or persistent effects · Defined study endpoint · Bacterial · Course in diagnosed cases · Descriptive follow-up
 - Comparison — Children contributing a hearing outcome across all groups
-- Denominator — 374 tested of 723 randomized
-- Window — Hearing assessment in the parent study
-- Limits — Children without a test cannot be treated as children with normal hearing. The 374 are a different analysis set from the paired fluid study.
+- Denominator — Hearing was tested in 374 of 451 survivors. Only the 80 dB level was tested in 23 of the 374.
+- Window — Primary hearing outcome checked at hospital discharge
+- Limits — The study used a hearing threshold above 80 dB in the better ear. Children without a test cannot be counted as having normal hearing. The paired laboratory subset had separate eligibility.
 
 [Pelkonen 2011](SOURCES.md#21550313) · ISRCTN62824827 · [PMID 21550313](https://pubmed.ncbi.nlm.nih.gov/21550313/)
 
-Abstract · Abstract, two primary endpoints.
+Article and tables · Endpoints, Results and Tables 2–3, deafness row and footnote
 
 > Catalog note · The abstract reports trial number ISRCTN62824827. The later fluid analysis (PMID 25903567) cites this parent trial as reference 8. Hearing, clinical and laboratory analyses used different subsets.
 
@@ -40203,18 +40213,18 @@ Questions · [Class switching and selection](ATLAS.md#switch-selection)
 <a id="switch-transcripts"></a>
 ### switch-transcripts · Class-switched antibody sequences and selection for binding
 
-**The two groups had fewer mutations in switched transcripts and less evidence of selection for antigen binding than controls. One IgA memory subset was relatively preserved.** No contrast interval reported in the abstract.
+**Mutation frequencies were lower than in controls. The authors found reduced selection in the available switched sequences. No IgG transcripts were detected in the CD40 ligand group. One IgA memory subset was relatively preserved in CD19 deficiency.** The control median mutation frequencies were 4–7%, compared with under 3% for CD19 deficiency and under 1% for CD40 ligand deficiency. Table I counts sequences rather than independent participants.
 
 - Human B-cell phenotyping and antibody transcript analysis · Participants with CD19 deficiency, CD40 ligand deficiency and healthy comparators · Circulating B cells
 - Index · Inborn disorder · Clonal composition · Blood or serum
 - Comparison — Each diagnostic group versus healthy controls
-- Denominator — 8 with each deficiency and 50 controls
+- Denominator — Eight patients in each deficiency group. Memory cell counts used four with CD19 deficiency, five with CD40 ligand deficiency and 50 controls. Table I counts 153, 202 and 50 IgA sequences in controls, CD19 and CD40 ligand deficiency.
 - Window — At study sampling
-- Limits — Sequence-based evidence for selection does not replace direct affinity measurements. The observation applies to the sampled cells.
+- Limits — The sequence and cell-count comparisons have different denominators. Sequence-based selection is an indirect measure of binding. No comparison of IgG sequences across all three groups was possible.
 
 [van Zelm 2014](SOURCES.md#24418477) · PMID-24418477 · [PMID 24418477](https://pubmed.ncbi.nlm.nih.gov/24418477/)
 
-Abstract · Abstract, sequencing and cell phenotypes
+Article and tables · Patients, Figure 1, Table I, selection results and supplementary Figure E1 cited in the text
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection) · [Memory B cells and antibody maturation](ATLAS.md#cd19-selection)
 
@@ -40369,18 +40379,18 @@ Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 <a id="measles-bcells"></a>
 ### measles-bcells · Naive and previously expanded memory B-cell populations
 
-**The authors observed incomplete restoration of the naive pool and loss of some previously expanded memory lineages.** No contrast interval reported in the abstract.
+**After recovery the distribution of naive B-cell receptor sequences remained altered in a subset of children. Some previously expanded memory lineages became less abundant. The formerly most frequent combinations showed the largest reductions.** The analyses concern sequence frequencies and clonal expansion. They give no estimate of the frequency of future clinical illness.
 
 - Clinical longitudinal repertoire study · Children with paired peripheral blood sampling around natural measles · Peripheral blood
 - Index · Acquired dysfunction · Clonal composition · Blood or serum
 - Comparison — B-cell repertoire before and after measles
-- Denominator — Paired human samples, number unavailable in abstract
+- Denominator — 26 unvaccinated children followed before and after measles. Comparison groups included children from the same community without seroconversion and adults after influenza vaccination.
 - Window — Following clinical recovery
-- Limits — The human findings concern cells and cannot establish later disease risk. Participants may overlap with the antibody study. Only human observations are included.
+- Limits — A change in sampled diversity need not reflect total circulating cell numbers. The children may overlap with the separate antibody study. Only the human comparisons contribute here.
 
 [Petrova 2019](SOURCES.md#31672862) · DUTCH-REPERTOIRE · [PMID 31672862](https://pubmed.ncbi.nlm.nih.gov/31672862/)
 
-Abstract · Abstract, human longitudinal findings
+Article results and figures · Human cohort and paired repertoire results, Figures 1–4, with demographics in Table S1
 
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
@@ -41989,18 +41999,20 @@ Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 <a id="icu-regulatory-first"></a>
 ### icu-regulatory-first · Fraction of T cells with regulatory features
 
-**The regulatory T-cell percentage was higher at days 6–10. Other cell populations showed changes over a broader interval.** The abstract provides no interval or effect magnitude for the percentage difference.
+**The fraction of CD4 T cells with regulatory features was higher in patients than in healthy donors. Within intensive care it was higher in patients who went on to develop infection.** P = .018 for comparison with donors. In the serial patient analysis, P = .012 between outcome groups and P = .025 for time. No contrast interval extracted.
 
 - Single-center prospective cohort with serial cell phenotyping · Critically ill people in a teaching hospital intensive care unit · Blood
 - Index · Acquired dysfunction · Cell abundance · Blood or serum
-- Comparison — Intensive care patients versus healthy comparators
-- Denominator — 96 enrolled and 95 analyzed. Visit-specific numbers are not given in the abstract.
-- Window — Serial sampling in the first days of hospitalization
-- Limits — A difference in the fraction of cells meeting a definition does not establish a change in their function.
+- Comparison — Intensive care patients versus healthy donors, then serial measurements by subsequent infection status
+- Denominator — 96 enrolled and 95 analyzed after one missing blood sample. Follow-up sampling ended at an event, death or discharge.
+- Window — Entry within 48 hours of intensive care admission, then study days 2, 3–4 and 6–10
+- Limits — A higher percentage does not establish greater suppressive function. The later visits represent people still under observation.
 
 [Conway Morris 2013](SOURCES.md#23756248) · PMID-23756248 · [PMID 23756248](https://pubmed.ncbi.nlm.nih.gov/23756248/)
 
-Abstract · Abstract, chronology of immune measurements
+Article and tables · Methods, Recruitment, Regulatory T-cells and Figure 1A
+
+Follow-up · [A cell fraction that changed during intensive care](FOLLOWUP.md#icu-changing-fraction)
 
 Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 

@@ -10,7 +10,7 @@ Selected human studies. Independent clinical review is pending. This edition is 
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 850 source records, 179 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 850 source records, 169 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -6162,7 +6162,7 @@ Evidence · [Binding and functional antibody thresholds across pneumococcal type
 
 **PATHOGEN** — A household study followed 12 people receiving replacement and 11 spouses. It recorded more respiratory episodes in the patient group. All 12 patients also had bronchiectasis.
 
-Evidence · [Acute respiratory illnesses and detections during episodes](EVIDENCE.md#turku-respiratory) · [Participants with no reported infection during the study](EVIDENCE.md#xla-followup)
+Evidence · [Acute respiratory illnesses and detections during episodes](EVIDENCE.md#turku-respiratory) · [Participants without the study-defined major respiratory complications](EVIDENCE.md#xla-followup)
 
 **Two results in detail** · Different study labels
 
@@ -7230,7 +7230,7 @@ Evidence · [Influenza-responsive CD4 T cells after immunization](EVIDENCE.md#xl
 
 **PATHOGEN** — The replacement cohort reported trough IgG ranges of 5–16 g/L in CVID and 8–13 g/L in XLA during periods with a zero infection score. Allowing a low burden of scored infection broadened the CVID range to 5–17 g/L. Other cohorts report clinical histories over years.
 
-Evidence · [Participants with no reported infection during the study](EVIDENCE.md#xla-followup) · [Pneumonia during replacement follow-up](EVIDENCE.md#xla-pneumonia) · [Trough IgG during periods with no scored bacterial infections](EVIDENCE.md#xla-periods) · [Trough IgG after allowing some scored infections](EVIDENCE.md#xla-thresholds)
+Evidence · [Participants without the study-defined major respiratory complications](EVIDENCE.md#xla-followup) · [Pneumonia during replacement follow-up](EVIDENCE.md#xla-pneumonia) · [Trough IgG during periods with no scored bacterial infections](EVIDENCE.md#xla-periods) · [Trough IgG after allowing some scored infections](EVIDENCE.md#xla-thresholds)
 
 **Two results in detail** · Different study labels
 
@@ -9483,7 +9483,7 @@ Compared with controls, patients showed lower secretion and similar average prol
 
 Shared study labels · PMID-22742734 · UF-SEPSIS-MYEL
 
-Follow-up · [Entry measurements and a combined outcome](FOLLOWUP.md#critical-course) · [A changing cell population during admission](FOLLOWUP.md#myeloid-timing)
+Follow-up · [Entry measurements and a combined outcome](FOLLOWUP.md#critical-course) · [A changing cell population during admission](FOLLOWUP.md#myeloid-timing) · [A cell fraction that changed during intensive care](FOLLOWUP.md#icu-changing-fraction)
 
 **Individual follow-up** — The ability of cells to suppress a response, their abundance, and the date of testing are distinct. A result based on later specimens can differ from an admission comparison.
 

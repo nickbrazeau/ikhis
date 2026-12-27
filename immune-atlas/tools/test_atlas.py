@@ -397,7 +397,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 103)
+        self.assertEqual(len(pairs), 104)
         self.assertEqual(build.index(pairs)["graft-early"]["timing"], "Uncertain order")
         self.assertIn("14,131 and 15,537", self.obs["graft-early-illness"]["denominator"])
         self.assertIn("2/76 vs 2/56", self.obs["lilac-infections"]["estimate"])
@@ -405,7 +405,11 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(build.index(pairs)["rzv-cll-time"]["timing"], "Illness before testing")
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
         self.assertEqual(Counter(r["timing"] for r in eligible), {
-            "Earlier measurement": 43, "Among later cases": 7, "Updated measurement": 4})
+            "Earlier measurement": 43, "Among later cases": 7, "Updated measurement": 5})
+        icu = build.index(pairs)["icu-changing-fraction"]
+        self.assertEqual(icu["timing"], "Updated measurement")
+        self.assertIn("two days before infection", icu["sequence"])
+        self.assertEqual(self.obs[icu["measurement"]]["arm"], "CONTEXT")
         self.assertIn("24 report group results only", self.data["edition"]["timing_summary"])
         self.assertIn(self.data["edition"]["timing_summary"], self.markdown["FOLLOWUP.md"])
         self.assertEqual(build.index(pairs)["kidney-peaks"]["timing"], "During illness")
@@ -582,8 +586,8 @@ class AtlasTests(unittest.TestCase):
                          (285, 1770, 850, 1134))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
                          {"HOST": 828, "PATHOGEN": 827, "CONTEXT": 115})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 179)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 270)
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 169)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 253)
         self.assertEqual(len(self.data["registrations"]), 254)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 324)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
@@ -892,6 +896,29 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("8/23", self.obs["ema-safety"]["estimate"])
         self.assertIn("13/24 had 23", self.obs["cardinal-events"]["estimate"])
         self.assertIn("exit food challenge", self.obs["palisade-events"]["window"])
+
+    def test_episode_counts_use_the_population_eligible_for_each_outcome(self):
+        for name, text in [
+            ("ch-sot-burden", "221/646"), ("ch-sot-icu", "27/691"),
+            ("ch-sot-deaths", "696 episodes"), ("uk-isa-admit", "159 of 207"),
+            ("luanda-tested", "45/374"), ("luanda-death-or-impairment", "68/451"),
+            ("xla-followup", "42/201"), ("xla-followup", "24/101"),
+            ("iowa-detection", "26/39 to 17/39"), ("brazil-ms-events", "47 episodes"),
+        ]:
+            with self.subTest(name=name):
+                self.assertIn(text, self.obs[name]["estimate"])
+        self.assertIn("Five began", self.obs["ch-sot-icu"]["denominator"])
+        self.assertIn("milder infections", self.obs["xla-followup"]["qualification"])
+        self.assertIn("17 patients", self.obs["uk-isa-admit"]["denominator"])
+
+    def test_discrepant_reports_preserve_both_readings(self):
+        self.assertIn("24 affected people", self.obs["uk-isa-all"]["estimate"])
+        self.assertIn("25 people", self.obs["uk-isa-admit"]["qualification"])
+        self.assertEqual(self.obs["uk-isa-all"]["study"], self.obs["uk-isa-admit"]["study"])
+        for fragment in ("13 infections", "seven infectious episodes"):
+            self.assertIn(fragment, self.obs["vexas-japan-events"]["estimate"])
+        for fragment in ("1.46–5.77", "P = .002", "P < .001"):
+            self.assertIn(fragment, self.obs["sot-independent"]["uncertainty"])
 
     def test_full_text_error_labels_follow_figures(self):
         self.assertIn("SD", self.sources["41611123"]["catalog_note"])

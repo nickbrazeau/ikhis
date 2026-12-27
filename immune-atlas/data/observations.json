@@ -4796,7 +4796,7 @@
     "population": "Participants with CD19 deficiency, CD40 ligand deficiency and healthy comparators",
     "design": "Human B-cell phenotyping and antibody transcript analysis",
     "compartment": "Circulating B cells",
-    "denominator": "8 with each deficiency and 50 controls",
+    "denominator": "Eight patients in each deficiency group. Memory cell counts used four with CD19 deficiency, five with CD40 ligand deficiency and 50 controls. Table I counts 153, 202 and 50 IgA sequences in controls, CD19 and CD40 ligand deficiency.",
     "contrast": "Each diagnostic group versus healthy controls",
     "window": "At study sampling",
     "terms": [
@@ -4814,10 +4814,10 @@
     "arm": "CONTEXT",
     "role": "Sequence analysis",
     "outcome": "Class-switched antibody sequences and selection for binding",
-    "estimate": "The two groups had fewer mutations in switched transcripts and less evidence of selection for antigen binding than controls. One IgA memory subset was relatively preserved.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Sequence-based evidence for selection does not replace direct affinity measurements. The observation applies to the sampled cells.",
-    "locator": "Abstract, sequencing and cell phenotypes"
+    "estimate": "Mutation frequencies were lower than in controls. The authors found reduced selection in the available switched sequences. No IgG transcripts were detected in the CD40 ligand group. One IgA memory subset was relatively preserved in CD19 deficiency.",
+    "uncertainty": "The control median mutation frequencies were 4–7%, compared with under 3% for CD19 deficiency and under 1% for CD40 ligand deficiency. Table I counts sequences rather than independent participants.",
+    "qualification": "The sequence and cell-count comparisons have different denominators. Sequence-based selection is an indirect measure of binding. No comparison of IgG sequences across all three groups was possible.",
+    "locator": "Patients, Figure 1, Table I, selection results and supplementary Figure E1 cited in the text"
   },
   {
     "source": "31179555",
@@ -8239,7 +8239,7 @@
     "population": "People with common variable immunodeficiency or X-linked agammaglobulinemia in specialist care",
     "design": "Multicenter prospective cohort on antibody replacement",
     "compartment": "Clinical follow-up",
-    "denominator": "201 with CVID and 101 with X-linked agammaglobulinemia, contributing 1,365 patient-years",
+    "denominator": "201 with common variable immunodeficiency (CVID) and 101 with X-linked agammaglobulinemia (XLA). The cohorts contributed 778 and 587 patient-years respectively.",
     "contrast": "Diagnosis groups during follow-up",
     "window": "Five years",
     "terms": [
@@ -8247,17 +8247,19 @@
       "is.common-variable-immunodeficiency",
       "pt.immunoglobulin-replacement",
       "mol.igg",
-      "ev.infection-any",
-      "fn.supplement"
+      "fn.supplement",
+      "ev.infection-related-event",
+      "og.pneumonia",
+      "og.sinusitis"
     ],
     "id": "xla-followup",
     "arm": "PATHOGEN",
     "role": "Clinical infection",
-    "outcome": "Participants with no reported infection during the study",
-    "estimate": "21% with common variable immunodeficiency and 24% with X-linked agammaglobulinemia remained free of reported infections.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The observation combines infection types and does not measure an effect of influenza vaccination. Disease history and replacement treatment differ across participants.",
-    "locator": "Abstract, overall infection burden",
+    "outcome": "Participants without the study-defined major respiratory complications",
+    "estimate": "42/201 (21%) with CVID and 24/101 (24%) with XLA fell outside the major complication group.",
+    "uncertainty": "Table I reports 159 and 77 patients with the grouped complications. These complementary counts do not give an infection rate.",
+    "qualification": "The study grouped pneumonia, acute sinusitis and chronic lung disease with bronchiectasis. The designation does not rule out milder infections. No effect of influenza vaccination was estimated.",
+    "locator": "Results on major infectious complications, Table I, first two columns within each diagnosis",
     "prior": "P05-P2"
   },
   {
@@ -8267,7 +8269,7 @@
     "population": "People with common variable immunodeficiency or X-linked agammaglobulinemia in specialist care",
     "design": "Multicenter prospective cohort on antibody replacement",
     "compartment": "Clinical follow-up",
-    "denominator": "201 with CVID and 101 with X-linked agammaglobulinemia, contributing 1,365 patient-years",
+    "denominator": "201 with CVID and 101 with XLA in the Italian replacement cohort",
     "contrast": "Before and after replacement and by trough antibody during care",
     "window": "Five years",
     "terms": [
@@ -8282,10 +8284,10 @@
     "arm": "PATHOGEN",
     "role": "Clinical syndrome",
     "outcome": "Pneumonia during replacement follow-up",
-    "estimate": "Episodes decreased after replacement began. Levels of trough IgG generally did not distinguish those with pneumonia, except among people with persistently very low concentrations.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "This accounts for the same cohort as the overall infection summary. Before-and-after comparisons are affected by changes in clinical care.",
-    "locator": "Abstract, pneumonia incidence",
+    "estimate": "41/201 with CVID and 25/101 with XLA had pneumonia during prospective follow-up. Of these, 16 and 12 respectively had more than one episode.",
+    "uncertainty": "Separately, prevalence before vs after starting replacement fell from 39.4% to 22.3% in CVID (P < .0001) and 38.5% to 25.7% in XLA (P = .037).",
+    "qualification": "The before-and-after percentages and the later five-year counts cover different periods. Overlap with the major complication groups precludes counting them twice. Changes in care also affected follow-up.",
+    "locator": "Pneumonia results, Table I and Figure 1, five-year prospective period",
     "prior": "P05-P2"
   },
   {
@@ -8881,7 +8883,7 @@
     "population": "Children with paired peripheral blood sampling around natural measles",
     "design": "Clinical longitudinal repertoire study",
     "compartment": "Peripheral blood",
-    "denominator": "Paired human samples, number unavailable in abstract",
+    "denominator": "26 unvaccinated children followed before and after measles. Comparison groups included children from the same community without seroconversion and adults after influenza vaccination.",
     "contrast": "B-cell repertoire before and after measles",
     "window": "Following clinical recovery",
     "terms": [
@@ -8895,10 +8897,10 @@
     "arm": "CONTEXT",
     "role": "Clonal repertoire",
     "outcome": "Naive and previously expanded memory B-cell populations",
-    "estimate": "The authors observed incomplete restoration of the naive pool and loss of some previously expanded memory lineages.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The human findings concern cells and cannot establish later disease risk. Participants may overlap with the antibody study. Only human observations are included.",
-    "locator": "Abstract, human longitudinal findings"
+    "estimate": "After recovery the distribution of naive B-cell receptor sequences remained altered in a subset of children. Some previously expanded memory lineages became less abundant. The formerly most frequent combinations showed the largest reductions.",
+    "uncertainty": "The analyses concern sequence frequencies and clonal expansion. They give no estimate of the frequency of future clinical illness.",
+    "qualification": "A change in sampled diversity need not reflect total circulating cell numbers. The children may overlap with the separate antibody study. Only the human comparisons contribute here.",
+    "locator": "Human cohort and paired repertoire results, Figures 1–4, with demographics in Table S1"
   },
   {
     "source": "30413497",
@@ -16423,9 +16425,9 @@
     "population": "People aged at least 12 with cystic fibrosis at the University of Iowa receiving triple CFTR modulation for at least one year",
     "design": "Retrospective, single-center review of paired periods",
     "compartment": "Sputum or throat",
-    "denominator": "124 eligible people",
+    "denominator": "124 people each contributed one culture before treatment and one after at least 12 months. Only 39 contributed sputum at both visits.",
     "contrast": "Before versus after starting triple modulation",
-    "window": "At least 12 months of treatment required for inclusion",
+    "window": "The two cultures were about 17 months apart on average (SD 3.7 months).",
     "terms": [
       "state.cf",
       "pt.cftr",
@@ -16439,10 +16441,10 @@
     "arm": "PATHOGEN",
     "role": "Paired periods",
     "outcome": "Respiratory cultures positive for two bacterial species",
-    "estimate": "Pseudomonas aeruginosa positivity was approximately 54% before and 30% after treatment, a reported decrease of 24.2 percentage points. Methicillin-susceptible Staphylococcus aureus positivity was about 33% and 32%.",
-    "uncertainty": "Paired P < .0001 and P = 1.00 respectively. No contrast intervals in the abstract.",
-    "qualification": "The predominant source changed from sputum (70.2% before) to the throat (66.1% after). A shift in sample type can change detection. There was no concurrent comparison group.",
-    "locator": "Abstract, results"
+    "estimate": "Pseudomonas aeruginosa positivity fell from 67/124 (54.0%) to 37/124 (29.8%). Among the 39 with paired sputum cultures it fell from 26/39 to 17/39. Methicillin-susceptible Staphylococcus aureus was detected in 41/124 and 40/124.",
+    "uncertainty": "Paired P < .0001 for the first comparison, P = .0039 for the sputum subset and P = 1.00 for the staphylococcal comparison. No contrast interval extracted.",
+    "qualification": "Sputum accounted for 87/124 samples before and 42/124 after treatment. The remainder were throat cultures. Sampling changed, the paired sputum subset was selected and there was no concurrent comparator. Detection does not establish clinical illness.",
+    "locator": "Methods, Results and Tables 1–2"
   },
   {
     "source": "34228099",
@@ -23090,7 +23092,7 @@
     "population": "Consecutive solid organ transplant recipients in Switzerland",
     "design": "Prospective cohort with routine clinical ascertainment",
     "compartment": "Hospital records",
-    "denominator": "3,294 recipients. The rate uses person-time across the cohort.",
+    "denominator": "3,294 recipients. Fifty hospital-acquired episodes were excluded when counting admissions, leaving 646 community-acquired episodes. The rate uses cohort person-time.",
     "contrast": "Follow-up of the transplant cohort across respiratory virus seasons",
     "window": "Enrolled May 2008 to December 2015, median follow-up 3.4 years (IQR 1.61–5.56)",
     "terms": [
@@ -23104,10 +23106,10 @@
     "arm": "PATHOGEN",
     "role": "Hospital use",
     "outcome": "Hospital admission rate for respiratory viral infections",
-    "estimate": "17.9 admissions per 1,000 patient-years for respiratory viral infections.",
-    "uncertainty": "95% CI 15.7–20.5.",
-    "qualification": "Several viruses contributed. The rate does not estimate the proportion of detected cases admitted or the rate for influenza alone.",
-    "locator": "Abstract, Results on hospital admissions",
+    "estimate": "221/646 community-acquired episodes led to admission (34.2%). The cohort rate was 17.9 admissions per 1,000 person-years, 71.6 in lung and 12.7 in other organ recipients.",
+    "uncertainty": "95% CIs per 1,000 person-years were 15.7–20.5 overall, 56.7–89.3 after lung and 10.7–14.9 after other transplants.",
+    "qualification": "The fraction of episodes requiring admission and the rate per person-year answer different questions. The rate includes several viruses.",
+    "locator": "Table 2, hospital admission row and footnote, Results on hospital and intensive care use",
     "prior": "P06-P4"
   },
   {
@@ -23128,10 +23130,10 @@
     "arm": "PATHOGEN",
     "role": "Infection ascertainment",
     "outcome": "People with at least one diagnosed respiratory viral infection",
-    "estimate": "The 696 diagnosed episodes occurred in 151 of 334 lung recipients and 265 of 2,960 other recipients.",
-    "uncertainty": "Counts by group. The paper also reports separate cumulative incidence estimates.",
-    "qualification": "People may contribute multiple episodes. Clinical testing varies between groups. These counts alone do not isolate an effect of organ type.",
-    "locator": "Abstract, Results on episodes and recipients"
+    "estimate": "The study found 696 episodes in 416 recipients. At least one episode was recorded in 151/334 lung recipients and 265/2,960 other recipients.",
+    "uncertainty": "Incidence rates were 320.0 (95% CI 287.5–355.2) vs 30.6 (27.4–34.0) episodes per 1,000 person-years.",
+    "qualification": "A person could have several episodes. Follow-up time and clinical testing differed. The crude fractions use all recipients and do not account for censoring or competing events.",
+    "locator": "Table 1, epidemiology results and Figure 1A, with organ group totals in the summary"
   },
   {
     "source": "33131188",
@@ -23140,7 +23142,7 @@
     "population": "Consecutive solid organ transplant recipients in Switzerland",
     "design": "Prospective cohort with routine clinical ascertainment",
     "compartment": "Hospital records",
-    "denominator": "691 episodes in the intensive care analysis",
+    "denominator": "691 of 696 confirmed episodes. Five began during an intensive care stay and were ineligible for this admission outcome.",
     "contrast": "Patients with a diagnosed episode evaluated for intensive care use",
     "window": "During the illness episode",
     "terms": [
@@ -23152,10 +23154,10 @@
     "arm": "PATHOGEN",
     "role": "Intensive care",
     "outcome": "Intensive care admission during a respiratory viral infection",
-    "estimate": "27 of 691 episodes required intensive care (4%).",
-    "uncertainty": "No interval reported in the abstract.",
-    "qualification": "The abstract does not explain the five-episode difference from the mortality denominator. A single person may have more than one episode.",
-    "locator": "Abstract, Results on intensive care"
+    "estimate": "27/691 episodes (3.9%) required intensive care.",
+    "uncertainty": "The count is by episode. No interval accompanies the overall percentage in Table 2.",
+    "qualification": "A person could have several episodes. The hospital admission analysis instead excludes 50 hospital-acquired episodes. Mortality uses all 696.",
+    "locator": "Table 2, intensive care row and footnote, Results on admissions"
   },
   {
     "source": "33131188",
@@ -23164,7 +23166,7 @@
     "population": "Consecutive solid organ transplant recipients in Switzerland",
     "design": "Prospective cohort with routine clinical ascertainment",
     "compartment": "Clinical follow-up",
-    "denominator": "696 diagnosed illness episodes across several respiratory viruses",
+    "denominator": "696 confirmed respiratory viral episodes in a cohort of 3,294 recipients",
     "contrast": "All-cause case fatality among episodes",
     "window": "30 days after diagnosis",
     "terms": [
@@ -23176,10 +23178,10 @@
     "arm": "PATHOGEN",
     "role": "Clinical course",
     "outcome": "Death within 30 days of a respiratory viral infection",
-    "estimate": "Six deaths in 696 episodes (0.9%).",
-    "uncertainty": "No interval reported in the abstract.",
-    "qualification": "This outcome includes deaths of any cause. It has a different time origin, follow-up period and denominator from mortality after hospital admission in Finland.",
-    "locator": "Abstract, Results on case fatality"
+    "estimate": "Six deaths correspond to 0.9% of the 696 episodes and 0.18% of all 3,294 recipients.",
+    "uncertainty": "The report provides both crude percentages. The two fractions share the same six deaths.",
+    "qualification": "The outcome includes deaths of any cause. Follow-up starts with diagnosed infection, while the Finnish study starts with hospital admission.",
+    "locator": "Table 2 and Results, 30-day all-cause mortality and case fatality"
   },
   {
     "source": "26558729",
@@ -24211,9 +24213,9 @@
     "population": "Children and adolescents aged 6–18 with hay fever recruited from general practice",
     "design": "Randomized double-blind primary care trial",
     "compartment": "Nasal and ocular symptoms",
-    "denominator": "204 randomized. The published intention-to-treat analysis included 91 vs 77.",
+    "denominator": "204 randomized (108 active, 96 placebo). Symptom analysis included 91 and 77. The two arms excluded 13 and 15 for missing diaries and four in each arm for insufficient entries.",
     "contrast": "Grass pollen immunotherapy vs placebo",
-    "window": "Second treatment year, May through August",
+    "window": "May through August of year two. An adequate first-year diary could replace a missing or incomplete second-year diary.",
     "terms": [
       "pt.grass",
       "state.rhinitis",
@@ -24224,10 +24226,10 @@
     "arm": "HOST",
     "role": "Seasonal symptoms",
     "outcome": "Daily combined nasal and eye symptom score",
-    "estimate": "The mean difference on a 0–15 scale was −0.08 points.",
-    "uncertainty": "95% CI −0.66 to 0.50. P = .78.",
-    "qualification": "The abstract does not account for each of the 36 people outside the analysis. The children reported symptoms during exposure to seasonal pollen, a different outcome from a supervised nasal assessment.",
-    "locator": "Abstract, Methods and Results"
+    "estimate": "The adjusted mean daily score was 3.2 with immunotherapy and 3.3 with placebo. The estimated difference was −0.08 points on a 0–15 scale.",
+    "uncertainty": "95% CI −0.66 to 0.50, P = .778.",
+    "qualification": "The paper calls this intention-to-treat. Requiring diary information left 36 randomized children out. Seasonal symptoms and a supervised nasal assessment measure different outcomes.",
+    "locator": "Outcome measures, Figure 1 and Table III, total group adjusted treatment coefficient"
   },
   {
     "source": "26605703",
@@ -26323,9 +26325,9 @@
     "population": "Critically ill people in a teaching hospital intensive care unit",
     "design": "Single-center prospective cohort with serial cell phenotyping",
     "compartment": "Blood",
-    "denominator": "96 enrolled and 95 analyzed. Visit-specific numbers are not given in the abstract.",
-    "contrast": "Intensive care patients versus healthy comparators",
-    "window": "Serial sampling in the first days of hospitalization",
+    "denominator": "96 enrolled and 95 analyzed after one missing blood sample. Follow-up sampling ended at an event, death or discharge.",
+    "contrast": "Intensive care patients versus healthy donors, then serial measurements by subsequent infection status",
+    "window": "Entry within 48 hours of intensive care admission, then study days 2, 3–4 and 6–10",
     "terms": [
       "fn.regulatory",
       "cell.treg",
@@ -26337,10 +26339,10 @@
     "arm": "CONTEXT",
     "role": "Cell composition",
     "outcome": "Fraction of T cells with regulatory features",
-    "estimate": "The regulatory T-cell percentage was higher at days 6–10. Other cell populations showed changes over a broader interval.",
-    "uncertainty": "The abstract provides no interval or effect magnitude for the percentage difference.",
-    "qualification": "A difference in the fraction of cells meeting a definition does not establish a change in their function.",
-    "locator": "Abstract, chronology of immune measurements"
+    "estimate": "The fraction of CD4 T cells with regulatory features was higher in patients than in healthy donors. Within intensive care it was higher in patients who went on to develop infection.",
+    "uncertainty": "P = .018 for comparison with donors. In the serial patient analysis, P = .012 between outcome groups and P = .025 for time. No contrast interval extracted.",
+    "qualification": "A higher percentage does not establish greater suppressive function. The later visits represent people still under observation.",
+    "locator": "Methods, Recruitment, Regulatory T-cells and Figure 1A"
   },
   {
     "source": "23756248",
@@ -26349,9 +26351,9 @@
     "population": "Critically ill people in a teaching hospital intensive care unit",
     "design": "Single-center prospective cohort with serial cell phenotyping",
     "compartment": "Intensive care follow-up",
-    "denominator": "95 analyzed patients",
-    "contrast": "Cases identified with prespecified clinical criteria",
-    "window": "During the intensive care study",
+    "denominator": "95 patients. Of the 37 who crossed the study threshold before an endpoint, 26 were below it on admission.",
+    "contrast": "Serial regulatory cell status in a time-dependent model of new infection",
+    "window": "From study entry to infection, death or discharge from intensive care",
     "terms": [
       "fn.regulatory",
       "cell.treg",
@@ -26364,10 +26366,10 @@
     "arm": "PATHOGEN",
     "role": "Hospital-acquired infection",
     "outcome": "Infections during single-center follow-up",
-    "estimate": "33 patients (35%) developed hospital-acquired infection. The authors reported an association with a change in the regulatory T-cell measure.",
-    "uncertainty": "The reported adjusted hazard ratio for the regulatory cell comparison was 2.4, 95% CI 1.1–5.4.",
-    "qualification": "The abstract does not establish a single fixed sampling day for that contrast. The later multicenter study redefined the marker categories.",
-    "locator": "Abstract, infection count and time-adjusted model"
+    "estimate": "33/95 (35%) developed an infection in intensive care, 26 confirmed and seven probable. Median time before infection was six days.",
+    "uncertainty": "Interquartile range 5–7 days. The adjusted hazard ratio for the updated regulatory cell category was 2.4 (95% CI 1.1–5.4, P = .026).",
+    "qualification": "The investigators selected the threshold during an interim analysis. They excluded the last two days before infection when classifying the marker. This exploratory association cannot be read as an admission test.",
+    "locator": "Recruitment, immune dysfunction classification, Figure 1 and Tables 3–4"
   },
   {
     "source": "29915941",
@@ -43974,9 +43976,9 @@
     "population": "44 people with multiple sclerosis receiving a first course of alemtuzumab at a Brazilian public hospital",
     "design": "Retrospective analysis of a prospectively maintained monthly clinical database",
     "compartment": "Clinical follow-up",
-    "denominator": "44 first-course recipients",
+    "denominator": "All 44 first-course recipients completed six months and 39 completed twelve months.",
     "contrast": "People reporting at least one episode and the total number of episodes",
-    "window": "First courses from February 2023 to August 2024. Individual lengths of follow-up were not given in the abstract.",
+    "window": "Monthly follow-up through twelve months, the next treatment course or censoring",
     "terms": [
       "drug.alemtuzumab",
       "state.ms",
@@ -43988,10 +43990,10 @@
     "arm": "PATHOGEN",
     "role": "Clinical cohort",
     "outcome": "People with infection and total episodes during monthly follow-up",
-    "estimate": "29 of 44 (65.9%) experienced 47 episodes. The report describes three hospitalizations and no deaths.",
-    "uncertainty": "Descriptive counts. No interval extracted.",
-    "qualification": "Several illnesses can occur in the same person. The abstract gives no person-time denominator or concurrent comparator.",
-    "locator": "Abstract, Methods and Results"
+    "estimate": "29/44 (65.9%) had 47 episodes. Three episodes required hospitalization, 44 did not and no deaths were reported.",
+    "uncertainty": "Descriptive counts with unequal follow-up. No interval extracted.",
+    "qualification": "Several illnesses could occur in one person. The three hospitalizations are a subset of the 47 episodes. The series has no concurrent comparator.",
+    "locator": "Methods, follow-up and Results, Tables 1–2"
   },
   {
     "source": "42173025",
@@ -44000,7 +44002,7 @@
     "population": "44 people with multiple sclerosis receiving a first course of alemtuzumab at a Brazilian public hospital",
     "design": "Retrospective analysis of a prospectively maintained monthly clinical database",
     "compartment": "Clinical follow-up",
-    "denominator": "44 recipients in the cohort. The number of paired person-months is missing from the abstract.",
+    "denominator": "44 recipients contributed follow-up. The model excluded observations missing an infection assessment or cell count. The exact number of complete person-months was not identified.",
     "contrast": "Lower absolute lymphocyte category vs the remaining monthly counts in the study model",
     "window": "Monthly assessments after the first treatment course",
     "terms": [
@@ -44017,9 +44019,9 @@
     "role": "Clinical cohort",
     "outcome": "Odds of infection during the same month as a blood count",
     "estimate": "Month-adjusted odds ratio 3.69 for infection in the same interval. The authors reported no clear association for total leukocyte or neutrophil counts.",
-    "uncertainty": "95% CI 1.70–7.98. P = .0009. Repeated measurements were analyzed with generalized estimating equations.",
-    "qualification": "This analysis uses an absolute lymphocyte category. The count may follow symptom onset. It does not isolate B-cell memory, test a vaccine response or compare treatment strategies.",
-    "locator": "Abstract, Methods and Results"
+    "uncertainty": "95% CI 1.70–7.98. P = .0009. The model accounted for repeated measurements within patients. Finer count categories had imprecise estimates without a consistent gradient.",
+    "qualification": "The blood count may follow symptom onset within the month. The study does not validate a forecast, isolate B-cell memory or compare treatment strategies.",
+    "locator": "Statistical analysis and Results, primary repeated-measures model and Figure 1"
   },
   {
     "source": "40737539",
@@ -44788,7 +44790,7 @@
     "role": "Treatment during clinical care",
     "outcome": "Episodes of grade 2–5 infection",
     "estimate": "The authors counted 31 episodes. Table 4 lists 24 affected people and 23.4%.",
-    "uncertainty": "24 of 107 is about 22.4%. The discrepancy with 23.4% remains unresolved.",
+    "uncertainty": "24 of 107 is about 22.4%. The overlapping analysis reports 25/107 (23.4%). Its numerator fits the percentage but cannot resolve the original table.",
     "qualification": "The authors included grades 2–5 in the broad category. These events occurred during a different regimen from the trial comparing isatuximab with and without dexamethasone.",
     "locator": "Treatment safety, Table 4 and infection paragraph"
   },
@@ -44827,9 +44829,9 @@
     "population": "People with relapsed or refractory myeloma receiving isatuximab, pomalidomide and dexamethasone at 24 UK centers",
     "design": "Retrospective multicenter clinical cohort",
     "compartment": "Clinical follow-up",
-    "denominator": "107 recipients at 24 centers. The abstract does not give the number of people admitted.",
+    "denominator": "107 people at 24 sites. The authors had dates for 23 of 31 episodes in 17 patients.",
     "contrast": "Cumulative hospital use and reported time to first infection",
-    "window": "Median four cycles, interquartile range 2–8",
+    "window": "During treatment, with a median follow-up of 3.7 months (interquartile range 0.5–12.4)",
     "terms": [
       "is.multiple-myeloma",
       "drug.isatuximab",
@@ -44842,10 +44844,10 @@
     "arm": "PATHOGEN",
     "role": "Treatment during clinical care",
     "outcome": "Total time in hospital attributed to infections",
-    "estimate": "Hospital stays for infection totaled 159 days. Median time to a first episode was 29 days.",
-    "uncertainty": "Interquartile range for time to first episode 16–75 days. No interval for the total.",
-    "qualification": "Cumulative days cannot be divided by the 31 episodes to obtain length of stay among admissions. The two publications are treated as overlapping.",
-    "locator": "Abstract, Results on clinical burden"
+    "estimate": "19/107 people had an infection leading to admission. Infection accounted for 159 of 207 hospital days attributed to adverse events. Median stay per hospitalized patient was eight days. Median time to first infection was 29 days among those with timing data.",
+    "uncertainty": "Hospital days per affected patient ranged from 2 to 17. The interquartile range for time to first infection was 16–75 days.",
+    "qualification": "This paper reports 25 people with 31 episodes. The overlapping report lists 24 people with 31 episodes. Both give 23.4%. The reports cannot be counted as two cohorts.",
+    "locator": "Results, infection episodes and hospitalizations, Tables 1–2 and 5"
   },
   {
     "source": "27113415",
@@ -46877,9 +46879,9 @@
     "population": "Children aged two months to 13 years with meningitis in Luanda",
     "design": "Randomized factorial trial",
     "compartment": "Clinical follow-up",
-    "denominator": "723 children randomized across four groups",
-    "contrast": "Published totals for all four groups combined",
-    "window": "Trial outcome assessment. Exact timing is not specified in the abstract.",
+    "denominator": "723 randomized children across four groups, including 451 survivors.",
+    "contrast": "All four groups combined, with the randomized group contrasts reported separately",
+    "window": "Death in hospital or severe neurological sequelae at discharge",
     "terms": [
       "event.meningitis",
       "fn.limit-damage",
@@ -46890,10 +46892,10 @@
     "arm": "PATHOGEN",
     "role": "Trial outcome",
     "outcome": "Death or severe neurological sequelae",
-    "estimate": "340/723 (47%) died or had severe neurological impairment.",
-    "uncertainty": "Described as similarly distributed across groups. No primary contrast interval in the abstract.",
-    "qualification": "This combines outcomes with different meanings. A result in the full trial cannot be assigned to the subset with paired laboratory samples.",
-    "locator": "Abstract, two primary endpoints."
+    "estimate": "340/723 (47%) died or had severe neurological impairment. There were 272 deaths and 68/451 survivors with severe sequelae.",
+    "uncertainty": "Against the bolus plus placebo group, odds ratios (95% CI) were 0.97 (0.64–1.47) for infusion plus paracetamol, 1.09 (0.72–1.66) for infusion plus placebo and 1.20 (0.79–1.81) for bolus plus paracetamol.",
+    "qualification": "The combined outcome includes both mortality and disability. The full trial and the subset with paired laboratory specimens answer different questions.",
+    "locator": "Endpoints and statistical analysis, Results and Tables 2–3"
   },
   {
     "source": "21550313",
@@ -46902,9 +46904,9 @@
     "population": "Children aged two months to 13 years with meningitis in Luanda",
     "design": "Randomized factorial trial",
     "compartment": "Clinical follow-up",
-    "denominator": "374 tested of 723 randomized",
+    "denominator": "Hearing was tested in 374 of 451 survivors. Only the 80 dB level was tested in 23 of the 374.",
     "contrast": "Children contributing a hearing outcome across all groups",
-    "window": "Hearing assessment in the parent study",
+    "window": "Primary hearing outcome checked at hospital discharge",
     "terms": [
       "event.meningitis",
       "fn.limit-damage",
@@ -46915,10 +46917,10 @@
     "arm": "PATHOGEN",
     "role": "Trial outcome",
     "outcome": "Deafness among tested children",
-    "estimate": "45/374 (12%) of those tested had deafness.",
-    "uncertainty": "No primary contrast interval reported in the abstract.",
-    "qualification": "Children without a test cannot be treated as children with normal hearing. The 374 are a different analysis set from the paired fluid study.",
-    "locator": "Abstract, two primary endpoints."
+    "estimate": "45/374 (12%) met the deafness definition. Counts were 13/102, 11/94, 10/88 and 11/90 in table order.",
+    "uncertainty": "Against bolus plus placebo, odds ratios (95% CI) were 1.05 (0.45–2.48) for infusion plus paracetamol, 0.95 (0.39–2.32) for infusion plus placebo and 0.92 (0.37–2.29) for bolus plus paracetamol.",
+    "qualification": "The study used a hearing threshold above 80 dB in the better ear. Children without a test cannot be counted as having normal hearing. The paired laboratory subset had separate eligibility.",
+    "locator": "Endpoints, Results and Tables 2–3, deafness row and footnote"
   },
   {
     "source": "25903567",

@@ -851,7 +851,8 @@
     "pmc": "",
     "id": "17321581",
     "url": "https://pubmed.ncbi.nlm.nih.gov/17321581/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.jacionline.org/article/S0091674907000036/pdf"
   },
   {
     "title": "Clonotypic analysis of T cell reconstitution after haematopoietic stem cell transplantation (HSCT) in patients with severe combined immunodeficiency.",
@@ -1671,7 +1672,9 @@
     "pmc": "",
     "id": "21365217",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21365217/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://scispace.com/pdf/effectiveness-of-immunoglobulin-replacement-therapy-on-2z97m0rvo3.pdf",
+    "catalog_note": "The abstract calls two subgroups free of infection. The clinical grouping in Table I and its accompanying text uses major respiratory complications, including bronchiectasis. It cannot exclude milder infections."
   },
   {
     "title": "Distinct barrier integrity phenotypes in filaggrin-related atopic eczema following sequential tape stripping and lipid profiling.",
@@ -1718,8 +1721,9 @@
     "pmc": "",
     "id": "21550313",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21550313/",
-    "access": "Abstract",
-    "catalog_note": "The abstract reports trial number ISRCTN62824827. The later fluid analysis (PMID 25903567) cites this parent trial as reference 8. Hearing, clinical and laboratory analyses used different subsets."
+    "access": "Article and tables",
+    "catalog_note": "The abstract reports trial number ISRCTN62824827. The later fluid analysis (PMID 25903567) cites this parent trial as reference 8. Hearing, clinical and laboratory analyses used different subsets.",
+    "reading": "https://scispace.com/pdf/slow-initial-b-lactam-infusion-and-oral-paracetamol-to-treat-44l0nt3ajq.pdf"
   },
   {
     "title": "Hydroxycarbamide in very young children with sickle-cell anaemia: a multicentre, randomised, controlled trial (BABY HUG).",
@@ -2410,7 +2414,8 @@
     "pmc": "",
     "id": "23756248",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23756248/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.bjanaesthesia.org/article/S0007091217320226/pdf"
   },
   {
     "title": "Age-associated cross-reactive antibody-dependent cellular cytotoxicity toward 2009 pandemic influenza A virus subtype H1N1.",
@@ -2600,7 +2605,8 @@
     "pmc": "",
     "id": "24418477",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24418477/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.jacionline.org/article/S0091674913017788/pdf"
   },
   {
     "title": "Multicenter analysis of body mass index, lung function, and sputum microbiology in primary ciliary dyskinesia.",
@@ -5214,7 +5220,8 @@
     "pmc": "",
     "id": "31672862",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31672862/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://med.stanford.edu/content/dam/sm/shared/community/department-of-medicine/Immuno/JournalClub/19-20/JC-Week-9_Kameron.pdf"
   },
   {
     "title": "Measles virus infection diminishes preexisting antibodies that offer protection from other pathogens.",
@@ -5973,7 +5980,8 @@
     "pmc": "",
     "id": "33131188",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33131188/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.amjtransplant.org/article/S1600613522085422/pdf"
   },
   {
     "title": "Immunoglobulin Replacement Therapy Versus Antibiotic Prophylaxis as Treatment for Incomplete Primary Antibody Deficiency.",
@@ -7147,8 +7155,9 @@
     "pmc": "",
     "id": "35666686",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35666686/",
-    "access": "Abstract",
-    "catalog_note": "The 107 people, 24 centers, combination regimen and episode counts match PMID 35651713. Treat these as overlapping reports of one cohort, with no claim that each person was matched across papers."
+    "access": "Article and tables",
+    "catalog_note": "The 107 people, 24 centers, combination regimen and episode counts match PMID 35651713. Treat these as overlapping reports of one cohort, with no claim that each person was matched across papers. This analysis gives 25 people with infection (23.4%). Table 4 of PMID 35651713 gives 24 and the same percentage.",
+    "reading": "https://www.tandfonline.com/doi/pdf/10.1080/16078454.2022.2082725"
   },
   {
     "title": "Sutimlimab in patients with cold agglutinin disease: results of the randomized placebo-controlled phase 3 CADENZA trial.",
@@ -7611,7 +7620,8 @@
     "pmc": "",
     "id": "36807558",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36807558/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ppul.26362"
   },
   {
     "title": "Abatacept for Delay of Type 1 Diabetes Progression in Stage 1 Relatives at Risk: A Randomized, Double-Masked, Controlled Trial.",
@@ -9316,7 +9326,8 @@
     "pmc": "",
     "id": "42173025",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42173025/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.sciencedirect.com/science/article/pii/S0303846726001897"
   },
   {
     "title": "Rebooting immunity in congenital athymia: Factors impacting reconstitution with thymus implantation.",

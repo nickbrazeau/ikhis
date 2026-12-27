@@ -743,9 +743,10 @@ J Allergy Clin Immunol · [PMID 15356552](https://pubmed.ncbi.nlm.nih.gov/153565
 
 **Impact of elexacaftor/tezacaftor/ivacaftor on bacterial cultures from people with cystic fibrosis.**
 
-Pediatr Pulmonol · [PMID 36807558](https://pubmed.ncbi.nlm.nih.gov/36807558/) · [DOI](https://doi.org/10.1002/ppul.26362) · Abstract
+Pediatr Pulmonol · [PMID 36807558](https://pubmed.ncbi.nlm.nih.gov/36807558/) · [DOI](https://doi.org/10.1002/ppul.26362) · [Reviewed copy](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ppul.26362) · Article and tables
 
 - Study · PMID-36807558 · [Respiratory cultures positive for two bacterial species](EVIDENCE.md#iowa-detection)
+- Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · United States
 
 <a id="nct04193189"></a>
@@ -1758,9 +1759,11 @@ Immunity · [PMID 37421943](https://pubmed.ncbi.nlm.nih.gov/37421943/) · [DOI](
 
 **Combined dysfunctions of immune cells predict nosocomial infection in critically ill patients.**
 
-Br J Anaesth · [PMID 23756248](https://pubmed.ncbi.nlm.nih.gov/23756248/) · [DOI](https://doi.org/10.1093/bja/aet205) · Abstract
+Br J Anaesth · [PMID 23756248](https://pubmed.ncbi.nlm.nih.gov/23756248/) · [DOI](https://doi.org/10.1093/bja/aet205) · [Reviewed copy](https://www.bjanaesthesia.org/article/S0007091217320226/pdf) · Article and tables
 
 - Study · PMID-23756248 · [Fraction of T cells with regulatory features](EVIDENCE.md#icu-regulatory-first) · [Infections during single-center follow-up](EVIDENCE.md#icu-regulatory-first-cases)
+- Participant groups · Adults (study description)
+- Reported setting · United Kingdom
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Young Adult
 
 <a id="29915941"></a>
@@ -2542,11 +2545,12 @@ Hemasphere · [PMID 35651713](https://pubmed.ncbi.nlm.nih.gov/35651713/) · [DOI
 
 **Infections in relapsed myeloma patients treated with isatuximab plus pomalidomide and dexamethasone during the COVID-19 pandemic: Initial results of a UK-wide real-world study.**
 
-Hematology · [PMID 35666686](https://pubmed.ncbi.nlm.nih.gov/35666686/) · [DOI](https://doi.org/10.1080/16078454.2022.2082725) · Abstract
+Hematology · [PMID 35666686](https://pubmed.ncbi.nlm.nih.gov/35666686/) · [DOI](https://doi.org/10.1080/16078454.2022.2082725) · [Reviewed copy](https://www.tandfonline.com/doi/pdf/10.1080/16078454.2022.2082725) · Article and tables
 
-> Catalog note · The 107 people, 24 centers, combination regimen and episode counts match PMID 35651713. Treat these as overlapping reports of one cohort, with no claim that each person was matched across papers.
+> Catalog note · The 107 people, 24 centers, combination regimen and episode counts match PMID 35651713. Treat these as overlapping reports of one cohort, with no claim that each person was matched across papers. This analysis gives 25 people with infection (23.4%). Table 4 of PMID 35651713 gives 24 and the same percentage.
 
 - Study · ISA-UK-24 · [Total time in hospital attributed to infections](EVIDENCE.md#uk-isa-admit)
+- Participant groups · Adults, Older adults (study description)
 - Reported setting · United Kingdom
 - PubMed age headings · Aged
 
@@ -6584,9 +6588,10 @@ Arch Dis Child · [PMID 14670782](https://pubmed.ncbi.nlm.nih.gov/14670782/) · 
 
 **Burden, epidemiology, and outcomes of microbiologically confirmed respiratory viral infections in solid organ transplant recipients: a nationwide, multi-season prospective cohort study.**
 
-Am J Transplant · [PMID 33131188](https://pubmed.ncbi.nlm.nih.gov/33131188/) · [DOI](https://doi.org/10.1111/ajt.16383) · Abstract
+Am J Transplant · [PMID 33131188](https://pubmed.ncbi.nlm.nih.gov/33131188/) · [DOI](https://doi.org/10.1111/ajt.16383) · [Reviewed copy](https://www.amjtransplant.org/article/S1600613522085422/pdf) · Article and tables
 
 - Study · CH-SOT · [Hospital admission rate for respiratory viral infections](EVIDENCE.md#ch-sot-burden) · [People with at least one diagnosed respiratory viral infection](EVIDENCE.md#ch-sot-people) · [Intensive care admission during a respiratory viral infection](EVIDENCE.md#ch-sot-icu) · [Death within 30 days of a respiratory viral infection](EVIDENCE.md#ch-sot-deaths)
+- Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Switzerland
 
 <a id="37584344"></a>
@@ -7388,7 +7393,7 @@ ClinicalTrials.gov · [NCT04718870](https://clinicaltrials.gov/study/NCT04718870
 
 **Slow initial β-lactam infusion and oral paracetamol to treat childhood bacterial meningitis: a randomised, controlled trial.**
 
-Lancet Infect Dis · [PMID 21550313](https://pubmed.ncbi.nlm.nih.gov/21550313/) · [DOI](https://doi.org/10.1016/s1473-3099%2811%2970055-x) · Abstract
+Lancet Infect Dis · [PMID 21550313](https://pubmed.ncbi.nlm.nih.gov/21550313/) · [DOI](https://doi.org/10.1016/s1473-3099%2811%2970055-x) · [Reviewed copy](https://scispace.com/pdf/slow-initial-b-lactam-infusion-and-oral-paracetamol-to-treat-44l0nt3ajq.pdf) · Article and tables
 
 > Catalog note · The abstract reports trial number ISRCTN62824827. The later fluid analysis (PMID 25903567) cites this parent trial as reference 8. Hearing, clinical and laboratory analyses used different subsets.
 
@@ -7437,10 +7442,11 @@ J Allergy Clin Immunol · [PMID 21908031](https://pubmed.ncbi.nlm.nih.gov/219080
 
 **Incomplete genetic reconstitution of B cell pools contributes to prolonged immunosuppression after measles.**
 
-Sci Immunol · [PMID 31672862](https://pubmed.ncbi.nlm.nih.gov/31672862/) · [DOI](https://doi.org/10.1126/sciimmunol.aay6125) · Abstract
+Sci Immunol · [PMID 31672862](https://pubmed.ncbi.nlm.nih.gov/31672862/) · [DOI](https://doi.org/10.1126/sciimmunol.aay6125) · [Reviewed copy](https://med.stanford.edu/content/dam/sm/shared/community/department-of-medicine/Immuno/JournalClub/19-20/JC-Week-9_Kameron.pdf) · Article results and figures
 
 - Study · DUTCH-REPERTOIRE · [Naive and previously expanded memory B-cell populations](EVIDENCE.md#measles-bcells)
 - Participant groups · Children and adolescents (study description)
+- Reported setting · Netherlands
 - PubMed age headings · Adolescent · Child · Child, Preschool
 
 <a id="34144047"></a>
@@ -7695,9 +7701,13 @@ J Immunol · [PMID 36779802](https://pubmed.ncbi.nlm.nih.gov/36779802/) · [DOI]
 
 **Effectiveness of immunoglobulin replacement therapy on clinical outcome in patients with primary antibody deficiencies: results from a multicenter prospective cohort study.**
 
-J Clin Immunol · [PMID 21365217](https://pubmed.ncbi.nlm.nih.gov/21365217/) · [DOI](https://doi.org/10.1007/s10875-011-9511-0) · Abstract
+J Clin Immunol · [PMID 21365217](https://pubmed.ncbi.nlm.nih.gov/21365217/) · [DOI](https://doi.org/10.1007/s10875-011-9511-0) · [Reviewed copy](https://scispace.com/pdf/effectiveness-of-immunoglobulin-replacement-therapy-on-2z97m0rvo3.pdf) · Article and tables
 
-- Study · ITALY-IG · [Participants with no reported infection during the study](EVIDENCE.md#xla-followup) · [Pneumonia during replacement follow-up](EVIDENCE.md#xla-pneumonia)
+> Catalog note · The abstract calls two subgroups free of infection. The clinical grouping in Table I and its accompanying text uses major respiratory complications, including bronchiectasis. It cannot exclude milder infections.
+
+- Study · ITALY-IG · [Participants without the study-defined major respiratory complications](EVIDENCE.md#xla-followup) · [Pneumonia during replacement follow-up](EVIDENCE.md#xla-pneumonia)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Italy
 - PubMed age headings · Adolescent · Adult · Aged · Child · Child, Preschool · Infant · Middle Aged
 
 <a id="19330654"></a>
@@ -8255,10 +8265,11 @@ Am J Gastroenterol · [PMID 35973180](https://pubmed.ncbi.nlm.nih.gov/35973180/)
 
 **Sublingual immunotherapy with grass pollen is not effective in symptomatic youngsters in primary care.**
 
-J Allergy Clin Immunol · [PMID 17321581](https://pubmed.ncbi.nlm.nih.gov/17321581/) · [DOI](https://doi.org/10.1016/j.jaci.2006.12.651) · Abstract
+J Allergy Clin Immunol · [PMID 17321581](https://pubmed.ncbi.nlm.nih.gov/17321581/) · [DOI](https://doi.org/10.1016/j.jaci.2006.12.651) · [Reviewed copy](https://www.jacionline.org/article/S0091674907000036/pdf) · Article and tables
 
 - Study · PMID-17321581 · [Daily combined nasal and eye symptom score](EVIDENCE.md#grass-pediatric)
 - Participant groups · Children and adolescents (study description)
+- Reported setting · Netherlands
 - PubMed age headings · Adolescent · Child
 
 <a id="33826820"></a>
@@ -9364,9 +9375,10 @@ Transplantation · [PMID 30801548](https://pubmed.ncbi.nlm.nih.gov/30801548/) ·
 
 **Lymphopenia predicts infectious complications after alemtuzumab therapy in multiple sclerosis: Real-world experience from a Brazilian cohort.**
 
-Clin Neurol Neurosurg · [PMID 42173025](https://pubmed.ncbi.nlm.nih.gov/42173025/) · [DOI](https://doi.org/10.1016/j.clineuro.2026.109497) · Abstract
+Clin Neurol Neurosurg · [PMID 42173025](https://pubmed.ncbi.nlm.nih.gov/42173025/) · [DOI](https://doi.org/10.1016/j.clineuro.2026.109497) · [Reviewed copy](https://www.sciencedirect.com/science/article/pii/S0303846726001897) · Article and tables
 
 - Study · MS-BRAZIL-FIRST · [People with infection and total episodes during monthly follow-up](EVIDENCE.md#brazil-ms-events) · [Odds of infection during the same month as a blood count](EVIDENCE.md#brazil-ms-count)
+- Participant groups · Adults (study description)
 - Reported setting · Brazil
 - PubMed age headings · Adult · Middle Aged
 
@@ -9695,9 +9707,10 @@ N Engl J Med · [PMID 16672701](https://pubmed.ncbi.nlm.nih.gov/16672701/) · [D
 
 **Human CD19 and CD40L deficiencies impair antibody selection and differentially affect somatic hypermutation.**
 
-J Allergy Clin Immunol · [PMID 24418477](https://pubmed.ncbi.nlm.nih.gov/24418477/) · [DOI](https://doi.org/10.1016/j.jaci.2013.11.015) · Abstract
+J Allergy Clin Immunol · [PMID 24418477](https://pubmed.ncbi.nlm.nih.gov/24418477/) · [DOI](https://doi.org/10.1016/j.jaci.2013.11.015) · [Reviewed copy](https://www.jacionline.org/article/S0091674913017788/pdf) · Article and tables
 
 - Study · PMID-24418477 · [Class-switched antibody sequences and selection for binding](EVIDENCE.md#switch-transcripts)
+- Reported setting · Multi-country
 - PubMed age headings · Adult · Child · Child, Preschool · Infant · Middle Aged
 
 <a id="29106590"></a>

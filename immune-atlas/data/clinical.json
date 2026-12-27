@@ -431,7 +431,7 @@
     "name": "After a respiratory viral diagnosis in transplant care",
     "entry": "post-illness-selection",
     "start": "An admission rate is reported beside a case fatality percentage. Who enters each calculation?",
-    "reading": "In Switzerland the rate uses cohort follow-up, the intensive care count uses 691 episodes and the 30-day death count uses 696. In Finland 152 people accounted for 166 admissions. Trace later samples back to the people who remained available.",
+    "reading": "Swiss admissions concern 646 community-acquired episodes. Intensive care excludes five infections that began there, leaving 691 episodes. All 696 episodes enter the 30-day mortality comparison. In Finland 152 people accounted for 166 admissions.",
     "observations": [
       "ch-sot-burden",
       "ch-sot-icu",

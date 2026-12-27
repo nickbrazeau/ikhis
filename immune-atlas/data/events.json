@@ -1251,6 +1251,7 @@
         "sot-flu-admit",
         "whim-course",
         "xla-earlier",
+        "xla-followup",
         "xla-usid"
       ],
       "Course during or after illness": [
@@ -1484,6 +1485,7 @@
         "whim-course",
         "whim-cross-sites",
         "xla-earlier",
+        "xla-followup",
         "xphactor-other"
       ],
       "Course during or after illness": [

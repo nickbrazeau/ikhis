@@ -637,6 +637,20 @@
     "limit": "The functional results are not linked to each subsequent event. The cell trajectory itself may include measurements taken after infection."
   },
   {
+    "id": "icu-changing-fraction",
+    "name": "A cell fraction that changed during intensive care",
+    "questions": [
+      "regulation-in-icu"
+    ],
+    "measurement": "icu-regulatory-first",
+    "clinical": "icu-regulatory-first-cases",
+    "association": "icu-regulatory-first-cases",
+    "timing": "Updated measurement",
+    "sequence": "Among 95 patients, investigators updated a blood cell classification as measurements became available. They excluded measurements in the two days before infection. Of 37 people who met the study criterion, 26 had been below it at admission.",
+    "finding": "Thirty-three patients developed a new infection. The authors reported a hazard ratio of 2.4 (95% CI 1.1–5.4) for the updated regulatory cell category.",
+    "limit": "The investigators selected the threshold at an interim analysis. A changing fraction of cells in blood does not measure their suppressive function. The comparison cannot establish the performance of a single admission test."
+  },
+  {
     "id": "oulu-groups",
     "name": "Healing and later availability for testing",
     "questions": [
