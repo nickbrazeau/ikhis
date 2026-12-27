@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-659 HOST · 572 PATHOGEN · 113 CONTEXT
+674 HOST · 582 PATHOGEN · 113 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -13480,7 +13480,7 @@ Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-c
 - Comparison — Danicopan versus placebo added to C5 treatment
 - Denominator — Full analysis includes 57 versus 28 evaluable participants for this outcome
 - Window — Baseline to week 12
-- Limits — The registry uses g/L and the article abstract uses g/dL. The analyses share participants.
+- Limits — The registry uses g/L. The article abstract uses g/dL. The analyses share participants.
 
 [ALPHA](SOURCES.md#nct04469465) · ALPHA-PNH · [NCT04469465](https://clinicaltrials.gov/study/NCT04469465?tab=results)
 
@@ -13879,6 +13879,318 @@ Article and tables · Results on exacerbation and Figure 4A–D
 Questions · [Macrophage measurements across compartments](ATLAS.md#airway-uptake)
 
 [Measurement index and dictionary terms](MEASURES.md#copd-uptake-time)
+
+<a id="dara-nk"></a>
+### dara-nk · Total and activated natural killer cells
+
+**Blood NK counts fell early and remained low during treatment. Marrow counts also fell. Circulating cells showed partial recovery by three months and further recovery at six months.** The recovery analysis describes available follow-up. No uniform paired denominator at all visits.
+
+- Pooled analysis of two single-agent daratumumab trials · People with relapsed or refractory myeloma in GEN501 and SIRIUS · Peripheral blood and marrow
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cell abundance · Blood with paired assessment
+- Comparison — Repeated measurements during and after treatment
+- Denominator — Samples from 148 at the main schedule in GEN501 part 2 and SIRIUS. Other schedules and the dose-finding group also contributed.
+- Window — First treatment through six months after stopping, marrow assessed through the start of cycle 3
+- Limits — The main schedule in the laboratory series and the safety population of 151 differ because the latter also includes earlier dose-finding participants.
+
+[Casneuf 2017](SOURCES.md#29296857) · GEN501-SIRIUS · [PMID 29296857](https://pubmed.ncbi.nlm.nih.gov/29296857/)
+
+Article results and figures · Clinical trial patients, Figure 2 and marrow results
+
+Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk) · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
+
+[Measurement index and dictionary terms](MEASURES.md#dara-nk)
+
+<a id="dara-lysis"></a>
+### dara-lysis · Antibody-dependent lysis of a Daudi cell target by patient mononuclear cells
+
+**Lysis declined on treatment but remained detectable in most participants tested. Responders had lower lysis at cycle 2. The separation was unclear at baseline and cycle 3.** P = 0.40, 0.02 and 0.16 in visit order.
+
+- Pooled analysis of two single-agent daratumumab trials · People with relapsed or refractory myeloma in GEN501 and SIRIUS · Peripheral blood mononuclear cells with an experimental target
+- Index · Immunomodulatory therapy · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Clinical responders versus nonresponders
+- Denominator — Available study samples grouped by myeloma response. Figure 5 does not give a uniform number per visit.
+- Window — Starts of cycles 1, 2 and 3
+- Limits — An assay on mixed blood cells combines cell abundance with activity. A difference at one visit does not establish a change in per-cell killing.
+
+[Casneuf 2017](SOURCES.md#29296857) · GEN501-SIRIUS · [PMID 29296857](https://pubmed.ncbi.nlm.nih.gov/29296857/)
+
+Article results and figures · Results comparing ex vivo activity with response and Figure 5
+
+Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk) · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
+
+[Measurement index and dictionary terms](MEASURES.md#dara-lysis)
+
+<a id="dara-month"></a>
+### dara-month · Counts of natural killer cells, T cells and CD8 T cells
+
+**All three counts were lower at one month among those with an event. The abstract reports a lower CD8 count at month two.** No numerical contrasts or intervals in the abstract.
+
+- Nonrandomized regimen comparison with longitudinal immune-cell measurements · Patients treated for multiple myeloma, including 53 who received daratumumab · Blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — With versus without reported CMV or EBV infection
+- Denominator — 53 treated with daratumumab. The abstract does not report how many had samples at each visit.
+- Window — Months 1 and 2 from first treatment
+- Limits — Event onset could precede these tests. The comparison groups were defined by outcomes.
+
+[Li 2023](SOURCES.md#36735513) · DARA-CMV-EBV · [PMID 36735513](https://pubmed.ncbi.nlm.nih.gov/36735513/)
+
+Abstract · Abstract, last two sentences
+
+Follow-up · [Blood cells at one month during myeloma treatment](FOLLOWUP.md#dara-virus)
+
+Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
+
+[Measurement index and dictionary terms](MEASURES.md#dara-month)
+
+<a id="gen501-response"></a>
+### gen501-response · Overall myeloma response
+
+**35.7% reached an objective response.** 95% CI 21.6% to 52.0%.
+
+- Single treatment group from a multicenter trial · People with previously treated myeloma in the principal daratumumab group of GEN501 part 2 · Myeloma response assessments
+- Index · Immunomodulatory therapy · Treatment in clinical care · Response classification · Whole person
+- Comparison — Proportion meeting response criteria in the main group
+- Denominator — 42 treated participants
+- Window — Through week 27
+- Limits — The pooled cell study includes this treatment group. No individual relationship to infection is provided by this proportion.
+
+[GEN501](SOURCES.md#nct00574288) · NCT00574288 · [NCT00574288](https://clinicaltrials.gov/study/NCT00574288?tab=results)
+
+Registry results · Registry outcome 2, final group in part 2
+
+Questions · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
+
+[Measurement index and dictionary terms](MEASURES.md#gen501-response)
+
+<a id="sirius-response"></a>
+### sirius-response · Overall myeloma response
+
+**29.2% reached an objective response.** 95% CI 20.8% to 38.9%.
+
+- Single treatment group from a multicenter trial · People with previously treated myeloma in the principal daratumumab group of SIRIUS · Myeloma response assessments
+- Index · Immunomodulatory therapy · Treatment in clinical care · Response classification · Whole person
+- Comparison — Proportion meeting response criteria in the main group
+- Denominator — 106 treated participants
+- Window — Through 14.4 months
+- Limits — The pooled cell study includes this treatment group. No individual relationship to infection is provided by this proportion.
+
+[SIRIUS](SOURCES.md#nct01985126) · NCT01985126 · [NCT01985126](https://clinicaltrials.gov/study/NCT01985126?tab=results)
+
+Registry results · Registry outcome 1, second reporting group
+
+Questions · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
+
+[Measurement index and dictionary terms](MEASURES.md#sirius-response)
+
+<a id="dara-plasma"></a>
+### dara-plasma · Frequency of nonmalignant plasma cells
+
+**The frequency of normal plasma cells fell at both assessments. Cells remaining during treatment expressed less surface CD38 and CD19.** P = 0.0078 and 0.002 for the frequency changes.
+
+- Serial marrow sampling during antibody treatment · A marrow substudy of GEN501 participants with relapsed or refractory myeloma · Bone marrow
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cell abundance · Bone marrow
+- Comparison — During treatment versus pretreatment
+- Denominator — 17 of 25 patients in the baseline comparison contributed serial samples
+- Window — Three months and disease progression
+- Limits — This is a marrow subset of GEN501. The vaccination series in this paper was drawn from another study.
+
+[Frerichs 2020](SOURCES.md#31558675) · NCT00574288 · [PMID 31558675](https://pubmed.ncbi.nlm.nih.gov/31558675/)
+
+Article results and figures · Results and Figure 1B–C
+
+> Source note · The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.
+
+Questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#myeloma-vaccines)
+
+[Measurement index and dictionary terms](MEASURES.md#dara-plasma)
+
+<a id="dara-ig"></a>
+### dara-ig · Polyclonal immunoglobulins outside the malignant component
+
+**IgA, IgM and IgE declined. IgG was similar to baseline, including after correction for the therapeutic antibody.** Class-specific changes reported in the text and Figure 2. No pooled magnitude across classes.
+
+- Longitudinal assessment of polyclonal immunoglobulins · Patients with relapsed or refractory myeloma during the single-agent period of DARA/ATRA · Serum
+- Index · Immunomodulatory therapy · Treatment in clinical care · Antibody amount or binding · Blood or serum
+- Comparison — Four weeks of treatment versus baseline
+- Denominator — 30 participants in the serial serum study
+- Window — Baseline and week four
+- Limits — The relevant classes vary with the malignant protein. IgG remained low despite stability, and the marrow specimens came from a different study.
+
+[Frerichs 2020](SOURCES.md#31558675) · NCT02751255 · [PMID 31558675](https://pubmed.ncbi.nlm.nih.gov/31558675/)
+
+Article results and figures · Figure 2A–E and discussion of the correction for therapeutic IgG
+
+> Source note · The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.
+
+Questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#myeloma-vaccines)
+
+[Measurement index and dictionary terms](MEASURES.md#dara-ig)
+
+<a id="dara-probe"></a>
+### dara-probe · Antibody response to pneumococcal vaccines
+
+**68.8% versus 55.6% met the study response criterion.** P = 0.509. Small evaluable groups.
+
+- Nonrandomized comparison during treatment and clinical follow-up · A DARA/ATRA vaccination subgroup and separate myeloma controls without prior daratumumab · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — During daratumumab versus no previous daratumumab
+- Denominator — 17 treated and 10 comparison participants vaccinated, with 16 and 9 evaluable respectively
+- Window — Baseline and four and eight weeks after each of two sequential vaccines
+- Limits — The criterion used six of nine types. One treated person was lost and one comparison participant changed treatment. This comparison cannot establish equivalent responses.
+
+[Frerichs 2020](SOURCES.md#31558675) · DARA-VACCINES · [PMID 31558675](https://pubmed.ncbi.nlm.nih.gov/31558675/)
+
+Article results and figures · Vaccination results and Figure 3A–B
+
+> Source note · The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.
+
+Questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#myeloma-vaccines)
+
+[Measurement index and dictionary terms](MEASURES.md#dara-probe)
+
+<a id="dara-flu"></a>
+### dara-flu · Hemagglutination inhibition reaching the study threshold for multiple vaccine components
+
+**4 of 13 (31%) reached the threshold for at least two components. One reached it for all three.** No corresponding untreated influenza group here.
+
+- Nonrandomized comparison during treatment and clinical follow-up · A DARA/ATRA vaccination subgroup and separate myeloma controls without prior daratumumab · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Study threshold in at least two of the three strain-specific measurements
+- Denominator — 13 of the 17 on treatment received seasonal influenza vaccine
+- Window — Baseline and weeks 3 and 12 after vaccination in the 2016–17 or 2017–18 seasons
+- Limits — An absolute titer criterion differs from a fourfold rise. One missing baseline also affected the separate conversion analysis. Neither endpoint measures clinical protection.
+
+[Frerichs 2020](SOURCES.md#31558675) · DARA-VACCINES · [PMID 31558675](https://pubmed.ncbi.nlm.nih.gov/31558675/)
+
+Article results and figures · Figure 3E–F and influenza results
+
+> Source note · The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.
+
+Questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#myeloma-vaccines)
+
+[Measurement index and dictionary terms](MEASURES.md#dara-flu)
+
+<a id="isa-nk"></a>
+### isa-nk · Circulating NK cell numbers and subsets
+
+**Total NK numbers declined in both groups. A CD38-positive subset appeared more stable among responders.** The authors describe the subset result as a trend. No quantified effect between regimens in the cited text.
+
+- Randomized comparison of isatuximab regimens with different corticosteroid schedules · Adults with relapsed or refractory myeloma in stage 2 of the phase 2 trial · Peripheral blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell abundance · Blood or serum
+- Comparison — Isatuximab alone versus isatuximab with dexamethasone
+- Denominator — 164 treated. The results text does not specify the number with serial immune samples.
+- Window — Start of cycle 1 to start of cycle 3
+- Limits — Responder groups were formed after treatment. Neither counts nor subset proportions demonstrate target damage.
+
+[Dimopoulos 2021](SOURCES.md#33080623) · NCT01084252 · [PMID 33080623](https://pubmed.ncbi.nlm.nih.gov/33080623/)
+
+Article results and figures · Immune monitoring results referencing supplemental Figure 2A–C
+
+Questions · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab)
+
+[Measurement index and dictionary terms](MEASURES.md#isa-nk)
+
+<a id="isa-tcr"></a>
+### isa-tcr · Relative increase in T-cell receptor clonality
+
+**Median increases by cycle 3 were 24.4% versus 39.3%. By cycle 5 they were 48.1% and 51.6%.** Each within-arm comparison with baseline had P &lt; 0.0001. These are not tests of the between-arm contrast.
+
+- Randomized comparison of isatuximab regimens with different corticosteroid schedules · Adults with relapsed or refractory myeloma in stage 2 of the phase 2 trial · Peripheral blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Clonal composition · Blood or serum
+- Comparison — Isatuximab alone versus isatuximab with dexamethasone
+- Denominator — 164 treated, available sequencing samples by cycle
+- Window — Cycle 1 to cycles 3 and 5
+- Limits — More concentrated receptor usage does not by itself identify the responding antigens. Remaining on treatment changes who contributes to the later samples.
+
+[Dimopoulos 2021](SOURCES.md#33080623) · NCT01084252 · [PMID 33080623](https://pubmed.ncbi.nlm.nih.gov/33080623/)
+
+Article results and figures · Figure 5 and immune monitoring results
+
+Questions · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab)
+
+[Measurement index and dictionary terms](MEASURES.md#isa-tcr)
+
+<a id="isa-response"></a>
+### isa-response · Independent committee assessment of overall tumor response
+
+**26 of 109 (23.9%) versus 24 of 55 (43.6%) met the response criteria.** Odds ratio for the first regimen relative to the second 0.405, 95% CI 0.192 to 0.859.
+
+- Randomized comparison of isatuximab regimens with different corticosteroid schedules · Adults with relapsed or refractory myeloma in stage 2 of the phase 2 trial · Myeloma response assessment
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
+- Comparison — Isatuximab alone versus isatuximab with dexamethasone
+- Denominator — 165 randomized. The analysis included 109 and 55 treated patients.
+- Window — Best response by the January 2019 cutoff
+- Limits — The monotherapy group received methylprednisolone for infusion reactions. The other arm used dexamethasone for premedication and treatment.
+
+[Dimopoulos 2021](SOURCES.md#33080623) · NCT01084252 · [PMID 33080623](https://pubmed.ncbi.nlm.nih.gov/33080623/)
+
+Article results and figures · Study treatments, primary efficacy results and Figure 2
+
+Questions · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab)
+
+[Measurement index and dictionary terms](MEASURES.md#isa-response)
+
+<a id="elo-release"></a>
+### elo-release · NK cells displaying a granule-associated surface marker
+
+**Mean fraction with detectable degranulation rose from 0.65% to 14.9%.** Reported dispersion ±0.4 and ±7.6 percentage points. The article presents individual donors in Figure 1C.
+
+- Within-donor cell assay · Healthy blood donors in a study of antibody-dependent responses to myeloma targets · Peripheral blood mononuclear cells
+- Index · Healthy volunteers · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Myeloma target cells without versus with elotuzumab
+- Denominator — 7 independent donors
+- Window — Short laboratory assessment
+- Limits — This CD107a endpoint indicates granule release. It cannot quantify tumor clearance or the contribution of the same cells in patients.
+
+[Pazina 2017](SOURCES.md#28932638) · SLAMF7-NK · [PMID 28932638](https://pubmed.ncbi.nlm.nih.gov/28932638/)
+
+Article results and figures · Opening results on degranulation and Figure 1A,C
+
+Questions · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.md#myeloma-slamf7)
+
+[Measurement index and dictionary terms](MEASURES.md#elo-release)
+
+<a id="elo-marrow"></a>
+### elo-marrow · Changes in marrow memory B cells and NK cell patterns by later response
+
+**Memory B-cell frequency rose at both later visits. The exploratory comparison suggested a higher frequency of an NK subset at screening in the six with a complete response or better at one year.** P = 0.006 and 0.019 for the memory B-cell comparisons. No significant subset differences by response.
+
+- Single-center phase 1 combination trial · Adults with myeloma treated with autologous transplant, lymphocyte infusion, elotuzumab and later lenalidomide · Bone marrow
+- Index · Immunomodulatory therapy · Reconstitution or replacement · Cell abundance · Bone marrow
+- Comparison — Repeated samples overall and exploratory groups with deeper or lesser response
+- Denominator — 15 patients, 43 samples. All 15 at screening and day 90, 13 at day 365.
+- Window — Screening through days 90 and 365
+- Limits — The NK finding is a baseline trend in a small sample. Reconstitution involves the transplant and other care as well as the antibody.
+
+[Coffey 2024](SOURCES.md#38609316) · NCT02655458 · [PMID 38609316](https://pubmed.ncbi.nlm.nih.gov/38609316/)
+
+Article and tables · Cellular immune reconstitution results, Figure 3 and text referring to supplemental Figure 2
+
+Questions · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.md#myeloma-slamf7)
+
+[Measurement index and dictionary terms](MEASURES.md#elo-marrow)
+
+<a id="dara-hib"></a>
+### dara-hib · Meeting the antibody response criterion after type b Haemophilus influenzae vaccination
+
+**The authors reported response in 66.7% versus 62.5%.** P = 0.842. No interval in the results paragraph.
+
+- Nonrandomized comparison during treatment and clinical follow-up · A DARA/ATRA vaccination subgroup and separate myeloma controls without prior daratumumab · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — During daratumumab versus no previous daratumumab
+- Denominator — 17 treated and 10 comparison patients shown in Figure 3. The main text does not give a separate denominator for the response percentages.
+- Window — Baseline and weeks four and eight
+- Limits — Three participants already met a titer criterion at baseline. Published percentages cannot be reconstructed reliably from the overall group sizes.
+
+[Frerichs 2020](SOURCES.md#31558675) · DARA-VACCINES · [PMID 31558675](https://pubmed.ncbi.nlm.nih.gov/31558675/)
+
+Article results and figures · Vaccine response results and Figure 3C–D
+
+> Source note · The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.
+
+Questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#myeloma-vaccines)
+
+[Measurement index and dictionary terms](MEASURES.md#dara-hib)
 
 ## PATHOGEN
 
@@ -27177,6 +27489,230 @@ Clinical setting · [Chronic airway disease and respiratory episodes](SETTINGS.m
 Questions · [Macrophage measurements across compartments](ATLAS.md#airway-uptake)
 
 [Measurement index and dictionary terms](MEASURES.md#copd-uptake-detection)
+
+<a id="dara-infections"></a>
+### dara-infections · Infection reports and association with NK cell counts
+
+**83 of 151 (55%) had an infection adverse event, 15 of 151 had grade 3 or 4 events. The investigators saw no clear separation by the NK cell measures.** Descriptive comparisons by quartiles. No equivalence test.
+
+- Pooled analysis of two single-agent daratumumab trials · People with relapsed or refractory myeloma in GEN501 and SIRIUS · Trial adverse-event surveillance
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · Marker-defined groups
+- Comparison — Groups defined by baseline count, maximum fall or subsequent recovery
+- Denominator — 151 at the principal schedule, including the early dose-finding participants. Available counts for the grouped analyses.
+- Window — During treatment and study safety follow-up
+- Limits — The starting count comes before treatment. The maximum decline and recovery can incorporate information acquired after an event.
+
+[Casneuf 2017](SOURCES.md#29296857) · GEN501-SIRIUS · [PMID 29296857](https://pubmed.ncbi.nlm.nih.gov/29296857/)
+
+Article results and figures · Safety results and Figure 7
+
+Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+
+Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk) · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
+
+[Measurement index and dictionary terms](MEASURES.md#dara-infections)
+
+<a id="dara-access"></a>
+### dara-access · Infectious complications during single-agent treatment
+
+**9 of 23 experienced infection. Two had bacterial episodes only, five viral only and two both.** Small series with variable exposure time.
+
+- Clinical series without an untreated comparison · Patients with progressing myeloma after several prior therapies in an access program · Treatment records
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Records, registry or codes · Several specified classes · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Viral, bacterial and mixed histories
+- Denominator — 23 patients
+- Window — During daratumumab, median time to a reported event 49 days
+- Limits — People in multiple categories are identified separately. A single series cannot separate effects of prior treatment, active myeloma and the antibody.
+
+[Nahi 2019](SOURCES.md#30759167) · DARA-ACCESS · [PMID 30759167](https://pubmed.ncbi.nlm.nih.gov/30759167/)
+
+Article and tables · Infections and Figures 1–2
+
+Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+
+Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
+
+[Measurement index and dictionary terms](MEASURES.md#dara-access)
+
+<a id="dara-virus"></a>
+### dara-virus · CMV and EBV infection as reported in the study
+
+**CMV infection was reported in 16.98% versus 2.56%. Among the 53 treated, 24.53% had CMV or EBV infection, or both.** The abstract does not supply adjusted estimates or intervals.
+
+- Nonrandomized regimen comparison with longitudinal immune-cell measurements · Patients treated for multiple myeloma, including 53 who received daratumumab · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Viral · Therapy or care strategy · Observational groups
+- Comparison — With versus without daratumumab, then both viruses within exposed patients
+- Denominator — 131 patients, 53 receiving regimens with daratumumab and 78 without
+- Window — Median 27 days from first daratumumab infusion to infection in exposed patients
+- Limits — Relapsed or refractory disease was more common with daratumumab. These reports do not distinguish asymptomatic detection from organ disease.
+
+[Li 2023](SOURCES.md#36735513) · DARA-CMV-EBV · [PMID 36735513](https://pubmed.ncbi.nlm.nih.gov/36735513/)
+
+Abstract · Abstract, comparison, combined event and timing
+
+Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+
+Follow-up · [Blood cells at one month during myeloma treatment](FOLLOWUP.md#dara-virus)
+
+Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
+
+[Measurement index and dictionary terms](MEASURES.md#dara-virus)
+
+<a id="gen501-airway"></a>
+### gen501-airway · Participants with a nonserious upper respiratory tract infection report
+
+**11 of 42 participants.** Registry listing with no interval for this event.
+
+- Single treatment group from a multicenter trial · People with previously treated myeloma in the principal daratumumab group of GEN501 part 2 · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Selected event term in the principal group only
+- Denominator — 42 treated participants
+- Window — Up to approximately 2.5 years
+- Limits — The 5% listing threshold concerns terms across groups. These people also feature in a broader pooled safety analysis with a different reporting window.
+
+[GEN501](SOURCES.md#nct00574288) · NCT00574288 · [NCT00574288](https://clinicaltrials.gov/study/NCT00574288?tab=results)
+
+Registry results · Registry adverse events, Other, upper respiratory tract infection, final group in part 2
+
+Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+
+Questions · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
+
+[Measurement index and dictionary terms](MEASURES.md#gen501-airway)
+
+<a id="sirius-airway"></a>
+### sirius-airway · Participants with a nonserious upper respiratory tract infection report
+
+**21 of 106 participants.** Registry listing with no interval for this event.
+
+- Single treatment group from a multicenter trial · People with previously treated myeloma in the principal daratumumab group of SIRIUS · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Selected event term in the principal group only
+- Denominator — 106 treated participants
+- Window — Up to approximately 3.8 years
+- Limits — The 5% listing threshold concerns terms across groups. These people also feature in a broader pooled safety analysis with a different reporting window.
+
+[SIRIUS](SOURCES.md#nct01985126) · NCT01985126 · [NCT01985126](https://clinicaltrials.gov/study/NCT01985126?tab=results)
+
+Registry results · Registry adverse events, Other, upper respiratory tract infection, second reporting group
+
+Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+
+Questions · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
+
+[Measurement index and dictionary terms](MEASURES.md#sirius-airway)
+
+<a id="dara-vax-course"></a>
+### dara-vax-course · Participants with infectious complications after entering the vaccination comparison
+
+**14 of 17 versus 6 of 10 had infectious complications. One treated participant had type b Haemophilus influenzae pneumonia and lacked the study antibody response.** The pneumonia observation concerns one person. No strain-specific comparative estimate.
+
+- Nonrandomized comparison during treatment and clinical follow-up · A DARA/ATRA vaccination subgroup and separate myeloma controls without prior daratumumab · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Clinical assessment · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Daratumumab versus comparison patients in this series
+- Denominator — 17 treated and 10 comparison participants
+- Window — Median follow-up 17 months, range 6–21
+- Limits — Most events were not assigned to the vaccine targets. The one clinical history cannot validate a correlate of protection or establish vaccine failure rates.
+
+[Frerichs 2020](SOURCES.md#31558675) · DARA-VACCINES · [PMID 31558675](https://pubmed.ncbi.nlm.nih.gov/31558675/)
+
+Article results and figures · Final clinical follow-up paragraph following Figure 3
+
+> Source note · The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.
+
+Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+
+Questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#myeloma-vaccines)
+
+[Measurement index and dictionary terms](MEASURES.md#dara-vax-course)
+
+<a id="isa-infection"></a>
+### isa-infection · Participants with a grade 3 or higher infection
+
+**22.0% versus 21.8% had an infection of grade 3 or higher.** No confidence interval for a difference in the safety text.
+
+- Randomized comparison of isatuximab regimens with different corticosteroid schedules · Adults with relapsed or refractory myeloma in stage 2 of the phase 2 trial · Trial safety reports
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Isatuximab alone versus isatuximab with dexamethasone
+- Denominator — 165 randomized. The analysis included 109 and 55 treated patients.
+- Window — To the stage 2 cutoff, median exposure 18.9 versus 30.0 weeks
+- Limits — Exposure durations differed. These crude proportions do not establish equal rates or exclude a difference in a particular type of infection.
+
+[Dimopoulos 2021](SOURCES.md#33080623) · NCT01084252 · [PMID 33080623](https://pubmed.ncbi.nlm.nih.gov/33080623/)
+
+Article results and figures · Treatment exposure and safety results, paragraph on grade 3 or higher infection
+
+Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+
+Questions · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab)
+
+[Measurement index and dictionary terms](MEASURES.md#isa-infection)
+
+<a id="elo-upper"></a>
+### elo-upper · Upper respiratory infection during an autologous transplant regimen
+
+**8 of 15 participants had upper respiratory infection, including 3 with grade 3 or 4 events.** Small series and no comparator.
+
+- Single-center phase 1 combination trial · Adults with myeloma treated with autologous transplant, lymphocyte infusion, elotuzumab and later lenalidomide · Trial adverse-event records
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Care after immune reconstitution · One series or uncontrolled exposure
+- Comparison — Participants with an event of any grade and the subset graded 3 or 4
+- Denominator — 15 participants
+- Window — On-study safety surveillance
+- Limits — The table lists selected events meeting a frequency threshold. The regimen included sequential treatments. Exposure at a particular event cannot be reconstructed from this total.
+
+[Coffey 2024](SOURCES.md#38609316) · NCT02655458 · [PMID 38609316](https://pubmed.ncbi.nlm.nih.gov/38609316/)
+
+Article and tables · Table 2, upper respiratory infection row
+
+Clinical setting · [Elotuzumab combinations in myeloma](SETTINGS.md#myeloma-elotuzumab)
+
+Questions · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.md#myeloma-slamf7)
+
+[Measurement index and dictionary terms](MEASURES.md#elo-upper)
+
+<a id="elo-infection"></a>
+### elo-infection · Infections across all categories
+
+**267 of 318 (84%) versus 239 of 317 (75%). Event rates were 199 versus 185 per 100 person-years.** No event-rate contrast interval in the table.
+
+- Open-label randomized comparison with long-term safety follow-up · Patients with previously treated relapsed or refractory myeloma in ELOQUENT-2 · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Lenalidomide and dexamethasone with versus without elotuzumab
+- Denominator — 646 randomized. The safety analysis concerns 318 and 317 treated, with 746.70 and 543.77 person-years respectively.
+- Window — Final October 2018 cutoff, minimum study follow-up 70.6 months
+- Limits — The numerator of the rate can include repeat events. Participants with at least one event enter the proportion once. The table classifies patients by treatment received.
+
+[Dimopoulos 2020](SOURCES.md#32887873) · NCT01239797 · [PMID 32887873](https://pubmed.ncbi.nlm.nih.gov/32887873/)
+
+Article and tables · Patient disposition and Table 2, any grade and events per 100 patient-years, including footnotes
+
+Clinical setting · [Elotuzumab combinations in myeloma](SETTINGS.md#myeloma-elotuzumab)
+
+Questions · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.md#myeloma-slamf7)
+
+[Measurement index and dictionary terms](MEASURES.md#elo-infection)
+
+<a id="elo-pneumonia"></a>
+### elo-pneumonia · Pneumonia adverse events
+
+**69 of 318 (22%) versus 51 of 317 (16%). Event rates were 13 versus 12 per 100 person-years.** No event-rate contrast interval in the table.
+
+- Open-label randomized comparison with long-term safety follow-up · Patients with previously treated relapsed or refractory myeloma in ELOQUENT-2 · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Lenalidomide and dexamethasone with versus without elotuzumab
+- Denominator — 646 randomized. The safety analysis concerns 318 and 317 treated, with 746.70 and 543.77 person-years respectively.
+- Window — Final October 2018 cutoff, minimum study follow-up 70.6 months
+- Limits — The exposure-adjusted rate and the cumulative percentage have different units. Pneumonia also contributes to the broad infection category. The table classifies patients by treatment received.
+
+[Dimopoulos 2020](SOURCES.md#32887873) · NCT01239797 · [PMID 32887873](https://pubmed.ncbi.nlm.nih.gov/32887873/)
+
+Article and tables · Patient disposition and Table 2, any grade and events per 100 patient-years, including footnotes
+
+Clinical setting · [Elotuzumab combinations in myeloma](SETTINGS.md#myeloma-elotuzumab)
+
+Questions · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.md#myeloma-slamf7)
+
+[Measurement index and dictionary terms](MEASURES.md#elo-pneumonia)
 
 ## CONTEXT
 

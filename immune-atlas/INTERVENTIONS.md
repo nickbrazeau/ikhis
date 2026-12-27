@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 140 interventions. 116 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 144 interventions. 121 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -21,15 +21,15 @@ These labels describe the highlighted results only. Two results can come from di
 
 ## Coverage against a clinical reference
 
-The atlas has named entries matching **35 of 234 agents** in [IDSA 2026, Part 1, Supplementary Table 2](https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/supplementary-table-2.xlsx) (XLSX, checked 2026-12-27). The other 199 names have no separate matched entry. A name match counts once across routes. A single ingredient cannot stand for a combination product or an entire drug class. Many probes, procedures and treatments here lie outside this list.
+The atlas has named entries matching **38 of 234 agents** in [IDSA 2026, Part 1, Supplementary Table 2](https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/supplementary-table-2.xlsx) (XLSX, checked 2026-12-27). The other 196 names have no separate matched entry. A name match counts once across routes. A single ingredient cannot stand for a combination product or an entire drug class. Many probes, procedures and treatments here lie outside this list.
 
 [IDSA guidance](https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/) includes agent-specific assessments. The row links below identify names in the classification table. They carry no risk grade, recommendation or assertion about a particular route or indication.
 
 ## Find an intervention
 
 - **Signals between cells** — [Adalimumab](#tx-drug.adalimumab) · [Anakinra](#tx-drug.anakinra) · [Anti-TNF therapy](#tx-pt.anti-tnf-therapy) · [Bimekizumab](#tx-drug.bimekizumab) · [Canakinumab](#tx-drug.canakinumab) · [Dupilumab (anti-IL-4 receptor α)](#tx-pt.dupilumab) · [Emapalumab](#tx-drug.emapalumab) · [Etanercept](#tx-drug.etanercept) · [Infliximab](#tx-drug.infliximab) · [Interferon gamma blockade](#tx-pt.interferon-gamma-blockade) · [Interferon gamma therapy](#tx-drug.ifng) · [Interleukin-2 as a treatment](#tx-drug.il2) · [Secukinumab](#tx-drug.secukinumab) · [Tezepelumab](#tx-drug.tezepelumab) · [Tocilizumab](#tx-drug.tocilizumab) · [Tralokinumab (anti-IL-13)](#tx-pt.tralokinumab) · [Ustekinumab (anti-IL-12/23)](#tx-pt.ustekinumab)
-- **Cell activation, numbers and movement** — [Abatacept](#tx-drug.abatacept) · [Alemtuzumab](#tx-drug.alemtuzumab) · [Barzolvolimab](#tx-drug.barzolvolimab) · [Belatacept](#tx-drug.belatacept) · [Fingolimod](#tx-drug.fingolimod) · [Immune checkpoint inhibitor therapy](#tx-pt.checkpoint) · [Ipilimumab](#tx-drug.ipilimumab) · [Litifilimab](#tx-drug.litifilimab) · [Mavorixafor (CXCR4 antagonist)](#tx-pt.mavorixafor) · [Nivolumab](#tx-drug.nivolumab) · [Ocrelizumab](#tx-drug.ocrelizumab) · [Rituximab](#tx-drug.rituximab) · [Vedolizumab (anti-α4β7 integrin)](#tx-pt.vedolizumab)
-- **Drugs acting within cells** — [Abrocitinib](#tx-drug.abrocitinib) · [Azacitidine](#tx-drug.azacitidine) · [Baricitinib](#tx-drug.baricitinib) · [Ciclosporin](#tx-drug.ciclosporin) · [Conventional systemic immunosuppressant](#tx-pt.conventional-systemic-immunosuppressant) · [Everolimus](#tx-drug.everolimus) · [Hydroxyurea](#tx-drug.hydroxyurea) · [Janus kinase inhibitor](#tx-pt.jak-inhibitor) · [Methotrexate treatment](#tx-pt.methotrexate) · [Mycophenolate mofetil](#tx-drug.mmf) · [Mycophenolic acid](#tx-drug.mpa) · [Oral ruxolitinib](#tx-drug.ruxolitinib) · [Sirolimus](#tx-drug.sirolimus) · [Tacrolimus](#tx-drug.tacrolimus) · [Tofacitinib](#tx-drug.tofacitinib) · [Upadacitinib](#tx-drug.upadacitinib)
+- **Cell activation, numbers and movement** — [Abatacept](#tx-drug.abatacept) · [Alemtuzumab](#tx-drug.alemtuzumab) · [Barzolvolimab](#tx-drug.barzolvolimab) · [Belatacept](#tx-drug.belatacept) · [Daratumumab](#tx-drug.daratumumab) · [Elotuzumab](#tx-drug.elotuzumab) · [Fingolimod](#tx-drug.fingolimod) · [Immune checkpoint inhibitor therapy](#tx-pt.checkpoint) · [Ipilimumab](#tx-drug.ipilimumab) · [Isatuximab](#tx-drug.isatuximab) · [Litifilimab](#tx-drug.litifilimab) · [Mavorixafor (CXCR4 antagonist)](#tx-pt.mavorixafor) · [Nivolumab](#tx-drug.nivolumab) · [Ocrelizumab](#tx-drug.ocrelizumab) · [Rituximab](#tx-drug.rituximab) · [Vedolizumab (anti-α4β7 integrin)](#tx-pt.vedolizumab)
+- **Drugs acting within cells** — [Abrocitinib](#tx-drug.abrocitinib) · [Azacitidine](#tx-drug.azacitidine) · [Baricitinib](#tx-drug.baricitinib) · [Ciclosporin](#tx-drug.ciclosporin) · [Conventional systemic immunosuppressant](#tx-pt.conventional-systemic-immunosuppressant) · [Everolimus](#tx-drug.everolimus) · [Hydroxyurea](#tx-drug.hydroxyurea) · [Janus kinase inhibitor](#tx-pt.jak-inhibitor) · [Lenalidomide](#tx-drug.lenalidomide) · [Methotrexate treatment](#tx-pt.methotrexate) · [Mycophenolate mofetil](#tx-drug.mmf) · [Mycophenolic acid](#tx-drug.mpa) · [Oral ruxolitinib](#tx-drug.ruxolitinib) · [Sirolimus](#tx-drug.sirolimus) · [Tacrolimus](#tx-drug.tacrolimus) · [Tofacitinib](#tx-drug.tofacitinib) · [Upadacitinib](#tx-drug.upadacitinib)
 - **Steroids and skin treatments** — [Dexamethasone](#tx-drug.dexamethasone) · [Methylprednisolone](#tx-drug.methylprednisolone) · [Prednisone](#tx-drug.prednisone) · [Systemic glucocorticoid therapy](#tx-pt.systemic-steroid) · [Topical corticosteroid](#tx-pt.topical-corticosteroid) · [Topical pimecrolimus](#tx-pt.pimecrolimus) · [Topical ruxolitinib](#tx-drug.rux-cream)
 - **Replacement, antibodies and tissue support** — [C1 inhibitor replacement](#tx-pt.c1inh) · [CFTR modulation](#tx-pt.cftr) · [Danicopan](#tx-drug.danicopan) · [Eculizumab](#tx-drug.eculizumab) · [Granulocyte colony-stimulating factor (G-CSF)](#tx-pt.g-csf) · [Granulocyte-macrophage colony-stimulating factor](#tx-drug.gmcsf) · [Immunoglobulin (IgG) replacement](#tx-pt.immunoglobulin-replacement) · [Iptacopan](#tx-drug.iptacopan) · [Nirsevimab](#tx-drug.nirsevimab) · [Omalizumab](#tx-drug.omalizumab) · [Palifermin](#tx-drug.palifermin) · [Pegcetacoplan](#tx-drug.pegcetacoplan) · [Pegfilgrastim](#tx-drug.pegfilgrastim) · [Ravulizumab](#tx-drug.ravulizumab) · [Sutimlimab](#tx-drug.sutimlimab)
 - **Cell therapies, grafts and surgery** — [Autologous cell therapy for X-linked CGD](#tx-pt.cgd-autologous) · [Autologous hematopoietic cell transplantation](#tx-pt.autograft) · [Cardiac surgery with cardiopulmonary bypass](#tx-pt.cardiac-bypass) · [CD19-directed cellular therapy](#tx-pt.cd19-care) · [Dendritic cell immunotherapy](#tx-pt.dc-immunotherapy) · [Marnetegragene autotemcel](#tx-pt.marne-cel) · [Omidubicel](#tx-pt.expanded-cord) · [Sipuleucel-T](#tx-drug.sipuleucel) · [Source of donor blood-forming cells](#tx-pt.graft-source) · [Thymectomy](#tx-pt.thymectomy) · [Thymus tissue implantation](#tx-pt.thymus-graft) · [Tisagenlecleucel](#tx-drug.tisa) · [Transfer of antigen-specific T cells](#tx-pt.transfer-tcells) · [Umbilical cord blood transplantation](#tx-pt.cord-graft)
@@ -334,6 +334,34 @@ The cell study and surveillance cohort compare maintenance regimens after kidney
 
 [All indexed observations](DICTIONARY.md#drug.belatacept) · 4 HOST · 2 PATHOGEN · 0 context
 
+<a id="tx-drug.daratumumab"></a>
+### Daratumumab
+
+Pooled monotherapy data compare cells and infections by blood-count measures. The separate vaccination cohort used comparison patients without prior exposure.
+
+- **HOST** · Treated series · [Total and activated natural killer cells](EVIDENCE.md#dara-nk) · GEN501-SIRIUS
+  - People with relapsed or refractory myeloma in GEN501 and SIRIUS · Repeated measurements during and after treatment
+- **PATHOGEN** · Response groups · [Infection reports and association with NK cell counts](EVIDENCE.md#dara-infections) · GEN501-SIRIUS
+  - People with relapsed or refractory myeloma in GEN501 and SIRIUS · Groups defined by baseline count, maximum fall or subsequent recovery
+- Population · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+- IDSA · Supplementary Table 2, row 128 (ingredient name)
+
+[All indexed observations](DICTIONARY.md#drug.daratumumab) · 10 HOST · 6 PATHOGEN · 0 context
+
+<a id="tx-drug.elotuzumab"></a>
+### Elotuzumab
+
+A donor-cell experiment tested antibody-dependent degranulation. The separate randomized trial added the antibody to a common regimen and tabulated people and events.
+
+- **HOST** · Direct comparison · [NK cells displaying a granule-associated surface marker](EVIDENCE.md#elo-release) · SLAMF7-NK
+  - Healthy blood donors in a study of antibody-dependent responses to myeloma targets · Myeloma target cells without versus with elotuzumab
+- **PATHOGEN** · Direct comparison · [Pneumonia adverse events](EVIDENCE.md#elo-pneumonia) · NCT01239797
+  - Patients with previously treated relapsed or refractory myeloma in ELOQUENT-2 · Lenalidomide and dexamethasone with versus without elotuzumab
+- Population · [Elotuzumab combinations in myeloma](SETTINGS.md#myeloma-elotuzumab)
+- IDSA · Supplementary Table 2, row 140 (ingredient name)
+
+[All indexed observations](DICTIONARY.md#drug.elotuzumab) · 2 HOST · 3 PATHOGEN · 0 context
+
 <a id="tx-drug.fingolimod"></a>
 ### Fingolimod
 
@@ -374,6 +402,20 @@ The blood and tissue study used ipilimumab in bladder cancer. Both melanoma trea
 - IDSA · Supplementary Table 2, row 144 (ingredient name)
 
 [All indexed observations](DICTIONARY.md#drug.ipilimumab) · 3 HOST · 3 PATHOGEN · 2 context
+
+<a id="tx-drug.isatuximab"></a>
+### Isatuximab
+
+Both groups received isatuximab. They differed in dexamethasone treatment and medication given before the infusion.
+
+- **HOST** · Shared background · [Circulating NK cell numbers and subsets](EVIDENCE.md#isa-nk) · NCT01084252
+  - Adults with relapsed or refractory myeloma in stage 2 of the phase 2 trial · Isatuximab alone versus isatuximab with dexamethasone
+- **PATHOGEN** · Shared background · [Participants with a grade 3 or higher infection](EVIDENCE.md#isa-infection) · NCT01084252
+  - Adults with relapsed or refractory myeloma in stage 2 of the phase 2 trial · Isatuximab alone versus isatuximab with dexamethasone
+- Population · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+- IDSA · Supplementary Table 2, row 129 (ingredient name)
+
+[All indexed observations](DICTIONARY.md#drug.isatuximab) · 3 HOST · 1 PATHOGEN · 0 context
 
 <a id="tx-drug.litifilimab"></a>
 ### Litifilimab
@@ -567,6 +609,19 @@ The water-loss study compared abrocitinib with dupilumab. The registry estimated
 
 [All indexed observations](DICTIONARY.md#pt.jak-inhibitor) · 9 HOST · 3 PATHOGEN · 0 context
 
+<a id="tx-drug.lenalidomide"></a>
+### Lenalidomide
+
+The marrow study examined a combination that introduced lenalidomide later. In ELOQUENT-2 both groups received it with dexamethasone.
+
+- **HOST** · Regimen comparison · [Changes in marrow memory B cells and NK cell patterns by later response](EVIDENCE.md#elo-marrow) · NCT02655458
+  - Adults with myeloma treated with autologous transplant, lymphocyte infusion, elotuzumab and later lenalidomide · Repeated samples overall and exploratory groups with deeper or lesser response
+- **PATHOGEN** · Shared background · [Infections across all categories](EVIDENCE.md#elo-infection) · NCT01239797
+  - Patients with previously treated relapsed or refractory myeloma in ELOQUENT-2 · Lenalidomide and dexamethasone with versus without elotuzumab
+- Population · [Elotuzumab combinations in myeloma](SETTINGS.md#myeloma-elotuzumab)
+
+[All indexed observations](DICTIONARY.md#drug.lenalidomide) · 1 HOST · 3 PATHOGEN · 0 context
+
 <a id="tx-pt.methotrexate"></a>
 ### Methotrexate treatment
 
@@ -689,7 +744,7 @@ In children treated for bacterial meningitis, the study measured an early fluid 
   - Infants and children with acute bacterial meningitis in Switzerland · Adjunctive dexamethasone versus placebo with antibiotics in both arms
 - Population · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
 
-[All indexed observations](DICTIONARY.md#drug.dexamethasone) · 4 HOST · 6 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.dexamethasone) · 7 HOST · 9 PATHOGEN · 0 context
 
 <a id="tx-drug.methylprednisolone"></a>
 ### Methylprednisolone
@@ -702,7 +757,7 @@ The biomarker analysis used a subset of hospitalized patients. Its day-seven fin
   - Hospitalized patients in Brazil with suspected COVID-19. Infection confirmed by molecular testing in 81.3% of the analysis population. · Methylprednisolone versus placebo
 - Population · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
-[All indexed observations](DICTIONARY.md#drug.methylprednisolone) · 2 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.methylprednisolone) · 5 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-drug.prednisone"></a>
 ### Prednisone
@@ -1002,7 +1057,7 @@ A small multiple sclerosis series recorded early fever during neutropenia and la
   - People receiving autologous transplantation for progressive multiple sclerosis · Complications recorded in the treated series
 - Population · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
-[All indexed observations](DICTIONARY.md#pt.autograft) · 3 HOST · 1 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.autograft) · 4 HOST · 2 PATHOGEN · 0 context
 
 <a id="tx-pt.cardiac-bypass"></a>
 ### Cardiac surgery with cardiopulmonary bypass
@@ -1355,7 +1410,7 @@ The trial in adults with HIV distinguished responses to individual vaccine compo
   - Adults living with HIV in the Johannesburg vaccine trial · Inactivated influenza vaccine vs saline
 - Population · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
-[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 53 HOST · 20 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 54 HOST · 20 PATHOGEN · 1 context
 
 
 ## Vaccines against bacterial disease
@@ -1389,13 +1444,15 @@ Prior childhood vaccination defined groups in both studies. The tissue study exa
 <a id="tx-pt.hib"></a>
 ### Haemophilus influenzae type b conjugate vaccine
 
-Two antibody measurements in one infant with congenital asplenia document a response during the vaccine series. The report provides no subsequent illness estimate for that infant.
+Everyone in the myeloma comparison received the vaccine. One pneumonia was attributed to type b Haemophilus influenzae. The comparison concerns antibody therapy and cannot estimate vaccine efficacy.
 
-- **HOST** · Measurement probe · [Antibody concentration against the type b capsule](EVIDENCE.md#spleen-hib-infant) · PMID-1465581
-  - An infant with congenital asplenia described alongside a series of older children who had undergone splenectomy. · Two measurements during a conjugate vaccine series
-- **PATHOGEN** · No directly indexed observation in this edition.
+- **HOST** · Measurement probe · [Meeting the antibody response criterion after type b Haemophilus influenzae vaccination](EVIDENCE.md#dara-hib) · DARA-VACCINES
+  - A DARA/ATRA vaccination subgroup and separate myeloma controls without prior daratumumab · During daratumumab versus no previous daratumumab
+- **PATHOGEN** · Shared background · [Participants with infectious complications after entering the vaccination comparison](EVIDENCE.md#dara-vax-course) · DARA-VACCINES
+  - A DARA/ATRA vaccination subgroup and separate myeloma controls without prior daratumumab · Daratumumab versus comparison patients in this series
+- Population · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
 
-[All indexed observations](DICTIONARY.md#pt.hib) · 4 HOST · 0 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.hib) · 5 HOST · 1 PATHOGEN · 0 context
 
 <a id="tx-pt.menc"></a>
 ### Meningococcal serogroup C immunization
@@ -1443,7 +1500,7 @@ The trial tested sera in a substudy and counted first episodes of vaccine-type p
   - Community-dwelling adults aged at least 65 years in the Netherlands · 13-valent conjugate vaccine versus placebo
 - Population · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
-[All indexed observations](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · 7 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · 8 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-pt.pneumococcal-polysaccharide-vaccine"></a>
 ### Pneumococcal polysaccharide vaccine
@@ -1456,7 +1513,7 @@ The probe classified responders in two diagnostic groups. The highlighted clinic
   - Patients with selective IgA deficiency or ataxia-telangiectasia · Inadequate versus adequate antibody response
 - Population · [Selective IgA deficiency](SETTINGS.md#iga)
 
-[All indexed observations](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · 16 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · 17 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-pt.pneumococcal-vaccine"></a>
 ### Pneumococcal vaccine
@@ -1469,7 +1526,7 @@ In patients referred for low IgA, the study related vaccine responses to IgG2 an
   - Children and adults with low IgA referred to an immunology clinic · Clinical history in relation to antibody response
 - Population · [Selective IgA deficiency](SETTINGS.md#iga)
 
-[All indexed observations](DICTIONARY.md#pt.pneumococcal-vaccine) · 4 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.pneumococcal-vaccine) · 5 HOST · 2 PATHOGEN · 0 context
 
 <a id="tx-pt.tetanus"></a>
 ### Tetanus toxoid vaccination

@@ -813,6 +813,15 @@
           "lung-assay-agreement",
           "lung-dual-test"
         ]
+      },
+      {
+        "heading": "How much work does each cell do?",
+        "text": "A lower cell count and residual killing in a mixed-cell assay can coexist. The assay measures the whole preparation. A separate donor experiment on granule release answers an earlier question in the sequence from recognition to cell injury. Neither gives a per-cell estimate of clinical benefit.",
+        "observations": [
+          "dara-nk",
+          "dara-lysis",
+          "elo-release"
+        ]
       }
     ]
   },

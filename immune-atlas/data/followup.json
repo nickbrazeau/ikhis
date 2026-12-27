@@ -771,5 +771,19 @@
     "sequence": "There were 38 patients at entry, 31 with lung specimens and 22 with sufficient macrophages. The investigators grouped these 22 by an early sample and followed survival through day 30 from enrollment.",
     "finding": "Lower uptake was associated with lower survival in this analysis of the sampled patients.",
     "limit": "The sample came after illness onset, within 48 hours of ventilation. The division between groups came from this cohort. The assay does not independently predict outcome in new patients on this evidence."
+  },
+  {
+    "id": "dara-virus",
+    "name": "Blood cells at one month during myeloma treatment",
+    "questions": [
+      "myeloma-nk"
+    ],
+    "measurement": "dara-month",
+    "clinical": "dara-virus",
+    "association": "dara-month",
+    "timing": "Uncertain order",
+    "sequence": "Among 53 receiving daratumumab, infections occurred at a median of 27 days. Cell counts were compared at one and two months.",
+    "finding": "Patients with a recorded viral event had lower counts in several populations at month one.",
+    "limit": "An event or its management could have changed the count. The comparison of treated and untreated regimens has additional differences in disease history."
   }
 ]

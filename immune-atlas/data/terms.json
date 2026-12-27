@@ -7386,5 +7386,77 @@
     "aliases": [
       "sputum macrophage red hue"
     ]
+  },
+  {
+    "id": "drug.daratumumab",
+    "label": "Daratumumab",
+    "definition": "An antibody directed against CD38. Studies in myeloma measured changes in several immune populations during treatment.",
+    "apart": "Exposure in heavily pretreated disease is different from first-line treatment. The antibody itself can also contribute to a serum IgG reading.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.isatuximab",
+    "label": "Isatuximab",
+    "definition": "A CD38-directed antibody studied in multiple myeloma.",
+    "apart": "A trial in which everyone receives the antibody can test the effect of adding a second drug but cannot isolate the effect of the common antibody.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.elotuzumab",
+    "label": "Elotuzumab",
+    "definition": "An antibody against SLAMF7, studied with other therapies in myeloma.",
+    "apart": "Activation of donor cells in a sample does not measure a treated patient’s response to the full regimen.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.lenalidomide",
+    "label": "Lenalidomide",
+    "definition": "An immunomodulatory drug studied in myeloma regimens and maintenance after transplantation.",
+    "apart": "It is shared by both treatment groups in some comparisons. Check when it began before attributing an event to exposure.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "mol.cd38",
+    "label": "CD38",
+    "definition": "A cell-surface protein with enzymatic activity present on plasma cells and several other immune populations.",
+    "apart": "Expression varies across cell types. A change in the number staining for the protein may reflect altered expression as well as cell loss.",
+    "type": "molecule or complex",
+    "aliases": []
+  },
+  {
+    "id": "mol.slamf7",
+    "label": "SLAMF7",
+    "definition": "A surface protein found on plasma cells, natural killer cells and other immune populations.",
+    "apart": "Cellular expression, binding by an antibody and changes in granule release are separate measurements.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CS1",
+      "CD319"
+    ]
+  },
+  {
+    "id": "read.clonality",
+    "label": "T-cell receptor clonality",
+    "definition": "An index of how heavily the observed distribution of T-cell receptors is concentrated in particular sequences.",
+    "apart": "A more concentrated sample can reflect expansion of some cells or loss of others. It does not reveal which antigens the cells recognize.",
+    "type": "host measurement",
+    "aliases": [
+      "TCR clonality"
+    ]
+  },
+  {
+    "id": "read.tumor-response",
+    "label": "Objective tumor response",
+    "definition": "A study-defined improvement in measures of a malignancy, often summarizing complete and partial responses.",
+    "apart": "Criteria vary across diseases. Response at an assessment, sustained remission and survival are different outcomes.",
+    "type": "host measurement",
+    "aliases": [
+      "overall response rate",
+      "objective response rate"
+    ]
   }
 ]

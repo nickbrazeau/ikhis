@@ -284,6 +284,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 28855902	Adults	Study description	-	-	NCT00805389
 28870461	Children and adolescents	Study description	United States	Adolescent|Child	NCT01430403
 28878775	Infants and toddlers	Study description	Mozambique and Tanzania	-	NCT00866619
+28932638	-	-	United States	-	-
 28987493	Adults	Study description	-	Adult	-
 2901668	-	-	-	Adult|Aged|Middle Aged	-
 29017280	Older adults	Study description	Netherlands	Aged|Aged, 80 and over	NCT00744263
@@ -296,6 +297,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 29227470	-	-	-	-	-
 29241729	Infants and toddlers|Children and adolescents|Adults	Study description	Multi-country	Adolescent|Adult|Child|Child, Preschool|Infant	-
 29253089	Adults	Study description	-	Adolescent|Adult|Aged|Aged, 80 and over|Middle Aged|Young Adult	NCT03139565
+29296857	-	-	Multi-country	-	NCT00574288 NCT01985126
 29346149	-	-	-	Adult|Aged|Aged, 80 and over|Middle Aged|Young Adult	-
 29374589	Pregnancy or postpartum|Infants and toddlers	Study description	Belgium (assay subset of a Belgian and Canadian trial)	Adolescent|Adult|Pregnancy|Young Adult	NCT01446289
 29385370	Children and adolescents|Adults	Study description	Multi-country	Adolescent|Child|Child, Preschool|Young Adult	NCT02435849
@@ -330,6 +332,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 30679153	Adults	Study description	United States	Adult|Aged|Middle Aged	-
 30683812	Infants and toddlers	Study description	United States	Infant, Newborn	-
 30728285	Children and adolescents	Study description	United States	Adolescent|Child	-
+30759167	Adults|Older adults	Study description	United States	Adult|Aged|Aged, 80 and over|Middle Aged	-
 30801548	Adults	Study description	Multi-country	Adult|Middle Aged	NCT01950819
 30824640	-	-	-	-	-
 3086721	Children and adolescents	Study description	-	Child, Preschool|Infant	-
@@ -351,6 +354,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 31521666	Adults	Study description	Germany	Aged|Middle Aged	ISRCTN61744782
 31522849	Children and adolescents|Adults	Study description	United States	Adolescent|Child	NCT02103270
 31553834	Adults	Registry baseline	Multi-country	Adult|Middle Aged	NCT02497469 EUDRACT-2015-000939-33
+31558675	-	-	-	-	NCT00574288 NCT02751255
 31613876	-	-	-	-	-
 31672862	Children and adolescents	Study description	-	Adolescent|Child|Child, Preschool	-
 31672891	Infants and toddlers|Children and adolescents	Study description	-	Adolescent|Child|Child, Preschool	-
@@ -394,9 +398,11 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 32841749	Adults	Study description	United Kingdom	Adult|Aged|Middle Aged|Young Adult	-
 32866963	Adults	Study description	-	Adult	-
 32868130	Pregnancy or postpartum|Infants and toddlers	Study description	South Africa and Mali	Infant|Pregnancy	NCT01306669 NCT01430689
+32887873	Adults|Older adults	Study description	Multi-country	Adult|Aged|Aged, 80 and over|Middle Aged	NCT01239797
 32926095	-	-	Spain	Adult|Middle Aged	-
 32941801	Older adults	Study description	Greece	Aged|Aged, 80 and over|Middle Aged	NCT03296423
 33060153	Adults|Older adults	Study description	Europe	Aged|Aged, 80 and over|Infant|Middle Aged	NCT03621930
+33080623	Adults	Study description	Multi-country	Adult|Aged|Aged, 80 and over|Middle Aged	NCT01084252
 33130104	Adults	Study description	United States	Adult|Middle Aged|Young Adult	NCT03409796
 33131188	-	-	Switzerland	-	-
 33206257	Children and adolescents|Adults	Study description	Netherlands	Child|Middle Aged	-
@@ -509,6 +515,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 36462570	Adults|Older adults	Study description	United States	Adult	-
 36523681	Adults	Study description	United States	-	-
 36696043	-	-	-	-	-
+36735513	-	-	-	-	-
 36736662	Older adults	Study description	Netherlands	Aged	NCT04537663
 36779802	Adults	Study description	United States	-	-
 36807558	-	-	United States	-	-
@@ -562,6 +569,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 38531691	-	-	-	Adult|Middle Aged|Young Adult	-
 38563683	-	-	-	Adult|Middle Aged	NCT03131648 NCT03587805
 38578558	Children and adolescents	Study description	Egypt	Child	-
+38609316	Adults|Older adults	Study description	United States	-	NCT02655458
 38640252	-	-	Multi-country	-	-
 38643510	Children and adolescents|Adults	Study description	Multi-country	Adolescent|Adult|Child|Middle Aged|Young Adult	NCT03995108
 38714197	Adults|Older adults	Study description	-	-	-
@@ -669,6 +677,7 @@ NCT00120523	Infants and toddlers	Registry baseline	28 enrollment regions	-	NCT00
 NCT00226499	Infants and toddlers|Children and adolescents	Study description	Ten European countries	-	NCT00226499
 NCT00267046	Children and adolescents|Adults	Registry baseline	-	-	NCT00267046
 NCT00329784	Infants and toddlers	Registry baseline	United Kingdom	-	NCT00329784
+NCT00574288	Adults|Older adults	Registry baseline	-	-	NCT00574288
 NCT00715104	Adults|Older adults	Registry baseline	United States	-	NCT00715104
 NCT00920218	Adults	Registry baseline	United States	-	NCT00920218
 NCT01163747	Adults	Registry baseline	United States	-	NCT01163747
@@ -681,6 +690,7 @@ NCT01950819	Adults	Registry baseline	-	-	NCT01950819
 NCT01964989	Infants and toddlers|Children and adolescents	Study description	Nine countries	-	NCT01964989
 NCT01979016	Adults	Registry baseline	Multi-country	-	NCT01979016
 NCT01981616	Adults	Registry baseline	United Kingdom	-	NCT01981616
+NCT01985126	Adults|Older adults	Registry baseline	-	-	NCT01985126
 NCT02059291	Children and adolescents|Adults|Older adults	Registry baseline	-	-	NCT02059291
 NCT02237196	Adults	Registry baseline	United States	-	NCT02237196
 NCT02247739	Children and adolescents|Adults|Older adults	Registry baseline	-	-	NCT02247739

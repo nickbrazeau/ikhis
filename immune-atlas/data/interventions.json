@@ -204,6 +204,26 @@
     "clinical_role": "Regimen comparison"
   },
   {
+    "id": "drug.daratumumab",
+    "group": "Cell activation, numbers and movement",
+    "note": "Pooled monotherapy data compare cells and infections by blood-count measures. The separate vaccination cohort used comparison patients without prior exposure.",
+    "reference_row": 128,
+    "host": "dara-nk",
+    "host_role": "Treated series",
+    "clinical": "dara-infections",
+    "clinical_role": "Response groups"
+  },
+  {
+    "id": "drug.elotuzumab",
+    "group": "Cell activation, numbers and movement",
+    "note": "A donor-cell experiment tested antibody-dependent degranulation. The separate randomized trial added the antibody to a common regimen and tabulated people and events.",
+    "reference_row": 140,
+    "host": "elo-release",
+    "host_role": "Direct comparison",
+    "clinical": "elo-pneumonia",
+    "clinical_role": "Direct comparison"
+  },
+  {
     "id": "drug.fingolimod",
     "group": "Cell activation, numbers and movement",
     "note": "The count fell early during treatment. Infection rates count repeated events over time. The trial does not link the size of each participant’s fall to later events.",
@@ -230,6 +250,16 @@
     "host": "ipi-icos",
     "host_role": "Treated series",
     "clinical": "ipi-urinary",
+    "clinical_role": "Shared background"
+  },
+  {
+    "id": "drug.isatuximab",
+    "group": "Cell activation, numbers and movement",
+    "note": "Both groups received isatuximab. They differed in dexamethasone treatment and medication given before the infusion.",
+    "reference_row": 129,
+    "host": "isa-nk",
+    "host_role": "Shared background",
+    "clinical": "isa-infection",
     "clinical_role": "Shared background"
   },
   {
@@ -364,6 +394,15 @@
     "host_role": "Direct comparison",
     "clinical": "ad-bioday",
     "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.lenalidomide",
+    "group": "Drugs acting within cells",
+    "note": "The marrow study examined a combination that introduced lenalidomide later. In ELOQUENT-2 both groups received it with dexamethasone.",
+    "host": "elo-marrow",
+    "host_role": "Regimen comparison",
+    "clinical": "elo-infection",
+    "clinical_role": "Shared background"
   },
   {
     "id": "pt.methotrexate",
@@ -923,9 +962,11 @@
   {
     "id": "pt.hib",
     "group": "Vaccines against bacterial disease",
-    "note": "Two antibody measurements in one infant with congenital asplenia document a response during the vaccine series. The report provides no subsequent illness estimate for that infant.",
-    "host": "spleen-hib-infant",
-    "host_role": "Measurement probe"
+    "note": "Everyone in the myeloma comparison received the vaccine. One pneumonia was attributed to type b Haemophilus influenzae. The comparison concerns antibody therapy and cannot estimate vaccine efficacy.",
+    "host": "dara-hib",
+    "host_role": "Measurement probe",
+    "clinical": "dara-vax-course",
+    "clinical_role": "Shared background"
   },
   {
     "id": "pt.menc",

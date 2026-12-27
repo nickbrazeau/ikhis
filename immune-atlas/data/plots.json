@@ -933,5 +933,16 @@
       "7.6",
       "22.7"
     ]
+  },
+  "isa-response": {
+    "label": "Tumor response (%)",
+    "groups": [
+      "Isatuximab",
+      "With dexamethasone"
+    ],
+    "values": [
+      "23.9",
+      "43.6"
+    ]
   }
 }

@@ -990,5 +990,30 @@
       "am-uptake",
       "am-apoptosis"
     ]
+  },
+  {
+    "id": "dara-illness",
+    "name": "Illness and low NK counts during myeloma therapy",
+    "entry": "myeloma-nk",
+    "start": "Check when CMV or EBV was recorded relative to the first month’s blood count.",
+    "reading": "The other studies look at mixed-cell lysis and broad safety reports. Neither supplies a direct test that the cell decrease preceded a particular infection.",
+    "observations": [
+      "dara-virus",
+      "dara-month",
+      "dara-lysis",
+      "dara-infections"
+    ]
+  },
+  {
+    "id": "elo-pneumonia",
+    "name": "Pneumonia per person and per year of exposure",
+    "entry": "myeloma-slamf7",
+    "start": "Begin with one pneumonia row in ELOQUENT-2 and compare its two ways of counting events.",
+    "reading": "The exposure time differs across arms. A response to antibody in a separate donor experiment does not explain either clinical quantity.",
+    "observations": [
+      "elo-pneumonia",
+      "elo-infection",
+      "elo-release"
+    ]
   }
 ]

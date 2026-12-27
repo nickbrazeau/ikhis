@@ -1343,3 +1343,28 @@ copd-color	Cell or tissue assay	Multiple readouts	Blood with paired assessment	-
 copd-sputum	-	-	Airway	Detection or carriage	Laboratory detection	Bacterial	Disease cohort under follow-up	Observational groups
 copd-uptake-time	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
 copd-uptake-detection	-	-	Airway	Detection or carriage	Laboratory detection	Bacterial	Disease cohort under follow-up	Observational groups
+dara-nk	Treatment in clinical care	Cell abundance	Blood with paired assessment	-	-	-	-	-
+dara-lysis	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+dara-infections	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	Marker-defined groups
+dara-access	-	-	Clinical follow-up	Any infection	Records, registry or codes	Several specified classes	Therapy or care strategy	One series or uncontrolled exposure
+dara-month	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+dara-virus	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Viral	Therapy or care strategy	Observational groups
+gen501-response	Treatment in clinical care	Response classification	Whole person	-	-	-	-	-
+gen501-airway	-	-	Clinical follow-up	New event	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	One series or uncontrolled exposure
+sirius-response	Treatment in clinical care	Response classification	Whole person	-	-	-	-	-
+sirius-airway	-	-	Clinical follow-up	New event	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	One series or uncontrolled exposure
+dara-plasma	Treatment in clinical care	Cell abundance	Bone marrow	-	-	-	-	-
+dara-ig	Treatment in clinical care	Antibody amount or binding	Blood or serum	-	-	-	-	-
+dara-probe	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+dara-flu	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+dara-vax-course	-	-	Clinical follow-up	Any infection	Clinical assessment	Broad infection grouping	Therapy or care strategy	Observational groups
+isa-nk	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+isa-tcr	Assigned treatment or comparison	Clonal composition	Blood or serum	-	-	-	-	-
+isa-response	Assigned treatment or comparison	Response classification	Whole person	-	-	-	-	-
+isa-infection	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized regimens or strategies
+elo-release	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+elo-marrow	Reconstitution or replacement	Cell abundance	Bone marrow	-	-	-	-	-
+elo-upper	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Care after immune reconstitution	One series or uncontrolled exposure
+elo-infection	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized regimens or strategies
+elo-pneumonia	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized regimens or strategies
+dara-hib	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-

@@ -1123,6 +1123,24 @@
     "limit": "The studies are small and the endpoints differ. Read each count with its own treatment period."
   },
   {
+    "id": "myeloma-elotuzumab",
+    "name": "Elotuzumab combinations in myeloma",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "elo-upper",
+      "elo-infection",
+      "elo-pneumonia"
+    ],
+    "terms": [
+      "drug.elotuzumab",
+      "drug.lenalidomide",
+      "is.multiple-myeloma"
+    ],
+    "who": "A small autologous transplant series and a larger trial in relapsed or refractory myeloma studied different combinations.",
+    "comparison": "Use the randomized trial for the comparison with a shared background regimen. Read the participant and person-time columns separately.",
+    "limit": "The early transplant population and the population in ELOQUENT-2 cannot supply a common denominator."
+  },
+  {
     "id": "malignancy",
     "name": "Immune intervention during cancer care",
     "group": "Immune-directed treatment",
@@ -1162,6 +1180,28 @@
     "who": "People with multiple sclerosis contributed to trials and observational follow-up involving fingolimod or ocrelizumab. These reports address different treatment comparisons.",
     "comparison": "Compare infection rates by assigned group where available. Then distinguish a low immunoglobulin result during treatment from the ability to respond to a vaccine.",
     "limit": "Observing an immunoglobulin decline and an infection during the same follow-up does not establish their order. Pooled publications may reuse individual trials."
+  },
+  {
+    "id": "cd38",
+    "name": "Myeloma during CD38-directed therapy",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "gen501-airway",
+      "sirius-airway",
+      "dara-infections",
+      "dara-access",
+      "dara-virus",
+      "dara-vax-course",
+      "isa-infection"
+    ],
+    "terms": [
+      "is.multiple-myeloma",
+      "drug.daratumumab",
+      "mol.cd38"
+    ],
+    "who": "Trials and clinical cohorts include people with relapsed or refractory disease. The pooled GEN501 and SIRIUS report reuses both trial populations.",
+    "comparison": "Distinguish counts under assigned treatment, comparisons of event histories, and analyses of people available for vaccination or immune measurements.",
+    "limit": "Previous treatment and duration on therapy differ. Counts from an access program, a trial registry and a combined study do not share one event definition."
   },
   {
     "id": "pnh-anemia",

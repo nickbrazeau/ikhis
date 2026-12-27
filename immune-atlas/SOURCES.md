@@ -51,6 +51,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT00267046 | [20855800](#20855800) · [NCT00267046](#nct00267046) |
 | NCT00329784 | [25705822](#25705822) · [33592205](#33592205) · [29097103](#29097103) · [NCT00329784](#nct00329784) |
 | NCT00505375 | [21719096](#21719096) · [23962535](#23962535) |
+| NCT00574288 | [NCT00574288](#nct00574288) · [31558675](#31558675) |
 | NCT00715104 | [25255802](#25255802) · [NCT00715104](#nct00715104) · [27216195](#27216195) |
 | NCT00744263 | [29017280](#29017280) · [25785969](#25785969) |
 | NCT00866619 | [28878775](#28878775) · [25913272](#25913272) |
@@ -1156,6 +1157,18 @@ ClinicalTrials.gov · [NCT03688074](https://clinicaltrials.gov/study/NCT03688074
 - Reported setting · Multi-country
 - Registered studies · [NCT03688074](#reg-nct03688074)
 
+<a id="29296857"></a>
+### Casneuf 2017 · 29296857
+
+**Effects of daratumumab on natural killer cells and impact on clinical outcomes in relapsed or refractory multiple myeloma.**
+
+Blood Adv · [PMID 29296857](https://pubmed.ncbi.nlm.nih.gov/29296857/) · [DOI](https://doi.org/10.1182/bloodadvances.2017006866) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5728278/) · Article results and figures
+
+- Study · GEN501-SIRIUS · [Total and activated natural killer cells](EVIDENCE.md#dara-nk) · [Antibody-dependent lysis of a Daudi cell target by patient mononuclear cells](EVIDENCE.md#dara-lysis) · [Infection reports and association with NK cell counts](EVIDENCE.md#dara-infections)
+- Overlap identified with · NCT00574288 · NCT01985126
+- Reported setting · Multi-country
+- Registered studies · [NCT00574288](#reg-nct00574288) · [NCT01985126](#reg-nct01985126)
+
 <a id="nct02237196"></a>
 ### CATNIP · NCT02237196
 
@@ -1318,6 +1331,18 @@ Viral Immunol · [PMID 25141276](https://pubmed.ncbi.nlm.nih.gov/25141276/) · [
 - Study · PMID-25141276 · [Pre-existing antibody-dependent cellular activity in relation to clinical illness](EVIDENCE.md#adcc-children)
 - Participant groups · Children and adolescents (study description)
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Child · Child, Preschool · Infant · Middle Aged · Young Adult
+
+<a id="38609316"></a>
+### Coffey 2024 · 38609316
+
+**Phase 1 study combining elotuzumab with autologous stem cell transplant and lenalidomide for multiple myeloma.**
+
+J Immunother Cancer · [PMID 38609316](https://pubmed.ncbi.nlm.nih.gov/38609316/) · [DOI](https://doi.org/10.1136/jitc-2023-008110) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11029259/) · Article and tables
+
+- Study · NCT02655458 · [Changes in marrow memory B cells and NK cell patterns by later response](EVIDENCE.md#elo-marrow) · [Upper respiratory infection during an autologous transplant regimen](EVIDENCE.md#elo-upper)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
+- Registered studies · [NCT02655458](#reg-nct02655458)
 
 <a id="1512470"></a>
 ### Cohen 1992 · 1512470
@@ -1977,6 +2002,32 @@ Vaccine · [PMID 26212007](https://pubmed.ncbi.nlm.nih.gov/26212007/) · [DOI](h
 - PubMed age headings · Aged · Aged, 80 and over
 - Registered studies · [NCT01427309](#reg-nct01427309)
 
+<a id="32887873"></a>
+### Dimopoulos 2020 · 32887873
+
+**Elotuzumab, lenalidomide, and dexamethasone in RRMM: final overall survival results from the phase 3 randomized ELOQUENT-2 study.**
+
+Blood Cancer J · [PMID 32887873](https://pubmed.ncbi.nlm.nih.gov/32887873/) · [DOI](https://doi.org/10.1038/s41408-020-00357-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7474076/) · Article and tables
+
+- Study · NCT01239797 · [Infections across all categories](EVIDENCE.md#elo-infection) · [Pneumonia adverse events](EVIDENCE.md#elo-pneumonia)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
+- Registered studies · [NCT01239797](#reg-nct01239797)
+
+<a id="33080623"></a>
+### Dimopoulos 2021 · 33080623
+
+**Isatuximab as monotherapy and combined with dexamethasone in patients with relapsed/refractory multiple myeloma.**
+
+Blood · [PMID 33080623](https://pubmed.ncbi.nlm.nih.gov/33080623/) · [DOI](https://doi.org/10.1182/blood.2020008209) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7933767/) · Article results and figures
+
+- Study · NCT01084252 · [Circulating NK cell numbers and subsets](EVIDENCE.md#isa-nk) · [Relative increase in T-cell receptor clonality](EVIDENCE.md#isa-tcr) · [Independent committee assessment of overall tumor response](EVIDENCE.md#isa-response) · [Participants with a grade 3 or higher infection](EVIDENCE.md#isa-infection)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
+- Registered studies · [NCT01084252](#reg-nct01084252)
+
 <a id="22688339"></a>
 ### Dinh 2012 · 22688339
 
@@ -2594,6 +2645,20 @@ Mult Scler · [PMID 23950550](https://pubmed.ncbi.nlm.nih.gov/23950550/) · [DOI
 - Study · FINGOLIMOD-FOLLOWUP · [Circulating lymphocyte recovery](EVIDENCE.md#fingolimod-return)
 - PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
 
+<a id="31558675"></a>
+### Frerichs 2020 · 31558675
+
+**Effect of daratumumab on normal plasma cells, polyclonal immunoglobulin levels, and vaccination responses in extensively pre-treated multiple myeloma patients.**
+
+Haematologica · [PMID 31558675](https://pubmed.ncbi.nlm.nih.gov/31558675/) · [DOI](https://doi.org/10.3324/haematol.2019.231860) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7271608/) · [Reviewed copy](https://haematologica.org/article/view/9461) · Article results and figures
+
+> Source note · The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.
+
+- Study · NCT00574288 · [Frequency of nonmalignant plasma cells](EVIDENCE.md#dara-plasma)
+- Study · NCT02751255 · [Polyclonal immunoglobulins outside the malignant component](EVIDENCE.md#dara-ig)
+- Study · DARA-VACCINES · [Antibody response to pneumococcal vaccines](EVIDENCE.md#dara-probe) · [Hemagglutination inhibition reaching the study threshold for multiple vaccine components](EVIDENCE.md#dara-flu) · [Participants with infectious complications after entering the vaccination comparison](EVIDENCE.md#dara-vax-course) · [Meeting the antibody response criterion after type b Haemophilus influenzae vaccination](EVIDENCE.md#dara-hib)
+- Registered studies · [NCT00574288](#reg-nct00574288) · [NCT02751255](#reg-nct02751255)
+
 <a id="35074903"></a>
 ### Friedman 2022 · 35074903
 
@@ -2762,6 +2827,17 @@ J Clin Immunol · [PMID 20099014](https://pubmed.ncbi.nlm.nih.gov/20099014/) · 
 - Study · LAD2-ADULT-REVIEW · [History of severe infection after infancy](EVIDENCE.md#lad2-lifetime)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult
+
+<a id="nct00574288"></a>
+### GEN501 · NCT00574288
+
+**GEN501 \| Myeloma response and selected respiratory reports in the main treatment group**
+
+ClinicalTrials.gov · [NCT00574288](https://clinicaltrials.gov/study/NCT00574288?tab=results) · Registry results
+
+- Study · NCT00574288 · [Overall myeloma response](EVIDENCE.md#gen501-response) · [Participants with a nonserious upper respiratory tract infection report](EVIDENCE.md#gen501-airway)
+- Participant groups · Adults, Older adults (registry baseline)
+- Registered studies · [NCT00574288](#reg-nct00574288)
 
 <a id="12023174"></a>
 ### Gennery 2002 · 12023174
@@ -4478,6 +4554,15 @@ Gastroenterology · [PMID 31279870](https://pubmed.ncbi.nlm.nih.gov/31279870/) �
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT01369329](#reg-nct01369329) · [NCT01369342](#reg-nct01369342) · [NCT01369355](#reg-nct01369355)
 
+<a id="36735513"></a>
+### Li 2023 · 36735513
+
+**Cytomegalovirus and Epstein-Barr virus infection during daratumumab treatment in patients with multiple myeloma.**
+
+Leuk Lymphoma · [PMID 36735513](https://pubmed.ncbi.nlm.nih.gov/36735513/) · [DOI](https://doi.org/10.1080/10428194.2023.2172982) · Abstract
+
+- Study · DARA-CMV-EBV · [Counts of natural killer cells, T cells and CD8 T cells](EVIDENCE.md#dara-month) · [CMV and EBV infection as reported in the study](EVIDENCE.md#dara-virus)
+
 <a id="37313314"></a>
 ### Li 2023 · 37313314
 
@@ -5557,6 +5642,18 @@ JCI Insight · [PMID 36173679](https://pubmed.ncbi.nlm.nih.gov/36173679/) · [DO
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · Australia
 
+<a id="30759167"></a>
+### Nahi 2019 · 30759167
+
+**Infectious complications and NK cell depletion following daratumumab treatment of Multiple Myeloma.**
+
+PLoS One · [PMID 30759167](https://pubmed.ncbi.nlm.nih.gov/30759167/) · [DOI](https://doi.org/10.1371/journal.pone.0211927) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6374018/) · Article and tables
+
+- Study · DARA-ACCESS · [Infectious complications during single-agent treatment](EVIDENCE.md#dara-access)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
+
 <a id="34435933"></a>
 ### Namazova-Baranova 2022 · 34435933
 
@@ -5923,6 +6020,16 @@ Ann Rheum Dis · [PMID 30679153](https://pubmed.ncbi.nlm.nih.gov/30679153/) · [
 - Participant groups · Adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adult · Aged · Middle Aged
+
+<a id="28932638"></a>
+### Pazina 2017 · 28932638
+
+**The anti-SLAMF7 antibody elotuzumab mediates NK cell activation through both CD16-dependent and -independent mechanisms.**
+
+Oncoimmunology · [PMID 28932638](https://pubmed.ncbi.nlm.nih.gov/28932638/) · [DOI](https://doi.org/10.1080/2162402x.2017.1339853) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5599094/) · Article results and figures
+
+- Study · SLAMF7-NK · [NK cells displaying a granule-associated surface marker](EVIDENCE.md#elo-release)
+- Reported setting · United States
 
 <a id="25477495"></a>
 ### Peffault de Latour 2015 · 25477495
@@ -7193,6 +7300,17 @@ Clin Gastroenterol Hepatol · [PMID 36343846](https://pubmed.ncbi.nlm.nih.gov/36
 - Participant groups · Adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adult
+
+<a id="nct01985126"></a>
+### SIRIUS · NCT01985126
+
+**SIRIUS \| Myeloma response and selected respiratory reports in the main treatment group**
+
+ClinicalTrials.gov · [NCT01985126](https://clinicaltrials.gov/study/NCT01985126?tab=results) · Registry results
+
+- Study · NCT01985126 · [Overall myeloma response](EVIDENCE.md#sirius-response) · [Participants with a nonserious upper respiratory tract infection report](EVIDENCE.md#sirius-airway)
+- Participant groups · Adults, Older adults (registry baseline)
+- Registered studies · [NCT01985126](#reg-nct01985126)
 
 <a id="33206257"></a>
 ### Smits 2021 · 33206257
@@ -8964,6 +9082,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [21719096](#21719096) · [23962535](#23962535)
 
+<a id="reg-nct00574288"></a>
+### [NCT00574288](https://clinicaltrials.gov/study/NCT00574288) · Daratumumab (HuMax®-CD38) Safety Study in Multiple Myeloma
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [29296857](#29296857) · [31558675](#31558675) · [NCT00574288](#nct00574288)
+
 <a id="reg-nct00619489"></a>
 ### [NCT00619489](https://clinicaltrials.gov/study/NCT00619489) · Long Term Safety of Vedolizumab (MLN0002) in Patients With Ulcerative Colitis and Crohn's Disease
 
@@ -9120,6 +9246,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · United States
 - Linked reports · [30045979](#30045979)
 
+<a id="reg-nct01084252"></a>
+### [NCT01084252](https://clinicaltrials.gov/study/NCT01084252) · Phase 1/2 Dose Escalation and Efficacy Study of Anti-CD38 Monoclonal Antibody in Patients With Selected CD38+ Hematological Malignancies
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [33080623](#33080623)
+
 <a id="reg-nct01093989"></a>
 ### [NCT01093989](https://clinicaltrials.gov/study/NCT01093989) · Acute vs. Delayed Iron Therapy: Effect on Iron Status, Anemia and Cognition
 
@@ -9187,6 +9321,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Age eligibility · From 18 Years
 - Linked reports · [29856344](#29856344) · [32665955](#32665955)
+
+<a id="reg-nct01239797"></a>
+### [NCT01239797](https://clinicaltrials.gov/study/NCT01239797) · Phase III Study of Lenalidomide and Dexamethasone With or Without Elotuzumab to Treat Relapsed or Refractory Multiple Myeloma
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [32887873](#32887873)
 
 <a id="reg-nct01254630"></a>
 ### [NCT01254630](https://clinicaltrials.gov/study/NCT01254630) · A Study to Evaluate the Safety and Efficacy of Inactivated Varicella-zoster Vaccine (VZV) as a Preventative Treatment for Herpes Zoster (HZ) and HZ-related Complications in Adult Participants With Solid Tumor or Hematologic Malignancy (V212...
@@ -9449,6 +9591,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · United Kingdom
 - Linked reports · [24763133](#24763133) · [NCT01981616](#nct01981616)
 
+<a id="reg-nct01985126"></a>
+### [NCT01985126](https://clinicaltrials.gov/study/NCT01985126) · An Efficacy and Safety Study of Daratumumab in Patients With Multiple Myeloma Who Have Received at Least 3 Prior Lines of Therapy (Including a Proteasome Inhibitor \[PI\] and Immunomodulatory Drug \[IMiD\]) or Are Double Refractory to a PI and an IMiD
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [29296857](#29296857) · [NCT01985126](#nct01985126)
+
 <a id="reg-nct02049138"></a>
 ### [NCT02049138](https://clinicaltrials.gov/study/NCT02049138) · An Open-label Extension Study Evaluating the Safety and Efficacy of Upadacitinib (ABT-494) in Adults With Rheumatoid Arthritis
 
@@ -9678,6 +9828,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [30449234](#30449234) · [NCT02635776](#nct02635776)
 
+<a id="reg-nct02655458"></a>
+### [NCT02655458](https://clinicaltrials.gov/study/NCT02655458) · Elotuzumab in Autologous Stem Cell Transplantation (ASCT) and Lenalidomide Maintenance for Multiple Myeloma
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · United States
+- Linked reports · [38609316](#38609316)
+
 <a id="reg-nct02671175"></a>
 ### [NCT02671175](https://clinicaltrials.gov/study/NCT02671175) · Post-discharge Malaria Chemoprevention(PMC) Study
 
@@ -9716,6 +9874,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · United States
 - Linked reports · [35074903](#35074903)
+
+<a id="reg-nct02751255"></a>
+### [NCT02751255](https://clinicaltrials.gov/study/NCT02751255) · Daratumumab in Combination With ATRA
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Netherlands
+- Linked reports · [31558675](#31558675)
 
 <a id="reg-nct02755649"></a>
 ### [NCT02755649](https://clinicaltrials.gov/study/NCT02755649) · A Study to Assess the Efficacy and Safety of Dupilumab in Participants With Severe Atopic Dermatitis (AD) That Are Not Controlled With Oral Cyclosporine A (CSA) or for Those Who Cannot Take Oral CSA Because it is Not Medically Advisable

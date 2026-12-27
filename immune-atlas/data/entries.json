@@ -3818,7 +3818,8 @@
       "nk-recovery",
       "after-engulfment",
       "cellular-readouts",
-      "hlh-activation"
+      "hlh-activation",
+      "myeloma-slamf7"
     ]
   },
   {
@@ -3848,7 +3849,139 @@
     "related": [
       "nk-recovery",
       "influenza-hiv",
-      "opsonic-vaccine"
+      "opsonic-vaccine",
+      "myeloma-nk"
+    ]
+  },
+  {
+    "id": "myeloma-nk",
+    "family": "F08",
+    "name": "Cell numbers and antibody-dependent killing",
+    "question": "When circulating natural killer cells decline during treatment, which functions can still be measured?",
+    "link": "Shared trial",
+    "observations": [
+      "dara-nk",
+      "dara-lysis",
+      "dara-infections",
+      "dara-access",
+      "dara-month",
+      "dara-virus"
+    ],
+    "terms": [
+      "fn.antibody-cell",
+      "fn.kill-cell",
+      "read.adcc",
+      "read.lysis",
+      "drug.daratumumab",
+      "mol.cd38",
+      "cell.nk",
+      "is.multiple-myeloma"
+    ],
+    "host": "Counts fell during treatment but most mixed-cell preparations still showed some target lysis. The assay combines the number and function of several populations.",
+    "clinical": "Pooled trial data did not show clear separation of reported infections by NK count measures. In a different series the one-month count was lower among patients with viral events.",
+    "reading": "The observations can coexist. The studies used different events and the latter measurement can follow infection, which was first reported at a median of 27 days.",
+    "boundary": "Response groups are not randomized. Neither a count nor an assay with mixed cells estimates how much one cell type contributed to the clinical outcome.",
+    "related": [
+      "antibody-effector",
+      "nk-recovery",
+      "myeloma-replacement",
+      "myeloma-pool",
+      "myeloma-vaccines",
+      "myeloma-isatuximab"
+    ]
+  },
+  {
+    "id": "myeloma-pool",
+    "family": "F08",
+    "name": "Reconstructing a pooled myeloma analysis",
+    "question": "How many different people contributed to the cell study, the safety report and two trial records?",
+    "link": "Overlapping trials",
+    "observations": [
+      "gen501-response",
+      "sirius-response",
+      "dara-nk",
+      "dara-lysis",
+      "gen501-airway",
+      "sirius-airway",
+      "dara-infections"
+    ],
+    "terms": [
+      "fn.antibody-cell",
+      "read.tumor-response",
+      "read.adcc",
+      "drug.daratumumab",
+      "cell.nk",
+      "is.multiple-myeloma"
+    ],
+    "host": "The two principal groups contributed 42 and 106 people. These are the same groups behind the pooled account of blood and marrow samples at that schedule. Individual assays can involve fewer samples.",
+    "clinical": "The pooled safety population at that schedule includes three more participants from dose finding. The separate registries also count a particular respiratory term.",
+    "reading": "Study identity and analytic population are separate. The pooled 151 and the two registry groups cannot be added together.",
+    "boundary": "Neither a broad infection category nor a registry event list establishes that a laboratory function changed before an infection. Follow-up differs between the trial records.",
+    "related": [
+      "myeloma-nk",
+      "target-remission"
+    ]
+  },
+  {
+    "id": "myeloma-isatuximab",
+    "family": "F08",
+    "name": "Response to regimens sharing a therapeutic antibody",
+    "question": "Which treatment contrast is left when both groups receive a CD38 antibody?",
+    "link": "Shared trial",
+    "observations": [
+      "isa-nk",
+      "isa-tcr",
+      "isa-response",
+      "isa-infection"
+    ],
+    "terms": [
+      "fn.antibody-cell",
+      "cell.nk",
+      "drug.isatuximab",
+      "drug.dexamethasone",
+      "drug.methylprednisolone",
+      "read.clonality",
+      "read.tumor-response"
+    ],
+    "host": "NK cell counts fell and receptor clonality rose in both groups. The independent review committee recorded more tumor responses with the dexamethasone regimen.",
+    "clinical": "The percentages with grade 3 or higher infections were similar. The combination group had longer median exposure.",
+    "reading": "Randomization compared two care regimens. Even the monotherapy group received corticosteroid premedication. Changes common to both groups cannot isolate the antibody effect.",
+    "boundary": "A tumor response, a change in cell composition and an infection report have different ascertainment. The summaries do not show individual mediation or infection equivalence.",
+    "related": [
+      "myeloma-nk",
+      "tracking-clones"
+    ]
+  },
+  {
+    "id": "myeloma-slamf7",
+    "family": "F08",
+    "name": "Antibody engagement, marrow recovery and clinical exposure",
+    "question": "How far does a donor-cell assay take us in explaining illness during myeloma treatment?",
+    "link": "Related observations",
+    "observations": [
+      "elo-release",
+      "elo-marrow",
+      "elo-upper",
+      "elo-infection",
+      "elo-pneumonia"
+    ],
+    "terms": [
+      "fn.antibody-cell",
+      "fn.release-granule",
+      "mol.slamf7",
+      "drug.elotuzumab",
+      "cell.nk",
+      "read.degranulation",
+      "da.incidence-rate-episodes"
+    ],
+    "host": "Healthy donor cells showed more degranulation with the antibody. In a small transplant study the clearest change in the marrow involved memory B cells. NK patterns by later response were exploratory.",
+    "clinical": "A transplant series reported respiratory events. In ELOQUENT-2 the percentages of participants reporting pneumonia differed more visibly than the rates per 100 person-years.",
+    "reading": "The donor experiment measures a cellular response. The larger trial counts events over different amounts of exposure. A person with several events contributes differently to each summary.",
+    "boundary": "The antibody was part of combination care. The laboratory comparison was conducted in different people and the trial summaries cannot connect their degranulation to clinical events.",
+    "related": [
+      "granule-release",
+      "myeloma-nk",
+      "myeloma-isatuximab"
     ]
   },
   {
@@ -5088,7 +5221,42 @@
     "boundary": "The trial supplies no interaction estimate establishing who benefits. In the cohort, infection monitoring stopped at immunization, so its vaccine test cannot predict later events in those records. The two populations may overlap.",
     "related": [
       "replacement",
-      "antibody-response"
+      "antibody-response",
+      "myeloma-vaccines"
+    ]
+  },
+  {
+    "id": "myeloma-vaccines",
+    "family": "F09",
+    "name": "Normal plasma cells and vaccination during treatment",
+    "question": "What can a vaccine response add to a low plasma cell frequency and low immunoglobulin concentrations?",
+    "link": "Shared cohort",
+    "observations": [
+      "dara-plasma",
+      "dara-ig",
+      "dara-probe",
+      "dara-hib",
+      "dara-flu",
+      "dara-vax-course"
+    ],
+    "terms": [
+      "fn.produce-and-deploy-antibodies",
+      "fn.secrete",
+      "fn.bind",
+      "cell.plasma",
+      "site.marrow",
+      "drug.daratumumab",
+      "read.vaccine-antibody",
+      "is.multiple-myeloma"
+    ],
+    "host": "Marrow plasma cell frequency fell in GEN501. In a separate series, circulating isotypes changed differently and some patients produced measurable antibody responses to vaccination.",
+    "clinical": "The vaccination comparison recorded infectious complications over a median 17 months. The broad endpoint included illnesses outside the tested vaccine targets.",
+    "reading": "Concentration at rest and response to a probe describe different aspects of antibody production. A low starting concentration can coexist with an increase after vaccination.",
+    "boundary": "The marrow, serum and vaccine groups differ. No study-wide estimate links the size of an individual response to later infection with the same organism.",
+    "related": [
+      "myeloma-replacement",
+      "myeloma-nk",
+      "secretion-persistence"
     ]
   },
   {

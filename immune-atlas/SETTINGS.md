@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 96 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 98 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -24,7 +24,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Immune-directed treatment
 
-[Allergen exposure, avoidance and immunotherapy](#allergy) · [Asthma, rhinitis and nasal polyps during TSLP treatment](#airway-tslp) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Cold agglutinin disease during therapy](#cold-agglutinin) · [Immune intervention during cancer care](#malignancy) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Persistent anemia during treatment for PNH](#pnh-anemia) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
+[Allergen exposure, avoidance and immunotherapy](#allergy) · [Asthma, rhinitis and nasal polyps during TSLP treatment](#airway-tslp) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Cold agglutinin disease during therapy](#cold-agglutinin) · [Elotuzumab combinations in myeloma](#myeloma-elotuzumab) · [Immune intervention during cancer care](#malignancy) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Myeloma during CD38-directed therapy](#cd38) · [Persistent anemia during treatment for PNH](#pnh-anemia) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
 
 ## Chronic disease and surgery
 
@@ -1087,6 +1087,23 @@ Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
 - CADENZA · [Participants with a serious infection event](EVIDENCE.md#cadenza-later)
 - CARDINAL-CAD · [Reported meningococcal infection](EVIDENCE.md#cardinal-events)
 
+<a id="myeloma-elotuzumab"></a>
+### Elotuzumab combinations in myeloma
+
+A small autologous transplant series and a larger trial in relapsed or refractory myeloma studied different combinations.
+
+**Comparison** — Use the randomized trial for the comparison with a shared background regimen. Read the participant and person-time columns separately.
+
+**Limits** — The early transplant population and the population in ELOQUENT-2 cannot supply a common denominator.
+
+Dictionary · [Elotuzumab](DICTIONARY.md#drug.elotuzumab) · [Lenalidomide](DICTIONARY.md#drug.lenalidomide) · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma)
+
+Questions · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.md#myeloma-slamf7)
+
+- NCT02655458 · [Upper respiratory infection during an autologous transplant regimen](EVIDENCE.md#elo-upper)
+- NCT01239797 · [Infections across all categories](EVIDENCE.md#elo-infection)
+- NCT01239797 · [Pneumonia adverse events](EVIDENCE.md#elo-pneumonia)
+
 <a id="malignancy"></a>
 ### Immune intervention during cancer care
 
@@ -1123,6 +1140,27 @@ Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes) · [
 - PMID-38343112 · [Serious infection requiring emergency care or admission](EVIDENCE.md#ms-ig)
 - PMID-38343112 · [Rates of serious infection by immunoglobulin class](EVIDENCE.md#ms-ig-classes)
 - PMID-39399100 · [Participants and episodes of serious infection excluding COVID-19](EVIDENCE.md#ms-serious)
+
+<a id="cd38"></a>
+### Myeloma during CD38-directed therapy
+
+Trials and clinical cohorts include people with relapsed or refractory disease. The pooled GEN501 and SIRIUS report reuses both trial populations.
+
+**Comparison** — Distinguish counts under assigned treatment, comparisons of event histories, and analyses of people available for vaccination or immune measurements.
+
+**Limits** — Previous treatment and duration on therapy differ. Counts from an access program, a trial registry and a combined study do not share one event definition.
+
+Dictionary · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Daratumumab](DICTIONARY.md#drug.daratumumab) · [CD38](DICTIONARY.md#mol.cd38)
+
+Questions · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool) · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk) · [Normal plasma cells and vaccination during treatment](ATLAS.md#myeloma-vaccines) · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab)
+
+- NCT00574288 · [Participants with a nonserious upper respiratory tract infection report](EVIDENCE.md#gen501-airway)
+- NCT01985126 · [Participants with a nonserious upper respiratory tract infection report](EVIDENCE.md#sirius-airway)
+- GEN501-SIRIUS · [Infection reports and association with NK cell counts](EVIDENCE.md#dara-infections)
+- DARA-ACCESS · [Infectious complications during single-agent treatment](EVIDENCE.md#dara-access)
+- DARA-CMV-EBV · [CMV and EBV infection as reported in the study](EVIDENCE.md#dara-virus)
+- DARA-VACCINES · [Participants with infectious complications after entering the vaccination comparison](EVIDENCE.md#dara-vax-course)
+- NCT01084252 · [Participants with a grade 3 or higher infection](EVIDENCE.md#isa-infection)
 
 <a id="pnh-anemia"></a>
 ### Persistent anemia during treatment for PNH

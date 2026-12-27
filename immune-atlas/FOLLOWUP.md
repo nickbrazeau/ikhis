@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 55 comparisons trace who was measured and who contributed an event. In 36, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 56 comparisons trace who was measured and who contributed an event. In 36, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -28,11 +28,11 @@ The measurement preceded the event. The analysis concerns a subset such as peopl
 
 [Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness among exposed household contacts](#household) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal)
 
-## Uncertain order · 8
+## Uncertain order · 9
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history)
+[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus)
 
 ## Group results only · 11
 
@@ -919,3 +919,19 @@ Questions · [Functional recovery after cell therapy](ATLAS.md#oxidative-recover
 - PATHOGEN · [All-cause survival](EVIDENCE.md#am-survival) · Association reported here
 
 Questions · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
+
+<a id="dara-virus"></a>
+### Blood cells at one month during myeloma treatment
+
+**Uncertain order** · DARA-CMV-EBV
+
+**Who and when** — Among 53 receiving daratumumab, infections occurred at a median of 27 days. Cell counts were compared at one and two months.
+
+**Finding** — Patients with a recorded viral event had lower counts in several populations at month one.
+
+**Limits** — An event or its management could have changed the count. The comparison of treated and untreated regimens has additional differences in disease history.
+
+- HOST · [Counts of natural killer cells, T cells and CD8 T cells](EVIDENCE.md#dara-month) · Association reported here
+- PATHOGEN · [CMV and EBV infection as reported in the study](EVIDENCE.md#dara-virus)
+
+Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)

@@ -271,7 +271,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar space](DICTIONARY.md#site.alveoli) | 2 | 2 | 2 |
-| [Bone marrow](DICTIONARY.md#site.marrow) | 8 | 0 | 4 |
+| [Bone marrow](DICTIONARY.md#site.marrow) | 11 | 0 | 4 |
 | [Bronchial mucosa](DICTIONARY.md#site.bronchial) | 6 | 0 | 0 |
 | [Cerebrospinal fluid](DICTIONARY.md#site.csf) | 1 | 0 | 0 |
 | [Colon](DICTIONARY.md#site.colon) | 8 | 1 | 2 |
@@ -323,7 +323,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
 | [CD4 T cell](DICTIONARY.md#cell.cd4) | 51 | 8 | 8 |
-| [CD8 T cell](DICTIONARY.md#cell.cd8) | 16 | 1 | 4 |
+| [CD8 T cell](DICTIONARY.md#cell.cd8) | 17 | 2 | 4 |
 | [Central memory T cell](DICTIONARY.md#cell.tcm) | 1 | 0 | 0 |
 | [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 3 | 0 | 0 |
 | [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) | 2 | 1 | 0 |
@@ -348,24 +348,24 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Marginal zone B cell](DICTIONARY.md#cell.mzb) | 1 | 0 | 1 |
 | [Mast cell](DICTIONARY.md#cell.mast) | 4 | 1 | 0 |
 | [Melanocyte](DICTIONARY.md#cell.melanocyte) | 1 | 0 | 0 |
-| [Memory B cell](DICTIONARY.md#cell.memory-b) | 9 | 2 | 7 |
+| [Memory B cell](DICTIONARY.md#cell.memory-b) | 10 | 2 | 7 |
 | [Memory T cell](DICTIONARY.md#cell.memory-t) | 0 | 0 | 2 |
 | [Monocyte](DICTIONARY.md#cell.monocyte) | 18 | 3 | 4 |
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 0 | 0 | 2 |
 | [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) | 1 | 1 | 1 |
 | [Naive T cell](DICTIONARY.md#cell.naive) | 11 | 0 | 2 |
-| [Natural killer cell](DICTIONARY.md#cell.nk) | 11 | 0 | 3 |
+| [Natural killer cell](DICTIONARY.md#cell.nk) | 17 | 2 | 3 |
 | [Neutrophil](DICTIONARY.md#cell.neutrophil) | 47 | 12 | 6 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 3 | 0 | 0 |
-| [Plasma cell](DICTIONARY.md#cell.plasma) | 7 | 0 | 4 |
+| [Plasma cell](DICTIONARY.md#cell.plasma) | 8 | 0 | 4 |
 | [Plasmablast](DICTIONARY.md#cell.plasmablast) | 10 | 0 | 1 |
 | [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) | 4 | 0 | 4 |
 | [Professional antigen-presenting cell](DICTIONARY.md#cell.apc) | 1 | 0 | 0 |
 | [Red blood cell](DICTIONARY.md#cell.red) | 9 | 0 | 0 |
 | [Regulatory T cell](DICTIONARY.md#cell.treg) | 8 | 7 | 5 |
 | [Stromal cell](DICTIONARY.md#cell.stromal) | 0 | 0 | 2 |
-| [T cell](DICTIONARY.md#cell.t) | 25 | 2 | 8 |
+| [T cell](DICTIONARY.md#cell.t) | 27 | 2 | 8 |
 | [Thymic epithelial cell](DICTIONARY.md#cell.tec) | 0 | 0 | 1 |
 | [Thymocyte](DICTIONARY.md#cell.thymocyte) | 0 | 0 | 1 |
 | [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) | 5 | 0 | 3 |

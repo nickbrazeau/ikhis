@@ -3273,6 +3273,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "The anti-SLAMF7 antibody elotuzumab mediates NK cell activation through both CD16-dependent and -independent mechanisms.",
+    "author": "Pazina",
+    "year": "2017",
+    "journal": "Oncoimmunology",
+    "doi": "10.1080/2162402x.2017.1339853",
+    "pmc": "PMC5599094",
+    "id": "28932638",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28932638/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5599094/"
+  },
+  {
     "title": "Risk of infection in patients with atopic dermatitis treated with dupilumab: A meta-analysis of randomized controlled trials.",
     "author": "Fleming",
     "year": "2018",
@@ -3412,6 +3424,22 @@
     "id": "29253089",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29253089/",
     "access": "Abstract"
+  },
+  {
+    "title": "Effects of daratumumab on natural killer cells and impact on clinical outcomes in relapsed or refractory multiple myeloma.",
+    "author": "Casneuf",
+    "year": "2017",
+    "journal": "Blood Adv",
+    "doi": "10.1182/bloodadvances.2017006866",
+    "pmc": "PMC5728278",
+    "id": "29296857",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29296857/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5728278/",
+    "includes": [
+      "NCT00574288",
+      "NCT01985126"
+    ]
   },
   {
     "title": "Testing Elevated Protease Activity: Prospective Analysis of 160 Wounds.",
@@ -3804,6 +3832,18 @@
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6561727/"
   },
   {
+    "title": "Infectious complications and NK cell depletion following daratumumab treatment of Multiple Myeloma.",
+    "author": "Nahi",
+    "year": "2019",
+    "journal": "PLoS One",
+    "doi": "10.1371/journal.pone.0211927",
+    "pmc": "PMC6374018",
+    "id": "30759167",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30759167/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6374018/"
+  },
+  {
     "title": "Safety of Everolimus With Reduced Calcineurin Inhibitor Exposure in De Novo Kidney Transplants: An Analysis From the Randomized TRANSFORM Study.",
     "author": "Tedesco-Silva",
     "year": "2019",
@@ -4052,6 +4092,19 @@
     "id": "31553834",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31553834/",
     "access": "Abstract"
+  },
+  {
+    "title": "Effect of daratumumab on normal plasma cells, polyclonal immunoglobulin levels, and vaccination responses in extensively pre-treated multiple myeloma patients.",
+    "author": "Frerichs",
+    "year": "2020",
+    "journal": "Haematologica",
+    "doi": "10.3324/haematol.2019.231860",
+    "pmc": "PMC7271608",
+    "id": "31558675",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31558675/",
+    "access": "Article results and figures",
+    "reading": "https://haematologica.org/article/view/9461",
+    "notice": "The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration."
   },
   {
     "title": "Tissue-specific expression of IgG receptors by human macrophages ex vivo.",
@@ -4553,6 +4606,18 @@
     ]
   },
   {
+    "title": "Elotuzumab, lenalidomide, and dexamethasone in RRMM: final overall survival results from the phase 3 randomized ELOQUENT-2 study.",
+    "author": "Dimopoulos",
+    "year": "2020",
+    "journal": "Blood Cancer J",
+    "doi": "10.1038/s41408-020-00357-4",
+    "pmc": "PMC7474076",
+    "id": "32887873",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32887873/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7474076/"
+  },
+  {
     "title": "Dissecting Common and Unique Effects of Anti-α4β7 and Anti-Tumor Necrosis Factor Treatment in Ulcerative Colitis.",
     "author": "Veny",
     "year": "2021",
@@ -4585,6 +4650,18 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/33060153/",
     "access": "Author manuscript",
     "reading": "https://ora.ox.ac.uk/objects/uuid:7060d684-6f91-4691-847f-8b7941c267cf/files/rn583xv34w"
+  },
+  {
+    "title": "Isatuximab as monotherapy and combined with dexamethasone in patients with relapsed/refractory multiple myeloma.",
+    "author": "Dimopoulos",
+    "year": "2021",
+    "journal": "Blood",
+    "doi": "10.1182/blood.2020008209",
+    "pmc": "PMC7933767",
+    "id": "33080623",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33080623/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7933767/"
   },
   {
     "title": "Evaluating Responses to Gluten Challenge: A Randomized, Double-Blind, 2-Dose Gluten Challenge Trial.",
@@ -5921,6 +5998,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Cytomegalovirus and Epstein-Barr virus infection during daratumumab treatment in patients with multiple myeloma.",
+    "author": "Li",
+    "year": "2023",
+    "journal": "Leuk Lymphoma",
+    "doi": "10.1080/10428194.2023.2172982",
+    "pmc": "",
+    "id": "36735513",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36735513/",
+    "access": "Abstract"
+  },
+  {
     "title": "Bacillus Calmette-Guérin vaccine for prevention of COVID-19 and other respiratory tract infections in older adults with comorbidities: a randomized controlled trial.",
     "author": "Koekenbier",
     "year": "2023",
@@ -6547,6 +6635,18 @@
     "id": "38578558",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38578558/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Phase 1 study combining elotuzumab with autologous stem cell transplant and lenalidomide for multiple myeloma.",
+    "author": "Coffey",
+    "year": "2024",
+    "journal": "J Immunother Cancer",
+    "doi": "10.1136/jitc-2023-008110",
+    "pmc": "PMC11029259",
+    "id": "38609316",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38609316/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11029259/"
   },
   {
     "title": "Gut-associated lymphoid tissue attrition associates with response to anti-α4β7 therapy in ulcerative colitis.",
@@ -7810,6 +7910,17 @@
     "access": "Registry results"
   },
   {
+    "id": "NCT00574288",
+    "title": "GEN501 | Myeloma response and selected respiratory reports in the main treatment group",
+    "author": "GEN501",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT00574288?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results"
+  },
+  {
     "id": "NCT00715104",
     "title": "Blood measurements and reported events in the preoperative study",
     "author": "NeoACT",
@@ -7949,6 +8060,17 @@
     "pmc": "",
     "access": "Registry results",
     "catalog_note": "Same randomized trial as Wyant 2015. The registry gives geometric means and the numbers assessed at each visit."
+  },
+  {
+    "id": "NCT01985126",
+    "title": "SIRIUS | Myeloma response and selected respiratory reports in the main treatment group",
+    "author": "SIRIUS",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT01985126?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results"
   },
   {
     "id": "NCT02059291",

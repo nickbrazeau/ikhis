@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-241 questions across 12 families · 1344 observations · 705 source records · 1023 terms
+246 questions across 12 families · 1369 observations · 715 source records · 1031 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 705 source records, 223 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 715 source records, 224 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -21,8 +21,8 @@ Of the 705 source records, 223 rely on abstracts alone. Shared study populations
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [First response or recall?](#new-antigen) · [Who had a measurable T-cell response?](#melanoma-testing) · [From a cell product to a response in blood](#cellular-product) · [Test agreement and later illness](#cmv-assay-pairs) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [A changing repertoire in blood and tissue](#prostate-clones) · [Class switching and selection](#switch-selection) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Dying cells in the alveolar space](#alveolar-uptake) · [Macrophage measurements across compartments](#airway-uptake) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Antibody responses with an absent spleen](#splenic-origins) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Red cell survival beyond a serum marker](#red-survival) · [Complement on red cells during add-on treatment](#add-on-complement) · [Observed and estimated responses in PNH](#pnh-response) · [Complement consumption and recovery](#cad-pathway) · [Activity after ingestion](#after-engulfment) · [Mixed neutrophil populations and clinical history](#carrier-function) · [Functional recovery after cell therapy](#oxidative-recovery) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
-| [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
-| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Two vaccine probes during treatment](#tralo-vaccines) · [Two vaccine probes during IL-6 receptor treatment](#visara) · [Starting treatment and interrupting treatment](#jak-timing) · [Which definition makes someone a responder?](#jak-responses) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibodies against the graft](#transplant-dsa) · [One trial, several CMV definitions](#transplant-reporting) · [Detection and injury in the graft](#bk-organ) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
+| [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell numbers and antibody-dependent killing](#myeloma-nk) · [Reconstructing a pooled myeloma analysis](#myeloma-pool) · [Response to regimens sharing a therapeutic antibody](#myeloma-isatuximab) · [Antibody engagement, marrow recovery and clinical exposure](#myeloma-slamf7) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
+| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Two vaccine probes during treatment](#tralo-vaccines) · [Two vaccine probes during IL-6 receptor treatment](#visara) · [Starting treatment and interrupting treatment](#jak-timing) · [Which definition makes someone a responder?](#jak-responses) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibodies against the graft](#transplant-dsa) · [One trial, several CMV definitions](#transplant-reporting) · [Detection and injury in the graft](#bk-organ) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [Normal plasma cells and vaccination during treatment](#myeloma-vaccines) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Vaccine responses after an organ transplant](#organ-flu) · [When does the booster comparison start?](#organ-booster) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [A cell count, a first response and recall](#transplant-probes) · [A treatment name across three transplant studies](#graft-regimen) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Measures of response in primary HLH](#hlh-activation) · [Control of acute graft-versus-host disease](#acute-gvhd) · [Whose assessment, and which visit?](#chronic-gvhd) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Different signs of improvement in arthritis](#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](#toci-arthritis) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Regaining the sense of smell](#nasal-course) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
@@ -3462,6 +3462,12 @@ A lung transplant trial used a cellular assay to help set the duration of preven
 
 Read the comparisons · [CMV infection in the transplanted lung](EVIDENCE.md#lung-strategy) · [Joint classification by two cellular tests](EVIDENCE.md#lung-assay-agreement) · [Higher-level CMV detection by specimen in dual-positive recipients](EVIDENCE.md#lung-dual-test)
 
+**How much work does each cell do?**
+
+A lower cell count and residual killing in a mixed-cell assay can coexist. The assay measures the whole preparation. A separate donor experiment on granule release answers an earlier question in the sequence from recognition to cell injury. Neither gives a per-cell estimate of clinical benefit.
+
+Read the comparisons · [Total and activated natural killer cells](EVIDENCE.md#dara-nk) · [Antibody-dependent lysis of a Daudi cell target by patient mononuclear cells](EVIDENCE.md#dara-lysis) · [NK cells displaying a granule-associated surface marker](EVIDENCE.md#elo-release)
+
 **Open question** — What does a cellular test add to the clinical information already available at the same visit, including the events that came before it?
 
 Start here · [Cell response and later disease](#transplant-response) · Across families · [Antibody after cellular therapy](#antibody-after-cart)
@@ -3537,7 +3543,7 @@ Supporting context · [Protein profiles of blood and decidual innate lymphoid ce
 
 Dictionary · [Release cytotoxic granules](DICTIONARY.md#fn.release-granule) · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Perforin](DICTIONARY.md#mol.perforin) · [CD107a](DICTIONARY.md#mol.cd107) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Target cell lysis](DICTIONARY.md#read.lysis)
 
-Related questions · [Natural killer cell recovery](#nk-recovery) · [Activity after ingestion](#after-engulfment) · [From enzyme activity to later illness](#cellular-readouts) · [Measures of response in primary HLH](#hlh-activation)
+Related questions · [Natural killer cell recovery](#nk-recovery) · [Activity after ingestion](#after-engulfment) · [From enzyme activity to later illness](#cellular-readouts) · [Measures of response in primary HLH](#hlh-activation) · [Antibody engagement, marrow recovery and clinical exposure](#myeloma-slamf7)
 
 [Back to Cellular control](#f08) · [All questions](ATLAS.md)
 
@@ -3564,7 +3570,109 @@ Follow-up · [Illness among exposed household contacts](FOLLOWUP.md#household)
 
 Dictionary · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell) · [Antibody-dependent cellular cytotoxicity readout](DICTIONARY.md#read.adcc) · [Antibody Fc region](DICTIONARY.md#mol.fc) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Influenza](DICTIONARY.md#event.influenza)
 
-Related questions · [Natural killer cell recovery](#nk-recovery) · [Vaccination in adults living with HIV](#influenza-hiv) · [Antibody-assisted clearance](#opsonic-vaccine)
+Related questions · [Natural killer cell recovery](#nk-recovery) · [Vaccination in adults living with HIV](#influenza-hiv) · [Antibody-assisted clearance](#opsonic-vaccine) · [Cell numbers and antibody-dependent killing](#myeloma-nk)
+
+[Back to Cellular control](#f08) · [All questions](ATLAS.md)
+
+<a id="myeloma-nk"></a>
+### Cell numbers and antibody-dependent killing
+
+**When circulating natural killer cells decline during treatment, which functions can still be measured?**
+
+**HOST** — Counts fell during treatment but most mixed-cell preparations still showed some target lysis. The assay combines the number and function of several populations.
+
+Evidence · [Total and activated natural killer cells](EVIDENCE.md#dara-nk) · [Antibody-dependent lysis of a Daudi cell target by patient mononuclear cells](EVIDENCE.md#dara-lysis) · [Counts of natural killer cells, T cells and CD8 T cells](EVIDENCE.md#dara-month)
+
+**PATHOGEN** — Pooled trial data did not show clear separation of reported infections by NK count measures. In a different series the one-month count was lower among patients with viral events.
+
+Evidence · [Infection reports and association with NK cell counts](EVIDENCE.md#dara-infections) · [Infectious complications during single-agent treatment](EVIDENCE.md#dara-access) · [CMV and EBV infection as reported in the study](EVIDENCE.md#dara-virus)
+
+Shared study labels · DARA-CMV-EBV · GEN501-SIRIUS
+
+Follow-up · [Blood cells at one month during myeloma treatment](FOLLOWUP.md#dara-virus)
+
+**Shared trial** — The observations can coexist. The studies used different events and the latter measurement can follow infection, which was first reported at a median of 27 days.
+
+**Limits** — Response groups are not randomized. Neither a count nor an assay with mixed cells estimates how much one cell type contributed to the clinical outcome.
+
+Dictionary · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell) · [Remove a cellular target](DICTIONARY.md#fn.kill-cell) · [Antibody-dependent cellular cytotoxicity readout](DICTIONARY.md#read.adcc) · [Target cell lysis](DICTIONARY.md#read.lysis) · [Daratumumab](DICTIONARY.md#drug.daratumumab) · [CD38](DICTIONARY.md#mol.cd38) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma)
+
+Related questions · [Antibodies and effector cells](#antibody-effector) · [Natural killer cell recovery](#nk-recovery) · [Replacement in myeloma](#myeloma-replacement) · [Reconstructing a pooled myeloma analysis](#myeloma-pool) · [Normal plasma cells and vaccination during treatment](#myeloma-vaccines) · [Response to regimens sharing a therapeutic antibody](#myeloma-isatuximab)
+
+[Back to Cellular control](#f08) · [All questions](ATLAS.md)
+
+<a id="myeloma-pool"></a>
+### Reconstructing a pooled myeloma analysis
+
+**How many different people contributed to the cell study, the safety report and two trial records?**
+
+**HOST** — The two principal groups contributed 42 and 106 people. These are the same groups behind the pooled account of blood and marrow samples at that schedule. Individual assays can involve fewer samples.
+
+Evidence · [Overall myeloma response](EVIDENCE.md#gen501-response) · [Overall myeloma response](EVIDENCE.md#sirius-response) · [Total and activated natural killer cells](EVIDENCE.md#dara-nk) · [Antibody-dependent lysis of a Daudi cell target by patient mononuclear cells](EVIDENCE.md#dara-lysis)
+
+**PATHOGEN** — The pooled safety population at that schedule includes three more participants from dose finding. The separate registries also count a particular respiratory term.
+
+Evidence · [Participants with a nonserious upper respiratory tract infection report](EVIDENCE.md#gen501-airway) · [Participants with a nonserious upper respiratory tract infection report](EVIDENCE.md#sirius-airway) · [Infection reports and association with NK cell counts](EVIDENCE.md#dara-infections)
+
+Shared study labels · GEN501-SIRIUS · NCT00574288 · NCT01985126
+
+**Overlapping trials** — Study identity and analytic population are separate. The pooled 151 and the two registry groups cannot be added together.
+
+**Limits** — Neither a broad infection category nor a registry event list establishes that a laboratory function changed before an infection. Follow-up differs between the trial records.
+
+Dictionary · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell) · [Objective tumor response](DICTIONARY.md#read.tumor-response) · [Antibody-dependent cellular cytotoxicity readout](DICTIONARY.md#read.adcc) · [Daratumumab](DICTIONARY.md#drug.daratumumab) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma)
+
+Related questions · [Cell numbers and antibody-dependent killing](#myeloma-nk) · [Early remission and later follow-up](#target-remission)
+
+[Back to Cellular control](#f08) · [All questions](ATLAS.md)
+
+<a id="myeloma-isatuximab"></a>
+### Response to regimens sharing a therapeutic antibody
+
+**Which treatment contrast is left when both groups receive a CD38 antibody?**
+
+**HOST** — NK cell counts fell and receptor clonality rose in both groups. The independent review committee recorded more tumor responses with the dexamethasone regimen.
+
+Evidence · [Circulating NK cell numbers and subsets](EVIDENCE.md#isa-nk) · [Relative increase in T-cell receptor clonality](EVIDENCE.md#isa-tcr) · [Independent committee assessment of overall tumor response](EVIDENCE.md#isa-response)
+
+**PATHOGEN** — The percentages with grade 3 or higher infections were similar. The combination group had longer median exposure.
+
+Evidence · [Participants with a grade 3 or higher infection](EVIDENCE.md#isa-infection)
+
+Shared study labels · NCT01084252
+
+**Shared trial** — Randomization compared two care regimens. Even the monotherapy group received corticosteroid premedication. Changes common to both groups cannot isolate the antibody effect.
+
+**Limits** — A tumor response, a change in cell composition and an infection report have different ascertainment. The summaries do not show individual mediation or infection equivalence.
+
+Dictionary · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Isatuximab](DICTIONARY.md#drug.isatuximab) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Methylprednisolone](DICTIONARY.md#drug.methylprednisolone) · [T-cell receptor clonality](DICTIONARY.md#read.clonality) · [Objective tumor response](DICTIONARY.md#read.tumor-response)
+
+Related questions · [Cell numbers and antibody-dependent killing](#myeloma-nk) · [Tracking T-cell clones](#tracking-clones)
+
+[Back to Cellular control](#f08) · [All questions](ATLAS.md)
+
+<a id="myeloma-slamf7"></a>
+### Antibody engagement, marrow recovery and clinical exposure
+
+**How far does a donor-cell assay take us in explaining illness during myeloma treatment?**
+
+**HOST** — Healthy donor cells showed more degranulation with the antibody. In a small transplant study the clearest change in the marrow involved memory B cells. NK patterns by later response were exploratory.
+
+Evidence · [NK cells displaying a granule-associated surface marker](EVIDENCE.md#elo-release) · [Changes in marrow memory B cells and NK cell patterns by later response](EVIDENCE.md#elo-marrow)
+
+**PATHOGEN** — A transplant series reported respiratory events. In ELOQUENT-2 the percentages of participants reporting pneumonia differed more visibly than the rates per 100 person-years.
+
+Evidence · [Upper respiratory infection during an autologous transplant regimen](EVIDENCE.md#elo-upper) · [Infections across all categories](EVIDENCE.md#elo-infection) · [Pneumonia adverse events](EVIDENCE.md#elo-pneumonia)
+
+Shared study labels · NCT02655458
+
+**Related observations** — The donor experiment measures a cellular response. The larger trial counts events over different amounts of exposure. A person with several events contributes differently to each summary.
+
+**Limits** — The antibody was part of combination care. The laboratory comparison was conducted in different people and the trial summaries cannot connect their degranulation to clinical events.
+
+Dictionary · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell) · [Release cytotoxic granules](DICTIONARY.md#fn.release-granule) · [SLAMF7](DICTIONARY.md#mol.slamf7) · [Elotuzumab](DICTIONARY.md#drug.elotuzumab) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Degranulation](DICTIONARY.md#read.degranulation) · [Events or episodes per person-time](DICTIONARY.md#da.incidence-rate-episodes)
+
+Related questions · [Delivery and target loss](#granule-release) · [Cell numbers and antibody-dependent killing](#myeloma-nk) · [Response to regimens sharing a therapeutic antibody](#myeloma-isatuximab)
 
 [Back to Cellular control](#f08) · [All questions](ATLAS.md)
 
@@ -4577,7 +4685,32 @@ Shared study labels · UK-MYELOMA-COHORT · UK-MYELOMA-IVIG
 
 Dictionary · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Diagnostic vaccine challenge](DICTIONARY.md#pt.diagnostic-vaccine-challenge)
 
-Related questions · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response)
+Related questions · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Normal plasma cells and vaccination during treatment](#myeloma-vaccines)
+
+[Back to Antibody function](#f09) · [All questions](ATLAS.md)
+
+<a id="myeloma-vaccines"></a>
+### Normal plasma cells and vaccination during treatment
+
+**What can a vaccine response add to a low plasma cell frequency and low immunoglobulin concentrations?**
+
+**HOST** — Marrow plasma cell frequency fell in GEN501. In a separate series, circulating isotypes changed differently and some patients produced measurable antibody responses to vaccination.
+
+Evidence · [Frequency of nonmalignant plasma cells](EVIDENCE.md#dara-plasma) · [Polyclonal immunoglobulins outside the malignant component](EVIDENCE.md#dara-ig) · [Antibody response to pneumococcal vaccines](EVIDENCE.md#dara-probe) · [Meeting the antibody response criterion after type b Haemophilus influenzae vaccination](EVIDENCE.md#dara-hib) · [Hemagglutination inhibition reaching the study threshold for multiple vaccine components](EVIDENCE.md#dara-flu)
+
+**PATHOGEN** — The vaccination comparison recorded infectious complications over a median 17 months. The broad endpoint included illnesses outside the tested vaccine targets.
+
+Evidence · [Participants with infectious complications after entering the vaccination comparison](EVIDENCE.md#dara-vax-course)
+
+Shared study labels · DARA-VACCINES
+
+**Shared cohort** — Concentration at rest and response to a probe describe different aspects of antibody production. A low starting concentration can coexist with an increase after vaccination.
+
+**Limits** — The marrow, serum and vaccine groups differ. No study-wide estimate links the size of an individual response to later infection with the same organism.
+
+Dictionary · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Bone marrow](DICTIONARY.md#site.marrow) · [Daratumumab](DICTIONARY.md#drug.daratumumab) · [Antibody response to a vaccine probe](DICTIONARY.md#read.vaccine-antibody) · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma)
+
+Related questions · [Replacement in myeloma](#myeloma-replacement) · [Cell numbers and antibody-dependent killing](#myeloma-nk) · [Sustaining antibody production](#secretion-persistence)
 
 [Back to Antibody function](#f09) · [All questions](ATLAS.md)
 
