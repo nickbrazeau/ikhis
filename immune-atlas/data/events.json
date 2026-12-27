@@ -213,9 +213,15 @@
         "dialysis-hbv",
         "dialysis-hepatitis",
         "dialysis-incident",
+        "hillel-antigen",
+        "hillel-new",
         "mil-hbv-chronic",
         "mil-hbv-events",
         "mil-hbv-overall"
+      ],
+      "Defines comparison groups": [
+        "desmyter-cases",
+        "stevens-cases"
       ]
     }
   },
@@ -1168,6 +1174,12 @@
         "sickle-ipd"
       ],
       "Course during or after illness": [
+        "canada-hearing",
+        "luanda-day7",
+        "luanda-death-or-impairment",
+        "luanda-deaths",
+        "luanda-discharge",
+        "luanda-tested",
         "meningitis-malawi",
         "meningitis-survivors"
       ]
@@ -1556,6 +1568,7 @@
         "ipex-transplant",
         "iron-early-loss",
         "italy-ibr-mortality",
+        "luanda-deaths",
         "meningitis-malawi",
         "meningitis-survivors",
         "metcovid-survival",
@@ -1593,6 +1606,7 @@
         "ibr-rate",
         "icu-combined-course",
         "injury-late",
+        "luanda-death-or-impairment",
         "pdmc-events",
         "pdmc-malawi",
         "pdmc-periods",

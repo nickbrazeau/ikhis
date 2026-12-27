@@ -273,7 +273,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Alveolar space](DICTIONARY.md#site.alveoli) | 2 | 2 | 2 |
 | [Bone marrow](DICTIONARY.md#site.marrow) | 19 | 0 | 4 |
 | [Bronchial mucosa](DICTIONARY.md#site.bronchial) | 6 | 0 | 0 |
-| [Cerebrospinal fluid](DICTIONARY.md#site.csf) | 1 | 0 | 0 |
+| [Cerebrospinal fluid](DICTIONARY.md#site.csf) | 4 | 3 | 0 |
 | [Colon](DICTIONARY.md#site.colon) | 8 | 1 | 2 |
 | [Decidua](DICTIONARY.md#site.decidua) | 1 | 0 | 3 |
 | [Dermis](DICTIONARY.md#site.dermis) | 1 | 0 | 1 |

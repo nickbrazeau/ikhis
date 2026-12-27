@@ -760,6 +760,10 @@ Questions · [Complement during dialysis](ATLAS.md#complement-circulation) · [A
 - DIALYSIS-DESMYTER · [Hepatitis with detectable hepatitis B surface antigen](EVIDENCE.md#dialysis-hepatitis)
 - PMID-26445218 · [People with at least one infection-related admission](EVIDENCE.md#home-people)
 - PMID-26445218 · [Infection-related admission rate](EVIDENCE.md#home-rate)
+- PMID-6235453 · [History of antibody response among patients with infection](EVIDENCE.md#stevens-cases)
+- DIALYSIS-DESMYTER · [History of antibody response among patients with infection](EVIDENCE.md#desmyter-cases)
+- HILLEL-YAFFE-DIALYSIS · [New core antibody detection](EVIDENCE.md#hillel-new)
+- HILLEL-YAFFE-DIALYSIS · [New surface antigen among people with prior core antibody](EVIDENCE.md#hillel-antigen)
 
 <a id="arthritis-neutropenia"></a>
 ### Low neutrophil counts in rheumatoid arthritis
@@ -2584,6 +2588,12 @@ Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 - US-MENINGITIS · [Bilateral hearing impairment and persistence at follow-up](EVIDENCE.md#meningitis-audio)
 - BLANTYRE-MENINGITIS · [Overall mortality and neurologic or other sequelae at final assessment](EVIDENCE.md#meningitis-malawi)
 - BLANTYRE-MENINGITIS · [Mortality in tested groups and hearing loss among survivors](EVIDENCE.md#meningitis-survivors)
+- ISRCTN62824827 · [Deafness among tested children](EVIDENCE.md#luanda-tested)
+- ISRCTN62824827 · [Death or severe neurological sequelae](EVIDENCE.md#luanda-death-or-impairment)
+- ISRCTN62824827 · [Hearing and change in cerebrospinal fluid markers](EVIDENCE.md#luanda-day7)
+- ISRCTN62824827 · [Neurological sequelae at discharge and TIMP-1 change](EVIDENCE.md#luanda-discharge)
+- ISRCTN62824827 · [Later deaths among children with paired samples](EVIDENCE.md#luanda-deaths)
+- CANADA-MENINGITIS · [Any documented hearing loss after meningitis](EVIDENCE.md#canada-hearing)
 
 <a id="secondary"></a>
 ### New infections during intensive care

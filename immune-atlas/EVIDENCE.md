@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-823 HOST · 817 PATHOGEN · 115 CONTEXT
+828 HOST · 827 PATHOGEN · 115 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -6219,6 +6219,8 @@ Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclas
 [Stevens 1984](SOURCES.md#6235453) · PMID-6235453 · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/)
 
 Abstract · Abstract, immunogenicity results
+
+Follow-up · [Hepatitis after an apparent vaccine response](FOLLOWUP.md#stevens-cases)
 
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
@@ -17076,7 +17078,7 @@ Abstract · Abstract, patient antibody responses.
 
 > Catalog note · The same abstract describes a separate staff comparison. The patient counts here exclude all 152 staff members.
 
-Follow-up · [Serological response and clinical outcomes in dialysis](FOLLOWUP.md#dialysis-desmyter)
+Follow-up · [Serological response and clinical outcomes in dialysis](FOLLOWUP.md#dialysis-desmyter) · [Which antibody was absent among cases?](FOLLOWUP.md#desmyter-cases)
 
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
@@ -17551,6 +17553,122 @@ Article and tables · Table 1, Remission and Boolean criterion footnote.
 Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
 [Measurement index and dictionary terms](MEASURES.md#opera-boolean)
+
+<a id="hillel-response"></a>
+### hillel-response · Surface antibody after a recorded decline and vaccination
+
+**239/354 (67.5%) fell below 10 mIU/mL. Of the 239, 209 (87.4%) subsequently reached the threshold after recorded vaccination.** Thirty did not regain the threshold. The reported median time to recorded loss was 7.3 months, IQR 6.2–24.1.
+
+- Retrospective clinical record review of serial testing in 2015–2024 · Adults receiving maintenance hemodialysis at a single center in Israel · Blood
+- Index · Acquired dysfunction · Treatment in clinical care · Response classification · Blood or serum
+- Comparison — Antibody threshold before and after recorded vaccination among those with a decline
+- Denominator — 239 with a decline from 354 people initially at or above 10 mIU/mL, in a cohort of 565
+- Window — Clinical records spanning 2015–2024. Median cohort follow-up 1,048 days.
+- Limits — Initial antibody can reflect prior infection as well as vaccination. Testing intervals determine when a decline becomes visible. Regaining the threshold is a serologic outcome.
+
+[Hazzan 2026](SOURCES.md#42074753) · HILLEL-YAFFE-DIALYSIS · [PMID 42074753](https://pubmed.ncbi.nlm.nih.gov/42074753/)
+
+Article and tables · Methods §2.3, Results §3.4 and Figure 2.
+
+> Catalog note · Methods require tests at least 12 months apart. The results give a minimum follow-up of 297 days. The paper does not reconcile the two intervals. Documentation of vaccine delivery does not consistently specify formulation or injection dates.
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#hillel-response)
+
+<a id="hillel-core"></a>
+### hillel-core · Regaining surface antibody with earlier core antibody present
+
+**17/21 (80.9% as reported) reached at least 10 mIU/mL of surface antibody.** No interval reported for this small subgroup.
+
+- Retrospective clinical record review of serial testing in 2015–2024 · Adults receiving maintenance hemodialysis at a single center in Israel · Blood
+- Index · Acquired dysfunction · Treatment in clinical care · Response classification · Blood or serum
+- Comparison — Antibody before and after documented vaccination in clinical care
+- Denominator — 21 people with core antibody present, surface antigen absent and initial surface antibody below 10 mIU/mL
+- Window — During observation in 2015–2024, no uniform time from vaccination given
+- Limits — These people began below the threshold. The 239 in the waning analysis started above it or at it. Core antibody complicates attribution to vaccination alone.
+
+[Hazzan 2026](SOURCES.md#42074753) · HILLEL-YAFFE-DIALYSIS · [PMID 42074753](https://pubmed.ncbi.nlm.nih.gov/42074753/)
+
+Article and tables · Results §3.3 and Discussion, isolated core antibody.
+
+> Catalog note · Methods require tests at least 12 months apart. The results give a minimum follow-up of 297 days. The paper does not reconcile the two intervals. Documentation of vaccine delivery does not consistently specify formulation or injection dates.
+
+Follow-up · [Surface antigen testing after low baseline antibody](FOLLOWUP.md#hillel-retest)
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#hillel-core)
+
+<a id="luanda-enzyme"></a>
+### luanda-enzyme · Concentration of MMP-9 in cerebrospinal fluid
+
+**Median concentration fell from 476 to 38 ng/mL. Median within-child decrease 90%.** IQR of the percentage change 28 percentage points. P &lt; .0001 for the decline.
+
+- Secondary study of samples in a randomized factorial trial · Children with bacterial meningitis in Luanda with paired cerebrospinal fluid samples · Cerebrospinal fluid
+- Index · Course of infection · Treatment in clinical care · Soluble marker · Cerebrospinal fluid
+- Comparison — Within-person change across randomized treatment groups combined
+- Denominator — 50 children with paired measurements
+- Window — Admission to day seven of treatment
+- Limits — A decline among children still available for sampling does not estimate a treatment effect or predict a particular functional outcome.
+
+[Roine 2015](SOURCES.md#25903567) · ISRCTN62824827 · [PMID 25903567](https://pubmed.ncbi.nlm.nih.gov/25903567/)
+
+Article and tables · Results, Figure 1 and Table 1, MMP-9 column.
+
+> Catalog note · Reference 8 identifies the parent trial. Table 1 reports 50, 62 and 46 paired measurements for the enzyme, inhibitor and their ratio. Row counts for clinical outcomes should not be applied mechanically to all three columns.
+
+Follow-up · [A hearing test on the second sampling day](FOLLOWUP.md#luanda-ear) · [Restriction to children alive for repeat assessment](FOLLOWUP.md#luanda-survival)
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+[Measurement index and dictionary terms](MEASURES.md#luanda-enzyme)
+
+<a id="luanda-inhibitor"></a>
+### luanda-inhibitor · Concentration of TIMP-1 in cerebrospinal fluid
+
+**Median concentration rose from 326 to 557 ng/mL. Median within-child increase 51%. Levels increased in 36/62 and decreased in 26/62.** IQR of the percentage change 551 percentage points as reported.
+
+- Secondary study of samples in a randomized factorial trial · Children with bacterial meningitis in Luanda with paired cerebrospinal fluid samples · Cerebrospinal fluid
+- Index · Course of infection · Treatment in clinical care · Soluble marker · Cerebrospinal fluid
+- Comparison — Within-person change across randomized treatment groups combined
+- Denominator — 62 children with paired measurements
+- Window — Admission to day seven of treatment
+- Limits — The large dispersion and the split in direction limit interpretation of a single group median. A rise in inhibitor concentration cannot establish protection from neurological injury.
+
+[Roine 2015](SOURCES.md#25903567) · ISRCTN62824827 · [PMID 25903567](https://pubmed.ncbi.nlm.nih.gov/25903567/)
+
+Article and tables · Results, Figure 1 and Table 1, TIMP-1 column.
+
+> Catalog note · Reference 8 identifies the parent trial. Table 1 reports 50, 62 and 46 paired measurements for the enzyme, inhibitor and their ratio. Row counts for clinical outcomes should not be applied mechanically to all three columns.
+
+Follow-up · [Inhibitor concentration and discharge disability](FOLLOWUP.md#luanda-impairment)
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+[Measurement index and dictionary terms](MEASURES.md#luanda-inhibitor)
+
+<a id="luanda-ratio"></a>
+### luanda-ratio · Molar ratio of MMP-9 to TIMP-1 in cerebrospinal fluid
+
+**Median molar ratio declined from 0.22 to 0.02. The median decrease was 91%.** IQR of the percentage change 20 percentage points. P &lt; .0001. The two protein changes were weakly correlated, rho −0.09, P = .55.
+
+- Secondary study of samples in a randomized factorial trial · Children with bacterial meningitis in Luanda with paired cerebrospinal fluid samples · Cerebrospinal fluid
+- Index · Course of infection · Treatment in clinical care · Soluble marker · Cerebrospinal fluid
+- Comparison — Within-person change across randomized treatment groups combined
+- Denominator — 46 children with paired values of both proteins
+- Window — Admission to day seven of treatment
+- Limits — The ratio can change because the numerator falls, the denominator rises or both occur. The assay does not measure net enzyme activity.
+
+[Roine 2015](SOURCES.md#25903567) · ISRCTN62824827 · [PMID 25903567](https://pubmed.ncbi.nlm.nih.gov/25903567/)
+
+Article and tables · Results and Table 1, molar ratio column.
+
+> Catalog note · Reference 8 identifies the parent trial. Table 1 reports 50, 62 and 46 paired measurements for the enzyme, inhibitor and their ratio. Row counts for clinical outcomes should not be applied mechanically to all three columns.
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+[Measurement index and dictionary terms](MEASURES.md#luanda-ratio)
 
 ## PATHOGEN
 
@@ -39391,6 +39509,278 @@ Clinical setting · [Low neutrophil counts in rheumatoid arthritis](SETTINGS.md#
 Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
 [Measurement index and dictionary terms](MEASURES.md#seville-episodes)
+
+<a id="stevens-cases"></a>
+### stevens-cases · History of antibody response among patients with infection
+
+**Four people developed hepatitis B after apparently responding. Each had a low or undetectable antibody result before antigen detection or had received immunosuppression.** No interval or response-stratified risk estimate in the abstract.
+
+- Double-blind randomized placebo-controlled vaccine trial · US patients receiving hemodialysis in a historical trial · Laboratory and clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · New event · Surveillance · Viral · Assigned prevention or vaccine · Selected cases
+- Comparison — Reported antibody history among patients who developed hepatitis B
+- Denominator — Four people with hepatitis B after an apparent antibody response among 1,311 randomized dialysis patients
+- Window — During the 25-month trial, with antibody measured before the reported antigen result
+- Limits — The two circumstances may overlap. The abstract gives neither a denominator for these response categories nor case counts for each circumstance.
+
+[Stevens 1984](SOURCES.md#6235453) · PMID-6235453 · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/)
+
+Abstract · Abstract, antibody status of patients who developed hepatitis B.
+
+Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
+
+[Hepatitis B](EVENTS.md#hepatitis-b) · Defines comparison groups
+
+Follow-up · [Hepatitis after an apparent vaccine response](FOLLOWUP.md#stevens-cases)
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#stevens-cases)
+
+<a id="desmyter-cases"></a>
+### desmyter-cases · History of antibody response among patients with infection
+
+**The authors found no evidence of vaccine-induced surface antibody in the patients who developed infection.** No interval or response-stratified risk estimate in the abstract.
+
+- Randomized double-blind vaccine trial · Patients receiving hemodialysis at 18 centers · Laboratory and clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · New event · Surveillance · Viral · Assigned prevention or vaccine · Selected cases
+- Comparison — Reported antibody history among patients who developed hepatitis B
+- Denominator — Cases among 401 randomized dialysis patients. The number of cases with individual antibody results is unclear.
+- Window — During a study with 435 days of reported observation. Exact antibody sampling relative to infection unclear.
+- Limits — A case-only statement does not establish the event probability within either antibody stratum. The staff in a parallel comparison are excluded here.
+
+[Desmyter 1983](SOURCES.md#6139668) · DIALYSIS-DESMYTER · [PMID 6139668](https://pubmed.ncbi.nlm.nih.gov/6139668/)
+
+Abstract · Abstract, antibody status of patients who developed hepatitis B.
+
+> Catalog note · The same abstract describes a separate staff comparison. The patient counts here exclude all 152 staff members.
+
+Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
+
+[Hepatitis B](EVENTS.md#hepatitis-b) · Defines comparison groups
+
+Follow-up · [Which antibody was absent among cases?](FOLLOWUP.md#desmyter-cases)
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#desmyter-cases)
+
+<a id="hillel-new"></a>
+### hillel-new · New core antibody detection
+
+**8/386 (2.1%) developed detectable core antibody.** No interval or fixed follow-up time for this subgroup.
+
+- Retrospective clinical record review of serial testing in 2015–2024 · Adults receiving maintenance hemodialysis at a single center in Israel · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · New event · Laboratory detection · Viral · Disease cohort under follow-up · Descriptive follow-up
+- Comparison — Repeat core antibody compared with the baseline result
+- Denominator — 386 initially negative for core antibody among 565 participants with records meeting study criteria
+- Window — During 2015–2024, median 1,048 days in the full cohort
+- Limits — Core antibody conversion is evidence of possible exposure. It is distinct from new surface antigen detection or symptomatic hepatitis. The authors did not establish where exposure occurred.
+
+[Hazzan 2026](SOURCES.md#42074753) · HILLEL-YAFFE-DIALYSIS · [PMID 42074753](https://pubmed.ncbi.nlm.nih.gov/42074753/)
+
+Article and tables · Results §3.1–3.3.
+
+> Catalog note · Methods require tests at least 12 months apart. The results give a minimum follow-up of 297 days. The paper does not reconcile the two intervals. Documentation of vaccine delivery does not consistently specify formulation or injection dates.
+
+Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
+
+[Hepatitis B](EVENTS.md#hepatitis-b) · Reported finding
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#hillel-new)
+
+<a id="hillel-antigen"></a>
+### hillel-antigen · New surface antigen among people with prior core antibody
+
+**No new surface antigen was reported in the 141 starting at or above the threshold or the 21 starting below it.** Zero observed events in both groups. No relative estimate is supported.
+
+- Retrospective clinical record review of serial testing in 2015–2024 · Adults receiving maintenance hemodialysis at a single center in Israel · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · New event · Laboratory detection · Viral · Disease cohort under follow-up · Marker-defined groups
+- Comparison — Initial surface antibody at least 10 mIU/mL vs below that level
+- Denominator — 162 people with core antibody but no surface antigen, grouped by surface antibody at study entry
+- Window — Follow-up during 2015–2024 with routine serology
+- Limits — Neither initial group is equivalent to the group without core antibody. Repeat vaccination and observation time differed. Absence of this marker cannot establish a protective cutoff.
+
+[Hazzan 2026](SOURCES.md#42074753) · HILLEL-YAFFE-DIALYSIS · [PMID 42074753](https://pubmed.ncbi.nlm.nih.gov/42074753/)
+
+Article and tables · Results §3.3 for 141. Discussion for the 21 with isolated core antibody.
+
+> Catalog note · Methods require tests at least 12 months apart. The results give a minimum follow-up of 297 days. The paper does not reconcile the two intervals. Documentation of vaccine delivery does not consistently specify formulation or injection dates.
+
+Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
+
+[Hepatitis B](EVENTS.md#hepatitis-b) · Reported finding
+
+Follow-up · [Surface antigen testing after low baseline antibody](FOLLOWUP.md#hillel-retest)
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#hillel-antigen)
+
+<a id="luanda-death-or-impairment"></a>
+### luanda-death-or-impairment · Death or severe neurological sequelae
+
+**340/723 (47%) died or had severe neurological impairment.** Described as similarly distributed across groups. No primary contrast interval in the abstract.
+
+- Randomized factorial trial · Children aged two months to 13 years with meningitis in Luanda · Clinical follow-up
+- Index · Course of infection · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Bacterial · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Published totals for all four groups combined
+- Denominator — 723 children randomized across four groups
+- Window — Trial outcome assessment. Exact timing is not specified in the abstract.
+- Limits — This combines outcomes with different meanings. A result in the full trial cannot be assigned to the subset with paired laboratory samples.
+
+[Pelkonen 2011](SOURCES.md#21550313) · ISRCTN62824827 · [PMID 21550313](https://pubmed.ncbi.nlm.nih.gov/21550313/)
+
+Abstract · Abstract, two primary endpoints.
+
+> Catalog note · The abstract reports trial number ISRCTN62824827. The later fluid analysis (PMID 25903567) cites this parent trial as reference 8. Hearing, clinical and laboratory analyses used different subsets.
+
+Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
+
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Course during or after illness
+
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+[Measurement index and dictionary terms](MEASURES.md#luanda-death-or-impairment)
+
+<a id="luanda-tested"></a>
+### luanda-tested · Deafness among tested children
+
+**45/374 (12%) of those tested had deafness.** No primary contrast interval reported in the abstract.
+
+- Randomized factorial trial · Children aged two months to 13 years with meningitis in Luanda · Clinical follow-up
+- Index · Course of infection · Clinical follow-up · Recovery or persistent effects · Defined study endpoint · Bacterial · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Children contributing a hearing outcome across all groups
+- Denominator — 374 tested of 723 randomized
+- Window — Hearing assessment in the parent study
+- Limits — Children without a test cannot be treated as children with normal hearing. The 374 are a different analysis set from the paired fluid study.
+
+[Pelkonen 2011](SOURCES.md#21550313) · ISRCTN62824827 · [PMID 21550313](https://pubmed.ncbi.nlm.nih.gov/21550313/)
+
+Abstract · Abstract, two primary endpoints.
+
+> Catalog note · The abstract reports trial number ISRCTN62824827. The later fluid analysis (PMID 25903567) cites this parent trial as reference 8. Hearing, clinical and laboratory analyses used different subsets.
+
+Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
+
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Course during or after illness
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+[Measurement index and dictionary terms](MEASURES.md#luanda-tested)
+
+<a id="luanda-day7"></a>
+### luanda-day7 · Hearing and change in cerebrospinal fluid markers
+
+**Median change in MMP-9 was −95% vs −90%. TIMP-1 changed by +15% vs +72%.** P = .36 and P = .62, respectively. Exact numbers with each assay and a hearing result are unclear.
+
+- Secondary study of samples in a randomized factorial trial · Children with bacterial meningitis in Luanda with paired cerebrospinal fluid samples · Clinical follow-up
+- Index · Course of infection · Clinical follow-up · Recovery or persistent effects · Clinical assessment · Bacterial · Course in diagnosed cases · Observational groups
+- Comparison — Children with vs without a hearing threshold above 80 dB in the better ear
+- Denominator — Six children with deafness listed in Table 1. Paired assay totals 50 for MMP-9 and 62 for TIMP-1.
+- Window — Hearing measured on day seven, when the repeat fluid sample was obtained
+- Limits — Each comparison is small. The second sample and hearing test were contemporaneous. There is no prospective test of later hearing recovery.
+
+[Roine 2015](SOURCES.md#25903567) · ISRCTN62824827 · [PMID 25903567](https://pubmed.ncbi.nlm.nih.gov/25903567/)
+
+Article and tables · Methods and Table 1.
+
+> Catalog note · Reference 8 identifies the parent trial. Table 1 reports 50, 62 and 46 paired measurements for the enzyme, inhibitor and their ratio. Row counts for clinical outcomes should not be applied mechanically to all three columns.
+
+Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
+
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Course during or after illness
+
+Follow-up · [A hearing test on the second sampling day](FOLLOWUP.md#luanda-ear)
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+[Measurement index and dictionary terms](MEASURES.md#luanda-day7)
+
+<a id="luanda-discharge"></a>
+### luanda-discharge · Neurological sequelae at discharge and TIMP-1 change
+
+**Median change in TIMP-1 was −42% vs +89%.** IQR widths 25 and 598 percentage points. P = .04 among multiple comparisons.
+
+- Secondary study of samples in a randomized factorial trial · Children with bacterial meningitis in Luanda with paired cerebrospinal fluid samples · Clinical follow-up
+- Index · Course of infection · Clinical follow-up · Recovery or persistent effects · Clinical assessment · Bacterial · Course in diagnosed cases · Observational groups
+- Comparison — Survivors with severe neurological sequelae vs the comparison group
+- Denominator — Eight survivors with severe sequelae in Table 1. Sixty-two had paired inhibitor measurements overall.
+- Window — Change through day seven, grouped by status at discharge
+- Limits — Neurological injury may have occurred before sampling. The number of comparison patients with both results is unclear. Conditioning on survival and sample availability can distort the association.
+
+[Roine 2015](SOURCES.md#25903567) · ISRCTN62824827 · [PMID 25903567](https://pubmed.ncbi.nlm.nih.gov/25903567/)
+
+Article and tables · Methods and Table 1.
+
+> Catalog note · Reference 8 identifies the parent trial. Table 1 reports 50, 62 and 46 paired measurements for the enzyme, inhibitor and their ratio. Row counts for clinical outcomes should not be applied mechanically to all three columns.
+
+Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
+
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Course during or after illness
+
+Follow-up · [Inhibitor concentration and discharge disability](FOLLOWUP.md#luanda-impairment)
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+[Measurement index and dictionary terms](MEASURES.md#luanda-discharge)
+
+<a id="luanda-deaths"></a>
+### luanda-deaths · Later deaths among children with paired samples
+
+**Median MMP-9 decrease of 26% among the children who died later vs 90% in the comparison group.** IQR widths 10 and 26 percentage points. P = .02 among multiple comparisons.
+
+- Secondary study of samples in a randomized factorial trial · Children with bacterial meningitis in Luanda with paired cerebrospinal fluid samples · Clinical follow-up
+- Index · Course of infection · Clinical follow-up · Death or survival · Clinical assessment · Bacterial · Course in diagnosed cases · Observational groups
+- Comparison — Children who subsequently died vs the remainder with paired measurements
+- Denominator — Three later deaths among 50 children with paired MMP-9 measurements
+- Window — Change through day seven, followed by vital outcome
+- Limits — The paired sample excludes deaths before day seven. Severity and selection could explain the difference. Only three later deaths contributed.
+
+[Roine 2015](SOURCES.md#25903567) · ISRCTN62824827 · [PMID 25903567](https://pubmed.ncbi.nlm.nih.gov/25903567/)
+
+Article and tables · Methods and Table 1.
+
+> Catalog note · Reference 8 identifies the parent trial. Table 1 reports 50, 62 and 46 paired measurements for the enzyme, inhibitor and their ratio. Row counts for clinical outcomes should not be applied mechanically to all three columns.
+
+Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
+
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Course during or after illness
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+Follow-up · [Restriction to children alive for repeat assessment](FOLLOWUP.md#luanda-survival)
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+[Measurement index and dictionary terms](MEASURES.md#luanda-deaths)
+
+<a id="canada-hearing"></a>
+### canada-hearing · Any documented hearing loss after meningitis
+
+**5/48 (10.4%) vs 5/45 (11.1%) had hearing loss. Two vs three had moderate to severe loss.** Only ten outcomes and no interval for this contrast in Table 3.
+
+- Double-blind randomized trial with post-enrollment exclusions · Children with bacterial meningitis at three Canadian centers · Audiology
+- Index · Course of infection · Clinical follow-up · Recovery or persistent effects · Clinical assessment · Bacterial · Course in diagnosed cases · Randomized groups
+- Comparison — Dexamethasone vs placebo alongside antibiotics
+- Denominator — 48 vs 45 tested. Of 118 enrolled, 101 remained after 17 exclusions, with 50 vs 51 in the analysis groups.
+- Window — Tests planned six weeks and one year after discharge. Not all children returned for both.
+- Limits — The comparison uses available hearing tests. The authors report 85% with a second assessment. Hearing impairment at one assessment does not establish permanent deafness.
+
+[King 1994](SOURCES.md#22346503) · CANADA-MENINGITIS · [PMID 22346503](https://pubmed.ncbi.nlm.nih.gov/22346503/)
+
+Article and tables · Study patients, hearing assessments and Table 3, hearing rows.
+
+Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
+
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Course during or after illness
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+[Measurement index and dictionary terms](MEASURES.md#canada-hearing)
 
 ## CONTEXT
 

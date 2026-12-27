@@ -7510,7 +7510,7 @@
     "family": "F10",
     "name": "Antibody persistence during dialysis",
     "question": "How do transfusions, a response threshold and availability for follow-up affect apparent hepatitis B immunity?",
-    "link": "Shared trial",
+    "link": "Individual follow-up",
     "observations": [
       "dialysis-passive",
       "dialysis-hbv",
@@ -7522,7 +7522,13 @@
       "dialysis-as04-high",
       "dialysis-as02",
       "dialysis-attrition",
-      "dialysis-incident"
+      "dialysis-incident",
+      "stevens-cases",
+      "desmyter-cases",
+      "hillel-new",
+      "hillel-antigen",
+      "hillel-response",
+      "hillel-core"
     ],
     "terms": [
       "fn.persist",
@@ -7532,10 +7538,10 @@
       "read.adjuvant",
       "event.hbv"
     ],
-    "host": "Accounting for passive antibody changed the estimated response in a historical trial. Later comparisons show how the choice of cutoff and analysis population changes the proportion still classified as responding.",
-    "clinical": "One randomized trial reported 78% efficacy against recorded infections, with an 18% control attack rate. Another saw 6.4% vs 5.4% incidence. A much later cohort reported no new cases and had only nine people at the final antibody assessment.",
+    "host": "In one trial, allowing for antibody transferred by transfusion changed the responder fraction from 63% to 50%. In a later cohort, 209 of 239 who fell below the study threshold crossed it again after documented vaccination.",
+    "clinical": "The US trial described four cases after apparent response. A separate trial reported no evidence of vaccine-derived antibody among cases. In Israel, eight of 386 initially core-negative adults developed core antibody. The subgroup already positive for core antibody had no new surface antigen detected.",
     "reading": "First ask where the antibody came from. Then compare two cutoffs on the same samples and a single cutoff in two analysis sets. At month 36 one vaccine group changes from 72.9% to 80.4% when eligibility narrows.",
-    "boundary": "The trials differ in background incidence, vaccine, follow-up and case definition. One also used a later start for hepatitis than for any infection. Their endpoint estimates cannot validate a cutoff from a different study.",
+    "boundary": "Only case descriptions connect earlier antibody responses to subsequent events in the US report. Different background incidence, tests and vaccine histories preclude a single protective threshold.",
     "related": [
       "adjuvant-response",
       "hepb-decades",
@@ -9316,13 +9322,22 @@
     "family": "F12",
     "name": "Hearing after meningitis",
     "question": "How closely does an early change in cerebrospinal fluid track later hearing and neurologic function?",
-    "link": "Shared trial",
+    "link": "Individual follow-up",
     "observations": [
       "meningitis-fluid",
       "meningitis-late",
+      "luanda-enzyme",
+      "luanda-inhibitor",
+      "luanda-ratio",
       "meningitis-audio",
       "meningitis-malawi",
-      "meningitis-survivors"
+      "meningitis-survivors",
+      "luanda-tested",
+      "luanda-death-or-impairment",
+      "luanda-day7",
+      "luanda-discharge",
+      "luanda-deaths",
+      "canada-hearing"
     ],
     "terms": [
       "fn.limit-damage",
@@ -9332,10 +9347,10 @@
       "read.hearing",
       "drug.dexamethasone"
     ],
-    "host": "In a Swiss trial, cerebrospinal fluid glucose rose more under adjunctive treatment. Several other inflammatory measures did not separate the groups.",
-    "clinical": "The Swiss estimate for combined later impairments was imprecise. A US trial measured hearing early and later. The Malawi trial and its serology analysis illustrate how loss through death changes the group available for testing.",
-    "reading": "The Swiss report connects a fluid response and a later outcome at the trial level. The other studies add timing and competing outcomes. The Malawi serology comparison reuses trial participants.",
-    "boundary": "The early marker was not tested as an individual mediator. Trial populations, timing, organisms, survival and outcome definitions differ. The serology comparison cannot imply that a higher death rate protects hearing.",
+    "host": "The Swiss trial reported an early difference in cerebrospinal fluid glucose. In Luanda, the median concentration of one enzyme fell sharply while its inhibitor rose in only 36 of 62 children with paired results.",
+    "clinical": "In Luanda 45/374 tested children had deafness. A much smaller subset had paired fluid measurements. Six had deafness in that analysis. Canadian investigators documented hearing loss in five tested children in each trial group.",
+    "reading": "Hearing on day seven did not clearly separate marker changes. Discharge disability and deaths after day seven showed different patterns. Each result depends on who survived and supplied samples.",
+    "boundary": "The day-seven fluid result cannot predict a test on the same day. Only three later deaths and eight survivors with severe neurological sequelae were listed. No study here establishes that changing the marker improves hearing.",
     "related": [
       "sepsis-recovery",
       "acute-survival",

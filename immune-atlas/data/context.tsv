@@ -1754,3 +1754,18 @@ seville-episodes	-	-	Clinical follow-up	Any infection	Records, registry or codes
 opera-ligand	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
 opera-score	Assigned treatment or comparison	Multiple readouts	Blood with paired assessment	-	-	-	-	-
 opera-boolean	Assigned treatment or comparison	Response classification	Blood with paired assessment	-	-	-	-	-
+stevens-cases	-	-	Clinical follow-up	New event	Surveillance	Viral	Assigned prevention or vaccine	Selected cases
+desmyter-cases	-	-	Clinical follow-up	New event	Surveillance	Viral	Assigned prevention or vaccine	Selected cases
+hillel-response	Treatment in clinical care	Response classification	Blood or serum	-	-	-	-	-
+hillel-core	Treatment in clinical care	Response classification	Blood or serum	-	-	-	-	-
+hillel-new	-	-	Clinical follow-up	New event	Laboratory detection	Viral	Disease cohort under follow-up	Descriptive follow-up
+hillel-antigen	-	-	Clinical follow-up	New event	Laboratory detection	Viral	Disease cohort under follow-up	Marker-defined groups
+luanda-enzyme	Treatment in clinical care	Soluble marker	Cerebrospinal fluid	-	-	-	-	-
+luanda-inhibitor	Treatment in clinical care	Soluble marker	Cerebrospinal fluid	-	-	-	-	-
+luanda-ratio	Treatment in clinical care	Soluble marker	Cerebrospinal fluid	-	-	-	-	-
+luanda-death-or-impairment	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Bacterial	Course in diagnosed cases	Descriptive follow-up
+luanda-tested	-	-	Clinical follow-up	Recovery or persistent effects	Defined study endpoint	Bacterial	Course in diagnosed cases	Descriptive follow-up
+luanda-day7	-	-	Clinical follow-up	Recovery or persistent effects	Clinical assessment	Bacterial	Course in diagnosed cases	Observational groups
+luanda-discharge	-	-	Clinical follow-up	Recovery or persistent effects	Clinical assessment	Bacterial	Course in diagnosed cases	Observational groups
+luanda-deaths	-	-	Clinical follow-up	Death or survival	Clinical assessment	Bacterial	Course in diagnosed cases	Observational groups
+canada-hearing	-	-	Clinical follow-up	Recovery or persistent effects	Clinical assessment	Bacterial	Course in diagnosed cases	Randomized groups

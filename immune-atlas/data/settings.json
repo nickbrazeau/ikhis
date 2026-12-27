@@ -729,7 +729,11 @@
       "dialysis-desmyter",
       "dialysis-hepatitis",
       "home-people",
-      "home-rate"
+      "home-rate",
+      "stevens-cases",
+      "desmyter-cases",
+      "hillel-new",
+      "hillel-antigen"
     ],
     "terms": [
       "state.dialysis",
@@ -2663,7 +2667,13 @@
       "meningitis-late",
       "meningitis-audio",
       "meningitis-malawi",
-      "meningitis-survivors"
+      "meningitis-survivors",
+      "luanda-tested",
+      "luanda-death-or-impairment",
+      "luanda-day7",
+      "luanda-discharge",
+      "luanda-deaths",
+      "canada-hearing"
     ],
     "terms": [
       "event.meningitis",

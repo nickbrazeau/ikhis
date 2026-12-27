@@ -1356,5 +1356,89 @@
     "sequence": "The Turkish cohort described infections before and during growth factor treatment. Only the dental assessments were repeated after oral care.",
     "finding": "The authors describe a lower median historical infection frequency on treatment and a reduction in bleeding after hygiene care.",
     "limit": "The interventions and periods differ. The individual histories cannot be linked to each person’s later change in bleeding from the reported summaries."
+  },
+  {
+    "id": "stevens-cases",
+    "name": "Hepatitis after an apparent vaccine response",
+    "questions": [
+      "dialysis-persistence"
+    ],
+    "measurement": "dialysis-passive",
+    "clinical": "stevens-cases",
+    "association": "stevens-cases",
+    "timing": "Among later cases",
+    "sequence": "The trial reported a group estimate of response after considering transfusions. Four participants with later illness had previously appeared to respond.",
+    "finding": "The authors describe either low or absent antibody before antigen detection or immunosuppressive treatment in each of these four cases.",
+    "limit": "The abstract does not say which of these four remained in the response group after correction for transfusion. Case histories do not identify a protective threshold."
+  },
+  {
+    "id": "desmyter-cases",
+    "name": "Which antibody was absent among cases?",
+    "questions": [
+      "dialysis-persistence"
+    ],
+    "measurement": "dialysis-antibody",
+    "clinical": "desmyter-cases",
+    "association": "desmyter-cases",
+    "timing": "Uncertain order",
+    "sequence": "The report gives a trial-wide antibody comparison and describes the patients in whom infection occurred. The abstract does not place each assay relative to the infection.",
+    "finding": "The authors reported no evidence of a vaccine-induced antibody response in the patient cases.",
+    "limit": "The incidence comparison was by assignment. No table of cases and people at risk by measured response is available in the abstract."
+  },
+  {
+    "id": "hillel-retest",
+    "name": "Surface antigen testing after low baseline antibody",
+    "questions": [
+      "dialysis-persistence"
+    ],
+    "measurement": "hillel-core",
+    "clinical": "hillel-antigen",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "Of the 162 with evidence of earlier exposure and no surface antigen, 21 started below the surface antibody threshold. Vaccination histories and antigen surveillance overlapped.",
+    "finding": "Seventeen of 21 reached the surface antibody threshold after vaccination. No new surface antigen was reported in the 21.",
+    "limit": "The antigen result is grouped by starting status. The report does not compare subsequent infections according to the four nonresponses and 17 responses."
+  },
+  {
+    "id": "luanda-ear",
+    "name": "A hearing test on the second sampling day",
+    "questions": [
+      "meningitis-hearing"
+    ],
+    "measurement": "luanda-enzyme",
+    "clinical": "luanda-day7",
+    "association": "luanda-day7",
+    "timing": "During illness",
+    "sequence": "Hearing was tested on the day the second fluid sample was taken. The enzyme comparison required specimens on admission and day seven.",
+    "finding": "A 95% median fall with deafness and a 90% fall without it did not clearly distinguish the groups.",
+    "limit": "The comparison concerns existing impairment. Only six children with deafness are listed, and the number with both measures is unclear."
+  },
+  {
+    "id": "luanda-impairment",
+    "name": "Inhibitor concentration and discharge disability",
+    "questions": [
+      "meningitis-hearing"
+    ],
+    "measurement": "luanda-inhibitor",
+    "clinical": "luanda-discharge",
+    "association": "luanda-discharge",
+    "timing": "Earlier measurement",
+    "sequence": "TIMP-1 change was measured through day seven. Neurological status was classified at discharge. Injury might have begun before the repeat measurement.",
+    "finding": "The small subgroup with severe impairment had a median decline. The comparison group had a median increase.",
+    "limit": "The result concerns status at discharge among children who survived to assessment. Several other clinical endpoints were examined."
+  },
+  {
+    "id": "luanda-survival",
+    "name": "Restriction to children alive for repeat assessment",
+    "questions": [
+      "meningitis-hearing"
+    ],
+    "measurement": "luanda-enzyme",
+    "clinical": "luanda-deaths",
+    "association": "luanda-deaths",
+    "timing": "Earlier measurement",
+    "sequence": "Only children with paired measurements through day seven entered this analysis. Three subsequently died.",
+    "finding": "The authors reported a smaller decline in the enzyme among the three later deaths.",
+    "limit": "Early deaths are absent by design. The finding cannot be extrapolated to mortality at admission or interpreted as an effect of treatment."
   }
 ]

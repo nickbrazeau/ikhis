@@ -358,7 +358,7 @@ Definitions · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New ev
 
 Related · [Testing, identification and carriage](#testing) · [Illness after vaccination](#vaccine)
 
-### Reported finding · 9
+### Reported finding · 11
 
 - **ALASKA-HEPB** · [At least one new positive core antibody result in the vaccinated cohort](EVIDENCE.md#alaska-core) · Laboratory detection
   - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new)
@@ -378,6 +378,12 @@ Related · [Testing, identification and carriage](#testing) · [Illness after va
 - **PMID-32144074** · [Reported new hepatitis B infections](EVIDENCE.md#dialysis-incident) · Clinical assessment
   - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new)
   - Both arms · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+- **HILLEL-YAFFE-DIALYSIS** · [New surface antigen among people with prior core antibody](EVIDENCE.md#hillel-antigen) · Laboratory detection
+  - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new)
+  - Both arms · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+- **HILLEL-YAFFE-DIALYSIS** · [New core antibody detection](EVIDENCE.md#hillel-new) · Laboratory detection
+  - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new)
+  - Both arms · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 - **US-NHS-HBV** · [Persistent surface antigen on two occasions at least six months apart](EVIDENCE.md#mil-hbv-chronic) · Laboratory detection
   - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [Persistent hepatitis B surface antigen](DICTIONARY.md#event.hbv-persistence)
   - Both arms · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
@@ -387,6 +393,15 @@ Related · [Testing, identification and carriage](#testing) · [Illness after va
 - **US-NHS-HBV** · [Hepatitis B incidence by recorded vaccination status in the wider cohort](EVIDENCE.md#mil-hbv-overall) · Laboratory detection
   - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new)
   - Both arms · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
+
+### Defines comparison groups · 2
+
+- **DIALYSIS-DESMYTER** · [History of antibody response among patients with infection](EVIDENCE.md#desmyter-cases) · Surveillance
+  - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new)
+  - Both arms · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+- **PMID-6235453** · [History of antibody response among patients with infection](EVIDENCE.md#stevens-cases) · Surveillance
+  - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new)
+  - Both arms · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
 <a id="simplex"></a>
 ## Herpes simplex and eczema herpeticum
@@ -1843,8 +1858,26 @@ Related · [Meningococcal disease](#meningococcus) · [Pneumococcal disease](#pn
   - Matched · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Meningitis or encephalitis](DICTIONARY.md#og.meningitis-or-encephalitis)
   - Both arms · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-### Course during or after illness · 2
+### Course during or after illness · 8
 
+- **CANADA-MENINGITIS** · [Any documented hearing loss after meningitis](EVIDENCE.md#canada-hearing) · Clinical assessment
+  - Matched · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Neurological or hearing impairment after illness](DICTIONARY.md#event.neurologic-sequelae)
+  - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+- **ISRCTN62824827** · [Hearing and change in cerebrospinal fluid markers](EVIDENCE.md#luanda-day7) · Clinical assessment
+  - Matched · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Neurological or hearing impairment after illness](DICTIONARY.md#event.neurologic-sequelae)
+  - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+- **ISRCTN62824827** · [Death or severe neurological sequelae](EVIDENCE.md#luanda-death-or-impairment) · Defined study endpoint
+  - Matched · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Neurological or hearing impairment after illness](DICTIONARY.md#event.neurologic-sequelae)
+  - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+- **ISRCTN62824827** · [Later deaths among children with paired samples](EVIDENCE.md#luanda-deaths) · Clinical assessment
+  - Matched · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis)
+  - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+- **ISRCTN62824827** · [Neurological sequelae at discharge and TIMP-1 change](EVIDENCE.md#luanda-discharge) · Clinical assessment
+  - Matched · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Neurological or hearing impairment after illness](DICTIONARY.md#event.neurologic-sequelae)
+  - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+- **ISRCTN62824827** · [Deafness among tested children](EVIDENCE.md#luanda-tested) · Defined study endpoint
+  - Matched · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Neurological or hearing impairment after illness](DICTIONARY.md#event.neurologic-sequelae)
+  - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 - **BLANTYRE-MENINGITIS** · [Overall mortality and neurologic or other sequelae at final assessment](EVIDENCE.md#meningitis-malawi) · Defined study endpoint
   - Matched · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis)
   - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
@@ -2488,7 +2521,7 @@ Definitions · [Death from any cause](DICTIONARY.md#ev.death-any-cause) · [Deat
 
 Related · [Organ support, discharge and clinical stability](#support) · [Sepsis and shock](#sepsis) · [Serious and severe infection](#severe)
 
-### Reported finding · 43
+### Reported finding · 44
 
 - **SCNIR** · [Sepsis death by response subgroup](EVIDENCE.md#p01-p6) · Records, registry or codes
   - Matched · [Death from sepsis](DICTIONARY.md#ev.sepsis-death)
@@ -2538,6 +2571,9 @@ Related · [Organ support, discharge and clinical stability](#support) · [Sepsi
 - **ITALY-CLL-16** · [Deaths attributed to infection](EVIDENCE.md#italy-ibr-mortality) · Records, registry or codes
   - Matched · [Death from infection](DICTIONARY.md#ev.death-from-infection)
   - Both arms · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery)
+- **ISRCTN62824827** · [Later deaths among children with paired samples](EVIDENCE.md#luanda-deaths) · Clinical assessment
+  - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+  - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 - **BLANTYRE-MENINGITIS** · [Overall mortality and neurologic or other sequelae at final assessment](EVIDENCE.md#meningitis-malawi) · Defined study endpoint
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
   - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
@@ -2620,7 +2656,7 @@ Related · [Organ support, discharge and clinical stability](#support) · [Sepsi
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
   - Both arms · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
 
-### Part of a broader result · 16
+### Part of a broader result · 17
 
 - **MS-BRAZIL-FIRST** · [People with infection and total episodes during monthly follow-up](EVIDENCE.md#brazil-ms-events) · Records, registry or codes
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
@@ -2646,6 +2682,9 @@ Related · [Organ support, discharge and clinical stability](#support) · [Sepsi
 - **WUHAN-TRAUMA** · [Sepsis after surviving the early period of severe trauma](EVIDENCE.md#injury-late) · Records, registry or codes
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
   - Both arms · [Cell turnover](ATLAS.md#cell-turnover) · [Cell responses after injury](ATLAS.md#trauma-response)
+- **ISRCTN62824827** · [Death or severe neurological sequelae](EVIDENCE.md#luanda-death-or-impairment) · Defined study endpoint
+  - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+  - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 - **NCT02671175** · [Readmission for any reason or death](EVIDENCE.md#pdmc-events) · Defined study endpoint
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
   - Both arms · [Recovery after severe anemia](ATLAS.md#anemia-recovery)

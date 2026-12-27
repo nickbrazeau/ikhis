@@ -47,6 +47,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | ISA-UK-24 | [35651713](#35651713) · [35666686](#35666686) |
 | ISRCTN10980107 | [35472304](#35472304) · [39351379](#39351379) |
 | ISRCTN61744782 | [27367877](#27367877) · [31521666](#31521666) |
+| ISRCTN62824827 | [25903567](#25903567) · [21550313](#21550313) |
 | KILIFI-RSV | [23983183](#23983183) · [23059788](#23059788) |
 | MAL-ED | [30287125](#30287125) · [31127812](#31127812) |
 | NASHVILLE-2010-IIV | [27919633](#27919633) · [27473306](#27473306) |
@@ -2402,7 +2403,7 @@ Lancet · [PMID 6139668](https://pubmed.ncbi.nlm.nih.gov/6139668/) · [DOI](http
 
 > Catalog note · The same abstract describes a separate staff comparison. The patient counts here exclude all 152 staff members.
 
-- Study · DIALYSIS-DESMYTER · [Patients developing hepatitis B surface antibody](EVIDENCE.md#dialysis-antibody) · [All recorded hepatitis B infections](EVIDENCE.md#dialysis-desmyter) · [Hepatitis with detectable hepatitis B surface antigen](EVIDENCE.md#dialysis-hepatitis)
+- Study · DIALYSIS-DESMYTER · [Patients developing hepatitis B surface antibody](EVIDENCE.md#dialysis-antibody) · [All recorded hepatitis B infections](EVIDENCE.md#dialysis-desmyter) · [Hepatitis with detectable hepatitis B surface antigen](EVIDENCE.md#dialysis-hepatitis) · [History of antibody response among patients with infection](EVIDENCE.md#desmyter-cases)
 
 <a id="25653453"></a>
 ### DeWitt 2015 · 25653453
@@ -3957,6 +3958,19 @@ Am J Respir Crit Care Med · [PMID 25844934](https://pubmed.ncbi.nlm.nih.gov/258
 - Participant groups · Children and adolescents, Adults, Older adults (study description)
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Middle Aged · Young Adult
 
+<a id="42074753"></a>
+### Hazzan 2026 · 42074753
+
+**Hepatitis B in Hemodialysis: Serologic Dynamics and Implications for Care.**
+
+J Clin Med · [PMID 42074753](https://pubmed.ncbi.nlm.nih.gov/42074753/) · [DOI](https://doi.org/10.3390/jcm15082950) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13116707/) · Article and tables
+
+> Catalog note · Methods require tests at least 12 months apart. The results give a minimum follow-up of 297 days. The paper does not reconcile the two intervals. Documentation of vaccine delivery does not consistently specify formulation or injection dates.
+
+- Study · HILLEL-YAFFE-DIALYSIS · [Surface antibody after a recorded decline and vaccination](EVIDENCE.md#hillel-response) · [Regaining surface antibody with earlier core antibody present](EVIDENCE.md#hillel-core) · [New core antibody detection](EVIDENCE.md#hillel-new) · [New surface antigen among people with prior core antibody](EVIDENCE.md#hillel-antigen)
+- Participant groups · Adults (study description)
+- Reported setting · Israel
+
 <a id="20678148"></a>
 ### Heil 2010 · 20678148
 
@@ -4826,6 +4840,17 @@ Rheumatol Int · [PMID 31919575](https://pubmed.ncbi.nlm.nih.gov/31919575/) · [
 
 - Study · KIM2020-RESCREEN · [Conversion of a previously negative blood test](EVIDENCE.md#kim-change) · [Active tuberculosis by conversion status](EVIDENCE.md#kim-disease)
 - PubMed age headings · Adult · Aged · Middle Aged
+
+<a id="22346503"></a>
+### King 1994 · 22346503
+
+**Dexamethasone therapy for bacterial meningitis: Better never than late?**
+
+Can J Infect Dis · [PMID 22346503](https://pubmed.ncbi.nlm.nih.gov/22346503/) · [DOI](https://doi.org/10.1155/1994/257198) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3250832/) · Article and tables
+
+- Study · CANADA-MENINGITIS · [Any documented hearing loss after meningitis](EVIDENCE.md#canada-hearing)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Canada
 
 <a id="33387667"></a>
 ### Kirchgesner 2022 · 33387667
@@ -7320,6 +7345,20 @@ ClinicalTrials.gov · [NCT04718870](https://clinicaltrials.gov/study/NCT04718870
 - Reported setting · Multi-country
 - Registered studies · [NCT04718870](#reg-nct04718870) · [EUDRACT-2020-001518-40](#reg-eudract-2020-001518-40)
 
+<a id="21550313"></a>
+### Pelkonen 2011 · 21550313
+
+**Slow initial β-lactam infusion and oral paracetamol to treat childhood bacterial meningitis: a randomised, controlled trial.**
+
+Lancet Infect Dis · [PMID 21550313](https://pubmed.ncbi.nlm.nih.gov/21550313/) · [DOI](https://doi.org/10.1016/s1473-3099%2811%2970055-x) · Abstract
+
+> Catalog note · The abstract reports trial number ISRCTN62824827. The later fluid analysis (PMID 25903567) cites this parent trial as reference 8. Hearing, clinical and laboratory analyses used different subsets.
+
+- Study · ISRCTN62824827 · [Death or severe neurological sequelae](EVIDENCE.md#luanda-death-or-impairment) · [Deafness among tested children](EVIDENCE.md#luanda-tested)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Angola
+- PubMed age headings · Adolescent · Child · Child, Preschool · Infant
+
 <a id="23490188"></a>
 ### Peltola 2013 · 23490188
 
@@ -7934,6 +7973,20 @@ Blood · [PMID 21217080](https://pubmed.ncbi.nlm.nih.gov/21217080/) · [DOI](htt
 - Reported setting · United States
 - PubMed age headings · Infant
 - Registered studies · [NCT00006400](#reg-nct00006400)
+
+<a id="25903567"></a>
+### Roine 2015 · 25903567
+
+**Changes in MMP-9 and TIMP-1 Concentrations in Cerebrospinal Fluid after 1 Week of Treatment of Childhood Bacterial Meningitis.**
+
+J Clin Microbiol · [PMID 25903567](https://pubmed.ncbi.nlm.nih.gov/25903567/) · [DOI](https://doi.org/10.1128/jcm.00714-15) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4473225/) · Article and tables
+
+> Catalog note · Reference 8 identifies the parent trial. Table 1 reports 50, 62 and 46 paired measurements for the enzyme, inhibitor and their ratio. Row counts for clinical outcomes should not be applied mechanically to all three columns.
+
+- Study · ISRCTN62824827 · [Concentration of MMP-9 in cerebrospinal fluid](EVIDENCE.md#luanda-enzyme) · [Concentration of TIMP-1 in cerebrospinal fluid](EVIDENCE.md#luanda-inhibitor) · [Molar ratio of MMP-9 to TIMP-1 in cerebrospinal fluid](EVIDENCE.md#luanda-ratio) · [Hearing and change in cerebrospinal fluid markers](EVIDENCE.md#luanda-day7) · [Neurological sequelae at discharge and TIMP-1 change](EVIDENCE.md#luanda-discharge) · [Later deaths among children with paired samples](EVIDENCE.md#luanda-deaths)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Angola
+- PubMed age headings · Child, Preschool · Infant
 
 <a id="42999988"></a>
 ### Rojas 2026 · 42999988
@@ -9018,7 +9071,7 @@ J Neurol · [PMID 32583052](https://pubmed.ncbi.nlm.nih.gov/32583052/) · [DOI](
 
 N Engl J Med · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/) · [DOI](https://doi.org/10.1056/nejm198408233110803) · Abstract
 
-- Study · PMID-6235453 · [Measured antibody positivity versus inferred vaccine response](EVIDENCE.md#dialysis-passive) · [Hepatitis B infection during follow-up](EVIDENCE.md#dialysis-hbv)
+- Study · PMID-6235453 · [Measured antibody positivity versus inferred vaccine response](EVIDENCE.md#dialysis-passive) · [Hepatitis B infection during follow-up](EVIDENCE.md#dialysis-hbv) · [History of antibody response among patients with infection](EVIDENCE.md#stevens-cases)
 - Reported setting · United States
 - PubMed age headings · Adult · Middle Aged
 

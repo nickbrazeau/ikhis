@@ -1698,6 +1698,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "Slow initial β-lactam infusion and oral paracetamol to treat childhood bacterial meningitis: a randomised, controlled trial.",
+    "author": "Pelkonen",
+    "year": "2011",
+    "journal": "Lancet Infect Dis",
+    "doi": "10.1016/s1473-3099(11)70055-x",
+    "pmc": "",
+    "id": "21550313",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21550313/",
+    "access": "Abstract",
+    "catalog_note": "The abstract reports trial number ISRCTN62824827. The later fluid analysis (PMID 25903567) cites this parent trial as reference 8. Hearing, clinical and laboratory analyses used different subsets."
+  },
+  {
     "title": "Hydroxycarbamide in very young children with sickle-cell anaemia: a multicentre, randomised, controlled trial (BABY HUG).",
     "author": "Wang",
     "year": "2011",
@@ -2005,6 +2017,18 @@
         "url": "https://www.researchgate.net/publication/20926293_Measles_Antibody_Reevaluation_of_Protective_Titers"
       }
     ]
+  },
+  {
+    "title": "Dexamethasone therapy for bacterial meningitis: Better never than late?",
+    "author": "King",
+    "year": "1994",
+    "journal": "Can J Infect Dis",
+    "doi": "10.1155/1994/257198",
+    "pmc": "PMC3250832",
+    "id": "22346503",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22346503/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3250832/"
   },
   {
     "title": "Antiviral IFN-γ responses of monocytes at birth predict respiratory tract illness in the first year of life.",
@@ -3063,6 +3087,19 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/25895151/",
     "access": "Article and tables",
     "reading": "https://pure.uva.nl/ws/files/2797615/177019_Vught_Thesis_complete_.pdf#page=115"
+  },
+  {
+    "title": "Changes in MMP-9 and TIMP-1 Concentrations in Cerebrospinal Fluid after 1 Week of Treatment of Childhood Bacterial Meningitis.",
+    "author": "Roine",
+    "year": "2015",
+    "journal": "J Clin Microbiol",
+    "doi": "10.1128/jcm.00714-15",
+    "pmc": "PMC4473225",
+    "id": "25903567",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25903567/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4473225/",
+    "catalog_note": "Reference 8 identifies the parent trial. Table 1 reports 50, 62 and 46 paired measurements for the enzyme, inhibitor and their ratio. Row counts for clinical outcomes should not be applied mechanically to all three columns."
   },
   {
     "title": "Efficacy and safety of RTS,S/AS01 malaria vaccine with or without a booster dose in infants and children in Africa: final results of a phase 3, individually randomised, controlled trial.",
@@ -9173,6 +9210,19 @@
     "id": "41969661",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41969661/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Hepatitis B in Hemodialysis: Serologic Dynamics and Implications for Care.",
+    "author": "Hazzan",
+    "year": "2026",
+    "journal": "J Clin Med",
+    "doi": "10.3390/jcm15082950",
+    "pmc": "PMC13116707",
+    "id": "42074753",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42074753/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13116707/",
+    "catalog_note": "Methods require tests at least 12 months apart. The results give a minimum follow-up of 297 days. The paper does not reconcile the two intervals. Documentation of vaccine delivery does not consistently specify formulation or injection dates."
   },
   {
     "title": "Clinical, immunological, treatment characteristics, and outcomes in 22 patients with major histocompatibility complex class II deficiency.",

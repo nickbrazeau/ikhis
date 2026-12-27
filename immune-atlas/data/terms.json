@@ -8509,5 +8509,48 @@
       "DAS28",
       "DAS28-CRP"
     ]
+  },
+  {
+    "id": "read.hbsag",
+    "label": "Hepatitis B surface antigen in blood",
+    "definition": "A test for hepatitis B surface antigen. Some studies monitor for a first positive result and others require repeated positive tests.",
+    "apart": "This is a different analyte from antibody to the surface antigen and from antibody to the core antigen. A single positive finding is insufficient to establish persistence.",
+    "type": "host measurement",
+    "aliases": [
+      "HBsAg"
+    ]
+  },
+  {
+    "id": "mol.mmp9",
+    "label": "Matrix metalloproteinase 9",
+    "definition": "A protein that can break down components of extracellular matrix. Studies have measured its concentration in cerebrospinal fluid during acute illness.",
+    "apart": "Protein concentration alone does not measure enzyme activity or establish tissue damage.",
+    "type": "molecule or complex",
+    "aliases": [
+      "MMP9",
+      "MMP-9",
+      "Gelatinase B"
+    ]
+  },
+  {
+    "id": "mol.timp1",
+    "label": "Tissue inhibitor of metalloproteinases 1",
+    "definition": "An endogenous inhibitor of matrix metalloproteinases. Studies can measure its concentration alongside an enzyme it regulates.",
+    "apart": "An inhibitor concentration alone cannot quantify net activity across all enzymes and inhibitors in a compartment.",
+    "type": "molecule or complex",
+    "aliases": [
+      "TIMP1",
+      "TIMP-1"
+    ]
+  },
+  {
+    "id": "read.csf-change",
+    "label": "Change in cerebrospinal fluid protein concentration",
+    "definition": "Change in a specified protein between two fluid measurements during an illness. A percentage change uses the earlier value as denominator.",
+    "apart": "Comparing paired samples requires survival and material at both visits. A median of individual percentage changes need not equal the change between two medians.",
+    "type": "host measurement",
+    "aliases": [
+      "CSF protein change"
+    ]
   }
 ]

@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-285 questions across 12 families · 1755 observations · 846 source records · 1130 terms
+285 questions across 12 families · 1770 observations · 850 source records · 1134 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 846 source records, 219 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 850 source records, 220 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -6576,23 +6576,21 @@ Related questions · [New T cells in infancy](#infant-reconstitution) · [Recall
 
 **How do transfusions, a response threshold and availability for follow-up affect apparent hepatitis B immunity?**
 
-**HOST** — Accounting for passive antibody changed the estimated response in a historical trial. Later comparisons show how the choice of cutoff and analysis population changes the proportion still classified as responding.
+**HOST** — In one trial, allowing for antibody transferred by transfusion changed the responder fraction from 63% to 50%. In a later cohort, 209 of 239 who fell below the study threshold crossed it again after documented vaccination.
 
-Evidence · [Measured antibody positivity versus inferred vaccine response](EVIDENCE.md#dialysis-passive) · [Patients developing hepatitis B surface antibody](EVIDENCE.md#dialysis-antibody) · [Anti-HBs of at least 10 mIU/mL in the total-cohort analysis](EVIDENCE.md#dialysis-as04) · [Anti-HBs of at least 10 mIU/mL in the per-protocol extension](EVIDENCE.md#dialysis-as04-atp) · [Anti-HBs of at least 100 mIU/mL in the total-cohort analysis](EVIDENCE.md#dialysis-as04-high) · [Proportions above two anti-HBs cutoffs in the long-term analysis](EVIDENCE.md#dialysis-as02) · [Anti-HBs at least 10 mIU/mL](EVIDENCE.md#dialysis-attrition)
+Evidence · [Measured antibody positivity versus inferred vaccine response](EVIDENCE.md#dialysis-passive) · [Patients developing hepatitis B surface antibody](EVIDENCE.md#dialysis-antibody) · [Anti-HBs of at least 10 mIU/mL in the total-cohort analysis](EVIDENCE.md#dialysis-as04) · [Anti-HBs of at least 10 mIU/mL in the per-protocol extension](EVIDENCE.md#dialysis-as04-atp) · [Anti-HBs of at least 100 mIU/mL in the total-cohort analysis](EVIDENCE.md#dialysis-as04-high) · [Proportions above two anti-HBs cutoffs in the long-term analysis](EVIDENCE.md#dialysis-as02) · [Anti-HBs at least 10 mIU/mL](EVIDENCE.md#dialysis-attrition) · [Surface antibody after a recorded decline and vaccination](EVIDENCE.md#hillel-response) · [Regaining surface antibody with earlier core antibody present](EVIDENCE.md#hillel-core)
 
-**PATHOGEN** — One randomized trial reported 78% efficacy against recorded infections, with an 18% control attack rate. Another saw 6.4% vs 5.4% incidence. A much later cohort reported no new cases and had only nine people at the final antibody assessment.
+**PATHOGEN** — The US trial described four cases after apparent response. A separate trial reported no evidence of vaccine-derived antibody among cases. In Israel, eight of 386 initially core-negative adults developed core antibody. The subgroup already positive for core antibody had no new surface antigen detected.
 
-Evidence · [Hepatitis B infection during follow-up](EVIDENCE.md#dialysis-hbv) · [All recorded hepatitis B infections](EVIDENCE.md#dialysis-desmyter) · [Hepatitis with detectable hepatitis B surface antigen](EVIDENCE.md#dialysis-hepatitis) · [Reported new hepatitis B infections](EVIDENCE.md#dialysis-incident)
+Evidence · [Hepatitis B infection during follow-up](EVIDENCE.md#dialysis-hbv) · [All recorded hepatitis B infections](EVIDENCE.md#dialysis-desmyter) · [Hepatitis with detectable hepatitis B surface antigen](EVIDENCE.md#dialysis-hepatitis) · [Reported new hepatitis B infections](EVIDENCE.md#dialysis-incident) · [History of antibody response among patients with infection](EVIDENCE.md#stevens-cases) · [History of antibody response among patients with infection](EVIDENCE.md#desmyter-cases) · [New core antibody detection](EVIDENCE.md#hillel-new) · [New surface antigen among people with prior core antibody](EVIDENCE.md#hillel-antigen)
 
-> PATHOGEN relies on abstracts alone for this question.
+Shared study labels · DIALYSIS-DESMYTER · HILLEL-YAFFE-DIALYSIS · PMID-32144074 · PMID-6235453
 
-Shared study labels · DIALYSIS-DESMYTER · PMID-32144074 · PMID-6235453
+Follow-up · [Serological response and clinical outcomes in dialysis](FOLLOWUP.md#dialysis-desmyter) · [Hepatitis after an apparent vaccine response](FOLLOWUP.md#stevens-cases) · [Which antibody was absent among cases?](FOLLOWUP.md#desmyter-cases) · [Surface antigen testing after low baseline antibody](FOLLOWUP.md#hillel-retest)
 
-Follow-up · [Serological response and clinical outcomes in dialysis](FOLLOWUP.md#dialysis-desmyter)
+**Individual follow-up** — First ask where the antibody came from. Then compare two cutoffs on the same samples and a single cutoff in two analysis sets. At month 36 one vaccine group changes from 72.9% to 80.4% when eligibility narrows.
 
-**Shared trial** — First ask where the antibody came from. Then compare two cutoffs on the same samples and a single cutoff in two analysis sets. At month 36 one vaccine group changes from 72.9% to 80.4% when eligibility narrows.
-
-**Limits** — The trials differ in background incidence, vaccine, follow-up and case definition. One also used a later start for hepatitis than for any infection. Their endpoint estimates cannot validate a cutoff from a different study.
+**Limits** — Only case descriptions connect earlier antibody responses to subsequent events in the US report. Different background incidence, tests and vaccine histories preclude a single protective threshold.
 
 Dictionary · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Adjuvant response](DICTIONARY.md#read.adjuvant) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv)
 
@@ -8122,21 +8120,23 @@ Related questions · [Independence after sepsis](#sepsis-recovery) · [Life afte
 
 **How closely does an early change in cerebrospinal fluid track later hearing and neurologic function?**
 
-**HOST** — In a Swiss trial, cerebrospinal fluid glucose rose more under adjunctive treatment. Several other inflammatory measures did not separate the groups.
+**HOST** — The Swiss trial reported an early difference in cerebrospinal fluid glucose. In Luanda, the median concentration of one enzyme fell sharply while its inhibitor rose in only 36 of 62 children with paired results.
 
-Evidence · [Change in cerebrospinal fluid glucose](EVIDENCE.md#meningitis-fluid)
+Evidence · [Change in cerebrospinal fluid glucose](EVIDENCE.md#meningitis-fluid) · [Concentration of MMP-9 in cerebrospinal fluid](EVIDENCE.md#luanda-enzyme) · [Concentration of TIMP-1 in cerebrospinal fluid](EVIDENCE.md#luanda-inhibitor) · [Molar ratio of MMP-9 to TIMP-1 in cerebrospinal fluid](EVIDENCE.md#luanda-ratio)
 
-**PATHOGEN** — The Swiss estimate for combined later impairments was imprecise. A US trial measured hearing early and later. The Malawi trial and its serology analysis illustrate how loss through death changes the group available for testing.
+**PATHOGEN** — In Luanda 45/374 tested children had deafness. A much smaller subset had paired fluid measurements. Six had deafness in that analysis. Canadian investigators documented hearing loss in five tested children in each trial group.
 
-Evidence · [At least one neurological or hearing consequence](EVIDENCE.md#meningitis-late) · [Bilateral hearing impairment and persistence at follow-up](EVIDENCE.md#meningitis-audio) · [Overall mortality and neurologic or other sequelae at final assessment](EVIDENCE.md#meningitis-malawi) · [Mortality in tested groups and hearing loss among survivors](EVIDENCE.md#meningitis-survivors)
+Evidence · [At least one neurological or hearing consequence](EVIDENCE.md#meningitis-late) · [Bilateral hearing impairment and persistence at follow-up](EVIDENCE.md#meningitis-audio) · [Overall mortality and neurologic or other sequelae at final assessment](EVIDENCE.md#meningitis-malawi) · [Mortality in tested groups and hearing loss among survivors](EVIDENCE.md#meningitis-survivors) · [Deafness among tested children](EVIDENCE.md#luanda-tested) · [Death or severe neurological sequelae](EVIDENCE.md#luanda-death-or-impairment) · [Hearing and change in cerebrospinal fluid markers](EVIDENCE.md#luanda-day7) · [Neurological sequelae at discharge and TIMP-1 change](EVIDENCE.md#luanda-discharge) · [Later deaths among children with paired samples](EVIDENCE.md#luanda-deaths) · [Any documented hearing loss after meningitis](EVIDENCE.md#canada-hearing)
 
-> HOST relies on abstracts alone for this question. Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
-Shared study labels · SWISS-MENINGITIS
+Shared study labels · ISRCTN62824827 · SWISS-MENINGITIS
 
-**Shared trial** — The Swiss report connects a fluid response and a later outcome at the trial level. The other studies add timing and competing outcomes. The Malawi serology comparison reuses trial participants.
+Follow-up · [A hearing test on the second sampling day](FOLLOWUP.md#luanda-ear) · [Inhibitor concentration and discharge disability](FOLLOWUP.md#luanda-impairment) · [Restriction to children alive for repeat assessment](FOLLOWUP.md#luanda-survival)
 
-**Limits** — The early marker was not tested as an individual mediator. Trial populations, timing, organisms, survival and outcome definitions differ. The serology comparison cannot imply that a higher death rate protects hearing.
+**Individual follow-up** — Hearing on day seven did not clearly separate marker changes. Discharge disability and deaths after day seven showed different patterns. Each result depends on who survived and supplied samples.
+
+**Limits** — The day-seven fluid result cannot predict a test on the same day. Only three later deaths and eight survivors with severe neurological sequelae were listed. No study here establishes that changing the marker improves hearing.
 
 Dictionary · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Cerebrospinal fluid glucose](DICTIONARY.md#read.csf) · [Auditory function assessment](DICTIONARY.md#read.hearing) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone)
 

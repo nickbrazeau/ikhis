@@ -329,7 +329,7 @@ Clinical settings · [Neurological outcomes after meningitis](SETTINGS.md#mening
 
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
-Evidence · [c5-us-history](EVIDENCE.md#c5-us-history) · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [meningitis-fluid](EVIDENCE.md#meningitis-fluid) · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-audio](EVIDENCE.md#meningitis-audio) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors)
+Evidence · [c5-us-history](EVIDENCE.md#c5-us-history) · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [meningitis-fluid](EVIDENCE.md#meningitis-fluid) · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-audio](EVIDENCE.md#meningitis-audio) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors) · [luanda-enzyme](EVIDENCE.md#luanda-enzyme) · [luanda-inhibitor](EVIDENCE.md#luanda-inhibitor) · [luanda-ratio](EVIDENCE.md#luanda-ratio) · [luanda-death-or-impairment](EVIDENCE.md#luanda-death-or-impairment) · [luanda-tested](EVIDENCE.md#luanda-tested) · [luanda-day7](EVIDENCE.md#luanda-day7) · [luanda-discharge](EVIDENCE.md#luanda-discharge) · [luanda-deaths](EVIDENCE.md#luanda-deaths) · [canada-hearing](EVIDENCE.md#canada-hearing)
 
 <a id="event.aki"></a>
 ### Acute kidney injury
@@ -1018,7 +1018,7 @@ Also indexed under · anti-HBc · HBcAb
 
 Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 
-Evidence · [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events)
+Evidence · [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [hillel-core](EVIDENCE.md#hillel-core) · [hillel-new](EVIDENCE.md#hillel-new) · [hillel-antigen](EVIDENCE.md#hillel-antigen)
 
 <a id="read.hbs"></a>
 ### Antibody to hepatitis B surface antigen
@@ -1033,7 +1033,7 @@ Also indexed under · anti-HBs · HBsAb
 
 Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades) · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv) · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
-Evidence · [alaska-35](EVIDENCE.md#alaska-35) · [alaska-35-boost](EVIDENCE.md#alaska-35-boost) · [alaska-41](EVIDENCE.md#alaska-41) · [alaska-41-boost](EVIDENCE.md#alaska-41-boost) · [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [bee-primary](EVIDENCE.md#bee-primary) · [bee-late](EVIDENCE.md#bee-late) · [bee-registry](EVIDENCE.md#bee-registry) · [mil-hbv-response](EVIDENCE.md#mil-hbv-response) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [dialysis-passive](EVIDENCE.md#dialysis-passive) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-as04](EVIDENCE.md#dialysis-as04) · [dialysis-as02](EVIDENCE.md#dialysis-as02) · [dialysis-attrition](EVIDENCE.md#dialysis-attrition) · [dialysis-incident](EVIDENCE.md#dialysis-incident) · [dialysis-as04-atp](EVIDENCE.md#dialysis-as04-atp) · [dialysis-as04-high](EVIDENCE.md#dialysis-as04-high) · [dialysis-antibody](EVIDENCE.md#dialysis-antibody)
+Evidence · [alaska-35](EVIDENCE.md#alaska-35) · [alaska-35-boost](EVIDENCE.md#alaska-35-boost) · [alaska-41](EVIDENCE.md#alaska-41) · [alaska-41-boost](EVIDENCE.md#alaska-41-boost) · [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [bee-primary](EVIDENCE.md#bee-primary) · [bee-late](EVIDENCE.md#bee-late) · [bee-registry](EVIDENCE.md#bee-registry) · [mil-hbv-response](EVIDENCE.md#mil-hbv-response) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [dialysis-passive](EVIDENCE.md#dialysis-passive) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-as04](EVIDENCE.md#dialysis-as04) · [dialysis-as02](EVIDENCE.md#dialysis-as02) · [dialysis-attrition](EVIDENCE.md#dialysis-attrition) · [dialysis-incident](EVIDENCE.md#dialysis-incident) · [dialysis-as04-atp](EVIDENCE.md#dialysis-as04-atp) · [dialysis-as04-high](EVIDENCE.md#dialysis-as04-high) · [dialysis-antibody](EVIDENCE.md#dialysis-antibody) · [stevens-cases](EVIDENCE.md#stevens-cases) · [desmyter-cases](EVIDENCE.md#desmyter-cases) · [hillel-response](EVIDENCE.md#hillel-response) · [hillel-core](EVIDENCE.md#hillel-core) · [hillel-new](EVIDENCE.md#hillel-new) · [hillel-antigen](EVIDENCE.md#hillel-antigen)
 
 <a id="read.adcc"></a>
 ### Antibody-dependent cellular cytotoxicity readout
@@ -1492,7 +1492,7 @@ Also indexed under · ABR · audiometry
 
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
-Evidence · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-audio](EVIDENCE.md#meningitis-audio) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors)
+Evidence · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-audio](EVIDENCE.md#meningitis-audio) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors) · [luanda-tested](EVIDENCE.md#luanda-tested) · [luanda-day7](EVIDENCE.md#luanda-day7) · [canada-hearing](EVIDENCE.md#canada-hearing)
 
 <a id="mol.autoantibody"></a>
 ### Autoantibody
@@ -3258,7 +3258,7 @@ Also indexed under · CSF
 
 - Concept · [UBERON:0001359](https://purl.obolibrary.org/obo/UBERON_0001359) · cerebrospinal fluid (2026-11-05, checked 2026-12-27)
 
-Evidence · [meningitis-fluid](EVIDENCE.md#meningitis-fluid)
+Evidence · [meningitis-fluid](EVIDENCE.md#meningitis-fluid) · [luanda-enzyme](EVIDENCE.md#luanda-enzyme) · [luanda-inhibitor](EVIDENCE.md#luanda-inhibitor) · [luanda-ratio](EVIDENCE.md#luanda-ratio) · [luanda-day7](EVIDENCE.md#luanda-day7) · [luanda-discharge](EVIDENCE.md#luanda-discharge) · [luanda-deaths](EVIDENCE.md#luanda-deaths)
 
 <a id="read.csf"></a>
 ### Cerebrospinal fluid glucose
@@ -3328,6 +3328,19 @@ Source wording · PELISTAD: the change from baseline in treated patients (open-l
 Evidence · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [bowel-b-cells](EVIDENCE.md#bowel-b-cells) · [barrier-granada](EVIDENCE.md#barrier-granada) · [cll-serum](EVIDENCE.md#cll-serum) · [cll-before-after](EVIDENCE.md#cll-before-after) · [tralo-tewl](EVIDENCE.md#tralo-tewl) · [uniti-biopsy](EVIDENCE.md#uniti-biopsy) · [sot-boost-primary](EVIDENCE.md#sot-boost-primary) · [tralo-hydration](EVIDENCE.md#tralo-hydration)
 
 Prior inventory · [P01-H5](INVENTORY.md#p01-h5), [P01-H8](INVENTORY.md#p01-h8), [P02-H6](INVENTORY.md#p02-h6), [P02-H7](INVENTORY.md#p02-h7), [P03-H6](INVENTORY.md#p03-h6), [P03-H7](INVENTORY.md#p03-h7), [P03-H8](INVENTORY.md#p03-h8), [P03-H10](INVENTORY.md#p03-h10), [P03-H11](INVENTORY.md#p03-h11), [P05-P11](INVENTORY.md#p05-p11), [P05-H6](INVENTORY.md#p05-h6)
+
+<a id="read.csf-change"></a>
+### Change in cerebrospinal fluid protein concentration
+
+*Host measurement · Atlas draft* · `read.csf-change`
+
+Change in a specified protein between two fluid measurements during an illness. A percentage change uses the earlier value as denominator.
+
+**Distinguish** — Comparing paired samples requires survival and material at both visits. A median of individual percentage changes need not equal the change between two medians.
+
+Also indexed under · CSF protein change
+
+Evidence · [luanda-enzyme](EVIDENCE.md#luanda-enzyme) · [luanda-inhibitor](EVIDENCE.md#luanda-inhibitor) · [luanda-ratio](EVIDENCE.md#luanda-ratio) · [luanda-day7](EVIDENCE.md#luanda-day7) · [luanda-discharge](EVIDENCE.md#luanda-discharge) · [luanda-deaths](EVIDENCE.md#luanda-deaths)
 
 <a id="read.clearance-time"></a>
 ### Change in inflammatory cell burden
@@ -5036,7 +5049,7 @@ Clinical settings · [HIV and inpatient diagnostic assessment](SETTINGS.md#stamp
 
 Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
-Evidence · [recovery-survival](EVIDENCE.md#recovery-survival) · [silcaat-events](EVIDENCE.md#silcaat-events) · [esprit-events](EVIDENCE.md#esprit-events) · [scid-survival](EVIDENCE.md#scid-survival) · [ipex-transplant](EVIDENCE.md#ipex-transplant) · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [step-mortality](EVIDENCE.md#step-mortality) · [sepsis-states](EVIDENCE.md#sepsis-states) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors) · [pdmc-events](EVIDENCE.md#pdmc-events) · [pdmc-periods](EVIDENCE.md#pdmc-periods) · [pdmc-malawi](EVIDENCE.md#pdmc-malawi) · [thymus-survival](EVIDENCE.md#thymus-survival) · [thymus-europe-deaths](EVIDENCE.md#thymus-europe-deaths) · [renal-survivors](EVIDENCE.md#renal-survivors) · [ulcer-death](EVIDENCE.md#ulcer-death) · [french-adults](EVIDENCE.md#french-adults) · [ig-meta-earlier-mortality](EVIDENCE.md#ig-meta-earlier-mortality) · [ig-meta-current-mortality](EVIDENCE.md#ig-meta-current-mortality) · [ig-meta-transplant-mortality](EVIDENCE.md#ig-meta-transplant-mortality) · [fi-kt-mortality](EVIDENCE.md#fi-kt-mortality) · [ch-sot-deaths](EVIDENCE.md#ch-sot-deaths) · [park-survival](EVIDENCE.md#park-survival) · [oulu-course](EVIDENCE.md#oulu-course) · [oulu-biopsy-followup](EVIDENCE.md#oulu-biopsy-followup) · [oulu-local-course](EVIDENCE.md#oulu-local-course) · [perfused-course](EVIDENCE.md#perfused-course) · [injury-late](EVIDENCE.md#injury-late) · [bmt0201-overall](EVIDENCE.md#bmt0201-overall) · [bmt0201-graft](EVIDENCE.md#bmt0201-graft) · [liver-uptake-course](EVIDENCE.md#liver-uptake-course) · [icu-combined-course](EVIDENCE.md#icu-combined-course) · [dci-severe](EVIDENCE.md#dci-severe) · [was-mortality](EVIDENCE.md#was-mortality) · [elane-graft-course](EVIDENCE.md#elane-graft-course) · [tac-mortality](EVIDENCE.md#tac-mortality) · [carrier-hct](EVIDENCE.md#carrier-hct) · [xcgd-course](EVIDENCE.md#xcgd-course) · [am-survival](EVIDENCE.md#am-survival) · [iron-early-loss](EVIDENCE.md#iron-early-loss) · [stamp-survival](EVIDENCE.md#stamp-survival) · [brazil-ms-events](EVIDENCE.md#brazil-ms-events) · [sepsis-icu-death](EVIDENCE.md#sepsis-icu-death) · [sepsis-rehab-death](EVIDENCE.md#sepsis-rehab-death)
+Evidence · [recovery-survival](EVIDENCE.md#recovery-survival) · [silcaat-events](EVIDENCE.md#silcaat-events) · [esprit-events](EVIDENCE.md#esprit-events) · [scid-survival](EVIDENCE.md#scid-survival) · [ipex-transplant](EVIDENCE.md#ipex-transplant) · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [step-mortality](EVIDENCE.md#step-mortality) · [sepsis-states](EVIDENCE.md#sepsis-states) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors) · [pdmc-events](EVIDENCE.md#pdmc-events) · [pdmc-periods](EVIDENCE.md#pdmc-periods) · [pdmc-malawi](EVIDENCE.md#pdmc-malawi) · [thymus-survival](EVIDENCE.md#thymus-survival) · [thymus-europe-deaths](EVIDENCE.md#thymus-europe-deaths) · [renal-survivors](EVIDENCE.md#renal-survivors) · [ulcer-death](EVIDENCE.md#ulcer-death) · [french-adults](EVIDENCE.md#french-adults) · [ig-meta-earlier-mortality](EVIDENCE.md#ig-meta-earlier-mortality) · [ig-meta-current-mortality](EVIDENCE.md#ig-meta-current-mortality) · [ig-meta-transplant-mortality](EVIDENCE.md#ig-meta-transplant-mortality) · [fi-kt-mortality](EVIDENCE.md#fi-kt-mortality) · [ch-sot-deaths](EVIDENCE.md#ch-sot-deaths) · [park-survival](EVIDENCE.md#park-survival) · [oulu-course](EVIDENCE.md#oulu-course) · [oulu-biopsy-followup](EVIDENCE.md#oulu-biopsy-followup) · [oulu-local-course](EVIDENCE.md#oulu-local-course) · [perfused-course](EVIDENCE.md#perfused-course) · [injury-late](EVIDENCE.md#injury-late) · [bmt0201-overall](EVIDENCE.md#bmt0201-overall) · [bmt0201-graft](EVIDENCE.md#bmt0201-graft) · [liver-uptake-course](EVIDENCE.md#liver-uptake-course) · [icu-combined-course](EVIDENCE.md#icu-combined-course) · [dci-severe](EVIDENCE.md#dci-severe) · [was-mortality](EVIDENCE.md#was-mortality) · [elane-graft-course](EVIDENCE.md#elane-graft-course) · [tac-mortality](EVIDENCE.md#tac-mortality) · [carrier-hct](EVIDENCE.md#carrier-hct) · [xcgd-course](EVIDENCE.md#xcgd-course) · [am-survival](EVIDENCE.md#am-survival) · [iron-early-loss](EVIDENCE.md#iron-early-loss) · [stamp-survival](EVIDENCE.md#stamp-survival) · [brazil-ms-events](EVIDENCE.md#brazil-ms-events) · [sepsis-icu-death](EVIDENCE.md#sepsis-icu-death) · [sepsis-rehab-death](EVIDENCE.md#sepsis-rehab-death) · [luanda-death-or-impairment](EVIDENCE.md#luanda-death-or-impairment) · [luanda-deaths](EVIDENCE.md#luanda-deaths)
 
 Prior inventory · [C1-O2](INVENTORY.md#c1-o2), [P01-P10](INVENTORY.md#p01-p10), [P05-P6](INVENTORY.md#p05-p6), [P05-P14](INVENTORY.md#p05-p14), [P05-P15](INVENTORY.md#p05-p15), [P05-P16](INVENTORY.md#p05-p16)
 
@@ -5219,7 +5232,7 @@ Clinical settings · [Acute respiratory illness and later function](SETTINGS.md#
 
 Questions · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab) · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
-Evidence · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [meningitis-fluid](EVIDENCE.md#meningitis-fluid) · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-audio](EVIDENCE.md#meningitis-audio) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi) · [ema-previous](EVIDENCE.md#ema-previous) · [ema-all](EVIDENCE.md#ema-all) · [ema-safety](EVIDENCE.md#ema-safety) · [ema-marker](EVIDENCE.md#ema-marker) · [isa-nk](EVIDENCE.md#isa-nk) · [isa-tcr](EVIDENCE.md#isa-tcr) · [isa-response](EVIDENCE.md#isa-response) · [isa-infection](EVIDENCE.md#isa-infection) · [elo-infection](EVIDENCE.md#elo-infection) · [elo-pneumonia](EVIDENCE.md#elo-pneumonia) · [uk-isa-all](EVIDENCE.md#uk-isa-all) · [uk-isa-grade](EVIDENCE.md#uk-isa-grade) · [uk-isa-admit](EVIDENCE.md#uk-isa-admit)
+Evidence · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [meningitis-fluid](EVIDENCE.md#meningitis-fluid) · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-audio](EVIDENCE.md#meningitis-audio) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi) · [ema-previous](EVIDENCE.md#ema-previous) · [ema-all](EVIDENCE.md#ema-all) · [ema-safety](EVIDENCE.md#ema-safety) · [ema-marker](EVIDENCE.md#ema-marker) · [isa-nk](EVIDENCE.md#isa-nk) · [isa-tcr](EVIDENCE.md#isa-tcr) · [isa-response](EVIDENCE.md#isa-response) · [isa-infection](EVIDENCE.md#isa-infection) · [elo-infection](EVIDENCE.md#elo-infection) · [elo-pneumonia](EVIDENCE.md#elo-pneumonia) · [uk-isa-all](EVIDENCE.md#uk-isa-all) · [uk-isa-grade](EVIDENCE.md#uk-isa-grade) · [uk-isa-admit](EVIDENCE.md#uk-isa-admit) · [canada-hearing](EVIDENCE.md#canada-hearing)
 
 <a id="state.diabetic-wound"></a>
 ### Diabetes with a foot ulcer
@@ -7310,6 +7323,19 @@ Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-c
 
 Evidence · [pnh-stable](EVIDENCE.md#pnh-stable) · [iron-hgb](EVIDENCE.md#iron-hgb) · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [vexas-hematology](EVIDENCE.md#vexas-hematology) · [pegasus-hgb](EVIDENCE.md#pegasus-hgb) · [alpha-interim](EVIDENCE.md#alpha-interim) · [alpha-blood](EVIDENCE.md#alpha-blood) · [apply-observed](EVIDENCE.md#apply-observed) · [apply-estimate](EVIDENCE.md#apply-estimate) · [appoint-observed](EVIDENCE.md#appoint-observed) · [appoint-estimate](EVIDENCE.md#appoint-estimate) · [cadenza-hgb](EVIDENCE.md#cadenza-hgb) · [cadenza-return](EVIDENCE.md#cadenza-return) · [cardinal-hgb](EVIDENCE.md#cardinal-hgb) · [iron-six-status](EVIDENCE.md#iron-six-status) · [iron-midpoint](EVIDENCE.md#iron-midpoint) · [iron-recovery](EVIDENCE.md#iron-recovery)
 
+<a id="read.hbsag"></a>
+### Hepatitis B surface antigen in blood
+
+*Host measurement · Atlas draft* · `read.hbsag`
+
+A test for hepatitis B surface antigen. Some studies monitor for a first positive result and others require repeated positive tests.
+
+**Distinguish** — This is a different analyte from antibody to the surface antigen and from antibody to the core antigen. A single positive finding is insufficient to establish persistence.
+
+Also indexed under · HBsAg
+
+Evidence · [hillel-core](EVIDENCE.md#hillel-core) · [hillel-antigen](EVIDENCE.md#hillel-antigen)
+
 <a id="pt.hepatitis-b-vaccine"></a>
 ### Hepatitis B vaccine
 
@@ -7325,7 +7351,7 @@ Clinical settings · [Kidney failure and dialysis](SETTINGS.md#renal-replacement
 
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Hepatitis B memory across decades](ATLAS.md#hepb-decades) · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv) · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
-Evidence · [gut-injected](EVIDENCE.md#gut-injected) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [alaska-35](EVIDENCE.md#alaska-35) · [alaska-35-boost](EVIDENCE.md#alaska-35-boost) · [alaska-41](EVIDENCE.md#alaska-41) · [alaska-41-boost](EVIDENCE.md#alaska-41-boost) · [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [bee-primary](EVIDENCE.md#bee-primary) · [bee-late](EVIDENCE.md#bee-late) · [bee-registry](EVIDENCE.md#bee-registry) · [mil-hbv-response](EVIDENCE.md#mil-hbv-response) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [dialysis-passive](EVIDENCE.md#dialysis-passive) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-as04](EVIDENCE.md#dialysis-as04) · [dialysis-as02](EVIDENCE.md#dialysis-as02) · [dialysis-attrition](EVIDENCE.md#dialysis-attrition) · [dialysis-incident](EVIDENCE.md#dialysis-incident) · [gut-trajectory](EVIDENCE.md#gut-trajectory) · [dialysis-as04-atp](EVIDENCE.md#dialysis-as04-atp) · [dialysis-as04-high](EVIDENCE.md#dialysis-as04-high) · [dialysis-antibody](EVIDENCE.md#dialysis-antibody) · [dialysis-desmyter](EVIDENCE.md#dialysis-desmyter) · [dialysis-hepatitis](EVIDENCE.md#dialysis-hepatitis)
+Evidence · [gut-injected](EVIDENCE.md#gut-injected) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [alaska-35](EVIDENCE.md#alaska-35) · [alaska-35-boost](EVIDENCE.md#alaska-35-boost) · [alaska-41](EVIDENCE.md#alaska-41) · [alaska-41-boost](EVIDENCE.md#alaska-41-boost) · [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [bee-primary](EVIDENCE.md#bee-primary) · [bee-late](EVIDENCE.md#bee-late) · [bee-registry](EVIDENCE.md#bee-registry) · [mil-hbv-response](EVIDENCE.md#mil-hbv-response) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [dialysis-passive](EVIDENCE.md#dialysis-passive) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-as04](EVIDENCE.md#dialysis-as04) · [dialysis-as02](EVIDENCE.md#dialysis-as02) · [dialysis-attrition](EVIDENCE.md#dialysis-attrition) · [dialysis-incident](EVIDENCE.md#dialysis-incident) · [gut-trajectory](EVIDENCE.md#gut-trajectory) · [dialysis-as04-atp](EVIDENCE.md#dialysis-as04-atp) · [dialysis-as04-high](EVIDENCE.md#dialysis-as04-high) · [dialysis-antibody](EVIDENCE.md#dialysis-antibody) · [dialysis-desmyter](EVIDENCE.md#dialysis-desmyter) · [dialysis-hepatitis](EVIDENCE.md#dialysis-hepatitis) · [stevens-cases](EVIDENCE.md#stevens-cases) · [desmyter-cases](EVIDENCE.md#desmyter-cases) · [hillel-response](EVIDENCE.md#hillel-response) · [hillel-core](EVIDENCE.md#hillel-core)
 
 Prior inventory · [P02-H5](INVENTORY.md#p02-h5)
 
@@ -7344,7 +7370,7 @@ Clinical outcomes · [Hepatitis B](EVENTS.md#hepatitis-b)
 
 Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades) · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv) · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
-Evidence · [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [dialysis-passive](EVIDENCE.md#dialysis-passive) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-attrition](EVIDENCE.md#dialysis-attrition) · [dialysis-incident](EVIDENCE.md#dialysis-incident) · [dialysis-desmyter](EVIDENCE.md#dialysis-desmyter) · [dialysis-hepatitis](EVIDENCE.md#dialysis-hepatitis)
+Evidence · [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [dialysis-passive](EVIDENCE.md#dialysis-passive) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-attrition](EVIDENCE.md#dialysis-attrition) · [dialysis-incident](EVIDENCE.md#dialysis-incident) · [dialysis-desmyter](EVIDENCE.md#dialysis-desmyter) · [dialysis-hepatitis](EVIDENCE.md#dialysis-hepatitis) · [stevens-cases](EVIDENCE.md#stevens-cases) · [desmyter-cases](EVIDENCE.md#desmyter-cases) · [hillel-new](EVIDENCE.md#hillel-new) · [hillel-antigen](EVIDENCE.md#hillel-antigen)
 
 <a id="mol.hepcidin"></a>
 ### Hepcidin
@@ -9537,7 +9563,7 @@ Clinical settings · [Kidney failure and dialysis](SETTINGS.md#renal-replacement
 
 Questions · [Complement during dialysis](ATLAS.md#complement-circulation) · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup) · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance) · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence) · [Recovery after illness](ATLAS.md#clinical-recovery)
 
-Evidence · [dialysis-complex](EVIDENCE.md#dialysis-complex) · [dialysis-capacity](EVIDENCE.md#dialysis-capacity) · [home-dialysis](EVIDENCE.md#home-dialysis) · [dialysis-passive](EVIDENCE.md#dialysis-passive) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-as04](EVIDENCE.md#dialysis-as04) · [dialysis-as02](EVIDENCE.md#dialysis-as02) · [dialysis-attrition](EVIDENCE.md#dialysis-attrition) · [dialysis-incident](EVIDENCE.md#dialysis-incident) · [renal-survivors](EVIDENCE.md#renal-survivors) · [renal-recall](EVIDENCE.md#renal-recall) · [renal-binding](EVIDENCE.md#renal-binding) · [renal-care-binding](EVIDENCE.md#renal-care-binding) · [renal-care-matched](EVIDENCE.md#renal-care-matched) · [renal-care-later](EVIDENCE.md#renal-care-later) · [renal-care-december](EVIDENCE.md#renal-care-december) · [dci-binding](EVIDENCE.md#dci-binding) · [dci-diagnoses](EVIDENCE.md#dci-diagnoses) · [dci-severe](EVIDENCE.md#dci-severe) · [imperial-response](EVIDENCE.md#imperial-response) · [imperial-repeats](EVIDENCE.md#imperial-repeats) · [imperial-illness](EVIDENCE.md#imperial-illness) · [imperial-levels](EVIDENCE.md#imperial-levels) · [dialysis-as04-atp](EVIDENCE.md#dialysis-as04-atp) · [dialysis-as04-high](EVIDENCE.md#dialysis-as04-high) · [dialysis-antibody](EVIDENCE.md#dialysis-antibody) · [dialysis-desmyter](EVIDENCE.md#dialysis-desmyter) · [dialysis-hepatitis](EVIDENCE.md#dialysis-hepatitis) · [home-people](EVIDENCE.md#home-people) · [home-rate](EVIDENCE.md#home-rate)
+Evidence · [dialysis-complex](EVIDENCE.md#dialysis-complex) · [dialysis-capacity](EVIDENCE.md#dialysis-capacity) · [home-dialysis](EVIDENCE.md#home-dialysis) · [dialysis-passive](EVIDENCE.md#dialysis-passive) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-as04](EVIDENCE.md#dialysis-as04) · [dialysis-as02](EVIDENCE.md#dialysis-as02) · [dialysis-attrition](EVIDENCE.md#dialysis-attrition) · [dialysis-incident](EVIDENCE.md#dialysis-incident) · [renal-survivors](EVIDENCE.md#renal-survivors) · [renal-recall](EVIDENCE.md#renal-recall) · [renal-binding](EVIDENCE.md#renal-binding) · [renal-care-binding](EVIDENCE.md#renal-care-binding) · [renal-care-matched](EVIDENCE.md#renal-care-matched) · [renal-care-later](EVIDENCE.md#renal-care-later) · [renal-care-december](EVIDENCE.md#renal-care-december) · [dci-binding](EVIDENCE.md#dci-binding) · [dci-diagnoses](EVIDENCE.md#dci-diagnoses) · [dci-severe](EVIDENCE.md#dci-severe) · [imperial-response](EVIDENCE.md#imperial-response) · [imperial-repeats](EVIDENCE.md#imperial-repeats) · [imperial-illness](EVIDENCE.md#imperial-illness) · [imperial-levels](EVIDENCE.md#imperial-levels) · [dialysis-as04-atp](EVIDENCE.md#dialysis-as04-atp) · [dialysis-as04-high](EVIDENCE.md#dialysis-as04-high) · [dialysis-antibody](EVIDENCE.md#dialysis-antibody) · [dialysis-desmyter](EVIDENCE.md#dialysis-desmyter) · [dialysis-hepatitis](EVIDENCE.md#dialysis-hepatitis) · [home-people](EVIDENCE.md#home-people) · [home-rate](EVIDENCE.md#home-rate) · [stevens-cases](EVIDENCE.md#stevens-cases) · [desmyter-cases](EVIDENCE.md#desmyter-cases) · [hillel-response](EVIDENCE.md#hillel-response) · [hillel-core](EVIDENCE.md#hillel-core) · [hillel-new](EVIDENCE.md#hillel-new) · [hillel-antigen](EVIDENCE.md#hillel-antigen)
 
 <a id="state.kidney"></a>
 ### Kidney transplant recipient
@@ -10518,6 +10544,22 @@ Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv) · [Influe
 
 Evidence · [matisse-transfer](EVIDENCE.md#matisse-transfer) · [nepal-cord](EVIDENCE.md#nepal-cord) · [pooled-flu-pair](EVIDENCE.md#pooled-flu-pair) · [gbs-transfer](EVIDENCE.md#gbs-transfer) · [gbs-six](EVIDENCE.md#gbs-six)
 
+<a id="mol.mmp9"></a>
+### Matrix metalloproteinase 9
+
+*Molecule or complex · Atlas draft* · `mol.mmp9`
+
+A protein that can break down components of extracellular matrix. Studies have measured its concentration in cerebrospinal fluid during acute illness.
+
+**Distinguish** — Protein concentration alone does not measure enzyme activity or establish tissue damage.
+
+Also indexed under · MMP9 · MMP-9 · Gelatinase B
+
+- Encoding gene · [HGNC:7176](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7176) · MMP9 (UniProtKB cross-reference, checked 2026-12-27) · paired with UniProtKB:P14780
+- Human protein · [UniProtKB:P14780](https://www.uniprot.org/uniprotkb/P14780/entry) · Matrix metalloproteinase-9 (Reviewed human record, checked 2026-12-27) · paired with HGNC:7176
+
+Evidence · [luanda-enzyme](EVIDENCE.md#luanda-enzyme) · [luanda-ratio](EVIDENCE.md#luanda-ratio) · [luanda-day7](EVIDENCE.md#luanda-day7) · [luanda-deaths](EVIDENCE.md#luanda-deaths)
+
 <a id="pt.mavorixafor"></a>
 ### Mavorixafor (CXCR4 antagonist)
 
@@ -11401,7 +11443,7 @@ A neurological or auditory deficit assessed after acute illness by examination, 
 
 Clinical outcomes · [Meningitis and encephalitis](EVENTS.md#meningitis)
 
-Evidence · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-audio](EVIDENCE.md#meningitis-audio) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors)
+Evidence · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-audio](EVIDENCE.md#meningitis-audio) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors) · [luanda-death-or-impairment](EVIDENCE.md#luanda-death-or-impairment) · [luanda-tested](EVIDENCE.md#luanda-tested) · [luanda-day7](EVIDENCE.md#luanda-day7) · [luanda-discharge](EVIDENCE.md#luanda-discharge) · [canada-hearing](EVIDENCE.md#canada-hearing)
 
 <a id="state.neutropenia"></a>
 ### Neutropenia
@@ -11590,7 +11632,7 @@ An interval change in hepatitis B markers that the study counts as evidence of i
 
 Clinical outcomes · [Hepatitis B](EVENTS.md#hepatitis-b)
 
-Evidence · [alaska-core](EVIDENCE.md#alaska-core) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-incident](EVIDENCE.md#dialysis-incident) · [dialysis-desmyter](EVIDENCE.md#dialysis-desmyter) · [dialysis-hepatitis](EVIDENCE.md#dialysis-hepatitis)
+Evidence · [alaska-core](EVIDENCE.md#alaska-core) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-incident](EVIDENCE.md#dialysis-incident) · [dialysis-desmyter](EVIDENCE.md#dialysis-desmyter) · [dialysis-hepatitis](EVIDENCE.md#dialysis-hepatitis) · [stevens-cases](EVIDENCE.md#stevens-cases) · [desmyter-cases](EVIDENCE.md#desmyter-cases) · [hillel-new](EVIDENCE.md#hillel-new) · [hillel-antigen](EVIDENCE.md#hillel-antigen)
 
 <a id="design.followup-case"></a>
 ### Newly identified disease during follow-up
@@ -13433,7 +13475,7 @@ Broader concept · [F12](ATLAS.md#f12)
 
 Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion) · [Inflammation, survival and lung function](ATLAS.md#acute-survival) · [Early stability and later illness](ATLAS.md#pneumonia-course) · [Hearing after meningitis](ATLAS.md#meningitis-hearing) · [Organ injury during acute illness](ATLAS.md#kidney-injury) · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
-Evidence · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [metcovid-injury](EVIDENCE.md#metcovid-injury) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [step-proteins](EVIDENCE.md#step-proteins) · [step-cells](EVIDENCE.md#step-cells) · [step-stable](EVIDENCE.md#step-stable) · [meningitis-fluid](EVIDENCE.md#meningitis-fluid) · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi)
+Evidence · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [metcovid-injury](EVIDENCE.md#metcovid-injury) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [step-proteins](EVIDENCE.md#step-proteins) · [step-cells](EVIDENCE.md#step-cells) · [step-stable](EVIDENCE.md#step-stable) · [meningitis-fluid](EVIDENCE.md#meningitis-fluid) · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi) · [luanda-enzyme](EVIDENCE.md#luanda-enzyme) · [luanda-inhibitor](EVIDENCE.md#luanda-inhibitor) · [luanda-ratio](EVIDENCE.md#luanda-ratio) · [luanda-death-or-impairment](EVIDENCE.md#luanda-death-or-impairment) · [luanda-tested](EVIDENCE.md#luanda-tested) · [luanda-day7](EVIDENCE.md#luanda-day7) · [luanda-discharge](EVIDENCE.md#luanda-discharge) · [luanda-deaths](EVIDENCE.md#luanda-deaths)
 
 <a id="fn.disease-tolerance"></a>
 ### Preserve health at a given burden of infection
@@ -17416,6 +17458,22 @@ Locations of cells classified by markers or expression in a tissue section.
 Also indexed under · Spatial imaging · Multiplex tissue imaging
 
 Evidence · [femur-map](EVIDENCE.md#femur-map) · [bowel-epithelium](EVIDENCE.md#bowel-epithelium) · [bowel-immune](EVIDENCE.md#bowel-immune) · [dermal-depth](EVIDENCE.md#dermal-depth) · [dermal-lymphatic](EVIDENCE.md#dermal-lymphatic) · [thymus-lineages](EVIDENCE.md#thymus-lineages) · [epidermal-contact](EVIDENCE.md#epidermal-contact) · [thymus-epithelium](EVIDENCE.md#thymus-epithelium) · [liver-signal](EVIDENCE.md#liver-signal)
+
+<a id="mol.timp1"></a>
+### Tissue inhibitor of metalloproteinases 1
+
+*Molecule or complex · Atlas draft* · `mol.timp1`
+
+An endogenous inhibitor of matrix metalloproteinases. Studies can measure its concentration alongside an enzyme it regulates.
+
+**Distinguish** — An inhibitor concentration alone cannot quantify net activity across all enzymes and inhibitors in a compartment.
+
+Also indexed under · TIMP1 · TIMP-1
+
+- Encoding gene · [HGNC:11820](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11820) · TIMP1 (UniProtKB cross-reference, checked 2026-12-27) · paired with UniProtKB:P01033
+- Human protein · [UniProtKB:P01033](https://www.uniprot.org/uniprotkb/P01033/entry) · Metalloproteinase inhibitor 1 (Reviewed human record, checked 2026-12-27) · paired with HGNC:11820
+
+Evidence · [luanda-inhibitor](EVIDENCE.md#luanda-inhibitor) · [luanda-ratio](EVIDENCE.md#luanda-ratio) · [luanda-day7](EVIDENCE.md#luanda-day7) · [luanda-discharge](EVIDENCE.md#luanda-discharge)
 
 <a id="cell.trm"></a>
 ### Tissue-resident memory T cell
