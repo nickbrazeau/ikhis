@@ -320,6 +320,7 @@ state.celiac	Concept	MONDO:0005130	celiac disease	2026-12-01	2026-12-27	-	-
 state.cf	Concept	MONDO:0009061	cystic fibrosis	2026-12-01	2026-12-27	-	-
 state.cgd	Concept	MONDO:0018305	chronic granulomatous disease	2026-12-01	2026-12-27	-	-
 state.cirrhosis	Concept	MONDO:0005155	cirrhosis of liver	2026-12-01	2026-12-27	-	-
+state.congenital-asplenia	Example	MONDO:0010066	familial isolated congenital asplenia	2026-12-01	2026-12-27	The clinical series includes relatives and sporadic cases. The broader atlas term also indexes congenital absence without a documented family history.	-
 state.copd	Concept	MONDO:0005002	chronic obstructive pulmonary disease	2026-12-01	2026-12-27	-	-
 state.ctcl	Concept	MONDO:0000607	primary cutaneous T-cell non-Hodgkin lymphoma	2026-12-01	2026-12-27	-	-
 state.dialysis	Broader category	MONDO:0004375	end stage renal failure	2026-12-01	2026-12-27	The disease term omits current dialysis treatment.	-

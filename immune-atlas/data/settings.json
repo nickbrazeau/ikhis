@@ -64,6 +64,21 @@
     "limit": "The cohorts describe different care settings and periods. A change in the frequency of serious events does not establish mediation by an individual laboratory measurement."
   },
   {
+    "id": "congenital-asplenia",
+    "name": "Congenital absence of the spleen",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "spleen-ica-history"
+    ],
+    "terms": [
+      "state.congenital-asplenia",
+      "state.asplenia"
+    ],
+    "who": "The French series includes 10 index cases and 10 relatives with isolated congenital asplenia. Diagnostic certainty varied.",
+    "comparison": "Track people and episodes separately. The vaccine studies include a single infant and a subgroup that combines anatomical absence and functional loss.",
+    "limit": "Family evaluation and referral after illness select different participants. The vaccine cohorts do not provide the denominator for the clinical histories."
+  },
+  {
     "id": "neutropenia",
     "name": "Congenital, cyclic and other chronic neutropenias",
     "group": "Primary immune disorders and related conditions",
@@ -76,7 +91,8 @@
       "french-sepsis",
       "french-adults",
       "scn-dental",
-      "scn-exam"
+      "scn-exam",
+      "elane-graft-course"
     ],
     "terms": [
       "is.severe-chronic-neutropenia",
@@ -218,14 +234,17 @@
       "mkd-infections",
       "traps-infections",
       "fmf-extension-infection",
-      "caps-suspected"
+      "caps-suspected",
+      "caps-registry-serious",
+      "fcas-registry-serious"
     ],
     "terms": [
       "state.caps",
       "state.fmf",
       "state.mkd",
       "state.traps",
-      "drug.canakinumab"
+      "drug.canakinumab",
+      "state.fcas"
     ],
     "who": "The reports concern cryopyrin-associated syndromes or inherited recurrent fevers, with observations during anti-inflammatory treatment.",
     "comparison": "Compare diagnosed infections with suspected events and with inflammatory attacks. Separate time receiving canakinumab from the initial randomized window.",

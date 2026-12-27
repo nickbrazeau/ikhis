@@ -29,7 +29,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | COSTOP | [31714954](#31714954) · [26558729](#26558729) · [30596666](#30596666) |
 | DUKE-ATHYMIA | [34362576](#34362576) · [42205539](#42205539) |
 | FR-SNDS-RSV-2023 | [39998305](#39998305) · [42573985](#42573985) |
-| FRENCH-SCN-REGISTRY | [34340247](#34340247) · [15642668](#15642668) · [26261239](#26261239) |
+| FRENCH-SCN-REGISTRY | [34340247](#34340247) · [15642668](#15642668) · [26261239](#26261239) · [31992846](#31992846) |
 | ISRCTN10980107 | [35472304](#35472304) · [39351379](#39351379) |
 | ISRCTN61744782 | [27367877](#27367877) · [31521666](#31521666) |
 | KILIFI-RSV | [23983183](#23983183) · [23059788](#23059788) |
@@ -3563,6 +3563,17 @@ J Eur Acad Dermatol Venereol · [PMID 40415482](https://pubmed.ncbi.nlm.nih.gov/
 - Study · TRINETX-DUPILUMAB · [Nonherpetic skin and herpesvirus infection diagnoses](EVIDENCE.md#ad-records)
 - PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
 
+<a id="1465581"></a>
+### Kristensen 1992 · 1465581
+
+**Antibody response to a Haemophilus influenzae type b polysaccharide tetanus toxoid conjugate vaccine in splenectomized children and adolescents.**
+
+Scand J Infect Dis · [PMID 1465581](https://pubmed.ncbi.nlm.nih.gov/1465581/) · [DOI](https://doi.org/10.3109/00365549209054649) · Abstract
+
+- Study · PMID-1465581 · [Antibody concentration against the type b capsule](EVIDENCE.md#spleen-hib-infant)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- PubMed age headings · Adolescent · Child · Child, Preschool
+
 <a id="21859692"></a>
 ### Kuemmerle-Deschner 2011 · 21859692
 
@@ -4145,6 +4156,18 @@ Pediatr Pulmonol · [PMID 24420929](https://pubmed.ncbi.nlm.nih.gov/24420929/) �
 - Reported setting · Denmark, Italy and the United Kingdom
 - PubMed age headings · Adolescent · Child · Child, Preschool
 
+<a id="20846672"></a>
+### Mahlaoui 2011 · 20846672
+
+**Isolated congenital asplenia: a French nationwide retrospective survey of 20 cases.**
+
+J Pediatr · [PMID 20846672](https://pubmed.ncbi.nlm.nih.gov/20846672/) · [DOI](https://doi.org/10.1016/j.jpeds.2010.07.027) · Abstract
+
+- Study · PMID-20846672 · [Invasive bacterial infections among patients and relatives](EVIDENCE.md#spleen-ica-history)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · France
+- PubMed age headings · Adolescent · Adult · Middle Aged · Child · Child, Preschool · Infant · Young Adult
+
 <a id="35778692"></a>
 ### Mahlobo 2022 · 35778692
 
@@ -4552,6 +4575,18 @@ N Engl J Med · [PMID 31697873](https://pubmed.ncbi.nlm.nih.gov/31697873/) · [D
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Child · Young Adult
 - Registered studies · [NCT03525444](#reg-nct03525444)
+
+<a id="21874399"></a>
+### Mikoluc 2012 · 21874399
+
+**Antibody response to Haemophilus influenzae type-b conjugate vaccine in children and young adults with congenital asplenia or after undergoing splenectomy.**
+
+Eur J Clin Microbiol Infect Dis · [PMID 21874399](https://pubmed.ncbi.nlm.nih.gov/21874399/) · [DOI](https://doi.org/10.1007/s10096-011-1378-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3319897/) · Article and tables
+
+- Study · PMID-21874399 · [Antibody concentration against Haemophilus influenzae type b (Hib)](EVIDENCE.md#spleen-hib-all) · [Antibody concentration in the group classified as congenital asplenia](EVIDENCE.md#spleen-hib-birth) · [Antibody concentration after splenectomy](EVIDENCE.md#spleen-hib-surgery)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Poland
+- PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Young Adult
 
 <a id="31672891"></a>
 ### Mina 2019 · 31672891
@@ -5673,6 +5708,19 @@ Dermatol Ther (Heidelb) · [PMID 41125994](https://pubmed.ncbi.nlm.nih.gov/41125
 - Participant groups · Children and adolescents, Adults, Older adults (study description)
 - Reported setting · North America and Europe
 - Registered studies · [NCT04052425](#reg-nct04052425) · [NCT04057573](#reg-nct04057573) · [NCT04530344](#reg-nct04530344)
+
+<a id="31992846"></a>
+### Rotulo 2020 · 31992846
+
+**HSCT may lower leukemia risk in ELANE neutropenia: a before-after study from the French Severe Congenital Neutropenia Registry.**
+
+Bone Marrow Transplant · [PMID 31992846](https://pubmed.ncbi.nlm.nih.gov/31992846/) · [DOI](https://doi.org/10.1038/s41409-020-0800-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7091645/) · Article and tables
+
+> Source note · The French registry also contributed to the clinical histories reported under PMID 34340247. The transplant cohort is a selected subset.
+
+- Study · FRENCH-SCN-REGISTRY · [Time to neutrophil engraftment](EVIDENCE.md#elane-graft-count) · [Deaths after transplantation](EVIDENCE.md#elane-graft-course)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · France
 
 <a id="34340247"></a>
 ### Rotulo 2021 · 34340247
@@ -6870,6 +6918,21 @@ Pediatrics · [PMID 7770303](https://pubmed.ncbi.nlm.nih.gov/7770303/) · [DOI](
 - Reported setting · United States
 - PubMed age headings · Child · Child, Preschool · Infant
 
+<a id="34001647"></a>
+### Walker 2021 · 34001647
+
+**Long-term safety and effectiveness of canakinumab therapy in patients with cryopyrin-associated periodic syndrome: results from the β-Confident Registry.**
+
+RMD Open · [PMID 34001647](https://pubmed.ncbi.nlm.nih.gov/34001647/) · [DOI](https://doi.org/10.1136/rmdopen-2021-001663) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8130749/) · Article and tables
+
+> Source note · The registry includes people previously exposed to treatment in trials. Counts from these reports may overlap.
+
+- Study · BETA-CONFIDENT · [C-reactive protein during clinical care](EVIDENCE.md#caps-registry-crp) · [Reported serious infections during registry follow-up](EVIDENCE.md#caps-registry-serious) · [Reported serious infection in the familial cold syndrome subgroup](EVIDENCE.md#fcas-registry-serious)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult
+- Registered studies · [NCT01213641](#reg-nct01213641)
+
 <a id="24982459"></a>
 ### Waller 2014 · 24982459
 
@@ -7821,6 +7884,13 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Registry location summary · Multi-country
 - Linked reports · [29021228](#29021228)
+
+<a id="reg-nct01213641"></a>
+### [NCT01213641](https://clinicaltrials.gov/study/NCT01213641) · Clinical Outcomes and Safety: A Registry Study of Ilaris (Canakinumab) Patients
+
+- Register · ClinicalTrials.gov
+- Registry location summary · Multi-country
+- Linked reports · [34001647](#34001647)
 
 <a id="reg-nct01224171"></a>
 ### [NCT01224171](https://clinicaltrials.gov/study/NCT01224171) · Study of Vedolizumab in Patients With Moderate to Severe Crohn's Disease

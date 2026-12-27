@@ -218,8 +218,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_external_concepts_are_qualified(self):
         mapped = [t for t in self.terms.values() if t["mappings"]]
-        self.assertEqual(len(mapped), 302)
-        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 357)
+        self.assertEqual(len(mapped), 303)
+        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 358)
         for term in self.terms.values():
             if term["type"] in ("cell or cell state", "tissue or compartment"):
                 self.assertTrue(term["mappings"])
@@ -268,13 +268,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (199, 1103, 608, 923))
+                         (200, 1113, 613, 925))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 517, "PATHOGEN": 475, "CONTEXT": 111})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 195)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 287)
-        self.assertEqual(len(self.data["registrations"]), 157)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 196)
+                         {"HOST": 523, "PATHOGEN": 479, "CONTEXT": 111})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 197)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 289)
+        self.assertEqual(len(self.data["registrations"]), 158)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 197)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_measurements_cover_each_observation_once(self):

@@ -6353,5 +6353,27 @@
     "aliases": [
       "Post-transplant autoimmunity"
     ]
+  },
+  {
+    "id": "state.congenital-asplenia",
+    "label": "Congenital asplenia",
+    "definition": "Absence of the spleen from birth. Some study groups also include people with severely impaired splenic function from birth.",
+    "apart": "The isolated diagnosis excludes associated malformations under study-specific criteria. Check how investigators assessed anatomy, function and relatives.",
+    "type": "immune state",
+    "aliases": [
+      "Isolated congenital asplenia",
+      "ICA"
+    ]
+  },
+  {
+    "id": "pt.hib",
+    "label": "Haemophilus influenzae type b conjugate vaccine",
+    "definition": "An immunization that presents the type b capsular polysaccharide joined to a carrier protein.",
+    "apart": "An antibody measurement against the capsule does not observe invasive illness. Products and prior vaccine histories can differ.",
+    "type": "perturbation",
+    "aliases": [
+      "Hib conjugate vaccine",
+      "HibCV"
+    ]
   }
 ]

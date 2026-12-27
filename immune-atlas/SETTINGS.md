@@ -6,13 +6,13 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 86 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 87 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
 ## Primary immune disorders and related conditions
 
-[22q11.2 deletion and earlier illness](#deletion-22q) · [CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim) · [Wiskott–Aldrich syndrome before and after transplant](#wiskott)
+[22q11.2 deletion and earlier illness](#deletion-22q) · [CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Congenital absence of the spleen](#congenital-asplenia) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim) · [Wiskott–Aldrich syndrome before and after transplant](#wiskott)
 
 ## Acquired immune changes
 
@@ -105,6 +105,21 @@ Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 - CGD-IFNG · [Total serious infections including repeat episodes](EVIDENCE.md#cgd-repeats)
 - CGD-MARCIANO · [Reported clinical sites of infection](EVIDENCE.md#cgd-sites)
 
+<a id="congenital-asplenia"></a>
+### Congenital absence of the spleen
+
+The French series includes 10 index cases and 10 relatives with isolated congenital asplenia. Diagnostic certainty varied.
+
+**Comparison** — Track people and episodes separately. The vaccine studies include a single infant and a subgroup that combines anatomical absence and functional loss.
+
+**Limits** — Family evaluation and referral after illness select different participants. The vaccine cohorts do not provide the denominator for the clinical histories.
+
+Dictionary · [Congenital asplenia](DICTIONARY.md#state.congenital-asplenia) · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia)
+
+Questions · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins)
+
+- PMID-20846672 · [Invasive bacterial infections among patients and relatives](EVIDENCE.md#spleen-ica-history)
+
 <a id="neutropenia"></a>
 ### Congenital, cyclic and other chronic neutropenias
 
@@ -127,6 +142,7 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply) · [Neutropen
 - FRENCH-SCN-REGISTRY · [Severe bacterial illness by event and by person](EVIDENCE.md#french-adults)
 - SWEDEN-SCN · [Periodontal disease with a normal reported blood count](EVIDENCE.md#scn-dental)
 - SWEDEN-SCN · [Periodontal status and history of tooth loss](EVIDENCE.md#scn-exam)
+- FRENCH-SCN-REGISTRY · [Deaths after transplantation](EVIDENCE.md#elane-graft-course)
 
 <a id="presentation"></a>
 ### Deficient expression of MHC class II
@@ -256,7 +272,7 @@ The reports concern cryopyrin-associated syndromes or inherited recurrent fevers
 
 **Limits** — Several reports count events during exposure without a concurrent untreated period. Do not infer one effect across diagnoses or classify every fever as infection.
 
-Dictionary · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Familial Mediterranean fever](DICTIONARY.md#state.fmf) · [Mevalonate kinase deficiency](DICTIONARY.md#state.mkd) · [TNF receptor-associated periodic syndrome](DICTIONARY.md#state.traps) · [Canakinumab](DICTIONARY.md#drug.canakinumab)
+Dictionary · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Familial Mediterranean fever](DICTIONARY.md#state.fmf) · [Mevalonate kinase deficiency](DICTIONARY.md#state.mkd) · [TNF receptor-associated periodic syndrome](DICTIONARY.md#state.traps) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Familial cold autoinflammatory syndrome](DICTIONARY.md#state.fcas)
 
 Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Control of inflammatory flares](ATLAS.md#fever-control) · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
@@ -266,6 +282,8 @@ Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Contro
 - NCT02059291 · [Infections and serious infections during active treatment](EVIDENCE.md#traps-infections)
 - NCT02059291 · [Investigator-reported serious infection events](EVIDENCE.md#fmf-extension-infection)
 - PMID-19494217 · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected)
+- BETA-CONFIDENT · [Reported serious infections during registry follow-up](EVIDENCE.md#caps-registry-serious)
+- BETA-CONFIDENT · [Reported serious infection in the familial cold syndrome subgroup](EVIDENCE.md#fcas-registry-serious)
 
 <a id="adhesion"></a>
 ### Leukocyte adhesion disorders

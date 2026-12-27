@@ -679,6 +679,15 @@
           "liver-plasma-assay",
           "liver-plasma-followup"
         ]
+      },
+      {
+        "heading": "What did the spleen contribute?",
+        "text": "An infant without a spleen developed measurable antibody to a vaccine. A French series instead asked about prior invasive illnesses. Antibody binding, filtration of circulating material and the clinical history each describe a different part of the question. The studies do not measure all three in the same people.",
+        "observations": [
+          "spleen-hib-infant",
+          "spleen-filter",
+          "spleen-ica-history"
+        ]
       }
     ]
   },

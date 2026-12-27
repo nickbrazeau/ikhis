@@ -44,7 +44,9 @@
       "scnir-cyclic",
       "french-episodes",
       "french-sepsis",
-      "french-adults"
+      "french-adults",
+      "elane-graft-count",
+      "elane-graft-course"
     ],
     "terms": [
       "fn.maintain-neutrophil-supply",
@@ -52,10 +54,10 @@
       "is.severe-chronic-neutropenia",
       "da.episode"
     ],
-    "host": "In the US registry, median neutrophil counts were higher during treatment in each age and diagnostic group. Lymphocyte and monocyte medians followed different patterns in a subset.",
-    "clinical": "The registry grouped deaths by diagnosis. A cyclic neutropenia report counted admissions. French reports separated severe, mild and oral events, or counted how many adults had at least one severe bacterial illness.",
+    "host": "The US registry reported higher median counts during treatment in each age and diagnostic group. A French series followed 16 transplant recipients with ELANE-related neutropenia. All initially reached the count threshold, and one later lost the graft.",
+    "clinical": "The registries distinguished illness episodes, hospitalizations and deaths. In the French transplant subset, sepsis accounted for one of the two deaths. One cannot recover the number of infection episodes from those causes of death.",
     "reading": "In the adult series, 44 infections involved 27 people. A count of people answers how widespread illness was. A count of episodes also captures recurrence.",
-    "boundary": "The registry includes trial participants. Its reports and the French series each cover partly overlapping populations. Exposure time and the reasons for treatment also differ.",
+    "boundary": "Registry reports overlap with earlier studies and with one another. The 16 had specific reasons for transplant, including leukemia. Their follow-up cannot stand in for the full registry.",
     "related": [
       "neutrophil-supply",
       "neutrophil-oral",
@@ -1099,7 +1101,9 @@
       "cold-symptoms",
       "cold-sites",
       "cold-secretion",
-      "caps-followup"
+      "caps-followup",
+      "fcas-registry-serious",
+      "caps-registry-serious"
     ],
     "terms": [
       "state.fcas",
@@ -1110,7 +1114,7 @@
       "fn.trigger-inflammation"
     ],
     "host": "After cold exposure, people with familial cold autoinflammatory syndrome developed rash, fever and joint pain. Skin and blood gave different IL-1 signals. A separate monocyte assay distinguished early protein release from transcription.",
-    "clinical": "A broader treatment cohort with cryopyrin-associated periodic syndromes recorded infection adverse events during follow-up. It did not classify those events by an individual cold response.",
+    "clinical": "An international treatment registry recorded a serious infection in one of 42 people with familial cold autoinflammatory syndrome. They form part of the wider CAPS cohort. The registry did not classify illness by response to cold.",
     "reading": "The challenge gives a concrete example of fever following a noninfectious trigger. It also shows why the compartment and type of cytokine measurement matter.",
     "boundary": "The clinical series spans several phenotypes and has no untreated comparison. It cannot tell whether the cold response predicts infection. The cell study measures a downstream response to the stimulus.",
     "related": [
@@ -2867,7 +2871,40 @@
     "boundary": "The clinical studies cannot attribute the admissions to mechanical filtration. Underlying disease, age, prophylaxis and follow-up vary.",
     "related": [
       "complex-clearance",
-      "coat-and-ingest"
+      "coat-and-ingest",
+      "splenic-origins"
+    ]
+  },
+  {
+    "id": "splenic-origins",
+    "family": "F07",
+    "name": "Antibody responses with an absent spleen",
+    "question": "What does a vaccine response tell us when the spleen is absent from birth or removed later?",
+    "link": "Related observations",
+    "observations": [
+      "spleen-hib-all",
+      "spleen-hib-surgery",
+      "spleen-hib-birth",
+      "spleen-hib-infant",
+      "spleen-ica-history"
+    ],
+    "terms": [
+      "fn.filter",
+      "site.spleen",
+      "state.asplenia",
+      "state.congenital-asplenia",
+      "pt.hib",
+      "hm.binding-antibody-concentration"
+    ],
+    "host": "Antibody concentrations rose after a Hib vaccine in a mixed group of 20. Four participants had absent or impaired splenic function from birth. Their baseline values were already measurable and their group estimates were imprecise. A separate report followed one infant.",
+    "clinical": "A French clinical survey identified 18 invasive bacterial episodes among 15 of 20 people with definite or probable isolated congenital asplenia. Half the participants were relatives identified through the index cases.",
+    "reading": "A person without a spleen can produce measurable binding antibody. A blood measurement alone cannot establish how well the spleen would have filtered particles or how long an antibody response will persist.",
+    "boundary": "The two groups of 20 are distinct. Prior vaccination, reasons for surgery and selection of affected families limit comparisons. The clinical series included different bacterial causes. It cannot measure protection from the Hib vaccine.",
+    "related": [
+      "splenic-filter",
+      "infant-spleen",
+      "spleen-prevention",
+      "opsonic-vaccine"
     ]
   },
   {
@@ -5305,7 +5342,9 @@
     "observations": [
       "caps-activity",
       "caps-suspected",
-      "caps-followup"
+      "caps-followup",
+      "caps-registry-crp",
+      "caps-registry-serious"
     ],
     "terms": [
       "state.caps",
@@ -5314,7 +5353,7 @@
       "fn.limit-activation"
     ],
     "host": "Among initial responders with cryopyrin-associated periodic syndromes, none of 15 continuing canakinumab had an inflammatory flare during randomized withdrawal. Thirteen of 16 assigned placebo did.",
-    "clinical": "The authors reported more suspected infections in the continuation group. The abstract omits the event counts. A separate, longer study reported adverse events across a wider treated population.",
+    "clinical": "The trial reported more suspected infections with continuation, without event counts in the abstract. A separate registry recorded 43 serious infections in 32 people during treatment. Suspected and serious events use different definitions.",
     "reading": "Counting flares and suspected infections separately preserves an important clinical distinction. The randomized comparison begins after a complete initial response.",
     "boundary": "Relapse could end follow-up in the randomized period. Infection confirmation and group-specific person-time are unclear, and prior participants may reappear in the longer study.",
     "related": [

@@ -206,6 +206,17 @@
     "catalog_note": "The indexed abstract is truncated. Its persistent-diarrhea population may overlap with that in the later morbidity report. Do not count them as necessarily independent trials."
   },
   {
+    "title": "Antibody response to a Haemophilus influenzae type b polysaccharide tetanus toxoid conjugate vaccine in splenectomized children and adolescents.",
+    "author": "Kristensen",
+    "year": "1992",
+    "journal": "Scand J Infect Dis",
+    "doi": "10.3109/00365549209054649",
+    "pmc": "",
+    "id": "1465581",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1465581/",
+    "access": "Abstract"
+  },
+  {
     "title": "The effect of HIV infection on paediatric bacterial meningitis in Blantyre, Malawi.",
     "author": "Molyneux",
     "year": "2003",
@@ -1105,6 +1116,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Isolated congenital asplenia: a French nationwide retrospective survey of 20 cases.",
+    "author": "Mahlaoui",
+    "year": "2011",
+    "journal": "J Pediatr",
+    "doi": "10.1016/j.jpeds.2010.07.027",
+    "pmc": "",
+    "id": "20846672",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20846672/",
+    "access": "Abstract"
+  },
+  {
     "title": "Single-dose palifermin prevents severe oral mucositis during multicycle chemotherapy in patients with cancer: a randomized trial.",
     "author": "Vadhan-Raj",
     "year": "2010",
@@ -1316,6 +1338,18 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/21863400/",
     "access": "Article and tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9009240/"
+  },
+  {
+    "title": "Antibody response to Haemophilus influenzae type-b conjugate vaccine in children and young adults with congenital asplenia or after undergoing splenectomy.",
+    "author": "Mikoluc",
+    "year": "2012",
+    "journal": "Eur J Clin Microbiol Infect Dis",
+    "doi": "10.1007/s10096-011-1378-8",
+    "pmc": "PMC3319897",
+    "id": "21874399",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21874399/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3319897/"
   },
   {
     "title": "Anti-HBs antibody persistence following primary vaccination with an investigational AS02(v)-adjuvanted hepatitis B vaccine in patients with renal insufficiency.",
@@ -3834,6 +3868,19 @@
     "access": "Article results and figures"
   },
   {
+    "title": "HSCT may lower leukemia risk in ELANE neutropenia: a before-after study from the French Severe Congenital Neutropenia Registry.",
+    "author": "Rotulo",
+    "year": "2020",
+    "journal": "Bone Marrow Transplant",
+    "doi": "10.1038/s41409-020-0800-1",
+    "pmc": "PMC7091645",
+    "id": "31992846",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31992846/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7091645/",
+    "notice": "The French registry also contributed to the clinical histories reported under PMID 34340247. The transplant cohort is a selected subset."
+  },
+  {
     "title": "Patient outcomes associated with post-tuberculosis lung damage in Malawi: a prospective cohort study.",
     "author": "Meghji",
     "year": "2020",
@@ -4393,6 +4440,19 @@
     "id": "33891380",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33891380/",
     "access": "Abstract"
+  },
+  {
+    "title": "Long-term safety and effectiveness of canakinumab therapy in patients with cryopyrin-associated periodic syndrome: results from the β-Confident Registry.",
+    "author": "Walker",
+    "year": "2021",
+    "journal": "RMD Open",
+    "doi": "10.1136/rmdopen-2021-001663",
+    "pmc": "PMC8130749",
+    "id": "34001647",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34001647/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8130749/",
+    "notice": "The registry includes people previously exposed to treatment in trials. Counts from these reports may overlap."
   },
   {
     "title": "Influence of Prednisone on Inflammatory Biomarkers in Community-Acquired Pneumonia: Secondary Analysis of a Randomized Trial.",

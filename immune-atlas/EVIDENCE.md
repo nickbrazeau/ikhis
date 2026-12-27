@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-517 HOST · 475 PATHOGEN · 111 CONTEXT
+523 HOST · 479 PATHOGEN · 111 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -10873,6 +10873,130 @@ Article and tables · Platelet recovery results and Figure 5A
 Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
 
 [Measurement index and dictionary terms](MEASURES.md#was-platelets)
+
+<a id="elane-graft-count"></a>
+### elane-graft-count · Time to neutrophil engraftment
+
+**All 16 initially engrafted. The median time to the count threshold was 21 days.** Range 14–77 days. One recipient lost the graft 18 months later.
+
+- Registry transplant series · French registry participants with ELANE-related neutropenia who underwent stem cell transplantation. Ages at transplant ranged from 0.6 to 20.4 years. · Peripheral blood
+- Index · Chronic neutropenia · Reconstitution or replacement · Blood count or hemoglobin index · Blood or serum
+- Comparison — Time from transplantation to an absolute neutrophil count of 0.5 × 10⁹/L
+- Denominator — 16 recipients among 144 registry participants with an ELANE variant
+- Window — After the first transplant
+- Limits — Early recovery does not establish sustained graft function. One person required another transplant.
+
+[Rotulo 2020](SOURCES.md#31992846) · FRENCH-SCN-REGISTRY · [PMID 31992846](https://pubmed.ncbi.nlm.nih.gov/31992846/)
+
+Article and tables · Results, transplant recipients and engraftment after Table 1
+
+> Source note · The French registry also contributed to the clinical histories reported under PMID 34340247. The transplant cohort is a selected subset.
+
+Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
+
+[Measurement index and dictionary terms](MEASURES.md#elane-graft-count)
+
+<a id="caps-registry-crp"></a>
+### caps-registry-crp · C-reactive protein during clinical care
+
+**Median C-reactive protein was 4.0 mg/L at baseline and 3.0 mg/L at month 48.** Interquartile ranges 1.0–9.4 and 1.0–5.0 mg/L, respectively.
+
+- Prospective treatment registry · People with cryopyrin-associated periodic syndromes (CAPS) receiving canakinumab across 38 sites in 13 countries. · Blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Soluble marker · Blood or serum
+- Comparison — Available measurements at registry entry and month 48
+- Denominator — 243 in the CAPS cohort. The main text does not specify paired assay counts.
+- Window — Baseline and 48 months
+- Limits — Many people had already received the drug at entry. These summaries describe the observed population at two times and do not establish individual changes after initiation.
+
+[Walker 2021](SOURCES.md#34001647) · BETA-CONFIDENT · [PMID 34001647](https://pubmed.ncbi.nlm.nih.gov/34001647/)
+
+Article and tables · Results, laboratory markers accompanying supplemental Figure S1C
+
+> Source note · The registry includes people previously exposed to treatment in trials. Counts from these reports may overlap.
+
+Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
+
+[Measurement index and dictionary terms](MEASURES.md#caps-registry-crp)
+
+<a id="spleen-hib-all"></a>
+### spleen-hib-all · Antibody concentration against Haemophilus influenzae type b (Hib)
+
+**The geometric mean concentration was 3.21 μg/mL before and 6.78 μg/mL after vaccination.** 95% CIs 1.31 to 7.86 and 3.15 to 14.62 μg/mL, respectively. Paired comparison P = 0.01.
+
+- Before and after a vaccine probe · Children and young adults aged 5–25 years in Warsaw with absent or impaired spleen function. · Blood
+- Index · Splenic dysfunction · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Before and after a conjugate vaccine
+- Denominator — 20 people, 16 after splenectomy and four with absent or impaired splenic function from birth
+- Window — Immediately before vaccination and one month later
+- Limits — Thirteen had already received a Hib vaccine. The overall result combines different histories and does not measure antibody function or persistence.
+
+[Mikoluc 2012](SOURCES.md#21874399) · PMID-21874399 · [PMID 21874399](https://pubmed.ncbi.nlm.nih.gov/21874399/)
+
+Article and tables · Patients and Methods, Patients and blood collection. Table 1, All patients
+
+Questions · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins)
+
+[Measurement index and dictionary terms](MEASURES.md#spleen-hib-all)
+
+<a id="spleen-hib-birth"></a>
+### spleen-hib-birth · Antibody concentration in the group classified as congenital asplenia
+
+**Geometric mean concentrations were 5.47 and 7.81 μg/mL. All four already exceeded 1 μg/mL at baseline.** 95% CIs 0.25 to 117.4 and 0.63 to 131.3 μg/mL as printed. P = 0.07.
+
+- Before and after a vaccine probe · Children and young adults aged 5–25 years in Warsaw with absent or impaired spleen function. · Blood
+- Index · Splenic dysfunction · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Before and after a Hib conjugate vaccine in this subgroup
+- Denominator — Four of the 20. Three had congenital asplenia and one had spherocytosis with functional asplenia since birth.
+- Window — Immediately before vaccination and one month later
+- Limits — The subgroup includes functional loss. Baseline antibody was detectable in all four and the intervals are extremely wide. The comparison does not demonstrate equivalence.
+
+[Mikoluc 2012](SOURCES.md#21874399) · PMID-21874399 · [PMID 21874399](https://pubmed.ncbi.nlm.nih.gov/21874399/)
+
+Article and tables · Patients and Methods, subgroup definition. Table 1, Congenital asplenia row
+
+Questions · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins)
+
+[Measurement index and dictionary terms](MEASURES.md#spleen-hib-birth)
+
+<a id="spleen-hib-surgery"></a>
+### spleen-hib-surgery · Antibody concentration after splenectomy
+
+**Geometric mean concentrations were 2.81 and 6.55 μg/mL.** 95% CIs 0.99 to 7.94 and 2.70 to 15.91 μg/mL, respectively. P = 0.01.
+
+- Before and after a vaccine probe · Children and young adults aged 5–25 years in Warsaw with absent or impaired spleen function. · Blood
+- Index · Splenic dysfunction · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Before and after a Hib conjugate vaccine in this subgroup
+- Denominator — 16 of the 20, with previous splenectomy for various reasons
+- Window — Immediately before vaccination and one month later
+- Limits — This is a comparison within the surgical group. Comparing its P value with the value in the smaller congenital group cannot establish a difference in responses.
+
+[Mikoluc 2012](SOURCES.md#21874399) · PMID-21874399 · [PMID 21874399](https://pubmed.ncbi.nlm.nih.gov/21874399/)
+
+Article and tables · Table 1, Splenectomy for other reasons row
+
+Questions · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins)
+
+[Measurement index and dictionary terms](MEASURES.md#spleen-hib-surgery)
+
+<a id="spleen-hib-infant"></a>
+### spleen-hib-infant · Antibody concentration against the type b capsule
+
+**The concentrations were 0.84 and 10.7 μg/mL, respectively.** One infant. No estimate of variation across people.
+
+- Individual vaccine response · An infant with congenital asplenia described alongside a series of older children who had undergone splenectomy. · Serum
+- Index · Inborn disorder · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Two measurements during a conjugate vaccine series
+- Denominator — One infant, separate from 20 children and adolescents after splenectomy
+- Window — After the second and third immunizations in infancy
+- Limits — The abstract does not establish isolated congenital asplenia or describe a clinical outcome for the infant. The serial values do not estimate a population effect.
+
+[Kristensen 1992](SOURCES.md#1465581) · PMID-1465581 · [PMID 1465581](https://pubmed.ncbi.nlm.nih.gov/1465581/)
+
+Abstract · Abstract, additional infant following the surgical series
+
+Questions · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins)
+
+[Measurement index and dictionary terms](MEASURES.md#spleen-hib-infant)
 
 ## PATHOGEN
 
@@ -21885,6 +22009,100 @@ Clinical setting · [Wiskott–Aldrich syndrome before and after transplant](SET
 Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
 
 [Measurement index and dictionary terms](MEASURES.md#was-italy)
+
+<a id="elane-graft-course"></a>
+### elane-graft-course · Deaths after transplantation
+
+**Two people died. One death was attributed to sepsis and one to graft-versus-host disease with microangiopathy. Five-year overall survival was 87.5%.** 95% CI for overall survival 58.7% to 96.7%. The paper gives no comparable interval for sepsis mortality.
+
+- Registry transplant series · French registry participants with ELANE-related neutropenia who underwent stem cell transplantation. Ages at transplant ranged from 0.6 to 20.4 years. · Clinical follow-up
+- Index · Chronic neutropenia · Clinical follow-up · Death or survival · Records, registry or codes · Syndrome without specified cause · Care after immune reconstitution · Descriptive follow-up
+- Comparison — Causes reported among deaths in the transplant series
+- Denominator — 16 transplant recipients in the registry
+- Window — Median follow-up after transplantation 5.7 years
+- Limits — The person who died of sepsis had undergone transplant for leukemia. The series cannot isolate an effect of engraftment or estimate all infection episodes.
+
+[Rotulo 2020](SOURCES.md#31992846) · FRENCH-SCN-REGISTRY · [PMID 31992846](https://pubmed.ncbi.nlm.nih.gov/31992846/)
+
+Article and tables · Results, paragraph accompanying Figure 1c
+
+> Source note · The French registry also contributed to the clinical histories reported under PMID 34340247. The transplant cohort is a selected subset.
+
+Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
+
+Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
+
+[Measurement index and dictionary terms](MEASURES.md#elane-graft-course)
+
+<a id="caps-registry-serious"></a>
+### caps-registry-serious · Reported serious infections during registry follow-up
+
+**Investigators reported 43 serious infections in 32 people (13.2%), or 4.7 events per 100 patient-years.** 95% CI 3.4 to 6.3 events per 100 patient-years.
+
+- Prospective treatment registry · People with cryopyrin-associated periodic syndromes (CAPS) receiving canakinumab across 38 sites in 13 countries. · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Spontaneous or safety reports · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — People affected and reported events per 100 patient-years
+- Denominator — 243 participants with CAPS among 285 evaluable registry participants
+- Window — 2009–2015 registry, median treatment exposure during observation 4.4 years
+- Limits — The 42 people with familial cold autoinflammatory syndrome contribute to this total. Prior therapy, discontinuation and differing observation times affect interpretation.
+
+[Walker 2021](SOURCES.md#34001647) · BETA-CONFIDENT · [PMID 34001647](https://pubmed.ncbi.nlm.nih.gov/34001647/)
+
+Article and tables · Table 1 and Results, serious infections paragraph following Table 2
+
+> Source note · The registry includes people previously exposed to treatment in trials. Counts from these reports may overlap.
+
+Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
+
+Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Control of inflammatory flares](ATLAS.md#fever-control)
+
+[Measurement index and dictionary terms](MEASURES.md#caps-registry-serious)
+
+<a id="fcas-registry-serious"></a>
+### fcas-registry-serious · Reported serious infection in the familial cold syndrome subgroup
+
+**One person with FCAS had a reported serious infection. The rate was 0.6 per 100 patient-years.** 95% CI 0.0 to 3.6 events per 100 patient-years.
+
+- Prospective treatment registry · People with cryopyrin-associated periodic syndromes (CAPS) receiving canakinumab across 38 sites in 13 countries. · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Spontaneous or safety reports · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Reports within the FCAS subgroup during treatment
+- Denominator — 42 of the 243 participants with CAPS had familial cold autoinflammatory syndrome (FCAS)
+- Window — Registry follow-up from 2009 through 2015
+- Limits — A single affected person gives little precision. No untreated comparison or cold challenge was included. This subgroup is already in the overall count.
+
+[Walker 2021](SOURCES.md#34001647) · BETA-CONFIDENT · [PMID 34001647](https://pubmed.ncbi.nlm.nih.gov/34001647/)
+
+Article and tables · Table 1, FCAS column and Results, serious infections paragraph following Table 2
+
+> Source note · The registry includes people previously exposed to treatment in trials. Counts from these reports may overlap.
+
+Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
+
+Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing)
+
+[Measurement index and dictionary terms](MEASURES.md#fcas-registry-serious)
+
+<a id="spleen-ica-history"></a>
+### spleen-ica-history · Invasive bacterial infections among patients and relatives
+
+**Fifteen people had 18 episodes of invasive bacterial infection.** No person-time rate or interval reported in the abstract.
+
+- National retrospective hospital survey · A French survey of isolated congenital asplenia identified 10 index cases and 10 affected relatives from 10 families. · Clinical histories
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Bacterial · Clinical history or selected cases · Selected cases
+- Comparison — People affected and episodes in the assembled series
+- Denominator — 20 people, 13 with a definite diagnosis and seven with a probable diagnosis
+- Window — Reported history through last follow-up at a median age of 9.9 years, range 0.7–52
+- Limits — Detection through an index illness and detection during family evaluation differ. The case histories do not estimate population incidence or relate those illnesses to a vaccine assay.
+
+[Mahlaoui 2011](SOURCES.md#20846672) · PMID-20846672 · [PMID 20846672](https://pubmed.ncbi.nlm.nih.gov/20846672/)
+
+Abstract · Abstract, Study design and Results, ascertainment and episodes
+
+Clinical setting · [Congenital absence of the spleen](SETTINGS.md#congenital-asplenia)
+
+Questions · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins)
+
+[Measurement index and dictionary terms](MEASURES.md#spleen-ica-history)
 
 ## CONTEXT
 

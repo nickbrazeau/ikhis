@@ -1102,3 +1102,13 @@ was-chimerism	Reconstitution or replacement	Cell state or expression	Blood or se
 was-platelets	Reconstitution or replacement	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
 was-post-autoimmune	-	Clinical course	Clinical follow-up	-	-	-	-	-
 was-italy	-	-	Clinical follow-up	Clinical history	Records, registry or codes	Syndrome without specified cause	Established immune alteration	Descriptive follow-up
+elane-graft-count	Reconstitution or replacement	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+elane-graft-course	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Syndrome without specified cause	Care after immune reconstitution	Descriptive follow-up
+caps-registry-crp	Treatment in clinical care	Soluble marker	Blood or serum	-	-	-	-	-
+caps-registry-serious	-	-	Clinical follow-up	Serious or severe illness	Spontaneous or safety reports	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+fcas-registry-serious	-	-	Clinical follow-up	Serious or severe illness	Spontaneous or safety reports	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+spleen-hib-all	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+spleen-hib-birth	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+spleen-hib-surgery	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+spleen-hib-infant	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+spleen-ica-history	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Bacterial	Clinical history or selected cases	Selected cases

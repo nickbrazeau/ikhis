@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-199 questions across 12 families · 1103 observations · 608 source records · 923 terms
+200 questions across 12 families · 1113 observations · 613 source records · 925 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 608 source records, 195 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 613 source records, 197 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -20,7 +20,7 @@ Of the 608 source records, 195 rely on abstracts alone. Shared study populations
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Test agreement and later illness](#cmv-assay-pairs) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
-| [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
+| [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Antibody responses with an absent spleen](#splenic-origins) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
@@ -155,19 +155,19 @@ Related questions · [Recruitment into tissue](#cell-recruitment) · [Cell turno
 
 **Whose blood counts and infections appear in the long-term records?**
 
-**HOST** — In the US registry, median neutrophil counts were higher during treatment in each age and diagnostic group. Lymphocyte and monocyte medians followed different patterns in a subset.
+**HOST** — The US registry reported higher median counts during treatment in each age and diagnostic group. A French series followed 16 transplant recipients with ELANE-related neutropenia. All initially reached the count threshold, and one later lost the graft.
 
-Evidence · [Median absolute neutrophil count by diagnosis and age](EVIDENCE.md#scnir-strata) · [Neutrophil, lymphocyte and monocyte medians](EVIDENCE.md#scnir-other-cells)
+Evidence · [Median absolute neutrophil count by diagnosis and age](EVIDENCE.md#scnir-strata) · [Neutrophil, lymphocyte and monocyte medians](EVIDENCE.md#scnir-other-cells) · [Time to neutrophil engraftment](EVIDENCE.md#elane-graft-count)
 
-**PATHOGEN** — The registry grouped deaths by diagnosis. A cyclic neutropenia report counted admissions. French reports separated severe, mild and oral events, or counted how many adults had at least one severe bacterial illness.
+**PATHOGEN** — The registries distinguished illness episodes, hospitalizations and deaths. In the French transplant subset, sepsis accounted for one of the two deaths. One cannot recover the number of infection episodes from those causes of death.
 
-Evidence · [Deaths attributed to infection](EVIDENCE.md#scnir-deaths) · [Infections requiring hospital admission and antibiotics](EVIDENCE.md#scnir-cyclic) · [Severe, mild and oral infectious events](EVIDENCE.md#french-episodes) · [Deaths attributed to sepsis](EVIDENCE.md#french-sepsis) · [Severe bacterial illness by event and by person](EVIDENCE.md#french-adults)
+Evidence · [Deaths attributed to infection](EVIDENCE.md#scnir-deaths) · [Infections requiring hospital admission and antibiotics](EVIDENCE.md#scnir-cyclic) · [Severe, mild and oral infectious events](EVIDENCE.md#french-episodes) · [Deaths attributed to sepsis](EVIDENCE.md#french-sepsis) · [Severe bacterial illness by event and by person](EVIDENCE.md#french-adults) · [Deaths after transplantation](EVIDENCE.md#elane-graft-course)
 
-Shared study labels · SCNIR
+Shared study labels · FRENCH-SCN-REGISTRY · SCNIR
 
 **Shared cohort** — In the adult series, 44 infections involved 27 people. A count of people answers how widespread illness was. A count of episodes also captures recurrence.
 
-**Limits** — The registry includes trial participants. Its reports and the French series each cover partly overlapping populations. Exposure time and the reasons for treatment also differ.
+**Limits** — Registry reports overlap with earlier studies and with one another. The 16 had specific reasons for transplant, including leukemia. Their follow-up cannot stand in for the full registry.
 
 Dictionary · [Maintain the supply of circulating neutrophils](DICTIONARY.md#fn.maintain-neutrophil-supply) · [Blood absolute neutrophil count](DICTIONARY.md#hm.absolute-neutrophil-count) · [Severe chronic neutropenia](DICTIONARY.md#is.severe-chronic-neutropenia) · [Episode as unit of count](DICTIONARY.md#da.episode)
 
@@ -1116,9 +1116,9 @@ Start here · [Blood responses in critical illness](#blood-responsiveness) · Ac
 
 Evidence · [Onset of symptoms after cold exposure](EVIDENCE.md#cold-symptoms) · [Interleukin-1 signal across compartments](EVIDENCE.md#cold-sites) · [Early release of interleukin-1β](EVIDENCE.md#cold-secretion)
 
-**PATHOGEN** — A broader treatment cohort with cryopyrin-associated periodic syndromes recorded infection adverse events during follow-up. It did not classify those events by an individual cold response.
+**PATHOGEN** — An international treatment registry recorded a serious infection in one of 42 people with familial cold autoinflammatory syndrome. They form part of the wider CAPS cohort. The registry did not classify illness by response to cold.
 
-Evidence · [Infection adverse events](EVIDENCE.md#caps-followup)
+Evidence · [Infection adverse events](EVIDENCE.md#caps-followup) · [Reported serious infection in the familial cold syndrome subgroup](EVIDENCE.md#fcas-registry-serious) · [Reported serious infections during registry follow-up](EVIDENCE.md#caps-registry-serious)
 
 **Related observations** — The challenge gives a concrete example of fever following a noninfectious trigger. It also shows why the compartment and type of cytokine measurement matter.
 
@@ -2568,6 +2568,12 @@ In one study people with cirrhosis contributed neutrophils. In another they cont
 
 Read the comparisons · [Neutrophil uptake in participants with cirrhosis](EVIDENCE.md#liver-patient-uptake) · [Uptake and oxidative activity measured in donor neutrophils](EVIDENCE.md#liver-plasma-assay) · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasma-followup)
 
+**What did the spleen contribute?**
+
+An infant without a spleen developed measurable antibody to a vaccine. A French series instead asked about prior invasive illnesses. Antibody binding, filtration of circulating material and the clinical history each describe a different part of the question. The studies do not measure all three in the same people.
+
+Read the comparisons · [Antibody concentration against the type b capsule](EVIDENCE.md#spleen-hib-infant) · [Splenic retention of red cells with altered deformability](EVIDENCE.md#spleen-filter) · [Invasive bacterial infections among patients and relatives](EVIDENCE.md#spleen-ica-history)
+
 **Open question** — Which step in clearance accounts for the difference between an early blood measurement and a later organ or clinical outcome?
 
 Start here · [Immune complex handling](#complex-clearance) · Across families · [Antibodies and effector cells](#antibody-effector)
@@ -2712,7 +2718,30 @@ Evidence · [Standardized incidence of hospitalization for sepsis](EVIDENCE.md#a
 
 Dictionary · [Spleen](DICTIONARY.md#site.spleen) · [Filter circulating cells and particles](DICTIONARY.md#fn.filter) · [Red blood cell](DICTIONARY.md#cell.red) · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
 
-Related questions · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest)
+Related questions · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Antibody responses with an absent spleen](#splenic-origins)
+
+[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+
+<a id="splenic-origins"></a>
+### Antibody responses with an absent spleen
+
+**What does a vaccine response tell us when the spleen is absent from birth or removed later?**
+
+**HOST** — Antibody concentrations rose after a Hib vaccine in a mixed group of 20. Four participants had absent or impaired splenic function from birth. Their baseline values were already measurable and their group estimates were imprecise. A separate report followed one infant.
+
+Evidence · [Antibody concentration against Haemophilus influenzae type b (Hib)](EVIDENCE.md#spleen-hib-all) · [Antibody concentration after splenectomy](EVIDENCE.md#spleen-hib-surgery) · [Antibody concentration in the group classified as congenital asplenia](EVIDENCE.md#spleen-hib-birth) · [Antibody concentration against the type b capsule](EVIDENCE.md#spleen-hib-infant)
+
+**PATHOGEN** — A French clinical survey identified 18 invasive bacterial episodes among 15 of 20 people with definite or probable isolated congenital asplenia. Half the participants were relatives identified through the index cases.
+
+Evidence · [Invasive bacterial infections among patients and relatives](EVIDENCE.md#spleen-ica-history)
+
+**Related observations** — A person without a spleen can produce measurable binding antibody. A blood measurement alone cannot establish how well the spleen would have filtered particles or how long an antibody response will persist.
+
+**Limits** — The two groups of 20 are distinct. Prior vaccination, reasons for surgery and selection of affected families limit comparisons. The clinical series included different bacterial causes. It cannot measure protection from the Hib vaccine.
+
+Dictionary · [Filter circulating cells and particles](DICTIONARY.md#fn.filter) · [Spleen](DICTIONARY.md#site.spleen) · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia) · [Congenital asplenia](DICTIONARY.md#state.congenital-asplenia) · [Haemophilus influenzae type b conjugate vaccine](DICTIONARY.md#pt.hib) · [Binding antibody concentration](DICTIONARY.md#hm.binding-antibody-concentration)
+
+Related questions · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine)
 
 [Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
 
@@ -4922,13 +4951,13 @@ Related questions · [When the observation period begins](#inflammation-interval
 
 **HOST** — Among initial responders with cryopyrin-associated periodic syndromes, none of 15 continuing canakinumab had an inflammatory flare during randomized withdrawal. Thirteen of 16 assigned placebo did.
 
-Evidence · [Recurrence of inflammatory disease activity](EVIDENCE.md#caps-activity)
+Evidence · [Recurrence of inflammatory disease activity](EVIDENCE.md#caps-activity) · [C-reactive protein during clinical care](EVIDENCE.md#caps-registry-crp)
 
-**PATHOGEN** — The authors reported more suspected infections in the continuation group. The abstract omits the event counts. A separate, longer study reported adverse events across a wider treated population.
+**PATHOGEN** — The trial reported more suspected infections with continuation, without event counts in the abstract. A separate registry recorded 43 serious infections in 32 people during treatment. Suspected and serious events use different definitions.
 
-Evidence · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected) · [Infection adverse events](EVIDENCE.md#caps-followup)
+Evidence · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected) · [Infection adverse events](EVIDENCE.md#caps-followup) · [Reported serious infections during registry follow-up](EVIDENCE.md#caps-registry-serious)
 
-Shared study labels · PMID-19494217
+Shared study labels · BETA-CONFIDENT · PMID-19494217
 
 **Shared trial** — Counting flares and suspected infections separately preserves an important clinical distinction. The randomized comparison begins after a complete initial response.
 
