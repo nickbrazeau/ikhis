@@ -206,6 +206,13 @@ def validate(data):
         overlap = studies["HOST"] & studies["PATHOGEN"]
         if kind in ("Shared trial", "Shared cohort", "Individual follow-up"):
             require(overlap, f"{k} lacks a shared study")
+        if kind == "Overlapping trials":
+            # Pooled safety reports can extend an efficacy trial, or combine
+            # several. A common source topic alone cannot establish overlap.
+            member_studies = {study for i in e["observations"]
+                              if obs[i]["arm"] == "PATHOGEN"
+                              for study in sources[obs[i]["source"]].get("includes", [])}
+            require(member_studies & studies["HOST"], f"{k} lacks a documented trial overlap")
         if kind == "Separate studies":
             require(not overlap, f"{k} has overlapping studies")
     require(used == set(obs), f"Unmatched observations {sorted(set(obs) - used)}")

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-91 HOST · 68 PATHOGEN · 11 CONTEXT
+154 HOST · 112 PATHOGEN · 20 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -397,19 +397,19 @@ Questions · [Antigen display and recognition](ATLAS.md#antigen-display)
 Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Dendritic cell](DICTIONARY.md#cell.dc) · [T cell](DICTIONARY.md#cell.t) · [MHC class II](DICTIONARY.md#mol.mhcii) · [Functional antigen presentation](DICTIONARY.md#read.presentation)
 
 <a id="node-tfh"></a>
-### node-tfh · Activation of follicular helper T cells
+### node-tfh · CD38 signal on germinal center follicular helper T cells
 
-**Follicular helper T cells and their precursors in the draining node had higher activation and proliferation marker expression.** The authors report significant differences. No size or interval in abstract.
+**The median difference in helper-cell CD38 fluorescence between draining and opposite nodes was 481.5 at baseline and 3,797.5 on day 5.** Instrument signal in study units. No interval extracted.
 
 - Human vaccine probe · Healthy volunteers receiving seasonal influenza vaccine · Axillary lymph nodes
 - Comparison — Draining vs opposite-side lymph nodes after the same vaccination
-- Denominator — The abstract does not specify the sample size.
+- Denominator — 22 volunteers in the analysis, 71 successful of 84 attempted biopsies. Paired subsets vary.
 - Window — Five days after vaccination
 - Limits — These are local marker measurements. A blood sample could miss a local response, and markers alone do not measure delivery of help to individual B cells.
 
 Law 2022 · *Early expansion of CD38+ICOS+ GC Tfh in draining lymph nodes during influenza vaccination immune response.* · iScience
 
-[PMID 35028536](https://pubmed.ncbi.nlm.nih.gov/35028536/) · [DOI](https://doi.org/10.1016/j.isci.2021.103656) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8741621/) · Abstract · Abstract, results
+[PMID 35028536](https://pubmed.ncbi.nlm.nih.gov/35028536/) · [DOI](https://doi.org/10.1016/j.isci.2021.103656) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8741621/) · Article and tables · Figure 3A and Results, CD38 expression
 
 Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
@@ -418,17 +418,19 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Follicular helper T 
 <a id="node-binding"></a>
 ### node-binding · Detection of vaccine-binding germinal center B cells
 
-**Binding cells were detectable as early as week 1. Three of eight participants had detection through week 9.** Descriptive finding. The abstract gives no interval.
+**Three people had detectable vaccine-binding germinal center B cells over the early sampling course through week 9.** Descriptive result. No interval was extracted.
 
 - Serial vaccine sampling · Participants receiving seasonal influenza vaccine · Draining lymph nodes
 - Comparison — Serial samples from draining nodes after vaccination
-- Denominator — 8 participants
+- Denominator — 8 enrolled. Seven supplied analyzable node samples.
 - Window — From week 1 through week 9
 - Limits — Sampling a small portion of a lymph node can miss a response. Non-detection cannot establish absence of the cells.
 
 Turner 2020 · *Human germinal centres engage memory and naive B cells after influenza vaccination.* · Nature
 
-[PMID 32866963](https://pubmed.ncbi.nlm.nih.gov/32866963/) · [DOI](https://doi.org/10.1038/s41586-020-2711-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7566073/) · Abstract · Abstract, results
+[PMID 32866963](https://pubmed.ncbi.nlm.nih.gov/32866963/) · [DOI](https://doi.org/10.1038/s41586-020-2711-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7566073/) · Article and tables · Results, Figure 2 and extended data on aspirate quality
+
+> Correction · Seven of eight volunteers contributed usable lymph node aspirates. The 2021 sequence reanalysis and 2024 extended follow-up use the same 2018 cohort.
 
 Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
@@ -437,36 +439,38 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DIC
 <a id="node-overlap"></a>
 ### node-overlap · Shared clones between node B cells and early circulating plasmablasts
 
-**Reported overlap ranged from 12% to 88% of responding germinal center B-cell clones.** Range across observations. It is not a confidence interval.
+**88%, 78% and 12% of vaccine-binding node sequences were clonally related to early blood plasmablasts. Across all sampled node germinal center sequences the corresponding values were 27%, 58% and 7%.** Per-person descriptive proportions. Related sequences within a person are not independent.
 
 - Serial vaccine sampling · Participants receiving seasonal influenza vaccine · Draining lymph nodes
 - Comparison — Vaccine-responsive lymph node clones compared with plasmablasts in blood
-- Denominator — 8 participants studied. Number of evaluable clones per person absent from abstract.
+- Denominator — Three people with clonal analyses. The denominator within each was the sampled vaccine-binding germinal center sequences.
 - Window — Early blood samples and serial node samples after vaccination
 - Limits — Incomplete sampling of either compartment changes the observed overlap. A shared lineage does not establish where a particular cell traveled.
 
 Turner 2020 · *Human germinal centres engage memory and naive B cells after influenza vaccination.* · Nature
 
-[PMID 32866963](https://pubmed.ncbi.nlm.nih.gov/32866963/) · [DOI](https://doi.org/10.1038/s41586-020-2711-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7566073/) · Abstract · Abstract, clone comparisons
+[PMID 32866963](https://pubmed.ncbi.nlm.nih.gov/32866963/) · [DOI](https://doi.org/10.1038/s41586-020-2711-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7566073/) · Article and tables · Figure 3B and Extended Data Figure 3D
+
+> Correction · Seven of eight volunteers contributed usable lymph node aspirates. The 2021 sequence reanalysis and 2024 extended follow-up use the same 2018 cohort.
 
 Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
-Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Clonal overlap](DICTIONARY.md#read.clone) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Peripheral blood](DICTIONARY.md#site.blood)
+Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Clonal overlap](DICTIONARY.md#read.clone) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Peripheral blood](DICTIONARY.md#site.blood) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Select responding clones](DICTIONARY.md#fn.select-clones)
 
 <a id="node-persistence"></a>
 ### node-persistence · Persistence of antigen-specific germinal center B cells
 
-**Two of seven participants had detectable antigen-specific germinal center B cells at or beyond 13 weeks.** Descriptive finding. The abstract gives no interval.
+**Two of seven had persisting vaccine-specific cells, one detected at week 13 and the other at week 17.** Descriptive result. No interval was extracted.
 
 - Longitudinal vaccine sampling · Participants in a seasonal influenza vaccination study · Draining lymph nodes
 - Comparison — Serial node samples in vaccine recipients
-- Denominator — 7 individuals
+- Denominator — Seven evaluable of the same eight volunteers as the earlier report
 - Window — At least 13 weeks after vaccination
-- Limits — Participant overlap with the earlier Turner report is unresolved here. The two sample sizes must not be combined.
+- Limits — This extends follow-up of the earlier cohort. The same person can contribute multiple sampled visits, and a negative aspirate has limited sensitivity.
 
 McIntire 2024 · *Maturation of germinal center B cells after influenza virus vaccination in humans.* · J Exp Med
 
-[PMID 38935072](https://pubmed.ncbi.nlm.nih.gov/38935072/) · [DOI](https://doi.org/10.1084/jem.20240668) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11211068/) · Abstract · Abstract, results
+[PMID 38935072](https://pubmed.ncbi.nlm.nih.gov/38935072/) · [DOI](https://doi.org/10.1084/jem.20240668) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11211068/) · Article and tables · Figures 1D–E and 2A–B, participant follow-up
 
 Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
@@ -475,17 +479,17 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DIC
 <a id="node-affinity"></a>
 ### node-affinity · Antibody binding within a persisting clonal lineage
 
-**The later antibodies had higher binding affinity and broader binding to the antigens tested.** Descriptive finding. The abstract gives no interval.
+**Within this lineage the two later node antibodies showed greater relative binding to the vaccine antigen. One had the highest measured affinity.** A selected example. A broader comparison is linked separately.
 
 - Longitudinal vaccine sampling · Participants in a seasonal influenza vaccination study · Draining lymph nodes
 - Comparison — Antibodies derived from later vs earlier related lymph node B cells
-- Denominator — 7 people in the study. Number of tested lineages absent from abstract.
-- Window — Early and later samples during a persistent response
-- Limits — Selected persisting lineages cannot represent every response. Clinical infection was not the endpoint.
+- Denominator — One highlighted lineage from one participant, four antibodies in the comparison
+- Window — Week 1 blood, week 2 and week 13 node samples
+- Limits — A lineage chosen for characterization cannot estimate the frequency of affinity gains across the whole response.
 
 McIntire 2024 · *Maturation of germinal center B cells after influenza virus vaccination in humans.* · J Exp Med
 
-[PMID 38935072](https://pubmed.ncbi.nlm.nih.gov/38935072/) · [DOI](https://doi.org/10.1084/jem.20240668) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11211068/) · Abstract · Abstract, monoclonal antibody comparisons
+[PMID 38935072](https://pubmed.ncbi.nlm.nih.gov/38935072/) · [DOI](https://doi.org/10.1084/jem.20240668) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11211068/) · Article and tables · Figure 3A–C
 
 Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
@@ -582,7 +586,7 @@ Davies 1992 · *Immune complex processing in patients with systemic lupus erythe
 
 [PMID 1430231](https://pubmed.ncbi.nlm.nih.gov/1430231/) · [DOI](https://doi.org/10.1172/jci116090) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC443274/) · Abstract · Abstract, scintigraphy observations
 
-Questions · [Immune complex handling](ATLAS.md#complex-clearance)
+Questions · [Immune complex handling](ATLAS.md#complex-clearance) · [Splenic filtration](ATLAS.md#splenic-filter)
 
 Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Peripheral blood](DICTIONARY.md#site.blood) · [Immune complex handling](DICTIONARY.md#read.complex) · [Complement](DICTIONARY.md#mol.complement) · [Spleen](DICTIONARY.md#site.spleen)
 
@@ -1747,6 +1751,1207 @@ Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking)
 
 Terms · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Inflammatory bowel disease](DICTIONARY.md#is.inflammatory-bowel-disease) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Dendritic cell](DICTIONARY.md#cell.dc) · [Integrin](DICTIONARY.md#mol.integrin)
 
+<a id="gluten-il2"></a>
+### gluten-il2 · Plasma IL-2 after dietary re-exposure
+
+**IL-2 rose in 12 of 14 people at four hours and returned close to baseline by day 6.** P = 0.0008 at four hours.
+
+- Randomized blinded gluten challenge with two exposure groups · Adults with biopsy-proven celiac disease in remission on a gluten-free diet in Boston · Plasma
+- Comparison — Change from prechallenge values
+- Denominator — 14 evaluable participants from 16 randomized, seven per group
+- Window — Four hours after the first exposure
+- Limits — Circulating cytokine cannot identify the presenting cell, and its timing differs from the cellular readout.
+
+Leonard 2021 · *Evaluating Responses to Gluten Challenge: A Randomized, Double-Blind, 2-Dose Gluten Challenge Trial.* · Gastroenterology
+
+[PMID 33130104](https://pubmed.ncbi.nlm.nih.gov/33130104/) · [DOI](https://doi.org/10.1053/j.gastro.2020.10.040) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7878429/) · Article and tables · Figure 5 and Results, IL-2
+
+Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
+
+Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [HLA-DQ](DICTIONARY.md#mol.hladq) · [Peripheral blood](DICTIONARY.md#site.blood) · [Interleukin-2](DICTIONARY.md#mol.il2)
+
+<a id="gluten-tetramer"></a>
+### gluten-tetramer · Circulating CD4 T cells recognizing selected gluten–HLA complexes
+
+**The measured cells increased overall. Three of seven in the lower exposure group had a moderate rise. Two of seven in the higher group showed no rise.** Paired change overall P = 0.005. Higher group P = 0.016.
+
+- Randomized blinded gluten challenge with two exposure groups · Adults with biopsy-proven celiac disease in remission on a gluten-free diet in Boston · Circulating T cells
+- Comparison — Change from prechallenge values
+- Denominator — 14 evaluable participants from 16 randomized, seven per group
+- Window — Day 6 compared with baseline
+- Limits — The two higher-group participants without increases had HLA backgrounds that complicate interpretation of this particular reagent. This is a receptor-binding result.
+
+Leonard 2021 · *Evaluating Responses to Gluten Challenge: A Randomized, Double-Blind, 2-Dose Gluten Challenge Trial.* · Gastroenterology
+
+[PMID 33130104](https://pubmed.ncbi.nlm.nih.gov/33130104/) · [DOI](https://doi.org/10.1053/j.gastro.2020.10.040) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7878429/) · Article and tables · Figure 3B and Table 1
+
+Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
+
+Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [HLA-DQ](DICTIONARY.md#mol.hladq) · [Peripheral blood](DICTIONARY.md#site.blood) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Peptide–HLA multimer binding](DICTIONARY.md#read.tetramer)
+
+<a id="gluten-villus"></a>
+### gluten-villus · Villus height to crypt depth ratio
+
+**Median ratios were 2.0 to 2.1 in the lower exposure group and 2.5 to 0.6 in the higher group.** Day 15 median 95% CIs 1.6–2.6 and 0.2–1.3.
+
+- Randomized blinded gluten challenge with two exposure groups · Adults with biopsy-proven celiac disease in remission on a gluten-free diet in Boston · Duodenal biopsy
+- Comparison — Change from prechallenge values
+- Denominator — 14 evaluable participants from 16 randomized, seven per group
+- Window — Baseline to day 15
+- Limits — A biopsy samples local structure at one time. The clinical trial did not measure subsequent rates of infection.
+
+Leonard 2021 · *Evaluating Responses to Gluten Challenge: A Randomized, Double-Blind, 2-Dose Gluten Challenge Trial.* · Gastroenterology
+
+[PMID 33130104](https://pubmed.ncbi.nlm.nih.gov/33130104/) · [DOI](https://doi.org/10.1053/j.gastro.2020.10.040) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7878429/) · Article and tables · Results, histology, and Supplementary Table 4 as summarized in text
+
+Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
+
+Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [HLA-DQ](DICTIONARY.md#mol.hladq) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Villus height to crypt depth ratio](DICTIONARY.md#read.villus)
+
+<a id="langerhans-recall"></a>
+### langerhans-recall · T-cell proliferation in response to tetanus toxoid presented by epidermal cells
+
+**Both cell groups supported proliferation. Responses with freshly isolated cells were slightly higher for this antigen.** No contrast interval reported in the abstract.
+
+- Comparison of antigen processing and recall in human cells · Human epidermal samples and previously responsive T cells · Epidermal cells and responsive T cells
+- Comparison — Freshly isolated versus cultured Langerhans cells with intact recall antigen
+- Denominator — Donor count unspecified in abstract
+- Window — T-cell proliferation at six days
+- Limits — A response to intact protein supports processing and presentation together. This design does not identify which processing step explains differences.
+
+Cohen 1992 · *Cultured human Langerhans cells process and present intact protein antigens.* · J Invest Dermatol
+
+[PMID 1512470](https://pubmed.ncbi.nlm.nih.gov/1512470/) · [DOI](https://doi.org/10.1111/1523-1747.ep12616663) · Abstract · Abstract, recall response comparison
+
+Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing)
+
+Terms · [Langerhans cell](DICTIONARY.md#cell.langerhans) · [Skin](DICTIONARY.md#site.skin) · [T cell](DICTIONARY.md#cell.t) · [Process captured material for presentation](DICTIONARY.md#fn.process)
+
+<a id="cross-skin"></a>
+### cross-skin · Recognition of externally acquired protein by class I-restricted T cells
+
+**Human skin dendritic cell populations differed in their ability to elicit the measured T-cell response.** Descriptive result. No interval was extracted.
+
+- Functional comparison of dendritic cell populations · Human skin and blood donors · Skin dendritic cells and a CD8 T-cell readout
+- Comparison — Relative activity of human antigen-presenting cell populations
+- Denominator — Donor subsets by comparison. No pooled participant denominator extracted.
+- Window — At the functional assessment of sampled cells
+- Limits — The comparison supports cross-presentation in the tested setting. Its readout integrates peptide display and T-cell response. Only the human cells contribute here.
+
+Haniffa 2012 · *Human tissues contain CD141hi cross-presenting dendritic cells with functional homology to mouse CD103+ nonlymphoid dendritic cells.* · Immunity
+
+[PMID 22795876](https://pubmed.ncbi.nlm.nih.gov/22795876/) · [DOI](https://doi.org/10.1016/j.immuni.2012.04.012) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3476529/) · Article and tables · Figure 5A–C and accompanying results
+
+Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing)
+
+Terms · [Skin](DICTIONARY.md#site.skin) · [Dendritic cell](DICTIONARY.md#cell.dc) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Class I histocompatibility molecule](DICTIONARY.md#mol.mhci) · [Present external material through class I](DICTIONARY.md#fn.cross-present) · [Antibody-secreting cell ELISpot](DICTIONARY.md#read.elispot)
+
+<a id="melanoma-recall"></a>
+### melanoma-recall · Detectable tumor antigen-specific T-cell responses
+
+**14 of 22 participants had a measurable T-cell response.** No contrast interval reported in the abstract.
+
+- Phase I/II vaccine study · People with stage II–IV melanoma · Peripheral T cells
+- Comparison — Detectable response after immunization with a melanoma antigen
+- Denominator — 22 participants
+- Window — Post-vaccination immune assessment
+- Limits — The paper also studied processing in experimental systems. This patient result alone does not identify the presenting cell, establish cross-presentation in a particular person or measure tumor control.
+
+Speiser 2010 · *Memory and effector CD8 T-cell responses after nanoparticle vaccination of melanoma patients.* · J Immunother
+
+[PMID 20842051](https://pubmed.ncbi.nlm.nih.gov/20842051/) · [DOI](https://doi.org/10.1097/cji.0b013e3181f1d614) · Abstract · Abstract, human phase I/II results
+
+Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing)
+
+Terms · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Class I histocompatibility molecule](DICTIONARY.md#mol.mhci) · [Present external material through class I](DICTIONARY.md#fn.cross-present)
+
+<a id="mhc-recognition"></a>
+### mhc-recognition · Response to dermal microvascular endothelial cells after stimulation
+
+**The cells expressed HLA-DR following interferon-γ exposure and elicited class II-dependent proliferation of allogeneic CD4 cells.** No contrast interval reported in the abstract.
+
+- Within-person comparison of cells from different tissues · Twin brothers with class II deficiency · Blood and skin-derived cells
+- Comparison — Expression across lineages and recognition of stimulated endothelial cells
+- Denominator — Two brothers from one family
+- Window — At sampling and cell response assessment
+- Limits — Recognition across donors cannot establish the patients’ own responses to a particular microbial antigen or predict their clinical course.
+
+Wolf 2001 · *Residual expression of functional MHC class II molecules in twin brothers with MHC class II deficiency is cell type specific.* · Br J Haematol
+
+[PMID 11703350](https://pubmed.ncbi.nlm.nih.gov/11703350/) · [DOI](https://doi.org/10.1046/j.1365-2141.2001.03105.x) · Abstract · Abstract, endothelial cell comparison
+
+Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
+
+Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Skin](DICTIONARY.md#site.skin) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display)
+
+<a id="mhc-transplant"></a>
+### mhc-transplant · Reappearance of HLA-DR on leukocytes after transplantation
+
+**Expression recovered in all ten locally transplanted patients, at median 16 days.** Range 10–30 days.
+
+- Retrospective cohort from 19 unrelated families · Patients with class II deficiency diagnosed in a single center in Türkiye · Circulating leukocytes
+- Comparison — After transplantation relative to deficient expression
+- Denominator — 10 transplanted at the reporting center, excluding one transplanted elsewhere
+- Window — Early engraftment
+- Limits — The report monitored lymphocytes and, where available, monocytes. Surface expression does not establish control of an ongoing infection.
+
+Haskologlu 2026 · *Clinical, immunological, treatment characteristics, and outcomes in 22 patients with major histocompatibility complex class II deficiency.* · Front Immunol
+
+[PMID 42099591](https://pubmed.ncbi.nlm.nih.gov/42099591/) · [DOI](https://doi.org/10.3389/fimmu.2026.1811502) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13143760/) · Article and tables · Results following Table 4, engraftment and HLA-DR
+
+Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
+
+Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="mhc-immunity"></a>
+### mhc-immunity · CD4 recovery and vaccine responses in survivors
+
+**Latest CD4 numbers remained lower than in disease controls. The authors described protective responses to tetanus and H. influenzae vaccines in survivors off replacement.** CD4 comparison P = 0.01. Antigen-specific assay denominators unavailable in abstract.
+
+- Single-center historical transplant cohort · Children with class II deficiency receiving a first transplant in Newcastle, UK · Circulating lymphocytes and vaccine responses
+- Comparison — Survivors versus other post-transplant disease controls for CD4 numbers, with vaccine responses in survivors
+- Denominator — 25 transplanted. The latest CD4 comparison includes 14 survivors.
+- Window — Transplants from 1995–2018, median follow-up 2.9 years
+- Limits — Survivors contribute the later measurements. The antibody criteria do not specify how other aspects of cellular immunity recovered.
+
+Lum 2020 · *Improved transplant survival and long-term disease outcome in children with MHC class II deficiency.* · Blood
+
+[PMID 31932845](https://pubmed.ncbi.nlm.nih.gov/31932845/) · [DOI](https://doi.org/10.1182/blood.2019002690) · Abstract · Abstract, long-term immune outcomes
+
+Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
+
+Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Peripheral blood](DICTIONARY.md#site.blood) · [Humoral vaccine response (fold rise)](DICTIONARY.md#hm.humoral-vaccine-response)
+
+<a id="gm-expression"></a>
+### gm-expression · Participants with normalization of monocyte HLA-DR
+
+**19/19 versus 3/19 had normalization.** P &lt; 0.001.
+
+- Multicenter randomized double-blind trial · Adults with severe sepsis or septic shock and repeatedly low monocyte HLA-DR · Blood monocytes
+- Comparison — GM-CSF versus placebo
+- Denominator — 19 per group
+- Window — After an eight-day treatment period within 28 days of follow-up
+- Limits — This was the marker selected for enrollment and follow-up. Normalization does not establish antigen-specific recognition or infection prevention.
+
+Meisel 2009 · *Granulocyte-macrophage colony-stimulating factor to reverse sepsis-associated immunosuppression: a double-blind, randomized, placebo-controlled multicenter trial.* · Am J Respir Crit Care Med
+
+[PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/) · [DOI](https://doi.org/10.1164/rccm.200903-0363oc) · Abstract · Abstract, primary outcome
+
+Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+
+Terms · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Critical illness](DICTIONARY.md#state.icu)
+
+<a id="gm-ventilation"></a>
+### gm-ventilation · Duration of mechanical ventilation
+
+**148 versus 207 hours** Reported spreads ±103 and ±58 hours. P = 0.04.
+
+- Multicenter randomized double-blind trial · Adults with severe sepsis or septic shock and repeatedly low monocyte HLA-DR · Respiratory support
+- Comparison — GM-CSF versus placebo
+- Denominator — 19 per group
+- Window — 28-day clinical follow-up
+- Limits — Small trial and a secondary outcome. Ventilator duration depends on many aspects of critical care and survival.
+
+Meisel 2009 · *Granulocyte-macrophage colony-stimulating factor to reverse sepsis-associated immunosuppression: a double-blind, randomized, placebo-controlled multicenter trial.* · Am J Respir Crit Care Med
+
+[PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/) · [DOI](https://doi.org/10.1164/rccm.200903-0363oc) · Abstract · Abstract, clinical outcomes
+
+Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+
+Terms · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Critical illness](DICTIONARY.md#state.icu)
+
+<a id="abatacept-toxoid"></a>
+### abatacept-toxoid · Geometric mean tetanus toxoid antibody concentration
+
+**5.6, 7.8 and 9.3 U/mL respectively. Baseline values were 2.3, 2.3 and 1.6 U/mL.** Day 28 coefficients of variation 98%, 85% and 104%.
+
+- Randomized open-label timing comparison · Healthy adults in a four-group study of vaccine timing · Serum
+- Comparison — Vaccination two or eight weeks after a single abatacept exposure versus vaccine alone
+- Denominator — 80 randomized. Day 28 titers available for 19, 19 and 20 in the three groups shown.
+- Window — 28 days after vaccination
+- Limits — The fourth study group received vaccine before treatment. This downstream antibody measurement integrates recall and secretion and has substantial between-person variation.
+
+Tay 2007 · *Vaccination response to tetanus toxoid and 23-valent pneumococcal vaccines following administration of a single dose of abatacept: a randomized, open-label, parallel group study in healthy subjects.* · Arthritis Res Ther
+
+[PMID 17425783](https://pubmed.ncbi.nlm.nih.gov/17425783/) · [DOI](https://doi.org/10.1186/ar2174) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1906816/) · Article and tables · Table 3, groups C, D and A
+
+Questions · [Costimulation and downstream response](ATLAS.md#costimulation)
+
+Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [CD28](DICTIONARY.md#mol.cd28) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Humoral vaccine response (fold rise)](DICTIONARY.md#hm.humoral-vaccine-response)
+
+<a id="abatacept-threshold"></a>
+### abatacept-threshold · Participants with at least a doubling of tetanus antibody
+
+**At least 60% in each group reached the threshold. The untreated group reached 75%.** Descriptive result. No interval was extracted.
+
+- Randomized open-label timing comparison · Healthy adults in a four-group study of vaccine timing · Serum
+- Comparison — All timing groups and control
+- Denominator — 80 randomized across four groups with incomplete follow-up
+- Window — 28 days after vaccination
+- Limits — The threshold depends on baseline. Individual response proportions add different information from group mean concentrations.
+
+Tay 2007 · *Vaccination response to tetanus toxoid and 23-valent pneumococcal vaccines following administration of a single dose of abatacept: a randomized, open-label, parallel group study in healthy subjects.* · Arthritis Res Ther
+
+[PMID 17425783](https://pubmed.ncbi.nlm.nih.gov/17425783/) · [DOI](https://doi.org/10.1186/ar2174) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1906816/) · Article and tables · Figure 2 and preceding text
+
+Questions · [Costimulation and downstream response](ATLAS.md#costimulation)
+
+Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [CD28](DICTIONARY.md#mol.cd28) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Humoral vaccine response (fold rise)](DICTIONARY.md#hm.humoral-vaccine-response)
+
+<a id="node-yield"></a>
+### node-yield · Follicular helper cells recovered in needle biopsies
+
+**Across samples the median yield was 2,443 cells at baseline and 4,864 at day 5. Counts rose in draining nodes with no clear change in the proportion among CD4 cells.** Ranges 30–30,536 and 333–85,127.
+
+- Longitudinal comparison with the opposite lymph node · Healthy adults receiving influenza vaccination · Sampled lymph node cells
+- Comparison — Baseline and day 5 in the draining node with the opposite node as a reference
+- Denominator — 22 volunteers and 71 usable biopsies. Not all time points were paired.
+- Window — Five days after vaccination
+- Limits — Biopsy yield varies and cannot be interpreted as a count of all cells in a lymph node. Percentages and recovered cell numbers use different denominators.
+
+Law 2022 · *Early expansion of CD38+ICOS+ GC Tfh in draining lymph nodes during influenza vaccination immune response.* · iScience
+
+[PMID 35028536](https://pubmed.ncbi.nlm.nih.gov/35028536/) · [DOI](https://doi.org/10.1016/j.isci.2021.103656) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8741621/) · Article and tables · Figure 2A–B and results on helper cell counts
+
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+
+Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Expand a responding population](DICTIONARY.md#fn.expand) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [CD4 T cell](DICTIONARY.md#cell.cd4)
+
+<a id="node-b-yield"></a>
+### node-b-yield · Germinal center B-cell yield in the two nodes
+
+**Median yield across samples was 5,286 cells at baseline and 6,957 at day 5. At day 5 draining nodes had higher counts than opposite nodes.** No clear within-side change from baseline in either node. No paired interval extracted.
+
+- Longitudinal comparison with the opposite lymph node · Healthy adults receiving influenza vaccination · Sampled lymph node cells
+- Comparison — Baseline and day 5 in the draining node with the opposite node as a reference
+- Denominator — 22 volunteers and 71 usable biopsies. Not all time points were paired.
+- Window — Five days after vaccination
+- Limits — Comparing sides at one visit is different from comparing visits on one side. The separate cell counts cannot show contact.
+
+Law 2022 · *Early expansion of CD38+ICOS+ GC Tfh in draining lymph nodes during influenza vaccination immune response.* · iScience
+
+[PMID 35028536](https://pubmed.ncbi.nlm.nih.gov/35028536/) · [DOI](https://doi.org/10.1016/j.isci.2021.103656) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8741621/) · Article and tables · Figure 2F–G and accompanying text
+
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+
+Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Expand a responding population](DICTIONARY.md#fn.expand) · [B cell](DICTIONARY.md#cell.b)
+
+<a id="node-all-lineages"></a>
+### node-all-lineages · Binding strength across lineages measured by half-maximal binding concentration
+
+**Some lineages showed stronger later binding. The overall early–late comparison did not detect a clear difference.** Descriptive result. No interval was extracted.
+
+- Within-lineage analysis of antibodies from serial samples · Two vaccinees with persistent germinal center lineages in the expanded influenza study · Draining lymph node
+- Comparison — Early versus late antibodies from responding lineages
+- Denominator — 13 clonal lineages from two participants
+- Window — Weeks 1–4 versus 9–17
+- Limits — These 13 lineages are nested within two people. Relative binding in this assay and a direct affinity measurement in a single lineage are distinct.
+
+McIntire 2024 · *Maturation of germinal center B cells after influenza virus vaccination in humans.* · J Exp Med
+
+[PMID 38935072](https://pubmed.ncbi.nlm.nih.gov/38935072/) · [DOI](https://doi.org/10.1084/jem.20240668) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11211068/) · Article and tables · Results accompanying Figure S3E
+
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+
+Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Clonal overlap](DICTIONARY.md#read.clone) · [Binding affinity](DICTIONARY.md#read.affinity) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Select responding clones](DICTIONARY.md#fn.select-clones)
+
+<a id="hiv-node-change"></a>
+### hiv-node-change · Follicular helper T-cell numbers after vaccination
+
+**Among participants with HIV, helper cell numbers decreased in sampled lymph nodes without a corresponding reduction detected in blood.** Reported node comparison P = 0.0179.
+
+- Tissue imaging with paired vaccination follow-up · People with HIV receiving antiretroviral therapy and comparison volunteers · Lymph node and peripheral blood
+- Comparison — Treated HIV versus healthy comparators, with serial sampling in the HIV group
+- Denominator — Group counts unavailable in abstract
+- Window — Before and 10–14 days after seasonal influenza vaccination
+- Limits — The timing differs from the healthy day-five study. Neither comparison alone identifies cell death, exit or entry.
+
+Moysi 2018 · *Altered immune cell follicular dynamics in HIV infection following influenza vaccination.* · J Clin Invest
+
+[PMID 29911996](https://pubmed.ncbi.nlm.nih.gov/29911996/) · [DOI](https://doi.org/10.1172/jci99884) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6025971/) · Abstract · Abstract, vaccination follow-up
+
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
+
+Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Bring potential partners together in tissue](DICTIONARY.md#fn.organize-contact) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="tfr-igg"></a>
+### tfr-igg · IgG secretion by B cells receiving helper T-cell support
+
+**The addition of follicular regulatory cells lowered total IgG secretion in the human cell comparison.** Descriptive result. No interval was extracted.
+
+- Imaging and functional analysis of human lymph node cells · People with and without HIV who provided lymph node tissue · Cells from lymph nodes
+- Comparison — Helper cells and B cells with versus without the regulatory population
+- Denominator — 20 HIV-negative participants, 31 treated and 7 untreated people with HIV across the study. Assays used subsets.
+- Window — At sampling and in cellular assays
+- Limits — This measures the net response in a cell mixture. It cannot identify where regulation occurs in a patient.
+
+Mahlobo 2022 · *The impact of HIV infection on the frequencies, function, spatial localization and heterogeneity of T follicular regulatory cells (TFRs) within human lymph nodes.* · BMC Immunol
+
+[PMID 35778692](https://pubmed.ncbi.nlm.nih.gov/35778692/) · [DOI](https://doi.org/10.1186/s12865-022-00508-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9250173/) · Article and tables · Figure 2A–B
+
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
+
+Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [Follicular regulatory T cell](DICTIONARY.md#cell.tfr) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Bring potential partners together in tissue](DICTIONARY.md#fn.organize-contact) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [B cell](DICTIONARY.md#cell.b)
+
+<a id="tcr-expansion"></a>
+### tcr-expansion · Receptor sequences increasing in frequency after vaccination
+
+**Approximately 600 to 1,700 responding sequences per donor by the study definition. The number meeting the expansion criterion peaked at day 15.** Descriptive result. No interval was extracted.
+
+- Longitudinal receptor sequencing with repeated samples · Three pairs of identical twins aged 20–23 receiving yellow fever vaccination · Blood
+- Comparison — Receptor frequencies relative to baseline
+- Denominator — Six vaccinated adults
+- Window — Predose sampling to day 15
+- Limits — The definition selects large changes in relative abundance. The number detected depends on sequencing depth, background changes and the expansion rule.
+
+Pogorelyy 2018 · *Precise tracking of vaccine-responding T cell clones reveals convergent and personalized response in identical twins.* · Proc Natl Acad Sci U S A
+
+[PMID 30459272](https://pubmed.ncbi.nlm.nih.gov/30459272/) · [DOI](https://doi.org/10.1073/pnas.1809642115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6294963/) · Article and tables · Figure 1B and Results, expanded clonotypes
+
+Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
+
+Terms · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Peripheral blood](DICTIONARY.md#site.blood) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Expand a responding population](DICTIONARY.md#fn.expand) · [Yellow fever vaccination](DICTIONARY.md#pt.yellow-fever-vaccine)
+
+<a id="tcr-specificity"></a>
+### tcr-specificity · Expanded sequences also supported by a response assay
+
+**395 of 773 expanded clonotypes in one donor had support from at least one of three checks.** Descriptive result. No interval was extracted.
+
+- Longitudinal receptor sequencing with repeated samples · Three pairs of identical twins aged 20–23 receiving yellow fever vaccination · Blood
+- Comparison — Agreement with at least one additional assay
+- Denominator — 773 expanded clonotypes from the validation donor
+- Window — Expansion to day 15 and independent assay comparison
+- Limits — Lower-abundance sequences were less often validated. Unconfirmed sequences are an unresolved mixture. The counts cannot be treated as independent patients.
+
+Pogorelyy 2018 · *Precise tracking of vaccine-responding T cell clones reveals convergent and personalized response in identical twins.* · Proc Natl Acad Sci U S A
+
+[PMID 30459272](https://pubmed.ncbi.nlm.nih.gov/30459272/) · [DOI](https://doi.org/10.1073/pnas.1809642115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6294963/) · Article and tables · Results, comparison of expanded and validated clonotypes
+
+Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
+
+Terms · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Peripheral blood](DICTIONARY.md#site.blood) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Yellow fever vaccination](DICTIONARY.md#pt.yellow-fever-vaccine)
+
+<a id="tcr-contraction"></a>
+### tcr-contraction · Overlap of the sets expanding and contracting
+
+**74–97% of contracting sequences had expanded earlier, while 45–81% of expanded sequences were identified by later contraction.** Ranges across donors.
+
+- Longitudinal receptor sequencing with repeated samples · Three pairs of identical twins aged 20–23 receiving yellow fever vaccination · Blood
+- Comparison — Expanding versus contracting repertoires in both directions
+- Denominator — Six vaccinated adults
+- Window — Expansion to day 15 and contraction from day 15 to 45
+- Limits — The numerator is an intersection, but the two reference sets have different sizes. Contraction does not establish loss of immune memory.
+
+Pogorelyy 2018 · *Precise tracking of vaccine-responding T cell clones reveals convergent and personalized response in identical twins.* · Proc Natl Acad Sci U S A
+
+[PMID 30459272](https://pubmed.ncbi.nlm.nih.gov/30459272/) · [DOI](https://doi.org/10.1073/pnas.1809642115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6294963/) · Article and tables · Results, contraction analysis referring to Figure S11
+
+Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones) · [From effector to memory state](ATLAS.md#effector-memory)
+
+Terms · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Peripheral blood](DICTIONARY.md#site.blood) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Yellow fever vaccination](DICTIONARY.md#pt.yellow-fever-vaccine)
+
+<a id="vz-diversity"></a>
+### vz-diversity · Diversity of antigen-reactive receptor sequences
+
+**The repertoire became more diverse after vaccination and remained so through day 28.** Descriptive result. No interval was extracted.
+
+- Longitudinal recall study · Adults with a prior varicella response, including three identical twin pairs · Circulating CD4 T cells
+- Comparison — Varicella-zoster virus-reactive repertoire before and after vaccination
+- Denominator — Nine healthy volunteers
+- Window — First month after vaccination
+- Limits — This is a recall setting with pre-existing immunity. More diversity does not give the absolute number of responding cells or directly measure subsequent disease.
+
+Qi 2016 · *Diversification of the antigen-specific T cell receptor repertoire after varicella zoster vaccination.* · Sci Transl Med
+
+[PMID 27030598](https://pubmed.ncbi.nlm.nih.gov/27030598/) · [DOI](https://doi.org/10.1126/scitranslmed.aaf1725) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4878824/) · Article and tables · Figure 5 and discussion of repertoire diversity
+
+Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
+
+Terms · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Live attenuated zoster vaccine](DICTIONARY.md#pt.live-zoster-vaccine) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Peripheral blood](DICTIONARY.md#site.blood) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire)
+
+<a id="switch-test"></a>
+### switch-test · Response to diagnostic immunization with a new antigen
+
+**The authors reported weak antibody responses without the expected amplification or class switch in the immunized CD40 ligand, UNG and NEMO deficiency groups.** No contrast interval reported in the abstract.
+
+- Cell phenotyping and human diagnostic immunization · People with genetically different antibody class-switch disorders · Blood B cells and serum
+- Comparison — Measured antibody response and class on re-exposure
+- Denominator — Immunized subsets of three disorder groups. Counts unavailable in abstract.
+- Window — Primary and repeat responses
+- Limits — The AID phenotype result concerns a different group. Denominators for the immunization comparison are unavailable in the abstract.
+
+Renner 2021 · *Class Switch Recombination Defects: impact on B cell maturation and antibody responses.* · Clin Immunol
+
+[PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/) · [DOI](https://doi.org/10.1016/j.clim.2020.108638) · Abstract · Abstract, immunized groups
+
+Questions · [Class switching and selection](ATLAS.md#switch-selection)
+
+Terms · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-class) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Diagnostic vaccine challenge](DICTIONARY.md#pt.diagnostic-vaccine-challenge) · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [CD40 ligand](DICTIONARY.md#mol.cd40l)
+
+<a id="infant-thymus-count"></a>
+### infant-thymus-count · Changes in circulating T cells and B cells
+
+**After complete removal, CD4 and CD8 numbers declined by six months and remained reduced for three years. B-cell numbers did not show the same pattern.** No contrast interval reported in the abstract.
+
+- Nonrandomized comparison with prospective immune follow-up · Infants undergoing surgery for congenital cardiac disease before three months of age · Peripheral blood
+- Comparison — Complete, partial or no thymic removal at cardiac surgery
+- Denominator — 17 with complete and 15 without thymectomy. Partial group size unclear in abstract.
+- Window — Six months to three years after surgery
+- Limits — Surgical indication and extent are related. Counts cannot show which receptor specificities were selected.
+
+Kurobe 2013 · *Complete but not partial thymectomy in early infancy reduces T-cell-mediated immune response: three-year tracing study after pediatric cardiac surgery.* · J Thorac Cardiovasc Surg
+
+[PMID 23312343](https://pubmed.ncbi.nlm.nih.gov/23312343/) · [DOI](https://doi.org/10.1016/j.jtcvs.2012.12.015) · Abstract · Abstract, cellular follow-up
+
+Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
+
+Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [B cell](DICTIONARY.md#cell.b) · [Thymectomy](DICTIONARY.md#pt.thymectomy)
+
+<a id="infant-thymus-antibody"></a>
+### infant-thymus-antibody · Vaccine antibody titers and broad T-cell proliferation
+
+**The complete-removal group had lower measles and rubella IgG responses, while the general proliferation test showed no clear impairment.** No contrast interval reported in the abstract.
+
+- Nonrandomized comparison with prospective immune follow-up · Infants undergoing surgery for congenital cardiac disease before three months of age · Peripheral blood
+- Comparison — Complete, partial or no thymic removal at cardiac surgery
+- Denominator — 17 with complete and 15 without thymectomy. Partial group size unclear in abstract.
+- Window — Six months to three years after surgery
+- Limits — A broad proliferation test and an antigen-specific response can diverge. The abstract gives no individual-level linkage.
+
+Kurobe 2013 · *Complete but not partial thymectomy in early infancy reduces T-cell-mediated immune response: three-year tracing study after pediatric cardiac surgery.* · J Thorac Cardiovasc Surg
+
+[PMID 23312343](https://pubmed.ncbi.nlm.nih.gov/23312343/) · [DOI](https://doi.org/10.1016/j.jtcvs.2012.12.015) · Abstract · Abstract, vaccine and cellular testing
+
+Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
+
+Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Humoral vaccine response (fold rise)](DICTIONARY.md#hm.humoral-vaccine-response) · [Thymectomy](DICTIONARY.md#pt.thymectomy)
+
+<a id="neonate-thymus-count"></a>
+### neonate-thymus-count · Median change in lymphocyte count
+
+**−0.8 versus +0.9 × 10³ cells/µL** P = 0.011.
+
+- Retrospective comparison by surgical extent · Neonates having cardiac surgery by sternotomy in 2015–2024 · Blood
+- Comparison — Total versus partial thymectomy
+- Denominator — 78 with total and 27 with partial removal. Separate exploratory biomarker cohorts excluded here.
+- Window — Recovery at six months
+- Limits — The abstract does not specify how many had paired blood counts. Total lymphocytes include several cell types.
+
+Rojas 2026 · *Thymectomy Extent, Immune Recovery, and Infectious Burden After Neonatal Cardiac Surgery.* · J Am Heart Assoc
+
+[PMID 42999988](https://pubmed.ncbi.nlm.nih.gov/42999988/) · [DOI](https://doi.org/10.1161/jaha.126.055490) · Abstract · Abstract, recovery at six months
+
+Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
+
+Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [Peripheral blood](DICTIONARY.md#site.blood) · [Thymectomy](DICTIONARY.md#pt.thymectomy)
+
+<a id="thymus-late"></a>
+### thymus-late · T-cell receptor excision circles in adults and children
+
+**Adult means 34 versus 79 copies/µL. Pediatric medians 9 versus 95 copies/µL.** Adult SDs 25 and 45. Pediatric IQRs 7–15 and 65–160. Multiplicity-adjusted P = 0.001 and P &lt; 0.0001.
+
+- Cross-sectional assessment many years after cardiac surgery · People with thymectomy in the first year of life and age- and sex-matched controls · Blood
+- Comparison — Prior thymectomy versus matched controls within each age group
+- Denominator — 20 adults with surgery and 20 controls, 16 children with surgery and 16 controls
+- Window — Mean age 29.6 years in operated adults and 10.7 years in operated children
+- Limits — These are separate age strata and different summary statistics. The design cannot show a trajectory from childhood to adulthood in one person.
+
+Pegler 2026 · *Long-term immunological impairment after early thymectomy in congenital heart disease.* · Immunol Res
+
+[PMID 42842170](https://pubmed.ncbi.nlm.nih.gov/42842170/) · [DOI](https://doi.org/10.1007/s12026-026-09858-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13645957/) · Article and tables · Table 1 and Results on TREC concentrations
+
+Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
+
+Terms · [Thymus](DICTIONARY.md#site.thymus) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Peripheral blood](DICTIONARY.md#site.blood) · [Naive T cell](DICTIONARY.md#cell.naive) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [Thymectomy](DICTIONARY.md#pt.thymectomy)
+
+<a id="graft-repertoire"></a>
+### graft-repertoire · Early changes in T-cell receptor diversity
+
+**All four showed a transient expansion of diversity at one month. In one person, shared sequences became less frequent over follow-up.** No contrast interval reported in the abstract.
+
+- Longitudinal receptor repertoire study · Patients with severe combined immunodeficiency undergoing stem cell transplantation · Blood T cells
+- Comparison — Before and after transplantation
+- Denominator — Four recipients, one with detailed clonotype analysis
+- Window — Early follow-up including one month after transplantation
+- Limits — Early expansion may include mature donor cells. The detailed clonal observation is from one person.
+
+Okamoto 2007 · *Clonotypic analysis of T cell reconstitution after haematopoietic stem cell transplantation (HSCT) in patients with severe combined immunodeficiency.* · Clin Exp Immunol
+
+[PMID 17374134](https://pubmed.ncbi.nlm.nih.gov/17374134/) · [DOI](https://doi.org/10.1111/j.1365-2249.2007.03378.x) · Abstract · Abstract, serial and clonal analyses
+
+Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution) · [Tracking T-cell clones](ATLAS.md#tracking-clones)
+
+Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire)
+
+<a id="graft-late"></a>
+### graft-late · Early thymic output in relation to long-term reconstitution
+
+**8 had impaired and 11 had good late recovery. The impaired group already had poorer early recovery. The authors identified early excision-circle counts as informative.** No contrast interval reported in the abstract.
+
+- Retrospective study of early and late immune assessments · Long-term survivors of allogeneic transplantation for severe combined immunodeficiency · Blood T cells
+- Comparison — Early measurements grouped by long-term T-cell recovery
+- Denominator — 19 recipients followed into a late assessment
+- Window — Years 1–4 compared with years 5–32 after transplantation
+- Limits — This long-term sample selects survivors. It does not validate a prospective threshold for prediction.
+
+Borghans 2006 · *Early determinants of long-term T-cell reconstitution after hematopoietic stem cell transplantation for severe combined immunodeficiency.* · Blood
+
+[PMID 16822903](https://pubmed.ncbi.nlm.nih.gov/16822903/) · [DOI](https://doi.org/10.1182/blood-2006-01-009241) · Abstract · Abstract, follow-up groups and TRECs
+
+Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
+
+Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Thymus](DICTIONARY.md#site.thymus) · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire)
+
+<a id="node-evolution"></a>
+### node-evolution · Lineages with measurable changes in antibody sequences over time
+
+**7.5% versus 3.0%. In the subset with at least a quarter of sequences from germinal centers, 3/8 met the criterion.** Descriptive result. No interval was extracted.
+
+- Secondary analysis of previously sampled antibody lineages · Participants who contributed paired node and blood samples to the influenza study · Lymph node and blood
+- Comparison — Lineages with versus without a sampled germinal center member
+- Denominator — 53 informative lineages with a germinal center sequence and 100 without
+- Window — Serial samples after seasonal vaccination
+- Limits — The subset of eight is nested in the larger group. Sampling affects both the chance of classifying a lineage and the chance of detecting a change. The test does not measure binding strength.
+
+Hoehn 2021 · *Human B cell lineages associated with germinal centers following influenza vaccination are measurably evolving.* · Elife
+
+[PMID 34787567](https://pubmed.ncbi.nlm.nih.gov/34787567/) · [DOI](https://doi.org/10.7554/elife.70873) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8741214/) · Article and tables · Figure 3A and Results, influenza reanalysis
+
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+
+Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Somatic hypermutation](DICTIONARY.md#read.somatic) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine)
+
+<a id="tcell-memory-share"></a>
+### tcell-memory-share · Early responding clones also found in the memory sample
+
+**About 2,000 CD8 clones responded per person on average. At three months, 5–6% of responding clones were identified in the memory compartment.** No contrast interval reported in the abstract.
+
+- Longitudinal receptor analysis · Volunteers receiving yellow fever vaccination · Circulating CD8 T cells
+- Comparison — Early effector response versus later memory compartment
+- Denominator — Number of volunteers unavailable in the abstract. Unit of analysis is a responding clonotype.
+- Window — Through three months after vaccination
+- Limits — Early expansion was associated with later detection. Sparse sampling may miss small persistent populations. The percentage concerns clones, not the fraction of all cells that survived.
+
+DeWitt 2015 · *Dynamics of the cytotoxic T cell response to a model of acute viral infection.* · J Virol
+
+[PMID 25653453](https://pubmed.ncbi.nlm.nih.gov/25653453/) · [DOI](https://doi.org/10.1128/jvi.03474-14) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4442358/) · Abstract · Abstract, repertoire results
+
+Questions · [From effector to memory state](ATLAS.md#effector-memory)
+
+Terms · [Yellow fever vaccination](DICTIONARY.md#pt.yellow-fever-vaccine) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Peripheral blood](DICTIONARY.md#site.blood) · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Clonotype frequency](DICTIONARY.md#read.clonotype)
+
+<a id="tcell-state"></a>
+### tcell-state · Cell states within tracked T-cell clones
+
+**Diversity declined in circulating memory samples. Individual clones favored different positions along a spectrum of memory states.** No contrast interval reported in the abstract.
+
+- Single-cell longitudinal study · Vaccinated human volunteers followed through acute and memory phases · Circulating CD8 T cells
+- Comparison — States occupied by individual expanded clones over time
+- Denominator — Participant count unavailable in abstract
+- Window — Early, memory and secondary responses
+- Limits — A favored state need not be an irreversible fate. Other tissue compartments may retain different clones.
+
+Mold 2021 · *Divergent clonal differentiation trajectories establish CD8 + memory T cell heterogeneity during acute viral infections in humans.* · Cell Rep
+
+[PMID 34038736](https://pubmed.ncbi.nlm.nih.gov/34038736/) · [DOI](https://doi.org/10.1016/j.celrep.2021.109174) · Abstract · Abstract, longitudinal and secondary responses
+
+Questions · [From effector to memory state](ATLAS.md#effector-memory)
+
+Terms · [CD8 T cell](DICTIONARY.md#cell.cd8) · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Yellow fever vaccination](DICTIONARY.md#pt.yellow-fever-vaccine) · [Clonotype frequency](DICTIONARY.md#read.clonotype)
+
+<a id="mrna-node"></a>
+### mrna-node · Spike-binding germinal center B cells
+
+**All 14 had detectable cells after primary immunization. Eight of ten sampled at week 15 remained at or near their peak frequency.** Descriptive result. No interval was extracted.
+
+- Serial tissue sampling after mRNA vaccination · Adults without prior SARS-CoV-2 infection in the node subgroup · Draining axillary lymph node
+- Comparison — Within-person time course after first and second immunization
+- Denominator — 14 participants in the aspirate cohort. Ten provided a week 15 sample.
+- Window — Weeks 3–15 after the initial vaccination
+- Limits — The final denominator is the subset with a late aspirate. Antigen binding in a draining node does not measure the rate of subsequent infection.
+
+Turner 2021 · *SARS-CoV-2 mRNA vaccines induce persistent human germinal centre responses.* · Nature
+
+[PMID 34182569](https://pubmed.ncbi.nlm.nih.gov/34182569/) · [DOI](https://doi.org/10.1038/s41586-021-03738-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8935394/) · Article and tables · Results, draining lymph node responses and Figure 2
+
+Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
+
+Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · [Select responding clones](DICTIONARY.md#fn.select-clones)
+
+<a id="graft-node"></a>
+### graft-node · Vaccine-specific germinal center B cells in node samples
+
+**Investigators reported markedly reduced germinal center responses in recipients, with no detectable vaccine-specific germinal center B-cell response in their sampled nodes.** Descriptive result. No interval was extracted.
+
+- Prospective tissue and blood comparison · Kidney transplant recipients and comparison volunteers after mRNA immunization · Draining lymph node
+- Comparison — Kidney transplant recipients versus healthy comparators
+- Denominator — 13 recipients enrolled and 10 included. Figure 4C–D has 3 and 7 recipients at the two visits and 13 healthy comparators.
+- Window — Visits after the first and second immunizations
+- Limits — Cells were harder to recover in recipients. The small subsets differ by visit, and one recipient had evidence of earlier infection.
+
+Lederer 2022 · *Germinal center responses to SARS-CoV-2 mRNA vaccines in healthy and immunocompromised individuals.* · Cell
+
+[PMID 35202565](https://pubmed.ncbi.nlm.nih.gov/35202565/) · [DOI](https://doi.org/10.1016/j.cell.2022.01.027) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8808747/) · Article and tables · Figure 4C–D and sample counts in its legend
+
+Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
+
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · [Select responding clones](DICTIONARY.md#fn.select-clones)
+
+<a id="hiv-node-vaccines"></a>
+### hiv-node-vaccines · Spike-specific germinal center B-cell and helper responses
+
+**Node responses were detected in both mRNA recipients and 1/6 sampled vector vaccine recipients. All nine vector vaccine recipients had detectable blood antibody.** No contrast interval reported in the abstract.
+
+- Longitudinal, nonrandomized vaccination study · People living with HIV receiving antiretroviral therapy · Blood and draining lymph node
+- Comparison — Blood and node recognition by received vaccine
+- Denominator — 11 participants. Two received an mRNA series, nine an adenovirus-vectored vaccine and six of the latter had evaluable node samples.
+- Window — Paired visits before and after vaccination
+- Limits — Group size and selection preclude a vaccine comparison. A serum response can be observed even when a particular node sample lacks a measurable response.
+
+Quinn 2023 · *Persons with HIV Develop Spike-Specific Lymph Node Germinal Center Responses following SARS-CoV-2 Vaccination.* · J Immunol
+
+[PMID 36779802](https://pubmed.ncbi.nlm.nih.gov/36779802/) · [DOI](https://doi.org/10.4049/jimmunol.2200920) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10038880/) · Abstract · Abstract, vaccine-specific findings
+
+Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
+
+Terms · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Peripheral blood](DICTIONARY.md#site.blood) · [Antibody](DICTIONARY.md#mol.antibody)
+
+<a id="nkr-antibody"></a>
+### nkr-antibody · Vaccinated recipients meeting the study definition of response before breakthrough infection
+
+**2,308 (70%) at the 5 BAU/mL criterion and 1,046 (32%) at 5,000 BAU/mL.** Descriptive result. No interval was extracted.
+
+- National register with post-vaccination antibody follow-up · Adults with a functioning kidney graft at the start of the pandemic in Norway · Serum
+- Comparison — Classification using two different anti-RBD IgG thresholds
+- Denominator — 3,607 recipients. 3,312 had at least one dose, 3,068 supplied post-vaccination samples.
+- Window — February 2020 to November 2022. Median 44 days after the initial series for the first response assessment.
+- Limits — The percentages use all vaccinated recipients, including some without a post-vaccination sample. The higher threshold identifies a nested group. Neither is a validated protective cut point here.
+
+Hovd 2023 · *Humoral vaccine response and breakthrough infections in kidney transplant recipients during the COVID-19 pandemic: a nationwide cohort study.* · EClinicalMedicine
+
+[PMID 37362086](https://pubmed.ncbi.nlm.nih.gov/37362086/) · [DOI](https://doi.org/10.1016/j.eclinm.2023.102035) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10242148/) · Article and tables · Results, vaccination program and Figure 2
+
+> Correction · The main results give 1,094 infections and 12,702 serum samples. The abstract gives 1,090 and 12,701 respectively. Both report 1,005 breakthrough infections.
+
+Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
+
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · [COVID-19](DICTIONARY.md#event.covid) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Laboratory detection](DICTIONARY.md#read.detection)
+
+<a id="dying-coat"></a>
+### dying-coat · Deposition of a complement fragment on dying neutrophils
+
+**61% of the apoptotic population in the illustrated comparison carried the C3 fragment. More than 90% of the subset with high staining for an apoptosis marker was coated.** Descriptive result. No interval was extracted.
+
+- Functional cell comparison with multiple readouts · Human macrophages and apoptotic human blood cells · Blood-derived cells
+- Comparison — Dying versus other cells in the same comparison
+- Denominator — Cell proportions in the illustrated human neutrophil comparison. Donor count not inferred.
+- Window — At the cellular assessment
+- Limits — The highly stained cells are a subset of the larger denominator. This panel does not give a donor prevalence or a frequency of successful uptake.
+
+Mevorach 1998 · *Complement-dependent clearance of apoptotic cells by human macrophages.* · J Exp Med
+
+[PMID 9858517](https://pubmed.ncbi.nlm.nih.gov/9858517/) · [DOI](https://doi.org/10.1084/jem.188.12.2313) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2212421/) · Article and tables · Figure 3E and text on C3 fragment deposition
+
+Questions · [Removal of dying cells](ATLAS.md#clearing-debris) · [Coating and engulfment](ATLAS.md#coat-and-ingest)
+
+Terms · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Complement](DICTIONARY.md#mol.complement) · [Mark material for uptake](DICTIONARY.md#fn.coat) · [Complement C3](DICTIONARY.md#mol.c3)
+
+<a id="dying-uptake"></a>
+### dying-uptake · Macrophage uptake of dying human neutrophils or T cells
+
+**The reported phagocytic index increased three- to fivefold in the normal serum comparison.** Descriptive result. No interval was extracted.
+
+- Functional cell comparison with multiple readouts · Human macrophages and apoptotic human blood cells · Blood-derived cells
+- Comparison — With normal serum versus a serum-free comparison
+- Denominator — Human target-cell comparisons in Figure 2
+- Window — At the cellular assessment
+- Limits — The index describes uptake in this cell system. Some other experiments in the paper used nonhuman cells and are excluded from this record.
+
+Mevorach 1998 · *Complement-dependent clearance of apoptotic cells by human macrophages.* · J Exp Med
+
+[PMID 9858517](https://pubmed.ncbi.nlm.nih.gov/9858517/) · [DOI](https://doi.org/10.1084/jem.188.12.2313) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2212421/) · Article and tables · Figure 2 and paragraph describing neutrophils and T lymphocytes
+
+Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest)
+
+Terms · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Complement](DICTIONARY.md#mol.complement) · [Ingest material into a cell](DICTIONARY.md#fn.engulf) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake) · [Macrophage](DICTIONARY.md#cell.macrophage)
+
+<a id="complement-uptake"></a>
+### complement-uptake · Phagocytosis of apoptotic material and contribution of classical pathway proteins
+
+**Serum deficient in C1q, C4, C2 or C3 supported less uptake. The authors did not find a unique effect of C1q relative to the other classical components.** No contrast interval reported in the abstract.
+
+- Functional comparison using patient-derived serum · Serum from people with defined complement deficiencies tested with human macrophages · Serum and a human cell system
+- Comparison — Complement-deficient serum and reference comparisons
+- Denominator — Donor counts unavailable in the abstract
+- Window — At the ex vivo assessment
+- Limits — This comparison uses serum and a cell model. It cannot localize clinical manifestations to one pathway or account for all functions of C1q.
+
+Gullstrand 2009 · *Complement classical pathway components are all important in clearance of apoptotic and secondary necrotic cells.* · Clin Exp Immunol
+
+[PMID 19302245](https://pubmed.ncbi.nlm.nih.gov/19302245/) · [DOI](https://doi.org/10.1111/j.1365-2249.2009.03896.x) · Abstract · Abstract, phagocytosis comparisons
+
+Questions · [Removal of dying cells](ATLAS.md#clearing-debris) · [Coating and engulfment](ATLAS.md#coat-and-ingest)
+
+Terms · [Complement](DICTIONARY.md#mol.complement) · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake) · [Macrophage](DICTIONARY.md#cell.macrophage) · [Complement C1q](DICTIONARY.md#mol.c1q) · [Complement C3](DICTIONARY.md#mol.c3) · [Ingest material into a cell](DICTIONARY.md#fn.engulf)
+
+<a id="dialysis-complex"></a>
+### dialysis-complex · Terminal complex in plasma
+
+**The mean reported C5b–9 signal rose from 100.0 to 414.5 on the study scale.** Standard errors 9.608 and 28.66. Paired time comparison P = 0.0037.
+
+- Serial within-session comparison · People receiving maintenance hemodialysis · Plasma and serum
+- Comparison — Beginning of dialysis versus 60 minutes into treatment
+- Denominator — Five patients measured repeatedly
+- Window — First hour of the observed session
+- Limits — This reports the study scale. Soluble material in plasma does not show which surfaces participate or whether a membrane was damaged.
+
+Inoshita 2012 · *An analysis of functional activity via the three complement pathways during hemodialysis sessions: a new insight into the association between the lectin pathway and C5 activation.* · Clin Kidney J
+
+[PMID 26019815](https://pubmed.ncbi.nlm.nih.gov/26019815/) · [DOI](https://doi.org/10.1093/ckj/sfs089) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4432408/) · Article and tables · Figure 1A and results, complex formation
+
+Questions · [Complement during dialysis](ATLAS.md#complement-circulation)
+
+Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Complement](DICTIONARY.md#mol.complement) · [Activate complement in a fluid or on a surface](DICTIONARY.md#fn.activate-complement) · [Terminal complement complex](DICTIONARY.md#mol.terminal) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="dialysis-capacity"></a>
+### dialysis-capacity · Functional activity of three complement pathways
+
+**The classical, alternative and lectin pathway assays followed different time courses during dialysis.** Descriptive result. No interval was extracted.
+
+- Serial within-session comparison · People receiving maintenance hemodialysis · Plasma and serum
+- Comparison — Beginning of dialysis versus 60 minutes into treatment
+- Denominator — Five patients measured repeatedly
+- Window — First hour of the observed session
+- Limits — The activity remaining in a serum sample can differ from the amount of a product already released in the circulation.
+
+Inoshita 2012 · *An analysis of functional activity via the three complement pathways during hemodialysis sessions: a new insight into the association between the lectin pathway and C5 activation.* · Clin Kidney J
+
+[PMID 26019815](https://pubmed.ncbi.nlm.nih.gov/26019815/) · [DOI](https://doi.org/10.1093/ckj/sfs089) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4432408/) · Article and tables · Figure 1B
+
+Questions · [Complement during dialysis](ATLAS.md#complement-circulation)
+
+Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Complement](DICTIONARY.md#mol.complement) · [Activate complement in a fluid or on a surface](DICTIONARY.md#fn.activate-complement) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="spleen-filter"></a>
+### spleen-filter · Splenic retention of red cells with altered deformability
+
+**Cells with greater loss of surface area showed greater retention. Some cells changed volume over successive passages.** No contrast interval reported in the abstract.
+
+- Ex vivo human organ study · Donated human spleens and red cells · Spleen
+- Comparison — Red cells differing in surface area relative to volume
+- Denominator — Number of organs unavailable in abstract
+- Window — Retention during passage through the organ
+- Limits — This human organ analysis addresses mechanical selection. It does not measure the fate of immune complexes or clinical resistance to disease.
+
+Safeukui 2012 · *Quantitative assessment of sensing and sequestration of spherocytic erythrocytes by the human spleen.* · Blood
+
+[PMID 22510876](https://pubmed.ncbi.nlm.nih.gov/22510876/) · [DOI](https://doi.org/10.1182/blood-2012-01-404103) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3398764/) · Abstract · Abstract, splenic retention
+
+Questions · [Splenic filtration](ATLAS.md#splenic-filter)
+
+Terms · [Spleen](DICTIONARY.md#site.spleen) · [Red blood cell](DICTIONARY.md#cell.red) · [Filter circulating cells and particles](DICTIONARY.md#fn.filter)
+
+<a id="baby-change"></a>
+### baby-change · Worsening of qualitative splenic tracer uptake
+
+**19/70 (27%) versus 28/74 (38%) had a worse exit scan.** Difference −11 percentage points, CI −26 to 5. P = 0.21 as reported in the trial abstract.
+
+- BABY HUG randomized double-blind trial · Infants aged 9–18 months with sickle cell anemia at 13 US centers · Splenic imaging
+- Comparison — Hydroxyurea versus placebo
+- Denominator — 193 randomized, 70 and 74 with paired scans contributing to this endpoint
+- Window — Two years of treatment
+- Limits — The interval includes both little difference and appreciable benefit. Secondary blood and imaging metrics had different findings.
+
+Wang 2011 · *Hydroxycarbamide in very young children with sickle-cell anaemia: a multicentre, randomised, controlled trial (BABY HUG).* · Lancet
+
+[PMID 21571150](https://pubmed.ncbi.nlm.nih.gov/21571150/) · [DOI](https://doi.org/10.1016/s0140-6736(11)60355-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3133619/) · Article and tables · Table 2 and Results, primary endpoints
+
+Questions · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Prevention at different ages](ATLAS.md#spleen-prevention)
+
+Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Hydroxyurea](DICTIONARY.md#drug.hydroxyurea) · [Spleen](DICTIONARY.md#site.spleen) · [Splenic tracer uptake](DICTIONARY.md#read.spleen)
+
+<a id="pneumo-binding"></a>
+### pneumo-binding · Serum antibody rise to the tested pneumococcal types
+
+**26/30 (87%) showed a rise in the antibody assay.** No contrast interval reported in the abstract.
+
+- Paired vaccination study · Children with and without splenectomy and healthy adults · Serum and a granulocyte activity readout
+- Comparison — Before versus after pneumococcal vaccination
+- Denominator — 30 participants across three groups
+- Window — Post-vaccination sampling, interval unavailable in abstract
+- Limits — The binding comparison covered several types, while the functional comparison highlighted one type. Individual concordance cannot be computed from the margins.
+
+Johansen 1982 · *Antibody response and opsonization afer pneumococcal vaccination in splenectomized children and healthy persons.* · Acta Pathol Microbiol Immunol Scand C
+
+[PMID 7180463](https://pubmed.ncbi.nlm.nih.gov/7180463/) · [DOI](https://doi.org/10.1111/j.1699-0463.1982.tb01448.x) · Abstract · Abstract, antibody measurement
+
+Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+
+Terms · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Pneumococcal vaccine](DICTIONARY.md#pt.pneumococcal-vaccine) · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia) · [Antibody](DICTIONARY.md#mol.antibody)
+
+<a id="pneumo-functional"></a>
+### pneumo-functional · Functional comparison using type 3
+
+**The cohort showed increased opsonic activity in a granulocyte readout, but 9/30 had no rise. A different killing readout showed no clear change.** P &lt; 0.05 for the group change in the granulocyte readout.
+
+- Paired vaccination study · Children with and without splenectomy and healthy adults · Serum and a granulocyte activity readout
+- Comparison — Before versus after pneumococcal vaccination
+- Denominator — 30 participants across three groups
+- Window — Post-vaccination sampling, interval unavailable in abstract
+- Limits — These historical assays use different endpoints and have limited precision within each subgroup.
+
+Johansen 1982 · *Antibody response and opsonization afer pneumococcal vaccination in splenectomized children and healthy persons.* · Acta Pathol Microbiol Immunol Scand C
+
+[PMID 7180463](https://pubmed.ncbi.nlm.nih.gov/7180463/) · [DOI](https://doi.org/10.1111/j.1699-0463.1982.tb01448.x) · Abstract · Abstract, functional comparisons
+
+Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+
+Terms · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Pneumococcal vaccine](DICTIONARY.md#pt.pneumococcal-vaccine) · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia) · [Mark material for uptake](DICTIONARY.md#fn.coat)
+
+<a id="capita-opsonic"></a>
+### capita-opsonic · Functional titers and binding IgG for vaccine serotypes
+
+**Both measures were higher for all 13 serotypes than baseline and placebo at each post-vaccination time in all three age categories.** At least 93.4% of samples collected at each time. No separate effect intervals in the abstract.
+
+- CAPiTA nested immunogenicity study · Vaccine-naive adults aged 65 and older in the Netherlands, including an 80-plus stratum · Serum
+- Comparison — 13-valent pneumococcal conjugate vaccine versus placebo and baseline
+- Denominator — 1,006 vaccine recipients and 1,005 controls
+- Window — Before and 1, 12 and 24 months after vaccination
+- Limits — The study was not powered for differences between age or comorbidity subgroups. These are group comparisons in a nested sample.
+
+van Deursen 2017 · *Immunogenicity of the 13-Valent Pneumococcal Conjugate Vaccine in Older Adults With and Without Comorbidities in the Community-Acquired Pneumonia Immunization Trial in Adults (CAPiTA).* · Clin Infect Dis
+
+[PMID 29017280](https://pubmed.ncbi.nlm.nih.gov/29017280/) · [DOI](https://doi.org/10.1093/cid/cix419) · Abstract · Abstract, age groups and serotype-specific outcomes
+
+Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+
+Terms · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Opsonophagocytic activity](DICTIONARY.md#read.opa) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Mark material for uptake](DICTIONARY.md#fn.coat)
+
+<a id="pnh-activity"></a>
+### pnh-activity · Functional hemolytic activity during treatment
+
+**184 samples (51%) met the study definition for undetectable activity. These samples were associated with lower LDH.** P = 0.002 for the LDH association.
+
+- Serial clinical and functional monitoring · People with hemolytic paroxysmal nocturnal hemoglobinuria receiving eculizumab · Serum and blood markers
+- Comparison — Samples with activity below the study criterion versus those with measurable residual activity
+- Denominator — 22 patients with multiple samples per person
+- Window — Repeated visits from 2010 through 2012
+- Limits — The denominator is serial samples. One person may contribute observations in both groups. The clinical consequence assessed was hemolysis.
+
+Peffault de Latour 2015 · *Assessing complement blockade in patients with paroxysmal nocturnal hemoglobinuria receiving eculizumab.* · Blood
+
+[PMID 25477495](https://pubmed.ncbi.nlm.nih.gov/25477495/) · [DOI](https://doi.org/10.1182/blood-2014-03-560540) · Abstract · Abstract, serial functional results
+
+Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+
+Terms · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Complement C5](DICTIONARY.md#mol.c5) · [Total hemolytic complement activity](DICTIONARY.md#read.ch50) · [Lactate dehydrogenase](DICTIONARY.md#read.ldh)
+
+<a id="pnh-stable"></a>
+### pnh-stable · Hemoglobin stability without transfusion
+
+**21/43 (49%) versus 0/44 (0%) achieved the endpoint.** P &lt; 0.001.
+
+- Double-blind randomized phase III trial · Patients with paroxysmal nocturnal hemoglobinuria · Blood
+- Comparison — Eculizumab versus placebo
+- Denominator — 43 and 44 randomized
+- Window — 26 weeks
+- Limits — The observed zero refers to this endpoint in a finite placebo group. Stability and transfusion decisions also depend on the trial definition.
+
+Hillmen 2006 · *The complement inhibitor eculizumab in paroxysmal nocturnal hemoglobinuria.* · N Engl J Med
+
+[PMID 16990386](https://pubmed.ncbi.nlm.nih.gov/16990386/) · [DOI](https://doi.org/10.1056/nejmoa061648) · Abstract · Abstract, primary outcomes
+
+Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+
+Terms · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Complement C5](DICTIONARY.md#mol.c5) · [Red blood cell](DICTIONARY.md#cell.red)
+
+<a id="pnh-damage"></a>
+### pnh-damage · Cumulative lactate dehydrogenase over follow-up
+
+**Median area under the LDH curve was 85.8% lower in the active group.** P &lt; 0.001.
+
+- Double-blind randomized phase III trial · Patients with paroxysmal nocturnal hemoglobinuria · Blood
+- Comparison — Eculizumab versus placebo
+- Denominator — 43 and 44 randomized
+- Window — 26 weeks
+- Limits — A continuous marker of red cell damage and a transfusion-free response were measured in the same people. They are correlated outcomes.
+
+Hillmen 2006 · *The complement inhibitor eculizumab in paroxysmal nocturnal hemoglobinuria.* · N Engl J Med
+
+[PMID 16990386](https://pubmed.ncbi.nlm.nih.gov/16990386/) · [DOI](https://doi.org/10.1056/nejmoa061648) · Abstract · Abstract, intravascular hemolysis
+
+Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+
+Terms · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Complement C5](DICTIONARY.md#mol.c5) · [Red blood cell](DICTIONARY.md#cell.red) · [Lactate dehydrogenase](DICTIONARY.md#read.ldh)
+
+<a id="cgd-function"></a>
+### cgd-function · Phagocyte superoxide production during treatment
+
+**The trial detected no significant change in the measured superoxide production.** No contrast interval reported in the abstract.
+
+- Randomized double-blind trial · People with chronic granulomatous disease, median age 15 years · Phagocytes
+- Comparison — Interferon gamma versus placebo
+- Denominator — 128 randomized, 63 and 65 per group. Functional analysis size unspecified in abstract.
+- Window — Up to one year
+- Limits — The trial did not establish equivalence. A particular laboratory readout may miss other treatment effects.
+
+International Chronic Granulomatous Disease Cooperative Study Group 1991 · *A controlled trial of interferon gamma to prevent infection in chronic granulomatous disease.* · N Engl J Med
+
+[PMID 1846940](https://pubmed.ncbi.nlm.nih.gov/1846940/) · [DOI](https://doi.org/10.1056/nejm199102213240801) · Abstract · Abstract, functional result
+
+Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
+
+Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Interferon gamma therapy](DICTIONARY.md#drug.ifng) · [Oxidative burst](DICTIONARY.md#read.burst) · [Phagocyte NADPH oxidase](DICTIONARY.md#mol.oxidase) · [Phagocyte](DICTIONARY.md#cell.phagocyte)
+
+<a id="cgd-residual"></a>
+### cgd-residual · Residual oxidative activity and overall survival
+
+**Higher residual activity was associated with longer survival in the continuous analysis.** Likelihood ratio P &lt; 0.001.
+
+- Natural history study with functional testing · People with chronic granulomatous disease from 244 kindreds · Neutrophils and survival records
+- Comparison — Measured residual activity across participants
+- Denominator — 287 participants overall, 227 in the exploratory survival model
+- Window — Survival from birth to death or end of follow-up
+- Limits — This observational analysis concerns a difference among people. It does not estimate the effect of changing the measurement through a treatment. Survival includes all causes.
+
+Kuhns 2010 · *Residual NADPH oxidase and survival in chronic granulomatous disease.* · N Engl J Med
+
+[PMID 21190454](https://pubmed.ncbi.nlm.nih.gov/21190454/) · [DOI](https://doi.org/10.1056/nejmoa1007097) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3069846/) · Article and tables · Results, exploratory survival models and Figure 2A
+
+Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
+
+Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Oxidative burst](DICTIONARY.md#read.burst) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Phagocyte NADPH oxidase](DICTIONARY.md#mol.oxidase)
+
+<a id="hlh-release"></a>
+### hlh-release · Granule release in different familial forms
+
+**75/77 with familial forms 3–5 showed abnormal release. In familial form 2 the result was normal in 8/14.** No contrast interval reported in the abstract.
+
+- Prospective diagnostic assessment · Patients referred for suspected hemophagocytic lymphohistiocytosis · Blood natural killer cells
+- Comparison — Functional readout by defined inherited subgroup
+- Denominator — 494 referrals overall, with 77 in familial forms 3–5 and 14 in familial form 2
+- Window — At diagnostic evaluation
+- Limits — Groups differ in the cellular step affected. These selected referrals cannot establish the prevalence of an abnormal test in the general population.
+
+Bryceson 2012 · *A prospective evaluation of degranulation assays in the rapid diagnosis of familial hemophagocytic syndromes.* · Blood
+
+[PMID 22294731](https://pubmed.ncbi.nlm.nih.gov/22294731/) · [DOI](https://doi.org/10.1182/blood-2011-08-374199) · Abstract · Abstract, familial subgroups
+
+Questions · [Delivery and target loss](ATLAS.md#granule-release)
+
+Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Natural killer cell](DICTIONARY.md#cell.nk) · [CD107a](DICTIONARY.md#mol.cd107) · [Degranulation](DICTIONARY.md#read.degranulation) · [Release cytotoxic granules](DICTIONARY.md#fn.release-granule)
+
+<a id="hlh-assays"></a>
+### hlh-assays · Target-cell cytotoxicity, perforin abundance and CD107a response
+
+**Reported areas under the ROC curve were 0.690, 0.971 and 0.860, respectively.** No contrast interval reported in the abstract.
+
+- Retrospective diagnostic comparison · Patients referred for HLH investigation · Cytotoxic lymphocyte assays
+- Comparison — Each readout against the study’s corresponding biallelic genetic findings
+- Denominator — 1,614 referrals overall. Assay-specific denominators unavailable here.
+- Window — At diagnostic assessment
+- Limits — The genetic targets and the biology of the assays differ. Discrimination in referred patients does not measure prevention of clinical illness.
+
+Rubin 2017 · *Perforin and CD107a testing is superior to NK cell function testing for screening patients for genetic HLH.* · Blood
+
+[PMID 28270454](https://pubmed.ncbi.nlm.nih.gov/28270454/) · [DOI](https://doi.org/10.1182/blood-2016-12-753830) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5766842/) · Abstract · Abstract, receptor and function study results
+
+Questions · [Delivery and target loss](ATLAS.md#granule-release)
+
+Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Perforin](DICTIONARY.md#mol.perforin) · [CD107a](DICTIONARY.md#mol.cd107) · [Release cytotoxic granules](DICTIONARY.md#fn.release-granule) · [Target cell lysis](DICTIONARY.md#read.lysis)
+
+<a id="adcc-older"></a>
+### adcc-older · Antibody-dependent effector readouts relative to hemagglutination inhibition
+
+**Many participants had detectable cellular activity before vaccination despite low inhibition titers. Baseline cellular activity did not distinguish later inhibition responses.** No contrast interval reported in the abstract.
+
+- Comparison of vaccine-response groups with multiple antibody function assays · Adults aged at least 65 selected by their response to seasonal influenza vaccination · Serum and cell-based readouts
+- Comparison — Baseline and post-vaccination responses across strata of hemagglutination inhibition
+- Denominator — Three response strata with 16–17 participants each
+- Window — 2008–2009 influenza vaccination
+- Limits — The groups were selected by the later inhibition response. Concordance of changes across assays is different from the value of a baseline predictor.
+
+Vanderven 2017 · *Antibody-Dependent Cellular Cytotoxicity Responses to Seasonal Influenza Vaccination in Older Adults.* · J Infect Dis
+
+[PMID 29106590](https://pubmed.ncbi.nlm.nih.gov/29106590/) · [DOI](https://doi.org/10.1093/infdis/jix554) · Abstract · Abstract, response groups
+
+Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
+
+Terms · [Influenza](DICTIONARY.md#event.influenza) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Antibody-dependent cellular cytotoxicity readout](DICTIONARY.md#read.adcc) · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Antibody Fc region](DICTIONARY.md#mol.fc)
+
+<a id="adcc-age"></a>
+### adcc-age · Detectable antibody-dependent cellular activity by age
+
+**11/31, 17/31 and 28/31 in order of increasing age band** No contrast interval reported in the abstract.
+
+- Banked serum study by age · Children and adults sampled around the 2009 influenza pandemic · Serum and cell response
+- Comparison — Ages 1–14, 15–45 and over 45
+- Denominator — 31 per age band in the pre-pandemic comparison within a study of 182
+- Window — Before the 2009 pandemic
+- Limits — Age is also a marker of earlier exposures. Functional activity in stored sera alone provides no infection follow-up.
+
+Jegaskanda 2013 · *Age-associated cross-reactive antibody-dependent cellular cytotoxicity toward 2009 pandemic influenza A virus subtype H1N1.* · J Infect Dis
+
+[PMID 23812238](https://pubmed.ncbi.nlm.nih.gov/23812238/) · [DOI](https://doi.org/10.1093/infdis/jit294) · Abstract · Abstract, pre-pandemic groups
+
+Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
+
+Terms · [Influenza](DICTIONARY.md#event.influenza) · [Antibody-dependent cellular cytotoxicity readout](DICTIONARY.md#read.adcc) · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell) · [Antibody Fc region](DICTIONARY.md#mol.fc)
+
+<a id="adcc-household-test"></a>
+### adcc-household-test · Antibody-dependent natural killer cell response in baseline samples
+
+**Several baseline responses differed between contacts with subsequent detection and those remaining test negative. Results varied by antigen.** Descriptive result. No interval was extracted.
+
+- Prospective household study with response testing · Household contacts of people with influenza in Hong Kong · Blood and respiratory follow-up
+- Comparison — Baseline response by subsequent infection and symptom history
+- Denominator — Main comparison of 13 H1N1-positive, 29 H3N2-positive and 45 test-negative contacts
+- Window — Enrollment at household case detection and follow-up
+- Limits — This readout is activation of an effector cell. It does not directly observe target loss in the respiratory tract. The study also used additional archived sera for some comparisons.
+
+Valkenburg 2019 · *Cross-reactive antibody-dependent cellular cytotoxicity antibodies are increased by recent infection in a household study of influenza transmission.* · Clin Transl Immunology
+
+[PMID 31763042](https://pubmed.ncbi.nlm.nih.gov/31763042/) · [DOI](https://doi.org/10.1002/cti2.1092) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6864499/) · Article and tables · Table 1 and Figure 2, baseline responses
+
+> Correction · The text accompanying Figure 4 gives a negative quantity labeled R². The atlas reports the stated direction and P value without reinterpreting that statistic.
+
+Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
+
+Terms · [Influenza](DICTIONARY.md#event.influenza) · [Antibody-dependent cellular cytotoxicity readout](DICTIONARY.md#read.adcc) · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Antibody Fc region](DICTIONARY.md#mol.fc)
+
+<a id="vitiligo-target"></a>
+### vitiligo-target · Melanocyte loss and associated keratinocyte injury
+
+**Patient-derived T cells were associated with melanocyte death and adjacent keratinocyte apoptosis in pigmented skin samples. The comparison in already depigmented tissue differed.** No contrast interval reported in the abstract.
+
+- Patient tissue comparison · People with vitiligo providing skin and immune cells · Pigmented and depigmented skin
+- Comparison — Tissue containing melanocytes compared with lesional tissue lacking them
+- Denominator — Number of participants unavailable in abstract
+- Window — During the tissue assessment
+- Limits — The assay supports a local capacity for injury. The two tissue states can differ in several ways. It does not identify the mechanism of repigmentation during therapy.
+
+van den Boorn 2009 · *Autoimmune destruction of skin melanocytes by perilesional T cells from vitiligo patients.* · J Invest Dermatol
+
+[PMID 19242513](https://pubmed.ncbi.nlm.nih.gov/19242513/) · [DOI](https://doi.org/10.1038/jid.2009.32) · Abstract · Abstract, autologous tissue results
+
+Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
+
+Terms · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Melanocyte](DICTIONARY.md#cell.melanocyte) · [Skin](DICTIONARY.md#site.skin) · [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) · [Recognize an altered cell](DICTIONARY.md#fn.recognize-cell) · [Remove a cellular target](DICTIONARY.md#fn.kill-cell)
+
+<a id="vitiligo-v1"></a>
+### vitiligo-v1 · At least 75% improvement in the facial vitiligo score
+
+**29.8% versus 7.4%. Relative risk 4.0.** 95% CI 1.9–8.4. P &lt; 0.001.
+
+- TRuE-V1 randomized vehicle-controlled trial · Participants aged 12 and older with nonsegmental vitiligo in North America and Europe · Facial skin
+- Comparison — Topical ruxolitinib versus vehicle
+- Denominator — 330 enrolled with 2 to 1 allocation
+- Window — Week 24
+- Limits — This is a clinical pigment score. It does not specify how many melanocytes survived or which effector cells changed.
+
+Rosmarin 2022 · *Two Phase 3, Randomized, Controlled Trials of Ruxolitinib Cream for Vitiligo.* · N Engl J Med
+
+[PMID 36260792](https://pubmed.ncbi.nlm.nih.gov/36260792/) · [DOI](https://doi.org/10.1056/nejmoa2118828) · Abstract · Abstract, V1 primary endpoint
+
+Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
+
+Terms · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Skin](DICTIONARY.md#site.skin) · [Topical ruxolitinib](DICTIONARY.md#drug.rux-cream) · [Wound repair](DICTIONARY.md#read.repair)
+
+<a id="vitiligo-v2"></a>
+### vitiligo-v2 · At least 75% improvement in the facial vitiligo score
+
+**30.9% versus 11.4%. Relative risk 2.7.** 95% CI 1.5–4.9. P &lt; 0.001.
+
+- TRuE-V2 randomized vehicle-controlled trial · Participants aged 12 and older with nonsegmental vitiligo in North America and Europe · Facial skin
+- Comparison — Topical ruxolitinib versus vehicle
+- Denominator — 344 enrolled with 2 to 1 allocation
+- Window — Week 24
+- Limits — This is a clinical pigment score. It does not specify how many melanocytes survived or which effector cells changed.
+
+Rosmarin 2022 · *Two Phase 3, Randomized, Controlled Trials of Ruxolitinib Cream for Vitiligo.* · N Engl J Med
+
+[PMID 36260792](https://pubmed.ncbi.nlm.nih.gov/36260792/) · [DOI](https://doi.org/10.1056/nejmoa2118828) · Abstract · Abstract, V2 primary endpoint
+
+Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
+
+Terms · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Skin](DICTIONARY.md#site.skin) · [Topical ruxolitinib](DICTIONARY.md#drug.rux-cream) · [Wound repair](DICTIONARY.md#read.repair)
+
+<a id="eliana-response"></a>
+### eliana-response · Complete remission with or without full blood count recovery
+
+**61/75 (81%) among infused participants versus 66% using all 92 enrolled. All 61 responders had undetectable residual disease at best response.** 95% CIs 71–89% and 56–76%.
+
+- ELIANA single-arm multicenter study · Children and young adults with relapsed or refractory B-cell acute lymphoblastic leukemia · Leukemia response and marrow testing
+- Comparison — Remission among infused participants and among everyone enrolled
+- Denominator — 92 enrolled and 75 infused in this analysis
+- Window — Within three months of infusion
+- Limits — The two percentages use overlapping denominators. Missing infusion can reflect clinical deterioration. A negative assay does not exclude later relapse.
+
+Maude 2018 · *Tisagenlecleucel in Children and Young Adults with B-Cell Lymphoblastic Leukemia.* · N Engl J Med
+
+[PMID 29385370](https://pubmed.ncbi.nlm.nih.gov/29385370/) · [DOI](https://doi.org/10.1056/nejmoa1709866) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5996391/) · Article and tables · Results, efficacy, updated analysis and Table S3 as summarized
+
+Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
+
+Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [CAR T cell](DICTIONARY.md#cell.cart) · [Measurable residual disease](DICTIONARY.md#read.mrd) · [Remove a cellular target](DICTIONARY.md#fn.kill-cell)
+
+<a id="eliana-aplasia"></a>
+### eliana-aplasia · Estimated persistence of B-cell aplasia among responders
+
+**71% at 12 months and 59% at 24 months. Median time to recovery 35.3 months.** 95% CIs 57.4–81.5% and 43.2–71.2%. Median 95% CI 22.9 months to not estimable.
+
+- Long-term follow-up of a single-arm trial · ELIANA recipients contributing to the three-year update · Peripheral B cells
+- Comparison — Time to return of detectable B cells following response
+- Denominator — 79 infused in the updated population. Recovery analysis among responders.
+- Window — 12 and 24 months after infusion
+- Limits — These estimates are conditional on response. Return of circulating normal B cells and recurrence of leukemia are distinct events.
+
+Laetsch 2023 · *Three-Year Update of Tisagenlecleucel in Pediatric and Young Adult Patients With Relapsed/Refractory Acute Lymphoblastic Leukemia in the ELIANA Trial.* · J Clin Oncol
+
+[PMID 36399695](https://pubmed.ncbi.nlm.nih.gov/36399695/) · [DOI](https://doi.org/10.1200/jco.22.00642) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10022844/) · Article and tables · Results, B-cell recovery and Figure 2
+
+Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
+
+Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [CAR T cell](DICTIONARY.md#cell.cart) · [B-cell aplasia](DICTIONARY.md#read.aplasia) · [B cell](DICTIONARY.md#cell.b)
+
+<a id="eliana-relapse"></a>
+### eliana-relapse · Leukemia relapse during longer follow-up
+
+**33 of the 65 early responders experienced relapse.** Descriptive result. No interval was extracted.
+
+- Long-term follow-up of a single-arm trial · ELIANA participants with extended follow-up including PAVO · Clinical and marrow follow-up
+- Comparison — Later relapse among early responders
+- Denominator — 65 with a response within three months among 79 infused in the updated cohort
+- Window — Median reported follow-up 79.4 months
+- Limits — The later cutoff includes additional participants and selectively continued follow-up. This count is not a time-specific relapse probability.
+
+Grupp 2026 · *Long-Term Clinical Outcomes of Tisagenlecleucel in Pediatric and Young Adult Patients With Relapsed/Refractory ALL.* · J Clin Oncol
+
+[PMID 42525896](https://pubmed.ncbi.nlm.nih.gov/42525896/) · [DOI](https://doi.org/10.1200/jco-25-01471) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13718899/) · Article and tables · Results, patient disposition and efficacy
+
+Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
+
+Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [Measurable residual disease](DICTIONARY.md#read.mrd)
+
+<a id="transfer-frequency"></a>
+### transfer-frequency · Circulating antigen-specific T cells following transfer
+
+**The investigators reported an increase in mean frequency together with lower viral DNA levels.** No contrast interval reported in the abstract.
+
+- Multicenter clinical study of transferred antigen-specific T cells · Stem cell recipients with severe infections persisting despite prior care · Blood and clinical assessment
+- Comparison — Change after cellular therapy in a single treated group
+- Denominator — 50 participants, including 23 with CMV, 18 with adenovirus and 9 with EBV
+- Window — First six weeks of response assessment
+- Limits — An increase in measured cells does not necessarily represent persistence of the transferred population. The paper includes three clinical indications.
+
+Leen 2013 · *Multicenter study of banked third-party virus-specific T cells to treat severe viral infections after hematopoietic stem cell transplantation.* · Blood
+
+[PMID 23610374](https://pubmed.ncbi.nlm.nih.gov/23610374/) · [DOI](https://doi.org/10.1182/blood-2013-02-486324) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3695359/) · Abstract · Abstract, post-treatment cellular response
+
+Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
+
+Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Peripheral blood](DICTIONARY.md#site.blood) · [Recognize an altered cell](DICTIONARY.md#fn.recognize-cell)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -2108,7 +3313,7 @@ Gulec Koksal 2024 · *MHC Class II Deficiency: Clinical, Immunological, and Gene
 
 [PMID 38996837](https://pubmed.ncbi.nlm.nih.gov/38996837/) · [DOI](https://doi.org/10.1016/j.jaip.2024.06.046) · Abstract · Abstract, results
 
-Questions · [Antigen display and recognition](ATLAS.md#antigen-display)
+Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
 Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [MHC class II](DICTIONARY.md#mol.mhcii) · [Pneumonia](DICTIONARY.md#og.pneumonia)
 
@@ -2737,7 +3942,7 @@ Drewry 2016 · *Comparison of monocyte human leukocyte antigen-DR expression and
 
 [PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/) · [DOI](https://doi.org/10.1186/s13054-016-1505-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5072304/) · Article and tables · Methods, secondary outcome, and Results before Table 3
 
-Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
 Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Peripheral blood](DICTIONARY.md#site.blood)
 
@@ -3047,6 +4252,856 @@ Questions · [Persistence in skin](ATLAS.md#resident-cells)
 
 Terms · [Cutaneous T-cell lymphoma](DICTIONARY.md#state.ctcl) · [Alemtuzumab](DICTIONARY.md#drug.alemtuzumab) · [Skin](DICTIONARY.md#site.skin) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Pneumonia](DICTIONARY.md#og.pneumonia)
 
+<a id="celiac-register"></a>
+### celiac-register · Infection coded during hospital-based care
+
+**35.5 versus 25.7 per 1,000 person-years. Adjusted hazard ratio 1.29.** 95% CI 1.25–1.33. Admission-only adjusted hazard ratio 1.23 (95% CI 1.17–1.29).
+
+- Nationwide matched register cohort · People with biopsy-defined celiac disease and population comparators in Sweden · Hospital inpatient and outpatient care
+- Comparison — Celiac disease versus population comparators
+- Denominator — 20,088 individuals with celiac disease and 80,152 comparators. 173,695 and 743,260 person-years.
+- Window — Diagnoses from 2002–2017, follow-up through 2019
+- Limits — Outpatient diagnoses contribute to the primary outcome. The national pathology and patient registers overlap the sampling frame of the earlier biopsy study.
+
+Röckert Tjernberg 2022 · *Celiac Disease and Serious Infections: A Nationwide Cohort Study From 2002 to 2017.* · Am J Gastroenterol
+
+[PMID 35973180](https://pubmed.ncbi.nlm.nih.gov/35973180/) · [DOI](https://doi.org/10.14309/ajg.0000000000001877) · Abstract · Abstract, methods and results
+
+Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
+
+Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
+
+<a id="celiac-healing"></a>
+### celiac-healing · Recorded infection after the follow-up biopsy
+
+**619 (24%) versus 579 (19%) had a subsequent infection. Annual incidence was 2.1% in both groups. Adjusted hazard ratio 0.99.** 95% CI 0.88–1.11.
+
+- Nationwide biopsy and register cohort · People with celiac disease, a repeat biopsy and no recorded infection before it, Sweden · Small intestine and patient register
+- Comparison — Persistent villous atrophy versus mucosal healing on repeat biopsy
+- Denominator — 5,598 people in the selected analysis, 45% with persistent atrophy
+- Window — Initial biopsies from 1969–2008, subsequent diagnoses through 2009
+- Limits — Unequal observation periods can produce different cumulative proportions at similar rates. Repeat biopsy and absence of prior infection select a subgroup.
+
+Emilsson 2018 · *Mucosal healing and the risk of serious infections in patients with celiac disease.* · United European Gastroenterol J
+
+[PMID 29435314](https://pubmed.ncbi.nlm.nih.gov/29435314/) · [DOI](https://doi.org/10.1177/2050640617707868) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5802675/) · Abstract · Abstract, repeat-biopsy analysis
+
+Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
+
+Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Villus height to crypt depth ratio](DICTIONARY.md#read.villus) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
+
+<a id="mhc-initial"></a>
+### mhc-initial · Pneumonia as an initial manifestation
+
+**19/22 (86%) presented with pneumonia.** Descriptive result. No interval was extracted.
+
+- Retrospective cohort from 19 unrelated families · Patients with class II deficiency diagnosed in a single center in Türkiye · Respiratory tract
+- Comparison — Frequency at presentation
+- Denominator — 22 patients
+- Window — Diagnosed from 2000–2019 with records through 2025
+- Limits — The center may also have contributed to a national multicenter report. Do not sum the series. Presenting illness is a different outcome from post-transplant surveillance.
+
+Haskologlu 2026 · *Clinical, immunological, treatment characteristics, and outcomes in 22 patients with major histocompatibility complex class II deficiency.* · Front Immunol
+
+[PMID 42099591](https://pubmed.ncbi.nlm.nih.gov/42099591/) · [DOI](https://doi.org/10.3389/fimmu.2026.1811502) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13143760/) · Article and tables · Table 1 and paragraph on initial manifestations
+
+Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
+
+Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+
+<a id="mhc-post-cmv"></a>
+### mhc-post-cmv · CMV in blood after transplantation, by prior infection history
+
+**7/10 had CMV viremia, including 5 reactivations and 2 primary infections. One patient with a prior history developed retinitis.** Descriptive result. No interval was extracted.
+
+- Retrospective cohort from 19 unrelated families · Patients with class II deficiency diagnosed in a single center in Türkiye · Blood and ophthalmic clinical follow-up
+- Comparison — Detection during post-transplant surveillance
+- Denominator — 10 recipients transplanted at the center
+- Window — Follow-up after transplantation
+- Limits — The report does not align every event with the date of HLA-DR recovery. Viremia and disease in an organ require different evidence.
+
+Haskologlu 2026 · *Clinical, immunological, treatment characteristics, and outcomes in 22 patients with major histocompatibility complex class II deficiency.* · Front Immunol
+
+[PMID 42099591](https://pubmed.ncbi.nlm.nih.gov/42099591/) · [DOI](https://doi.org/10.3389/fimmu.2026.1811502) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13143760/) · Article and tables · Table 4 and postoperative infection narrative
+
+Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
+
+Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="mhc-survivors"></a>
+### mhc-survivors · Significant infections at survivor follow-up
+
+**The authors reported no significant infections among survivors.** No contrast interval reported in the abstract.
+
+- Single-center historical transplant cohort · Children with class II deficiency receiving a first transplant in Newcastle, UK · Clinical follow-up
+- Comparison — Within transplant survivors
+- Denominator — Survivors of 25 first transplants. The abstract does not give a separate denominator for infection surveillance.
+- Window — Transplants from 1995–2018, median follow-up 2.9 years
+- Limits — This describes a selected later population. An absence at survivor review does not imply absence of infections during engraftment or among those who died.
+
+Lum 2020 · *Improved transplant survival and long-term disease outcome in children with MHC class II deficiency.* · Blood
+
+[PMID 31932845](https://pubmed.ncbi.nlm.nih.gov/31932845/) · [DOI](https://doi.org/10.1182/blood.2019002690) · Abstract · Abstract, survivor follow-up
+
+Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
+
+Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct)
+
+<a id="grid-acquisition"></a>
+### grid-acquisition · People with at least one ICU-acquired infection
+
+**11% versus 11%** P = 1.000. No effect interval in the abstract.
+
+- Multicenter randomized double-blind trial stopped before recruitment target · Adults with severe sepsis or septic shock and low monocyte HLA-DR on day three · Intensive care
+- Comparison — GM-CSF versus placebo
+- Denominator — 54 assigned GM-CSF and 44 placebo
+- Window — At day 28 or intensive care discharge
+- Limits — Slow recruitment led to early termination. Equal rounded percentages in a small trial leave considerable uncertainty about the effect.
+
+Vacheron 2023 · *Granulocyte-macrophage colony-stimulating factor (GM-CSF) in patients presenting sepsis-induced immunosuppression: The GRID randomized controlled trial.* · J Crit Care
+
+[PMID 37267804](https://pubmed.ncbi.nlm.nih.gov/37267804/) · [DOI](https://doi.org/10.1016/j.jcrc.2023.154330) · Abstract · Abstract, primary outcome and stopping reason
+
+Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+
+Terms · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Critical illness](DICTIONARY.md#state.icu) · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
+
+<a id="abatacept-admissions"></a>
+### abatacept-admissions · First infection-related hospitalization during treatment
+
+**36.7 versus 47.4 per 1,000 person-years. Hazard ratio 0.78.** 95% CI for the hazard ratio 0.64–0.95.
+
+- Propensity-matched active-comparator cohort · US adults with rheumatoid arthritis initiating a biologic in a commercial claims database · Inpatient principal diagnosis
+- Comparison — Abatacept versus TNF inhibitor initiation
+- Denominator — 11,248 matched pairs
+- Window — 2006–2015, mean on-treatment follow-up 0.46 versus 0.41 years
+- Limits — The estimate moved toward one with more permissive treatment-gap rules. Prior drug exposure and disease severity can differ even after matching.
+
+Chen 2020 · *Risk of Hospitalized Infection and Initiation of Abatacept Versus Tumor Necrosis Factor Inhibitors Among Patients With Rheumatoid Arthritis: A Propensity Score-Matched Cohort Study.* · Arthritis Care Res (Hoboken)
+
+[PMID 30570833](https://pubmed.ncbi.nlm.nih.gov/30570833/) · [DOI](https://doi.org/10.1002/acr.23824) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6586544/) · Article and tables · Table 3, primary as-treated analysis
+
+Questions · [Costimulation and downstream response](ATLAS.md#costimulation)
+
+Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+
+<a id="abatacept-comparators"></a>
+### abatacept-comparators · Hospitalized infection by individual comparison drug
+
+**Hazard ratios 0.63 versus infliximab, 0.78 versus adalimumab and 1.19 versus etanercept.** Respective 95% CIs 0.47–0.85, 0.57–1.06 and 0.92–1.53.
+
+- Propensity-matched active-comparator cohort · US adults with rheumatoid arthritis initiating a biologic in a commercial claims database · Inpatient principal diagnosis
+- Comparison — Abatacept versus each of three TNF inhibitors
+- Denominator — Three separately matched samples within the same claims study
+- Window — On treatment in the 2006–2015 database
+- Limits — The individual drug matches draw from a common database. Uncertainty intervals overlap and no randomized ranking is available.
+
+Chen 2020 · *Risk of Hospitalized Infection and Initiation of Abatacept Versus Tumor Necrosis Factor Inhibitors Among Patients With Rheumatoid Arthritis: A Propensity Score-Matched Cohort Study.* · Arthritis Care Res (Hoboken)
+
+[PMID 30570833](https://pubmed.ncbi.nlm.nih.gov/30570833/) · [DOI](https://doi.org/10.1002/acr.23824) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6586544/) · Article and tables · Table 4, matched sensitivity comparisons
+
+Questions · [Costimulation and downstream response](ATLAS.md#costimulation)
+
+Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+
+<a id="cd40-history"></a>
+### cd40-history · Presenting respiratory infection and severe infection history
+
+**42.5% had a sinopulmonary infection at presentation. The report also describes life-threatening infections in 42.5%.** No contrast interval reported in the abstract.
+
+- Clinical and immunologic case series · People with genetically confirmed CD40 ligand deficiency in mainland China · Respiratory and other clinical sites
+- Comparison — Phenotypes within a diagnosed series
+- Denominator — 40 genetically diagnosed patients
+- Window — Presentation and subsequent recorded clinical history
+- Limits — The same percentage does not establish that these were the same people or episodes. The two features can overlap.
+
+Du 2019 · *Clinical, genetic and immunological characteristics of 40 Chinese patients with CD40 ligand deficiency.* · Scand J Immunol
+
+[PMID 31179555](https://pubmed.ncbi.nlm.nih.gov/31179555/) · [DOI](https://doi.org/10.1111/sji.12798) · Abstract · Abstract, clinical features
+
+Questions · [Class switching and selection](ATLAS.md#switch-selection)
+
+Terms · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [CD40 ligand](DICTIONARY.md#mol.cd40l) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="xhigm-pneumocystis"></a>
+### xhigm-pneumocystis · Pneumocystis as a presenting feature
+
+**61 patients among 176 in the cohort had this presenting feature.** The article places 43% alongside 61/176. That percentage is incompatible with the full denominator.
+
+- Multicenter retrospective natural history study · People in an international X-linked hyper-IgM cohort with and without transplantation · Clinical presentation
+- Comparison — Events within a referred population
+- Denominator — 176 patients, 135 with a molecular diagnosis
+- Window — Diagnoses between 1964 and 2013
+- Limits — The percentage may refer to people with a documented infection. Retain the reported count and overall cohort size without assigning that percentage to the full cohort.
+
+de la Morena 2017 · *Long-term outcomes of 176 patients with X-linked hyper-IgM syndrome treated with or without hematopoietic cell transplantation.* · J Allergy Clin Immunol
+
+[PMID 27697500](https://pubmed.ncbi.nlm.nih.gov/27697500/) · [DOI](https://doi.org/10.1016/j.jaci.2016.07.039) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5374029/) · Article and tables · Results, organ involvement at diagnosis
+
+> Correction · The published count of 61 in 176 and adjacent percentage of 43% use inconsistent denominators. The entry preserves the count and explains the ambiguity.
+
+Questions · [Class switching and selection](ATLAS.md#switch-selection)
+
+Terms · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [Pneumocystis pneumonia](DICTIONARY.md#event.pjp)
+
+<a id="xhigm-parasite"></a>
+### xhigm-parasite · Recorded identification of Cryptosporidium
+
+**13/176 overall, including 8/36 with liver disease** Descriptive result. No interval was extracted.
+
+- Multicenter retrospective natural history study · People in an international X-linked hyper-IgM cohort with and without transplantation · Clinical records including liver involvement
+- Comparison — Overall identification and the subgroup with liver disease
+- Denominator — 176 patients, 135 with a molecular diagnosis
+- Window — Diagnoses between 1964 and 2013
+- Limits — The subgroup is contained in the full cohort. Detection methods and opportunities differed across calendar periods and the data do not attribute all liver disease to infection.
+
+de la Morena 2017 · *Long-term outcomes of 176 patients with X-linked hyper-IgM syndrome treated with or without hematopoietic cell transplantation.* · J Allergy Clin Immunol
+
+[PMID 27697500](https://pubmed.ncbi.nlm.nih.gov/27697500/) · [DOI](https://doi.org/10.1016/j.jaci.2016.07.039) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5374029/) · Article and tables · Results, associated liver disease
+
+> Correction · The published count of 61 in 176 and adjacent percentage of 43% use inconsistent denominators. The entry preserves the count and explains the ambiguity.
+
+Questions · [Class switching and selection](ATLAS.md#switch-selection)
+
+Terms · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [Cryptosporidium infection](DICTIONARY.md#event.crypto-gut) · [Liver](DICTIONARY.md#site.liver)
+
+<a id="infant-thymus-admission"></a>
+### infant-thymus-admission · Admissions associated with infectious diseases
+
+**Hospitalization frequency increased in the complete-removal group. This was not reported for partial removal.** No contrast interval reported in the abstract.
+
+- Nonrandomized comparison with prospective immune follow-up · Infants undergoing surgery for congenital cardiac disease before three months of age · Clinical follow-up
+- Comparison — Complete, partial or no thymic removal at cardiac surgery
+- Denominator — 17 with complete and 15 without thymectomy. Partial group size unclear in abstract.
+- Window — Up to three years after surgery
+- Limits — Event counts and group-specific person-time are unavailable in the abstract. Clinical care after surgery could influence hospitalization.
+
+Kurobe 2013 · *Complete but not partial thymectomy in early infancy reduces T-cell-mediated immune response: three-year tracing study after pediatric cardiac surgery.* · J Thorac Cardiovasc Surg
+
+[PMID 23312343](https://pubmed.ncbi.nlm.nih.gov/23312343/) · [DOI](https://doi.org/10.1016/j.jtcvs.2012.12.015) · Abstract · Abstract, hospitalization comparison
+
+Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
+
+Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization) · [Thymectomy](DICTIONARY.md#pt.thymectomy)
+
+<a id="neonate-thymus-illness"></a>
+### neonate-thymus-illness · Patients with multiple recorded infections
+
+**23/78 (30%) versus 2/27 (7%). Adjusted odds ratio 2.99.** Unadjusted P = 0.02. After adjustment for bypass duration and surgical era, 95% CI 0.82–15.85 and P = 0.10.
+
+- Retrospective comparison by surgical extent · Neonates having cardiac surgery by sternotomy in 2015–2024 · Clinical records
+- Comparison — Total versus partial thymectomy
+- Denominator — 78 with total and 27 with partial removal. Separate exploratory biomarker cohorts excluded here.
+- Window — Postoperative records. Exact infection observation period unspecified in the abstract.
+- Limits — The comparator had two events. Surgical complexity and follow-up remain important, and the adjusted interval includes a wide range of effects.
+
+Rojas 2026 · *Thymectomy Extent, Immune Recovery, and Infectious Burden After Neonatal Cardiac Surgery.* · J Am Heart Assoc
+
+[PMID 42999988](https://pubmed.ncbi.nlm.nih.gov/42999988/) · [DOI](https://doi.org/10.1161/jaha.126.055490) · Abstract · Abstract, adjusted infection analysis
+
+Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
+
+Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [Thymectomy](DICTIONARY.md#pt.thymectomy)
+
+<a id="nkr-breakthrough"></a>
+### nkr-breakthrough · Documented SARS-CoV-2 infection after at least two vaccine doses
+
+**1,005 breakthrough infections. No clear separation in acquisition across the modeled antibody thresholds.** Descriptive result. No interval was extracted.
+
+- National register with post-vaccination antibody follow-up · Adults with a functioning kidney graft at the start of the pandemic in Norway · Infection registry and clinical testing
+- Comparison — Acquisition according to response threshold
+- Denominator — 3,607 people in the registry, 3,260 receiving at least two doses during observation
+- Window — Through 11 November 2022 with changing vaccine coverage
+- Limits — The paper gives 1,094 total infections in Results and 1,090 in the abstract. Both give 1,005 after two or more doses. Testing policy and exposure changed during follow-up.
+
+Hovd 2023 · *Humoral vaccine response and breakthrough infections in kidney transplant recipients during the COVID-19 pandemic: a nationwide cohort study.* · EClinicalMedicine
+
+[PMID 37362086](https://pubmed.ncbi.nlm.nih.gov/37362086/) · [DOI](https://doi.org/10.1016/j.eclinm.2023.102035) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10242148/) · Article and tables · Results, infections, and Figure 2B
+
+> Correction · The main results give 1,094 infections and 12,702 serum samples. The abstract gives 1,090 and 12,701 respectively. Both report 1,005 breakthrough infections.
+
+Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
+
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · [COVID-19](DICTIONARY.md#event.covid) · [Laboratory detection](DICTIONARY.md#read.detection)
+
+<a id="nkr-mortality"></a>
+### nkr-mortality · COVID-19-related mortality after documented infection by antibody response criterion
+
+**Reported hazard ratio 1.71 at day 40 comparing the 5 with the 5,000 BAU/mL response criterion.** 95% CI 1.14–2.56. No clear contrast was seen at days 7, 14 or 21.
+
+- National register with post-vaccination antibody follow-up · Adults with a functioning kidney graft at the start of the pandemic in Norway · Clinical register and serum
+- Comparison — Model-based comparison at two antibody criteria
+- Denominator — Infected recipients in time-dependent response models. Threshold-specific risk sets vary.
+- Window — 40 days after infection
+- Limits — The comparison uses models with changing definitions of response. It is not a direct comparison of two exclusive antibody concentration bins. Conditioning on infection also changes the population.
+
+Hovd 2023 · *Humoral vaccine response and breakthrough infections in kidney transplant recipients during the COVID-19 pandemic: a nationwide cohort study.* · EClinicalMedicine
+
+[PMID 37362086](https://pubmed.ncbi.nlm.nih.gov/37362086/) · [DOI](https://doi.org/10.1016/j.eclinm.2023.102035) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10242148/) · Article and tables · Figure 3, accompanying Results and interval in the abstract
+
+> Correction · The main results give 1,094 infections and 12,702 serum samples. The abstract gives 1,090 and 12,701 respectively. Both report 1,005 breakthrough infections.
+
+Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
+
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · [COVID-19](DICTIONARY.md#event.covid) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+
+<a id="c1q-history"></a>
+### c1q-history · Infection histories with or without lupus
+
+**16 had both lupus and infection, 5 had infections without lupus and 4 had neither reported. Overall 36 had lupus.** No contrast interval reported in the abstract.
+
+- Clinician survey with longitudinal case histories · People with C1q deficiency reported by treating clinicians internationally · Clinical history
+- Comparison — Co-occurrence of infection history and lupus
+- Denominator — 45 people from 31 families, including 25 already published
+- Window — Median 11 years of follow-up after diagnosis
+- Limits — This clinician survey includes relatives and previously published cases. Case selection and ascertainment preclude population estimates.
+
+van Schaarenburg 2015 · *Marked variability in clinical presentation and outcome of patients with C1q immunodeficiency.* · J Autoimmun
+
+[PMID 26119135](https://pubmed.ncbi.nlm.nih.gov/26119135/) · [DOI](https://doi.org/10.1016/j.jaut.2015.06.002) · Abstract · Abstract, case categories
+
+Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest)
+
+Terms · [Inherited C1q deficiency](DICTIONARY.md#state.c1q) · [Complement C1q](DICTIONARY.md#mol.c1q) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
+
+<a id="home-dialysis"></a>
+### home-dialysis · Admissions attributable to infection
+
+**Infections accounted for about 35.8% of all hospitalizations. The rate ratio of non-access to access-related infections was 1.7 to 1.** No contrast interval reported in the abstract.
+
+- Retrospective hospital record review · People receiving home hemodialysis · Admissions across clinical sites
+- Comparison — Infection admissions by relationship to vascular access
+- Denominator — 165 people. The published percentage uses admissions as the denominator.
+- Window — July 2005 to August 2010, median follow-up five years
+- Limits — This is a share of admissions in a home dialysis cohort. Underlying illness, route of access and care setting all matter.
+
+Bi 2015 · *Infection-Related Hospitalizations in Home Hemodialysis Patients.* · Blood Purif
+
+[PMID 26445218](https://pubmed.ncbi.nlm.nih.gov/26445218/) · [DOI](https://doi.org/10.1159/000433517) · Abstract · Abstract, hospitalizations and access-related infections
+
+Questions · [Complement during dialysis](ATLAS.md#complement-circulation)
+
+Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+
+<a id="asplenia-sepsis"></a>
+### asplenia-sepsis · Standardized incidence of hospitalization for sepsis
+
+**Standardized incidence ratio 5.7 overall, 3.4 following trauma and 18 following a hematologic malignancy.** Respective 95% CIs 5.6–6.0, 3.0–3.8 and 16–19.
+
+- Population-based linkage of inpatient and cause-of-death registers · Patients undergoing splenectomy in the Swedish inpatient register · Hospital admissions
+- Comparison — Observed admissions relative to expected numbers in the general population
+- Denominator — 20,132 people after splenectomy
+- Window — Splenectomies in 1970–2009 with subsequent follow-up
+- Limits — Indication affects prognosis, co-treatment and comparison with the population. The between-indication difference cannot be assigned solely to splenectomy.
+
+Edgren 2014 · *Splenectomy and the risk of sepsis: a population-based cohort study.* · Ann Surg
+
+[PMID 24374533](https://pubmed.ncbi.nlm.nih.gov/24374533/) · [DOI](https://doi.org/10.1097/sla.0000000000000439) · Abstract · Abstract, indication-specific estimates
+
+Questions · [Splenic filtration](ATLAS.md#splenic-filter)
+
+Terms · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia) · [Spleen](DICTIONARY.md#site.spleen) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization) · [Haematological malignancy](DICTIONARY.md#is.haematological-malignancy)
+
+<a id="asplenia-children"></a>
+### asplenia-children · Hospital admission with sepsis after childhood splenectomy
+
+**13/195 (7%) were admitted with sepsis, 1.8 per 100 person-years. Five of the 13 events occurred during the first year.** Rate 95% CI 1.0–3.1 per 100 person-years. Median time among events 224 days, IQR 109–606.
+
+- Retrospective pediatric cohort · Children after splenectomy in a US military family claims database · Inpatient diagnoses
+- Comparison — Sepsis admissions during observation after surgery
+- Denominator — 195 children
+- Window — Database years 2005–2014
+- Limits — No unoperated comparison group. An event fraction in a selected claims cohort differs from a standardized incidence ratio.
+
+Madenci 2019 · *Incidence and risk factors for sepsis after childhood splenectomy.* · J Pediatr Surg
+
+[PMID 30029846](https://pubmed.ncbi.nlm.nih.gov/30029846/) · [DOI](https://doi.org/10.1016/j.jpedsurg.2018.06.024) · Abstract · Abstract, sepsis events and timing
+
+Questions · [Splenic filtration](ATLAS.md#splenic-filter)
+
+Terms · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia) · [Spleen](DICTIONARY.md#site.spleen) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+
+<a id="baby-sepsis"></a>
+### baby-sepsis · Episodes of sepsis or bacteremia
+
+**3 versus 6 episodes during trial observation.** Descriptive result. No interval was extracted.
+
+- BABY HUG randomized double-blind trial · Infants aged 9–18 months with sickle cell anemia at 13 US centers · Clinical and blood culture surveillance
+- Comparison — Hydroxyurea versus placebo
+- Denominator — 96 versus 97 infants in the trial groups
+- Window — Two years of treatment
+- Limits — Episodes can recur in an infant. The trial was designed around organ outcomes and has few such events. This count does not establish equivalent infection rates.
+
+Wang 2011 · *Hydroxycarbamide in very young children with sickle-cell anaemia: a multicentre, randomised, controlled trial (BABY HUG).* · Lancet
+
+[PMID 21571150](https://pubmed.ncbi.nlm.nih.gov/21571150/) · [DOI](https://doi.org/10.1016/s0140-6736(11)60355-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3133619/) · Article and tables · Results, adverse events and Table 4
+
+Questions · [Size and function of the spleen](ATLAS.md#infant-spleen)
+
+Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Hydroxyurea](DICTIONARY.md#drug.hydroxyurea) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Bloodstream infection](DICTIONARY.md#event.bsi)
+
+<a id="props-early"></a>
+### props-early · Children with documented pneumococcal septicemia
+
+**2/105 versus 13/110. The trial reported an 84% reduction in incidence.** P = 0.0025.
+
+- Double-blind randomized prevention trial · Children under three years with sickle cell anemia · Bloodstream
+- Comparison — Penicillin versus placebo
+- Denominator — 105 children assigned prevention and 110 placebo
+- Window — Mean 15 months, stopped eight months early
+- Limits — Early termination, age and historical background care matter. The study did not link individual spleen scans to benefit.
+
+Gaston 1986 · *Prophylaxis with oral penicillin in children with sickle cell anemia. A randomized trial.* · N Engl J Med
+
+[PMID 3086721](https://pubmed.ncbi.nlm.nih.gov/3086721/) · [DOI](https://doi.org/10.1056/nejm198606193142501) · Abstract · Abstract, documented septicemia and early stopping
+
+Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
+
+Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Penicillin prophylaxis](DICTIONARY.md#drug.penicillin) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Bloodstream infection](DICTIONARY.md#event.bsi)
+
+<a id="props-later"></a>
+### props-later · Children with systemic pneumococcal infection
+
+**2 (1.0%) versus 4 (2.0%). Relative risk 0.5.** 95% CI 0.1–2.7.
+
+- Randomized double-blind continuation trial · Children with sickle cell anemia who had received earlier prophylaxis and vaccination at 18 US hospitals · Invasive clinical disease
+- Comparison — Continued penicillin versus placebo after prior prophylaxis
+- Denominator — 400 randomized around their fifth birthday
+- Window — Mean 3.2 years
+- Limits — Only six events occurred. Earlier prevention and the older age of the children define a different population. The wide interval gives little precision.
+
+Falletta 1995 · *Discontinuing penicillin prophylaxis in children with sickle cell anemia. Prophylactic Penicillin Study II.* · J Pediatr
+
+[PMID 7472817](https://pubmed.ncbi.nlm.nih.gov/7472817/) · [DOI](https://doi.org/10.1016/s0022-3476(95)70154-0) · Abstract · Abstract, study eligibility and systemic infections
+
+Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
+
+Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Penicillin prophylaxis](DICTIONARY.md#drug.penicillin) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine)
+
+<a id="capita-pneumonia"></a>
+### capita-pneumonia · First episode of community-acquired pneumonia due to a vaccine serotype
+
+**49 versus 90 people. Vaccine efficacy 45.6%.** 95.2% CI 21.8–62.5%.
+
+- CAPiTA randomized double-blind trial · Community-dwelling adults aged at least 65 years in the Netherlands · Lower respiratory tract
+- Comparison — 13-valent conjugate vaccine versus placebo
+- Denominator — 84,496 randomized. The reported counts use the per-protocol population.
+- Window — Mean 3.97 years
+- Limits — This is a serotype-specific endpoint. The published confidence level differs from the invasive-disease comparison.
+
+Bonten 2015 · *Polysaccharide conjugate vaccine against pneumococcal pneumonia in adults.* · N Engl J Med
+
+[PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/) · [DOI](https://doi.org/10.1056/nejmoa1408544) · Abstract · Abstract, per-protocol results
+
+Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+
+Terms · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+
+<a id="capita-invasive"></a>
+### capita-invasive · First vaccine-type invasive pneumococcal disease
+
+**7 versus 28 people. Vaccine efficacy 75.0%.** 95% CI 41.4–90.8%.
+
+- CAPiTA randomized double-blind trial · Community-dwelling adults aged at least 65 years in the Netherlands · Normally sterile sites
+- Comparison — 13-valent conjugate vaccine versus placebo
+- Denominator — 84,496 randomized. The reported counts use the per-protocol population.
+- Window — Mean 3.97 years
+- Limits — A vaccine-type invasive case may also meet a respiratory definition. The outcomes cannot be added.
+
+Bonten 2015 · *Polysaccharide conjugate vaccine against pneumococcal pneumonia in adults.* · N Engl J Med
+
+[PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/) · [DOI](https://doi.org/10.1056/nejmoa1408544) · Abstract · Abstract, invasive disease
+
+Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+
+Terms · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus)
+
+<a id="capita-all"></a>
+### capita-all · Community-acquired pneumonia from any cause
+
+**747 versus 787 people. Vaccine efficacy 5.1%.** 95% CI −5.1 to 14.2%.
+
+- CAPiTA randomized double-blind trial · Community-dwelling adults aged at least 65 years in the Netherlands · Lower respiratory tract
+- Comparison — 13-valent conjugate vaccine versus placebo
+- Denominator — 84,496 randomized. Modified intention-to-treat analysis.
+- Window — Mean 3.97 years
+- Limits — Both case definition and analysis population differ from the primary per-protocol comparison. The interval includes zero.
+
+Bonten 2015 · *Polysaccharide conjugate vaccine against pneumococcal pneumonia in adults.* · N Engl J Med
+
+[PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/) · [DOI](https://doi.org/10.1056/nejmoa1408544) · Abstract · Abstract, modified intention-to-treat results
+
+Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+
+Terms · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+
+<a id="c5-us-history"></a>
+### c5-us-history · Documented meningococcal disease during treatment
+
+**16 cases with bloodstream involvement, including 6 with evidence of meningitis. Fourteen had a documented prior meningococcal vaccination.** The treated and vaccinated denominators are missing.
+
+- Public health case review · US surveillance cases in eculizumab recipients from ten jurisdictions · Blood and central nervous system
+- Comparison — Clinical manifestations among reported cases
+- Denominator — 16 reported cases. Total treated population unavailable.
+- Window — 2008–2016
+- Limits — The review included 10 people treated for PNH, five for atypical hemolytic uremic syndrome and one for another condition. It cannot estimate vaccine effectiveness.
+
+McNamara 2017 · *High Risk for Invasive Meningococcal Disease Among Patients Receiving Eculizumab (Soliris) Despite Receipt of Meningococcal Vaccine.* · MMWR Morb Mortal Wkly Rep
+
+[PMID 28704351](https://pubmed.ncbi.nlm.nih.gov/28704351/) · [DOI](https://doi.org/10.15585/mmwr.mm6627e1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5687588/) · Article and tables · Case investigation results, first table and vaccination history
+
+Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+
+Terms · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Meningococcal disease](DICTIONARY.md#event.meningococcal) · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh)
+
+<a id="c5-global"></a>
+### c5-global · Reports of meningococcal infection during cumulative exposure
+
+**7 clinical trial and 232 postmarketing cases, corresponding to 0.28 and 0.25 per 100 patient-years.** Descriptive result. No interval was extracted.
+
+- Clinical trial and postmarketing pharmacovigilance · Eculizumab recipients across clinical indications in a global manufacturer safety database · Clinical safety reports
+- Comparison — Cases separately within trial and postmarketing surveillance
+- Denominator — 2,457 trial and 91,052 postmarketing patient-years
+- Window — March 2007 to October 2024 for this product
+- Limits — These are reporting rates. Reporting completeness and exposure estimates differ. Some cases may overlap national surveillance. No untreated or contemporaneous comparison is available here.
+
+Carrillo Infante 2025 · *Eculizumab and ravulizumab clinical trial and real-world pharmacovigilance of meningococcal infections across indications.* · PLoS One
+
+[PMID 40938812](https://pubmed.ncbi.nlm.nih.gov/40938812/) · [DOI](https://doi.org/10.1371/journal.pone.0332073) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12431217/) · Article and tables · Results, eculizumab exposure and cumulative rates before Table 1
+
+Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+
+Terms · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Meningococcal disease](DICTIONARY.md#event.meningococcal)
+
+<a id="cgd-serious"></a>
+### cgd-serious · People with infection requiring hospitalization and parenteral antibiotics
+
+**14/63 versus 30/65 had a serious infection.** P = 0.002 for people affected and P = 0.0006 for the primary time-to-first-event comparison.
+
+- Randomized double-blind trial · People with chronic granulomatous disease, median age 15 years · Clinical follow-up
+- Comparison — Interferon gamma versus placebo
+- Denominator — 63 versus 65 randomized
+- Window — Up to one year
+- Limits — Hospital care and use of antibiotics contributed to the definition. The trial did not link individual assay changes to this benefit.
+
+International Chronic Granulomatous Disease Cooperative Study Group 1991 · *A controlled trial of interferon gamma to prevent infection in chronic granulomatous disease.* · N Engl J Med
+
+[PMID 1846940](https://pubmed.ncbi.nlm.nih.gov/1846940/) · [DOI](https://doi.org/10.1056/nejm199102213240801) · Abstract · Abstract, primary endpoint and participant counts
+
+Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
+
+Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Interferon gamma therapy](DICTIONARY.md#drug.ifng) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+
+<a id="cgd-repeats"></a>
+### cgd-repeats · Total serious infections including repeat episodes
+
+**20 versus 56 serious infections** P &lt; 0.0001.
+
+- Randomized double-blind trial · People with chronic granulomatous disease, median age 15 years · Clinical follow-up
+- Comparison — Interferon gamma versus placebo
+- Denominator — 63 versus 65 randomized, counting all episodes
+- Window — Up to one year
+- Limits — Episodes within one person can be correlated. These are the same trial groups as the first-event analysis.
+
+International Chronic Granulomatous Disease Cooperative Study Group 1991 · *A controlled trial of interferon gamma to prevent infection in chronic granulomatous disease.* · N Engl J Med
+
+[PMID 1846940](https://pubmed.ncbi.nlm.nih.gov/1846940/) · [DOI](https://doi.org/10.1056/nejm199102213240801) · Abstract · Abstract, total episodes
+
+Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
+
+Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Interferon gamma therapy](DICTIONARY.md#drug.ifng)
+
+<a id="cgd-sites"></a>
+### cgd-sites · Reported clinical sites of infection
+
+**87% had a lung infection and 32% had a liver abscess.** No contrast interval reported in the abstract.
+
+- Retrospective series restricted to selected infection categories · People with confirmed chronic granulomatous disease followed at one center · Respiratory tract and liver
+- Comparison — Recorded histories within the cohort
+- Denominator — 268 people
+- Window — Four decades of clinical records
+- Limits — Individuals may contribute to both categories. The series restricted detailed microbiologic review. Overlap with the residual-function cohort is possible.
+
+Marciano 2015 · *Common severe infections in chronic granulomatous disease.* · Clin Infect Dis
+
+[PMID 25537876](https://pubmed.ncbi.nlm.nih.gov/25537876/) · [DOI](https://doi.org/10.1093/cid/ciu1154) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4400412/) · Abstract · Abstract, clinical sites
+
+Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
+
+Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Liver](DICTIONARY.md#site.liver) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="hlh-concurrent"></a>
+### hlh-concurrent · Clinical or laboratory signs of infection at presentation
+
+**22/32 had infection evidence, including 13 considered familial cases.** No contrast interval reported in the abstract.
+
+- Retrospective pediatric clinical study · Children with HLH including 16 with affected siblings · Presentation and laboratory evidence
+- Comparison — Recorded infection evidence including familial cases
+- Denominator — 32 children
+- Window — At clinical presentation
+- Limits — Family history was central to classification in this older series. Infection at presentation cannot distinguish inherited from acquired disease.
+
+Henter 1993 · *Familial hemophagocytic lymphohistiocytosis and viral infections.* · Acta Paediatr
+
+[PMID 8391350](https://pubmed.ncbi.nlm.nih.gov/8391350/) · [DOI](https://doi.org/10.1111/j.1651-2227.1993.tb12699.x) · Abstract · Abstract, family history and concurrent infections
+
+Questions · [Delivery and target loss](ATLAS.md#granule-release)
+
+Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Haemophagocytic lymphohistiocytosis](DICTIONARY.md#is.haemophagocytic-lymphohistiocytosis) · [Epstein–Barr virus infection](DICTIONARY.md#event.ebv) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv)
+
+<a id="hlh-timing"></a>
+### hlh-timing · Identified infection at onset and significant illness during therapy
+
+**An agent was documented in 5/18 at presentation. Significant infections occurred in 10/18 during treatment.** No contrast interval reported in the abstract.
+
+- Retrospective pediatric chart review · Children classified with primary HLH · Clinical follow-up
+- Comparison — Infection documentation at presentation and during therapy
+- Denominator — 18 children
+- Window — 15-year series
+- Limits — The two groups may overlap. Detection at presentation and clinically significant illness under treatment use different criteria and exposure times.
+
+Sung 2001 · *The role of infections in primary hemophagocytic lymphohistiocytosis: a case series and review of the literature.* · Clin Infect Dis
+
+[PMID 11595993](https://pubmed.ncbi.nlm.nih.gov/11595993/) · [DOI](https://doi.org/10.1086/323675) · Abstract · Abstract, timing of infection
+
+Questions · [Delivery and target loss](ATLAS.md#granule-release)
+
+Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Haemophagocytic lymphohistiocytosis](DICTIONARY.md#is.haemophagocytic-lymphohistiocytosis)
+
+<a id="hlh-fatal"></a>
+### hlh-fatal · Fatal invasive infection among deaths
+
+**Invasive infection was attributed as the cause in 8 of 12 deaths, including 6 attributed to invasive fungal infection.** Descriptive result. No interval was extracted.
+
+- Retrospective pediatric chart review · Children classified with primary HLH · Clinical follow-up
+- Comparison — Causes among the children who died
+- Denominator — 12 deaths among 18 patients
+- Window — Terminal illness and autopsy records
+- Limits — This fraction among deaths must not be applied to all children with HLH. Treatment and ascertainment changed over the period.
+
+Sung 2001 · *The role of infections in primary hemophagocytic lymphohistiocytosis: a case series and review of the literature.* · Clin Infect Dis
+
+[PMID 11595993](https://pubmed.ncbi.nlm.nih.gov/11595993/) · [DOI](https://doi.org/10.1086/323675) · Abstract · Abstract, cause of death
+
+Questions · [Delivery and target loss](ATLAS.md#granule-release)
+
+Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Haemophagocytic lymphohistiocytosis](DICTIONARY.md#is.haemophagocytic-lymphohistiocytosis) · [Invasive fungal disease](DICTIONARY.md#ev.invasive-fungal-disease)
+
+<a id="adcc-household-symptoms"></a>
+### adcc-household-symptoms · Peak symptom severity among contacts with confirmed influenza
+
+**The authors describe an inverse association with baseline activity in the H1N1 subgroup. There was no clear corresponding finding for H3N2 or for shedding.** Reported P = 0.05 in the H1N1 comparison. The signed quantity labeled R² is ambiguous and is left untranscribed.
+
+- Prospective household study with response testing · Household contacts of people with influenza in Hong Kong · Blood and respiratory follow-up
+- Comparison — Baseline activity versus later peak symptom score within subtype
+- Denominator — 13 and 29 infected contacts in the two main subtype groups. Available symptom pairs may be fewer.
+- Window — Enrollment at household case detection and follow-up
+- Limits — This is a small exploratory comparison conditional on infection. Peak symptoms are distinct from the probability of acquisition.
+
+Valkenburg 2019 · *Cross-reactive antibody-dependent cellular cytotoxicity antibodies are increased by recent infection in a household study of influenza transmission.* · Clin Transl Immunology
+
+[PMID 31763042](https://pubmed.ncbi.nlm.nih.gov/31763042/) · [DOI](https://doi.org/10.1002/cti2.1092) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6864499/) · Article and tables · Figure 4A–D and accompanying text
+
+> Correction · The text accompanying Figure 4 gives a negative quantity labeled R². The atlas reports the stated direction and P value without reinterpreting that statistic.
+
+Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
+
+Terms · [Influenza](DICTIONARY.md#event.influenza) · [Antibody-dependent cellular cytotoxicity readout](DICTIONARY.md#read.adcc) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="adcc-children"></a>
+### adcc-children · Pre-existing antibody-dependent cellular activity in relation to clinical illness
+
+**The authors found no association with protection from clinical illness. Detectable activity was more frequent among clinical than subclinical cases.** No contrast interval reported in the abstract.
+
+- Longitudinal serum and clinical analysis · Young children in an existing prospective cohort during the 2009 H1N1 pandemic · Serum and clinical follow-up
+- Comparison — Clinical versus subclinical influenza
+- Denominator — Child count unavailable in abstract
+- Window — Pre-existing activity and subsequent pandemic influenza
+- Limits — Activity was also related to age. The comparison addresses illness among children and uses a different assay and exposure history from adult studies.
+
+Co 2014 · *Relationship of preexisting influenza hemagglutination inhibition, complement-dependent lytic, and antibody-dependent cellular cytotoxicity antibodies to the development of clinical illness in a prospective study of A(H1N1)pdm09 Influenza in children.* · Viral Immunol
+
+[PMID 25141276](https://pubmed.ncbi.nlm.nih.gov/25141276/) · [DOI](https://doi.org/10.1089/vim.2014.0061) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4183906/) · Abstract · Abstract, clinical and subclinical cases
+
+Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
+
+Terms · [Influenza](DICTIONARY.md#event.influenza) · [Antibody-dependent cellular cytotoxicity readout](DICTIONARY.md#read.adcc) · [Hemagglutination inhibition](DICTIONARY.md#read.hai)
+
+<a id="vitiligo-nose"></a>
+### vitiligo-nose · Nasopharyngitis reported during treatment
+
+**46 (7.2%) and 7 (2.6%) affected, with exposure-adjusted rates of 5.3 in both groups per 100 person-years.** Rate 95% CIs 3.9–7.1 and 2.2–11.0 respectively.
+
+- Pooled safety follow-up by exposure · Treated participants from TRuE-V1, TRuE-V2 and the extension · Upper airway
+- Comparison — During active cream versus vehicle exposure
+- Denominator — 673 unique treated participants. 637 active and 270 vehicle exposures contributing 867.9 and 131.1 person-years.
+- Window — Up to 104 weeks including extension
+- Limits — A person can contribute to both exposure groups after switching. Clinical coding does not establish etiology. Unequal exposure times change the crude comparison.
+
+Rosmarin 2025 · *Long-Term Integrated Safety Summary of Ruxolitinib Cream in Phase 3 Clinical Trials of Patients with Vitiligo.* · Dermatol Ther (Heidelb)
+
+[PMID 41125994](https://pubmed.ncbi.nlm.nih.gov/41125994/) · [DOI](https://doi.org/10.1007/s13555-025-01555-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12619853/) · Article and tables · Table 1, nasopharyngitis
+
+Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
+
+Terms · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Topical ruxolitinib](DICTIONARY.md#drug.rux-cream) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis)
+
+<a id="vitiligo-serious"></a>
+### vitiligo-serious · Serious infections during treatment
+
+**4 (0.6%) during active exposure versus none during vehicle exposure.** Exposure-adjusted rate 0.5 per 100 person-years (95% CI 0.1–1.2) during active treatment.
+
+- Pooled safety follow-up by exposure · Treated participants from TRuE-V1, TRuE-V2 and the extension · Multiple clinical sites
+- Comparison — During active cream versus vehicle exposure
+- Denominator — 673 unique treated participants. 637 active and 270 vehicle exposures contributing 867.9 and 131.1 person-years.
+- Window — Up to 104 weeks including extension
+- Limits — Sparse events and unequal observation times limit precision. A zero in the shorter exposure group is not proof of a difference.
+
+Rosmarin 2025 · *Long-Term Integrated Safety Summary of Ruxolitinib Cream in Phase 3 Clinical Trials of Patients with Vitiligo.* · Dermatol Ther (Heidelb)
+
+[PMID 41125994](https://pubmed.ncbi.nlm.nih.gov/41125994/) · [DOI](https://doi.org/10.1007/s13555-025-01555-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12619853/) · Article and tables · Table 3, serious infection
+
+Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
+
+Terms · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Topical ruxolitinib](DICTIONARY.md#drug.rux-cream) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+
+<a id="eliana-early"></a>
+### eliana-early · Participants with a reported infection in each interval
+
+**49/137 (36%) in the first interval and 18/126 (14%) in the next. Grade 3 or 4 events affected 14% and 8% respectively.** Descriptive result. No interval was extracted.
+
+- Pooled safety analysis of two single-arm trials · Children and young adults treated in the ELIANA and ENSIGN trials · Multiple clinical sites
+- Comparison — Patients with any infection by interval
+- Denominator — 137 infused participants in the initial interval and 126 observed in the later interval
+- Window — First four weeks and subsequent four weeks after infusion
+- Limits — People can appear in both intervals. Treatment before infusion, prolonged cytopenias and relapse care also affect ascertainment.
+
+Levine 2021 · *Pooled safety analysis of tisagenlecleucel in children and young adults with B cell acute lymphoblastic leukemia.* · J Immunother Cancer
+
+[PMID 34353848](https://pubmed.ncbi.nlm.nih.gov/34353848/) · [DOI](https://doi.org/10.1136/jitc-2020-002287) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8344270/) · Article and tables · Table 3 and Results on infections
+
+Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
+
+Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [CAR T cell](DICTIONARY.md#cell.cart)
+
+<a id="eliana-late"></a>
+### eliana-late · Grade 3 or 4 infections at least a year after infusion without leukemia relapse
+
+**7/59 (12%) in the longer follow-up group** Descriptive result. No interval was extracted.
+
+- Pooled safety analysis of two single-arm trials · Children and young adults treated in the ELIANA and ENSIGN trials · Multiple clinical sites
+- Comparison — Among people observed for at least a year
+- Denominator — 59 with at least one year of follow-up
+- Window — At least one year after infusion
+- Limits — Only those under longer observation contribute. The proportion is not directly comparable with that of all early recipients.
+
+Levine 2021 · *Pooled safety analysis of tisagenlecleucel in children and young adults with B cell acute lymphoblastic leukemia.* · J Immunother Cancer
+
+[PMID 34353848](https://pubmed.ncbi.nlm.nih.gov/34353848/) · [DOI](https://doi.org/10.1136/jitc-2020-002287) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8344270/) · Article and tables · Results, infections after one year
+
+Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
+
+Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [CAR T cell](DICTIONARY.md#cell.cart)
+
+<a id="transfer-response"></a>
+### transfer-response · Cumulative complete or partial clinical study response
+
+**74.0% overall. The corresponding estimate among the 23 with CMV was 73.9%.** 95% CIs 58.5–89.5% overall and 51.2–96.6% in the CMV group.
+
+- Multicenter clinical study of transferred antigen-specific T cells · Stem cell recipients with severe infections persisting despite prior care · Blood and clinical assessment
+- Comparison — Change after cellular therapy in a single treated group
+- Denominator — 50 participants, including 23 with CMV, 18 with adenovirus and 9 with EBV
+- Window — First six weeks of response assessment
+- Limits — Response includes partial improvement. The study has no concurrent untreated group, and other treatments or host recovery can influence the outcome.
+
+Leen 2013 · *Multicenter study of banked third-party virus-specific T cells to treat severe viral infections after hematopoietic stem cell transplantation.* · Blood
+
+[PMID 23610374](https://pubmed.ncbi.nlm.nih.gov/23610374/) · [DOI](https://doi.org/10.1182/blood-2013-02-486324) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3695359/) · Abstract · Abstract, six-week response estimate
+
+Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
+
+Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Epstein–Barr virus infection](DICTIONARY.md#event.ebv) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Adenovirus infection](DICTIONARY.md#event.adeno)
+
+<a id="cmv-treatment-use"></a>
+### cmv-treatment-use · Need for CMV-directed medication
+
+**17% versus 36% required medication. The authors reported no reduction in reactivation rates.** P = 0.01 for medication use.
+
+- Phase II cellular therapy cohort with a contemporaneous comparison group · Recipients of allogeneic stem cell transplants at participating centers · Blood and treatment history
+- Comparison — Cell therapy cohort versus contemporaneous controls
+- Denominator — 50 received cells. Size of the comparison population unavailable in the abstract.
+- Window — After transplantation, with cell transfer starting later in follow-up
+- Limits — Comparison groups were not randomized. Treatment use includes clinical decisions, and the clock for reactivation begins before the cellular intervention.
+
+Blyth 2013 · *Donor-derived CMV-specific T cells reduce the requirement for CMV-directed pharmacotherapy after allogeneic stem cell transplantation.* · Blood
+
+[PMID 23435462](https://pubmed.ncbi.nlm.nih.gov/23435462/) · [DOI](https://doi.org/10.1182/blood-2012-08-448977) · Abstract · Abstract, comparison with contemporaneous controls
+
+Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
+
+Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells)
+
+<a id="cmv-transfer-timing"></a>
+### cmv-transfer-timing · Timing of CMV reactivation in the cellular treatment group
+
+**26 of 50 had reactivation after transplant. Only five reactivated after cell transfer.** Descriptive result. No interval was extracted.
+
+- Phase II cellular therapy cohort with a contemporaneous comparison group · Recipients of allogeneic stem cell transplants at participating centers · Blood and treatment history
+- Comparison — After transplant with the subset occurring after cell transfer
+- Denominator — 50 recipients of transferred cells
+- Window — After transplantation, with cell transfer starting later in follow-up
+- Limits — Counting all events after transplantation as post-treatment failures would put some events before treatment. Comparing these periods ignores selection and unequal time at risk.
+
+Blyth 2013 · *Donor-derived CMV-specific T cells reduce the requirement for CMV-directed pharmacotherapy after allogeneic stem cell transplantation.* · Blood
+
+[PMID 23435462](https://pubmed.ncbi.nlm.nih.gov/23435462/) · [DOI](https://doi.org/10.1182/blood-2012-08-448977) · Abstract · Abstract, phase II cohort
+
+Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
+
+Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv)
+
+<a id="cmv-clearance-first"></a>
+### cmv-clearance-first · Confirmed clearance of CMV from blood
+
+**190/273 (69.6%) versus 212/274 (77.4%). Adjusted difference −7.7 percentage points.** 95% CI −14.98 to −0.36. The lower bound missed the prespecified −7-point noninferiority criterion.
+
+- AURORA randomized double-blind active-comparator trial · Hematopoietic cell recipients with a first asymptomatic CMV infection · Blood
+- Comparison — Maribavir versus valganciclovir
+- Denominator — 273 on maribavir and 274 on valganciclovir in the treated analysis
+- Window — Primary endpoint at week 8
+- Limits — This trial studied a first asymptomatic infection with antiviral treatment. It is not a comparison with cellular therapy.
+
+Papanicolaou 2024 · *Treatment for First Cytomegalovirus Infection Post-Hematopoietic Cell Transplant in the AURORA Trial: A Multicenter, Double-Blind, Randomized, Phase 3 Trial Comparing Maribavir With Valganciclovir.* · Clin Infect Dis
+
+[PMID 38036487](https://pubmed.ncbi.nlm.nih.gov/38036487/) · [DOI](https://doi.org/10.1093/cid/ciad709) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10954327/) · Article and tables · Figure 3 and primary efficacy analysis
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/39095060/) · The journal corrected the week 8 interval in Figure 4 for the composite outcome (−14.64 to 0.02). The primary blood-clearance interval comes from Figure 3. The composite record here uses the week 16 result.
+
+Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
+
+Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv)
+
+<a id="cmv-maintained"></a>
+### cmv-maintained · Confirmed clearance maintained through follow-up without tissue-invasive disease
+
+**52.7% versus 48.5%. Adjusted difference 4.4 percentage points.** 95% CI −3.91 to 12.76.
+
+- AURORA randomized double-blind active-comparator trial · Hematopoietic cell recipients with a first asymptomatic CMV infection · Blood and clinical evaluation for tissue disease
+- Comparison — Maribavir versus valganciclovir
+- Denominator — 273 on maribavir and 274 on valganciclovir in the treated analysis
+- Window — Week 8 with maintenance through week 16
+- Limits — The endpoint adds time and an organ disease criterion. It does not reverse the trial decision on the primary endpoint.
+
+Papanicolaou 2024 · *Treatment for First Cytomegalovirus Infection Post-Hematopoietic Cell Transplant in the AURORA Trial: A Multicenter, Double-Blind, Randomized, Phase 3 Trial Comparing Maribavir With Valganciclovir.* · Clin Infect Dis
+
+[PMID 38036487](https://pubmed.ncbi.nlm.nih.gov/38036487/) · [DOI](https://doi.org/10.1093/cid/ciad709) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10954327/) · Article and tables · Figure 4 and key secondary endpoint
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/39095060/) · The journal corrected the week 8 interval in Figure 4 for the composite outcome (−14.64 to 0.02). The primary blood-clearance interval comes from Figure 3. The composite record here uses the week 16 result.
+
+Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
+
+Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -3109,26 +5164,26 @@ Terms · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Neu
 <a id="gut-display"></a>
 ### gut-display · Detection of a specific gluten peptide–HLA complex
 
-**The complex was detected in patients consuming gluten and was undetected in the diet group. B cells and plasma cells were the most abundant cells displaying it in inflamed tissue.** Descriptive finding. The abstract gives no interval.
+**Mean positive fractions in untreated HLA-DQ2.5-positive disease were 19%, 11% and 7% in three plasma cell subsets and 16% in B cells. Staining was negative in the treated group.** Cell fractions, with no interval extracted. Subsets are defined by CD19 and CD45 expression.
 
 - Human tissue comparison · People with celiac disease and comparison samples without inflamed gut mucosa · Small intestinal mucosa
 - Comparison — Untreated celiac disease vs gluten-free diet, with additional noninflamed comparison samples
-- Denominator — 35 untreated, 5 on a gluten-free diet and 18 comparison participants
+- Denominator — 35 untreated, 5 on a gluten-free diet and 18 comparison participants across the study. Figure 4 uses HLA-defined subsets.
 - Window — At biopsy
 - Limits — This was a cross-sectional diet comparison with a small treated group. The probe detects one peptide–HLA combination. Recognition by a T cell is a different endpoint.
 
 Høydahl 2019 · *Plasma Cells Are the Most Abundant Gluten Peptide MHC-expressing Cells in Inflamed Intestinal Tissues From Patients With Celiac Disease.* · Gastroenterology
 
-[PMID 30593798](https://pubmed.ncbi.nlm.nih.gov/30593798/) · [DOI](https://doi.org/10.1053/j.gastro.2018.12.013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6441630/) · Abstract · Abstract, results
+[PMID 30593798](https://pubmed.ncbi.nlm.nih.gov/30593798/) · [DOI](https://doi.org/10.1053/j.gastro.2018.12.013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6441630/) · Article and tables · Figure 4B–D, CD19-positive, CD45-positive and CD45-negative plasma cell subsets in that order
 
-Questions · [Antigen display and recognition](ATLAS.md#antigen-display)
+Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 
-Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [MHC class II](DICTIONARY.md#mol.mhcii) · [Plasma cell](DICTIONARY.md#cell.plasma) · [B cell](DICTIONARY.md#cell.b) · [Functional antigen presentation](DICTIONARY.md#read.presentation)
+Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [MHC class II](DICTIONARY.md#mol.mhcii) · [Plasma cell](DICTIONARY.md#cell.plasma) · [B cell](DICTIONARY.md#cell.b) · [Functional antigen presentation](DICTIONARY.md#read.presentation) · [HLA-DQ](DICTIONARY.md#mol.hladq) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display)
 
 <a id="gut-machinery"></a>
 ### gut-machinery · MHC class II expression on intestinal plasma cells
 
-**On average about 30% of intestinal plasma cells expressed MHC class II across patients and controls.** Descriptive finding. The abstract gives no interval.
+**Approximately 20–30% of intestinal plasma cells expressed class II molecules in the tissue analysis.** Descriptive result. No interval was extracted.
 
 - Human tissue comparison · People with celiac disease and comparison samples without inflamed gut mucosa · Small intestinal mucosa
 - Comparison — Plasma cells in patient and comparison biopsies
@@ -3138,9 +5193,9 @@ Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DIC
 
 Høydahl 2019 · *Plasma Cells Are the Most Abundant Gluten Peptide MHC-expressing Cells in Inflamed Intestinal Tissues From Patients With Celiac Disease.* · Gastroenterology
 
-[PMID 30593798](https://pubmed.ncbi.nlm.nih.gov/30593798/) · [DOI](https://doi.org/10.1053/j.gastro.2018.12.013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6441630/) · Abstract · Abstract, results
+[PMID 30593798](https://pubmed.ncbi.nlm.nih.gov/30593798/) · [DOI](https://doi.org/10.1053/j.gastro.2018.12.013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6441630/) · Article and tables · Figure 6A–D and results on class II expression
 
-Questions · [Antigen display and recognition](ATLAS.md#antigen-display)
+Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 
 Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [MHC class II](DICTIONARY.md#mol.mhcii) · [Plasma cell](DICTIONARY.md#cell.plasma) · [B cell](DICTIONARY.md#cell.b) · [Functional antigen presentation](DICTIONARY.md#read.presentation)
 
@@ -3235,7 +5290,7 @@ Drewry 2016 · *Comparison of monocyte human leukocyte antigen-DR expression and
 
 [PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/) · [DOI](https://doi.org/10.1186/s13054-016-1505-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5072304/) · Article and tables · Table 3, HLA-DR, sample A
 
-Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
 Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Peripheral blood](DICTIONARY.md#site.blood) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Monocyte](DICTIONARY.md#cell.monocyte)
 
@@ -3254,6 +5309,177 @@ Drewry 2016 · *Comparison of monocyte human leukocyte antigen-DR expression and
 
 [PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/) · [DOI](https://doi.org/10.1186/s13054-016-1505-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5072304/) · Article and tables · Table 3, HLA-DR change A to B
 
-Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
 Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Peripheral blood](DICTIONARY.md#site.blood) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Monocyte](DICTIONARY.md#cell.monocyte)
+
+<a id="melanoma-pair"></a>
+### melanoma-pair · T cells recognizing tumor-related antigen in two sites
+
+**Matching T-cell receptors and antigen-reactive cells were identified in tumor and draining nodes.** No contrast interval reported in the abstract.
+
+- Paired tissue and receptor analysis · People with melanoma and paired sentinel node material · Tumor and draining lymph node
+- Comparison — Tumor and corresponding node without detectable tumor cells
+- Denominator — Sample count unavailable in abstract
+- Window — Paired surgical specimens
+- Limits — The finding is consistent with several histories of priming and migration. It cannot establish where an individual T cell first encountered the antigen.
+
+Straten 2006 · *Identification of identical TCRs in primary melanoma lesions and tumor free corresponding sentinel lymph nodes.* · Cancer Immunol Immunother
+
+[PMID 16001163](https://pubmed.ncbi.nlm.nih.gov/16001163/) · [DOI](https://doi.org/10.1007/s00262-005-0023-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11030910/) · Abstract · Abstract, paired lesion and node
+
+Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing)
+
+Terms · [Draining lymph node](DICTIONARY.md#site.node) · [T cell](DICTIONARY.md#cell.t) · [Class I histocompatibility molecule](DICTIONARY.md#mol.mhci) · [Clonal overlap](DICTIONARY.md#read.clone) · [Bring potential partners together in tissue](DICTIONARY.md#fn.organize-contact)
+
+<a id="mhc-lineage"></a>
+### mhc-lineage · Residual HLA-DR by cell lineage
+
+**Some epidermal Langerhans cells and monocyte-derived dendritic cells had detectable HLA-DR. B cells, blood monocytes and activated T cells tested negative.** Descriptive result. No interval was extracted.
+
+- Within-person comparison of cells from different tissues · Twin brothers with class II deficiency · Blood and skin-derived cells
+- Comparison — Expression across lineages and recognition of stimulated endothelial cells
+- Denominator — Two brothers from one family
+- Window — At sampling and cell response assessment
+- Limits — Two relatives may share additional determinants of expression. The presence of the molecule alone does not establish function.
+
+Wolf 2001 · *Residual expression of functional MHC class II molecules in twin brothers with MHC class II deficiency is cell type specific.* · Br J Haematol
+
+[PMID 11703350](https://pubmed.ncbi.nlm.nih.gov/11703350/) · [DOI](https://doi.org/10.1046/j.1365-2141.2001.03105.x) · Abstract · Abstract, lineage comparison
+
+Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
+
+Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Skin](DICTIONARY.md#site.skin) · [Dendritic cell](DICTIONARY.md#cell.dc) · [Langerhans cell](DICTIONARY.md#cell.langerhans) · [B cell](DICTIONARY.md#cell.b)
+
+<a id="hiv-follicle"></a>
+### hiv-follicle · Relationship between the follicular stromal network and helper T cells
+
+**At baseline, the authors reported altered follicular structure and higher helper cell numbers with HIV. Cell abundance depended on preservation of the follicular dendritic cell network.** No contrast interval reported in the abstract.
+
+- Tissue imaging with paired vaccination follow-up · People with HIV receiving antiretroviral therapy and comparison volunteers · Lymph node and peripheral blood
+- Comparison — Treated HIV versus healthy comparators, with serial sampling in the HIV group
+- Denominator — Group counts unavailable in abstract
+- Window — Before and 10–14 days after seasonal influenza vaccination
+- Limits — The structural comparison precedes immunization and is observational. Location can support interaction without demonstrating it.
+
+Moysi 2018 · *Altered immune cell follicular dynamics in HIV infection following influenza vaccination.* · J Clin Invest
+
+[PMID 29911996](https://pubmed.ncbi.nlm.nih.gov/29911996/) · [DOI](https://doi.org/10.1172/jci99884) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6025971/) · Abstract · Abstract, baseline imaging
+
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
+
+Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Follicular dendritic cell](DICTIONARY.md#cell.fdc) · [Bring potential partners together in tissue](DICTIONARY.md#fn.organize-contact)
+
+<a id="tfr-location"></a>
+### tfr-location · Regulatory cells within and outside germinal centers
+
+**Imaging located more of the identified regulatory cells outside germinal centers than inside them.** P = 0.0001.
+
+- Imaging and functional analysis of human lymph node cells · People with and without HIV who provided lymph node tissue · Lymph node
+- Comparison — Position and function of follicular regulatory cells
+- Denominator — 20 HIV-negative participants, 31 treated and 7 untreated people with HIV across the study. Assays used subsets.
+- Window — At sampling and in cellular assays
+- Limits — Imaging markers and the cell-isolation definition are different. Location does not demonstrate suppression in the intact node.
+
+Mahlobo 2022 · *The impact of HIV infection on the frequencies, function, spatial localization and heterogeneity of T follicular regulatory cells (TFRs) within human lymph nodes.* · BMC Immunol
+
+[PMID 35778692](https://pubmed.ncbi.nlm.nih.gov/35778692/) · [DOI](https://doi.org/10.1186/s12865-022-00508-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9250173/) · Article and tables · Figure 1G–H
+
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
+
+Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [Follicular regulatory T cell](DICTIONARY.md#cell.tfr) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Bring potential partners together in tissue](DICTIONARY.md#fn.organize-contact)
+
+<a id="switch-phenotype"></a>
+### switch-phenotype · Memory phenotype in activation-induced deaminase deficiency
+
+**3/4 had total CD27-positive memory percentages within the normal range. All four had markedly reduced switched memory percentages.** No contrast interval reported in the abstract.
+
+- Cell phenotyping and human diagnostic immunization · People with genetically different antibody class-switch disorders · Blood B cells and serum
+- Comparison — Total memory versus class-switched memory compartments
+- Denominator — Four participants with AID deficiency for the phenotype comparison
+- Window — At immune assessment
+- Limits — Normal frequency by a broad marker can coexist with a marked deficit of a narrower cell population. Group size limits generalization.
+
+Renner 2021 · *Class Switch Recombination Defects: impact on B cell maturation and antibody responses.* · Clin Immunol
+
+[PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/) · [DOI](https://doi.org/10.1016/j.clim.2020.108638) · Abstract · Abstract, AID group
+
+Questions · [Class switching and selection](ATLAS.md#switch-selection)
+
+Terms · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-class) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Immunoglobulin M](DICTIONARY.md#mol.igm)
+
+<a id="switch-transcripts"></a>
+### switch-transcripts · Class-switched antibody sequences and selection for binding
+
+**The two groups had fewer mutations in switched transcripts and less evidence of selection for antigen binding than controls. One IgA memory subset was relatively preserved.** No contrast interval reported in the abstract.
+
+- Human B-cell phenotyping and antibody transcript analysis · Participants with CD19 deficiency, CD40 ligand deficiency and healthy comparators · Circulating B cells
+- Comparison — Each diagnostic group versus healthy controls
+- Denominator — 8 with each deficiency and 50 controls
+- Window — At study sampling
+- Limits — Sequence-based evidence for selection does not replace direct affinity measurements. The observation applies to the sampled cells.
+
+van Zelm 2014 · *Human CD19 and CD40L deficiencies impair antibody selection and differentially affect somatic hypermutation.* · J Allergy Clin Immunol
+
+[PMID 24418477](https://pubmed.ncbi.nlm.nih.gov/24418477/) · [DOI](https://doi.org/10.1016/j.jaci.2013.11.015) · Abstract · Abstract, sequencing and cell phenotypes
+
+Questions · [Class switching and selection](ATLAS.md#switch-selection)
+
+Terms · [CD19 deficiency](DICTIONARY.md#state.cd19) · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [Somatic hypermutation](DICTIONARY.md#read.somatic) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Peripheral blood](DICTIONARY.md#site.blood) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-class)
+
+<a id="cd40-memory"></a>
+### cd40-memory · Memory B-cell distribution
+
+**The class-switched memory population was very small in affected individuals.** No contrast interval reported in the abstract.
+
+- Clinical and immunologic case series · People with genetically confirmed CD40 ligand deficiency in mainland China · Blood
+- Comparison — Phenotypes within a diagnosed series
+- Denominator — 40 patients overall. Laboratory subgroup counts unavailable in the abstract.
+- Window — At immunologic assessment
+- Limits — The authors also describe changes in several T-cell subsets. A single cell population cannot account for the clinical histories.
+
+Du 2019 · *Clinical, genetic and immunological characteristics of 40 Chinese patients with CD40 ligand deficiency.* · Scand J Immunol
+
+[PMID 31179555](https://pubmed.ncbi.nlm.nih.gov/31179555/) · [DOI](https://doi.org/10.1111/sji.12798) · Abstract · Abstract, immunophenotyping
+
+Questions · [Class switching and selection](ATLAS.md#switch-selection)
+
+Terms · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [CD40 ligand](DICTIONARY.md#mol.cd40l) · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-class) · [Memory B cell](DICTIONARY.md#cell.memory-b)
+
+<a id="baby-imaging"></a>
+### baby-imaging · Spleen size and classification of tracer uptake
+
+**Among 199 scans, 23 were normal, 148 showed reduced uptake and 28 showed absent uptake. Mean volume was 108 mL versus 30 mL in published controls.** Volume SD 47 and 14 mL. P = 0.13 for volume across the three uptake categories.
+
+- Cross-sectional imaging during trial screening · Infants screened for BABY HUG with sickle cell anemia · Spleen
+- Comparison — Ultrasound volume versus tracer-uptake categories
+- Denominator — 203 screened by ultrasound and 199 with nuclear scans
+- Window — Screening at 7.5–18 months of age
+- Limits — The reference volumes came from a separate source. Screening began before allocation and included more infants than the randomized trial.
+
+McCarville 2011 · *Abdominal ultrasound with scintigraphic and clinical correlates in infants with sickle cell anemia: baseline data from the BABY HUG trial.* · AJR Am J Roentgenol
+
+[PMID 21606305](https://pubmed.ncbi.nlm.nih.gov/21606305/) · [DOI](https://doi.org/10.2214/ajr.10.4664) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4699671/) · Article and tables · Results, splenic sonography and Figure 3
+
+Questions · [Size and function of the spleen](ATLAS.md#infant-spleen)
+
+Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Spleen](DICTIONARY.md#site.spleen) · [Splenic tracer uptake](DICTIONARY.md#read.spleen) · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia)
+
+<a id="baby-filtration"></a>
+### baby-filtration · Association of red cell inclusions with splenic uptake
+
+**Higher pit and inclusion counts tracked reduced splenic function. The two blood measures were correlated.** No contrast interval reported in the abstract.
+
+- Comparison of blood markers with an imaging reference · Infants with sickle cell anemia at BABY HUG entry · Red cells and spleen
+- Comparison — Pitted red cell and Howell–Jolly body counts versus splenic uptake
+- Denominator — 193 infants aged 8–18 months
+- Window — At trial entry
+- Limits — The proposed classification cutoffs were developed in this population. A cross-sectional marker comparison does not establish infection risk.
+
+Rogers 2011 · *Biomarkers of splenic function in infants with sickle cell anemia: baseline data from the BABY HUG Trial.* · Blood
+
+[PMID 21217080](https://pubmed.ncbi.nlm.nih.gov/21217080/) · [DOI](https://doi.org/10.1182/blood-2010-04-278747) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3062353/) · Abstract · Abstract, biomarker and scan correlation
+
+Questions · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Prevention at different ages](ATLAS.md#spleen-prevention)
+
+Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Spleen](DICTIONARY.md#site.spleen) · [Splenic tracer uptake](DICTIONARY.md#read.spleen) · [Red cell inclusions and pits](DICTIONARY.md#read.inclusions) · [Filter circulating cells and particles](DICTIONARY.md#fn.filter)

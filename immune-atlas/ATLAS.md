@@ -6,22 +6,22 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-45 questions across 12 families · 170 observations · 104 source records · 407 terms
+69 questions across 12 families · 286 observations · 179 source records · 496 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 104 source records, 56 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 179 source records, 99 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
 | F01 · Renewal | [Circulating neutrophils](#neutrophil-supply) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) |
 | F02 · Interfaces | [Skin permeability](#skin-barrier) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Antibodies at a mucosal surface](#surface-antibodies) |
 | F03 · Sensing | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) |
-| F04 · Coordination | [Early inflammatory signals](#early-signals) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Rapid shifts in blood cells](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) |
-| F05 · Presentation | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) |
-| F06 · Selection | [Selection in a lymph node](#b-cell-selection) |
-| F07 · Extracellular clearance | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) |
-| F08 · Cellular control | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) |
+| F04 · Coordination | [Early inflammatory signals](#early-signals) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Rapid shifts in blood cells](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) |
+| F05 · Presentation | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) |
+| F06 · Selection | [Selection in a lymph node](#b-cell-selection) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) |
+| F07 · Extracellular clearance | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) |
+| F08 · Cellular control | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) |
 | F09 · Antibody function | [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) |
 | F10 · Memory | [Recall after transplantation](#zoster-recall) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) |
 | F11 · Regulation | [Intestinal inflammation](#gut-regulation) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) |
@@ -36,6 +36,7 @@ Of the 104 source records, 56 rely on abstracts alone. Shared study populations 
 - **HOST only** — The collection has a human experiment for this question and no corresponding clinical record.
 - **Clinical only** — The collection has clinical follow-up for this question and no corresponding host experiment.
 - **Shared cohort** — At least one cohort measured a response to a defined intervention and observed clinical events. Treatment choice, timing and subgroup selection can differ.
+- **Overlapping trials** — The results share one or more trial populations. A pooled or extension analysis changes the denominator or observation period. Count the people only within the stated analysis.
 
 <a id="f01"></a>
 ## F01 · Renewal
@@ -154,7 +155,7 @@ Related questions · [Circulating neutrophils](#neutrophil-supply) · [CD4 recov
 
 **HOST** — A California screening program identified 50 infants with severe combined immunodeficiency. In a separate transplant cohort, investigators measured both how many T cells returned and how broad a receptor repertoire they carried.
 
-Evidence · [CD4 recovery following transplantation](EVIDENCE.md#scid-rebuild)
+Evidence · [CD4 recovery following transplantation](EVIDENCE.md#scid-rebuild) · [Early changes in T-cell receptor diversity](EVIDENCE.md#graft-repertoire) · [Early thymic output in relation to long-term reconstitution](EVIDENCE.md#graft-late)
 
 **PATHOGEN** — Children without active infection at transplantation had better two-year survival than children undergoing transplantation with an infection. This comparison begins before the recovery measurements.
 
@@ -168,7 +169,7 @@ Supporting context · [Identification of severe combined immunodeficiency at bir
 
 Dictionary · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire) · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire)
 
-Related questions · [CD4 recovery and clinical benefit](#cd4-restoration) · [Cell response and later disease](#transplant-response)
+Related questions · [CD4 recovery and clinical benefit](#cd4-restoration) · [Cell response and later disease](#transplant-response) · [Thymic output after early surgery](#thymic-selection)
 
 
 <a id="f02"></a>
@@ -360,7 +361,7 @@ Supporting context · [Monocyte HLA-DR abundance at the first sample](EVIDENCE.m
 
 Dictionary · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Critical illness](DICTIONARY.md#state.icu) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [HLA-DR](DICTIONARY.md#mol.hladr)
 
-Related questions · [Early inflammatory signals](#early-signals) · [Antigen display and recognition](#antigen-display)
+Related questions · [Early inflammatory signals](#early-signals) · [Antigen display and recognition](#antigen-display) · [Monocyte class II expression](#monocyte-expression)
 
 <a id="surgery-response"></a>
 ### Responses after tissue injury
@@ -620,6 +621,27 @@ Dictionary · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate)
 
 Related questions · [Responses to oral and injected antigens](#gut-vaccines) · [Antigen display and recognition](#antigen-display) · [Intestinal inflammation](#gut-regulation)
 
+<a id="follicular-contact"></a>
+### Organization of a follicle
+
+**What shows that cells are in a position to communicate, and what tests their function?**
+
+**HOST** — Paired node samples locate a vaccine response. Imaging describes the network where cells might meet. A separate experiment measured how regulatory cells affected antibody secretion.
+
+Evidence · [Follicular helper cells recovered in needle biopsies](EVIDENCE.md#node-yield) · [Germinal center B-cell yield in the two nodes](EVIDENCE.md#node-b-yield) · [Follicular helper T-cell numbers after vaccination](EVIDENCE.md#hiv-node-change) · [IgG secretion by B cells receiving helper T-cell support](EVIDENCE.md#tfr-igg)
+
+**PATHOGEN** — Some participants had HIV. These particular studies contributed immune measurements and no follow-up of new infections for this question.
+
+Supporting context · [Relationship between the follicular stromal network and helper T cells](EVIDENCE.md#hiv-follicle) · [Regulatory cells within and outside germinal centers](EVIDENCE.md#tfr-location)
+
+**HOST only** — The physical location, the response of isolated cells and the change after immunization each answer part of the question. A blood count alone misses the tissue organization.
+
+**Limits** — Needle samples lose spatial information. Images preserve location but cannot by themselves demonstrate functional exchange or its clinical consequences.
+
+Dictionary · [Bring potential partners together in tissue](DICTIONARY.md#fn.organize-contact) · [Germinal center](DICTIONARY.md#site.gc) · [Follicular regulatory T cell](DICTIONARY.md#cell.tfr) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Follicular dendritic cell](DICTIONARY.md#cell.fdc) · [B cell](DICTIONARY.md#cell.b)
+
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Persistence in skin](#resident-cells) · [Vaccination in adults living with HIV](#influenza-hiv) · [Vaccination in different immune states](#node-immunization)
+
 
 <a id="f05"></a>
 ## F05 · Presentation
@@ -635,7 +657,7 @@ Keep distinct — abundance of machinery, displayed material and functional reco
 
 **HOST** — In tissue from three people with untreated celiac disease, fractions enriched for dendritic cells elicited stronger T-cell responses than those enriched for macrophages. A separate study found B cells and plasma cells were the most abundant cells displaying the particular peptide–HLA complex it tested.
 
-Evidence · [Activation of gluten-reactive T cells](EVIDENCE.md#gut-activation)
+Evidence · [Activation of gluten-reactive T cells](EVIDENCE.md#gut-activation) · [Circulating CD4 T cells recognizing selected gluten–HLA complexes](EVIDENCE.md#gluten-tetramer)
 
 **PATHOGEN** — In a separate multicenter series of inherited MHC class II deficiency, 29 of 35 patients had a history of pneumonia. The history describes a syndrome across a selected group.
 
@@ -649,7 +671,7 @@ Supporting context · [Detection of a specific gluten peptide–HLA complex](EVI
 
 Dictionary · [Functional antigen presentation](DICTIONARY.md#read.presentation) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [MHC class II](DICTIONARY.md#mol.mhcii) · [Dendritic cell](DICTIONARY.md#cell.dc) · [Plasma cell](DICTIONARY.md#cell.plasma) · [MHC class II deficiency](DICTIONARY.md#state.mhc-def)
 
-Related questions · [Selection in a lymph node](#b-cell-selection) · [Intestinal inflammation](#gut-regulation)
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Intestinal inflammation](#gut-regulation) · [Recognizing a dietary antigen](#gluten-recognition)
 
 <a id="gut-vaccines"></a>
 ### Responses to oral and injected antigens
@@ -672,6 +694,117 @@ Dictionary · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab)
 
 Related questions · [Antigen display and recognition](#antigen-display) · [Intestinal inflammation](#gut-regulation) · [Antibody responses during therapy](#treatment-antibodies) · [Immune cells in the colon](#gut-trafficking)
 
+<a id="gluten-recognition"></a>
+### Recognizing a dietary antigen
+
+**When do peptide display, responding T cells and tissue changes become visible?**
+
+**HOST** — One study visualized a gluten peptide on class II molecules. A separate challenge found an early soluble signal, later circulating recognition and subsequent histologic change.
+
+Evidence · [Plasma IL-2 after dietary re-exposure](EVIDENCE.md#gluten-il2) · [Circulating CD4 T cells recognizing selected gluten–HLA complexes](EVIDENCE.md#gluten-tetramer) · [Villus height to crypt depth ratio](EVIDENCE.md#gluten-villus)
+
+**PATHOGEN** — Swedish records showed more hospital-based infection diagnoses in celiac disease than in population comparators. Within a selected repeat-biopsy cohort the adjusted rate comparison by healing was close to one.
+
+Evidence · [Infection coded during hospital-based care](EVIDENCE.md#celiac-register) · [Recorded infection after the follow-up biopsy](EVIDENCE.md#celiac-healing)
+
+Supporting context · [Detection of a specific gluten peptide–HLA complex](EVIDENCE.md#gut-display) · [MHC class II expression on intestinal plasma cells](EVIDENCE.md#gut-machinery)
+
+**Separate studies** — The biopsy studies compare different populations and time windows. A link between disease diagnosis and events does not show that the measured degree of mucosal injury explains it.
+
+**Limits** — The national cohorts may share people. The challenge studied no infection endpoint, and the registers lack individual peptide-display measurements.
+
+Dictionary · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display) · [HLA-DQ](DICTIONARY.md#mol.hladq) · [Celiac disease](DICTIONARY.md#state.celiac) · [Peptide–HLA multimer binding](DICTIONARY.md#read.tetramer) · [Villus height to crypt depth ratio](DICTIONARY.md#read.villus)
+
+Related questions · [Antigen display and recognition](#antigen-display) · [Intestinal injury during treatment](#gut-injury) · [Intestinal inflammation](#gut-regulation)
+
+<a id="protein-processing"></a>
+### From protein to T-cell recognition
+
+**Which human experiments distinguish processing an intact protein from recognition of a displayed fragment?**
+
+**HOST** — Skin cells could elicit recall responses to an intact protein. Separate class I work assessed responses to acquired antigen. A tumor vaccine study measured downstream T-cell recognition in people.
+
+Evidence · [T-cell proliferation in response to tetanus toxoid presented by epidermal cells](EVIDENCE.md#langerhans-recall) · [Recognition of externally acquired protein by class I-restricted T cells](EVIDENCE.md#cross-skin) · [Detectable tumor antigen-specific T-cell responses](EVIDENCE.md#melanoma-recall)
+
+**PATHOGEN** — The tumor studies address human antigen recognition. This set has no paired infection outcome.
+
+Supporting context · [T cells recognizing tumor-related antigen in two sites](EVIDENCE.md#melanoma-pair)
+
+**HOST only** — A response to an externally supplied protein and a response measured after vaccination provide different evidence for processing. Matching receptors in a node and a lesion locate the responding cells.
+
+**Limits** — None of the patient observations alone identifies the route by which the antigen was acquired, the original presenting cell or the site of first activation.
+
+Dictionary · [Process captured material for presentation](DICTIONARY.md#fn.process) · [Present external material through class I](DICTIONARY.md#fn.cross-present) · [Langerhans cell](DICTIONARY.md#cell.langerhans) · [Dendritic cell](DICTIONARY.md#cell.dc) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Class I histocompatibility molecule](DICTIONARY.md#mol.mhci)
+
+Related questions · [Antigen display and recognition](#antigen-display) · [Selection in a lymph node](#b-cell-selection)
+
+<a id="class-ii-recovery"></a>
+### Class II function after transplantation
+
+**How do surface expression, recognition and recovery differ in inherited class II deficiency?**
+
+**HOST** — Cells from two brothers showed lineage-specific residual expression. In transplant cohorts, investigators measured early return of HLA-DR and later vaccine responses.
+
+Evidence · [Response to dermal microvascular endothelial cells after stimulation](EVIDENCE.md#mhc-recognition) · [Reappearance of HLA-DR on leukocytes after transplantation](EVIDENCE.md#mhc-transplant) · [CD4 recovery and vaccine responses in survivors](EVIDENCE.md#mhc-immunity)
+
+**PATHOGEN** — Pneumonia was common at presentation. One transplant series separated primary CMV infection from reactivation. Another described significant infections at a later survivor assessment.
+
+Evidence · [History of pneumonia](EVIDENCE.md#mhc-pneumonia) · [Pneumonia as an initial manifestation](EVIDENCE.md#mhc-initial) · [CMV in blood after transplantation, by prior infection history](EVIDENCE.md#mhc-post-cmv) · [Significant infections at survivor follow-up](EVIDENCE.md#mhc-survivors)
+
+Supporting context · [Residual HLA-DR by cell lineage](EVIDENCE.md#mhc-lineage)
+
+**Shared cohort** — A marker can return before follow-up is complete. Later survivor outcomes carry a different selection process from surveillance of all early recipients.
+
+**Limits** — The two Turkish reports may overlap. The experimental family study and the transplant cohorts cannot be used as if they measured the same children.
+
+Dictionary · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [CD4 T cell](DICTIONARY.md#cell.cd4)
+
+Related questions · [New T cells in infancy](#infant-reconstitution) · [Antigen display and recognition](#antigen-display) · [Cell response and later disease](#transplant-response)
+
+<a id="monocyte-expression"></a>
+### Monocyte class II expression
+
+**Does recovery of a presentation marker establish that fewer patients develop a second infection?**
+
+**HOST** — A small trial found more frequent normalization of monocyte HLA-DR after GM-CSF. An observational cohort showed overlapping values in patients with different later outcomes.
+
+Evidence · [Participants with normalization of monocyte HLA-DR](EVIDENCE.md#gm-expression) · [Duration of mechanical ventilation](EVIDENCE.md#gm-ventilation)
+
+**PATHOGEN** — A separate trial selected people with low expression and monitored acquisition of infection in intensive care. Both arms reported 11%, and recruitment stopped early.
+
+Evidence · [People with at least one ICU-acquired infection](EVIDENCE.md#grid-acquisition) · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary)
+
+Supporting context · [Monocyte HLA-DR abundance at the first sample](EVIDENCE.md#sepsis-dr) · [Change in monocyte HLA-DR from the first to the second visit](EVIDENCE.md#sepsis-dr-change)
+
+**Separate studies** — An intervention can change the chosen laboratory marker. The clinical effect needs its own estimate, even when enrollment uses a related marker.
+
+**Limits** — The trials selected patients at different times and treated them for different durations. Neither links the change in an individual to prevention of that person’s infection.
+
+Dictionary · [HLA-DR](DICTIONARY.md#mol.hladr) · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf) · [Critical illness](DICTIONARY.md#state.icu) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
+
+Related questions · [Blood responses in critical illness](#blood-responsiveness) · [Class II function after transplantation](#class-ii-recovery) · [Recovery after illness](#clinical-recovery)
+
+<a id="costimulation"></a>
+### Costimulation and downstream response
+
+**What do antibody responses reveal about altering the second signal to a T cell?**
+
+**HOST** — Antibody concentrations after a recall vaccine varied with the timing of abatacept in volunteers. Many participants still crossed the study’s response threshold.
+
+Evidence · [Geometric mean tetanus toxoid antibody concentration](EVIDENCE.md#abatacept-toxoid) · [Participants with at least a doubling of tetanus antibody](EVIDENCE.md#abatacept-threshold)
+
+**PATHOGEN** — In rheumatoid arthritis, relative hospitalization rates depended on the comparison therapy. Comparisons against individual drugs shared a source population.
+
+Evidence · [First infection-related hospitalization during treatment](EVIDENCE.md#abatacept-admissions) · [Hospitalized infection by individual comparison drug](EVIDENCE.md#abatacept-comparators)
+
+**Separate studies** — A smaller mean laboratory response and a lower clinical event rate against an active comparator can coexist because the reference groups and outcomes differ.
+
+**Limits** — A single exposure in volunteers does not reproduce chronic treatment. The clinical comparison lacks baseline vaccine measurements and an untreated disease cohort.
+
+Dictionary · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [CD28](DICTIONARY.md#mol.cd28) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rheumatoid arthritis](DICTIONARY.md#state.ra)
+
+Related questions · [Responses to oral and injected antigens](#gut-vaccines) · [Antibody responses during therapy](#treatment-antibodies)
+
 
 <a id="f06"></a>
 ## F06 · Selection
@@ -685,19 +818,122 @@ Keep distinct — relative frequency, absolute expansion, lineage and specificit
 
 **How much of a lymph-node response can we see in blood?**
 
-**HOST** — After influenza vaccination, helper T-cell activation differed between the draining and opposite nodes. In another study the share of responding B-cell clones also seen among early blood plasmablasts ranged from 12% to 88%.
+**HOST** — Helper cell counts and activation differed between vaccine-draining and opposite nodes. In a second study, 12% to 88% of the vaccine-binding sequences in nodes were related to early blood plasmablasts in the three people with clonal analysis.
 
-Evidence · [Activation of follicular helper T cells](EVIDENCE.md#node-tfh) · [Detection of vaccine-binding germinal center B cells](EVIDENCE.md#node-binding) · [Shared clones between node B cells and early circulating plasmablasts](EVIDENCE.md#node-overlap) · [Persistence of antigen-specific germinal center B cells](EVIDENCE.md#node-persistence) · [Antibody binding within a persisting clonal lineage](EVIDENCE.md#node-affinity)
+Evidence · [CD38 signal on germinal center follicular helper T cells](EVIDENCE.md#node-tfh) · [Detection of vaccine-binding germinal center B cells](EVIDENCE.md#node-binding) · [Shared clones between node B cells and early circulating plasmablasts](EVIDENCE.md#node-overlap) · [Persistence of antigen-specific germinal center B cells](EVIDENCE.md#node-persistence) · [Antibody binding within a persisting clonal lineage](EVIDENCE.md#node-affinity) · [Follicular helper cells recovered in needle biopsies](EVIDENCE.md#node-yield) · [Germinal center B-cell yield in the two nodes](EVIDENCE.md#node-b-yield) · [Binding strength across lineages measured by half-maximal binding concentration](EVIDENCE.md#node-all-lineages) · [Lineages with measurable changes in antibody sequences over time](EVIDENCE.md#node-evolution)
 
 **PATHOGEN** — No infection follow-up in these records links a sampled clone or the duration of a node response to later illness.
 
-**HOST only** — Serial node sampling captures local persistence and changes in binding within selected lineages. An early blood sample captures only part of that history.
+**HOST only** — An early blood sample captured only part of the node response. A highlighted lineage showed stronger binding later, while the wider comparison across 13 lineages found no clear overall change.
 
-**Limits** — Sparse tissue samples can miss clones. The reports may share participants. Antigen binding and maturation of selected lineages cannot establish clinical protection.
+**Limits** — The two influenza B-cell reports extend one cohort of eight volunteers. Seven provided analyzable node samples, three contributed to the overlap comparison and two to the longer lineage analysis.
 
 Dictionary · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Clonal overlap](DICTIONARY.md#read.clone)
 
-Related questions · [Responses in antibody deficiency](#antibody-response) · [Persistence in blood](#b-cell-memory) · [Antigen display and recognition](#antigen-display)
+Related questions · [Responses in antibody deficiency](#antibody-response) · [Persistence in blood](#b-cell-memory) · [Antigen display and recognition](#antigen-display) · [Organization of a follicle](#follicular-contact)
+
+<a id="tracking-clones"></a>
+### Tracking T-cell clones
+
+**How much does a change in receptor frequency tell us about antigen recognition?**
+
+**HOST** — After vaccination many receptor sequences increased in frequency and some later contracted. One donor had additional assays of specificity. A different recall study documented increased repertoire diversity.
+
+Evidence · [Receptor sequences increasing in frequency after vaccination](EVIDENCE.md#tcr-expansion) · [Expanded sequences also supported by a response assay](EVIDENCE.md#tcr-specificity) · [Overlap of the sets expanding and contracting](EVIDENCE.md#tcr-contraction) · [Diversity of antigen-reactive receptor sequences](EVIDENCE.md#vz-diversity) · [Early changes in T-cell receptor diversity](EVIDENCE.md#graft-repertoire)
+
+**PATHOGEN** — The repertoire cohorts did not directly estimate rates of subsequent clinical disease. The linked shingles trial used another population and vaccine setting.
+
+**HOST only** — Expanding sequences, contracting sequences and those with additional assay support overlap only partly. Reversing the denominator changes the answer.
+
+**Limits** — The studies sampled small groups that included relatives. Low-abundance clones can be missed, and one receptor chain only partly identifies a cell’s specificity.
+
+Dictionary · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Expand a responding population](DICTIONARY.md#fn.expand) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire)
+
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Recall after transplantation](#zoster-recall) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory)
+
+<a id="switch-selection"></a>
+### Class switching and selection
+
+**Can a broad count of memory B cells conceal a deficit in antibody class switching?**
+
+**HOST** — Investigators separated total memory cells from those with a switched antibody class. A diagnostic immunization tested a later response, and sequencing assessed changes among the cells that had switched.
+
+Evidence · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test)
+
+**PATHOGEN** — A Chinese CD40 ligand series recorded respiratory and severe illness. A separate international series described Pneumocystis at presentation and parasite detection in patients with and without liver involvement.
+
+Evidence · [Presenting respiratory infection and severe infection history](EVIDENCE.md#cd40-history) · [Pneumocystis as a presenting feature](EVIDENCE.md#xhigm-pneumocystis) · [Recorded identification of Cryptosporidium](EVIDENCE.md#xhigm-parasite)
+
+Supporting context · [Memory phenotype in activation-induced deaminase deficiency](EVIDENCE.md#switch-phenotype) · [Class-switched antibody sequences and selection for binding](EVIDENCE.md#switch-transcripts) · [Memory B-cell distribution](EVIDENCE.md#cd40-memory)
+
+**Separate studies** — The antibody pattern describes a component of immune function. CD40 ligand also participates in other interactions, so infection histories cannot be assigned to antibody class alone.
+
+**Limits** — The disorder groups and periods are different. The Chinese series measured cell phenotype and illness but supplied no individual cross-tabulation. The diagnostic challenge was separate.
+
+Dictionary · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-class) · [Somatic hypermutation](DICTIONARY.md#read.somatic) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [CD40 ligand](DICTIONARY.md#mol.cd40l) · [CD19 deficiency](DICTIONARY.md#state.cd19)
+
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response)
+
+<a id="thymic-selection"></a>
+### Thymic output after early surgery
+
+**How does early removal of thymic tissue relate to later immune function?**
+
+**HOST** — Shorter studies reported lower lymphocyte numbers and differences in some vaccine responses. A separate later study found lower markers of thymic output in children and adults.
+
+Evidence · [Changes in circulating T cells and B cells](EVIDENCE.md#infant-thymus-count) · [Vaccine antibody titers and broad T-cell proliferation](EVIDENCE.md#infant-thymus-antibody) · [Median change in lymphocyte count](EVIDENCE.md#neonate-thymus-count) · [T-cell receptor excision circles in adults and children](EVIDENCE.md#thymus-late)
+
+**PATHOGEN** — One series described more infection-related admissions. In a later cohort the crude comparison for multiple infections weakened after accounting for surgical era and bypass duration.
+
+Evidence · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission) · [Patients with multiple recorded infections](EVIDENCE.md#neonate-thymus-illness)
+
+**Shared cohort** — The natural experiment addresses the contribution of thymic tissue. The data distinguish output and function but cannot tell which developing T cells were retained or eliminated.
+
+**Limits** — Removal was not randomized. Severity, bypass, co-interventions and the small number of events in the partial-removal group limit causal interpretation.
+
+Dictionary · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Naive T cell](DICTIONARY.md#cell.naive) · [CD4 T cell](DICTIONARY.md#cell.cd4)
+
+Related questions · [New T cells in infancy](#infant-reconstitution) · [Tracking T-cell clones](#tracking-clones)
+
+<a id="effector-memory"></a>
+### From effector to memory state
+
+**What fraction of a measured early response reappears later in blood?**
+
+**HOST** — One study followed early responding CD8 clones to a memory sample. Another identified favored cell states within a clone. A third measured contraction using relative abundance.
+
+Evidence · [Early responding clones also found in the memory sample](EVIDENCE.md#tcell-memory-share) · [Cell states within tracked T-cell clones](EVIDENCE.md#tcell-state) · [Overlap of the sets expanding and contracting](EVIDENCE.md#tcr-contraction)
+
+**PATHOGEN** — These studies followed circulating cell populations. Their clinical protection was not measured with an infection endpoint here.
+
+**HOST only** — A receptor can recur in a later sample while the cells expressing it have different phenotypes. The fraction of clones and the fraction of cells need different denominators.
+
+**Limits** — Selection for initial expansion favors well-sampled clones. Declining frequency in blood alone cannot distinguish cell loss from a shift to tissue or a change in other populations.
+
+Dictionary · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Yellow fever vaccination](DICTIONARY.md#pt.yellow-fever-vaccine) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Clonotype frequency](DICTIONARY.md#read.clonotype)
+
+Related questions · [Tracking T-cell clones](#tracking-clones) · [Persistence in skin](#resident-cells)
+
+<a id="node-immunization"></a>
+### Vaccination in different immune states
+
+**How closely does a response in a lymph node track an antibody in blood or a later infection?**
+
+**HOST** — After immunization, node responses persisted in many volunteers. A kidney transplant study had much lower measured responses and lower tissue yield. In a small HIV cohort serum and node detection also differed.
+
+Evidence · [Spike-binding germinal center B cells](EVIDENCE.md#mrna-node) · [Vaccine-specific germinal center B cells in node samples](EVIDENCE.md#graft-node) · [Spike-specific germinal center B-cell and helper responses](EVIDENCE.md#hiv-node-vaccines) · [Vaccinated recipients meeting the study definition of response before breakthrough infection](EVIDENCE.md#nkr-antibody)
+
+**PATHOGEN** — Norwegian recipients had individual serum measurements and registry follow-up. Response thresholds showed different associations with detection and with later death among those infected.
+
+Evidence · [Documented SARS-CoV-2 infection after at least two vaccine doses](EVIDENCE.md#nkr-breakthrough) · [COVID-19-related mortality after documented infection by antibody response criterion](EVIDENCE.md#nkr-mortality)
+
+**Individual follow-up** — The individual link is between serum and events in Norway. The separate node studies show why serum and tissue evidence should be described independently.
+
+**Limits** — The tissue studies and registry do not share measurements of a particular individual. The registry estimates cannot show that a node response mediated a clinical outcome.
+
+Dictionary · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Germinal center](DICTIONARY.md#site.gc) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Organization of a follicle](#follicular-contact) · [Antibody responses during therapy](#treatment-antibodies)
 
 
 <a id="f07"></a>
@@ -714,7 +950,7 @@ Keep distinct — binding, deposition, uptake and completed clearance.
 
 **HOST** — One lupus study found less uptake of dying cells when healthy macrophages were tested in patient serum. Another found lower uptake by patient-derived cells even in a serum-free assay.
 
-Evidence · [Uptake of apoptotic cells by macrophage origin](EVIDENCE.md#uptake-cells) · [Uptake of apoptotic cells by serum source](EVIDENCE.md#uptake-serum) · [Engulfment of apoptotic material in a serum-free assay](EVIDENCE.md#uptake-without-serum)
+Evidence · [Uptake of apoptotic cells by macrophage origin](EVIDENCE.md#uptake-cells) · [Uptake of apoptotic cells by serum source](EVIDENCE.md#uptake-serum) · [Engulfment of apoptotic material in a serum-free assay](EVIDENCE.md#uptake-without-serum) · [Deposition of a complement fragment on dying neutrophils](EVIDENCE.md#dying-coat) · [Phagocytosis of apoptotic material and contribution of classical pathway proteins](EVIDENCE.md#complement-uptake)
 
 **PATHOGEN** — In a Swedish registry, people with newly diagnosed lupus experienced more hospitalizations for infection than general population comparators. The registry did not measure uptake.
 
@@ -726,7 +962,7 @@ Evidence · [Hospitalization for infection during follow-up](EVIDENCE.md#lupus-a
 
 Dictionary · [Macrophage](DICTIONARY.md#cell.macrophage) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake) · [Complement](DICTIONARY.md#mol.complement) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
 
-Related questions · [Immune complex handling](#complex-clearance)
+Related questions · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest)
 
 <a id="complex-clearance"></a>
 ### Immune complex handling
@@ -748,6 +984,178 @@ Evidence · [Hospitalization for infection during follow-up](EVIDENCE.md#lupus-a
 Dictionary · [Immune complex handling](DICTIONARY.md#read.complex) · [Peripheral blood](DICTIONARY.md#site.blood) · [Liver](DICTIONARY.md#site.liver) · [Spleen](DICTIONARY.md#site.spleen) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
 
 Related questions · [Removal of dying cells](#clearing-debris)
+
+<a id="coat-and-ingest"></a>
+### Coating and engulfment
+
+**How can a surface mark be distinguished from actual uptake of a dying cell?**
+
+**HOST** — One study measured complement coating and a separate uptake index. Experiments with patient-derived sera showed the involvement of several classical pathway components.
+
+Evidence · [Deposition of a complement fragment on dying neutrophils](EVIDENCE.md#dying-coat) · [Macrophage uptake of dying human neutrophils or T cells](EVIDENCE.md#dying-uptake) · [Phagocytosis of apoptotic material and contribution of classical pathway proteins](EVIDENCE.md#complement-uptake)
+
+**PATHOGEN** — The international survey of C1q deficiency described both overlapping and separate histories of lupus and infection.
+
+Evidence · [Infection histories with or without lupus](EVIDENCE.md#c1q-history)
+
+**Separate studies** — A marker attached to a dying cell, its ingestion and the clinical presentation of a person with complement deficiency describe three distinct levels.
+
+**Limits** — These studies cannot assign an infection or inflammatory illness to a measured failure of debris clearance. The clinical survey includes related and previously reported participants.
+
+Dictionary · [Mark material for uptake](DICTIONARY.md#fn.coat) · [Ingest material into a cell](DICTIONARY.md#fn.engulf) · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Complement C3](DICTIONARY.md#mol.c3) · [Complement C1q](DICTIONARY.md#mol.c1q) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake)
+
+Related questions · [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance)
+
+<a id="complement-circulation"></a>
+### Complement during dialysis
+
+**What does a rise in circulating complement products say about activity remaining in serum?**
+
+**HOST** — In a five-person study a circulating terminal complex rose early in dialysis. Separate pathway assays followed different patterns.
+
+Evidence · [Terminal complex in plasma](EVIDENCE.md#dialysis-complex) · [Functional activity of three complement pathways](EVIDENCE.md#dialysis-capacity)
+
+**PATHOGEN** — Another cohort counted hospitalizations during home dialysis and distinguished illness at other sites from events related to access.
+
+Evidence · [Admissions attributable to infection](EVIDENCE.md#home-dialysis)
+
+**Related observations** — The plasma measurement records activation during a session. It cannot substitute for functional testing or follow-up of infection.
+
+**Limits** — The clinical series used another setting and a much longer observation window. Neither record connects the measured activation to an admission.
+
+Dictionary · [Activate complement in a fluid or on a surface](DICTIONARY.md#fn.activate-complement) · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Terminal complement complex](DICTIONARY.md#mol.terminal)
+
+Related questions · [Coating and engulfment](#coat-and-ingest) · [Immune complex handling](#complex-clearance) · [Terminal complement and red cell injury](#terminal-complement)
+
+<a id="splenic-filter"></a>
+### Splenic filtration
+
+**What parts of splenic function can be demonstrated by tracking circulating material?**
+
+**HOST** — A human organ study demonstrated retention of red cells according to physical properties. An immune-complex study measured splenic retention of a different circulating material.
+
+Evidence · [Splenic retention of red cells with altered deformability](EVIDENCE.md#spleen-filter) · [Splenic uptake and retention of model complexes](EVIDENCE.md#complex-spleen)
+
+**PATHOGEN** — Admissions after removal of the spleen varied by indication in Sweden. A US pediatric series described timing as well as the number affected.
+
+Evidence · [Standardized incidence of hospitalization for sepsis](EVIDENCE.md#asplenia-sepsis) · [Hospital admission with sepsis after childhood splenectomy](EVIDENCE.md#asplenia-children)
+
+**Separate studies** — Removing an organ affects several capabilities together. Filtration in an isolated organ is direct evidence for one capability.
+
+**Limits** — The clinical studies cannot attribute the admissions to mechanical filtration. Underlying disease, age, prophylaxis and follow-up vary.
+
+Dictionary · [Spleen](DICTIONARY.md#site.spleen) · [Filter circulating cells and particles](DICTIONARY.md#fn.filter) · [Red blood cell](DICTIONARY.md#cell.red) · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+
+Related questions · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest)
+
+<a id="infant-spleen"></a>
+### Size and function of the spleen
+
+**Does an enlarged spleen in infancy retain normal filtering activity?**
+
+**HOST** — Spleen volume poorly distinguished scan categories. Red cell inclusions tracked impaired uptake. The randomized comparison left a wide interval around worsening of the primary scan measure.
+
+Evidence · [Worsening of qualitative splenic tracer uptake](EVIDENCE.md#baby-change)
+
+**PATHOGEN** — Sepsis or bacteremia episodes were infrequent in both groups. The clinical counts refer to the trial population, while the primary scan comparison required paired images.
+
+Evidence · [Episodes of sepsis or bacteremia](EVIDENCE.md#baby-sepsis)
+
+Supporting context · [Spleen size and classification of tracer uptake](EVIDENCE.md#baby-imaging) · [Association of red cell inclusions with splenic uptake](EVIDENCE.md#baby-filtration)
+
+**Shared trial** — The number screened, the number randomized and the number with paired measurements differ. A visible enlarged organ can coexist with low measured activity.
+
+**Limits** — These reports arise from one program. They do not demonstrate that the scan result in an individual child explained later events.
+
+Dictionary · [Filter circulating cells and particles](DICTIONARY.md#fn.filter) · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Spleen](DICTIONARY.md#site.spleen) · [Splenic tracer uptake](DICTIONARY.md#read.spleen) · [Red cell inclusions and pits](DICTIONARY.md#read.inclusions) · [Hydroxyurea](DICTIONARY.md#drug.hydroxyurea)
+
+Related questions · [Splenic filtration](#splenic-filter) · [Prevention at different ages](#spleen-prevention)
+
+<a id="spleen-prevention"></a>
+### Prevention at different ages
+
+**Can prevention history change the clinical comparison used to interpret impaired splenic function?**
+
+**HOST** — Infant studies documented differences in splenic function and evaluated change over time during another treatment.
+
+Evidence · [Worsening of qualitative splenic tracer uptake](EVIDENCE.md#baby-change)
+
+**PATHOGEN** — One randomized study compared prevention with placebo in young children. Another compared continuation with stopping in older children after earlier prophylaxis and vaccination.
+
+Evidence · [Children with documented pneumococcal septicemia](EVIDENCE.md#props-early) · [Children with systemic pneumococcal infection](EVIDENCE.md#props-later)
+
+Supporting context · [Association of red cell inclusions with splenic uptake](EVIDENCE.md#baby-filtration)
+
+**Related observations** — The starting population for a continuation study has already experienced preventive care. A low event count there does not undo evidence from the earlier population.
+
+**Limits** — The clinical trials did not select children using the same individual imaging criterion. These historical comparisons cannot specify a current care plan.
+
+Dictionary · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Red cell inclusions and pits](DICTIONARY.md#read.inclusions) · [Spleen](DICTIONARY.md#site.spleen) · [Penicillin prophylaxis](DICTIONARY.md#drug.penicillin) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus)
+
+Related questions · [Size and function of the spleen](#infant-spleen) · [Splenic filtration](#splenic-filter)
+
+<a id="opsonic-vaccine"></a>
+### Antibody-assisted clearance
+
+**Do antibody binding, opsonic activity and different clinical endpoints move together?**
+
+**HOST** — An early study showed that binding and functional results depended on the assay. In CAPiTA, group-level binding and opsonophagocytic activity persisted above baseline for two years.
+
+Evidence · [Serum antibody rise to the tested pneumococcal types](EVIDENCE.md#pneumo-binding) · [Functional comparison using type 3](EVIDENCE.md#pneumo-functional) · [Functional titers and binding IgG for vaccine serotypes](EVIDENCE.md#capita-opsonic)
+
+**PATHOGEN** — The large trial reported fewer vaccine-type pneumonias and invasive cases. The interval for all-cause pneumonia included little or no difference.
+
+Evidence · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia) · [First vaccine-type invasive pneumococcal disease](EVIDENCE.md#capita-invasive) · [Community-acquired pneumonia from any cause](EVIDENCE.md#capita-all)
+
+**Shared trial** — The set of illnesses a vaccine might affect is narrower than a syndrome with many causes. The functional assays covered specified serotypes.
+
+**Limits** — The clinical trial and immunogenicity subset share a registration. Their group results do not identify an individual protective titer or isolate mediation.
+
+Dictionary · [Mark material for uptake](DICTIONARY.md#fn.coat) · [Opsonophagocytic activity](DICTIONARY.md#read.opa) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine)
+
+Related questions · [Prevention at different ages](#spleen-prevention) · [Responses in antibody deficiency](#antibody-response) · [Passive antibody in infancy](#infant-antibody)
+
+<a id="terminal-complement"></a>
+### Terminal complement and red cell injury
+
+**How does monitoring a treatment effect on red cells differ from monitoring infections during therapy?**
+
+**HOST** — Serial samples associated low hemolytic activity with lower LDH. A randomized trial in PNH found more stable hemoglobin without transfusion during active therapy.
+
+Evidence · [Functional hemolytic activity during treatment](EVIDENCE.md#pnh-activity) · [Hemoglobin stability without transfusion](EVIDENCE.md#pnh-stable) · [Cumulative lactate dehydrogenase over follow-up](EVIDENCE.md#pnh-damage)
+
+**PATHOGEN** — US case review describes meningococcal disease during therapy. A global safety database supplied estimated exposure time across clinical indications.
+
+Evidence · [Documented meningococcal disease during treatment](EVIDENCE.md#c5-us-history) · [Reports of meningococcal infection during cumulative exposure](EVIDENCE.md#c5-global)
+
+**Separate studies** — The randomized comparison establishes an effect on a specified red cell outcome. Safety reports characterize observed disease, with a different denominator and different underlying illnesses.
+
+**Limits** — A rate of reports per exposure year cannot be read as a causal risk difference. The sources may overlap, and these summaries do not estimate protection from vaccination.
+
+Dictionary · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Complement C5](DICTIONARY.md#mol.c5) · [Total hemolytic complement activity](DICTIONARY.md#read.ch50) · [Lactate dehydrogenase](DICTIONARY.md#read.ldh) · [Meningococcal disease](DICTIONARY.md#event.meningococcal)
+
+Related questions · [Complement during dialysis](#complement-circulation) · [Coating and engulfment](#coat-and-ingest)
+
+<a id="after-engulfment"></a>
+### Activity after ingestion
+
+**Can a useful marker of baseline function fail to explain the effect of treatment?**
+
+**HOST** — A long-term cohort related residual oxidative activity to survival. A separate trial found little evidence that interferon gamma changed the particular measure of superoxide production.
+
+Evidence · [Phagocyte superoxide production during treatment](EVIDENCE.md#cgd-function) · [Residual oxidative activity and overall survival](EVIDENCE.md#cgd-residual)
+
+**PATHOGEN** — The trial recorded fewer people with serious infections and fewer total episodes. A natural history series recorded substantial illness at multiple sites.
+
+Evidence · [People with infection requiring hospitalization and parenteral antibiotics](EVIDENCE.md#cgd-serious) · [Total serious infections including repeat episodes](EVIDENCE.md#cgd-repeats) · [Reported clinical sites of infection](EVIDENCE.md#cgd-sites)
+
+**Shared trial** — Residual activity can distinguish people with different clinical histories without serving as a marker of how a treatment works.
+
+**Limits** — The cohorts may overlap. Overall survival and infection-related admissions have different causes. The trial does not identify the mediator of benefit.
+
+Dictionary · [Process material after engulfment](DICTIONARY.md#fn.after-uptake) · [Phagocyte](DICTIONARY.md#cell.phagocyte) · [Oxidative burst](DICTIONARY.md#read.burst) · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Phagocyte NADPH oxidase](DICTIONARY.md#mol.oxidase)
+
+Related questions · [Coating and engulfment](#coat-and-ingest) · [Circulating neutrophils](#neutrophil-supply)
 
 
 <a id="f08"></a>
@@ -776,7 +1184,7 @@ Evidence · [At least one infection recorded after transplantation](EVIDENCE.md#
 
 Dictionary · [Natural killer cell](DICTIONARY.md#cell.nk) · [Target cell lysis](DICTIONARY.md#read.lysis) · [Degranulation](DICTIONARY.md#read.degranulation) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct)
 
-Related questions · [Cell response and later disease](#transplant-response) · [Recall after transplantation](#zoster-recall)
+Related questions · [Cell response and later disease](#transplant-response) · [Recall after transplantation](#zoster-recall) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector)
 
 <a id="transplant-response"></a>
 ### Cell response and later disease
@@ -797,7 +1205,112 @@ Evidence · [Investigator-reported CMV disease after the week 28 assay](EVIDENCE
 
 Dictionary · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv)
 
-Related questions · [Natural killer cell recovery](#nk-recovery) · [Recall after transplantation](#zoster-recall) · [Recovery after illness](#clinical-recovery)
+Related questions · [Natural killer cell recovery](#nk-recovery) · [Recall after transplantation](#zoster-recall) · [Recovery after illness](#clinical-recovery) · [Cell transfer and clinical response](#adoptive-recovery)
+
+<a id="granule-release"></a>
+### Delivery and target loss
+
+**When do a granule-release test and a test of target-cell damage give different information?**
+
+**HOST** — Granule release differed across familial HLH groups. A second study compared release, stored protein and overall target-cell cytotoxicity against genetic findings.
+
+Evidence · [Granule release in different familial forms](EVIDENCE.md#hlh-release) · [Target-cell cytotoxicity, perforin abundance and CD107a response](EVIDENCE.md#hlh-assays)
+
+**PATHOGEN** — Pediatric series distinguish infection at presentation from illness arising under treatment. Both inherited disease and infection were documented in the same patients.
+
+Evidence · [Clinical or laboratory signs of infection at presentation](EVIDENCE.md#hlh-concurrent) · [Identified infection at onset and significant illness during therapy](EVIDENCE.md#hlh-timing) · [Fatal invasive infection among deaths](EVIDENCE.md#hlh-fatal)
+
+**Separate studies** — Storage, delivery and the final response of another cell are separable steps. The clinical series clarify why the timing of an infection matters.
+
+**Limits** — Current genetic categories and historical family-based classification differ. The clinical reports do not associate an individual functional test with a subsequent event.
+
+Dictionary · [Release cytotoxic granules](DICTIONARY.md#fn.release-granule) · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Perforin](DICTIONARY.md#mol.perforin) · [CD107a](DICTIONARY.md#mol.cd107) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Target cell lysis](DICTIONARY.md#read.lysis)
+
+Related questions · [Natural killer cell recovery](#nk-recovery) · [Activity after ingestion](#after-engulfment)
+
+<a id="antibody-effector"></a>
+### Antibodies and effector cells
+
+**Does antibody-dependent cellular activity measured before exposure track later illness?**
+
+**HOST** — Blood-based measurements varied with age and prior exposure. In older vaccine recipients baseline cellular activity did not predict the inhibition response.
+
+Evidence · [Antibody-dependent effector readouts relative to hemagglutination inhibition](EVIDENCE.md#adcc-older) · [Detectable antibody-dependent cellular activity by age](EVIDENCE.md#adcc-age) · [Antibody-dependent natural killer cell response in baseline samples](EVIDENCE.md#adcc-household-test)
+
+**PATHOGEN** — In a household study the symptom association varied by subtype. A pediatric study did not find that pre-existing activity protected against clinical illness.
+
+Evidence · [Peak symptom severity among contacts with confirmed influenza](EVIDENCE.md#adcc-household-symptoms) · [Pre-existing antibody-dependent cellular activity in relation to clinical illness](EVIDENCE.md#adcc-children)
+
+**Individual follow-up** — Receptor engagement, effector activation, target killing and symptoms describe different parts of a possible response. Age and which outcome is studied matter.
+
+**Limits** — The household study contributes the direct link. It has small subtype groups, an ambiguous statistic and multiple comparisons. A universal protective threshold cannot be inferred.
+
+Dictionary · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell) · [Antibody-dependent cellular cytotoxicity readout](DICTIONARY.md#read.adcc) · [Antibody Fc region](DICTIONARY.md#mol.fc) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Influenza](DICTIONARY.md#event.influenza)
+
+Related questions · [Natural killer cell recovery](#nk-recovery) · [Vaccination in adults living with HIV](#influenza-hiv) · [Antibody-assisted clearance](#opsonic-vaccine)
+
+<a id="skin-targets"></a>
+### Cell loss and visible recovery
+
+**How does damage to pigment cells relate to later changes in a skin score?**
+
+**HOST** — A human skin study observed loss of pigment cells during a cellular response. Two clinical trials independently measured improvement in facial pigmentation.
+
+Evidence · [Melanocyte loss and associated keratinocyte injury](EVIDENCE.md#vitiligo-target) · [At least 75% improvement in the facial vitiligo score](EVIDENCE.md#vitiligo-v1) · [At least 75% improvement in the facial vitiligo score](EVIDENCE.md#vitiligo-v2)
+
+**PATHOGEN** — A pooled report including the two trials and an extension followed infectious events. A difference in crude nasopharyngitis percentages largely disappeared when exposure time was included.
+
+Evidence · [Nasopharyngitis reported during treatment](EVIDENCE.md#vitiligo-nose) · [Serious infections during treatment](EVIDENCE.md#vitiligo-serious)
+
+**Overlapping trials** — The two randomized comparisons concern tissue appearance. The safety analysis includes changing exposure, and the earlier cell experiment is separate.
+
+**Limits** — A clinical improvement does not quantify cytotoxicity. The pooled safety analysis cannot be interpreted as two independent randomized comparisons throughout follow-up.
+
+Dictionary · [Remove a cellular target](DICTIONARY.md#fn.kill-cell) · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Melanocyte](DICTIONARY.md#cell.melanocyte) · [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) · [Topical ruxolitinib](DICTIONARY.md#drug.rux-cream)
+
+Related questions · [Delivery and target loss](#granule-release) · [Wound repair](#wound-repair) · [Skin permeability](#skin-barrier)
+
+<a id="target-remission"></a>
+### Early remission and later follow-up
+
+**Does loss of detectable leukemia imply durable control or restoration of normal B cells?**
+
+**HOST** — Many infused participants entered remission. The fraction was smaller using everyone enrolled. A later analysis followed normal B-cell recovery, and extended follow-up found relapse in some early responders.
+
+Evidence · [Complete remission with or without full blood count recovery](EVIDENCE.md#eliana-response) · [Estimated persistence of B-cell aplasia among responders](EVIDENCE.md#eliana-aplasia) · [Leukemia relapse during longer follow-up](EVIDENCE.md#eliana-relapse)
+
+**PATHOGEN** — A safety analysis including ELIANA and ENSIGN described infections soon after infusion and among patients followed for a year or longer.
+
+Evidence · [Participants with a reported infection in each interval](EVIDENCE.md#eliana-early) · [Grade 3 or 4 infections at least a year after infusion without leukemia relapse](EVIDENCE.md#eliana-late)
+
+**Overlapping trials** — The trial asks three questions with different denominators. Was leukemia detectable, did normal B cells return, and who remained under observation for complications?
+
+**Limits** — The two reports of later efficacy extend the original trial. The pooled safety report adds another trial. No individual relationship between the early response and a later infection can be inferred from these margins.
+
+Dictionary · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CAR T cell](DICTIONARY.md#cell.cart) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [Remove a cellular target](DICTIONARY.md#fn.kill-cell) · [Measurable residual disease](DICTIONARY.md#read.mrd) · [B-cell aplasia](DICTIONARY.md#read.aplasia)
+
+Related questions · [Delivery and target loss](#granule-release) · [Class II function after transplantation](#class-ii-recovery)
+
+<a id="adoptive-recovery"></a>
+### Cell transfer and clinical response
+
+**Do an increase in reactive cells, a lower need for medication and durable recovery coincide?**
+
+**HOST** — A prospective study in severe refractory illness measured circulating antigen-specific cells after cellular therapy. Frequency rose during the period of observed clinical improvement.
+
+Evidence · [Circulating antigen-specific T cells following transfer](EVIDENCE.md#transfer-frequency)
+
+**PATHOGEN** — A separate transplant cohort reported less need for concurrent medication with little change in reactivation. A randomized antiviral trial distinguished initial blood clearance from a later composite outcome.
+
+Evidence · [Cumulative complete or partial clinical study response](EVIDENCE.md#transfer-response) · [Timing of CMV reactivation in the cellular treatment group](EVIDENCE.md#cmv-transfer-timing) · [Need for CMV-directed medication](EVIDENCE.md#cmv-treatment-use) · [Confirmed clearance of CMV from blood](EVIDENCE.md#cmv-clearance-first) · [Confirmed clearance maintained through follow-up without tissue-invasive disease](EVIDENCE.md#cmv-maintained)
+
+**Shared trial** — Timing matters. Events before cell transfer and those after it describe different exposure states. Control in blood and absence of tissue disease are separate tests.
+
+**Limits** — These settings range from first asymptomatic infection to refractory illness. Only the first study supplies both a cellular measurement and clinical response. None compares the three strategies directly.
+
+Dictionary · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv)
+
+Related questions · [Cell response and later disease](#transplant-response) · [Class II function after transplantation](#class-ii-recovery) · [Recovery after illness](#clinical-recovery)
 
 
 <a id="f09"></a>

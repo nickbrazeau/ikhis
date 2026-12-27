@@ -140,6 +140,12 @@ class AtlasTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "lacks a shared study"):
             build.validate(data)
 
+    def test_pool_needs_a_documented_link_to_the_trial(self):
+        data = copy.deepcopy(self.data)
+        build.index(data["studies"])["34353848"]["includes"] = ["some-other-trial"]
+        with self.assertRaisesRegex(ValueError, "lacks a documented trial overlap"):
+            build.validate(data)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

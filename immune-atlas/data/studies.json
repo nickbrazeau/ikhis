@@ -12,6 +12,28 @@
     "access": "Prior full-text extraction"
   },
   {
+    "title": "The role of infections in primary hemophagocytic lymphohistiocytosis: a case series and review of the literature.",
+    "author": "Sung",
+    "year": "2001",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1086/323675",
+    "pmc": "",
+    "id": "11595993",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11595993/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Residual expression of functional MHC class II molecules in twin brothers with MHC class II deficiency is cell type specific.",
+    "author": "Wolf",
+    "year": "2001",
+    "journal": "Br J Haematol",
+    "doi": "10.1046/j.1365-2141.2001.03105.x",
+    "pmc": "",
+    "id": "11703350",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11703350/",
+    "access": "Abstract"
+  },
+  {
     "title": "Defective Fc-dependent processing of immune complexes in patients with systemic lupus erythematosus.",
     "author": "Davies",
     "year": "2002",
@@ -57,6 +79,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Cultured human Langerhans cells process and present intact protein antigens.",
+    "author": "Cohen",
+    "year": "1992",
+    "journal": "J Invest Dermatol",
+    "doi": "10.1111/1523-1747.ep12616663",
+    "pmc": "",
+    "id": "1512470",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1512470/",
+    "access": "Abstract"
+  },
+  {
     "title": "Prevention of cold-associated acute inflammation in familial cold autoinflammatory syndrome by interleukin-1 receptor antagonist.",
     "author": "Hoffman",
     "year": "2004",
@@ -76,6 +109,17 @@
     "pmc": "PMC1797975",
     "id": "15919679",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15919679/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Identification of identical TCRs in primary melanoma lesions and tumor free corresponding sentinel lymph nodes.",
+    "author": "Straten",
+    "year": "2006",
+    "journal": "Cancer Immunol Immunother",
+    "doi": "10.1007/s00262-005-0023-8",
+    "pmc": "PMC11030910",
+    "id": "16001163",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16001163/",
     "access": "Abstract"
   },
   {
@@ -101,6 +145,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Early determinants of long-term T-cell reconstitution after hematopoietic stem cell transplantation for severe combined immunodeficiency.",
+    "author": "Borghans",
+    "year": "2006",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2006-01-009241",
+    "pmc": "",
+    "id": "16822903",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16822903/",
+    "access": "Abstract"
+  },
+  {
     "title": "A unique dendritic cell subset accumulates in the celiac lesion and efficiently activates gluten-reactive T cells.",
     "author": "Ráki",
     "year": "2006",
@@ -113,6 +168,17 @@
     "notice": "The journal replaced Figures 1 and 2, which show tissue staining. The functional comparison here appears in Figure 6. See Gastroenterology 132 (2007), pages 826–827.",
     "reading": "https://www.gastrojournal.org/article/S0016508506012315/pdf#page=8",
     "notice_url": "https://www.gastrojournal.org/article/S0016508506012315/pdf#page=13"
+  },
+  {
+    "title": "The complement inhibitor eculizumab in paroxysmal nocturnal hemoglobinuria.",
+    "author": "Hillmen",
+    "year": "2006",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa061648",
+    "pmc": "",
+    "id": "16990386",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16990386/",
+    "access": "Abstract"
   },
   {
     "title": "In vitro functions of neutrophils induced by treatment with rhG-CSF in severe congenital neutropenia.",
@@ -137,6 +203,39 @@
     "access": "Abstract"
   },
   {
+    "title": "Clonotypic analysis of T cell reconstitution after haematopoietic stem cell transplantation (HSCT) in patients with severe combined immunodeficiency.",
+    "author": "Okamoto",
+    "year": "2007",
+    "journal": "Clin Exp Immunol",
+    "doi": "10.1111/j.1365-2249.2007.03378.x",
+    "pmc": "",
+    "id": "17374134",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17374134/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Vaccination response to tetanus toxoid and 23-valent pneumococcal vaccines following administration of a single dose of abatacept: a randomized, open-label, parallel group study in healthy subjects.",
+    "author": "Tay",
+    "year": "2007",
+    "journal": "Arthritis Res Ther",
+    "doi": "10.1186/ar2174",
+    "pmc": "PMC1906816",
+    "id": "17425783",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17425783/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "A controlled trial of interferon gamma to prevent infection in chronic granulomatous disease.",
+    "author": "International Chronic Granulomatous Disease Cooperative Study Group",
+    "year": "1991",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejm199102213240801",
+    "pmc": "",
+    "id": "1846940",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1846940/",
+    "access": "Abstract"
+  },
+  {
     "title": "Bacteraemia coincides with low citrulline concentrations after high-dose melphalan in autologous HSCT recipients.",
     "author": "Herbers",
     "year": "2008",
@@ -148,6 +247,28 @@
     "access": "Abstract"
   },
   {
+    "title": "Autoimmune destruction of skin melanocytes by perilesional T cells from vitiligo patients.",
+    "author": "van den Boorn",
+    "year": "2009",
+    "journal": "J Invest Dermatol",
+    "doi": "10.1038/jid.2009.32",
+    "pmc": "",
+    "id": "19242513",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19242513/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Complement classical pathway components are all important in clearance of apoptotic and secondary necrotic cells.",
+    "author": "Gullstrand",
+    "year": "2009",
+    "journal": "Clin Exp Immunol",
+    "doi": "10.1111/j.1365-2249.2009.03896.x",
+    "pmc": "",
+    "id": "19302245",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19302245/",
+    "access": "Abstract"
+  },
+  {
     "title": "Use of canakinumab in the cryopyrin-associated periodic syndrome.",
     "author": "Lachmann",
     "year": "2009",
@@ -156,6 +277,17 @@
     "pmc": "",
     "id": "19494217",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19494217/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Granulocyte-macrophage colony-stimulating factor to reverse sepsis-associated immunosuppression: a double-blind, randomized, placebo-controlled multicenter trial.",
+    "author": "Meisel",
+    "year": "2009",
+    "journal": "Am J Respir Crit Care Med",
+    "doi": "10.1164/rccm.200903-0363oc",
+    "pmc": "",
+    "id": "19590022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19590022/",
     "access": "Abstract"
   },
   {
@@ -193,6 +325,17 @@
     "access": "Prior full-text extraction"
   },
   {
+    "title": "Memory and effector CD8 T-cell responses after nanoparticle vaccination of melanoma patients.",
+    "author": "Speiser",
+    "year": "2010",
+    "journal": "J Immunother",
+    "doi": "10.1097/cji.0b013e3181f1d614",
+    "pmc": "",
+    "id": "20842051",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20842051/",
+    "access": "Abstract"
+  },
+  {
     "title": "Trivalent inactivated influenza vaccine in African adults infected with human immunodeficient virus: double blind, randomized clinical trial of efficacy, immunogenicity, and safety.",
     "author": "Madhi",
     "year": "2011",
@@ -201,6 +344,28 @@
     "pmc": "",
     "id": "21148531",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21148531/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Residual NADPH oxidase and survival in chronic granulomatous disease.",
+    "author": "Kuhns",
+    "year": "2010",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1007097",
+    "pmc": "PMC3069846",
+    "id": "21190454",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21190454/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Biomarkers of splenic function in infants with sickle cell anemia: baseline data from the BABY HUG Trial.",
+    "author": "Rogers",
+    "year": "2011",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2010-04-278747",
+    "pmc": "PMC3062353",
+    "id": "21217080",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21217080/",
     "access": "Abstract"
   },
   {
@@ -215,6 +380,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Hydroxycarbamide in very young children with sickle-cell anaemia: a multicentre, randomised, controlled trial (BABY HUG).",
+    "author": "Wang",
+    "year": "2011",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(11)60355-3",
+    "pmc": "PMC3133619",
+    "id": "21571150",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21571150/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Comparison of hospitalized solid organ transplant recipients and nonimmunocompromised patients with pandemic H1N1 infection: a retrospective cohort study.",
     "author": "Minnema",
     "year": "2011",
@@ -224,6 +400,17 @@
     "id": "21577178",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21577178/",
     "access": "Abstract"
+  },
+  {
+    "title": "Abdominal ultrasound with scintigraphic and clinical correlates in infants with sickle cell anemia: baseline data from the BABY HUG trial.",
+    "author": "McCarville",
+    "year": "2011",
+    "journal": "AJR Am J Roentgenol",
+    "doi": "10.2214/ajr.10.4664",
+    "pmc": "PMC4699671",
+    "id": "21606305",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21606305/",
+    "access": "Article and tables"
   },
   {
     "title": "NK cell education after allogeneic transplantation: dissociation between recovery of cytokine-producing and cytotoxic functions.",
@@ -259,6 +446,83 @@
     "access": "Abstract"
   },
   {
+    "title": "A prospective evaluation of degranulation assays in the rapid diagnosis of familial hemophagocytic syndromes.",
+    "author": "Bryceson",
+    "year": "2012",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2011-08-374199",
+    "pmc": "",
+    "id": "22294731",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22294731/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Quantitative assessment of sensing and sequestration of spherocytic erythrocytes by the human spleen.",
+    "author": "Safeukui",
+    "year": "2012",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2012-01-404103",
+    "pmc": "PMC3398764",
+    "id": "22510876",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22510876/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Human tissues contain CD141hi cross-presenting dendritic cells with functional homology to mouse CD103+ nonlymphoid dendritic cells.",
+    "author": "Haniffa",
+    "year": "2012",
+    "journal": "Immunity",
+    "doi": "10.1016/j.immuni.2012.04.012",
+    "pmc": "PMC3476529",
+    "id": "22795876",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22795876/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Complete but not partial thymectomy in early infancy reduces T-cell-mediated immune response: three-year tracing study after pediatric cardiac surgery.",
+    "author": "Kurobe",
+    "year": "2013",
+    "journal": "J Thorac Cardiovasc Surg",
+    "doi": "10.1016/j.jtcvs.2012.12.015",
+    "pmc": "",
+    "id": "23312343",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23312343/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Donor-derived CMV-specific T cells reduce the requirement for CMV-directed pharmacotherapy after allogeneic stem cell transplantation.",
+    "author": "Blyth",
+    "year": "2013",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2012-08-448977",
+    "pmc": "",
+    "id": "23435462",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23435462/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Multicenter study of banked third-party virus-specific T cells to treat severe viral infections after hematopoietic stem cell transplantation.",
+    "author": "Leen",
+    "year": "2013",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2013-02-486324",
+    "pmc": "PMC3695359",
+    "id": "23610374",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23610374/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Age-associated cross-reactive antibody-dependent cellular cytotoxicity toward 2009 pandemic influenza A virus subtype H1N1.",
+    "author": "Jegaskanda",
+    "year": "2013",
+    "journal": "J Infect Dis",
+    "doi": "10.1093/infdis/jit294",
+    "pmc": "",
+    "id": "23812238",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23812238/",
+    "access": "Abstract"
+  },
+  {
     "title": "Temporal profile of lymphocyte counts and relationship with infections with fingolimod therapy.",
     "author": "Francis",
     "year": "2014",
@@ -267,6 +531,28 @@
     "pmc": "",
     "id": "23950550",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23950550/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Splenectomy and the risk of sepsis: a population-based cohort study.",
+    "author": "Edgren",
+    "year": "2014",
+    "journal": "Ann Surg",
+    "doi": "10.1097/sla.0000000000000439",
+    "pmc": "",
+    "id": "24374533",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24374533/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Human CD19 and CD40L deficiencies impair antibody selection and differentially affect somatic hypermutation.",
+    "author": "van Zelm",
+    "year": "2014",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2013.11.015",
+    "pmc": "",
+    "id": "24418477",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24418477/",
     "access": "Abstract"
   },
   {
@@ -292,6 +578,28 @@
     "access": "Abstract and prior registry extraction"
   },
   {
+    "title": "Relationship of preexisting influenza hemagglutination inhibition, complement-dependent lytic, and antibody-dependent cellular cytotoxicity antibodies to the development of clinical illness in a prospective study of A(H1N1)pdm09 Influenza in children.",
+    "author": "Co",
+    "year": "2014",
+    "journal": "Viral Immunol",
+    "doi": "10.1089/vim.2014.0061",
+    "pmc": "PMC4183906",
+    "id": "25141276",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25141276/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Assessing complement blockade in patients with paroxysmal nocturnal hemoglobinuria receiving eculizumab.",
+    "author": "Peffault de Latour",
+    "year": "2015",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2014-03-560540",
+    "pmc": "",
+    "id": "25477495",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25477495/",
+    "access": "Abstract"
+  },
+  {
     "title": "Serial characterisation of monocyte and neutrophil function after lung resection.",
     "author": "Jones",
     "year": "2014",
@@ -301,6 +609,17 @@
     "id": "25478189",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25478189/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Common severe infections in chronic granulomatous disease.",
+    "author": "Marciano",
+    "year": "2015",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1093/cid/ciu1154",
+    "pmc": "PMC4400412",
+    "id": "25537876",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25537876/",
+    "access": "Abstract"
   },
   {
     "title": "Phase III placebo-controlled, double-blind, randomized trial of pegfilgrastim to reduce the risk of febrile neutropenia in breast cancer patients receiving docetaxel/cyclophosphamide chemotherapy.",
@@ -325,6 +644,28 @@
     "access": "Abstract"
   },
   {
+    "title": "Dynamics of the cytotoxic T cell response to a model of acute viral infection.",
+    "author": "DeWitt",
+    "year": "2015",
+    "journal": "J Virol",
+    "doi": "10.1128/jvi.03474-14",
+    "pmc": "PMC4442358",
+    "id": "25653453",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25653453/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Polysaccharide conjugate vaccine against pneumococcal pneumonia in adults.",
+    "author": "Bonten",
+    "year": "2015",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1408544",
+    "pmc": "",
+    "id": "25785969",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25785969/",
+    "access": "Abstract"
+  },
+  {
     "title": "Reduced Responsiveness of Blood Leukocytes to Lipopolysaccharide Does not Predict Nosocomial Infections in Critically Ill Patients.",
     "author": "van Vught",
     "year": "2015",
@@ -333,6 +674,28 @@
     "pmc": "",
     "id": "25895151",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25895151/",
+    "access": "Abstract"
+  },
+  {
+    "title": "An analysis of functional activity via the three complement pathways during hemodialysis sessions: a new insight into the association between the lectin pathway and C5 activation.",
+    "author": "Inoshita",
+    "year": "2012",
+    "journal": "Clin Kidney J",
+    "doi": "10.1093/ckj/sfs089",
+    "pmc": "PMC4432408",
+    "id": "26019815",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26019815/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Marked variability in clinical presentation and outcome of patients with C1q immunodeficiency.",
+    "author": "van Schaarenburg",
+    "year": "2015",
+    "journal": "J Autoimmun",
+    "doi": "10.1016/j.jaut.2015.06.002",
+    "pmc": "",
+    "id": "26119135",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26119135/",
     "access": "Abstract"
   },
   {
@@ -345,6 +708,17 @@
     "id": "26179226",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26179226/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Infection-Related Hospitalizations in Home Hemodialysis Patients.",
+    "author": "Bi",
+    "year": "2015",
+    "journal": "Blood Purif",
+    "doi": "10.1159/000433517",
+    "pmc": "",
+    "id": "26445218",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26445218/",
+    "access": "Abstract"
   },
   {
     "title": "Incidence of malaria by cotrimoxazole use in HIV-infected Ugandan adults on antiretroviral therapy: a randomised, placebo-controlled study.",
@@ -381,6 +755,17 @@
     "access": "Prior full-text extraction"
   },
   {
+    "title": "Diversification of the antigen-specific T cell receptor repertoire after varicella zoster vaccination.",
+    "author": "Qi",
+    "year": "2016",
+    "journal": "Sci Transl Med",
+    "doi": "10.1126/scitranslmed.aaf1725",
+    "pmc": "PMC4878824",
+    "id": "27030598",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27030598/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Cellular and humoral influenza-specific immune response upon vaccination in patients with common variable immunodeficiency and unclassified antibody deficiency.",
     "author": "Hanitsch",
     "year": "2016",
@@ -403,6 +788,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Long-term outcomes of 176 patients with X-linked hyper-IgM syndrome treated with or without hematopoietic cell transplantation.",
+    "author": "de la Morena",
+    "year": "2017",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2016.07.039",
+    "pmc": "PMC5374029",
+    "id": "27697500",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27697500/",
+    "access": "Article and tables",
+    "notice": "The published count of 61 in 176 and adjacent percentage of 43% use inconsistent denominators. The entry preserves the count and explains the ambiguity."
+  },
+  {
     "title": "Comparison of monocyte human leukocyte antigen-DR expression and stimulated tumor necrosis factor alpha production as outcome predictors in severe sepsis: a prospective observational study.",
     "author": "Drewry",
     "year": "2016",
@@ -412,6 +809,17 @@
     "id": "27760554",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27760554/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Perforin and CD107a testing is superior to NK cell function testing for screening patients for genetic HLH.",
+    "author": "Rubin",
+    "year": "2017",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2016-12-753830",
+    "pmc": "PMC5766842",
+    "id": "28270454",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28270454/",
+    "access": "Abstract"
   },
   {
     "title": "Infections in Hematopoietic Cell Transplant Recipients: Results From the Organ Transplant Infection Project, a Multicenter, Prospective, Cohort Study.",
@@ -433,6 +841,17 @@
     "pmc": "PMC5502436",
     "id": "28606987",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28606987/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "High Risk for Invasive Meningococcal Disease Among Patients Receiving Eculizumab (Soliris) Despite Receipt of Meningococcal Vaccine.",
+    "author": "McNamara",
+    "year": "2017",
+    "journal": "MMWR Morb Mortal Wkly Rep",
+    "doi": "10.15585/mmwr.mm6627e1",
+    "pmc": "PMC5687588",
+    "id": "28704351",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28704351/",
     "access": "Article and tables"
   },
   {
@@ -469,6 +888,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Immunogenicity of the 13-Valent Pneumococcal Conjugate Vaccine in Older Adults With and Without Comorbidities in the Community-Acquired Pneumonia Immunization Trial in Adults (CAPiTA).",
+    "author": "van Deursen",
+    "year": "2017",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1093/cid/cix419",
+    "pmc": "",
+    "id": "29017280",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29017280/",
+    "access": "Abstract"
+  },
+  {
     "title": "Immune reconstitution and survival of 100 SCID patients post-hematopoietic cell transplant: a PIDTC natural history study.",
     "author": "Heimall",
     "year": "2017",
@@ -477,6 +907,17 @@
     "pmc": "PMC5746165",
     "id": "29021228",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29021228/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Antibody-Dependent Cellular Cytotoxicity Responses to Seasonal Influenza Vaccination in Older Adults.",
+    "author": "Vanderven",
+    "year": "2017",
+    "journal": "J Infect Dis",
+    "doi": "10.1093/infdis/jix554",
+    "pmc": "",
+    "id": "29106590",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29106590/",
     "access": "Abstract"
   },
   {
@@ -489,6 +930,28 @@
     "id": "29227470",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29227470/",
     "access": "Prior full-text extraction"
+  },
+  {
+    "title": "Tisagenlecleucel in Children and Young Adults with B-Cell Lymphoblastic Leukemia.",
+    "author": "Maude",
+    "year": "2018",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1709866",
+    "pmc": "PMC5996391",
+    "id": "29385370",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29385370/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Mucosal healing and the risk of serious infections in patients with celiac disease.",
+    "author": "Emilsson",
+    "year": "2018",
+    "journal": "United European Gastroenterol J",
+    "doi": "10.1177/2050640617707868",
+    "pmc": "PMC5802675",
+    "id": "29435314",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29435314/",
+    "access": "Abstract"
   },
   {
     "title": "and predictors of infection among patients prior to treatment of chronic lymphocytic leukemia: a Danish nationwide cohort study.",
@@ -514,6 +977,28 @@
     "access": "Abstract"
   },
   {
+    "title": "Altered immune cell follicular dynamics in HIV infection following influenza vaccination.",
+    "author": "Moysi",
+    "year": "2018",
+    "journal": "J Clin Invest",
+    "doi": "10.1172/jci99884",
+    "pmc": "PMC6025971",
+    "id": "29911996",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29911996/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Incidence and risk factors for sepsis after childhood splenectomy.",
+    "author": "Madenci",
+    "year": "2019",
+    "journal": "J Pediatr Surg",
+    "doi": "10.1016/j.jpedsurg.2018.06.024",
+    "pmc": "",
+    "id": "30029846",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30029846/",
+    "access": "Abstract"
+  },
+  {
     "title": "Transcriptional signature primes human oral mucosa for rapid wound healing.",
     "author": "Iglesias-Bartolome",
     "year": "2018",
@@ -525,6 +1010,28 @@
     "access": "Abstract"
   },
   {
+    "title": "Precise tracking of vaccine-responding T cell clones reveals convergent and personalized response in identical twins.",
+    "author": "Pogorelyy",
+    "year": "2018",
+    "journal": "Proc Natl Acad Sci U S A",
+    "doi": "10.1073/pnas.1809642115",
+    "pmc": "PMC6294963",
+    "id": "30459272",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30459272/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Risk of Hospitalized Infection and Initiation of Abatacept Versus Tumor Necrosis Factor Inhibitors Among Patients With Rheumatoid Arthritis: A Propensity Score-Matched Cohort Study.",
+    "author": "Chen",
+    "year": "2020",
+    "journal": "Arthritis Care Res (Hoboken)",
+    "doi": "10.1002/acr.23824",
+    "pmc": "PMC6586544",
+    "id": "30570833",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30570833/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Plasma Cells Are the Most Abundant Gluten Peptide MHC-expressing Cells in Inflamed Intestinal Tissues From Patients With Celiac Disease.",
     "author": "Høydahl",
     "year": "2019",
@@ -533,7 +1040,7 @@
     "pmc": "PMC6441630",
     "id": "30593798",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30593798/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Newborn Screening for Severe Combined Immunodeficiency and T-cell Lymphopenia in California, 2010-2017.",
@@ -558,6 +1065,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Prophylaxis with oral penicillin in children with sickle cell anemia. A randomized trial.",
+    "author": "Gaston",
+    "year": "1986",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejm198606193142501",
+    "pmc": "",
+    "id": "3086721",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3086721/",
+    "access": "Abstract"
+  },
+  {
     "title": "Infections in Dupilumab Clinical Trials in Atopic Dermatitis: A Comprehensive Pooled Analysis.",
     "author": "Eichenfield",
     "year": "2019",
@@ -568,6 +1086,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/31066001/",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6533236/",
     "access": "Prior full-text extraction"
+  },
+  {
+    "title": "Clinical, genetic and immunological characteristics of 40 Chinese patients with CD40 ligand deficiency.",
+    "author": "Du",
+    "year": "2019",
+    "journal": "Scand J Immunol",
+    "doi": "10.1111/sji.12798",
+    "pmc": "",
+    "id": "31179555",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31179555/",
+    "access": "Abstract"
   },
   {
     "title": "Effect of Recombinant Zoster Vaccine on Incidence of Herpes Zoster After Autologous Stem Cell Transplantation: A Randomized Clinical Trial.",
@@ -615,6 +1144,29 @@
     "id": "31714954",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31714954/",
     "access": "Prior full-text extraction"
+  },
+  {
+    "title": "Cross-reactive antibody-dependent cellular cytotoxicity antibodies are increased by recent infection in a household study of influenza transmission.",
+    "author": "Valkenburg",
+    "year": "2019",
+    "journal": "Clin Transl Immunology",
+    "doi": "10.1002/cti2.1092",
+    "pmc": "PMC6864499",
+    "id": "31763042",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31763042/",
+    "access": "Article and tables",
+    "notice": "The text accompanying Figure 4 gives a negative quantity labeled R². The atlas reports the stated direction and P value without reinterpreting that statistic."
+  },
+  {
+    "title": "Improved transplant survival and long-term disease outcome in children with MHC class II deficiency.",
+    "author": "Lum",
+    "year": "2020",
+    "journal": "Blood",
+    "doi": "10.1182/blood.2019002690",
+    "pmc": "",
+    "id": "31932845",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31932845/",
+    "access": "Abstract"
   },
   {
     "title": "Preserved Cellular Immunity Upon Influenza Vaccination in Most Patients with Common Variable Immunodeficiency.",
@@ -692,7 +1244,8 @@
     "pmc": "PMC7566073",
     "id": "32866963",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32866963/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "notice": "Seven of eight volunteers contributed usable lymph node aspirates. The 2021 sequence reanalysis and 2024 extended follow-up use the same 2018 cohort."
   },
   {
     "title": "Dissecting Common and Unique Effects of Anti-α4β7 and Anti-Tumor Necrosis Factor Treatment in Ulcerative Colitis.",
@@ -706,6 +1259,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Evaluating Responses to Gluten Challenge: A Randomized, Double-Blind, 2-Dose Gluten Challenge Trial.",
+    "author": "Leonard",
+    "year": "2021",
+    "journal": "Gastroenterology",
+    "doi": "10.1053/j.gastro.2020.10.040",
+    "pmc": "PMC7878429",
+    "id": "33130104",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33130104/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Epidemiology of laboratory-confirmed influenza among kidney transplant recipients compared to the general population-A nationwide cohort study.",
     "author": "Helanterä",
     "year": "2021",
@@ -716,6 +1280,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/33252189/",
     "reading": "https://onlinelibrary.wiley.com/doi/full/10.1111/ajt.16421",
     "access": "Prior full-text extraction"
+  },
+  {
+    "title": "Class Switch Recombination Defects: impact on B cell maturation and antibody responses.",
+    "author": "Renner",
+    "year": "2021",
+    "journal": "Clin Immunol",
+    "doi": "10.1016/j.clim.2020.108638",
+    "pmc": "",
+    "id": "33276124",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33276124/",
+    "access": "Abstract"
   },
   {
     "title": "Clinical and Genetic Spectrum of a Large Cohort of Patients With Leukocyte Adhesion Deficiency Type 1 and 3: A Multicentric Study From India.",
@@ -745,6 +1320,17 @@
     "notice": "Includes the INFORMS trial. Participant totals differ between enrollment and the infection analysis. See the observation for scope."
   },
   {
+    "title": "Divergent clonal differentiation trajectories establish CD8 + memory T cell heterogeneity during acute viral infections in humans.",
+    "author": "Mold",
+    "year": "2021",
+    "journal": "Cell Rep",
+    "doi": "10.1016/j.celrep.2021.109174",
+    "pmc": "",
+    "id": "34038736",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34038736/",
+    "access": "Abstract"
+  },
+  {
     "title": "Histologic Outcomes With Vedolizumab Versus Adalimumab in Ulcerative Colitis: Results From An Efficacy and Safety Study of Vedolizumab Intravenous Compared to Adalimumab Subcutaneous in Participants With Ulcerative Colitis (VARSITY).",
     "author": "Peyrin-Biroulet",
     "year": "2021",
@@ -757,6 +1343,32 @@
     "access": "Prior indexed extraction"
   },
   {
+    "title": "SARS-CoV-2 mRNA vaccines induce persistent human germinal centre responses.",
+    "author": "Turner",
+    "year": "2021",
+    "journal": "Nature",
+    "doi": "10.1038/s41586-021-03738-2",
+    "pmc": "PMC8935394",
+    "id": "34182569",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34182569/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Pooled safety analysis of tisagenlecleucel in children and young adults with B cell acute lymphoblastic leukemia.",
+    "author": "Levine",
+    "year": "2021",
+    "journal": "J Immunother Cancer",
+    "doi": "10.1136/jitc-2020-002287",
+    "pmc": "PMC8344270",
+    "id": "34353848",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34353848/",
+    "access": "Article and tables",
+    "kind": "Pooled follow-up",
+    "includes": [
+      "NCT02435849"
+    ]
+  },
+  {
     "title": "Infection hospitalisation in systemic lupus in Sweden.",
     "author": "Simard",
     "year": "2021",
@@ -766,6 +1378,21 @@
     "id": "34526357",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34526357/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Human B cell lineages associated with germinal centers following influenza vaccination are measurably evolving.",
+    "author": "Hoehn",
+    "year": "2021",
+    "journal": "Elife",
+    "doi": "10.7554/elife.70873",
+    "pmc": "PMC8741214",
+    "id": "34787567",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34787567/",
+    "access": "Article and tables",
+    "kind": "Secondary analysis",
+    "includes": [
+      "QIV-2018-NODE"
+    ]
   },
   {
     "title": "Impaired Memory B-Cell Response to Influenza Immunization in Patients With Common Variable Immunodeficiency (CVID).",
@@ -787,7 +1414,7 @@
     "pmc": "PMC8741621",
     "id": "35028536",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35028536/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Human skin-resident host T cells can persist long term after allogeneic stem cell transplantation and maintain recirculation potential.",
@@ -810,6 +1437,17 @@
     "id": "3513817",
     "url": "https://pubmed.ncbi.nlm.nih.gov/3513817/",
     "access": "Abstract"
+  },
+  {
+    "title": "Germinal center responses to SARS-CoV-2 mRNA vaccines in healthy and immunocompromised individuals.",
+    "author": "Lederer",
+    "year": "2022",
+    "journal": "Cell",
+    "doi": "10.1016/j.cell.2022.01.027",
+    "pmc": "PMC8808747",
+    "id": "35202565",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35202565/",
+    "access": "Article and tables"
   },
   {
     "title": "Clinical, Functional, and Mental Health Outcomes in Kidney Transplant Recipients 3 Months After a Diagnosis of COVID-19.",
@@ -845,6 +1483,28 @@
     "access": "Abstract"
   },
   {
+    "title": "The impact of HIV infection on the frequencies, function, spatial localization and heterogeneity of T follicular regulatory cells (TFRs) within human lymph nodes.",
+    "author": "Mahlobo",
+    "year": "2022",
+    "journal": "BMC Immunol",
+    "doi": "10.1186/s12865-022-00508-1",
+    "pmc": "PMC9250173",
+    "id": "35778692",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35778692/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Celiac Disease and Serious Infections: A Nationwide Cohort Study From 2002 to 2017.",
+    "author": "Röckert Tjernberg",
+    "year": "2022",
+    "journal": "Am J Gastroenterol",
+    "doi": "10.14309/ajg.0000000000001877",
+    "pmc": "",
+    "id": "35973180",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35973180/",
+    "access": "Abstract"
+  },
+  {
     "title": "Anti-Spike Mucosal IgA Protection against SARS-CoV-2 Omicron Infection.",
     "author": "Havervall",
     "year": "2022",
@@ -864,6 +1524,39 @@
     "pmc": "PMC9458291",
     "id": "36158229",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36158229/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Two Phase 3, Randomized, Controlled Trials of Ruxolitinib Cream for Vitiligo.",
+    "author": "Rosmarin",
+    "year": "2022",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa2118828",
+    "pmc": "",
+    "id": "36260792",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36260792/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Three-Year Update of Tisagenlecleucel in Pediatric and Young Adult Patients With Relapsed/Refractory Acute Lymphoblastic Leukemia in the ELIANA Trial.",
+    "author": "Laetsch",
+    "year": "2023",
+    "journal": "J Clin Oncol",
+    "doi": "10.1200/jco.22.00642",
+    "pmc": "PMC10022844",
+    "id": "36399695",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36399695/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Persons with HIV Develop Spike-Specific Lymph Node Germinal Center Responses following SARS-CoV-2 Vaccination.",
+    "author": "Quinn",
+    "year": "2023",
+    "journal": "J Immunol",
+    "doi": "10.4049/jimmunol.2200920",
+    "pmc": "PMC10038880",
+    "id": "36779802",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36779802/",
     "access": "Abstract"
   },
   {
@@ -891,6 +1584,17 @@
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/38649782/"
   },
   {
+    "title": "Granulocyte-macrophage colony-stimulating factor (GM-CSF) in patients presenting sepsis-induced immunosuppression: The GRID randomized controlled trial.",
+    "author": "Vacheron",
+    "year": "2023",
+    "journal": "J Crit Care",
+    "doi": "10.1016/j.jcrc.2023.154330",
+    "pmc": "",
+    "id": "37267804",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37267804/",
+    "access": "Abstract"
+  },
+  {
     "title": "Rapid reduction in Staphylococcus aureus in atopic dermatitis subjects following dupilumab treatment.",
     "author": "Simpson",
     "year": "2023",
@@ -902,6 +1606,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Humoral vaccine response and breakthrough infections in kidney transplant recipients during the COVID-19 pandemic: a nationwide cohort study.",
+    "author": "Hovd",
+    "year": "2023",
+    "journal": "EClinicalMedicine",
+    "doi": "10.1016/j.eclinm.2023.102035",
+    "pmc": "PMC10242148",
+    "id": "37362086",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37362086/",
+    "access": "Article and tables",
+    "notice": "The main results give 1,094 infections and 12,702 serum samples. The abstract gives 1,090 and 12,701 respectively. Both report 1,005 breakthrough infections."
+  },
+  {
     "title": "Vedolizumab Efficacy Is Associated With Decreased Intracolonic Dendritic Cells, Not Memory T Cells.",
     "author": "Boden",
     "year": "2024",
@@ -911,6 +1627,19 @@
     "id": "37837660",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37837660/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Treatment for First Cytomegalovirus Infection Post-Hematopoietic Cell Transplant in the AURORA Trial: A Multicenter, Double-Blind, Randomized, Phase 3 Trial Comparing Maribavir With Valganciclovir.",
+    "author": "Papanicolaou",
+    "year": "2024",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1093/cid/ciad709",
+    "pmc": "PMC10954327",
+    "id": "38036487",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38036487/",
+    "access": "Article and tables",
+    "notice": "The journal corrected the week 8 interval in Figure 4 for the composite outcome (−14.64 to 0.02). The primary blood-clearance interval comes from Figure 3. The composite record here uses the week 16 result.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/39095060/"
   },
   {
     "title": "Rapid increase in salivary IgA and broad recognition of spike protein following SARS-CoV-2 vaccination.",
@@ -987,7 +1716,11 @@
     "pmc": "PMC11211068",
     "id": "38935072",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38935072/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "kind": "Extended follow-up",
+    "includes": [
+      "QIV-2018-NODE"
+    ]
   },
   {
     "title": "MHC Class II Deficiency: Clinical, Immunological, and Genetic Insights in a Large Multicenter Cohort.",
@@ -1035,6 +1768,33 @@
     "access": "Prior full-text extraction"
   },
   {
+    "title": "Eculizumab and ravulizumab clinical trial and real-world pharmacovigilance of meningococcal infections across indications.",
+    "author": "Carrillo Infante",
+    "year": "2025",
+    "journal": "PLoS One",
+    "doi": "10.1371/journal.pone.0332073",
+    "pmc": "PMC12431217",
+    "id": "40938812",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40938812/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Long-Term Integrated Safety Summary of Ruxolitinib Cream in Phase 3 Clinical Trials of Patients with Vitiligo.",
+    "author": "Rosmarin",
+    "year": "2025",
+    "journal": "Dermatol Ther (Heidelb)",
+    "doi": "10.1007/s13555-025-01555-3",
+    "pmc": "PMC12619853",
+    "id": "41125994",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41125994/",
+    "access": "Article and tables",
+    "kind": "Pooled follow-up",
+    "includes": [
+      "NCT04052425",
+      "NCT04057573"
+    ]
+  },
+  {
     "title": "Cytomegalovirus (CMV)-Specific Cell-Mediated Immunity for Prediction of Postprophylaxis CMV Disease in a Phase 3 Trial of Letermovir Versus Valganciclovir Prophylaxis in Donor CMV-Seropositive/Recipient CMV-Seronegative Kidney Transplant Recipients.",
     "author": "Limaye",
     "year": "2026",
@@ -1059,6 +1819,17 @@
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/41770556/"
   },
   {
+    "title": "Clinical, immunological, treatment characteristics, and outcomes in 22 patients with major histocompatibility complex class II deficiency.",
+    "author": "Haskologlu",
+    "year": "2026",
+    "journal": "Front Immunol",
+    "doi": "10.3389/fimmu.2026.1811502",
+    "pmc": "PMC13143760",
+    "id": "42099591",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42099591/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Innate immune responsiveness predicts enhanced cellular immunity and symptomatic disease after controlled human influenza infection.",
     "author": "Papargyris",
     "year": "2026",
@@ -1071,6 +1842,28 @@
     "access": "Prior full-text extraction"
   },
   {
+    "title": "Long-Term Clinical Outcomes of Tisagenlecleucel in Pediatric and Young Adult Patients With Relapsed/Refractory ALL.",
+    "author": "Grupp",
+    "year": "2026",
+    "journal": "J Clin Oncol",
+    "doi": "10.1200/jco-25-01471",
+    "pmc": "PMC13718899",
+    "id": "42525896",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42525896/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Long-term immunological impairment after early thymectomy in congenital heart disease.",
+    "author": "Pegler",
+    "year": "2026",
+    "journal": "Immunol Res",
+    "doi": "10.1007/s12026-026-09858-z",
+    "pmc": "PMC13645957",
+    "id": "42842170",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42842170/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Comparative risk of incident Clostridioides difficile infection with vedolizumab versus anti‑TNF in ulcerative colitis: A retrospective cohort study.",
     "author": "Huang",
     "year": "2026",
@@ -1081,6 +1874,39 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/42897030/",
     "reading": "https://www.dldjournalonline.com/article/S1590-8658%2826%2900988-6/fulltext",
     "access": "Prior indexed extraction"
+  },
+  {
+    "title": "Thymectomy Extent, Immune Recovery, and Infectious Burden After Neonatal Cardiac Surgery.",
+    "author": "Rojas",
+    "year": "2026",
+    "journal": "J Am Heart Assoc",
+    "doi": "10.1161/jaha.126.055490",
+    "pmc": "",
+    "id": "42999988",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42999988/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Antibody response and opsonization afer pneumococcal vaccination in splenectomized children and healthy persons.",
+    "author": "Johansen",
+    "year": "1982",
+    "journal": "Acta Pathol Microbiol Immunol Scand C",
+    "doi": "10.1111/j.1699-0463.1982.tb01448.x",
+    "pmc": "",
+    "id": "7180463",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7180463/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Discontinuing penicillin prophylaxis in children with sickle cell anemia. Prophylactic Penicillin Study II.",
+    "author": "Falletta",
+    "year": "1995",
+    "journal": "J Pediatr",
+    "doi": "10.1016/s0022-3476(95)70154-0",
+    "pmc": "",
+    "id": "7472817",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7472817/",
+    "access": "Abstract"
   },
   {
     "title": "Slowing of wound healing by psychological stress.",
@@ -1105,6 +1931,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Familial hemophagocytic lymphohistiocytosis and viral infections.",
+    "author": "Henter",
+    "year": "1993",
+    "journal": "Acta Paediatr",
+    "doi": "10.1111/j.1651-2227.1993.tb12699.x",
+    "pmc": "",
+    "id": "8391350",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8391350/",
+    "access": "Abstract"
+  },
+  {
     "title": "A randomized controlled phase III trial of recombinant human granulocyte colony-stimulating factor (filgrastim) for treatment of severe chronic neutropenia.",
     "author": "Dale",
     "year": "1993",
@@ -1126,6 +1963,17 @@
     "id": "9300720",
     "url": "https://pubmed.ncbi.nlm.nih.gov/9300720/",
     "access": "Abstract"
+  },
+  {
+    "title": "Complement-dependent clearance of apoptotic cells by human macrophages.",
+    "author": "Mevorach",
+    "year": "1998",
+    "journal": "J Exp Med",
+    "doi": "10.1084/jem.188.12.2313",
+    "pmc": "PMC2212421",
+    "id": "9858517",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9858517/",
+    "access": "Article and tables"
   },
   {
     "id": "NCT01610414",

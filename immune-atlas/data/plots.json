@@ -251,5 +251,82 @@
       "53.6",
       "51.9"
     ]
+  },
+  "gm-expression": {
+    "label": "People with normalized HLA-DR",
+    "groups": [
+      "GM-CSF (19)",
+      "Placebo (19)"
+    ],
+    "values": [
+      "19",
+      "3"
+    ]
+  },
+  "abatacept-admissions": {
+    "label": "Admissions per 1,000 person-years",
+    "groups": [
+      "Abatacept",
+      "TNF inhibitors"
+    ],
+    "values": [
+      "36.7",
+      "47.4"
+    ]
+  },
+  "baby-change": {
+    "label": "Worse scan at exit · %",
+    "groups": [
+      "Hydroxyurea",
+      "Placebo"
+    ],
+    "values": [
+      "27",
+      "38"
+    ]
+  },
+  "cgd-repeats": {
+    "label": "Serious infection episodes",
+    "groups": [
+      "Interferon γ",
+      "Placebo"
+    ],
+    "values": [
+      "20",
+      "56"
+    ]
+  },
+  "vitiligo-v1": {
+    "label": "Facial response · %",
+    "groups": [
+      "Active",
+      "Vehicle"
+    ],
+    "values": [
+      "29.8",
+      "7.4"
+    ]
+  },
+  "vitiligo-v2": {
+    "label": "Facial response · %",
+    "groups": [
+      "Active",
+      "Vehicle"
+    ],
+    "values": [
+      "30.9",
+      "11.4"
+    ]
+  },
+  "cmv-clearance-first": {
+    "label": "Confirmed blood clearance · %",
+    "groups": [
+      "Maribavir",
+      "Valganciclovir"
+    ],
+    "values": [
+      "69.6",
+      "77.4"
+    ]
   }
 }

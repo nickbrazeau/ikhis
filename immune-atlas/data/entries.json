@@ -148,7 +148,9 @@
       "trec-screen",
       "scid-rebuild",
       "scid-survival",
-      "scid-diversity"
+      "scid-diversity",
+      "graft-repertoire",
+      "graft-late"
     ],
     "terms": [
       "fn.maintain-repertoire",
@@ -163,7 +165,8 @@
     "boundary": "A later count cannot explain who was infected at transplant. The two cohorts may overlap, and treatment assignment in the recovery analysis was observational. The shared evidence here comes from one transplant cohort.",
     "related": [
       "cd4-restoration",
-      "transplant-response"
+      "transplant-response",
+      "thymic-selection"
     ]
   },
   {
@@ -388,7 +391,8 @@
     "boundary": "Few events, uneven sampling and overlapping follow-up limit interpretation of serial changes. Neither study establishes equivalence or a diagnostic threshold.",
     "related": [
       "early-signals",
-      "antigen-display"
+      "antigen-display",
+      "monocyte-expression"
     ]
   },
   {
@@ -742,6 +746,39 @@
     ]
   },
   {
+    "id": "follicular-contact",
+    "family": "F04",
+    "name": "Organization of a follicle",
+    "question": "What shows that cells are in a position to communicate, and what tests their function?",
+    "link": "HOST only",
+    "observations": [
+      "node-yield",
+      "node-b-yield",
+      "hiv-follicle",
+      "hiv-node-change",
+      "tfr-location",
+      "tfr-igg"
+    ],
+    "terms": [
+      "fn.organize-contact",
+      "site.gc",
+      "cell.tfr",
+      "cell.tfh",
+      "cell.fdc",
+      "cell.b"
+    ],
+    "host": "Paired node samples locate a vaccine response. Imaging describes the network where cells might meet. A separate experiment measured how regulatory cells affected antibody secretion.",
+    "clinical": "Some participants had HIV. These particular studies contributed immune measurements and no follow-up of new infections for this question.",
+    "reading": "The physical location, the response of isolated cells and the change after immunization each answer part of the question. A blood count alone misses the tissue organization.",
+    "boundary": "Needle samples lose spatial information. Images preserve location but cannot by themselves demonstrate functional exchange or its clinical consequences.",
+    "related": [
+      "b-cell-selection",
+      "resident-cells",
+      "influenza-hiv",
+      "node-immunization"
+    ]
+  },
+  {
     "id": "antigen-display",
     "family": "F05",
     "name": "Antigen display and recognition",
@@ -751,7 +788,8 @@
       "gut-activation",
       "gut-display",
       "gut-machinery",
-      "mhc-pneumonia"
+      "mhc-pneumonia",
+      "gluten-tetramer"
     ],
     "terms": [
       "read.presentation",
@@ -767,7 +805,8 @@
     "boundary": "The clinical series concerns a systemic disorder and a different organ. It cannot assign pneumonia to a particular gut cell or resolve which cell is most effective in living tissue.",
     "related": [
       "b-cell-selection",
-      "gut-regulation"
+      "gut-regulation",
+      "gluten-recognition"
     ]
   },
   {
@@ -799,6 +838,158 @@
     ]
   },
   {
+    "id": "gluten-recognition",
+    "family": "F05",
+    "name": "Recognizing a dietary antigen",
+    "question": "When do peptide display, responding T cells and tissue changes become visible?",
+    "link": "Separate studies",
+    "observations": [
+      "gut-display",
+      "gut-machinery",
+      "gluten-il2",
+      "gluten-tetramer",
+      "gluten-villus",
+      "celiac-register",
+      "celiac-healing"
+    ],
+    "terms": [
+      "fn.display",
+      "mol.hladq",
+      "state.celiac",
+      "read.tetramer",
+      "read.villus"
+    ],
+    "host": "One study visualized a gluten peptide on class II molecules. A separate challenge found an early soluble signal, later circulating recognition and subsequent histologic change.",
+    "clinical": "Swedish records showed more hospital-based infection diagnoses in celiac disease than in population comparators. Within a selected repeat-biopsy cohort the adjusted rate comparison by healing was close to one.",
+    "reading": "The biopsy studies compare different populations and time windows. A link between disease diagnosis and events does not show that the measured degree of mucosal injury explains it.",
+    "boundary": "The national cohorts may share people. The challenge studied no infection endpoint, and the registers lack individual peptide-display measurements.",
+    "related": [
+      "antigen-display",
+      "gut-injury",
+      "gut-regulation"
+    ]
+  },
+  {
+    "id": "protein-processing",
+    "family": "F05",
+    "name": "From protein to T-cell recognition",
+    "question": "Which human experiments distinguish processing an intact protein from recognition of a displayed fragment?",
+    "link": "HOST only",
+    "observations": [
+      "langerhans-recall",
+      "cross-skin",
+      "melanoma-recall",
+      "melanoma-pair"
+    ],
+    "terms": [
+      "fn.process",
+      "fn.cross-present",
+      "cell.langerhans",
+      "cell.dc",
+      "cell.cd8",
+      "mol.mhci"
+    ],
+    "host": "Skin cells could elicit recall responses to an intact protein. Separate class I work assessed responses to acquired antigen. A tumor vaccine study measured downstream T-cell recognition in people.",
+    "clinical": "The tumor studies address human antigen recognition. This set has no paired infection outcome.",
+    "reading": "A response to an externally supplied protein and a response measured after vaccination provide different evidence for processing. Matching receptors in a node and a lesion locate the responding cells.",
+    "boundary": "None of the patient observations alone identifies the route by which the antigen was acquired, the original presenting cell or the site of first activation.",
+    "related": [
+      "antigen-display",
+      "b-cell-selection"
+    ]
+  },
+  {
+    "id": "class-ii-recovery",
+    "family": "F05",
+    "name": "Class II function after transplantation",
+    "question": "How do surface expression, recognition and recovery differ in inherited class II deficiency?",
+    "link": "Shared cohort",
+    "observations": [
+      "mhc-lineage",
+      "mhc-recognition",
+      "mhc-pneumonia",
+      "mhc-initial",
+      "mhc-transplant",
+      "mhc-post-cmv",
+      "mhc-immunity",
+      "mhc-survivors"
+    ],
+    "terms": [
+      "state.mhc-def",
+      "mol.hladr",
+      "fn.display",
+      "state.hct",
+      "cell.cd4"
+    ],
+    "host": "Cells from two brothers showed lineage-specific residual expression. In transplant cohorts, investigators measured early return of HLA-DR and later vaccine responses.",
+    "clinical": "Pneumonia was common at presentation. One transplant series separated primary CMV infection from reactivation. Another described significant infections at a later survivor assessment.",
+    "reading": "A marker can return before follow-up is complete. Later survivor outcomes carry a different selection process from surveillance of all early recipients.",
+    "boundary": "The two Turkish reports may overlap. The experimental family study and the transplant cohorts cannot be used as if they measured the same children.",
+    "related": [
+      "infant-reconstitution",
+      "antigen-display",
+      "transplant-response"
+    ]
+  },
+  {
+    "id": "monocyte-expression",
+    "family": "F05",
+    "name": "Monocyte class II expression",
+    "question": "Does recovery of a presentation marker establish that fewer patients develop a second infection?",
+    "link": "Separate studies",
+    "observations": [
+      "gm-expression",
+      "gm-ventilation",
+      "grid-acquisition",
+      "sepsis-dr",
+      "sepsis-dr-change",
+      "sepsis-secondary"
+    ],
+    "terms": [
+      "mol.hladr",
+      "drug.gmcsf",
+      "state.icu",
+      "cell.monocyte",
+      "event.secondary"
+    ],
+    "host": "A small trial found more frequent normalization of monocyte HLA-DR after GM-CSF. An observational cohort showed overlapping values in patients with different later outcomes.",
+    "clinical": "A separate trial selected people with low expression and monitored acquisition of infection in intensive care. Both arms reported 11%, and recruitment stopped early.",
+    "reading": "An intervention can change the chosen laboratory marker. The clinical effect needs its own estimate, even when enrollment uses a related marker.",
+    "boundary": "The trials selected patients at different times and treated them for different durations. Neither links the change in an individual to prevention of that person’s infection.",
+    "related": [
+      "blood-responsiveness",
+      "class-ii-recovery",
+      "clinical-recovery"
+    ]
+  },
+  {
+    "id": "costimulation",
+    "family": "F05",
+    "name": "Costimulation and downstream response",
+    "question": "What do antibody responses reveal about altering the second signal to a T cell?",
+    "link": "Separate studies",
+    "observations": [
+      "abatacept-toxoid",
+      "abatacept-threshold",
+      "abatacept-admissions",
+      "abatacept-comparators"
+    ],
+    "terms": [
+      "fn.costimulate",
+      "mol.cd28",
+      "drug.abatacept",
+      "state.ra"
+    ],
+    "host": "Antibody concentrations after a recall vaccine varied with the timing of abatacept in volunteers. Many participants still crossed the study’s response threshold.",
+    "clinical": "In rheumatoid arthritis, relative hospitalization rates depended on the comparison therapy. Comparisons against individual drugs shared a source population.",
+    "reading": "A smaller mean laboratory response and a lower clinical event rate against an active comparator can coexist because the reference groups and outcomes differ.",
+    "boundary": "A single exposure in volunteers does not reproduce chronic treatment. The clinical comparison lacks baseline vaccine measurements and an untreated disease cohort.",
+    "related": [
+      "gut-vaccines",
+      "treatment-antibodies"
+    ]
+  },
+  {
     "id": "b-cell-selection",
     "family": "F06",
     "name": "Selection in a lymph node",
@@ -809,7 +1000,11 @@
       "node-binding",
       "node-overlap",
       "node-persistence",
-      "node-affinity"
+      "node-affinity",
+      "node-yield",
+      "node-b-yield",
+      "node-all-lineages",
+      "node-evolution"
     ],
     "terms": [
       "site.node",
@@ -819,14 +1014,168 @@
       "cell.plasmablast",
       "read.clone"
     ],
-    "host": "After influenza vaccination, helper T-cell activation differed between the draining and opposite nodes. In another study the share of responding B-cell clones also seen among early blood plasmablasts ranged from 12% to 88%.",
+    "host": "Helper cell counts and activation differed between vaccine-draining and opposite nodes. In a second study, 12% to 88% of the vaccine-binding sequences in nodes were related to early blood plasmablasts in the three people with clonal analysis.",
     "clinical": "No infection follow-up in these records links a sampled clone or the duration of a node response to later illness.",
-    "reading": "Serial node sampling captures local persistence and changes in binding within selected lineages. An early blood sample captures only part of that history.",
-    "boundary": "Sparse tissue samples can miss clones. The reports may share participants. Antigen binding and maturation of selected lineages cannot establish clinical protection.",
+    "reading": "An early blood sample captured only part of the node response. A highlighted lineage showed stronger binding later, while the wider comparison across 13 lineages found no clear overall change.",
+    "boundary": "The two influenza B-cell reports extend one cohort of eight volunteers. Seven provided analyzable node samples, three contributed to the overlap comparison and two to the longer lineage analysis.",
     "related": [
       "antibody-response",
       "b-cell-memory",
-      "antigen-display"
+      "antigen-display",
+      "follicular-contact"
+    ]
+  },
+  {
+    "id": "tracking-clones",
+    "family": "F06",
+    "name": "Tracking T-cell clones",
+    "question": "How much does a change in receptor frequency tell us about antigen recognition?",
+    "link": "HOST only",
+    "observations": [
+      "tcr-expansion",
+      "tcr-specificity",
+      "tcr-contraction",
+      "vz-diversity",
+      "graft-repertoire"
+    ],
+    "terms": [
+      "mol.tcr",
+      "fn.select-clones",
+      "fn.expand",
+      "read.clonotype",
+      "read.repertoire"
+    ],
+    "host": "After vaccination many receptor sequences increased in frequency and some later contracted. One donor had additional assays of specificity. A different recall study documented increased repertoire diversity.",
+    "clinical": "The repertoire cohorts did not directly estimate rates of subsequent clinical disease. The linked shingles trial used another population and vaccine setting.",
+    "reading": "Expanding sequences, contracting sequences and those with additional assay support overlap only partly. Reversing the denominator changes the answer.",
+    "boundary": "The studies sampled small groups that included relatives. Low-abundance clones can be missed, and one receptor chain only partly identifies a cell’s specificity.",
+    "related": [
+      "b-cell-selection",
+      "zoster-recall",
+      "thymic-selection",
+      "effector-memory"
+    ]
+  },
+  {
+    "id": "switch-selection",
+    "family": "F06",
+    "name": "Class switching and selection",
+    "question": "Can a broad count of memory B cells conceal a deficit in antibody class switching?",
+    "link": "Separate studies",
+    "observations": [
+      "switch-phenotype",
+      "switch-test",
+      "switch-transcripts",
+      "cd40-memory",
+      "cd40-history",
+      "xhigm-pneumocystis",
+      "xhigm-parasite"
+    ],
+    "terms": [
+      "fn.switch-class",
+      "read.somatic",
+      "cell.memory-b",
+      "state.cd40l",
+      "mol.cd40l",
+      "state.cd19"
+    ],
+    "host": "Investigators separated total memory cells from those with a switched antibody class. A diagnostic immunization tested a later response, and sequencing assessed changes among the cells that had switched.",
+    "clinical": "A Chinese CD40 ligand series recorded respiratory and severe illness. A separate international series described Pneumocystis at presentation and parasite detection in patients with and without liver involvement.",
+    "reading": "The antibody pattern describes a component of immune function. CD40 ligand also participates in other interactions, so infection histories cannot be assigned to antibody class alone.",
+    "boundary": "The disorder groups and periods are different. The Chinese series measured cell phenotype and illness but supplied no individual cross-tabulation. The diagnostic challenge was separate.",
+    "related": [
+      "b-cell-selection",
+      "replacement",
+      "antibody-response"
+    ]
+  },
+  {
+    "id": "thymic-selection",
+    "family": "F06",
+    "name": "Thymic output after early surgery",
+    "question": "How does early removal of thymic tissue relate to later immune function?",
+    "link": "Shared cohort",
+    "observations": [
+      "infant-thymus-count",
+      "infant-thymus-antibody",
+      "infant-thymus-admission",
+      "neonate-thymus-count",
+      "neonate-thymus-illness",
+      "thymus-late"
+    ],
+    "terms": [
+      "site.thymus",
+      "fn.select-thymus",
+      "read.trec",
+      "cell.naive",
+      "cell.cd4"
+    ],
+    "host": "Shorter studies reported lower lymphocyte numbers and differences in some vaccine responses. A separate later study found lower markers of thymic output in children and adults.",
+    "clinical": "One series described more infection-related admissions. In a later cohort the crude comparison for multiple infections weakened after accounting for surgical era and bypass duration.",
+    "reading": "The natural experiment addresses the contribution of thymic tissue. The data distinguish output and function but cannot tell which developing T cells were retained or eliminated.",
+    "boundary": "Removal was not randomized. Severity, bypass, co-interventions and the small number of events in the partial-removal group limit causal interpretation.",
+    "related": [
+      "infant-reconstitution",
+      "tracking-clones"
+    ]
+  },
+  {
+    "id": "effector-memory",
+    "family": "F06",
+    "name": "From effector to memory state",
+    "question": "What fraction of a measured early response reappears later in blood?",
+    "link": "HOST only",
+    "observations": [
+      "tcell-memory-share",
+      "tcell-state",
+      "tcr-contraction"
+    ],
+    "terms": [
+      "fn.differentiate",
+      "pt.yellow-fever-vaccine",
+      "cell.cd8",
+      "mol.tcr",
+      "read.clonotype"
+    ],
+    "host": "One study followed early responding CD8 clones to a memory sample. Another identified favored cell states within a clone. A third measured contraction using relative abundance.",
+    "clinical": "These studies followed circulating cell populations. Their clinical protection was not measured with an infection endpoint here.",
+    "reading": "A receptor can recur in a later sample while the cells expressing it have different phenotypes. The fraction of clones and the fraction of cells need different denominators.",
+    "boundary": "Selection for initial expansion favors well-sampled clones. Declining frequency in blood alone cannot distinguish cell loss from a shift to tissue or a change in other populations.",
+    "related": [
+      "tracking-clones",
+      "resident-cells"
+    ]
+  },
+  {
+    "id": "node-immunization",
+    "family": "F06",
+    "name": "Vaccination in different immune states",
+    "question": "How closely does a response in a lymph node track an antibody in blood or a later infection?",
+    "link": "Individual follow-up",
+    "observations": [
+      "mrna-node",
+      "graft-node",
+      "hiv-node-vaccines",
+      "nkr-antibody",
+      "nkr-breakthrough",
+      "nkr-mortality"
+    ],
+    "terms": [
+      "fn.select-clones",
+      "site.gc",
+      "cell.tfh",
+      "state.kidney",
+      "is.treated-hiv-infection",
+      "mol.igg"
+    ],
+    "host": "After immunization, node responses persisted in many volunteers. A kidney transplant study had much lower measured responses and lower tissue yield. In a small HIV cohort serum and node detection also differed.",
+    "clinical": "Norwegian recipients had individual serum measurements and registry follow-up. Response thresholds showed different associations with detection and with later death among those infected.",
+    "reading": "The individual link is between serum and events in Norway. The separate node studies show why serum and tissue evidence should be described independently.",
+    "boundary": "The tissue studies and registry do not share measurements of a particular individual. The registry estimates cannot show that a node response mediated a clinical outcome.",
+    "related": [
+      "b-cell-selection",
+      "follicular-contact",
+      "treatment-antibodies"
     ]
   },
   {
@@ -839,7 +1188,9 @@
       "uptake-cells",
       "uptake-serum",
       "uptake-without-serum",
-      "lupus-admission"
+      "lupus-admission",
+      "dying-coat",
+      "complement-uptake"
     ],
     "terms": [
       "cell.macrophage",
@@ -852,7 +1203,8 @@
     "reading": "The serum comparison shows that the extracellular environment can influence the assay. The second study leaves room for differences retained by the cells in a selected patient group.",
     "boundary": "The studies used different target material, preparations and disease states. Hospital contact, medications and underlying disease can influence clinical outcomes. These observations do not identify a route from debris uptake to infection.",
     "related": [
-      "complex-clearance"
+      "complex-clearance",
+      "coat-and-ingest"
     ]
   },
   {
@@ -884,6 +1236,236 @@
     ]
   },
   {
+    "id": "coat-and-ingest",
+    "family": "F07",
+    "name": "Coating and engulfment",
+    "question": "How can a surface mark be distinguished from actual uptake of a dying cell?",
+    "link": "Separate studies",
+    "observations": [
+      "dying-coat",
+      "dying-uptake",
+      "complement-uptake",
+      "c1q-history"
+    ],
+    "terms": [
+      "fn.coat",
+      "fn.engulf",
+      "fn.efferocytosis",
+      "mol.c3",
+      "mol.c1q",
+      "read.uptake"
+    ],
+    "host": "One study measured complement coating and a separate uptake index. Experiments with patient-derived sera showed the involvement of several classical pathway components.",
+    "clinical": "The international survey of C1q deficiency described both overlapping and separate histories of lupus and infection.",
+    "reading": "A marker attached to a dying cell, its ingestion and the clinical presentation of a person with complement deficiency describe three distinct levels.",
+    "boundary": "These studies cannot assign an infection or inflammatory illness to a measured failure of debris clearance. The clinical survey includes related and previously reported participants.",
+    "related": [
+      "clearing-debris",
+      "complex-clearance"
+    ]
+  },
+  {
+    "id": "complement-circulation",
+    "family": "F07",
+    "name": "Complement during dialysis",
+    "question": "What does a rise in circulating complement products say about activity remaining in serum?",
+    "link": "Related observations",
+    "observations": [
+      "dialysis-complex",
+      "dialysis-capacity",
+      "home-dialysis"
+    ],
+    "terms": [
+      "fn.activate-complement",
+      "state.dialysis",
+      "mol.terminal"
+    ],
+    "host": "In a five-person study a circulating terminal complex rose early in dialysis. Separate pathway assays followed different patterns.",
+    "clinical": "Another cohort counted hospitalizations during home dialysis and distinguished illness at other sites from events related to access.",
+    "reading": "The plasma measurement records activation during a session. It cannot substitute for functional testing or follow-up of infection.",
+    "boundary": "The clinical series used another setting and a much longer observation window. Neither record connects the measured activation to an admission.",
+    "related": [
+      "coat-and-ingest",
+      "complex-clearance",
+      "terminal-complement"
+    ]
+  },
+  {
+    "id": "splenic-filter",
+    "family": "F07",
+    "name": "Splenic filtration",
+    "question": "What parts of splenic function can be demonstrated by tracking circulating material?",
+    "link": "Separate studies",
+    "observations": [
+      "spleen-filter",
+      "complex-spleen",
+      "asplenia-sepsis",
+      "asplenia-children"
+    ],
+    "terms": [
+      "site.spleen",
+      "fn.filter",
+      "cell.red",
+      "state.asplenia",
+      "og.sepsis"
+    ],
+    "host": "A human organ study demonstrated retention of red cells according to physical properties. An immune-complex study measured splenic retention of a different circulating material.",
+    "clinical": "Admissions after removal of the spleen varied by indication in Sweden. A US pediatric series described timing as well as the number affected.",
+    "reading": "Removing an organ affects several capabilities together. Filtration in an isolated organ is direct evidence for one capability.",
+    "boundary": "The clinical studies cannot attribute the admissions to mechanical filtration. Underlying disease, age, prophylaxis and follow-up vary.",
+    "related": [
+      "complex-clearance",
+      "coat-and-ingest"
+    ]
+  },
+  {
+    "id": "infant-spleen",
+    "family": "F07",
+    "name": "Size and function of the spleen",
+    "question": "Does an enlarged spleen in infancy retain normal filtering activity?",
+    "link": "Shared trial",
+    "observations": [
+      "baby-imaging",
+      "baby-filtration",
+      "baby-change",
+      "baby-sepsis"
+    ],
+    "terms": [
+      "fn.filter",
+      "state.sca",
+      "site.spleen",
+      "read.spleen",
+      "read.inclusions",
+      "drug.hydroxyurea"
+    ],
+    "host": "Spleen volume poorly distinguished scan categories. Red cell inclusions tracked impaired uptake. The randomized comparison left a wide interval around worsening of the primary scan measure.",
+    "clinical": "Sepsis or bacteremia episodes were infrequent in both groups. The clinical counts refer to the trial population, while the primary scan comparison required paired images.",
+    "reading": "The number screened, the number randomized and the number with paired measurements differ. A visible enlarged organ can coexist with low measured activity.",
+    "boundary": "These reports arise from one program. They do not demonstrate that the scan result in an individual child explained later events.",
+    "related": [
+      "splenic-filter",
+      "spleen-prevention"
+    ]
+  },
+  {
+    "id": "spleen-prevention",
+    "family": "F07",
+    "name": "Prevention at different ages",
+    "question": "Can prevention history change the clinical comparison used to interpret impaired splenic function?",
+    "link": "Related observations",
+    "observations": [
+      "baby-filtration",
+      "baby-change",
+      "props-early",
+      "props-later"
+    ],
+    "terms": [
+      "state.sca",
+      "read.inclusions",
+      "site.spleen",
+      "drug.penicillin",
+      "event.pneumococcus"
+    ],
+    "host": "Infant studies documented differences in splenic function and evaluated change over time during another treatment.",
+    "clinical": "One randomized study compared prevention with placebo in young children. Another compared continuation with stopping in older children after earlier prophylaxis and vaccination.",
+    "reading": "The starting population for a continuation study has already experienced preventive care. A low event count there does not undo evidence from the earlier population.",
+    "boundary": "The clinical trials did not select children using the same individual imaging criterion. These historical comparisons cannot specify a current care plan.",
+    "related": [
+      "infant-spleen",
+      "splenic-filter"
+    ]
+  },
+  {
+    "id": "opsonic-vaccine",
+    "family": "F07",
+    "name": "Antibody-assisted clearance",
+    "question": "Do antibody binding, opsonic activity and different clinical endpoints move together?",
+    "link": "Shared trial",
+    "observations": [
+      "pneumo-binding",
+      "pneumo-functional",
+      "capita-opsonic",
+      "capita-pneumonia",
+      "capita-invasive",
+      "capita-all"
+    ],
+    "terms": [
+      "fn.coat",
+      "read.opa",
+      "mol.igg",
+      "event.pneumococcus",
+      "pt.pneumococcal-conjugate-vaccine"
+    ],
+    "host": "An early study showed that binding and functional results depended on the assay. In CAPiTA, group-level binding and opsonophagocytic activity persisted above baseline for two years.",
+    "clinical": "The large trial reported fewer vaccine-type pneumonias and invasive cases. The interval for all-cause pneumonia included little or no difference.",
+    "reading": "The set of illnesses a vaccine might affect is narrower than a syndrome with many causes. The functional assays covered specified serotypes.",
+    "boundary": "The clinical trial and immunogenicity subset share a registration. Their group results do not identify an individual protective titer or isolate mediation.",
+    "related": [
+      "spleen-prevention",
+      "antibody-response",
+      "infant-antibody"
+    ]
+  },
+  {
+    "id": "terminal-complement",
+    "family": "F07",
+    "name": "Terminal complement and red cell injury",
+    "question": "How does monitoring a treatment effect on red cells differ from monitoring infections during therapy?",
+    "link": "Separate studies",
+    "observations": [
+      "pnh-activity",
+      "pnh-stable",
+      "pnh-damage",
+      "c5-us-history",
+      "c5-global"
+    ],
+    "terms": [
+      "drug.eculizumab",
+      "state.pnh",
+      "mol.c5",
+      "read.ch50",
+      "read.ldh",
+      "event.meningococcal"
+    ],
+    "host": "Serial samples associated low hemolytic activity with lower LDH. A randomized trial in PNH found more stable hemoglobin without transfusion during active therapy.",
+    "clinical": "US case review describes meningococcal disease during therapy. A global safety database supplied estimated exposure time across clinical indications.",
+    "reading": "The randomized comparison establishes an effect on a specified red cell outcome. Safety reports characterize observed disease, with a different denominator and different underlying illnesses.",
+    "boundary": "A rate of reports per exposure year cannot be read as a causal risk difference. The sources may overlap, and these summaries do not estimate protection from vaccination.",
+    "related": [
+      "complement-circulation",
+      "coat-and-ingest"
+    ]
+  },
+  {
+    "id": "after-engulfment",
+    "family": "F07",
+    "name": "Activity after ingestion",
+    "question": "Can a useful marker of baseline function fail to explain the effect of treatment?",
+    "link": "Shared trial",
+    "observations": [
+      "cgd-function",
+      "cgd-serious",
+      "cgd-repeats",
+      "cgd-residual",
+      "cgd-sites"
+    ],
+    "terms": [
+      "fn.after-uptake",
+      "cell.phagocyte",
+      "read.burst",
+      "state.cgd",
+      "mol.oxidase"
+    ],
+    "host": "A long-term cohort related residual oxidative activity to survival. A separate trial found little evidence that interferon gamma changed the particular measure of superoxide production.",
+    "clinical": "The trial recorded fewer people with serious infections and fewer total episodes. A natural history series recorded substantial illness at multiple sites.",
+    "reading": "Residual activity can distinguish people with different clinical histories without serving as a marker of how a treatment works.",
+    "boundary": "The cohorts may overlap. Overall survival and infection-related admissions have different causes. The trial does not identify the mediator of benefit.",
+    "related": [
+      "coat-and-ingest",
+      "neutrophil-supply"
+    ]
+  },
+  {
     "id": "nk-recovery",
     "family": "F08",
     "name": "Natural killer cell recovery",
@@ -908,7 +1490,9 @@
     "boundary": "These cohorts differ by era, graft type, preventive care and follow-up. They lack a common pre-event measurement and a matched clinical endpoint.",
     "related": [
       "transplant-response",
-      "zoster-recall"
+      "zoster-recall",
+      "granule-release",
+      "antibody-effector"
     ]
   },
   {
@@ -934,6 +1518,158 @@
     "related": [
       "nk-recovery",
       "zoster-recall",
+      "clinical-recovery",
+      "adoptive-recovery"
+    ]
+  },
+  {
+    "id": "granule-release",
+    "family": "F08",
+    "name": "Delivery and target loss",
+    "question": "When do a granule-release test and a test of target-cell damage give different information?",
+    "link": "Separate studies",
+    "observations": [
+      "hlh-release",
+      "hlh-assays",
+      "hlh-concurrent",
+      "hlh-timing",
+      "hlh-fatal"
+    ],
+    "terms": [
+      "fn.release-granule",
+      "state.hlh",
+      "mol.perforin",
+      "mol.cd107",
+      "cell.nk",
+      "read.lysis"
+    ],
+    "host": "Granule release differed across familial HLH groups. A second study compared release, stored protein and overall target-cell cytotoxicity against genetic findings.",
+    "clinical": "Pediatric series distinguish infection at presentation from illness arising under treatment. Both inherited disease and infection were documented in the same patients.",
+    "reading": "Storage, delivery and the final response of another cell are separable steps. The clinical series clarify why the timing of an infection matters.",
+    "boundary": "Current genetic categories and historical family-based classification differ. The clinical reports do not associate an individual functional test with a subsequent event.",
+    "related": [
+      "nk-recovery",
+      "after-engulfment"
+    ]
+  },
+  {
+    "id": "antibody-effector",
+    "family": "F08",
+    "name": "Antibodies and effector cells",
+    "question": "Does antibody-dependent cellular activity measured before exposure track later illness?",
+    "link": "Individual follow-up",
+    "observations": [
+      "adcc-older",
+      "adcc-age",
+      "adcc-household-test",
+      "adcc-household-symptoms",
+      "adcc-children"
+    ],
+    "terms": [
+      "fn.antibody-cell",
+      "read.adcc",
+      "mol.fc",
+      "cell.nk",
+      "event.influenza"
+    ],
+    "host": "Blood-based measurements varied with age and prior exposure. In older vaccine recipients baseline cellular activity did not predict the inhibition response.",
+    "clinical": "In a household study the symptom association varied by subtype. A pediatric study did not find that pre-existing activity protected against clinical illness.",
+    "reading": "Receptor engagement, effector activation, target killing and symptoms describe different parts of a possible response. Age and which outcome is studied matter.",
+    "boundary": "The household study contributes the direct link. It has small subtype groups, an ambiguous statistic and multiple comparisons. A universal protective threshold cannot be inferred.",
+    "related": [
+      "nk-recovery",
+      "influenza-hiv",
+      "opsonic-vaccine"
+    ]
+  },
+  {
+    "id": "skin-targets",
+    "family": "F08",
+    "name": "Cell loss and visible recovery",
+    "question": "How does damage to pigment cells relate to later changes in a skin score?",
+    "link": "Overlapping trials",
+    "observations": [
+      "vitiligo-target",
+      "vitiligo-v1",
+      "vitiligo-v2",
+      "vitiligo-nose",
+      "vitiligo-serious"
+    ],
+    "terms": [
+      "fn.kill-cell",
+      "state.vitiligo",
+      "cell.melanocyte",
+      "cell.ctl",
+      "drug.rux-cream"
+    ],
+    "host": "A human skin study observed loss of pigment cells during a cellular response. Two clinical trials independently measured improvement in facial pigmentation.",
+    "clinical": "A pooled report including the two trials and an extension followed infectious events. A difference in crude nasopharyngitis percentages largely disappeared when exposure time was included.",
+    "reading": "The two randomized comparisons concern tissue appearance. The safety analysis includes changing exposure, and the earlier cell experiment is separate.",
+    "boundary": "A clinical improvement does not quantify cytotoxicity. The pooled safety analysis cannot be interpreted as two independent randomized comparisons throughout follow-up.",
+    "related": [
+      "granule-release",
+      "wound-repair",
+      "skin-barrier"
+    ]
+  },
+  {
+    "id": "target-remission",
+    "family": "F08",
+    "name": "Early remission and later follow-up",
+    "question": "Does loss of detectable leukemia imply durable control or restoration of normal B cells?",
+    "link": "Overlapping trials",
+    "observations": [
+      "eliana-response",
+      "eliana-aplasia",
+      "eliana-relapse",
+      "eliana-early",
+      "eliana-late"
+    ],
+    "terms": [
+      "state.ball",
+      "cell.cart",
+      "drug.tisa",
+      "fn.kill-cell",
+      "read.mrd",
+      "read.aplasia"
+    ],
+    "host": "Many infused participants entered remission. The fraction was smaller using everyone enrolled. A later analysis followed normal B-cell recovery, and extended follow-up found relapse in some early responders.",
+    "clinical": "A safety analysis including ELIANA and ENSIGN described infections soon after infusion and among patients followed for a year or longer.",
+    "reading": "The trial asks three questions with different denominators. Was leukemia detectable, did normal B cells return, and who remained under observation for complications?",
+    "boundary": "The two reports of later efficacy extend the original trial. The pooled safety report adds another trial. No individual relationship between the early response and a later infection can be inferred from these margins.",
+    "related": [
+      "granule-release",
+      "class-ii-recovery"
+    ]
+  },
+  {
+    "id": "adoptive-recovery",
+    "family": "F08",
+    "name": "Cell transfer and clinical response",
+    "question": "Do an increase in reactive cells, a lower need for medication and durable recovery coincide?",
+    "link": "Shared trial",
+    "observations": [
+      "transfer-frequency",
+      "transfer-response",
+      "cmv-transfer-timing",
+      "cmv-treatment-use",
+      "cmv-clearance-first",
+      "cmv-maintained"
+    ],
+    "terms": [
+      "pt.transfer-tcells",
+      "cell.ctl",
+      "event.cmv",
+      "state.hct",
+      "read.cmv"
+    ],
+    "host": "A prospective study in severe refractory illness measured circulating antigen-specific cells after cellular therapy. Frequency rose during the period of observed clinical improvement.",
+    "clinical": "A separate transplant cohort reported less need for concurrent medication with little change in reactivation. A randomized antiviral trial distinguished initial blood clearance from a later composite outcome.",
+    "reading": "Timing matters. Events before cell transfer and those after it describe different exposure states. Control in blood and absence of tissue disease are separate tests.",
+    "boundary": "These settings range from first asymptomatic infection to refractory illness. Only the first study supplies both a cellular measurement and clinical response. None compares the three strategies directly.",
+    "related": [
+      "transplant-response",
+      "class-ii-recovery",
       "clinical-recovery"
     ]
   },

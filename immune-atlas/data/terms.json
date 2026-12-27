@@ -1204,5 +1204,908 @@
       "CTCL",
       "L-CTCL"
     ]
+  },
+  {
+    "id": "fn.process",
+    "label": "Process captured material for presentation",
+    "definition": "Generate fragments of a protein that can be displayed by an antigen-presenting molecule.",
+    "apart": "A response to a preformed fragment bypasses some steps required for an intact protein.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F05"
+  },
+  {
+    "id": "fn.display",
+    "label": "Display peptide in a cell-surface complex",
+    "definition": "Present a peptide bound to a particular HLA molecule at the surface of a cell.",
+    "apart": "The amount of HLA protein can be high while the peptide of interest is undetectable.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F05"
+  },
+  {
+    "id": "fn.cross-present",
+    "label": "Present external material through class I",
+    "definition": "Display peptides derived from material acquired outside the presenting cell to CD8 T cells through class I molecules.",
+    "apart": "A CD8 response observed in a patient does not uniquely identify the cell or route of presentation.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F05"
+  },
+  {
+    "id": "fn.costimulate",
+    "label": "Provide a second signal to a T cell",
+    "definition": "Provide signals in addition to antigen recognition that can influence T-cell activation and its consequences.",
+    "apart": "Binding the antigen receptor and providing costimulation are distinct events. A later antibody response integrates many steps.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F05"
+  },
+  {
+    "id": "mol.mhci",
+    "label": "Class I histocompatibility molecule",
+    "definition": "A molecule that displays peptide fragments on many human cell types for recognition by CD8 T cells.",
+    "apart": "A particular peptide on one HLA form cannot stand in for antigen presentation in general.",
+    "type": "molecule or complex",
+    "aliases": [
+      "MHC I",
+      "HLA class I",
+      "HLA-A"
+    ]
+  },
+  {
+    "id": "mol.hladq",
+    "label": "HLA-DQ",
+    "definition": "A class II molecule assembled from an alpha and a beta chain. Specific forms can bind different peptides.",
+    "apart": "A genetic typing result, a peptide bound in tissue and circulating cells with a matching receptor are distinct.",
+    "type": "molecule or complex",
+    "aliases": [
+      "HLA-DQ2.5",
+      "HLA-DQ8"
+    ]
+  },
+  {
+    "id": "mol.il2",
+    "label": "Interleukin-2",
+    "definition": "A cytokine involved in lymphocyte proliferation and regulation. It can be measured as a response or administered as a treatment.",
+    "apart": "A blood concentration need not reflect the amount available at the site of cell contact.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IL-2",
+      "IL2"
+    ]
+  },
+  {
+    "id": "mol.cd28",
+    "label": "CD28",
+    "definition": "A receptor on T cells that can receive costimulatory signals through CD80 and CD86 on another cell.",
+    "apart": "Recognition through the T-cell receptor is a separate interaction.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CD28 costimulation"
+    ]
+  },
+  {
+    "id": "cell.langerhans",
+    "label": "Langerhans cell",
+    "definition": "An antigen-presenting cell found in the epidermis.",
+    "apart": "The ability to stimulate recall in an assay does not tell how frequently the cell does so in intact skin.",
+    "type": "cell or cell state",
+    "aliases": []
+  },
+  {
+    "id": "cell.pdc",
+    "label": "Plasmacytoid dendritic cell",
+    "definition": "A dendritic cell population studied for soluble signaling and antigen presentation in humans.",
+    "apart": "The name describes appearance. This cell is distinct from an antibody-secreting plasma cell.",
+    "type": "cell or cell state",
+    "aliases": [
+      "pDC"
+    ]
+  },
+  {
+    "id": "read.tetramer",
+    "label": "Peptide–HLA multimer binding",
+    "definition": "Binding of a labeled complex to a compatible T-cell receptor can identify a subset of potentially antigen-reactive cells.",
+    "apart": "The assay covers specific peptide and HLA combinations. It does not directly measure cellular activity.",
+    "type": "host measurement",
+    "aliases": [
+      "tetramer",
+      "multimer"
+    ]
+  },
+  {
+    "id": "read.villus",
+    "label": "Villus height to crypt depth ratio",
+    "definition": "An architectural measurement in the small intestine. Villus shortening or deeper crypts can reduce the ratio.",
+    "apart": "A one-time biopsy cannot measure all aspects of absorptive function or protection.",
+    "type": "host measurement",
+    "aliases": [
+      "Vh:Cd",
+      "villous height to crypt depth"
+    ]
+  },
+  {
+    "id": "read.chimerism",
+    "label": "Donor chimerism",
+    "definition": "The proportion of tested cells attributable to a donor after transplantation, measured in a specified lineage or site.",
+    "apart": "Donor origin, functional recovery and clearance of an earlier illness can follow different time courses.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "drug.gmcsf",
+    "label": "Granulocyte-macrophage colony-stimulating factor",
+    "definition": "A signaling protein used as a treatment in trials of immune dysfunction. Some studies assessed changes in monocyte markers.",
+    "apart": "Granulocyte colony-stimulating factor is a different protein. A change in a marker does not establish an effect on illness.",
+    "type": "perturbation",
+    "aliases": [
+      "GM-CSF",
+      "CSF2"
+    ]
+  },
+  {
+    "id": "drug.abatacept",
+    "label": "Abatacept",
+    "definition": "A fusion protein that binds CD80 and CD86 and modifies T-cell costimulation.",
+    "apart": "Blocking a costimulatory interaction differs from preventing physical display of a peptide.",
+    "type": "perturbation",
+    "aliases": [
+      "CTLA4-Ig"
+    ]
+  },
+  {
+    "id": "state.ra",
+    "label": "Rheumatoid arthritis",
+    "definition": "A systemic inflammatory disorder that commonly affects the joints. Treatment cohorts often include people with different prior therapies.",
+    "apart": "A comparison by prescribed drug can reflect differences in disease severity, prior treatment and comorbidity.",
+    "type": "immune state",
+    "aliases": [
+      "RA"
+    ]
+  },
+  {
+    "id": "fn.select-clones",
+    "label": "Select responding clones",
+    "definition": "Favor some lymphocyte lineages over others during a response.",
+    "apart": "Sequence similarity, expansion at a particular time and confirmed antigen recognition are different ways to identify a responding population.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F06"
+  },
+  {
+    "id": "fn.expand",
+    "label": "Expand a responding population",
+    "definition": "Increase the number of cells in a defined population over time.",
+    "apart": "A higher share of sampled cells could result from contraction of other populations, local recruitment or variable sample yield.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F06"
+  },
+  {
+    "id": "fn.differentiate",
+    "label": "Acquire a specialized cell state",
+    "definition": "Undergo changes that support a function such as antibody secretion or providing help to another cell.",
+    "apart": "A marker of differentiation alone is a partial description of what a cell can do.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F06"
+  },
+  {
+    "id": "fn.select-thymus",
+    "label": "Select developing T cells",
+    "definition": "Retain developing T cells with appropriate recognition properties during maturation in the thymus.",
+    "apart": "An estimate of thymic output or a total blood count cannot identify which specific cells passed selection.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F06"
+  },
+  {
+    "id": "fn.switch-class",
+    "label": "Change the antibody class made by a B cell",
+    "definition": "Change the antibody constant region while retaining the rearranged antigen-binding region. Other changes can occur in the same lineage.",
+    "apart": "Class switching, changes in antigen binding and the amount secreted are distinct processes.",
+    "type": "function",
+    "aliases": [
+      "class switching",
+      "isotype switching"
+    ],
+    "parent": "F06"
+  },
+  {
+    "id": "cell.tfr",
+    "label": "Follicular regulatory T cell",
+    "definition": "A regulatory T-cell population associated with control of follicular B-cell responses. Some marker-defined cells are located outside germinal centers.",
+    "apart": "A name or surface phenotype cannot establish position in a tissue section or suppressive activity.",
+    "type": "cell or cell state",
+    "aliases": [
+      "Tfr"
+    ]
+  },
+  {
+    "id": "cell.fdc",
+    "label": "Follicular dendritic cell",
+    "definition": "A stromal cell that forms part of the follicular network and can retain antigen for B cells.",
+    "apart": "These cells have a different origin and role from conventional dendritic cells presenting peptide to T cells.",
+    "type": "cell or cell state",
+    "aliases": [
+      "FDC"
+    ]
+  },
+  {
+    "id": "cell.naive",
+    "label": "Naive T cell",
+    "definition": "A mature T cell without prior activation by its cognate antigen. Studies often infer this state using a combination of markers.",
+    "apart": "A naive phenotype by itself does not date exit from the thymus or prove the absence of previous cell division.",
+    "type": "cell or cell state",
+    "aliases": []
+  },
+  {
+    "id": "site.thymus",
+    "label": "Thymus",
+    "definition": "A lymphoid organ in which T-cell precursors develop and undergo selection.",
+    "apart": "The size or presence of the organ alone cannot specify the output of new cells or the range of receptors.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "mol.cd40l",
+    "label": "CD40 ligand",
+    "definition": "A protein expressed by activated T cells that interacts with CD40 on B cells and other cells. This contact contributes to B-cell differentiation.",
+    "apart": "Its functions extend beyond antibody class switching. A serum immunoglobulin pattern does not identify the underlying defect.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CD40L",
+      "CD154",
+      "CD40LG"
+    ]
+  },
+  {
+    "id": "mol.tcr",
+    "label": "T-cell receptor",
+    "definition": "A receptor on T cells involved in discriminating antigen. Sequence data can help track related cells.",
+    "apart": "An individual receptor chain only partly specifies antigen recognition. A sequence count and a cell count may differ.",
+    "type": "molecule or complex",
+    "aliases": [
+      "TCR"
+    ]
+  },
+  {
+    "id": "mol.igm",
+    "label": "Immunoglobulin M",
+    "definition": "An antibody class expressed as a receptor by many B cells and secreted into body fluids, often early in a response.",
+    "apart": "Its concentration does not establish whether a cell population can switch to another antibody class.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IgM"
+    ]
+  },
+  {
+    "id": "state.cd40l",
+    "label": "CD40 ligand deficiency",
+    "definition": "An inherited immune disorder affecting T-cell help and other interactions. It is one cause of X-linked hyper-IgM syndrome.",
+    "apart": "Hyper-IgM is a group of phenotypes with more than one cause. Affected individuals need not have elevated IgM.",
+    "type": "immune state",
+    "aliases": [
+      "XHIGM",
+      "X-linked hyper-IgM syndrome",
+      "CD40LG deficiency"
+    ]
+  },
+  {
+    "id": "state.cd19",
+    "label": "CD19 deficiency",
+    "definition": "An inborn disorder of B-cell signaling that can affect the selection of an antibody repertoire.",
+    "apart": "Similar memory cell measurements in two disorders do not establish a common cellular defect.",
+    "type": "immune state",
+    "aliases": []
+  },
+  {
+    "id": "read.clonotype",
+    "label": "Clonotype frequency",
+    "definition": "The fraction of sampled receptor sequences or cells that meet a study’s definition of a shared receptor.",
+    "apart": "The denominator may be reads, distinct sequences, sampled cells or a selected antigen-binding subset. Paired chains can give a different assignment.",
+    "type": "host measurement",
+    "aliases": [
+      "TCR repertoire"
+    ]
+  },
+  {
+    "id": "read.somatic",
+    "label": "Somatic hypermutation",
+    "definition": "Sequence changes acquired in antibody variable regions during B-cell responses. Measurements often use divergence from an inferred starting sequence.",
+    "apart": "Mutation number alone gives neither binding affinity nor proof of beneficial selection.",
+    "type": "host measurement",
+    "aliases": [
+      "SHM"
+    ]
+  },
+  {
+    "id": "event.pjp",
+    "label": "Pneumocystis pneumonia",
+    "definition": "A pulmonary syndrome attributed to Pneumocystis jirovecii, a fungus. Studies vary in their confirmation criteria.",
+    "apart": "A record of exposure or detection alone does not establish pneumonia.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "PJP",
+      "PCP",
+      "Pneumocystis jirovecii pneumonia"
+    ]
+  },
+  {
+    "id": "event.crypto-gut",
+    "label": "Cryptosporidium infection",
+    "definition": "An infection with a protozoan parasite. Clinical studies can report gastrointestinal or biliary involvement or detection alone.",
+    "apart": "Keep detection, attributable organ disease and chronic injury separate.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "cryptosporidiosis"
+    ]
+  },
+  {
+    "id": "pt.yellow-fever-vaccine",
+    "label": "Yellow fever vaccination",
+    "definition": "A vaccine used in longitudinal studies to track T-cell responses over time.",
+    "apart": "The number of responding clones is specific to the assay, sampled compartment and exposure history.",
+    "type": "perturbation",
+    "aliases": [
+      "YF vaccination"
+    ]
+  },
+  {
+    "id": "pt.thymectomy",
+    "label": "Thymectomy",
+    "definition": "Removal of part or all of the thymus, sometimes during surgery for congenital heart disease.",
+    "apart": "A surgical comparison can also reflect anatomy, disease severity and other care. Partial removal differs from complete removal.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "fn.activate-complement",
+    "label": "Activate complement in a fluid or on a surface",
+    "definition": "Generate active fragments and complexes through interacting plasma protein pathways.",
+    "apart": "Circulating activation products, capacity remaining in serum and actual removal of material are distinct measurements.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F07"
+  },
+  {
+    "id": "fn.coat",
+    "label": "Mark material for uptake",
+    "definition": "Deposit antibodies or complement products that can be recognized by cells that ingest material.",
+    "apart": "Detectable coating may precede binding and engulfment. It cannot establish completion of either step.",
+    "type": "function",
+    "aliases": [
+      "opsonization",
+      "opsonisation"
+    ],
+    "parent": "F07"
+  },
+  {
+    "id": "fn.engulf",
+    "label": "Ingest material into a cell",
+    "definition": "Enclose particles or dying cells within a phagocyte.",
+    "apart": "A test should distinguish material attached to the surface from internalized material. Its later fate is a separate question.",
+    "type": "function",
+    "aliases": [
+      "phagocytosis"
+    ],
+    "parent": "F07"
+  },
+  {
+    "id": "fn.efferocytosis",
+    "label": "Remove dying cells",
+    "definition": "Recognize and take up cells undergoing programmed death and dispose of their contents.",
+    "apart": "Disappearance from a sample can occur without demonstrating local ingestion or the final disposition of cargo.",
+    "type": "function",
+    "aliases": [
+      "efferocytosis"
+    ],
+    "parent": "F07"
+  },
+  {
+    "id": "fn.filter",
+    "label": "Filter circulating cells and particles",
+    "definition": "Remove selected particles, damaged cells or cellular inclusions as blood passes through an organ.",
+    "apart": "A large organ may have impaired filtering function. Blood disappearance and retention at a particular site are separate measurements.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F07"
+  },
+  {
+    "id": "mol.c1q",
+    "label": "Complement C1q",
+    "definition": "A recognition component of the classical complement pathway. Human studies also examine it in the handling of dying cells.",
+    "apart": "A low level during inflammation and a constitutional deficiency have different interpretations.",
+    "type": "molecule or complex",
+    "aliases": [
+      "C1q"
+    ]
+  },
+  {
+    "id": "mol.c3",
+    "label": "Complement C3",
+    "definition": "A circulating protein from which several fragments are generated during complement activation. Some fragments can remain bound to a surface.",
+    "apart": "Protein concentration, production of fragments and coating of a surface cannot be inferred from one another.",
+    "type": "molecule or complex",
+    "aliases": [
+      "C3",
+      "complement component 3"
+    ]
+  },
+  {
+    "id": "mol.c5",
+    "label": "Complement C5",
+    "definition": "A protein whose cleavage generates products involved in signaling and assembly of the terminal complement complex.",
+    "apart": "A change in terminal activity does not specify the state of all preceding complement reactions.",
+    "type": "molecule or complex",
+    "aliases": [
+      "C5",
+      "complement component 5"
+    ]
+  },
+  {
+    "id": "mol.terminal",
+    "label": "Terminal complement complex",
+    "definition": "An assembly of C5b through C9. It can occur in soluble form or in association with a membrane.",
+    "apart": "Detecting a soluble complex does not establish formation of an active pore on a particular cell.",
+    "type": "molecule or complex",
+    "aliases": [
+      "C5b-9",
+      "membrane attack complex"
+    ]
+  },
+  {
+    "id": "cell.red",
+    "label": "Red blood cell",
+    "definition": "A circulating cell that transports oxygen and is subject to turnover and filtration by organs including the spleen.",
+    "apart": "A count is affected by production, destruction, redistribution and transfusion.",
+    "type": "cell or cell state",
+    "aliases": [
+      "erythrocyte",
+      "RBC"
+    ]
+  },
+  {
+    "id": "cell.phagocyte",
+    "label": "Phagocyte",
+    "definition": "A cell capable of engulfing material, including neutrophils and macrophages.",
+    "apart": "Different phagocytes can recognize different material and need not behave alike in blood and tissue.",
+    "type": "cell or cell state",
+    "aliases": []
+  },
+  {
+    "id": "read.opa",
+    "label": "Opsonophagocytic activity",
+    "definition": "A functional measure of how well antibodies together with other assay components support activity by phagocytes against a specified target.",
+    "apart": "The assay can reflect binding and recruitment of effectors together. It does not give the probability of clinical protection.",
+    "type": "host measurement",
+    "aliases": [
+      "OPA",
+      "opsonophagocytic titer"
+    ]
+  },
+  {
+    "id": "read.ch50",
+    "label": "Total hemolytic complement activity",
+    "definition": "A functional serum readout integrating several classical and terminal complement components.",
+    "apart": "A low value can have several causes. It cannot localize a specific abnormality without clinical and additional laboratory information.",
+    "type": "host measurement",
+    "aliases": [
+      "CH50"
+    ]
+  },
+  {
+    "id": "read.spleen",
+    "label": "Splenic tracer uptake",
+    "definition": "Accumulation of a circulating tracer in the spleen compared with a reference area or score.",
+    "apart": "Uptake, ultrasound volume and the removal of red cell inclusions measure partly different properties.",
+    "type": "host measurement",
+    "aliases": [
+      "liver-spleen scan"
+    ]
+  },
+  {
+    "id": "read.inclusions",
+    "label": "Red cell inclusions and pits",
+    "definition": "Features of circulating erythrocytes used as indirect markers of splenic filtration. One example is a nuclear remnant called a Howell–Jolly body.",
+    "apart": "The counts are affected by the population of circulating cells and are indirect measures of organ function.",
+    "type": "host measurement",
+    "aliases": [
+      "Howell-Jolly bodies",
+      "pitted red cells"
+    ]
+  },
+  {
+    "id": "read.ldh",
+    "label": "Lactate dehydrogenase",
+    "definition": "An enzyme released during cell damage. In a hemolysis study its circulating level can reflect red cell breakdown.",
+    "apart": "Other tissues also release it. A fall in this marker alone cannot establish resolution of illness.",
+    "type": "host measurement",
+    "aliases": [
+      "LDH"
+    ]
+  },
+  {
+    "id": "state.sca",
+    "label": "Sickle cell anemia",
+    "definition": "An inherited hemoglobin disorder in which splenic dysfunction can begin during infancy. The trials here specified their qualifying genotypes.",
+    "apart": "Age, prevention history, organ function and surgical removal of a spleen must be described separately.",
+    "type": "immune state",
+    "aliases": [
+      "sickle cell anaemia",
+      "HbSS",
+      "SCA"
+    ]
+  },
+  {
+    "id": "state.asplenia",
+    "label": "Asplenia and splenic dysfunction",
+    "definition": "Absence of a spleen or impaired splenic function. Reduced function can occur even when the organ is present and enlarged.",
+    "apart": "Surgical removal, functional impairment and loss of a particular filtration measurement describe different populations.",
+    "type": "immune state",
+    "aliases": [
+      "hyposplenism",
+      "functional asplenia",
+      "splenectomy"
+    ]
+  },
+  {
+    "id": "state.c1q",
+    "label": "Inherited C1q deficiency",
+    "definition": "An inborn complement disorder described in studies of inflammatory disease and infection histories.",
+    "apart": "Transient consumption of C1q during illness is a separate context.",
+    "type": "immune state",
+    "aliases": [
+      "C1q deficiency"
+    ]
+  },
+  {
+    "id": "state.pnh",
+    "label": "Paroxysmal nocturnal hemoglobinuria",
+    "definition": "An acquired blood disorder in which some circulating cells have impaired protection from complement-mediated damage.",
+    "apart": "Clinical response in this condition does not describe the effects of the same therapy in every indication.",
+    "type": "immune state",
+    "aliases": [
+      "PNH",
+      "paroxysmal nocturnal haemoglobinuria"
+    ]
+  },
+  {
+    "id": "state.dialysis",
+    "label": "Kidney failure treated by dialysis",
+    "definition": "A clinical setting involving altered kidney function, repeated treatment and a route for dialysis access.",
+    "apart": "An event associated with vascular access may have different causes from an event at a distant site.",
+    "type": "immune state",
+    "aliases": [
+      "hemodialysis",
+      "haemodialysis"
+    ]
+  },
+  {
+    "id": "drug.hydroxyurea",
+    "label": "Hydroxyurea",
+    "definition": "A treatment studied in sickle cell anemia for hematologic, organ and clinical outcomes.",
+    "apart": "Changes in blood variables and a change in a prespecified spleen imaging outcome are separate claims.",
+    "type": "perturbation",
+    "aliases": [
+      "hydroxycarbamide"
+    ]
+  },
+  {
+    "id": "drug.penicillin",
+    "label": "Penicillin prophylaxis",
+    "definition": "A preventive antibacterial intervention evaluated in children with sickle cell anemia.",
+    "apart": "The timing of starting prevention and the decision to continue it after earlier preventive care are different study questions.",
+    "type": "perturbation",
+    "aliases": [
+      "penicillin V"
+    ]
+  },
+  {
+    "id": "drug.eculizumab",
+    "label": "Eculizumab",
+    "definition": "An antibody targeting C5, used in clinical studies of complement-mediated disease.",
+    "apart": "An effect on hemolysis and clinical infection surveillance require separate evidence.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "event.pneumococcus",
+    "label": "Pneumococcal disease",
+    "definition": "Disease attributed to Streptococcus pneumoniae. Studies can define endpoints by site, invasiveness or a set of vaccine serotypes.",
+    "apart": "Pneumonia from any cause has a broader denominator of events. Colonization alone does not establish disease.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "pneumococcus",
+      "Streptococcus pneumoniae",
+      "invasive pneumococcal disease"
+    ]
+  },
+  {
+    "id": "event.meningococcal",
+    "label": "Meningococcal disease",
+    "definition": "Illness due to Neisseria meningitidis. Surveillance can include bloodstream disease with or without meningitis.",
+    "apart": "A case series lacks the denominator of all people followed or exposed.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "Neisseria meningitidis",
+      "meningococcemia"
+    ]
+  },
+  {
+    "id": "fn.recognize-cell",
+    "label": "Recognize an altered cell",
+    "definition": "Use interacting signals at a cell surface to discriminate among potential targets.",
+    "apart": "Receptor binding and activation are upstream of the fate of the target.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F08"
+  },
+  {
+    "id": "fn.release-granule",
+    "label": "Release cytotoxic granules",
+    "definition": "Deliver material from intracellular granules at a cell contact.",
+    "apart": "A marker of granule release does not establish the contents of those granules or the survival of the other cell.",
+    "type": "function",
+    "aliases": [
+      "degranulate"
+    ],
+    "parent": "F08"
+  },
+  {
+    "id": "fn.kill-cell",
+    "label": "Remove a cellular target",
+    "definition": "Cause loss of a target cell through a cellular immune response.",
+    "apart": "Measured target damage, loss of detectable disease and recovery of intact tissue are different endpoints.",
+    "type": "function",
+    "aliases": [
+      "cellular cytotoxicity"
+    ],
+    "parent": "F08"
+  },
+  {
+    "id": "fn.antibody-cell",
+    "label": "Recruit cells through bound antibody",
+    "definition": "Engage an effector cell through antibodies already bound to a target.",
+    "apart": "Antibody binding, effector activation and actual target loss can differ.",
+    "type": "function",
+    "aliases": [
+      "antibody-dependent cellular cytotoxicity",
+      "ADCC"
+    ],
+    "parent": "F08"
+  },
+  {
+    "id": "fn.after-uptake",
+    "label": "Process material after engulfment",
+    "definition": "Change ingested material through processes in the phagocyte, including oxidative activity.",
+    "apart": "Ingestion, an oxidative readout and the ultimate fate of the material are separate observations.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F07"
+  },
+  {
+    "id": "cell.ctl",
+    "label": "Cytotoxic T lymphocyte",
+    "definition": "A T cell capable of damaging a target cell after recognition. Clinical studies also follow the frequency of cells with relevant specificity.",
+    "apart": "The number of antigen-reactive cells does not establish the amount of target-cell loss.",
+    "type": "cell or cell state",
+    "aliases": [
+      "CTL"
+    ]
+  },
+  {
+    "id": "cell.melanocyte",
+    "label": "Melanocyte",
+    "definition": "A pigment-producing cell in skin and other tissues. It can be lost during vitiligo.",
+    "apart": "Visible return of pigment can involve survival, movement and function of cells.",
+    "type": "cell or cell state",
+    "aliases": []
+  },
+  {
+    "id": "cell.cart",
+    "label": "CAR T cell",
+    "definition": "A T cell used in a clinical therapy in which recognition is directed to a selected cellular antigen through a chimeric antigen receptor.",
+    "apart": "Clinical remission, ongoing activity against normal cells and immune reconstitution need separate follow-up.",
+    "type": "cell or cell state",
+    "aliases": [
+      "chimeric antigen receptor T cell",
+      "CAR-T"
+    ]
+  },
+  {
+    "id": "mol.perforin",
+    "label": "Perforin",
+    "definition": "A protein within cytotoxic granules that participates in delivery of an effector response.",
+    "apart": "Stored protein abundance, granule release and a target-cell response measure different steps.",
+    "type": "molecule or complex",
+    "aliases": [
+      "PRF1"
+    ]
+  },
+  {
+    "id": "mol.cd107",
+    "label": "CD107a",
+    "definition": "A protein of intracellular compartments whose appearance at the surface is used as a marker of granule release.",
+    "apart": "An increase after stimulation does not confirm the fate of the target.",
+    "type": "molecule or complex",
+    "aliases": [
+      "LAMP1",
+      "CD107"
+    ]
+  },
+  {
+    "id": "mol.fc",
+    "label": "Antibody Fc region",
+    "definition": "A portion of an antibody that can interact with receptors on cells and other components of immunity.",
+    "apart": "Recognition of a target by the variable region and recruitment through the Fc region are distinct.",
+    "type": "molecule or complex",
+    "aliases": [
+      "Fc"
+    ]
+  },
+  {
+    "id": "mol.oxidase",
+    "label": "Phagocyte NADPH oxidase",
+    "definition": "A protein complex involved in generating reactive oxygen products in phagocytes.",
+    "apart": "Amount of a protein subunit, overall activity and clinical course are distinct observations.",
+    "type": "molecule or complex",
+    "aliases": [
+      "NOX2"
+    ]
+  },
+  {
+    "id": "read.burst",
+    "label": "Oxidative burst",
+    "definition": "A change in reactive oxygen production by cells such as neutrophils, measured with functional assays.",
+    "apart": "Residual activity between people and the change in activity after treatment are different comparisons.",
+    "type": "host measurement",
+    "aliases": [
+      "respiratory burst"
+    ]
+  },
+  {
+    "id": "read.mrd",
+    "label": "Measurable residual disease",
+    "definition": "Evidence of persisting malignant cells by a stated test after treatment.",
+    "apart": "A negative result means disease below the method’s detection threshold in a sampled compartment. Later recurrence remains possible.",
+    "type": "host measurement",
+    "aliases": [
+      "MRD",
+      "minimal residual disease"
+    ]
+  },
+  {
+    "id": "read.aplasia",
+    "label": "B-cell aplasia",
+    "definition": "Failure to detect a circulating B-cell population using specified markers. It can persist after treatment that targets B cells.",
+    "apart": "Some antibody-secreting cells in tissue may persist, and replacement therapy can change serum antibody levels.",
+    "type": "host measurement",
+    "aliases": [
+      "BCA"
+    ]
+  },
+  {
+    "id": "read.adcc",
+    "label": "Antibody-dependent cellular cytotoxicity readout",
+    "definition": "A family of tests spanning receptor engagement, effector activation and killing of antibody-coated target cells.",
+    "apart": "Assays at different steps of the process should remain labeled separately.",
+    "type": "host measurement",
+    "aliases": [
+      "ADCC assay"
+    ]
+  },
+  {
+    "id": "state.cgd",
+    "label": "Chronic granulomatous disease",
+    "definition": "An inborn disorder of phagocyte oxidative function with both infectious and inflammatory manifestations.",
+    "apart": "A single functional measurement cannot describe the entire clinical course. Preventive care and age also shape outcomes.",
+    "type": "immune state",
+    "aliases": [
+      "CGD"
+    ]
+  },
+  {
+    "id": "state.hlh",
+    "label": "Familial hemophagocytic lymphohistiocytosis",
+    "definition": "An inherited form of dysregulated immune activation. Different forms can affect different steps in cytotoxic lymphocyte function.",
+    "apart": "HLH can occur outside inherited disease. Finding an infection during a presentation does not classify its genetic basis.",
+    "type": "immune state",
+    "aliases": [
+      "familial HLH",
+      "FHL",
+      "familial haemophagocytic lymphohistiocytosis"
+    ]
+  },
+  {
+    "id": "state.vitiligo",
+    "label": "Vitiligo",
+    "definition": "A condition with localized loss of skin pigmentation involving loss or impairment of melanocytes.",
+    "apart": "A pigment score is a tissue response measure. It does not directly measure a change in cellular cytotoxicity.",
+    "type": "immune state",
+    "aliases": []
+  },
+  {
+    "id": "state.ball",
+    "label": "B-cell acute lymphoblastic leukemia",
+    "definition": "A malignancy of immature B-lineage cells. Treatment studies often enroll people whose leukemia has returned or persisted despite prior therapy.",
+    "apart": "Detectable leukemia, circulation of normal B cells and residual antibody production can each change at a different time.",
+    "type": "immune state",
+    "aliases": [
+      "B-ALL",
+      "B cell acute lymphoblastic leukaemia"
+    ]
+  },
+  {
+    "id": "drug.tisa",
+    "label": "Tisagenlecleucel",
+    "definition": "A CD19-directed cellular therapy studied in relapsed or refractory B-cell malignancy.",
+    "apart": "Different products, underlying cancers and prior treatment histories require separate interpretation.",
+    "type": "perturbation",
+    "aliases": [
+      "CTL019",
+      "tisagenlecleucel"
+    ]
+  },
+  {
+    "id": "drug.rux-cream",
+    "label": "Topical ruxolitinib",
+    "definition": "A topical Janus kinase inhibitor studied in patients with vitiligo and other skin conditions.",
+    "apart": "The route and extent of skin treatment matter. Systemic treatment is a different exposure.",
+    "type": "perturbation",
+    "aliases": [
+      "ruxolitinib cream"
+    ]
+  },
+  {
+    "id": "drug.ifng",
+    "label": "Interferon gamma therapy",
+    "definition": "Administration of interferon gamma as a treatment in human studies.",
+    "apart": "Measuring endogenous interferon gamma release is a different use of this protein.",
+    "type": "perturbation",
+    "aliases": [
+      "IFN gamma therapy"
+    ]
+  },
+  {
+    "id": "event.ebv",
+    "label": "Epstein–Barr virus infection",
+    "definition": "Clinical or laboratory evidence involving Epstein–Barr virus, reported in several immune states.",
+    "apart": "Viral detection, symptomatic infection and lymphoproliferative disease require different evidence.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "EBV",
+      "Epstein-Barr virus"
+    ]
+  },
+  {
+    "id": "event.adeno",
+    "label": "Adenovirus infection",
+    "definition": "A clinical diagnosis or a detected adenovirus, depending on the study definition.",
+    "apart": "Detection in a specimen and evidence of invasive organ disease cannot be pooled automatically.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "adenovirus"
+    ]
+  },
+  {
+    "id": "event.nasopharyngitis",
+    "label": "Nasopharyngitis",
+    "definition": "A syndrome of upper airway inflammation often recorded as an adverse event in treatment studies.",
+    "apart": "The name alone neither assigns an organism nor confirms a new infection.",
+    "type": "organism or syndrome",
+    "aliases": []
+  },
+  {
+    "id": "pt.transfer-tcells",
+    "label": "Transfer of antigen-specific T cells",
+    "definition": "Administration of T cells selected for a defined clinical indication in a transplant recipient.",
+    "apart": "A rise in detectable cells, less need for other treatment and resolution of organ disease are distinct outcomes.",
+    "type": "perturbation",
+    "aliases": [
+      "adoptive T-cell therapy",
+      "virus-specific T cells"
+    ]
   }
 ]

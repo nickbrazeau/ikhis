@@ -12,6 +12,7 @@
     "Related observations": "A shared topic motivates a comparison. The settings or outcomes differ too much for a combined estimate.",
     "HOST only": "The collection has a human experiment for this question and no corresponding clinical record.",
     "Clinical only": "The collection has clinical follow-up for this question and no corresponding host experiment.",
-    "Shared cohort": "At least one cohort measured a response to a defined intervention and observed clinical events. Treatment choice, timing and subgroup selection can differ."
+    "Shared cohort": "At least one cohort measured a response to a defined intervention and observed clinical events. Treatment choice, timing and subgroup selection can differ.",
+    "Overlapping trials": "The results share one or more trial populations. A pooled or extension analysis changes the denominator or observation period. Count the people only within the stated analysis."
   }
 }
