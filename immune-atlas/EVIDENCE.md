@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-373 HOST · 305 PATHOGEN · 77 CONTEXT
+383 HOST · 323 PATHOGEN · 78 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -50,7 +50,7 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
 Abstract · Abstract, migration comparison
 
-Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply) · [Recruitment into tissue](ATLAS.md#cell-recruitment)
+Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply) · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral) · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
 [Measurement index and dictionary terms](MEASURES.md#p01-h6)
 
@@ -70,7 +70,7 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply) · [Recruitme
 
 Prior indexed extraction · Statistical analysis, histologic remission and Figure 1B
 
-Questions · [Intestinal inflammation](ATLAS.md#gut-regulation)
+Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions of remission](ATLAS.md#bowel-remission)
 
 [Measurement index and dictionary terms](MEASURES.md#p02-h2)
 
@@ -7628,6 +7628,206 @@ Questions · [Symptoms and gland function](ATLAS.md#gland-response)
 
 [Measurement index and dictionary terms](MEASURES.md#tractiss-systemic)
 
+<a id="dale-response"></a>
+### dale-response · Median neutrophil count at least 1.5 ×10⁹/L
+
+**108 of 120 met the complete response threshold.** The article gives counts without an interval for this proportion.
+
+- Treated participants from both periods of a randomized trial · Severe chronic neutropenia in the filgrastim trial · Peripheral blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Blood or serum
+- Comparison — All treated participants assessed against a count threshold
+- Denominator — 120 treated of 123 randomized. 62 started immediately and 58 after observation.
+- Window — During filgrastim exposure, including delayed starts
+- Limits — The later starts were originally controls. A threshold response across periods cannot reproduce the initial randomized contrast.
+
+[Dale 1993](SOURCES.md#8490166) · DALE1993-SCN-RCT · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/)
+
+Prior full-text extraction · Results, response categories and participant flow
+
+Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
+
+[Measurement index and dictionary terms](MEASURES.md#dale-response)
+
+<a id="dale-marrow"></a>
+### dale-marrow · Maturing neutrophils in marrow aspirates
+
+**Maturing neutrophils made up a larger proportion of the marrow differential on treatment.** Direction only here. The available counts differ by measure.
+
+- Treated participants from both periods of a randomized trial · Severe chronic neutropenia in the filgrastim trial · Bone marrow
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell state or expression · Bone marrow
+- Comparison — Before and during treatment in the same participants
+- Denominator — 88 paired differentials. The three marrow summaries use 77, 82 and 88 pairs.
+- Window — Pretreatment and treatment marrow examinations
+- Limits — The paired subset omits some treated participants. A larger share of cells at one stage does not measure how fast cells leave the marrow.
+
+[Dale 1993](SOURCES.md#8490166) · DALE1993-SCN-RCT · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/)
+
+Prior full-text extraction · Table 3 and preceding paragraph, paired marrow findings
+
+Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
+
+[Measurement index and dictionary terms](MEASURES.md#dale-marrow)
+
+<a id="marrow-transit"></a>
+### marrow-transit · Estimated transit after the last division
+
+**Estimated mean transit time was 6.4 vs 2.9 days. The authors found no significant change in blood half-life.** No interval for either estimate in the abstract.
+
+- Short controlled human physiology study · Healthy younger and older volunteers · Marrow and circulating neutrophils
+- Index · Human physiology · Physiology or tracer study · Model or inferred quantity · Bone marrow
+- Comparison — Control vs the higher growth factor group
+- Denominator — 51 volunteers, 32 younger and 19 older. Group sizes absent from the abstract.
+- Window — Baseline and day 5 marrow assessments
+- Limits — Time spent maturing in marrow and time spent in blood are separate quantities. These volunteers had normal marrow function.
+
+[Price 1996](SOURCES.md#8704192) · PRICE1996-HEALTHY-GCSF · [PMID 8704192](https://pubmed.ncbi.nlm.nih.gov/8704192/)
+
+Abstract · Abstract, marrow pools and blood kinetics
+
+Questions · [Cell turnover](ATLAS.md#cell-turnover)
+
+[Measurement index and dictionary terms](MEASURES.md#marrow-transit)
+
+<a id="scnir-strata"></a>
+### scnir-strata · Median absolute neutrophil count by diagnosis and age
+
+**Medians in ×10⁹/L were 0.2 to 1.3 and 0.2 to 1.5 for congenital disease, 0.4 to 1.9 and 0.5 to 2.5 for cyclic disease, and 0.2 to 2.2 and 0.4 to 2.1 for autoimmune or idiopathic disease.** Wide ranges. The table gives no paired test of change.
+
+- Prospective registry with counts before and during clinical treatment · US registry with congenital, cyclic and autoimmune or idiopathic neutropenia · Peripheral blood
+- Index · Chronic neutropenia · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Before vs during G-CSF in each diagnostic group
+- Denominator — 1,752 enrolled. Congenital 670, cyclic 266, autoimmune or idiopathic 816. Counts available per cell are unspecified.
+- Window — 1994–2020 enrollment. Ages below 18 and 18 or older, respectively.
+- Limits — The registry includes people in the original randomized trial. Blood sampling and the choice to continue treatment vary.
+
+[Dale 2022](SOURCES.md#35476051) · SCNIR · [PMID 35476051](https://pubmed.ncbi.nlm.nih.gov/35476051/)
+
+Article and tables · Table 3, median ANC rows by diagnosis and age
+
+Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
+
+[Measurement index and dictionary terms](MEASURES.md#scnir-strata)
+
+<a id="scnir-other-cells"></a>
+### scnir-other-cells · Neutrophil, lymphocyte and monocyte medians
+
+**In earlier onset, medians changed from 0.244 to 2.400 for neutrophils, 4.053 to 3.230 for lymphocytes and 0.601 to 0.530 for monocytes. In later onset, 0.407 to 2.580, 1.511 to 1.680 and 0.365 to 0.400, respectively.** The text uses ×10⁹/L. The table provides means and standard errors alongside medians.
+
+- Registry summary in a clinical review, with different group sizes before and during treatment · North American registry participants with idiopathic or autoimmune neutropenia · Peripheral blood
+- Index · Chronic neutropenia · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Before vs during G-CSF by age at onset
+- Denominator — Onset under age 10, 255 before and 183 treated. Later onset, 246 and 182.
+- Window — Count summaries without a fixed sampling time
+- Limits — The groups differ in composition and age at sampling. This SCNIR subset is not an independent replication.
+
+[Dale 2017](SOURCES.md#27841775) · SCNIR · [PMID 27841775](https://pubmed.ncbi.nlm.nih.gov/27841775/)
+
+Article and tables · Table 1, counts before and on G-CSF. Figure 1 for age at onset.
+
+Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
+
+[Measurement index and dictionary terms](MEASURES.md#scnir-other-cells)
+
+<a id="varsity-early"></a>
+### varsity-early · Early histologic remission under two scoring rules
+
+**Geboes score below 2 in 16.7% vs 7.3%. Robarts index at most 2 in 25.6% vs 16.1%.** Differences 9.4 points (95% CI 4.9–13.9) and 9.5 points (3.8–15.2), respectively.
+
+- Randomized double-blind active comparator trial · Adults with moderate to severe ulcerative colitis · Colonic biopsies
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Intestine
+- Comparison — Vedolizumab vs adalimumab
+- Denominator — 383 assigned vedolizumab vs 386 adalimumab, all treated. Evaluable biopsy counts unclear in the abstract.
+- Window — Week 14
+- Limits — Two exploratory definitions applied to the same trial participants. Different response percentages do not represent independent confirmation.
+
+[Peyrin-Biroulet 2021](SOURCES.md#34144047) · VARSITY · [PMID 34144047](https://pubmed.ncbi.nlm.nih.gov/34144047/)
+
+Abstract · Abstract, week 14 histology by index
+
+Questions · [Definitions of remission](ATLAS.md#bowel-remission)
+
+[Measurement index and dictionary terms](MEASURES.md#varsity-early)
+
+<a id="varsity-scope"></a>
+### varsity-scope · Mayo endoscopic subscore 0 or 1
+
+**39.7% vs 27.7% met the endpoint. Stratified difference 11.9 percentage points.** 95% CI 5.3–18.5. Registry P = .0005.
+
+- Randomized double-blind active comparator trial · Adults with moderate to severe ulcerative colitis · Colon
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Intestine
+- Comparison — Vedolizumab vs adalimumab
+- Denominator — 383 assigned vedolizumab vs 386 adalimumab, all treated
+- Window — Week 52
+- Limits — The registry calls this mucosal healing. It requires no histologic criterion. Subtracting rounded percentages does not recover the adjusted difference.
+
+[VARSITY](SOURCES.md#nct02497469) · VARSITY · [NCT02497469](https://clinicaltrials.gov/study/NCT02497469?tab=results)
+
+Registry results · Secondary outcome 1, mucosal healing. Also PMID 31553834.
+
+Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital)
+
+[Measurement index and dictionary terms](MEASURES.md#varsity-scope)
+
+<a id="varsity-remission"></a>
+### varsity-remission · Clinical remission by the complete Mayo score
+
+**31.3% vs 22.5% met the primary outcome. Adjusted difference 8.8 percentage points.** 95% CI 2.5–15.0. Registry P = .0061.
+
+- Randomized double-blind active comparator trial · Adults with moderate to severe ulcerative colitis · Symptoms and endoscopy
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Intestine
+- Comparison — Vedolizumab vs adalimumab
+- Denominator — 383 assigned vedolizumab vs 386 adalimumab, all treated
+- Window — Week 52
+- Limits — The outcome requires all subscores to be at most 1 and the total at most 2. Continued corticosteroid use was possible.
+
+[VARSITY](SOURCES.md#nct02497469) · VARSITY · [NCT02497469](https://clinicaltrials.gov/study/NCT02497469?tab=results)
+
+Registry results · Primary outcome, clinical remission. Also PMID 31553834.
+
+Questions · [Definitions of remission](ATLAS.md#bowel-remission)
+
+[Measurement index and dictionary terms](MEASURES.md#varsity-remission)
+
+<a id="varsity-withdrawal"></a>
+### varsity-withdrawal · Clinical remission after discontinuing oral corticosteroids
+
+**12.6% vs 21.8% reached steroid-free remission. Adjusted difference −9.3 percentage points.** 95% CI −18.9 to 0.4. Registry P = .0641.
+
+- Randomized double-blind active comparator trial · Adults with moderate to severe ulcerative colitis · Symptoms and endoscopy
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Intestine
+- Comparison — Vedolizumab vs adalimumab
+- Denominator — 111 vs 119 using oral corticosteroids at baseline
+- Window — Week 52
+- Limits — The interval includes no difference. Baseline treatment defines this subset, so the result cannot be read as the complement of overall clinical remission.
+
+[VARSITY](SOURCES.md#nct02497469) · VARSITY · [NCT02497469](https://clinicaltrials.gov/study/NCT02497469?tab=results)
+
+Registry results · Secondary outcome 2, corticosteroid discontinuation and remission. Also PMID 31553834.
+
+Questions · [Definitions of remission](ATLAS.md#bowel-remission)
+
+[Measurement index and dictionary terms](MEASURES.md#varsity-withdrawal)
+
+<a id="bowel-b-cells"></a>
+### bowel-b-cells · Naive and total B-cell frequencies in paired colon biopsies
+
+**In 11 of 12 people, both the naive B-cell fraction and the total B-cell fraction fell.** Direction in paired samples. The results text does not provide interval estimates of magnitude.
+
+- Within-person comparison in an observational treatment cohort · Ulcerative colitis in the longitudinal biopsy subset at Mount Sinai · Colonic mucosa
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cell abundance · Intestine
+- Comparison — Before vs during vedolizumab
+- Denominator — 12 people with paired samples from the first cohort
+- Window — Pretreatment biopsy within one month before therapy. Timing of the repeat biopsy varies or is unspecified.
+- Limits — Frequencies can fall even when the absolute number of cells stays constant. The paired subset differs from the cross-sectional treatment groups.
+
+[Canales-Herrerias 2024](SOURCES.md#38640252) · MOUNT-SINAI-VDZ · [PMID 38640252](https://pubmed.ncbi.nlm.nih.gov/38640252/)
+
+Article results and figures · Results, first section and Figure 1B, longitudinal colonic biopsies
+
+Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#bowel-b-cells)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -7686,7 +7886,7 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
 Prior indexed extraction · Methods §§2.1, 2.4 and 2.6, Table 2 and Fig 3A
 
-Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Intestinal inflammation](ATLAS.md#gut-regulation)
+Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
 [Measurement index and dictionary terms](MEASURES.md#p02-p1)
 
@@ -7706,7 +7906,7 @@ Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses
 
 Registry results · Serious events, infection term, EG001 then EG000
 
-Questions · [Intestinal inflammation](ATLAS.md#gut-regulation)
+Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions of remission](ATLAS.md#bowel-remission)
 
 [Measurement index and dictionary terms](MEASURES.md#p02-p3)
 
@@ -8316,7 +8516,7 @@ Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
 
 Abstract · Abstract, results for nucleic acid positivity, secondary endpoint
 
-Questions · [Intestinal inflammation](ATLAS.md#gut-regulation)
+Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
 [Measurement index and dictionary terms](MEASURES.md#uc-detection)
 
@@ -13880,6 +14080,366 @@ Questions · [Symptoms and gland function](ATLAS.md#gland-response)
 
 [Measurement index and dictionary terms](MEASURES.md#tractiss-events)
 
+<a id="scnir-deaths"></a>
+### scnir-deaths · Deaths attributed to infection
+
+**36 deaths were attributed to infection. Of these, 21 were in congenital, 7 in cyclic and 8 in autoimmune or idiopathic neutropenia.** Counts. The groups contribute different amounts of follow-up.
+
+- Prospective registry with counts before and during clinical treatment · US registry with congenital, cyclic and autoimmune or idiopathic neutropenia · Clinical follow-up
+- Index · Chronic neutropenia · Clinical follow-up · Death or survival · Records, registry or codes · Broad infection grouping · Disease cohort under follow-up · Descriptive follow-up
+- Comparison — Registry totals and diagnosis groups
+- Denominator — 1,752 people, 16,213 patient-years of observation and 159 deaths from all causes
+- Window — Mean follow-up 9.3 years
+- Limits — Other causes of death include complications of transplantation or cancer treatment. The clinical categories do not assign a causal role to an individual blood count.
+
+[Dale 2022](SOURCES.md#35476051) · SCNIR · [PMID 35476051](https://pubmed.ncbi.nlm.nih.gov/35476051/)
+
+Article and tables · Fever, infections, and inflammation. Tables 1 and 6
+
+Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
+
+[Measurement index and dictionary terms](MEASURES.md#scnir-deaths)
+
+<a id="scnir-cyclic"></a>
+### scnir-cyclic · Infections requiring hospital admission and antibiotics
+
+**18 severe infections, including 3 fatal episodes, occurred off therapy and 2 on therapy.** Time-to-event comparison P = .02. No exposure-specific person-time in the letter text.
+
+- Registry follow-up during periods with and without treatment · Prospectively followed people with cyclic neutropenia · Clinical follow-up
+- Index · Chronic neutropenia · Clinical follow-up · Serious or severe illness · Records, registry or codes · Broad infection grouping · Disease cohort under follow-up · Observational groups
+- Comparison — Off vs on G-CSF
+- Denominator — 239 prospectively followed. A wider series of 356 included family histories.
+- Window — Registry follow-up with unequal periods of exposure
+- Limits — The 239 are part of the 356. Counting episodes across periods cannot establish a rate ratio or remove selection into treatment.
+
+[Dale 2017](SOURCES.md#29211670) · SCNIR · [PMID 29211670](https://pubmed.ncbi.nlm.nih.gov/29211670/)
+
+Article results and figures · Figure 1A and accompanying text, prospective registry subset
+
+Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
+
+[Measurement index and dictionary terms](MEASURES.md#scnir-cyclic)
+
+<a id="french-episodes"></a>
+### french-episodes · Severe, mild and oral infectious events
+
+**The study counted 302 severe, 957 mild and 754 oral events. Cellulitis and pneumonia accounted for 48% and 38% of severe events.** Event totals include recurrences. No interval in the abstract.
+
+- Registry natural history analysis · People with ELANE-related chronic or cyclic neutropenia in France · Clinical follow-up
+- Index · Chronic neutropenia · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Disease cohort under follow-up · Descriptive follow-up
+- Comparison — Recorded events by category during untreated periods
+- Denominator — 143 people, including 94 with severe chronic and 49 with cyclic neutropenia. 1,913 person-years without G-CSF.
+- Window — Natural history before or outside treatment
+- Limits — Microbiologic confirmation was incomplete. The untreated periods come from a selected registry and are not a matched control group.
+
+[Rotulo 2021](SOURCES.md#34340247) · FRENCH-SCN-REGISTRY · [PMID 34340247](https://pubmed.ncbi.nlm.nih.gov/34340247/)
+
+Abstract · Abstract, natural history period
+
+Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
+
+[Measurement index and dictionary terms](MEASURES.md#french-episodes)
+
+<a id="french-sepsis"></a>
+### french-sepsis · Deaths attributed to sepsis
+
+**There were 8 sepsis deaths, 6 in congenital and 2 in cyclic neutropenia. All 8 were off G-CSF at death.** The abstract has no interval for the difference by exposure.
+
+- Registry cohort with observation from birth · French registry covering four underlying disorders · Clinical follow-up
+- Index · Chronic neutropenia · Clinical follow-up · Death or survival · Records, registry or codes · Syndrome without specified cause · Disease cohort under follow-up · Descriptive follow-up
+- Comparison — Recorded cause of death by diagnosis and treatment at the event
+- Denominator — 231 people, including 101 with severe congenital and 60 with cyclic neutropenia
+- Window — Median follow-up 11.1 years
+- Limits — Availability and clinical selection changed over time. No deaths on treatment does not establish protection. French registry reports may overlap.
+
+[Donadieu 2005](SOURCES.md#15642668) · FRENCH-SCN-REGISTRY · [PMID 15642668](https://pubmed.ncbi.nlm.nih.gov/15642668/)
+
+Abstract · Abstract, results on septic deaths
+
+Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
+
+[Measurement index and dictionary terms](MEASURES.md#french-sepsis)
+
+<a id="french-adults"></a>
+### french-adults · Severe bacterial illness by event and by person
+
+**44 severe bacterial infections occurred in 27 people. The study reported no deaths.** No interval for the event rate in the abstract.
+
+- Multicenter observational cohort with mixed treatment histories · Adults with severe chronic primary neutropenia · Clinical follow-up
+- Index · Chronic neutropenia · Clinical follow-up · Serious or severe illness · Records, registry or codes · Bacterial · Disease cohort under follow-up · Descriptive follow-up
+- Comparison — Cohort total across treatment histories
+- Denominator — 108 adults. Fifty received G-CSF at some point.
+- Window — Median follow-up 8.3 years
+- Limits — Episodes and people give different numerators. Outcomes were not separated by treatment status, and the case definition differs from congenital neutropenia.
+
+[Sicre de Fontbrune 2015](SOURCES.md#26261239) · FRENCH-SCN-REGISTRY · [PMID 26261239](https://pubmed.ncbi.nlm.nih.gov/26261239/)
+
+Abstract · Abstract, infection and mortality outcomes
+
+Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
+
+[Measurement index and dictionary terms](MEASURES.md#french-adults)
+
+<a id="scn-exam"></a>
+### scn-exam · Periodontal status and history of tooth loss
+
+**Four had healthy periodontal tissues, 2 gingivitis and 5 periodontitis. Another 2 had lost all teeth following periodontitis.** Counts in a selected series with no healthy comparison group.
+
+- Cross-sectional periodontal assessment · People aged 6–50 with severe congenital neutropenia at one Swedish center · Mouth
+- Index · Inborn disorder · Oral or salivary · Organ complication · Clinical assessment · Syndrome without specified cause · Established immune alteration · Selected cases
+- Comparison — Periodontal categories at the examination
+- Denominator — 13 examined
+- Window — One visit per person in 2006–2008
+- Limits — Four of the five with current periodontitis had a low neutrophil count. Damage may have preceded the blood measurement or treatment.
+
+[Ye 2011](SOURCES.md#21796505) · SWEDEN-SCN · [PMID 21796505](https://pubmed.ncbi.nlm.nih.gov/21796505/)
+
+Article and tables · Results, periodontal assessment and Tables I–III
+
+Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
+
+[Measurement index and dictionary terms](MEASURES.md#scn-exam)
+
+<a id="scn-dental"></a>
+### scn-dental · Periodontal disease with a normal reported blood count
+
+**Three had periodontal disease despite a normal reported neutrophil count and professional dental care. The transplant recipient had no recorded periodontal disease.** Four observations. No interval or individual count values in the abstract.
+
+- Review of dental and clinical records in one family · Four surviving relatives from the originally described Kostmann family · Mouth and peripheral blood
+- Index · Inborn disorder · Oral or salivary · Clinical history · Recorded clinical history · Syndrome without specified cause · Clinical history or selected cases · Selected cases
+- Comparison — Periodontal history in relatives with different treatment histories
+- Denominator — 4 surviving members of one family
+- Window — Historical records without a common follow-up window
+- Limits — One family cannot establish the frequency of disease, the effect of transplant or the mechanism of tooth loss. Participants may overlap with later reports.
+
+[Carlsson 2006](SOURCES.md#16584360) · SWEDEN-SCN · [PMID 16584360](https://pubmed.ncbi.nlm.nih.gov/16584360/)
+
+Abstract · Abstract, methods and periodontal outcomes
+
+Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
+
+[Measurement index and dictionary terms](MEASURES.md#scn-dental)
+
+<a id="varsity-adverse"></a>
+### varsity-adverse · Infections and serious infections per unit of exposure
+
+**23.4 vs 34.6 infection events per 100 patient-years. Serious infections accounted for 1.6 vs 2.2 events per 100 patient-years.** No interval or test for the rates in the abstract.
+
+- Randomized double-blind active comparator trial · Adults with moderate to severe ulcerative colitis · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Vedolizumab vs adalimumab
+- Denominator — 383 assigned vedolizumab vs 386 adalimumab, all treated. Person-time not given in the abstract.
+- Window — Trial exposure period
+- Limits — Repeat episodes contribute. These are broad safety categories. The single coded serious event in the registry is a narrower outcome.
+
+[Sands 2019](SOURCES.md#31553834) · VARSITY · [PMID 31553834](https://pubmed.ncbi.nlm.nih.gov/31553834/)
+
+Abstract · Abstract, exposure-adjusted incidence
+
+Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital)
+
+[Measurement index and dictionary terms](MEASURES.md#varsity-adverse)
+
+<a id="bowel-quiescent"></a>
+### bowel-quiescent · Carriage of toxigenic C. difficile in remission
+
+**Carriage was found in 8.2% vs 1.0%. No participant had a clinical episode over follow-up.** Fisher exact P = .02 for carriage. No interval for subsequent events.
+
+- Cross-sectional stool comparison with clinical follow-up · Outpatients with clinically quiescent inflammatory bowel disease and healthy volunteers · Stool and clinical observation
+- Index · Inflammatory bowel disease · Fecal sample · Detection or carriage · Laboratory detection · Bacterial · Disease cohort under follow-up · Observational groups
+- Comparison — Outpatients in remission vs healthy volunteers
+- Denominator — 64 with ulcerative colitis and 58 with Crohn disease. Control count absent from the abstract.
+- Window — Sampling followed by six months of clinical observation
+- Limits — The two diagnoses were combined. Recent hospital care and several medication exposures were excluded. No observed clinical events cannot establish zero risk.
+
+[Clayton 2009](SOURCES.md#19319128) · CLAYTON-REMISSION · [PMID 19319128](https://pubmed.ncbi.nlm.nih.gov/19319128/)
+
+Abstract · Abstract, outpatient comparison and follow-up
+
+Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#bowel-quiescent)
+
+<a id="bowel-colonoscopy"></a>
+### bowel-colonoscopy · C. difficile at colonoscopy
+
+**13 of 121 were positive, including 5 of 61 with ulcerative colitis and 8 of 60 with Crohn disease.** P = .395 by diagnosis and .741 by endoscopic score. Only 13 positive.
+
+- Cross-sectional clinical sample · Outpatients with inflammatory bowel disease undergoing colonoscopy · Colonic wash
+- Index · Inflammatory bowel disease · Intestine · Detection or carriage · Laboratory detection · Bacterial · Disease cohort under follow-up · Observational groups
+- Comparison — Detection at a single examination by diagnosis
+- Denominator — 121 outpatients, 61 with ulcerative colitis and 60 with Crohn disease
+- Window — Colonoscopy visit
+- Limits — The cross-sectional finding cannot date acquisition or exclude an association with inflammation. Testing at colonoscopy differs from investigating diarrhea.
+
+[Allegretti 2026](SOURCES.md#42999039) · ALLEGRETTI-COLONOSCOPY · [PMID 42999039](https://pubmed.ncbi.nlm.nih.gov/42999039/)
+
+Article and tables · Results, opening paragraph and Table 2
+
+Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#bowel-colonoscopy)
+
+<a id="bowel-silent"></a>
+### bowel-silent · Positive C. difficile tests split by symptoms
+
+**Of 23 positives in ulcerative colitis, 18 were asymptomatic and 5 symptomatic. All 5 positives in Crohn disease were asymptomatic.** Five symptomatic cases in 454 participants. No interval for that proportion.
+
+- Observational treatment cohort with clinical classification of positive tests · People starting vedolizumab for inflammatory bowel disease at four hospitals in China · Stool and clinical assessment
+- Index · Immunomodulatory therapy · Clinical follow-up · Detection or carriage · Clinical and laboratory criteria · Bacterial · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Positive tests with or without symptoms, by diagnosis
+- Denominator — 202 with ulcerative colitis and 252 with Crohn disease
+- Window — After treatment began. Median follow-up in ulcerative colitis 11 months.
+- Limits — The authors’ umbrella category for carriage includes symptomatic cases. Both groups received the same treatment. Testing and disease activity may differ.
+
+[Li 2025](SOURCES.md#39975482) · LI-FOUR-HOSPITALS · [PMID 39975482](https://pubmed.ncbi.nlm.nih.gov/39975482/)
+
+Article and tables · Table 1 and Results, incidence and classification of positive tests
+
+Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#bowel-silent)
+
+<a id="bowel-tested"></a>
+### bowel-tested · Positive tests and symptomatic C. difficile infection in tested patients
+
+**17/49 vs 14/61 tested positive. Of these, 15 and 11 met the symptom criterion of diarrhea at least three times daily.** P = .174 for positivity and .123 for infection. No person-time denominator.
+
+- Retrospective comparison restricted to tested patients · People with ulcerative colitis tested while receiving a biologic at one hospital in China · Stool and clinical assessment
+- Index · Immunomodulatory therapy · Clinical follow-up · Detection or carriage · Clinical and laboratory criteria · Bacterial · Therapy or care strategy · Observational groups
+- Comparison — Vedolizumab vs infliximab
+- Denominator — 49 on vedolizumab and 61 on infliximab
+- Window — Testing during treatment, 2019–2025
+- Limits — The 26 with infection are among the 31 who tested positive. The proportions apply to people selected for testing.
+
+[Xu 2026](SOURCES.md#41969661) · XU-XIE-UC · [PMID 41969661](https://pubmed.ncbi.nlm.nih.gov/41969661/)
+
+Article and tables · Diagnostic criteria and Results, Tables 2 and 3
+
+Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#bowel-tested)
+
+<a id="bowel-crohn"></a>
+### bowel-crohn · Clinical illness within the broader group testing positive for C. difficile
+
+**12 vs 25 people tested positive. Of these, 4 vs 9 had symptomatic infection. Crude incidence rate ratios were 0.57 for positivity and 0.53 for illness.** 95% CI 0.27–1.19 for positivity and 0.14–1.99 for illness.
+
+- Retrospective cohort of biologic initiators · Adults with Crohn disease and a negative baseline test at one hospital in China · Stool and clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Bacterial · Therapy or care strategy · Observational groups
+- Comparison — Ustekinumab vs anti-TNF therapy
+- Denominator — 277 receiving ustekinumab over 381 person-years vs 350 on an anti-TNF agent over 454 person-years
+- Window — Initiation in 2020–2024, observation during treatment and the defined follow-up period
+- Limits — Both estimates are imprecise. This Crohn disease report gives its own definitions. Those definitions cannot be assigned to the ulcerative colitis abstract by the same group.
+
+[Huang 2026](SOURCES.md#41710775) · HUANG-CROHN-2026 · [PMID 41710775](https://pubmed.ncbi.nlm.nih.gov/41710775/)
+
+Article and tables · Outcome definitions and Results, incidence densities for both endpoints
+
+Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
+
+[Measurement index and dictionary terms](MEASURES.md#bowel-crohn)
+
+<a id="bowel-weighting"></a>
+### bowel-weighting · First C. difficile episode with a positive test and linked prescription
+
+**2 vs 41 people had a first episode after starting treatment. Rates were 5.6 vs 37.9 per 1,000 patient-years. The hazard ratio changed from 0.17 to 0.33 after weighting.** 95% CI 0.04–0.71 before and 0.05–2.03 after weighting.
+
+- Retrospective cohort with inverse probability weighting · Adults starting a first biologic for ulcerative colitis at two Boston centers · Clinical and laboratory records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Clinical and laboratory criteria · Bacterial · Therapy or care strategy · Observational groups
+- Comparison — Vedolizumab vs anti-TNF therapy
+- Denominator — 195 vs 610 initiators. The study covered 1,436 patient-years.
+- Window — Median follow-up 583 vs 363.5 days
+- Limits — There were just two events in the smaller group. Prior treatment, admissions and disease activity differed. The analysis cannot eliminate differences in testing.
+
+[Dalal 2023](SOURCES.md#36156528) · DALAL-BOSTON-UC · [PMID 36156528](https://pubmed.ncbi.nlm.nih.gov/36156528/)
+
+Article and tables · Outcomes and Results, first infection. Tables 1 and 2.
+
+Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
+
+[Measurement index and dictionary terms](MEASURES.md#bowel-weighting)
+
+<a id="gemini-clostridial"></a>
+### gemini-clostridial · Patients with a clostridial infection term, including the serious subset
+
+**0 vs 18 patients had a clostridial event. Of these, 0 vs 7 had serious events. Overall rates were 0 vs 0.9 affected people per 100 patient-years.** 95% CI 0–3.7 vs 0.5–1.3 per 100 patient-years. No direct test.
+
+- Pooled trial and follow-up safety reports with unequal exposure · Ulcerative colitis in the integrated vedolizumab safety analysis · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Pooled or reviewed reports · Bacterial · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Placebo vs vedolizumab exposure
+- Denominator — 149 placebo and 1,107 vedolizumab recipients with ulcerative colitis
+- Window — Median exposure in the phase 3 safety population 99 vs 378 days
+- Limits — The safety grouping is wider than symptomatic C. difficile infection. Short placebo follow-up limits interpretation of the zero.
+
+[Colombel 2017](SOURCES.md#26893500) · GEMINI programme · [PMID 26893500](https://pubmed.ncbi.nlm.nih.gov/26893500/)
+
+Prior full-text extraction · Tables 2, 4 and 5, ulcerative colitis columns and clostridial rows
+
+Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
+
+[Measurement index and dictionary terms](MEASURES.md#gemini-clostridial)
+
+<a id="bowel-coded"></a>
+### bowel-coded · Serious infections overall and by site
+
+**Adjusted hazard ratios were 0.54 for all serious infections, 0.41 outside the gastrointestinal tract and 1.20 within it.** 95% CI 0.35–0.83, 0.15–1.12 and 0.57–2.53, respectively.
+
+- Claims cohort with a planned analysis by bowel disease type · US insurance beneficiaries with ulcerative colitis starting a biologic · Principal hospital discharge diagnosis
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Vedolizumab vs anti-TNF therapy
+- Denominator — 671 vs 1,950 initiators with ulcerative colitis. Follow-up 646 vs 2,083 person-years.
+- Window — Treatment initiation through first admission or censoring, to December 2019
+- Limits — The narrower gastrointestinal comparison includes differences in both directions. Claims omit detailed activity and laboratory findings.
+
+[Singh 2022](SOURCES.md#33640480) · OPTUM-IBD · [PMID 33640480](https://pubmed.ncbi.nlm.nih.gov/33640480/)
+
+Article and tables · Tables 2 and 3, ulcerative colitis stratum
+
+Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
+
+[Measurement index and dictionary terms](MEASURES.md#bowel-coded)
+
+<a id="bowel-multinational"></a>
+### bowel-multinational · First serious infection by underlying bowel disease
+
+**Matched hazard ratios were 0.95 overall, 0.68 for ulcerative colitis and 1.10 for Crohn disease. Excluding gastrointestinal infections gave 0.59 in ulcerative colitis.** 95% CI 0.79–1.13, 0.50–0.93, 0.87–1.38 and 0.39–0.90, respectively.
+
+- Propensity-matched insurance cohort · Adults with inflammatory bowel disease in US and French health databases · Health insurance records
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Vedolizumab vs anti-TNF therapy
+- Denominator — 8,768 vs 26,656 initiators. Across diagnoses 893 infections in 37,725 person-years.
+- Window — Treatment starts after 2010. Detailed censoring rules absent from the abstract.
+- Limits — The ulcerative colitis denominator is absent from the abstract. US insurance populations may overlap with other reports. A difference between subgroup point estimates is not an interaction test.
+
+[Kirchgesner 2022](SOURCES.md#33387667) · KIRCHGESNER-IBD · [PMID 33387667](https://pubmed.ncbi.nlm.nih.gov/33387667/)
+
+Abstract · Abstract, matched cohort and subgroup analysis
+
+Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
+
+[Measurement index and dictionary terms](MEASURES.md#bowel-multinational)
+
+<a id="bowel-sweden"></a>
+### bowel-sweden · Hospital infection diagnoses during matched treatment episodes
+
+**39 vs 30 episodes included a serious infection, including 5 vs 2 with C. difficile. The hazard ratio for any serious infection was 0.80 through 1.1 years and 2.03 thereafter.** 95% CI 0.47–1.36 and 0.65–6.32. No interval for C. difficile counts.
+
+- Matched register study with treatment episodes as the unit · Adults treated for ulcerative colitis in Swedish national registers · Hospital discharge records
+- Index · Immunomodulatory therapy · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Vedolizumab vs anti-TNF therapy
+- Denominator — 647 matched episodes per arm. One person can contribute more than one episode.
+- Window — Median follow-up 1.05 vs 0.79 years
+- Limits — The split addresses changing hazards. Later follow-up covers a selected smaller population. Infection could also be a contributory diagnosis with a principal bowel disease code.
+
+[Karlqvist 2024](SOURCES.md#38994835) · SWEDEN-IBD · [PMID 38994835](https://pubmed.ncbi.nlm.nih.gov/38994835/)
+
+Article results and figures · Ulcerative colitis results, Figure 1b and exploratory organism analysis
+
+Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
+
+[Measurement index and dictionary terms](MEASURES.md#bowel-sweden)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -15443,3 +16003,23 @@ Article results and figures · Figure 1A–C, tissue distribution through childh
 Questions · [From effector to memory state](ATLAS.md#effector-memory) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
 [Measurement index and dictionary terms](MEASURES.md#childhood-lineage)
+
+<a id="scn-plasma"></a>
+### scn-plasma · Plasma concentration of the neutrophil granule protein hCAP-18
+
+**Protein medians were 1%, 79% and 62% of the reference. In those with same-day counts, neutrophil medians were 1.05, 0.25 and 0.45 ×10⁹/L.** Protein ranges 0–12%, 10–235% and 14–364%. P &lt; .001 for both contrasts with congenital disease. Paired count denominator unclear.
+
+- Prospective sampling with a cross-sectional comparison between diagnoses · Patients with congenital, autoimmune or idiopathic neutropenia · Plasma
+- Index · Chronic neutropenia · Soluble marker · Blood or serum
+- Comparison — Severe congenital vs autoimmune vs idiopathic neutropenia
+- Denominator — 23 congenital, 45 autoimmune and 37 idiopathic cases. Fifteen of the 23 were on G-CSF.
+- Window — Single plasma measurement
+- Limits — Concentration in plasma does not give protein content per cell or an oral tissue measurement. The diagnostic groups also differed in treatment.
+
+[Ye 2015](SOURCES.md#26119962) · SWEDEN-SCN · [PMID 26119962](https://pubmed.ncbi.nlm.nih.gov/26119962/)
+
+Article results and figures · Figure 1a–b and corresponding results, concentrations and counts
+
+Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
+
+[Measurement index and dictionary terms](MEASURES.md#scn-plasma)

@@ -119,13 +119,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (142, 755, 449, 835))
+                         (147, 784, 470, 838))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 373, "PATHOGEN": 305, "CONTEXT": 77})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 134)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 193)
-        self.assertEqual(len(self.data["registrations"]), 128)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 156)
+                         {"HOST": 383, "PATHOGEN": 323, "CONTEXT": 78})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 142)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 202)
+        self.assertEqual(len(self.data["registrations"]), 129)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 157)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 9)
 
     def test_measurements_cover_each_observation_once(self):
@@ -405,7 +405,12 @@ class AtlasTests(unittest.TestCase):
 
     def test_shared_trial_requires_same_study(self):
         data = copy.deepcopy(self.data)
-        build.index(data["observations"])["P01-H2"]["study"] = "another trial"
+        entry = build.index(data["entries"])["neutrophil-supply"]
+        self.assertEqual(entry["link"], "Shared trial")
+        obs = build.index(data["observations"])
+        for key in entry["observations"]:
+            if obs[key]["arm"] == "HOST":
+                obs[key]["study"] = "another trial"
         with self.assertRaisesRegex(ValueError, "lacks a shared study"):
             build.validate(data)
 

@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-142 questions across 12 families · 755 observations · 449 source records · 835 terms
+147 questions across 12 families · 784 observations · 470 source records · 838 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 449 source records, 134 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 470 source records, 142 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
-| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) |
+| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
@@ -24,7 +24,7 @@ Of the 449 source records, 134 rely on abstracts alone. Shared study populations
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
-| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Counting regulatory cells and testing function](#regulatory-function) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
+| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Counting regulatory cells and testing function](#regulatory-function) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Recovery after illness](#clinical-recovery) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
 ## How the observations connect
@@ -87,6 +87,12 @@ In a randomized cord blood transplant trial, the two-unit grafts delivered more 
 
 Read the comparisons · [Cumulative incidence and time to neutrophil recovery](EVIDENCE.md#cord-neutrophils) · [Return of T, B and natural killer cells](EVIDENCE.md#cord-lymphocytes) · [Recipients with at least one infectious episode after cord blood transplantation](EVIDENCE.md#cord-infection)
 
+**The timescale of an oral examination**
+
+In a family affected by congenital neutropenia, three relatives had gum disease despite normal reported blood counts. Another series included two people who had lost all their teeth. A current blood count and accumulated tissue damage cover different periods. Neither series tested the plasma marker as a predictor of future disease.
+
+Read the comparisons · [Plasma concentration of the neutrophil granule protein hCAP-18](EVIDENCE.md#scn-plasma) · [Periodontal disease with a normal reported blood count](EVIDENCE.md#scn-dental) · [Periodontal status and history of tooth loss](EVIDENCE.md#scn-exam)
+
 **Open question** — Does a change in cell function explain the clinical effect among people whose circulating counts recover to similar levels?
 
 Start here · [Circulating neutrophils](#neutrophil-supply) · Across families · [Recruitment into tissue](#cell-recruitment)
@@ -98,7 +104,7 @@ Start here · [Circulating neutrophils](#neutrophil-supply) · Across families �
 
 **HOST** — In severe chronic neutropenia, immediate filgrastim raised the circulating neutrophil count relative to observation. A separate study measured how well the cells moved.
 
-Evidence · [Median blood neutrophil count](EVIDENCE.md#p01-h2) · [Directed cell migration](EVIDENCE.md#p01-h6)
+Evidence · [Median blood neutrophil count](EVIDENCE.md#p01-h2) · [Median neutrophil count at least 1.5 ×10⁹/L](EVIDENCE.md#dale-response) · [Maturing neutrophils in marrow aspirates](EVIDENCE.md#dale-marrow) · [Directed cell migration](EVIDENCE.md#p01-h6)
 
 **PATHOGEN** — The same randomized trial recorded fewer infection-related events with filgrastim. Its definition included fever. A longer registry study asked about death from sepsis in congenital disease.
 
@@ -114,7 +120,57 @@ Shared study labels · DALE1993-SCN-RCT
 
 Dictionary · [Maintain the supply of circulating neutrophils](DICTIONARY.md#fn.maintain-neutrophil-supply) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Blood absolute neutrophil count](DICTIONARY.md#hm.absolute-neutrophil-count)
 
-Related questions · [Recruitment into tissue](#cell-recruitment) · [Cell turnover](#cell-turnover)
+Related questions · [Recruitment into tissue](#cell-recruitment) · [Cell turnover](#cell-turnover) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
+<a id="neutropenia-course"></a>
+### Neutropenia over time
+
+**Whose blood counts and infections appear in the long-term records?**
+
+**HOST** — In the US registry, median neutrophil counts were higher during treatment in each age and diagnostic group. Lymphocyte and monocyte medians followed different patterns in a subset.
+
+Evidence · [Median absolute neutrophil count by diagnosis and age](EVIDENCE.md#scnir-strata) · [Neutrophil, lymphocyte and monocyte medians](EVIDENCE.md#scnir-other-cells)
+
+**PATHOGEN** — The registry grouped deaths by diagnosis. A cyclic neutropenia report counted admissions. French reports separated severe, mild and oral events, or counted how many adults had at least one severe bacterial illness.
+
+Evidence · [Deaths attributed to infection](EVIDENCE.md#scnir-deaths) · [Infections requiring hospital admission and antibiotics](EVIDENCE.md#scnir-cyclic) · [Severe, mild and oral infectious events](EVIDENCE.md#french-episodes) · [Deaths attributed to sepsis](EVIDENCE.md#french-sepsis) · [Severe bacterial illness by event and by person](EVIDENCE.md#french-adults)
+
+Shared study labels · SCNIR
+
+**Shared cohort** — In the adult series, 44 infections involved 27 people. A count of people answers how widespread illness was. A count of episodes also captures recurrence.
+
+**Limits** — The registry includes trial participants. Its reports and the French series each cover partly overlapping populations. Exposure time and the reasons for treatment also differ.
+
+Dictionary · [Maintain the supply of circulating neutrophils](DICTIONARY.md#fn.maintain-neutrophil-supply) · [Blood absolute neutrophil count](DICTIONARY.md#hm.absolute-neutrophil-count) · [Severe chronic neutropenia](DICTIONARY.md#is.severe-chronic-neutropenia) · [Episode as unit of count](DICTIONARY.md#da.episode)
+
+Related questions · [Circulating neutrophils](#neutrophil-supply) · [Neutrophils and the mouth](#neutrophil-oral) · [Marrow release and circulating supply](#marrow-release)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
+<a id="neutrophil-oral"></a>
+### Neutrophils and the mouth
+
+**What does a normal count tell us about the gums?**
+
+**HOST** — One study measured cell migration. Another compared a plasma granule protein across diagnoses. The people with the lowest median protein concentration did not have the lowest median blood count.
+
+Evidence · [Directed cell migration](EVIDENCE.md#p01-h6)
+
+**PATHOGEN** — Three relatives had gum disease despite normal reported counts. In a larger series, four of the five with active periodontitis had low counts at examination.
+
+Evidence · [Periodontal disease with a normal reported blood count](EVIDENCE.md#scn-dental) · [Periodontal status and history of tooth loss](EVIDENCE.md#scn-exam)
+
+Supporting context · [Plasma concentration of the neutrophil granule protein hCAP-18](EVIDENCE.md#scn-plasma)
+
+**Separate studies** — A blood test describes one time point. The examination can show tissue damage accumulated over years. The two case series can both be accurate.
+
+**Limits** — The plasma comparison did not follow the people in the dental series to determine who developed disease. Family membership and possible overlap between the reports limit generalization.
+
+Dictionary · [Maintain the supply of circulating neutrophils](DICTIONARY.md#fn.maintain-neutrophil-supply) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Plasma hCAP-18 (pro-LL-37) level](DICTIONARY.md#hm.hcap-18) · [Periodontitis](DICTIONARY.md#ev.periodontitis)
+
+Related questions · [Neutropenia over time](#neutropenia-course) · [Saliva and oral health](#salivary-flow) · [Recruitment into tissue](#cell-recruitment)
 
 [Back to Renewal](#f01) · [All questions](ATLAS.md)
 
@@ -125,7 +181,7 @@ Related questions · [Recruitment into tissue](#cell-recruitment) · [Cell turno
 
 **HOST** — One model put median expected neutrophil lifespan across five volunteers at 5.41 days and median half-life at 3.75 days. A later model gave a half-life of about 19 hours. A separate eight-person series compared acute illness with convalescence. Another experiment tracked returning monocytes.
 
-Evidence · [Estimated mean time in circulation for each volunteer](EVIDENCE.md#turnover-mean) · [Blood neutrophil half-life](EVIDENCE.md#turnover-half) · [Order of monocyte return after a temporary fall](EVIDENCE.md#monocyte-return) · [Disappearance and estimated replacement of circulating neutrophils](EVIDENCE.md#lad2-kinetics) · [Neutrophil recruitment into a skin test site](EVIDENCE.md#lad2-skin) · [Tracer-based estimate of turnover during illness](EVIDENCE.md#neutrophil-acute-turnover)
+Evidence · [Estimated mean time in circulation for each volunteer](EVIDENCE.md#turnover-mean) · [Blood neutrophil half-life](EVIDENCE.md#turnover-half) · [Estimated transit after the last division](EVIDENCE.md#marrow-transit) · [Order of monocyte return after a temporary fall](EVIDENCE.md#monocyte-return) · [Disappearance and estimated replacement of circulating neutrophils](EVIDENCE.md#lad2-kinetics) · [Neutrophil recruitment into a skin test site](EVIDENCE.md#lad2-skin) · [Tracer-based estimate of turnover during illness](EVIDENCE.md#neutrophil-acute-turnover)
 
 **PATHOGEN** — The infection series started after illness began. None of these comparisons tests whether a prior measure of residence time predicts a subsequent clinical event.
 
@@ -547,7 +603,7 @@ Evidence · [Oral Candida detection and its association with salivary flow](EVID
 
 Dictionary · [Maintain protective surface fluids](DICTIONARY.md#fn.secrete-surface) · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Saliva](DICTIONARY.md#site.saliva) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Salivary flow](DICTIONARY.md#read.saliva) · [Oral candidiasis](DICTIONARY.md#event.thrush) · [Candida](DICTIONARY.md#og.candida)
 
-Related questions · [Symptoms and gland function](#gland-response) · [Antibodies at a mucosal surface](#surface-antibodies) · [Limiting mucosal injury during treatment](#oral-recovery) · [Variation within IgA deficiency](#selective-iga)
+Related questions · [Symptoms and gland function](#gland-response) · [Antibodies at a mucosal surface](#surface-antibodies) · [Limiting mucosal injury during treatment](#oral-recovery) · [Variation within IgA deficiency](#selective-iga) · [Neutrophils and the mouth](#neutrophil-oral)
 
 [Back to Interfaces](#f02) · [All questions](ATLAS.md)
 
@@ -1145,7 +1201,7 @@ Related questions · [Recruitment into tissue](#cell-recruitment) · [Lymphocyte
 
 **HOST** — The proportion of integrin-positive cells shifted among mucosal T cells and showed little change among plasma cells. A matched biopsy study found a difference in dendritic cell frequency.
 
-Evidence · [Share of mucosal CD4 and CD8 T cells expressing α4β7](EVIDENCE.md#gut-integrin-t) · [Share of mucosal plasma cells expressing α4β7](EVIDENCE.md#gut-integrin-plasma) · [Frequency of CD1c-positive CD14-negative dendritic cells](EVIDENCE.md#gut-dendritic)
+Evidence · [Share of mucosal CD4 and CD8 T cells expressing α4β7](EVIDENCE.md#gut-integrin-t) · [Share of mucosal plasma cells expressing α4β7](EVIDENCE.md#gut-integrin-plasma) · [Naive and total B-cell frequencies in paired colon biopsies](EVIDENCE.md#bowel-b-cells) · [Frequency of CD1c-positive CD14-negative dendritic cells](EVIDENCE.md#gut-dendritic)
 
 **PATHOGEN** — A separate ulcerative colitis cohort compared symptomatic C. difficile infection during two treatments. The adjusted estimate had substantial uncertainty.
 
@@ -1159,7 +1215,7 @@ Supporting context · [CD8 T-cell and dendritic-cell fractions by region](EVIDEN
 
 Dictionary · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Integrin](DICTIONARY.md#mol.integrin) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Dendritic cell](DICTIONARY.md#cell.dc) · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab)
 
-Related questions · [Responses to oral and injected antigens](#gut-vaccines) · [Antigen display and recognition](#antigen-display) · [Intestinal inflammation](#gut-regulation) · [Recognition of supplied fragments](#peptide-readout)
+Related questions · [Responses to oral and injected antigens](#gut-vaccines) · [Antigen display and recognition](#antigen-display) · [Intestinal inflammation](#gut-regulation) · [Recognition of supplied fragments](#peptide-readout) · [Carriage and symptomatic illness](#bowel-detection)
 
 [Back to Coordination](#f04) · [All questions](ATLAS.md)
 
@@ -3383,6 +3439,12 @@ After interleukin-2 treatment, a selected naive-like fraction showed limited sup
 
 Read the comparisons · [Suppressive activity of an expanded naive-like population](EVIDENCE.md#il2-selected) · [Effect of the expanded CD25-positive compartment on responder proliferation](EVIDENCE.md#il2-functional) · [Opportunistic disease alone in SILCAAT](EVIDENCE.md#silcaat-illness) · [Opportunistic disease alone in ESPRIT](EVIDENCE.md#esprit-illness)
 
+**Who gets tested?**
+
+Among 23 people with ulcerative colitis who tested positive in a four-hospital cohort, 18 were asymptomatic. In another series restricted to people who underwent testing, 26 of 31 positives met the symptom definition. The same label on a laboratory result can describe very different groups.
+
+Read the comparisons · [Positive C. difficile tests split by symptoms](EVIDENCE.md#bowel-silent) · [Positive tests and symptomatic C. difficile infection in tested patients](EVIDENCE.md#bowel-tested) · [C. difficile at colonoscopy](EVIDENCE.md#bowel-colonoscopy)
+
 **Open question** — Does an apparent improvement persist after treatment stops, and does it extend beyond the antigen or tissue that was tested?
 
 Start here · [Intestinal inflammation](#gut-regulation) · Across families · [Illness at a given infection burden](#disease-tolerance)
@@ -3408,7 +3470,80 @@ Shared study labels · VARSITY
 
 Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intestinal-inflammation) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab)
 
-Related questions · [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Inflammation during preventive care](#inflammation-followup) · [Intestinal injury during treatment](#gut-injury) · [Counting regulatory cells and testing function](#regulatory-function) · [Inflammation and infection during cancer care](#checkpoint-colitis)
+Related questions · [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Inflammation during preventive care](#inflammation-followup) · [Intestinal injury during treatment](#gut-injury) · [Counting regulatory cells and testing function](#regulatory-function) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Definitions of remission](#bowel-remission)
+
+[Back to Regulation](#f11) · [All questions](ATLAS.md)
+
+<a id="bowel-remission"></a>
+### Definitions of remission
+
+**How much of a difference does the definition of remission make?**
+
+**HOST** — The same trial measured microscopic inflammation, endoscopic appearance and a clinical score. The group difference in clinical remission favored vedolizumab. In baseline steroid users the estimate for remission off steroids went the other way.
+
+Evidence · [Early histologic remission under two scoring rules](EVIDENCE.md#varsity-early) · [Week 52 histologic remission, Geboes score below 2](EVIDENCE.md#p02-h2) · [Mayo endoscopic subscore 0 or 1](EVIDENCE.md#varsity-scope) · [Clinical remission by the complete Mayo score](EVIDENCE.md#varsity-remission) · [Clinical remission after discontinuing oral corticosteroids](EVIDENCE.md#varsity-withdrawal)
+
+**PATHOGEN** — The two groups also contributed infection events per patient-year. The registry lists people with specific serious adverse events, including a single coded event in one group.
+
+Evidence · [Infections and serious infections per unit of exposure](EVIDENCE.md#varsity-adverse) · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3)
+
+Shared study labels · VARSITY
+
+**Shared trial** — Choosing a stricter response can change both who qualifies and who enters the denominator. The steroid-free comparison was imprecise and its interval includes no difference.
+
+**Limits** — Group totals for remission and infection cannot tell us which individuals had both outcomes. Histologic and endoscopic remission use different criteria.
+
+Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intestinal-inflammation) · [Clinical remission in ulcerative colitis](DICTIONARY.md#read.mayo-remission) · [Histologic remission](DICTIONARY.md#hm.histologic-remission) · [Endoscopic improvement](DICTIONARY.md#hm.endoscopic-improvement) · [Colon](DICTIONARY.md#site.colon)
+
+Related questions · [Intestinal inflammation](#gut-regulation) · [Immune cells in the colon](#gut-trafficking) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Hospital records and infection](#bowel-hospital)
+
+[Back to Regulation](#f11) · [All questions](ATLAS.md)
+
+<a id="bowel-detection"></a>
+### Carriage and symptomatic illness
+
+**When is a positive intestinal test also a clinical case?**
+
+**HOST** — In paired biopsies, the B-cell fraction fell in most participants during therapy. That proportion describes the composition of sampled tissue.
+
+Evidence · [Naive and total B-cell frequencies in paired colon biopsies](EVIDENCE.md#bowel-b-cells)
+
+**PATHOGEN** — In one four-hospital cohort, 23 people with ulcerative colitis tested positive. Only five had symptoms. A separate hospital series selected patients who were tested during treatment. There, 26 of 31 positive patients met the illness definition.
+
+Evidence · [Carriage of toxigenic C. difficile in remission](EVIDENCE.md#bowel-quiescent) · [C. difficile at colonoscopy](EVIDENCE.md#bowel-colonoscopy) · [Positive C. difficile tests split by symptoms](EVIDENCE.md#bowel-silent) · [Positive tests and symptomatic C. difficile infection in tested patients](EVIDENCE.md#bowel-tested) · [Clinical illness within the broader group testing positive for C. difficile](EVIDENCE.md#bowel-crohn) · [Positive C. difficile nucleic acid test regardless of symptoms](EVIDENCE.md#uc-detection) · [Incident clinical C. difficile infection](EVIDENCE.md#p02-p1)
+
+**Separate studies** — Routine sampling, testing during illness and examining a biopsy select different populations. The fraction of positive tests that meet a clinical definition can vary accordingly.
+
+**Limits** — The tissue study did not link each person’s cell measurements to later illness. The two hospital series used different entry rules and cannot estimate a difference in treatment effect.
+
+Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intestinal-inflammation) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [C. difficile test positivity](DICTIONARY.md#ev.c-difficile-test-positivity) · [Clostridioides difficile infection](DICTIONARY.md#ev.c-difficile-infection) · [Colon](DICTIONARY.md#site.colon)
+
+Related questions · [Definitions of remission](#bowel-remission) · [Immune cells in the colon](#gut-trafficking) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Hospital records and infection](#bowel-hospital)
+
+[Back to Regulation](#f11) · [All questions](ATLAS.md)
+
+<a id="bowel-hospital"></a>
+### Hospital records and infection
+
+**Does a result for all serious infections also describe illness in the intestine?**
+
+**HOST** — The randomized trial compared visible bowel inflammation under two active treatments. It also counted infection events across all sites.
+
+Evidence · [Mayo endoscopic subscore 0 or 1](EVIDENCE.md#varsity-scope)
+
+**PATHOGEN** — In one US cohort, the adjusted hazard ratio was 0.54 for all serious infections and 1.20 for gastrointestinal infections. The latter interval extended from 0.57 to 2.53. Swedish follow-up separated earlier and later admissions.
+
+Evidence · [Infections and serious infections per unit of exposure](EVIDENCE.md#varsity-adverse) · [Patients with a clostridial infection term, including the serious subset](EVIDENCE.md#gemini-clostridial) · [First C. difficile episode with a positive test and linked prescription](EVIDENCE.md#bowel-weighting) · [Serious infections overall and by site](EVIDENCE.md#bowel-coded) · [First serious infection by underlying bowel disease](EVIDENCE.md#bowel-multinational) · [Hospital infection diagnoses during matched treatment episodes](EVIDENCE.md#bowel-sweden)
+
+Shared study labels · VARSITY
+
+**Shared trial** — An overall estimate can be driven by events outside the organ under study. Different coding rules, treatment histories and follow-up periods change the counted outcome.
+
+**Limits** — The trial and cohorts have different comparisons. The site-specific interval is wide. Overlapping US databases and incomplete clinical details limit inference across reports.
+
+Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intestinal-inflammation) · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization) · [Hazard ratio](DICTIONARY.md#design.hazard-ratio) · [Weighting for treatment selection](DICTIONARY.md#design.weighting)
+
+Related questions · [Intestinal inflammation](#gut-regulation) · [Carriage and symptomatic illness](#bowel-detection) · [Definitions of remission](#bowel-remission)
 
 [Back to Regulation](#f11) · [All questions](ATLAS.md)
 
@@ -3696,7 +3831,7 @@ Supporting context · [T-cell accumulation across paired colonic regions](EVIDEN
 
 Dictionary · [Modulate activation through inhibitory receptors](DICTIONARY.md#fn.checkpoint) · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Immune-related enterocolitis](DICTIONARY.md#state.ircolitis) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid)
 
-Related questions · [Intestinal inflammation](#gut-regulation) · [Persistence in skin](#resident-cells) · [Self-tolerance and residual insulin production](#islet-regulation)
+Related questions · [Intestinal inflammation](#gut-regulation) · [Persistence in skin](#resident-cells) · [Self-tolerance and residual insulin production](#islet-regulation) · [Carriage and symptomatic illness](#bowel-detection)
 
 [Back to Regulation](#f11) · [All questions](ATLAS.md)
 

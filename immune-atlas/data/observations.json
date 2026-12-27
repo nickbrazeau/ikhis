@@ -837,7 +837,8 @@
     "compartment": "Hospital records",
     "terms": [
       "is.systemic-lupus-erythematosus",
-      "ev.infection-requiring-hospitalization"
+      "ev.infection-requiring-hospitalization",
+      "design.hazard-ratio"
     ],
     "study": "PMID-34526357",
     "id": "lupus-recurrence",
@@ -1709,7 +1710,8 @@
       "og.clostridioides-difficile",
       "ev.c-difficile-test-positivity",
       "read.detection",
-      "site.intestine"
+      "site.intestine",
+      "design.hazard-ratio"
     ],
     "arm": "PATHOGEN",
     "access": "Abstract",
@@ -1721,7 +1723,8 @@
     "estimate": "33 vs 8 patients with positive tests. Adjusted hazard ratio 1.40.",
     "uncertainty": "95% CI 0.62–3.19. P = .417.",
     "qualification": "The same cohort supplied the clinical infection comparison. The outcomes can overlap. Treating them as independent groups or counting every positive test as symptomatic disease would misstate the findings.",
-    "locator": "Abstract, results for nucleic acid positivity, secondary endpoint"
+    "locator": "Abstract, results for nucleic acid positivity, secondary endpoint",
+    "prior": "P02-P2"
   },
   {
     "source": "19828532",
@@ -1764,7 +1767,8 @@
       "drug.il2",
       "cell.cd4",
       "event.oi",
-      "ev.death-any-cause"
+      "ev.death-any-cause",
+      "design.hazard-ratio"
     ],
     "id": "silcaat-events",
     "arm": "PATHOGEN",
@@ -1789,7 +1793,8 @@
       "state.hiv",
       "drug.il2",
       "cell.cd4",
-      "event.oi"
+      "event.oi",
+      "design.hazard-ratio"
     ],
     "id": "silcaat-illness",
     "arm": "PATHOGEN",
@@ -1841,7 +1846,8 @@
       "drug.il2",
       "cell.cd4",
       "event.oi",
-      "ev.death-any-cause"
+      "ev.death-any-cause",
+      "design.hazard-ratio"
     ],
     "id": "esprit-events",
     "arm": "PATHOGEN",
@@ -1866,7 +1872,8 @@
       "state.hiv",
       "drug.il2",
       "cell.cd4",
-      "event.oi"
+      "event.oi",
+      "design.hazard-ratio"
     ],
     "id": "esprit-illness",
     "arm": "PATHOGEN",
@@ -1901,7 +1908,8 @@
     "estimate": "Adjusted mean 15.0 vs 2.8 hours above the study threshold. Reported contrast 12.3 hours.",
     "uncertainty": "95% CI 7.2–17.4 hours. P < .001.",
     "qualification": "The threshold was 500 neutrophils/µL. Duration above it cannot isolate the rate of new cell production.",
-    "locator": "Table 2, overall TATANC, and methods"
+    "locator": "Table 2, overall TATANC, and methods",
+    "prior": "P01-C3"
   },
   {
     "source": "38643510",
@@ -1925,7 +1933,8 @@
     "estimate": "Adjusted mean 15.8 vs 4.6 hours. Reported contrast 11.3 hours.",
     "uncertainty": "95% CI 7.5–15.0 hours. P < .001.",
     "qualification": "This measure uses a different threshold, 1,000 lymphocytes/µL. Both cell types changed with the same treatment.",
-    "locator": "Table 2, overall TATALC"
+    "locator": "Table 2, overall TATALC",
+    "prior": "P01-C3"
   },
   {
     "source": "38643510",
@@ -1949,7 +1958,8 @@
     "estimate": "Adjusted means 1.7 vs 4.2 events per year. Rate ratio 0.4.",
     "uncertainty": "95% CI 0.2–0.8. Nominal P = .007.",
     "qualification": "Testing of an earlier endpoint in the prespecified sequence was inconclusive. The nominal P value does not control the full set of comparisons.",
-    "locator": "Table 2, annualized infection rate and notes"
+    "locator": "Table 2, annualized infection rate and notes",
+    "prior": "P01-C3"
   },
   {
     "source": "38643510",
@@ -1973,7 +1983,8 @@
     "estimate": "Adjusted means 7.4 vs 12.3. Reported difference −4.9.",
     "uncertainty": "95% CI −12.6 to 2.9. Nominal P = .21.",
     "qualification": "The score weights events differently from an episode count. It includes events from the same participants.",
-    "locator": "Table 2, total infection score"
+    "locator": "Table 2, total infection score",
+    "prior": "P01-C3"
   },
   {
     "source": "25576433",
@@ -3311,7 +3322,8 @@
     "window": "Median follow-up 6.2 versus 6.5 years",
     "terms": [
       "is.systemic-lupus-erythematosus",
-      "ev.infection-requiring-hospitalization"
+      "ev.infection-requiring-hospitalization",
+      "design.hazard-ratio"
     ],
     "id": "lupus-adjustment",
     "arm": "PATHOGEN",
@@ -3723,7 +3735,8 @@
     "estimate": "The proportion decreased in both T-cell compartments at weeks 14 and 46 during vedolizumab. Anti-TNF treatment did not clearly change the corresponding CD8 proportion.",
     "uncertainty": "Figure 4 gives multiplicity-adjusted comparisons. No absolute magnitude transcribed.",
     "qualification": "A percentage within a cell population can change because the numerator or the denominator changed. It cannot locate cells that left the tissue.",
-    "locator": "Figure 4A–B and preceding results"
+    "locator": "Figure 4A–B and preceding results",
+    "prior": "P02-H6"
   },
   {
     "source": "32926095",
@@ -3752,7 +3765,8 @@
     "estimate": "No clear change in the proportion during either treatment despite evidence of receptor occupancy.",
     "uncertainty": "Descriptive result. No interval was extracted.",
     "qualification": "Receptor occupancy and the number of cells entering the tissue are different quantities. Absence of a detectable change does not establish equivalence.",
-    "locator": "Figures 1 and 4 and accompanying results"
+    "locator": "Figures 1 and 4 and accompanying results",
+    "prior": "P02-H6"
   },
   {
     "source": "37837660",
@@ -3871,7 +3885,8 @@
     "terms": [
       "state.celiac",
       "site.intestine",
-      "ev.infection-code"
+      "ev.infection-code",
+      "design.hazard-ratio"
     ],
     "id": "celiac-register",
     "arm": "PATHOGEN",
@@ -3896,7 +3911,8 @@
       "state.celiac",
       "read.villus",
       "site.intestine",
-      "ev.infection-code"
+      "ev.infection-code",
+      "design.hazard-ratio"
     ],
     "id": "celiac-healing",
     "arm": "PATHOGEN",
@@ -4344,7 +4360,8 @@
       "drug.abatacept",
       "pt.anti-tnf-therapy",
       "state.ra",
-      "ev.infection-requiring-hospitalization"
+      "ev.infection-requiring-hospitalization",
+      "design.hazard-ratio"
     ],
     "id": "abatacept-admissions",
     "arm": "PATHOGEN",
@@ -4369,7 +4386,8 @@
       "drug.abatacept",
       "pt.anti-tnf-therapy",
       "state.ra",
-      "ev.infection-requiring-hospitalization"
+      "ev.infection-requiring-hospitalization",
+      "design.hazard-ratio"
     ],
     "id": "abatacept-comparators",
     "arm": "PATHOGEN",
@@ -5307,7 +5325,8 @@
       "state.kidney",
       "pt.sars-cov-2-mrna-vaccine",
       "event.covid",
-      "mol.igg"
+      "mol.igg",
+      "design.hazard-ratio"
     ],
     "id": "nkr-mortality",
     "arm": "PATHOGEN",
@@ -8630,7 +8649,8 @@
       "read.hbs",
       "event.hbv",
       "read.hbc",
-      "event.hbv-new"
+      "event.hbv-new",
+      "design.hazard-ratio"
     ],
     "id": "mil-hbv-events",
     "arm": "PATHOGEN",
@@ -8682,7 +8702,8 @@
       "pt.hepatitis-b-vaccine",
       "read.hbs",
       "event.hbv",
-      "event.hbv-new"
+      "event.hbv-new",
+      "design.hazard-ratio"
     ],
     "id": "mil-hbv-overall",
     "arm": "PATHOGEN",
@@ -9012,7 +9033,8 @@
       "cell.memory-b",
       "read.breadth",
       "fn.memory-breadth",
-      "ev.clinical-malaria"
+      "ev.clinical-malaria",
+      "design.hazard-ratio"
     ],
     "id": "junju-mbc-event",
     "arm": "PATHOGEN",
@@ -9039,7 +9061,8 @@
       "read.breadth",
       "fn.memory-breadth",
       "ev.clinical-malaria",
-      "mol.antibody"
+      "mol.antibody",
+      "design.hazard-ratio"
     ],
     "id": "junju-ab-event",
     "arm": "PATHOGEN",
@@ -9389,7 +9412,8 @@
     "terms": [
       "pt.bcg",
       "fn.innate-recall",
-      "ev.infection-any"
+      "ev.infection-any",
+      "design.hazard-ratio"
     ],
     "id": "activate-first",
     "arm": "PATHOGEN",
@@ -9413,7 +9437,8 @@
     "terms": [
       "pt.bcg",
       "fn.innate-recall",
-      "ev.infection-any"
+      "ev.infection-any",
+      "design.hazard-ratio"
     ],
     "id": "activate-return",
     "arm": "PATHOGEN",
@@ -9464,7 +9489,8 @@
       "pt.bcg",
       "fn.innate-recall",
       "site.airway",
-      "ev.respiratory-illness"
+      "ev.respiratory-illness",
+      "design.hazard-ratio"
     ],
     "id": "bcg-respiratory",
     "arm": "PATHOGEN",
@@ -9489,7 +9515,8 @@
     "terms": [
       "pt.bcg",
       "event.covid",
-      "site.airway"
+      "site.airway",
+      "design.hazard-ratio"
     ],
     "id": "prime-covid",
     "arm": "PATHOGEN",
@@ -9514,7 +9541,8 @@
       "pt.bcg",
       "event.covid",
       "site.airway",
-      "ev.infection-requiring-hospitalization"
+      "ev.infection-requiring-hospitalization",
+      "design.hazard-ratio"
     ],
     "id": "prime-admit",
     "arm": "PATHOGEN",
@@ -10612,7 +10640,8 @@
       "drug.abatacept",
       "fn.costimulate",
       "fn.self-tolerance",
-      "read.diabetes-progression"
+      "read.diabetes-progression",
+      "design.hazard-ratio"
     ],
     "id": "stage1-progression",
     "arm": "HOST",
@@ -11168,7 +11197,8 @@
       "pt.checkpoint",
       "pt.systemic-steroid",
       "mol.pd1",
-      "ev.infection-requiring-hospitalization"
+      "ev.infection-requiring-hospitalization",
+      "design.hazard-ratio"
     ],
     "id": "checkpoint-admissions",
     "arm": "PATHOGEN",
@@ -12051,7 +12081,8 @@
       "pt.systemic-steroid",
       "drug.methylprednisolone",
       "fn.limit-damage",
-      "ev.death-any-cause"
+      "ev.death-any-cause",
+      "design.hazard-ratio"
     ],
     "id": "metcovid-survival",
     "arm": "PATHOGEN",
@@ -12162,7 +12193,8 @@
       "pt.systemic-steroid",
       "fn.limit-damage",
       "read.stability",
-      "event.clinical-stability"
+      "event.clinical-stability",
+      "design.hazard-ratio"
     ],
     "id": "step-stable",
     "arm": "PATHOGEN",
@@ -12240,7 +12272,8 @@
       "drug.prednisone",
       "pt.systemic-steroid",
       "fn.regain",
-      "ev.death-any-cause"
+      "ev.death-any-cause",
+      "design.hazard-ratio"
     ],
     "id": "step-mortality",
     "arm": "PATHOGEN",
@@ -12740,7 +12773,8 @@
       "pt.antimicrobial-chemoprophylaxis",
       "ev.malaria",
       "read.admission",
-      "ev.death-any-cause"
+      "ev.death-any-cause",
+      "design.hazard-ratio"
     ],
     "id": "pdmc-events",
     "arm": "PATHOGEN",
@@ -12767,7 +12801,8 @@
       "pt.antimicrobial-chemoprophylaxis",
       "ev.malaria",
       "read.admission",
-      "ev.death-any-cause"
+      "ev.death-any-cause",
+      "design.hazard-ratio"
     ],
     "id": "pdmc-periods",
     "arm": "PATHOGEN",
@@ -14217,7 +14252,8 @@
       "read.polyfunction",
       "fn.monitor-cellular",
       "site.blood",
-      "event.cmv"
+      "event.cmv",
+      "design.hazard-ratio"
     ],
     "id": "capsil-marker",
     "arm": "HOST",
@@ -15103,7 +15139,8 @@
       "og.plasmodium",
       "site.kidney",
       "read.creatinine",
-      "event.aki"
+      "event.aki",
+      "design.hazard-ratio"
     ],
     "id": "falciparum-aki",
     "arm": "PATHOGEN",
@@ -15931,7 +15968,8 @@
     "window": "Birth cohort followed from 2002 to 2005",
     "terms": [
       "event.rsv",
-      "event.repeat-rsv"
+      "event.repeat-rsv",
+      "design.hazard-ratio"
     ],
     "id": "kilifi-repeat",
     "arm": "PATHOGEN",
@@ -16607,7 +16645,8 @@
       "pt.mf59",
       "pt.influenza-vaccine",
       "event.influenza",
-      "design.relative-ve"
+      "design.relative-ve",
+      "design.hazard-ratio"
     ],
     "id": "mf-cases",
     "arm": "PATHOGEN",
@@ -16884,7 +16923,8 @@
       "pt.vedolizumab",
       "is.inflammatory-bowel-disease",
       "pt.covid-vaccine",
-      "event.covid-pcr"
+      "event.covid-pcr",
+      "design.hazard-ratio"
     ],
     "id": "clarity-test",
     "arm": "PATHOGEN",
@@ -19274,5 +19314,858 @@
     "uncertainty": "Isolated event counts. The table does not establish the number of distinct people with these events.",
     "qualification": "Includes entries from both the event and adverse reaction sections of the table. These listings cannot determine oral infection incidence or a comparative effect.",
     "locator": "Table 4, Infections and infestations in both sections"
+  },
+  {
+    "source": "8490166",
+    "study": "DALE1993-SCN-RCT",
+    "setting": "Immunomodulatory therapy",
+    "population": "Severe chronic neutropenia in the filgrastim trial",
+    "design": "Treated participants from both periods of a randomized trial",
+    "compartment": "Peripheral blood",
+    "denominator": "120 treated of 123 randomized. 62 started immediately and 58 after observation.",
+    "contrast": "All treated participants assessed against a count threshold",
+    "window": "During filgrastim exposure, including delayed starts",
+    "terms": [
+      "is.severe-chronic-neutropenia",
+      "pt.g-csf",
+      "hm.absolute-neutrophil-count",
+      "hm.anc-response",
+      "cell.neutrophil",
+      "site.blood"
+    ],
+    "id": "dale-response",
+    "arm": "HOST",
+    "role": "Response category",
+    "outcome": "Median neutrophil count at least 1.5 ×10⁹/L",
+    "estimate": "108 of 120 met the complete response threshold.",
+    "uncertainty": "The article gives counts without an interval for this proportion.",
+    "qualification": "The later starts were originally controls. A threshold response across periods cannot reproduce the initial randomized contrast.",
+    "locator": "Results, response categories and participant flow",
+    "prior": "P01-H1"
+  },
+  {
+    "source": "8490166",
+    "study": "DALE1993-SCN-RCT",
+    "setting": "Immunomodulatory therapy",
+    "population": "Severe chronic neutropenia in the filgrastim trial",
+    "design": "Treated participants from both periods of a randomized trial",
+    "compartment": "Bone marrow",
+    "denominator": "88 paired differentials. The three marrow summaries use 77, 82 and 88 pairs.",
+    "contrast": "Before and during treatment in the same participants",
+    "window": "Pretreatment and treatment marrow examinations",
+    "terms": [
+      "is.severe-chronic-neutropenia",
+      "pt.g-csf",
+      "hm.marrow-neutrophil-production",
+      "cell.neutrophil",
+      "site.marrow"
+    ],
+    "id": "dale-marrow",
+    "arm": "HOST",
+    "role": "Marrow differential",
+    "outcome": "Maturing neutrophils in marrow aspirates",
+    "estimate": "Maturing neutrophils made up a larger proportion of the marrow differential on treatment.",
+    "uncertainty": "Direction only here. The available counts differ by measure.",
+    "qualification": "The paired subset omits some treated participants. A larger share of cells at one stage does not measure how fast cells leave the marrow.",
+    "locator": "Table 3 and preceding paragraph, paired marrow findings",
+    "prior": "P01-H4"
+  },
+  {
+    "source": "8704192",
+    "study": "PRICE1996-HEALTHY-GCSF",
+    "setting": "Human physiology",
+    "population": "Healthy younger and older volunteers",
+    "design": "Short controlled human physiology study",
+    "compartment": "Marrow and circulating neutrophils",
+    "denominator": "51 volunteers, 32 younger and 19 older. Group sizes absent from the abstract.",
+    "contrast": "Control vs the higher growth factor group",
+    "window": "Baseline and day 5 marrow assessments",
+    "terms": [
+      "is.healthy",
+      "pt.g-csf",
+      "hm.marrow-neutrophil-production",
+      "hm.neutrophil-kinetics",
+      "da.dose-comparison",
+      "cell.neutrophil",
+      "site.marrow",
+      "site.blood",
+      "read.turnover"
+    ],
+    "id": "marrow-transit",
+    "arm": "HOST",
+    "role": "Cell kinetics",
+    "outcome": "Estimated transit after the last division",
+    "estimate": "Estimated mean transit time was 6.4 vs 2.9 days. The authors found no significant change in blood half-life.",
+    "uncertainty": "No interval for either estimate in the abstract.",
+    "qualification": "Time spent maturing in marrow and time spent in blood are separate quantities. These volunteers had normal marrow function.",
+    "locator": "Abstract, marrow pools and blood kinetics",
+    "prior": "P01-C2"
+  },
+  {
+    "source": "35476051",
+    "study": "SCNIR",
+    "setting": "Chronic neutropenia",
+    "population": "US registry with congenital, cyclic and autoimmune or idiopathic neutropenia",
+    "design": "Prospective registry with counts before and during clinical treatment",
+    "compartment": "Peripheral blood",
+    "denominator": "1,752 enrolled. Congenital 670, cyclic 266, autoimmune or idiopathic 816. Counts available per cell are unspecified.",
+    "contrast": "Before vs during G-CSF in each diagnostic group",
+    "window": "1994–2020 enrollment. Ages below 18 and 18 or older, respectively.",
+    "terms": [
+      "is.severe-chronic-neutropenia",
+      "is.severe-congenital-neutropenia",
+      "is.cyclic-neutropenia",
+      "is.idiopathic-or-autoimmune-neutropenia",
+      "pt.g-csf",
+      "hm.absolute-neutrophil-count",
+      "da.change-from-baseline",
+      "site.blood",
+      "cell.neutrophil"
+    ],
+    "id": "scnir-strata",
+    "arm": "HOST",
+    "role": "Cell count",
+    "outcome": "Median absolute neutrophil count by diagnosis and age",
+    "estimate": "Medians in ×10⁹/L were 0.2 to 1.3 and 0.2 to 1.5 for congenital disease, 0.4 to 1.9 and 0.5 to 2.5 for cyclic disease, and 0.2 to 2.2 and 0.4 to 2.1 for autoimmune or idiopathic disease.",
+    "uncertainty": "Wide ranges. The table gives no paired test of change.",
+    "qualification": "The registry includes people in the original randomized trial. Blood sampling and the choice to continue treatment vary.",
+    "locator": "Table 3, median ANC rows by diagnosis and age",
+    "prior": "P01-H5"
+  },
+  {
+    "source": "35476051",
+    "study": "SCNIR",
+    "setting": "Chronic neutropenia",
+    "population": "US registry with congenital, cyclic and autoimmune or idiopathic neutropenia",
+    "design": "Prospective registry with counts before and during clinical treatment",
+    "compartment": "Clinical follow-up",
+    "denominator": "1,752 people, 16,213 patient-years of observation and 159 deaths from all causes",
+    "contrast": "Registry totals and diagnosis groups",
+    "window": "Mean follow-up 9.3 years",
+    "terms": [
+      "is.severe-chronic-neutropenia",
+      "is.severe-congenital-neutropenia",
+      "is.cyclic-neutropenia",
+      "is.idiopathic-or-autoimmune-neutropenia",
+      "pt.g-csf",
+      "ev.death-from-infection",
+      "cell.neutrophil"
+    ],
+    "id": "scnir-deaths",
+    "arm": "PATHOGEN",
+    "role": "Mortality",
+    "outcome": "Deaths attributed to infection",
+    "estimate": "36 deaths were attributed to infection. Of these, 21 were in congenital, 7 in cyclic and 8 in autoimmune or idiopathic neutropenia.",
+    "uncertainty": "Counts. The groups contribute different amounts of follow-up.",
+    "qualification": "Other causes of death include complications of transplantation or cancer treatment. The clinical categories do not assign a causal role to an individual blood count.",
+    "locator": "Fever, infections, and inflammation. Tables 1 and 6",
+    "prior": "P01-P7"
+  },
+  {
+    "source": "27841775",
+    "study": "SCNIR",
+    "setting": "Chronic neutropenia",
+    "population": "North American registry participants with idiopathic or autoimmune neutropenia",
+    "design": "Registry summary in a clinical review, with different group sizes before and during treatment",
+    "compartment": "Peripheral blood",
+    "denominator": "Onset under age 10, 255 before and 183 treated. Later onset, 246 and 182.",
+    "contrast": "Before vs during G-CSF by age at onset",
+    "window": "Count summaries without a fixed sampling time",
+    "terms": [
+      "is.idiopathic-or-autoimmune-neutropenia",
+      "pt.g-csf",
+      "hm.absolute-neutrophil-count",
+      "hm.blood-leukocyte-subset-counts",
+      "da.change-from-baseline",
+      "cell.neutrophil",
+      "cell.monocyte",
+      "site.blood"
+    ],
+    "id": "scnir-other-cells",
+    "arm": "HOST",
+    "role": "Leukocyte subsets",
+    "outcome": "Neutrophil, lymphocyte and monocyte medians",
+    "estimate": "In earlier onset, medians changed from 0.244 to 2.400 for neutrophils, 4.053 to 3.230 for lymphocytes and 0.601 to 0.530 for monocytes. In later onset, 0.407 to 2.580, 1.511 to 1.680 and 0.365 to 0.400, respectively.",
+    "uncertainty": "The text uses ×10⁹/L. The table provides means and standard errors alongside medians.",
+    "qualification": "The groups differ in composition and age at sampling. This SCNIR subset is not an independent replication.",
+    "locator": "Table 1, counts before and on G-CSF. Figure 1 for age at onset.",
+    "prior": "P01-H8"
+  },
+  {
+    "source": "29211670",
+    "study": "SCNIR",
+    "setting": "Chronic neutropenia",
+    "population": "Prospectively followed people with cyclic neutropenia",
+    "design": "Registry follow-up during periods with and without treatment",
+    "compartment": "Clinical follow-up",
+    "denominator": "239 prospectively followed. A wider series of 356 included family histories.",
+    "contrast": "Off vs on G-CSF",
+    "window": "Registry follow-up with unequal periods of exposure",
+    "terms": [
+      "is.cyclic-neutropenia",
+      "pt.g-csf",
+      "ev.infection-requiring-hospitalization",
+      "ev.death-from-infection",
+      "og.sepsis",
+      "da.episode",
+      "cell.neutrophil"
+    ],
+    "id": "scnir-cyclic",
+    "arm": "PATHOGEN",
+    "role": "Hospital admission",
+    "outcome": "Infections requiring hospital admission and antibiotics",
+    "estimate": "18 severe infections, including 3 fatal episodes, occurred off therapy and 2 on therapy.",
+    "uncertainty": "Time-to-event comparison P = .02. No exposure-specific person-time in the letter text.",
+    "qualification": "The 239 are part of the 356. Counting episodes across periods cannot establish a rate ratio or remove selection into treatment.",
+    "locator": "Figure 1A and accompanying text, prospective registry subset",
+    "prior": "P01-P5"
+  },
+  {
+    "source": "34340247",
+    "study": "FRENCH-SCN-REGISTRY",
+    "setting": "Chronic neutropenia",
+    "population": "People with ELANE-related chronic or cyclic neutropenia in France",
+    "design": "Registry natural history analysis",
+    "compartment": "Clinical follow-up",
+    "denominator": "143 people, including 94 with severe chronic and 49 with cyclic neutropenia. 1,913 person-years without G-CSF.",
+    "contrast": "Recorded events by category during untreated periods",
+    "window": "Natural history before or outside treatment",
+    "terms": [
+      "is.elane-related-neutropenia",
+      "is.cyclic-neutropenia",
+      "ev.serious-or-severe-infection",
+      "ev.mild-infection",
+      "ev.oral-infection",
+      "og.cellulitis",
+      "og.pneumonia",
+      "da.natural-history-period",
+      "da.episode",
+      "site.mouth",
+      "cell.neutrophil"
+    ],
+    "id": "french-episodes",
+    "arm": "PATHOGEN",
+    "role": "Clinical episodes",
+    "outcome": "Severe, mild and oral infectious events",
+    "estimate": "The study counted 302 severe, 957 mild and 754 oral events. Cellulitis and pneumonia accounted for 48% and 38% of severe events.",
+    "uncertainty": "Event totals include recurrences. No interval in the abstract.",
+    "qualification": "Microbiologic confirmation was incomplete. The untreated periods come from a selected registry and are not a matched control group.",
+    "locator": "Abstract, natural history period",
+    "prior": "P01-P4"
+  },
+  {
+    "source": "15642668",
+    "study": "FRENCH-SCN-REGISTRY",
+    "setting": "Chronic neutropenia",
+    "population": "French registry covering four underlying disorders",
+    "design": "Registry cohort with observation from birth",
+    "compartment": "Clinical follow-up",
+    "denominator": "231 people, including 101 with severe congenital and 60 with cyclic neutropenia",
+    "contrast": "Recorded cause of death by diagnosis and treatment at the event",
+    "window": "Median follow-up 11.1 years",
+    "terms": [
+      "is.severe-congenital-neutropenia",
+      "is.cyclic-neutropenia",
+      "pt.g-csf",
+      "ev.sepsis-death",
+      "cell.neutrophil",
+      "og.sepsis"
+    ],
+    "id": "french-sepsis",
+    "arm": "PATHOGEN",
+    "role": "Mortality",
+    "outcome": "Deaths attributed to sepsis",
+    "estimate": "There were 8 sepsis deaths, 6 in congenital and 2 in cyclic neutropenia. All 8 were off G-CSF at death.",
+    "uncertainty": "The abstract has no interval for the difference by exposure.",
+    "qualification": "Availability and clinical selection changed over time. No deaths on treatment does not establish protection. French registry reports may overlap.",
+    "locator": "Abstract, results on septic deaths",
+    "prior": "P01-P8"
+  },
+  {
+    "source": "26261239",
+    "study": "FRENCH-SCN-REGISTRY",
+    "setting": "Chronic neutropenia",
+    "population": "Adults with severe chronic primary neutropenia",
+    "design": "Multicenter observational cohort with mixed treatment histories",
+    "compartment": "Clinical follow-up",
+    "denominator": "108 adults. Fifty received G-CSF at some point.",
+    "contrast": "Cohort total across treatment histories",
+    "window": "Median follow-up 8.3 years",
+    "terms": [
+      "is.severe-chronic-neutropenia",
+      "pt.g-csf",
+      "ev.serious-or-severe-infection",
+      "ev.bacterial-infection",
+      "ev.death-any-cause",
+      "da.episode",
+      "cell.neutrophil"
+    ],
+    "id": "french-adults",
+    "arm": "PATHOGEN",
+    "role": "Clinical episodes",
+    "outcome": "Severe bacterial illness by event and by person",
+    "estimate": "44 severe bacterial infections occurred in 27 people. The study reported no deaths.",
+    "uncertainty": "No interval for the event rate in the abstract.",
+    "qualification": "Episodes and people give different numerators. Outcomes were not separated by treatment status, and the case definition differs from congenital neutropenia.",
+    "locator": "Abstract, infection and mortality outcomes",
+    "prior": "P01-P10"
+  },
+  {
+    "source": "26119962",
+    "study": "SWEDEN-SCN",
+    "setting": "Chronic neutropenia",
+    "population": "Patients with congenital, autoimmune or idiopathic neutropenia",
+    "design": "Prospective sampling with a cross-sectional comparison between diagnoses",
+    "compartment": "Plasma",
+    "denominator": "23 congenital, 45 autoimmune and 37 idiopathic cases. Fifteen of the 23 were on G-CSF.",
+    "contrast": "Severe congenital vs autoimmune vs idiopathic neutropenia",
+    "window": "Single plasma measurement",
+    "terms": [
+      "is.severe-congenital-neutropenia",
+      "is.idiopathic-or-autoimmune-neutropenia",
+      "pt.g-csf",
+      "hm.hcap-18",
+      "site.blood",
+      "cell.neutrophil",
+      "hm.absolute-neutrophil-count"
+    ],
+    "id": "scn-plasma",
+    "arm": "CONTEXT",
+    "role": "Circulating protein",
+    "outcome": "Plasma concentration of the neutrophil granule protein hCAP-18",
+    "estimate": "Protein medians were 1%, 79% and 62% of the reference. In those with same-day counts, neutrophil medians were 1.05, 0.25 and 0.45 ×10⁹/L.",
+    "uncertainty": "Protein ranges 0–12%, 10–235% and 14–364%. P < .001 for both contrasts with congenital disease. Paired count denominator unclear.",
+    "qualification": "Concentration in plasma does not give protein content per cell or an oral tissue measurement. The diagnostic groups also differed in treatment.",
+    "locator": "Figure 1a–b and corresponding results, concentrations and counts",
+    "prior": "P01-H7"
+  },
+  {
+    "source": "21796505",
+    "study": "SWEDEN-SCN",
+    "setting": "Inborn disorder",
+    "population": "People aged 6–50 with severe congenital neutropenia at one Swedish center",
+    "design": "Cross-sectional periodontal assessment",
+    "compartment": "Mouth",
+    "denominator": "13 examined",
+    "contrast": "Periodontal categories at the examination",
+    "window": "One visit per person in 2006–2008",
+    "terms": [
+      "is.severe-congenital-neutropenia",
+      "pt.g-csf",
+      "hm.absolute-neutrophil-count",
+      "ev.periodontitis",
+      "ev.periodontal-disease",
+      "site.mouth",
+      "cell.neutrophil"
+    ],
+    "id": "scn-exam",
+    "arm": "PATHOGEN",
+    "role": "Oral disease",
+    "outcome": "Periodontal status and history of tooth loss",
+    "estimate": "Four had healthy periodontal tissues, 2 gingivitis and 5 periodontitis. Another 2 had lost all teeth following periodontitis.",
+    "uncertainty": "Counts in a selected series with no healthy comparison group.",
+    "qualification": "Four of the five with current periodontitis had a low neutrophil count. Damage may have preceded the blood measurement or treatment.",
+    "locator": "Results, periodontal assessment and Tables I–III",
+    "prior": "P01-P9"
+  },
+  {
+    "source": "16584360",
+    "study": "SWEDEN-SCN",
+    "setting": "Inborn disorder",
+    "population": "Four surviving relatives from the originally described Kostmann family",
+    "design": "Review of dental and clinical records in one family",
+    "compartment": "Mouth and peripheral blood",
+    "denominator": "4 surviving members of one family",
+    "contrast": "Periodontal history in relatives with different treatment histories",
+    "window": "Historical records without a common follow-up window",
+    "terms": [
+      "is.severe-congenital-neutropenia",
+      "hm.absolute-neutrophil-count",
+      "ev.periodontal-disease",
+      "site.mouth",
+      "cell.neutrophil"
+    ],
+    "id": "scn-dental",
+    "arm": "PATHOGEN",
+    "role": "Oral disease",
+    "outcome": "Periodontal disease with a normal reported blood count",
+    "estimate": "Three had periodontal disease despite a normal reported neutrophil count and professional dental care. The transplant recipient had no recorded periodontal disease.",
+    "uncertainty": "Four observations. No interval or individual count values in the abstract.",
+    "qualification": "One family cannot establish the frequency of disease, the effect of transplant or the mechanism of tooth loss. Participants may overlap with later reports.",
+    "locator": "Abstract, methods and periodontal outcomes",
+    "prior": "P01-P11"
+  },
+  {
+    "source": "34144047",
+    "study": "VARSITY",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with moderate to severe ulcerative colitis",
+    "design": "Randomized double-blind active comparator trial",
+    "compartment": "Colonic biopsies",
+    "denominator": "383 assigned vedolizumab vs 386 adalimumab, all treated. Evaluable biopsy counts unclear in the abstract.",
+    "contrast": "Vedolizumab vs adalimumab",
+    "window": "Week 14",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "pt.anti-tnf-therapy",
+      "hm.histologic-remission",
+      "da.exploratory-endpoint",
+      "da.active-comparator-contrast",
+      "site.colon"
+    ],
+    "id": "varsity-early",
+    "arm": "HOST",
+    "role": "Histology",
+    "outcome": "Early histologic remission under two scoring rules",
+    "estimate": "Geboes score below 2 in 16.7% vs 7.3%. Robarts index at most 2 in 25.6% vs 16.1%.",
+    "uncertainty": "Differences 9.4 points (95% CI 4.9–13.9) and 9.5 points (3.8–15.2), respectively.",
+    "qualification": "Two exploratory definitions applied to the same trial participants. Different response percentages do not represent independent confirmation.",
+    "locator": "Abstract, week 14 histology by index",
+    "prior": "P02-H1",
+    "access": "Abstract"
+  },
+  {
+    "source": "NCT02497469",
+    "study": "VARSITY",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with moderate to severe ulcerative colitis",
+    "design": "Randomized double-blind active comparator trial",
+    "compartment": "Colon",
+    "denominator": "383 assigned vedolizumab vs 386 adalimumab, all treated",
+    "contrast": "Vedolizumab vs adalimumab",
+    "window": "Week 52",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "pt.anti-tnf-therapy",
+      "hm.endoscopic-improvement",
+      "da.between-arm-difference",
+      "da.active-comparator-contrast",
+      "site.colon",
+      "hm.mayo-score"
+    ],
+    "id": "varsity-scope",
+    "arm": "HOST",
+    "role": "Endoscopic outcome",
+    "outcome": "Mayo endoscopic subscore 0 or 1",
+    "estimate": "39.7% vs 27.7% met the endpoint. Stratified difference 11.9 percentage points.",
+    "uncertainty": "95% CI 5.3–18.5. Registry P = .0005.",
+    "qualification": "The registry calls this mucosal healing. It requires no histologic criterion. Subtracting rounded percentages does not recover the adjusted difference.",
+    "locator": "Secondary outcome 1, mucosal healing. Also PMID 31553834.",
+    "prior": "P02-H3"
+  },
+  {
+    "source": "NCT02497469",
+    "study": "VARSITY",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with moderate to severe ulcerative colitis",
+    "design": "Randomized double-blind active comparator trial",
+    "compartment": "Symptoms and endoscopy",
+    "denominator": "383 assigned vedolizumab vs 386 adalimumab, all treated",
+    "contrast": "Vedolizumab vs adalimumab",
+    "window": "Week 52",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "pt.anti-tnf-therapy",
+      "hm.mayo-score",
+      "read.mayo-remission",
+      "site.colon"
+    ],
+    "id": "varsity-remission",
+    "arm": "HOST",
+    "role": "Clinical activity",
+    "outcome": "Clinical remission by the complete Mayo score",
+    "estimate": "31.3% vs 22.5% met the primary outcome. Adjusted difference 8.8 percentage points.",
+    "uncertainty": "95% CI 2.5–15.0. Registry P = .0061.",
+    "qualification": "The outcome requires all subscores to be at most 1 and the total at most 2. Continued corticosteroid use was possible.",
+    "locator": "Primary outcome, clinical remission. Also PMID 31553834.",
+    "prior": "P02-H3"
+  },
+  {
+    "source": "NCT02497469",
+    "study": "VARSITY",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with moderate to severe ulcerative colitis",
+    "design": "Randomized double-blind active comparator trial",
+    "compartment": "Symptoms and endoscopy",
+    "denominator": "111 vs 119 using oral corticosteroids at baseline",
+    "contrast": "Vedolizumab vs adalimumab",
+    "window": "Week 52",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "pt.anti-tnf-therapy",
+      "hm.mayo-score",
+      "read.mayo-remission",
+      "site.colon"
+    ],
+    "id": "varsity-withdrawal",
+    "arm": "HOST",
+    "role": "Clinical activity",
+    "outcome": "Clinical remission after discontinuing oral corticosteroids",
+    "estimate": "12.6% vs 21.8% reached steroid-free remission. Adjusted difference −9.3 percentage points.",
+    "uncertainty": "95% CI −18.9 to 0.4. Registry P = .0641.",
+    "qualification": "The interval includes no difference. Baseline treatment defines this subset, so the result cannot be read as the complement of overall clinical remission.",
+    "locator": "Secondary outcome 2, corticosteroid discontinuation and remission. Also PMID 31553834.",
+    "prior": "P02-H3"
+  },
+  {
+    "source": "31553834",
+    "study": "VARSITY",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with moderate to severe ulcerative colitis",
+    "design": "Randomized double-blind active comparator trial",
+    "compartment": "Clinical follow-up",
+    "denominator": "383 assigned vedolizumab vs 386 adalimumab, all treated. Person-time not given in the abstract.",
+    "contrast": "Vedolizumab vs adalimumab",
+    "window": "Trial exposure period",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "pt.anti-tnf-therapy",
+      "ev.infection-adverse-event",
+      "ev.serious-infection-adverse-event",
+      "da.incidence-rate-episodes",
+      "da.active-comparator-contrast"
+    ],
+    "id": "varsity-adverse",
+    "arm": "PATHOGEN",
+    "role": "Trial safety",
+    "outcome": "Infections and serious infections per unit of exposure",
+    "estimate": "23.4 vs 34.6 infection events per 100 patient-years. Serious infections accounted for 1.6 vs 2.2 events per 100 patient-years.",
+    "uncertainty": "No interval or test for the rates in the abstract.",
+    "qualification": "Repeat episodes contribute. These are broad safety categories. The single coded serious event in the registry is a narrower outcome.",
+    "locator": "Abstract, exposure-adjusted incidence",
+    "prior": "P02-P4"
+  },
+  {
+    "source": "38640252",
+    "study": "MOUNT-SINAI-VDZ",
+    "setting": "Immunomodulatory therapy",
+    "population": "Ulcerative colitis in the longitudinal biopsy subset at Mount Sinai",
+    "design": "Within-person comparison in an observational treatment cohort",
+    "compartment": "Colonic mucosa",
+    "denominator": "12 people with paired samples from the first cohort",
+    "contrast": "Before vs during vedolizumab",
+    "window": "Pretreatment biopsy within one month before therapy. Timing of the repeat biopsy varies or is unspecified.",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "hm.intestinal-biopsy-immune-cells",
+      "cell.b",
+      "site.colon",
+      "da.change-from-baseline"
+    ],
+    "id": "bowel-b-cells",
+    "arm": "HOST",
+    "role": "Lymphocyte composition",
+    "outcome": "Naive and total B-cell frequencies in paired colon biopsies",
+    "estimate": "In 11 of 12 people, both the naive B-cell fraction and the total B-cell fraction fell.",
+    "uncertainty": "Direction in paired samples. The results text does not provide interval estimates of magnitude.",
+    "qualification": "Frequencies can fall even when the absolute number of cells stays constant. The paired subset differs from the cross-sectional treatment groups.",
+    "locator": "Results, first section and Figure 1B, longitudinal colonic biopsies",
+    "prior": "P02-H7"
+  },
+  {
+    "source": "19319128",
+    "study": "CLAYTON-REMISSION",
+    "setting": "Inflammatory bowel disease",
+    "population": "Outpatients with clinically quiescent inflammatory bowel disease and healthy volunteers",
+    "design": "Cross-sectional stool comparison with clinical follow-up",
+    "compartment": "Stool and clinical observation",
+    "denominator": "64 with ulcerative colitis and 58 with Crohn disease. Control count absent from the abstract.",
+    "contrast": "Outpatients in remission vs healthy volunteers",
+    "window": "Sampling followed by six months of clinical observation",
+    "terms": [
+      "is.inflammatory-bowel-disease",
+      "is.ulcerative-colitis",
+      "is.crohns-disease",
+      "is.healthy",
+      "ev.colonization-or-carriage",
+      "ev.c-difficile-infection",
+      "og.clostridioides-difficile",
+      "da.proportion-of-tested-people",
+      "site.intestine"
+    ],
+    "id": "bowel-quiescent",
+    "arm": "PATHOGEN",
+    "role": "Asymptomatic detection",
+    "outcome": "Carriage of toxigenic C. difficile in remission",
+    "estimate": "Carriage was found in 8.2% vs 1.0%. No participant had a clinical episode over follow-up.",
+    "uncertainty": "Fisher exact P = .02 for carriage. No interval for subsequent events.",
+    "qualification": "The two diagnoses were combined. Recent hospital care and several medication exposures were excluded. No observed clinical events cannot establish zero risk.",
+    "locator": "Abstract, outpatient comparison and follow-up",
+    "prior": "P02-C1"
+  },
+  {
+    "source": "42999039",
+    "study": "ALLEGRETTI-COLONOSCOPY",
+    "setting": "Inflammatory bowel disease",
+    "population": "Outpatients with inflammatory bowel disease undergoing colonoscopy",
+    "design": "Cross-sectional clinical sample",
+    "compartment": "Colonic wash",
+    "denominator": "121 outpatients, 61 with ulcerative colitis and 60 with Crohn disease",
+    "contrast": "Detection at a single examination by diagnosis",
+    "window": "Colonoscopy visit",
+    "terms": [
+      "is.inflammatory-bowel-disease",
+      "is.ulcerative-colitis",
+      "is.crohns-disease",
+      "ev.colonization-or-carriage",
+      "og.clostridioides-difficile",
+      "da.proportion-of-tested-people",
+      "site.colon"
+    ],
+    "id": "bowel-colonoscopy",
+    "arm": "PATHOGEN",
+    "role": "Detection",
+    "outcome": "C. difficile at colonoscopy",
+    "estimate": "13 of 121 were positive, including 5 of 61 with ulcerative colitis and 8 of 60 with Crohn disease.",
+    "uncertainty": "P = .395 by diagnosis and .741 by endoscopic score. Only 13 positive.",
+    "qualification": "The cross-sectional finding cannot date acquisition or exclude an association with inflammation. Testing at colonoscopy differs from investigating diarrhea.",
+    "locator": "Results, opening paragraph and Table 2",
+    "prior": "P02-C3"
+  },
+  {
+    "source": "39975482",
+    "study": "LI-FOUR-HOSPITALS",
+    "setting": "Immunomodulatory therapy",
+    "population": "People starting vedolizumab for inflammatory bowel disease at four hospitals in China",
+    "design": "Observational treatment cohort with clinical classification of positive tests",
+    "compartment": "Stool and clinical assessment",
+    "denominator": "202 with ulcerative colitis and 252 with Crohn disease",
+    "contrast": "Positive tests with or without symptoms, by diagnosis",
+    "window": "After treatment began. Median follow-up in ulcerative colitis 11 months.",
+    "terms": [
+      "is.ulcerative-colitis",
+      "is.crohns-disease",
+      "pt.vedolizumab",
+      "ev.colonization-or-carriage",
+      "ev.c-difficile-test-positivity",
+      "ev.c-difficile-infection",
+      "og.clostridioides-difficile",
+      "site.intestine"
+    ],
+    "id": "bowel-silent",
+    "arm": "PATHOGEN",
+    "role": "Detection and disease",
+    "outcome": "Positive C. difficile tests split by symptoms",
+    "estimate": "Of 23 positives in ulcerative colitis, 18 were asymptomatic and 5 symptomatic. All 5 positives in Crohn disease were asymptomatic.",
+    "uncertainty": "Five symptomatic cases in 454 participants. No interval for that proportion.",
+    "qualification": "The authors’ umbrella category for carriage includes symptomatic cases. Both groups received the same treatment. Testing and disease activity may differ.",
+    "locator": "Table 1 and Results, incidence and classification of positive tests",
+    "prior": "P02-P10"
+  },
+  {
+    "source": "41969661",
+    "study": "XU-XIE-UC",
+    "setting": "Immunomodulatory therapy",
+    "population": "People with ulcerative colitis tested while receiving a biologic at one hospital in China",
+    "design": "Retrospective comparison restricted to tested patients",
+    "compartment": "Stool and clinical assessment",
+    "denominator": "49 on vedolizumab and 61 on infliximab",
+    "contrast": "Vedolizumab vs infliximab",
+    "window": "Testing during treatment, 2019–2025",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "pt.anti-tnf-therapy",
+      "ev.c-difficile-test-positivity",
+      "ev.c-difficile-infection",
+      "og.clostridioides-difficile",
+      "ev.colonization-or-carriage",
+      "site.intestine",
+      "da.proportion-of-tested-people"
+    ],
+    "id": "bowel-tested",
+    "arm": "PATHOGEN",
+    "role": "Detection and disease",
+    "outcome": "Positive tests and symptomatic C. difficile infection in tested patients",
+    "estimate": "17/49 vs 14/61 tested positive. Of these, 15 and 11 met the symptom criterion of diarrhea at least three times daily.",
+    "uncertainty": "P = .174 for positivity and .123 for infection. No person-time denominator.",
+    "qualification": "The 26 with infection are among the 31 who tested positive. The proportions apply to people selected for testing.",
+    "locator": "Diagnostic criteria and Results, Tables 2 and 3",
+    "prior": "P02-P8"
+  },
+  {
+    "source": "41710775",
+    "study": "HUANG-CROHN-2026",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with Crohn disease and a negative baseline test at one hospital in China",
+    "design": "Retrospective cohort of biologic initiators",
+    "compartment": "Stool and clinical follow-up",
+    "denominator": "277 receiving ustekinumab over 381 person-years vs 350 on an anti-TNF agent over 454 person-years",
+    "contrast": "Ustekinumab vs anti-TNF therapy",
+    "window": "Initiation in 2020–2024, observation during treatment and the defined follow-up period",
+    "terms": [
+      "is.crohns-disease",
+      "pt.ustekinumab",
+      "pt.anti-tnf-therapy",
+      "ev.c-difficile-infection",
+      "ev.c-difficile-test-positivity",
+      "og.clostridioides-difficile",
+      "da.testing-at-admission",
+      "da.active-comparator-contrast",
+      "site.intestine"
+    ],
+    "id": "bowel-crohn",
+    "arm": "PATHOGEN",
+    "role": "New positive tests and symptoms",
+    "outcome": "Clinical illness within the broader group testing positive for C. difficile",
+    "estimate": "12 vs 25 people tested positive. Of these, 4 vs 9 had symptomatic infection. Crude incidence rate ratios were 0.57 for positivity and 0.53 for illness.",
+    "uncertainty": "95% CI 0.27–1.19 for positivity and 0.14–1.99 for illness.",
+    "qualification": "Both estimates are imprecise. This Crohn disease report gives its own definitions. Those definitions cannot be assigned to the ulcerative colitis abstract by the same group.",
+    "locator": "Outcome definitions and Results, incidence densities for both endpoints",
+    "prior": "P02-C2"
+  },
+  {
+    "source": "36156528",
+    "study": "DALAL-BOSTON-UC",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults starting a first biologic for ulcerative colitis at two Boston centers",
+    "design": "Retrospective cohort with inverse probability weighting",
+    "compartment": "Clinical and laboratory records",
+    "denominator": "195 vs 610 initiators. The study covered 1,436 patient-years.",
+    "contrast": "Vedolizumab vs anti-TNF therapy",
+    "window": "Median follow-up 583 vs 363.5 days",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "pt.anti-tnf-therapy",
+      "ev.c-difficile-infection",
+      "og.clostridioides-difficile",
+      "design.hazard-ratio",
+      "design.weighting",
+      "site.intestine"
+    ],
+    "id": "bowel-weighting",
+    "arm": "PATHOGEN",
+    "role": "Treated infection",
+    "outcome": "First C. difficile episode with a positive test and linked prescription",
+    "estimate": "2 vs 41 people had a first episode after starting treatment. Rates were 5.6 vs 37.9 per 1,000 patient-years. The hazard ratio changed from 0.17 to 0.33 after weighting.",
+    "uncertainty": "95% CI 0.04–0.71 before and 0.05–2.03 after weighting.",
+    "qualification": "There were just two events in the smaller group. Prior treatment, admissions and disease activity differed. The analysis cannot eliminate differences in testing.",
+    "locator": "Outcomes and Results, first infection. Tables 1 and 2.",
+    "prior": "P02-P5"
+  },
+  {
+    "source": "26893500",
+    "study": "GEMINI programme",
+    "setting": "Immunomodulatory therapy",
+    "population": "Ulcerative colitis in the integrated vedolizumab safety analysis",
+    "design": "Pooled trial and follow-up safety reports with unequal exposure",
+    "compartment": "Clinical follow-up",
+    "denominator": "149 placebo and 1,107 vedolizumab recipients with ulcerative colitis",
+    "contrast": "Placebo vs vedolizumab exposure",
+    "window": "Median exposure in the phase 3 safety population 99 vs 378 days",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "ev.clostridial-infections-hlt",
+      "ev.serious-infection-adverse-event",
+      "ev.infection-adverse-event",
+      "da.incidence-rate-people"
+    ],
+    "id": "gemini-clostridial",
+    "arm": "PATHOGEN",
+    "role": "Coded adverse events",
+    "outcome": "Patients with a clostridial infection term, including the serious subset",
+    "estimate": "0 vs 18 patients had a clostridial event. Of these, 0 vs 7 had serious events. Overall rates were 0 vs 0.9 affected people per 100 patient-years.",
+    "uncertainty": "95% CI 0–3.7 vs 0.5–1.3 per 100 patient-years. No direct test.",
+    "qualification": "The safety grouping is wider than symptomatic C. difficile infection. Short placebo follow-up limits interpretation of the zero.",
+    "locator": "Tables 2, 4 and 5, ulcerative colitis columns and clostridial rows",
+    "prior": "P02-P7"
+  },
+  {
+    "source": "33640480",
+    "study": "OPTUM-IBD",
+    "setting": "Immunomodulatory therapy",
+    "population": "US insurance beneficiaries with ulcerative colitis starting a biologic",
+    "design": "Claims cohort with a planned analysis by bowel disease type",
+    "compartment": "Principal hospital discharge diagnosis",
+    "denominator": "671 vs 1,950 initiators with ulcerative colitis. Follow-up 646 vs 2,083 person-years.",
+    "contrast": "Vedolizumab vs anti-TNF therapy",
+    "window": "Treatment initiation through first admission or censoring, to December 2019",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "pt.anti-tnf-therapy",
+      "ev.infection-requiring-hospitalization",
+      "design.hazard-ratio",
+      "site.intestine"
+    ],
+    "id": "bowel-coded",
+    "arm": "PATHOGEN",
+    "role": "Hospital admission",
+    "outcome": "Serious infections overall and by site",
+    "estimate": "Adjusted hazard ratios were 0.54 for all serious infections, 0.41 outside the gastrointestinal tract and 1.20 within it.",
+    "uncertainty": "95% CI 0.35–0.83, 0.15–1.12 and 0.57–2.53, respectively.",
+    "qualification": "The narrower gastrointestinal comparison includes differences in both directions. Claims omit detailed activity and laboratory findings.",
+    "locator": "Tables 2 and 3, ulcerative colitis stratum",
+    "prior": "P02-P6"
+  },
+  {
+    "source": "33387667",
+    "study": "KIRCHGESNER-IBD",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with inflammatory bowel disease in US and French health databases",
+    "design": "Propensity-matched insurance cohort",
+    "compartment": "Health insurance records",
+    "denominator": "8,768 vs 26,656 initiators. Across diagnoses 893 infections in 37,725 person-years.",
+    "contrast": "Vedolizumab vs anti-TNF therapy",
+    "window": "Treatment starts after 2010. Detailed censoring rules absent from the abstract.",
+    "terms": [
+      "is.inflammatory-bowel-disease",
+      "is.ulcerative-colitis",
+      "is.crohns-disease",
+      "pt.vedolizumab",
+      "pt.anti-tnf-therapy",
+      "ev.serious-or-severe-infection",
+      "da.active-comparator-contrast",
+      "design.hazard-ratio"
+    ],
+    "id": "bowel-multinational",
+    "arm": "PATHOGEN",
+    "role": "Serious infection",
+    "outcome": "First serious infection by underlying bowel disease",
+    "estimate": "Matched hazard ratios were 0.95 overall, 0.68 for ulcerative colitis and 1.10 for Crohn disease. Excluding gastrointestinal infections gave 0.59 in ulcerative colitis.",
+    "uncertainty": "95% CI 0.79–1.13, 0.50–0.93, 0.87–1.38 and 0.39–0.90, respectively.",
+    "qualification": "The ulcerative colitis denominator is absent from the abstract. US insurance populations may overlap with other reports. A difference between subgroup point estimates is not an interaction test.",
+    "locator": "Abstract, matched cohort and subgroup analysis",
+    "prior": "P02-P11"
+  },
+  {
+    "source": "38994835",
+    "study": "SWEDEN-IBD",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults treated for ulcerative colitis in Swedish national registers",
+    "design": "Matched register study with treatment episodes as the unit",
+    "compartment": "Hospital discharge records",
+    "denominator": "647 matched episodes per arm. One person can contribute more than one episode.",
+    "contrast": "Vedolizumab vs anti-TNF therapy",
+    "window": "Median follow-up 1.05 vs 0.79 years",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "pt.anti-tnf-therapy",
+      "ev.infection-requiring-hospitalization",
+      "ev.c-difficile-coded-term",
+      "og.clostridioides-difficile",
+      "da.treatment-episode",
+      "da.active-comparator-contrast",
+      "da.incidence",
+      "design.hazard-ratio"
+    ],
+    "id": "bowel-sweden",
+    "arm": "PATHOGEN",
+    "role": "Hospital admission",
+    "outcome": "Hospital infection diagnoses during matched treatment episodes",
+    "estimate": "39 vs 30 episodes included a serious infection, including 5 vs 2 with C. difficile. The hazard ratio for any serious infection was 0.80 through 1.1 years and 2.03 thereafter.",
+    "uncertainty": "95% CI 0.47–1.36 and 0.65–6.32. No interval for C. difficile counts.",
+    "qualification": "The split addresses changing hazards. Later follow-up covers a selected smaller population. Infection could also be a contributory diagnosis with a principal bowel disease code.",
+    "locator": "Ulcerative colitis results, Figure 1b and exploratory organism analysis",
+    "prior": "P02-P9"
   }
 ]

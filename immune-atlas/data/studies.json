@@ -231,6 +231,17 @@
     "catalog_note": "Table 1 describes the 212 treated participants. Two other randomized participants did not enter the safety and efficacy analysis."
   },
   {
+    "title": "Analysis of risk factors for myelodysplasias, leukemias and death from infection among patients with congenital neutropenia. Experience of the French Severe Chronic Neutropenia Study Group.",
+    "author": "Donadieu",
+    "year": "2005",
+    "journal": "Haematologica",
+    "doi": "",
+    "pmc": "",
+    "id": "15642668",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15642668/",
+    "access": "Abstract"
+  },
+  {
     "title": "Age-dependent incidence, time course, and consequences of thymic renewal in adults.",
     "author": "Hakim",
     "year": "2005",
@@ -377,6 +388,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/16421365/",
     "access": "Article and tables",
     "reading": "https://cdr.lib.unc.edu/downloads/ht24wr37m"
+  },
+  {
+    "title": "Periodontal disease in patients from the original Kostmann family with severe congenital neutropenia.",
+    "author": "Carlsson",
+    "year": "2006",
+    "journal": "J Periodontol",
+    "doi": "10.1902/jop.2006.050191",
+    "pmc": "",
+    "id": "16584360",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16584360/",
+    "access": "Abstract"
   },
   {
     "title": "Defective regulatory and effector T cell functions in patients with FOXP3 mutations.",
@@ -603,6 +625,17 @@
     "pmc": "",
     "id": "19302245",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19302245/",
+    "access": "Abstract"
+  },
+  {
+    "title": "The vexed relationship between Clostridium difficile and inflammatory bowel disease: an assessment of carriage in an outpatient setting among patients in remission.",
+    "author": "Clayton",
+    "year": "2009",
+    "journal": "Am J Gastroenterol",
+    "doi": "10.1038/ajg.2009.4",
+    "pmc": "",
+    "id": "19319128",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19319128/",
     "access": "Abstract"
   },
   {
@@ -981,6 +1014,17 @@
     "id": "21757615",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21757615/",
     "access": "Article results and figures"
+  },
+  {
+    "title": "Mutations in the ELANE gene are associated with development of periodontitis in patients with severe congenital neutropenia.",
+    "author": "Ye",
+    "year": "2011",
+    "journal": "J Clin Immunol",
+    "doi": "10.1007/s10875-011-9572-0",
+    "pmc": "PMC3223588",
+    "id": "21796505",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21796505/",
+    "access": "Article and tables"
   },
   {
     "title": "Two-year results from an open-label, multicentre, phase III study evaluating the safety and efficacy of canakinumab in patients with cryopyrin-associated periodic syndrome across different severity phenotypes.",
@@ -1716,6 +1760,17 @@
     "access": "Abstract"
   },
   {
+    "title": "The antimicrobial propeptide hCAP-18 plasma levels in neutropenia of various aetiologies: a prospective study.",
+    "author": "Ye",
+    "year": "2015",
+    "journal": "Sci Rep",
+    "doi": "10.1038/srep11685",
+    "pmc": "PMC4484407",
+    "id": "26119962",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26119962/",
+    "access": "Article results and figures"
+  },
+  {
     "title": "Clinical value of measurement of pulmonary radioaerosol mucociliary clearance in the work up of primary ciliary dyskinesia.",
     "author": "Munkholm",
     "year": "2015",
@@ -1746,6 +1801,17 @@
     "pmc": "",
     "id": "26212007",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26212007/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Severe chronic primary neutropenia in adults: report on a series of 108 patients.",
+    "author": "Sicre de Fontbrune",
+    "year": "2015",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2015-03-634493",
+    "pmc": "",
+    "id": "26261239",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26261239/",
     "access": "Abstract"
   },
   {
@@ -1998,6 +2064,17 @@
     "pmc": "PMC5072304",
     "id": "27760554",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27760554/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "An update on the diagnosis and treatment of chronic idiopathic neutropenia.",
+    "author": "Dale",
+    "year": "2017",
+    "journal": "Curr Opin Hematol",
+    "doi": "10.1097/moh.0000000000000305",
+    "pmc": "PMC5380401",
+    "id": "27841775",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27841775/",
     "access": "Article and tables"
   },
   {
@@ -2276,6 +2353,17 @@
     "id": "29106590",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29106590/",
     "access": "Abstract"
+  },
+  {
+    "title": "Long-Term Effects of G-CSF Therapy in Cyclic Neutropenia.",
+    "author": "Dale",
+    "year": "2017",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmc1709258",
+    "pmc": "PMC5777346",
+    "id": "29211670",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29211670/",
+    "access": "Article results and figures"
   },
   {
     "title": "Multiplexed droplet single-cell RNA-sequencing using natural genetic variation.",
@@ -2736,6 +2824,17 @@
     "access": "Article and tables",
     "notice": "An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/32771105/"
+  },
+  {
+    "title": "Vedolizumab versus Adalimumab for Moderate-to-Severe Ulcerative Colitis.",
+    "author": "Sands",
+    "year": "2019",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1905725",
+    "pmc": "",
+    "id": "31553834",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31553834/",
+    "access": "Abstract"
   },
   {
     "title": "Tissue-specific expression of IgG receptors by human macrophages ex vivo.",
@@ -3253,6 +3352,17 @@
     "catalog_note": "Table 2 supplies the matched subset sizes in infants born at 34 weeks or later. The report describes 38,233 mother–newborn pairs. The linked registration lists an enrollment of 35,274. Neither figure supplies the denominator of the matched comparison."
   },
   {
+    "title": "Risk of Serious Infections With Vedolizumab Versus Tumor Necrosis Factor Antagonists in Patients With Inflammatory Bowel Disease.",
+    "author": "Kirchgesner",
+    "year": "2022",
+    "journal": "Clin Gastroenterol Hepatol",
+    "doi": "10.1016/j.cgh.2020.12.030",
+    "pmc": "",
+    "id": "33387667",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33387667/",
+    "access": "Abstract"
+  },
+  {
     "title": "Clinical and Genetic Spectrum of a Large Cohort of Patients With Leukocyte Adhesion Deficiency Type 1 and 3: A Multicentric Study From India.",
     "author": "Kambli",
     "year": "2020",
@@ -3296,6 +3406,17 @@
     "pmc": "PMC8480440",
     "id": "33592205",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33592205/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Comparative Risk of Serious Infections With Tumor Necrosis Factor α Antagonists vs Vedolizumab in Patients With Inflammatory Bowel Diseases.",
+    "author": "Singh",
+    "year": "2022",
+    "journal": "Clin Gastroenterol Hepatol",
+    "doi": "10.1016/j.cgh.2021.02.032",
+    "pmc": "PMC8384969",
+    "id": "33640480",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33640480/",
     "access": "Article and tables"
   },
   {
@@ -3430,6 +3551,17 @@
     "access": "Author manuscript",
     "reading": "https://repositori.upf.edu/bitstreams/8c50ad00-cc80-4fb5-aa2d-7ae5b038188a/download",
     "catalog_note": "Table 3 and the text give the same disease and replication counts. A test of proportions and a comparison of time-to-event curves answer different questions. The two disease cases are included in the replication count."
+  },
+  {
+    "title": "Recurrent bacterial infections, but not fungal infections, characterise patients with ELANE-related neutropenia: a French Severe Chronic Neutropenia Registry study.",
+    "author": "Rotulo",
+    "year": "2021",
+    "journal": "Br J Haematol",
+    "doi": "10.1111/bjh.17695",
+    "pmc": "",
+    "id": "34340247",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34340247/",
+    "access": "Abstract"
   },
   {
     "title": "Pooled safety analysis of tisagenlecleucel in children and young adults with B cell acute lymphoblastic leukemia.",
@@ -3741,6 +3873,17 @@
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/35905746/"
   },
   {
+    "title": "Outcomes for patients with severe chronic neutropenia treated with granulocyte colony-stimulating factor.",
+    "author": "Dale",
+    "year": "2022",
+    "journal": "Blood Adv",
+    "doi": "10.1182/bloodadvances.2021005684",
+    "pmc": "PMC9278291",
+    "id": "35476051",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35476051/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Middle-term outcomes in renal transplant recipients with COVID-19: a national, multicenter, controlled study.",
     "author": "Oto",
     "year": "2022",
@@ -3874,6 +4017,17 @@
     "pmc": "PMC9511632",
     "id": "36103621",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36103621/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Risk of Gastrointestinal Infections After Initiating Vedolizumab and Anti-TNFα Agents for Ulcerative Colitis.",
+    "author": "Dalal",
+    "year": "2023",
+    "journal": "J Clin Gastroenterol",
+    "doi": "10.1097/mcg.0000000000001733",
+    "pmc": "PMC9898464",
+    "id": "36156528",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36156528/",
     "access": "Article and tables"
   },
   {
@@ -4317,6 +4471,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Gut-associated lymphoid tissue attrition associates with response to anti-α4β7 therapy in ulcerative colitis.",
+    "author": "Canales-Herrerias",
+    "year": "2024",
+    "journal": "Sci Immunol",
+    "doi": "10.1126/sciimmunol.adg7549",
+    "pmc": "PMC11140591",
+    "id": "38640252",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38640252/",
+    "access": "Article results and figures"
+  },
+  {
     "title": "A phase 3 randomized trial of mavorixafor, a CXCR4 antagonist, for WHIM syndrome.",
     "author": "Badolato",
     "year": "2024",
@@ -4408,6 +4573,17 @@
     "includes": [
       "QIV-2018-NODE"
     ]
+  },
+  {
+    "title": "Comparative Risk of Serious Infection With Vedolizumab vs Anti-Tumor Necrosis Factor in Inflammatory Bowel Disease: Results From Nationwide Swedish Registers.",
+    "author": "Karlqvist",
+    "year": "2024",
+    "journal": "Am J Gastroenterol",
+    "doi": "10.14309/ajg.0000000000002961",
+    "pmc": "PMC11608631",
+    "id": "38994835",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38994835/",
+    "access": "Article results and figures"
   },
   {
     "title": "MHC Class II Deficiency: Clinical, Immunological, and Genetic Insights in a Large Multicenter Cohort.",
@@ -4544,6 +4720,17 @@
     "pmc": "PMC11720605",
     "id": "39803386",
     "url": "https://pubmed.ncbi.nlm.nih.gov/39803386/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Risk factors and clinical characteristics of Clostridium difficile colonization and infection in patients with inflammatory bowel disease exposed to Vedolizumab: a multicenter retrospective study.",
+    "author": "Li",
+    "year": "2025",
+    "journal": "Ther Adv Gastroenterol",
+    "doi": "10.1177/17562848251321707",
+    "pmc": "PMC11837063",
+    "id": "39975482",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39975482/",
     "access": "Article and tables"
   },
   {
@@ -4697,6 +4884,17 @@
     "catalog_note": "All 213 original participants contributed to the primary analysis. Of 70 people who did not re-enroll, 20 had already met the endpoint and 50 were censored after their original follow-up."
   },
   {
+    "title": "Comparative risk of Clostridioides difficile infection in patients with Crohn's disease receiving ustekinumab versus anti-TNF therapy: a retrospective cohort study.",
+    "author": "Huang",
+    "year": "2026",
+    "journal": "Ther Adv Gastroenterol",
+    "doi": "10.1177/17562848261421706",
+    "pmc": "PMC12909749",
+    "id": "41710775",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41710775/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Randomized dose-finding study of anti-KIT barzolvolimab in patients with chronic spontaneous urticaria.",
     "author": "Metz",
     "year": "2026",
@@ -4716,6 +4914,17 @@
     "pmc": "PMC13494459",
     "id": "41796938",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41796938/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Clinical characteristics and risk factors analysis of <i>Clostridioides difficile</i> infection in ulcerative colitis patients during biologic therapy.",
+    "author": "Xu",
+    "year": "2026",
+    "journal": "Front Cell Infect Microbiol",
+    "doi": "10.3389/fcimb.2026.1803104",
+    "pmc": "PMC13066211",
+    "id": "41969661",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41969661/",
     "access": "Article and tables"
   },
   {
@@ -4830,6 +5039,17 @@
     "id": "42910897",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42910897/",
     "access": "Abstract"
+  },
+  {
+    "title": "Colonoscopy-based Clostridioides difficile screening for inflammatory bowel disease patients.",
+    "author": "Allegretti",
+    "year": "2026",
+    "journal": "Gut Microbes",
+    "doi": "10.1080/19490976.2026.2756799",
+    "pmc": "PMC13757683",
+    "id": "42999039",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42999039/",
+    "access": "Article and tables"
   },
   {
     "title": "Thymectomy Extent, Immune Recovery, and Infectious Burden After Neonatal Cardiac Surgery.",
@@ -4988,6 +5208,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Effect of recombinant granulocyte colony-stimulating factor on neutrophil kinetics in normal young and elderly humans.",
+    "author": "Price",
+    "year": "1996",
+    "journal": "Blood",
+    "doi": "10.1182/blood.v88.1.335.bloodjournal881335",
+    "pmc": "",
+    "id": "8704192",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8704192/",
+    "access": "Abstract"
+  },
+  {
     "title": "Cutaneous injection of RANTES causes eosinophil recruitment: comparison of nonallergic and allergic human subjects.",
     "author": "Beck",
     "year": "1997",
@@ -5114,7 +5345,7 @@
   },
   {
     "id": "NCT02497469",
-    "title": "Ulcerative colitis, serious adverse events",
+    "title": "Ulcerative colitis, clinical and endoscopic remission and serious adverse events",
     "author": "VARSITY",
     "year": "",
     "journal": "ClinicalTrials.gov",

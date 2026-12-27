@@ -5416,5 +5416,40 @@
       "TRACTISS response",
       "Fatigue or oral dryness"
     ]
+  },
+  {
+    "id": "read.mayo-remission",
+    "label": "Clinical remission in ulcerative colitis",
+    "definition": "A trial category that combines symptoms and clinical assessment with findings at endoscopy. VARSITY required a total Mayo score of 2 or less and every component at most 1.",
+    "apart": "Permission to continue another treatment is part of the definition. Remission after stopping steroids uses a different denominator.",
+    "type": "host measurement",
+    "aliases": [
+      "Mayo clinical remission",
+      "Corticosteroid-free remission"
+    ]
+  },
+  {
+    "id": "design.hazard-ratio",
+    "label": "Hazard ratio",
+    "definition": "A ratio of instantaneous event rates among people who have remained under observation and are still at risk. Its meaning depends on the event, reference group and model.",
+    "apart": "A hazard ratio is distinct from the ratio of the proportions ill by a fixed date. With changing hazards, a single summary can hide differences across time.",
+    "type": "design or analysis term",
+    "aliases": [
+      "HR",
+      "Adjusted hazard ratio",
+      "aHR"
+    ]
+  },
+  {
+    "id": "design.weighting",
+    "label": "Weighting for treatment selection",
+    "definition": "A way to compare observed groups by giving participants different contributions according to how likely their recorded treatment was, given measured characteristics.",
+    "apart": "Balance on recorded characteristics leaves open differences in unmeasured disease severity, recording and care. Sparse groups can make the estimate imprecise.",
+    "type": "design or analysis term",
+    "aliases": [
+      "IPTW",
+      "Inverse probability of treatment weighting",
+      "Marginal structural model"
+    ]
   }
 ]

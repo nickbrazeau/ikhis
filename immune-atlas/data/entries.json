@@ -8,6 +8,8 @@
     "observations": [
       "P01-H2",
       "P01-P1",
+      "dale-response",
+      "dale-marrow",
       "P01-H6",
       "P01-P6",
       "prenatal-supply",
@@ -24,7 +26,69 @@
     "boundary": "The trial did not isolate how much of the clinical difference was explained by the count. The later registry grouped people by treatment response, which can also reflect disease severity.",
     "related": [
       "cell-recruitment",
-      "cell-turnover"
+      "cell-turnover",
+      "neutropenia-course",
+      "neutrophil-oral"
+    ]
+  },
+  {
+    "id": "neutropenia-course",
+    "family": "F01",
+    "name": "Neutropenia over time",
+    "question": "Whose blood counts and infections appear in the long-term records?",
+    "link": "Shared cohort",
+    "observations": [
+      "scnir-strata",
+      "scnir-other-cells",
+      "scnir-deaths",
+      "scnir-cyclic",
+      "french-episodes",
+      "french-sepsis",
+      "french-adults"
+    ],
+    "terms": [
+      "fn.maintain-neutrophil-supply",
+      "hm.absolute-neutrophil-count",
+      "is.severe-chronic-neutropenia",
+      "da.episode"
+    ],
+    "host": "In the US registry, median neutrophil counts were higher during treatment in each age and diagnostic group. Lymphocyte and monocyte medians followed different patterns in a subset.",
+    "clinical": "The registry grouped deaths by diagnosis. A cyclic neutropenia report counted admissions. French reports separated severe, mild and oral events, or counted how many adults had at least one severe bacterial illness.",
+    "reading": "In the adult series, 44 infections involved 27 people. A count of people answers how widespread illness was. A count of episodes also captures recurrence.",
+    "boundary": "The registry includes trial participants. Its reports and the French series each cover partly overlapping populations. Exposure time and the reasons for treatment also differ.",
+    "related": [
+      "neutrophil-supply",
+      "neutrophil-oral",
+      "marrow-release"
+    ]
+  },
+  {
+    "id": "neutrophil-oral",
+    "family": "F01",
+    "name": "Neutrophils and the mouth",
+    "question": "What does a normal count tell us about the gums?",
+    "link": "Separate studies",
+    "observations": [
+      "P01-H6",
+      "scn-plasma",
+      "scn-dental",
+      "scn-exam"
+    ],
+    "terms": [
+      "fn.maintain-neutrophil-supply",
+      "site.mouth",
+      "cell.neutrophil",
+      "hm.hcap-18",
+      "ev.periodontitis"
+    ],
+    "host": "One study measured cell migration. Another compared a plasma granule protein across diagnoses. The people with the lowest median protein concentration did not have the lowest median blood count.",
+    "clinical": "Three relatives had gum disease despite normal reported counts. In a larger series, four of the five with active periodontitis had low counts at examination.",
+    "reading": "A blood test describes one time point. The examination can show tissue damage accumulated over years. The two case series can both be accurate.",
+    "boundary": "The plasma comparison did not follow the people in the dental series to determine who developed disease. Family membership and possible overlap between the reports limit generalization.",
+    "related": [
+      "neutropenia-course",
+      "salivary-flow",
+      "cell-recruitment"
     ]
   },
   {
@@ -36,6 +100,7 @@
     "observations": [
       "turnover-mean",
       "turnover-half",
+      "marrow-transit",
       "monocyte-return",
       "lad2-kinetics",
       "lad2-skin",
@@ -486,7 +551,8 @@
       "gland-response",
       "surface-antibodies",
       "oral-recovery",
-      "selective-iga"
+      "selective-iga",
+      "neutrophil-oral"
     ]
   },
   {
@@ -1105,6 +1171,7 @@
     "observations": [
       "gut-integrin-t",
       "gut-integrin-plasma",
+      "bowel-b-cells",
       "gut-dendritic",
       "P02-P1",
       "bowel-immune"
@@ -1124,7 +1191,8 @@
       "gut-vaccines",
       "antigen-display",
       "gut-regulation",
-      "peptide-readout"
+      "peptide-readout",
+      "bowel-detection"
     ]
   },
   {
@@ -3545,7 +3613,107 @@
       "inflammation-followup",
       "gut-injury",
       "regulatory-function",
-      "checkpoint-colitis"
+      "checkpoint-colitis",
+      "bowel-remission"
+    ]
+  },
+  {
+    "id": "bowel-remission",
+    "family": "F11",
+    "name": "Definitions of remission",
+    "question": "How much of a difference does the definition of remission make?",
+    "link": "Shared trial",
+    "observations": [
+      "varsity-early",
+      "P02-H2",
+      "varsity-scope",
+      "varsity-remission",
+      "varsity-withdrawal",
+      "varsity-adverse",
+      "P02-P3"
+    ],
+    "terms": [
+      "fn.regulate-intestinal-inflammation",
+      "read.mayo-remission",
+      "hm.histologic-remission",
+      "hm.endoscopic-improvement",
+      "site.colon"
+    ],
+    "host": "The same trial measured microscopic inflammation, endoscopic appearance and a clinical score. The group difference in clinical remission favored vedolizumab. In baseline steroid users the estimate for remission off steroids went the other way.",
+    "clinical": "The two groups also contributed infection events per patient-year. The registry lists people with specific serious adverse events, including a single coded event in one group.",
+    "reading": "Choosing a stricter response can change both who qualifies and who enters the denominator. The steroid-free comparison was imprecise and its interval includes no difference.",
+    "boundary": "Group totals for remission and infection cannot tell us which individuals had both outcomes. Histologic and endoscopic remission use different criteria.",
+    "related": [
+      "gut-regulation",
+      "gut-trafficking",
+      "checkpoint-colitis",
+      "bowel-hospital"
+    ]
+  },
+  {
+    "id": "bowel-detection",
+    "family": "F11",
+    "name": "Carriage and symptomatic illness",
+    "question": "When is a positive intestinal test also a clinical case?",
+    "link": "Separate studies",
+    "observations": [
+      "bowel-b-cells",
+      "bowel-quiescent",
+      "bowel-colonoscopy",
+      "bowel-silent",
+      "bowel-tested",
+      "bowel-crohn",
+      "uc-detection",
+      "P02-P1"
+    ],
+    "terms": [
+      "fn.regulate-intestinal-inflammation",
+      "og.clostridioides-difficile",
+      "ev.c-difficile-test-positivity",
+      "ev.c-difficile-infection",
+      "site.colon"
+    ],
+    "host": "In paired biopsies, the B-cell fraction fell in most participants during therapy. That proportion describes the composition of sampled tissue.",
+    "clinical": "In one four-hospital cohort, 23 people with ulcerative colitis tested positive. Only five had symptoms. A separate hospital series selected patients who were tested during treatment. There, 26 of 31 positive patients met the illness definition.",
+    "reading": "Routine sampling, testing during illness and examining a biopsy select different populations. The fraction of positive tests that meet a clinical definition can vary accordingly.",
+    "boundary": "The tissue study did not link each person’s cell measurements to later illness. The two hospital series used different entry rules and cannot estimate a difference in treatment effect.",
+    "related": [
+      "bowel-remission",
+      "gut-trafficking",
+      "checkpoint-colitis",
+      "bowel-hospital"
+    ]
+  },
+  {
+    "id": "bowel-hospital",
+    "family": "F11",
+    "name": "Hospital records and infection",
+    "question": "Does a result for all serious infections also describe illness in the intestine?",
+    "link": "Shared trial",
+    "observations": [
+      "varsity-scope",
+      "varsity-adverse",
+      "gemini-clostridial",
+      "bowel-weighting",
+      "bowel-coded",
+      "bowel-multinational",
+      "bowel-sweden"
+    ],
+    "terms": [
+      "fn.regulate-intestinal-inflammation",
+      "is.ulcerative-colitis",
+      "ev.infection-requiring-hospitalization",
+      "design.hazard-ratio",
+      "design.weighting"
+    ],
+    "host": "The randomized trial compared visible bowel inflammation under two active treatments. It also counted infection events across all sites.",
+    "clinical": "In one US cohort, the adjusted hazard ratio was 0.54 for all serious infections and 1.20 for gastrointestinal infections. The latter interval extended from 0.57 to 2.53. Swedish follow-up separated earlier and later admissions.",
+    "reading": "An overall estimate can be driven by events outside the organ under study. Different coding rules, treatment histories and follow-up periods change the counted outcome.",
+    "boundary": "The trial and cohorts have different comparisons. The site-specific interval is wide. Overlapping US databases and incomplete clinical details limit inference across reports.",
+    "related": [
+      "gut-regulation",
+      "bowel-detection",
+      "bowel-remission"
     ]
   },
   {
@@ -3915,7 +4083,8 @@
     "related": [
       "gut-regulation",
       "resident-cells",
-      "islet-regulation"
+      "islet-regulation",
+      "bowel-detection"
     ]
   },
   {

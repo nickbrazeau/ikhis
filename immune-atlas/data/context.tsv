@@ -754,3 +754,32 @@ tractiss-dryness	Assigned treatment or comparison	Symptoms or reactivity	Oral or
 tractiss-flow	Assigned treatment or comparison	Organ function	Oral or salivary	-	-	-	-	-
 tractiss-systemic	Assigned treatment or comparison	Multiple readouts	Whole person	-	-	-	-	-
 tractiss-events	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+dale-response	Assigned treatment or comparison	Response classification	Blood or serum	-	-	-	-	-
+dale-marrow	Assigned treatment or comparison	Cell state or expression	Bone marrow	-	-	-	-	-
+marrow-transit	Physiology or tracer study	Model or inferred quantity	Bone marrow	-	-	-	-	-
+scnir-strata	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+scnir-deaths	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Broad infection grouping	Disease cohort under follow-up	Descriptive follow-up
+scnir-other-cells	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+scnir-cyclic	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Broad infection grouping	Disease cohort under follow-up	Observational groups
+french-episodes	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Disease cohort under follow-up	Descriptive follow-up
+french-sepsis	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Syndrome without specified cause	Disease cohort under follow-up	Descriptive follow-up
+french-adults	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Bacterial	Disease cohort under follow-up	Descriptive follow-up
+scn-plasma	-	Soluble marker	Blood or serum	-	-	-	-	-
+scn-exam	-	-	Oral or salivary	Organ complication	Clinical assessment	Syndrome without specified cause	Established immune alteration	Selected cases
+scn-dental	-	-	Oral or salivary	Clinical history	Recorded clinical history	Syndrome without specified cause	Clinical history or selected cases	Selected cases
+varsity-early	Assigned treatment or comparison	Tissue structure	Intestine	-	-	-	-	-
+varsity-scope	Assigned treatment or comparison	Tissue structure	Intestine	-	-	-	-	-
+varsity-remission	Assigned treatment or comparison	Response classification	Intestine	-	-	-	-	-
+varsity-withdrawal	Assigned treatment or comparison	Response classification	Intestine	-	-	-	-	-
+varsity-adverse	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+bowel-b-cells	Treatment in clinical care	Cell abundance	Intestine	-	-	-	-	-
+bowel-quiescent	-	-	Fecal sample	Detection or carriage	Laboratory detection	Bacterial	Disease cohort under follow-up	Observational groups
+bowel-colonoscopy	-	-	Intestine	Detection or carriage	Laboratory detection	Bacterial	Disease cohort under follow-up	Observational groups
+bowel-silent	-	-	Clinical follow-up	Detection or carriage	Clinical and laboratory criteria	Bacterial	Therapy or care strategy	One series or uncontrolled exposure
+bowel-tested	-	-	Clinical follow-up	Detection or carriage	Clinical and laboratory criteria	Bacterial	Therapy or care strategy	Observational groups
+bowel-crohn	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Bacterial	Therapy or care strategy	Observational groups
+bowel-weighting	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Bacterial	Therapy or care strategy	Observational groups
+gemini-clostridial	-	-	Clinical follow-up	Any infection	Pooled or reviewed reports	Bacterial	Therapy or care strategy	Pooled or mixed designs
+bowel-coded	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
+bowel-multinational	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
+bowel-sweden	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups

@@ -73,6 +73,15 @@
           "cord-lymphocytes",
           "cord-infection"
         ]
+      },
+      {
+        "heading": "The timescale of an oral examination",
+        "text": "In a family affected by congenital neutropenia, three relatives had gum disease despite normal reported blood counts. Another series included two people who had lost all their teeth. A current blood count and accumulated tissue damage cover different periods. Neither series tested the plasma marker as a predictor of future disease.",
+        "observations": [
+          "scn-plasma",
+          "scn-dental",
+          "scn-exam"
+        ]
       }
     ]
   },
@@ -859,6 +868,15 @@
           "il2-functional",
           "silcaat-illness",
           "esprit-illness"
+        ]
+      },
+      {
+        "heading": "Who gets tested?",
+        "text": "Among 23 people with ulcerative colitis who tested positive in a four-hospital cohort, 18 were asymptomatic. In another series restricted to people who underwent testing, 26 of 31 positives met the symptom definition. The same label on a laboratory result can describe very different groups.",
+        "observations": [
+          "bowel-silent",
+          "bowel-tested",
+          "bowel-colonoscopy"
         ]
       }
     ]

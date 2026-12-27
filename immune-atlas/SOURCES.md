@@ -27,6 +27,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | COMMUNITY-2022 | [36103621](#36103621) · [36949041](#36949041) |
 | COSTOP | [31714954](#31714954) · [26558729](#26558729) |
 | DUKE-ATHYMIA | [34362576](#34362576) · [42205539](#42205539) |
+| FRENCH-SCN-REGISTRY | [34340247](#34340247) · [15642668](#15642668) · [26261239](#26261239) |
 | ISRCTN10980107 | [35472304](#35472304) · [39351379](#39351379) |
 | ISRCTN61744782 | [27367877](#27367877) · [31521666](#31521666) |
 | KILIFI-RSV | [23983183](#23983183) · [23059788](#23059788) |
@@ -60,8 +61,10 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT04343729 | [37662953](#37662953) · [32785710](#32785710) · [34917633](#34917633) |
 | NCT04424316 | [39746212](#39746212) · [37018474](#37018474) |
 | QIV-2018-NODE | [32866963](#32866963) · [38935072](#38935072) · [34787567](#34787567) |
+| SCNIR | [20456363](#20456363) · [35476051](#35476051) · [27841775](#27841775) · [29211670](#29211670) |
 | SHINGLES-PREVENTION | [18419349](#18419349) · [15930418](#15930418) · [19712037](#19712037) |
-| VARSITY | [34144047](#34144047) · [NCT02497469](#nct02497469) |
+| SWEDEN-SCN | [26119962](#26119962) · [21796505](#21796505) · [16584360](#16584360) |
+| VARSITY | [34144047](#34144047) · [NCT02497469](#nct02497469) · [31553834](#31553834) |
 | ZOE-HSCT | [NCT01610414](#nct01610414) · [31287523](#31287523) |
 
 <a id="reports"></a>
@@ -95,6 +98,16 @@ ClinicalTrials.gov · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893
 J Rheumatol · [PMID 30824640](https://pubmed.ncbi.nlm.nih.gov/30824640/) · [DOI](https://doi.org/10.3899/jrheum.180855) · Abstract
 
 - Study · PMID-30824640 · [IL-1β release and inflammasome measurements](EVIDENCE.md#urate-monocytes)
+
+<a id="42999039"></a>
+### Allegretti 2026 · 42999039
+
+**Colonoscopy-based Clostridioides difficile screening for inflammatory bowel disease patients.**
+
+Gut Microbes · [PMID 42999039](https://pubmed.ncbi.nlm.nih.gov/42999039/) · [DOI](https://doi.org/10.1080/19490976.2026.2756799) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13757683/) · Article and tables
+
+- Study · ALLEGRETTI-COLONOSCOPY · [C. difficile at colonoscopy](EVIDENCE.md#bowel-colonoscopy)
+- PubMed age headings · Adult · Middle Aged
 
 <a id="30683812"></a>
 ### Amatuni 2019 · 30683812
@@ -601,6 +614,27 @@ Front Pediatr · [PMID 35813375](https://pubmed.ncbi.nlm.nih.gov/35813375/) · [
 - Participant groups · Children and adolescents (study description)
 - Reported setting · Germany
 
+<a id="38640252"></a>
+### Canales-Herrerias 2024 · 38640252
+
+**Gut-associated lymphoid tissue attrition associates with response to anti-α4β7 therapy in ulcerative colitis.**
+
+Sci Immunol · [PMID 38640252](https://pubmed.ncbi.nlm.nih.gov/38640252/) · [DOI](https://doi.org/10.1126/sciimmunol.adg7549) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11140591/) · Article results and figures
+
+- Study · MOUNT-SINAI-VDZ · [Naive and total B-cell frequencies in paired colon biopsies](EVIDENCE.md#bowel-b-cells)
+- Reported setting · Multi-country
+
+<a id="16584360"></a>
+### Carlsson 2006 · 16584360
+
+**Periodontal disease in patients from the original Kostmann family with severe congenital neutropenia.**
+
+J Periodontol · [PMID 16584360](https://pubmed.ncbi.nlm.nih.gov/16584360/) · [DOI](https://doi.org/10.1902/jop.2006.050191) · Abstract
+
+- Study · SWEDEN-SCN · [Periodontal disease with a normal reported blood count](EVIDENCE.md#scn-dental)
+- Reported setting · Sweden
+- PubMed age headings · Adolescent · Child · Infant
+
 <a id="15934089"></a>
 ### Carmona 2005 · 15934089
 
@@ -706,6 +740,16 @@ Sci Transl Med · [PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/) · 
 - Study · CLARK-CTCL · [Remaining skin lymphocytes when circulating T cells were undetectable](EVIDENCE.md#skin-remains) · [Serious infectious complications during observation](EVIDENCE.md#skin-series-infection)
 - PubMed age headings · Aged · Aged, 80 and over · Middle Aged
 
+<a id="19319128"></a>
+### Clayton 2009 · 19319128
+
+**The vexed relationship between Clostridium difficile and inflammatory bowel disease: an assessment of carriage in an outpatient setting among patients in remission.**
+
+Am J Gastroenterol · [PMID 19319128](https://pubmed.ncbi.nlm.nih.gov/19319128/) · [DOI](https://doi.org/10.1038/ajg.2009.4) · Abstract
+
+- Study · CLAYTON-REMISSION · [Carriage of toxigenic C. difficile in remission](EVIDENCE.md#bowel-quiescent)
+- PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
+
 <a id="nct02059291"></a>
 ### CLUSTER · NCT02059291
 
@@ -744,7 +788,7 @@ J Invest Dermatol · [PMID 1512470](https://pubmed.ncbi.nlm.nih.gov/1512470/) ·
 
 Gut · [PMID 26893500](https://pubmed.ncbi.nlm.nih.gov/26893500/) · [DOI](https://doi.org/10.1136/gutjnl-2015-311079) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5531223/) · Prior full-text extraction
 
-- Study · GEMINI programme · [Serious infection of any type](EVIDENCE.md#p02-p12)
+- Study · GEMINI programme · [Serious infection of any type](EVIDENCE.md#p02-p12) · [Patients with a clostridial infection term, including the serious subset](EVIDENCE.md#gemini-clostridial)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Middle Aged · Young Adult
 - Registered studies · [NCT00619489](#reg-nct00619489) · [NCT00783692](#reg-nct00783692) · [NCT00783718](#reg-nct00783718) · [NCT00790933](#reg-nct00790933) · [NCT01177228](#reg-nct01177228) · [NCT01224171](#reg-nct01224171)
@@ -903,6 +947,18 @@ Acta Paediatr · [PMID 39739363](https://pubmed.ncbi.nlm.nih.gov/39739363/) · [
 - Reported setting · Denmark
 - PubMed age headings · Child, Preschool · Infant
 
+<a id="36156528"></a>
+### Dalal 2023 · 36156528
+
+**Risk of Gastrointestinal Infections After Initiating Vedolizumab and Anti-TNFα Agents for Ulcerative Colitis.**
+
+J Clin Gastroenterol · [PMID 36156528](https://pubmed.ncbi.nlm.nih.gov/36156528/) · [DOI](https://doi.org/10.1097/mcg.0000000000001733) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9898464/) · Article and tables
+
+- Study · DALAL-BOSTON-UC · [First C. difficile episode with a positive test and linked prescription](EVIDENCE.md#bowel-weighting)
+- Participant groups · Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult
+
 <a id="8490166"></a>
 ### Dale 1993 · 8490166
 
@@ -910,8 +966,40 @@ Acta Paediatr · [PMID 39739363](https://pubmed.ncbi.nlm.nih.gov/39739363/) · [
 
 Blood · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/) · [DOI](https://doi.org/10.1182/blood.v81.10.2496.2496) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4120868/) · Prior full-text extraction
 
-- Study · DALE1993-SCN-RCT · [Median blood neutrophil count](EVIDENCE.md#p01-h2) · [Median monthly infection-related events](EVIDENCE.md#p01-p1)
+- Study · DALE1993-SCN-RCT · [Median blood neutrophil count](EVIDENCE.md#p01-h2) · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · [Median neutrophil count at least 1.5 ×10⁹/L](EVIDENCE.md#dale-response) · [Maturing neutrophils in marrow aspirates](EVIDENCE.md#dale-marrow)
 - PubMed age headings · Adult · Child · Child, Preschool
+
+<a id="27841775"></a>
+### Dale 2017 · 27841775
+
+**An update on the diagnosis and treatment of chronic idiopathic neutropenia.**
+
+Curr Opin Hematol · [PMID 27841775](https://pubmed.ncbi.nlm.nih.gov/27841775/) · [DOI](https://doi.org/10.1097/moh.0000000000000305) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5380401/) · Article and tables
+
+- Study · SCNIR · [Neutrophil, lymphocyte and monocyte medians](EVIDENCE.md#scnir-other-cells)
+- Reported setting · North America
+- PubMed age headings · Pregnancy
+
+<a id="29211670"></a>
+### Dale 2017 · 29211670
+
+**Long-Term Effects of G-CSF Therapy in Cyclic Neutropenia.**
+
+N Engl J Med · [PMID 29211670](https://pubmed.ncbi.nlm.nih.gov/29211670/) · [DOI](https://doi.org/10.1056/nejmc1709258) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5777346/) · Article results and figures
+
+- Study · SCNIR · [Infections requiring hospital admission and antibiotics](EVIDENCE.md#scnir-cyclic)
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
+
+<a id="35476051"></a>
+### Dale 2022 · 35476051
+
+**Outcomes for patients with severe chronic neutropenia treated with granulocyte colony-stimulating factor.**
+
+Blood Adv · [PMID 35476051](https://pubmed.ncbi.nlm.nih.gov/35476051/) · [DOI](https://doi.org/10.1182/bloodadvances.2021005684) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9278291/) · Article and tables
+
+- Study · SCNIR · [Median absolute neutrophil count by diagnosis and age](EVIDENCE.md#scnir-strata) · [Deaths attributed to infection](EVIDENCE.md#scnir-deaths)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · United States
 
 <a id="34950923"></a>
 ### Davidson 2022 · 34950923
@@ -1165,6 +1253,17 @@ Science · [PMID 35549406](https://pubmed.ncbi.nlm.nih.gov/35549406/) · [DOI](h
 
 - Study · PMID-35549406 · [Distribution of antibody-secreting cell populations](EVIDENCE.md#plasma-geography)
 - Participant groups · Adults (study description)
+
+<a id="15642668"></a>
+### Donadieu 2005 · 15642668
+
+**Analysis of risk factors for myelodysplasias, leukemias and death from infection among patients with congenital neutropenia. Experience of the French Severe Chronic Neutropenia Study Group.**
+
+Haematologica · [PMID 15642668](https://pubmed.ncbi.nlm.nih.gov/15642668/) · Abstract
+
+- Study · FRENCH-SCN-REGISTRY · [Deaths attributed to sepsis](EVIDENCE.md#french-sepsis)
+- Reported setting · France
+- PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Infant, Newborn
 
 <a id="16421365"></a>
 ### Donaldson 2006 · 16421365
@@ -2122,6 +2221,17 @@ Int J Rheum Dis · [PMID 26692544](https://pubmed.ncbi.nlm.nih.gov/26692544/) ·
 - Study · PMID-26692544 · [Engulfment of apoptotic material in a serum-free assay](EVIDENCE.md#uptake-without-serum)
 - PubMed age headings · Adult
 
+<a id="41710775"></a>
+### Huang 2026 · 41710775
+
+**Comparative risk of Clostridioides difficile infection in patients with Crohn's disease receiving ustekinumab versus anti-TNF therapy: a retrospective cohort study.**
+
+Ther Adv Gastroenterol · [PMID 41710775](https://pubmed.ncbi.nlm.nih.gov/41710775/) · [DOI](https://doi.org/10.1177/17562848261421706) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12909749/) · Article and tables
+
+- Study · HUANG-CROHN-2026 · [Clinical illness within the broader group testing positive for C. difficile](EVIDENCE.md#bowel-crohn)
+- Participant groups · Adults (study description)
+- Reported setting · China
+
 <a id="42897030"></a>
 ### Huang 2026 · 42897030
 
@@ -2358,6 +2468,18 @@ Am J Transplant · [PMID 32519434](https://pubmed.ncbi.nlm.nih.gov/32519434/) ·
 - Participant groups · Adults (study description)
 - Reported setting · United States
 
+<a id="38994835"></a>
+### Karlqvist 2024 · 38994835
+
+**Comparative Risk of Serious Infection With Vedolizumab vs Anti-Tumor Necrosis Factor in Inflammatory Bowel Disease: Results From Nationwide Swedish Registers.**
+
+Am J Gastroenterol · [PMID 38994835](https://pubmed.ncbi.nlm.nih.gov/38994835/) · [DOI](https://doi.org/10.14309/ajg.0000000000002961) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11608631/) · Article results and figures
+
+- Study · SWEDEN-IBD · [Hospital infection diagnoses during matched treatment episodes](EVIDENCE.md#bowel-sweden)
+- Participant groups · Adults (study description)
+- Reported setting · Sweden
+- PubMed age headings · Adult · Middle Aged
+
 <a id="26558729"></a>
 ### Kasirye 2016 · 26558729
 
@@ -2450,6 +2572,18 @@ Vaccine · [PMID 27473306](https://pubmed.ncbi.nlm.nih.gov/27473306/) · [DOI](h
 - Participant groups · Older adults (study description)
 - Reported setting · United States
 - PubMed age headings · Aged
+
+<a id="33387667"></a>
+### Kirchgesner 2022 · 33387667
+
+**Risk of Serious Infections With Vedolizumab Versus Tumor Necrosis Factor Antagonists in Patients With Inflammatory Bowel Disease.**
+
+Clin Gastroenterol Hepatol · [PMID 33387667](https://pubmed.ncbi.nlm.nih.gov/33387667/) · [DOI](https://doi.org/10.1016/j.cgh.2020.12.030) · Abstract
+
+- Study · KIRCHGESNER-IBD · [First serious infection by underlying bowel disease](EVIDENCE.md#bowel-multinational)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adolescent
 
 <a id="20123959"></a>
 ### Kisand 2010 · 20123959
@@ -2748,6 +2882,16 @@ J Immunother Cancer · [PMID 34353848](https://pubmed.ncbi.nlm.nih.gov/34353848/
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Child · Child, Preschool
 - Registered studies · [NCT02228096](#reg-nct02228096) · [NCT02435849](#reg-nct02435849)
+
+<a id="39975482"></a>
+### Li 2025 · 39975482
+
+**Risk factors and clinical characteristics of Clostridium difficile colonization and infection in patients with inflammatory bowel disease exposed to Vedolizumab: a multicenter retrospective study.**
+
+Ther Adv Gastroenterol · [PMID 39975482](https://pubmed.ncbi.nlm.nih.gov/39975482/) · [DOI](https://doi.org/10.1177/17562848251321707) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11837063/) · Article and tables
+
+- Study · LI-FOUR-HOSPITALS · [Positive C. difficile tests split by symptoms](EVIDENCE.md#bowel-silent)
+- Reported setting · China
 
 <a id="nct02847598"></a>
 ### LILAC · NCT02847598
@@ -3831,10 +3975,10 @@ Sci Immunol · [PMID 31672862](https://pubmed.ncbi.nlm.nih.gov/31672862/) · [DO
 
 Gastroenterology · [PMID 34144047](https://pubmed.ncbi.nlm.nih.gov/34144047/) · [DOI](https://doi.org/10.1053/j.gastro.2021.06.015) · [Reviewed copy](https://www.gastrojournal.org/article/S0016508521031267/pdf#page=15) · Prior indexed extraction
 
-- Study · VARSITY · [Week 52 histologic remission, Geboes score below 2](EVIDENCE.md#p02-h2)
+- Study · VARSITY · [Week 52 histologic remission, Geboes score below 2](EVIDENCE.md#p02-h2) · [Early histologic remission under two scoring rules](EVIDENCE.md#varsity-early)
 - Participant groups · Adults (registry baseline)
 - PubMed age headings · Adult · Middle Aged
-- Registered studies · [NCT02497469](#reg-nct02497469)
+- Registered studies · [NCT02497469](#reg-nct02497469) · [EUDRACT-2015-000939-33](#reg-eudract-2015-000939-33)
 
 <a id="22172305"></a>
 ### Phiri 2012 · 22172305
@@ -3931,6 +4075,17 @@ Blood · [PMID 8068953](https://pubmed.ncbi.nlm.nih.gov/8068953/) · [DOI](https
 
 - Study · PMID-8068953 · [Neutrophil recruitment into a skin test site](EVIDENCE.md#lad2-skin) · [Disappearance and estimated replacement of circulating neutrophils](EVIDENCE.md#lad2-kinetics)
 - PubMed age headings · Child, Preschool
+
+<a id="8704192"></a>
+### Price 1996 · 8704192
+
+**Effect of recombinant granulocyte colony-stimulating factor on neutrophil kinetics in normal young and elderly humans.**
+
+Blood · [PMID 8704192](https://pubmed.ncbi.nlm.nih.gov/8704192/) · [DOI](https://doi.org/10.1182/blood.v88.1.335.bloodjournal881335) · Abstract
+
+- Study · PRICE1996-HEALTHY-GCSF · [Estimated transit after the last division](EVIDENCE.md#marrow-transit)
+- Participant groups · Adults, Older adults (study description)
+- PubMed age headings · Adult · Aged · Aged, 80 and over
 
 <a id="33262343"></a>
 ### Psarras 2020 · 33262343
@@ -4231,6 +4386,17 @@ Dermatol Ther (Heidelb) · [PMID 41125994](https://pubmed.ncbi.nlm.nih.gov/41125
 - Reported setting · North America and Europe
 - Registered studies · [NCT04052425](#reg-nct04052425) · [NCT04057573](#reg-nct04057573) · [NCT04530344](#reg-nct04530344)
 
+<a id="34340247"></a>
+### Rotulo 2021 · 34340247
+
+**Recurrent bacterial infections, but not fungal infections, characterise patients with ELANE-related neutropenia: a French Severe Chronic Neutropenia Registry study.**
+
+Br J Haematol · [PMID 34340247](https://pubmed.ncbi.nlm.nih.gov/34340247/) · [DOI](https://doi.org/10.1111/bjh.17695) · Abstract
+
+- Study · FRENCH-SCN-REGISTRY · [Severe, mild and oral infectious events](EVIDENCE.md#french-episodes)
+- Reported setting · France
+- PubMed age headings · Adolescent · Adult · Child · Infant · Young Adult
+
 <a id="1432467"></a>
 ### Roy 1992 · 1432467
 
@@ -4363,6 +4529,19 @@ J Med Virol · [PMID 23983183](https://pubmed.ncbi.nlm.nih.gov/23983183/) · [DO
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · Kenya
 - PubMed age headings · Infant · Infant, Newborn
+
+<a id="31553834"></a>
+### Sands 2019 · 31553834
+
+**Vedolizumab versus Adalimumab for Moderate-to-Severe Ulcerative Colitis.**
+
+N Engl J Med · [PMID 31553834](https://pubmed.ncbi.nlm.nih.gov/31553834/) · [DOI](https://doi.org/10.1056/nejmoa1905725) · Abstract
+
+- Study · VARSITY · [Infections and serious infections per unit of exposure](EVIDENCE.md#varsity-adverse)
+- Participant groups · Adults (registry baseline)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Middle Aged
+- Registered studies · [NCT02497469](#reg-nct02497469) · [EUDRACT-2015-000939-33](#reg-eudract-2015-000939-33)
 
 <a id="34147519"></a>
 ### Sasson 2021 · 34147519
@@ -4551,6 +4730,17 @@ Eur J Clin Invest · [PMID 15948899](https://pubmed.ncbi.nlm.nih.gov/15948899/) 
 - Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged
 
+<a id="26261239"></a>
+### Sicre de Fontbrune 2015 · 26261239
+
+**Severe chronic primary neutropenia in adults: report on a series of 108 patients.**
+
+Blood · [PMID 26261239](https://pubmed.ncbi.nlm.nih.gov/26261239/) · [DOI](https://doi.org/10.1182/blood-2015-03-634493) · Abstract
+
+- Study · FRENCH-SCN-REGISTRY · [Severe bacterial illness by event and by person](EVIDENCE.md#french-adults)
+- Participant groups · Adults (study description)
+- PubMed age headings · Adult
+
 <a id="25802354"></a>
 ### Sigurgeirsson 2015 · 25802354
 
@@ -4625,6 +4815,17 @@ JAMA · [PMID 32286644](https://pubmed.ncbi.nlm.nih.gov/32286644/) · [DOI](http
 - Reported setting · United States
 - PubMed age headings · Adult · Aged · Middle Aged
 - Registered studies · [NCT01552369](#reg-nct01552369)
+
+<a id="33640480"></a>
+### Singh 2022 · 33640480
+
+**Comparative Risk of Serious Infections With Tumor Necrosis Factor α Antagonists vs Vedolizumab in Patients With Inflammatory Bowel Diseases.**
+
+Clin Gastroenterol Hepatol · [PMID 33640480](https://pubmed.ncbi.nlm.nih.gov/33640480/) · [DOI](https://doi.org/10.1016/j.cgh.2021.02.032) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8384969/) · Article and tables
+
+- Study · OPTUM-IBD · [Serious infections overall and by site](EVIDENCE.md#bowel-coded)
+- Reported setting · United States
+- PubMed age headings · Adult · Middle Aged
 
 <a id="33206257"></a>
 ### Smits 2021 · 33206257
@@ -5031,13 +5232,13 @@ J Infect Dis · [PMID 29106590](https://pubmed.ncbi.nlm.nih.gov/29106590/) · [D
 <a id="nct02497469"></a>
 ### VARSITY · NCT02497469
 
-**Ulcerative colitis, serious adverse events**
+**Ulcerative colitis, clinical and endoscopic remission and serious adverse events**
 
 ClinicalTrials.gov · [NCT02497469](https://clinicaltrials.gov/study/NCT02497469?tab=results) · Registry results
 
-- Study · VARSITY · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3)
+- Study · VARSITY · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3) · [Mayo endoscopic subscore 0 or 1](EVIDENCE.md#varsity-scope) · [Clinical remission by the complete Mayo score](EVIDENCE.md#varsity-remission) · [Clinical remission after discontinuing oral corticosteroids](EVIDENCE.md#varsity-withdrawal)
 - Participant groups · Adults (registry baseline)
-- Registered studies · [NCT02497469](#reg-nct02497469)
+- Registered studies · [NCT02497469](#reg-nct02497469) · [EUDRACT-2015-000939-33](#reg-eudract-2015-000939-33)
 
 <a id="32926095"></a>
 ### Veny 2021 · 32926095
@@ -5279,6 +5480,17 @@ Gut · [PMID 24763133](https://pubmed.ncbi.nlm.nih.gov/24763133/) · [DOI](https
 - PubMed age headings · Adult · Young Adult
 - Registered studies · [NCT01981616](#reg-nct01981616)
 
+<a id="41969661"></a>
+### Xu 2026 · 41969661
+
+**Clinical characteristics and risk factors analysis of &lt;i>Clostridioides difficile&lt;/i> infection in ulcerative colitis patients during biologic therapy.**
+
+Front Cell Infect Microbiol · [PMID 41969661](https://pubmed.ncbi.nlm.nih.gov/41969661/) · [DOI](https://doi.org/10.3389/fcimb.2026.1803104) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13066211/) · Article and tables
+
+- Study · XU-XIE-UC · [Positive tests and symptomatic C. difficile infection in tested patients](EVIDENCE.md#bowel-tested)
+- Reported setting · China
+- PubMed age headings · Adult · Middle Aged
+
 <a id="39567784"></a>
 ### Yayon 2024 · 39567784
 
@@ -5289,6 +5501,28 @@ Nature · [PMID 39567784](https://pubmed.ncbi.nlm.nih.gov/39567784/) · [DOI](ht
 - Study · PMID-39567784 · [Distribution of immature CD4 and CD8 lineage cells](EVIDENCE.md#thymus-lineages) · [Distribution of epithelial states in cortex and medulla](EVIDENCE.md#thymus-epithelium)
 - Participant groups · Prenatal tissue, Infants and toddlers, Children and adolescents (study description)
 - PubMed age headings · Infant, Newborn
+
+<a id="21796505"></a>
+### Ye 2011 · 21796505
+
+**Mutations in the ELANE gene are associated with development of periodontitis in patients with severe congenital neutropenia.**
+
+J Clin Immunol · [PMID 21796505](https://pubmed.ncbi.nlm.nih.gov/21796505/) · [DOI](https://doi.org/10.1007/s10875-011-9572-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3223588/) · Article and tables
+
+- Study · SWEDEN-SCN · [Periodontal status and history of tooth loss](EVIDENCE.md#scn-exam)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Sweden
+- PubMed age headings · Adolescent · Adult · Middle Aged · Child
+
+<a id="26119962"></a>
+### Ye 2015 · 26119962
+
+**The antimicrobial propeptide hCAP-18 plasma levels in neutropenia of various aetiologies: a prospective study.**
+
+Sci Rep · [PMID 26119962](https://pubmed.ncbi.nlm.nih.gov/26119962/) · [DOI](https://doi.org/10.1038/srep11685) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4484407/) · Article results and figures
+
+- Study · SWEDEN-SCN · [Plasma concentration of the neutrophil granule protein hCAP-18](EVIDENCE.md#scn-plasma)
+- PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Young Adult
 
 <a id="18799552"></a>
 ### Zaman 2008 · 18799552
@@ -5415,6 +5649,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · Multi-country
 - Linked reports · [38364841](#38364841)
+
+<a id="reg-eudract-2015-000939-33"></a>
+### [EUDRACT-2015-000939-33](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2015-000939-33) · VARSITY · Vedolizumab and adalimumab for ulcerative colitis
+
+- Register · EU Clinical Trials Register
+- Age eligibility · 18 Years – 85 Years
+- Registry location summary · Multi-country
+- Linked reports · [31553834](#31553834) · [34144047](#34144047) · [NCT02497469](#nct02497469)
 
 <a id="reg-isrctn10980107"></a>
 ### [ISRCTN10980107](https://www.isrctn.com/ISRCTN10980107) · PHOSP-COVID · Outcomes after hospital admission for COVID-19
@@ -6050,7 +6292,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Age eligibility · 18 Years – 85 Years
 - Registry location summary · Multi-country
-- Linked reports · [34144047](#34144047) · [NCT02497469](#nct02497469)
+- Linked reports · [31553834](#31553834) · [34144047](#34144047) · [NCT02497469](#nct02497469)
 
 <a id="reg-nct02538172"></a>
 ### [NCT02538172](https://clinicaltrials.gov/study/NCT02538172) · Cell-mediated Immunity for Prevention of CMV Disease

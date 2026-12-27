@@ -271,9 +271,9 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar space](DICTIONARY.md#site.alveoli) | 0 | 0 | 1 |
-| [Bone marrow](DICTIONARY.md#site.marrow) | 6 | 0 | 4 |
+| [Bone marrow](DICTIONARY.md#site.marrow) | 8 | 0 | 4 |
 | [Cerebrospinal fluid](DICTIONARY.md#site.csf) | 1 | 0 | 0 |
-| [Colon](DICTIONARY.md#site.colon) | 0 | 0 | 2 |
+| [Colon](DICTIONARY.md#site.colon) | 5 | 1 | 2 |
 | [Decidua](DICTIONARY.md#site.decidua) | 1 | 0 | 3 |
 | [Dermis](DICTIONARY.md#site.dermis) | 1 | 0 | 1 |
 | [Draining lymph node](DICTIONARY.md#site.node) | 14 | 0 | 4 |
@@ -282,7 +282,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Germinal center](DICTIONARY.md#site.gc) | 13 | 0 | 2 |
 | [Human milk](DICTIONARY.md#site.milk) | 2 | 1 | 0 |
 | [Intestinal crypt](DICTIONARY.md#site.crypt) | 0 | 0 | 1 |
-| [Intestinal mucosa](DICTIONARY.md#site.intestine) | 10 | 11 | 11 |
+| [Intestinal mucosa](DICTIONARY.md#site.intestine) | 10 | 17 | 11 |
 | [Jejunum](DICTIONARY.md#site.jejunum) | 0 | 0 | 3 |
 | [Kidney](DICTIONARY.md#site.kidney) | 3 | 5 | 0 |
 | [Liver](DICTIONARY.md#site.liver) | 1 | 2 | 4 |
@@ -290,8 +290,8 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Lymphatic vessel](DICTIONARY.md#site.lymphatic) | 1 | 0 | 0 |
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
-| [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 7 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 92 | 7 | 20 |
+| [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 10 | 0 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 96 | 7 | 21 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 13 | 44 | 8 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
@@ -315,7 +315,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar macrophage](DICTIONARY.md#cell.alveolar) | 0 | 0 | 1 |
-| [B cell](DICTIONARY.md#cell.b) | 28 | 2 | 4 |
+| [B cell](DICTIONARY.md#cell.b) | 29 | 2 | 4 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
 | [CD4 T cell](DICTIONARY.md#cell.cd4) | 33 | 4 | 4 |
@@ -346,11 +346,11 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Melanocyte](DICTIONARY.md#cell.melanocyte) | 1 | 0 | 0 |
 | [Memory B cell](DICTIONARY.md#cell.memory-b) | 7 | 2 | 6 |
 | [Memory T cell](DICTIONARY.md#cell.memory-t) | 0 | 0 | 2 |
-| [Monocyte](DICTIONARY.md#cell.monocyte) | 11 | 1 | 3 |
+| [Monocyte](DICTIONARY.md#cell.monocyte) | 12 | 1 | 3 |
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 0 | 0 | 2 |
 | [Naive T cell](DICTIONARY.md#cell.naive) | 10 | 0 | 2 |
 | [Natural killer cell](DICTIONARY.md#cell.nk) | 10 | 0 | 3 |
-| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 22 | 3 | 2 |
+| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 27 | 10 | 3 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 3 | 0 | 0 |
 | [Plasma cell](DICTIONARY.md#cell.plasma) | 7 | 0 | 3 |
