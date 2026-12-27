@@ -6,13 +6,13 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 84 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 86 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
 ## Primary immune disorders and related conditions
 
-[CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim)
+[22q11.2 deletion and earlier illness](#deletion-22q) · [CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim) · [Wiskott–Aldrich syndrome before and after transplant](#wiskott)
 
 ## Acquired immune changes
 
@@ -39,6 +39,22 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 [Acute respiratory illness and later function](#pulmonary-course) · [An established foot ulcer in diabetes](#diabetic-ulcer) · [Children returning home after severe illness](#postdischarge) · [Kidney outcomes during malaria illness](#malaria-renal) · [Neurological outcomes after meningitis](#meningitis) · [New infections during intensive care](#secondary) · [Survival, recovery and organ support after sepsis](#sepsis-course)
 
 ## Primary immune disorders and related conditions · Study populations
+
+<a id="deletion-22q"></a>
+### 22q11.2 deletion and earlier illness
+
+One clinic series included referrals for the diagnosis itself or recurrent infections. A second study required a documented vaccination history and a confirmed deletion.
+
+**Comparison** — Read the clinical history for all assessed participants before checking the eligible subset for each antibody measurement. A separate influenza study used paired visits.
+
+**Limits** — Differences in referral, age and time since vaccination prevent treating the proportions as repeated measurements of one population.
+
+Dictionary · [22q11.2 deletion syndrome](DICTIONARY.md#state.22q) · [Infection history](DICTIONARY.md#ev.reported-history)
+
+Questions · [Recall in 22q11.2 deletion syndrome](ATLAS.md#deletion-recall)
+
+- NEWCASTLE-22Q · [Severe or recurrent infections in the clinical history](EVIDENCE.md#deletion-history)
+- GENEVA-22Q · [Repeated infections during childhood](EVIDENCE.md#deletion-repeated)
 
 <a id="cd19"></a>
 ### CD19 deficiency in two families
@@ -367,6 +383,23 @@ Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
 - NCT03995108 · [Annualized infection rate](EVIDENCE.md#whim-episodes)
 - NCT03995108 · [Total infection score](EVIDENCE.md#whim-score)
+
+<a id="wiskott"></a>
+### Wiskott–Aldrich syndrome before and after transplant
+
+A national registry recorded manifestations at diagnosis. The transplant study enrolled people receiving a graft, then evaluated particular blood lineages in those available at later visits.
+
+**Comparison** — For clinical history, distinguish birth to diagnosis from all time before transplantation. Only a subset of recipients entered the mortality model or had each laboratory result.
+
+**Limits** — Infection history can reflect prior health and duration of observation. The death endpoint includes causes unrelated to infection. A normal platelet count cannot establish immune function.
+
+Dictionary · [Wiskott–Aldrich syndrome](DICTIONARY.md#state.was) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct)
+
+Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
+
+- ITALY-WAS-IPINET · [Otitis before diagnosis in classic Wiskott–Aldrich syndrome](EVIDENCE.md#was-italy)
+- NCT02064933 · [History of severe infection before a graft](EVIDENCE.md#was-infections)
+- NCT02064933 · [All-cause mortality after transplantation by earlier severe infection](EVIDENCE.md#was-mortality)
 
 ## Acquired immune changes · Study populations
 

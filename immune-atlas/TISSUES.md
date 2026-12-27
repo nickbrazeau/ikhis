@@ -292,7 +292,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 14 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 168 | 19 | 32 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 170 | 19 | 32 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 16 | 47 | 8 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
@@ -316,7 +316,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar macrophage](DICTIONARY.md#cell.alveolar) | 0 | 0 | 1 |
-| [B cell](DICTIONARY.md#cell.b) | 30 | 2 | 11 |
+| [B cell](DICTIONARY.md#cell.b) | 31 | 2 | 11 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
 | [CD4 T cell](DICTIONARY.md#cell.cd4) | 47 | 8 | 8 |
@@ -345,7 +345,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Marginal zone B cell](DICTIONARY.md#cell.mzb) | 1 | 0 | 1 |
 | [Mast cell](DICTIONARY.md#cell.mast) | 4 | 1 | 0 |
 | [Melanocyte](DICTIONARY.md#cell.melanocyte) | 1 | 0 | 0 |
-| [Memory B cell](DICTIONARY.md#cell.memory-b) | 7 | 2 | 7 |
+| [Memory B cell](DICTIONARY.md#cell.memory-b) | 8 | 2 | 7 |
 | [Memory T cell](DICTIONARY.md#cell.memory-t) | 0 | 0 | 2 |
 | [Monocyte](DICTIONARY.md#cell.monocyte) | 15 | 1 | 4 |
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 0 | 0 | 2 |
@@ -361,7 +361,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Red blood cell](DICTIONARY.md#cell.red) | 6 | 0 | 0 |
 | [Regulatory T cell](DICTIONARY.md#cell.treg) | 8 | 7 | 5 |
 | [Stromal cell](DICTIONARY.md#cell.stromal) | 0 | 0 | 2 |
-| [T cell](DICTIONARY.md#cell.t) | 15 | 2 | 7 |
+| [T cell](DICTIONARY.md#cell.t) | 16 | 2 | 8 |
 | [Thymic epithelial cell](DICTIONARY.md#cell.tec) | 0 | 0 | 1 |
 | [Thymocyte](DICTIONARY.md#cell.thymocyte) | 0 | 0 | 1 |
 | [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) | 5 | 0 | 3 |

@@ -308,6 +308,7 @@ site.thymic-cortex	Concept	UBERON:0002123	cortex of thymus	2026-11-05	2026-12-27
 site.thymic-medulla	Concept	UBERON:0002124	medulla of thymus	2026-11-05	2026-12-27	-	-
 site.thymus	Concept	UBERON:0002370	thymus	2026-11-05	2026-12-27	-	-
 site.tonsil	Concept	UBERON:0002372	tonsil	2026-11-05	2026-12-27	-	-
+state.22q	Concept	MONDO:0018923	22q11.2 deletion syndrome	2026-12-01	2026-12-27	Refers to the deletion syndrome in the named cohorts, not all causes of athymia.	-
 state.apeced	Concept	MONDO:0009411	autoimmune polyendocrine syndrome type 1	2026-12-01	2026-12-27	-	-
 state.asthma	Concept	MONDO:0004784	allergic asthma	2026-12-01	2026-12-27	-	-
 state.ball	Concept	MONDO:0004947	B-cell acute lymphoblastic leukemia	2026-12-01	2026-12-27	-	-
@@ -354,3 +355,4 @@ state.traps	Concept	MONDO:0007727	TNF receptor 1-associated periodic fever syndr
 state.urticaria	Concept	MONDO:0850230	chronic urticaria	2026-12-01	2026-12-27	-	-
 state.vexas	Concept	MONDO:0026777	VEXAS syndrome	2026-12-01	2026-12-27	Use for the confirmed clinical syndrome. The registry denominator also includes people who were only suspected of having it.	-
 state.vitiligo	Concept	MONDO:0008661	vitiligo	2026-12-01	2026-12-27	-	-
+state.was	Concept	MONDO:0010518	Wiskott-Aldrich syndrome	2026-12-01	2026-12-27	The Italian registry also reported a distinct thrombocytopenia phenotype.	-

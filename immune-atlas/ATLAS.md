@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-197 questions across 12 families · 1090 observations · 603 source records · 919 terms
+199 questions across 12 families · 1103 observations · 608 source records · 923 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 603 source records, 195 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 608 source records, 195 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
-| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [Counting fever during neutropenia](#fever-comparators) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) |
+| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [Counting fever during neutropenia](#fever-comparators) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
@@ -23,7 +23,7 @@ Of the 603 source records, 195 rely on abstracts alone. Shared study populations
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
-| [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
+| [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
@@ -404,7 +404,7 @@ Shared study labels · DUKE-ATHYMIA · EUROPE-ATHYMIA
 
 Dictionary · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire) · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Naive T cell](DICTIONARY.md#cell.naive) · [Thymus](DICTIONARY.md#site.thymus)
 
-Related questions · [New T cells in infancy](#infant-reconstitution) · [Thymic output after early surgery](#thymic-selection) · [Rebuilding the adult T-cell pool](#adult-renewal)
+Related questions · [New T cells in infancy](#infant-reconstitution) · [Thymic output after early surgery](#thymic-selection) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recall in 22q11.2 deletion syndrome](#deletion-recall)
 
 [Back to Renewal](#f01) · [All questions](ATLAS.md)
 
@@ -531,7 +531,34 @@ Shared study labels · BMT-CTN-0201 · PMID-11369627
 
 Dictionary · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Source of donor blood-forming cells](DICTIONARY.md#pt.graft-source) · [Neutrophil engraftment](DICTIONARY.md#read.engraftment) · [Absolute CD4 T-cell count](DICTIONARY.md#read.cd4) · [Infection density](DICTIONARY.md#design.infection-density)
 
-Related questions · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Recovery years after transplantation](#graft-survivors)
+Related questions · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Recovery years after transplantation](#graft-survivors) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
+<a id="was-donor"></a>
+### Cell origin and recovery in Wiskott–Aldrich syndrome
+
+**When transplanted cells supply most of a blood lineage, which outcomes were assessed in those same people?**
+
+**HOST** — The fraction of donor cells varied by lineage and time. Fewer people had a low platelet count at one year in the groups with larger donor myeloid fractions. A separate landmark analysis concerned later autoimmunity.
+
+Evidence · [Full donor chimerism by lineage after transplant](EVIDENCE.md#was-chimerism) · [Platelet count at or below 100,000 per μL, by myeloid donor fraction](EVIDENCE.md#was-platelets)
+
+**PATHOGEN** — One registry counted episodes before diagnosis. In the transplant cohort a history of severe illness preceded the graft and was associated with later all-cause mortality.
+
+Evidence · [History of severe infection before a graft](EVIDENCE.md#was-infections) · [All-cause mortality after transplantation by earlier severe infection](EVIDENCE.md#was-mortality) · [Otitis before diagnosis in classic Wiskott–Aldrich syndrome](EVIDENCE.md#was-italy)
+
+Supporting context · [New autoimmunity after the day-100 T-cell measurement](EVIDENCE.md#was-post-autoimmune)
+
+Shared study labels · NCT02064933
+
+**Shared cohort** — The platelet and donor measurements are linked in a subset. The survival analysis instead begins with prior illness. These results do not establish a single sequence connecting infection, cell origin and recovery.
+
+**Limits** — A person had to survive and have testing to enter later comparisons. The survival model also excluded one donor group. The two registries used different entry rules.
+
+Dictionary · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [Wiskott–Aldrich syndrome](DICTIONARY.md#state.was) · [Donor chimerism](DICTIONARY.md#read.chimerism) · [Platelet count](DICTIONARY.md#read.platelet) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+
+Related questions · [Two sources of blood-forming cells](#graft-source) · [Recovery years after transplantation](#graft-survivors) · [New T cells in infancy](#infant-reconstitution)
 
 [Back to Renewal](#f01) · [All questions](ATLAS.md)
 
@@ -4476,6 +4503,31 @@ Follow-up · [Illness in seasons with evidence of infection](FOLLOWUP.md#flu-wat
 Dictionary · [Influenza](DICTIONARY.md#event.influenza) · [T cell](DICTIONARY.md#cell.t) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Seroconversion](DICTIONARY.md#read.seroconversion)
 
 Related questions · [Vaccination in adults living with HIV](#influenza-hiv) · [Memory at respiratory surfaces](#pertussis-recall) · [Responses in antibody deficiency](#antibody-response) · [Antibody timing during influenza](#respiratory-secretion) · [From effector to memory state](#effector-memory)
+
+[Back to Memory](#f10) · [All questions](ATLAS.md)
+
+<a id="deletion-recall"></a>
+### Recall in 22q11.2 deletion syndrome
+
+**What does an antibody rise add to a single titer or a clinical history?**
+
+**HOST** — After influenza vaccination, serum titers rose in all groups. The memory B-cell assay did not show the same pattern. Two European studies used different criteria for specific antibodies, one after an indicated vaccine and one after routine care.
+
+Evidence · [Influenza antibody response after vaccination](EVIDENCE.md#deletion-flu) · [Change in the influenza-specific memory B-cell response](EVIDENCE.md#deletion-memory) · [Study-defined poor or absent response to pneumococcal polysaccharide](EVIDENCE.md#deletion-response) · [Tetanus antibody at the study cutoff](EVIDENCE.md#deletion-tetanus) · [Antibody positivity across pneumococcal types](EVIDENCE.md#deletion-pneumo)
+
+**PATHOGEN** — Both clinics recorded frequent earlier infections. In the Newcastle study an abnormal response was also observed in an asymptomatic person. The group tested for a particular response was different from the group with a history.
+
+Evidence · [Severe or recurrent infections in the clinical history](EVIDENCE.md#deletion-history) · [Repeated infections during childhood](EVIDENCE.md#deletion-repeated)
+
+Shared study labels · GENEVA-22Q · NEWCASTLE-22Q
+
+**Shared cohort** — A threshold reached at one visit, a change from baseline and a cellular recall response cannot substitute for one another. Results can also differ by vaccine within the same cohort.
+
+**Limits** — The studies did not link individual changes to prospective illness after testing. A diagnosis of 22q11.2 deletion does not establish complete athymia.
+
+Dictionary · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [22q11.2 deletion syndrome](DICTIONARY.md#state.22q) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Antibody at or above a set threshold](DICTIONARY.md#hm.antibody-threshold-attainment)
+
+Related questions · [New T cells and survival](#thymus-replacement) · [Cellular memory and symptoms](#influenza-recall) · [Specific antibody response and recurrent illness](#subclass-response)
 
 [Back to Memory](#f10) · [All questions](ATLAS.md)
 

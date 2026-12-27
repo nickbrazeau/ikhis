@@ -184,6 +184,21 @@ J Rheumatol · [PMID 30824640](https://pubmed.ncbi.nlm.nih.gov/30824640/) · [DO
 
 - Study · PMID-30824640 · [IL-1β release and inflammasome measurements](EVIDENCE.md#urate-monocytes)
 
+<a id="41346295"></a>
+### Alexander 2026 · 41346295
+
+**Hematopoietic cell transplantation for Wiskott-Aldrich syndrome: a PIDTC report.**
+
+Blood Adv · [PMID 41346295](https://pubmed.ncbi.nlm.nih.gov/41346295/) · [DOI](https://doi.org/10.1182/bloodadvances.2025017662) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12969407/) · Article and tables
+
+> Source note · The 308-person analysis includes 129 previously reported recipients. The survival model excludes matched related grafts. Laboratory measurements use different available-case groups by time and lineage.
+
+- Study · NCT02064933 · [History of severe infection before a graft](EVIDENCE.md#was-infections) · [All-cause mortality after transplantation by earlier severe infection](EVIDENCE.md#was-mortality) · [Full donor chimerism by lineage after transplant](EVIDENCE.md#was-chimerism) · [Platelet count at or below 100,000 per μL, by myeloid donor fraction](EVIDENCE.md#was-platelets) · [New autoimmunity after the day-100 T-cell measurement](EVIDENCE.md#was-post-autoimmune)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Young Adult
+- Registered studies · [NCT02064933](#reg-nct02064933)
+
 <a id="eudract-2009-011235-12"></a>
 ### ALK · EUDRACT-2009-011235-12
 
@@ -2079,6 +2094,20 @@ J Med Virol · [PMID 16998887](https://pubmed.ncbi.nlm.nih.gov/16998887/) · [DO
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Aged
 
+<a id="39927887"></a>
+### Farpour 2025 · 39927887
+
+**Vaccine immunity in patients with 22q11.2 microdeletion syndrome.**
+
+Pediatr Allergy Immunol · [PMID 39927887](https://pubmed.ncbi.nlm.nih.gov/39927887/) · [DOI](https://doi.org/10.1111/pai.70043) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12813736/) · Article and tables
+
+> Source note · The Table 1 row for severe illness following chickenpox gives a count and percentage that do not agree. The atlas uses the repeated-infection row and vaccine serology, not that severity estimate.
+
+- Study · GENEVA-22Q · [Repeated infections during childhood](EVIDENCE.md#deletion-repeated) · [Tetanus antibody at the study cutoff](EVIDENCE.md#deletion-tetanus) · [Antibody positivity across pneumococcal types](EVIDENCE.md#deletion-pneumo)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · Switzerland
+- PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Young Adult
+
 <a id="42910897"></a>
 ### Ferraro 2026 · 42910897
 
@@ -2298,6 +2327,20 @@ J Clin Immunol · [PMID 20099014](https://pubmed.ncbi.nlm.nih.gov/20099014/) · 
 - Study · LAD2-ADULT-REVIEW · [History of severe infection after infancy](EVIDENCE.md#lad2-lifetime)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult
+
+<a id="12023174"></a>
+### Gennery 2002 · 12023174
+
+**Antibody deficiency and autoimmunity in 22q11.2 deletion syndrome.**
+
+Arch Dis Child · [PMID 12023174](https://pubmed.ncbi.nlm.nih.gov/12023174/) · [DOI](https://doi.org/10.1136/adc.86.6.422) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1763000/) · [Reviewed copy](https://adc.bmj.com/content/86/6/422) · Article and tables
+
+> Source note · The main Results give the specific antibody denominator as 20 aged at least four among 27 tested. One of the 11 with an impaired response was asymptomatic. The history subset of 26 is a separate count.
+
+- Study · NEWCASTLE-22Q · [Severe or recurrent infections in the clinical history](EVIDENCE.md#deletion-history) · [Study-defined poor or absent response to pneumococcal polysaccharide](EVIDENCE.md#deletion-response)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · United Kingdom
+- PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant
 
 <a id="24627537"></a>
 ### George 2014 · 24627537
@@ -3092,6 +3135,18 @@ Crit Care Med · [PMID 25474535](https://pubmed.ncbi.nlm.nih.gov/25474535/) · [
 - Reported setting · United States
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT01739361](#reg-nct01739361)
+
+<a id="21863400"></a>
+### Jawad 2011 · 21863400
+
+**A prospective study of influenza vaccination and a comparison of immunologic parameters in children and adults with chromosome 22q11.2 deletion syndrome (digeorge syndrome/velocardiofacial syndrome).**
+
+J Clin Immunol · [PMID 21863400](https://pubmed.ncbi.nlm.nih.gov/21863400/) · [DOI](https://doi.org/10.1007/s10875-011-9569-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9009240/) · Article and tables
+
+- Study · PHILADELPHIA-22Q · [Influenza antibody response after vaccination](EVIDENCE.md#deletion-flu) · [Change in the influenza-specific memory B-cell response](EVIDENCE.md#deletion-memory)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Adult · Child, Preschool · Infant
 
 <a id="23812238"></a>
 ### Jegaskanda 2013 · 23812238
@@ -6160,6 +6215,19 @@ Clin Infect Dis · [PMID 17083009](https://pubmed.ncbi.nlm.nih.gov/17083009/) ·
 - Participant groups · Children and adolescents (study description)
 - PubMed age headings · Adolescent
 
+<a id="40547444"></a>
+### Soresina 2025 · 40547444
+
+**Long-term outcome in Wiskott-Aldrich syndrome and X-linked thrombocytopenia patients: an observational -prospective multi-center study of the Italian Primary Immune Deficiency Network (IPINET).**
+
+EClinicalMedicine · [PMID 40547444](https://pubmed.ncbi.nlm.nih.gov/40547444/) · [DOI](https://doi.org/10.1016/j.eclinm.2025.103271) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12179709/) · Article and tables
+
+> Source note · The infection rows of Table 1 refer to percentages from birth to diagnosis. The table uses different units for other variables. The separate untreated subgroup counts differ between the Results and the Figure 1 caption and are not used here.
+
+- Study · ITALY-WAS-IPINET · [Otitis before diagnosis in classic Wiskott–Aldrich syndrome](EVIDENCE.md#was-italy)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · Italy
+
 <a id="38904477"></a>
 ### Soumerai 2024 · 38904477
 
@@ -7949,6 +8017,13 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 1 Month
 - Registry location summary · Multi-country
 - Linked reports · [29768139](#29768139) · [32571870](#32571870) · [NCT02059291](#nct02059291)
+
+<a id="reg-nct02064933"></a>
+### [NCT02064933](https://clinicaltrials.gov/study/NCT02064933) · Patients Treated for Wiskott-Aldrich Syndrome (WAS) Since 1990
+
+- Register · ClinicalTrials.gov
+- Registry location summary · Multi-country
+- Linked reports · [41346295](#41346295)
 
 <a id="reg-nct02103270"></a>
 ### [NCT02103270](https://clinicaltrials.gov/study/NCT02103270) · The Peanut Oral Immunotherapy Study: Safety, Efficacy and Discovery

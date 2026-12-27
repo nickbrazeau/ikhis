@@ -750,5 +750,17 @@
       "c1q-early",
       "c1q-recovery"
     ]
+  },
+  {
+    "id": "was-illness",
+    "name": "Severe illness before a graft",
+    "entry": "was-donor",
+    "start": "When the study compares survival, is the infection a previous exposure or the later outcome?",
+    "reading": "The earlier infection is the comparison. Death from any cause is the outcome. The one-year platelet analysis required a different set of observations.",
+    "observations": [
+      "was-infections",
+      "was-mortality",
+      "was-platelets"
+    ]
   }
 ]

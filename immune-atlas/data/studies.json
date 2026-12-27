@@ -101,6 +101,19 @@
     "access": "Abstract"
   },
   {
+    "title": "Antibody deficiency and autoimmunity in 22q11.2 deletion syndrome.",
+    "author": "Gennery",
+    "year": "2002",
+    "journal": "Arch Dis Child",
+    "doi": "10.1136/adc.86.6.422",
+    "pmc": "PMC1763000",
+    "id": "12023174",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12023174/",
+    "access": "Article and tables",
+    "reading": "https://adc.bmj.com/content/86/6/422",
+    "notice": "The main Results give the specific antibody denominator as 20 aged at least four among 27 tested. One of the 11 with an impaired response was asymptomatic. The history subset of 26 is a separate count."
+  },
+  {
     "title": "Use of an inactivated varicella vaccine in recipients of hematopoietic-cell transplants.",
     "author": "Hata",
     "year": "2002",
@@ -1291,6 +1304,18 @@
     "id": "21859692",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21859692/",
     "access": "Abstract"
+  },
+  {
+    "title": "A prospective study of influenza vaccination and a comparison of immunologic parameters in children and adults with chromosome 22q11.2 deletion syndrome (digeorge syndrome/velocardiofacial syndrome).",
+    "author": "Jawad",
+    "year": "2011",
+    "journal": "J Clin Immunol",
+    "doi": "10.1007/s10875-011-9569-8",
+    "pmc": "PMC9009240",
+    "id": "21863400",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21863400/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9009240/"
   },
   {
     "title": "Anti-HBs antibody persistence following primary vaccination with an investigational AS02(v)-adjuvanted hepatitis B vaccine in patients with renal insufficiency.",
@@ -5987,6 +6012,19 @@
     "access": "Article and tables"
   },
   {
+    "title": "Vaccine immunity in patients with 22q11.2 microdeletion syndrome.",
+    "author": "Farpour",
+    "year": "2025",
+    "journal": "Pediatr Allergy Immunol",
+    "doi": "10.1111/pai.70043",
+    "pmc": "PMC12813736",
+    "id": "39927887",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39927887/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12813736/",
+    "notice": "The Table 1 row for severe illness following chickenpox gives a count and percentage that do not agree. The atlas uses the repeated-infection row and vaccine serology, not that severity estimate."
+  },
+  {
     "title": "Risk factors and clinical characteristics of Clostridium difficile colonization and infection in patients with inflammatory bowel disease exposed to Vedolizumab: a multicenter retrospective study.",
     "author": "Li",
     "year": "2025",
@@ -6126,6 +6164,19 @@
     "access": "Prior full-text extraction"
   },
   {
+    "title": "Long-term outcome in Wiskott-Aldrich syndrome and X-linked thrombocytopenia patients: an observational -prospective multi-center study of the Italian Primary Immune Deficiency Network (IPINET).",
+    "author": "Soresina",
+    "year": "2025",
+    "journal": "EClinicalMedicine",
+    "doi": "10.1016/j.eclinm.2025.103271",
+    "pmc": "PMC12179709",
+    "id": "40547444",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40547444/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179709/",
+    "notice": "The infection rows of Table 1 refer to percentages from birth to diagnosis. The table uses different units for other variables. The separate untreated subgroup counts differ between the Results and the Figure 1 caption and are not used here."
+  },
+  {
     "title": "HepB-CpG Vaccine in People With HIV and Prior Nonresponse to HBV Vaccine: The BEe-HIVe Trial End-of-Study Results.",
     "author": "Marks",
     "year": "2025",
@@ -6208,6 +6259,19 @@
     "id": "41321173",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41321173/",
     "access": "Abstract"
+  },
+  {
+    "title": "Hematopoietic cell transplantation for Wiskott-Aldrich syndrome: a PIDTC report.",
+    "author": "Alexander",
+    "year": "2026",
+    "journal": "Blood Adv",
+    "doi": "10.1182/bloodadvances.2025017662",
+    "pmc": "PMC12969407",
+    "id": "41346295",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41346295/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12969407/",
+    "notice": "The 308-person analysis includes 129 previously reported recipients. The survival model excludes matched related grafts. Laboratory measurements use different available-case groups by time and lineage."
   },
   {
     "title": "Effectiveness and Impact of Maternal RSV Immunization and Nirsevimab on Medically Attended RSV in US Children.",

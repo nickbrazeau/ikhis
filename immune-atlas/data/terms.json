@@ -6309,5 +6309,49 @@
     "aliases": [
       "L-fucose"
     ]
+  },
+  {
+    "id": "state.22q",
+    "label": "22q11.2 deletion syndrome",
+    "definition": "A chromosome deletion syndrome with variable developmental and immune findings. Some cohorts use DiGeorge or velocardiofacial syndrome for participants with a confirmed deletion.",
+    "apart": "The deletion does not imply complete absence of functional thymic tissue. A clinical DiGeorge phenotype can also have other causes.",
+    "type": "immune state",
+    "aliases": [
+      "22q11.2 microdeletion",
+      "22q11.2DS",
+      "DiGeorge syndrome with 22q11.2 deletion",
+      "Velocardiofacial syndrome"
+    ]
+  },
+  {
+    "id": "state.was",
+    "label": "Wiskott–Aldrich syndrome",
+    "definition": "An inherited disorder affecting immune function and platelets. Clinical expression varies, and studies can separate a phenotype dominated by thrombocytopenia.",
+    "apart": "The diagnostic category at entry, severity before treatment and the donor fraction afterward are different descriptors.",
+    "type": "immune state",
+    "aliases": [
+      "Wiskott-Aldrich syndrome",
+      "WAS syndrome"
+    ]
+  },
+  {
+    "id": "read.platelet",
+    "label": "Platelet count",
+    "definition": "The concentration of platelets in circulating blood. In transplant follow-up it can be reported as a count or the fraction crossing a specified threshold.",
+    "apart": "Platelet recovery is distinct from neutrophil engraftment, donor cell fraction or the recovery of a functional immune response.",
+    "type": "host measurement",
+    "aliases": [
+      "Thrombocyte count"
+    ]
+  },
+  {
+    "id": "read.post-autoimmune",
+    "label": "New autoimmunity after transplantation",
+    "definition": "An event identified after a specified landmark among recipients at risk. A study can evaluate any new autoimmune event or a narrower category such as immune-mediated loss of blood cells.",
+    "apart": "The outcome is supporting context. It is distinct from an infection, and earlier death or missing lineage measurements can change who contributes.",
+    "type": "host measurement",
+    "aliases": [
+      "Post-transplant autoimmunity"
+    ]
   }
 ]

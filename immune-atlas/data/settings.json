@@ -1,5 +1,21 @@
 [
   {
+    "id": "deletion-22q",
+    "name": "22q11.2 deletion and earlier illness",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "deletion-history",
+      "deletion-repeated"
+    ],
+    "terms": [
+      "state.22q",
+      "ev.reported-history"
+    ],
+    "who": "One clinic series included referrals for the diagnosis itself or recurrent infections. A second study required a documented vaccination history and a confirmed deletion.",
+    "comparison": "Read the clinical history for all assessed participants before checking the eligible subset for each antibody measurement. A separate influenza study used paired visits.",
+    "limit": "Differences in referral, age and time since vaccination prevent treating the proportions as repeated measurements of one population."
+  },
+  {
     "id": "cd19",
     "name": "CD19 deficiency in two families",
     "group": "Primary immune disorders and related conditions",
@@ -333,6 +349,23 @@
     "who": "The participants were adolescents and adults with a defined inherited disorder affecting the distribution of leukocytes.",
     "comparison": "The trial assigned mavorixafor or placebo. Read the frequency of infections separately from the score used to describe their severity.",
     "limit": "Time above a blood-count threshold need not reflect cell activity in tissue. Infection frequency and severity can also change differently in the same person."
+  },
+  {
+    "id": "wiskott",
+    "name": "Wiskott–Aldrich syndrome before and after transplant",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "was-italy",
+      "was-infections",
+      "was-mortality"
+    ],
+    "terms": [
+      "state.was",
+      "is.after-allogeneic-hsct"
+    ],
+    "who": "A national registry recorded manifestations at diagnosis. The transplant study enrolled people receiving a graft, then evaluated particular blood lineages in those available at later visits.",
+    "comparison": "For clinical history, distinguish birth to diagnosis from all time before transplantation. Only a subset of recipients entered the mortality model or had each laboratory result.",
+    "limit": "Infection history can reflect prior health and duration of observation. The death endpoint includes causes unrelated to infection. A normal platelet count cannot establish immune function."
   },
   {
     "id": "cll",

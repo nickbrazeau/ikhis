@@ -1089,3 +1089,16 @@ c1q-classical	Functional test on a sample	Functional challenge outcome	Blood or 
 c1q-recovery	Reconstitution or replacement	Multiple readouts	Blood or serum	-	-	-	-	-
 c1q-early	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-
 c1q-prehistory	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Clinical history or selected cases	Selected cases
+deletion-history	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Clinical history or selected cases	Selected cases
+deletion-response	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+deletion-repeated	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Clinical history or selected cases	Selected cases
+deletion-tetanus	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+deletion-pneumo	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+deletion-flu	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+deletion-memory	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+was-infections	-	-	Clinical follow-up	Clinical history	Records, registry or codes	Broad infection grouping	Established immune alteration	Descriptive follow-up
+was-mortality	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Broad infection grouping	Care after immune reconstitution	Observational groups
+was-chimerism	Reconstitution or replacement	Cell state or expression	Blood or serum	-	-	-	-	-
+was-platelets	Reconstitution or replacement	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+was-post-autoimmune	-	Clinical course	Clinical follow-up	-	-	-	-	-
+was-italy	-	-	Clinical follow-up	Clinical history	Records, registry or codes	Syndrome without specified cause	Established immune alteration	Descriptive follow-up

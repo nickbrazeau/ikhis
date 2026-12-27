@@ -348,7 +348,8 @@
     "related": [
       "infant-reconstitution",
       "thymic-selection",
-      "adult-renewal"
+      "adult-renewal",
+      "deletion-recall"
     ]
   },
   {
@@ -518,7 +519,39 @@
     "related": [
       "engraftment-time",
       "post-graft-infection",
-      "graft-survivors"
+      "graft-survivors",
+      "was-donor"
+    ]
+  },
+  {
+    "id": "was-donor",
+    "family": "F01",
+    "name": "Cell origin and recovery in Wiskott–Aldrich syndrome",
+    "question": "When transplanted cells supply most of a blood lineage, which outcomes were assessed in those same people?",
+    "link": "Shared cohort",
+    "observations": [
+      "was-chimerism",
+      "was-platelets",
+      "was-post-autoimmune",
+      "was-infections",
+      "was-mortality",
+      "was-italy"
+    ],
+    "terms": [
+      "fn.rebuild-lymphocytes",
+      "state.was",
+      "read.chimerism",
+      "read.platelet",
+      "ev.serious-or-severe-infection"
+    ],
+    "host": "The fraction of donor cells varied by lineage and time. Fewer people had a low platelet count at one year in the groups with larger donor myeloid fractions. A separate landmark analysis concerned later autoimmunity.",
+    "clinical": "One registry counted episodes before diagnosis. In the transplant cohort a history of severe illness preceded the graft and was associated with later all-cause mortality.",
+    "reading": "The platelet and donor measurements are linked in a subset. The survival analysis instead begins with prior illness. These results do not establish a single sequence connecting infection, cell origin and recovery.",
+    "boundary": "A person had to survive and have testing to enter later comparisons. The survival model also excluded one donor group. The two registries used different entry rules.",
+    "related": [
+      "graft-source",
+      "graft-survivors",
+      "infant-reconstitution"
     ]
   },
   {
@@ -4835,6 +4868,38 @@
       "antibody-response",
       "respiratory-secretion",
       "effector-memory"
+    ]
+  },
+  {
+    "id": "deletion-recall",
+    "family": "F10",
+    "name": "Recall in 22q11.2 deletion syndrome",
+    "question": "What does an antibody rise add to a single titer or a clinical history?",
+    "link": "Shared cohort",
+    "observations": [
+      "deletion-flu",
+      "deletion-memory",
+      "deletion-response",
+      "deletion-tetanus",
+      "deletion-pneumo",
+      "deletion-history",
+      "deletion-repeated"
+    ],
+    "terms": [
+      "fn.recall-b",
+      "state.22q",
+      "read.hai",
+      "cell.memory-b",
+      "hm.antibody-threshold-attainment"
+    ],
+    "host": "After influenza vaccination, serum titers rose in all groups. The memory B-cell assay did not show the same pattern. Two European studies used different criteria for specific antibodies, one after an indicated vaccine and one after routine care.",
+    "clinical": "Both clinics recorded frequent earlier infections. In the Newcastle study an abnormal response was also observed in an asymptomatic person. The group tested for a particular response was different from the group with a history.",
+    "reading": "A threshold reached at one visit, a change from baseline and a cellular recall response cannot substitute for one another. Results can also differ by vaccine within the same cohort.",
+    "boundary": "The studies did not link individual changes to prospective illness after testing. A diagnosis of 22q11.2 deletion does not establish complete athymia.",
+    "related": [
+      "thymus-replacement",
+      "influenza-recall",
+      "subclass-response"
     ]
   },
   {

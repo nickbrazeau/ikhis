@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-510 HOST · 470 PATHOGEN · 110 CONTEXT
+517 HOST · 475 PATHOGEN · 111 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -10723,6 +10723,156 @@ Article and tables · Table 2 and Results, paragraph introducing Figure 3
 Questions · [Complement recovery after transplantation](ATLAS.md#c1q-function)
 
 [Measurement index and dictionary terms](MEASURES.md#c1q-early)
+
+<a id="deletion-response"></a>
+### deletion-response · Study-defined poor or absent response to pneumococcal polysaccharide
+
+**11 of 20 (55%) met a poor or absent response criterion.** No interval given. One of the 11 was asymptomatic.
+
+- Clinic series with antibody evaluation · 32 people with 22q11.2 deletion referred for immune assessment, from infancy to age 22 · Serum
+- Index · Inborn disorder · Vaccine probe · Response classification · Blood or serum
+- Comparison — Response to a vaccine probe in the age-eligible group
+- Denominator — 27 investigated, of whom 20 were at least four years old
+- Window — Clinical evaluation with repeat serum four weeks after indicated vaccination
+- Limits — Low final concentration and insufficient rise above the laboratory limit were combined. The 20 cannot be assumed to be a subset of those with previous illness.
+
+[Gennery 2002](SOURCES.md#12023174) · NEWCASTLE-22Q · [PMID 12023174](https://pubmed.ncbi.nlm.nih.gov/12023174/)
+
+Article and tables · Methods, thresholds, and Results, 27 tested for specific antibody
+
+> Source note · The main Results give the specific antibody denominator as 20 aged at least four among 27 tested. One of the 11 with an impaired response was asymptomatic. The history subset of 26 is a separate count.
+
+Questions · [Recall in 22q11.2 deletion syndrome](ATLAS.md#deletion-recall)
+
+[Measurement index and dictionary terms](MEASURES.md#deletion-response)
+
+<a id="deletion-tetanus"></a>
+### deletion-tetanus · Tetanus antibody at the study cutoff
+
+**All 41 met the study’s tetanus antibody threshold.** A small group with no results below the cutoff. No interval given.
+
+- Prospective observational assessment in Geneva · 41 people aged 1–25 with a confirmed 22q11.2 deletion and available vaccination records · Serum
+- Index · Inborn disorder · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Serologic status across vaccination histories
+- Denominator — 41 participants with vaccine serology. Thirty-five met the age-specific schedule for tetanus.
+- Window — At study assessment in 2022–2023
+- Limits — Time since vaccination varied. The test was not a uniform measurement immediately after a dose or a clinical endpoint.
+
+[Farpour 2025](SOURCES.md#39927887) · GENEVA-22Q · [PMID 39927887](https://pubmed.ncbi.nlm.nih.gov/39927887/)
+
+Article and tables · Table 1, Figure 1 and Vaccine seroprotection according to age
+
+> Source note · The Table 1 row for severe illness following chickenpox gives a count and percentage that do not agree. The atlas uses the repeated-infection row and vaccine serology, not that severity estimate.
+
+Questions · [Recall in 22q11.2 deletion syndrome](ATLAS.md#deletion-recall)
+
+[Measurement index and dictionary terms](MEASURES.md#deletion-tetanus)
+
+<a id="deletion-pneumo"></a>
+### deletion-pneumo · Antibody positivity across pneumococcal types
+
+**15 of the 29 (52%) met the criterion.** No interval for this proportion.
+
+- Prospective observational assessment in Geneva · 41 people aged 1–25 with a confirmed 22q11.2 deletion and available vaccination records · Serum
+- Index · Inborn disorder · Vaccine probe · Response classification · Blood or serum
+- Comparison — At or above the local criterion of 0.5 mg/L in at least four of seven measured types
+- Denominator — 29 of the 41 participants met the study’s definition of completed pneumococcal vaccination
+- Window — At study assessment after prior vaccination
+- Limits — The number of types tested and the rule for combining them differ from a paired rise after a new probe. The test cannot identify the cause of earlier infections.
+
+[Farpour 2025](SOURCES.md#39927887) · GENEVA-22Q · [PMID 39927887](https://pubmed.ncbi.nlm.nih.gov/39927887/)
+
+Article and tables · Methods, pneumococcal criterion and Results, Vaccine seroprotection according to age
+
+> Source note · The Table 1 row for severe illness following chickenpox gives a count and percentage that do not agree. The atlas uses the repeated-infection row and vaccine serology, not that severity estimate.
+
+Questions · [Recall in 22q11.2 deletion syndrome](ATLAS.md#deletion-recall)
+
+[Measurement index and dictionary terms](MEASURES.md#deletion-pneumo)
+
+<a id="deletion-flu"></a>
+### deletion-flu · Influenza antibody response after vaccination
+
+**Geometric mean inhibition titers rose in all groups. The older groups showed no clear difference in frequency of a fourfold rise to any tested component.** No equivalence margin or effect interval in the Results paragraph.
+
+- Prospective seasonal influenza vaccination study · Participants with 22q11.2 deletion and controls. The authors grouped ages 1–3 and 15–40 separately. · Serum
+- Index · Inborn disorder · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Before vs after vaccination and comparison with controls
+- Denominator — 15 children and 20 older participants with a deletion, 13 older controls and 9–11 pediatric controls per assay
+- Window — Baseline and 4–8 weeks after vaccination
+- Limits — Some participants were related. A rise in the group mean does not tell how many people had a fourfold rise.
+
+[Jawad 2011](SOURCES.md#21863400) · PHILADELPHIA-22Q · [PMID 21863400](https://pubmed.ncbi.nlm.nih.gov/21863400/)
+
+Article and tables · Study cohort, Vaccine responses and Figure 3
+
+Questions · [Recall in 22q11.2 deletion syndrome](ATLAS.md#deletion-recall)
+
+[Measurement index and dictionary terms](MEASURES.md#deletion-flu)
+
+<a id="deletion-memory"></a>
+### deletion-memory · Change in the influenza-specific memory B-cell response
+
+**The older controls had a detectable rise in the memory B-cell assay. Neither age group with a deletion showed a statistically clear rise.** P = 0.0294 for the change within older controls. No interval for a between-group difference in changes.
+
+- Prospective seasonal influenza vaccination study · Participants with 22q11.2 deletion and controls. The authors grouped ages 1–3 and 15–40 separately. · Blood cells
+- Index · Inborn disorder · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — Within-group changes after vaccination
+- Denominator — 15 children and 20 older participants with a deletion and 13 older controls. Limited blood was available from young controls.
+- Window — Baseline and 4–8 weeks after vaccination
+- Limits — A significant change in one group and an inconclusive change in another do not establish an interaction. The cell readout differs from serum inhibition.
+
+[Jawad 2011](SOURCES.md#21863400) · PHILADELPHIA-22Q · [PMID 21863400](https://pubmed.ncbi.nlm.nih.gov/21863400/)
+
+Article and tables · Vaccine responses and Figure 3, B-cell ELISpot
+
+Questions · [Recall in 22q11.2 deletion syndrome](ATLAS.md#deletion-recall)
+
+[Measurement index and dictionary terms](MEASURES.md#deletion-memory)
+
+<a id="was-chimerism"></a>
+### was-chimerism · Full donor chimerism by lineage after transplant
+
+**Full T-cell and myeloid donor chimerism was more frequent after myeloablative preparation at all four visits. The analogous B-cell difference was reported only at day 100.** Direction summarized from the reported time comparisons. No single effect common to the visits.
+
+- Multicenter observational transplant study · 308 recipients with Wiskott–Aldrich syndrome at 37 centers, including 262 retrospective and 46 prospective participants · Peripheral blood
+- Index · Inborn disorder · Reconstitution or replacement · Cell state or expression · Blood or serum
+- Comparison — Myeloablative vs reduced-intensity preparation for transplant
+- Denominator — 308 eligible overall. Lineage-specific results depended on samples at each follow-up visit.
+- Window — Day 100, six months, one year and two years
+- Limits — Full chimerism meant more than 95% donor cells in the lineage. Clinical preparation was not randomly assigned. A donor fraction is not a count or functional test.
+
+[Alexander 2026](SOURCES.md#41346295) · NCT02064933 · [PMID 41346295](https://pubmed.ncbi.nlm.nih.gov/41346295/)
+
+Article and tables · Figure 3 and Results, donor chimerism by conditioning intensity
+
+> Source note · The 308-person analysis includes 129 previously reported recipients. The survival model excludes matched related grafts. Laboratory measurements use different available-case groups by time and lineage.
+
+Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
+
+[Measurement index and dictionary terms](MEASURES.md#was-chimerism)
+
+<a id="was-platelets"></a>
+### was-platelets · Platelet count at or below 100,000 per μL, by myeloid donor fraction
+
+**The study reported low counts in 6 of 117 (5.1%), 2 of 14 (14.3%) and 7 of 11 (63.6%), respectively.** The two mixed groups were small. No interval for this three-way comparison in the text.
+
+- Multicenter observational transplant study · 308 recipients with Wiskott–Aldrich syndrome at 37 centers, including 262 retrospective and 46 prospective participants · Peripheral blood
+- Index · Inborn disorder · Reconstitution or replacement · Blood count or hemoglobin index · Blood or serum
+- Comparison — Full vs high mixed vs low mixed myeloid chimerism
+- Denominator — 117 full, 14 high mixed and 11 low mixed donor fractions in the one-year comparison. The analysis excluded 43 recipients with prior splenectomy.
+- Window — One year after transplantation
+- Limits — These are people with blood measurements at the landmark. A platelet threshold describes hematologic recovery and cannot replace an immune challenge.
+
+[Alexander 2026](SOURCES.md#41346295) · NCT02064933 · [PMID 41346295](https://pubmed.ncbi.nlm.nih.gov/41346295/)
+
+Article and tables · Platelet recovery results and Figure 5A
+
+> Source note · The 308-person analysis includes 129 previously reported recipients. The survival model excludes matched related grafts. Laboratory measurements use different available-case groups by time and lineage.
+
+Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
+
+[Measurement index and dictionary terms](MEASURES.md#was-platelets)
 
 ## PATHOGEN
 
@@ -21616,6 +21766,126 @@ Questions · [Complement recovery after transplantation](ATLAS.md#c1q-function)
 
 [Measurement index and dictionary terms](MEASURES.md#c1q-prehistory)
 
+<a id="deletion-history"></a>
+### deletion-history · Severe or recurrent infections in the clinical history
+
+**26 of 32 had severe or recurrent infections. Fourteen had a severe history and 21 a recurrent history.** No interval for the combined proportion. The two categories overlap.
+
+- Clinic series with antibody evaluation · 32 people with 22q11.2 deletion referred for immune assessment, from infancy to age 22 · Clinical assessment
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Clinical history or selected cases · Selected cases
+- Comparison — History meeting either category, allowing overlap
+- Denominator — 32 referred participants
+- Window — Patients identified during 1992–2001. Median follow-up three years.
+- Limits — Referral could be prompted by infection or by the deletion itself. This group is not a population sample of everyone with the deletion.
+
+[Gennery 2002](SOURCES.md#12023174) · NEWCASTLE-22Q · [PMID 12023174](https://pubmed.ncbi.nlm.nih.gov/12023174/)
+
+Article and tables · Methods, referrals and first two Results paragraphs
+
+> Source note · The main Results give the specific antibody denominator as 20 aged at least four among 27 tested. One of the 11 with an impaired response was asymptomatic. The history subset of 26 is a separate count.
+
+Clinical setting · [22q11.2 deletion and earlier illness](SETTINGS.md#deletion-22q)
+
+Questions · [Recall in 22q11.2 deletion syndrome](ATLAS.md#deletion-recall)
+
+[Measurement index and dictionary terms](MEASURES.md#deletion-history)
+
+<a id="deletion-repeated"></a>
+### deletion-repeated · Repeated infections during childhood
+
+**32 of 41 (78%) had repeated infections in childhood.** The report gives a percentage without an interval.
+
+- Prospective observational assessment in Geneva · 41 people aged 1–25 with a confirmed 22q11.2 deletion and available vaccination records · Clinical history
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Clinical history or selected cases · Selected cases
+- Comparison — Recorded histories across the cohort
+- Denominator — 41 participants attending for evaluation
+- Window — Childhood history collected in the 2022–2023 study
+- Limits — The group included people of different ages, so the duration of childhood observed varied. The history combines several sites and causes.
+
+[Farpour 2025](SOURCES.md#39927887) · GENEVA-22Q · [PMID 39927887](https://pubmed.ncbi.nlm.nih.gov/39927887/)
+
+Article and tables · Table 1, Repeated infection in childhood and Results, study population
+
+> Source note · The Table 1 row for severe illness following chickenpox gives a count and percentage that do not agree. The atlas uses the repeated-infection row and vaccine serology, not that severity estimate.
+
+Clinical setting · [22q11.2 deletion and earlier illness](SETTINGS.md#deletion-22q)
+
+Questions · [Recall in 22q11.2 deletion syndrome](ATLAS.md#deletion-recall)
+
+[Measurement index and dictionary terms](MEASURES.md#deletion-repeated)
+
+<a id="was-infections"></a>
+### was-infections · History of severe infection before a graft
+
+**189 had a recorded infection history and 54 had a severe infection history.** History of any infection was unknown for seven. The severe category was reported for all 308.
+
+- Multicenter observational transplant study · 308 recipients with Wiskott–Aldrich syndrome at 37 centers, including 262 retrospective and 46 prospective participants · Clinical history
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Records, registry or codes · Broad infection grouping · Established immune alteration · Descriptive follow-up
+- Comparison — Any infection history vs severe history using the investigators’ criteria
+- Denominator — 308 recipients in the clinical analysis
+- Window — Before transplantation, 1990–2018
+- Limits — Disseminated, invasive or opportunistic disease met the severe definition. These events preceded the post-transplant count measurements.
+
+[Alexander 2026](SOURCES.md#41346295) · NCT02064933 · [PMID 41346295](https://pubmed.ncbi.nlm.nih.gov/41346295/)
+
+Article and tables · Methods, Baseline patient characteristics and Table 1, infections
+
+> Source note · The 308-person analysis includes 129 previously reported recipients. The survival model excludes matched related grafts. Laboratory measurements use different available-case groups by time and lineage.
+
+Clinical setting · [Wiskott–Aldrich syndrome before and after transplant](SETTINGS.md#wiskott)
+
+Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
+
+[Measurement index and dictionary terms](MEASURES.md#was-infections)
+
+<a id="was-mortality"></a>
+### was-mortality · All-cause mortality after transplantation by earlier severe infection
+
+**17 vs 25 deaths. The adjusted hazard ratio was 3.66.** 95% CI 1.92–6.99.
+
+- Multicenter observational transplant study · 308 recipients with Wiskott–Aldrich syndrome at 37 centers, including 262 retrospective and 46 prospective participants · Post-transplant follow-up
+- Index · Inborn disorder · Clinical follow-up · Death or survival · Records, registry or codes · Broad infection grouping · Care after immune reconstitution · Observational groups
+- Comparison — Severe history vs no severe history, accounting for age and donor type
+- Denominator — 46 with and 208 without prior severe infection in the model. Matched related grafts were excluded because the study recorded no deaths in that group.
+- Window — Follow-up after transplant, median 5.3 years overall
+- Limits — An illness before transplant can mark differences in underlying health. The endpoint includes deaths from all causes. The restricted model excludes a donor group.
+
+[Alexander 2026](SOURCES.md#41346295) · NCT02064933 · [PMID 41346295](https://pubmed.ncbi.nlm.nih.gov/41346295/)
+
+Article and tables · Results, survival and Table 3, Severe infection and footnote
+
+> Source note · The 308-person analysis includes 129 previously reported recipients. The survival model excludes matched related grafts. Laboratory measurements use different available-case groups by time and lineage.
+
+Clinical setting · [Wiskott–Aldrich syndrome before and after transplant](SETTINGS.md#wiskott)
+
+Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
+
+[Measurement index and dictionary terms](MEASURES.md#was-mortality)
+
+<a id="was-italy"></a>
+### was-italy · Otitis before diagnosis in classic Wiskott–Aldrich syndrome
+
+**25% had otitis before diagnosis.** Percentage from the infection section. No confidence interval given.
+
+- Multicenter clinical registry · Italian registry including 92 people classified with the classic syndrome and 25 with an X-linked thrombocytopenia phenotype · Clinical history
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Records, registry or codes · Syndrome without specified cause · Established immune alteration · Descriptive follow-up
+- Comparison — History in the classic group, reported as a percentage
+- Denominator — 92 people with the classic phenotype among 117 with regular data in the registry
+- Window — Birth to diagnosis, median age at diagnosis 8.2 months in this group
+- Limits — The time to diagnosis varied widely. The table labels infections as percentages, so the entry does not interpret 25 as a patient count.
+
+[Soresina 2025](SOURCES.md#40547444) · ITALY-WAS-IPINET · [PMID 40547444](https://pubmed.ncbi.nlm.nih.gov/40547444/)
+
+Article and tables · Table 1, Otitis row and footnote c, Results, clinical features
+
+> Source note · The infection rows of Table 1 refer to percentages from birth to diagnosis. The table uses different units for other variables. The separate untreated subgroup counts differ between the Results and the Figure 1 caption and are not used here.
+
+Clinical setting · [Wiskott–Aldrich syndrome before and after transplant](SETTINGS.md#wiskott)
+
+Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
+
+[Measurement index and dictionary terms](MEASURES.md#was-italy)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -23875,3 +24145,25 @@ Article and tables · Results, peripheral B-cell subsets and Figure 2C–D
 Questions · [Memory B cells and antibody maturation](ATLAS.md#cd19-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#cd19-memory)
+
+<a id="was-post-autoimmune"></a>
+### was-post-autoimmune · New autoimmunity after the day-100 T-cell measurement
+
+**10.1% vs 23.5% for any new autoimmunity.** 95% CI 5.1–17.0% vs 12.8–36.1%. Nominal P = 0.0178.
+
+- Multicenter observational transplant study · 308 recipients with Wiskott–Aldrich syndrome at 37 centers, including 262 retrospective and 46 prospective participants · Post-transplant follow-up
+- Index · Inborn disorder · Clinical course · Clinical follow-up
+- Comparison — Full vs mixed T-cell chimerism at day 100
+- Denominator — 101 with full and 54 with mixed donor T-cell fractions at the landmark
+- Window — Three-year cumulative incidence after the landmark
+- Limits — Many lineages, windows and outcomes were assessed. The narrower analysis of autoimmune cytopenias showed less separation. Autoimmunity is distinct from the earlier infection history.
+
+[Alexander 2026](SOURCES.md#41346295) · NCT02064933 · [PMID 41346295](https://pubmed.ncbi.nlm.nih.gov/41346295/)
+
+Article and tables · Table 6, day 100 T-cell rows, two outcome columns
+
+> Source note · The 308-person analysis includes 129 previously reported recipients. The survival model excludes matched related grafts. Laboratory measurements use different available-case groups by time and lineage.
+
+Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
+
+[Measurement index and dictionary terms](MEASURES.md#was-post-autoimmune)
