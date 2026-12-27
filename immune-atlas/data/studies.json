@@ -1391,6 +1391,19 @@
     "access": "Article and tables"
   },
   {
+    "title": "A prospective analysis of lymphocyte phenotype and function over the course of acute sepsis.",
+    "author": "Boomer",
+    "year": "2012",
+    "journal": "Crit Care",
+    "doi": "10.1186/cc11404",
+    "pmc": "PMC3580670",
+    "id": "22742734",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22742734/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3580670/",
+    "notice": "Table 1 reports five nosocomial infections. The outcome paragraph reports six secondary infections and includes post-discharge events. The paper does not fully reconcile the two counts."
+  },
+  {
     "title": "Meditation or exercise for preventing acute respiratory infection: a randomized controlled trial.",
     "author": "Barrett",
     "year": "2012",
@@ -1546,6 +1559,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/23738227/",
     "access": "Article and tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3659484/"
+  },
+  {
+    "title": "Combined dysfunctions of immune cells predict nosocomial infection in critically ill patients.",
+    "author": "Conway Morris",
+    "year": "2013",
+    "journal": "Br J Anaesth",
+    "doi": "10.1093/bja/aet205",
+    "pmc": "",
+    "id": "23756248",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23756248/",
+    "access": "Abstract"
   },
   {
     "title": "Age-associated cross-reactive antibody-dependent cellular cytotoxicity toward 2009 pandemic influenza A virus subtype H1N1.",
@@ -2347,6 +2371,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "Human Myeloid-derived Suppressor Cells are Associated With Chronic Immune Suppression After Severe Sepsis/Septic Shock.",
+    "author": "Mathias",
+    "year": "2017",
+    "journal": "Ann Surg",
+    "doi": "10.1097/sla.0000000000001783",
+    "pmc": "PMC5102824",
+    "id": "27163951",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27163951/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5102824/"
+  },
+  {
     "title": "Persistence of long-lived plasma cells and humoral immunity in individuals responding to CD19-directed CAR T-cell therapy.",
     "author": "Bhoj",
     "year": "2016",
@@ -3036,6 +3072,18 @@
     "id": "29911996",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29911996/",
     "access": "Article results and figures"
+  },
+  {
+    "title": "Cell-surface signatures of immune dysfunction risk-stratify critically ill patients: INFECT study.",
+    "author": "Conway Morris",
+    "year": "2018",
+    "journal": "Intensive Care Med",
+    "doi": "10.1007/s00134-018-5247-0",
+    "pmc": "PMC6006236",
+    "id": "29915941",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29915941/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6006236/"
   },
   {
     "title": "Meditation or exercise for preventing acute respiratory infection (MEPARI-2): A randomized controlled trial.",
@@ -4676,6 +4724,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "The Risk of Serious Infections Before and After Anti-TNF Therapy in Inflammatory Bowel Disease: A Retrospective Cohort Study.",
+    "author": "Holmgren",
+    "year": "2023",
+    "journal": "Inflamm Bowel Dis",
+    "doi": "10.1093/ibd/izac097",
+    "pmc": "PMC9977242",
+    "id": "35776552",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35776552/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977242/"
+  },
+  {
     "title": "The impact of HIV infection on the frequencies, function, spatial localization and heterogeneity of T follicular regulatory cells (TFRs) within human lymph nodes.",
     "author": "Mahlobo",
     "year": "2022",
@@ -5098,6 +5158,19 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/37845149/",
     "access": "Article and tables",
     "notice": "The abstract reports 44 enrolled. Section 3.1 reports 46 consented and 45 starting treatment. The sputum counts refer only to those able to provide a sample at each visit."
+  },
+  {
+    "title": "Histologic Activity in Inflammatory Bowel Disease and Risk of Serious Infections: A Nationwide Study.",
+    "author": "Mårild",
+    "year": "2024",
+    "journal": "Clin Gastroenterol Hepatol",
+    "doi": "10.1016/j.cgh.2023.10.013",
+    "pmc": "PMC10960698",
+    "id": "37913937",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37913937/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10960698/",
+    "notice": "The national analysis counts periods defined by biopsy findings, and a person can contribute more than once. Potential overlap with other Swedish registers has not been quantified."
   },
   {
     "title": "Bimekizumab safety in patients with moderate-to-severe plaque psoriasis: pooled data from up to 3 years of treatment in randomized phase III trials.",

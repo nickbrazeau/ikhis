@@ -616,5 +616,35 @@
       "mott-day",
       "mott-serum"
     ]
+  },
+  {
+    "id": "second-icu",
+    "name": "A second infection in intensive care",
+    "entry": "regulation-in-icu",
+    "start": "Were the same people under observation at each blood test?",
+    "reading": "The UK study classified 51 infections among 138 patients. The entry comparison used 136 people and the day 6–8 comparison used 92. In a separate sepsis study the outcome also included deaths. Neither comparison measures suppression by a regulatory cell directly.",
+    "observations": [
+      "infect-outcomes",
+      "infect-early",
+      "infect-later",
+      "infect-treg",
+      "icu-combined-course",
+      "icu-secretion-division",
+      "icu-myeloid-assay"
+    ]
+  },
+  {
+    "id": "biopsy-hospital",
+    "name": "An infection code after a bowel biopsy",
+    "entry": "inflammation-intervals",
+    "start": "Was infection the reason for admission, and what determined the start of follow-up?",
+    "reading": "The national register included secondary diagnoses and allowed several observation periods per person. The five-hospital study required an admission for infection and considered the first event after a treatment change. Only a subset contributed paired blood measurements.",
+    "observations": [
+      "espresso-codes",
+      "espresso-periods",
+      "swibreg-first",
+      "swibreg-late",
+      "swibreg-crp"
+    ]
   }
 ]

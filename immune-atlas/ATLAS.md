@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-180 questions across 12 families · 992 observations · 561 source records · 886 terms
+182 questions across 12 families · 1008 observations · 567 source records · 891 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 561 source records, 182 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 567 source records, 183 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -24,7 +24,7 @@ Of the 561 source records, 182 rely on abstracts alone. Shared study populations
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
-| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
+| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
 ## How the observations connect
@@ -1089,7 +1089,7 @@ Shared study labels · DREWRY-SEPSIS · VAN-VUGHT-ICU
 
 Dictionary · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Critical illness](DICTIONARY.md#state.icu) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [HLA-DR](DICTIONARY.md#mol.hladr)
 
-Related questions · [Early inflammatory signals](#early-signals) · [Antigen display and recognition](#antigen-display) · [Monocyte class II expression](#monocyte-expression) · [Changing innate responsiveness](#trained-responses) · [Variation across people](#response-spread) · [Cell responses after injury](#trauma-response)
+Related questions · [Early inflammatory signals](#early-signals) · [Antigen display and recognition](#antigen-display) · [Monocyte class II expression](#monocyte-expression) · [Changing innate responsiveness](#trained-responses) · [Variation across people](#response-spread) · [Cell responses after injury](#trauma-response) · [Regulation during critical illness](#regulation-in-icu)
 
 [Back to Sensing](#f03) · [All questions](ATLAS.md)
 
@@ -4255,6 +4255,18 @@ The LEAP and GAP trials provide both immune measurements and adverse-event count
 
 Read the comparisons · [Peanut allergy at age five, initially skin-test negative](EVIDENCE.md#leap-negative) · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri) · [Grass pollen antibodies and skin-test responses during and after treatment](EVIDENCE.md#gap-markers) · [Nonserious nasopharyngitis reports](EVIDENCE.md#gap-nose)
 
+**A fraction and a functional effect**
+
+A small study tested whether cells from patients with sepsis and from controls differed in their ability to suppress T-cell division. It found no clear difference. In other cohorts, the fraction of cells meeting a regulatory definition varied with clinical course. These measurements have different meanings.
+
+Read the comparisons · [T-cell division in the presence of a myeloid population](EVIDENCE.md#icu-myeloid-assay) · [Fraction of T cells with regulatory features](EVIDENCE.md#icu-regulatory-first) · [Regulatory T cells among CD4 cells before a secondary infection](EVIDENCE.md#infect-treg) · [Secondary infection by a combined classification at enrollment](EVIDENCE.md#infect-early)
+
+**An admission for infection or an infection during admission**
+
+One study counted admissions required for infection before and after treatment. Another used infection diagnoses listed during a hospital stay after an intestinal biopsy. In the second study, 12,376 people contributed follow-up after both inflamed and quiet biopsies. The participants, observation times and definitions must stay visible.
+
+Read the comparisons · [Circulating C-reactive protein around treatment initiation](EVIDENCE.md#swibreg-crp) · [First infection requiring hospitalization in each treatment period](EVIDENCE.md#swibreg-first) · [Periods with histologic inflammation or remission](EVIDENCE.md#espresso-periods) · [Inpatient infection diagnosis following an intestinal biopsy](EVIDENCE.md#espresso-codes)
+
 **Open question** — Does an apparent improvement persist after treatment stops, and does it extend beyond the antigen or tissue that was tested?
 
 Start here · [Intestinal inflammation](#gut-regulation) · Across families · [Illness at a given infection burden](#disease-tolerance)
@@ -4353,7 +4365,34 @@ Shared study labels · VARSITY
 
 Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intestinal-inflammation) · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization) · [Hazard ratio](DICTIONARY.md#design.hazard-ratio) · [Weighting for treatment selection](DICTIONARY.md#design.weighting)
 
-Related questions · [Intestinal inflammation](#gut-regulation) · [Carriage and symptomatic illness](#bowel-detection) · [Definitions of remission](#bowel-remission)
+Related questions · [Intestinal inflammation](#gut-regulation) · [Carriage and symptomatic illness](#bowel-detection) · [Definitions of remission](#bowel-remission) · [When the observation period begins](#inflammation-intervals)
+
+[Back to Regulation](#f11) · [All questions](ATLAS.md)
+
+<a id="inflammation-intervals"></a>
+### When the observation period begins
+
+**Do infections track a change in treatment, a blood marker or inflammation on biopsy?**
+
+**HOST** — After anti-TNF treatment began at five hospitals, mean C-reactive protein fell in the 677 people with paired measurements. Tissue remission is a separate assessment.
+
+Evidence · [Circulating C-reactive protein around treatment initiation](EVIDENCE.md#swibreg-crp) · [Clinical remission by the complete Mayo score](EVIDENCE.md#varsity-remission)
+
+**PATHOGEN** — The hospitals recorded similar rates of first infection admissions during the years before and after treatment began, and a lower rate in later follow-up. A separate national study found more inpatient infection diagnoses after biopsies showing inflammation.
+
+Evidence · [First infection requiring hospitalization in each treatment period](EVIDENCE.md#swibreg-first) · [First infection admission after longer exposure](EVIDENCE.md#swibreg-late) · [Inpatient infection diagnosis following an intestinal biopsy](EVIDENCE.md#espresso-codes)
+
+Supporting context · [Periods with histologic inflammation or remission](EVIDENCE.md#espresso-periods)
+
+Shared study labels · SWIBREG-FIVE
+
+**Shared cohort** — A before-and-after comparison starts at treatment. A tissue comparison starts at biopsy and can include several periods from the same person. The two studies also use different definitions of infection.
+
+**Limits** — The five-hospital report did not establish how an individual change in C-reactive protein related to later infection. Overlap across Swedish patient registers is possible. These rates should not be pooled.
+
+Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intestinal-inflammation) · [Inflammatory bowel disease](DICTIONARY.md#is.inflammatory-bowel-disease) · [Histologic remission](DICTIONARY.md#hm.histologic-remission) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Follow-up period defined by a biopsy](DICTIONARY.md#design.biopsy-period) · [Infection recorded during a hospital admission](DICTIONARY.md#event.inpatient-code)
+
+Related questions · [Definitions of remission](#bowel-remission) · [Hospital records and infection](#bowel-hospital) · [Intestinal inflammation](#gut-regulation)
 
 [Back to Regulation](#f11) · [All questions](ATLAS.md)
 
@@ -4528,7 +4567,34 @@ Supporting context · [Estimate of the regulatory cell compartment](EVIDENCE.md#
 
 Dictionary · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [FOXP3](DICTIONARY.md#mol.foxp3) · [Suppressive function](DICTIONARY.md#read.inhibit) · [IPEX syndrome](DICTIONARY.md#state.ipex)
 
-Related questions · [Thymic output after early surgery](#thymic-selection) · [Intestinal inflammation](#gut-regulation) · [Self-tolerance and mucosal disease](#central-tolerance) · [When a higher count includes regulatory cells](#expansion-regulation)
+Related questions · [Thymic output after early surgery](#thymic-selection) · [Intestinal inflammation](#gut-regulation) · [Self-tolerance and mucosal disease](#central-tolerance) · [When a higher count includes regulatory cells](#expansion-regulation) · [Regulation during critical illness](#regulation-in-icu)
+
+[Back to Regulation](#f11) · [All questions](ATLAS.md)
+
+<a id="regulation-in-icu"></a>
+### Regulation during critical illness
+
+**Do cell counts and tests of suppression tell the same story during critical illness?**
+
+**HOST** — After severe sepsis one study found reduced cytokine secretion with similar average cell division. A second showed that myeloid cells from both patients and controls could suppress division in a small functional comparison.
+
+Evidence · [Cytokine secretion and division of blood cells during sepsis](EVIDENCE.md#icu-secretion-division) · [T-cell division in the presence of a myeloid population](EVIDENCE.md#icu-myeloid-assay)
+
+**PATHOGEN** — The first study linked entry tests to a combined endpoint of death or a second infection. Other cohorts related cell fractions to hospital-acquired illness. In the UK study the combined classification at entry did not clearly separate later cases.
+
+Evidence · [Second infection or death after enrollment with severe sepsis](EVIDENCE.md#icu-combined-course) · [Hospital-acquired infection by the course of the blood-cell fraction](EVIDENCE.md#icu-myeloid-illness) · [Infections during single-center follow-up](EVIDENCE.md#icu-regulatory-first-cases) · [Confirmed and clinically likely secondary infections](EVIDENCE.md#infect-outcomes) · [Regulatory T cells among CD4 cells before a secondary infection](EVIDENCE.md#infect-treg) · [Secondary infection by a combined classification at enrollment](EVIDENCE.md#infect-early) · [Secondary infection by the same combined classification later in admission](EVIDENCE.md#infect-later)
+
+Supporting context · [Course of the myeloid suppressor cell fraction](EVIDENCE.md#icu-myeloid-time) · [Fraction of T cells with regulatory features](EVIDENCE.md#icu-regulatory-first)
+
+Shared study labels · PMID-22742734 · UF-SEPSIS-MYEL
+
+**Individual follow-up** — The ability of cells to suppress a response, their abundance, and the date of testing are distinct. A result based on later specimens can differ from an admission comparison.
+
+**Limits** — The functional assays and the UK follow-up involved different patients. Some whole-stay profiles include measurements after clinical change. Nine early infections were omitted from one marker analysis.
+
+Dictionary · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) · [Suppressive function](DICTIONARY.md#read.inhibit) · [Regulatory T-cell fraction](DICTIONARY.md#read.regulatory-share) · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
+
+Related questions · [Counting regulatory cells and testing function](#regulatory-function) · [Blood responses in critical illness](#blood-responsiveness) · [Independence after sepsis](#sepsis-recovery) · [Blood signals around surgery](#signals-surgery)
 
 [Back to Regulation](#f11) · [All questions](ATLAS.md)
 

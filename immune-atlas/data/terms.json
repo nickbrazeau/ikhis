@@ -5966,5 +5966,58 @@
     "aliases": [
       "Postoperative infection"
     ]
+  },
+  {
+    "id": "cell.mdsc",
+    "label": "Myeloid-derived suppressor cells",
+    "definition": "A heterogeneous group of myeloid cells studied for their capacity to reduce other cells’ responses. Clinical studies often first count cells with a specified set of markers.",
+    "apart": "Marker-defined abundance and suppressive function measured in an assay should be reported separately. Cells from people without sepsis can also show suppression in these comparisons.",
+    "type": "cell or cell state",
+    "aliases": [
+      "MDSC",
+      "Myeloid-derived suppressor cell"
+    ]
+  },
+  {
+    "id": "read.regulatory-share",
+    "label": "Regulatory T-cell fraction",
+    "definition": "The percentage of a specified parent population with the features used to classify regulatory T cells in that study.",
+    "apart": "A larger share among CD4 cells may reflect loss of other CD4 cells. It cannot establish how much suppression each cell exerts.",
+    "type": "host measurement",
+    "aliases": [
+      "Regulatory T-cell percentage",
+      "Treg fraction"
+    ]
+  },
+  {
+    "id": "read.myeloid-share",
+    "label": "Fraction of cells with a suppressor phenotype",
+    "definition": "The share of a sampled cell population meeting a study’s marker definition for myeloid-derived suppressor cells.",
+    "apart": "Methods and captions can differ on the parent population. A percentage cannot determine the activity of individual cells.",
+    "type": "host measurement",
+    "aliases": [
+      "MDSC percentage"
+    ]
+  },
+  {
+    "id": "event.inpatient-code",
+    "label": "Infection recorded during a hospital admission",
+    "definition": "An infectious disease diagnosis listed in an inpatient record, either as the main diagnosis or as an additional diagnosis when allowed by the study.",
+    "apart": "An infection recorded in hospital need not have prompted the admission. Neither the place nor time of acquisition follows from the code alone.",
+    "type": "clinical event",
+    "aliases": [
+      "Inpatient infectious disease diagnosis",
+      "Inpatient infection code"
+    ]
+  },
+  {
+    "id": "design.biopsy-period",
+    "label": "Follow-up period defined by a biopsy",
+    "definition": "A span of observation attributed to the tissue appearance at an index biopsy. A later biopsy can start another period for the same person.",
+    "apart": "The number of periods can exceed the number of participants. A single biopsy cannot verify that the tissue remained unchanged throughout follow-up.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Biopsy-defined exposure period"
+    ]
   }
 ]

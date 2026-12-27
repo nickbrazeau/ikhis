@@ -588,6 +588,20 @@ N Engl J Med · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/) · [D
 - PubMed age headings · Aged · Aged, 80 and over
 - Registered studies · [NCT00744263](#reg-nct00744263)
 
+<a id="22742734"></a>
+### Boomer 2012 · 22742734
+
+**A prospective analysis of lymphocyte phenotype and function over the course of acute sepsis.**
+
+Crit Care · [PMID 22742734](https://pubmed.ncbi.nlm.nih.gov/22742734/) · [DOI](https://doi.org/10.1186/cc11404) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3580670/) · Article and tables
+
+> Source note · Table 1 reports five nosocomial infections. The outcome paragraph reports six secondary infections and includes post-discharge events. The paper does not fully reconcile the two counts.
+
+- Study · PMID-22742734 · [Cytokine secretion and division of blood cells during sepsis](EVIDENCE.md#icu-secretion-division) · [Second infection or death after enrollment with severe sepsis](EVIDENCE.md#icu-combined-course)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
+
 <a id="16822903"></a>
 ### Borghans 2006 · 16822903
 
@@ -992,6 +1006,29 @@ Immunity · [PMID 37421943](https://pubmed.ncbi.nlm.nih.gov/37421943/) · [DOI](
 - Study · PMID-37421943 · [Anatomic distribution of T-cell memory in childhood](EVIDENCE.md#childhood-memory)
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
 - PubMed age headings · Child · Child, Preschool · Infant · Infant, Newborn
+
+<a id="23756248"></a>
+### Conway Morris 2013 · 23756248
+
+**Combined dysfunctions of immune cells predict nosocomial infection in critically ill patients.**
+
+Br J Anaesth · [PMID 23756248](https://pubmed.ncbi.nlm.nih.gov/23756248/) · [DOI](https://doi.org/10.1093/bja/aet205) · Abstract
+
+- Study · PMID-23756248 · [Fraction of T cells with regulatory features](EVIDENCE.md#icu-regulatory-first) · [Infections during single-center follow-up](EVIDENCE.md#icu-regulatory-first-cases)
+- PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Young Adult
+
+<a id="29915941"></a>
+### Conway Morris 2018 · 29915941
+
+**Cell-surface signatures of immune dysfunction risk-stratify critically ill patients: INFECT study.**
+
+Intensive Care Med · [PMID 29915941](https://pubmed.ncbi.nlm.nih.gov/29915941/) · [DOI](https://doi.org/10.1007/s00134-018-5247-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6006236/) · Article and tables
+
+- Study · NCT02186522 · [Confirmed and clinically likely secondary infections](EVIDENCE.md#infect-outcomes) · [Regulatory T cells among CD4 cells before a secondary infection](EVIDENCE.md#infect-treg) · [Secondary infection by a combined classification at enrollment](EVIDENCE.md#infect-early) · [Secondary infection by the same combined classification later in admission](EVIDENCE.md#infect-later)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United Kingdom
+- PubMed age headings · Aged · Middle Aged
+- Registered studies · [NCT02186522](#reg-nct02186522)
 
 <a id="35180298"></a>
 ### Cooper 2022 · 35180298
@@ -2617,6 +2654,17 @@ Lancet · [PMID 15541451](https://pubmed.ncbi.nlm.nih.gov/15541451/) · [DOI](ht
 - Reported setting · United States
 - PubMed age headings · Aged · Middle Aged
 
+<a id="35776552"></a>
+### Holmgren 2023 · 35776552
+
+**The Risk of Serious Infections Before and After Anti-TNF Therapy in Inflammatory Bowel Disease: A Retrospective Cohort Study.**
+
+Inflamm Bowel Dis · [PMID 35776552](https://pubmed.ncbi.nlm.nih.gov/35776552/) · [DOI](https://doi.org/10.1093/ibd/izac097) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9977242/) · Article and tables
+
+- Study · SWIBREG-FIVE · [Circulating C-reactive protein around treatment initiation](EVIDENCE.md#swibreg-crp) · [First infection requiring hospitalization in each treatment period](EVIDENCE.md#swibreg-first) · [First infection admission after longer exposure](EVIDENCE.md#swibreg-late)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
+- Reported setting · Sweden
+
 <a id="1641768"></a>
 ### Holt 1992 · 1641768
 
@@ -3901,6 +3949,18 @@ Immunity · [PMID 38301653](https://pubmed.ncbi.nlm.nih.gov/38301653/) · [DOI](
 - Participant groups · Children and adolescents, Adults, Older adults (study description)
 - PubMed age headings · Adult
 
+<a id="27163951"></a>
+### Mathias 2017 · 27163951
+
+**Human Myeloid-derived Suppressor Cells are Associated With Chronic Immune Suppression After Severe Sepsis/Septic Shock.**
+
+Ann Surg · [PMID 27163951](https://pubmed.ncbi.nlm.nih.gov/27163951/) · [DOI](https://doi.org/10.1097/sla.0000000000001783) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5102824/) · Article and tables
+
+- Study · UF-SEPSIS-MYEL · [Course of the myeloid suppressor cell fraction](EVIDENCE.md#icu-myeloid-time) · [T-cell division in the presence of a myeloid population](EVIDENCE.md#icu-myeloid-assay) · [Hospital-acquired infection by the course of the blood-cell fraction](EVIDENCE.md#icu-myeloid-illness)
+- Participant groups · Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult · Aged · Middle Aged
+
 <a id="29385370"></a>
 ### Maude 2018 · 29385370
 
@@ -4309,6 +4369,19 @@ Front Immunol · [PMID 37662953](https://pubmed.ncbi.nlm.nih.gov/37662953/) · [
 - Participant groups · Adults (study description)
 - Reported setting · Brazil
 - Registered studies · [NCT04343729](#reg-nct04343729)
+
+<a id="37913937"></a>
+### Mårild 2024 · 37913937
+
+**Histologic Activity in Inflammatory Bowel Disease and Risk of Serious Infections: A Nationwide Study.**
+
+Clin Gastroenterol Hepatol · [PMID 37913937](https://pubmed.ncbi.nlm.nih.gov/37913937/) · [DOI](https://doi.org/10.1016/j.cgh.2023.10.013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10960698/) · Article and tables
+
+> Source note · The national analysis counts periods defined by biopsy findings, and a person can contribute more than once. Potential overlap with other Swedish registers has not been quantified.
+
+- Study · ESPRESSO-IBD-1990 · [Periods with histologic inflammation or remission](EVIDENCE.md#espresso-periods) · [Inpatient infection diagnosis following an intestinal biopsy](EVIDENCE.md#espresso-codes)
+- Participant groups · Adults (study description)
+- Reported setting · Sweden
 
 <a id="36173679"></a>
 ### Nahar 2022 · 36173679
@@ -7419,6 +7492,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · Germany
 - Linked reports · [31879324](#31879324) · [33671952](#33671952)
+
+<a id="reg-nct02186522"></a>
+### [NCT02186522](https://clinicaltrials.gov/study/NCT02186522) · Immune Failure in Critical Therapy (INFECT) Study
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 16 Years
+- Registry location summary · United Kingdom
+- Linked reports · [29915941](#29915941)
 
 <a id="reg-nct02210780"></a>
 ### [NCT02210780](https://clinicaltrials.gov/study/NCT02210780) · Study of Dupilumab and Immune Responses in Adults With Atopic Dermatitis (AD)

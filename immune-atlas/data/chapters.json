@@ -1026,6 +1026,26 @@
           "gap-markers",
           "gap-nose"
         ]
+      },
+      {
+        "heading": "A fraction and a functional effect",
+        "text": "A small study tested whether cells from patients with sepsis and from controls differed in their ability to suppress T-cell division. It found no clear difference. In other cohorts, the fraction of cells meeting a regulatory definition varied with clinical course. These measurements have different meanings.",
+        "observations": [
+          "icu-myeloid-assay",
+          "icu-regulatory-first",
+          "infect-treg",
+          "infect-early"
+        ]
+      },
+      {
+        "heading": "An admission for infection or an infection during admission",
+        "text": "One study counted admissions required for infection before and after treatment. Another used infection diagnoses listed during a hospital stay after an intestinal biopsy. In the second study, 12,376 people contributed follow-up after both inflamed and quiet biopsies. The participants, observation times and definitions must stay visible.",
+        "observations": [
+          "swibreg-crp",
+          "swibreg-first",
+          "espresso-periods",
+          "espresso-codes"
+        ]
       }
     ]
   },

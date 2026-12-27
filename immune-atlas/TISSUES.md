@@ -282,7 +282,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Germinal center](DICTIONARY.md#site.gc) | 14 | 1 | 11 |
 | [Human milk](DICTIONARY.md#site.milk) | 2 | 1 | 0 |
 | [Intestinal crypt](DICTIONARY.md#site.crypt) | 0 | 0 | 1 |
-| [Intestinal mucosa](DICTIONARY.md#site.intestine) | 10 | 17 | 11 |
+| [Intestinal mucosa](DICTIONARY.md#site.intestine) | 10 | 18 | 12 |
 | [Jejunum](DICTIONARY.md#site.jejunum) | 0 | 0 | 3 |
 | [Kidney](DICTIONARY.md#site.kidney) | 3 | 5 | 0 |
 | [Liver](DICTIONARY.md#site.liver) | 1 | 2 | 4 |
@@ -292,7 +292,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 11 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 143 | 9 | 28 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 146 | 15 | 30 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 16 | 45 | 8 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
@@ -319,7 +319,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [B cell](DICTIONARY.md#cell.b) | 30 | 2 | 9 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
-| [CD4 T cell](DICTIONARY.md#cell.cd4) | 46 | 7 | 8 |
+| [CD4 T cell](DICTIONARY.md#cell.cd4) | 46 | 8 | 8 |
 | [CD8 T cell](DICTIONARY.md#cell.cd8) | 14 | 1 | 4 |
 | [Central memory T cell](DICTIONARY.md#cell.tcm) | 1 | 0 | 0 |
 | [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 3 | 0 | 0 |
@@ -349,6 +349,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Memory T cell](DICTIONARY.md#cell.memory-t) | 0 | 0 | 2 |
 | [Monocyte](DICTIONARY.md#cell.monocyte) | 15 | 1 | 4 |
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 0 | 0 | 2 |
+| [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) | 1 | 1 | 1 |
 | [Naive T cell](DICTIONARY.md#cell.naive) | 11 | 0 | 2 |
 | [Natural killer cell](DICTIONARY.md#cell.nk) | 11 | 0 | 3 |
 | [Neutrophil](DICTIONARY.md#cell.neutrophil) | 35 | 11 | 5 |
@@ -358,7 +359,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Plasmablast](DICTIONARY.md#cell.plasmablast) | 10 | 0 | 1 |
 | [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) | 4 | 0 | 4 |
 | [Red blood cell](DICTIONARY.md#cell.red) | 6 | 0 | 0 |
-| [Regulatory T cell](DICTIONARY.md#cell.treg) | 8 | 2 | 4 |
+| [Regulatory T cell](DICTIONARY.md#cell.treg) | 8 | 7 | 5 |
 | [Stromal cell](DICTIONARY.md#cell.stromal) | 0 | 0 | 2 |
 | [T cell](DICTIONARY.md#cell.t) | 12 | 2 | 7 |
 | [Thymic epithelial cell](DICTIONARY.md#cell.tec) | 0 | 0 | 1 |

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-469 HOST · 420 PATHOGEN · 103 CONTEXT
+472 HOST · 430 PATHOGEN · 106 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -7852,7 +7852,7 @@ Registry results · Primary outcome, clinical remission. Also PMID 31553834.
 
 [Earlier record · P02-H3](INVENTORY.md#p02-h3)
 
-Questions · [Definitions of remission](ATLAS.md#bowel-remission)
+Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [When the observation period begins](ATLAS.md#inflammation-intervals)
 
 [Measurement index and dictionary terms](MEASURES.md#varsity-remission)
 
@@ -9743,6 +9743,68 @@ Abstract · Abstract, repeated plasma and whole-blood findings
 Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
 
 [Measurement index and dictionary terms](MEASURES.md#periop-paired)
+
+<a id="icu-secretion-division"></a>
+### icu-secretion-division · Cytokine secretion and division of blood cells during sepsis
+
+**Cells from patients secreted less interferon gamma after stimulation. Average proliferative responses were similar between groups.** The text describes lower secretion at both times. No interval for the proliferation contrast was extracted.
+
+- Prospective intensive care cohort with functional testing at enrollment · Adults receiving mechanical ventilation during severe sepsis and control volunteers in St Louis · Peripheral blood cells
+- Index · Acquired dysfunction · Functional test on a sample · Multiple readouts · Blood or serum
+- Comparison — Adults with severe sepsis versus controls
+- Denominator — 24 patients and 12 control subjects in Table 1. Availability varied across measurements.
+- Window — At enrollment and at the end of study participation
+- Limits — These results concern different outputs of the same broad cell population. Similar mean proliferation is insufficient to establish equivalence.
+
+[Boomer 2012](SOURCES.md#22742734) · PMID-22742734 · [PMID 22742734](https://pubmed.ncbi.nlm.nih.gov/22742734/)
+
+Article and tables · Table 1 and Figure 6, cytokine secretion and proliferation
+
+> Source note · Table 1 reports five nosocomial infections. The outcome paragraph reports six secondary infections and includes post-discharge events. The paper does not fully reconcile the two counts.
+
+Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+
+[Measurement index and dictionary terms](MEASURES.md#icu-secretion-division)
+
+<a id="icu-myeloid-assay"></a>
+### icu-myeloid-assay · T-cell division in the presence of a myeloid population
+
+**Both sources of myeloid cells reduced T-cell division. The authors found no clear difference in the extent of suppression between sources.** No confidence interval for the between-group comparison was extracted.
+
+- Longitudinal blood sampling with separate functional assays and hospital follow-up · Adults in surgical intensive care with severe sepsis or septic shock at the University of Florida · Human blood cell comparison
+- Index · Acquired dysfunction · Cell or tissue assay · Cellular activity · Human cells or tissue
+- Comparison — Myeloid cells from the two participant groups compared on a common responder population
+- Denominator — Cells from four patients and four controls in Figure 2B. The responding T cells were from healthy donors.
+- Window — Laboratory comparison on a small subset
+- Limits — The cellular assay did not include all 67 patients. More cells of a given phenotype in the blood need not mean greater suppression per cell.
+
+[Mathias 2017](SOURCES.md#27163951) · UF-SEPSIS-MYEL · [PMID 27163951](https://pubmed.ncbi.nlm.nih.gov/27163951/)
+
+Article and tables · Figure 2A–B, including its sample counts
+
+Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+
+[Measurement index and dictionary terms](MEASURES.md#icu-myeloid-assay)
+
+<a id="swibreg-crp"></a>
+### swibreg-crp · Circulating C-reactive protein around treatment initiation
+
+**Mean concentration fell from 18.1 to 6.5 mg/L.** 95% CIs 16.0–20.2 and 5.4–7.7 mg/L. P &lt; 0.001 in the paired analysis.
+
+- Chart review of a registry cohort before and after treatment initiation · People aged 6–87 with inflammatory bowel disease starting anti-TNF treatment at five Swedish hospitals in 1999–2016 · Blood
+- Index · Inflammatory bowel disease · Treatment in clinical care · Soluble marker · Blood or serum
+- Comparison — Before the first anti-TNF course versus follow-up
+- Denominator — 677 of the 980 patients had measurements both before and after initiation.
+- Window — Before treatment and at three months in Figure 4
+- Limits — These data describe the tested subset. This blood marker is not a tissue diagnosis or an observed link between individual changes and infection.
+
+[Holmgren 2023](SOURCES.md#35776552) · SWIBREG-FIVE · [PMID 35776552](https://pubmed.ncbi.nlm.nih.gov/35776552/)
+
+Article and tables · C-reactive protein results and Figure 4
+
+Questions · [When the observation period begins](ATLAS.md#inflammation-intervals)
+
+[Measurement index and dictionary terms](MEASURES.md#swibreg-crp)
 
 ## PATHOGEN
 
@@ -18514,6 +18576,210 @@ Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
 
 [Measurement index and dictionary terms](MEASURES.md#periop-illness)
 
+<a id="icu-combined-course"></a>
+### icu-combined-course · Second infection or death after enrollment with severe sepsis
+
+**The group with either event had lower induced interferon gamma secretion and higher circulating IL-6 at entry. Ten patients survived without a second infection.** The text reports two infections after discharge. Table 1 separately gives five nosocomial infections.
+
+- Prospective intensive care cohort with functional testing at enrollment · Adults receiving mechanical ventilation during severe sepsis and control volunteers in St Louis · Hospital course and readmissions
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Clinical and laboratory criteria · Broad infection grouping · Earlier immune marker · Marker association
+- Comparison — Patients who died or had a second infection versus those who survived without another infection
+- Denominator — 24 enrolled patients. The outcome paragraph lists 10 deaths and 6 second infections with 2 people in both groups.
+- Window — Entry blood samples, hospital course and readmission for infection within 28 days of enrollment
+- Limits — Death and infection overlap. A difference for the combined outcome cannot establish the association for infection alone. The two infection counts have different labels.
+
+[Boomer 2012](SOURCES.md#22742734) · PMID-22742734 · [PMID 22742734](https://pubmed.ncbi.nlm.nih.gov/22742734/)
+
+Article and tables · Methods on clinical follow-up, Table 1 and Figure 7A–B with accompanying event counts
+
+> Source note · Table 1 reports five nosocomial infections. The outcome paragraph reports six secondary infections and includes post-discharge events. The paper does not fully reconcile the two counts.
+
+Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+
+[Measurement index and dictionary terms](MEASURES.md#icu-combined-course)
+
+<a id="icu-myeloid-illness"></a>
+### icu-myeloid-illness · Hospital-acquired infection by the course of the blood-cell fraction
+
+**The crude odds ratio was 6.67 and the estimate accounting for age and comorbidity count was 8.40.** 95% CIs 1.32–33.69 and 1.48–47.53.
+
+- Longitudinal blood sampling with separate functional assays and hospital follow-up · Adults in surgical intensive care with severe sepsis or septic shock at the University of Florida · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · New event · Defined study endpoint · Broad infection grouping · Course in diagnosed cases · Observational groups
+- Comparison — Sustained high versus sustained low myeloid cell percentages over time
+- Denominator — 35 of the 67 selected patients had at least one hospital-acquired infection.
+- Window — Serial measurements and infections over the same admission
+- Limits — The trajectory uses measurements during follow-up. It is unclear which values preceded each event. Patients with infections had longer stays and more opportunities for observation.
+
+[Mathias 2017](SOURCES.md#27163951) · UF-SEPSIS-MYEL · [PMID 27163951](https://pubmed.ncbi.nlm.nih.gov/27163951/)
+
+Article and tables · Table 1B and results on hospital course
+
+Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+
+[Measurement index and dictionary terms](MEASURES.md#icu-myeloid-illness)
+
+<a id="icu-regulatory-first-cases"></a>
+### icu-regulatory-first-cases · Infections during single-center follow-up
+
+**33 patients (35%) developed hospital-acquired infection. The authors reported an association with a change in the regulatory T-cell measure.** The reported adjusted hazard ratio for the regulatory cell comparison was 2.4, 95% CI 1.1–5.4.
+
+- Single-center prospective cohort with serial cell phenotyping · Critically ill people in a teaching hospital intensive care unit · Intensive care follow-up
+- Index · Acquired dysfunction · Clinical follow-up · New event · Defined study endpoint · Broad infection grouping · Community or other follow-up · Marker association
+- Comparison — Cases identified with prespecified clinical criteria
+- Denominator — 95 analyzed patients
+- Window — During the intensive care study
+- Limits — The abstract does not establish a single fixed sampling day for that contrast. The later multicenter study redefined the marker categories.
+
+[Conway Morris 2013](SOURCES.md#23756248) · PMID-23756248 · [PMID 23756248](https://pubmed.ncbi.nlm.nih.gov/23756248/)
+
+Abstract · Abstract, infection count and time-adjusted model
+
+Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+
+[Measurement index and dictionary terms](MEASURES.md#icu-regulatory-first-cases)
+
+<a id="infect-outcomes"></a>
+### infect-outcomes · Confirmed and clinically likely secondary infections
+
+**51 of 138 people (37%) had a secondary infection. Of those, 34 met confirmation criteria and 17 were judged highly likely on review.** Median time from intensive care admission to infection was 7 days, interquartile range 3–11.
+
+- INFECT prospective multicenter cohort with repeated measurements · Adults receiving organ support in four UK intensive care units · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · New event · Adjudicated outcome · Broad infection grouping · Community or other follow-up · Descriptive follow-up
+- Comparison — Confirmed infections and those judged highly likely
+- Denominator — 148 enrolled, 138 analyzed. Enrollment followed intensive care admission by a median of 1.5 days.
+- Window — From entry until study day 16, including ward follow-up and review for readmission
+- Limits — Nine infections occurred within 48 hours of entry. The marker analysis that needed a prior sample omitted those cases.
+
+[Conway Morris 2018](SOURCES.md#29915941) · NCT02186522 · [PMID 29915941](https://pubmed.ncbi.nlm.nih.gov/29915941/)
+
+Article and tables · Table 1 and results on recruitment and infection ascertainment
+
+Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+
+[Measurement index and dictionary terms](MEASURES.md#infect-outcomes)
+
+<a id="infect-treg"></a>
+### infect-treg · Regulatory T cells among CD4 cells before a secondary infection
+
+**The reported odds ratio for subsequent infection was 2.41.** 95% CI 1.14–5.11.
+
+- INFECT prospective multicenter cohort with repeated measurements · Adults receiving organ support in four UK intensive care units · Blood and clinical follow-up
+- Index · Acquired dysfunction · Blood with paired assessment · New event · Adjudicated outcome · Broad infection grouping · Earlier immune marker · Marker-defined groups
+- Comparison — Higher versus lower regulatory fraction by the authors’ study-derived division
+- Denominator — 138 patients in the clinical analysis, with 9 early infections excluded from the main marker analysis
+- Window — Sample preceding infection by at least 48 hours, or a sample selected relative to another endpoint
+- Limits — The study re-estimated the division using these outcomes after changing measurement methods. This result is for a fraction of cells and cannot demonstrate suppression or performance at admission.
+
+[Conway Morris 2018](SOURCES.md#29915941) · NCT02186522 · [PMID 29915941](https://pubmed.ncbi.nlm.nih.gov/29915941/)
+
+Article and tables · Definition of sample selection and cutoffs, Table 2, regulatory cell row
+
+Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+
+[Measurement index and dictionary terms](MEASURES.md#infect-treg)
+
+<a id="infect-early"></a>
+### infect-early · Secondary infection by a combined classification at enrollment
+
+**At enrollment 26 of 65 and 25 of 71 later had infection. The hazard ratio was 1.18.** 95% CI 0.67–2.1. Log-rank P = 0.55.
+
+- INFECT prospective multicenter cohort with repeated measurements · Adults receiving organ support in four UK intensive care units · Blood and clinical follow-up
+- Index · Acquired dysfunction · Blood with paired assessment · New event · Adjudicated outcome · Broad infection grouping · Earlier immune marker · Marker-defined groups
+- Comparison — Study-defined higher versus lower group using multiple cell measurements
+- Denominator — 136 classified participants, 65 and 71 at enrollment
+- Window — At study entry, then follow-up through day 16
+- Limits — An entry classification gave no clear separation. The authors also analyzed specimens selected in relation to future events. That answers a different question.
+
+[Conway Morris 2018](SOURCES.md#29915941) · NCT02186522 · [PMID 29915941](https://pubmed.ncbi.nlm.nih.gov/29915941/)
+
+Article and tables · Table 4, day 0, and results on the enrollment sample
+
+Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+
+[Measurement index and dictionary terms](MEASURES.md#infect-early)
+
+<a id="infect-later"></a>
+### infect-later · Secondary infection by the same combined classification later in admission
+
+**On days 2–4 the subsequent counts were 20 of 47 versus 14 of 75. On days 6–8 the counts were 14 of 35 versus 7 of 57.** Hazard ratios were 2.80 (95% CI 1.40–5.70) and 4.30 (1.70–10.20), respectively.
+
+- INFECT prospective multicenter cohort with repeated measurements · Adults receiving organ support in four UK intensive care units · Blood and clinical follow-up
+- Index · Acquired dysfunction · Blood with paired assessment · New event · Adjudicated outcome · Broad infection grouping · Earlier immune marker · Marker-defined groups
+- Comparison — Study-defined higher versus lower group among those evaluated at each later window
+- Denominator — 122 classified participants on days 2–4, 47 and 75. At days 6–8 the groups numbered 35 and 57.
+- Window — Study days 2–4 and 6–8 with subsequent events through day 16
+- Limits — Later contrasts include different people still observed and at risk. The repeated analyses overlap and do not show that testing later causes a better outcome.
+
+[Conway Morris 2018](SOURCES.md#29915941) · NCT02186522 · [PMID 29915941](https://pubmed.ncbi.nlm.nih.gov/29915941/)
+
+Article and tables · Table 4, study days 2–4 and 6–8
+
+Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+
+[Measurement index and dictionary terms](MEASURES.md#infect-later)
+
+<a id="swibreg-first"></a>
+### swibreg-first · First infection requiring hospitalization in each treatment period
+
+**There were 18 versus 21 infections, or 2.11 versus 2.19 per 100 person-years. The incidence rate ratio was 0.97.** 95% CI 0.51–1.84. The interval includes substantial changes in either direction.
+
+- Chart review of a registry cohort before and after treatment initiation · People aged 6–87 with inflammatory bowel disease starting anti-TNF treatment at five Swedish hospitals in 1999–2016 · Hospital records
+- Index · Inflammatory bowel disease · Clinical follow-up · Health care use · Clinical assessment · Broad infection grouping · Therapy or care strategy · Within-person change
+- Comparison — First year on treatment versus the preceding year
+- Denominator — 980 patients. The pretreatment year contributed 958 person-years and the first treatment year 854.
+- Window — A year either side of anti-TNF initiation
+- Limits — The investigators counted at most one event per person before treatment and one after initiation. Perianal and intra-abdominal abscesses were analyzed separately.
+
+[Holmgren 2023](SOURCES.md#35776552) · SWIBREG-FIVE · [PMID 35776552](https://pubmed.ncbi.nlm.nih.gov/35776552/)
+
+Article and tables · Methods on case definition and Table 2, first two total rows
+
+Questions · [When the observation period begins](ATLAS.md#inflammation-intervals)
+
+[Measurement index and dictionary terms](MEASURES.md#swibreg-first)
+
+<a id="swibreg-late"></a>
+### swibreg-late · First infection admission after longer exposure
+
+**Rates were 1.22 versus 2.19 per 100 person-years. The incidence rate ratio was 0.56.** 95% CI 0.33–0.95. There were 59 events in the entire post-initiation analysis, including 18 in year one.
+
+- Chart review of a registry cohort before and after treatment initiation · People aged 6–87 with inflammatory bowel disease starting anti-TNF treatment at five Swedish hospitals in 1999–2016 · Hospital records
+- Index · Inflammatory bowel disease · Clinical follow-up · Health care use · Clinical assessment · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Time after year one versus the year before treatment
+- Denominator — 41 first events over 3,359 person-years beyond year one. The reference period had 21 over 958 person-years.
+- Window — Follow-up beyond the first year of therapy
+- Limits — Patients remaining under observation and free of earlier events contribute the later time. This comparison cannot separate treatment effects from changing disease activity and selection.
+
+[Holmgren 2023](SOURCES.md#35776552) · SWIBREG-FIVE · [PMID 35776552](https://pubmed.ncbi.nlm.nih.gov/35776552/)
+
+Article and tables · Statistical methods and Table 2, last total row with pretreatment reference
+
+Questions · [When the observation period begins](ATLAS.md#inflammation-intervals)
+
+[Measurement index and dictionary terms](MEASURES.md#swibreg-late)
+
+<a id="espresso-codes"></a>
+### espresso-codes · Inpatient infection diagnosis following an intestinal biopsy
+
+**Infection rates were 4.62 versus 2.53 per 100 person-years. The adjusted hazard ratio was 1.59.** 95% CIs 4.46–4.78 and 2.36–2.70 for rates, 1.48–1.72 for the hazard ratio.
+
+- Biopsy findings linked to inpatient outcomes in a population-based cohort · Swedish national cohort with inflammatory bowel disease and ileocolorectal pathology reports from 1990–2016 · Linked hospital records
+- Index · Inflammatory bowel disease · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Earlier immune marker · Marker-defined groups
+- Comparison — Biopsy showing inflammation versus histologic remission
+- Denominator — 3,271 recorded infections over 70,846 person-years with inflammation and 853 over 33,666 person-years with remission.
+- Window — First serious infection in follow-up after biopsy, up to 12 months
+- Limits — The definition accepts a principal or contributory inpatient diagnosis. People with a previous inpatient infection diagnosis were excluded from the main analysis. Disease severity and treatment may contribute.
+
+[Mårild 2024](SOURCES.md#37913937) · ESPRESSO-IBD-1990 · [PMID 37913937](https://pubmed.ncbi.nlm.nih.gov/37913937/)
+
+Article and tables · Outcome definition, statistical analysis, Table 2 overall row and Figure 2
+
+> Source note · The national analysis counts periods defined by biopsy findings, and a person can contribute more than once. Potential overlap with other Swedish registers has not been quantified.
+
+Questions · [When the observation period begins](ATLAS.md#inflammation-intervals)
+
+[Measurement index and dictionary terms](MEASURES.md#espresso-codes)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -20623,3 +20889,65 @@ Article and tables · Figure 3A–B and text on paired serum and whole-blood mea
 Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
 
 [Measurement index and dictionary terms](MEASURES.md#mott-serum)
+
+<a id="icu-myeloid-time"></a>
+### icu-myeloid-time · Course of the myeloid suppressor cell fraction
+
+**The investigators found a higher proportion of cells with this phenotype during sepsis. In people still hospitalized at day 28 it remained elevated.** Descriptive time course. Late observations are conditional on continued hospitalization.
+
+- Longitudinal blood sampling with separate functional assays and hospital follow-up · Adults in surgical intensive care with severe sepsis or septic shock at the University of Florida · Blood
+- Index · Acquired dysfunction · Cell abundance · Blood or serum
+- Comparison — Repeated samples from patients and comparison samples from healthy subjects
+- Denominator — 74 people provided initial specimens. Two with a single sample and five who died within seven days were excluded, leaving 67.
+- Window — Through hospital day 28 while still under observation
+- Limits — The methods refer to live cells and Table 1 to total leukocytes when describing the percentage. Its time course describes a selected group.
+
+[Mathias 2017](SOURCES.md#27163951) · UF-SEPSIS-MYEL · [PMID 27163951](https://pubmed.ncbi.nlm.nih.gov/27163951/)
+
+Article and tables · Statistical analysis, cohort characteristics, Figure 1A and Table 1 notes
+
+Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+
+[Measurement index and dictionary terms](MEASURES.md#icu-myeloid-time)
+
+<a id="icu-regulatory-first"></a>
+### icu-regulatory-first · Fraction of T cells with regulatory features
+
+**The regulatory T-cell percentage was higher at days 6–10. Other cell populations showed changes over a broader interval.** The abstract provides no interval or effect magnitude for the percentage difference.
+
+- Single-center prospective cohort with serial cell phenotyping · Critically ill people in a teaching hospital intensive care unit · Blood
+- Index · Acquired dysfunction · Cell abundance · Blood or serum
+- Comparison — Intensive care patients versus healthy comparators
+- Denominator — 96 enrolled and 95 analyzed. Visit-specific numbers are not given in the abstract.
+- Window — Serial sampling in the first days of hospitalization
+- Limits — A difference in the fraction of cells meeting a definition does not establish a change in their function.
+
+[Conway Morris 2013](SOURCES.md#23756248) · PMID-23756248 · [PMID 23756248](https://pubmed.ncbi.nlm.nih.gov/23756248/)
+
+Abstract · Abstract, chronology of immune measurements
+
+Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+
+[Measurement index and dictionary terms](MEASURES.md#icu-regulatory-first)
+
+<a id="espresso-periods"></a>
+### espresso-periods · Periods with histologic inflammation or remission
+
+**There were 68,666 inflammation periods and 34,680 remission periods. A total of 12,376 people contributed to both categories.** Median one biopsy report per person, range 1–16.
+
+- Biopsy findings linked to inpatient outcomes in a population-based cohort · Swedish national cohort with inflammatory bowel disease and ileocolorectal pathology reports from 1990–2016 · Ileum, colon or rectum
+- Index · Inflammatory bowel disease · Tissue structure · Intestine
+- Comparison — Histologic inflammation versus remission
+- Denominator — 55,626 individuals. Of these, 43,523 contributed periods with inflammation and 24,479 contributed periods with remission.
+- Window — From each qualifying biopsy for up to 12 months
+- Limits — The study used tissue appearance as a marker during subsequent follow-up. A repeat biopsy showing the other state could end a period. The group totals are not independent cohorts.
+
+[Mårild 2024](SOURCES.md#37913937) · ESPRESSO-IBD-1990 · [PMID 37913937](https://pubmed.ncbi.nlm.nih.gov/37913937/)
+
+Article and tables · Study population, definition of exposure periods, Figure 1 and opening results
+
+> Source note · The national analysis counts periods defined by biopsy findings, and a person can contribute more than once. Potential overlap with other Swedish registers has not been quantified.
+
+Questions · [When the observation period begins](ATLAS.md#inflammation-intervals)
+
+[Measurement index and dictionary terms](MEASURES.md#espresso-periods)

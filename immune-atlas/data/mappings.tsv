@@ -24,6 +24,7 @@ cell.langerhans	Concept	CL:0000453	Langerhans cell	2026-12-22	2026-12-27	-	-
 cell.llpc	Broader category	CL:0000786	plasma cell	2026-12-22	2026-12-27	The atlas addresses persistence across marker definitions. The human marrow study and the narrower ontology definition use different surface phenotypes.	-
 cell.macrophage	Concept	CL:0000235	macrophage	2026-12-22	2026-12-27	-	-
 cell.mast	Concept	CL:0000097	mast cell	2026-12-22	2026-12-27	-	-
+cell.mdsc	Concept	CL:0000889	myeloid suppressor cell	2026-12-22	2026-12-27	The class describes suppressive capacity. In the cohort, cell surface features defined the count and a smaller functional comparison measured suppression.	-
 cell.melanocyte	Concept	CL:0000148	melanocyte	2026-12-22	2026-12-27	-	-
 cell.memory-b	Concept	CL:0000787	memory B cell	2026-12-22	2026-12-27	-	-
 cell.memory-t	Concept	CL:0000813	memory T cell	2026-12-22	2026-12-27	-	-

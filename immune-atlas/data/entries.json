@@ -1085,7 +1085,8 @@
       "monocyte-expression",
       "trained-responses",
       "response-spread",
-      "trauma-response"
+      "trauma-response",
+      "regulation-in-icu"
     ]
   },
   {
@@ -4697,7 +4698,40 @@
     "related": [
       "gut-regulation",
       "bowel-detection",
-      "bowel-remission"
+      "bowel-remission",
+      "inflammation-intervals"
+    ]
+  },
+  {
+    "id": "inflammation-intervals",
+    "family": "F11",
+    "name": "When the observation period begins",
+    "question": "Do infections track a change in treatment, a blood marker or inflammation on biopsy?",
+    "link": "Shared cohort",
+    "observations": [
+      "swibreg-crp",
+      "swibreg-first",
+      "swibreg-late",
+      "espresso-periods",
+      "espresso-codes",
+      "varsity-remission"
+    ],
+    "terms": [
+      "fn.regulate-intestinal-inflammation",
+      "is.inflammatory-bowel-disease",
+      "hm.histologic-remission",
+      "mol.crp",
+      "design.biopsy-period",
+      "event.inpatient-code"
+    ],
+    "host": "After anti-TNF treatment began at five hospitals, mean C-reactive protein fell in the 677 people with paired measurements. Tissue remission is a separate assessment.",
+    "clinical": "The hospitals recorded similar rates of first infection admissions during the years before and after treatment began, and a lower rate in later follow-up. A separate national study found more inpatient infection diagnoses after biopsies showing inflammation.",
+    "reading": "A before-and-after comparison starts at treatment. A tissue comparison starts at biopsy and can include several periods from the same person. The two studies also use different definitions of infection.",
+    "boundary": "The five-hospital report did not establish how an individual change in C-reactive protein related to later infection. Overlap across Swedish patient registers is possible. These rates should not be pooled.",
+    "related": [
+      "bowel-remission",
+      "bowel-hospital",
+      "gut-regulation"
     ]
   },
   {
@@ -4923,7 +4957,46 @@
       "thymic-selection",
       "gut-regulation",
       "central-tolerance",
-      "expansion-regulation"
+      "expansion-regulation",
+      "regulation-in-icu"
+    ]
+  },
+  {
+    "id": "regulation-in-icu",
+    "family": "F11",
+    "name": "Regulation during critical illness",
+    "question": "Do cell counts and tests of suppression tell the same story during critical illness?",
+    "link": "Individual follow-up",
+    "observations": [
+      "icu-secretion-division",
+      "icu-combined-course",
+      "icu-myeloid-time",
+      "icu-myeloid-assay",
+      "icu-myeloid-illness",
+      "icu-regulatory-first",
+      "icu-regulatory-first-cases",
+      "infect-outcomes",
+      "infect-treg",
+      "infect-early",
+      "infect-later"
+    ],
+    "terms": [
+      "fn.regulatory",
+      "cell.treg",
+      "cell.mdsc",
+      "read.inhibit",
+      "read.regulatory-share",
+      "event.secondary"
+    ],
+    "host": "After severe sepsis one study found reduced cytokine secretion with similar average cell division. A second showed that myeloid cells from both patients and controls could suppress division in a small functional comparison.",
+    "clinical": "The first study linked entry tests to a combined endpoint of death or a second infection. Other cohorts related cell fractions to hospital-acquired illness. In the UK study the combined classification at entry did not clearly separate later cases.",
+    "reading": "The ability of cells to suppress a response, their abundance, and the date of testing are distinct. A result based on later specimens can differ from an admission comparison.",
+    "boundary": "The functional assays and the UK follow-up involved different patients. Some whole-stay profiles include measurements after clinical change. Nine early infections were omitted from one marker analysis.",
+    "related": [
+      "regulatory-function",
+      "blood-responsiveness",
+      "sepsis-recovery",
+      "signals-surgery"
     ]
   },
   {
