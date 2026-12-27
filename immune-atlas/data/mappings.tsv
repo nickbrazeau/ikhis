@@ -98,6 +98,7 @@ drug.palifermin	Ingredient	RxNorm:196319	palifermin	07-Dec-2026	2026-12-27	Ingre
 drug.pegcetacoplan	Ingredient	RxNorm:2557372	pegcetacoplan	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.pegfilgrastim	Ingredient	RxNorm:338036	pegfilgrastim	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.pilocarpine	Ingredient	RxNorm:8328	pilocarpine	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.plerixafor	Ingredient	RxNorm:733003	plerixafor	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.prednisone	Ingredient	RxNorm:8640	prednisone	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.ravulizumab	Ingredient	RxNorm:2107301	ravulizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.rituximab	Ingredient	RxNorm:121191	rituximab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
@@ -255,8 +256,12 @@ mol.ctla4	Encoding gene	HGNC:2505	CTLA4	UniProtKB cross-reference	2026-12-27	-	U
 mol.ctla4	Human protein	UniProtKB:P16410	Cytotoxic T-lymphocyte protein 4	Reviewed human record	2026-12-27	-	HGNC:2505
 mol.cxcl10	Encoding gene	HGNC:10637	CXCL10	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P02778
 mol.cxcl10	Human protein	UniProtKB:P02778	C-X-C motif chemokine 10	Reviewed human record	2026-12-27	-	HGNC:10637
+mol.cxcl12	Encoding gene	HGNC:10672	CXCL12	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P48061
+mol.cxcl12	Human protein	UniProtKB:P48061	Stromal cell-derived factor 1	Reviewed human record	2026-12-27	-	HGNC:10672
 mol.cxcl9	Encoding gene	HGNC:7098	CXCL9	UniProtKB cross-reference	2026-12-27	-	UniProtKB:Q07325
 mol.cxcl9	Human protein	UniProtKB:Q07325	C-X-C motif chemokine 9	Reviewed human record	2026-12-27	-	HGNC:7098
+mol.cxcr4	Encoding gene	HGNC:2561	CXCR4	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P61073
+mol.cxcr4	Human protein	UniProtKB:P61073	C-X-C chemokine receptor type 4	Reviewed human record	2026-12-27	-	HGNC:2561
 mol.fabp2	Encoding gene	HGNC:3556	FABP2	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P12104
 mol.fabp2	Human protein	UniProtKB:P12104	Fatty acid-binding protein, intestinal	Reviewed human record	2026-12-27	-	HGNC:3556
 mol.fcer1	Concept	GO:0032998	Fc-epsilon receptor I complex	2026-07-26	2026-12-27	-	-
@@ -415,6 +420,7 @@ state.ctcl	Concept	MONDO:0000607	primary cutaneous T-cell non-Hodgkin lymphoma	2
 state.dialysis	Broader category	MONDO:0004375	end stage renal failure	2026-12-01	2026-12-27	The disease term omits current dialysis treatment.	-
 state.fanconi	Concept	MONDO:0019391	Fanconi anemia	2026-12-01	2026-12-27	Includes several genetic forms. The studies use a clinical or laboratory diagnosis and report varying marrow status.	-
 state.fcas	Concept	MONDO:0018768	familial cold autoinflammatory syndrome	2026-12-01	2026-12-27	-	-
+state.felty	Concept	MONDO:0007603	Felty syndrome	2026-12-01	2026-12-27	-	-
 state.fmf	Concept	MONDO:0018088	familial Mediterranean fever	2026-12-01	2026-12-27	-	-
 state.food-allergy	Broader category	MONDO:0700226	food allergy	2026-12-01	2026-12-27	The atlas term specifies clinical reactivity to peanut.	-
 state.good	Concept	MONDO:0015696	Good syndrome	2026-12-01	2026-12-27	The clinical series used overlapping but distinct diagnostic criteria.	-

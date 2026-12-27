@@ -320,6 +320,15 @@
     "clinical_role": "Treated series"
   },
   {
+    "id": "drug.plerixafor",
+    "group": "Cell activation, numbers and movement",
+    "note": "The crossover trial compared two active treatments. The prespecified infection outcome did not establish superiority. Earlier reports followed the same three adults.",
+    "host": "whim-cross-alc",
+    "host_role": "Direct comparison",
+    "clinical": "whim-cross-score",
+    "clinical_role": "Direct comparison"
+  },
+  {
     "id": "drug.rituximab",
     "group": "Cell activation, numbers and movement",
     "note": "The vaccine comparison added rituximab to methotrexate. The registry compared patients by IgG before treatment. The endpoints measure different aspects of antibody biology.",

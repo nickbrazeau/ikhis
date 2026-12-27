@@ -298,7 +298,7 @@ The studies cover two distinct presentations. One follows circulating leukocytes
 - PATHOGEN · [Annualized infection rate](EVIDENCE.md#whim-episodes) · NCT03995108
 - Population · [WHIM syndrome](SETTINGS.md#whim)
 
-[All indexed observations](DICTIONARY.md#is.whim-syndrome) · 2 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#is.whim-syndrome) · 8 HOST · 10 PATHOGEN · 0 context
 
 <a id="dx-state.congenital-asplenia"></a>
 ### Congenital asplenia

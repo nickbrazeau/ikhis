@@ -1132,5 +1132,19 @@
       "care2-blood",
       "camms-late"
     ]
+  },
+  {
+    "id": "whim-illness",
+    "name": "Repeated infections in WHIM syndrome",
+    "entry": "whim-crossover",
+    "start": "Start with the primary illness score in a trial in which people received both treatments.",
+    "reading": "A laboratory response depends on which visits contributed and when the sample was taken. Compare the two measurement schedules before interpreting the clinical outcome.",
+    "observations": [
+      "whim-cross-score",
+      "whim-cross-alc",
+      "whim-cross-anc",
+      "whim-cross-sites",
+      "whim-cross-admissions"
+    ]
   }
 ]

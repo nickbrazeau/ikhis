@@ -124,7 +124,8 @@
     "related": [
       "neutrophil-supply",
       "cell-recruitment",
-      "trauma-response"
+      "trauma-response",
+      "marrow-egress"
     ]
   },
   {
@@ -207,7 +208,9 @@
       "whim-lymph",
       "whim-episodes",
       "whim-score",
-      "femur-map"
+      "femur-map",
+      "whim-open-count",
+      "whim-open-events"
     ],
     "terms": [
       "fn.release-marrow",
@@ -216,12 +219,111 @@
       "pt.mavorixafor"
     ],
     "host": "In WHIM syndrome, treatment increased the time that both neutrophil and lymphocyte counts exceeded study thresholds. These are repeated measures of circulating availability.",
-    "clinical": "The same trial reported fewer annualized infection episodes. Its total infection score had an interval spanning no difference.",
+    "clinical": "In the placebo trial, the annualized infection rate favored treatment, while the interval for the weighted score included no difference. An earlier open study followed fewer people in later periods.",
     "reading": "Cell availability can change through movement out of marrow. Comparing a rate with a severity-weighted score also shows how the definition of illness changes the answer.",
     "boundary": "Both cell counts changed, so the trial cannot assign any clinical effect to either one alone. The secondary infection comparisons were nominal after an earlier test failed in the prespecified sequence.",
     "related": [
       "neutrophil-supply",
+      "cell-recruitment",
+      "marrow-egress",
+      "whim-mobilization",
+      "whim-crossover"
+    ]
+  },
+  {
+    "id": "marrow-egress",
+    "family": "F01",
+    "name": "From marrow to blood and skin",
+    "question": "When the blood count changes, which part of the cell journey changed?",
+    "link": "Shared cohort",
+    "observations": [
+      "marrow-pool",
+      "marrow-transit",
+      "marrow-emergence",
+      "marrow-anemia",
+      "marrow-lung",
+      "marrow-gm",
+      "marrow-gm-skin",
+      "felty-marrow",
+      "felty-history"
+    ],
+    "terms": [
+      "fn.release-marrow",
+      "read.release-time",
+      "hm.neutrophil-kinetics",
+      "state.felty"
+    ],
+    "host": "Tracer studies distinguish transit in marrow from survival in blood. With GM-CSF, three patients with refractory anemia showed earlier release. A lung cancer study found the usual release times but longer persistence in blood.",
+    "clinical": "In Felty syndrome, low counts coexisted with rapid release and disappearance. A history of illness also varied with the number of cells reaching a skin site, although the report gives only a qualitative comparison.",
+    "reading": "Blood counts sum several processes. Even in healthy volunteers whose counts rose, fewer cells reached the test chamber in skin. The direction of a blood change cannot stand in for the local result.",
+    "boundary": "Different growth factors, study populations and definitions of transit prevent a pooled estimate. The historical comparison in Felty syndrome cannot validate a prospective marker.",
+    "related": [
+      "marrow-release",
+      "cell-turnover",
       "cell-recruitment"
+    ]
+  },
+  {
+    "id": "whim-mobilization",
+    "family": "F01",
+    "name": "Blood and marrow in WHIM syndrome",
+    "question": "What did marrow samples add to the early blood-count findings?",
+    "link": "Shared trial",
+    "observations": [
+      "whim-brief",
+      "whim-marrow",
+      "whim-six",
+      "whim-six-clinical",
+      "whim-course",
+      "whim-organ"
+    ],
+    "terms": [
+      "fn.release-marrow",
+      "is.whim-syndrome",
+      "mol.cxcr4",
+      "mol.cxcl12",
+      "drug.plerixafor",
+      "read.marrow-frequency"
+    ],
+    "host": "In the same three adults, circulating cells rose after plerixafor. After six months, neutrophils and CD19-positive cells represented smaller fractions of marrow samples. The monocyte fraction moved in the other direction.",
+    "clinical": "The three adults had fewer recorded infections during treatment than in earlier periods. An international cohort separately documented frequent histories of ear and lung disease and sometimes lasting injury.",
+    "reading": "Blood and marrow together support a change in the distribution of some cell populations. Clinical history distinguishes repeated episodes from the injury they can leave behind.",
+    "boundary": "Frequencies depend on other cells in the sample. The two early reports reuse the same participants. Neither the historical comparison nor the international cohort isolates the clinical effect of mobilizing a cell type.",
+    "related": [
+      "whim-crossover",
+      "marrow-egress",
+      "marrow-release"
+    ]
+  },
+  {
+    "id": "whim-crossover",
+    "family": "F01",
+    "name": "Two active treatments for WHIM syndrome",
+    "question": "Did maintaining counts at visits establish a clinical advantage over another treatment?",
+    "link": "Shared trial",
+    "observations": [
+      "whim-cross-anc",
+      "whim-cross-alc",
+      "whim-cross-score",
+      "whim-cross-episodes",
+      "whim-cross-sites",
+      "whim-cross-admissions"
+    ],
+    "terms": [
+      "fn.release-marrow",
+      "is.whim-syndrome",
+      "drug.plerixafor",
+      "pt.g-csf",
+      "read.maintained-count",
+      "event.tiss"
+    ],
+    "host": "Lymphocytes met the trial threshold in more people on plerixafor, using scheduled post-treatment checks. The neutrophil analysis used a wider sampling schedule and a prespecified noninferiority margin.",
+    "clinical": "The primary infection score did not establish superiority. Only a minority of episodes had an identified organism, and three of five admissions came from one participant.",
+    "reading": "The order of treatment was randomized. The score summed features of illness and treatment, while each cell analysis asked whether measurements crossed a threshold often enough.",
+    "boundary": "A negative primary comparison stops the confirmatory sequence. The cell findings are exploratory. The clinical test cannot establish equivalence or transfer the count margin to infections.",
+    "related": [
+      "whim-mobilization",
+      "marrow-release"
     ]
   },
   {
@@ -1762,7 +1864,8 @@
       "resident-cells",
       "airway-inflammation",
       "adhesion-history",
-      "adhesion-restoration"
+      "adhesion-restoration",
+      "marrow-egress"
     ]
   },
   {

@@ -62,6 +62,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT00744263 | [29017280](#29017280) · [25785969](#25785969) |
 | NCT00866619 | [28878775](#28878775) · [25913272](#25913272) |
 | NCT00920218 | [25237196](#25237196) · [NCT00920218](#nct00920218) |
+| NCT00967785 | [21890643](#21890643) · [24523241](#24523241) |
 | NCT00973154 | [34031890](#34031890) · [25608756](#25608756) · [38082273](#38082273) |
 | NCT01057771 | [24096366](#24096366) · [22778122](#22778122) |
 | NCT01061203 | [28689794](#28689794) · [EUDRACT-2009-011235-12](#eudract-2009-011235-12) |
@@ -970,6 +971,16 @@ Int Arch Allergy Appl Immunol · [PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/
 - Participant groups · Adults (study description)
 - PubMed age headings · Adolescent · Adult · Middle Aged
 
+<a id="7516191"></a>
+### Brons 1994 · 7516191
+
+**Cell cycle kinetics of hematopoiesis before and after in vivo administration of GM-CSF in refractory anemia: evidence for a shortening of the granulocyte release time.**
+
+Ann Hematol · [PMID 7516191](https://pubmed.ncbi.nlm.nih.gov/7516191/) · [DOI](https://doi.org/10.1007/bf01834363) · Abstract
+
+- Study · BRONS1994-ANEMIA · [Labeled granulocytes appearing in blood](EVIDENCE.md#marrow-anemia)
+- PubMed age headings · Middle Aged
+
 <a id="31324844"></a>
 ### Brovold 2019 · 31324844
 
@@ -1823,6 +1834,16 @@ Blood · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/) · [DOI](https
 - Participant groups · Infants and toddlers, Children and adolescents, Adults, Older adults (study description)
 - PubMed age headings · Adult · Child · Child, Preschool
 
+<a id="9423810"></a>
+### Dale 1998 · 9423810
+
+**Effects of granulocyte-macrophage colony-stimulating factor (GM-CSF) on neutrophil kinetics and function in normal human volunteers.**
+
+Am J Hematol · [PMID 9423810](https://pubmed.ncbi.nlm.nih.gov/9423810/) · [DOI](https://doi.org/10.1002/%28sici%291096-8652%28199801%2957:1%3C7::aid-ajh2%3E3.0.co%3B2-0) · Abstract
+
+- Study · DALE1998-HEALTHY · [Transit after division during GM-CSF](EVIDENCE.md#marrow-gm) · [Neutrophils recovered from a skin chamber](EVIDENCE.md#marrow-gm-skin)
+- PubMed age headings · Adult
+
 <a id="27841775"></a>
 ### Dale 2017 · 27841775
 
@@ -1843,6 +1864,18 @@ N Engl J Med · [PMID 29211670](https://pubmed.ncbi.nlm.nih.gov/29211670/) · [D
 
 - Study · SCNIR · [Infections requiring hospital admission and antibiotics](EVIDENCE.md#scnir-cyclic)
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
+
+<a id="32870250"></a>
+### Dale 2020 · 32870250
+
+**Results of a phase 2 trial of an oral CXCR4 antagonist, mavorixafor, for treatment of WHIM syndrome.**
+
+Blood · [PMID 32870250](https://pubmed.ncbi.nlm.nih.gov/32870250/) · [DOI](https://doi.org/10.1182/blood.2020007197) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7770568/) · Article result excerpt
+
+- Study · NCT03005327 · [Time above a neutrophil count threshold](EVIDENCE.md#whim-open-count) · [Annualized infection frequency over treatment periods](EVIDENCE.md#whim-open-events)
+- Participant groups · Adults (study description)
+- PubMed age headings · Adolescent · Adult · Middle Aged
+- Registered studies · [NCT03005327](#reg-nct03005327)
 
 <a id="35476051"></a>
 ### Dale 2022 · 35476051
@@ -1867,6 +1900,16 @@ Sci Transl Med · [PMID 30728285](https://pubmed.ncbi.nlm.nih.gov/30728285/) · 
 - Participant groups · Children and adolescents (study description)
 - Reported setting · United States
 - PubMed age headings · Adolescent · Child
+
+<a id="956397"></a>
+### Dancey 1976 · 956397
+
+**Neutrophil kinetics in man.**
+
+J Clin Invest · [PMID 956397](https://pubmed.ncbi.nlm.nih.gov/956397/) · [DOI](https://doi.org/10.1172/jci108517) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC333229/) · Abstract
+
+- Study · DANCEY1976-MARROW · [Size and transit of the postmitotic pool](EVIDENCE.md#marrow-pool)
+- PubMed age headings · Adolescent · Adult · Middle Aged
 
 <a id="35120656"></a>
 ### Danese 2022 · 35120656
@@ -3004,6 +3047,17 @@ J Clin Immunol · [PMID 20099014](https://pubmed.ncbi.nlm.nih.gov/20099014/) · 
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult
 
+<a id="35947323"></a>
+### Geier 2022 · 35947323
+
+**Disease Progression of WHIM Syndrome in an International Cohort of 66 Pediatric and Adult Patients.**
+
+J Clin Immunol · [PMID 35947323](https://pubmed.ncbi.nlm.nih.gov/35947323/) · [DOI](https://doi.org/10.1007/s10875-022-01312-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9700649/) · Article and tables
+
+- Study · GEIER2022-WHIM · [Infections at presentation and across follow-up](EVIDENCE.md#whim-course) · [Recorded lung or hearing injury associated with past infections](EVIDENCE.md#whim-organ)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · Multi-country
+
 <a id="nct00574288"></a>
 ### GEN501 · NCT00574288
 
@@ -4047,6 +4101,16 @@ BMJ Open Respir Res · [PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/
 - Study · JONES-RESECTION · [Stimulated monocyte TNF release normalized to protein content](EVIDENCE.md#resection-tnf) · [Share of tested neutrophils ingesting at least two particles](EVIDENCE.md#resection-uptake) · [Stimulated monocyte IL-6 release normalized to protein by later pneumonia status](EVIDENCE.md#resection-il6) · [New radiographic infiltrates together with at least two ancillary clinical, laboratory or culture findings](EVIDENCE.md#resection-pneumonia)
 - Participant groups · Adults (study description)
 
+<a id="7435511"></a>
+### Joyce 1980 · 7435511
+
+**Neutrophil kinetics in Felty's syndrome.**
+
+Am J Med · [PMID 7435511](https://pubmed.ncbi.nlm.nih.gov/7435511/) · [DOI](https://doi.org/10.1016/0002-9343%2880%2990420-9) · Abstract
+
+- Study · JOYCE1980-FELTY · [Release, disappearance and marrow reserve](EVIDENCE.md#felty-marrow) · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history)
+- PubMed age headings · Aged · Middle Aged
+
 <a id="28411047"></a>
 ### Justus 2019 · 28411047
 
@@ -5003,6 +5067,26 @@ N Engl J Med · [PMID 28328347](https://pubmed.ncbi.nlm.nih.gov/28328347/) · [D
 - PubMed age headings · Adult
 - Registered studies · [NCT01912456](#reg-nct01912456)
 
+<a id="2480603"></a>
+### Lord 1989 · 2480603
+
+**The kinetics of human granulopoiesis following treatment with granulocyte colony-stimulating factor in vivo.**
+
+Proc Natl Acad Sci U S A · [PMID 2480603](https://pubmed.ncbi.nlm.nih.gov/2480603/) · [DOI](https://doi.org/10.1073/pnas.86.23.9499) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC298524/) · Abstract
+
+- Study · LORD1989-MARROW · [First circulating labeled cells during G-CSF](EVIDENCE.md#marrow-emergence)
+- PubMed age headings · Adult
+
+<a id="1370226"></a>
+### Lord 1992 · 1370226
+
+**Haemopoietic cell kinetics in humans treated with rGM-CSF.**
+
+Int J Cancer · [PMID 1370226](https://pubmed.ncbi.nlm.nih.gov/1370226/) · [DOI](https://doi.org/10.1002/ijc.2910500107) · Abstract
+
+- Study · LORD1992-LUNG · [Neutrophil release and peripheral half-life](EVIDENCE.md#marrow-lung)
+- PubMed age headings · Middle Aged
+
 <a id="29396217"></a>
 ### Luby 2018 · 29396217
 
@@ -5455,6 +5539,44 @@ AJR Am J Roentgenol · [PMID 21606305](https://pubmed.ncbi.nlm.nih.gov/21606305/
 - Reported setting · United States
 - PubMed age headings · Infant
 - Registered studies · [NCT00006400](#reg-nct00006400)
+
+<a id="21890643"></a>
+### McDermott 2011 · 21890643
+
+**The CXCR4 antagonist plerixafor corrects panleukopenia in patients with WHIM syndrome.**
+
+Blood · [PMID 21890643](https://pubmed.ncbi.nlm.nih.gov/21890643/) · [DOI](https://doi.org/10.1182/blood-2011-07-368084) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3208300/) · Abstract
+
+- Study · NCT00967785 · [Blood cell populations during initial exposure](EVIDENCE.md#whim-brief)
+- Participant groups · Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Middle Aged · Young Adult
+- Registered studies · [NCT00967785](#reg-nct00967785)
+
+<a id="24523241"></a>
+### McDermott 2014 · 24523241
+
+**A phase 1 clinical trial of long-term, low-dose treatment of WHIM syndrome with the CXCR4 antagonist plerixafor.**
+
+Blood · [PMID 24523241](https://pubmed.ncbi.nlm.nih.gov/24523241/) · [DOI](https://doi.org/10.1182/blood-2013-09-527226) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3983611/) · Article result excerpt
+
+- Study · NCT00967785 · [Neutrophil and lymphocyte frequencies in marrow](EVIDENCE.md#whim-marrow) · [Leukocyte response during repeated treatment](EVIDENCE.md#whim-six) · [Infections in six-month periods](EVIDENCE.md#whim-six-clinical)
+- Participant groups · Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult · Middle Aged
+- Registered studies · [NCT00967785](#reg-nct00967785)
+
+<a id="37561579"></a>
+### McDermott 2023 · 37561579
+
+**A phase III randomized crossover trial of plerixafor versus G-CSF for treatment of WHIM syndrome.**
+
+J Clin Invest · [PMID 37561579](https://pubmed.ncbi.nlm.nih.gov/37561579/) · [DOI](https://doi.org/10.1172/jci164918) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10541188/) · Article and tables
+
+- Study · NCT02231879 · [Sustained neutrophil response across visits](EVIDENCE.md#whim-cross-anc) · [Lymphocyte threshold at scheduled post-treatment checks](EVIDENCE.md#whim-cross-alc) · [Total infection severity score across treatment periods](EVIDENCE.md#whim-cross-score) · [Infections per patient-year with an active comparator](EVIDENCE.md#whim-cross-episodes) · [Sites and identification of an organism](EVIDENCE.md#whim-cross-sites) · [Infections requiring hospital admission](EVIDENCE.md#whim-cross-admissions)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · United States
+- Registered studies · [NCT02231879](#reg-nct02231879)
 
 <a id="19368783"></a>
 ### McElhaney 2009 · 19368783
@@ -9815,6 +9937,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [30289355](#30289355) · [32539719](#32539719) · [32583052](#32583052) · [37745914](#37745914)
 
+<a id="reg-nct00967785"></a>
+### [NCT00967785](https://clinicaltrials.gov/study/NCT00967785) · A Phase I Study of Mozobil in the Treatment of Patients With WHIMS
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 75 Years
+- Registry location summary · United States
+- Linked reports · [21890643](#21890643) · [24523241](#24523241)
+
 <a id="reg-nct00973154"></a>
 ### [NCT00973154](https://clinicaltrials.gov/study/NCT00973154) · Corticosteroid Treatment for Community-Acquired Pneumonia - The STEP Trial
 
@@ -10373,6 +10503,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · United States
 - Linked reports · [34353848](#34353848)
 
+<a id="reg-nct02231879"></a>
+### [NCT02231879](https://clinicaltrials.gov/study/NCT02231879) · Plerixafor Versus G-CSF in the Treatment of People With WHIM Syndrome
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 10 Years – 75 Years
+- Registry location summary · United States
+- Linked reports · [37561579](#37561579)
+
 <a id="reg-nct02234934"></a>
 ### [NCT02234934](https://clinicaltrials.gov/study/NCT02234934) · Study of Gene Therapy Using a Lentiviral Vector to Treat X-linked Chronic Granulomatous Disease
 
@@ -10635,6 +10773,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · Netherlands
 - Linked reports · [38395969](#38395969)
+
+<a id="reg-nct03005327"></a>
+### [NCT03005327](https://clinicaltrials.gov/study/NCT03005327) · A Dose Determination and Safety Study of X4P-001 (Mavorixafor) in Participants With Warts, Hypogammaglobulinemia, Infections, and Myelokathexis (WHIM) Syndrome
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [32870250](#32870250)
 
 <a id="reg-nct03025542"></a>
 ### [NCT03025542](https://clinicaltrials.gov/study/NCT03025542) · A Study to Evaluate the Pharmacokinetics (PK), Pharmacodynamics (PD), and Safety of Bimekizumab in Patients With Chronic Plaque Psoriasis

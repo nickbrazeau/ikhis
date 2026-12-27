@@ -1462,3 +1462,25 @@ care-prior-igg	Treatment in clinical care	Antibody amount or binding	Blood or se
 care-men	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 care-ifn-flu	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
 care-ifn-spike	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+marrow-pool	Physiology or tracer study	Model or inferred quantity	Bone marrow	-	-	-	-	-
+marrow-emergence	Physiology or tracer study	Movement or uptake	Blood with paired assessment	-	-	-	-	-
+marrow-anemia	Physiology or tracer study	Movement or uptake	Blood with paired assessment	-	-	-	-	-
+marrow-lung	Physiology or tracer study	Model or inferred quantity	Bone marrow	-	-	-	-	-
+marrow-gm	Physiology or tracer study	Model or inferred quantity	Bone marrow	-	-	-	-	-
+marrow-gm-skin	Noninfectious challenge	Movement or uptake	Skin	-	-	-	-	-
+felty-marrow	Physiology or tracer study	Model or inferred quantity	Bone marrow	-	-	-	-	-
+felty-history	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Established immune alteration	Observational groups
+whim-brief	Physiology or tracer study	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+whim-marrow	Physiology or tracer study	Cell abundance	Bone marrow	-	-	-	-	-
+whim-six	Physiology or tracer study	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+whim-six-clinical	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Within-person change
+whim-open-count	Physiology or tracer study	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+whim-open-events	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Therapy or care strategy	One series or uncontrolled exposure
+whim-cross-anc	Assigned treatment or comparison	Response classification	Blood or serum	-	-	-	-	-
+whim-cross-alc	Assigned treatment or comparison	Response classification	Blood or serum	-	-	-	-	-
+whim-cross-score	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Broad infection grouping	Therapy or care strategy	Crossover periods
+whim-cross-episodes	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Therapy or care strategy	Crossover periods
+whim-cross-sites	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+whim-cross-admissions	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Crossover periods
+whim-course	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Established immune alteration	Descriptive follow-up
+whim-organ	-	-	Clinical follow-up	Organ complication	Recorded clinical history	Broad infection grouping	Established immune alteration	Descriptive follow-up

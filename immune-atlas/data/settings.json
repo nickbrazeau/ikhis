@@ -434,6 +434,44 @@
     "limit": "Time above a blood-count threshold need not reflect cell activity in tissue. Infection frequency and severity can also change differently in the same person."
   },
   {
+    "id": "whim-treatment",
+    "name": "WHIM syndrome and active treatment periods",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "whim-six-clinical",
+      "whim-open-events",
+      "whim-cross-score",
+      "whim-cross-episodes",
+      "whim-cross-sites",
+      "whim-cross-admissions"
+    ],
+    "terms": [
+      "is.whim-syndrome",
+      "drug.plerixafor",
+      "pt.g-csf",
+      "pt.mavorixafor"
+    ],
+    "who": "Three adults participated in two stages of the early plerixafor work. The crossover trial enrolled children and adults. An open mavorixafor study had an extension.",
+    "comparison": "The early comparisons used earlier history. The crossover trial randomized the order of plerixafor and G-CSF and scored infections in both periods.",
+    "limit": "Time on treatment, ascertainment and clinical severity differ across studies. The trials cannot rank the two CXCR4 antagonists against one another."
+  },
+  {
+    "id": "whim-course",
+    "name": "WHIM syndrome over time",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "whim-course",
+      "whim-organ"
+    ],
+    "terms": [
+      "is.whim-syndrome",
+      "ev.reported-history"
+    ],
+    "who": "An international referral cohort included clinical presentations, family screening and a newborn screening diagnosis.",
+    "comparison": "Compare first presentation, a history of infection at any time and cumulative organ complications.",
+    "limit": "People had different ages and lengths of follow-up. Retrospective histories have a different denominator and purpose from treatment trials."
+  },
+  {
     "id": "wiskott",
     "name": "Wiskott–Aldrich syndrome before and after transplant",
     "group": "Primary immune disorders and related conditions",
@@ -520,6 +558,21 @@
     "who": "Adults in Uganda were stable on antiretroviral therapy when they entered a comparison of continued co-trimoxazole with placebo.",
     "comparison": "Use the parent trial for the first event and total episodes. Compare the size and selection of the smaller laboratory study with the parent population.",
     "limit": "The clinical comparison estimates the consequence of a prevention strategy in this setting. A change in a subset’s blood measurements does not explain the assignment effect by itself."
+  },
+  {
+    "id": "felty",
+    "name": "Felty syndrome and prior illness",
+    "group": "Acquired immune changes",
+    "observations": [
+      "felty-history"
+    ],
+    "terms": [
+      "state.felty",
+      "ev.reported-history"
+    ],
+    "who": "A clinical series evaluated the size and movement of neutrophil populations in people with Felty syndrome.",
+    "comparison": "A history of symptomatic infection was compared with cell recovery at a skin site during assessment.",
+    "limit": "The abstract does not report counts by history or establish a uniform interval for earlier illness. This series did not test future events."
   },
   {
     "id": "thymic-tumors",

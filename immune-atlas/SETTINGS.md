@@ -6,17 +6,17 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 110 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 113 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
 ## Primary immune disorders and related conditions
 
-[22q11.2 deletion and earlier illness](#deletion-22q) · [AID deficiency](#aid) · [CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Class-switch defect reported as HIGM4](#higm4) · [Congenital absence of the spleen](#congenital-asplenia) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial and primary hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [ICOS deficiency](#icos) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited CD4 deficiency](#cd4-inherited) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim) · [Wiskott–Aldrich syndrome before and after transplant](#wiskott) · [X-linked CGD carrier status and clinical history](#cgd-carrier)
+[22q11.2 deletion and earlier illness](#deletion-22q) · [AID deficiency](#aid) · [CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Class-switch defect reported as HIGM4](#higm4) · [Congenital absence of the spleen](#congenital-asplenia) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial and primary hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [ICOS deficiency](#icos) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited CD4 deficiency](#cd4-inherited) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim) · [WHIM syndrome and active treatment periods](#whim-treatment) · [WHIM syndrome over time](#whim-course) · [Wiskott–Aldrich syndrome before and after transplant](#wiskott) · [X-linked CGD carrier status and clinical history](#cgd-carrier)
 
 ## Acquired immune changes
 
-[Chronic lymphocytic leukemia](#cll) · [Clinical history after measles](#post-measles) · [Continuing prevention during antiretroviral therapy](#hiv-prevention) · [Good syndrome and thymic epithelial tumors](#thymic-tumors) · [HIV treatment and cell recovery](#hiv-count) · [Kidney failure and dialysis](#renal-replacement) · [Myeloma and broader blood cancer studies](#myeloma) · [Thymus removal during cardiac surgery](#thymus-surgery) · [VEXAS and concurrent marrow disease](#vexas) · [Vaccination in people living with HIV](#hiv-vaccine)
+[Chronic lymphocytic leukemia](#cll) · [Clinical history after measles](#post-measles) · [Continuing prevention during antiretroviral therapy](#hiv-prevention) · [Felty syndrome and prior illness](#felty) · [Good syndrome and thymic epithelial tumors](#thymic-tumors) · [HIV treatment and cell recovery](#hiv-count) · [Kidney failure and dialysis](#renal-replacement) · [Myeloma and broader blood cancer studies](#myeloma) · [Thymus removal during cardiac surgery](#thymus-surgery) · [VEXAS and concurrent marrow disease](#vexas) · [Vaccination in people living with HIV](#hiv-vaccine)
 
 ## Transplantation and cell therapy
 
@@ -465,6 +465,42 @@ Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 - NCT03995108 · [Annualized infection rate](EVIDENCE.md#whim-episodes)
 - NCT03995108 · [Total infection score](EVIDENCE.md#whim-score)
 
+<a id="whim-treatment"></a>
+### WHIM syndrome and active treatment periods
+
+Three adults participated in two stages of the early plerixafor work. The crossover trial enrolled children and adults. An open mavorixafor study had an extension.
+
+**Comparison** — The early comparisons used earlier history. The crossover trial randomized the order of plerixafor and G-CSF and scored infections in both periods.
+
+**Limits** — Time on treatment, ascertainment and clinical severity differ across studies. The trials cannot rank the two CXCR4 antagonists against one another.
+
+Dictionary · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Plerixafor](DICTIONARY.md#drug.plerixafor) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [Mavorixafor (CXCR4 antagonist)](DICTIONARY.md#pt.mavorixafor)
+
+Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization) · [Marrow release and circulating supply](ATLAS.md#marrow-release) · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
+
+- NCT00967785 · [Infections in six-month periods](EVIDENCE.md#whim-six-clinical)
+- NCT03005327 · [Annualized infection frequency over treatment periods](EVIDENCE.md#whim-open-events)
+- NCT02231879 · [Total infection severity score across treatment periods](EVIDENCE.md#whim-cross-score)
+- NCT02231879 · [Infections per patient-year with an active comparator](EVIDENCE.md#whim-cross-episodes)
+- NCT02231879 · [Sites and identification of an organism](EVIDENCE.md#whim-cross-sites)
+- NCT02231879 · [Infections requiring hospital admission](EVIDENCE.md#whim-cross-admissions)
+
+<a id="whim-course"></a>
+### WHIM syndrome over time
+
+An international referral cohort included clinical presentations, family screening and a newborn screening diagnosis.
+
+**Comparison** — Compare first presentation, a history of infection at any time and cumulative organ complications.
+
+**Limits** — People had different ages and lengths of follow-up. Retrospective histories have a different denominator and purpose from treatment trials.
+
+Dictionary · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Infection history](DICTIONARY.md#ev.reported-history)
+
+Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
+
+- GEIER2022-WHIM · [Infections at presentation and across follow-up](EVIDENCE.md#whim-course)
+- GEIER2022-WHIM · [Recorded lung or hearing injury associated with past infections](EVIDENCE.md#whim-organ)
+
 <a id="wiskott"></a>
 ### Wiskott–Aldrich syndrome before and after transplant
 
@@ -554,6 +590,21 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 - COSTOP · [First episode of confirmed clinical malaria in the parent report](EVIDENCE.md#costop-first)
 - COSTOP · [Rate of clinical malaria including repeat episodes](EVIDENCE.md#costop-episodes)
 - COSTOP · [Clinical malaria episodes with fever and microscopy evidence](EVIDENCE.md#costop-malaria)
+
+<a id="felty"></a>
+### Felty syndrome and prior illness
+
+A clinical series evaluated the size and movement of neutrophil populations in people with Felty syndrome.
+
+**Comparison** — A history of symptomatic infection was compared with cell recovery at a skin site during assessment.
+
+**Limits** — The abstract does not report counts by history or establish a uniform interval for earlier illness. This series did not test future events.
+
+Dictionary · [Felty syndrome](DICTIONARY.md#state.felty) · [Infection history](DICTIONARY.md#ev.reported-history)
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+- JOYCE1980-FELTY · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history)
 
 <a id="thymic-tumors"></a>
 ### Good syndrome and thymic epithelial tumors

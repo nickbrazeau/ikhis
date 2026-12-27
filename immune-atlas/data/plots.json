@@ -1036,5 +1036,27 @@
       "77",
       "66"
     ]
+  },
+  "whim-cross-episodes": {
+    "label": "Infections per patient-year",
+    "groups": [
+      "G-CSF",
+      "Plerixafor"
+    ],
+    "values": [
+      "3.89",
+      "2.84"
+    ]
+  },
+  "whim-cross-score": {
+    "label": "Median total severity score",
+    "groups": [
+      "G-CSF",
+      "Plerixafor"
+    ],
+    "values": [
+      "11",
+      "10"
+    ]
   }
 }

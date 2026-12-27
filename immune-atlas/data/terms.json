@@ -7815,5 +7815,89 @@
     "aliases": [
       "CAMPATH-1 antigen"
     ]
+  },
+  {
+    "id": "state.felty",
+    "label": "Felty syndrome",
+    "definition": "A clinical syndrome of rheumatoid arthritis accompanied by neutropenia, often with enlargement of the spleen.",
+    "apart": "A low neutrophil count alone cannot identify the mechanism or this diagnosis.",
+    "type": "immune state",
+    "aliases": [
+      "Felty’s syndrome"
+    ]
+  },
+  {
+    "id": "read.release-time",
+    "label": "Marrow release time",
+    "definition": "Time from labeling a developing population in marrow to the appearance of labeled cells in blood. The exact starting and ending points depend on the study.",
+    "apart": "First appearance, mean transit after the last division and the lifetime in blood answer different questions.",
+    "type": "host measurement",
+    "aliases": [
+      "Marrow transit time",
+      "Granulocyte emergence"
+    ]
+  },
+  {
+    "id": "mol.cxcr4",
+    "label": "CXCR4",
+    "definition": "A receptor on leukocytes that responds to the chemokine CXCL12. Variants associated with WHIM syndrome can prolong signaling through this receptor.",
+    "apart": "Cell counts can change after receptor blockade without demonstrating a change in cell production.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CD184",
+      "C-X-C chemokine receptor type 4"
+    ]
+  },
+  {
+    "id": "mol.cxcl12",
+    "label": "CXCL12",
+    "definition": "A chemokine that signals through CXCR4 and helps maintain cells in marrow niches.",
+    "apart": "A response to a receptor antagonist does not measure the local concentration of the ligand.",
+    "type": "molecule or complex",
+    "aliases": [
+      "SDF-1",
+      "Stromal cell-derived factor 1"
+    ]
+  },
+  {
+    "id": "drug.plerixafor",
+    "label": "Plerixafor",
+    "definition": "A small molecule that blocks CXCR4. Human studies have measured changes in circulating cells during exposure.",
+    "apart": "A short-term rise after treatment and sustained counts across visits are different study outcomes.",
+    "type": "perturbation",
+    "aliases": [
+      "AMD3100",
+      "Mozobil"
+    ]
+  },
+  {
+    "id": "read.marrow-frequency",
+    "label": "Marrow cell frequency",
+    "definition": "Share of a sampled marrow population assigned to a specified cell type.",
+    "apart": "A change in the share can reflect changes in the other cells sampled or in overall cellularity.",
+    "type": "host measurement",
+    "aliases": [
+      "Bone marrow differential"
+    ]
+  },
+  {
+    "id": "read.maintained-count",
+    "label": "Blood count maintained across visits",
+    "definition": "Meeting a specified count threshold at a required fraction of scheduled measurements. A study can count missed visits as failures.",
+    "apart": "The result depends on sampling times. A fraction of visits need not equal a fraction of hours.",
+    "type": "host measurement",
+    "aliases": [
+      "Count maintenance"
+    ]
+  },
+  {
+    "id": "event.tiss",
+    "label": "Total infection severity score",
+    "definition": "A patient-level sum of weighted illness episodes over an observation period. In the WHIM crossover study each infection contributed one to ten points.",
+    "apart": "Weights can include fever, site and treatment intensity. Identically named scores need not use identical rules across trials.",
+    "type": "clinical event",
+    "aliases": [
+      "TISS in the WHIM crossover trial"
+    ]
   }
 ]

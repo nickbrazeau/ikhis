@@ -239,6 +239,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Haemopoietic cell kinetics in humans treated with rGM-CSF.",
+    "author": "Lord",
+    "year": "1992",
+    "journal": "Int J Cancer",
+    "doi": "10.1002/ijc.2910500107",
+    "pmc": "",
+    "id": "1370226",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1370226/",
+    "access": "Abstract"
+  },
+  {
     "title": "Immune complex processing in patients with systemic lupus erythematosus. In vivo imaging and clearance studies.",
     "author": "Davies",
     "year": "1992",
@@ -1595,6 +1606,18 @@
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3319897/"
   },
   {
+    "title": "The CXCR4 antagonist plerixafor corrects panleukopenia in patients with WHIM syndrome.",
+    "author": "McDermott",
+    "year": "2011",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2011-07-368084",
+    "pmc": "PMC3208300",
+    "id": "21890643",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21890643/",
+    "access": "Abstract",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3208300/"
+  },
+  {
     "title": "Anti-HBs antibody persistence following primary vaccination with an investigational AS02(v)-adjuvanted hepatitis B vaccine in patients with renal insufficiency.",
     "author": "Surquin",
     "year": "2011",
@@ -2221,6 +2244,18 @@
     "catalog_note": "VISARA used separate evaluable groups for its two vaccine outcomes. The registry includes adverse events after both groups had begun combination therapy."
   },
   {
+    "title": "A phase 1 clinical trial of long-term, low-dose treatment of WHIM syndrome with the CXCR4 antagonist plerixafor.",
+    "author": "McDermott",
+    "year": "2014",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2013-09-527226",
+    "pmc": "PMC3983611",
+    "id": "24523241",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24523241/",
+    "access": "Article result excerpt",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3983611/"
+  },
+  {
     "title": "Poor CD4 recovery and risk of subsequent progression to AIDS or death despite viral suppression in a South African cohort.",
     "author": "Takuva",
     "year": "2014",
@@ -2277,6 +2312,17 @@
     "pmc": "",
     "id": "24789743",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24789743/",
+    "access": "Abstract"
+  },
+  {
+    "title": "The kinetics of human granulopoiesis following treatment with granulocyte colony-stimulating factor in vivo.",
+    "author": "Lord",
+    "year": "1989",
+    "journal": "Proc Natl Acad Sci U S A",
+    "doi": "10.1073/pnas.86.23.9499",
+    "pmc": "PMC298524",
+    "id": "2480603",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2480603/",
     "access": "Abstract"
   },
   {
@@ -4923,6 +4969,18 @@
     ]
   },
   {
+    "title": "Results of a phase 2 trial of an oral CXCR4 antagonist, mavorixafor, for treatment of WHIM syndrome.",
+    "author": "Dale",
+    "year": "2020",
+    "journal": "Blood",
+    "doi": "10.1182/blood.2020007197",
+    "pmc": "PMC7770568",
+    "id": "32870250",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32870250/",
+    "access": "Article result excerpt",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7770568/"
+  },
+  {
     "title": "Elotuzumab, lenalidomide, and dexamethasone in RRMM: final overall survival results from the phase 3 randomized ELOQUENT-2 study.",
     "author": "Dimopoulos",
     "year": "2020",
@@ -6134,6 +6192,18 @@
     "notice_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10511951/"
   },
   {
+    "title": "Disease Progression of WHIM Syndrome in an International Cohort of 66 Pediatric and Adult Patients.",
+    "author": "Geier",
+    "year": "2022",
+    "journal": "J Clin Immunol",
+    "doi": "10.1007/s10875-022-01312-7",
+    "pmc": "PMC9700649",
+    "id": "35947323",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35947323/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9700649/"
+  },
+  {
     "title": "Impaired antigen-specific B-cell responses after Influenza vaccination in kidney transplant recipients receiving co-stimulation blockade with Belatacept.",
     "author": "Pernin",
     "year": "2022",
@@ -6669,6 +6739,18 @@
     "id": "37468586",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37468586/",
     "access": "Article results and figures"
+  },
+  {
+    "title": "A phase III randomized crossover trial of plerixafor versus G-CSF for treatment of WHIM syndrome.",
+    "author": "McDermott",
+    "year": "2023",
+    "journal": "J Clin Invest",
+    "doi": "10.1172/jci164918",
+    "pmc": "PMC10541188",
+    "id": "37561579",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37561579/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10541188/"
   },
   {
     "title": "Genotype, oxidase status, and preceding infection or autoinflammation do not affect allogeneic HCT outcomes for CGD.",
@@ -8167,6 +8249,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Neutrophil kinetics in Felty's syndrome.",
+    "author": "Joyce",
+    "year": "1980",
+    "journal": "Am J Med",
+    "doi": "10.1016/0002-9343(80)90420-9",
+    "pmc": "",
+    "id": "7435511",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7435511/",
+    "access": "Abstract"
+  },
+  {
     "title": "Discontinuing penicillin prophylaxis in children with sickle cell anemia. Prophylactic Penicillin Study II.",
     "author": "Falletta",
     "year": "1995",
@@ -8208,6 +8301,17 @@
     "pmc": "",
     "id": "7512614",
     "url": "https://pubmed.ncbi.nlm.nih.gov/7512614/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Cell cycle kinetics of hematopoiesis before and after in vivo administration of GM-CSF in refractory anemia: evidence for a shortening of the granulocyte release time.",
+    "author": "Brons",
+    "year": "1994",
+    "journal": "Ann Hematol",
+    "doi": "10.1007/bf01834363",
+    "pmc": "",
+    "id": "7516191",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7516191/",
     "access": "Abstract"
   },
   {
@@ -8331,6 +8435,28 @@
     "pmc": "",
     "id": "9300720",
     "url": "https://pubmed.ncbi.nlm.nih.gov/9300720/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Effects of granulocyte-macrophage colony-stimulating factor (GM-CSF) on neutrophil kinetics and function in normal human volunteers.",
+    "author": "Dale",
+    "year": "1998",
+    "journal": "Am J Hematol",
+    "doi": "10.1002/(sici)1096-8652(199801)57:1<7::aid-ajh2>3.0.co;2-0",
+    "pmc": "",
+    "id": "9423810",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9423810/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Neutrophil kinetics in man.",
+    "author": "Dancey",
+    "year": "1976",
+    "journal": "J Clin Invest",
+    "doi": "10.1172/jci108517",
+    "pmc": "PMC333229",
+    "id": "956397",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/956397/",
     "access": "Abstract"
   },
   {

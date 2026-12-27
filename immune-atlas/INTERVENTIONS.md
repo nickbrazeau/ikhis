@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 149 interventions. 126 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 150 interventions. 127 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -28,7 +28,7 @@ The atlas has named entries matching **42 of 234 agents** in [IDSA 2026, Part 1,
 ## Find an intervention
 
 - **Signals between cells** — [Adalimumab](#tx-drug.adalimumab) · [Anakinra](#tx-drug.anakinra) · [Anti-TNF therapy](#tx-pt.anti-tnf-therapy) · [Belimumab](#tx-drug.belimumab) · [Bimekizumab](#tx-drug.bimekizumab) · [Canakinumab](#tx-drug.canakinumab) · [Dupilumab (anti-IL-4 receptor α)](#tx-pt.dupilumab) · [Emapalumab](#tx-drug.emapalumab) · [Etanercept](#tx-drug.etanercept) · [Infliximab](#tx-drug.infliximab) · [Interferon beta-1a](#tx-drug.ifnb1a) · [Interferon gamma blockade](#tx-pt.interferon-gamma-blockade) · [Interferon gamma therapy](#tx-drug.ifng) · [Interleukin-2 as a treatment](#tx-drug.il2) · [Secukinumab](#tx-drug.secukinumab) · [Tezepelumab](#tx-drug.tezepelumab) · [Tocilizumab](#tx-drug.tocilizumab) · [Tralokinumab (anti-IL-13)](#tx-pt.tralokinumab) · [Ustekinumab (anti-IL-12/23)](#tx-pt.ustekinumab)
-- **Cell activation, numbers and movement** — [Abatacept](#tx-drug.abatacept) · [Alemtuzumab](#tx-drug.alemtuzumab) · [Barzolvolimab](#tx-drug.barzolvolimab) · [Belatacept](#tx-drug.belatacept) · [Daratumumab](#tx-drug.daratumumab) · [Elotuzumab](#tx-drug.elotuzumab) · [Fingolimod](#tx-drug.fingolimod) · [Immune checkpoint inhibitor therapy](#tx-pt.checkpoint) · [Ipilimumab](#tx-drug.ipilimumab) · [Isatuximab](#tx-drug.isatuximab) · [Litifilimab](#tx-drug.litifilimab) · [Mavorixafor (CXCR4 antagonist)](#tx-pt.mavorixafor) · [Nivolumab](#tx-drug.nivolumab) · [Ocrelizumab](#tx-drug.ocrelizumab) · [Rituximab](#tx-drug.rituximab) · [Vedolizumab (anti-α4β7 integrin)](#tx-pt.vedolizumab)
+- **Cell activation, numbers and movement** — [Abatacept](#tx-drug.abatacept) · [Alemtuzumab](#tx-drug.alemtuzumab) · [Barzolvolimab](#tx-drug.barzolvolimab) · [Belatacept](#tx-drug.belatacept) · [Daratumumab](#tx-drug.daratumumab) · [Elotuzumab](#tx-drug.elotuzumab) · [Fingolimod](#tx-drug.fingolimod) · [Immune checkpoint inhibitor therapy](#tx-pt.checkpoint) · [Ipilimumab](#tx-drug.ipilimumab) · [Isatuximab](#tx-drug.isatuximab) · [Litifilimab](#tx-drug.litifilimab) · [Mavorixafor (CXCR4 antagonist)](#tx-pt.mavorixafor) · [Nivolumab](#tx-drug.nivolumab) · [Ocrelizumab](#tx-drug.ocrelizumab) · [Plerixafor](#tx-drug.plerixafor) · [Rituximab](#tx-drug.rituximab) · [Vedolizumab (anti-α4β7 integrin)](#tx-pt.vedolizumab)
 - **Drugs acting within cells** — [Abrocitinib](#tx-drug.abrocitinib) · [Acalabrutinib](#tx-drug.acalabrutinib) · [Azacitidine](#tx-drug.azacitidine) · [Baricitinib](#tx-drug.baricitinib) · [Ciclosporin](#tx-drug.ciclosporin) · [Conventional systemic immunosuppressant](#tx-pt.conventional-systemic-immunosuppressant) · [Everolimus](#tx-drug.everolimus) · [Hydroxyurea](#tx-drug.hydroxyurea) · [Ibrutinib](#tx-drug.ibrutinib) · [Janus kinase inhibitor](#tx-pt.jak-inhibitor) · [Lenalidomide](#tx-drug.lenalidomide) · [Methotrexate treatment](#tx-pt.methotrexate) · [Mycophenolate mofetil](#tx-drug.mmf) · [Mycophenolic acid](#tx-drug.mpa) · [Oral ruxolitinib](#tx-drug.ruxolitinib) · [Sirolimus](#tx-drug.sirolimus) · [Tacrolimus](#tx-drug.tacrolimus) · [Tofacitinib](#tx-drug.tofacitinib) · [Upadacitinib](#tx-drug.upadacitinib) · [Venetoclax](#tx-drug.venetoclax)
 - **Steroids and skin treatments** — [Dexamethasone](#tx-drug.dexamethasone) · [Methylprednisolone](#tx-drug.methylprednisolone) · [Prednisone](#tx-drug.prednisone) · [Systemic glucocorticoid therapy](#tx-pt.systemic-steroid) · [Topical corticosteroid](#tx-pt.topical-corticosteroid) · [Topical pimecrolimus](#tx-pt.pimecrolimus) · [Topical ruxolitinib](#tx-drug.rux-cream)
 - **Replacement, antibodies and tissue support** — [C1 inhibitor replacement](#tx-pt.c1inh) · [CFTR modulation](#tx-pt.cftr) · [Danicopan](#tx-drug.danicopan) · [Eculizumab](#tx-drug.eculizumab) · [Granulocyte colony-stimulating factor (G-CSF)](#tx-pt.g-csf) · [Granulocyte-macrophage colony-stimulating factor](#tx-drug.gmcsf) · [Immunoglobulin (IgG) replacement](#tx-pt.immunoglobulin-replacement) · [Iptacopan](#tx-drug.iptacopan) · [Nirsevimab](#tx-drug.nirsevimab) · [Omalizumab](#tx-drug.omalizumab) · [Palifermin](#tx-drug.palifermin) · [Pegcetacoplan](#tx-drug.pegcetacoplan) · [Pegfilgrastim](#tx-drug.pegfilgrastim) · [Ravulizumab](#tx-drug.ravulizumab) · [Sutimlimab](#tx-drug.sutimlimab)
@@ -468,7 +468,7 @@ The WHIM trial measured hours above a blood count threshold and episodes over a 
   - Adolescents and adults with WHIM syndrome · Mavorixafor vs placebo
 - Population · [WHIM syndrome](SETTINGS.md#whim)
 
-[All indexed observations](DICTIONARY.md#pt.mavorixafor) · 2 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.mavorixafor) · 3 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-drug.nivolumab"></a>
 ### Nivolumab
@@ -497,6 +497,19 @@ A selected vaccine trial and a pooled safety follow-up included different popula
 - IDSA · Supplementary Table 2, row 117 (ingredient name)
 
 [All indexed observations](DICTIONARY.md#drug.ocrelizumab) · 2 HOST · 3 PATHOGEN · 0 context
+
+<a id="tx-drug.plerixafor"></a>
+### Plerixafor
+
+The crossover trial compared two active treatments. The prespecified infection outcome did not establish superiority. Earlier reports followed the same three adults.
+
+- **HOST** · Direct comparison · [Lymphocyte threshold at scheduled post-treatment checks](EVIDENCE.md#whim-cross-alc) · NCT02231879
+  - Children and adults with WHIM syndrome · G-CSF vs plerixafor, given in randomized order
+- **PATHOGEN** · Direct comparison · [Total infection severity score across treatment periods](EVIDENCE.md#whim-cross-score) · NCT02231879
+  - Children and adults with WHIM syndrome · G-CSF vs plerixafor, given in randomized order
+- Population · [WHIM syndrome and active treatment periods](SETTINGS.md#whim-treatment)
+
+[All indexed observations](DICTIONARY.md#drug.plerixafor) · 5 HOST · 5 PATHOGEN · 0 context
 
 <a id="tx-drug.rituximab"></a>
 ### Rituximab
@@ -962,7 +975,7 @@ The filgrastim trial compared early treatment with observation. The two group me
   - Severe chronic neutropenia, filgrastim trial · Immediate treatment vs observation
 - Population · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
-[All indexed observations](DICTIONARY.md#pt.g-csf) · 10 HOST · 17 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.g-csf) · 13 HOST · 21 PATHOGEN · 1 context
 
 <a id="tx-drug.gmcsf"></a>
 ### Granulocyte-macrophage colony-stimulating factor
@@ -975,7 +988,7 @@ One small sepsis trial measured recovery of monocyte HLA-DR. A separate trial co
   - Adults with severe sepsis or septic shock and low monocyte HLA-DR on day three · GM-CSF versus placebo
 - Population · [New infections during intensive care](SETTINGS.md#secondary)
 
-[All indexed observations](DICTIONARY.md#drug.gmcsf) · 2 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.gmcsf) · 6 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-pt.immunoglobulin-replacement"></a>
 ### Immunoglobulin (IgG) replacement

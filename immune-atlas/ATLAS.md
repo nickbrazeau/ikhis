@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-264 questions across 12 families · 1463 observations · 761 source records · 1064 terms
+267 questions across 12 families · 1485 observations · 772 source records · 1072 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 761 source records, 238 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 772 source records, 245 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
-| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [Counting fever during neutropenia](#fever-comparators) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Normal B cells during leukemia treatment](#cll-recovery) · [Recovery after a second treatment assignment](#cll-strata) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor) |
+| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [Marrow release and circulating supply](#marrow-release) · [From marrow to blood and skin](#marrow-egress) · [Blood and marrow in WHIM syndrome](#whim-mobilization) · [Two active treatments for WHIM syndrome](#whim-crossover) · [Supply during chemotherapy](#chemotherapy-recovery) · [Counting fever during neutropenia](#fever-comparators) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Normal B cells during leukemia treatment](#cll-recovery) · [Recovery after a second treatment assignment](#cll-strata) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Water loss, skin RNA and treated infections](#skin-il13) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Bronchial inflammation and epithelial integrity](#airway-cells) · [Airway signals, asthma attacks and respiratory illness](#airway-attacks) · [Airflow early and late in an allergic response](#allergen-time) · [Peak symptoms and the full response](#nasal-time) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Adhesion markers after treatment](#adhesion-restoration) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
@@ -221,7 +221,7 @@ Supporting context · [Circulating leukocyte counts after injury](EVIDENCE.md#in
 
 Dictionary · [Cell turnover](DICTIONARY.md#read.turnover) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Peripheral blood](DICTIONARY.md#site.blood) · [Renew a circulating cell population](DICTIONARY.md#fn.renew-cells)
 
-Related questions · [Circulating neutrophils](#neutrophil-supply) · [Recruitment into tissue](#cell-recruitment) · [Cell responses after injury](#trauma-response)
+Related questions · [Circulating neutrophils](#neutrophil-supply) · [Recruitment into tissue](#cell-recruitment) · [Cell responses after injury](#trauma-response) · [From marrow to blood and skin](#marrow-egress)
 
 [Back to Renewal](#f01) · [All questions](ATLAS.md)
 
@@ -284,15 +284,15 @@ Related questions · [CD4 recovery and clinical benefit](#cd4-restoration) · [W
 
 **HOST** — In WHIM syndrome, treatment increased the time that both neutrophil and lymphocyte counts exceeded study thresholds. These are repeated measures of circulating availability.
 
-Evidence · [Daily time above the neutrophil threshold](EVIDENCE.md#whim-count) · [Daily time above the lymphocyte threshold](EVIDENCE.md#whim-lymph)
+Evidence · [Daily time above the neutrophil threshold](EVIDENCE.md#whim-count) · [Daily time above the lymphocyte threshold](EVIDENCE.md#whim-lymph) · [Time above a neutrophil count threshold](EVIDENCE.md#whim-open-count)
 
-**PATHOGEN** — The same trial reported fewer annualized infection episodes. Its total infection score had an interval spanning no difference.
+**PATHOGEN** — In the placebo trial, the annualized infection rate favored treatment, while the interval for the weighted score included no difference. An earlier open study followed fewer people in later periods.
 
-Evidence · [Annualized infection rate](EVIDENCE.md#whim-episodes) · [Total infection score](EVIDENCE.md#whim-score)
+Evidence · [Annualized infection rate](EVIDENCE.md#whim-episodes) · [Total infection score](EVIDENCE.md#whim-score) · [Annualized infection frequency over treatment periods](EVIDENCE.md#whim-open-events)
 
 Supporting context · [Position of progenitors within adult bone marrow](EVIDENCE.md#femur-map)
 
-Shared study labels · NCT03995108
+Shared study labels · NCT03005327 · NCT03995108
 
 **Shared trial** — Cell availability can change through movement out of marrow. Comparing a rate with a severity-weighted score also shows how the definition of illness changes the answer.
 
@@ -300,7 +300,82 @@ Shared study labels · NCT03995108
 
 Dictionary · [Release cells from marrow](DICTIONARY.md#fn.release-marrow) · [Time above a cell-count threshold](DICTIONARY.md#read.time-threshold) · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Mavorixafor (CXCR4 antagonist)](DICTIONARY.md#pt.mavorixafor)
 
-Related questions · [Circulating neutrophils](#neutrophil-supply) · [Recruitment into tissue](#cell-recruitment)
+Related questions · [Circulating neutrophils](#neutrophil-supply) · [Recruitment into tissue](#cell-recruitment) · [From marrow to blood and skin](#marrow-egress) · [Blood and marrow in WHIM syndrome](#whim-mobilization) · [Two active treatments for WHIM syndrome](#whim-crossover)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
+<a id="marrow-egress"></a>
+### From marrow to blood and skin
+
+**When the blood count changes, which part of the cell journey changed?**
+
+**HOST** — Tracer studies distinguish transit in marrow from survival in blood. With GM-CSF, three patients with refractory anemia showed earlier release. A lung cancer study found the usual release times but longer persistence in blood.
+
+Evidence · [Size and transit of the postmitotic pool](EVIDENCE.md#marrow-pool) · [Estimated transit after the last division](EVIDENCE.md#marrow-transit) · [First circulating labeled cells during G-CSF](EVIDENCE.md#marrow-emergence) · [Labeled granulocytes appearing in blood](EVIDENCE.md#marrow-anemia) · [Neutrophil release and peripheral half-life](EVIDENCE.md#marrow-lung) · [Transit after division during GM-CSF](EVIDENCE.md#marrow-gm) · [Neutrophils recovered from a skin chamber](EVIDENCE.md#marrow-gm-skin) · [Release, disappearance and marrow reserve](EVIDENCE.md#felty-marrow)
+
+**PATHOGEN** — In Felty syndrome, low counts coexisted with rapid release and disappearance. A history of illness also varied with the number of cells reaching a skin site, although the report gives only a qualitative comparison.
+
+Evidence · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history)
+
+Shared study labels · JOYCE1980-FELTY
+
+**Shared cohort** — Blood counts sum several processes. Even in healthy volunteers whose counts rose, fewer cells reached the test chamber in skin. The direction of a blood change cannot stand in for the local result.
+
+**Limits** — Different growth factors, study populations and definitions of transit prevent a pooled estimate. The historical comparison in Felty syndrome cannot validate a prospective marker.
+
+Dictionary · [Release cells from marrow](DICTIONARY.md#fn.release-marrow) · [Marrow release time](DICTIONARY.md#read.release-time) · [Neutrophil kinetics in vivo](DICTIONARY.md#hm.neutrophil-kinetics) · [Felty syndrome](DICTIONARY.md#state.felty)
+
+Related questions · [Marrow release and circulating supply](#marrow-release) · [Cell turnover](#cell-turnover) · [Recruitment into tissue](#cell-recruitment)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
+<a id="whim-mobilization"></a>
+### Blood and marrow in WHIM syndrome
+
+**What did marrow samples add to the early blood-count findings?**
+
+**HOST** — In the same three adults, circulating cells rose after plerixafor. After six months, neutrophils and CD19-positive cells represented smaller fractions of marrow samples. The monocyte fraction moved in the other direction.
+
+Evidence · [Blood cell populations during initial exposure](EVIDENCE.md#whim-brief) · [Neutrophil and lymphocyte frequencies in marrow](EVIDENCE.md#whim-marrow) · [Leukocyte response during repeated treatment](EVIDENCE.md#whim-six)
+
+**PATHOGEN** — The three adults had fewer recorded infections during treatment than in earlier periods. An international cohort separately documented frequent histories of ear and lung disease and sometimes lasting injury.
+
+Evidence · [Infections in six-month periods](EVIDENCE.md#whim-six-clinical) · [Infections at presentation and across follow-up](EVIDENCE.md#whim-course) · [Recorded lung or hearing injury associated with past infections](EVIDENCE.md#whim-organ)
+
+Shared study labels · NCT00967785
+
+**Shared trial** — Blood and marrow together support a change in the distribution of some cell populations. Clinical history distinguishes repeated episodes from the injury they can leave behind.
+
+**Limits** — Frequencies depend on other cells in the sample. The two early reports reuse the same participants. Neither the historical comparison nor the international cohort isolates the clinical effect of mobilizing a cell type.
+
+Dictionary · [Release cells from marrow](DICTIONARY.md#fn.release-marrow) · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [CXCR4](DICTIONARY.md#mol.cxcr4) · [CXCL12](DICTIONARY.md#mol.cxcl12) · [Plerixafor](DICTIONARY.md#drug.plerixafor) · [Marrow cell frequency](DICTIONARY.md#read.marrow-frequency)
+
+Related questions · [Two active treatments for WHIM syndrome](#whim-crossover) · [From marrow to blood and skin](#marrow-egress) · [Marrow release and circulating supply](#marrow-release)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
+<a id="whim-crossover"></a>
+### Two active treatments for WHIM syndrome
+
+**Did maintaining counts at visits establish a clinical advantage over another treatment?**
+
+**HOST** — Lymphocytes met the trial threshold in more people on plerixafor, using scheduled post-treatment checks. The neutrophil analysis used a wider sampling schedule and a prespecified noninferiority margin.
+
+Evidence · [Sustained neutrophil response across visits](EVIDENCE.md#whim-cross-anc) · [Lymphocyte threshold at scheduled post-treatment checks](EVIDENCE.md#whim-cross-alc)
+
+**PATHOGEN** — The primary infection score did not establish superiority. Only a minority of episodes had an identified organism, and three of five admissions came from one participant.
+
+Evidence · [Total infection severity score across treatment periods](EVIDENCE.md#whim-cross-score) · [Infections per patient-year with an active comparator](EVIDENCE.md#whim-cross-episodes) · [Sites and identification of an organism](EVIDENCE.md#whim-cross-sites) · [Infections requiring hospital admission](EVIDENCE.md#whim-cross-admissions)
+
+Shared study labels · NCT02231879
+
+**Shared trial** — The order of treatment was randomized. The score summed features of illness and treatment, while each cell analysis asked whether measurements crossed a threshold often enough.
+
+**Limits** — A negative primary comparison stops the confirmatory sequence. The cell findings are exploratory. The clinical test cannot establish equivalence or transfer the count margin to infections.
+
+Dictionary · [Release cells from marrow](DICTIONARY.md#fn.release-marrow) · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Plerixafor](DICTIONARY.md#drug.plerixafor) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [Blood count maintained across visits](DICTIONARY.md#read.maintained-count) · [Total infection severity score](DICTIONARY.md#event.tiss)
+
+Related questions · [Blood and marrow in WHIM syndrome](#whim-mobilization) · [Marrow release and circulating supply](#marrow-release)
 
 [Back to Renewal](#f01) · [All questions](ATLAS.md)
 
@@ -1697,7 +1772,7 @@ Supporting context · [Persistent neutrophilia](EVIDENCE.md#lad-count)
 
 Dictionary · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Skin](DICTIONARY.md#site.skin) · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad)
 
-Related questions · [Circulating neutrophils](#neutrophil-supply) · [Wound repair](#wound-repair) · [Cell turnover](#cell-turnover) · [Local signals and cell arrival](#local-signals) · [Persistence in skin](#resident-cells) · [Inflammation in the bronchial wall](#airway-inflammation) · [Movement, blood counts and a changing history](#adhesion-history) · [Adhesion markers after treatment](#adhesion-restoration)
+Related questions · [Circulating neutrophils](#neutrophil-supply) · [Wound repair](#wound-repair) · [Cell turnover](#cell-turnover) · [Local signals and cell arrival](#local-signals) · [Persistence in skin](#resident-cells) · [Inflammation in the bronchial wall](#airway-inflammation) · [Movement, blood counts and a changing history](#adhesion-history) · [Adhesion markers after treatment](#adhesion-restoration) · [From marrow to blood and skin](#marrow-egress)
 
 [Back to Coordination](#f04) · [All questions](ATLAS.md)
 

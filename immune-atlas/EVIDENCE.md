@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-727 HOST · 622 PATHOGEN · 114 CONTEXT
+740 HOST · 631 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -7788,7 +7788,7 @@ Abstract · Abstract, marrow pools and blood kinetics
 
 [Earlier record · P01-C2](INVENTORY.md#p01-c2)
 
-Questions · [Cell turnover](ATLAS.md#cell-turnover)
+Questions · [Cell turnover](ATLAS.md#cell-turnover) · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
 [Measurement index and dictionary terms](MEASURES.md#marrow-transit)
 
@@ -15277,6 +15277,266 @@ Article and tables · Table 1 and Figure 1A, absolute concentrations after the s
 Questions · [Antibody response after changes in cell populations](ATLAS.md#care-vaccine)
 
 [Measurement index and dictionary terms](MEASURES.md#care-ifn-spike)
+
+<a id="marrow-pool"></a>
+### marrow-pool · Size and transit of the postmitotic pool
+
+**The estimated postmitotic pool was 5.59 billion cells/kg and the dividing pool 2.11 billion/kg. A transit estimate of 6.60 days gave a production estimate of 0.85 billion/kg per day.** Reported spreads were ±0.90 and ±0.36 billion/kg for the pools and ±0.03 days for transit. The abstract does not name the spread statistic.
+
+- Marrow cell estimates with a blood tracer measurement · People studied for normal marrow neutrophil production · Marrow and blood
+- Index · Human physiology · Physiology or tracer study · Model or inferred quantity · Bone marrow
+- Comparison — Neutrophils past their last division, compared with the dividing pool
+- Denominator — 13 people in the marrow cell measurements. The abstract does not give a separate transit sample size.
+- Window — Transit into blood during the tracer study
+- Limits — The production rate uses the size of the postmitotic pool divided by transit time. It is sensitive to both estimates.
+
+[Dancey 1976](SOURCES.md#956397) · DANCEY1976-MARROW · [PMID 956397](https://pubmed.ncbi.nlm.nih.gov/956397/)
+
+Abstract · Abstract, pool estimates and calculation of production
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#marrow-pool)
+
+<a id="marrow-emergence"></a>
+### marrow-emergence · First circulating labeled cells during G-CSF
+
+**Labeled cells appeared within one day, compared with the usual four to five days cited in the report. The authors found no significant change in blood neutrophil half-life.** The abstract gives no interval or separate estimates for each patient.
+
+- Tracer study during G-CSF exposure · Two people with metastatic breast cancer · Marrow and blood
+- Index · Cancer and growth factor support · Physiology or tracer study · Movement or uptake · Blood with paired assessment
+- Comparison — During G-CSF versus the normal interval cited by the authors
+- Denominator — 2 patients
+- Window — First appearance after labeling
+- Limits — The timing of the first labeled cells differs from the mean transit of a whole population. This was a two-person study without an assigned control group.
+
+[Lord 1989](SOURCES.md#2480603) · LORD1989-MARROW · [PMID 2480603](https://pubmed.ncbi.nlm.nih.gov/2480603/)
+
+Abstract · Abstract, appearance in circulation and blood half-life
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#marrow-emergence)
+
+<a id="marrow-anemia"></a>
+### marrow-anemia · Labeled granulocytes appearing in blood
+
+**Release time fell in all three patients from 5–7 days before treatment to 3–4 days during treatment.** Reported ranges. No confidence interval in the abstract.
+
+- Within-person marrow labeling study · Patients described as having refractory anemia · Marrow and blood
+- Index · Marrow disorder · Physiology or tracer study · Movement or uptake · Blood with paired assessment
+- Comparison — Before vs during GM-CSF exposure
+- Denominator — 3 patients measured before and during treatment
+- Window — Elapsed time from labeling to appearance in blood
+- Limits — The authors measured granulocytes as a group. Cell-cycle times also differed by precursor population.
+
+[Brons 1994](SOURCES.md#7516191) · BRONS1994-ANEMIA · [PMID 7516191](https://pubmed.ncbi.nlm.nih.gov/7516191/)
+
+Abstract · Abstract, results for release time and precursor cells
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#marrow-anemia)
+
+<a id="marrow-lung"></a>
+### marrow-lung · Neutrophil release and peripheral half-life
+
+**Neutrophils increased 3.3-fold. Release followed the usual time course, while the estimated blood half-life was about six times the usual value.** Approximate ratio. No interval given in the abstract.
+
+- Marrow and blood labeling study with GM-CSF · Patients with small-cell lung cancer · Marrow and circulating cells
+- Index · Cancer and growth factor support · Physiology or tracer study · Model or inferred quantity · Bone marrow
+- Comparison — During GM-CSF versus normal kinetics cited in the report
+- Denominator — The abstract does not state the number of participants.
+- Window — Serial blood measurements during the treatment study
+- Limits — Eosinophils contributed to the larger change in all granulocytes. The result also illustrates how longer residence can raise a blood count.
+
+[Lord 1992](SOURCES.md#1370226) · LORD1992-LUNG · [PMID 1370226](https://pubmed.ncbi.nlm.nih.gov/1370226/)
+
+Abstract · Abstract, granulocyte subsets and half-life
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#marrow-lung)
+
+<a id="marrow-gm"></a>
+### marrow-gm · Transit after division during GM-CSF
+
+**Postmitotic transit was 6.4 days in the comparison and 3.9 days with GM-CSF. Circulating neutrophils peaked at 3.5 times baseline by day 14.** The indexed abstract has an incomplete comparison symbol for the transit test. No inference uses that value.
+
+- Serial blood and marrow measurements with a skin response test · Healthy volunteers receiving GM-CSF · Marrow and blood
+- Index · Human physiology · Physiology or tracer study · Model or inferred quantity · Bone marrow
+- Comparison — Normal reference and pre-treatment count vs during GM-CSF
+- Denominator — 7 volunteers
+- Window — Marrow on day 5, blood counts through day 14
+- Limits — A shorter estimate in healthy participants cannot replace a direct measurement in someone with abnormal marrow.
+
+[Dale 1998](SOURCES.md#9423810) · DALE1998-HEALTHY · [PMID 9423810](https://pubmed.ncbi.nlm.nih.gov/9423810/)
+
+Abstract · Abstract, day 5 marrow and day 14 counts
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#marrow-gm)
+
+<a id="marrow-gm-skin"></a>
+### marrow-gm-skin · Neutrophils recovered from a skin chamber
+
+**Chamber recovery was 104 million vs 48.6 million neutrophils, despite higher circulating counts on treatment.** Reported ±25.0 and ±16.0 million respectively, P &lt; .05. Spread type unspecified in the abstract.
+
+- Serial blood and marrow measurements with a skin response test · Healthy volunteers receiving GM-CSF · Skin chamber fluid
+- Index · Human physiology · Noninfectious challenge · Movement or uptake · Skin
+- Comparison — Normal reference vs during GM-CSF
+- Denominator — 7 volunteers enrolled. No separate number for the chamber test in the abstract.
+- Window — During the same study of up to 14 days
+- Limits — A test of movement to a skin site cannot establish the number of infections a person will experience.
+
+[Dale 1998](SOURCES.md#9423810) · DALE1998-HEALTHY · [PMID 9423810](https://pubmed.ncbi.nlm.nih.gov/9423810/)
+
+Abstract · Abstract, skin chamber migration
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#marrow-gm-skin)
+
+<a id="felty-marrow"></a>
+### felty-marrow · Release, disappearance and marrow reserve
+
+**The authors described faster marrow release and disappearance from blood, with little expansion of the dividing pool. Only two patients had increased marrow neutrophils and precursors.** Qualitative kinetic comparison. No interval given in the abstract.
+
+- Clinical series with marrow and peripheral kinetics · People with Felty syndrome · Marrow and blood
+- Index · Acquired immune change · Physiology or tracer study · Model or inferred quantity · Bone marrow
+- Comparison — Marrow production and blood loss evaluated against usual kinetics
+- Denominator — 19 patients in the series
+- Window — During the clinical investigation
+- Limits — Production, release and blood disappearance were assessed separately. Low blood counts did not identify a failure to release cells.
+
+[Joyce 1980](SOURCES.md#7435511) · JOYCE1980-FELTY · [PMID 7435511](https://pubmed.ncbi.nlm.nih.gov/7435511/)
+
+Abstract · Abstract, marrow findings in 19 patients
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#felty-marrow)
+
+<a id="whim-brief"></a>
+### whim-brief · Blood cell populations during initial exposure
+
+**All three participants reached normal counts of neutrophils, monocytes and lymphocytes. Responses peaked within 3–12 hours and waned by 24 hours.** Descriptive series. No confidence interval in the abstract.
+
+- Open-label phase 1 trial with a later six-month report · Three adults with WHIM syndrome · Peripheral blood
+- Index · Inborn disorder · Physiology or tracer study · Blood count or hemoglobin index · Blood or serum
+- Comparison — Blood counts before and after plerixafor
+- Denominator — 3 unrelated adults, all with the same reported CXCR4 variant
+- Window — Within the first day of observation after exposure
+- Limits — This brief count response does not establish where each cell came from. The same participants appear in the six-month report.
+
+[McDermott 2011](SOURCES.md#21890643) · NCT00967785 · [PMID 21890643](https://pubmed.ncbi.nlm.nih.gov/21890643/)
+
+Abstract · Abstract, enrollment and time course
+
+Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
+
+[Measurement index and dictionary terms](MEASURES.md#whim-brief)
+
+<a id="whim-marrow"></a>
+### whim-marrow · Neutrophil and lymphocyte frequencies in marrow
+
+**At six months all three had lower marrow frequencies of neutrophils and CD19-positive lymphocytes. Monocyte frequency rose in all three and the CD3-positive fraction rose in two.** Directional observations without a comparison group.
+
+- Open-label phase 1 trial with a later six-month report · Three adults with WHIM syndrome · Marrow aspirates and biopsies
+- Index · Inborn disorder · Physiology or tracer study · Cell abundance · Bone marrow
+- Comparison — Before plerixafor vs six months into treatment
+- Denominator — The same 3 adults from the earlier phase 1 study
+- Window — Baseline, six weeks and six months
+- Limits — Two patients also had lower marrow cellularity in some areas. Relative frequencies do not count the cells that left the marrow.
+
+[McDermott 2014](SOURCES.md#24523241) · NCT00967785 · [PMID 24523241](https://pubmed.ncbi.nlm.nih.gov/24523241/)
+
+Article result excerpt · Results, Bone marrow data, discussion of supplemental figures 5 and 6
+
+Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
+
+[Measurement index and dictionary terms](MEASURES.md#whim-marrow)
+
+<a id="whim-six"></a>
+### whim-six · Leukocyte response during repeated treatment
+
+**All three retained higher circulating leukocyte counts during treatment. Immunoglobulin concentrations and vaccine responses did not fully normalize.** Qualitative result in three people without concurrent controls.
+
+- Open-label phase 1 trial with a later six-month report · Three adults with WHIM syndrome · Peripheral blood
+- Index · Inborn disorder · Physiology or tracer study · Blood count or hemoglobin index · Blood or serum
+- Comparison — During plerixafor versus the pre-treatment period
+- Denominator — 3 adults who had responded during the initial study
+- Window — Six months of observation on treatment
+- Limits — Recovery of blood counts need not restore antibody measurements. These observations share participants with the marrow study.
+
+[McDermott 2014](SOURCES.md#24523241) · NCT00967785 · [PMID 24523241](https://pubmed.ncbi.nlm.nih.gov/24523241/)
+
+Article result excerpt · Abstract and Results, leukocyte response, Figure 1
+
+Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
+
+[Measurement index and dictionary terms](MEASURES.md#whim-six)
+
+<a id="whim-open-count"></a>
+### whim-open-count · Time above a neutrophil count threshold
+
+**The median reported time above the neutrophil threshold was 12.6 hours.** No dispersion around the median in the abstract.
+
+- Open-label phase 2 study with an extension · Adults with genetically confirmed WHIM syndrome · Peripheral blood
+- Index · Inborn disorder · Physiology or tracer study · Blood count or hemoglobin index · Blood or serum
+- Comparison — Blood counts during the higher exposure levels relative to a threshold of 500 neutrophils/µL
+- Denominator — 8 adults enrolled, 5 continued into the extension. The abstract does not give a number for this estimate.
+- Window — Serial counts during treatment, median study follow-up 16.5 months
+- Limits — This summary of a count profile has a different time scale from a yearly infection rate. It does not identify a clinical threshold.
+
+[Dale 2020](SOURCES.md#32870250) · NCT03005327 · [PMID 32870250](https://pubmed.ncbi.nlm.nih.gov/32870250/)
+
+Article result excerpt · Abstract, time above the neutrophil threshold
+
+Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
+
+[Measurement index and dictionary terms](MEASURES.md#whim-open-count)
+
+<a id="whim-cross-anc"></a>
+### whim-cross-anc · Sustained neutrophil response across visits
+
+**14/19 vs 11/19 met the neutrophil threshold of 500 cells/µL at least 75% of the time points required by the protocol. The difference in proportions was 0.158.** 95% CI −0.081 to 0.396. The upper bound fell below the 0.40 noninferiority margin. The earlier primary superiority test failed.
+
+- Randomized masked crossover comparison with an active treatment · Children and adults with WHIM syndrome · Blood counts at central and local visits
+- Index · Inborn disorder · Assigned treatment or comparison · Response classification · Blood or serum
+- Comparison — G-CSF vs plerixafor, given in randomized order
+- Denominator — 19 randomized, including 5 children. Four treatment failures counted in the analysis.
+- Window — Two planned 12-month treatment periods after equilibration
+- Limits — This secondary result is exploratory under the testing order. The 40 percentage point margin applied to counts alone. Failures and dropouts could count against response.
+
+[McDermott 2023](SOURCES.md#37561579) · NCT02231879 · [PMID 37561579](https://pubmed.ncbi.nlm.nih.gov/37561579/)
+
+Article and tables · Figure 5B, Methods on ordered outcomes and statistical analysis
+
+Questions · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
+
+[Measurement index and dictionary terms](MEASURES.md#whim-cross-anc)
+
+<a id="whim-cross-alc"></a>
+### whim-cross-alc · Lymphocyte threshold at scheduled post-treatment checks
+
+**1/19 vs 15/19 met the lymphocyte threshold of 1,000 cells/µL at 75% or more of the specified visits. The difference in proportions was −0.737.** 95% CI −0.909 to −0.341. Nominal P &lt; .0001 following a negative primary test.
+
+- Randomized masked crossover comparison with an active treatment · Children and adults with WHIM syndrome · Blood at four center visits in each period
+- Index · Inborn disorder · Assigned treatment or comparison · Response classification · Blood or serum
+- Comparison — G-CSF vs plerixafor, given in randomized order
+- Denominator — 19 randomized, including 5 children. Four treatment failures counted in the analysis.
+- Window — Two planned 12-month treatment periods after equilibration
+- Limits — The lymphocyte analysis used only post-treatment checks at the center. The neutrophil analysis also used earlier and local samples. Neither reconstructs continuous time above threshold.
+
+[McDermott 2023](SOURCES.md#37561579) · NCT02231879 · [PMID 37561579](https://pubmed.ncbi.nlm.nih.gov/37561579/)
+
+Article and tables · Figure 5C, Methods on count measurement times and fixed-sequence testing
+
+Questions · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
+
+[Measurement index and dictionary terms](MEASURES.md#whim-cross-alc)
 
 ## PATHOGEN
 
@@ -29707,6 +29967,204 @@ Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](S
 Questions · [Who contributes to late follow-up?](ATLAS.md#care-late)
 
 [Measurement index and dictionary terms](MEASURES.md#camms-late)
+
+<a id="felty-history"></a>
+### felty-history · Earlier infection history and skin exudate cells
+
+**Skin exudates tended to contain more cells in those described as asymptomatic. The report gives no numerical separation in the abstract.** Descriptive tendency without a reported test or interval.
+
+- Clinical series with marrow and peripheral kinetics · People with Felty syndrome · Skin response compared with prior history
+- Index · Acquired immune change · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Established immune alteration · Observational groups
+- Comparison — People with and without a prior symptomatic history
+- Denominator — 19 in the series. Numbers by infection history are absent from the abstract.
+- Window — Earlier infections compared with testing at evaluation
+- Limits — The infection history came first. This comparison cannot show how well a skin measurement would predict future illness.
+
+[Joyce 1980](SOURCES.md#7435511) · JOYCE1980-FELTY · [PMID 7435511](https://pubmed.ncbi.nlm.nih.gov/7435511/)
+
+Abstract · Abstract, infection history and skin exudate cellularity
+
+Clinical setting · [Felty syndrome and prior illness](SETTINGS.md#felty)
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#felty-history)
+
+<a id="whim-six-clinical"></a>
+### whim-six-clinical · Infections in six-month periods
+
+**The authors reported an average of 2.2 vs 0.92 infections per six months.** Reported P &lt; .05, with no interval in the available passage.
+
+- Open-label phase 1 trial with a later six-month report · Three adults with WHIM syndrome · Clinical histories and trial follow-up
+- Index · Inborn disorder · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Within-person change
+- Comparison — Three prior years divided into six-month periods vs six months receiving plerixafor
+- Denominator — 3 participants contributing 1.5 patient-years on treatment
+- Window — Retrospective review of earlier and on-treatment records
+- Limits — Repeated periods in three people are correlated. Earlier history and the study period could differ in surveillance, season or concurrent care.
+
+[McDermott 2014](SOURCES.md#24523241) · NCT00967785 · [PMID 24523241](https://pubmed.ncbi.nlm.nih.gov/24523241/)
+
+Article result excerpt · Results, infection rate in six-month intervals, and Methods, medical record review
+
+Clinical setting · [WHIM syndrome and active treatment periods](SETTINGS.md#whim-treatment)
+
+Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
+
+[Measurement index and dictionary terms](MEASURES.md#whim-six-clinical)
+
+<a id="whim-open-events"></a>
+### whim-open-events · Annualized infection frequency over treatment periods
+
+**Rates were 4.63 before enrollment, then 3.14, 2.0 and 0.8 infections per year.** Respective 95% CIs 3.3–6.3, 1.83–4.46, 0.76–3.24 and 0.02–1.58.
+
+- Open-label phase 2 study with an extension · Adults with genetically confirmed WHIM syndrome · Clinical follow-up
+- Index · Inborn disorder · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Historical year vs first six months, months 6–12 and beyond 12 months on the studied higher exposures
+- Denominator — 8 at baseline, 7 in the first treatment interval, 5 in each later interval
+- Window — One year before enrollment and follow-up through the extension
+- Limits — The participants contributing time changed. The estimates are annualized for unequal periods, without a concurrent comparator.
+
+[Dale 2020](SOURCES.md#32870250) · NCT03005327 · [PMID 32870250](https://pubmed.ncbi.nlm.nih.gov/32870250/)
+
+Article result excerpt · Figure 5A–B and text on infection rate by time on treatment
+
+Clinical setting · [WHIM syndrome and active treatment periods](SETTINGS.md#whim-treatment)
+
+Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
+
+[Measurement index and dictionary terms](MEASURES.md#whim-open-events)
+
+<a id="whim-cross-score"></a>
+### whim-cross-score · Total infection severity score across treatment periods
+
+**Median scores were 11 vs 10. The primary analysis did not establish a lower score on plerixafor.** P = .54 for the ranked comparison. Excluding four treatment failures gave P = .60.
+
+- Randomized masked crossover comparison with an active treatment · Children and adults with WHIM syndrome · Scored medical encounters
+- Index · Inborn disorder · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Broad infection grouping · Therapy or care strategy · Crossover periods
+- Comparison — G-CSF vs plerixafor, given in randomized order
+- Denominator — 19 randomized, including 5 children. Four treatment failures counted in the analysis.
+- Window — Two planned 12-month treatment periods after equilibration
+- Limits — Each event received points for features including fever, site and care. Unfinished periods received the least favorable rank. The study tested superiority for this endpoint.
+
+[McDermott 2023](SOURCES.md#37561579) · NCT02231879 · [PMID 37561579](https://pubmed.ncbi.nlm.nih.gov/37561579/)
+
+Article and tables · Figure 4A, Table 6, Methods on the rank test and missing data
+
+Clinical setting · [WHIM syndrome and active treatment periods](SETTINGS.md#whim-treatment)
+
+Questions · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
+
+[Measurement index and dictionary terms](MEASURES.md#whim-cross-score)
+
+<a id="whim-cross-episodes"></a>
+### whim-cross-episodes · Infections per patient-year with an active comparator
+
+**The mean infection rates were 3.89 vs 2.84 per patient-year.** Ranked secondary comparison P = .49. No difference interval given in the results paragraph.
+
+- Randomized masked crossover comparison with an active treatment · Children and adults with WHIM syndrome · Medical encounters
+- Index · Inborn disorder · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Therapy or care strategy · Crossover periods
+- Comparison — G-CSF vs plerixafor, given in randomized order
+- Denominator — 19 randomized, including 5 children. Four treatment failures counted in the analysis.
+- Window — Two planned 12-month treatment periods after equilibration
+- Limits — The numerical difference does not establish a reduction or equivalence. The same episodes also contributed to the primary severity score.
+
+[McDermott 2023](SOURCES.md#37561579) · NCT02231879 · [PMID 37561579](https://pubmed.ncbi.nlm.nih.gov/37561579/)
+
+Article and tables · Figure 4B and Results, analysis of infection incidence
+
+Clinical setting · [WHIM syndrome and active treatment periods](SETTINGS.md#whim-treatment)
+
+Questions · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
+
+[Measurement index and dictionary terms](MEASURES.md#whim-cross-episodes)
+
+<a id="whim-cross-sites"></a>
+### whim-cross-sites · Sites and identification of an organism
+
+**69 were upper respiratory, 11 gastrointestinal and 11 cutaneous. The team identified an organism for 18 of the 114 infections.** Counts of episodes. No interval or adjustment for clustering.
+
+- Randomized masked crossover comparison with an active treatment · Children and adults with WHIM syndrome · Documented infections across both periods
+- Index · Inborn disorder · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — All treatment periods combined, by site and microbiologic attribution
+- Denominator — 114 infections in the trial, including repeat episodes in the same person
+- Window — Two planned 12-month treatment periods after equilibration
+- Limits — A site can be assigned without identifying a cause. The proportion with identification depends on whether testing was done.
+
+[McDermott 2023](SOURCES.md#37561579) · NCT02231879 · [PMID 37561579](https://pubmed.ncbi.nlm.nih.gov/37561579/)
+
+Article and tables · Figure 4C and Results, infection sites and microbiological diagnoses
+
+Clinical setting · [WHIM syndrome and active treatment periods](SETTINGS.md#whim-treatment)
+
+Questions · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
+
+[Measurement index and dictionary terms](MEASURES.md#whim-cross-sites)
+
+<a id="whim-cross-admissions"></a>
+### whim-cross-admissions · Infections requiring hospital admission
+
+**4 infections led to admission in the G-CSF period vs 1 in the plerixafor period. Reported rates were 0.22 vs 0.06 per patient-year.** Descriptive counts and rates with no contrast interval reported in the results paragraph.
+
+- Randomized masked crossover comparison with an active treatment · Children and adults with WHIM syndrome · Hospital care
+- Index · Inborn disorder · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Crossover periods
+- Comparison — G-CSF vs plerixafor, given in randomized order
+- Denominator — 3 people hospitalized for a total of 5 infections among 19 randomized
+- Window — Two planned 12-month treatment periods after equilibration
+- Limits — One participant accounted for three of the four admissions during G-CSF. An admission count does not count unique people.
+
+[McDermott 2023](SOURCES.md#37561579) · NCT02231879 · [PMID 37561579](https://pubmed.ncbi.nlm.nih.gov/37561579/)
+
+Article and tables · Results, hospitalizations and emergency visits immediately following Figure 4
+
+Clinical setting · [WHIM syndrome and active treatment periods](SETTINGS.md#whim-treatment)
+
+Questions · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
+
+[Measurement index and dictionary terms](MEASURES.md#whim-cross-admissions)
+
+<a id="whim-course"></a>
+### whim-course · Infections at presentation and across follow-up
+
+**Infections were an initial manifestation in 88% and appeared in 92% of histories overall. Otitis media was reported in 68% and pneumonia in 63%.** Descriptive percentages. The component diagnoses can overlap.
+
+- Retrospective cohort from 42 centers in 21 countries · Children and adults with definite or probable WHIM syndrome · Clinical records
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Established immune alteration · Descriptive follow-up
+- Comparison — First clinical presentation vs ever recorded by the end of observation
+- Denominator — 66 people including 43 children, 64 definite and 2 probable diagnoses
+- Window — First year of presentation and recorded history over a median 12 years
+- Limits — These are proportions of a referred cohort. Most diagnoses followed symptoms, while family screening identified others earlier.
+
+[Geier 2022](SOURCES.md#35947323) · GEIER2022-WHIM · [PMID 35947323](https://pubmed.ncbi.nlm.nih.gov/35947323/)
+
+Article and tables · Table 1, Figure 2A and C, text on initial manifestations and disease progression
+
+Clinical setting · [WHIM syndrome over time](SETTINGS.md#whim-course)
+
+Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
+
+[Measurement index and dictionary terms](MEASURES.md#whim-course)
+
+<a id="whim-organ"></a>
+### whim-organ · Recorded lung or hearing injury associated with past infections
+
+**The authors attributed organ damage to infection in 20%, including airway changes after pneumonia and hearing loss after otitis.** Descriptive percentage. No confidence interval in the clinical summary.
+
+- Retrospective cohort from 42 centers in 21 countries · Children and adults with definite or probable WHIM syndrome · Lung and hearing assessments in clinical records
+- Index · Inborn disorder · Clinical follow-up · Organ complication · Recorded clinical history · Broad infection grouping · Established immune alteration · Descriptive follow-up
+- Comparison — History of infection-associated organ damage in the cohort
+- Denominator — 66 in the international cohort
+- Window — Cumulative record, median observation 12 years
+- Limits — The estimate combines sites and follows clinical attribution. Centers may differ in how systematically they looked for lasting injury.
+
+[Geier 2022](SOURCES.md#35947323) · GEIER2022-WHIM · [PMID 35947323](https://pubmed.ncbi.nlm.nih.gov/35947323/)
+
+Article and tables · Results, WHIM Clinical Manifestations Are Diverse, Figure 2C
+
+Clinical setting · [WHIM syndrome over time](SETTINGS.md#whim-course)
+
+Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
+
+[Measurement index and dictionary terms](MEASURES.md#whim-organ)
 
 ## CONTEXT
 
