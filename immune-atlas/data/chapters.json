@@ -219,8 +219,8 @@
         ]
       },
       {
-        "heading": "Same trials, different case definitions",
-        "text": "A seven-trial report counted 40 vs 55 people using a skin and soft-tissue coding category. Clinical review found 113 vs 122 people with nonherpetic skin infections. Counting all infections gave similar rates in the two arms. Those results belong to one set of participants.",
+        "heading": "Both the definition and the trial set changed",
+        "text": "A skin and soft-tissue coding category captured 40 vs 55 people across seven trials. Reviewers counted 113 vs 122 people with nonherpetic skin infections in six of those trials. The report excluded R668-AD-1117 from adjudication. The two comparisons overlap and cannot isolate the effect of changing the case definition.",
         "observations": [
           "ad-pool-coded",
           "P03-P3",

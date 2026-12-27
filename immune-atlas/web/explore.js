@@ -20,7 +20,7 @@ for (const o of observations) {
     ...relatedTo(o).map(q=>q.name)]);
 }
 for (const q of entries) addSearch(q,[q.name,q.question,q.id,q.family,F.get(q.family).name,
-  termIndex(q.terms),q.host,q.clinical,q.reading,q.boundary,q.source_limit,...Object.values(workedQuestion.get(q.id)||{})]);
+  termIndex(q.terms),q.host,q.clinical,q.reading,q.boundary,q.source_limit,q.focus.reading,q.focus.change,q.focus.relation,...Object.values(workedQuestion.get(q.id)||{})]);
 for (const t of terms) addSearch(t,[...termWords(t),t.id,t.type,t.definition,t.wording,t.apart,
   ...t.mappings.flatMap(m=>[m.identifier,m.label])]);
 for (const s of studies) addSearch(s,[address(s),s.notice,s.catalog_note,...(s.checks||[]).map(c=>c.label),...observationsBySource.get(s.id).map(o=>o.study)]);
@@ -80,8 +80,11 @@ function browse(path) {
       "Start with a condition, treatment or stage of illness. Check who entered the studies and which comparisons the participants support. Each clinical observation appears once here. People and study populations can overlap.",
       profiles,[["group","All clinical groups",options(unique(profiles.map(p=>p.group)))],
         ["family","All families",familyOptions]]],
-    questions: ["Function index","All questions","Choose a family or a relationship between the two arms.",
-      entries,[["family","All families",familyOptions],["link","All relationships",options(setFor(entries,"link"))],
+    questions: ["Function index","All questions","Choose a family or filter by the full question and its two highlighted results separately.",
+      entries,[["family","All families",familyOptions],["link","Full question",options(setFor(entries,"link"))],
+        ["pairRelation","Selected pair",options(unique(entries.map(q=>q.focus.relation)).sort())],
+        ["pairAccess","Sources of the pair",[["abstract","At least one abstract only"],
+          ["both","Both abstracts only"],["beyond","Both checked beyond abstracts"],["pending","Unresolved correction"]]],
         ["support","Reading level",[["any","Any arm based on abstracts alone"],["both","Both arms based on abstracts alone"],
           ["HOST","HOST based on abstracts alone"],["PATHOGEN","Clinical arm based on abstracts alone"]]],
         ["clinicalScope","Clinical evidence",[["trial","Trial adverse events only"],
@@ -132,6 +135,9 @@ function browse(path) {
 function matches(row,field,val,params) {
   if (["site","event","state"].includes(field)) return row.terms.includes(val);
   if (field.endsWith("Filter")) return row.context[field.slice(0,-6)]===val;
+  if (field==="pairRelation") return row.focus.relation===val;
+  if (field==="pairAccess") return ({abstract:row.focus.abstract_arms.length>0,both:row.focus.abstract_arms.length===2,
+    beyond:!row.focus.abstract_arms.length,pending:row.focus.corrections.length>0})[val];
   if (field==="clinicalScope") return val==="safety"?["trial","safety"].includes(row.clinical_limit):row.clinical_limit===val;
   if (field==="support") return val==="any"?row.abstract_arms.length>0:
     val==="both"?row.abstract_arms.length===2:row.abstract_arms.includes(val);

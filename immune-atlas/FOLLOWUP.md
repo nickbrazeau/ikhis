@@ -1085,7 +1085,7 @@ Questions · [Two measures of recall in leukemia](ATLAS.md#rzv-cll)
 
 **Finding** — The study reported group antibody concentrations and one COVID-19 death.
 
-**Limits** — The event followed the scheduled visit, but the article does not relate the individual test result to that event.
+**Limits** — The event followed the scheduled visit. The article does not relate the individual result to the event. The second correction remains unresolved. The NIHR report confirms the single death.
 
 - HOST · [Antibody binding to the spike receptor-binding domain](EVIDENCE.md#improve-binding)
 - PATHOGEN · [Reported COVID-19 death](EVIDENCE.md#improve-clinical)

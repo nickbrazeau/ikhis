@@ -1092,10 +1092,8 @@ class Book:
             f = q["family"]
             # Keep a readable minimum. Long questions get a facing list of
             # evidence and terms with a link in each direction.
-            for size in (10.75, 10.35, 10, 9.7, 9.35, 9.1, None):
-                split = size is None
-                if split:
-                    size = 10.75
+            sizes = (10.75, 10.35, 10, 9.7, 9.35, 9.1)
+            for split, size in ((mode, pt) for mode in (False, True) for pt in sizes):
                 page = Page(section, f + "   /   " + self.F[f]["name"] + "   /   " + self.question_codes[k])
                 if k == next(iter(self.Q)):
                     page.mark("questions", "III. Questions", 0)
@@ -1118,7 +1116,7 @@ class Book:
                         rows.append(row)
                 row = Panel()
                 b = Panel(WIDTH - 20)
-                b.para(q["link"], BOLD, size * .94, GREEN, after=3)
+                b.para("Full question   /   " + q["link"], BOLD, size * .94, GREEN, after=3)
                 b.para(self.info["links"][q["link"]], SANS, size * .91)
                 if q["source_limit"]:
                     b.gap(4)
@@ -1137,6 +1135,21 @@ class Book:
                     b.line("seq." + trace, "Follow-up   /   " + self.followups[trace]["name"],
                            SANS, size * .85, GREEN, after=0)
                 row.shade(b, PALE, 10)
+                rows.append(row)
+                row = Panel()
+                pair = q["focus"]
+                row.tag("Two results in detail   /   " + pair["relation"], GREEN, after=4)
+                for oid in (pair["host"], pair["clinical"]):
+                    obs = self.O[oid]
+                    src = self.S[obs["source"]]
+                    label = (self.obs_codes[oid] + "   /   " + ARM_SHORT[obs["arm"]] + "   /   " +
+                             obs["outcome"] + "    ·    " + src["author"] + " " + src["year"] +
+                             "    ·    " + obs["access"])
+                    row.line("o." + oid, label, SANS, size * .90, ARM_COLOR[obs["arm"]], after=2)
+                row.gap(3)
+                row.para(pair["reading"], SANS, size, after=5)
+                row.para("What would change this reading?", BOLD, size * .92, after=2)
+                row.para(pair["change"], SANS, size * .95, SUB)
                 rows.append(row)
                 row = Panel()
                 row.tag("Observations   /   H   Host      P   Pathogen      C   Context", SUB)
@@ -1163,12 +1176,16 @@ class Book:
                     forward.line("qrefs." + k, "Observations, dictionary terms and related questions",
                                  BOLD, 10, GREEN)
                     page.distribute(rows[:-2] + [forward], minimum=6, maximum=26)
+                    if max(page.h, refs.h) > BODY + .01:
+                        continue
                     self.store(page)
                     page = refs
                 else:
                     page.distribute(rows, minimum=5.5, maximum=21)
                 if page.h <= BODY + .01:
                     break
+            else:
+                raise ValueError("Question exceeds the two-page layout: " + k)
             self.store(page)
 
     @staticmethod
@@ -1398,8 +1415,10 @@ class Book:
         ids.extend((c["label"], c["url"], GREEN) for c in s.get("checks", []))
         p.tokens(ids, 7.95)
         if s.get("notice"):
-            label = "Check pending" if s.get("pending_correction") else "Source note"
-            p.pair(label, s["notice"], color=ORANGE, link=s.get("notice_url"))
+            pending = s.get("pending_correction")
+            p.pair("Correction" if pending else "Source note",
+                   ("Scope unresolved. " if pending else "") + s["notice"],
+                   color=ORANGE, link=s.get("notice_url"))
         p.pair("Catalog note", s.get("catalog_note"), color=SLATE)
         if s["population_groups"]:
             p.pair("Population", ", ".join(s["population_groups"]) + "   /   " + s["population_basis"],

@@ -20957,7 +20957,7 @@
     "outcome": "Nonherpetic skin and soft-tissue infections by coding hierarchy",
     "estimate": "40 vs 55 affected. Rates were 4.963 vs 11.255 people per 100 patient-years. Reported ratio 0.44.",
     "uncertainty": "95% CI 0.29–0.66. P < .001.",
-    "qualification": "Using a coded category captured fewer people than the adjudicated definition in these same trials. They are alternative ways to classify overlapping reports.",
+    "qualification": "The coding category captured fewer people than clinical adjudication, but the latter excluded one trial. Both case definition and the number of contributing trials differ.",
     "locator": "Table 1, skin structures and soft tissue infections and footnote c",
     "prior": "P03-P2"
   },
@@ -34008,7 +34008,10 @@
     "estimate": "Median CD54 increases within products were 6.2-fold, 10.6-fold and 10.5-fold, respectively.",
     "uncertainty": "Interquartile ranges 4.7–7.7, 7.8–13.7 and 7.9–13.7. Both later products differed from the first at P < .001.",
     "qualification": "The index is a relative surface measurement within the preparation. It is neither a count of activated cells in tissue nor direct evidence that any recipient recognized the antigen.",
-    "locator": "Results, antigen-presenting cells and Figure 1. Denominator from Table 1 and participant disposition."
+    "locator": "Results, antigen-presenting cells and Figure 1. Denominator from Table 1 and participant disposition.",
+    "includes": [
+      "NCT00065442"
+    ]
   },
   {
     "source": "22865266",
@@ -37686,7 +37689,11 @@
     "estimate": "Median total IgG changed by −2.5%, −13.8% and −15.3%, respectively.",
     "uncertainty": "P < 0.001 for each active group compared with placebo.",
     "qualification": "The pooled sample is larger than the previously vaccinated subgroup. A change in total IgG cannot establish a change for each antibody specificity.",
-    "locator": "Table 2, IgG row and footnote. See also Figure 1A"
+    "locator": "Table 2, IgG row and footnote. See also Figure 1A",
+    "includes": [
+      "BLISS-52",
+      "BLISS-76"
+    ]
   },
   {
     "source": "30593436",
@@ -37747,7 +37754,10 @@
     "estimate": "Median changes in responders versus nonresponders were +92.0% versus +66.7% at week 8, +60.0% versus +49.5% at week 24 and +14.3% versus +16.7% at week 52.",
     "uncertainty": "P = 0.002, 0.033 and 0.988 at the three visits. Multiple populations and time points were examined.",
     "qualification": "Patients were not assigned to response groups. The later classification concerns lupus activity, not infection. The dataset includes BLISS-76 again.",
-    "locator": "Table 1 and Figure 1B, pooled responder analysis"
+    "locator": "Table 1 and Figure 1B, pooled responder analysis",
+    "includes": [
+      "BLISS-76"
+    ]
   },
   {
     "source": "28467293",

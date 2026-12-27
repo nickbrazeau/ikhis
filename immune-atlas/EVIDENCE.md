@@ -26374,7 +26374,7 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 - Comparison — Combined dupilumab arms vs placebo
 - Denominator — 1,841 receiving dupilumab and 1,091 placebo, 2,932 total
 - Window — Treatment periods of 12, 16 or 52 weeks
-- Limits — Using a coded category captured fewer people than the adjudicated definition in these same trials. They are alternative ways to classify overlapping reports.
+- Limits — The coding category captured fewer people than clinical adjudication, but the latter excluded one trial. Both case definition and the number of contributing trials differ.
 
 [Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
 

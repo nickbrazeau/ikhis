@@ -357,6 +357,44 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(self.entries["measles-paired"]["clinical_limit"], "")
         self.assertEqual(build.clinical_limit([]), "")
 
+    def test_focused_readings_link_exact_observations(self):
+        pairs = [q["focus"] for q in self.entries.values()]
+        self.assertEqual(len({(r["host"], r["clinical"]) for r in pairs}), 282)
+        for r in pairs:
+            q = self.entries[r["id"]]
+            for field, arm in (("host", "HOST"), ("clinical", "PATHOGEN")):
+                oid = r[field]
+                self.assertIn(oid, q["observations"])
+                self.assertEqual(self.obs[oid]["arm"], arm)
+                self.assertEqual(arm in r["abstract_arms"], self.obs[oid]["access"] == "Abstract")
+            self.assertIn(build.md(r["reading"]), self.markdown["ATLAS.md"])
+            self.assertIn(build.md(r["change"]), self.markdown["ATLAS.md"])
+            if q["link"] == "Individual follow-up":
+                self.assertIn(r["relation"], build.FOLLOWUP)
+                self.assertTrue(r["trace"])
+        self.assertEqual(self.entries["improve-booster"]["focus"]["corrections"], ["40175001"])
+        self.assertIn("second correction", build.index(self.data["followup"])["improve"]["limit"])
+
+    def test_selected_pair_is_distinct_from_whole_question(self):
+        for k, label in (("crohn-therapy", "Different study labels"), ("hlh-activation", "Same study"),
+                         ("baff-safety", "Overlapping studies"), ("neutrophil-supply", "Group results only"),
+                         ("rzv-cll", "Illness before testing"), ("influenza-recall", "Among later cases")):
+            self.assertEqual(self.entries[k]["focus"]["relation"], label, k)
+
+    def test_selected_pair_rejects_crossed_arms_and_stale_annotations(self):
+        for k, key, value, error in (
+                ("replacement", "host", "P05-P9", "own HOST"),
+                ("replacement", "clinical", "P01-P1", "own PATHOGEN"),
+                ("replacement", "reading", "", "missing reading"),
+                ("improve-booster", "corrections", [], "stale comparison corrections"),
+                ("influenza-recall", "relation", "Same study", "stale comparison relation"),
+                ("rzv-cll", "trace", "improve", "stale comparison trace")):
+            with self.subTest(k=k, field=key):
+                q = copy.deepcopy(self.entries[k])
+                q["focus"][key] = value
+                with self.assertRaisesRegex(ValueError, error):
+                    build.validate_comparisons({k: q}, self.obs, self.sources, self.data["followup"])
+
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
         self.assertEqual(len(pairs), 102)

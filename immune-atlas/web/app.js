@@ -130,6 +130,7 @@ function reader(q) {
         <p>${esc(q.reading)}</p><p class="limit"><b>Limits</b> ${esc(q.boundary)}</p>
         ${sourceLimit(q)}${linkage(q)}
       </section>
+      ${selectedReading(q)}
       ${workedQuestion.has(q.id)?workedLink(workedQuestion.get(q.id)):""}
       ${followupByQuestion.has(q.id)?`<div class="section-bar"><h2>Who was followed?</h2><a href="#followup">All comparisons ${icon("arrow")}</a></div>
         ${join(followupByQuestion.get(q.id),r=>rowLink("followup/"+r.id,r.name,r.timing))}`:""}
@@ -492,6 +493,14 @@ function coverage() {
       Reporting and time under observation vary.</p>
     <p><a href="#questions?clinicalScope=course">${entries.filter(q=>q.clinical_limit==="course").length} questions</a>
       follow people who already have a diagnosis. They describe what happened after illness began.</p>
+    <h2>Two results in detail</h2>
+    <p>Each question highlights a HOST result and a clinical result.
+      ${new Set(entries.map(q=>q.focus.host+","+q.focus.clinical)).size} different pairs appear across ${entries.length} questions.
+      The relationship beside the pair applies only to those results. A shared study does not establish that the same people contributed to both, and different labels cannot prove independence.</p>
+    <p><a href="#questions?pairAccess=abstract">${entries.filter(q=>q.focus.abstract_arms.length).length} selected pairs</a>
+      include at least one abstract-only result.
+      <a href="#questions?pairAccess=pending">${entries.filter(q=>q.focus.corrections.length).length} pairs</a>
+      include a report with an unresolved correction.</p>
     <h2>How much depends on abstracts?</h2>
     <p>In <a href="#questions?support=any">${entries.filter(q=>q.abstract_arms.length).length} questions</a>,
       one or both arms draw only on abstracts. In <a href="#questions?support=both">${entries.filter(q=>q.abstract_arms.length===2).length} of these</a>,

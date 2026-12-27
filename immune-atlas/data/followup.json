@@ -917,7 +917,7 @@
     "timing": "Group results only",
     "sequence": "The primary binding assessment was at week three. The reported serious event occurred two months after randomization.",
     "finding": "The study reported group antibody concentrations and one COVID-19 death.",
-    "limit": "The event followed the scheduled visit, but the article does not relate the individual test result to that event."
+    "limit": "The event followed the scheduled visit. The article does not relate the individual result to the event. The second correction remains unresolved. The NIHR report confirms the single death."
   },
   {
     "id": "care-count",

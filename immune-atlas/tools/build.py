@@ -263,6 +263,9 @@ def validate_context(data, entries, obs, sources, terms):
                 f"Invalid trial identifier {k}")
         nonempty(r, ("name",))
     studies = {o["study"] for o in obs.values()}
+    for row in obs.values():
+        if "includes" in row:
+            references(row, "includes", studies)
     referenced = set()
     for k, s in sources.items():
         references(s, "registrations", regs, required=False)
@@ -567,6 +570,67 @@ def reading_notes(items, obs, studies, by_arm):
     items["source_limit"] = " ".join(notes)
 
 
+def study_group(o, sources):
+    # Some reports contain both pooled estimates and single-trial measurements.
+    return {o["study"], *o.get("includes", sources[o["source"]].get("includes", []))}
+
+
+def pair_index(followup):
+    return {(r["measurement"], r["clinical"]): r for r in followup}
+
+
+def pair_details(q, pair, obs, sources, timelines):
+    """Resolve this pair independently of the relationship across the full question."""
+    k = q["id"]
+    require(pair.get("id") == k, f"{k} mismatched comparison")
+    nonempty(pair, ("host", "clinical", "reading", "change"))
+    h, c = pair["host"], pair["clinical"]
+    for oid, arm in ((h, "HOST"), (c, "PATHOGEN")):
+        require(oid in q["observations"] and oid in obs and obs[oid]["arm"] == arm,
+                f"{k} comparison needs its own {arm} observation")
+    rows = obs[h], obs[c]
+    a, b = [sources[o["source"]] for o in rows]
+    trace = timelines.get((h, c))
+    if trace:
+        require(k in trace["questions"], f"{k} missing selected pair timeline")
+        relation = trace["timing"]
+    elif obs[h]["study"] == obs[c]["study"]:
+        relation = "Same study"
+    elif study_group(obs[h], sources) & study_group(obs[c], sources):
+        relation = "Overlapping studies"
+    elif a["id"] == b["id"]:
+        relation = "Same report"
+    elif set(a["registrations"]) & set(b["registrations"]):
+        relation = "Shared registration"
+    else:
+        relation = "Different study labels"
+    if q["link"] == "Individual follow-up":
+        require(relation in FOLLOWUP, f"{k} select a pair with individual follow-up")
+    return dict(relation=relation, trace=trace["id"] if trace else "",
+                abstract_arms=[o["arm"] for o in rows if o["access"] == "Abstract"],
+                corrections=sorted({s["id"] for s in (a, b) if s.get("pending_correction")}))
+
+
+def attach_comparisons(entries, obs, sources, followup):
+    pairs = index(curated("comparisons"))
+    require(list(pairs) == [q["id"] for q in entries], "One selected comparison per question in atlas order")
+    timelines = pair_index(followup)
+    for q in entries:
+        pair = pairs[q["id"]]
+        require(set(pair) == {"id", "host", "clinical", "reading", "change"},
+                f"{q['id']} store only the selected records and editorial reading")
+        q["focus"] = dict(pair, **pair_details(q, pair, obs, sources, timelines))
+
+
+def validate_comparisons(entries, obs, sources, followup):
+    timelines = pair_index(followup)
+    for k, q in entries.items():
+        pair = q.get("focus")
+        require(isinstance(pair, dict), f"{k} missing selected comparison")
+        for name, value in pair_details(q, pair, obs, sources, timelines).items():
+            require(pair.get(name) == value, f"{k} stale comparison {name}")
+
+
 def validate_synthesis(data, entries, obs, families):
     readings, traces = index(data["synthesis"]), index(data["followup"])
     require(list(readings) == list(families), "One worked comparison per family in chapter order")
@@ -642,6 +706,8 @@ def collection():
     chapters = curated("chapters")
     entries = curated("entries")
     lookup = index(observations)
+    followup = curated("followup")
+    attach_comparisons(entries, lookup, sources, followup)
     for q in entries:
         reading_notes(q, lookup, sources, by_arm=True)
     for chapter in chapters:
@@ -649,7 +715,7 @@ def collection():
             reading_notes(section, lookup, sources, by_arm=False)
     return dict(vocabularies=vocabulary_credit(), synthesis=curated("synthesis"),
                 chapters=chapters, clinical=curated("clinical"), context_fields=fields,
-                registrations=regs, review=curated("review"), followup=curated("followup"),
+                registrations=regs, review=curated("review"), followup=followup,
                 topics=curated("events"), settings=curated("settings"), disorders=curated("disorders"),
                 interventions=curated("interventions"),
                 edition=dict(curated("edition"), earlier=list(FOLLOWUP)),
@@ -785,16 +851,15 @@ def validate(data):
         if kind == "Overlapping trials":
             # Pooled safety reports can extend an efficacy trial, or combine
             # several. A common source topic alone cannot establish overlap.
-            member_studies = {study for i in e["observations"]
-                              if obs[i]["arm"] == "PATHOGEN"
-                              for study in sources[obs[i]["source"]].get("includes", [])}
-            require(member_studies & studies["HOST"], f"{k} lacks a documented trial overlap")
+            _, reused = shared_labels(e, obs, sources)
+            require(reused, f"{k} lacks a documented trial overlap")
         if kind == "Separate studies":
             require(not overlap, f"{k} has overlapping studies")
     require(used == set(obs), f"Unmatched observations {sorted(set(obs) - used)}")
     validate_context(data, entries, obs, sources, terms)
     validate_pilot(data["pilot"], obs, sources)
     validate_followup(data, entries, obs)
+    validate_comparisons(entries, obs, sources, data["followup"])
     validate_synthesis(data, entries, obs, fam)
     validate_settings(data, obs, terms)
     validate_topics(data, obs, terms)
@@ -1177,6 +1242,24 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
         subset = [q for q in questions.values() if q["clinical_limit"] == key]
         out += ["", f"### {title} · {len(subset)}", "", CLINICAL_LIMITS[key], ""]
         out += [f"- {q['family']} · " + link("ATLAS.md", q["id"], q["name"]) for q in subset]
+    pairs = [q["focus"] for q in questions.values()]
+    distinct = len({(r["host"], r["clinical"]) for r in pairs})
+    out += ["", anchor("pairs"), "## Two results in detail", "",
+            f"The {len(pairs)} readings use {distinct} distinct pairs. A pair can illustrate more than one question. "
+            "These are editorial selections. The rest of a question can draw on other studies with a different "
+            "relationship. A study label alone cannot establish a person-level association or independence.", "",
+            "| Relationship in the selected pair | Questions |", "|---|---:|"]
+    out += [f"| {label} | {count} |" for label, count in Counter(r["relation"] for r in pairs).most_common()]
+    out += ["", f"{sum(bool(r['abstract_arms']) for r in pairs)} selections use at least one abstract-only result. "
+            f"{sum(bool(r['corrections']) for r in pairs)} include a report with an unresolved correction. "
+            "The table lists selections with either limitation.", "",
+            "| Question | Abstract only | Correction scope unresolved |", "|---|---|---|"]
+    for r in pairs:
+        if r["abstract_arms"] or r["corrections"]:
+            out += ["| " + link("ATLAS.md", r["id"], questions[r["id"]]["name"]) +
+                    " | " + (" · ".join(r["abstract_arms"]) or "—") +
+                    " | " + (" · ".join(link("SOURCES.md", key, "PMID " + key)
+                                         for key in r["corrections"]) or "—") + " |"]
     abstract = [q for q in questions.values() if q["abstract_arms"]]
     out += ["", anchor("abstract-arms"), "## Questions relying on abstracts", "",
             f"For {len(abstract)} of {len(questions)} questions, at least one arm draws entirely on abstracts. "
@@ -1331,10 +1414,11 @@ def shared_labels(q, obs, studies):
     """Show which study actually contributed to both sides of a question."""
     direct = {arm: {obs[i]["study"] for i in q["observations"] if obs[i]["arm"] == arm}
               for arm in ("HOST", "PATHOGEN")}
-    members = {study for i in q["observations"] if obs[i]["arm"] == "PATHOGEN"
-               for study in studies[obs[i]["source"]].get("includes", [])}
-    shared = direct["HOST"] & direct["PATHOGEN"]
-    return sorted(shared), sorted((members & direct["HOST"]) - shared)
+    # The same trial can appear on its own and in an overlapping report.
+    rows = {arm: [obs[i] for i in q["observations"] if obs[i]["arm"] == arm] for arm in direct}
+    pooled = {label for a in rows["HOST"] for b in rows["PATHOGEN"] if a["study"] != b["study"]
+              for label in study_group(a, studies) & study_group(b, studies)}
+    return sorted(direct["HOST"] & direct["PATHOGEN"]), sorted(pooled)
 
 
 def interventions_md(data, obs, terms, term_obs):
@@ -1650,6 +1734,8 @@ def markdown(data):
         "stays separate. Follow the measurement links to study limits and primary sources.", "",
         f"Of the {len(studies)} source records, {access['Abstract']} rely on abstracts alone. "
         "Shared study populations and repeat observations cannot count as independent replications.", "",
+        "Each question highlights two results. The relationship beside them refers to that pair alone. "
+        "A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).", "",
         "| Function | Questions |", "|---|---|"]
     for f in data["families"]:
         ids = [k for k, q in questions.items() if q["family"] == f["id"]]
@@ -1687,6 +1773,16 @@ def markdown(data):
                 if matches:
                     prefix = "Supporting context" if not field else "Evidence"
                     atlas += [prefix + " · " + joinlinks("EVIDENCE.md", matches, obs, "outcome"), ""]
+            r = q["focus"]
+            relation = link("FOLLOWUP.md", r["trace"], r["relation"]) if r["trace"] else r["relation"]
+            atlas += ["**Two results in detail** · " + relation, ""]
+            for oid in (r["host"], r["clinical"]):
+                row = obs[oid]
+                src = studies[row["source"]]
+                atlas += ["- **" + row["arm"] + "** · " + link("EVIDENCE.md", oid, row["outcome"]) +
+                          " · " + link("SOURCES.md", src["id"], f"{src['author']} {src['year']}".strip()) +
+                          " · " + md(row["access"])]
+            atlas += ["", md(r["reading"]), "", "**What would change this reading?** " + md(r["change"]), ""]
             if q["source_limit"]:
                 atlas += ["> " + md(q["source_limit"]), ""]
             if worked["entry"] == k:

@@ -94,6 +94,52 @@ Clinical follow-up here starts with diagnosed cases. It cannot estimate who deve
 - F12 · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 - F12 · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
+<a id="pairs"></a>
+## Two results in detail
+
+The 285 readings use 282 distinct pairs. A pair can illustrate more than one question. These are editorial selections. The rest of a question can draw on other studies with a different relationship. A study label alone cannot establish a person-level association or independence.
+
+| Relationship in the selected pair | Questions |
+|---|---:|
+| Same study | 120 |
+| Different study labels | 89 |
+| Earlier measurement | 28 |
+| Group results only | 20 |
+| Uncertain order | 12 |
+| Overlapping studies | 6 |
+| Among later cases | 5 |
+| Updated measurement | 4 |
+| Illness before testing | 1 |
+
+21 selections use at least one abstract-only result. 3 include a report with an unresolved correction. The table lists selections with either limitation.
+
+| Question | Abstract only | Correction scope unresolved |
+|---|---|---|
+| [From marrow to blood and skin](ATLAS.md#marrow-egress) | HOST · PATHOGEN | — |
+| [Infection during marrow recovery](ATLAS.md#post-graft-infection) | PATHOGEN | — |
+| [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts) | HOST | — |
+| [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance) | HOST | — |
+| [Comparing eczema treatments](ATLAS.md#skin-comparators) | HOST | — |
+| [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity) | HOST | — |
+| [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation) | PATHOGEN | — |
+| [Cell contact in the epidermis](ATLAS.md#skin-presentation) | HOST | — |
+| [Class switching and selection](ATLAS.md#switch-selection) | HOST | — |
+| [Activity after ingestion](ATLAS.md#after-engulfment) | HOST · PATHOGEN | — |
+| [Mixed neutrophil populations and clinical history](ATLAS.md#carrier-function) | HOST · PATHOGEN | — |
+| [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction) | HOST · PATHOGEN | — |
+| [Responses in antibody deficiency](ATLAS.md#antibody-response) | HOST | — |
+| [Infancy and the next season](ATLAS.md#infant-seasons) | PATHOGEN | — |
+| [Replacement in myeloma](ATLAS.md#myeloma-replacement) | HOST · PATHOGEN | — |
+| [Variation within IgA deficiency](ATLAS.md#selective-iga) | HOST · PATHOGEN | — |
+| [Specific antibody response and recurrent illness](ATLAS.md#subclass-response) | HOST · PATHOGEN | — |
+| [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons) | PATHOGEN | — |
+| [Timing of reactivation](ATLAS.md#zoster-order) | HOST · PATHOGEN | — |
+| [A randomized comparison among treated patients](ATLAS.md#improve-booster) | — | [PMID 40175001](SOURCES.md#40175001) |
+| [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) | — | [PMID 25913272](SOURCES.md#25913272) |
+| [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence) | HOST · PATHOGEN | — |
+| [Desensitization after treatment](ATLAS.md#allergy-withdrawal) | — | [PMID 31522849](SOURCES.md#31522849) |
+| [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting) | HOST · PATHOGEN | — |
+
 <a id="abstract-arms"></a>
 ## Questions relying on abstracts
 
@@ -147,11 +193,11 @@ Each question has one main relationship. A question may also contain contextual 
 | Individual follow-up | 33 | At least one analysis relates a person’s earlier or updated measurement to that person’s outcome. Check whether follow-up includes everyone at risk or only people who became ill. |
 | Shared trial | 115 | At least one trial contributed both a measurement and clinical events. The groups and follow-up periods may differ. |
 | Separate studies | 44 | Different studies address related questions. No identity of individual participants is assumed. |
-| Related observations | 40 | A shared topic motivates a comparison. The settings or outcomes differ too much for a combined estimate. |
+| Related observations | 39 | A shared topic motivates a comparison. The settings or outcomes differ too much for a combined estimate. |
 | HOST only | 0 | The collection has a human experiment for this question and no corresponding clinical record. |
 | Clinical only | 0 | The collection has clinical follow-up for this question and no corresponding host experiment. |
 | Shared cohort | 47 | At least one cohort measured a response to a defined intervention and observed clinical events. Treatment choice, timing and subgroup selection can differ. |
-| Overlapping trials | 6 | The results share one or more trial populations. A pooled or extension analysis changes the denominator or observation period. Count the people only within the stated analysis. |
+| Overlapping trials | 7 | The results share one or more trial populations. A pooled or extension analysis changes the denominator or observation period. Count the people only within the stated analysis. |
 
 ## Where the comparison remains open
 
@@ -186,7 +232,6 @@ A clinical observation and an experiment can illuminate the same function withou
 - [Antibodies and effector cells](ATLAS.md#antibody-effector) — Blood collection and symptom diaries began on the same day. The 42 contacts in the two subgroups differ from the stated total of 51, and the reported statistic has an ambiguous label. A prospective threshold is unsupported.
 - [Antibody engagement, marrow recovery and clinical exposure](ATLAS.md#myeloma-slamf7) — The antibody was part of combination care. The laboratory comparison was conducted in different people and the trial summaries cannot connect their degranulation to clinical events.
 - [Antibody response after changes in cell populations](ATLAS.md#care-vaccine) — The clinical comparisons do not follow the individual vaccine responders. Healthy controls, historical controls and people with the same diagnosis on other treatments are different reference groups. The cohort did not relate a vaccine response to infection.
-- [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety) — Seriousness criteria, intensity grade and repeated events are different outcomes. Concomitant care and selection can influence the registry. Neither estimate identifies a B-cell mechanism.
 - [Starting treatment and interrupting treatment](ATLAS.md#jak-timing) — None of the vaccine studies linked measured responses to the later safety events. The safety trial had a different comparator, a selected population and a treatment change during follow-up. That comparison concerns starting treatment. It does not test short interruptions around vaccination.
 - [Which definition makes someone a responder?](ATLAS.md#jak-responses) — The extensions selected continuing users with available samples. Enrollment, background therapy, sampling week and the set of targets differ. Cross-trial percentages cannot rank treatments.
 - [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody) — Seroconversion and total IgG ask different questions. The Naples reports can share participants. No individual antibody result here explains the clinical group difference.

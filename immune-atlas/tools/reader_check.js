@@ -47,6 +47,17 @@ function checkPages() {
       check($("a[href='#synthesis/"+r.id+"']") &&
         all(".source-limit").length===C.get(r.id).sections.filter(s=>s.source_limit).length,"chapter notes "+r.id);
     }
+    for (const [name,expected] of [
+      ["pairAccess=abstract",q=>q.focus.abstract_arms.length>0],
+      ["pairAccess=both",q=>q.focus.abstract_arms.length===2],
+      ["pairAccess=beyond",q=>!q.focus.abstract_arms.length],
+      ["pairAccess=pending",q=>q.focus.corrections.length>0],
+      ["pairRelation=Earlier+measurement",q=>q.focus.relation==="Earlier measurement"],
+      ["link=Shared+trial&pairRelation=Different+study+labels",q=>q.link==="Shared trial" && q.focus.relation==="Different study labels"]
+    ]) {
+      jump("questions?"+name);
+      check(main.innerText.includes(entries.filter(expected).length+" of "+entries.length+" records"),"pair filter "+name);
+    }
     jump("questions?support=both");
     check(main.innerText.includes(entries.filter(r=>r.abstract_arms.length===2).length+" of "+entries.length+" records"),
       "abstract arm filter");
@@ -66,6 +77,11 @@ function checkPages() {
     for(const q of entries) {
       jump("q/"+q.id);
       check(all(".evidence details").length===q.observations.length,"evidence "+q.id);
+      const r=q.focus, chosen=$(".selected-reading");
+      check(chosen && chosen.textContent.includes(r.reading) && chosen.textContent.includes(r.change) &&
+        chosen.textContent.includes(r.relation) && chosen.querySelector("a[href='#compare/"+r.host+","+r.clinical+"']") &&
+        [r.host,r.clinical].every(id=>chosen.querySelector("a[href='#o/"+id+"']").textContent.includes(O.get(id).access)) &&
+        r.corrections.every(id=>chosen.querySelector("a[href='#source/"+id+"']")),"selected pair "+q.id);
       if(q.source_limit) check(main.innerText.includes(q.source_limit),"source limits "+q.id);
       if(workedQuestion.has(q.id)) check($("a[href='#synthesis/"+q.family+"']"),"worked link "+q.id);
       if(q.link==="Individual follow-up"){
@@ -87,7 +103,16 @@ function checkPages() {
       check(!$(".evidence details[open]"),"collapse "+q.id);
     }
     for(const hash of [...links]){
-      if(hash.startsWith("#compare/")) jump(hash.slice(1));
+      if(!hash.startsWith("#compare/")) continue;
+      jump(hash.slice(1));
+      const expected=entries.filter(q=>hash===pairUrl([q.focus.host,q.focus.clinical]));
+      for(const q of expected) check($(".selected-reading a[href='#q/"+q.id+"']") &&
+        main.textContent.includes(q.focus.change),"pair backlink "+q.id);
+    }
+    for(const q of entries.filter(q=>q.id==="replacement" || q.id==="replacement-endpoints")){
+      jump("compare/"+q.focus.clinical+","+q.focus.host);
+      check($(".selected-reading a[href='#q/"+q.id+"']") && main.textContent.includes(q.focus.reading),
+        "reverse pair backlink "+q.id);
     }
     selected.splice(0);
     jump("functions");

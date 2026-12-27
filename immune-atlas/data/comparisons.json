@@ -1,0 +1,1997 @@
+[
+  {
+    "id": "neutrophil-supply",
+    "host": "P01-H2",
+    "clinical": "P01-P1",
+    "reading": "Filgrastim changed both the counts and the number of illnesses. Effects on other cell properties could contribute to the clinical result.",
+    "change": "Fewer subsequent events among participants with larger early count gains within each arm would strengthen the link, although severity could still affect both."
+  },
+  {
+    "id": "neutropenia-course",
+    "host": "scnir-strata",
+    "clinical": "scnir-deaths",
+    "reading": "The registry summarizes count recovery by diagnosis. Its mortality totals include people with very different lengths of follow-up and different reasons for testing.",
+    "change": "Diagnosis-specific deaths per year after a recorded response would distinguish time under observation from differences in outcome."
+  },
+  {
+    "id": "neutrophil-oral",
+    "host": "elane-migration",
+    "clinical": "scn-exam",
+    "reading": "Two relatives had normal movement in a laboratory test. Reduced delivery to the gums remains a hypothesis because neither study measured it.",
+    "change": "Repeated normal counts and movement in the same people before new attachment loss would weaken a simple explanation based on cell supply."
+  },
+  {
+    "id": "cell-turnover",
+    "host": "turnover-half",
+    "clinical": "injury-late",
+    "reading": "A modeled blood half-life in healthy volunteers cannot time the onset of sepsis among trauma survivors. Injury changes entry into blood as well as disappearance from it.",
+    "change": "Evidence that the same turnover estimate holds during recovery from injury would narrow the population gap. The exclusion of early deaths would still matter."
+  },
+  {
+    "id": "cd4-restoration",
+    "host": "esprit-cd4",
+    "clinical": "esprit-events",
+    "reading": "In ESPRIT the additional CD4 cells did not translate into a clear reduction in illness or death. Different cell composition or other treatment effects could offset a benefit.",
+    "change": "A consistent clinical benefit across interventions with comparable count gains would support using the count to judge treatment effects."
+  },
+  {
+    "id": "cd4-landmark",
+    "host": "themba-count",
+    "clinical": "themba-condition",
+    "reading": "At six months, CD4 count may reflect effective HIV control, adherence and initial illness together. The analysis starts after early deaths and losses.",
+    "change": "Persistence of the association within similar starting counts and viral responses would reduce those explanations. It would still describe prognosis."
+  },
+  {
+    "id": "promote-recovery",
+    "host": "promote-first-count",
+    "clinical": "promote-recurrence",
+    "reading": "The immune comparison starts with treatment-naive children. The recurrence comparison starts with treated malaria episodes, and the malaria treatment itself may act for different durations.",
+    "change": "A similar contrast for first illness and recurrence, with comparable exposure to malaria treatment, would weaken an explanation confined to the period after treatment."
+  },
+  {
+    "id": "malaria-return",
+    "host": "promote-first-count",
+    "clinical": "promote-class",
+    "reading": "The CD4 comparison cannot identify the origin of a second episode. Classification favored new infections among the 107 evaluable recurrences, leaving four unresolved.",
+    "change": "Verified return of the original illness among those four would change the claim about all recurrences but leave the classification of the other 107 intact."
+  },
+  {
+    "id": "marrow-release",
+    "host": "whim-count",
+    "clinical": "whim-episodes",
+    "reading": "Time above a count threshold increased and the reported event rate fell. Both lymphocytes and neutrophils changed, and the clinical test came after a failed step in the testing sequence.",
+    "change": "An independently confirmed reduction in events when the two cell populations change differently would help separate their contributions."
+  },
+  {
+    "id": "marrow-egress",
+    "host": "felty-marrow",
+    "clinical": "felty-history",
+    "reading": "Rapid release from marrow can coexist with rapid loss from blood. A skin measurement made after a history of illness may reflect preceding inflammation.",
+    "change": "A consistent relation between measured release and subsequent local cell recovery would support a supply explanation more directly than a history of symptoms."
+  },
+  {
+    "id": "whim-mobilization",
+    "host": "whim-marrow",
+    "clinical": "whim-six-clinical",
+    "reading": "The marrow proportions in three adults can fall when other populations expand. Their earlier infection histories also span more time than the treated interval.",
+    "change": "Absolute numbers in marrow alongside blood counts would distinguish redistribution from a change in proportions. Comparable observation periods would make the illness contrast clearer."
+  },
+  {
+    "id": "whim-crossover",
+    "host": "whim-cross-anc",
+    "clinical": "whim-cross-score",
+    "reading": "The primary score included care received. One participant accounted for three of four admissions, so admissions do not supply independent confirmation.",
+    "change": "A difference that persisted across treatment orders and after accounting for repeated events in that participant would reduce concern about concentration in one person."
+  },
+  {
+    "id": "chemotherapy-recovery",
+    "host": "tc-grade4",
+    "clinical": "tc-febrile",
+    "reading": "The syndrome requires both fever and neutropenia. Changing the low-count component alone can therefore reduce the number of people with a qualifying episode.",
+    "change": "A parallel reduction in fevers counted regardless of neutrophil level would challenge an explanation based solely on the case definition."
+  },
+  {
+    "id": "fever-comparators",
+    "host": "tc-grade4",
+    "clinical": "tc-admit",
+    "reading": "The clinical table counts admissions among all 173 analyzed per arm. Only two treated patients and 119 controls met the fever definition. Comparing admissions only among these cases selects very different groups.",
+    "change": "A comparison of admissions for any fever across the original groups would be less dependent on the count criterion."
+  },
+  {
+    "id": "infant-reconstitution",
+    "host": "scid-rebuild",
+    "clinical": "scid-survival",
+    "reading": "Later measurements compare conditioning groups among children available at one year. The survival contrast begins with infection status at transplant. Both the groups and the time origin change.",
+    "change": "Survival after the one-year assessment within the original infection strata would address a different, later question without using future counts to explain earlier deaths."
+  },
+  {
+    "id": "thymus-replacement",
+    "host": "thymus-new",
+    "clinical": "thymus-illness",
+    "reading": "The first evidence of new T cells is delayed. The same children must survive to enter the later interval, when clinical care and exposure may also differ.",
+    "change": "A decline in illness specifically after each child’s first documented recovery, with early deaths retained separately, would strengthen the temporal interpretation."
+  },
+  {
+    "id": "adult-renewal",
+    "host": "adult-rte",
+    "clinical": "adult-fever",
+    "reading": "The series reports both new T-cell counts and febrile neutropenia. An early fever can occur long before a late thymic measurement becomes available.",
+    "change": "Dated events after recovery of absolute counts would test the proposed sequence. A restored percentage alone would leave the denominator unresolved."
+  },
+  {
+    "id": "cll-recovery",
+    "host": "btk-count",
+    "clinical": "acal-rate",
+    "reading": "Nonmalignant cells can occupy a larger share while their absolute count falls. The lower later illness rate in the acalabrutinib series could also reflect who remained on treatment.",
+    "change": "Illness rates after each person’s measured absolute recovery, including follow-up after discontinuation, would reduce the influence of changing denominators."
+  },
+  {
+    "id": "cll-time-windows",
+    "host": "pmcc-panel",
+    "clinical": "pmcc-panel-events",
+    "reading": "A response within one subgroup at month six does not distinguish that subgroup from others. The earlier between-group pattern may depend on which patients supplied samples.",
+    "change": "A stable contrast across visits using the same participants, event window and reconciled sample counts would make a transient selection effect less plausible."
+  },
+  {
+    "id": "cll-strata",
+    "host": "cap-count",
+    "clinical": "cap-inc",
+    "reading": "In the confirmed response stratum, 20 per arm had cell profiles and 41 per arm contributed to incident or worsening events. Both arms had prior active treatment.",
+    "change": "Events dated after sampling in those same 20 per arm would show whether the larger clinical comparison applies to the measured subset."
+  },
+  {
+    "id": "cord-blood",
+    "host": "cord-neutrophils",
+    "clinical": "cord-infection",
+    "reading": "The trial reports recovery after transplant by assigned group. The infection total pools 220 recipients from both arms. Four of 224 assigned children did not undergo transplant.",
+    "change": "Results accounting for the four nonrecipients and separating first infections by assignment would show how much reliance on recipient follow-up matters."
+  },
+  {
+    "id": "engraftment-time",
+    "host": "cord-expanded-anc",
+    "clinical": "cord-expanded-risk",
+    "reading": "The graft comparison favored earlier recovery and fewer first events. The grafts differed in more than the time of neutrophil return.",
+    "change": "If most of the clinical difference occurred before counts diverged, earlier recovery would be a less convincing explanation."
+  },
+  {
+    "id": "post-graft-infection",
+    "host": "cord-expanded-anc",
+    "clinical": "park-switch",
+    "reading": "The first trial timed recovery of donor neutrophils. A prevention trial recorded therapy switches without giving each reason. A switch need not represent confirmed disease.",
+    "change": "The fraction of switches accompanied by a confirmed episode under a common case definition would clarify what the clinical endpoint captures."
+  },
+  {
+    "id": "graft-source",
+    "host": "bmt0201-count",
+    "clinical": "bmt0201-first",
+    "reading": "Faster engraftment and fewer recipients with a first infection concern different analysis sets. The later audit also leaves out some transplant recipients.",
+    "change": "An association within each graft group using the same audited recipients and infections after engraftment would support a closer connection."
+  },
+  {
+    "id": "was-donor",
+    "host": "was-chimerism",
+    "clinical": "was-infections",
+    "reading": "The infection history precedes transplantation. Donor contribution was assessed later in people who survived and provided samples, with preparation regimens compared at each visit.",
+    "change": "A comparison of new events after lineage assessment could address durable recovery. It could not explain the infections already recorded at entry."
+  },
+  {
+    "id": "skin-barrier",
+    "host": "P03-H1",
+    "clinical": "P03-P8",
+    "reading": "Water loss was lower in one group, but only two people had a reported boil. Some safety follow-up also included open treatment.",
+    "change": "Dated boils after the skin measurement, confined to the randomized period, would show whether the observations occurred in the proposed order."
+  },
+  {
+    "id": "child-eczema",
+    "host": "adol-easi",
+    "clinical": "adol-infections",
+    "reading": "All 251 assigned adolescents contributed to the eczema analysis. The adjudicated infection comparison covered 250 treated participants. Improving a rash and avoiding infection are distinct outcomes.",
+    "change": "Individual infection dates after a measured improvement in the rash would clarify whether the two outcomes came in that order."
+  },
+  {
+    "id": "child-skin-structure",
+    "host": "peli-challenge",
+    "clinical": "peli-events",
+    "reading": "The barrier comparison retained 18 children. The infection count covered all 23 treated children, including those without an evaluable barrier change.",
+    "change": "Knowing whether the child with infected dermatitis had a paired barrier measurement would clarify overlap. One affected child could not determine a gradient."
+  },
+  {
+    "id": "airway-clearance",
+    "host": "airway-transport",
+    "clinical": "cf-treated-visits",
+    "reading": "Clearance was measured over an hour in a treatment comparison. The Seattle study counted visits with viral detection and illness requiring antibiotics. A visit can represent several processes.",
+    "change": "The link would be stronger if earlier clearance measurements in the same children tracked independently diagnosed flares across routinely scheduled visits."
+  },
+  {
+    "id": "gut-injury",
+    "host": "gut-citrulline",
+    "clinical": "gut-bloodstream",
+    "reading": "The blood marker was measured close to fever. Inflammation from an evolving illness could itself change the measurement, and some bloodstream infections have other sources.",
+    "change": "A difference already present before fever among patients with comparable conditioning and adjudicated infection sources would weaken reverse timing as an explanation."
+  },
+  {
+    "id": "ciliary-transport",
+    "host": "cilia-function",
+    "clinical": "pcd-detections",
+    "reading": "The transport test included referrals and inconclusive results. Most participants in the repeat sampling study reported a physician-confirmed diagnosis. Symptomatic visits can increase opportunities for detection.",
+    "change": "A relationship between initial transport and findings at scheduled visits in confirmed cases would reduce dependence on referral and visit timing."
+  },
+  {
+    "id": "skin-carriage",
+    "host": "dermatitis-burden",
+    "clinical": "P03-P8",
+    "reading": "The swab measured quantity on skin. The two people with boils were identified through safety reporting, which depends on symptoms and recognition.",
+    "change": "A fall in swab quantity without a corresponding change in independently reviewed diagnoses would weaken the use of carriage as a clinical substitute."
+  },
+  {
+    "id": "skin-transcripts",
+    "host": "explore-rna",
+    "clinical": "explore-terms",
+    "reading": "A biopsy can show a general shift in inflammation while individual infection categories move in opposite directions. The safety table has only 27 people per group.",
+    "change": "A consistent difference across clinically related diagnoses recorded after biopsy, with the sampled subset identified, would be harder to attribute to coding alone."
+  },
+  {
+    "id": "skin-inheritance",
+    "host": "flg-return",
+    "clinical": "ad-flg-history",
+    "reading": "The first report follows barrier recovery after disruption. The other concerns inherited variants and a prior clinical history. More severe eczema could affect both study entry and diagnosis.",
+    "change": "Comparable findings within strata of earlier disease severity, with recovery measured before new episodes, would bring the two comparisons closer."
+  },
+  {
+    "id": "skin-comparators",
+    "host": "barrier-active",
+    "clinical": "ad-bioday",
+    "reading": "Randomization concerns a small skin measurement study. In the registry, one person may contribute several courses, and a difficult previous course may influence the next choice.",
+    "change": "Similar results in first treatment courses with comparable pretreatment severity and surveillance would make treatment selection less persuasive."
+  },
+  {
+    "id": "skin-il13",
+    "host": "tralo-transcript",
+    "clinical": "tralo-skin",
+    "reading": "The biopsy trial contributes to the pooled clinical comparison. The sampled lesions reflect a subset of participants, while infections were counted across entire treatment groups.",
+    "change": "A clinical contrast that persists after excluding the biopsy trial would give a separate check on the treatment result. Individual mediation would remain unresolved."
+  },
+  {
+    "id": "skin-outcomes",
+    "host": "P03-H1",
+    "clinical": "ad-pool-coded",
+    "reading": "Water loss was measured in a separate trial. In the pooled clinical report, the coded and adjudicated results differ in both the diagnoses considered and the set of contributing trials.",
+    "change": "Classifying events in the same six trials under both definitions with identical person-time would isolate the change attributable to coding."
+  },
+  {
+    "id": "skin-viral",
+    "host": "explore-easi",
+    "clinical": "ad-pool-herpes",
+    "reading": "The eczema trial classifies each responder once. The pooled viral analysis can count a person repeatedly, and a small number of people may account for many recurrences.",
+    "change": "Agreement between first-event and recurrent-event estimates for each diagnosis would reduce the influence of repeat episodes and diagnostic mix."
+  },
+  {
+    "id": "surface-antibodies",
+    "host": "community-iga",
+    "clinical": "community-joint",
+    "reading": "Earlier infection can leave a mucosal signal alongside other lasting immune changes. Better model fit when IgA is included does not determine which change matters.",
+    "change": "An association within groups with comparable prior infection dates and serum responses would narrow the contribution of shared history."
+  },
+  {
+    "id": "salivary-flow",
+    "host": "saliva-flow",
+    "clinical": "saliva-disease",
+    "reading": "The treatment trial measured saliva shortly after treatment. The other study found oral lesions at examination, often near dentures, in different people.",
+    "change": "Fewer new lesions after sustained improvement in flow among people with similar dental appliances would be more informative than an immediate change in secretion."
+  },
+  {
+    "id": "gland-response",
+    "host": "tractiss-flow",
+    "clinical": "tractiss-events",
+    "reading": "The trial separated resting flow from how dry participants felt. A few serious infection reports offer little information about either outcome, especially when counted as events.",
+    "change": "Paired changes in dryness and flow could test whether preserving secretion helped symptoms. Infection counts alone cannot settle that question."
+  },
+  {
+    "id": "airway-hydration",
+    "host": "cftr-transport",
+    "clinical": "promise-persistence",
+    "reading": "The same program measured improved airway clearance and repeated negative cultures in different subsets. After treatment, sputum may also become harder to obtain.",
+    "change": "Results from participants with both measurements and an unchanged type of sample throughout follow-up would reduce this source of detection bias."
+  },
+  {
+    "id": "intestinal-probes",
+    "host": "zinc-persistent",
+    "clinical": "zinc-recurrence",
+    "reading": "The early change in the persistent diarrhea group had faded by day 15. The later symptom comparison retained 154 children, and overlap with the urine analysis is unclear.",
+    "change": "A linked analysis of children with both serial samples and symptom histories would distinguish a transient change from a sustained association."
+  },
+  {
+    "id": "cold-sensing",
+    "host": "cold-symptoms",
+    "clinical": "fcas-registry-serious",
+    "reading": "Symptoms followed cold exposure in four affected adults. The clinical registry counted serious infections during treatment, so a fever in the challenge and a registry event have different explanations.",
+    "change": "Separate documentation of trigger-related attacks and confirmed infections in the same participants would clarify how often the classifications overlap."
+  },
+  {
+    "id": "blood-responsiveness",
+    "host": "icu-output",
+    "clinical": "icu-secondary",
+    "reading": "The main contrast in cytokine release separated critically ill adults from healthy controls. Only ten of 73 patients developed another infection in intensive care.",
+    "change": "A difference among patients of similar initial severity who remained under observation for comparable periods would address discrimination within intensive care."
+  },
+  {
+    "id": "surgery-response",
+    "host": "resection-il6",
+    "clinical": "resection-pneumonia",
+    "reading": "The early IL-6 comparison was higher in the group later classified with pneumonia. Lung injury or illness already developing at sampling could drive both findings.",
+    "change": "The association would be more convincing if it survived removal of early ambiguous diagnoses and adjustment for the extent of surgery."
+  },
+  {
+    "id": "trauma-response",
+    "host": "trauma-response-b",
+    "clinical": "trauma-shock-b",
+    "reading": "In Cape Town, 11 later shock cases contributed to the comparison. The functional finding also appeared in Utrecht. Some Dutch reports may include the same participants.",
+    "change": "Consistency within comparable injury grades and time under observation at both centers would weaken an explanation based on injury severity."
+  },
+  {
+    "id": "urate-form",
+    "host": "urate-protein",
+    "clinical": "gout-infection",
+    "reading": "The cell comparison distinguishes physical forms of urate. The gout trial records infections under treatment for inflammation. The clinical comparison cannot decide which form the cells sensed.",
+    "change": "Agreement across existing assays that distinguish physical form and prior cell history would resolve more of that dispute than a change in overall infection frequency."
+  },
+  {
+    "id": "periodic-fevers",
+    "host": "fmf-control",
+    "clinical": "fmf-infections",
+    "reading": "Resolution of a flare without recurrence compares assigned groups. Infection frequency uses accumulated time during active treatment, including repeated events. A person can contribute to both outcomes.",
+    "change": "Infection counts over the same randomized interval, with inflammatory attacks adjudicated separately, would clarify whether the two outcomes moved together."
+  },
+  {
+    "id": "adjuvant-response",
+    "host": "mf-second",
+    "clinical": "mf-cases",
+    "reading": "The second A/H1N1 antibody measurement was higher with the adjuvanted vaccine among previously unvaccinated children. The larger efficacy groups had nearly identical case proportions for influenza of any strain.",
+    "change": "Clinical results in the same previously unvaccinated children, separated by the strains evaluated in the assay, would distinguish population mix from a weak clinical association."
+  },
+  {
+    "id": "mast-cell-response",
+    "host": "mast-spontaneous",
+    "clinical": "mast-events",
+    "reading": "The active schedules were pooled and only ten people received placebo. A decrease in circulating tryptase can coexist with imprecise differences in infection reports.",
+    "change": "Repeated symptoms and marker changes in the same people could establish whether they move together. Sparse safety reports cannot establish that connection."
+  },
+  {
+    "id": "allergen-sensing",
+    "host": "prose-surface",
+    "clinical": "prose-illness",
+    "reading": "The receptor measurements came from a two-site subset. The clinical analysis counted repeated viral illnesses across a larger group. Recognition of illness can change with asthma control.",
+    "change": "Results within the sampled children that separate recorded viral detection from symptom-driven visits would clarify whether the receptor association extends to illness."
+  },
+  {
+    "id": "airway-cells",
+    "host": "cascade-eos",
+    "clinical": "cascade-nose",
+    "reading": "The biopsy comparison required evaluable tissue. The clinical comparison used the larger safety population and depended on reports of nasopharyngitis. The tissue and symptom sites also differ.",
+    "change": "A relationship with subsequent lower-airway outcomes within the paired biopsy group would better support clinical relevance of the measured tissue change."
+  },
+  {
+    "id": "airway-attacks",
+    "host": "nav-annual",
+    "clinical": "tez-overlap",
+    "reading": "Fewer attacks can reduce the number coinciding with infection even if infection frequency stays constant. The pooled analysis also includes participants from the attack trial.",
+    "change": "Separating all respiratory illnesses from the proportion accompanied by an attack would distinguish fewer illnesses from less airway worsening during illness."
+  },
+  {
+    "id": "allergen-time",
+    "host": "amg-early",
+    "clinical": "amg-illness",
+    "reading": "The two assessment days yielded different point estimates with fewer people measured later. No direct time contrast is given. Four in each safety group reported nasopharyngitis over follow-up.",
+    "change": "A time contrast in the same participants at both assessments would reduce concern about attrition. It still could not determine infection frequency from the allergic response."
+  },
+  {
+    "id": "nasal-time",
+    "host": "cat-peak",
+    "clinical": "cat-respiratory",
+    "reading": "Fewer participants supplied final peak scores than entered safety follow-up. A report of nasopharyngitis is also distinct from the duration of discomfort after controlled exposure.",
+    "change": "A lower peak accompanied by lower cumulative symptom burden in the same completers, with similar results accounting for losses, would support sustained relief."
+  },
+  {
+    "id": "neonatal-response",
+    "host": "ureca-transcript",
+    "clinical": "ureca-colds",
+    "reading": "The birth measurement preceded the reported colds. Reporting behavior and exposure opportunities can influence the count even if the infant’s response is unchanged.",
+    "change": "A similar result for independently documented episodes within comparable household exposure histories would reduce those explanations."
+  },
+  {
+    "id": "early-signals",
+    "host": "P06-H2",
+    "clinical": "P06-P1",
+    "reading": "The blood test compares later symptoms among infected volunteers. Finnish surveillance counts laboratory diagnoses among kidney recipients and the wider population. Testing and admission thresholds can affect the latter comparison.",
+    "change": "Recorded symptoms among routinely tested people with positive results would align the clinical denominator more closely with the volunteer comparison."
+  },
+  {
+    "id": "airway-timing",
+    "host": "flu27-fluid",
+    "clinical": "fi-kt-admission",
+    "reading": "The nasal profiles follow a known starting time. Admission records start much later and can include influenza recorded as a secondary diagnosis. Admission dates cannot locate the first nasal change.",
+    "change": "Paired nasal and blood measurements aligned to symptom onset, including people never admitted, would indicate how much timing depends on severity."
+  },
+  {
+    "id": "cell-recruitment",
+    "host": "skin-neutrophils",
+    "clinical": "lad-skin",
+    "reading": "The 24-hour and 72-hour samples came from different skin sites in volunteers. In the clinical series, the broad skin category included noninfectious lesions.",
+    "change": "Site-matched cell counts alongside separately adjudicated skin infections would reduce both ambiguities."
+  },
+  {
+    "id": "adhesion-history",
+    "host": "lad2-blood",
+    "clinical": "lad2-course",
+    "reading": "The fall in circulating cells and the reported clinical improvement occurred in one child. Changes in care or follow-up could contribute, and neither result measures arrival in tissue.",
+    "change": "Direct evidence that tissue delivery improved in that same interval would give the blood count a clearer interpretation."
+  },
+  {
+    "id": "adhesion-restoration",
+    "host": "lad-cd18",
+    "clinical": "lad-admissions",
+    "reading": "The study measured surface protein after treatment and compared admissions with prior experience. Changed reporting and omission of early follow-up could make the admission rate appear lower.",
+    "change": "A reduction sustained with the early period included and with the same admission definition before and after treatment would reduce those concerns."
+  },
+  {
+    "id": "interferon-response",
+    "host": "interferon-restricted",
+    "clinical": "lupus-adjustment",
+    "reading": "The expression pattern concerns cell populations from eight donors. The clinical comparison concerns people with lupus whose other illnesses and care histories alter admission estimates.",
+    "change": "Persistence of the cell-specific pattern across independent donors would support the cellular finding. A clinical link would still require measurements in the people followed."
+  },
+  {
+    "id": "response-spread",
+    "host": "sepsis-output",
+    "clinical": "sepsis-secondary",
+    "reading": "Only 72 of 83 patients contributed to the early response comparison. Variation in production was visible without clear separation by later infection, and follow-up ended sooner for some patients.",
+    "change": "Stable separation among patients with comparable initial severity and time in care would strengthen the interpretation beyond variation alone."
+  },
+  {
+    "id": "signals-surgery",
+    "host": "mott-output",
+    "clinical": "mott-illness",
+    "reading": "The pre-bypass result comes before postoperative illness. A child’s underlying cardiac condition could affect both the response and the complexity of surgery.",
+    "change": "A similar difference within surgical complexity groups and among children with complete paired samples would weaken that explanation."
+  },
+  {
+    "id": "synovial-cellularity",
+    "host": "synovial-macrophages",
+    "clinical": "yoo-ntm",
+    "reading": "Macrophages fell within a treated group, with no direct treatment contrast reported. The clinical series includes cases at screening and on treatment. Neither establishes where the cells went.",
+    "change": "Evidence of reduced cell entry alongside unchanged local cell death would help explain the fall. Biopsy timing can miss a transient change."
+  },
+  {
+    "id": "local-signals",
+    "host": "skin-late-proteins",
+    "clinical": "oulu-local-course",
+    "reading": "The local proteins changed over time in volunteers. The clinical comparison concerns a different protein in people already ill with sepsis. Sampling time and severity could explain a concentration difference.",
+    "change": "A result identifying which cells responded in tissue at the relevant time would support a claim about direct sensing."
+  },
+  {
+    "id": "circulating-lymphocytes",
+    "host": "informs-count",
+    "clinical": "informs-all",
+    "reading": "The drop in circulating lymphocytes compares treated participants with their own baseline. The clinical rates compare treatment with placebo in that trial, using time under observation.",
+    "change": "Similar rates after accounting for interruptions and steroid use would strengthen the interpretation of the modest difference in clinical experience."
+  },
+  {
+    "id": "short-redistribution",
+    "host": "exercise-lymphocytes",
+    "clinical": "mepari-illness",
+    "reading": "Eight participants supplied the acute exercise comparison. A longer training program counted episodes and days of illness in different people. Repeated activity can also change contact patterns and symptom reporting.",
+    "change": "An association between the acute change and later independently documented illness within the training cohort would connect the two timescales."
+  },
+  {
+    "id": "resident-cells",
+    "host": "skin-remains",
+    "clinical": "skin-series-infection",
+    "reading": "Skin lymphocytes persisted when circulating T cells were undetectable. A probable pneumonia death in the treatment series says little about protection at the skin surface.",
+    "change": "A comparison of skin outcomes in people with different documented persistence and similar preventive care would address the tissue-specific claim."
+  },
+  {
+    "id": "gut-trafficking",
+    "host": "gut-dendritic",
+    "clinical": "P02-P1",
+    "reading": "A lower tissue fraction may reflect changes in other cells that form its denominator. The clinical comparison concerns a specific diagnosed illness in a separate treated population.",
+    "change": "Absolute cell counts alongside tissue fractions would clarify the local result. Clinical attribution would also require comparable testing and underlying disease activity."
+  },
+  {
+    "id": "follicular-contact",
+    "host": "tfr-igg",
+    "clinical": "tonsil-episodes",
+    "reading": "Effects on antibody secretion were measured in a laboratory comparison. Children selected for surgery because of recurrent episodes differ from those selected because of sleep apnea.",
+    "change": "Functional measurements in the same tonsils, interpreted with age and surgical indication, would clarify whether the observed tissue architecture predicts secretion."
+  },
+  {
+    "id": "interferon-source",
+    "host": "lilac-rna",
+    "clinical": "lilac-registry",
+    "reading": "The blood comparison selected participants with a high starting signature. The registry counted respiratory reports among all treated participants. A falling score may reflect fewer responding cells or less signal per cell.",
+    "change": "Separate measures of cell abundance and signal production in the same participants would help localize the change."
+  },
+  {
+    "id": "airway-inflammation",
+    "host": "bronchial-sub",
+    "clinical": "copd-exacerbation",
+    "reading": "The biopsy comparison measures a change beneath the airway lining at a specified visit. Clinical samples collected during flares may represent several stages of illness.",
+    "change": "Similar cell changes in paired stable and symptomatic visits aligned by time since onset would reduce the influence of sampling stage."
+  },
+  {
+    "id": "antigen-display",
+    "host": "gut-activation",
+    "clinical": "mhc-initial",
+    "reading": "Cells from three intestinal donors activated T cells in a laboratory comparison. Pneumonia at presentation reflects a systemic deficiency in separate patients. It cannot locate the presenting cell in the intestine.",
+    "change": "Matching peptide display and activation measurements in the same intestinal cell populations would distinguish carrying a peptide from activating another cell."
+  },
+  {
+    "id": "gut-vaccines",
+    "host": "gut-oral",
+    "clinical": "P02-P1",
+    "reading": "Healthy volunteers contributed serum responses to an oral vaccine. The clinical cohort compared treatments for bowel disease and recorded a different infection. Both the comparison group and antigen changed.",
+    "change": "Responses to comparable antigens measured at the mucosa and in blood would help separate site from differences in the probes."
+  },
+  {
+    "id": "gluten-recognition",
+    "host": "gluten-tetramer",
+    "clinical": "celiac-healing",
+    "reading": "The challenge counted circulating cells before and after gluten. The registry began follow-up at a repeat biopsy. Differences in who returned for biopsy may influence the clinical estimate.",
+    "change": "An association between earlier cell changes and later healing in the same people would connect the stages before any interpretation of infection records."
+  },
+  {
+    "id": "protein-processing",
+    "host": "cmv-format",
+    "clinical": "cmv-format-course",
+    "reading": "Agreement concerned 39 test pairs from 15 people, several tested more than once. Ten people needed treatment for reactivation, while one developed disease.",
+    "change": "Discordance classified once per person before a clinical event would show whether assay format changed the interpretation of that event."
+  },
+  {
+    "id": "new-antigen",
+    "host": "dc-new",
+    "clinical": "mind-safety",
+    "reading": "Recognition appeared over time in volunteers. A separate postoperative trial counted wound infections during a collection window, when surgical factors also mattered.",
+    "change": "Evidence of baseline recognition with a more sensitive measurement would weaken the interpretation that all later responses represented new priming."
+  },
+  {
+    "id": "melanoma-testing",
+    "host": "mind-available",
+    "clinical": "mind-safety",
+    "reading": "Failure to obtain enough material was uneven between groups. Wound reports covered people who started collection even if a functional analysis was never possible.",
+    "change": "Similar safety outcomes among participants with and without evaluable specimens would reduce concern that assay selection also selected clinical outcomes."
+  },
+  {
+    "id": "cellular-product",
+    "host": "sip-activation",
+    "clinical": "sip-infections",
+    "reading": "The pooled activation measurement concerns a product before administration. The clinical table covers nonserious urinary infections in one trial. An optional substudy measured recognition but did not match it here to each product index.",
+    "change": "Paired product and recipient responses in a representative sample, including weak responses, would directly address whether the two measurements track."
+  },
+  {
+    "id": "cmv-assay-pairs",
+    "host": "allo-later-cells",
+    "clinical": "allo-repeat",
+    "reading": "The association concerns further episodes among people who already had one. Seventy-six had a measurement available for the comparison, while the recurrence count covers 101.",
+    "change": "Comparable results after accounting for missing tests and the timing of first treatment would reduce selection concerns. The result would still apply to recurrence."
+  },
+  {
+    "id": "class-ii-recovery",
+    "host": "mhc-transplant",
+    "clinical": "mhc-post-cmv",
+    "reading": "All ten local recipients regained surface expression. Seven had detectable virus during follow-up. The totals do not order each viral episode relative to marker return.",
+    "change": "A timeline separating events before and after functional recognition recovered would clarify what restoration of the surface marker signifies."
+  },
+  {
+    "id": "monocyte-expression",
+    "host": "gm-expression",
+    "clinical": "gm-people",
+    "reading": "The trial showed more marker recovery during treatment. A later chart review counted infections from enrollment, so illness could start before recovery was known.",
+    "change": "Events beginning after a common assessment among participants still hospitalized and free of a second infection would give a clearer sequence."
+  },
+  {
+    "id": "costimulation",
+    "host": "abatacept-toxoid",
+    "clinical": "abatacept-admissions",
+    "reading": "A vaccine response in volunteers and admission rates in matched treatment users have different reference groups. Prior therapies and admission practices may influence the latter result.",
+    "change": "A comparison with the same active treatment reference and measured baseline antibody would reduce two important differences between these studies."
+  },
+  {
+    "id": "transplant-costimulation",
+    "host": "bela-memory",
+    "clinical": "bela-surveillance",
+    "reading": "The small vaccine study concerns influenza memory. The larger clinical series stratified CMV follow-up by donor and recipient history. Responses to the two antigens need not track.",
+    "change": "Antigen-specific and total cell changes paired with the corresponding clinical outcome in the same baseline strata would support a more direct comparison."
+  },
+  {
+    "id": "peptide-readout",
+    "host": "clarity-both",
+    "clinical": "clarity-test",
+    "reading": "The small dual-assay comparison groups participants by vaccine. The much larger positive-test analysis groups them by therapy. Switching the grouping variable changes the question.",
+    "change": "Later outcomes in all four paired response categories within vaccine and treatment groups would distinguish discordance from the reported absence of both responses."
+  },
+  {
+    "id": "skin-presentation",
+    "host": "epidermal-trial",
+    "clinical": "petite-impetigo",
+    "reading": "The trial measuring epidermal cells compared local treatments. The pediatric safety study followed different children and counted those affected by impetigo. Retaining a cell does not establish its activity.",
+    "change": "Recovery of a functional response alongside the cell count, with separately documented subsequent episodes, would strengthen the proposed link."
+  },
+  {
+    "id": "b-cell-selection",
+    "host": "node-overlap",
+    "clinical": "node-cvid-detection",
+    "reading": "Blood and node sequences showed variable overlap in three vaccinated people. Viral RNA in two excised nodes from a different clinical population does not establish which cells would be visible in blood.",
+    "change": "A consistent relation between the blood and tissue findings in paired samples from the clinical population would support extrapolation from the vaccine study."
+  },
+  {
+    "id": "tonsil-recurrence",
+    "host": "node-two-years",
+    "clinical": "tonsil-history-two",
+    "reading": "One adult’s helper-cell fraction varied across vaccination visits. Children contributed tonsils after recurrent illness or sleep apnea. Time since the last episode could affect their comparison.",
+    "change": "A difference that remained in children with comparable intervals since illness and in both surgical cohorts would reduce that concern."
+  },
+  {
+    "id": "node-output",
+    "host": "cvid-blasts",
+    "clinical": "cvid-viral",
+    "reading": "A low circulating response in the vaccine study and the fraction of positive swabs in another group use different units. A single person could contribute several swabs.",
+    "change": "Matched node and blood findings together with illness counts per person over comparable observation time would test a connection across the three settings."
+  },
+  {
+    "id": "follicle-help",
+    "host": "cd4-help",
+    "clinical": "cd4-histories",
+    "reading": "The secretion assay tests T-cell help under specified conditions. The earlier respiratory histories describe two relatives within the series. Shared exposures could affect both histories.",
+    "change": "Agreement between the functional readout and subsequent antibody production in unrelated participants would strengthen the inference beyond a family pattern."
+  },
+  {
+    "id": "baff-subsets",
+    "host": "bliss-b-cells",
+    "clinical": "bliss-serious",
+    "reading": "Memory cells rose early while other B-cell populations declined. Serious infections accumulated through week 76. The total cannot locate events relative to the transient peak at week eight.",
+    "change": "Events dated after each subset measurement would clarify the sequence. A temporary rise alone cannot establish that cells moved between compartments."
+  },
+  {
+    "id": "care-recovery",
+    "host": "care-subgroup",
+    "clinical": "care-years",
+    "reading": "Median counts by infection status were similar. Events could come before or after the sample within the same interval. A recovered total may also conceal a different balance of cell states.",
+    "change": "Composition measured before each outcome window would separate an earlier difference from a response to illness."
+  },
+  {
+    "id": "care-late",
+    "host": "care2-blood",
+    "clinical": "care2-extension",
+    "reading": "The early count trajectory comes from a treatment group whose members did not all continue into late follow-up. Falling annual proportions may reflect attrition or later treatment changes.",
+    "change": "Comparable rates among the original participants after accounting for loss and additional treatment would reduce concern that late follow-up selected healthier survivors."
+  },
+  {
+    "id": "tracking-clones",
+    "host": "tcr-specificity",
+    "clinical": "graft-cmv-events",
+    "reading": "Only some expanding sequences had independent evidence of recognition in a vaccine recipient. In the graft cohort, an episode itself could account for later expansion.",
+    "change": "A verified antigen-specific sequence present before the episode would strengthen a claim about recognition already present at baseline."
+  },
+  {
+    "id": "prostate-clones",
+    "host": "neo-overlap",
+    "clinical": "neo-respiratory",
+    "reading": "Blood and tumor can share more sequences even as a few clones dominate blood. Respiratory reports were grouped by treatment schedule without a corresponding sequence comparison.",
+    "change": "Overlap that persists after accounting for the most abundant clones and sampling depth would support a broader change in the shared population."
+  },
+  {
+    "id": "switch-selection",
+    "host": "switch-test",
+    "clinical": "cd40-history",
+    "reading": "A new-antigen response can reveal failure to change antibody class. The clinical series describes patients with several consequences of altered CD40 signaling. A broad memory count misses those distinctions.",
+    "change": "Class-specific responses in people with similar total memory counts would more directly assess whether the total conceals impaired switching."
+  },
+  {
+    "id": "switch-diversity",
+    "host": "higm4-sequences",
+    "clinical": "higm4-history",
+    "reading": "Changes in variable regions were documented in a sequenced subset. Recurrent infections were described for the full series. Sequence variation does not establish that antibodies acquired stronger binding.",
+    "change": "Paired evidence of improved binding in the sequenced lineages would demonstrate a functional consequence beyond mutation frequency."
+  },
+  {
+    "id": "cd19-selection",
+    "host": "cd19-avidity",
+    "clinical": "cd19-history",
+    "reading": "Binding improved little in four people from two families. Their respiratory histories preceded testing, and relatives share genetic background and exposure.",
+    "change": "A similar avidity pattern at comparable B-cell counts across unrelated families would make a simple count explanation less plausible."
+  },
+  {
+    "id": "marrow-proliferation",
+    "host": "fa-proliferation",
+    "clinical": "fa-oral-baseline",
+    "reading": "Only 21 of 29 participants contributed the recall test. All 29 had the oral assessment at baseline. The two percentages cannot identify who had both findings.",
+    "change": "A cross-tabulation restricted to those with paired results would reveal whether missing functional tests account for the apparent discrepancy."
+  },
+  {
+    "id": "thymic-selection",
+    "host": "neonate-thymus-count",
+    "clinical": "neonate-thymus-illness",
+    "reading": "Only 46 of 105 children had paired counts. The six-month test falls inside the day 90 to month 12 infection window. Surgical complexity and earlier illness may influence the result.",
+    "change": "A comparison after the blood draw among children with similar procedures would clarify timing. The adjusted odds ratio of 2.99 has a wide interval of 0.82–15.85."
+  },
+  {
+    "id": "effector-memory",
+    "host": "pandemic-cells",
+    "clinical": "pandemic-illness",
+    "reading": "Multiple episodes prevented assigning a symptom score for 18 of 43 infections. Twenty-five contributed to the symptom analysis and only 22 to additional phenotyping. Neither comparison follows individual clones.",
+    "change": "A similar correlation when participants with several episodes can be included would reduce concern about selection by illness history."
+  },
+  {
+    "id": "node-immunization",
+    "host": "nkr-antibody",
+    "clinical": "nkr-breakthrough",
+    "reading": "Norwegian recipients changed response categories as results became available. The registry comparison concerns subsequent detection. It contains no measurements from the separate lymph node studies.",
+    "change": "An association with detection under comparable testing schedules would reduce ascertainment concerns. Attributing it to a nodal response would still require paired tissue data."
+  },
+  {
+    "id": "recalled-secretion",
+    "host": "aiid-rbd",
+    "clinical": "aiid-entry",
+    "reading": "The cellular groups already differed before dose three. Previous illness and reporting behavior could contribute to their different follow-up even after adjustment for baseline antibody.",
+    "change": "A relationship with the individual change after boosting among people with comparable baseline responses would support a contribution from the booster response itself."
+  },
+  {
+    "id": "older-influenza",
+    "host": "flu-age-serum",
+    "clinical": "flu-age-h1",
+    "reading": "The H1N1 analyses cover the same seasons. Illness counted from day 14, before the day-28 serum draw. Only 17 qualifying illnesses contributed to the clinical comparison.",
+    "change": "Outcomes starting after the blood draw among participants actually tested would clarify whether the precise antibody contrast carried forward to later illness."
+  },
+  {
+    "id": "clearing-debris",
+    "host": "uptake-serum",
+    "clinical": "lupus-admission",
+    "reading": "The cells came from controls while the serum came from patients. The admission comparison concerns whole people whose treatment, disease activity and contact with care also vary.",
+    "change": "Persistence of the uptake difference after accounting for disease activity would support a contribution from the serum beyond the current flare."
+  },
+  {
+    "id": "complex-clearance",
+    "host": "complex-spleen",
+    "clinical": "lupus-recurrence",
+    "reading": "The same report found rapid disappearance from blood and lower retention in the spleen. Separate counts of recurrent admissions may be dominated by a small group of patients.",
+    "change": "Individual covariation of blood and organ signals would clarify redistribution. Evidence of breakdown would still be needed to establish final disposal."
+  },
+  {
+    "id": "coat-and-ingest",
+    "host": "dying-uptake",
+    "clinical": "c1q-ever",
+    "reading": "The assay compares serum with its absence and therefore changes many components. The clinical survey collects histories in people with C1q deficiency without measuring uptake.",
+    "change": "Evidence that similarly coated cells differed in actual uptake would challenge any inference based on the surface mark alone."
+  },
+  {
+    "id": "alveolar-uptake",
+    "host": "am-uptake",
+    "clinical": "am-survival",
+    "reading": "Both comparisons split the 22 measured patients into groups of 11. The first groups reflect initial ARDS, while the survival groups use a 12.7% uptake threshold chosen from these data.",
+    "change": "A similar survival association with a previously specified cutoff and comparable initial severity would reduce concern about a threshold chosen in this sample."
+  },
+  {
+    "id": "airway-uptake",
+    "host": "copd-uptake-time",
+    "clinical": "copd-uptake-detection",
+    "reading": "In the London cohort 39 people contributed blood-derived cell measurements at two visits and 20 had another visit. Stable sputum detection in 77 people showed no clear relationship to uptake.",
+    "change": "Matched changes in both measures at the same visits would clarify whether stable detection masks an association within people."
+  },
+  {
+    "id": "c1q-function",
+    "host": "c1q-recovery",
+    "clinical": "c1q-prehistory",
+    "reading": "The ten documented normalizations come from 11 selected for autoimmune improvement. The six earlier infection histories come from all 18 transplant recipients. Either of two laboratory tests could qualify.",
+    "change": "Reporting both component concentration and pathway function in all recipients at common visits would show how often the tests actually agreed."
+  },
+  {
+    "id": "complement-circulation",
+    "host": "dialysis-complex",
+    "clinical": "home-rate",
+    "reading": "A product concentration during a dialysis session and an admission rate over years in a different care setting have no common observation window. Changes in plasma volume can affect concentrations.",
+    "change": "Paired functional activity and concentration after accounting for volume change would help distinguish remaining capacity from recent activation."
+  },
+  {
+    "id": "splenic-filter",
+    "host": "spleen-filter",
+    "clinical": "freiburg-health",
+    "reading": "Red cell retention demonstrates a physical function. The first severe sepsis comparison among clinic patients varied with other illnesses and included only 19 first events.",
+    "change": "An association with measured filtration within comparable comorbidity and care groups would support a contribution beyond the indication for surgery."
+  },
+  {
+    "id": "splenic-origins",
+    "host": "spleen-hib-birth",
+    "clinical": "spleen-ica-history",
+    "reading": "All four people without effective splenic function since birth already had measurable antibody. The separate family study begins with affected index cases and includes earlier disease.",
+    "change": "Clinical follow-up starting after antibody assessment in a consistently ascertained group would reduce the influence of prior vaccination and selection through illness."
+  },
+  {
+    "id": "infant-spleen",
+    "host": "baby-change",
+    "clinical": "baby-sepsis",
+    "reading": "The scan comparison used 144 infants with paired images. The episode counts concern all 193 assigned infants. A clinical event could precede the exit scan.",
+    "change": "Illness after an earlier scan in the same children, classified by both size and functional uptake, would distinguish enlargement from preserved filtration."
+  },
+  {
+    "id": "spleen-prevention",
+    "host": "props-five",
+    "clinical": "props-cases",
+    "reading": "Five of six later cases had antibody data. That tells us about responses among cases, while many children with a similar response may have remained well.",
+    "change": "Numbers followed and events within each response group, with the measured and clinical types aligned, would allow the comparison that the case series lacks."
+  },
+  {
+    "id": "opsonic-vaccine",
+    "host": "capita-opsonic",
+    "clinical": "capita-pneumonia",
+    "reading": "Functional activity was measured in a substudy. The clinical trial counted first episodes meeting its type-specific pneumonia definition. Both observations reflect vaccine assignment.",
+    "change": "A graded relationship with subsequent confirmed illness within the tested participants in each arm would add information beyond assignment."
+  },
+  {
+    "id": "terminal-complement",
+    "host": "pnh-activity",
+    "clinical": "c5-global",
+    "reading": "Repeated samples from 22 people provided the activity measurements. Surveillance reports use exposure years and may capture different fractions of events in trials and routine care.",
+    "change": "Linked measurements and consistently ascertained clinical follow-up in the same participants would distinguish a clinical association from different reporting systems."
+  },
+  {
+    "id": "red-survival",
+    "host": "pnh-survival",
+    "clinical": "pegasus-airway",
+    "reading": "The tracer result came from three people with an incomplete response. The respiratory safety counts came from a separate trial and cannot establish where red cells were lost.",
+    "change": "Short red cell survival alongside a normal circulating damage marker in an unselected series would indicate how often those measurements diverge."
+  },
+  {
+    "id": "add-on-complement",
+    "host": "alpha-c3",
+    "clinical": "alpha-uti",
+    "reading": "The laboratory analysis omitted some people who contributed safety data. Nonserious urinary infections affected 3 of 57 and 1 of 29 people. Those counts leave the treatment difference uncertain.",
+    "change": "Consistent changes in deposition and blood indices within both background treatment groups would strengthen the laboratory interpretation."
+  },
+  {
+    "id": "pnh-response",
+    "host": "apply-estimate",
+    "clinical": "apply-airway",
+    "reading": "The modeled response probability allows for incomplete observation. The respiratory table counts people actually reported with an event. A model estimate cannot be converted back into an observed responder count.",
+    "change": "Sensitivity to plausible alternative outcomes for participants with missing measurements would show how much the nonzero estimate depends on assumptions."
+  },
+  {
+    "id": "cad-pathway",
+    "host": "cadenza-path",
+    "clinical": "cadenza-events",
+    "reading": "The functional comparison showed lower activity on treatment. Ten participants in each group reported infections, but the group sizes differed and some people reported several events.",
+    "change": "Paired evidence on C4 production and consumption would distinguish explanations for the concentration increase. Similar safety counts cannot decide between them."
+  },
+  {
+    "id": "after-engulfment",
+    "host": "cgd-function",
+    "clinical": "cgd-serious",
+    "reading": "Fewer treated participants had a serious infection without a clear increase in the measured oxidative response. Another treatment effect or a small undetected change could account for this pattern.",
+    "change": "A reproducible within-person change preceding the clinical difference would strengthen the case that this assay measures part of the treatment effect."
+  },
+  {
+    "id": "carrier-function",
+    "host": "carrier-dhr",
+    "clinical": "carrier-history",
+    "reading": "The functional test covered 162 people but only 93 had clinical data. More symptomatic carriers may have been more likely to have a detailed history recorded.",
+    "change": "Consistent differences in events recorded after testing across an unselected carrier cohort would reduce referral and timing concerns."
+  },
+  {
+    "id": "oxidative-recovery",
+    "host": "p47-chimerism",
+    "clinical": "p47-infections",
+    "reading": "Some missing donor measurements were replaced by a functional result. Agreement with functional recovery is then partly built in, while infection rates span changing amounts of follow-up.",
+    "change": "A similar pattern when restricted to directly measured lineage origin and events after that measurement would reduce circularity."
+  },
+  {
+    "id": "cirrhosis-uptake",
+    "host": "liver-plasma-ingestion",
+    "clinical": "liver-plasma-followup",
+    "reading": "Donor-cell uptake did not clearly separate plasma contributors with and without later illness in either stratum (P = .082 and .370). The reported hazard ratios concern oxidative activity, a separate measurement.",
+    "change": "A consistent association of uptake itself with subsequent infection within comparable levels of liver disease would change that reading."
+  },
+  {
+    "id": "cord-function",
+    "host": "gbs-activity",
+    "clinical": "gbs-a-late",
+    "reading": "The trial measured activity with cord serum. The late disease comparison measured binding antibody in a different sample with only four cases. Earlier sampling helps with sequence but does not equate the assays.",
+    "change": "Agreement of functional and binding measurements within the same matched sets would indicate whether the binding result captures the proposed activity."
+  },
+  {
+    "id": "nk-recovery",
+    "host": "nk-release",
+    "clinical": "graft-infection",
+    "reading": "The laboratory study counted cells showing granule release. The clinical series recorded illness after 444 transplants in 431 people. Repeated transplants and differences in preventive care affect the latter denominator.",
+    "change": "Paired activity measurements in the same recipients before follow-up would show whether distinct functions returned together."
+  },
+  {
+    "id": "nk-cmv-order",
+    "host": "utrecht-cells",
+    "clinical": "utrecht-updated",
+    "reading": "The analysis updated cell numbers during surveillance. Some tests may coincide with detection, while later expansion could reflect the response to the episode.",
+    "change": "A similar association using only clearly earlier counts and distinguishing first infections from reactivations would reduce both ambiguities."
+  },
+  {
+    "id": "cmv-central-memory",
+    "host": "cmv-central",
+    "clinical": "cmv-central-event",
+    "reading": "The day-30 result can follow the first detection. An immune memory pattern in survivors may therefore reflect an earlier episode or later recovery.",
+    "change": "Restricting the comparison to people still free of recorded events at day 30 would remove events that preceded testing."
+  },
+  {
+    "id": "transplant-response",
+    "host": "cmv-reactivity",
+    "clinical": "cmv-disease",
+    "reading": "The week-28 comparison excluded seven earlier cases and retained 51 indeterminate tests. Pooling those results with either definite category would change the disease fractions.",
+    "change": "A stable difference across preventive regimens with indeterminate results shown separately and uncertainty accounted for would support a more general interpretation."
+  },
+  {
+    "id": "granule-release",
+    "host": "hlh-assays",
+    "clinical": "hlh-timing",
+    "reading": "The referral study compared laboratory results with genetic categories in different sample sets. The pediatric series describes infection around presentation and during follow-up. Diagnostic accuracy is a separate outcome.",
+    "change": "A paired comparison in the 276 with all three results against a common genetic reference would show whether the differences persist."
+  },
+  {
+    "id": "antibody-effector",
+    "host": "adcc-household-test",
+    "clinical": "adcc-household-symptoms",
+    "reading": "The first blood draw and the symptom diary began together. Some contacts may have been ill already. The association also depended on which influenza subgroup was examined.",
+    "change": "A similar result among contacts documented to be symptom-free at sampling, with the subgroup totals reconciled, would clarify sequence and selection."
+  },
+  {
+    "id": "myeloma-nk",
+    "host": "dara-lysis",
+    "clinical": "dara-infections",
+    "reading": "Most measured samples retained some activity, although many patients reported infections. Mixed cells contributed to the assay, and the safety population included people without a matching test.",
+    "change": "Activity measured before illness in the same recipients, with cell numbers taken into account, would better distinguish loss of cells from a change in function."
+  },
+  {
+    "id": "myeloma-pool",
+    "host": "gen501-response",
+    "clinical": "gen501-airway",
+    "reading": "The 42 participants contribute both a tumor response summary and respiratory reports. They also belong to a wider treatment program. Counting them again would overstate the evidence.",
+    "change": "A participant crosswalk across publications and the registry would establish which patients contributed to each laboratory and clinical analysis."
+  },
+  {
+    "id": "myeloma-isatuximab",
+    "host": "isa-nk",
+    "clinical": "isa-infection",
+    "reading": "Both groups received the antibody, and both showed lower circulating NK counts. Similar severe infection percentages concern differences between regimens with a shared exposure.",
+    "change": "A comparison with a group without that exposure and otherwise comparable care would be needed to separate its contribution from shared treatment effects."
+  },
+  {
+    "id": "myeloma-slamf7",
+    "host": "elo-release",
+    "clinical": "elo-infection",
+    "reading": "The assay measured granule release in seven donors. The clinical trial added the drug to combination care and observed groups for different lengths of time.",
+    "change": "A similar difference for first events at equal follow-up and for recurrent events per unit time would reduce the influence of exposure duration."
+  },
+  {
+    "id": "skin-targets",
+    "host": "vitiligo-v1",
+    "clinical": "vitiligo-nose",
+    "reading": "The trial assessed facial pigmentation by assignment. The respiratory analysis combined treatment periods and people could contribute to both exposure groups. Equal adjusted rates coexist with different crude percentages.",
+    "change": "Safety results confined to the original randomized period would show how much changing exposure explains the crude difference."
+  },
+  {
+    "id": "target-remission",
+    "host": "eliana-aplasia",
+    "clinical": "eliana-late",
+    "reading": "Aplasia and durable tumor remission are different endpoints. The grade 3–4 infection count (7 of 59) includes only people with at least a year of follow-up. The aplasia estimate conditions on response.",
+    "change": "Events after documented B-cell return among people still relapse-free, with losses described, would link the recovery and safety timelines."
+  },
+  {
+    "id": "carnk-followup",
+    "host": "carnk-bcells",
+    "clinical": "carnk-early",
+    "reading": "Thirty-one of 37 people already had low B-cell counts before infusion. Clinical entries by type and grade can overlap, so summing the rows would not give a count of people newly affected.",
+    "change": "A timeline using each person once for the first event, with the baseline count shown, would clarify which changes followed treatment."
+  },
+  {
+    "id": "carnk-denominators",
+    "host": "ft-marker",
+    "clinical": "ft-events",
+    "reading": "The marker peaked early and remained detectable for up to 15 days. The safety summary covers 86 recipients across regimens and does not establish that symptoms began while the marker was detectable.",
+    "change": "Dated marker loss, tumor assessments and adverse events in the same recipients would separate measurable persistence from duration of clinical response."
+  },
+  {
+    "id": "adoptive-recovery",
+    "host": "transfer-frequency",
+    "clinical": "transfer-response",
+    "reading": "Ten of 17 responders showed a cellular rise. The assay means lack a separate denominator here. The six-week estimate covers all 23 treated for CMV, while 17 of 19 evaluable people responded.",
+    "change": "Changes among nonresponders and those lacking a six-week assessment would show how much of the apparent concordance depends on selection."
+  },
+  {
+    "id": "cmv-strategy",
+    "host": "cmv-action",
+    "clinical": "cmv-meaningful",
+    "reading": "The upper confidence limit of 12.7 points exceeded the 12-point margin, leaving noninferiority unestablished. Randomization concerned strategies. Only 38 of 87 monitored recipients stopped because of a positive result.",
+    "change": "A more precise strategy contrast under the prespecified clinical margin would clarify the result without treating the decision to stop as randomly assigned."
+  },
+  {
+    "id": "lung-cmv",
+    "host": "lung-assay-agreement",
+    "clinical": "lung-dual-test",
+    "reading": "Among 14 recipients positive on both blood immune tests, detection exceeded site thresholds in one blood and eight lavage series. Sampling schedules differed and testing could change preventive care.",
+    "change": "Results from aligned visits in all four combinations of the two tests would show whether the apparent compartment difference extends beyond the double-positive subset."
+  },
+  {
+    "id": "liver-cmv",
+    "host": "capsil-marker",
+    "clinical": "capsil-late",
+    "reading": "Only 152 of 205 randomized recipients supplied a day-100 sample. Three cases occurred before that measurement. The threshold was chosen in the study population.",
+    "change": "A similar result with the threshold fixed in an independent group free of earlier disease at day 100 would reduce selection and cutoff concerns."
+  },
+  {
+    "id": "liver-polyfunction",
+    "host": "liver-poly",
+    "clinical": "liver-poly-event",
+    "reading": "An earlier abstract reports 43 pretransplant specimens. That count cannot supply the missing denominator for the final subgroup model or assign all 49 recipients to test groups.",
+    "change": "Outcome counts restricted to those tested before transplantation and separated by prior antibody status would make the reported sequence easier to interpret."
+  },
+  {
+    "id": "cellular-readouts",
+    "host": "granzyme-change",
+    "clinical": "granzyme-later",
+    "reading": "A lower four-week level among later cases could reflect a lower starting value. Five earlier illnesses were excluded and only 12 later cases contributed to the comparison.",
+    "change": "A difference in the change from baseline within similar starting levels would support a contribution from the response to vaccination itself."
+  },
+  {
+    "id": "replacement",
+    "host": "P05-H1",
+    "clinical": "P05-P9",
+    "reading": "Higher trough IgG and fewer reported episodes occurred in the higher replacement period. Passive supply can raise the measured level without changing the recipient’s own production.",
+    "change": "Reconciliation of each participant’s two periods with the episode totals would clarify the magnitude of the clinical contrast."
+  },
+  {
+    "id": "cll-cycles",
+    "host": "cll-serum",
+    "clinical": "cll-periods",
+    "reading": "Median IgG rose in the 96 of 259 recipients tested before and after starting treatment. A separate cohort compared periods for 524 of 753 recipients. Patients may have stopped when they were doing well.",
+    "change": "A similar rate difference in periods with comparable preceding illness and reasons for continuing care would reduce concern about selection."
+  },
+  {
+    "id": "cll-iga",
+    "host": "ibr-iga",
+    "clinical": "ibr-iga-events",
+    "reading": "The 43 paired results define groups by a change over the first year. Earlier infections can contribute to the reported comparison and may also influence continued observation.",
+    "change": "An association restricted to new episodes after month 12, accounting for earlier illness and losses, would establish a clearer sequence."
+  },
+  {
+    "id": "replacement-endpoints",
+    "host": "P05-H1",
+    "clinical": "P05-P9",
+    "reading": "The study reported fewer episodes per patient in the higher trough period. The crude totals do not reproduce the paired means. Counts of people affected (37 of 41 versus 36 of 43) cannot resolve recurrence.",
+    "change": "A paired breakdown into first and subsequent episodes over comparable time would show which participants accounted for the difference."
+  },
+  {
+    "id": "antibody-response",
+    "host": "cvid-tcells",
+    "clinical": "cvid-viral",
+    "reading": "Seven of eight with CVID had cellular responses described as similar to controls. The separate clinical series counts positive swabs during illness. Repeated swabs can come from the same person.",
+    "change": "Paired cellular and serum results preceding systematically recorded illness would clarify how often the responses diverge among people with and without later episodes."
+  },
+  {
+    "id": "fanconi-antibodies",
+    "host": "fa-oral-titer",
+    "clinical": "fa-oral-new",
+    "reading": "The antibody comparison groups vaccinated participants by prior transplant. The oral comparison groups initially negative people by family status. More repeat visits offer more chances for detection.",
+    "change": "Type-specific results in the same vaccinated participants over comparable follow-up would narrow the gap between these comparisons."
+  },
+  {
+    "id": "antibody-function",
+    "host": "reims-fold",
+    "clinical": "turku-respiratory",
+    "reading": "Binding and functional rises classified different numbers among 28 people. The separate household comparison includes patients with bronchiectasis, which can also contribute to repeated illness.",
+    "change": "Individual cross-tabulation of the two responses alongside subsequent illness and lung history would show whether the distinction matters clinically."
+  },
+  {
+    "id": "antibody-histories",
+    "host": "nz-response",
+    "clinical": "nz-pneumonia",
+    "reading": "Earlier pneumonia and measured responses could both influence acceptance for later replacement. Grouping by that decision can make the measurements appear to validate each other.",
+    "change": "New pneumonia during a common interval after testing, with subsequent care documented, would provide an outcome distinct from the treatment decision."
+  },
+  {
+    "id": "treatment-antibodies",
+    "host": "ms-polysaccharide",
+    "clinical": "ms-ig-classes",
+    "reading": "Serotype response breadth differs from total IgG. In the clinical cohort only one serious event occurred among 11 people ever classified with low IgG. Similar rates therefore give little precision and the order is unclear.",
+    "change": "Within-person comparisons of both measures before illness would show whether response breadth adds information within each total IgG group."
+  },
+  {
+    "id": "care-vaccine",
+    "host": "care-men",
+    "clinical": "care-serious",
+    "reading": "The vaccine comparison included 23 recipients. The annual serious infection counts come from larger treatment groups with changing denominators. The fraction affected fell on alemtuzumab and rose on interferon. Continued observation may be selective.",
+    "change": "Following identified vaccine responders and nonresponders across the same years would clarify whether clinical recovery tracked the measured response."
+  },
+  {
+    "id": "baff-vaccine",
+    "host": "bliss-old-titers",
+    "clinical": "bliss-serious",
+    "reading": "The serotype 14 analysis selected previously immunized people without repeat vaccination. The safety result includes serious infections from many causes in the larger trial population.",
+    "change": "Illness classified by cause among those with a recorded earlier titer would clarify the clinical relevance of retaining that specific response."
+  },
+  {
+    "id": "baff-safety",
+    "host": "bliss-igg",
+    "clinical": "bliss-severe",
+    "reading": "Median IgG and the fraction with grade 3–4 infections both declined across the ordered groups. The fraction with serious infection rose. The IgG analysis pools trials, while the clinical counts come from one trial.",
+    "change": "Joint reporting of both event definitions by preceding IgG in each trial would show how much the choice of endpoint matters."
+  },
+  {
+    "id": "tralo-vaccines",
+    "host": "tralo-mening",
+    "clinical": "tralo-urti",
+    "reading": "The lower confidence limit for the binding response cleared the prespecified margin. The respiratory table counts two affected people versus five in a larger safety population with nonsystematic reporting.",
+    "change": "A narrower margin set on clinical grounds could alter the interpretation of the response interval. Evidence on corresponding disease would address a separate question."
+  },
+  {
+    "id": "visara",
+    "host": "visara-ppv",
+    "clinical": "visara-sinus",
+    "reading": "Antibody assessment fell within the first eight weeks of different treatment. Six people had sinusitis over 28 weeks, including a period of common treatment. The cause was unspecified.",
+    "change": "Dated episodes during the original comparison, linked to measured responses and cause, would narrow both the timing and specificity gaps."
+  },
+  {
+    "id": "jak-timing",
+    "host": "tofa-start-ppv",
+    "clinical": "oral-surveillance-serious",
+    "reading": "The first comparison concerns starting tofacitinib, sometimes with background methotrexate. The safety trial compares longer treatment strategies and changed one regimen during follow-up. Neither comparison estimates recovery during a brief interruption.",
+    "change": "Responses measured in continuing users with and without a pause address reversibility more directly. Their uncertainty limits what can be claimed about restoration."
+  },
+  {
+    "id": "jak-responses",
+    "host": "beyond-opa",
+    "clinical": "oral-surveillance-serious",
+    "reading": "The functional response varied across four serotypes during baricitinib treatment. The clinical trial compared tofacitinib with a region-dependent alternative. The percentages cannot establish similar effects across drugs.",
+    "change": "A common response definition, treatment history and clinical comparison across the same patient groups would make the apparent similarities interpretable."
+  },
+  {
+    "id": "thymic-antibody",
+    "host": "good-response",
+    "clinical": "good-history",
+    "reading": "The serum comparison groups people with thymic disease by associated immune disorder. Recurrent illness was already present in 74 of 78 registry patients, so presentation itself can select the clinical series.",
+    "change": "New episodes after testing in patients with comparable tumor activity and prior therapy would help separate those influences from the associated immune disorder."
+  },
+  {
+    "id": "thymic-booster",
+    "host": "thymic-humoral",
+    "clinical": "thymic-cases",
+    "reading": "The same 17 of 44 lacked detectable antibody after the second dose and after the booster. Five of the 19 affected people lacked a response. Three illnesses began before the booster.",
+    "change": "Event dates relative to each blood draw would separate earlier illness from illness after testing in the two response groups."
+  },
+  {
+    "id": "methotrexate-response",
+    "host": "vroom-binding",
+    "clinical": "vroom-infections",
+    "reading": "Higher binding at four weeks did not establish fewer infections. The second assay identified infections in a smaller sample and depends on a detectable antibody response to a different protein.",
+    "change": "Agreement with a clinical measure independent of antibody production, including people missing later blood samples, would reduce concern about ascertainment."
+  },
+  {
+    "id": "graft-antibodies",
+    "host": "tac-pneumo",
+    "clinical": "tac-composite",
+    "reading": "Seventy-one recipients contributed vaccine results. The clinical count starts earlier among all 79 randomized recipients. The two components available at the reported dates cannot reconstruct the total of 22 in one group.",
+    "change": "A dated breakdown of the components and their overlap would resolve the count and identify events after testing."
+  },
+  {
+    "id": "graft-response-outcomes",
+    "host": "tac-two",
+    "clinical": "tac-mortality",
+    "reading": "About 28% of each group died. Infection accounted for 3 of 5 versus 2 of 15 deaths, or 3 of 18 versus 2 of 53 tested people. Other causes of death influence the first comparison.",
+    "change": "Longer and comparable follow-up with uncertainty for each cause would clarify these sparse findings."
+  },
+  {
+    "id": "transplant-dsa",
+    "host": "transform-on",
+    "clinical": "transform-viral",
+    "reading": "Restricting antibody analysis to 131 continuing recipients reverses the numerical ordering seen in 430 evaluable recipients. Viral reports cover 2,026 treated people. Stopping treatment may depend on clinical events.",
+    "change": "Antibody results after discontinuation and reasons for missing tests would help separate treatment differences from selective retention."
+  },
+  {
+    "id": "transplant-reporting",
+    "host": "transform-new",
+    "clinical": "transform-cmv-form",
+    "reading": "The dedicated form identifies more people with CMV infection than the adverse-event table in the same groups. The antibody subset is smaller and measures donor recognition.",
+    "change": "Matching the forms by recipient and date would establish who appeared on just one form and how ascertainment differed."
+  },
+  {
+    "id": "bk-organ",
+    "host": "transform-new",
+    "clinical": "transform-bk-organ",
+    "reading": "Biopsy-confirmed injury affected fewer recipients than blood detection. Which patients received a biopsy can affect that contrast. The antibody analysis measured donor recognition in a selected subset.",
+    "change": "A record of evaluation and biopsy findings among all recipients with blood detection would separate missing assessment from absence of documented injury."
+  },
+  {
+    "id": "dialysis-followup",
+    "host": "renal-care-binding",
+    "clinical": "renal-care-matched",
+    "reading": "The last antibody result preceded each recorded diagnosis. The population decline over time and the comparison with controls selected at each diagnosis date describe different aspects of follow-up.",
+    "change": "Persistence of the association with similar intervals since sampling and comparable testing opportunities would reduce concern about unequal surveillance."
+  },
+  {
+    "id": "dialysis-surveillance",
+    "host": "imperial-response",
+    "clinical": "imperial-levels",
+    "reading": "The vaccine comparison covers 554 people without prior evidence of infection. The broader cohort includes 1,021. Screening began before some blood draws and model adjustment may differ.",
+    "change": "Using the same people, adjustment and start after blood collection would clarify what concentration categories add beyond a positive result."
+  },
+  {
+    "id": "infant-antibody",
+    "host": "rsv-neutralization",
+    "clinical": "rsv-admissions",
+    "reading": "Serum activity reflects supplied antibody and potentially an infant’s own response after infection. The hospitalization trial counted admissions in a different group of infants.",
+    "change": "Serum results preceding illness in the same followed infants would clarify the relationship between measured activity and later admission."
+  },
+  {
+    "id": "infant-seasons",
+    "host": "rsv-neutralization",
+    "clinical": "snds-second",
+    "reading": "Residual serum activity in sampled infants cannot supply year-two follow-up for the separate 2023 birth cohort. The year-two estimate allows both fewer and more admissions, and the abstract omits the remaining denominator.",
+    "change": "A complete second-season risk set with late serum results in those children would connect persistence with admission."
+  },
+  {
+    "id": "placental-rsv",
+    "host": "matisse-transfer",
+    "clinical": "matisse-primary-severe",
+    "reading": "Transfer ratios use maternal and newborn samples at birth. The severe illness comparison uses randomized groups. Differences by interval to delivery also reflect which pregnancies ended earlier.",
+    "change": "Evidence relating individual cord results to later severe illness at comparable gestational ages would clarify the contribution of transfer."
+  },
+  {
+    "id": "placental-influenza",
+    "host": "nepal-cord",
+    "clinical": "nepal-flu",
+    "reading": "The transfer analysis used 208 convenience pairs. Each timing group’s infant illness estimate compares vaccination with placebo. The two point estimates alone cannot establish a difference between timings.",
+    "change": "A direct contrast with uncertainty and evidence that sampled pairs represent the infants followed would clarify the timing question."
+  },
+  {
+    "id": "milk-antibodies",
+    "host": "dhaka-milk-activity",
+    "clinical": "dhaka-infant",
+    "reading": "The milk activity measurement at six months came at or after the end of 24 weeks of infant surveillance. Transfer before birth and maternal illness could also contribute to the infant comparison.",
+    "change": "Earlier paired milk and cord measurements with interval-specific infant illness and feeding history would help distinguish these routes."
+  },
+  {
+    "id": "secretion-persistence",
+    "host": "varicella-gmc",
+    "clinical": "varicella-marker",
+    "reading": "The clinical model uses day 84 antibody. The year-four and year-ten concentrations come from later samples. An association early on cannot explain the maintenance of antibody over a decade.",
+    "change": "Later illness assessed after the corresponding late blood draw would test the relevance of persistence among those still followed."
+  },
+  {
+    "id": "antibody-after-cart",
+    "host": "cart-isotypes",
+    "clinical": "cart-infections-late",
+    "reading": "IgM became undetectable in more participants than IgA. The seven people with later infections need not be the same people who lost either antibody. Prior transplant and supportive care also differed.",
+    "change": "Individual isotype trajectories before each event, with the duration of observation, would clarify whether loss preceded illness."
+  },
+  {
+    "id": "myeloma-replacement",
+    "host": "myeloma-challenge",
+    "clinical": "myeloma-serious",
+    "reading": "The trial compared serious episodes over time in 82 participants. Only 54 had the pretrial vaccine test. A larger reported benefit in one subgroup may reflect chance or higher baseline illness.",
+    "change": "A direct estimate of how the randomized treatment contrast differed by prior response, with uncertainty, would address effect modification."
+  },
+  {
+    "id": "myeloma-vaccines",
+    "host": "dara-hib",
+    "clinical": "dara-vax-course",
+    "reading": "The response percentages cannot be reconstructed from all 27 participants. One person with type b pneumonia lacked the antibody response. Most infectious complications had no link to the tested antigens.",
+    "change": "A complete response table with subsequent type-specific illness would show whether the single history illustrates a wider pattern."
+  },
+  {
+    "id": "rituximab-responses",
+    "host": "rheum-challenge",
+    "clinical": "rheum-igg",
+    "reading": "Low IgG or serious illness prompted selection for specific testing. Eight people were retested. Their results cannot explain rates among 700 patients, including people with repeated episodes.",
+    "change": "Comparable post-vaccination results obtained before events in patients selected independently of illness would reduce that bias."
+  },
+  {
+    "id": "selective-iga",
+    "host": "siga-response",
+    "clinical": "siga-history",
+    "reading": "Among 43 people with selective IgA deficiency, those with inadequate responses more often had recurrent infection or pneumonia histories. Illness could itself have prompted referral.",
+    "change": "New illness after testing among both response groups in a less selected population would address the influence of referral and timing."
+  },
+  {
+    "id": "xla-followup",
+    "host": "xla-response",
+    "clinical": "xla-periods",
+    "reading": "The experimental readout was influenza-responsive CD4 cells. The clinical periods were selected for a zero bacterial illness score during antibody replacement. A range of trough concentrations occurred during such periods.",
+    "change": "Repeated illness scores across the full range of periods within each person would clarify the meaning of the observed trough range."
+  },
+  {
+    "id": "subclass-response",
+    "host": "subclass-early",
+    "clinical": "subclass-clinical",
+    "reading": "Twelve children with an inadequate laboratory response were among those judged clinically improved. Improvement may also follow age, prior vaccination or regression from a period of frequent illness.",
+    "change": "The full table of measured responses and clinical outcomes by prior vaccine history would establish how often the two classifications disagreed."
+  },
+  {
+    "id": "respiratory-secretion",
+    "host": "marrow-influenza",
+    "clinical": "influenza-illness-time",
+    "reading": "Marrow samples track changes after vaccination. The symptom analysis starts with confirmed infection and uses antibody around enrollment, sometimes after onset. It addresses duration among cases.",
+    "change": "Earlier antibody results from the same compartment with consistent symptom follow-up would reduce concern that illness itself influenced the measured level."
+  },
+  {
+    "id": "zoster-recall",
+    "host": "P04-H7",
+    "clinical": "P04-P10",
+    "reading": "The assignment comparison includes two control cases before transplantation. The updated cellular analysis excludes values after illness. A higher index could also reflect general recovery.",
+    "change": "A comparison within each assigned group using only earlier measurements and post-transplant events would clarify what the index adds."
+  },
+  {
+    "id": "zoster-responders",
+    "host": "zoe-cell-diagnosis",
+    "clinical": "zoe-diagnosis",
+    "reading": "The 100% cellular response represents 12 tested vaccine recipients with B-cell lymphoma at month one. The efficacy comparison includes hundreds with that diagnosis. Only seven contributed the later cellular result.",
+    "change": "Individual results at both visits, including antibody status and later illness, would distinguish loss of response from changing participation."
+  },
+  {
+    "id": "zoster-populations",
+    "host": "zoe-antibody-age",
+    "clinical": "zoe-all",
+    "reading": "The 172 placebo cases include a broader population and an earlier start than the principal analysis with 135. Age-specific antibody results concern an even smaller group of vaccine recipients.",
+    "change": "A breakdown by event date and eligibility would show how many cases the later start and each exclusion account for."
+  },
+  {
+    "id": "zoster-comparisons",
+    "host": "P04-H6",
+    "clinical": "v212-zoster",
+    "reading": "Fewer cases after vaccination coexist with an inconclusive pooled association for updated antibody. The pooled estimate can conceal different patterns by assignment, and the model uses a selected subset.",
+    "change": "Consistent within-group estimates with the numbers tested and events at each visit would clarify the exploratory interaction."
+  },
+  {
+    "id": "zoster-order",
+    "host": "bmt-proliferation",
+    "clinical": "bmt-reactivation",
+    "reading": "Five of eight with a response at the later assessment had recorded reactivation. Earlier reactivation could itself elicit that response. The 12 people tested before reactivation and 14 assessed later are different denominators.",
+    "change": "Dated results from the same individuals before and after each event would separate preceding responses from those observed during recovery."
+  },
+  {
+    "id": "rzv-cll",
+    "host": "rzv-cll-cell",
+    "clinical": "rzv-cll-history",
+    "reading": "Sixteen of 41 who missed the antibody threshold met the cellular criterion. The single suspected illness preceded testing and therefore cannot adjudicate which response mattered.",
+    "change": "Confirmed episodes following both measurements across all four response combinations would clarify the clinical meaning of discordant results."
+  },
+  {
+    "id": "improve-booster",
+    "host": "improve-binding",
+    "clinical": "improve-clinical",
+    "reading": "Both groups were already receiving treatment. The trial compares a temporary interruption with continuation. One later death cannot establish a clinical difference or reveal that participant’s earlier response.",
+    "change": "A comparison including people assessed before treatment began would address the separate question of previous exposure."
+  },
+  {
+    "id": "b-cell-memory",
+    "host": "cvid-memory",
+    "clinical": "cvid-viral",
+    "reading": "Four of eight with CVID had a detectable blood response at week eight and one of seven at week sixteen. A blood sample can miss cells in other compartments. The separate swabs count detections during illness.",
+    "change": "Repeated results in the same participants with documented sampling completeness would distinguish loss of a measured response from changes in who returned."
+  },
+  {
+    "id": "influenza-hiv",
+    "host": "hiv-hai",
+    "clinical": "hiv-flu",
+    "reading": "Seroconversion was more frequent after vaccination in the 188 tested participants. The confirmed illness comparison covers the larger trial. The 15 illnesses cannot be allocated to serologic response groups from those totals.",
+    "change": "Subsequent laboratory-confirmed episodes among tested participants by earlier response would connect the two endpoints."
+  },
+  {
+    "id": "influenza-comparators",
+    "host": "canada-hai",
+    "clinical": "canada-influenza",
+    "reading": "All Canadian schedules included vaccination. The six confirmed illnesses therefore cannot estimate the difference from remaining unvaccinated. The serologic advantage also varied by vaccine component.",
+    "change": "A concurrent unvaccinated comparison with similar clinical follow-up and prior health would address the missing contrast."
+  },
+  {
+    "id": "organ-flu",
+    "host": "sot-ha-response",
+    "clinical": "sot-flu-any",
+    "reading": "There were 35 laboratory-confirmed detections, 26 with symptoms. Surveillance and symptom status overlap. More frequent serologic responses in two groups did not yield a clear clinical difference.",
+    "change": "A more precise symptom-specific contrast linked to earlier responses would clarify whether the serologic difference tracked illness."
+  },
+  {
+    "id": "organ-booster",
+    "host": "sot-boost-primary",
+    "clinical": "sot-boost-illness",
+    "reading": "The primary change includes the shared first vaccination. An exploratory comparison from month one to month four reused specimens and gave a clearer difference. Only six of 16 symptomatic people were tested.",
+    "change": "Complete testing during symptomatic illness with individual antibody results would show whether the additional response tracked illness."
+  },
+  {
+    "id": "maintenance-vaccine",
+    "host": "srl-flu-breadth",
+    "clinical": "srl-flu-season",
+    "reading": "Nine of 15 and five of 16 reached the threshold for all three antigens. No influenza was reported during the next season. Without events the threshold cannot distinguish clinical outcomes.",
+    "change": "Consistent surveillance with a documented follow-up denominator and events among measured participants would allow a clinical comparison."
+  },
+  {
+    "id": "transplant-probes",
+    "host": "amc-tt-cells",
+    "clinical": "transform-all",
+    "reading": "A smaller cellular recall response was seen in all three small transplant groups. The larger trial changed the accompanying treatments and counted broadly defined infections, so the regimens cannot be matched by one drug alone.",
+    "change": "Antibody and cellular responses followed by the same clinical endpoint under comparable maintenance regimens would clarify their relationship."
+  },
+  {
+    "id": "graft-regimen",
+    "host": "srl-flu-change",
+    "clinical": "srl-antigen",
+    "reading": "Influenza titers rose in both study groups. The separate CMV result concerns detection. Its 16.7% cannot be reconstructed from the 21 recipients assigned that regimen.",
+    "change": "A verified tested denominator and separate counts for symptomatic illness would clarify the CMV result. The influenza response would still concern a different antigen."
+  },
+  {
+    "id": "hepb-decades",
+    "host": "alaska-41",
+    "clinical": "alaska-core",
+    "reading": "The 91% estimate combines modeled persistence and recall. Only 180 people attended at year 41. The earlier 16 positive core results among 1,351 original responders included no documented symptomatic cases.",
+    "change": "Tracking subsequent serologic and symptomatic outcomes in those with measured recall would distinguish direct follow-up from projection."
+  },
+  {
+    "id": "meningococcal-recall",
+    "host": "menc-adolescent",
+    "clinical": "menc-breakthrough",
+    "reading": "Adolescent antibody results came from a separate group. Surveillance counted earlier vaccination among cases. In the clinical substudy the higher activity during recovery could reflect a response to the illness itself.",
+    "change": "Stored results from before illness in those same patients would distinguish preexisting activity from the response detected after onset."
+  },
+  {
+    "id": "hepb-hiv",
+    "host": "mil-hbv-response",
+    "clinical": "mil-hbv-events",
+    "reading": "The recorded response preceded subsequent testing in 626 vaccinees. The response groups may differ in earlier health and treatment. All 57 recorded infections were in men.",
+    "change": "Consistent estimates across treatment eras and in other populations with comparable surveillance would strengthen the interpretation beyond this cohort."
+  },
+  {
+    "id": "post-measles",
+    "host": "mmr-breadth",
+    "clinical": "measles-later",
+    "reading": "In 77 children with measles, recognition breadth fell without a clear change in total immunoglobulin. The 33 vaccine pairs and the clinical record cohort are separate comparisons. Exposure and contact with care may differ.",
+    "change": "Breadth and subsequent illness in the same children with comparable earlier healthcare use would connect the proposed explanation to the clinical finding."
+  },
+  {
+    "id": "malaria-memory-trial",
+    "host": "rtss-tcells",
+    "clinical": "rtss-clinical",
+    "reading": "The 179 children selected for cellular analysis had no observed malaria over the 18-month selection period. The larger comparison counted repeated episodes among 8,922 children. Selection removes the contrast needed during that period.",
+    "change": "Measurements in a sample selected independently of later illness would permit a comparison of children who did and did not have episodes."
+  },
+  {
+    "id": "kilifi-titer",
+    "host": "kilifi-early",
+    "clinical": "kilifi-early-link",
+    "reading": "Large differences in antibody between assigned groups coexist with an imprecise comparison among vaccinees. Surveillance began before the first blood draw and earlier illness could affect the result.",
+    "change": "Starting the clinical comparison after each measured titer and reporting the number with paired data would clarify the time sequence."
+  },
+  {
+    "id": "kilifi-years",
+    "host": "kilifi-igg",
+    "clinical": "kilifi-seven-all",
+    "reading": "Persistent binding differences in a subset coexist with similar total episode counts over unequal person-time. Earlier delay of a first episode need not translate into fewer episodes overall.",
+    "change": "Individual time courses accounting for later exposure and loss to follow-up would help distinguish a shift in timing from a lasting difference in burden."
+  },
+  {
+    "id": "malaria-memory-cohort",
+    "host": "junju-mbc",
+    "clinical": "junju-mbc-event",
+    "reading": "Only 12 children recognized at least three antigens. Accounting for baseline parasitemia moved the estimate toward one and widened the interval across one. Earlier exposure could influence both measures.",
+    "change": "Consistent associations across comparable baseline exposure groups in a separate cohort would reduce concern about the sensitivity to adjustment."
+  },
+  {
+    "id": "zoster-age",
+    "host": "sps-recall",
+    "clinical": "sps-zoster",
+    "reading": "The immune substudy began with 1,395 people. The randomized illness comparison covered a much larger group. Later responses measured after symptoms began may reflect disease severity as well as earlier immunity.",
+    "change": "Comparing the last measurement before symptoms with the response after onset in the same cases would separate the two time points."
+  },
+  {
+    "id": "zoster-older",
+    "host": "zoe-older-cells",
+    "clinical": "zoe-fifty",
+    "reading": "Cellular testing selected 466 people from ZOE-50, with 212 and 218 in the protocol groups. The six versus 210 confirmed cases concern the larger efficacy population. A high response fraction cannot identify which individuals went on to develop shingles.",
+    "change": "A comparison of earlier responses among cases and contemporaneous participants still under observation would relate the two findings."
+  },
+  {
+    "id": "pertussis-recall",
+    "host": "pertussis-tonsil",
+    "clinical": "pertussis-clinical",
+    "reading": "The tissue comparison involved 20 adult surgical patients. The clinical comparison used positive and negative tests in a separate population. Age, earlier exposures and selection for surgery complicate transfer.",
+    "change": "Blood and local measurements before illness in comparably followed groups would clarify whether local responses add information beyond blood."
+  },
+  {
+    "id": "influenza-recall",
+    "host": "flu-watch-t",
+    "clinical": "flu-watch-illness",
+    "reading": "Only 205 observations with serologic evidence entered the illness comparison. A positive illness swab required symptoms to be reported and virus to be detectable. Earlier reactivity could relate to either step.",
+    "change": "Comparable detection data during symptomatic and symptom-free periods would help distinguish the two explanations."
+  },
+  {
+    "id": "deletion-recall",
+    "host": "deletion-pneumo",
+    "clinical": "deletion-repeated",
+    "reading": "Fifteen of 29 eligible participants met the antibody criterion. Of 41 people with histories, 32 reported repeated childhood infections. A single result may substantially postdate recurrent illness.",
+    "change": "Paired changes after vaccination followed by consistently defined new episodes would clarify what response adds beyond a single level."
+  },
+  {
+    "id": "trained-responses",
+    "host": "activate-immune",
+    "clinical": "activate-first",
+    "reading": "The three-month sample was available in a subgroup. Earlier illness and death could prevent sampling. The interim clinical comparison covered 150 of 198 participants and began at discharge, before that blood draw.",
+    "change": "Results restricted to later events among measured participants, with an account of missing samples, would clarify whether the response preceded illness."
+  },
+  {
+    "id": "bcg-conversion",
+    "host": "bcg-confirm-cells",
+    "clinical": "bcg-confirm-disease",
+    "reading": "The later trial found an increased cellular response in a younger subset at one site. It did not reproduce the earlier secondary finding on sustained conversion. Three confirmed disease cases per group leave substantial uncertainty.",
+    "change": "Consistent differences in sustained results across comparable populations would strengthen the earlier finding. Clinical illness still requires separate ascertainment."
+  },
+  {
+    "id": "tb-immune-followup",
+    "host": "predict-split",
+    "clinical": "predict-qft",
+    "reading": "Of 1,444 people positive on one blood test, 47 developed disease. Different rates across test groups coexist with few events among positive participants. The skin rules also classified different numbers.",
+    "change": "Outcomes among participants with discordant tests, including those excluded for starting prevention, would clarify the effect of that selection."
+  },
+  {
+    "id": "tb-diagnosis",
+    "host": "cortis-response",
+    "clinical": "cortis-incident",
+    "reading": "The initial 851 results include people evaluated for existing disease. The 829 followed for new disease had no baseline diagnosis and at least one subsequent assessment. The two positive counts therefore differ.",
+    "change": "Consistent follow-up after a common baseline assessment would clarify whether delayed recognition of existing illness accounts for early diagnoses."
+  },
+  {
+    "id": "recovered-recall",
+    "host": "trialnet-recall",
+    "clinical": "rheum-igg",
+    "reading": "The booster results concern responses in a diabetes trial. The serious infection rates concern total IgG categories in a rheumatology cohort. Age, disease activity and accompanying therapy can influence both.",
+    "change": "Repeated cell counts, specific responses and total IgG before illness within one population would clarify which measurements recover together."
+  },
+  {
+    "id": "post-transplant-recall",
+    "host": "hct-recall-cells",
+    "clinical": "hct-ipd",
+    "reading": "A day-seven cellular response after tetanus immunization describes people who reached that visit. Ten of 11 affected people in the separate pneumococcal series developed disease before pneumococcal vaccination.",
+    "change": "Follow-up beginning at transplant and retaining early events would show which part of the clinical timeline later measurements can address."
+  },
+  {
+    "id": "dialysis-persistence",
+    "host": "dialysis-passive",
+    "clinical": "stevens-cases",
+    "reading": "Accounting for possible passive antibody after transfusion reduced the classified response from 63% to 50%. Four later cases after apparent response provide histories without a denominator for each circumstance.",
+    "change": "Subsequent cases and person-time in each response group with transfusion history documented would clarify the effect of classification."
+  },
+  {
+    "id": "rsv-memory",
+    "host": "kilifi-recall",
+    "clinical": "kilifi-repeat",
+    "reading": "Nine of 28 sampled children had a confirmed second episode and were older by then. Activity after detection cannot explain the earlier interval. The six-month incidence comparison comes from the larger cohort of 635.",
+    "change": "Measurements between episodes and follow-up accounting for age and time since illness would provide a clearer temporal comparison."
+  },
+  {
+    "id": "measles-paired",
+    "host": "measles-before",
+    "clinical": "measles-donors",
+    "reading": "Samples preceded rash by 12 to 36 days but could follow exposure. Three cases were added to the 77 dormitory donors. The cutoff used the known outcomes, so the split cannot estimate population risk.",
+    "change": "An independent series with samples predating the outbreak and the cutoff specified in advance would test whether the separation persists."
+  },
+  {
+    "id": "gut-regulation",
+    "host": "P02-H2",
+    "clinical": "P02-P3",
+    "reading": "The trial found different tissue remission proportions at week 52. Just one person had the serious C. difficile infection code. The event window started before that biopsy and a related colitis code could overlap.",
+    "change": "Dated symptomatic infections after biopsy, reconciled across related codes, would permit a comparison by earlier tissue status."
+  },
+  {
+    "id": "bowel-remission",
+    "host": "varsity-withdrawal",
+    "clinical": "P02-P3",
+    "reading": "Steroid-free remission applies to 230 people initially using oral steroids. Safety reporting includes all 769 treated participants. The remission estimate is imprecise, and the infection count cannot be assigned to responders.",
+    "change": "Results for the same baseline steroid users under each remission definition would distinguish a change in criterion from a change in eligibility."
+  },
+  {
+    "id": "crohn-therapy",
+    "host": "seavue-scope",
+    "clinical": "cal-ust-tnf",
+    "reading": "The trial compared endoscopic remission in people new to biologic treatment. The matched admission analysis retained a difference in prior biologic exposure. Earlier treatment could mark more persistent disease.",
+    "change": "Admission rates restricted to comparable first treatments with similar baseline bowel activity would clarify whether the cohort difference persists."
+  },
+  {
+    "id": "crohn-monitoring",
+    "host": "stardust-ulcers",
+    "clinical": "stardust-respiratory",
+    "reading": "Absence of ulcers was less frequent than a large fall in endoscopic score. The safety table lists 29 people in each group with nasopharyngitis, including 16 weeks before strategy assignment. It cannot link illness to residual ulcers.",
+    "change": "Joint counts for response and residual lesions in the same examined patients would show how often a large improvement left visible disease."
+  },
+  {
+    "id": "bowel-detection",
+    "host": "bowel-b-cells",
+    "clinical": "bowel-silent",
+    "reading": "B-cell fractions fell in paired biopsies from 11 of 12 people. Routine testing elsewhere found many positive results without symptoms. A changing proportion in tissue can also reflect changes in other cells.",
+    "change": "Absolute tissue counts and symptom-defined clinical events in the same followed people would distinguish a biological change from shifts in composition or testing."
+  },
+  {
+    "id": "bowel-hospital",
+    "host": "varsity-scope",
+    "clinical": "bowel-sweden",
+    "reading": "Endoscopic improvement came from a randomized comparison. Swedish records counted treatment episodes and allowed more than one per person. Only five versus two episodes included the specified intestinal infection.",
+    "change": "Site-specific outcomes over a common interval with repeated episodes accounted for would clarify whether the overall admission comparison extends to the intestine."
+  },
+  {
+    "id": "inflammation-intervals",
+    "host": "swibreg-crp",
+    "clinical": "swibreg-late",
+    "reading": "Paired marker results were available in 677 of 980 patients. Later first admissions concern people still followed without an earlier event. Falling average inflammation and a lower later rate could both reflect selection.",
+    "change": "Relating each person’s earlier marker change to subsequent admissions while retaining early events separately would clarify the timing."
+  },
+  {
+    "id": "vexas-course",
+    "host": "vexas-continuing",
+    "clinical": "vexas-uk-safety",
+    "reading": "Only three people were evaluated at six months after 13 anakinra starts. All three responded. Two of those 13 courses had an infection recorded, within 25 of 71 courses overall. The individual overlap is unknown.",
+    "change": "Clinical status at six months for people who stopped, with reasons for discontinuation, would show how much the response estimate depends on retention."
+  },
+  {
+    "id": "hlh-activation",
+    "host": "real-hlh-ferritin",
+    "clinical": "real-hlh-initial",
+    "reading": "In a retrospective hospital review, 20 of 45 people had recorded ferritin normalization. A broader criterion classified 39, allowing an 80% fall even if ferritin remained high. Infection was recorded at diagnosis.",
+    "change": "A common assessment time and subsequent clinical outcomes for both groups would clarify whether the broader rule identifies comparable recovery."
+  },
+  {
+    "id": "acute-gvhd",
+    "host": "reach2-later",
+    "clinical": "reach2-cmv",
+    "reading": "The day 56 durable response percentages use all 309 randomized recipients. The CMV measure stops at day 28 in 302 treated people and combines infection with reactivation. Some events could precede initial response.",
+    "change": "Following the day 28 responders through day 56 with dated symptoms and test results would connect durability with illness."
+  },
+  {
+    "id": "chronic-gvhd",
+    "host": "reach3-review",
+    "clinical": "reach3-viral",
+    "reading": "FDA review changed the week 24 response estimates for the same randomized population. Viral events accrued throughout treatment in 323 recipients. A common end date cannot establish which came first.",
+    "change": "Dated events and both assessments for people whose response classification changed would show how the assessor affects a clinical comparison."
+  },
+  {
+    "id": "fever-control",
+    "host": "caps-activity",
+    "clinical": "caps-suspected",
+    "reading": "The trial recorded flares separately from suspected infection. Earlier relapse shortened observation for some participants and fewer days under observation can mean fewer opportunities to report infection.",
+    "change": "Confirmed episodes per observed time with the timing of relapse would clarify whether the apparent difference reflects the observation window."
+  },
+  {
+    "id": "inflammation-followup",
+    "host": "costop-inflammation",
+    "clinical": "costop-episodes",
+    "reading": "The higher IL-6 estimate after discontinuation depends on the model, and the table and prose differ on visit-specific tests. The prevention strategy can affect repeated malaria episodes independently of that marker.",
+    "change": "Reconciled visit results with inflammation measured before each episode would help distinguish an earlier difference from a consequence of recent illness."
+  },
+  {
+    "id": "prism-response",
+    "host": "prism-cd4",
+    "clinical": "prism-symptoms",
+    "reading": "The descriptive percentages use responding cells. The clinical models use frequencies among all CD4 cells. Associations with symptoms at smear-positive visits differed even though neither response clearly tracked detection overall.",
+    "change": "Consistent results at comparable parasite densities in a separate cohort would weaken the explanation based on visit selection."
+  },
+  {
+    "id": "food-tolerance",
+    "host": "leap-positive",
+    "clinical": "leap-uri",
+    "reading": "The age-five assessment identified peanut allergy in 5 of 47 versus 18 of 51 initially skin-test-positive children. The respiratory table counts repeated reports as well as affected children. It measures a different clinical outcome.",
+    "change": "The later avoidance and adolescent assessments support persistence. Outcomes in children lost to follow-up would show how much selection affects that conclusion."
+  },
+  {
+    "id": "allergy-withdrawal",
+    "host": "poised-late",
+    "clinical": "palisade-uri",
+    "reading": "A year after the change, fewer people met the challenge threshold after stopping than with continued lower exposure. Upper respiratory reports concern another trial with different age groups and observation periods.",
+    "change": "Results after the same time off treatment for both groups would distinguish persistent nonreactivity from an effect of continued exposure."
+  },
+  {
+    "id": "grass-pollen",
+    "host": "grass-nose",
+    "clinical": "gap-nose",
+    "reading": "A year after stopping, the nasal symptom contrast was imprecise. Nasopharyngitis in a separate pediatric trial was a reported safety outcome. Similar words can describe different kinds of nasal symptoms.",
+    "change": "Paired antibody, skin and symptom measures after withdrawal with infectious episodes classified separately would clarify whether these responses persist together."
+  },
+  {
+    "id": "rhinitis-outcomes",
+    "host": "gap-onset",
+    "clinical": "gap-uri",
+    "reading": "Prespecified asthma onset and reported upper respiratory infection use different definitions in the same trial. A respiratory complaint could inform more than one assessment. The totals do not show that overlap.",
+    "change": "Individual dates and adjudicated causes for the same symptoms would clarify whether reporting practices explain the apparent pattern."
+  },
+  {
+    "id": "regulatory-function",
+    "host": "ipex-suppression",
+    "clinical": "ipex-infections",
+    "reading": "Two siblings’ cells suppressed donor responses to some extent yet failed to suppress their own. The result depends on both cell populations. A separate treatment series gives an inconclusive infection comparison.",
+    "change": "Evidence distinguishing responder-cell resistance from impaired regulation in a broader group would clarify which function the assay measures."
+  },
+  {
+    "id": "regulation-in-icu",
+    "host": "icu-secretion-division",
+    "clinical": "icu-combined-course",
+    "reading": "Compared with controls, patients showed lower secretion and similar average proliferation. Within patients, 14 of 24 met the combined outcome. Ten died and six had a second infection, including two who died.",
+    "change": "An infection-specific comparison accounting for observation time and competing deaths would clarify the association."
+  },
+  {
+    "id": "central-tolerance",
+    "host": "apeced-activity",
+    "clinical": "apeced-exceptions",
+    "reading": "The 15 people classified as lacking autoantibodies in the history analysis cannot be reconstructed by subtracting 136 positive functional assays from 150. Eight of the 15 had prior candidiasis.",
+    "change": "Individual assay results near the time of symptoms would distinguish a persistent exception from a change between childhood illness and later sampling."
+  },
+  {
+    "id": "psoriasis-balance",
+    "host": "psoriasis-skin",
+    "clinical": "psoriasis-cohort",
+    "reading": "The lesion percentages describe changes across RNA probes before treatment schedules diverged. A separate clinic counted treatment episodes, sometimes several per person. Neither percentage describes the fraction of skin responders who developed oral disease.",
+    "change": "Monitoring both outcomes in the same people over comparable intervals would show whether skin improvement and oral illness co-occurred."
+  },
+  {
+    "id": "islet-regulation",
+    "host": "newdiabetes-cpeptide",
+    "clinical": "newdiabetes-infection",
+    "reading": "Higher stimulated C-peptide at two years concerns 103 tested participants. The similar infection percentages cover 112 randomized people. Preservation of insulin secretion and the course of an infection are distinct outcomes.",
+    "change": "Repeated measures of organ function surrounding dated clinical episodes would help distinguish a transient effect of illness from sustained change."
+  },
+  {
+    "id": "synovial-regulation",
+    "host": "apippra-alto",
+    "clinical": "abatacept-admissions",
+    "reading": "The extended trial estimates time gained without a clinical event through four years. Participation changed and the definition included treatment initiation. Hospital admissions in established disease address a separate question.",
+    "change": "A sustained difference under the original disease definition with similar long-term follow-up would support a more durable interpretation."
+  },
+  {
+    "id": "anakinra-arthritis",
+    "host": "ana-joints",
+    "clinical": "ana-infections",
+    "reading": "Tender joint counts separated the groups more clearly than swelling. The infection table covers the same 501 patients, but the totals cannot distinguish illness in people whose joint symptoms improved.",
+    "change": "Changes in tender and swollen joints before each illness report would clarify how often the two responses moved together."
+  },
+  {
+    "id": "toci-arthritis",
+    "host": "ambition-swollen",
+    "clinical": "ambition-infection",
+    "reading": "The swollen joint comparison involved 570 people and the safety comparison 572. A larger average decline in swelling accompanied similar percentages reporting infections. Small clinical differences remain possible.",
+    "change": "Paired changes in pain and swelling with subsequent clinical follow-up would show how accurately the joint index describes individual improvement."
+  },
+  {
+    "id": "joint-targets",
+    "host": "opera-boolean",
+    "clinical": "nhis-arthritis",
+    "reading": "Boolean remission was assessed in a selected group of 76 trial participants. The national comparison groups people by an arthritis diagnosis. Prior lung disease, treatment and contact with care can differ across those groups.",
+    "change": "Measured disease activity before illness with comparable treatment histories would help distinguish inflammatory activity from the wider effects of living with arthritis."
+  },
+  {
+    "id": "screening-context",
+    "host": "tb-pair",
+    "clinical": "tb-incident",
+    "reading": "Twenty-four of 94 definitive pairs disagreed. Clinical follow-up averaged 72.2 months with single testing and 38.7 with dual testing for the 9 of 121 versus 1 of 96 cases. Preventive care could also differ.",
+    "change": "Outcomes over a common interval with subsequent care documented would help distinguish longer observation from differences in management."
+  },
+  {
+    "id": "tb-retesting",
+    "host": "kim-change",
+    "clinical": "kim-disease",
+    "reading": "Fourteen of 119 converted. Those who converted were older and differed in their initial response. The report lacks dates establishing whether the newly positive test preceded recognition of active disease.",
+    "change": "Diagnosis dates relative to conversion and any preventive treatment would distinguish earlier recognition of existing disease from a later event."
+  },
+  {
+    "id": "mycobacterial-records",
+    "host": "athens-positive",
+    "clinical": "kp-ntm-validation",
+    "reading": "The repeat screening study measures changing immune reactivity. In a separate review of nontuberculous disease, codes captured half of 18 confirmed cases. Neither proportion measures the other test’s accuracy.",
+    "change": "Independent clinical review of people with and without a code for the same disease would clarify how often ascertainment misses cases."
+  },
+  {
+    "id": "tb-ascertainment",
+    "host": "cortis-response",
+    "clinical": "stamp-survival",
+    "reading": "An entry immune test in one cohort and additional diagnostic testing during admission in another answer different questions. More diagnoses in the hospital trial accompanied an inconclusive difference in all-cause mortality.",
+    "change": "Cause-specific follow-up and the timing of care after diagnosis would clarify how additional detection might affect survival."
+  },
+  {
+    "id": "checkpoint-colitis",
+    "host": "ipi-icos",
+    "clinical": "checkpoint-overlap",
+    "reading": "Increased ICOS expression in blood and tumor samples cannot assign the cause of diarrhea in another cohort. Among 111 positive patients, ten had tissue confirmation and 17 a clinical diagnosis of concurrent inflammation.",
+    "change": "A consistent examination of the same symptomatic patients, with timing of testing and treatment, would clarify how often the two conditions coexist."
+  },
+  {
+    "id": "checkpoint-courses",
+    "host": "ipi-cd4",
+    "clinical": "ipi-urinary",
+    "reading": "The cellular comparison groups 16 people by tumor benefit. The safety table groups 19 by treatment received. One urinary infection in a group of nine met the reporting cutoff. Only investigator-attributed events affecting over 10% of either group were listed.",
+    "change": "Dated clinical events in each person with measured cells and comparable time under observation would connect the two analyses."
+  },
+  {
+    "id": "plasma-regulation",
+    "host": "hae-recombinant",
+    "clinical": "hae-rhinitis",
+    "reading": "The crossover counted attacks of swelling in each period. The safety comparison counts people reporting nasopharyngitis. Some participants contributed to several periods and only 26 of 32 completed the trial.",
+    "change": "Within-person results across completed periods, with reasons for missing periods, would show how much attrition affects each comparison."
+  },
+  {
+    "id": "expansion-regulation",
+    "host": "esprit-cd4",
+    "clinical": "esprit-illness",
+    "reading": "The assigned groups differed by an average of 159 CD4 cells per microliter. The inconclusive opportunistic disease comparison included Hodgkin and non-Hodgkin lymphoma as well as infections. A larger count may include cells with different functions.",
+    "change": "Functional measurements on the expanded subsets in these participants before clinical events would test whether composition helps explain the divergence."
+  },
+  {
+    "id": "wound-repair",
+    "host": "wound-cover",
+    "clinical": "lad-skin",
+    "reading": "Oral surface coverage was nearly complete while deeper tissue was still healing. The pediatric clinical category combines ulcers, infections and other skin findings. It cannot supply an infection-specific measure of closure.",
+    "change": "Separate dates for closure, deeper recovery and clinically diagnosed infection in comparable wounds would clarify which stage the clinical history concerns."
+  },
+  {
+    "id": "epidermal-restoration",
+    "host": "oulu-barrier",
+    "clinical": "oulu-course",
+    "reading": "Water loss declined more slowly during sepsis. Of 35 patients, 27 remained alive and in hospital for later assessment. Discharge and death remove people with potentially different recovery patterns.",
+    "change": "Comparable measurements after discharge with early results for people who died would show how strongly continued hospitalization selected the later sample."
+  },
+  {
+    "id": "sepsis-perfusion",
+    "host": "perfused-knee",
+    "clinical": "perfused-course",
+    "reading": "All eight deaths occurred in the 26 patients with shock. Their earlier knee flow responses were smaller than those in survivors with shock. Initial severity could contribute to both measures.",
+    "change": "An association within similar levels of initial severity in another cohort would clarify the additional information in the regional response."
+  },
+  {
+    "id": "clinical-recovery",
+    "host": "renal-recall",
+    "clinical": "renal-survivors",
+    "reading": "All 26 tested transplant survivors met the cellular criterion after illness. Eight of the original 40 died and six survivors were untested. Cellular recall cannot by itself establish restoration of kidney function.",
+    "change": "Paired pre-illness and later graft function with symptom histories in the tested survivors would show how often these forms of recovery coincide."
+  },
+  {
+    "id": "post-illness-selection",
+    "host": "renal-recall",
+    "clinical": "renal-survivors",
+    "reading": "Testing reached all 11 surviving dialysis patients and 26 of 32 transplant survivors. The apparently high response proportions exclude people who died. Different sampling times can also influence the comparison.",
+    "change": "Clinical characteristics of the six untested survivors alongside results at comparable intervals would clarify selection among those who survived."
+  },
+  {
+    "id": "graft-survivors",
+    "host": "bmt0201-count",
+    "clinical": "bmt0201-first",
+    "reading": "Neutrophil recovery was five days earlier with peripheral blood. Infection follow-up covered 499 audited recipients. Among 152 of 195 eligible five-year survivors who responded, marrow recipients reported fewer symptoms and better well-being.",
+    "change": "Recovery dates and intervening illness linked to later function with losses documented would show how much survivor selection affects this contrast."
+  },
+  {
+    "id": "skin-resolution",
+    "host": "skin-age-uptake",
+    "clinical": "oulu-course",
+    "reading": "In the volunteer study, fewer older donors’ phagocytes interacted with dying cells. Among interacting cells about 80% in each group showed uptake. The separate sepsis series followed patients and measured skin barrier recovery.",
+    "change": "Observations of arrival and disappearance of cells in intact tissue would distinguish reduced recruitment from clearance of cells already present."
+  },
+  {
+    "id": "oral-recovery",
+    "host": "pal-days",
+    "clinical": "pal-fever",
+    "reading": "The overall duration includes people who avoided severe injury. Restricting the comparison to affected people changes the groups after assignment. Fever during neutropenia came from a different trial and has several possible causes.",
+    "change": "Separate time to first severe injury and time to sustained healing under comparable grading would clarify what drives the difference in days."
+  },
+  {
+    "id": "lung-after-tb",
+    "host": "uganda-walk",
+    "clinical": "blantyre-individual",
+    "reading": "The six-week walking test measures overall functional capacity. The separate three-year series found lower expiratory volume in 73 of 246 with paired tests. Walking and lung volumes can change differently.",
+    "change": "Paired walking, symptom and lung volume results over the same period would identify persistent limitations despite an average improvement."
+  },
+  {
+    "id": "covid-rehabilitation",
+    "host": "regain-three",
+    "clinical": "phosp-recovery",
+    "reading": "The trial measured average health utility at three months. The separate cohort asked whether recovery felt complete. A modest improvement can be important without crossing that personal threshold. The respondents also changed over time.",
+    "change": "Both measures in the same individuals at common visits would show how often improved health coexists with incomplete recovery."
+  },
+  {
+    "id": "acute-survival",
+    "host": "metcovid-signals",
+    "clinical": "metcovid-survival",
+    "reading": "The day-seven chemokine differences came from a smaller sample than the 393-person survival analysis. Illness and earlier discharge can affect who remains available for blood tests.",
+    "change": "An account of early deaths and missing specimens followed by outcomes after the measurement would clarify selection in the laboratory subgroup."
+  },
+  {
+    "id": "pneumonia-course",
+    "host": "step-proteins",
+    "clinical": "step-later",
+    "reading": "Mean CRP was 46% lower with prednisone across days 3, 5 and 7. More people in that group reported secondary infections by day 180. Treatment can affect CRP directly. The later endpoint spans several sites.",
+    "change": "Confirmed, dated episodes related to each person’s earlier marker change would distinguish an individual association from the group treatment contrast."
+  },
+  {
+    "id": "sepsis-recovery",
+    "host": "sepsis-reported",
+    "clinical": "sepsis-rehab-death",
+    "reading": "Physical functioning scores favored early rehabilitation among 11 of 26 versus 19 of 24 respondents by assignment. Eight versus two deaths by day 90 and other losses complicate the comparison.",
+    "change": "A joint account of survival, function before illness and later disability in both assigned groups would clarify whose recovery the survey represents."
+  },
+  {
+    "id": "sepsis-aftercare",
+    "host": "smooth-primary",
+    "clinical": "sepsis-symptoms",
+    "reading": "Only 200 of 291 randomized participants had paired mental health scores. The interval includes both no change between groups and a clinically meaningful difference. The separate three-year survey selected survivors.",
+    "change": "Physical, cognitive and psychological measures in the same participants, including an account of losses, would clarify whether change extended beyond one scale."
+  },
+  {
+    "id": "meningitis-hearing",
+    "host": "luanda-inhibitor",
+    "clinical": "luanda-discharge",
+    "reading": "The inhibitor increased overall in 62 paired samples but fell at the median among survivors with severe sequelae. Injury may have preceded the second sample. Discharge disability and same-day hearing are distinct outcomes.",
+    "change": "Earlier assessments of neurological status and subsequent hearing in those with paired fluid results would clarify the sequence of injury and marker change."
+  },
+  {
+    "id": "nasal-course",
+    "host": "waypoint-identify",
+    "clinical": "waypoint-respiratory",
+    "reading": "Measured odor identification improved through week 52. Respiratory reports extend to week 76 and overlapping labels can describe the same person. Their symptoms may also overlap with the underlying nasal condition.",
+    "change": "Dated symptom reports alongside identification scores and independent illness assessments would clarify when the two measures diverged."
+  },
+  {
+    "id": "anemia-recovery",
+    "host": "pdmc-hgb",
+    "clinical": "pdmc-events",
+    "reading": "Both groups had a reported mean of 11.0 g/dL at week 26. The earlier readmission and death comparison includes recurrent events and children who could never provide the final sample.",
+    "change": "Serial concentrations before each admission and the number contributing final samples would clarify how similar end values arose after different courses."
+  },
+  {
+    "id": "iron-long",
+    "host": "iron-year-status",
+    "clinical": "iron-malaria-sma",
+    "reading": "The late marker comparison includes 66 of 77 children assigned after severe malarial anemia. The interval for the malaria rate ratio allows substantial differences in either direction. Some events preceded the marker.",
+    "change": "Results at earlier common visits linked to later illness would help distinguish a prior marker difference from the effect of intervening illness."
+  },
+  {
+    "id": "iron-uptake",
+    "host": "iron-tracer",
+    "clinical": "iron-visits",
+    "reading": "The incorporation comparison lists the delayed group first. The iron label was given at day 28 versus day zero, at different stages of recovery. The visit table reverses group order and includes noninfectious problems.",
+    "change": "Common-day measures of hemoglobin and incorporation alongside illness recorded independently of visits would clarify these differences."
+  },
+  {
+    "id": "enteric-growth",
+    "host": "wash-growth",
+    "clinical": "wash-symptoms",
+    "reading": "Lower seven-day diarrhea prevalence in the water, sanitation and hygiene group accompanied little difference in length for age. Surveys included other eligible children alongside the index children measured for growth.",
+    "change": "Repeated symptom and growth measures restricted to the same children would show how much a brief recall window captures of cumulative illness."
+  },
+  {
+    "id": "enteric-course",
+    "host": "wash-growth",
+    "clinical": "maled-length",
+    "reading": "Detection outside diarrheal episodes was associated with lower attained length in a separate cohort. Nutrition and living conditions can influence both. The randomized program comparison changes several conditions together.",
+    "change": "Repeated observations of symptoms, detection and growth with earlier nutritional status accounted for would help assess what the diary misses."
+  },
+  {
+    "id": "kidney-injury",
+    "host": "sepsis-creatinine",
+    "clinical": "aster-support",
+    "reading": "Lower day-three creatinine came from a small study with baseline imbalance. The larger trial counted days alive without several kinds of support. An early renal difference could coexist with little change in that broader outcome.",
+    "change": "Concordant early results and later kidney-specific outcomes in the same participants would clarify the clinical importance of the blood measure."
+  },
+  {
+    "id": "disease-tolerance",
+    "host": "rtss-tcells",
+    "clinical": "uganda-temperature",
+    "reading": "Across repeated Ugandan visits, older children had slightly lower temperatures at a given measured density after adjustment for exposure. The separate cellular substudy selected children without observed malaria.",
+    "change": "Separating changes within children over time from differences between children would clarify what the age association represents."
+  },
+  {
+    "id": "malaria-detection",
+    "host": "prism-cd4",
+    "clinical": "prism-any",
+    "reading": "The descriptive percentages use responding cells. The clinical models use specific subsets as fractions of all CD4 cells and combine positive smears or molecular tests. Separate surveys recorded fever at some smear-negative visits.",
+    "change": "A breakdown by both tests and symptoms at the same visits after cellular measurement would clarify which observations drive the combined result."
+  },
+  {
+    "id": "infected-wound",
+    "host": "ulcer-neutrophils",
+    "clinical": "ulcer-amputation",
+    "reading": "Among 52 people with amputations, 12 also had documented healing of the index ulcer. The procedures concerned other ulcers on the foot. Ten preceded and two followed index healing. The blood assay came from another study.",
+    "change": "Repeated local measurements linked to each lesion and its perfusion would help distinguish wound-specific changes from overall health."
+  }
+]

@@ -1,6 +1,7 @@
 // Keep comparisons in memory. Records in the shared URL use public observation IDs only.
 const selected = [];
 const queue = document.getElementById("compare-queue");
+const studyGroup = o => unique([o.study,...(o.includes || S.get(o.source).includes || [])]);
 const pairUrl = keys => "#compare/"+keys.join(",");
 const pick = o => `<button class="pick" data-pick="${o.id}" aria-pressed="false"></button>`;
 function syncSelection() {
@@ -18,12 +19,33 @@ function syncSelection() {
   document.body.classList.toggle("has-queue",!queue.hidden);
 }
 
+// An entry can draw on several studies. Only the selected records determine this label.
+function selectedReading(q, comparing=false) {
+  const r=q.focus, ids=[r.host,r.clinical];
+  const timing=r.trace ? `<a class="tag" href="#followup/${r.trace}">${esc(r.relation)} ${icon("right")}</a>` :
+    `<span class="tag">${esc(r.relation)}</span>`;
+  return `<section class="selected-reading">
+    <div class="read-head">
+      <h2>${comparing?`<a href="#q/${q.id}">${esc(q.name)} ${icon("arrow")}</a>`:"Two results in detail"}</h2>${timing}
+    </div>
+    ${comparing?"":`<div class="pair">${join(getObs(ids),o=>`<a class="chosen ${o.arm}" href="#o/${o.id}">
+        <b>${o.arm} · ${esc(studyTitle(o.source))}</b>
+        <span>${esc(o.outcome)} ${icon("right")}</span>
+        <small>${esc(o.access)}</small></a>`)}</div>`}
+    ${r.corrections.length?`<aside class="notice">Unresolved correction · ${join(r.corrections,id=>`<a href="#source/${id}">PMID ${id}</a> `)}</aside>`:""}
+    <p>${esc(r.reading)}</p>
+    <p class="limit"><b>What would change this reading?</b> ${esc(r.change)}</p>
+    ${comparing?"":`<a class="anchor" href="${pairUrl(ids)}">Compare these results ${icon("arrow")}</a>`}
+  </section>`;
+}
+
 function comparison(keys) {
+  const readings=entries.filter(q=>keys.includes(q.focus.host) && keys.includes(q.focus.clinical));
   const rows=getObs(keys);
   const [a,b]=rows, left=S.get(a.source), right=S.get(b.source);
   const direct=a.study===b.study;
   const traces=followup.filter(r=>keys.includes(r.measurement) && keys.includes(r.clinical));
-  const overlap=[a.study,...(left.includes||[])].some(id=>[b.study,...(right.includes||[])].includes(id));
+  const overlap=studyGroup(a).some(id=>studyGroup(b).includes(id));
   const reg=left.registrations.filter(k=>right.registrations.includes(k));
   const relation=direct?"Both observations share a study label. Check which participants contributed to each result.":
     overlap?"A pooled or follow-up report identifies an overlapping study. Do not add these groups.":
@@ -39,6 +61,7 @@ function comparison(keys) {
     ${sectionHead("Two observations","Read the comparisons together",relation)}
     ${join(traces,r=>`<section class="guide"><b><a href="#followup/${r.id}">${esc(r.name)} ${icon("arrow")}</a> · ${esc(r.timing)}</b>
       <p>${esc(r.sequence)}</p><p>${esc(r.finding)}</p><p class="limit">${esc(r.limit)}</p></section>`)}
+    ${join(readings,q=>selectedReading(q,true))}
     <div class="pair">
       ${join(rows,o=>`<div class="arm ${o.arm}">${role(o.arm)}
         <h2><a href="#o/${o.id}">${esc(o.outcome)} ${icon("right")}</a></h2>
@@ -55,19 +78,17 @@ function linkage(q) {
   const rows=members(q);
   const clinical=rows.filter(o=>o.arm==="PATHOGEN"), host=rows.filter(o=>o.arm==="HOST");
   const matches=host.flatMap(h=>clinical.filter(p=>p.study===h.study).map(p=>[h,p]));
-  const reused=host.flatMap(h=>clinical.filter(p=>p.study!==h.study && S.get(p.source).includes?.includes(h.study)).map(p=>[h,p]));
   const traces=followupByQuestion.get(q.id)||[];
   const paired=traces.filter(r=>edition.earlier.includes(r.timing));
   const choices=paired.length?paired:traces;
-  const pair=matches[0]||reused[0]||(clinical.length&&host.length?[host[0],clinical[0]]:null);
-  const other=pair && !choices.some(r=>r.measurement===pair[0].id && r.clinical===pair[1].id);
-  const common=unique(matches.map(([h])=>h.study)), pooled=unique(reused.map(([h])=>h.study));
+  const common=unique(matches.map(([h])=>h.study));
+  const pooled=unique(host.flatMap(h=>clinical.filter(p=>h.study!==p.study)
+    .flatMap(p=>studyGroup(h).filter(id=>studyGroup(p).includes(id)))));
   const routes=caseByQuestion.get(q.id)||[];
   return `<div class="connection"><p class="fine">${esc(edition.links[q.link])}</p>
     ${common.length?`<p class="fine"><b>Both arms</b> · ${esc(common.join(" · "))}</p>`:""}
     ${pooled.length?`<p class="fine"><b>Overlapping report</b> · ${esc(pooled.join(" · "))}</p>`:""}
     ${join(choices,r=>`<a class="anchor time-pair" href="${pairUrl([r.measurement,r.clinical])}">Compare · ${esc(r.name)} · ${esc(r.timing)} ${icon("arrow")}</a>`)}
-    ${other && q.link!=="Individual follow-up"?`<a class="anchor" href="${pairUrl(pair.map(o=>o.id))}">${choices.length?"Compare two other records":"Compare two records"} ${icon("arrow")}</a>`:""}
     ${join(routes,r=>`<a class="anchor" href="#case/${r.id}">Clinical example ${icon("arrow")}</a>`)}
   </div>`;
 }
@@ -96,8 +117,8 @@ function regPage(r) {
 function sourcePage(s) {
   const rows=observationsBySource.get(s.id);
   const groups=unique(rows.map(o=>o.study));
-  const direct=unique([...groups,...(s.includes||[])]);
-  const other=studies.filter(r=>r!==s && [...observationsBySource.get(r.id).map(o=>o.study),...(r.includes||[])].some(id=>direct.includes(id)));
+  const direct=unique(rows.flatMap(studyGroup));
+  const other=studies.filter(r=>r!==s && observationsBySource.get(r.id).some(o=>studyGroup(o).some(id=>direct.includes(id))));
   return `<div class="page narrow">
     <a class="return" href="#sources">${icon("left")} Sources</a>
     ${sectionHead("Source record · "+s.id,sourceLabel(s))}${sourceNote(s)}

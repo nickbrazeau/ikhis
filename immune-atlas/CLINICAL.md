@@ -507,7 +507,7 @@ Check whether the number refers to people with a coded term, an event reviewed b
 
 A difference within one group of diagnoses can coexist with similar overall infection rates. The study that measured water loss was separate from these seven trials.
 
-Return to function · [Why can two reports from the same seven trials give different answers?](ATLAS.md#skin-outcomes)
+Return to function · [Why do two definitions in one pooled report give different answers?](ATLAS.md#skin-outcomes)
 
 <a id="zoster-cases"></a>
 ### Pain after shingles in a transplant recipient

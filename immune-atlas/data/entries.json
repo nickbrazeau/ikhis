@@ -1197,7 +1197,7 @@
     "id": "skin-outcomes",
     "family": "F02",
     "name": "Counting skin infection",
-    "question": "Why can two reports from the same seven trials give different answers?",
+    "question": "Why do two definitions in one pooled report give different answers?",
     "link": "Separate studies",
     "observations": [
       "P03-H1",
@@ -1218,8 +1218,8 @@
       "da.exposure-adjusted-risk-ratio"
     ],
     "host": "In a separate randomized study, average water loss differed more clearly on affected skin at day 42. On unaffected skin the intervals included zero for basal water loss and the challenge summary.",
-    "clinical": "The seven-trial analysis found similar overall infection rates. The coded skin category captured 40 vs 55 people. Reviewers using a broader adjudicated definition counted 113 vs 122 in the same treatment groups.",
-    "reading": "How investigators grouped the events changed both the numbers counted and the estimated contrast. Other summaries also distinguish skin infections from infections overall.",
+    "clinical": "Across seven trials, overall infection rates were similar. The coded skin category captured 40 vs 55 people. Clinical adjudication of nonherpetic skin infections in six contributing trials captured 113 vs 122.",
+    "reading": "The diagnoses included and the number of contributing trials changed together. Reclassification alone cannot account for a known share of the difference without the common analysis set.",
     "boundary": "The two meta-analyses may reuse the same trials. The water-loss experiment followed a different population. Repeated publications cannot establish that barrier recovery mediated the group difference.",
     "related": [
       "skin-barrier",
@@ -5389,7 +5389,7 @@
     "family": "F09",
     "name": "Serious infections in lupus trials and clinical care",
     "question": "What does clinical follow-up add to an antibody measurement during treatment?",
-    "link": "Related observations",
+    "link": "Overlapping trials",
     "observations": [
       "bliss-igg",
       "bliss-serious",
@@ -5509,7 +5509,7 @@
     ],
     "host": "Starting tofacitinib reduced the proportion meeting the pneumococcal response criterion relative to placebo. In established users, the comparison of continuation with temporary interruption was less precise. Both influenza intervals included no difference.",
     "clinical": "A separate safety trial in older adults with an additional cardiovascular risk factor compared two initial treatment assignments with a TNF inhibitor. The serious infection estimates differed in precision. Counting a broader set of zoster diagnoses changed the number of affected people. A separate US study compared first coded zoster diagnoses with abatacept as the reference.",
-    "reading": "The starting trial changes exposure in previously untreated participants. The interruption study asks whether a short change alters responses in people who have already continued therapy. The latter estimate cannot be deduced by reversing the former.",
+    "reading": "The starting trial compares people beginning tofacitinib with people assigned placebo. Some participants also took methotrexate. The interruption study asks whether a short change alters responses in people who have already continued therapy. The latter estimate cannot be deduced by reversing the former.",
     "boundary": "None of the vaccine studies linked measured responses to the later safety events. The safety trial had a different comparator, a selected population and a treatment change during follow-up. That comparison concerns starting treatment. It does not test short interruptions around vaccination.",
     "related": [
       "jak-responses",

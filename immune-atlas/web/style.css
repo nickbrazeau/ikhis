@@ -95,6 +95,19 @@ article { padding:35px 0 64px; min-width:0; }
 .bar:nth-of-type(2) i i { opacity:.65; }
 .bar b { text-align:right; color:var(--ink); font-weight:650; }
 .reading { margin:27px 0 32px; }
+.selected-reading { margin:24px 0; padding:21px 0; border-block:1px solid var(--line); }
+.selected-reading .pair { margin:15px 0; gap:16px; }
+.selected-reading p { margin-top:10px; }
+.selected-reading h2 { font-size:24px; }
+.selected-reading .anchor { margin-top:12px; }
+.selected-reading .tag { display:inline-flex; align-items:center; gap:5px; }
+.selected-reading .tag svg { width:14px; height:14px; }
+.chosen { min-width:0; padding-left:13px; border-left:3px solid var(--teal); color:var(--ink); }
+.chosen.PATHOGEN { border-color:var(--rust); }
+.chosen b { display:block; font-size:13px; font-weight:600; color:var(--teal); }
+.chosen.PATHOGEN b { color:var(--rust); }
+.chosen small { margin-top:3px; }
+.chosen svg { width:15px; vertical-align:middle; }
 .trace-pair { margin-top:24px; }
 .trace-step { min-width:0; padding:16px 0 0; border-top:3px solid var(--ink); display:flex; flex-direction:column; }
 .trace-step.HOST { border-color:var(--teal); }

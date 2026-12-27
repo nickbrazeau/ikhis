@@ -71,7 +71,7 @@ function csvRows(rows) {
       families:unique(qs.map(q=>q.family)).join(" "),population_groups:s.population_groups.join("|"),
       age_headings:s.age_headings.join("|"),registrations:s.registrations.join(" "),
       checks:(s.checks||[]).map(c=>c.label+" · "+c.url).join("|"),
-      includes:(s.includes||[]).join("|"),edition:edition.version,date:edition.date};
+      includes:(o.includes||s.includes||[]).join("|"),edition:edition.version,date:edition.date};
     return fields.map(k=>csvValue(row[k])).join(",");
   });
   return "\uFEFF"+[fields.join(","),...body].join("\r\n");
