@@ -2890,7 +2890,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/25913272/",
     "access": "Article and tables",
     "notice": "The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.",
-    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/26169866/"
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/26169866/",
+    "pending_correction": true
   },
   {
     "title": "Efficacy of an adjuvanted herpes zoster subunit vaccine in older adults.",
@@ -3986,7 +3987,9 @@
     "id": "29227470",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29227470/",
     "access": "Article results and figures",
-    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5784859/"
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5784859/",
+    "notice": "An author correction addresses three equations describing donor assignment. The authors state that these changes concern the written method and leave its implementation unchanged. The original text still contains the errors.",
+    "notice_url": "https://www.nature.com/articles/s41587-020-0715-9"
   },
   {
     "title": "Long-term follow-up of IPEX syndrome patients after different therapeutic strategies: An international multicenter retrospective study.",
@@ -4764,7 +4767,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/31522849/",
     "access": "Article and tables",
     "notice": "An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.",
-    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/32771105/"
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/32771105/",
+    "pending_correction": true
   },
   {
     "title": "Vedolizumab versus Adalimumab for Moderate-to-Severe Ulcerative Colitis.",
@@ -5399,7 +5403,9 @@
     "id": "32870250",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32870250/",
     "access": "Article result excerpt",
-    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7770568/"
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7770568/",
+    "notice": "The journal corrected the colors, key and online position of Figure 4. The values here come from the threshold summary and Figure 5, outside the corrected curves.",
+    "notice_url": "https://doi.org/10.1182/blood.2023019759"
   },
   {
     "title": "Elotuzumab, lenalidomide, and dexamethasone in RRMM: final overall survival results from the phase 3 randomized ELOQUENT-2 study.",
@@ -5610,7 +5616,7 @@
     "access": "Article results and figures"
   },
   {
-    "title": "Evolution of epitope-specific IgE and IgG<sub>4</sub> antibodies in children enrolled in the LEAP trial.",
+    "title": "Evolution of epitope-specific IgE and IgG4 antibodies in children enrolled in the LEAP trial.",
     "author": "Suarez-Farinas",
     "year": "2021",
     "journal": "J Allergy Clin Immunol",
@@ -5653,7 +5659,11 @@
     "pmc": "",
     "id": "33730455",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33730455/",
-    "access": "Abstract"
+    "access": "Abstract and regulatory review",
+    "reading": "https://www.ncbi.nlm.nih.gov/books/NBK594399/table/t14a/",
+    "notice": "The 2024 correction fixes the last author’s surname and initials in print. Trial results are unchanged.",
+    "notice_url": "https://www.nejm.org/doi/full/10.1056/NEJMx240003",
+    "catalog_note": "Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study."
   },
   {
     "title": "Correlation of protection against varicella in a randomized Phase III varicella-containing vaccine efficacy trial in healthy infants.",
@@ -5828,7 +5838,7 @@
     "access": "Article results and figures"
   },
   {
-    "title": "Interferon-Gamma-Producing CD8<sup>+</sup> Tissue Resident Memory T Cells Are a Targetable Hallmark of Immune Checkpoint Inhibitor-Colitis.",
+    "title": "Interferon-Gamma-Producing CD8+ Tissue Resident Memory T Cells Are a Targetable Hallmark of Immune Checkpoint Inhibitor-Colitis.",
     "author": "Sasson",
     "year": "2021",
     "journal": "Gastroenterology",
@@ -6235,7 +6245,9 @@
     "id": "35120656",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35120656/",
     "access": "Abstract",
-    "notice": "The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions."
+    "notice": "The correction adds the STARDUST study group to the byline. It does not revise outcome counts.",
+    "catalog_note": "The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/35278403/"
   },
   {
     "title": "Evaluation of Specific Antibody Responses in Patients with Selective IgA Deficiency and Ataxia Telangiectasia.",
@@ -6413,7 +6425,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/35320592/",
     "access": "Article and tables",
     "notice": "A 2024 erratum is indexed at Hepatology 80, E90. Its text was unavailable for this reading. The year 35 subgroup values are from the posted article, pending a check against the correction.",
-    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/39436230/"
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/39436230/",
+    "pending_correction": true
   },
   {
     "title": "Plasmodium falciparum-Specific Memory B-Cell and Antibody Responses Are Associated With Immunity in Children Living in an Endemic Area of Kenya.",
@@ -7449,7 +7462,7 @@
     "catalog_note": "The article reports the 2022–23 season, with 8,058 randomized infants. The registry and publication have different totals and event counts. The registry is a second report of the trial, not a replication."
   },
   {
-    "title": "Safety, efficacy and determinants of response of allogeneic CD19-specific CAR-NK cells in CD19<sup>+</sup> B cell tumors: a phase 1/2 trial.",
+    "title": "Safety, efficacy and determinants of response of allogeneic CD19-specific CAR-NK cells in CD19+ B cell tumors: a phase 1/2 trial.",
     "author": "Marin",
     "year": "2024",
     "journal": "Nat Med",
@@ -8102,7 +8115,21 @@
     "id": "40175001",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40175001/",
     "access": "Article and tables",
-    "reading": "https://ora.ox.ac.uk/objects/uuid%3A21616a9b-677b-49c3-b57d-84799516ccf6/files/szk51vk18c"
+    "reading": "https://ora.ox.ac.uk/objects/uuid%3A21616a9b-677b-49c3-b57d-84799516ccf6/files/szk51vk18c",
+    "notice": "An April correction changed author affiliations. The journal lists a second correction in August 2025 (PMID 40769682). Its scope remains unresolved. The later NIHR report supports the main binding, neutralization and cellular comparisons and the single COVID-19 death.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/40769682/",
+    "pending_correction": true,
+    "catalog_note": "The 2025 NIHR report (PMID 41337632) covers the same patients. Its neutralization ratio compares interruption with continuation. The displayed arm means throughout are ordered continuation first. An adjusted ratio cannot be reconstructed from those means.",
+    "checks": [
+      {
+        "label": "April notice",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40306827/"
+      },
+      {
+        "label": "NIHR report",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK619458/"
+      }
+    ]
   },
   {
     "title": "Infection risk in atopic dermatitis patients treated with biologics and JAK inhibitors: BioDay results.",
@@ -8510,7 +8537,7 @@
     "access": "Article and tables"
   },
   {
-    "title": "Clinical characteristics and risk factors analysis of <i>Clostridioides difficile</i> infection in ulcerative colitis patients during biologic therapy.",
+    "title": "Clinical characteristics and risk factors analysis of Clostridioides difficile infection in ulcerative colitis patients during biologic therapy.",
     "author": "Xu",
     "year": "2026",
     "journal": "Front Cell Infect Microbiol",
@@ -8805,7 +8832,17 @@
     "pmc": "",
     "id": "7510813",
     "url": "https://pubmed.ncbi.nlm.nih.gov/7510813/",
-    "access": "Abstract"
+    "access": "Abstract and regulatory review",
+    "reading": "https://www.has-sante.fr/jcms/c_653859/fr/granocyte-ct-2805-version-anglaise#page=4",
+    "notice": "An indexed correction in The Lancet, 26 March 1994, page 804, has no separate PubMed identifier. Its content remains unresolved. The outcomes retained here are supported by the later French assessment of the same trial. The sepsis comparison is omitted.",
+    "pending_correction": true,
+    "catalog_note": "The Haute Autorité de Santé assessment CT-2805, section 3.1, identifies trial GHBA 269 and cites the primary paper. The French and English versions describe the same 315 participants.",
+    "checks": [
+      {
+        "label": "French assessment",
+        "url": "https://www.has-sante.fr/jcms/c_460050/fr/granocyte-ct-2805#page=5"
+      }
+    ]
   },
   {
     "title": "Natural killer cell responses in renal transplant patients with cytomegalovirus infection.",

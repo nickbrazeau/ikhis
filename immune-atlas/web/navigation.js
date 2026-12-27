@@ -56,7 +56,7 @@ function csvRows(rows) {
   const fields = ["id","arm","study","source","design","role","setting","population","compartment",
     ...Object.keys(data.context_fields),"contrast","outcome","denominator","window","estimate","uncertainty",
     "qualification","locator","terms","questions","families","access","url","prior","title","author","year",
-    "journal","doi","pmc","notice","notice_url","catalog_note","population_groups","population_basis",
+    "journal","doi","pmc","reading","notice","notice_url","pending_correction","checks","catalog_note","population_groups","population_basis",
     "study_setting","age_headings","registrations","includes","profile","profile_name","profile_group","edition","date"];
   const body = rows.map(o=>{
     const s = S.get(o.source);
@@ -66,6 +66,7 @@ function csvRows(rows) {
       terms:o.terms.join(" "),questions:qs.map(q=>q.id).join(" "),
       families:unique(qs.map(q=>q.family)).join(" "),population_groups:s.population_groups.join("|"),
       age_headings:s.age_headings.join("|"),registrations:s.registrations.join(" "),
+      checks:(s.checks||[]).map(c=>c.label+" · "+c.url).join("|"),
       includes:(s.includes||[]).join("|"),edition:edition.version,date:edition.date};
     return fields.map(k=>csvValue(row[k])).join(",");
   });

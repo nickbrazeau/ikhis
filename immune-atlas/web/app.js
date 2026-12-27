@@ -146,10 +146,11 @@ function sourceNote(s, access=s.access) {
   if (s.doi) links.push(ext("https://doi.org/"+s.doi,"DOI"));
   if (s.pmc) links.push(ext("https://pmc.ncbi.nlm.nih.gov/articles/"+s.pmc+"/","PMC"));
   if (s.reading && !s.reading.includes("pmc.ncbi.nlm.nih.gov")) links.push(ext(s.reading,"Reviewed copy"));
+  for (const check of s.checks||[]) links.push(ext(check.url,check.label));
   return `<div class="reference"><span class="fine">${esc(s.journal)} · ${esc(access)}</span>
     <h3><a href="#source/${s.id}">${esc(s.title)}</a></h3>
     <div class="refs">${links.join("")}</div>
-    ${s.notice ? `<p class="notice">${s.notice_url ? ext(s.notice_url,"Source notice") : "Source note"} · ${esc(s.notice)}</p>`:""}
+    ${s.notice ? `<p class="notice">${s.pending_correction ? "<strong>Correction scope unresolved</strong> · " : ""}${s.notice_url ? ext(s.notice_url,"Source notice") : "Source note"} · ${esc(s.notice)}</p>`:""}
     ${s.catalog_note ? `<p class="notice">${esc(s.catalog_note)}</p>`:""}</div>`;
 }
 
@@ -470,6 +471,8 @@ function coverage() {
       ${studies.filter(s=>s.study_setting).length} have a recorded study location. Age indexing and eligibility are separate from these counts.</p>
     ${rowLink("registries",total(registrations.length,"trial registration"),"Linked to "+total(studies.filter(s=>s.registrations.length).length,"report"))}
     ${rowLink("sources?notice=yes","Reports with source notes")}
+    ${rowLink("sources?notice=pending","Reports with unresolved corrections · "+studies.filter(s=>s.pending_correction).length,
+      "The source note explains what could be verified and which uncertainty remains.")}
     ${rowLink("vocabulary","Dictionary credits and external identifiers")}
     <h2>What is missing?</h2>
     <p>These examples are not a systematic sample of human immunity. Blood and selected clinical settings are prominent. Direct tissue measurements, childhood and later life, geography, exposure opportunity and individual follow-up remain uneven.</p>

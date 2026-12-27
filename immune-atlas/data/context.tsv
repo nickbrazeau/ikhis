@@ -1618,3 +1618,5 @@ stamp-diagnosis	-	-	Clinical follow-up	Detection or carriage	Clinical and labora
 stamp-confirmed	-	-	Clinical follow-up	Detection or carriage	Laboratory detection	Mycobacterial	Therapy or care strategy	Randomized regimens or strategies
 stamp-clinical	-	-	Clinical follow-up	Detection or carriage	Clinical assessment	Mycobacterial	Therapy or care strategy	Randomized regimens or strategies
 stamp-survival	-	-	Clinical follow-up	Death or survival	Defined study endpoint	No organism assigned	Therapy or care strategy	Randomized regimens or strategies
+lenograstim-documented	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Care after immune reconstitution	Randomized groups
+lenograstim-febrile	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Syndrome without specified cause	Care after immune reconstitution	Randomized groups

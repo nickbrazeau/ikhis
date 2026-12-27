@@ -23526,7 +23526,7 @@
     "population": "Children and adults with neoplastic disease receiving autologous or allogeneic marrow transplants",
     "design": "Multicenter randomized trial",
     "compartment": "Blood",
-    "denominator": "163 assigned lenograstim and 152 placebo",
+    "denominator": "315 randomized, 298 evaluable for efficacy according to the assessment. Counts by endpoint are unavailable.",
     "contrast": "Lenograstim vs placebo",
     "window": "During recovery after marrow transplantation",
     "terms": [
@@ -23540,10 +23540,10 @@
     "arm": "HOST",
     "role": "Neutrophil recovery",
     "outcome": "Time to recovery at two neutrophil thresholds",
-    "estimate": "Recovery above 0.5 × 10⁹/L took 14 vs 20 days. Sustained counts above 1 × 10⁹/L for three days took 16 vs 27 days.",
-    "uncertainty": "P < .001 for both contrasts. No intervals in the abstract.",
-    "qualification": "Changing the threshold and persistence rule changes the measured time. These are correlated outcomes in the same people.",
-    "locator": "Abstract, count recovery and treatment groups"
+    "estimate": "Median times at the 0.5 and 1.0 × 10⁹/L thresholds were 14 vs 20 days and 16 vs 27 days, respectively.",
+    "uncertainty": "P < 0.001 at both thresholds. The assessment gives no intervals.",
+    "qualification": "The abstract uses “above” and specifies three days for the higher count. The assessment uses “at least” and gives both medians. Exact threshold handling remains uncertain.",
+    "locator": "Abstract and Haute Autorité de Santé CT-2805, section 3.1, page 4"
   },
   {
     "source": "7510813",
@@ -23552,24 +23552,23 @@
     "population": "Children and adults with neoplastic disease receiving autologous or allogeneic marrow transplants",
     "design": "Multicenter randomized trial",
     "compartment": "Clinical follow-up",
-    "denominator": "315 randomized. Outcome-specific denominators absent from the abstract.",
+    "denominator": "315 randomized, 298 evaluable for efficacy according to the assessment. Counts by endpoint are unavailable.",
     "contrast": "Lenograstim vs placebo",
     "window": "Follow-up after marrow transplantation, exact infection window unavailable",
     "terms": [
       "is.after-hsct",
       "pt.g-csf",
       "ev.infection-any",
-      "ev.antibiotic-use",
-      "og.sepsis"
+      "ev.clinically-documented-infection"
     ],
     "id": "lenograstim-illness",
     "arm": "PATHOGEN",
     "role": "Illness burden",
-    "outcome": "Days with infection and the separate sepsis comparison",
-    "estimate": "The authors report fewer infection and antibiotic days with lenograstim. They describe similar clinical and microbiological sepsis between groups.",
-    "uncertainty": "No group estimates, tests or intervals for these endpoints in the abstract.",
-    "qualification": "Duration, occurrence and severity describe different endpoints. The qualitative statement about sepsis cannot establish equivalence.",
-    "locator": "Abstract, clinical outcomes after hematologic recovery"
+    "outcome": "Duration of clinically or microbiologically documented infections",
+    "estimate": "Median duration was 10 vs 12 days.",
+    "uncertainty": "P = 0.02. No interval in the assessment.",
+    "qualification": "Clinical and laboratory evidence could both contribute. Duration alone does not count the number of people who became ill.",
+    "locator": "Haute Autorité de Santé CT-2805, section 3.1, all types of infection, page 4"
   },
   {
     "source": "26392095",
@@ -34400,16 +34399,16 @@
       "drug.pegcetacoplan",
       "mol.c3",
       "mol.c5",
-      "read.hgb"
+      "read.transfusion-avoidance"
     ],
     "id": "pegasus-transfusion",
     "arm": "HOST",
     "role": "Transfusion outcome",
-    "outcome": "No further transfusion requirement",
-    "estimate": "35 of 41 (85%) versus 6 of 39 (15%) no longer required transfusions.",
-    "uncertainty": "No interval in the abstract for this count.",
-    "qualification": "Transfusion use has a clinical decision component. Neither group began this period without prior treatment.",
-    "locator": "Abstract, design and results"
+    "outcome": "Trial-defined transfusion avoidance",
+    "estimate": "35/41 (85.4%) vs 6/39 (15.4%) met the definition. Stratified risk difference 62.5 percentage points.",
+    "uncertainty": "95% CI 48.3–76.8 percentage points for the stratified difference.",
+    "qualification": "One participant withdrew early without a transfusion and counted as a failure. Five vs 33 actually received a transfusion. The stratified difference is not simple subtraction of the two percentages.",
+    "locator": "Abstract and CADTH clinical review, Table 14, intention-to-treat proportions and footnotes a–c"
   },
   {
     "source": "NCT03500549",
@@ -38469,7 +38468,7 @@
     "design": "Randomized open trial of treatment timing around a COVID-19 booster",
     "compartment": "Serum",
     "denominator": "46 and 47 with neutralization data at week 3, from 99 randomized",
-    "contrast": "Continued versus interrupted therapy, pooling the two BTK inhibitors",
+    "contrast": "Means shown for continuation then interruption. Adjusted comparison in the reverse order.",
     "window": "Three weeks after the booster",
     "terms": [
       "is.chronic-lymphocytic-leukaemia",
@@ -38486,10 +38485,10 @@
     "arm": "HOST",
     "role": "Functional response",
     "outcome": "Neutralization against the ancestral B.1 comparator",
-    "estimate": "Geometric means for the B.1 comparison were 377 and 359 in the table’s units. The adjusted ratio was 1.073.",
+    "estimate": "The geometric means were 377 with continuation and 359 with interruption. For interruption relative to continuation the model ratio was 1.073.",
     "uncertainty": "95% CI 0.626–1.837.",
     "qualification": "A single comparator is shown here. The assay and analysis set differ from those for the primary binding measurement.",
-    "locator": "Table 4, B.1 rows and model footnote"
+    "locator": "Table 4, B.1 rows and footnote. Ratio direction checked in the NIHR report, secondary outcomes and Table 5."
   },
   {
     "source": "40175001",
@@ -38520,7 +38519,7 @@
     "estimate": "The study reported 454 and 433 spot-forming cell units per million cells for the B.1 comparison. The model ratio was 1.366.",
     "uncertainty": "95% CI 0.898–1.988, P = 0.15.",
     "qualification": "The test counts cells releasing a cytokine. The result cannot be compared numerically with antibody units per milliliter.",
-    "locator": "Results on cellular responses preceding Table 3, appendix page 5 cited in text"
+    "locator": "Results on cellular responses before Table 3. NIHR report, paragraph before Table 6."
   },
   {
     "source": "40175001",
@@ -38531,7 +38530,7 @@
     "compartment": "Safety follow-up",
     "denominator": "99 randomized, 49 continuing therapy and 50 assigned to the interruption",
     "contrast": "Continued versus interrupted therapy, pooling the two BTK inhibitors",
-    "window": "Twelve weeks, with the event two months after randomization",
+    "window": "Study follow-up, with the death two months after randomization",
     "terms": [
       "is.chronic-lymphocytic-leukaemia",
       "pt.covid-vaccine",
@@ -38548,7 +38547,7 @@
     "estimate": "The investigators reported one serious adverse event, a death attributed to COVID-19 in the interruption group.",
     "uncertainty": "A single death without a reliable estimate of the difference between strategies.",
     "qualification": "A report of serious adverse events cannot supply the number of all infections. The individual immune results were not linked to the death.",
-    "locator": "Results on serious adverse events, after the booster response analyses"
+    "locator": "Results on serious adverse events. The NIHR report identifies the event two months after randomization."
   },
   {
     "source": "28604916",
@@ -43021,5 +43020,53 @@
     "uncertainty": "95% CI −5.8 to 0.3 percentage points. P = 0.074.",
     "qualification": "The interval allows a reduction and a small increase. This is an all-cause result in people admitted with HIV. Neither death attributed to tuberculosis nor mortality among diagnosed cases was the primary endpoint.",
     "locator": "Primary mortality analysis at 56 days and Figure 2, intervention group first"
+  },
+  {
+    "source": "7510813",
+    "study": "PMID-7510813",
+    "setting": "Acquired dysfunction",
+    "population": "Children and adults with neoplastic disease receiving autologous or allogeneic marrow transplants",
+    "design": "Multicenter randomized controlled trial, outcomes from the regulatory assessment",
+    "compartment": "Clinical follow-up",
+    "denominator": "315 randomized, 298 evaluable for efficacy according to the assessment. Counts by endpoint are unavailable.",
+    "contrast": "Lenograstim vs placebo",
+    "window": "After marrow transplantation, exact window unavailable in the assessment",
+    "terms": [
+      "is.after-hsct",
+      "pt.g-csf",
+      "ev.organism-confirmed-infection"
+    ],
+    "id": "lenograstim-documented",
+    "arm": "PATHOGEN",
+    "role": "Confirmed infections",
+    "outcome": "Duration of microbiologically documented infections",
+    "estimate": "Median duration was 8 vs 12 days.",
+    "uncertainty": "P = 0.017. No interval in the assessment.",
+    "qualification": "The more restricted case definition reuses participants in the broader duration analysis. Its results do not represent an independent trial.",
+    "locator": "Haute Autorité de Santé CT-2805, section 3.1, page 4"
+  },
+  {
+    "source": "7510813",
+    "study": "PMID-7510813",
+    "setting": "Acquired dysfunction",
+    "population": "Children and adults with neoplastic disease receiving autologous or allogeneic marrow transplants",
+    "design": "Multicenter randomized controlled trial, outcomes from the regulatory assessment",
+    "compartment": "Clinical follow-up",
+    "denominator": "315 randomized, 298 evaluable for efficacy according to the assessment. Counts by endpoint are unavailable.",
+    "contrast": "Lenograstim vs placebo",
+    "window": "After marrow transplantation, exact window unavailable in the assessment",
+    "terms": [
+      "is.after-hsct",
+      "pt.g-csf",
+      "event.fn"
+    ],
+    "id": "lenograstim-febrile",
+    "arm": "PATHOGEN",
+    "role": "Fever and low cell counts",
+    "outcome": "Duration of febrile neutropenia",
+    "estimate": "Median duration was 3 vs 5 days.",
+    "uncertainty": "P = 0.014. No interval in the assessment.",
+    "qualification": "Fever during neutropenia does not require microbiological documentation. This measure and infection duration can include some of the same days.",
+    "locator": "Haute Autorité de Santé CT-2805, section 3.1, page 4"
   }
 ]

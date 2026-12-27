@@ -828,7 +828,9 @@
       "bmt0201-first",
       "bmt0201-episodes",
       "bmt0201-density",
-      "graft-infection"
+      "graft-infection",
+      "lenograstim-documented",
+      "lenograstim-febrile"
     ],
     "terms": [
       "state.hct",

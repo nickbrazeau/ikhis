@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-283 questions across 12 families · 1619 observations · 814 source records · 1098 terms
+283 questions across 12 families · 1621 observations · 814 source records · 1099 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 814 source records, 255 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 814 source records, 253 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -646,9 +646,9 @@ Related questions · [Rebuilding the adult T-cell pool](#adult-renewal) · [New 
 
 Evidence · [Time to neutrophil engraftment with donor cells](EVIDENCE.md#cord-expanded-anc) · [Time to reach the trial’s neutrophil count threshold](EVIDENCE.md#marrow-anc) · [Time to recovery at two neutrophil thresholds](EVIDENCE.md#lenograstim-anc)
 
-**PATHOGEN** — In the cord blood trial, cumulative incidence of a first qualifying infection was 37% vs 57%. A marrow trial found no clear difference in days with neutropenic fever or antibiotic use. Another reported fewer days with infection but described similar sepsis outcomes.
+**PATHOGEN** — In the cord blood trial, cumulative incidence of a first qualifying infection was 37% vs 57%. One marrow study found no clear difference in fever or antibiotic days. The lenograstim assessment reported shorter median durations of fever with neutropenia and of infection.
 
-Evidence · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk) · [Participants with a qualifying bacterial or fungal infection](EVIDENCE.md#cord-expanded-events) · [Days alive outside the hospital](EVIDENCE.md#cord-expanded-days) · [Days with neutropenic fever](EVIDENCE.md#marrow-fever) · [Days on intravenous antibiotics outside prophylaxis](EVIDENCE.md#marrow-antibiotics) · [Days with infection and the separate sepsis comparison](EVIDENCE.md#lenograstim-illness)
+Evidence · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk) · [Participants with a qualifying bacterial or fungal infection](EVIDENCE.md#cord-expanded-events) · [Days alive outside the hospital](EVIDENCE.md#cord-expanded-days) · [Days with neutropenic fever](EVIDENCE.md#marrow-fever) · [Days on intravenous antibiotics outside prophylaxis](EVIDENCE.md#marrow-antibiotics) · [Duration of clinically or microbiologically documented infections](EVIDENCE.md#lenograstim-illness) · [Duration of microbiologically documented infections](EVIDENCE.md#lenograstim-documented) · [Duration of febrile neutropenia](EVIDENCE.md#lenograstim-febrile)
 
 Shared study labels · NCT02730299 · PMID-19639030 · PMID-7510813
 
@@ -3519,7 +3519,7 @@ Related questions · [Complement during dialysis](#complement-circulation) · [C
 
 **HOST** — In three selected patients with normal LDH, labeled cells disappeared early and signal accumulated over the liver and spleen. In PEGASUS, treatment groups separated clearly on hemoglobin and reticulocyte count. The LDH difference was imprecise.
 
-Evidence · [C3 on red cells with the PNH phenotype](EVIDENCE.md#pnh-coating) · [Survival of labeled red cells and location of excess signal](EVIDENCE.md#pnh-survival) · [Change in hemoglobin](EVIDENCE.md#pegasus-hgb) · [Change in absolute reticulocyte count](EVIDENCE.md#pegasus-reticulocytes) · [Change in LDH](EVIDENCE.md#pegasus-ldh) · [No further transfusion requirement](EVIDENCE.md#pegasus-transfusion)
+Evidence · [C3 on red cells with the PNH phenotype](EVIDENCE.md#pnh-coating) · [Survival of labeled red cells and location of excess signal](EVIDENCE.md#pnh-survival) · [Change in hemoglobin](EVIDENCE.md#pegasus-hgb) · [Change in absolute reticulocyte count](EVIDENCE.md#pegasus-reticulocytes) · [Change in LDH](EVIDENCE.md#pegasus-ldh) · [Trial-defined transfusion avoidance](EVIDENCE.md#pegasus-transfusion)
 
 **PATHOGEN** — The same trial recorded one participant in each arm with the selected respiratory event during the controlled period.
 

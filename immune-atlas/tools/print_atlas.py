@@ -1275,9 +1275,11 @@ class Book:
             ids.append((s["pmc"], "https://pmc.ncbi.nlm.nih.gov/articles/" + s["pmc"] + "/", GREEN))
         if s.get("reading"):
             ids.append(("Reading copy", s["reading"], GREEN))
+        ids.extend((c["label"], c["url"], GREEN) for c in s.get("checks", []))
         p.tokens(ids, 7.95)
         if s.get("notice"):
-            p.pair("Source note", s["notice"], color=ORANGE, link=s.get("notice_url"))
+            label = "Check pending" if s.get("pending_correction") else "Source note"
+            p.pair(label, s["notice"], color=ORANGE, link=s.get("notice_url"))
         p.pair("Catalog note", s.get("catalog_note"), color=SLATE)
         if s["population_groups"]:
             p.pair("Population", ", ".join(s["population_groups"]) + "   /   " + s["population_basis"],

@@ -8180,5 +8180,15 @@
       "Incident case",
       "Incident disease"
     ]
+  },
+  {
+    "id": "read.transfusion-avoidance",
+    "label": "Transfusion avoidance",
+    "definition": "Meeting the trial definition of completing a period without needing a transfusion. The definition can count an early withdrawal as a failure.",
+    "apart": "The endpoint can differ from the number actually transfused or from a hemoglobin response that also requires transfusion avoidance.",
+    "type": "host measurement",
+    "aliases": [
+      "Avoidance of transfusion"
+    ]
   }
 ]

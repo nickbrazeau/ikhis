@@ -988,7 +988,7 @@ The filgrastim trial compared early treatment with observation. The two group me
   - Severe chronic neutropenia, filgrastim trial · Immediate treatment vs observation
 - Population · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
-[All indexed observations](DICTIONARY.md#pt.g-csf) · 13 HOST · 21 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.g-csf) · 13 HOST · 23 PATHOGEN · 1 context
 
 <a id="tx-drug.gmcsf"></a>
 ### Granulocyte-macrophage colony-stimulating factor

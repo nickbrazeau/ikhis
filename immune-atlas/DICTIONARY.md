@@ -822,7 +822,7 @@ Days or courses of antibiotic treatment, counted as an indirect measure of infec
 
 Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies) · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
 
-Evidence · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [marrow-antibiotics](EVIDENCE.md#marrow-antibiotics) · [lenograstim-illness](EVIDENCE.md#lenograstim-illness) · [tac-composite](EVIDENCE.md#tac-composite) · [tac-courses](EVIDENCE.md#tac-courses) · [tac-use](EVIDENCE.md#tac-use)
+Evidence · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [marrow-antibiotics](EVIDENCE.md#marrow-antibiotics) · [tac-composite](EVIDENCE.md#tac-composite) · [tac-courses](EVIDENCE.md#tac-courses) · [tac-use](EVIDENCE.md#tac-use)
 
 Prior inventory · [P01-P1](INVENTORY.md#p01-p1), [P01-P2](INVENTORY.md#p01-p2), [P03-P10](INVENTORY.md#p03-p10), [P05-P3](INVENTORY.md#p05-p3)
 
@@ -3632,7 +3632,7 @@ Source wording · COCHRANE-2026-HAEM-IG: counted as participants with at least o
 
 Broader concept · [Any infection](#ev.infection-any)
 
-Evidence · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [icu-secondary](EVIDENCE.md#icu-secondary) · [saliva-disease](EVIDENCE.md#saliva-disease) · [ig-meta-earlier](EVIDENCE.md#ig-meta-earlier) · [ig-meta-current](EVIDENCE.md#ig-meta-current) · [ig-meta-transplant](EVIDENCE.md#ig-meta-transplant)
+Evidence · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [icu-secondary](EVIDENCE.md#icu-secondary) · [saliva-disease](EVIDENCE.md#saliva-disease) · [ig-meta-earlier](EVIDENCE.md#ig-meta-earlier) · [ig-meta-current](EVIDENCE.md#ig-meta-current) · [ig-meta-transplant](EVIDENCE.md#ig-meta-transplant) · [lenograstim-illness](EVIDENCE.md#lenograstim-illness)
 
 Prior inventory · [P05-P14](INVENTORY.md#p05-p14), [P05-P15](INVENTORY.md#p05-p15)
 
@@ -6089,7 +6089,7 @@ Also indexed under · FN
 
 Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery) · [Counting fever during neutropenia](ATLAS.md#fever-comparators) · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
-Evidence · [tc-febrile](EVIDENCE.md#tc-febrile) · [tc-admit](EVIDENCE.md#tc-admit) · [pal-fever](EVIDENCE.md#pal-fever) · [adult-fever](EVIDENCE.md#adult-fever) · [marrow-fever](EVIDENCE.md#marrow-fever) · [tc-hk-fever](EVIDENCE.md#tc-hk-fever) · [tc-hk-admit](EVIDENCE.md#tc-hk-admit) · [tc-charts](EVIDENCE.md#tc-charts)
+Evidence · [tc-febrile](EVIDENCE.md#tc-febrile) · [tc-admit](EVIDENCE.md#tc-admit) · [pal-fever](EVIDENCE.md#pal-fever) · [adult-fever](EVIDENCE.md#adult-fever) · [marrow-fever](EVIDENCE.md#marrow-fever) · [tc-hk-fever](EVIDENCE.md#tc-hk-fever) · [tc-hk-admit](EVIDENCE.md#tc-hk-admit) · [tc-charts](EVIDENCE.md#tc-charts) · [lenograstim-febrile](EVIDENCE.md#lenograstim-febrile)
 
 <a id="state.felty"></a>
 ### Felty syndrome
@@ -6750,7 +6750,7 @@ Clinical settings · [Congenital, cyclic and other chronic neutropenias](SETTING
 
 Questions · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover) · [Counting fever during neutropenia](ATLAS.md#fever-comparators) · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
-Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P01-P1](EVIDENCE.md#p01-p1) · [P01-H6](EVIDENCE.md#p01-h6) · [P01-P6](EVIDENCE.md#p01-p6) · [tc-grade4](EVIDENCE.md#tc-grade4) · [tc-febrile](EVIDENCE.md#tc-febrile) · [tc-admit](EVIDENCE.md#tc-admit) · [dale-response](EVIDENCE.md#dale-response) · [dale-marrow](EVIDENCE.md#dale-marrow) · [marrow-transit](EVIDENCE.md#marrow-transit) · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-sepsis](EVIDENCE.md#french-sepsis) · [french-adults](EVIDENCE.md#french-adults) · [scn-plasma](EVIDENCE.md#scn-plasma) · [scn-exam](EVIDENCE.md#scn-exam) · [marrow-anc](EVIDENCE.md#marrow-anc) · [marrow-fever](EVIDENCE.md#marrow-fever) · [marrow-antibiotics](EVIDENCE.md#marrow-antibiotics) · [lenograstim-anc](EVIDENCE.md#lenograstim-anc) · [lenograstim-illness](EVIDENCE.md#lenograstim-illness) · [wan-fungal](EVIDENCE.md#wan-fungal) · [wan-mortality](EVIDENCE.md#wan-mortality) · [tc-hk-fever](EVIDENCE.md#tc-hk-fever) · [tc-hk-admit](EVIDENCE.md#tc-hk-admit) · [tc-charts](EVIDENCE.md#tc-charts) · [marrow-emergence](EVIDENCE.md#marrow-emergence) · [whim-cross-anc](EVIDENCE.md#whim-cross-anc) · [whim-cross-alc](EVIDENCE.md#whim-cross-alc) · [whim-cross-score](EVIDENCE.md#whim-cross-score) · [whim-cross-episodes](EVIDENCE.md#whim-cross-episodes) · [whim-cross-sites](EVIDENCE.md#whim-cross-sites) · [whim-cross-admissions](EVIDENCE.md#whim-cross-admissions)
+Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P01-P1](EVIDENCE.md#p01-p1) · [P01-H6](EVIDENCE.md#p01-h6) · [P01-P6](EVIDENCE.md#p01-p6) · [tc-grade4](EVIDENCE.md#tc-grade4) · [tc-febrile](EVIDENCE.md#tc-febrile) · [tc-admit](EVIDENCE.md#tc-admit) · [dale-response](EVIDENCE.md#dale-response) · [dale-marrow](EVIDENCE.md#dale-marrow) · [marrow-transit](EVIDENCE.md#marrow-transit) · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-sepsis](EVIDENCE.md#french-sepsis) · [french-adults](EVIDENCE.md#french-adults) · [scn-plasma](EVIDENCE.md#scn-plasma) · [scn-exam](EVIDENCE.md#scn-exam) · [marrow-anc](EVIDENCE.md#marrow-anc) · [marrow-fever](EVIDENCE.md#marrow-fever) · [marrow-antibiotics](EVIDENCE.md#marrow-antibiotics) · [lenograstim-anc](EVIDENCE.md#lenograstim-anc) · [lenograstim-illness](EVIDENCE.md#lenograstim-illness) · [wan-fungal](EVIDENCE.md#wan-fungal) · [wan-mortality](EVIDENCE.md#wan-mortality) · [tc-hk-fever](EVIDENCE.md#tc-hk-fever) · [tc-hk-admit](EVIDENCE.md#tc-hk-admit) · [tc-charts](EVIDENCE.md#tc-charts) · [marrow-emergence](EVIDENCE.md#marrow-emergence) · [whim-cross-anc](EVIDENCE.md#whim-cross-anc) · [whim-cross-alc](EVIDENCE.md#whim-cross-alc) · [whim-cross-score](EVIDENCE.md#whim-cross-score) · [whim-cross-episodes](EVIDENCE.md#whim-cross-episodes) · [whim-cross-sites](EVIDENCE.md#whim-cross-sites) · [whim-cross-admissions](EVIDENCE.md#whim-cross-admissions) · [lenograstim-documented](EVIDENCE.md#lenograstim-documented) · [lenograstim-febrile](EVIDENCE.md#lenograstim-febrile)
 
 Prior inventory · [P01-H1](INVENTORY.md#p01-h1), [P01-H2](INVENTORY.md#p01-h2), [P01-H3](INVENTORY.md#p01-h3), [P01-H4](INVENTORY.md#p01-h4), [P01-H5](INVENTORY.md#p01-h5), [P01-H6](INVENTORY.md#p01-h6), [P01-H7](INVENTORY.md#p01-h7), [P01-H8](INVENTORY.md#p01-h8), [P01-P1](INVENTORY.md#p01-p1), [P01-P2](INVENTORY.md#p01-p2), [P01-P3](INVENTORY.md#p01-p3), [P01-P5](INVENTORY.md#p01-p5), [P01-P6](INVENTORY.md#p01-p6), [P01-P7](INVENTORY.md#p01-p7), [P01-P8](INVENTORY.md#p01-p8), [P01-P9](INVENTORY.md#p01-p9), [P01-P10](INVENTORY.md#p01-p10), [P01-C1](INVENTORY.md#p01-c1), [P01-C2](INVENTORY.md#p01-c2)
 
@@ -7013,7 +7013,7 @@ Also indexed under · haemoglobin · hemoglobin · Hgb
 
 Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement) · [Observed and estimated responses in PNH](ATLAS.md#pnh-response) · [Recovery after severe anemia](ATLAS.md#anemia-recovery) · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
 
-Evidence · [pnh-stable](EVIDENCE.md#pnh-stable) · [iron-hgb](EVIDENCE.md#iron-hgb) · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [vexas-hematology](EVIDENCE.md#vexas-hematology) · [pegasus-transfusion](EVIDENCE.md#pegasus-transfusion) · [pegasus-hgb](EVIDENCE.md#pegasus-hgb) · [alpha-interim](EVIDENCE.md#alpha-interim) · [alpha-blood](EVIDENCE.md#alpha-blood) · [apply-observed](EVIDENCE.md#apply-observed) · [apply-estimate](EVIDENCE.md#apply-estimate) · [appoint-observed](EVIDENCE.md#appoint-observed) · [appoint-estimate](EVIDENCE.md#appoint-estimate) · [cadenza-hgb](EVIDENCE.md#cadenza-hgb) · [cadenza-return](EVIDENCE.md#cadenza-return) · [cardinal-hgb](EVIDENCE.md#cardinal-hgb) · [iron-six-status](EVIDENCE.md#iron-six-status) · [iron-midpoint](EVIDENCE.md#iron-midpoint) · [iron-recovery](EVIDENCE.md#iron-recovery)
+Evidence · [pnh-stable](EVIDENCE.md#pnh-stable) · [iron-hgb](EVIDENCE.md#iron-hgb) · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [vexas-hematology](EVIDENCE.md#vexas-hematology) · [pegasus-hgb](EVIDENCE.md#pegasus-hgb) · [alpha-interim](EVIDENCE.md#alpha-interim) · [alpha-blood](EVIDENCE.md#alpha-blood) · [apply-observed](EVIDENCE.md#apply-observed) · [apply-estimate](EVIDENCE.md#apply-estimate) · [appoint-observed](EVIDENCE.md#appoint-observed) · [appoint-estimate](EVIDENCE.md#appoint-estimate) · [cadenza-hgb](EVIDENCE.md#cadenza-hgb) · [cadenza-return](EVIDENCE.md#cadenza-return) · [cardinal-hgb](EVIDENCE.md#cardinal-hgb) · [iron-six-status](EVIDENCE.md#iron-six-status) · [iron-midpoint](EVIDENCE.md#iron-midpoint) · [iron-recovery](EVIDENCE.md#iron-recovery)
 
 <a id="pt.hepatitis-b-vaccine"></a>
 ### Hepatitis B vaccine
@@ -11658,7 +11658,7 @@ A clinical infection in which the causal organism was identified by a laboratory
 
 Broader concept · [Any infection](#ev.infection-any)
 
-Evidence · [pertussis-clinical](EVIDENCE.md#pertussis-clinical) · [flu-age-illness](EVIDENCE.md#flu-age-illness) · [measles-workplace](EVIDENCE.md#measles-workplace) · [ch-sot-people](EVIDENCE.md#ch-sot-people) · [ch-sot-icu](EVIDENCE.md#ch-sot-icu) · [ch-sot-deaths](EVIDENCE.md#ch-sot-deaths) · [flu-age-h1](EVIDENCE.md#flu-age-h1) · [flu-age-h3](EVIDENCE.md#flu-age-h3) · [flu-age-protocol](EVIDENCE.md#flu-age-protocol)
+Evidence · [pertussis-clinical](EVIDENCE.md#pertussis-clinical) · [flu-age-illness](EVIDENCE.md#flu-age-illness) · [measles-workplace](EVIDENCE.md#measles-workplace) · [ch-sot-people](EVIDENCE.md#ch-sot-people) · [ch-sot-icu](EVIDENCE.md#ch-sot-icu) · [ch-sot-deaths](EVIDENCE.md#ch-sot-deaths) · [flu-age-h1](EVIDENCE.md#flu-age-h1) · [flu-age-h3](EVIDENCE.md#flu-age-h3) · [flu-age-protocol](EVIDENCE.md#flu-age-protocol) · [lenograstim-documented](EVIDENCE.md#lenograstim-documented)
 
 Prior inventory · [P01-P4](INVENTORY.md#p01-p4)
 
@@ -14717,7 +14717,7 @@ Clinical settings · [New infections during intensive care](SETTINGS.md#secondar
 
 Questions · [Cell responses after injury](ATLAS.md#trauma-response) · [Splenic filtration](ATLAS.md#splenic-filter) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion) · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
 
-Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [gm-expression](EVIDENCE.md#gm-expression) · [gm-ventilation](EVIDENCE.md#gm-ventilation) · [grid-acquisition](EVIDENCE.md#grid-acquisition) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [sepsis-physical](EVIDENCE.md#sepsis-physical) · [sepsis-reported](EVIDENCE.md#sepsis-reported) · [sepsis-cognitive](EVIDENCE.md#sepsis-cognitive) · [sepsis-adl](EVIDENCE.md#sepsis-adl) · [sepsis-states](EVIDENCE.md#sepsis-states) · [sepsis-symptoms](EVIDENCE.md#sepsis-symptoms) · [smooth-primary](EVIDENCE.md#smooth-primary) · [smooth-late](EVIDENCE.md#smooth-late) · [sepsis-oxidation](EVIDENCE.md#sepsis-oxidation) · [sepsis-creatinine](EVIDENCE.md#sepsis-creatinine) · [aster-support](EVIDENCE.md#aster-support) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-sepsis](EVIDENCE.md#french-sepsis) · [lenograstim-illness](EVIDENCE.md#lenograstim-illness) · [oulu-barrier](EVIDENCE.md#oulu-barrier) · [oulu-intact](EVIDENCE.md#oulu-intact) · [oulu-flow](EVIDENCE.md#oulu-flow) · [oulu-course](EVIDENCE.md#oulu-course) · [oulu-stain](EVIDENCE.md#oulu-stain) · [oulu-biopsy-followup](EVIDENCE.md#oulu-biopsy-followup) · [oulu-signals](EVIDENCE.md#oulu-signals) · [oulu-local-course](EVIDENCE.md#oulu-local-course) · [oulu-collagen](EVIDENCE.md#oulu-collagen) · [perfused-knee](EVIDENCE.md#perfused-knee) · [perfused-arm](EVIDENCE.md#perfused-arm) · [perfused-course](EVIDENCE.md#perfused-course) · [injury-timing](EVIDENCE.md#injury-timing) · [trauma-shock-a](EVIDENCE.md#trauma-shock-a) · [trauma-shock-b](EVIDENCE.md#trauma-shock-b) · [injury-late](EVIDENCE.md#injury-late) · [critical-sepsis](EVIDENCE.md#critical-sepsis) · [icu-secretion-division](EVIDENCE.md#icu-secretion-division) · [icu-combined-course](EVIDENCE.md#icu-combined-course) · [icu-myeloid-time](EVIDENCE.md#icu-myeloid-time) · [icu-myeloid-assay](EVIDENCE.md#icu-myeloid-assay) · [icu-myeloid-illness](EVIDENCE.md#icu-myeloid-illness) · [elane-graft-course](EVIDENCE.md#elane-graft-course) · [am-uptake](EVIDENCE.md#am-uptake) · [am-apoptosis](EVIDENCE.md#am-apoptosis) · [am-survival](EVIDENCE.md#am-survival) · [am-ventilation](EVIDENCE.md#am-ventilation) · [am-local](EVIDENCE.md#am-local)
+Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [gm-expression](EVIDENCE.md#gm-expression) · [gm-ventilation](EVIDENCE.md#gm-ventilation) · [grid-acquisition](EVIDENCE.md#grid-acquisition) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [sepsis-physical](EVIDENCE.md#sepsis-physical) · [sepsis-reported](EVIDENCE.md#sepsis-reported) · [sepsis-cognitive](EVIDENCE.md#sepsis-cognitive) · [sepsis-adl](EVIDENCE.md#sepsis-adl) · [sepsis-states](EVIDENCE.md#sepsis-states) · [sepsis-symptoms](EVIDENCE.md#sepsis-symptoms) · [smooth-primary](EVIDENCE.md#smooth-primary) · [smooth-late](EVIDENCE.md#smooth-late) · [sepsis-oxidation](EVIDENCE.md#sepsis-oxidation) · [sepsis-creatinine](EVIDENCE.md#sepsis-creatinine) · [aster-support](EVIDENCE.md#aster-support) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-sepsis](EVIDENCE.md#french-sepsis) · [oulu-barrier](EVIDENCE.md#oulu-barrier) · [oulu-intact](EVIDENCE.md#oulu-intact) · [oulu-flow](EVIDENCE.md#oulu-flow) · [oulu-course](EVIDENCE.md#oulu-course) · [oulu-stain](EVIDENCE.md#oulu-stain) · [oulu-biopsy-followup](EVIDENCE.md#oulu-biopsy-followup) · [oulu-signals](EVIDENCE.md#oulu-signals) · [oulu-local-course](EVIDENCE.md#oulu-local-course) · [oulu-collagen](EVIDENCE.md#oulu-collagen) · [perfused-knee](EVIDENCE.md#perfused-knee) · [perfused-arm](EVIDENCE.md#perfused-arm) · [perfused-course](EVIDENCE.md#perfused-course) · [injury-timing](EVIDENCE.md#injury-timing) · [trauma-shock-a](EVIDENCE.md#trauma-shock-a) · [trauma-shock-b](EVIDENCE.md#trauma-shock-b) · [injury-late](EVIDENCE.md#injury-late) · [critical-sepsis](EVIDENCE.md#critical-sepsis) · [icu-secretion-division](EVIDENCE.md#icu-secretion-division) · [icu-combined-course](EVIDENCE.md#icu-combined-course) · [icu-myeloid-time](EVIDENCE.md#icu-myeloid-time) · [icu-myeloid-assay](EVIDENCE.md#icu-myeloid-assay) · [icu-myeloid-illness](EVIDENCE.md#icu-myeloid-illness) · [elane-graft-course](EVIDENCE.md#elane-graft-course) · [am-uptake](EVIDENCE.md#am-uptake) · [am-apoptosis](EVIDENCE.md#am-apoptosis) · [am-survival](EVIDENCE.md#am-survival) · [am-ventilation](EVIDENCE.md#am-ventilation) · [am-local](EVIDENCE.md#am-local)
 
 Prior inventory · [P01-P5](INVENTORY.md#p01-p5), [P04-P8](INVENTORY.md#p04-p8), [P05-P1](INVENTORY.md#p05-p1), [P05-P13](INVENTORY.md#p05-p13), [P05-P16](INVENTORY.md#p05-p16)
 
@@ -15588,7 +15588,7 @@ Clinical settings · [Blood-forming cell transplantation](SETTINGS.md#hematopoie
 
 Questions · [A blood response and an oral test](ATLAS.md#fanconi-antibodies)
 
-Evidence · [bmt-proliferation](EVIDENCE.md#bmt-proliferation) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [park-ifd](EVIDENCE.md#park-ifd) · [park-switch](EVIDENCE.md#park-switch) · [park-survival](EVIDENCE.md#park-survival) · [lenograstim-anc](EVIDENCE.md#lenograstim-anc) · [lenograstim-illness](EVIDENCE.md#lenograstim-illness) · [fa-titer-prior](EVIDENCE.md#fa-titer-prior) · [fa-oral-titer](EVIDENCE.md#fa-oral-titer)
+Evidence · [bmt-proliferation](EVIDENCE.md#bmt-proliferation) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [park-ifd](EVIDENCE.md#park-ifd) · [park-switch](EVIDENCE.md#park-switch) · [park-survival](EVIDENCE.md#park-survival) · [lenograstim-anc](EVIDENCE.md#lenograstim-anc) · [lenograstim-illness](EVIDENCE.md#lenograstim-illness) · [fa-titer-prior](EVIDENCE.md#fa-titer-prior) · [fa-oral-titer](EVIDENCE.md#fa-oral-titer) · [lenograstim-documented](EVIDENCE.md#lenograstim-documented) · [lenograstim-febrile](EVIDENCE.md#lenograstim-febrile)
 
 Prior inventory · [C1-O1](INVENTORY.md#c1-o1), [C1-O2](INVENTORY.md#c1-o2), [P04-H11](INVENTORY.md#p04-h11)
 
@@ -16899,6 +16899,19 @@ Clinical settings · [CMV follow-up after donor cell transplantation](SETTINGS.m
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
 Evidence · [transfer-frequency](EVIDENCE.md#transfer-frequency) · [transfer-response](EVIDENCE.md#transfer-response) · [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing)
+
+<a id="read.transfusion-avoidance"></a>
+### Transfusion avoidance
+
+*Host measurement · Atlas draft* · `read.transfusion-avoidance`
+
+Meeting the trial definition of completing a period without needing a transfusion. The definition can count an early withdrawal as a failure.
+
+**Distinguish** — The endpoint can differ from the number actually transfused or from a hemoglobin response that also requires transfusion avoidance.
+
+Also indexed under · Avoidance of transfusion
+
+Evidence · [pegasus-transfusion](EVIDENCE.md#pegasus-transfusion)
 
 <a id="design.transfusion-free"></a>
 ### Transfusion-free response

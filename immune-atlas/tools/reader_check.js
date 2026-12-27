@@ -207,6 +207,9 @@ async function checkExports() {
     expect(row.questions===relatedTo(o).map(q=>q.id).join(" "),'question '+i);
     expect(row.locator===o.locator && row.access===o.access,"access "+i);
     expect(row.terms===o.terms.join(" "),"terms "+i);
+    const src = S.get(o.source);
+    expect(row.reading===(src.reading||"") && row.pending_correction===(src.pending_correction?"true":""), "correction "+i);
+    expect((src.checks||[]).every(c=>row.checks.includes(c.url)), "verification "+i);
     expect(row.estimate===o.estimate || row.estimate==="'"+o.estimate,"estimate "+i);
     expect(row.arm===o.arm && row.url===S.get(o.source).url,"record "+i);
  }
@@ -214,7 +217,7 @@ async function checkExports() {
  const subset=filtered.trim().split(/\r?\n/).slice(1).map(fromLine);
  const target=rows.filter(o=>o.arm==='PATHOGEN' && o.frame==="Course in diagnosed cases");
  expect(JSON.stringify(subset)===JSON.stringify(target) && subset.length>40, "incomplete filtered export");
- expect(headers.length===51,"export fields");
+ expect(headers.length===54,"export fields");
  route("#functions");
  return rows.length+" observations, "+headers.length+" fields, "+subset.length+" filtered rows";
 }

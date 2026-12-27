@@ -589,6 +589,16 @@ def validate(data):
         for field in ("url", "reading", "notice_url"):
             if s.get(field):
                 safe_url(s[field])
+        if "pending_correction" in s:
+            require(s["pending_correction"] is True and s.get("notice"),
+                    f"{k} needs a note explaining an unresolved correction")
+        seen = set()
+        for check in s.get("checks", []):
+            nonempty(dict(check, id=k), ("label", "url"))
+            safe_url(check["url"])
+            require(check["url"] not in seen and check["url"] != s["url"],
+                    f"{k} repeats a verification link")
+            seen.add(check["url"])
     for k, o in obs.items():
         nonempty(o, DETAILS + ("design", "setting", "population", "compartment", "role", "source", "access"))
         require(o["arm"] in ARMS, f"{k} unknown arm")
@@ -772,9 +782,14 @@ def source_notice(src):
     out = []
     if src.get("notice"):
         label = f"[Source notice]({src['notice_url']})" if src.get("notice_url") else "Source note"
+        if src.get("pending_correction"):
+            label = "**Correction scope unresolved** · " + label
         out += [f"> {label} · {md(src['notice'])}", ""]
     if src.get("catalog_note"):
         out += ["> Catalog note · " + md(src["catalog_note"]), ""]
+    if src.get("checks"):
+        out += ["> Checked against · " + " · ".join(
+            f"[{md(c['label'])}]({c['url']})" for c in src["checks"]), ""]
     return out
 
 
@@ -783,7 +798,7 @@ def sources_md(data, obs, studies):
     regs = index(data["registrations"])
     out = start(data, "IKHIS · Sources and shared populations")
     out += ["[Reports](#reports) · [Shared study labels](#shared) · "
-            "[Trial registrations](#registrations) · [Withheld reports](#withheld)", "",
+            "[Trial registrations](#registrations) · [Correction checks](#pending) · [Withheld reports](#withheld)", "",
             "Each report has one entry. A report may describe several trials. Multiple reports "
             "may follow the same people. A registration identifies a study record and may link "
             "to multiple reports, including substudies and analyses of selected participants.", "",
@@ -835,7 +850,14 @@ def sources_md(data, obs, studies):
         if reg["sites"]:
             out += ["- Registry location summary · " + md(reg["sites"])]
         out += ["- Linked reports · " + joinlinks("", registration_sources[k], studies, "id"), ""]
-    out += [anchor("withheld"), "## Withheld reports", "",
+    out += [anchor("pending"), "## Reports with an unresolved correction", "",
+            "The cited report remains in the edition with a warning. A check against a later "
+            "account of the same patients adds no independent participants. Follow each note "
+            "for the result retained, the reason and the limits of verification.", ""]
+    for k, s in studies.items():
+        if s.get("pending_correction"):
+            out.append("- " + link("", k, s["author"] + " " + s["year"]) + " · " + md(s["notice"]))
+    out += ["", anchor("withheld"), "## Withheld reports", "",
             "Excluded from the evidence and source totals.", ""]
     for r in data["review"]:
         out += [f"### [{md(r['title'])}]({r['url']})", "", md(r["reason"]), "",

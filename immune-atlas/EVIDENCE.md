@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-788 HOST · 717 PATHOGEN · 114 CONTEXT
+788 HOST · 719 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -1068,6 +1068,8 @@ Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy
 
 Article results and figures · Results, cell-type response analysis and figure 3b
 
+> [Source notice](https://www.nature.com/articles/s41587-020-0715-9) · An author correction addresses three equations describing donor assignment. The authors state that these changes concern the written method and leave its implementation unchanged. The original text still contains the errors.
+
 [Earlier record · H1-O3](INVENTORY.md#h1-o3)
 
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
@@ -1089,6 +1091,8 @@ Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
 [Kang 2018](SOURCES.md#29227470) · KANG2018-SLE-PBMC-IFNB · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/)
 
 Article results and figures · Results, cell-type response analysis and figure 3b
+
+> [Source notice](https://www.nature.com/articles/s41587-020-0715-9) · An author correction addresses three equations describing donor assignment. The authors state that these changes concern the written method and leave its implementation unchanged. The original text still contains the errors.
 
 [Earlier record · H1-O3](INVENTORY.md#h1-o3)
 
@@ -3724,7 +3728,7 @@ Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
 Article and tables · Table 2, group 1
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/39436230/) · A 2024 erratum is indexed at Hepatology 80, E90. Its text was unavailable for this reading. The year 35 subgroup values are from the posted article, pending a check against the correction.
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/39436230/) · A 2024 erratum is indexed at Hepatology 80, E90. Its text was unavailable for this reading. The year 35 subgroup values are from the posted article, pending a check against the correction.
 
 Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 
@@ -3746,7 +3750,7 @@ Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 
 Article and tables · Table 3 and group 1 projection
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/39436230/) · A 2024 erratum is indexed at Hepatology 80, E90. Its text was unavailable for this reading. The year 35 subgroup values are from the posted article, pending a check against the correction.
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/39436230/) · A 2024 erratum is indexed at Hepatology 80, E90. Its text was unavailable for this reading. The year 35 subgroup values are from the posted article, pending a check against the correction.
 
 Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 
@@ -4444,7 +4448,7 @@ Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
 Article and tables · Table 2, weeks 104 and 117. Week 117 counts checked against NCT02103270 outcome 1.
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/32771105/) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/32771105/) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
 
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
@@ -4466,7 +4470,7 @@ Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
 Article and tables · Figure 2 and Table 2, week 156
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/32771105/) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/32771105/) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
 
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
@@ -4488,7 +4492,7 @@ Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
 Article and tables · Figure 4 and accompanying biomarker analysis
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/32771105/) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/32771105/) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
 
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
@@ -8941,18 +8945,24 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 <a id="lenograstim-anc"></a>
 ### lenograstim-anc · Time to recovery at two neutrophil thresholds
 
-**Recovery above 0.5 × 10⁹/L took 14 vs 20 days. Sustained counts above 1 × 10⁹/L for three days took 16 vs 27 days.** P &lt; .001 for both contrasts. No intervals in the abstract.
+**Median times at the 0.5 and 1.0 × 10⁹/L thresholds were 14 vs 20 days and 16 vs 27 days, respectively.** P &lt; 0.001 at both thresholds. The assessment gives no intervals.
 
 - Multicenter randomized trial · Children and adults with neoplastic disease receiving autologous or allogeneic marrow transplants · Blood
 - Index · Acquired dysfunction · Reconstitution or replacement · Cell abundance · Blood or serum
 - Comparison — Lenograstim vs placebo
-- Denominator — 163 assigned lenograstim and 152 placebo
+- Denominator — 315 randomized, 298 evaluable for efficacy according to the assessment. Counts by endpoint are unavailable.
 - Window — During recovery after marrow transplantation
-- Limits — Changing the threshold and persistence rule changes the measured time. These are correlated outcomes in the same people.
+- Limits — The abstract uses “above” and specifies three days for the higher count. The assessment uses “at least” and gives both medians. Exact threshold handling remains uncertain.
 
 [Gisselbrecht 1994](SOURCES.md#7510813) · PMID-7510813 · [PMID 7510813](https://pubmed.ncbi.nlm.nih.gov/7510813/)
 
-Abstract · Abstract, count recovery and treatment groups
+Abstract and regulatory review · Abstract and Haute Autorité de Santé CT-2805, section 3.1, page 4
+
+> **Correction scope unresolved** · Source note · An indexed correction in The Lancet, 26 March 1994, page 804, has no separate PubMed identifier. Its content remains unresolved. The outcomes retained here are supported by the later French assessment of the same trial. The sepsis comparison is omitted.
+
+> Catalog note · The Haute Autorité de Santé assessment CT-2805, section 3.1, identifies trial GHBA 269 and cites the primary paper. The French and English versions describe the same 315 participants.
+
+> Checked against · [French assessment](https://www.has-sante.fr/jcms/c_460050/fr/granocyte-ct-2805#page=5)
 
 Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
@@ -8973,6 +8983,8 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 [Kang 2018](SOURCES.md#29227470) · KANG2018-SLE-PBMC-IFNB · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/)
 
 Article results and figures · Results on the interferon study and Methods on donor sampling
+
+> [Source notice](https://www.nature.com/articles/s41587-020-0715-9) · An author correction addresses three equations describing donor assignment. The authors state that these changes concern the written method and leave its implementation unchanged. The original text still contains the errors.
 
 [Earlier record · H1-O1](INVENTORY.md#h1-o1)
 
@@ -8996,6 +9008,8 @@ Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [
 
 Article results and figures · Results on cell-containing droplets, Figure 1 for the classification method
 
+> [Source notice](https://www.nature.com/articles/s41587-020-0715-9) · An author correction addresses three equations describing donor assignment. The authors state that these changes concern the written method and leave its implementation unchanged. The original text still contains the errors.
+
 [Earlier record · H1-O2](INVENTORY.md#h1-o2)
 
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Variation across people](ATLAS.md#response-spread)
@@ -9017,6 +9031,8 @@ Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [
 [Kang 2018](SOURCES.md#29227470) · KANG2018-SLE-PBMC-IFNB · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/)
 
 Article results and figures · Results and Figure 3e–f, Methods on within-cell-type variation
+
+> [Source notice](https://www.nature.com/articles/s41587-020-0715-9) · An author correction addresses three equations describing donor assignment. The authors state that these changes concern the written method and leave its implementation unchanged. The original text still contains the errors.
 
 [Earlier record · H1-O4](INVENTORY.md#h1-o4)
 
@@ -11332,7 +11348,9 @@ Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#c
 
 Abstract and registry results · Abstract, Methods and Findings, primary endpoint. Definition in the registered primary outcome.
 
-> Source note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/35278403/) · The correction adds the STARDUST study group to the byline. It does not revise outcome counts.
+
+> Catalog note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.
 
 Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 
@@ -13385,20 +13403,24 @@ Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 [Measurement index and dictionary terms](MEASURES.md#pnh-survival)
 
 <a id="pegasus-transfusion"></a>
-### pegasus-transfusion · No further transfusion requirement
+### pegasus-transfusion · Trial-defined transfusion avoidance
 
-**35 of 41 (85%) versus 6 of 39 (15%) no longer required transfusions.** No interval in the abstract for this count.
+**35/41 (85.4%) vs 6/39 (15.4%) met the definition. Stratified risk difference 62.5 percentage points.** 95% CI 48.3–76.8 percentage points for the stratified difference.
 
 - Open-label randomized comparison of two monotherapies · Adults with PNH and anemia despite eculizumab, after a four-week period on both agents · Blood and transfusion records
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Clinical decision or exposure · Blood with paired assessment
 - Comparison — Pegcetacoplan versus eculizumab
 - Denominator — 41 assigned pegcetacoplan and 39 assigned eculizumab
 - Window — 16-week controlled period
-- Limits — Transfusion use has a clinical decision component. Neither group began this period without prior treatment.
+- Limits — One participant withdrew early without a transfusion and counted as a failure. Five vs 33 actually received a transfusion. The stratified difference is not simple subtraction of the two percentages.
 
 [Hillmen 2021](SOURCES.md#33730455) · PEGASUS-PNH · [PMID 33730455](https://pubmed.ncbi.nlm.nih.gov/33730455/)
 
-Abstract · Abstract, design and results
+Abstract and regulatory review · Abstract and CADTH clinical review, Table 14, intention-to-treat proportions and footnotes a–c
+
+> [Source notice](https://www.nejm.org/doi/full/10.1056/NEJMx240003) · The 2024 correction fixes the last author’s surname and initials in print. Trial results are unchanged.
+
+> Catalog note · Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study.
 
 Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 
@@ -15084,6 +15106,12 @@ Questions · [Two measures of recall in leukemia](ATLAS.md#rzv-cll)
 
 Article and tables · Table 3 and footnote, mixed-effects model
 
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/40769682/) · An April correction changed author affiliations. The journal lists a second correction in August 2025 (PMID 40769682). Its scope remains unresolved. The later NIHR report supports the main binding, neutralization and cellular comparisons and the single COVID-19 death.
+
+> Catalog note · The 2025 NIHR report (PMID 41337632) covers the same patients. Its neutralization ratio compares interruption with continuation. The displayed arm means throughout are ordered continuation first. An adjusted ratio cannot be reconstructed from those means.
+
+> Checked against · [April notice](https://pubmed.ncbi.nlm.nih.gov/40306827/) · [NIHR report](https://www.ncbi.nlm.nih.gov/books/NBK619458/)
+
 Follow-up · [Booster responses in established therapy](FOLLOWUP.md#improve)
 
 Questions · [A randomized comparison among treated patients](ATLAS.md#improve-booster)
@@ -15093,18 +15121,24 @@ Questions · [A randomized comparison among treated patients](ATLAS.md#improve-b
 <a id="improve-function"></a>
 ### improve-function · Neutralization against the ancestral B.1 comparator
 
-**Geometric means for the B.1 comparison were 377 and 359 in the table’s units. The adjusted ratio was 1.073.** 95% CI 0.626–1.837.
+**The geometric means were 377 with continuation and 359 with interruption. For interruption relative to continuation the model ratio was 1.073.** 95% CI 0.626–1.837.
 
 - Randomized open trial of treatment timing around a COVID-19 booster · People with CLL on sustained BTK inhibition in 11 hospitals in England and Wales · Serum
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Antibody activity · Blood or serum
-- Comparison — Continued versus interrupted therapy, pooling the two BTK inhibitors
+- Comparison — Means shown for continuation then interruption. Adjusted comparison in the reverse order.
 - Denominator — 46 and 47 with neutralization data at week 3, from 99 randomized
 - Window — Three weeks after the booster
 - Limits — A single comparator is shown here. The assay and analysis set differ from those for the primary binding measurement.
 
 [Cook 2025](SOURCES.md#40175001) · IMPROVE · [PMID 40175001](https://pubmed.ncbi.nlm.nih.gov/40175001/)
 
-Article and tables · Table 4, B.1 rows and model footnote
+Article and tables · Table 4, B.1 rows and footnote. Ratio direction checked in the NIHR report, secondary outcomes and Table 5.
+
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/40769682/) · An April correction changed author affiliations. The journal lists a second correction in August 2025 (PMID 40769682). Its scope remains unresolved. The later NIHR report supports the main binding, neutralization and cellular comparisons and the single COVID-19 death.
+
+> Catalog note · The 2025 NIHR report (PMID 41337632) covers the same patients. Its neutralization ratio compares interruption with continuation. The displayed arm means throughout are ordered continuation first. An adjusted ratio cannot be reconstructed from those means.
+
+> Checked against · [April notice](https://pubmed.ncbi.nlm.nih.gov/40306827/) · [NIHR report](https://www.ncbi.nlm.nih.gov/books/NBK619458/)
 
 Questions · [A randomized comparison among treated patients](ATLAS.md#improve-booster)
 
@@ -15124,7 +15158,13 @@ Questions · [A randomized comparison among treated patients](ATLAS.md#improve-b
 
 [Cook 2025](SOURCES.md#40175001) · IMPROVE · [PMID 40175001](https://pubmed.ncbi.nlm.nih.gov/40175001/)
 
-Article and tables · Results on cellular responses preceding Table 3, appendix page 5 cited in text
+Article and tables · Results on cellular responses before Table 3. NIHR report, paragraph before Table 6.
+
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/40769682/) · An April correction changed author affiliations. The journal lists a second correction in August 2025 (PMID 40769682). Its scope remains unresolved. The later NIHR report supports the main binding, neutralization and cellular comparisons and the single COVID-19 death.
+
+> Catalog note · The 2025 NIHR report (PMID 41337632) covers the same patients. Its neutralization ratio compares interruption with continuation. The displayed arm means throughout are ordered continuation first. An adjusted ratio cannot be reconstructed from those means.
+
+> Checked against · [April notice](https://pubmed.ncbi.nlm.nih.gov/40306827/) · [NIHR report](https://www.ncbi.nlm.nih.gov/books/NBK619458/)
 
 Questions · [A randomized comparison among treated patients](ATLAS.md#improve-booster)
 
@@ -15507,6 +15547,8 @@ Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
 [Dale 2020](SOURCES.md#32870250) · NCT03005327 · [PMID 32870250](https://pubmed.ncbi.nlm.nih.gov/32870250/)
 
 Article result excerpt · Abstract, time above the neutrophil threshold
+
+> [Source notice](https://doi.org/10.1182/blood.2023019759) · The journal corrected the colors, key and online position of Figure 4. The values here come from the threshold summary and Figure 5, outside the corrected curves.
 
 Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
@@ -20012,7 +20054,7 @@ Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
 Article and tables · Table 1 and Methods, primary case definition
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/26169866/) · The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/26169866/) · The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.
 
 Clinical setting · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
 
@@ -20036,7 +20078,7 @@ Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) 
 
 Article and tables · Table 2, children aged 5–17 months
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/26169866/) · The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/26169866/) · The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.
 
 Clinical setting · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
 
@@ -25529,20 +25571,26 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 [Measurement index and dictionary terms](MEASURES.md#marrow-antibiotics)
 
 <a id="lenograstim-illness"></a>
-### lenograstim-illness · Days with infection and the separate sepsis comparison
+### lenograstim-illness · Duration of clinically or microbiologically documented infections
 
-**The authors report fewer infection and antibiotic days with lenograstim. They describe similar clinical and microbiological sepsis between groups.** No group estimates, tests or intervals for these endpoints in the abstract.
+**Median duration was 10 vs 12 days.** P = 0.02. No interval in the assessment.
 
 - Multicenter randomized trial · Children and adults with neoplastic disease receiving autologous or allogeneic marrow transplants · Clinical follow-up
 - Index · Acquired dysfunction · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Randomized groups
 - Comparison — Lenograstim vs placebo
-- Denominator — 315 randomized. Outcome-specific denominators absent from the abstract.
+- Denominator — 315 randomized, 298 evaluable for efficacy according to the assessment. Counts by endpoint are unavailable.
 - Window — Follow-up after marrow transplantation, exact infection window unavailable
-- Limits — Duration, occurrence and severity describe different endpoints. The qualitative statement about sepsis cannot establish equivalence.
+- Limits — Clinical and laboratory evidence could both contribute. Duration alone does not count the number of people who became ill.
 
 [Gisselbrecht 1994](SOURCES.md#7510813) · PMID-7510813 · [PMID 7510813](https://pubmed.ncbi.nlm.nih.gov/7510813/)
 
-Abstract · Abstract, clinical outcomes after hematologic recovery
+Abstract and regulatory review · Haute Autorité de Santé CT-2805, section 3.1, all types of infection, page 4
+
+> **Correction scope unresolved** · Source note · An indexed correction in The Lancet, 26 March 1994, page 804, has no separate PubMed identifier. Its content remains unresolved. The outcomes retained here are supported by the later French assessment of the same trial. The sepsis comparison is omitted.
+
+> Catalog note · The Haute Autorité de Santé assessment CT-2805, section 3.1, identifies trial GHBA 269 and cites the primary paper. The French and English versions describe the same 315 participants.
+
+> Checked against · [French assessment](https://www.has-sante.fr/jcms/c_460050/fr/granocyte-ct-2805#page=5)
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
@@ -27978,7 +28026,9 @@ Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#c
 
 Abstract · Abstract, Findings, treatment-emergent adverse events
 
-> Source note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/35278403/) · The correction adds the STARDUST study group to the byline. It does not revise outcome counts.
+
+> Catalog note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
@@ -31011,12 +31061,18 @@ Questions · [Two measures of recall in leukemia](ATLAS.md#rzv-cll)
 - Index · Immunomodulatory therapy · Clinical follow-up · Death or survival · Trial adverse event · Viral · Therapy or care strategy · Randomized regimens or strategies
 - Comparison — Continued versus interrupted therapy, pooling the two BTK inhibitors
 - Denominator — 99 randomized, 49 continuing therapy and 50 assigned to the interruption
-- Window — Twelve weeks, with the event two months after randomization
+- Window — Study follow-up, with the death two months after randomization
 - Limits — A report of serious adverse events cannot supply the number of all infections. The individual immune results were not linked to the death.
 
 [Cook 2025](SOURCES.md#40175001) · IMPROVE · [PMID 40175001](https://pubmed.ncbi.nlm.nih.gov/40175001/)
 
-Article and tables · Results on serious adverse events, after the booster response analyses
+Article and tables · Results on serious adverse events. The NIHR report identifies the event two months after randomization.
+
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/40769682/) · An April correction changed author affiliations. The journal lists a second correction in August 2025 (PMID 40769682). Its scope remains unresolved. The later NIHR report supports the main binding, neutralization and cellular comparisons and the single COVID-19 death.
+
+> Catalog note · The 2025 NIHR report (PMID 41337632) covers the same patients. Its neutralization ratio compares interruption with continuation. The displayed arm means throughout are ordered continuation first. An adjusted ratio cannot be reconstructed from those means.
+
+> Checked against · [April notice](https://pubmed.ncbi.nlm.nih.gov/40306827/) · [NIHR report](https://www.ncbi.nlm.nih.gov/books/NBK619458/)
 
 Clinical setting · [Booster vaccination during leukemia treatment](SETTINGS.md#improve)
 
@@ -31219,6 +31275,8 @@ Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
 [Dale 2020](SOURCES.md#32870250) · NCT03005327 · [PMID 32870250](https://pubmed.ncbi.nlm.nih.gov/32870250/)
 
 Article result excerpt · Figure 5A–B and text on infection rate by time on treatment
+
+> [Source notice](https://doi.org/10.1182/blood.2023019759) · The journal corrected the colors, key and online position of Figure 4. The values here come from the threshold summary and Figure 5, outside the corrected curves.
 
 Clinical setting · [WHIM syndrome and active treatment periods](SETTINGS.md#whim-treatment)
 
@@ -33297,6 +33355,62 @@ Clinical setting · [HIV and inpatient diagnostic assessment](SETTINGS.md#stamp-
 Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
 
 [Measurement index and dictionary terms](MEASURES.md#stamp-survival)
+
+<a id="lenograstim-documented"></a>
+### lenograstim-documented · Duration of microbiologically documented infections
+
+**Median duration was 8 vs 12 days.** P = 0.017. No interval in the assessment.
+
+- Multicenter randomized controlled trial, outcomes from the regulatory assessment · Children and adults with neoplastic disease receiving autologous or allogeneic marrow transplants · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Randomized groups
+- Comparison — Lenograstim vs placebo
+- Denominator — 315 randomized, 298 evaluable for efficacy according to the assessment. Counts by endpoint are unavailable.
+- Window — After marrow transplantation, exact window unavailable in the assessment
+- Limits — The more restricted case definition reuses participants in the broader duration analysis. Its results do not represent an independent trial.
+
+[Gisselbrecht 1994](SOURCES.md#7510813) · PMID-7510813 · [PMID 7510813](https://pubmed.ncbi.nlm.nih.gov/7510813/)
+
+Abstract and regulatory review · Haute Autorité de Santé CT-2805, section 3.1, page 4
+
+> **Correction scope unresolved** · Source note · An indexed correction in The Lancet, 26 March 1994, page 804, has no separate PubMed identifier. Its content remains unresolved. The outcomes retained here are supported by the later French assessment of the same trial. The sepsis comparison is omitted.
+
+> Catalog note · The Haute Autorité de Santé assessment CT-2805, section 3.1, identifies trial GHBA 269 and cites the primary paper. The French and English versions describe the same 315 participants.
+
+> Checked against · [French assessment](https://www.has-sante.fr/jcms/c_460050/fr/granocyte-ct-2805#page=5)
+
+Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
+
+Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
+
+[Measurement index and dictionary terms](MEASURES.md#lenograstim-documented)
+
+<a id="lenograstim-febrile"></a>
+### lenograstim-febrile · Duration of febrile neutropenia
+
+**Median duration was 3 vs 5 days.** P = 0.014. No interval in the assessment.
+
+- Multicenter randomized controlled trial, outcomes from the regulatory assessment · Children and adults with neoplastic disease receiving autologous or allogeneic marrow transplants · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Burden or frequency · Defined study endpoint · Syndrome without specified cause · Care after immune reconstitution · Randomized groups
+- Comparison — Lenograstim vs placebo
+- Denominator — 315 randomized, 298 evaluable for efficacy according to the assessment. Counts by endpoint are unavailable.
+- Window — After marrow transplantation, exact window unavailable in the assessment
+- Limits — Fever during neutropenia does not require microbiological documentation. This measure and infection duration can include some of the same days.
+
+[Gisselbrecht 1994](SOURCES.md#7510813) · PMID-7510813 · [PMID 7510813](https://pubmed.ncbi.nlm.nih.gov/7510813/)
+
+Abstract and regulatory review · Haute Autorité de Santé CT-2805, section 3.1, page 4
+
+> **Correction scope unresolved** · Source note · An indexed correction in The Lancet, 26 March 1994, page 804, has no separate PubMed identifier. Its content remains unresolved. The outcomes retained here are supported by the later French assessment of the same trial. The sepsis comparison is omitted.
+
+> Catalog note · The Haute Autorité de Santé assessment CT-2805, section 3.1, identifies trial GHBA 269 and cites the primary paper. The French and English versions describe the same 315 participants.
+
+> Checked against · [French assessment](https://www.has-sante.fr/jcms/c_460050/fr/granocyte-ct-2805#page=5)
+
+Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
+
+Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
+
+[Measurement index and dictionary terms](MEASURES.md#lenograstim-febrile)
 
 ## CONTEXT
 

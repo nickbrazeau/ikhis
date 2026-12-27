@@ -850,12 +850,14 @@ Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal) · [Reco
 - NCT02730299 · [Days alive outside the hospital](EVIDENCE.md#cord-expanded-days)
 - PMID-19639030 · [Days with neutropenic fever](EVIDENCE.md#marrow-fever)
 - PMID-19639030 · [Days on intravenous antibiotics outside prophylaxis](EVIDENCE.md#marrow-antibiotics)
-- PMID-7510813 · [Days with infection and the separate sepsis comparison](EVIDENCE.md#lenograstim-illness)
+- PMID-7510813 · [Duration of clinically or microbiologically documented infections](EVIDENCE.md#lenograstim-illness)
 - PMID-11369627 · [Definite infections and those requiring inpatient treatment](EVIDENCE.md#graft-early-illness)
 - BMT-CTN-0201 · [At least one infection of moderate or greater severity](EVIDENCE.md#bmt0201-first)
 - BMT-CTN-0201 · [People and episodes with infections of at least moderate severity](EVIDENCE.md#bmt0201-episodes)
 - BMT-CTN-0201 · [Repeat events divided by time at risk](EVIDENCE.md#bmt0201-density)
 - PMID-28491889 · [At least one infection recorded after transplantation](EVIDENCE.md#graft-infection)
+- PMID-7510813 · [Duration of microbiologically documented infections](EVIDENCE.md#lenograstim-documented)
+- PMID-7510813 · [Duration of febrile neutropenia](EVIDENCE.md#lenograstim-febrile)
 
 <a id="cart"></a>
 ### CD19-directed cellular therapy

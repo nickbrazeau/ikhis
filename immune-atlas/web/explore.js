@@ -23,7 +23,7 @@ for (const q of entries) addSearch(q,[q.name,q.question,q.id,q.family,F.get(q.fa
   termIndex(q.terms),q.host,q.clinical,q.reading,q.boundary]);
 for (const t of terms) addSearch(t,[...termWords(t),t.id,t.type,t.definition,t.wording,t.apart,
   ...t.mappings.flatMap(m=>[m.identifier,m.label])]);
-for (const s of studies) addSearch(s,[address(s),s.notice,s.catalog_note,...observationsBySource.get(s.id).map(o=>o.study)]);
+for (const s of studies) addSearch(s,[address(s),s.notice,s.catalog_note,...(s.checks||[]).map(c=>c.label),...observationsBySource.get(s.id).map(o=>o.study)]);
 for (const h of inventory) addSearch(h,[h.id,h.measure,h.scope,h.study,h.reference?.reason,h.reference?.role,h.identifiers.join(" "),...h.current,termIndex(h.terms)]);
 for (const r of registrations) addSearch(r,[r.id,r.name,r.register,r.sites,r.eligibility]);
 for (const p of profiles) addSearch(p,[p.name,p.group,p.who,p.comparison,p.limit,termIndex(p.terms)]);
@@ -84,7 +84,7 @@ function browse(path) {
     sources: ["Publications and registry results","Sources","Find a primary report or follow its observations back into the atlas. One study can have several reports.",
       [...studies].sort((a,b)=>sourceLabel(a).localeCompare(sourceLabel(b),"en")),
       [["family","All families",familyOptions],["access","All reading levels",options(setFor(studies,"access"))],
-       ["notice","Source notes",[["yes","With a note"],["no","Without a note"]]],...sourceFilters,
+       ["notice","Source notes",[["yes","With a note"],["pending","Correction scope unresolved"],["no","Without a note"]]],...sourceFilters,
        ["mesh","PubMed age headings",options(unique(studies.flatMap(s=>s.age_headings)).sort())]]],
     registries: ["Study metadata","Trial registrations","Search by register, study number, title or listed sites. A registration contributes evidence only if a specific observation cites a registry result.",
       registrations,[["register","All registers",options(setFor(registrations,"register"))],
@@ -129,7 +129,7 @@ function matches(row,field,val) {
   if (field==="family" && S.get(row.id)===row) return reportFamilies.get(row.id).has(val);
   if (field==="mapped") return hasPrior.has(row.id)===(val==="yes");
   if (field==="current") return hasEvidence.has(row.id)===(val==="yes");
-  if (field==="notice") return hasNotice(row)===(val==="yes");
+  if (field==="notice") return val==="pending" ? !!row.pending_correction : hasNotice(row)===(val==="yes");
   if (field==="vocabulary") return row.mappings.some(m=>m.identifier.startsWith(val+":"));
   const s=row.source ? S.get(row.source) : row;
   if (field==="age") return val==="none" ? !s.population_groups.length : s.population_groups.includes(val);

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-[Reports](#reports) · [Shared study labels](#shared) · [Trial registrations](#registrations) · [Withheld reports](#withheld)
+[Reports](#reports) · [Shared study labels](#shared) · [Trial registrations](#registrations) · [Correction checks](#pending) · [Withheld reports](#withheld)
 
 Each report has one entry. A report may describe several trials. Multiple reports may follow the same people. A registration identifies a study record and may link to multiple reports, including substudies and analyses of selected participants.
 
@@ -1085,7 +1085,7 @@ Sci Rep · [PMID 31324844](https://pubmed.ncbi.nlm.nih.gov/31324844/) · [DOI](h
 
 Hepatology · [PMID 35320592](https://pubmed.ncbi.nlm.nih.gov/35320592/) · [DOI](https://doi.org/10.1002/hep.32474) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9790192/) · Article and tables
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/39436230/) · A 2024 erratum is indexed at Hepatology 80, E90. Its text was unavailable for this reading. The year 35 subgroup values are from the posted article, pending a check against the correction.
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/39436230/) · A 2024 erratum is indexed at Hepatology 80, E90. Its text was unavailable for this reading. The year 35 subgroup values are from the posted article, pending a check against the correction.
 
 - Study · ALASKA-HEPB · [Surface antibody still at least 10 mIU/mL](EVIDENCE.md#alaska-35) · [Return to the surface antibody criterion following a booster](EVIDENCE.md#alaska-35-boost)
 - Participant groups · Infants and toddlers, Children and adolescents, Adults, Older adults (study description)
@@ -1472,7 +1472,7 @@ Arthritis Care Res (Hoboken) · [PMID 30570833](https://pubmed.ncbi.nlm.nih.gov/
 
 Lancet · [PMID 31522849](https://pubmed.ncbi.nlm.nih.gov/31522849/) · [DOI](https://doi.org/10.1016/s0140-6736%2819%2931793-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6903389/) · Article and tables
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/32771105/) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/32771105/) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
 
 - Study · NCT02103270 · [Success at the study challenge threshold on treatment and after withdrawal](EVIDENCE.md#poised-early) · [Success at study threshold a year after changing the maintenance plan](EVIDENCE.md#poised-late) · [Baseline basophil activation and subsequent challenge response in the withdrawal group](EVIDENCE.md#poised-basophils)
 - Participant groups · Children and adolescents, Adults (study description)
@@ -1665,6 +1665,12 @@ Intensive Care Med · [PMID 29915941](https://pubmed.ncbi.nlm.nih.gov/29915941/)
 **A 3-week pause versus continued Bruton tyrosine kinase inhibitor use during COVID-19 vaccination in individuals with chronic lymphocytic leukaemia (IMPROVE trial): a randomised, open-label, superiority trial.**
 
 Lancet Haematol · [PMID 40175001](https://pubmed.ncbi.nlm.nih.gov/40175001/) · [DOI](https://doi.org/10.1016/s2352-3026%2825%2900008-0) · [Reviewed copy](https://ora.ox.ac.uk/objects/uuid%3A21616a9b-677b-49c3-b57d-84799516ccf6/files/szk51vk18c) · Article and tables
+
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/40769682/) · An April correction changed author affiliations. The journal lists a second correction in August 2025 (PMID 40769682). Its scope remains unresolved. The later NIHR report supports the main binding, neutralization and cellular comparisons and the single COVID-19 death.
+
+> Catalog note · The 2025 NIHR report (PMID 41337632) covers the same patients. Its neutralization ratio compares interruption with continuation. The displayed arm means throughout are ordered continuation first. An adjusted ratio cannot be reconstructed from those means.
+
+> Checked against · [April notice](https://pubmed.ncbi.nlm.nih.gov/40306827/) · [NIHR report](https://www.ncbi.nlm.nih.gov/books/NBK619458/)
 
 - Study · IMPROVE · [Antibody binding to the spike receptor-binding domain](EVIDENCE.md#improve-binding) · [Neutralization against the ancestral B.1 comparator](EVIDENCE.md#improve-function) · [Interferon gamma response to the ancestral antigen panel](EVIDENCE.md#improve-cells) · [Reported COVID-19 death](EVIDENCE.md#improve-clinical)
 - Participant groups · Adults, Older adults (study description)
@@ -2001,6 +2007,8 @@ N Engl J Med · [PMID 29211670](https://pubmed.ncbi.nlm.nih.gov/29211670/) · [D
 
 Blood · [PMID 32870250](https://pubmed.ncbi.nlm.nih.gov/32870250/) · [DOI](https://doi.org/10.1182/blood.2020007197) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7770568/) · Article result excerpt
 
+> [Source notice](https://doi.org/10.1182/blood.2023019759) · The journal corrected the colors, key and online position of Figure 4. The values here come from the threshold summary and Figure 5, outside the corrected curves.
+
 - Study · NCT03005327 · [Time above a neutrophil count threshold](EVIDENCE.md#whim-open-count) · [Annualized infection frequency over treatment periods](EVIDENCE.md#whim-open-events)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adolescent · Adult · Middle Aged
@@ -2047,7 +2055,9 @@ J Clin Invest · [PMID 956397](https://pubmed.ncbi.nlm.nih.gov/956397/) · [DOI]
 
 Lancet Gastroenterol Hepatol · [PMID 35120656](https://pubmed.ncbi.nlm.nih.gov/35120656/) · [DOI](https://doi.org/10.1016/s2468-1253%2821%2900474-x) · Abstract
 
-> Source note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/35278403/) · The correction adds the STARDUST study group to the byline. It does not revise outcome counts.
+
+> Catalog note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.
 
 - Study · NCT03107793 · [At least 50% improvement in SES-CD from baseline](EVIDENCE.md#stardust-response) · [Participants with treatment-emergent nasopharyngitis](EVIDENCE.md#stardust-respiratory)
 - Participant groups · Adults (study description)
@@ -3296,9 +3306,15 @@ Am J Hematol · [PMID 25963299](https://pubmed.ncbi.nlm.nih.gov/25963299/) · [D
 
 **Placebo-controlled phase III trial of lenograstim in bone-marrow transplantation.**
 
-Lancet · [PMID 7510813](https://pubmed.ncbi.nlm.nih.gov/7510813/) · [DOI](https://doi.org/10.1016/s0140-6736%2894%2991579-2) · Abstract
+Lancet · [PMID 7510813](https://pubmed.ncbi.nlm.nih.gov/7510813/) · [DOI](https://doi.org/10.1016/s0140-6736%2894%2991579-2) · [Reviewed copy](https://www.has-sante.fr/jcms/c_653859/fr/granocyte-ct-2805-version-anglaise#page=4) · Abstract and regulatory review
 
-- Study · PMID-7510813 · [Time to recovery at two neutrophil thresholds](EVIDENCE.md#lenograstim-anc) · [Days with infection and the separate sepsis comparison](EVIDENCE.md#lenograstim-illness)
+> **Correction scope unresolved** · Source note · An indexed correction in The Lancet, 26 March 1994, page 804, has no separate PubMed identifier. Its content remains unresolved. The outcomes retained here are supported by the later French assessment of the same trial. The sepsis comparison is omitted.
+
+> Catalog note · The Haute Autorité de Santé assessment CT-2805, section 3.1, identifies trial GHBA 269 and cites the primary paper. The French and English versions describe the same 315 participants.
+
+> Checked against · [French assessment](https://www.has-sante.fr/jcms/c_460050/fr/granocyte-ct-2805#page=5)
+
+- Study · PMID-7510813 · [Time to recovery at two neutrophil thresholds](EVIDENCE.md#lenograstim-anc) · [Duration of clinically or microbiologically documented infections](EVIDENCE.md#lenograstim-illness) · [Duration of microbiologically documented infections](EVIDENCE.md#lenograstim-documented) · [Duration of febrile neutropenia](EVIDENCE.md#lenograstim-febrile)
 - Participant groups · Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Child · Child, Preschool
 
@@ -3836,9 +3852,13 @@ N Engl J Med · [PMID 16990386](https://pubmed.ncbi.nlm.nih.gov/16990386/) · [D
 
 **Pegcetacoplan versus Eculizumab in Paroxysmal Nocturnal Hemoglobinuria.**
 
-N Engl J Med · [PMID 33730455](https://pubmed.ncbi.nlm.nih.gov/33730455/) · [DOI](https://doi.org/10.1056/nejmoa2029073) · Abstract
+N Engl J Med · [PMID 33730455](https://pubmed.ncbi.nlm.nih.gov/33730455/) · [DOI](https://doi.org/10.1056/nejmoa2029073) · [Reviewed copy](https://www.ncbi.nlm.nih.gov/books/NBK594399/table/t14a/) · Abstract and regulatory review
 
-- Study · PEGASUS-PNH · [No further transfusion requirement](EVIDENCE.md#pegasus-transfusion)
+> [Source notice](https://www.nejm.org/doi/full/10.1056/NEJMx240003) · The 2024 correction fixes the last author’s surname and initials in print. Trial results are unchanged.
+
+> Catalog note · Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study.
+
+- Study · PEGASUS-PNH · [Trial-defined transfusion avoidance](EVIDENCE.md#pegasus-transfusion)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
 - Registered studies · [NCT03500549](#reg-nct03500549)
@@ -4390,6 +4410,8 @@ J Infect Dis · [PMID 16323126](https://pubmed.ncbi.nlm.nih.gov/16323126/) · [D
 **Multiplexed droplet single-cell RNA-sequencing using natural genetic variation.**
 
 Nat Biotechnol · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/) · [DOI](https://doi.org/10.1038/nbt.4042) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5784859/) · Article results and figures
+
+> [Source notice](https://www.nature.com/articles/s41587-020-0715-9) · An author correction addresses three equations describing donor assignment. The authors state that these changes concern the written method and leave its implementation unchanged. The original text still contains the errors.
 
 - Study · KANG2018-SLE-PBMC-IFNB · [Shared transcriptional response across cell types](EVIDENCE.md#interferon-shared) · [Transcriptional response restricted to myeloid cells](EVIDENCE.md#interferon-restricted) · [People contributing to each side of a paired expression study](EVIDENCE.md#ifnb-donors) · [Droplets classified as containing cells from one donor](EVIDENCE.md#ifnb-cells) · [Number of genes with detectable differences across donors within cell types](EVIDENCE.md#ifnb-variation)
 
@@ -5625,7 +5647,7 @@ J Allergy Clin Immunol · [PMID 28528201](https://pubmed.ncbi.nlm.nih.gov/285282
 <a id="38238616"></a>
 ### Marin 2024 · 38238616
 
-**Safety, efficacy and determinants of response of allogeneic CD19-specific CAR-NK cells in CD19&lt;sup>+&lt;/sup> B cell tumors: a phase 1/2 trial.**
+**Safety, efficacy and determinants of response of allogeneic CD19-specific CAR-NK cells in CD19+ B cell tumors: a phase 1/2 trial.**
 
 Nat Med · [PMID 38238616](https://pubmed.ncbi.nlm.nih.gov/38238616/) · [DOI](https://doi.org/10.1038/s41591-023-02785-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10957466/) · Article and tables
 
@@ -7642,7 +7664,7 @@ J Health Popul Nutr · [PMID 17615905](https://pubmed.ncbi.nlm.nih.gov/17615905/
 
 Lancet · [PMID 25913272](https://pubmed.ncbi.nlm.nih.gov/25913272/) · [DOI](https://doi.org/10.1016/s0140-6736%2815%2960721-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5626001/) · Article and tables
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/26169866/) · The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/26169866/) · The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.
 
 - Study · NCT00866619 · [Recurrent clinical malaria meeting the primary fever and parasitemia definition or severe disease criteria](EVIDENCE.md#rtss-clinical) · [Children with at least one episode meeting the primary severe malaria definition](EVIDENCE.md#rtss-severe)
 - Participant groups · Infants and toddlers (study description)
@@ -7852,7 +7874,7 @@ Lancet · [PMID 35691323](https://pubmed.ncbi.nlm.nih.gov/35691323/) · [DOI](ht
 <a id="34147519"></a>
 ### Sasson 2021 · 34147519
 
-**Interferon-Gamma-Producing CD8&lt;sup>+&lt;/sup> Tissue Resident Memory T Cells Are a Targetable Hallmark of Immune Checkpoint Inhibitor-Colitis.**
+**Interferon-Gamma-Producing CD8+ Tissue Resident Memory T Cells Are a Targetable Hallmark of Immune Checkpoint Inhibitor-Colitis.**
 
 Gastroenterology · [PMID 34147519](https://pubmed.ncbi.nlm.nih.gov/34147519/) · [DOI](https://doi.org/10.1053/j.gastro.2021.06.025) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8527886/) · Article and tables
 
@@ -8628,7 +8650,7 @@ Kidney Int · [PMID 20703211](https://pubmed.ncbi.nlm.nih.gov/20703211/) · [DOI
 <a id="33592205"></a>
 ### Suarez-Farinas 2021 · 33592205
 
-**Evolution of epitope-specific IgE and IgG&lt;sub>4&lt;/sub> antibodies in children enrolled in the LEAP trial.**
+**Evolution of epitope-specific IgE and IgG4 antibodies in children enrolled in the LEAP trial.**
 
 J Allergy Clin Immunol · [PMID 33592205](https://pubmed.ncbi.nlm.nih.gov/33592205/) · [DOI](https://doi.org/10.1016/j.jaci.2021.01.030) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8480440/) · Article and tables
 
@@ -9700,7 +9722,7 @@ Gut · [PMID 24763133](https://pubmed.ncbi.nlm.nih.gov/24763133/) · [DOI](https
 <a id="41969661"></a>
 ### Xu 2026 · 41969661
 
-**Clinical characteristics and risk factors analysis of &lt;i>Clostridioides difficile&lt;/i> infection in ulcerative colitis patients during biologic therapy.**
+**Clinical characteristics and risk factors analysis of Clostridioides difficile infection in ulcerative colitis patients during biologic therapy.**
 
 Front Cell Infect Microbiol · [PMID 41969661](https://pubmed.ncbi.nlm.nih.gov/41969661/) · [DOI](https://doi.org/10.3389/fcimb.2026.1803104) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13066211/) · Article and tables
 
@@ -11936,6 +11958,17 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 3 Months
 - Registry location summary · Multi-country
 - Linked reports · [40305711](#40305711)
+
+<a id="pending"></a>
+## Reports with an unresolved correction
+
+The cited report remains in the edition with a warning. A check against a later account of the same patients adds no independent participants. Follow each note for the result retained, the reason and the limits of verification.
+
+- [RTS,S 2015](#25913272) · The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.
+- [Chinthrajah 2019](#31522849) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
+- [Bruce 2022](#35320592) · A 2024 erratum is indexed at Hepatology 80, E90. Its text was unavailable for this reading. The year 35 subgroup values are from the posted article, pending a check against the correction.
+- [Cook 2025](#40175001) · An April correction changed author affiliations. The journal lists a second correction in August 2025 (PMID 40769682). Its scope remains unresolved. The later NIHR report supports the main binding, neutralization and cellular comparisons and the single COVID-19 death.
+- [Gisselbrecht 1994](#7510813) · An indexed correction in The Lancet, 26 March 1994, page 804, has no separate PubMed identifier. Its content remains unresolved. The outcomes retained here are supported by the later French assessment of the same trial. The sepsis comparison is omitted.
 
 <a id="withheld"></a>
 ## Withheld reports

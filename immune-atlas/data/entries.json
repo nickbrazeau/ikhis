@@ -669,7 +669,9 @@
       "marrow-fever",
       "marrow-antibiotics",
       "lenograstim-anc",
-      "lenograstim-illness"
+      "lenograstim-illness",
+      "lenograstim-documented",
+      "lenograstim-febrile"
     ],
     "terms": [
       "fn.maintain-neutrophil-supply",
@@ -680,7 +682,7 @@
       "event.fn"
     ],
     "host": "In a randomized cord blood trial, neutrophil engraftment took a median of 12 vs 22 days. Two trials of growth factors after marrow transplantation also found earlier count recovery.",
-    "clinical": "In the cord blood trial, cumulative incidence of a first qualifying infection was 37% vs 57%. A marrow trial found no clear difference in days with neutropenic fever or antibiotic use. Another reported fewer days with infection but described similar sepsis outcomes.",
+    "clinical": "In the cord blood trial, cumulative incidence of a first qualifying infection was 37% vs 57%. One marrow study found no clear difference in fever or antibiotic days. The lenograstim assessment reported shorter median durations of fever with neutropenia and of infection.",
     "reading": "Count recovery, febrile illness and a documented infection measure different stages of recovery. Even within a trial, the clinical analysis may include a different set of participants.",
     "boundary": "The graft comparison changes multiple cell populations. Group-level changes in two endpoints cannot establish that the earlier count recovery explained fewer infections. The infection endpoint combines two disease classes.",
     "related": [

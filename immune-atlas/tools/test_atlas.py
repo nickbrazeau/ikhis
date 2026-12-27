@@ -118,6 +118,26 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("7,645", self.sources["25119609"]["catalog_note"])
         self.assertEqual(self.obs["flu-age-protocol"]["source"], "NCT01427309")
 
+    def test_correction_scope_and_same_trial_verification(self):
+        pending = {s["id"] for s in self.sources.values() if s.get("pending_correction")}
+        self.assertEqual(pending, {"25913272", "31522849", "35320592", "40175001", "7510813"})
+        for key in pending:
+            self.assertIn(self.sources[key]["notice"][:35], self.markdown["SOURCES.md"])
+        for key in ("29227470", "32870250", "33730455", "35120656"):
+            self.assertTrue(self.sources[key]["notice_url"].startswith("https://"))
+        self.assertIn("met the definition", self.obs["pegasus-transfusion"]["estimate"])
+        self.assertIn("withdrew early", self.obs["pegasus-transfusion"]["qualification"])
+        for name in ("illness", "febrile", "documented"):
+            row = self.obs["lenograstim-" + name]
+            self.assertIn("298 evaluable", row["denominator"])
+            self.assertNotIn("og.sepsis", row["terms"])
+        for source in self.sources.values():
+            self.assertNotRegex(source["title"], r"</?(?:sub|sup|i|b)>")
+        example = copy.deepcopy(self.data)
+        build.index(example["studies"])["40175001"]["checks"][0]["url"] = "file:///private"
+        with self.assertRaisesRegex(ValueError, "HTTPS citation"):
+            build.validate(example)
+
     def test_prior_extractions_preserved(self):
         old = build.table("pilot-v2/results/evidence.csv")
         self.assertEqual(len(old), 24)
@@ -398,11 +418,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (283, 1619, 814, 1098))
+                         (283, 1621, 814, 1099))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 788, "PATHOGEN": 717, "CONTEXT": 114})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 255)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 379)
+                         {"HOST": 788, "PATHOGEN": 719, "CONTEXT": 114})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 253)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 376)
         self.assertEqual(len(self.data["registrations"]), 254)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 322)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
