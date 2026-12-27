@@ -527,6 +527,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Immune response to influenza vaccine is maintained in patients with multiple sclerosis receiving interferon beta-1a.",
+    "author": "Schwid",
+    "year": "2005",
+    "journal": "Neurology",
+    "doi": "10.1212/01.wnl.0000188901.12700.e0",
+    "pmc": "",
+    "id": "16380621",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16380621/",
+    "access": "Abstract"
+  },
+  {
     "title": "Human ICOS deficiency abrogates the germinal center reaction and provides a monogenic model for common variable immunodeficiency.",
     "author": "Warnatz",
     "year": "2006",
@@ -1871,6 +1882,28 @@
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3816375/"
   },
   {
+    "title": "Alemtuzumab for patients with relapsing multiple sclerosis after disease-modifying therapy: a randomised controlled phase 3 trial.",
+    "author": "Coles",
+    "year": "2012",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(12)61768-1",
+    "pmc": "",
+    "id": "23122650",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23122650/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Alemtuzumab versus interferon beta 1a as first-line treatment for patients with relapsing-remitting multiple sclerosis: a randomised controlled phase 3 trial.",
+    "author": "Cohen",
+    "year": "2012",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(12)61769-3",
+    "pmc": "",
+    "id": "23122652",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23122652/",
+    "access": "Abstract"
+  },
+  {
     "title": "In a high-dose melphalan setting, palifermin compared with placebo had no effect on oral mucositis or related patient's burden.",
     "author": "Blijlevens",
     "year": "2013",
@@ -2025,6 +2058,18 @@
     "id": "23924838",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23924838/",
     "access": "Abstract"
+  },
+  {
+    "title": "Immune competence after alemtuzumab treatment of multiple sclerosis.",
+    "author": "McCarthy",
+    "year": "2013",
+    "journal": "Neurology",
+    "doi": "10.1212/wnl.0b013e3182a35215",
+    "pmc": "PMC3885219",
+    "id": "23925762",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23925762/",
+    "access": "Article result excerpt",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3885219/"
   },
   {
     "title": "Temporal profile of lymphocyte counts and relationship with infections with fingolimod therapy.",
@@ -3289,6 +3334,18 @@
     "notice": "The CD4 mean and P value and the sign of the NK mean differ between the Results prose and Table 2. The entries use the B-cell row and Table 3, which do not depend on resolving those differences. The recruitment sources overlap with the later Cincinnati reports."
   },
   {
+    "title": "Interpreting Lymphocyte Reconstitution Data From the Pivotal Phase 3 Trials of Alemtuzumab.",
+    "author": "Baker",
+    "year": "2017",
+    "journal": "JAMA Neurol",
+    "doi": "10.1001/jamaneurol.2017.0676",
+    "pmc": "PMC5710323",
+    "id": "28604916",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28604916/",
+    "access": "Article and tables",
+    "reading": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2630681"
+  },
+  {
     "title": "The fate and lifespan of human monocyte subsets in steady state and systemic inflammation.",
     "author": "Patel",
     "year": "2017",
@@ -3896,6 +3953,18 @@
     "id": "30287125",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30287125/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Infection risk with alemtuzumab decreases over time: pooled analysis of 6-year data from the CAMMS223, CARE-MS I, and CARE-MS II studies and the CAMMS03409 extension study.",
+    "author": "Wray",
+    "year": "2019",
+    "journal": "Mult Scler",
+    "doi": "10.1177/1352458518796675",
+    "pmc": "PMC6764150",
+    "id": "30289355",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30289355/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6764150/"
   },
   {
     "title": "Impact and longevity of measles-associated immune suppression: a matched cohort study using data from the THIN general practice database in the UK.",
@@ -4700,6 +4769,18 @@
     "reading": "https://onlinelibrary.wiley.com/doi/10.1111/ajt.16132"
   },
   {
+    "title": "Repopulation of T, B, and NK cells following alemtuzumab treatment in relapsing-remitting multiple sclerosis.",
+    "author": "Gilmore",
+    "year": "2020",
+    "journal": "J Neuroinflammation",
+    "doi": "10.1186/s12974-020-01847-9",
+    "pmc": "PMC7296935",
+    "id": "32539719",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32539719/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7296935/"
+  },
+  {
     "title": "Long-term efficacy and safety of canakinumab in patients with colchicine-resistant familial Mediterranean fever: results from the randomised phase III CLUSTER trial.",
     "author": "Ozen",
     "year": "2020",
@@ -4709,6 +4790,18 @@
     "id": "32571870",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32571870/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Long-term efficacy and safety of alemtuzumab in patients with RRMS: 12-year follow-up of CAMMS223.",
+    "author": "Steingo",
+    "year": "2020",
+    "journal": "J Neurol",
+    "doi": "10.1007/s00415-020-09983-1",
+    "pmc": "PMC7578137",
+    "id": "32583052",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32583052/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7578137/"
   },
   {
     "title": "Immunogenicity of Inactivated Varicella Zoster Vaccine in Autologous Hematopoietic Stem Cell Transplant Recipients and Patients With Solid or Hematologic Cancer.",
@@ -5527,6 +5620,18 @@
     "id": "34917633",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34917633/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Interferon Beta-1a treatment promotes SARS-CoV-2 mRNA vaccine response in multiple sclerosis subjects.",
+    "author": "Maniscalco",
+    "year": "2022",
+    "journal": "Mult Scler Relat Disord",
+    "doi": "10.1016/j.msard.2021.103455",
+    "pmc": "PMC8683261",
+    "id": "34929455",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34929455/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8683261/"
   },
   {
     "title": "Emapalumab in primary haemophagocytic lymphohistiocytosis and the pathogenic role of interferon gamma: A pharmacometric model-based approach.",
@@ -6636,6 +6741,18 @@
     "id": "37738676",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37738676/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Safety and efficacy with alemtuzumab over 13 years in relapsing-remitting multiple sclerosis: final results from the open-label TOPAZ study.",
+    "author": "Coles",
+    "year": "2023",
+    "journal": "Ther Adv Neurol Disord",
+    "doi": "10.1177/17562864231194823",
+    "pmc": "PMC10515516",
+    "id": "37745914",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37745914/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10515516/"
   },
   {
     "title": "Recruitment of naive CD4+ T cells by the recombinant zoster vaccine correlates with persistent immunity.",

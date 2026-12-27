@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-719 HOST · 616 PATHOGEN · 114 CONTEXT
+727 HOST · 622 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -15116,6 +15116,168 @@ Questions · [A randomized comparison among treated patients](ATLAS.md#improve-b
 
 [Measurement index and dictionary terms](MEASURES.md#improve-cells)
 
+<a id="care1-blood"></a>
+### care1-blood · B-cell and helper T-cell counts after treatment
+
+**Mean CD19 counts were 270, 20, 280 and 340 cells/µL. Mean CD4 counts were 970, 40, 170 and 280 cells/µL.** Month 12 SDs were 210 and 140 cells/µL, respectively.
+
+- Randomized trial with masked disability assessment · Previously untreated adults with relapsing-remitting multiple sclerosis in CARE-MS I · Peripheral blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Within the alemtuzumab group relative to baseline
+- Denominator — 376 alemtuzumab recipients in the series, 361–374 per follow-up point for the main cell populations
+- Window — Baseline, month 1, month 6 and month 12
+- Limits — The table gives means by visit. Its mean percentage changes use a separate calculation. Total B-cell recovery does not establish recovery of every subset.
+
+[Baker 2017](SOURCES.md#28604916) · CARE-MS-I · [PMID 28604916](https://pubmed.ncbi.nlm.nih.gov/28604916/)
+
+Article and tables · Reanalysis of regulatory trial data, Table 1 and Figures 1–2
+
+Questions · [Populations that return at different times](ATLAS.md#care-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#care1-blood)
+
+<a id="care2-blood"></a>
+### care2-blood · B-cell and helper T-cell counts after treatment
+
+**Mean CD19 counts were 290, 30, 290 and 340 cells/µL. Mean CD4 counts were 960, 40, 150 and 270 cells/µL.** Month 12 SDs were 210 and 120 cells/µL, respectively.
+
+- Randomized trial with different efficacy and safety sets · Adults with relapsing multiple sclerosis after prior therapy in CARE-MS II · Peripheral blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Within the alemtuzumab group relative to baseline
+- Denominator — CARE-MS II alemtuzumab group in the regulatory analysis. Table 1 does not give every visit denominator.
+- Window — Baseline, month 1, month 6 and month 12
+- Limits — Do not assign the whole trial safety denominator to each blood draw. These findings describe group trajectories.
+
+[Baker 2017](SOURCES.md#28604916) · CARE-MS-II · [PMID 28604916](https://pubmed.ncbi.nlm.nih.gov/28604916/)
+
+Article and tables · Regulatory data analysis, Table 1, CARE-MS II columns
+
+Questions · [Populations that return at different times](ATLAS.md#care-recovery) · [Who contributes to late follow-up?](ATLAS.md#care-late)
+
+[Measurement index and dictionary terms](MEASURES.md#care2-blood)
+
+<a id="care-b-subsets"></a>
+### care-b-subsets · Proportions of memory and naive B cells
+
+**Memory B-cell proportions were reduced from month 5 through month 36. The fraction with the study’s naive phenotype was higher from month 5 through month 48.** Only five participants completed all study visits. B-cell sample numbers were even smaller at month 48.
+
+- Mechanistic sample series nested in CARE-MS II, its extension and another study · Patients with relapsing multiple sclerosis at four centers in Canada and the US · Blood lymphocytes
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Relative to each treatment series baseline
+- Denominator — 29 retained of 37 enrolled. At most 23 baseline, 10 month 5, 11 month 36 and 4 month 48 samples for the B-cell analysis.
+- Window — Repeated visits from month 5 to month 48
+- Limits — These are proportions under a marker definition. The study did not establish memory function or direct inhibition by the cells.
+
+[Gilmore 2020](SOURCES.md#32539719) · ALEM-SUBSETS · [PMID 32539719](https://pubmed.ncbi.nlm.nih.gov/32539719/)
+
+Article and tables · Study design, sample availability and Figure 3B–C
+
+Questions · [Populations that return at different times](ATLAS.md#care-recovery) · [Who contributes to late follow-up?](ATLAS.md#care-late)
+
+[Measurement index and dictionary terms](MEASURES.md#care-b-subsets)
+
+<a id="care-subgroup"></a>
+### care-subgroup · Circulating lymphocytes by occurrence of infection
+
+**The lowest counts occurred at the first follow-up, month 1. Median CD4, CD8 and CD19 counts were similar in groups defined by infection during the sampling window.** Figure 3 shows quartiles. Similar group summaries do not establish a useful individual cutoff.
+
+- Pooled safety reanalysis of trial and extension data · People with relapsing multiple sclerosis in CAMMS223, CARE-MS I, CARE-MS II and subsequent follow-up · Peripheral blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Participants with versus without an event in the blood-sampling interval
+- Denominator — Pooled alemtuzumab group of 918. The figure uses available measurements and stops before a third course.
+- Window — Intervals after therapy, with a separate account of counts before a treatment course
+- Limits — These comparisons mix earlier and later events within windows. The text also describes no predictive association for pre-course counts, without reporting a prediction model.
+
+[Wray 2019](SOURCES.md#30289355) · CAMMS-POOL · [PMID 30289355](https://pubmed.ncbi.nlm.nih.gov/30289355/)
+
+Article and tables · Lymphocyte analysis and Figure 3, windows and retreatment rule
+
+Follow-up · [Infection within the lymphocyte sampling window](FOLLOWUP.md#care-count)
+
+Questions · [Populations that return at different times](ATLAS.md#care-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#care-subgroup)
+
+<a id="care-prior-igg"></a>
+### care-prior-igg · Detectable IgG during treatment follow-up
+
+**Samples met the authors’ IgG thresholds for measles, rubella and varicella at each visit.** Small series reported descriptively.
+
+- Pilot vaccine study with historical comparisons · People with multiple sclerosis evaluated after alemtuzumab · Stored serum
+- Index · Immunomodulatory therapy · Treatment in clinical care · Antibody amount or binding · Blood or serum
+- Comparison — Before therapy compared with follow-up
+- Denominator — 20 participants with samples at the reported visits
+- Window — Baseline, month 1 and months 9–11
+- Limits — Persistence at a study threshold does not demonstrate a capacity to generate new responses or protection from later clinical disease.
+
+[McCarthy 2013](SOURCES.md#23925762) · ALEM-VACCINES · [PMID 23925762](https://pubmed.ncbi.nlm.nih.gov/23925762/)
+
+Article result excerpt · Results on antibodies to common viruses
+
+Questions · [Antibody response after changes in cell populations](ATLAS.md#care-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#care-prior-igg)
+
+<a id="care-men"></a>
+### care-men · Meningococcal group C and Hib responses
+
+**19/23 (82.6%) met the meningococcal C seroconversion definition and 91% met the study’s antibody threshold. For Hib the fraction above threshold rose from 74% to 100%.** Descriptive percentages. Participants chose which vaccines to receive.
+
+- Pilot vaccine study with historical comparisons · People with multiple sclerosis evaluated after alemtuzumab · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Before and after vaccination, with historical comparisons
+- Denominator — 23 of 24 participants received the combined conjugate vaccine. The 24 had received alemtuzumab 1.5–86 months previously.
+- Window — Four weeks after vaccination
+- Limits — A rise and a threshold count different people when some already have antibodies. Time since treatment varied widely.
+
+[McCarthy 2013](SOURCES.md#23925762) · ALEM-VACCINES · [PMID 23925762](https://pubmed.ncbi.nlm.nih.gov/23925762/)
+
+Article result excerpt · Results accompanying Table 2 and serum IgG figure
+
+Questions · [Antibody response after changes in cell populations](ATLAS.md#care-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#care-men)
+
+<a id="care-ifn-flu"></a>
+### care-ifn-flu · Proportion reaching a hemagglutination inhibition threshold
+
+**The authors described similar proportions reaching an inhibition titer of at least 40 in the two groups.** The abstract does not give the response counts or confidence intervals.
+
+- Prospective comparison of influenza vaccine responses · People with multiple sclerosis with or without concurrent interferon beta-1a · Blood
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Current therapy versus no interferon
+- Denominator — 86 receiving interferon beta-1a and 77 not taking interferon
+- Window — Samples on days 0, 21 and 28 relative to vaccination
+- Limits — No equivalence margin or uniform untreated comparison is established. A titer threshold is not a clinical outcome.
+
+[Schwid 2005](SOURCES.md#16380621) · MS-IFN-INFLUENZA · [PMID 16380621](https://pubmed.ncbi.nlm.nih.gov/16380621/)
+
+Abstract · Abstract, primary endpoint and comparison
+
+Questions · [Antibody response after changes in cell populations](ATLAS.md#care-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#care-ifn-flu)
+
+<a id="care-ifn-spike"></a>
+### care-ifn-spike · Spike-binding IgG after mRNA vaccination
+
+**Median IgG was 1,916 U/mL with interferon therapy and 1,089 U/mL in controls.** IQR 1,024–2,879 and 652.5–1,625 U/mL, respectively. P = 0.029.
+
+- Prospective study of several ongoing treatments at one center · Patients with multiple sclerosis and healthy comparison participants in Naples · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Interferon-treated subgroup versus healthy controls
+- Denominator — 125 with multiple sclerosis across therapies, including 22 on interferon beta-1a, and 24 healthy controls
+- Window — 21 days after the second vaccine dose
+- Limits — One comparison from several treatment groups. Differences between people with and without the underlying disease preclude an isolated treatment effect.
+
+[Maniscalco 2022](SOURCES.md#34929455) · NAPLES-MS-VACCINE · [PMID 34929455](https://pubmed.ncbi.nlm.nih.gov/34929455/)
+
+Article and tables · Table 1 and Figure 1A, absolute concentrations after the second vaccination
+
+Questions · [Antibody response after changes in cell populations](ATLAS.md#care-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#care-ifn-spike)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -29411,6 +29573,140 @@ Follow-up · [Booster responses in established therapy](FOLLOWUP.md#improve)
 Questions · [A randomized comparison among treated patients](ATLAS.md#improve-booster)
 
 [Measurement index and dictionary terms](MEASURES.md#improve-clinical)
+
+<a id="care1-events"></a>
+### care1-events · People with an infection in the first-line trial
+
+**253/376 (67%) and 85/187 (45%) experienced infection. The authors described most episodes as mild or moderate.** Rounded percentages in the abstract. Infection was not the primary endpoint.
+
+- Randomized trial with masked disability assessment · Previously untreated adults with relapsing-remitting multiple sclerosis in CARE-MS I · Clinical adverse events
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Alemtuzumab versus subcutaneous interferon beta-1a
+- Denominator — 376 of 386 assigned alemtuzumab and 187 of 195 assigned interferon were treated
+- Window — Two-year trial
+- Limits — These are people with an event over two years. Each year’s event proportions can include the same person.
+
+[Cohen 2012](SOURCES.md#23122652) · CARE-MS-I · [PMID 23122652](https://pubmed.ncbi.nlm.nih.gov/23122652/)
+
+Abstract · Abstract, analysis sets and infections
+
+Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
+
+Questions · [Populations that return at different times](ATLAS.md#care-recovery) · [Antibody response after changes in cell populations](ATLAS.md#care-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#care1-events)
+
+<a id="care2-events"></a>
+### care2-events · People with an infection after prior therapy
+
+**334/435 (77%) and 134/202 (66%) experienced infection. Most episodes were mild or moderate.** Descriptive safety comparison. The abstract uses different denominators for efficacy and safety.
+
+- Randomized trial with different efficacy and safety sets · Adults with relapsing multiple sclerosis after prior therapy in CARE-MS II · Clinical adverse events
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · As treated after randomization
+- Comparison — Alemtuzumab versus subcutaneous interferon beta-1a
+- Denominator — 435 and 202 in the reported safety comparison. The primary analyses included 426 and 202.
+- Window — Two-year trial
+- Limits — Nine people assigned to the higher dose received the lower dose. The disposition note in the pooled safety paper and Table 2 of TOPAZ account for the difference.
+
+[Coles 2012](SOURCES.md#23122650) · CARE-MS-II · [PMID 23122650](https://pubmed.ncbi.nlm.nih.gov/23122650/)
+
+Abstract · Abstract, primary analysis population and adverse-event paragraph
+
+Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
+
+Questions · [Populations that return at different times](ATLAS.md#care-recovery) · [Who contributes to late follow-up?](ATLAS.md#care-late) · [Antibody response after changes in cell populations](ATLAS.md#care-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#care2-events)
+
+<a id="care2-extension"></a>
+### care2-extension · Annual percentage with infection during extended follow-up
+
+**The proportions with an infection were 63.2% in year 1, 44.0% in year 6, 18.5% in year 11 and 10.0% in year 12. No infection was reported for the nine people in year 13.** The last year includes only nine people. The yearly figures are not a cumulative incidence.
+
+- Randomized trial with different efficacy and safety sets · Adults with relapsing multiple sclerosis after prior therapy in CARE-MS II · Safety follow-up after the core trial
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized start with extension
+- Comparison — Follow-up of patients starting with alemtuzumab in CARE-MS II
+- Denominator — 435 represented in year 1. The annual denominators were 357 in year 6, 271 in year 11, 100 in year 12 and 9 in year 13.
+- Window — Annual intervals out to 13 years
+- Limits — Later intervals have fewer observed participants, variable treatment and no continuing randomized interferon comparison. A zero in this tail cannot establish absence of risk.
+
+[Coles 2023](SOURCES.md#37745914) · CARE-MS-II · [PMID 37745914](https://pubmed.ncbi.nlm.nih.gov/37745914/)
+
+Article and tables · TOPAZ Table 2 and footnote a, first treatment group
+
+Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
+
+Questions · [Who contributes to late follow-up?](ATLAS.md#care-late)
+
+[Measurement index and dictionary terms](MEASURES.md#care2-extension)
+
+<a id="care-years"></a>
+### care-years · Any infection by trial year
+
+**539/918 (58.7%) versus 205/496 (41.3%) had an infection in year 1 and 482/917 (52.6%) versus 173/459 (37.7%) in year 2. At year 6 the alemtuzumab group had 292/766 (38.1%).** Annual percentages with changing denominators. The pooled trials overlap the individual CARE-MS reports.
+
+- Pooled safety reanalysis of trial and extension data · People with relapsing multiple sclerosis in CAMMS223, CARE-MS I, CARE-MS II and subsequent follow-up · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized start with extension
+- Comparison — Alemtuzumab versus subcutaneous interferon beta-1a in the core period, followed by one treatment series
+- Denominator — Alemtuzumab and interferon groups of 918 and 496 in year 1, then 917 and 459 in year 2. Alemtuzumab follow-up included 766 in year 6.
+- Window — Years 1 and 2 of comparative follow-up and year 6 of extended observation
+- Limits — Later courses and prophylaxis changed. The year 6 percentage has no year 6 interferon comparator. Do not add the years or combine these participants with the source trials again.
+
+[Wray 2019](SOURCES.md#30289355) · CAMMS-POOL · [PMID 30289355](https://pubmed.ncbi.nlm.nih.gov/30289355/)
+
+Article and tables · Figure 1 and Table 2, any infection by year
+
+Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
+
+Follow-up · [Infection within the lymphocyte sampling window](FOLLOWUP.md#care-count)
+
+Questions · [Populations that return at different times](ATLAS.md#care-recovery) · [Who contributes to late follow-up?](ATLAS.md#care-late)
+
+[Measurement index and dictionary terms](MEASURES.md#care-years)
+
+<a id="care-serious"></a>
+### care-serious · People with at least one serious infection by year
+
+**In year 1 the counts were 17/918 (1.9%) and 2/496 (0.4%). In year 2 they were 9/917 (1.0%) and 3/459 (0.7%).** Small counts in the same populations as the annual all-infection comparison.
+
+- Pooled safety reanalysis of trial and extension data · People with relapsing multiple sclerosis in CAMMS223, CARE-MS I, CARE-MS II and subsequent follow-up · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Alemtuzumab versus subcutaneous interferon beta-1a
+- Denominator — Year 1 denominators 918 and 496. Year 2 denominators 917 and 459.
+- Window — First and second trial years
+- Limits — Serious events include those needing or prolonging admission and other major consequences. People may appear in both years.
+
+[Wray 2019](SOURCES.md#30289355) · CAMMS-POOL · [PMID 30289355](https://pubmed.ncbi.nlm.nih.gov/30289355/)
+
+Article and tables · Methods on seriousness and Table 2, serious infections
+
+Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
+
+Questions · [Who contributes to late follow-up?](ATLAS.md#care-late) · [Antibody response after changes in cell populations](ATLAS.md#care-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#care-serious)
+
+<a id="camms-late"></a>
+### camms-late · Infections among participants with long-term follow-up
+
+**Infection was recorded in 53.3%, 26.7% and 26.9%, respectively. The year 12 safety table uses 52 people although the narrative reports 54 still on study.** Selected group with changing denominators. No concurrent comparator at year 12.
+
+- Selected long-term subset of a randomized trial · CAMMS223 participants who entered extended follow-up and had TOPAZ data · Clinical safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized start with extension
+- Comparison — Annual experience within the selected population
+- Denominator — 60 of the original 108 alemtuzumab recipients entered this analysis. Table 1 includes 52 in year 12.
+- Window — Years 1, 6 and 12
+- Limits — The first-year value here is also restricted to later participants. It cannot stand in for all 108 people treated at entry.
+
+[Steingo 2020](SOURCES.md#32583052) · CAMMS223-LONG · [PMID 32583052](https://pubmed.ncbi.nlm.nih.gov/32583052/)
+
+Article and tables · Figure 1, patient disposition and Table 1 annual denominators
+
+Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
+
+Questions · [Who contributes to late follow-up?](ATLAS.md#care-late)
+
+[Measurement index and dictionary terms](MEASURES.md#camms-late)
 
 ## CONTEXT
 

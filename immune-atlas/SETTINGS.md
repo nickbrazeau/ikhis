@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 109 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 110 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -24,7 +24,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Immune-directed treatment
 
-[Allergen exposure, avoidance and immunotherapy](#allergy) · [Asthma, rhinitis and nasal polyps during TSLP treatment](#airway-tslp) · [BTK inhibitor treatment in leukemia](#btki) · [Belimumab trials in lupus](#baff-trials) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Biologic treatment in UK lupus care](#bilag) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Cold agglutinin disease during therapy](#cold-agglutinin) · [Elotuzumab combinations in myeloma](#myeloma-elotuzumab) · [Immune intervention during cancer care](#malignancy) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Myeloma during CD38-directed therapy](#cd38) · [Persistent anemia during treatment for PNH](#pnh-anemia) · [Residual disease and continued treatment](#cap-leukemia) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
+[Allergen exposure, avoidance and immunotherapy](#allergy) · [Asthma, rhinitis and nasal polyps during TSLP treatment](#airway-tslp) · [BTK inhibitor treatment in leukemia](#btki) · [Belimumab trials in lupus](#baff-trials) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Biologic treatment in UK lupus care](#bilag) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Cold agglutinin disease during therapy](#cold-agglutinin) · [Elotuzumab combinations in myeloma](#myeloma-elotuzumab) · [Immune intervention during cancer care](#malignancy) · [Lymphocyte depletion and follow-up in multiple sclerosis](#ms-courses) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Myeloma during CD38-directed therapy](#cd38) · [Persistent anemia during treatment for PNH](#pnh-anemia) · [Residual disease and continued treatment](#cap-leukemia) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
 
 ## Chronic disease and surgery
 
@@ -1259,6 +1259,26 @@ Questions · [Persistence in skin](ATLAS.md#resident-cells) · [Vaccine effect a
 
 - CLARK-CTCL · [Serious infectious complications during observation](EVIDENCE.md#skin-series-infection)
 - V212-011 · [Incidence of confirmed zoster in the solid tumor population](EVIDENCE.md#v212-cancer-illness)
+
+<a id="ms-courses"></a>
+### Lymphocyte depletion and follow-up in multiple sclerosis
+
+The first-line and previously treated CARE-MS trials, CAMMS223 and overlapping pooled or extension studies.
+
+**Comparison** — Start with the separate two-year trials. In the pooled analysis examine any and serious events by year. Later studies follow selected participants.
+
+**Limits** — For CARE-MS II the 435 in the safety group include nine originally assigned a different dose. Only nine people in total contribute to the late year 13 column. Those are separate counts.
+
+Dictionary · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Alemtuzumab](DICTIONARY.md#drug.alemtuzumab) · [Interferon beta-1a](DICTIONARY.md#drug.ifnb1a)
+
+Questions · [Populations that return at different times](ATLAS.md#care-recovery) · [Antibody response after changes in cell populations](ATLAS.md#care-vaccine) · [Who contributes to late follow-up?](ATLAS.md#care-late)
+
+- CARE-MS-I · [People with an infection in the first-line trial](EVIDENCE.md#care1-events)
+- CARE-MS-II · [People with an infection after prior therapy](EVIDENCE.md#care2-events)
+- CAMMS-POOL · [Any infection by trial year](EVIDENCE.md#care-years)
+- CAMMS-POOL · [People with at least one serious infection by year](EVIDENCE.md#care-serious)
+- CARE-MS-II · [Annual percentage with infection during extended follow-up](EVIDENCE.md#care2-extension)
+- CAMMS223-LONG · [Infections among participants with long-term follow-up](EVIDENCE.md#camms-late)
 
 <a id="ms-treatment"></a>
 ### Maintenance treatment for multiple sclerosis

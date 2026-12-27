@@ -1014,5 +1014,27 @@
       "58.0",
       "19.6"
     ]
+  },
+  "care1-events": {
+    "label": "At least one infection over two years (%)",
+    "groups": [
+      "Alemtuzumab",
+      "IFN beta-1a"
+    ],
+    "values": [
+      "67",
+      "45"
+    ]
+  },
+  "care2-events": {
+    "label": "At least one infection over two years (%)",
+    "groups": [
+      "Alemtuzumab",
+      "IFN beta-1a"
+    ],
+    "values": [
+      "77",
+      "66"
+    ]
   }
 }

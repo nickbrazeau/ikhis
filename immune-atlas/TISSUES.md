@@ -294,7 +294,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 7 | 0 | 2 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 14 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 203 | 19 | 32 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 211 | 19 | 32 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 58 | 8 |
@@ -319,12 +319,12 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar macrophage](DICTIONARY.md#cell.alveolar) | 2 | 2 | 2 |
-| [B cell](DICTIONARY.md#cell.b) | 44 | 2 | 11 |
+| [B cell](DICTIONARY.md#cell.b) | 47 | 2 | 11 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR natural killer cell](DICTIONARY.md#cell.carnk) | 8 | 3 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
-| [CD4 T cell](DICTIONARY.md#cell.cd4) | 55 | 9 | 8 |
-| [CD8 T cell](DICTIONARY.md#cell.cd8) | 20 | 3 | 5 |
+| [CD4 T cell](DICTIONARY.md#cell.cd4) | 58 | 9 | 8 |
+| [CD8 T cell](DICTIONARY.md#cell.cd8) | 21 | 3 | 5 |
 | [Central memory T cell](DICTIONARY.md#cell.tcm) | 2 | 1 | 0 |
 | [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 4 | 0 | 0 |
 | [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) | 2 | 1 | 0 |
@@ -349,12 +349,12 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Marginal zone B cell](DICTIONARY.md#cell.mzb) | 1 | 0 | 1 |
 | [Mast cell](DICTIONARY.md#cell.mast) | 4 | 1 | 0 |
 | [Melanocyte](DICTIONARY.md#cell.melanocyte) | 1 | 0 | 0 |
-| [Memory B cell](DICTIONARY.md#cell.memory-b) | 18 | 2 | 7 |
+| [Memory B cell](DICTIONARY.md#cell.memory-b) | 19 | 2 | 7 |
 | [Memory T cell](DICTIONARY.md#cell.memory-t) | 0 | 0 | 2 |
 | [Monocyte](DICTIONARY.md#cell.monocyte) | 18 | 3 | 4 |
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 0 | 0 | 2 |
 | [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) | 1 | 1 | 1 |
-| [Naive B cell](DICTIONARY.md#cell.naive-b) | 3 | 0 | 0 |
+| [Naive B cell](DICTIONARY.md#cell.naive-b) | 4 | 0 | 0 |
 | [Naive T cell](DICTIONARY.md#cell.naive) | 11 | 0 | 2 |
 | [Natural killer cell](DICTIONARY.md#cell.nk) | 28 | 7 | 3 |
 | [Neutrophil](DICTIONARY.md#cell.neutrophil) | 47 | 12 | 6 |

@@ -1448,3 +1448,17 @@ improve-binding	Assigned treatment or comparison	Antibody amount or binding	Bloo
 improve-function	Assigned treatment or comparison	Antibody activity	Blood or serum	-	-	-	-	-
 improve-cells	Assigned treatment or comparison	Cellular activity	Blood or serum	-	-	-	-	-
 improve-clinical	-	-	Clinical follow-up	Death or survival	Trial adverse event	Viral	Therapy or care strategy	Randomized regimens or strategies
+care1-blood	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+care1-events	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+care2-blood	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+care2-events	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	As treated after randomization
+care2-extension	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized start with extension
+care-b-subsets	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+care-subgroup	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+care-years	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized start with extension
+care-serious	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
+camms-late	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized start with extension
+care-prior-igg	Treatment in clinical care	Antibody amount or binding	Blood or serum	-	-	-	-	-
+care-men	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+care-ifn-flu	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+care-ifn-spike	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-

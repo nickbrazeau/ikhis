@@ -911,5 +911,19 @@
     "sequence": "The primary binding assessment was at week three. The reported serious event occurred two months after randomization.",
     "finding": "The study reported group antibody concentrations and one COVID-19 death.",
     "limit": "The event followed the scheduled visit, but the article does not relate the individual test result to that event."
+  },
+  {
+    "id": "care-count",
+    "name": "Infection within the lymphocyte sampling window",
+    "questions": [
+      "care-recovery"
+    ],
+    "measurement": "care-subgroup",
+    "clinical": "care-years",
+    "association": "care-subgroup",
+    "timing": "Uncertain order",
+    "sequence": "The pooled analysis divided participants by infections beginning in the interval around each measurement. The annual event table covers broader follow-up.",
+    "finding": "Median subset counts were similar with and without an infection during the sampling interval.",
+    "limit": "A blood draw can follow onset within a window. The treatment groups also differed in their treatment and prophylaxis histories."
   }
 ]

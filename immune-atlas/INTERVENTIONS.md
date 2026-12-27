@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 148 interventions. 125 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 149 interventions. 126 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -27,7 +27,7 @@ The atlas has named entries matching **42 of 234 agents** in [IDSA 2026, Part 1,
 
 ## Find an intervention
 
-- **Signals between cells** — [Adalimumab](#tx-drug.adalimumab) · [Anakinra](#tx-drug.anakinra) · [Anti-TNF therapy](#tx-pt.anti-tnf-therapy) · [Belimumab](#tx-drug.belimumab) · [Bimekizumab](#tx-drug.bimekizumab) · [Canakinumab](#tx-drug.canakinumab) · [Dupilumab (anti-IL-4 receptor α)](#tx-pt.dupilumab) · [Emapalumab](#tx-drug.emapalumab) · [Etanercept](#tx-drug.etanercept) · [Infliximab](#tx-drug.infliximab) · [Interferon gamma blockade](#tx-pt.interferon-gamma-blockade) · [Interferon gamma therapy](#tx-drug.ifng) · [Interleukin-2 as a treatment](#tx-drug.il2) · [Secukinumab](#tx-drug.secukinumab) · [Tezepelumab](#tx-drug.tezepelumab) · [Tocilizumab](#tx-drug.tocilizumab) · [Tralokinumab (anti-IL-13)](#tx-pt.tralokinumab) · [Ustekinumab (anti-IL-12/23)](#tx-pt.ustekinumab)
+- **Signals between cells** — [Adalimumab](#tx-drug.adalimumab) · [Anakinra](#tx-drug.anakinra) · [Anti-TNF therapy](#tx-pt.anti-tnf-therapy) · [Belimumab](#tx-drug.belimumab) · [Bimekizumab](#tx-drug.bimekizumab) · [Canakinumab](#tx-drug.canakinumab) · [Dupilumab (anti-IL-4 receptor α)](#tx-pt.dupilumab) · [Emapalumab](#tx-drug.emapalumab) · [Etanercept](#tx-drug.etanercept) · [Infliximab](#tx-drug.infliximab) · [Interferon beta-1a](#tx-drug.ifnb1a) · [Interferon gamma blockade](#tx-pt.interferon-gamma-blockade) · [Interferon gamma therapy](#tx-drug.ifng) · [Interleukin-2 as a treatment](#tx-drug.il2) · [Secukinumab](#tx-drug.secukinumab) · [Tezepelumab](#tx-drug.tezepelumab) · [Tocilizumab](#tx-drug.tocilizumab) · [Tralokinumab (anti-IL-13)](#tx-pt.tralokinumab) · [Ustekinumab (anti-IL-12/23)](#tx-pt.ustekinumab)
 - **Cell activation, numbers and movement** — [Abatacept](#tx-drug.abatacept) · [Alemtuzumab](#tx-drug.alemtuzumab) · [Barzolvolimab](#tx-drug.barzolvolimab) · [Belatacept](#tx-drug.belatacept) · [Daratumumab](#tx-drug.daratumumab) · [Elotuzumab](#tx-drug.elotuzumab) · [Fingolimod](#tx-drug.fingolimod) · [Immune checkpoint inhibitor therapy](#tx-pt.checkpoint) · [Ipilimumab](#tx-drug.ipilimumab) · [Isatuximab](#tx-drug.isatuximab) · [Litifilimab](#tx-drug.litifilimab) · [Mavorixafor (CXCR4 antagonist)](#tx-pt.mavorixafor) · [Nivolumab](#tx-drug.nivolumab) · [Ocrelizumab](#tx-drug.ocrelizumab) · [Rituximab](#tx-drug.rituximab) · [Vedolizumab (anti-α4β7 integrin)](#tx-pt.vedolizumab)
 - **Drugs acting within cells** — [Abrocitinib](#tx-drug.abrocitinib) · [Acalabrutinib](#tx-drug.acalabrutinib) · [Azacitidine](#tx-drug.azacitidine) · [Baricitinib](#tx-drug.baricitinib) · [Ciclosporin](#tx-drug.ciclosporin) · [Conventional systemic immunosuppressant](#tx-pt.conventional-systemic-immunosuppressant) · [Everolimus](#tx-drug.everolimus) · [Hydroxyurea](#tx-drug.hydroxyurea) · [Ibrutinib](#tx-drug.ibrutinib) · [Janus kinase inhibitor](#tx-pt.jak-inhibitor) · [Lenalidomide](#tx-drug.lenalidomide) · [Methotrexate treatment](#tx-pt.methotrexate) · [Mycophenolate mofetil](#tx-drug.mmf) · [Mycophenolic acid](#tx-drug.mpa) · [Oral ruxolitinib](#tx-drug.ruxolitinib) · [Sirolimus](#tx-drug.sirolimus) · [Tacrolimus](#tx-drug.tacrolimus) · [Tofacitinib](#tx-drug.tofacitinib) · [Upadacitinib](#tx-drug.upadacitinib) · [Venetoclax](#tx-drug.venetoclax)
 - **Steroids and skin treatments** — [Dexamethasone](#tx-drug.dexamethasone) · [Methylprednisolone](#tx-drug.methylprednisolone) · [Prednisone](#tx-drug.prednisone) · [Systemic glucocorticoid therapy](#tx-pt.systemic-steroid) · [Topical corticosteroid](#tx-pt.topical-corticosteroid) · [Topical pimecrolimus](#tx-pt.pimecrolimus) · [Topical ruxolitinib](#tx-drug.rux-cream)
@@ -182,6 +182,19 @@ The cohort compared existing treatments. Blood testing and subsequent PCR testin
 
 [All indexed observations](DICTIONARY.md#drug.infliximab) · 3 HOST · 5 PATHOGEN · 0 context
 
+<a id="tx-drug.ifnb1a"></a>
+### Interferon beta-1a
+
+The influenza study compared people on and off interferon. CARE-MS I assigned interferon beta-1a or alemtuzumab and counted infections across causes.
+
+- **HOST** · Direct comparison · [Proportion reaching a hemagglutination inhibition threshold](EVIDENCE.md#care-ifn-flu) · MS-IFN-INFLUENZA
+  - People with multiple sclerosis with or without concurrent interferon beta-1a · Current therapy versus no interferon
+- **PATHOGEN** · Direct comparison · [People with an infection in the first-line trial](EVIDENCE.md#care1-events) · CARE-MS-I
+  - Previously untreated adults with relapsing-remitting multiple sclerosis in CARE-MS I · Alemtuzumab versus subcutaneous interferon beta-1a
+- Population · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
+
+[All indexed observations](DICTIONARY.md#drug.ifnb1a) · 2 HOST · 4 PATHOGEN · 0 context
+
 <a id="tx-pt.interferon-gamma-blockade"></a>
 ### Interferon gamma blockade
 
@@ -310,16 +323,16 @@ In recent-onset type 1 diabetes, the trial measured residual insulin secretion a
 <a id="tx-drug.alemtuzumab"></a>
 ### Alemtuzumab
 
-Memory cells remained in sampled skin after blood depletion. A small lymphoma series cannot establish what those cells contributed to clinical outcomes.
+CARE-MS I compared two treatments. The blood trajectory is from the alemtuzumab group. Recovery of total B cells need not imply recovery of memory or clearance of cells in tissue.
 
-- **HOST** · Treated series · [Remaining skin lymphocytes when circulating T cells were undetectable](EVIDENCE.md#skin-remains) · CLARK-CTCL
-  - Patients with refractory leukemic cutaneous T-cell lymphoma · Before and after alemtuzumab in the two compartments
-- **PATHOGEN** · Treated series · [Serious infectious complications during observation](EVIDENCE.md#skin-series-infection) · CLARK-CTCL
-  - Patients with refractory leukemic cutaneous T-cell lymphoma · Events described in the treated group
-- Population · [Immune intervention during cancer care](SETTINGS.md#malignancy)
+- **HOST** · Treated series · [B-cell and helper T-cell counts after treatment](EVIDENCE.md#care1-blood) · CARE-MS-I
+  - Previously untreated adults with relapsing-remitting multiple sclerosis in CARE-MS I · Within the alemtuzumab group relative to baseline
+- **PATHOGEN** · Direct comparison · [People with an infection in the first-line trial](EVIDENCE.md#care1-events) · CARE-MS-I
+  - Previously untreated adults with relapsing-remitting multiple sclerosis in CARE-MS I · Alemtuzumab versus subcutaneous interferon beta-1a
+- Population · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
 - IDSA · Supplementary Table 2, row 131 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.alemtuzumab) · 1 HOST · 1 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.alemtuzumab) · 7 HOST · 7 PATHOGEN · 0 context
 
 <a id="tx-drug.barzolvolimab"></a>
 ### Barzolvolimab
@@ -1453,7 +1466,7 @@ Two thresholds classified very different numbers of kidney recipients as respond
   - Adults with a functioning kidney graft at the start of the pandemic in Norway · Acquisition according to response threshold
 - Population · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
 
-[All indexed observations](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · 12 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · 13 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-pt.influenza-vaccine"></a>
 ### Seasonal influenza vaccine
@@ -1466,7 +1479,7 @@ The trial in adults with HIV distinguished responses to individual vaccine compo
   - Adults living with HIV in the Johannesburg vaccine trial · Inactivated influenza vaccine vs saline
 - Population · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
-[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 54 HOST · 20 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 55 HOST · 20 PATHOGEN · 1 context
 
 
 ## Vaccines against bacterial disease
@@ -1508,7 +1521,7 @@ Everyone in the myeloma comparison received the vaccine. One pneumonia was attri
   - A DARA/ATRA vaccination subgroup and separate myeloma controls without prior daratumumab · Daratumumab versus comparison patients in this series
 - Population · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
 
-[All indexed observations](DICTIONARY.md#pt.hib) · 5 HOST · 1 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.hib) · 6 HOST · 1 PATHOGEN · 0 context
 
 <a id="tx-pt.menc"></a>
 ### Meningococcal serogroup C immunization
@@ -1532,7 +1545,7 @@ The vaccine was a probe during randomized tralokinumab treatment. The investigat
   - Adults with moderate-to-severe atopic dermatitis in ECZTRA 5. · Tralokinumab versus placebo. Response required at least a threefold rise in binding IgG.
 - **PATHOGEN** · No directly indexed observation in this edition.
 
-[All indexed observations](DICTIONARY.md#pt.meningococcal) · 2 HOST · 0 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.meningococcal) · 3 HOST · 0 PATHOGEN · 0 context
 
 <a id="tx-pt.oral-cholera-vaccine"></a>
 ### Oral cholera vaccine

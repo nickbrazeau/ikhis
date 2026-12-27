@@ -1118,5 +1118,19 @@
       "ibr-iga-events",
       "btk-association"
     ]
+  },
+  {
+    "id": "care-den",
+    "name": "When an extension changes the denominator",
+    "entry": "care-late",
+    "start": "Which people were still contributing observations at the end of follow-up?",
+    "reading": "Use the safety table for adverse events and the cytometry sample counts for immune recovery. The pooled studies cannot be added to the original trials.",
+    "observations": [
+      "care2-extension",
+      "care2-events",
+      "care-b-subsets",
+      "care2-blood",
+      "camms-late"
+    ]
   }
 ]

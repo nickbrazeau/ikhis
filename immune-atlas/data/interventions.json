@@ -99,6 +99,15 @@
     "clinical_role": "Direct comparison"
   },
   {
+    "id": "drug.ifnb1a",
+    "group": "Signals between cells",
+    "note": "The influenza study compared people on and off interferon. CARE-MS I assigned interferon beta-1a or alemtuzumab and counted infections across causes.",
+    "host": "care-ifn-flu",
+    "host_role": "Direct comparison",
+    "clinical": "care1-events",
+    "clinical_role": "Direct comparison"
+  },
+  {
     "id": "pt.interferon-gamma-blockade",
     "group": "Signals between cells",
     "note": "A chart review used two definitions of ferritin normalization. A separate pediatric study recorded severe infections during treatment. Both concern emapalumab.",
@@ -187,12 +196,12 @@
   {
     "id": "drug.alemtuzumab",
     "group": "Cell activation, numbers and movement",
-    "note": "Memory cells remained in sampled skin after blood depletion. A small lymphoma series cannot establish what those cells contributed to clinical outcomes.",
+    "note": "CARE-MS I compared two treatments. The blood trajectory is from the alemtuzumab group. Recovery of total B cells need not imply recovery of memory or clearance of cells in tissue.",
     "reference_row": 131,
-    "host": "skin-remains",
+    "host": "care1-blood",
     "host_role": "Treated series",
-    "clinical": "skin-series-infection",
-    "clinical_role": "Treated series"
+    "clinical": "care1-events",
+    "clinical_role": "Direct comparison"
   },
   {
     "id": "drug.barzolvolimab",

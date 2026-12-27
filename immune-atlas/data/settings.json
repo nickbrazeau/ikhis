@@ -1300,6 +1300,27 @@
     "limit": "Disease, prior treatment and current therapy can all alter the immune measurements. The lymphoma series has no parallel untreated population."
   },
   {
+    "id": "ms-courses",
+    "name": "Lymphocyte depletion and follow-up in multiple sclerosis",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "care1-events",
+      "care2-events",
+      "care-years",
+      "care-serious",
+      "care2-extension",
+      "camms-late"
+    ],
+    "terms": [
+      "state.ms",
+      "drug.alemtuzumab",
+      "drug.ifnb1a"
+    ],
+    "who": "The first-line and previously treated CARE-MS trials, CAMMS223 and overlapping pooled or extension studies.",
+    "comparison": "Start with the separate two-year trials. In the pooled analysis examine any and serious events by year. Later studies follow selected participants.",
+    "limit": "For CARE-MS II the 435 in the safety group include nine originally assigned a different dose. Only nine people in total contribute to the late year 13 column. Those are separate counts."
+  },
+  {
     "id": "ms-treatment",
     "name": "Maintenance treatment for multiple sclerosis",
     "group": "Immune-directed treatment",

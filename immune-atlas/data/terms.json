@@ -7793,5 +7793,27 @@
     "aliases": [
       "Suspected shingles"
     ]
+  },
+  {
+    "id": "drug.ifnb1a",
+    "label": "Interferon beta-1a",
+    "definition": "A recombinant form of interferon beta. The multiple sclerosis studies include patients taking this treatment and trials that used it as an active comparator.",
+    "apart": "Administration of a drug is different from measuring a patient’s own interferon or adding interferon to isolated cells.",
+    "type": "perturbation",
+    "aliases": [
+      "Interferon β-1a",
+      "IFNβ-1a",
+      "IFNB-1a"
+    ]
+  },
+  {
+    "id": "mol.cd52",
+    "label": "CD52",
+    "definition": "A surface molecule on many mature lymphocytes and other leukocytes. Alemtuzumab binds this molecule.",
+    "apart": "A circulating lymphocyte count after therapy is not a measurement of CD52 expression or tissue depletion.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CAMPATH-1 antigen"
+    ]
   }
 ]

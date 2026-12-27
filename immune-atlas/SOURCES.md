@@ -34,6 +34,8 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | BMT-CTN-0201 | [23075175](#23075175) · [26409243](#26409243) · [31345792](#31345792) · [24982459](#24982459) · [27532508](#27532508) |
 | CADENZA | [35687757](#35687757) · [39091672](#39091672) |
 | CAPTIVATE-MRD | [37315225](#37315225) · [34618601](#34618601) |
+| CARE-MS-I | [28604916](#28604916) · [23122652](#23122652) |
+| CARE-MS-II | [28604916](#28604916) · [23122650](#23122650) · [37745914](#37745914) |
 | COMMUNITY-2022 | [36103621](#36103621) · [36949041](#36949041) |
 | COSTOP | [31714954](#31714954) · [26558729](#26558729) · [30596666](#30596666) |
 | DUKE-ATHYMIA | [34362576](#34362576) · [42205539](#42205539) |
@@ -481,6 +483,19 @@ J Infect Dis · [PMID 25977264](https://pubmed.ncbi.nlm.nih.gov/25977264/) · [D
 - Study · RSV2015 · [Serum and nasal antibodies before RSV exposure](EVIDENCE.md#rsv-baseline-selection)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
+
+<a id="28604916"></a>
+### Baker 2017 · 28604916
+
+**Interpreting Lymphocyte Reconstitution Data From the Pivotal Phase 3 Trials of Alemtuzumab.**
+
+JAMA Neurol · [PMID 28604916](https://pubmed.ncbi.nlm.nih.gov/28604916/) · [DOI](https://doi.org/10.1001/jamaneurol.2017.0676) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5710323/) · [Reviewed copy](https://jamanetwork.com/journals/jamaneurology/fullarticle/2630681) · Article and tables
+
+- Study · CARE-MS-I · [B-cell and helper T-cell counts after treatment](EVIDENCE.md#care1-blood)
+- Study · CARE-MS-II · [B-cell and helper T-cell counts after treatment](EVIDENCE.md#care2-blood)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT00530348](#reg-nct00530348) · [NCT00548405](#reg-nct00548405)
 
 <a id="35922124"></a>
 ### Balanescu 2022 · 35922124
@@ -1438,6 +1453,42 @@ Ann Rheum Dis · [PMID 15082469](https://pubmed.ncbi.nlm.nih.gov/15082469/) · [
 - Study · COHEN-ANAKINRA · [Swollen and tender joint counts during add-on therapy](EVIDENCE.md#ana-joints) · [Change in erythrocyte sedimentation rate on added anakinra](EVIDENCE.md#ana-esr) · [ACR20 response during add-on treatment](EVIDENCE.md#ana-response) · [Infections during added anakinra or placebo](EVIDENCE.md#ana-infections) · [Serious infections during added anakinra or placebo](EVIDENCE.md#ana-severe)
 - Participant groups · Adults (study description)
 - PubMed age headings · Middle Aged
+
+<a id="23122652"></a>
+### Cohen 2012 · 23122652
+
+**Alemtuzumab versus interferon beta 1a as first-line treatment for patients with relapsing-remitting multiple sclerosis: a randomised controlled phase 3 trial.**
+
+Lancet · [PMID 23122652](https://pubmed.ncbi.nlm.nih.gov/23122652/) · [DOI](https://doi.org/10.1016/s0140-6736%2812%2961769-3) · Abstract
+
+- Study · CARE-MS-I · [People with an infection in the first-line trial](EVIDENCE.md#care1-events)
+- Participant groups · Adults (study description)
+- PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
+- Registered studies · [NCT00530348](#reg-nct00530348)
+
+<a id="23122650"></a>
+### Coles 2012 · 23122650
+
+**Alemtuzumab for patients with relapsing multiple sclerosis after disease-modifying therapy: a randomised controlled phase 3 trial.**
+
+Lancet · [PMID 23122650](https://pubmed.ncbi.nlm.nih.gov/23122650/) · [DOI](https://doi.org/10.1016/s0140-6736%2812%2961768-1) · Abstract
+
+- Study · CARE-MS-II · [People with an infection after prior therapy](EVIDENCE.md#care2-events)
+- Participant groups · Adults (study description)
+- PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
+- Registered studies · [NCT00548405](#reg-nct00548405)
+
+<a id="37745914"></a>
+### Coles 2023 · 37745914
+
+**Safety and efficacy with alemtuzumab over 13 years in relapsing-remitting multiple sclerosis: final results from the open-label TOPAZ study.**
+
+Ther Adv Neurol Disord · [PMID 37745914](https://pubmed.ncbi.nlm.nih.gov/37745914/) · [DOI](https://doi.org/10.1177/17562864231194823) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10515516/) · Article and tables
+
+- Study · CARE-MS-II · [Annual percentage with infection during extended follow-up](EVIDENCE.md#care2-extension)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT00530348](#reg-nct00530348) · [NCT00548405](#reg-nct00548405) · [NCT00930553](#reg-nct00930553) · [NCT02255656](#reg-nct02255656)
 
 <a id="26893500"></a>
 ### Colombel 2017 · 26893500
@@ -3026,6 +3077,19 @@ J Allergy Clin Immunol · [PMID 28870461](https://pubmed.ncbi.nlm.nih.gov/288704
 - Reported setting · United States
 - PubMed age headings · Adolescent · Child
 - Registered studies · [NCT01430403](#reg-nct01430403)
+
+<a id="32539719"></a>
+### Gilmore 2020 · 32539719
+
+**Repopulation of T, B, and NK cells following alemtuzumab treatment in relapsing-remitting multiple sclerosis.**
+
+J Neuroinflammation · [PMID 32539719](https://pubmed.ncbi.nlm.nih.gov/32539719/) · [DOI](https://doi.org/10.1186/s12974-020-01847-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7296935/) · Article and tables
+
+- Study · ALEM-SUBSETS · [Proportions of memory and naive B cells](EVIDENCE.md#care-b-subsets)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult
+- Registered studies · [NCT00548405](#reg-nct00548405) · [NCT00930553](#reg-nct00930553) · [NCT01307332](#reg-nct01307332)
 
 <a id="25963299"></a>
 ### Giri 2015 · 25963299
@@ -5147,6 +5211,17 @@ Transplant Proc · [PMID 35501173](https://pubmed.ncbi.nlm.nih.gov/35501173/) ·
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Middle Aged
 
+<a id="34929455"></a>
+### Maniscalco 2022 · 34929455
+
+**Interferon Beta-1a treatment promotes SARS-CoV-2 mRNA vaccine response in multiple sclerosis subjects.**
+
+Mult Scler Relat Disord · [PMID 34929455](https://pubmed.ncbi.nlm.nih.gov/34929455/) · [DOI](https://doi.org/10.1016/j.msard.2021.103455) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8683261/) · Article and tables
+
+- Study · NAPLES-MS-VACCINE · [Spike-binding IgG after mRNA vaccination](EVIDENCE.md#care-ifn-spike)
+- Participant groups · Adults (study description)
+- Reported setting · Italy
+
 <a id="36462570"></a>
 ### Manley 2023 · 36462570
 
@@ -5345,6 +5420,16 @@ Allergy · [PMID 40415544](https://pubmed.ncbi.nlm.nih.gov/40415544/) · [DOI](h
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Aged · Middle Aged · Young Adult
 - Registered studies · [NCT04538794](#reg-nct04538794)
+
+<a id="23925762"></a>
+### McCarthy 2013 · 23925762
+
+**Immune competence after alemtuzumab treatment of multiple sclerosis.**
+
+Neurology · [PMID 23925762](https://pubmed.ncbi.nlm.nih.gov/23925762/) · [DOI](https://doi.org/10.1212/wnl.0b013e3182a35215) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3885219/) · Article result excerpt
+
+- Study · ALEM-VACCINES · [Detectable IgG during treatment follow-up](EVIDENCE.md#care-prior-igg) · [Meningococcal group C and Hib responses](EVIDENCE.md#care-men)
+- PubMed age headings · Adult · Middle Aged · Young Adult
 
 <a id="38290045"></a>
 ### McCarthy 2024 · 38290045
@@ -7351,6 +7436,16 @@ Open Forum Infect Dis · [PMID 28491889](https://pubmed.ncbi.nlm.nih.gov/2849188
 - Participant groups · Adults (study description)
 - Reported setting · United States
 
+<a id="16380621"></a>
+### Schwid 2005 · 16380621
+
+**Immune response to influenza vaccine is maintained in patients with multiple sclerosis receiving interferon beta-1a.**
+
+Neurology · [PMID 16380621](https://pubmed.ncbi.nlm.nih.gov/16380621/) · [DOI](https://doi.org/10.1212/01.wnl.0000188901.12700.e0) · Abstract
+
+- Study · MS-IFN-INFLUENZA · [Proportion reaching a hemagglutination inhibition threshold](EVIDENCE.md#care-ifn-flu)
+- PubMed age headings · Adult · Middle Aged
+
 <a id="39047210"></a>
 ### Schäfer 2024 · 39047210
 
@@ -7851,6 +7946,18 @@ Hepatol Commun · [PMID 42319091](https://pubmed.ncbi.nlm.nih.gov/42319091/) · 
 - Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Middle Aged · Young Adult
+
+<a id="32583052"></a>
+### Steingo 2020 · 32583052
+
+**Long-term efficacy and safety of alemtuzumab in patients with RRMS: 12-year follow-up of CAMMS223.**
+
+J Neurol · [PMID 32583052](https://pubmed.ncbi.nlm.nih.gov/32583052/) · [DOI](https://doi.org/10.1007/s00415-020-09983-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7578137/) · Article and tables
+
+- Study · CAMMS223-LONG · [Infections among participants with long-term follow-up](EVIDENCE.md#camms-late)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT00050778](#reg-nct00050778) · [NCT00930553](#reg-nct00930553) · [NCT02255656](#reg-nct02255656)
 
 <a id="6235453"></a>
 ### Stevens 1984 · 6235453
@@ -8900,6 +9007,19 @@ Front Immunol · [PMID 25699049](https://pubmed.ncbi.nlm.nih.gov/25699049/) · [
 - Study · VIENNA-HYPOGAMMA · [Response to a new vaccine antigen during replacement](EVIDENCE.md#vienna-new)
 - Reported setting · Austria
 
+<a id="30289355"></a>
+### Wray 2019 · 30289355
+
+**Infection risk with alemtuzumab decreases over time: pooled analysis of 6-year data from the CAMMS223, CARE-MS I, and CARE-MS II studies and the CAMMS03409 extension study.**
+
+Mult Scler · [PMID 30289355](https://pubmed.ncbi.nlm.nih.gov/30289355/) · [DOI](https://doi.org/10.1177/1352458518796675) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6764150/) · Article and tables
+
+- Study · CAMMS-POOL · [Circulating lymphocytes by occurrence of infection](EVIDENCE.md#care-subgroup) · [Any infection by trial year](EVIDENCE.md#care-years) · [People with at least one serious infection by year](EVIDENCE.md#care-serious)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult
+- Registered studies · [NCT00050778](#reg-nct00050778) · [NCT00530348](#reg-nct00530348) · [NCT00548405](#reg-nct00548405) · [NCT00930553](#reg-nct00930553)
+
 <a id="24763133"></a>
 ### Wyant 2015 · 24763133
 
@@ -9406,6 +9526,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · United States
 - Linked reports · [24295807](#24295807) · [25963299](#25963299)
 
+<a id="reg-nct00050778"></a>
+### [NCT00050778](https://clinicaltrials.gov/study/NCT00050778) · A Phase II Study Comparing Low- and High-Dose Alemtuzumab and High-Dose Rebif® in Patients With Early, Active Relapsing-Remitting Multiple Sclerosis
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 50 Years
+- Registry location summary · Multi-country
+- Linked reports · [30289355](#30289355) · [32583052](#32583052)
+
 <a id="reg-nct00065442"></a>
 ### [NCT00065442](https://clinicaltrials.gov/study/NCT00065442) · Provenge® (Sipuleucel-T) Active Cellular Immunotherapy Treatment of Metastatic Prostate Cancer After Failing Hormone Therapy
 
@@ -9540,6 +9668,22 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [21719096](#21719096) · [23962535](#23962535)
 
+<a id="reg-nct00530348"></a>
+### [NCT00530348](https://clinicaltrials.gov/study/NCT00530348) · Comparison of Alemtuzumab and Rebif® Efficacy in Multiple Sclerosis, Study One
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 50 Years
+- Registry location summary · Multi-country
+- Linked reports · [23122652](#23122652) · [28604916](#28604916) · [30289355](#30289355) · [37745914](#37745914)
+
+<a id="reg-nct00548405"></a>
+### [NCT00548405](https://clinicaltrials.gov/study/NCT00548405) · Comparison of Alemtuzumab and Rebif® Efficacy in Multiple Sclerosis, Study Two
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 55 Years
+- Registry location summary · Multi-country
+- Linked reports · [23122650](#23122650) · [28604916](#28604916) · [30289355](#30289355) · [32539719](#32539719) · [37745914](#37745914)
+
 <a id="reg-nct00574288"></a>
 ### [NCT00574288](https://clinicaltrials.gov/study/NCT00574288) · Daratumumab (HuMax®-CD38) Safety Study in Multiple Myeloma
 
@@ -9663,6 +9807,13 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · United States
 - Linked reports · [25237196](#25237196) · [NCT00920218](#nct00920218)
+
+<a id="reg-nct00930553"></a>
+### [NCT00930553](https://clinicaltrials.gov/study/NCT00930553) · An Extension Protocol for Multiple Sclerosis Patients Who Participated in Genzyme-Sponsored Studies of Alemtuzumab
+
+- Register · ClinicalTrials.gov
+- Registry location summary · Multi-country
+- Linked reports · [30289355](#30289355) · [32539719](#32539719) · [32583052](#32583052) · [37745914](#37745914)
 
 <a id="reg-nct00973154"></a>
 ### [NCT00973154](https://clinicaltrials.gov/study/NCT00973154) · Corticosteroid Treatment for Community-Acquired Pneumonia - The STEP Trial
@@ -9810,6 +9961,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 18 Years – 39 Years
 - Registry location summary · South Africa
 - Linked reports · [25184864](#25184864) · [38743692](#38743692)
+
+<a id="reg-nct01307332"></a>
+### [NCT01307332](https://clinicaltrials.gov/study/NCT01307332) · Advanced MRI Measures of Repair in Alemtuzumab Treated Patients
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 50 Years
+- Registry location summary · Canada
+- Linked reports · [32539719](#32539719)
 
 <a id="reg-nct01335139"></a>
 ### [NCT01335139](https://clinicaltrials.gov/study/NCT01335139) · Long-Term Effects of Sublingual Grass Therapy
@@ -10237,6 +10396,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 13 Years
 - Registry location summary · Multi-country
 - Linked reports · [28754491](#28754491) · [NCT02247739](#nct02247739)
+
+<a id="reg-nct02255656"></a>
+### [NCT02255656](https://clinicaltrials.gov/study/NCT02255656) · Phase IIIB-IV Long-Term Follow-up Study for Patients Who Participated in CAMMS03409
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [32583052](#32583052) · [37745914](#37745914)
 
 <a id="reg-nct02260986"></a>
 ### [NCT02260986](https://clinicaltrials.gov/study/NCT02260986) · Study to Assess the Efficacy and Long-term Safety of Dupilumab (REGN668/SAR231893) in Adult Participants With Moderate-to-Severe Atopic Dermatitis

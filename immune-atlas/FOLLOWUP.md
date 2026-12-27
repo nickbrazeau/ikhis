@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 65 comparisons trace who was measured and who contributed an event. In 39, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 66 comparisons trace who was measured and who contributed an event. In 39, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -34,11 +34,11 @@ The reported clinical episode began before the linked immune assessment. The lat
 
 [Immune tests after suspected shingles](#rzv-cll-time)
 
-## Uncertain order · 11
+## Uncertain order · 12
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time)
+[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count)
 
 ## Group results only · 14
 
@@ -1085,3 +1085,19 @@ Questions · [Two measures of recall in leukemia](ATLAS.md#rzv-cll)
 - PATHOGEN · [Reported COVID-19 death](EVIDENCE.md#improve-clinical)
 
 Questions · [A randomized comparison among treated patients](ATLAS.md#improve-booster)
+
+<a id="care-count"></a>
+### Infection within the lymphocyte sampling window
+
+**Uncertain order** · CAMMS-POOL
+
+**Who and when** — The pooled analysis divided participants by infections beginning in the interval around each measurement. The annual event table covers broader follow-up.
+
+**Finding** — Median subset counts were similar with and without an infection during the sampling interval.
+
+**Limits** — A blood draw can follow onset within a window. The treatment groups also differed in their treatment and prophylaxis histories.
+
+- HOST · [Circulating lymphocytes by occurrence of infection](EVIDENCE.md#care-subgroup) · Association reported here
+- PATHOGEN · [Any infection by trial year](EVIDENCE.md#care-years)
+
+Questions · [Populations that return at different times](ATLAS.md#care-recovery)

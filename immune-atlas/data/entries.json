@@ -384,7 +384,8 @@
       "thymus-replacement",
       "tracking-clones",
       "cell-turnover",
-      "post-transplant-recall"
+      "post-transplant-recall",
+      "care-recovery"
     ]
   },
   {
@@ -2054,7 +2055,8 @@
       "cell-recruitment",
       "circulating-lymphocytes",
       "skin-barrier",
-      "pertussis-recall"
+      "pertussis-recall",
+      "care-recovery"
     ]
   },
   {
@@ -2848,7 +2850,75 @@
       "follicle-help",
       "baff-vaccine",
       "baff-safety",
-      "cll-recovery"
+      "cll-recovery",
+      "care-recovery"
+    ]
+  },
+  {
+    "id": "care-recovery",
+    "family": "F06",
+    "name": "Populations that return at different times",
+    "question": "Is a recovered total B-cell count enough to infer recovery of immune memory?",
+    "link": "Shared trial",
+    "observations": [
+      "care1-blood",
+      "care2-blood",
+      "care-b-subsets",
+      "care1-events",
+      "care2-events",
+      "care-subgroup",
+      "care-years"
+    ],
+    "terms": [
+      "fn.differentiate",
+      "state.ms",
+      "drug.alemtuzumab",
+      "mol.cd52",
+      "cell.naive-b",
+      "cell.memory-b",
+      "cell.cd4"
+    ],
+    "host": "In both CARE-MS trials the mean B-cell count regained its starting level by month six while CD4 counts were still low. A smaller study found a higher naive fraction alongside a persistent reduction in the memory fraction.",
+    "clinical": "More alemtuzumab recipients reported infections over two years in each trial. In pooled analyses the total cell counts looked similar for participants with and without infection within a sampling window.",
+    "reading": "Group recovery and individual discrimination ask different questions. A mean count can recover while the distribution of cell states differs markedly from baseline.",
+    "boundary": "The subset study included selected samples from several cohorts. Overlapping windows do not establish whether a change preceded illness. The clinical contrasts compare treatment strategies, not assigned cell counts.",
+    "related": [
+      "baff-subsets",
+      "care-vaccine",
+      "care-late",
+      "adult-renewal",
+      "resident-cells"
+    ]
+  },
+  {
+    "id": "care-late",
+    "family": "F06",
+    "name": "Who contributes to late follow-up?",
+    "question": "How far can an early blood result be compared with infection frequencies many years later?",
+    "link": "Related observations",
+    "observations": [
+      "care2-blood",
+      "care-b-subsets",
+      "care2-events",
+      "care-years",
+      "care-serious",
+      "care2-extension",
+      "camms-late"
+    ],
+    "terms": [
+      "fn.differentiate",
+      "state.ms",
+      "drug.alemtuzumab",
+      "design.repeat-report",
+      "design.risk-set"
+    ],
+    "host": "The cytometry series illustrates selection at each visit. Up to 23 samples contributed to baseline subset testing and only four remained available at month 48.",
+    "clinical": "In CARE-MS II, 435 patients contributed to the initial safety group. The final year included nine. The 12-year CAMMS223 analysis selected 60 of 108 initial recipients even for its early estimates.",
+    "reading": "Follow-up can describe what occurred among those still observed. A decline in annual percentages can reflect who returned, how long observation continued, changes in care or changes in disease.",
+    "boundary": "The pooled publication, parent trials and extensions share participants. There is no sustained randomized comparison over the full interval or person-by-person link between the cytometry subset and late infection.",
+    "related": [
+      "care-recovery",
+      "care-vaccine"
     ]
   },
   {
@@ -4853,7 +4923,41 @@
       "methotrexate-response",
       "thymic-antibody",
       "tralo-vaccines",
-      "baff-vaccine"
+      "baff-vaccine",
+      "care-vaccine"
+    ]
+  },
+  {
+    "id": "care-vaccine",
+    "family": "F09",
+    "name": "Antibody response after changes in cell populations",
+    "question": "Do earlier antibody, response to a vaccine and clinical events recover in parallel?",
+    "link": "Related observations",
+    "observations": [
+      "care-prior-igg",
+      "care-men",
+      "care-ifn-flu",
+      "care-ifn-spike",
+      "care1-events",
+      "care2-events",
+      "care-serious"
+    ],
+    "terms": [
+      "fn.produce-and-deploy-antibodies",
+      "drug.alemtuzumab",
+      "drug.ifnb1a",
+      "state.ms",
+      "read.vaccine-antibody",
+      "hm.antibody-threshold-attainment"
+    ],
+    "host": "The alemtuzumab pilot found retained viral antibody and new responses to conjugate vaccination. Separate studies during interferon treatment used an influenza titer cutoff and a post-vaccination spike-binding concentration.",
+    "clinical": "The randomized trials found between-group differences in the broad infection outcome. Serious infections were much less common in the pooled annual tables.",
+    "reading": "A detectable antibody can persist through changes in circulating cells. Demonstrating a response to one vaccine adds a functional observation, but each antigen, time and threshold matters.",
+    "boundary": "The clinical comparisons do not follow the individual vaccine responders. Healthy controls, historical controls and people with the same diagnosis on other treatments are different reference groups.",
+    "related": [
+      "care-recovery",
+      "treatment-antibodies",
+      "circulating-lymphocytes"
     ]
   },
   {

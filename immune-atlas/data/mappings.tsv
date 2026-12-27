@@ -81,6 +81,7 @@ drug.everolimus	Ingredient	RxNorm:141704	everolimus	07-Dec-2026	2026-12-27	Ingre
 drug.fingolimod	Ingredient	RxNorm:1012892	fingolimod	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.hydroxyurea	Ingredient	RxNorm:5552	hydroxyurea	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.ibrutinib	Ingredient	RxNorm:1442981	ibrutinib	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.ifnb1a	Ingredient	RxNorm:75917	interferon beta-1a	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.infliximab	Ingredient	RxNorm:191831	infliximab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.ipilimumab	Ingredient	RxNorm:1094833	ipilimumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.iptacopan	Ingredient	RxNorm:2671061	iptacopan	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
@@ -234,6 +235,8 @@ mol.cd4	Encoding gene	HGNC:1678	CD4	UniProtKB cross-reference	2026-12-27	-	UniPr
 mol.cd4	Human protein	UniProtKB:P01730	T-cell surface glycoprotein CD4	Reviewed human record	2026-12-27	-	HGNC:1678
 mol.cd40l	Encoding gene	HGNC:11935	CD40LG	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P29965
 mol.cd40l	Human protein	UniProtKB:P29965	CD40 ligand	Reviewed human record	2026-12-27	-	HGNC:11935
+mol.cd52	Encoding gene	HGNC:1804	CD52	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P31358
+mol.cd52	Human protein	UniProtKB:P31358	CAMPATH-1 antigen	Reviewed human record	2026-12-27	-	HGNC:1804
 mol.cd56	Encoding gene	HGNC:7656	NCAM1	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P13591
 mol.cd56	Human protein	UniProtKB:P13591	Neural cell adhesion molecule 1	Reviewed human record	2026-12-27	-	HGNC:7656
 mol.cd86	Encoding gene	HGNC:1705	CD86	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P42081
