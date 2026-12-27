@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 117 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 119 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -24,7 +24,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Immune-directed treatment
 
-[Allergen exposure, avoidance and immunotherapy](#allergy) · [Asthma, rhinitis and nasal polyps during TSLP treatment](#airway-tslp) · [BTK inhibitor treatment in leukemia](#btki) · [Belimumab trials in lupus](#baff-trials) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Biologic treatment in UK lupus care](#bilag) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Cold agglutinin disease during therapy](#cold-agglutinin) · [Elotuzumab combinations in myeloma](#myeloma-elotuzumab) · [Immune intervention during cancer care](#malignancy) · [Lymphocyte depletion and follow-up in multiple sclerosis](#ms-courses) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Myeloma during CD38-directed therapy](#cd38) · [Persistent anemia during treatment for PNH](#pnh-anemia) · [Residual disease and continued treatment](#cap-leukemia) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
+[Allergen exposure, avoidance and immunotherapy](#allergy) · [Asthma, rhinitis and nasal polyps during TSLP treatment](#airway-tslp) · [BTK inhibitor treatment in leukemia](#btki) · [Belimumab trials in lupus](#baff-trials) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Biologic treatment in UK lupus care](#bilag) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Cold agglutinin disease during therapy](#cold-agglutinin) · [Elotuzumab combinations in myeloma](#myeloma-elotuzumab) · [Immune intervention during cancer care](#malignancy) · [Lymphocyte depletion and follow-up in multiple sclerosis](#ms-courses) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Myeloma during CD38-directed therapy](#cd38) · [Persistent anemia during treatment for PNH](#pnh-anemia) · [Repeated tuberculosis screening during biologic therapy](#biologic-retest) · [Residual disease and continued treatment](#cap-leukemia) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
 
 ## Chronic disease and surgery
 
@@ -32,7 +32,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Prevention and community follow-up
 
-[Booster vaccination during leukemia treatment](#improve) · [Childhood vaccination against varicella](#varicella) · [Clinical endpoints in prevention trials among older adults](#prevention-older) · [Early invasive disease and maternal antibody](#newborn-illness) · [Enteric illness and growth in early life](#growth) · [Exercise and reported respiratory illness](#physical-activity) · [Health care work and community screening](#work-outbreak) · [Household and community influenza surveillance](#influenza-exposure) · [Immune measurements at birth or in infancy](#newborn-response) · [Infant passive immunization](#infant-passive) · [Longer observation after vaccination](#vaccine-time) · [Malaria follow-up in community studies](#seasonal-malaria) · [Respiratory surveillance at different ages](#rsv-course) · [Scheduled surveys and clinical illness in Uganda](#uganda-surveys) · [Seasonal vaccination across age groups](#influenza-vaccine) · [Shingles vaccination in leukemia](#cll-zoster) · [Two vaccine sites and one continuing cohort](#kilifi) · [Vaccination in pregnancy and early life](#maternal) · [Zoster prevention in later adulthood](#zoster-age)
+[Booster vaccination during leukemia treatment](#improve) · [Childhood vaccination against varicella](#varicella) · [Clinical endpoints in prevention trials among older adults](#prevention-older) · [Early invasive disease and maternal antibody](#newborn-illness) · [Enteric illness and growth in early life](#growth) · [Exercise and reported respiratory illness](#physical-activity) · [Health care work and community screening](#work-outbreak) · [Household and community influenza surveillance](#influenza-exposure) · [Immune measurements at birth or in infancy](#newborn-response) · [Infant passive immunization](#infant-passive) · [Longer observation after vaccination](#vaccine-time) · [Malaria follow-up in community studies](#seasonal-malaria) · [Respiratory surveillance at different ages](#rsv-course) · [Scheduled surveys and clinical illness in Uganda](#uganda-surveys) · [Seasonal vaccination across age groups](#influenza-vaccine) · [Shingles vaccination in leukemia](#cll-zoster) · [Tuberculosis disease in adolescent vaccine trials](#bcg-revaccination) · [Two vaccine sites and one continuing cohort](#kilifi) · [Vaccination in pregnancy and early life](#maternal) · [Zoster prevention in later adulthood](#zoster-age)
 
 ## Course during or after illness
 
@@ -1415,6 +1415,24 @@ Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival) ·
 - APPLY-PNH · [Participants with nonserious upper respiratory infection](EVIDENCE.md#apply-airway)
 - APPOINT-PNH · [Participants with nonserious upper respiratory infection](EVIDENCE.md#appoint-airway)
 
+<a id="biologic-retest"></a>
+### Repeated tuberculosis screening during biologic therapy
+
+People receiving biologic therapy for bowel or rheumatic disease were tested again during care. Some had negative screening at entry.
+
+**Comparison** — Compare an initially positive result, a later return to negative and separately documented disease. Check who could return for testing.
+
+**Limits** — Maintenance of the original therapy, decisions about preventive care and baseline reactivity select different groups. A positive result can itself change subsequent care.
+
+Dictionary · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Targeted immunomodulatory drug](DICTIONARY.md#pt.targeted-immunomodulator) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease)
+
+Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
+
+- THOMAS2020-RESCREEN · [Tuberculosis during long follow-up](EVIDENCE.md#athens-disease)
+- PAPAY2012-RETEST · [Tuberculosis during the retesting study](EVIDENCE.md#ibd-tb)
+- LEE2018-SERIAL · [Persistent positive test followed by tuberculosis](EVIDENCE.md#lee-course)
+- KIM2020-RESCREEN · [Active tuberculosis by conversion status](EVIDENCE.md#kim-disease)
+
 <a id="cap-leukemia"></a>
 ### Residual disease and continued treatment
 
@@ -2114,6 +2132,22 @@ Dictionary · [Recombinant zoster vaccine (adjuvanted gE subunit)](DICTIONARY.md
 Questions · [Two measures of recall in leukemia](ATLAS.md#rzv-cll)
 
 - RZV-CLL · [Clinically suspected shingles after vaccination](EVIDENCE.md#rzv-cll-history)
+
+<a id="bcg-revaccination"></a>
+### Tuberculosis disease in adolescent vaccine trials
+
+Two randomized trials enrolled South African adolescents with negative blood screening at baseline.
+
+**Comparison** — The trials studied new or persistent positivity on an immune test. The clinical records here count actual tuberculosis disease separately.
+
+**Limits** — The modified analysis populations and safety populations differ. Disease was uncommon and neither study was powered for clinical efficacy against disease.
+
+Dictionary · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease) · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis)
+
+Questions · [Revaccination and persistent blood-test responses](ATLAS.md#bcg-conversion)
+
+- NCT02075203 · [Reported clinical tuberculosis in the first trial](EVIDENCE.md#bcg-first-disease)
+- NCT04152161 · [Tuberculosis cases in the safety population](EVIDENCE.md#bcg-confirm-disease)
 
 <a id="kilifi"></a>
 ### Two vaccine sites and one continuing cohort

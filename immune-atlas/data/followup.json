@@ -1011,5 +1011,33 @@
     "sequence": "The assay came first. The symptom model then included only visits with a positive smear in the next year.",
     "finding": "The clinical associations went in different directions for two measured response patterns.",
     "limit": "The denominator here excludes negative visits and molecular-only detections. This comparison cannot determine whether a response prevented infection."
+  },
+  {
+    "id": "bcg-testing",
+    "name": "Vaccine response and six confirmed cases",
+    "questions": [
+      "bcg-conversion"
+    ],
+    "measurement": "bcg-confirm-cells",
+    "clinical": "bcg-confirm-disease",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The immunology subset came from the youngest participants at one site. The case count came from the full safety population.",
+    "finding": "An increased CD4 response was observed in the substudy. The clinical report gives three cases per group.",
+    "limit": "The group contrast cannot establish whether any of the cases came from the immune substudy or how an individual response related to disease."
+  },
+  {
+    "id": "kim-order",
+    "name": "Conversion during biologic treatment and active disease",
+    "questions": [
+      "tb-retesting"
+    ],
+    "measurement": "kim-change",
+    "clinical": "kim-disease",
+    "association": "kim-disease",
+    "timing": "Uncertain order",
+    "sequence": "An initial negative result preceded retesting. The abstract does not place every episode of tuberculosis relative to the new result.",
+    "finding": "The authors compared disease proportions in converters and nonconverters.",
+    "limit": "Clinical workup can affect the timing of repeat testing. These proportions cannot be read as future event probabilities."
   }
 ]

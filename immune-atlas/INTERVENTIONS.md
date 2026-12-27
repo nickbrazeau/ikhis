@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 151 interventions. 130 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 153 interventions. 132 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -27,7 +27,7 @@ The atlas has named entries matching **42 of 234 agents** in [IDSA 2026, Part 1,
 
 ## Find an intervention
 
-- **Signals between cells** — [Adalimumab](#tx-drug.adalimumab) · [Anakinra](#tx-drug.anakinra) · [Anti-TNF therapy](#tx-pt.anti-tnf-therapy) · [Belimumab](#tx-drug.belimumab) · [Bimekizumab](#tx-drug.bimekizumab) · [Canakinumab](#tx-drug.canakinumab) · [Dupilumab (anti-IL-4 receptor α)](#tx-pt.dupilumab) · [Emapalumab](#tx-drug.emapalumab) · [Etanercept](#tx-drug.etanercept) · [Infliximab](#tx-drug.infliximab) · [Interferon beta-1a](#tx-drug.ifnb1a) · [Interferon gamma blockade](#tx-pt.interferon-gamma-blockade) · [Interferon gamma therapy](#tx-drug.ifng) · [Interleukin-2 as a treatment](#tx-drug.il2) · [Secukinumab](#tx-drug.secukinumab) · [Tezepelumab](#tx-drug.tezepelumab) · [Tocilizumab](#tx-drug.tocilizumab) · [Tralokinumab (anti-IL-13)](#tx-pt.tralokinumab) · [Ustekinumab (anti-IL-12/23)](#tx-pt.ustekinumab)
+- **Signals between cells** — [Adalimumab](#tx-drug.adalimumab) · [Anakinra](#tx-drug.anakinra) · [Anti-TNF therapy](#tx-pt.anti-tnf-therapy) · [Belimumab](#tx-drug.belimumab) · [Bimekizumab](#tx-drug.bimekizumab) · [Canakinumab](#tx-drug.canakinumab) · [Dupilumab (anti-IL-4 receptor α)](#tx-pt.dupilumab) · [Emapalumab](#tx-drug.emapalumab) · [Etanercept](#tx-drug.etanercept) · [Infliximab](#tx-drug.infliximab) · [Interferon beta-1a](#tx-drug.ifnb1a) · [Interferon gamma blockade](#tx-pt.interferon-gamma-blockade) · [Interferon gamma therapy](#tx-drug.ifng) · [Interleukin-2 as a treatment](#tx-drug.il2) · [Secukinumab](#tx-drug.secukinumab) · [Targeted immunomodulatory drug](#tx-pt.targeted-immunomodulator) · [Tezepelumab](#tx-drug.tezepelumab) · [Tocilizumab](#tx-drug.tocilizumab) · [Tralokinumab (anti-IL-13)](#tx-pt.tralokinumab) · [Ustekinumab (anti-IL-12/23)](#tx-pt.ustekinumab)
 - **Cell activation, numbers and movement** — [Abatacept](#tx-drug.abatacept) · [Alemtuzumab](#tx-drug.alemtuzumab) · [Barzolvolimab](#tx-drug.barzolvolimab) · [Belatacept](#tx-drug.belatacept) · [Daratumumab](#tx-drug.daratumumab) · [Elotuzumab](#tx-drug.elotuzumab) · [Fingolimod](#tx-drug.fingolimod) · [Immune checkpoint inhibitor therapy](#tx-pt.checkpoint) · [Ipilimumab](#tx-drug.ipilimumab) · [Isatuximab](#tx-drug.isatuximab) · [Litifilimab](#tx-drug.litifilimab) · [Mavorixafor (CXCR4 antagonist)](#tx-pt.mavorixafor) · [Nivolumab](#tx-drug.nivolumab) · [Ocrelizumab](#tx-drug.ocrelizumab) · [Plerixafor](#tx-drug.plerixafor) · [Rituximab](#tx-drug.rituximab) · [Vedolizumab (anti-α4β7 integrin)](#tx-pt.vedolizumab)
 - **Drugs acting within cells** — [Abrocitinib](#tx-drug.abrocitinib) · [Acalabrutinib](#tx-drug.acalabrutinib) · [Azacitidine](#tx-drug.azacitidine) · [Baricitinib](#tx-drug.baricitinib) · [Ciclosporin](#tx-drug.ciclosporin) · [Conventional systemic immunosuppressant](#tx-pt.conventional-systemic-immunosuppressant) · [Everolimus](#tx-drug.everolimus) · [Hydroxyurea](#tx-drug.hydroxyurea) · [Ibrutinib](#tx-drug.ibrutinib) · [Janus kinase inhibitor](#tx-pt.jak-inhibitor) · [Lenalidomide](#tx-drug.lenalidomide) · [Methotrexate treatment](#tx-pt.methotrexate) · [Mycophenolate mofetil](#tx-drug.mmf) · [Mycophenolic acid](#tx-drug.mpa) · [Oral ruxolitinib](#tx-drug.ruxolitinib) · [Sirolimus](#tx-drug.sirolimus) · [Tacrolimus](#tx-drug.tacrolimus) · [Tofacitinib](#tx-drug.tofacitinib) · [Upadacitinib](#tx-drug.upadacitinib) · [Venetoclax](#tx-drug.venetoclax)
 - **Steroids and skin treatments** — [Dexamethasone](#tx-drug.dexamethasone) · [Methylprednisolone](#tx-drug.methylprednisolone) · [Prednisone](#tx-drug.prednisone) · [Systemic glucocorticoid therapy](#tx-pt.systemic-steroid) · [Topical corticosteroid](#tx-pt.topical-corticosteroid) · [Topical pimecrolimus](#tx-pt.pimecrolimus) · [Topical ruxolitinib](#tx-drug.rux-cream)
@@ -35,7 +35,7 @@ The atlas has named entries matching **42 of 234 agents** in [IDSA 2026, Part 1,
 - **Cell therapies, grafts and surgery** — [Autologous cell therapy for X-linked CGD](#tx-pt.cgd-autologous) · [Autologous hematopoietic cell transplantation](#tx-pt.autograft) · [Cardiac surgery with cardiopulmonary bypass](#tx-pt.cardiac-bypass) · [CD19-directed cellular therapy](#tx-pt.cd19-care) · [Dendritic cell immunotherapy](#tx-pt.dc-immunotherapy) · [Marnetegragene autotemcel](#tx-pt.marne-cel) · [Omidubicel](#tx-pt.expanded-cord) · [Sipuleucel-T](#tx-drug.sipuleucel) · [Source of donor blood-forming cells](#tx-pt.graft-source) · [Thymectomy](#tx-pt.thymectomy) · [Thymus tissue implantation](#tx-pt.thymus-graft) · [Tisagenlecleucel](#tx-drug.tisa) · [Transfer of antigen-specific T cells](#tx-pt.transfer-tcells) · [Umbilical cord blood transplantation](#tx-pt.cord-graft)
 - **Infection prevention and monitoring** — [Antifungal prophylaxis](#tx-pt.antifungal-prophylaxis) · [Antimicrobial chemoprophylaxis](#tx-pt.antimicrobial-chemoprophylaxis) · [Antiretroviral therapy for HIV](#tx-pt.art) · [Antiviral prophylaxis](#tx-pt.antiviral-prophylaxis) · [Co-trimoxazole prophylaxis](#tx-pt.cotrimoxazole-prophylaxis) · [Immune monitoring strategy](#tx-pt.monitoring) · [Penicillin prophylaxis](#tx-drug.penicillin) · [Preemptive antiviral strategy](#tx-pt.preemptive)
 - **Influenza, COVID-19 and maternal vaccines** — [COVID-19 vaccination](#tx-pt.covid-vaccine) · [High-dose influenza vaccine](#tx-pt.enhanced-flu) · [Maternal influenza vaccination](#tx-pt.maternal-flu) · [Maternal RSV vaccination](#tx-pt.maternal-rsv) · [Maternal vaccination against group B streptococcus](#tx-pt.maternal-gbs) · [MF59-adjuvanted influenza vaccination](#tx-pt.mf59) · [SARS-CoV-2 mRNA vaccine](#tx-pt.sars-cov-2-mrna-vaccine) · [Seasonal influenza vaccine](#tx-pt.influenza-vaccine)
-- **Vaccines against bacterial disease** — [BCG vaccination](#tx-pt.bcg) · [Childhood pertussis vaccination](#tx-pt.pertussis) · [Haemophilus influenzae type b conjugate vaccine](#tx-pt.hib) · [Meningococcal serogroup C immunization](#tx-pt.menc) · [Meningococcal vaccination](#tx-pt.meningococcal) · [Oral cholera vaccine](#tx-pt.oral-cholera-vaccine) · [Pneumococcal conjugate vaccine](#tx-pt.pneumococcal-conjugate-vaccine) · [Pneumococcal polysaccharide vaccine](#tx-pt.pneumococcal-polysaccharide-vaccine) · [Pneumococcal vaccine](#tx-pt.pneumococcal-vaccine) · [Tetanus toxoid vaccination](#tx-pt.tetanus) · [Toxoid immunization](#tx-pt.toxoid)
+- **Vaccines against bacterial disease** — [BCG vaccination](#tx-pt.bcg) · [Childhood pertussis vaccination](#tx-pt.pertussis) · [H4:IC31 vaccine candidate](#tx-pt.h4) · [Haemophilus influenzae type b conjugate vaccine](#tx-pt.hib) · [Meningococcal serogroup C immunization](#tx-pt.menc) · [Meningococcal vaccination](#tx-pt.meningococcal) · [Oral cholera vaccine](#tx-pt.oral-cholera-vaccine) · [Pneumococcal conjugate vaccine](#tx-pt.pneumococcal-conjugate-vaccine) · [Pneumococcal polysaccharide vaccine](#tx-pt.pneumococcal-polysaccharide-vaccine) · [Pneumococcal vaccine](#tx-pt.pneumococcal-vaccine) · [Tetanus toxoid vaccination](#tx-pt.tetanus) · [Toxoid immunization](#tx-pt.toxoid)
 - **Other vaccines** — [Childhood varicella vaccination](#tx-pt.varicella) · [Hepatitis B vaccine](#tx-pt.hepatitis-b-vaccine) · [Human papillomavirus vaccination](#tx-pt.hpv-vaccine) · [Inactivated varicella-zoster virus vaccine](#tx-pt.inactivated-vzv-vaccine) · [Live attenuated zoster vaccine](#tx-pt.live-zoster-vaccine) · [Measles, mumps and rubella vaccination](#tx-pt.mmr) · [Rabies vaccination as an immune probe](#tx-pt.rabies-vaccine) · [Recombinant zoster vaccine (adjuvanted gE subunit)](#tx-pt.recombinant-zoster-vaccine) · [RTS,S malaria vaccination](#tx-pt.rtss) · [Tick-borne encephalitis vaccine](#tx-pt.tick-borne-encephalitis-vaccine) · [Yellow fever vaccination](#tx-pt.yellow-fever-vaccine)
 - **Diagnostic and experimental probes** — [Additional vaccine dose](#tx-pt.booster) · [Diagnostic vaccine challenge](#tx-pt.diagnostic-vaccine-challenge) · [Ex vivo stimulation with a microbial preparation](#tx-pt.ex-vivo-microbial-stimulation) · [Ex vivo stimulation with interferon beta](#tx-pt.ex-vivo-interferon-beta) · [Non-infectious skin blister challenge (cantharidin)](#tx-pt.cantharidin-blister-challenge) · [Pilocarpine](#tx-drug.pilocarpine) · [Vaccination with a new antigen](#tx-pt.new-antigen-vaccination)
 - **Allergen exposure and nutrition** — [Child nutrition support](#tx-pt.nutrition) · [Early peanut exposure in a prevention trial](#tx-pt.peanut-early) · [Fucose supplementation](#tx-pt.fucose) · [Grass pollen immunotherapy](#tx-pt.grass) · [House dust mite allergen immunotherapy](#tx-pt.mite-allergen) · [Iron supplementation](#tx-pt.iron) · [Peanut oral immunotherapy](#tx-pt.peanut-oit) · [Zinc supplementation](#tx-pt.zinc)
@@ -82,7 +82,7 @@ The registry compares periods around the first course. Disease activity and care
   - People aged 6–87 with inflammatory bowel disease starting anti-TNF treatment at five Swedish hospitals in 1999–2016 · First year on treatment versus the preceding year
 - Population · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
-[All indexed observations](DICTIONARY.md#pt.anti-tnf-therapy) · 12 HOST · 24 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.anti-tnf-therapy) · 16 HOST · 26 PATHOGEN · 0 context
 
 <a id="tx-drug.belimumab"></a>
 ### Belimumab
@@ -247,6 +247,19 @@ Secukinumab was the active comparator. Each result applies to the trial’s two 
 - IDSA · Supplementary Table 2, row 47 (ingredient name)
 
 [All indexed observations](DICTIONARY.md#drug.secukinumab) · 1 HOST · 1 PATHOGEN · 0 context
+
+<a id="tx-pt.targeted-immunomodulator"></a>
+### Targeted immunomodulatory drug
+
+This mixed biologic cohort compared screening results and disease by conversion status. The groups differed in age and treatment history.
+
+- **HOST** · Treated series · [Conversion of a previously negative blood test](EVIDENCE.md#kim-change) · KIM2020-RESCREEN
+  - People with rheumatoid arthritis or ankylosing spondylitis receiving biologic therapy · Repeat result vs baseline
+- **PATHOGEN** · Response groups · [Active tuberculosis by conversion status](EVIDENCE.md#kim-disease) · KIM2020-RESCREEN
+  - People with rheumatoid arthritis or ankylosing spondylitis receiving biologic therapy · Converted vs remained negative
+- Population · [Repeated tuberculosis screening during biologic therapy](SETTINGS.md#biologic-retest)
+
+[All indexed observations](DICTIONARY.md#pt.targeted-immunomodulator) · 2 HOST · 2 PATHOGEN · 0 context
 
 <a id="tx-drug.tezepelumab"></a>
 ### Tezepelumab
@@ -1521,7 +1534,7 @@ The trial in older adults tested responses to unrelated antigens and counted res
   - Volunteers aged 60 or older during the COVID-19 pandemic · BCG vaccination versus placebo
 - Population · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
-[All indexed observations](DICTIONARY.md#pt.bcg) · 2 HOST · 5 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.bcg) · 10 HOST · 7 PATHOGEN · 0 context
 
 <a id="tx-pt.pertussis"></a>
 ### Childhood pertussis vaccination
@@ -1535,6 +1548,19 @@ Prior childhood vaccination defined groups in both studies. The tissue study exa
 - Population · [Longer observation after vaccination](SETTINGS.md#vaccine-time)
 
 [All indexed observations](DICTIONARY.md#pt.pertussis) · 2 HOST · 1 PATHOGEN · 0 context
+
+<a id="tx-pt.h4"></a>
+### H4:IC31 vaccine candidate
+
+This candidate appeared alongside BCG and placebo. The clinical report stated an absence of tuberculosis cases across the trial. No disease efficacy comparison was possible.
+
+- **HOST** · Direct comparison · [CD4 responses to the assigned vaccine antigens](EVIDENCE.md#bcg-first-response) · NCT02075203
+  - Adolescents in South Africa vaccinated with BCG in infancy and negative on baseline blood screening · Change within the vaccine groups with a shared placebo comparison
+- **PATHOGEN** · Treated series · [Reported clinical tuberculosis in the first trial](EVIDENCE.md#bcg-first-disease) · NCT02075203
+  - Adolescents in South Africa vaccinated with BCG in infancy and negative on baseline blood screening · All arms combined
+- Population · [Tuberculosis disease in adolescent vaccine trials](SETTINGS.md#bcg-revaccination)
+
+[All indexed observations](DICTIONARY.md#pt.h4) · 3 HOST · 1 PATHOGEN · 0 context
 
 <a id="tx-pt.hib"></a>
 ### Haemophilus influenzae type b conjugate vaccine

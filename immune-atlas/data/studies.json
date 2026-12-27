@@ -1930,6 +1930,17 @@
     "catalog_note": "The cell-product analysis pooled three trials. The subset with serial blood assays came from IMPACT. The registration link identifies that trial only."
   },
   {
+    "title": "Retesting for latent tuberculosis in patients with inflammatory bowel disease treated with TNF-α inhibitors.",
+    "author": "Papay",
+    "year": "2012",
+    "journal": "Aliment Pharmacol Ther",
+    "doi": "10.1111/apt.12037",
+    "pmc": "",
+    "id": "22978645",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22978645/",
+    "access": "Abstract"
+  },
+  {
     "title": "The natural history of respiratory syncytial virus in a birth cohort: the influence of age and previous infection on reinfection and disease.",
     "author": "Ohuma",
     "year": "2012",
@@ -4026,6 +4037,17 @@
     "catalog_note": "The registration supplies the event counts, and the publication supplies the subgroup estimate. Both concern NCT01964989."
   },
   {
+    "title": "A Prospective Study to Monitor for Tuberculosis During Anti-tumour Necrosis Factor Therapy in Patients With Inflammatory Bowel Disease and Immune-mediated Inflammatory Diseases.",
+    "author": "Lee",
+    "year": "2018",
+    "journal": "J Crohns Colitis",
+    "doi": "10.1093/ecco-jcc/jjy057",
+    "pmc": "",
+    "id": "29757355",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29757355/",
+    "access": "Abstract"
+  },
+  {
     "title": "Canakinumab for the Treatment of Autoinflammatory Recurrent Fever Syndromes.",
     "author": "De Benedetti",
     "year": "2018",
@@ -4082,6 +4104,19 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/29933369/",
     "access": "Article and tables",
     "catalog_note": "MEPARI-2 enrolled a separate cohort of 413 adults. The main analysis used a one-sided threshold of .025. The table of unadjusted outcomes and the prespecified regression analysis report different comparisons."
+  },
+  {
+    "title": "Prevention of M. tuberculosis Infection with H4:IC31 Vaccine or BCG Revaccination.",
+    "author": "Nemes",
+    "year": "2018",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1714021",
+    "pmc": "PMC5937161",
+    "id": "29996082",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29996082/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5937161/",
+    "catalog_note": "The three-arm trial made two comparisons against one placebo group. Initial conversion was the primary efficacy endpoint. Sustained conversion was secondary. The investigators used one-sided tests without multiplicity adjustment."
   },
   {
     "title": "Incidence and risk factors for sepsis after childhood splenectomy.",
@@ -4727,6 +4762,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Positive conversion of interferon-γ release assay in patients with rheumatic diseases treated with biologics.",
+    "author": "Kim",
+    "year": "2020",
+    "journal": "Rheumatol Int",
+    "doi": "10.1007/s00296-019-04510-6",
+    "pmc": "",
+    "id": "31919575",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31919575/",
+    "access": "Abstract"
+  },
+  {
     "title": "Improved transplant survival and long-term disease outcome in children with MHC class II deficiency.",
     "author": "Lum",
     "year": "2020",
@@ -4855,6 +4901,19 @@
     "access": "Article and tables",
     "notice": "The publisher corrected the spacing in an author’s name. The cited biological results are unchanged.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/32303726/"
+  },
+  {
+    "title": "Conversion and Reversion Rates of Tuberculosis Screening Assays in Patients With Rheumatic Diseases and Negative Baseline Screening Under Long-Term Biologic Treatment.",
+    "author": "Thomas",
+    "year": "2020",
+    "journal": "Pathog Immun",
+    "doi": "10.20411/pai.v5i1.349",
+    "pmc": "PMC7104555",
+    "id": "32258853",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32258853/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7104555/",
+    "catalog_note": "Analysis is limited to the 50 people with two rounds of rescreening. Reversion counts follow the two five-person groups reported in the abstract and Results. The later summary fraction for persistent positives has an unclear denominator and is omitted."
   },
   {
     "title": "Bronchial mucosal inflammation and illness severity in response to experimental rhinovirus infection in COPD.",
@@ -7896,6 +7955,19 @@
     "reading": "https://www.ncbi.nlm.nih.gov/books/NBK614059/",
     "notice": "VROOM funding report. The infection counts are also in the Results of PMID 38267107. This report gives the corresponding sample denominators.",
     "access": "Article result excerpt"
+  },
+  {
+    "title": "BCG Revaccination for the Prevention of Mycobacterium tuberculosis Infection.",
+    "author": "Schmidt",
+    "year": "2025",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa2412381",
+    "pmc": "PMC12061034",
+    "id": "40334156",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40334156/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12061034/",
+    "catalog_note": "The later trial specifically tested sustained conversion as its primary endpoint. The modified analysis required an interpretable negative post-randomization test. Clinical TB cases were reported for a separate safety population."
   },
   {
     "title": "Management and Outcomes of Clostridioides difficile Infection in Patients on Immune Checkpoint Inhibitors.",

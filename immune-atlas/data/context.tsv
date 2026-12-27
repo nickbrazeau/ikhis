@@ -1541,3 +1541,23 @@ surveys-fever	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory
 surveys-adult-fever	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Community or other follow-up	Observational groups
 kampala-quiet	-	-	Blood or serum	Detection or carriage	Laboratory detection	Parasitic	Community or other follow-up	Descriptive follow-up
 kampala-illness	-	-	Clinical follow-up	Symptomatic illness	Defined study endpoint	Parasitic	Community or other follow-up	Observational groups
+bcg-first-response	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+bcg-first-convert	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+bcg-first-sustained	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+bcg-first-reverse	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+bcg-first-disease	-	-	Clinical follow-up	New event	Surveillance	Mycobacterial	Therapy or care strategy	Descriptive follow-up
+bcg-confirm-cells	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+bcg-confirm-initial	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+bcg-confirm-repeat	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+bcg-confirm-reverse	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+bcg-confirm-disease	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Mycobacterial	Therapy or care strategy	Randomized groups
+athens-positive	Functional test on a sample	Response classification	Blood with paired assessment	-	-	-	-	-
+athens-reverse	Functional test on a sample	Response classification	Blood with paired assessment	-	-	-	-	-
+athens-disease	-	-	Clinical follow-up	New event	Clinical assessment	Mycobacterial	Therapy or care strategy	Descriptive follow-up
+ibd-new-test	Functional test on a sample	Response classification	Blood with paired assessment	-	-	-	-	-
+ibd-reverse	Functional test on a sample	Response classification	Blood with paired assessment	-	-	-	-	-
+ibd-tb	-	-	Clinical follow-up	New event	Clinical assessment	Mycobacterial	Therapy or care strategy	Descriptive follow-up
+lee-conversion	Functional test on a sample	Response classification	Multiple sites	-	-	-	-	-
+lee-course	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Mycobacterial	Therapy or care strategy	Selected cases
+kim-change	Functional test on a sample	Response classification	Blood or serum	-	-	-	-	-
+kim-disease	-	-	Clinical follow-up	New event	Defined study endpoint	Mycobacterial	Therapy or care strategy	Marker-defined groups

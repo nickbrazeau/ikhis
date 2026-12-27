@@ -2481,7 +2481,7 @@
   {
     "id": "pt.bcg",
     "label": "BCG vaccination",
-    "definition": "Bacillus Calmette–Guérin vaccination, examined here in trials of responses to unrelated stimuli and illnesses.",
+    "definition": "Bacillus Calmette–Guérin vaccination. Studies here examine revaccination, immune responses to mycobacterial antigens and outcomes after unrelated exposures.",
     "apart": "An effect in one age group or on one clinical endpoint cannot be assumed for another.",
     "type": "perturbation",
     "aliases": [
@@ -8029,6 +8029,38 @@
     "aliases": [
       "Conditional on infection",
       "Among positive visits"
+    ]
+  },
+  {
+    "id": "pt.h4",
+    "label": "H4:IC31 vaccine candidate",
+    "definition": "An investigational protein vaccine assessed alongside BCG revaccination and a shared placebo group in a South African adolescent trial.",
+    "apart": "An increase in a measured T-cell response does not establish prevention of tuberculosis disease.",
+    "type": "perturbation",
+    "aliases": [
+      "AERAS-404",
+      "H4 IC31"
+    ]
+  },
+  {
+    "id": "read.igra-repeat",
+    "label": "Sustained immune-test conversion",
+    "definition": "A newly positive tuberculosis immune test that remains positive at specified repeat assessments. Two vaccine trials required positive tests at three and six months after conversion.",
+    "apart": "One positive test can be followed by a negative result. Missing repeat tests also affect who can be classified.",
+    "type": "host measurement",
+    "aliases": [
+      "Sustained QFT conversion"
+    ]
+  },
+  {
+    "id": "read.tb-reversion",
+    "label": "Tuberculosis test reversion",
+    "definition": "A positive result on a skin or blood test for tuberculosis immune reactivity followed by a negative result.",
+    "apart": "Reversion can reflect variation in the test or in the immune response. It does not document microbiological clearance.",
+    "type": "host measurement",
+    "aliases": [
+      "IGRA reversion",
+      "TST reversion"
     ]
   }
 ]

@@ -7089,7 +7089,44 @@
     "related": [
       "blood-responsiveness",
       "adjuvant-response",
-      "inflammation-followup"
+      "inflammation-followup",
+      "bcg-conversion"
+    ]
+  },
+  {
+    "id": "bcg-conversion",
+    "family": "F10",
+    "name": "Revaccination and persistent blood-test responses",
+    "question": "Did a signal for sustained test conversion recur when another trial made it the primary outcome?",
+    "link": "Shared trial",
+    "observations": [
+      "bcg-first-response",
+      "bcg-first-convert",
+      "bcg-first-sustained",
+      "bcg-first-reverse",
+      "bcg-first-disease",
+      "bcg-confirm-cells",
+      "bcg-confirm-initial",
+      "bcg-confirm-repeat",
+      "bcg-confirm-reverse",
+      "bcg-confirm-disease"
+    ],
+    "terms": [
+      "fn.recall-t",
+      "pt.bcg",
+      "hm.tst-igra-conversion",
+      "read.igra-repeat",
+      "read.tb-reversion",
+      "ev.tb-disease-confirmed"
+    ],
+    "host": "Both trials found a CD4 response to revaccination. In the first, the initial test comparison was inconclusive but fewer BCG recipients met the sustained criterion. The larger trial did not reproduce that difference on its primary endpoint.",
+    "clinical": "The earlier trial reported no cases of disease. The later trial observed three laboratory-confirmed cases in each group. Neither comparison resolves protection against clinical tuberculosis.",
+    "reading": "A vaccine response, a change in an immune screening test and disease are distinct. How often an initially positive test became negative helps explain why first and sustained results differed in the first trial.",
+    "boundary": "The earlier sustained comparison was secondary, with multiple comparisons. The later result is imprecise. Selection after randomization and missing repeat tests affect the comparison of reversions.",
+    "related": [
+      "trained-responses",
+      "tb-retesting",
+      "screening-context"
     ]
   },
   {
@@ -8162,7 +8199,44 @@
     "related": [
       "interferon-response",
       "synovial-regulation",
-      "gut-regulation"
+      "gut-regulation",
+      "tb-retesting",
+      "bcg-conversion"
+    ]
+  },
+  {
+    "id": "tb-retesting",
+    "family": "F11",
+    "name": "Conversion and reversion during biologic therapy",
+    "question": "What follows a newly positive immune test in someone already receiving treatment?",
+    "link": "Shared cohort",
+    "observations": [
+      "athens-positive",
+      "athens-reverse",
+      "athens-disease",
+      "ibd-new-test",
+      "ibd-reverse",
+      "ibd-tb",
+      "lee-conversion",
+      "lee-course",
+      "kim-change",
+      "kim-disease"
+    ],
+    "terms": [
+      "fn.limit-activation",
+      "read.igra",
+      "hm.tst-igra-conversion",
+      "read.tb-reversion",
+      "pt.anti-tnf-therapy",
+      "ev.tb-disease"
+    ],
+    "host": "Both skin and blood results changed during follow-up. Some positive tests reverted, including in people who did not receive preventive treatment. The size of that group was small.",
+    "clinical": "Two retained cohorts reported no active disease. Another reported a case after persistent positivity. In a fourth, clinical proportions differed by conversion status, with the timing incompletely specified.",
+    "reading": "The studies show why a new positive result cannot be substituted for a count of disease. The test can influence follow-up, treatment and the probability that a clinical event is documented.",
+    "boundary": "Retesting intervals, attrition, initial risk, assay choice and prevention differed. These observations cannot determine how often to screen or establish the effect of prevention.",
+    "related": [
+      "screening-context",
+      "bcg-conversion"
     ]
   },
   {

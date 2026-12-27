@@ -1113,5 +1113,29 @@
       "17",
       "47"
     ]
+  },
+  "bcg-first-sustained": {
+    "label": "Sustained conversion (%)",
+    "groups": [
+      "BCG",
+      "H4:IC31",
+      "Placebo"
+    ],
+    "values": [
+      "6.7",
+      "8.1",
+      "11.6"
+    ]
+  },
+  "bcg-confirm-repeat": {
+    "label": "Sustained conversion (%)",
+    "groups": [
+      "BCG",
+      "Placebo"
+    ],
+    "values": [
+      "7.1",
+      "7.0"
+    ]
   }
 }

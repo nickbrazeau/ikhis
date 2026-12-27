@@ -4428,6 +4428,16 @@ Vaccine · [PMID 27473306](https://pubmed.ncbi.nlm.nih.gov/27473306/) · [DOI](h
 - Reported setting · United States
 - PubMed age headings · Aged
 
+<a id="31919575"></a>
+### Kim 2020 · 31919575
+
+**Positive conversion of interferon-γ release assay in patients with rheumatic diseases treated with biologics.**
+
+Rheumatol Int · [PMID 31919575](https://pubmed.ncbi.nlm.nih.gov/31919575/) · [DOI](https://doi.org/10.1007/s00296-019-04510-6) · Abstract
+
+- Study · KIM2020-RESCREEN · [Conversion of a previously negative blood test](EVIDENCE.md#kim-change) · [Active tuberculosis by conversion status](EVIDENCE.md#kim-disease)
+- PubMed age headings · Adult · Aged · Middle Aged
+
 <a id="33387667"></a>
 ### Kirchgesner 2022 · 33387667
 
@@ -4870,6 +4880,16 @@ JAMA Oncol · [PMID 27532508](https://pubmed.ncbi.nlm.nih.gov/27532508/) · [DOI
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged
 - Registered studies · [NCT00075816](#reg-nct00075816)
+
+<a id="29757355"></a>
+### Lee 2018 · 29757355
+
+**A Prospective Study to Monitor for Tuberculosis During Anti-tumour Necrosis Factor Therapy in Patients With Inflammatory Bowel Disease and Immune-mediated Inflammatory Diseases.**
+
+J Crohns Colitis · [PMID 29757355](https://pubmed.ncbi.nlm.nih.gov/29757355/) · [DOI](https://doi.org/10.1093/ecco-jcc/jjy057) · Abstract
+
+- Study · LEE2018-SERIAL · [Change in study classification during treatment](EVIDENCE.md#lee-conversion) · [Persistent positive test followed by tuberculosis](EVIDENCE.md#lee-course)
+- PubMed age headings · Adult · Middle Aged · Young Adult
 
 <a id="31832822"></a>
 ### Lee 2020 · 31832822
@@ -6303,6 +6323,21 @@ Diabet Med · [PMID 29083500](https://pubmed.ncbi.nlm.nih.gov/29083500/) · [DOI
 - Reported setting · United Kingdom
 - PubMed age headings · Aged · Middle Aged
 
+<a id="29996082"></a>
+### Nemes 2018 · 29996082
+
+**Prevention of M. tuberculosis Infection with H4:IC31 Vaccine or BCG Revaccination.**
+
+N Engl J Med · [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/) · [DOI](https://doi.org/10.1056/nejmoa1714021) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5937161/) · Article and tables
+
+> Catalog note · The three-arm trial made two comparisons against one placebo group. Initial conversion was the primary efficacy endpoint. Sustained conversion was secondary. The investigators used one-sided tests without multiplicity adjustment.
+
+- Study · NCT02075203 · [CD4 responses to the assigned vaccine antigens](EVIDENCE.md#bcg-first-response) · [First positive interferon release test](EVIDENCE.md#bcg-first-convert) · [Positive test sustained over two repeat visits](EVIDENCE.md#bcg-first-sustained) · [Return to a negative test after conversion](EVIDENCE.md#bcg-first-reverse) · [Reported clinical tuberculosis in the first trial](EVIDENCE.md#bcg-first-disease)
+- Participant groups · Children and adolescents (study description)
+- Reported setting · South Africa
+- PubMed age headings · Adolescent · Child
+- Registered studies · [NCT02075203](#reg-nct02075203)
+
 <a id="nct00715104"></a>
 ### NeoACT · NCT00715104
 
@@ -6612,6 +6647,16 @@ Nat Med · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [DOI](h
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Young Adult
 - Registered studies · [NCT02755948](#reg-nct02755948) · [NCT04204993](#reg-nct04204993)
+
+<a id="22978645"></a>
+### Papay 2012 · 22978645
+
+**Retesting for latent tuberculosis in patients with inflammatory bowel disease treated with TNF-α inhibitors.**
+
+Aliment Pharmacol Ther · [PMID 22978645](https://pubmed.ncbi.nlm.nih.gov/22978645/) · [DOI](https://doi.org/10.1111/apt.12037) · Abstract
+
+- Study · PAPAY2012-RETEST · [Screening conversions during treatment for bowel disease](EVIDENCE.md#ibd-new-test) · [Reversion after preventive therapy](EVIDENCE.md#ibd-reverse) · [Tuberculosis during the retesting study](EVIDENCE.md#ibd-tb)
+- PubMed age headings · Adolescent · Adult · Young Adult
 
 <a id="27394404"></a>
 ### Park 2016 · 27394404
@@ -7752,6 +7797,21 @@ Am J Med · [PMID 31521666](https://pubmed.ncbi.nlm.nih.gov/31521666/) · [DOI](
 - PubMed age headings · Aged · Middle Aged
 - Registered studies · [ISRCTN61744782](#reg-isrctn61744782)
 
+<a id="40334156"></a>
+### Schmidt 2025 · 40334156
+
+**BCG Revaccination for the Prevention of Mycobacterium tuberculosis Infection.**
+
+N Engl J Med · [PMID 40334156](https://pubmed.ncbi.nlm.nih.gov/40334156/) · [DOI](https://doi.org/10.1056/nejmoa2412381) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12061034/) · Article and tables
+
+> Catalog note · The later trial specifically tested sustained conversion as its primary endpoint. The modified analysis required an interpretable negative post-randomization test. Clinical TB cases were reported for a separate safety population.
+
+- Study · NCT04152161 · [Cell response after revaccination in the younger subgroup](EVIDENCE.md#bcg-confirm-cells) · [New positive test after the early eligibility check](EVIDENCE.md#bcg-confirm-initial) · [Sustained conversion in the later trial](EVIDENCE.md#bcg-confirm-repeat) · [Reversion among those with interpretable repeat tests](EVIDENCE.md#bcg-confirm-reverse) · [Tuberculosis cases in the safety population](EVIDENCE.md#bcg-confirm-disease)
+- Participant groups · Children and adolescents (study description)
+- Reported setting · South Africa
+- PubMed age headings · Adolescent · Child
+- Registered studies · [NCT04152161](#reg-nct04152161)
+
 <a id="41561100"></a>
 ### Schreck 2026 · 41561100
 
@@ -8556,6 +8616,19 @@ Allergy · [PMID 36385701](https://pubmed.ncbi.nlm.nih.gov/36385701/) · [DOI](h
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · Germany
 - Registered studies · [NCT04548869](#reg-nct04548869)
+
+<a id="32258853"></a>
+### Thomas 2020 · 32258853
+
+**Conversion and Reversion Rates of Tuberculosis Screening Assays in Patients With Rheumatic Diseases and Negative Baseline Screening Under Long-Term Biologic Treatment.**
+
+Pathog Immun · [PMID 32258853](https://pubmed.ncbi.nlm.nih.gov/32258853/) · [DOI](https://doi.org/10.20411/pai.v5i1.349) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7104555/) · Article and tables
+
+> Catalog note · Analysis is limited to the 50 people with two rounds of rescreening. Reversion counts follow the two five-person groups reported in the abstract and Results. The later summary fraction for persistent positives has an unclear denominator and is omitted.
+
+- Study · THOMAS2020-RESCREEN · [New positive test after negative screening](EVIDENCE.md#athens-positive) · [Return to negative results in early converters](EVIDENCE.md#athens-reverse) · [Tuberculosis during long follow-up](EVIDENCE.md#athens-disease)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Greece
 
 <a id="26657141"></a>
 ### Thome 2016 · 26657141
@@ -10695,6 +10768,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [32374962](#32374962) · [34935183](#34935183)
 
+<a id="reg-nct02075203"></a>
+### [NCT02075203](https://clinicaltrials.gov/study/NCT02075203) · Evaluation of Safety, Immunogenicity, and Prevention of TB With AERAS-404 and BCG Revaccination in Healthy Adolescents
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 12 Years – 17 Years
+- Registry location summary · South Africa
+- Linked reports · [29996082](#29996082)
+
 <a id="reg-nct02082353"></a>
 ### [NCT02082353](https://clinicaltrials.gov/study/NCT02082353) · Patients Treated for Chronic Granulomatous Disease (CGD) Since 1995
 
@@ -11364,6 +11445,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 12 Years
 - Registry location summary · Multi-country
 - Linked reports · [36260792](#36260792) · [41125994](#41125994)
+
+<a id="reg-nct04152161"></a>
+### [NCT04152161](https://clinicaltrials.gov/study/NCT04152161) · Bacille Calmette Guerin (BCG) Revaccination of Healthy Adolescents for the Prevention of Mycobacterium Tuberculosis Sustained Infection
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 10 Years – 18 Years
+- Registry location summary · South Africa
+- Linked reports · [40334156](#40334156)
 
 <a id="reg-nct04193189"></a>
 ### [NCT04193189](https://clinicaltrials.gov/study/NCT04193189) · B-Enhancement of HBV Vaccination in Persons Living With HIV (BEe-HIVe): Evaluation of HEPLISAV-B

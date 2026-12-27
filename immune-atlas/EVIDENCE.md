@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-759 HOST · 669 PATHOGEN · 114 CONTEXT
+773 HOST · 675 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -15966,6 +15966,310 @@ Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism
 
 [Measurement index and dictionary terms](MEASURES.md#prism-prior)
 
+<a id="bcg-first-response"></a>
+### bcg-first-response · CD4 responses to the assigned vaccine antigens
+
+**BCG revaccination increased a response already present at baseline. H4:IC31 increased responses to its component antigens from lower baseline levels.** The authors report significant paired changes. No common quantitative contrast across the different antigens.
+
+- Partially masked randomized trial with three groups · Adolescents in South Africa vaccinated with BCG in infancy and negative on baseline blood screening · Peripheral blood cells
+- Index · Adolescent vaccination · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — Change within the vaccine groups with a shared placebo comparison
+- Denominator — 90 in the planned substudy. The figure shows 23–28 participants per group at each assessment.
+- Window — Baseline to day 70
+- Limits — The cell test counted CD4 responses involving interferon gamma or IL-2. This assay and the subsequent screening assay used different readouts.
+
+[Nemes 2018](SOURCES.md#29996082) · NCT02075203 · [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/)
+
+Article and tables · Immunogenicity, Figure 2 and caption
+
+> Catalog note · The three-arm trial made two comparisons against one placebo group. Initial conversion was the primary efficacy endpoint. Sustained conversion was secondary. The investigators used one-sided tests without multiplicity adjustment.
+
+Questions · [Revaccination and persistent blood-test responses](ATLAS.md#bcg-conversion)
+
+[Measurement index and dictionary terms](MEASURES.md#bcg-first-response)
+
+<a id="bcg-first-convert"></a>
+### bcg-first-convert · First positive interferon release test
+
+**41/312 (13.1%), 44/308 (14.3%) and 49/310 (15.8%) converted. Estimated efficacy against conversion was 20.1% for BCG and 9.4% for H4:IC31 vs placebo.** 95% CIs −21.0 to 47.2% and −36.2 to 39.7%.
+
+- Partially masked randomized trial with three groups · Adolescents in South Africa vaccinated with BCG in infancy and negative on baseline blood screening · Blood
+- Index · Adolescent vaccination · Vaccine probe · Response classification · Blood or serum
+- Comparison — BCG revaccination, H4:IC31 and placebo in that order
+- Denominator — 312, 308 and 310 in the modified analysis, from 990 randomized
+- Window — Screening every six months for two years after an early exclusion assessment
+- Limits — The trial used conversion as a proxy for infection. A change in reactivity does not by itself document active tuberculosis.
+
+[Nemes 2018](SOURCES.md#29996082) · NCT02075203 · [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/)
+
+Article and tables · Table 2, primary endpoint and Methods on modified intention to treat
+
+> Catalog note · The three-arm trial made two comparisons against one placebo group. Initial conversion was the primary efficacy endpoint. Sustained conversion was secondary. The investigators used one-sided tests without multiplicity adjustment.
+
+Questions · [Revaccination and persistent blood-test responses](ATLAS.md#bcg-conversion)
+
+[Measurement index and dictionary terms](MEASURES.md#bcg-first-convert)
+
+<a id="bcg-first-sustained"></a>
+### bcg-first-sustained · Positive test sustained over two repeat visits
+
+**21/312 (6.7%), 25/308 (8.1%) and 36/310 (11.6%) had sustained conversion. BCG efficacy was estimated at 45.4%, H4:IC31 at 30.5%.** 95% CIs 6.4 to 68.1% and −15.8 to 58.3%, respectively.
+
+- Partially masked randomized trial with three groups · Adolescents in South Africa vaccinated with BCG in infancy and negative on baseline blood screening · Blood
+- Index · Adolescent vaccination · Vaccine probe · Response classification · Blood or serum
+- Comparison — BCG revaccination, H4:IC31 and placebo in that order
+- Denominator — 312, 308 and 310 in the modified analysis, from 990 randomized
+- Window — Initial positive test and repeat tests three and six months later
+- Limits — Secondary analysis with a common control. One-sided tests were used without adjustment for multiple comparisons. A later trial made this outcome primary.
+
+[Nemes 2018](SOURCES.md#29996082) · NCT02075203 · [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/)
+
+Article and tables · Table 2, secondary endpoint and Figure 3
+
+> Catalog note · The three-arm trial made two comparisons against one placebo group. Initial conversion was the primary efficacy endpoint. Sustained conversion was secondary. The investigators used one-sided tests without multiplicity adjustment.
+
+Questions · [Revaccination and persistent blood-test responses](ATLAS.md#bcg-conversion)
+
+[Measurement index and dictionary terms](MEASURES.md#bcg-first-sustained)
+
+<a id="bcg-first-reverse"></a>
+### bcg-first-reverse · Return to a negative test after conversion
+
+**19/41 (46.3%) vs 12/49 (24.5%) reverted.** Descriptive comparison among converters. No interval in the results paragraph.
+
+- Partially masked randomized trial with three groups · Adolescents in South Africa vaccinated with BCG in infancy and negative on baseline blood screening · Blood
+- Index · Adolescent vaccination · Vaccine probe · Response classification · Blood or serum
+- Comparison — BCG revaccination vs placebo among converters
+- Denominator — 41 and 49 initial converters in the BCG and placebo groups
+- Window — Through six months after initial conversion
+- Limits — Selection on initial conversion occurs after randomization. It can explain how endpoint counts changed without establishing why a test reverted.
+
+[Nemes 2018](SOURCES.md#29996082) · NCT02075203 · [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/)
+
+Article and tables · Results on BCG, Figure 3C inset
+
+> Catalog note · The three-arm trial made two comparisons against one placebo group. Initial conversion was the primary efficacy endpoint. Sustained conversion was secondary. The investigators used one-sided tests without multiplicity adjustment.
+
+Questions · [Revaccination and persistent blood-test responses](ATLAS.md#bcg-conversion)
+
+[Measurement index and dictionary terms](MEASURES.md#bcg-first-reverse)
+
+<a id="bcg-confirm-cells"></a>
+### bcg-confirm-cells · Cell response after revaccination in the younger subgroup
+
+**Frequencies of responding CD4 cells rose with revaccination and remained above baseline at six months. The authors attributed most of this change to cells expressing interferon gamma, TNF or IL-2.** Median curves with 95% intervals in Figure 3. No numerical estimate read from the plot.
+
+- Observer-blinded randomized trial of BCG revaccination · South African adolescents aged 10–18 years at five sites · Whole blood
+- Index · Adolescent vaccination · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — BCG revaccination vs placebo
+- Denominator — First 80 participants aged 10–12 years at one site enrolled in this substudy
+- Window — Baseline through day 168
+- Limits — The panel covered five cytokines and the subset was defined by site, age and enrollment order. The cells measured here cannot represent all participants by assumption.
+
+[Schmidt 2025](SOURCES.md#40334156) · NCT04152161 · [PMID 40334156](https://pubmed.ncbi.nlm.nih.gov/40334156/)
+
+Article and tables · Methods on the substudy, Figure 3 and immunogenicity results
+
+> Catalog note · The later trial specifically tested sustained conversion as its primary endpoint. The modified analysis required an interpretable negative post-randomization test. Clinical TB cases were reported for a separate safety population.
+
+Follow-up · [Vaccine response and six confirmed cases](FOLLOWUP.md#bcg-testing)
+
+Questions · [Revaccination and persistent blood-test responses](ATLAS.md#bcg-conversion)
+
+[Measurement index and dictionary terms](MEASURES.md#bcg-confirm-cells)
+
+<a id="bcg-confirm-initial"></a>
+### bcg-confirm-initial · New positive test after the early eligibility check
+
+**135/871 (15.5%) vs 125/849 (14.7%) had an initial conversion.** 95% CIs 13.1–17.9% and 12.3–17.1%, respectively.
+
+- Observer-blinded randomized trial of BCG revaccination · South African adolescents aged 10–18 years at five sites · Blood
+- Index · Adolescent vaccination · Vaccine probe · Response classification · Blood or serum
+- Comparison — BCG revaccination vs placebo
+- Denominator — 871 vs 849 in the modified analysis out of 1,836 randomized
+- Window — Median 30 months of follow-up
+- Limits — Positive, indeterminate and some missing early tests excluded participants from the modified population. Initial positivity does not establish persistence.
+
+[Schmidt 2025](SOURCES.md#40334156) · NCT04152161 · [PMID 40334156](https://pubmed.ncbi.nlm.nih.gov/40334156/)
+
+Article and tables · Table 1 and Figure 2C, initial conversions
+
+> Catalog note · The later trial specifically tested sustained conversion as its primary endpoint. The modified analysis required an interpretable negative post-randomization test. Clinical TB cases were reported for a separate safety population.
+
+Questions · [Revaccination and persistent blood-test responses](ATLAS.md#bcg-conversion)
+
+[Measurement index and dictionary terms](MEASURES.md#bcg-confirm-initial)
+
+<a id="bcg-confirm-repeat"></a>
+### bcg-confirm-repeat · Sustained conversion in the later trial
+
+**62/871 (7.1%) vs 59/849 (7.0%) met the sustained endpoint. Hazard ratio 1.04, corresponding to estimated efficacy of −3.8%.** 95% CI 0.73–1.48 for the hazard ratio and −48.3 to 27.4% for efficacy.
+
+- Observer-blinded randomized trial of BCG revaccination · South African adolescents aged 10–18 years at five sites · Blood
+- Index · Adolescent vaccination · Vaccine probe · Response classification · Blood or serum
+- Comparison — BCG revaccination vs placebo
+- Denominator — 871 vs 849 in the modified analysis out of 1,836 randomized
+- Window — Median 30 months of follow-up with repeat tests three and six months after initial conversion
+- Limits — The trial did not reproduce the earlier secondary finding. This interval still permits effects in either direction. It applies to an immune endpoint.
+
+[Schmidt 2025](SOURCES.md#40334156) · NCT04152161 · [PMID 40334156](https://pubmed.ncbi.nlm.nih.gov/40334156/)
+
+Article and tables · Table 1 and Figure 2A–B, primary analysis
+
+> Catalog note · The later trial specifically tested sustained conversion as its primary endpoint. The modified analysis required an interpretable negative post-randomization test. Clinical TB cases were reported for a separate safety population.
+
+Questions · [Revaccination and persistent blood-test responses](ATLAS.md#bcg-conversion)
+
+[Measurement index and dictionary terms](MEASURES.md#bcg-confirm-repeat)
+
+<a id="bcg-confirm-reverse"></a>
+### bcg-confirm-reverse · Reversion among those with interpretable repeat tests
+
+**49/111 (44%) vs 42/101 (42%) reverted.** Descriptive proportions among evaluable converters.
+
+- Observer-blinded randomized trial of BCG revaccination · South African adolescents aged 10–18 years at five sites · Blood
+- Index · Adolescent vaccination · Vaccine probe · Response classification · Blood or serum
+- Comparison — BCG revaccination vs placebo among evaluable converters
+- Denominator — 111 vs 101 evaluable of 135 vs 125 initial converters
+- Window — Through six months after conversion
+- Limits — 24 participants per group were not evaluable for reversion. An indeterminate or missing test cannot be counted as a negative result.
+
+[Schmidt 2025](SOURCES.md#40334156) · NCT04152161 · [PMID 40334156](https://pubmed.ncbi.nlm.nih.gov/40334156/)
+
+Article and tables · Table 1 and Results on repeat tests
+
+> Catalog note · The later trial specifically tested sustained conversion as its primary endpoint. The modified analysis required an interpretable negative post-randomization test. Clinical TB cases were reported for a separate safety population.
+
+Questions · [Revaccination and persistent blood-test responses](ATLAS.md#bcg-conversion)
+
+[Measurement index and dictionary terms](MEASURES.md#bcg-confirm-reverse)
+
+<a id="athens-positive"></a>
+### athens-positive · New positive test after negative screening
+
+**15/50 had at least one conversion. The authors attributed 11 to skin testing and 4 to blood testing. Ten were first observed at the earlier repeat assessment.** Descriptive counts. The comparison does not use an independent reference for infection.
+
+- Serial screening in an observational cohort · Patients in Athens with negative baseline tests before biologic therapy · Skin and blood
+- Index · Rheumatic disease · Functional test on a sample · Response classification · Blood with paired assessment
+- Comparison — Skin testing vs T-SPOT.TB in the same cohort
+- Denominator — 50 of 70 initially retested participants available for a second rescreening
+- Window — Repeat assessments at means of 1.4 and 6.9 years after baseline
+- Limits — Everyone initially received a TNF inhibitor. Later exposure varied. Death, refusal and loss to follow-up excluded 20 of the original 70 people.
+
+[Thomas 2020](SOURCES.md#32258853) · THOMAS2020-RESCREEN · [PMID 32258853](https://pubmed.ncbi.nlm.nih.gov/32258853/)
+
+Article and tables · Figure 1 and Table 2, enrollment and test conversion
+
+> Catalog note · Analysis is limited to the 50 people with two rounds of rescreening. Reversion counts follow the two five-person groups reported in the abstract and Results. The later summary fraction for persistent positives has an unclear denominator and is omitted.
+
+Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
+
+[Measurement index and dictionary terms](MEASURES.md#athens-positive)
+
+<a id="athens-reverse"></a>
+### athens-reverse · Return to negative results in early converters
+
+**3/5 in each group subsequently tested negative.** No interval. The two groups each contained just five people.
+
+- Serial screening in an observational cohort · Patients in Athens with negative baseline tests before biologic therapy · Skin and blood
+- Index · Rheumatic disease · Functional test on a sample · Response classification · Blood with paired assessment
+- Comparison — Preventive therapy vs none, chosen in clinical care
+- Denominator — 10 people with a conversion at the first rescreening, 5 in each care group
+- Window — First to second rescreening
+- Limits — Assignment depended on clinical judgment. Identical counts do not establish absence of a treatment effect on reversion or disease.
+
+[Thomas 2020](SOURCES.md#32258853) · THOMAS2020-RESCREEN · [PMID 32258853](https://pubmed.ncbi.nlm.nih.gov/32258853/)
+
+Article and tables · Figure 1, Table 2 and Results on the ten early converters
+
+> Catalog note · Analysis is limited to the 50 people with two rounds of rescreening. Reversion counts follow the two five-person groups reported in the abstract and Results. The later summary fraction for persistent positives has an unclear denominator and is omitted.
+
+Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
+
+[Measurement index and dictionary terms](MEASURES.md#athens-reverse)
+
+<a id="ibd-new-test"></a>
+### ibd-new-test · Screening conversions during treatment for bowel disease
+
+**The authors reported 6/144 skin test conversions. No persistent blood-test conversion was reported in people without a baseline diagnosis of latent infection.** Descriptive data. The blood subgroup denominator is absent from the abstract.
+
+- Repeat screening during TNF inhibition · Patients still receiving the same TNF inhibitor at repeat assessment · Blood and skin
+- Index · Inflammatory bowel disease · Functional test on a sample · Response classification · Blood with paired assessment
+- Comparison — Repeat skin and blood tests after baseline screening
+- Denominator — 184/227 still on the original therapy and retested by blood. Skin tests available for 144.
+- Window — Median 34.9 weeks, reported range 20.7–177.7
+- Limits — A persistent positive and any new positive are different criteria. Remaining on the original drug selected this group.
+
+[Papay 2012](SOURCES.md#22978645) · PAPAY2012-RETEST · [PMID 22978645](https://pubmed.ncbi.nlm.nih.gov/22978645/)
+
+Abstract · Abstract, retesting and conversions
+
+Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
+
+[Measurement index and dictionary terms](MEASURES.md#ibd-new-test)
+
+<a id="ibd-reverse"></a>
+### ibd-reverse · Reversion after preventive therapy
+
+**6/13 blood tests (46.2%) and 3/22 skin tests (13.6%) reverted.** No confidence intervals in the abstract.
+
+- Repeat screening during TNF inhibition · Patients still receiving the same TNF inhibitor at repeat assessment · Blood and skin
+- Index · Inflammatory bowel disease · Functional test on a sample · Response classification · Blood with paired assessment
+- Comparison — Reversion among initially positive participants by test type
+- Denominator — 32 treated for latent infection, including 13 initially positive blood tests and 22 initially positive skin tests
+- Window — Median 34.9 weeks, reported range 20.7–177.7
+- Limits — The baseline groups can overlap. Neither comparison has an untreated reference group with the same indications.
+
+[Papay 2012](SOURCES.md#22978645) · PAPAY2012-RETEST · [PMID 22978645](https://pubmed.ncbi.nlm.nih.gov/22978645/)
+
+Abstract · Abstract, preventive therapy subgroup
+
+Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
+
+[Measurement index and dictionary terms](MEASURES.md#ibd-reverse)
+
+<a id="lee-conversion"></a>
+### lee-conversion · Change in study classification during treatment
+
+**17/90 (18.9%) converted on the study screen. Fourteen of the 17 received preventive treatment.** No interval for the proportion in the abstract.
+
+- Prospective screening and follow-up around biologic therapy · 83 people with inflammatory bowel disease and 25 with rheumatic disease · Blood, skin and radiographic assessment
+- Index · Immune-mediated disease · Functional test on a sample · Response classification · Multiple sites
+- Comparison — Follow-up versus baseline classification
+- Denominator — 108 evaluated, 18 positive at baseline, 90 initially negative
+- Window — Three years of follow-up
+- Limits — The screening strategy included more than one assessment. The overall conversion count cannot be assigned to the blood test alone.
+
+[Lee 2018](SOURCES.md#29757355) · LEE2018-SERIAL · [PMID 29757355](https://pubmed.ncbi.nlm.nih.gov/29757355/)
+
+Abstract · Abstract, screening methods and follow-up
+
+Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
+
+[Measurement index and dictionary terms](MEASURES.md#lee-conversion)
+
+<a id="kim-change"></a>
+### kim-change · Conversion of a previously negative blood test
+
+**14/119 (11.8%) converted. Converters were older on average, 53.4 vs 44.4 years.** Reported P = .040 for the age comparison. No conversion interval in the abstract.
+
+- Cohort with repeat blood testing during biologic treatment · People with rheumatoid arthritis or ankylosing spondylitis receiving biologic therapy · Peripheral blood
+- Index · Rheumatic disease · Functional test on a sample · Response classification · Blood or serum
+- Comparison — Repeat result vs baseline
+- Denominator — 119 initially negative participants
+- Window — Median 25.9 months from baseline to repeat testing
+- Limits — A baseline result close to the threshold and a strongly negative result can both qualify for this analysis. Underlying disease and treatments varied.
+
+[Kim 2020](SOURCES.md#31919575) · KIM2020-RESCREEN · [PMID 31919575](https://pubmed.ncbi.nlm.nih.gov/31919575/)
+
+Abstract · Abstract, conversion and age comparisons
+
+Follow-up · [Conversion during biologic treatment and active disease](FOLLOWUP.md#kim-order)
+
+Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
+
+[Measurement index and dictionary terms](MEASURES.md#kim-change)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -31507,6 +31811,148 @@ Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.
 Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
 
 [Measurement index and dictionary terms](MEASURES.md#kampala-illness)
+
+<a id="bcg-first-disease"></a>
+### bcg-first-disease · Reported clinical tuberculosis in the first trial
+
+**The investigators identified no cases of tuberculosis disease.** No clinical efficacy contrast can be estimated from zero events in all groups.
+
+- Partially masked randomized trial with three groups · Adolescents in South Africa vaccinated with BCG in infancy and negative on baseline blood screening · Clinical assessments
+- Index · Adolescent vaccination · Clinical follow-up · New event · Surveillance · Mycobacterial · Therapy or care strategy · Descriptive follow-up
+- Comparison — All arms combined
+- Denominator — 990 enrolled, 989 in safety follow-up and 930 in the efficacy analysis. The paper states the disease finding for the trial overall.
+- Window — Up to two years of scheduled efficacy surveillance with safety follow-up
+- Limits — This finding differs from the many positive immune tests. It does not show that either vaccine prevented disease.
+
+[Nemes 2018](SOURCES.md#29996082) · NCT02075203 · [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/)
+
+Article and tables · Results, efficacy population and case count after Figure 2
+
+> Catalog note · The three-arm trial made two comparisons against one placebo group. Initial conversion was the primary efficacy endpoint. Sustained conversion was secondary. The investigators used one-sided tests without multiplicity adjustment.
+
+Clinical setting · [Tuberculosis disease in adolescent vaccine trials](SETTINGS.md#bcg-revaccination)
+
+Questions · [Revaccination and persistent blood-test responses](ATLAS.md#bcg-conversion)
+
+[Measurement index and dictionary terms](MEASURES.md#bcg-first-disease)
+
+<a id="bcg-confirm-disease"></a>
+### bcg-confirm-disease · Tuberculosis cases in the safety population
+
+**Three participants in each group developed laboratory-confirmed tuberculosis.** Six cases overall. No clinical efficacy interval given.
+
+- Observer-blinded randomized trial of BCG revaccination · South African adolescents aged 10–18 years at five sites · Clinical safety follow-up
+- Index · Adolescent vaccination · Clinical follow-up · New event · Clinical and laboratory criteria · Mycobacterial · Therapy or care strategy · Randomized groups
+- Comparison — BCG revaccination vs placebo
+- Denominator — 918 vs 917 received study injections
+- Window — Through the primary analysis cutoff in June 2023
+- Limits — The study was powered for sustained conversion. The six clinical cases are too few to resolve a difference in protection against disease.
+
+[Schmidt 2025](SOURCES.md#40334156) · NCT04152161 · [PMID 40334156](https://pubmed.ncbi.nlm.nih.gov/40334156/)
+
+Article and tables · Results, laboratory-confirmed cases following Figure 2 and Table 2 safety denominators
+
+> Catalog note · The later trial specifically tested sustained conversion as its primary endpoint. The modified analysis required an interpretable negative post-randomization test. Clinical TB cases were reported for a separate safety population.
+
+Clinical setting · [Tuberculosis disease in adolescent vaccine trials](SETTINGS.md#bcg-revaccination)
+
+Follow-up · [Vaccine response and six confirmed cases](FOLLOWUP.md#bcg-testing)
+
+Questions · [Revaccination and persistent blood-test responses](ATLAS.md#bcg-conversion)
+
+[Measurement index and dictionary terms](MEASURES.md#bcg-confirm-disease)
+
+<a id="athens-disease"></a>
+### athens-disease · Tuberculosis during long follow-up
+
+**No active tuberculosis was reported among the 50 participants.** Zero observed in the retained cohort, without a comparison interval.
+
+- Serial screening in an observational cohort · Patients in Athens with negative baseline tests before biologic therapy · Clinical follow-up
+- Index · Rheumatic disease · Clinical follow-up · New event · Clinical assessment · Mycobacterial · Therapy or care strategy · Descriptive follow-up
+- Comparison — Whole group with repeat screening
+- Denominator — 50 of 70 initially retested participants available for a second rescreening
+- Window — Mean 6.9 years of follow-up
+- Limits — This finding does not supply the outcomes of the 20 unavailable patients. Preventive and background therapy varied.
+
+[Thomas 2020](SOURCES.md#32258853) · THOMAS2020-RESCREEN · [PMID 32258853](https://pubmed.ncbi.nlm.nih.gov/32258853/)
+
+Article and tables · Results on conversions, immediately before comparison with nonconverters
+
+> Catalog note · Analysis is limited to the 50 people with two rounds of rescreening. Reversion counts follow the two five-person groups reported in the abstract and Results. The later summary fraction for persistent positives has an unclear denominator and is omitted.
+
+Clinical setting · [Repeated tuberculosis screening during biologic therapy](SETTINGS.md#biologic-retest)
+
+Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
+
+[Measurement index and dictionary terms](MEASURES.md#athens-disease)
+
+<a id="ibd-tb"></a>
+### ibd-tb · Tuberculosis during the retesting study
+
+**No tuberculosis infection or reactivation was recorded as a clinical event.** No contrast interval in the abstract.
+
+- Repeat screening during TNF inhibition · Patients still receiving the same TNF inhibitor at repeat assessment · Clinical observation
+- Index · Inflammatory bowel disease · Clinical follow-up · New event · Clinical assessment · Mycobacterial · Therapy or care strategy · Descriptive follow-up
+- Comparison — Patients retested under continued treatment
+- Denominator — 184 retested out of 227, with no separate clinical denominator in the abstract
+- Window — Median 34.9 weeks, reported range 20.7–177.7
+- Limits — The report also describes newly positive skin tests. A clinical event and a change of test classification have separate definitions.
+
+[Papay 2012](SOURCES.md#22978645) · PAPAY2012-RETEST · [PMID 22978645](https://pubmed.ncbi.nlm.nih.gov/22978645/)
+
+Abstract · Abstract, final sentence of Results
+
+Clinical setting · [Repeated tuberculosis screening during biologic therapy](SETTINGS.md#biologic-retest)
+
+Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
+
+[Measurement index and dictionary terms](MEASURES.md#ibd-tb)
+
+<a id="lee-course"></a>
+### lee-course · Persistent positive test followed by tuberculosis
+
+**The authors describe one person whose result remained elevated after preventive treatment and who subsequently developed active tuberculosis.** Single clinical history. No prospective rate or contrast.
+
+- Prospective screening and follow-up around biologic therapy · 83 people with inflammatory bowel disease and 25 with rheumatic disease · Clinical follow-up after retesting
+- Index · Immune-mediated disease · Clinical follow-up · Clinical history · Recorded clinical history · Mycobacterial · Therapy or care strategy · Selected cases
+- Comparison — Clinical course after persistent blood-test positivity
+- Denominator — One individual described among converters. The abstract does not state the number of blood-test converters.
+- Window — During three years of follow-up
+- Limits — The narrative supplies a sequence in one person. It cannot establish the predictive value of persistent reactivity.
+
+[Lee 2018](SOURCES.md#29757355) · LEE2018-SERIAL · [PMID 29757355](https://pubmed.ncbi.nlm.nih.gov/29757355/)
+
+Abstract · Abstract, final clinical finding among blood-test converters
+
+Clinical setting · [Repeated tuberculosis screening during biologic therapy](SETTINGS.md#biologic-retest)
+
+Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
+
+[Measurement index and dictionary terms](MEASURES.md#lee-course)
+
+<a id="kim-disease"></a>
+### kim-disease · Active tuberculosis by conversion status
+
+**Reported active tuberculosis proportions were 14.3% vs 0%.** P = .013. No interval in the abstract.
+
+- Cohort with repeat blood testing during biologic treatment · People with rheumatoid arthritis or ankylosing spondylitis receiving biologic therapy · Clinical records
+- Index · Rheumatic disease · Clinical follow-up · New event · Defined study endpoint · Mycobacterial · Therapy or care strategy · Marker-defined groups
+- Comparison — Converted vs remained negative
+- Denominator — 14 converters and 105 nonconverters
+- Window — Clinical observation around repeat testing. Exact order of disease and conversion unclear in the abstract.
+- Limits — The groups differed in age and baseline response. Without event dates this does not show how well conversion predicted future disease.
+
+[Kim 2020](SOURCES.md#31919575) · KIM2020-RESCREEN · [PMID 31919575](https://pubmed.ncbi.nlm.nih.gov/31919575/)
+
+Abstract · Abstract, comparisons by conversion status
+
+Clinical setting · [Repeated tuberculosis screening during biologic therapy](SETTINGS.md#biologic-retest)
+
+Follow-up · [Conversion during biologic treatment and active disease](FOLLOWUP.md#kim-order)
+
+Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
+
+[Measurement index and dictionary terms](MEASURES.md#kim-disease)
 
 ## CONTEXT
 

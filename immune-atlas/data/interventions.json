@@ -145,6 +145,15 @@
     "clinical_role": "Direct comparison"
   },
   {
+    "id": "pt.targeted-immunomodulator",
+    "group": "Signals between cells",
+    "note": "This mixed biologic cohort compared screening results and disease by conversion status. The groups differed in age and treatment history.",
+    "host": "kim-change",
+    "host_role": "Treated series",
+    "clinical": "kim-disease",
+    "clinical_role": "Response groups"
+  },
+  {
     "id": "drug.tezepelumab",
     "group": "Signals between cells",
     "note": "The bronchial biopsy analysis included fewer people than the trial’s safety table. The count of nasal illnesses cannot identify which participants showed a tissue response.",
@@ -1025,6 +1034,15 @@
     "host_role": "Direct comparison",
     "clinical": "pertussis-clinical",
     "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.h4",
+    "group": "Vaccines against bacterial disease",
+    "note": "This candidate appeared alongside BCG and placebo. The clinical report stated an absence of tuberculosis cases across the trial. No disease efficacy comparison was possible.",
+    "host": "bcg-first-response",
+    "host_role": "Direct comparison",
+    "clinical": "bcg-first-disease",
+    "clinical_role": "Treated series"
   },
   {
     "id": "pt.hib",

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 72 comparisons trace who was measured and who contributed an event. In 41, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 74 comparisons trace who was measured and who contributed an event. In 41, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -34,17 +34,17 @@ The reported clinical episode began before the linked immune assessment. The lat
 
 [Immune tests after suspected shingles](#rzv-cll-time)
 
-## Uncertain order · 14
+## Uncertain order · 15
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model)
+[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order)
 
-## Group results only · 16
+## Group results only · 17
 
 The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event.
 
-[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection) · [Immune recovery and recurrent malaria during pediatric HIV care](#promote-groups)
+[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection) · [Immune recovery and recurrent malaria during pediatric HIV care](#promote-groups) · [Vaccine response and six confirmed cases](#bcg-testing)
 
 <a id="themba"></a>
 ### CD4 count at viral suppression
@@ -1197,3 +1197,35 @@ Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism
 - PATHOGEN · [Clinical illness at smear-positive visits](EVIDENCE.md#prism-symptoms) · Association reported here
 
 Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism-response) · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
+
+<a id="bcg-testing"></a>
+### Vaccine response and six confirmed cases
+
+**Group results only** · NCT04152161
+
+**Who and when** — The immunology subset came from the youngest participants at one site. The case count came from the full safety population.
+
+**Finding** — An increased CD4 response was observed in the substudy. The clinical report gives three cases per group.
+
+**Limits** — The group contrast cannot establish whether any of the cases came from the immune substudy or how an individual response related to disease.
+
+- HOST · [Cell response after revaccination in the younger subgroup](EVIDENCE.md#bcg-confirm-cells)
+- PATHOGEN · [Tuberculosis cases in the safety population](EVIDENCE.md#bcg-confirm-disease)
+
+Questions · [Revaccination and persistent blood-test responses](ATLAS.md#bcg-conversion)
+
+<a id="kim-order"></a>
+### Conversion during biologic treatment and active disease
+
+**Uncertain order** · KIM2020-RESCREEN
+
+**Who and when** — An initial negative result preceded retesting. The abstract does not place every episode of tuberculosis relative to the new result.
+
+**Finding** — The authors compared disease proportions in converters and nonconverters.
+
+**Limits** — Clinical workup can affect the timing of repeat testing. These proportions cannot be read as future event probabilities.
+
+- HOST · [Conversion of a previously negative blood test](EVIDENCE.md#kim-change)
+- PATHOGEN · [Active tuberculosis by conversion status](EVIDENCE.md#kim-disease) · Association reported here
+
+Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)

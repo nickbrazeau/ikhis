@@ -1463,6 +1463,25 @@
     "limit": "Follow-up length and prior therapy differ. Events selected from safety tables are examples and cannot rank treatments."
   },
   {
+    "id": "biologic-retest",
+    "name": "Repeated tuberculosis screening during biologic therapy",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "athens-disease",
+      "ibd-tb",
+      "lee-course",
+      "kim-disease"
+    ],
+    "terms": [
+      "pt.anti-tnf-therapy",
+      "pt.targeted-immunomodulator",
+      "ev.tb-disease"
+    ],
+    "who": "People receiving biologic therapy for bowel or rheumatic disease were tested again during care. Some had negative screening at entry.",
+    "comparison": "Compare an initially positive result, a later return to negative and separately documented disease. Check who could return for testing.",
+    "limit": "Maintenance of the original therapy, decisions about preventive care and baseline reactivity select different groups. A positive result can itself change subsequent care."
+  },
+  {
     "id": "cap-leukemia",
     "name": "Residual disease and continued treatment",
     "group": "Immune-directed treatment",
@@ -2180,6 +2199,23 @@
     "who": "People with chronic lymphocytic leukemia who received a recombinant vaccine.",
     "comparison": "A single suspected episode was described before the immune assessment.",
     "limit": "There was no virologic confirmation or unvaccinated comparison. The case cannot determine a protective threshold."
+  },
+  {
+    "id": "bcg-revaccination",
+    "name": "Tuberculosis disease in adolescent vaccine trials",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "bcg-first-disease",
+      "bcg-confirm-disease"
+    ],
+    "terms": [
+      "pt.bcg",
+      "ev.tb-disease",
+      "og.mycobacterium-tuberculosis"
+    ],
+    "who": "Two randomized trials enrolled South African adolescents with negative blood screening at baseline.",
+    "comparison": "The trials studied new or persistent positivity on an immune test. The clinical records here count actual tuberculosis disease separately.",
+    "limit": "The modified analysis populations and safety populations differ. Disease was uncommon and neither study was powered for clinical efficacy against disease."
   },
   {
     "id": "kilifi",
