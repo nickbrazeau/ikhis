@@ -3,7 +3,7 @@
 **Research edition 0.2.0 · 27 December 2026**
 [Offline reader](index.html) · [Print edition](../output/pdf/IKHIS-human-immune-atlas.pdf) · [Atlas](ATLAS.md) · [Dictionary](DICTIONARY.md) · [Coverage](COVERAGE.md) · [Blueprint](../research/BLUEPRINT.md)
 
-**What does an immune function contribute in a particular human setting?** Start with an experimental measurement or a clinical observation. Each of the 285 questions brings the two together, explains where the comparison breaks down and identifies evidence that could change the interpretation.
+**What does an immune function contribute in a particular human setting?** Start with an experimental measurement or a clinical observation. Each of the 286 questions brings the two together, explains where the comparison breaks down and identifies evidence that could change the interpretation.
 
 Download [index.html](index.html) and open the file locally. It contains the data, search, filters, charts and side-by-side comparisons. Only the links to outside sources require internet access. Export a filtered set of observations as CSV, or use **Coverage** for the complete CSV and JSON catalog. The [PDF](../output/pdf/IKHIS-human-immune-atlas.pdf) includes bookmarks and internal links. The Markdown guides below open directly on GitHub.
 
@@ -13,13 +13,13 @@ In [severe chronic neutropenia](ATLAS.md#neutrophil-supply), the trial measured 
 
 | Start with | What to look for |
 |---|---|
-| [12 function families and 285 questions](ATLAS.md) | Read the family chapter, then the two selected results. Check how the proposed explanation could change. |
+| [12 function families and 286 questions](ATLAS.md) | Read the family chapter, then the two selected results. Check how the proposed explanation could change. |
 | [12 worked comparisons](SYNTHESIS.md) | Compare study designs, shared sources of error, competing explanations and what remains when one source of evidence is removed. |
 | [Measurements](MEASURES.md) and [tissues](TISSUES.md) | Distinguish a circulating cell count, a response in sampled tissue and a functional test. |
-| [96 clinical readings](CLINICAL.md) and [63 outcome topics](EVENTS.md) | Start with an infection, test result, complication or recovery. Identify whether the finding was measured directly or included in a broader outcome. |
+| [97 clinical readings](CLINICAL.md) and [63 outcome topics](EVENTS.md) | Start with an infection, test result, complication or recovery. Identify whether the finding was measured directly or included in a broader outcome. |
 | [128 clinical settings](SETTINGS.md) and [34 immune disorders](CONDITIONS.md) | Look up the population at risk, clinical definition and method of finding cases. The disorder guide contains selected examples in each of the 11 IUIS groups. |
 | [153 interventions](INTERVENTIONS.md) | Distinguish treatments being compared from background therapy and interventions used to measure a response. |
-| [104 follow-up comparisons](FOLLOWUP.md) | Trace who was measured, when an event occurred and whether the study linked those records within individuals. |
+| [105 follow-up comparisons](FOLLOWUP.md) | Trace who was measured, when an event occurred and whether the study linked those records within individuals. |
 | [Dictionary](DICTIONARY.md) and [observation ledger](EVIDENCE.md) | Check the definition and original wording. Open the result for its actual denominator, units, time window, estimate, uncertainty and source location. |
 | [Source register](SOURCES.md) and [coverage](COVERAGE.md) | Check reading depth, overlapping reports, registrations, correction notices and remaining gaps. |
 
@@ -31,11 +31,11 @@ The [blueprint](../research/BLUEPRINT.md) organizes the atlas by immune function
 - **PATHOGEN** records naturally occurring events during treatment or in people with inborn or acquired changes in immunity. Exposure can be natural even in a randomized treatment trial. Detection, illness, complications and recovery require different denominators.
 - **Context** includes supporting findings such as an unperturbed tissue comparison or a flare without a defined infection.
 
-The edition contains **1,770 distinct observations** (828 HOST, 827 PATHOGEN, 115 context), **850 source records** and **1,134 terms**. A result can appear in several questions. Several reports can describe one study, and study labels alone cannot establish independent cohorts. The 111 charts illustrate selected comparisons. Compare values within a chart and read the accompanying uncertainty.
+The edition contains **1,778 distinct observations** (833 HOST, 830 PATHOGEN, 115 context), **854 source records** and **1,135 terms**. A result can appear in several questions. Several reports can describe one study, and study labels alone cannot establish independent cohorts. The 114 charts illustrate selected comparisons. Compare values within a chart and read the accompanying uncertainty.
 
-All 285 questions include both arms. The main connection is a shared trial in 115 questions, a shared cohort in 47, separate studies in 44, related observations in 39, individual follow-up in 33 and overlapping trials in seven. A question can include additional comparisons. The highlighted pair has its own description of how the results relate.
+All 286 questions include both arms. The main connection is a shared trial in 116 questions, a shared cohort in 47, separate studies in 44, related observations in 39, individual follow-up in 33 and overlapping trials in seven. A question can include additional comparisons. The highlighted pair has its own description of how the results relate.
 
-The [timing guide](FOLLOWUP.md) distinguishes 43 comparisons with earlier measurements, seven restricted to later cases and five that update the measurement during follow-up. An updated value can fall on the day of the event. Another 24 comparisons report only group results. The rest involve illness before or during testing, or uncertain timing. Timing alone cannot establish a causal mechanism.
+The [timing guide](FOLLOWUP.md) distinguishes 43 comparisons with earlier measurements, seven restricted to later cases and five that update the measurement during follow-up. An updated value can fall on the day of the event. Another 25 comparisons report only group results. The rest involve illness before or during testing, or uncertain timing. Timing alone cannot establish a causal mechanism.
 
 ## What this edition can support
 

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 153 interventions. 134 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 153 interventions. 135 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -1950,14 +1950,15 @@ The trial evaluated allergic responses directly. Nasopharyngitis was a separate 
 <a id="tx-pt.mite-allergen"></a>
 ### House dust mite allergen immunotherapy
 
-Care differed between the two small pediatric groups. Upper respiratory symptoms can overlap with the allergy under treatment.
+In the pediatric trial, the antibody activity analysis covered two countries. Respiratory events were recorded across the trial. A separate observational comparison used symptoms with fever.
 
-- **HOST** · No directly indexed observation in this edition.
-- **PATHOGEN** · Direct comparison · [Respiratory infection episodes during allergen immunotherapy](EVIDENCE.md#mite-illness) · PMID-26605703
-  - 33 children with house dust mite allergy and rhinitis, mean age 9.3 years · Mite allergen immunotherapy vs symptomatic medication alone
+- **HOST** · Direct comparison · [Change in serum competition with IgE for allergen binding](EVIDENCE.md#matic-block) · NCT04145219
+  - Children aged 5–11 with house dust mite allergy in MATIC · Mite allergen immunotherapy tablet vs placebo
+- **PATHOGEN** · Direct comparison · [Children with reported upper respiratory tract infection](EVIDENCE.md#matic-upper) · NCT04145219
+  - Children aged 5–11 with house dust mite allergy in MATIC · Mite allergen immunotherapy tablet vs placebo
 - Population · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
-[All indexed observations](DICTIONARY.md#pt.mite-allergen) · 0 HOST · 1 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.mite-allergen) · 5 HOST · 4 PATHOGEN · 0 context
 
 <a id="tx-pt.iron"></a>
 ### Iron supplementation

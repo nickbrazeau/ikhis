@@ -1468,5 +1468,19 @@
     "sequence": "Only children with paired measurements through day seven entered this analysis. Three subsequently died.",
     "finding": "The authors reported a smaller decline in the enzyme among the three later deaths.",
     "limit": "Early deaths are absent by design. The finding cannot be extrapolated to mortality at admission or interpreted as an effect of treatment."
+  },
+  {
+    "id": "matic-window",
+    "name": "End-of-treatment serum and events across the trial",
+    "questions": [
+      "mite-comparisons"
+    ],
+    "measurement": "matic-block",
+    "clinical": "matic-upper",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The safety table followed 1,458 treated children from consent to the last call. The final serum blocking result used 103 treated and 140 placebo recipients in Canada and Poland.",
+    "finding": "The active group showed greater inhibition of IgE binding. Fewer children in that group had the upper respiratory infection label. A separate category, nasopharyngitis, went in the other direction.",
+    "limit": "A child could have a recorded event before the serum measurement. The group summaries cannot show how the change in each child related to later illness."
   }
 ]

@@ -1300,9 +1300,11 @@
   {
     "id": "pt.mite-allergen",
     "group": "Allergen exposure and nutrition",
-    "note": "Care differed between the two small pediatric groups. Upper respiratory symptoms can overlap with the allergy under treatment.",
-    "clinical": "mite-illness",
-    "clinical_role": "Direct comparison"
+    "note": "In the pediatric trial, the antibody activity analysis covered two countries. Respiratory events were recorded across the trial. A separate observational comparison used symptoms with fever.",
+    "clinical": "matic-upper",
+    "clinical_role": "Direct comparison",
+    "host": "matic-block",
+    "host_role": "Direct comparison"
   },
   {
     "id": "pt.iron",

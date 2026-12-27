@@ -1769,3 +1769,11 @@ luanda-day7	-	-	Clinical follow-up	Recovery or persistent effects	Clinical asses
 luanda-discharge	-	-	Clinical follow-up	Recovery or persistent effects	Clinical assessment	Bacterial	Course in diagnosed cases	Observational groups
 luanda-deaths	-	-	Clinical follow-up	Death or survival	Clinical assessment	Bacterial	Course in diagnosed cases	Observational groups
 canada-hearing	-	-	Clinical follow-up	Recovery or persistent effects	Clinical assessment	Bacterial	Course in diagnosed cases	Randomized groups
+matic-ige	Assigned treatment or comparison	Antibody amount or binding	Blood or serum	-	-	-	-	-
+matic-igg4	Assigned treatment or comparison	Antibody amount or binding	Blood or serum	-	-	-	-	-
+matic-block	Assigned treatment or comparison	Antibody activity	Blood or serum	-	-	-	-	-
+matic-symptoms	Assigned treatment or comparison	Symptoms or reactivity	Whole person	-	-	-	-	-
+matic-nose	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+matic-upper	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+matic-brazil	Assigned treatment or comparison	Antibody amount or binding	Blood or serum	-	-	-	-	-
+mite-diary	-	-	Clinical follow-up	Burden or frequency	Symptoms or diary	Syndrome without specified cause	Therapy or care strategy	Observational groups

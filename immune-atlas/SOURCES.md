@@ -100,6 +100,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT03464136 | [35691323](#35691323) · [NCT03464136](#nct03464136) |
 | NCT03562377 | [NCT03562377](#nct03562377) · [33744356](#33744356) |
 | NCT04038047 | [37845149](#37845149) · [36976651](#36976651) |
+| NCT04145219 | [NCT04145219](#nct04145219) · [39678704](#39678704) |
 | NCT04193189 | [39616603](#39616603) · [40601334](#40601334) · [NCT04193189](#nct04193189) |
 | NCT04343729 | [37662953](#37662953) · [32785710](#32785710) · [34917633](#34917633) |
 | NCT04424316 | [39746212](#39746212) · [37018474](#37018474) |
@@ -628,12 +629,27 @@ Neurology · [PMID 32727835](https://pubmed.ncbi.nlm.nih.gov/32727835/) · [DOI]
 - PubMed age headings · Adult
 - Registered studies · [NCT02545868](#reg-nct02545868)
 
+<a id="26240793"></a>
+### Barberi 2015 · 26240793
+
+**Effect of high-dose sublingual immunotherapy on respiratory infections in children allergic to house dust mite.**
+
+Asia Pac Allergy · [PMID 26240793](https://pubmed.ncbi.nlm.nih.gov/26240793/) · [DOI](https://doi.org/10.5415/apallergy.2015.5.3.163) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4521165/) · Article and tables
+
+> Catalog note · This study and PMID 26605703 share a first author, the same mean age, the same number of boys and a group of 20 children receiving symptomatic care. The active groups and treatment periods differ. Participant overlap could not be established.
+
+- Study · PMID-26240793 · [Clinically defined respiratory infection episodes during follow-up](EVIDENCE.md#mite-diary)
+- Participant groups · Children and adolescents (study description)
+- Reported setting · Italy
+
 <a id="26605703"></a>
 ### Barberi 2018 · 26605703
 
 **Allergen immunotherapy and respiratory infections in children: an encouraging experience.**
 
 Minerva Pediatr · [PMID 26605703](https://pubmed.ncbi.nlm.nih.gov/26605703/) · [DOI](https://doi.org/10.23736/s0026-4946.16.04394-2) · Abstract
+
+> Catalog note · Compare the shorter series in PMID 26240793. The reports share several participant characteristics. It is unclear whether either comparison group overlaps. No pooled participant count or episode rate is warranted.
 
 - Study · PMID-26605703 · [Respiratory infection episodes during allergen immunotherapy](EVIDENCE.md#mite-illness)
 - Participant groups · Children and adolescents (study description)
@@ -5837,6 +5853,19 @@ Blood · [PMID 31932845](https://pubmed.ncbi.nlm.nih.gov/31932845/) · [DOI](htt
 - Reported setting · United Kingdom
 - PubMed age headings · Child · Child, Preschool · Infant · Infant, Newborn
 
+<a id="39944634"></a>
+### Macedo 2025 · 39944634
+
+**Efficacy and safety of sublingual immunotherapy using a combination of Dermatophagoides pteronyssinus and Blomia tropicalis extracts in patients with allergic rhinitis: A randomized, double-blind, placebo-controlled trial.**
+
+World Allergy Organ J · [PMID 39944634](https://pubmed.ncbi.nlm.nih.gov/39944634/) · [DOI](https://doi.org/10.1016/j.waojou.2024.101020) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11815642/) · Article and tables
+
+> Catalog note · The Results text allocates the 65 completers as 34 active and 31 placebo. Table 1 labels the same total as 32 and 33. Preserve both counts. No assay-specific denominator was assigned from these inconsistent labels.
+
+- Study · PMID-39944634 · [Change in total IgE and mite-specific IgE and IgG4](EVIDENCE.md#matic-brazil)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Brazil
+
 <a id="30029846"></a>
 ### Madenci 2019 · 30029846
 
@@ -6200,6 +6229,20 @@ Ann Surg · [PMID 27163951](https://pubmed.ncbi.nlm.nih.gov/27163951/) · [DOI](
 - Participant groups · Adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adult · Aged · Middle Aged
+
+<a id="nct04145219"></a>
+### MATIC · NCT04145219
+
+**MATIC · Antibody measures, rhinitis and respiratory safety reports**
+
+ClinicalTrials.gov · [NCT04145219](https://clinicaltrials.gov/study/NCT04145219?tab=results) · Registry results
+
+> Catalog note · The participant flow explains the difference between 1,460 randomized children and 1,458 treated. Two in the active arm were randomized in error and never started. Compare the registered participant counts with the antibody and adverse event tables in PMID 39678704.
+
+- Study · NCT04145219 · [Change in mite-specific IgE](EVIDENCE.md#matic-ige) · [Change in mite-specific IgG4](EVIDENCE.md#matic-igg4) · [Change in serum competition with IgE for allergen binding](EVIDENCE.md#matic-block) · [Children with reported nasopharyngitis](EVIDENCE.md#matic-nose) · [Children with reported upper respiratory tract infection](EVIDENCE.md#matic-upper)
+- Participant groups · Children and adolescents (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT04145219](#reg-nct04145219) · [EUDRACT-2019-000560-22](#reg-eudract-2019-000560-22)
 
 <a id="29385370"></a>
 ### Maude 2018 · 29385370
@@ -8623,6 +8666,22 @@ Open Forum Infect Dis · [PMID 28491889](https://pubmed.ncbi.nlm.nih.gov/2849188
 - Participant groups · Adults (study description)
 - Reported setting · United States
 
+<a id="39678704"></a>
+### Schuster 2025 · 39678704
+
+**Efficacy and safety of SQ house dust mite sublingual immunotherapy-tablet (12 SQ-HDM) in children with allergic rhinitis/rhinoconjunctivitis with or without asthma (MT-12): a randomised, double-blind, placebo-controlled, phase III trial.**
+
+Lancet Reg Health Eur · [PMID 39678704](https://pubmed.ncbi.nlm.nih.gov/39678704/) · [DOI](https://doi.org/10.1016/j.lanepe.2024.101136) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11638617/) · Article and tables
+
+> Catalog note · The MATIC article and results for NCT04145219 describe the same trial. The antibody analyses used samples from Canada and Poland. The main comparison and safety tables covered more countries. The supplementary plots show 95% confidence intervals. The registered antibody tables give standard deviations.
+
+> Checked against · [Supplement, Figure S3](https://pmc-oa-opendata.s3.amazonaws.com/PMC11638617.1/mmc1.pdf#page=166) · [Supplement, Table S13](https://pmc-oa-opendata.s3.amazonaws.com/PMC11638617.1/mmc1.pdf#page=170)
+
+- Study · NCT04145219 · [Average daily combined rhinitis score](EVIDENCE.md#matic-symptoms)
+- Participant groups · Children and adolescents (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT04145219](#reg-nct04145219) · [EUDRACT-2019-000560-22](#reg-eudract-2019-000560-22)
+
 <a id="16380621"></a>
 ### Schwid 2005 · 16380621
 
@@ -10855,6 +10914,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [35083774](#35083774) · [NCT03345914](#nct03345914)
 
+<a id="reg-eudract-2019-000560-22"></a>
+### [EUDRACT-2019-000560-22](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2019-000560-22) · MATIC · House dust mite allergy in children
+
+- Register · EU Clinical Trials Register
+- Age eligibility · 5 Years – 11 Years
+- Registry location summary · Multi-country
+- Linked reports · [39678704](#39678704) · [NCT04145219](#nct04145219)
+
 <a id="reg-eudract-2020-000314-15"></a>
 ### [EUDRACT-2020-000314-15](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2020-000314-15) · BALISTAD · Skin barrier function in atopic dermatitis
 
@@ -12522,6 +12589,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 12 Years
 - Registry location summary · Multi-country
 - Linked reports · [36260792](#36260792) · [41125994](#41125994)
+
+<a id="reg-nct04145219"></a>
+### [NCT04145219](https://clinicaltrials.gov/study/NCT04145219) · House Dust Mite Allergy Trial In Children
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 5 Years – 11 Years
+- Registry location summary · Multi-country
+- Linked reports · [39678704](#39678704) · [NCT04145219](#nct04145219)
 
 <a id="reg-nct04152161"></a>
 ### [NCT04152161](https://clinicaltrials.gov/study/NCT04152161) · Bacille Calmette Guerin (BCG) Revaccination of Healthy Adolescents for the Prevention of Mycobacterium Tuberculosis Sustained Infection

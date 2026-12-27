@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-828 HOST · 827 PATHOGEN · 115 CONTEXT
+833 HOST · 830 PATHOGEN · 115 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -17788,6 +17788,120 @@ Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
 [Measurement index and dictionary terms](MEASURES.md#luanda-ratio)
 
+<a id="matic-ige"></a>
+### matic-ige · Change in mite-specific IgE
+
+**For D. pteronyssinus, mean changes in log10 IgE concentration (kU/L) were +0.2 vs 0.0. For D. farinae they were +0.3 vs 0.0.** Standard deviations were 0.3 vs 0.2 for each species. These describe variation among children.
+
+- Randomized double-blind placebo-controlled trial · Children aged 5–11 with house dust mite allergy in MATIC · Serum
+- Index · Disease cohort · Assigned treatment or comparison · Antibody amount or binding · Blood or serum
+- Comparison — Mite allergen immunotherapy tablet vs placebo
+- Denominator — Canada and Poland only. The figure gives 187 active and 192 placebo recipients at entry and 178 and 184 at the final visit.
+- Window — Screening to the final visit, after about 52–57 weeks
+- Limits — Zero is a rounded mean change on a log scale. An increase in binding antibody does not by itself indicate worse symptoms.
+
+[MATIC](SOURCES.md#nct04145219) · NCT04145219 · [NCT04145219](https://clinicaltrials.gov/study/NCT04145219?tab=results)
+
+Registry results · Registered outcome 15. Compare the study population with Figure S3 of the publication.
+
+> Catalog note · The participant flow explains the difference between 1,460 randomized children and 1,458 treated. Two in the active arm were randomized in error and never started. Compare the registered participant counts with the antibody and adverse event tables in PMID 39678704.
+
+Questions · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
+
+[Measurement index and dictionary terms](MEASURES.md#matic-ige)
+
+<a id="matic-igg4"></a>
+### matic-igg4 · Change in mite-specific IgG4
+
+**For D. pteronyssinus, mean changes in log10 IgG4 concentration (mg/L) were +0.6 vs 0.0. For D. farinae they were +0.7 vs 0.0.** Standard deviations were 0.4 vs 0.1 for the first mite and 0.4 vs 0.2 for the second.
+
+- Randomized double-blind placebo-controlled trial · Children aged 5–11 with house dust mite allergy in MATIC · Serum
+- Index · Disease cohort · Assigned treatment or comparison · Antibody amount or binding · Blood or serum
+- Comparison — Mite allergen immunotherapy tablet vs placebo
+- Denominator — Canada and Poland only. The figure gives 187 active and 192 placebo recipients at entry and 178 and 184 at the final visit.
+- Window — Screening to the final visit, after about 52–57 weeks
+- Limits — The same children could contribute to both allergen results. A shift in IgG4 concentration alone cannot establish a change in IgE binding or clinical illness.
+
+[MATIC](SOURCES.md#nct04145219) · NCT04145219 · [NCT04145219](https://clinicaltrials.gov/study/NCT04145219?tab=results)
+
+Registry results · Registered outcome 16. The publication plots the first comparison in Figure S3.
+
+> Catalog note · The participant flow explains the difference between 1,460 randomized children and 1,458 treated. Two in the active arm were randomized in error and never started. Compare the registered participant counts with the antibody and adverse event tables in PMID 39678704.
+
+Questions · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
+
+[Measurement index and dictionary terms](MEASURES.md#matic-igg4)
+
+<a id="matic-block"></a>
+### matic-block · Change in serum competition with IgE for allergen binding
+
+**Mean change in the unitless blocking factor was +0.4 vs approximately 0.0 for D. pteronyssinus.** Standard deviations were 0.3 and 0.1. The article reports P &lt; .0001 in a post hoc model.
+
+- Randomized double-blind placebo-controlled trial · Children aged 5–11 with house dust mite allergy in MATIC · Serum
+- Index · Disease cohort · Assigned treatment or comparison · Antibody activity · Blood or serum
+- Comparison — Mite allergen immunotherapy tablet vs placebo
+- Denominator — In Canada and Poland, 150 active and 158 placebo recipients at entry, with 103 and 140 contributing to the final means.
+- Window — Screening to the final visit, after about 52–57 weeks
+- Limits — The blocking assay has fewer samples than the IgG4 comparison, especially in the active arm. It measures serum activity without identifying how much any one antibody class contributes.
+
+[MATIC](SOURCES.md#nct04145219) · NCT04145219 · [NCT04145219](https://clinicaltrials.gov/study/NCT04145219?tab=results)
+
+Registry results · Registered outcome 18 and article Figure S3. The registry rounds the placebo change to −0.0.
+
+> Catalog note · The participant flow explains the difference between 1,460 randomized children and 1,458 treated. Two in the active arm were randomized in error and never started. Compare the registered participant counts with the antibody and adverse event tables in PMID 39678704.
+
+Follow-up · [End-of-treatment serum and events across the trial](FOLLOWUP.md#matic-window)
+
+Questions · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
+
+[Measurement index and dictionary terms](MEASURES.md#matic-block)
+
+<a id="matic-symptoms"></a>
+### matic-symptoms · Average daily combined rhinitis score
+
+**Average scores were 3.4 vs 4.4 points. The placebo minus treatment difference was 1.0 point, a relative reduction of 22.0%.** 95% CI 0.5–1.4 points, or 12.0–31.1% for the relative reduction. P &lt; .0001.
+
+- Randomized double-blind placebo-controlled trial · Children aged 5–11 with house dust mite allergy in MATIC · Daily symptom and medication diary
+- Index · Disease cohort · Assigned treatment or comparison · Symptoms or reactivity · Whole person
+- Comparison — Mite allergen immunotherapy tablet vs placebo
+- Denominator — Of 1,460 randomized children, 1,458 began treatment. The observed primary analysis included 693 of 727 active and 706 of 731 placebo recipients.
+- Window — Final eight weeks of approximately one year of treatment
+- Limits — Relief medication use contributes to the score. The primary analysis used children who supplied a diary record in that period. This endpoint does not count infections.
+
+[Schuster 2025](SOURCES.md#39678704) · NCT04145219 · [PMID 39678704](https://pubmed.ncbi.nlm.nih.gov/39678704/)
+
+Article and tables · Abstract, participant flow and Figures 1–2. Registered outcome 1 gives group scores.
+
+> Catalog note · The MATIC article and results for NCT04145219 describe the same trial. The antibody analyses used samples from Canada and Poland. The main comparison and safety tables covered more countries. The supplementary plots show 95% confidence intervals. The registered antibody tables give standard deviations.
+
+> Checked against · [Supplement, Figure S3](https://pmc-oa-opendata.s3.amazonaws.com/PMC11638617.1/mmc1.pdf#page=166) · [Supplement, Table S13](https://pmc-oa-opendata.s3.amazonaws.com/PMC11638617.1/mmc1.pdf#page=170)
+
+Questions · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
+
+[Measurement index and dictionary terms](MEASURES.md#matic-symptoms)
+
+<a id="matic-brazil"></a>
+### matic-brazil · Change in total IgE and mite-specific IgE and IgG4
+
+**The authors found no clear between-group difference in the changes in total IgE or either class of mite-specific antibody.** P > .05 reported for comparisons of changes. No between-group confidence interval extracted.
+
+- Randomized double-blind placebo-controlled trial · Adolescents and adults with allergic rhinitis in São Paulo · Serum
+- Index · Disease cohort · Assigned treatment or comparison · Antibody amount or binding · Blood or serum
+- Comparison — Combined mite allergen drops vs placebo
+- Denominator — 118 recruited and 65 completed treatment. The text gives 34 active and 31 placebo completers, while Table 1 labels them 32 and 33. The exact denominator for each assay is unclear.
+- Window — Entry, six months and twelve months
+- Limits — Nearly 45% did not complete treatment. The formulations, allergens and populations differ from MATIC. The absence of a clear difference cannot establish equivalence.
+
+[Macedo 2025](SOURCES.md#39944634) · PMID-39944634 · [PMID 39944634](https://pubmed.ncbi.nlm.nih.gov/39944634/)
+
+Article and tables · Participant flow, Table 1 and Results on serum immunoglobulins
+
+> Catalog note · The Results text allocates the 65 completers as 34 active and 31 placebo. Table 1 labels the same total as 32 and 33. Preserve both counts. No assay-specific denominator was assigned from these inconsistent labels.
+
+Questions · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
+
+[Measurement index and dictionary terms](MEASURES.md#matic-brazil)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -28370,17 +28484,19 @@ Questions · [Allergic responses across tissues](ATLAS.md#grass-pollen) · [Alle
 - Comparison — Mite allergen immunotherapy vs symptomatic medication alone
 - Denominator — 13 children receiving immunotherapy vs 20 receiving symptomatic care
 - Window — Three-year treatment comparison. The abstract does not specify the time unit of the episode summary.
-- Limits — Treatment choice, recall and definitions of an episode can affect this small comparison. The allergen differs from the grass trial. The result does not establish prevention of confirmed infection.
+- Limits — The 20 controls, overall mean age and number of boys resemble those in PMID 26240793. Overlap is unclear. Treatment choice, recall and case definitions can affect the result. Keep the two study periods separate.
 
 [Barberi 2018](SOURCES.md#26605703) · PMID-26605703 · [PMID 26605703](https://pubmed.ncbi.nlm.nih.gov/26605703/)
 
 Abstract · Abstract, Methods and Results
 
+> Catalog note · Compare the shorter series in PMID 26240793. The reports share several participant characteristics. It is unclear whether either comparison group overlaps. No pooled participant count or episode rate is warranted.
+
 Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
 [Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
 
-Questions · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
+Questions · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes) · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
 
 [Measurement index and dictionary terms](MEASURES.md#mite-illness)
 
@@ -39987,6 +40103,90 @@ Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningi
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
 [Measurement index and dictionary terms](MEASURES.md#canada-hearing)
+
+<a id="matic-nose"></a>
+### matic-nose · Children with reported nasopharyngitis
+
+**185/727 (25.4%) vs 164/731 (22.4%). The registry counted 250 vs 206 occurrences.** Descriptive safety table. No interval for the difference reported.
+
+- Randomized double-blind placebo-controlled trial · Children aged 5–11 with house dust mite allergy in MATIC · Respiratory illness reports
+- Index · Disease cohort · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Mite allergen immunotherapy tablet vs placebo
+- Denominator — 727 children who received active treatment and 731 who received placebo.
+- Window — From consent through the final follow-up call, about 54–59 weeks
+- Limits — The registry describes nonsystematic collection of nonserious events. An event category could appear if it reached the 5% reporting threshold in either arm. The two categories can include the same child. A report does not require a laboratory diagnosis.
+
+[MATIC](SOURCES.md#nct04145219) · NCT04145219 · [NCT04145219](https://clinicaltrials.gov/study/NCT04145219?tab=results)
+
+Registry results · Registry, Other adverse events, Infections and infestations. Compare the affected counts with supplementary Table S13 in the trial report.
+
+> Catalog note · The participant flow explains the difference between 1,460 randomized children and 1,458 treated. Two in the active arm were randomized in error and never started. Compare the registered participant counts with the antibody and adverse event tables in PMID 39678704.
+
+Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Questions · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
+
+[Measurement index and dictionary terms](MEASURES.md#matic-nose)
+
+<a id="matic-upper"></a>
+### matic-upper · Children with reported upper respiratory tract infection
+
+**22/727 (3.0%) vs 37/731 (5.1%). The registry counted 29 vs 53 occurrences.** Descriptive safety table. No interval for the difference reported.
+
+- Randomized double-blind placebo-controlled trial · Children aged 5–11 with house dust mite allergy in MATIC · Respiratory illness reports
+- Index · Disease cohort · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Mite allergen immunotherapy tablet vs placebo
+- Denominator — 727 children who received active treatment and 731 who received placebo.
+- Window — From consent through the final follow-up call, about 54–59 weeks
+- Limits — The registry describes nonsystematic collection of nonserious events. An event category could appear if it reached the 5% reporting threshold in either arm. The two categories can include the same child. A report does not require a laboratory diagnosis.
+
+[MATIC](SOURCES.md#nct04145219) · NCT04145219 · [NCT04145219](https://clinicaltrials.gov/study/NCT04145219?tab=results)
+
+Registry results · Registry, Other adverse events, Infections and infestations. Compare the affected counts with supplementary Table S13 in the trial report.
+
+> Catalog note · The participant flow explains the difference between 1,460 randomized children and 1,458 treated. Two in the active arm were randomized in error and never started. Compare the registered participant counts with the antibody and adverse event tables in PMID 39678704.
+
+Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Follow-up · [End-of-treatment serum and events across the trial](FOLLOWUP.md#matic-window)
+
+Questions · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
+
+[Measurement index and dictionary terms](MEASURES.md#matic-upper)
+
+<a id="mite-diary"></a>
+### mite-diary · Clinically defined respiratory infection episodes during follow-up
+
+**The mean episode count was 3.5 with immunotherapy vs 5.45 with symptomatic care.** P &lt; .05. No confidence interval for the contrast was extracted.
+
+- Open observational comparison · Children aged 7–14 with allergic rhinitis in Milan, Italy · Respiratory illness reports
+- Index · Disease cohort · Clinical follow-up · Burden or frequency · Symptoms or diary · Syndrome without specified cause · Therapy or care strategy · Observational groups
+- Comparison — Mite allergen immunotherapy vs symptomatic medication alone
+- Denominator — 20 children receiving mite immunotherapy and 20 receiving symptomatic care
+- Window — Six months of treatment, with diary review every two months
+- Limits — The authors required fever and symptoms for at least 48 hours, with a diary and usually a pediatrician’s assessment. There was no microbiological confirmation. Nonrandom treatment selection and possible overlap with the three-year report limit interpretation.
+
+[Barberi 2015](SOURCES.md#26240793) · PMID-26240793 · [PMID 26240793](https://pubmed.ncbi.nlm.nih.gov/26240793/)
+
+Article and tables · Methods, diagnostic criteria, Results and Figure 1, with duration in Discussion
+
+> Catalog note · This study and PMID 26605703 share a first author, the same mean age, the same number of boys and a group of 20 children receiving symptomatic care. The active groups and treatment periods differ. Participant overlap could not be established.
+
+Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+Questions · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
+
+[Measurement index and dictionary terms](MEASURES.md#mite-diary)
 
 ## CONTEXT
 

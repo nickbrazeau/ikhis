@@ -373,7 +373,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_focused_readings_link_exact_observations(self):
         pairs = [q["focus"] for q in self.entries.values()]
-        self.assertEqual(len({(r["host"], r["clinical"]) for r in pairs}), 282)
+        self.assertEqual(len({(r["host"], r["clinical"]) for r in pairs}), 283)
         for r in pairs:
             q = self.entries[r["id"]]
             for field, arm in (("host", "HOST"), ("clinical", "PATHOGEN")):
@@ -411,7 +411,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 104)
+        self.assertEqual(len(pairs), 105)
         self.assertEqual(build.index(pairs)["graft-early"]["timing"], "Uncertain order")
         self.assertIn("14,131 and 15,537", self.obs["graft-early-illness"]["denominator"])
         self.assertIn("2/76 vs 2/56", self.obs["lilac-infections"]["estimate"])
@@ -424,7 +424,7 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(icu["timing"], "Updated measurement")
         self.assertIn("two days before infection", icu["sequence"])
         self.assertEqual(self.obs[icu["measurement"]]["arm"], "CONTEXT")
-        self.assertIn("24 report group results only", self.data["edition"]["timing_summary"])
+        self.assertIn("25 report group results only", self.data["edition"]["timing_summary"])
         self.assertIn(self.data["edition"]["timing_summary"], self.markdown["FOLLOWUP.md"])
         self.assertEqual(build.index(pairs)["kidney-peaks"]["timing"], "During illness")
         self.assertEqual(build.index(pairs)["essen-detection"]["timing"], "Uncertain order")
@@ -597,13 +597,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (285, 1770, 850, 1134))
+                         (286, 1778, 854, 1135))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 828, "PATHOGEN": 827, "CONTEXT": 115})
+                         {"HOST": 833, "PATHOGEN": 830, "CONTEXT": 115})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 165)
         self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 247)
-        self.assertEqual(len(self.data["registrations"]), 254)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 324)
+        self.assertEqual(len(self.data["registrations"]), 256)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 326)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):
@@ -820,7 +820,7 @@ class AtlasTests(unittest.TestCase):
         found = re.findall(r"\]\(EVIDENCE.md#([a-z0-9.-]+)\)", index)
         expected = [k.lower() for k, v in self.obs.items() if v["arm"] == "PATHOGEN"]
         self.assertCountEqual(found, expected)
-        self.assertEqual(len(self.data["clinical"]), 96)
+        self.assertEqual(len(self.data["clinical"]), 97)
         for route in self.data["clinical"]:
             ids = route["observations"]
             self.assertEqual(self.obs[ids[0]]["arm"], "PATHOGEN")
@@ -960,6 +960,22 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("five patients", self.obs["aid-early"]["denominator"])
         self.assertIn("6–10", self.obs["icu-regulatory-first"]["estimate"])
         self.assertEqual(self.obs["xla-followup"]["role"], "Composite outcome")
+
+    def test_mite_antibody_subsets_and_reporting_units(self):
+        pair = self.entries["mite-comparisons"]["focus"]
+        self.assertEqual((pair["trace"], pair["relation"]), ("matic-window", "Group results only"))
+        for k in ("matic-block", "matic-symptoms", "matic-upper", "matic-nose", "matic-igg4"):
+            self.assertEqual(self.obs[k]["study"], "NCT04145219")
+        self.assertIn("103 and 140", self.obs["matic-block"]["denominator"])
+        self.assertIn("178 and 184", self.obs["matic-igg4"]["denominator"])
+        self.assertIn("693 of 727", self.obs["matic-symptoms"]["denominator"])
+        for k, people, episodes in [("matic-upper", "22/727", "29 vs 53"),
+                                    ("matic-nose", "185/727", "250 vs 206")]:
+            self.assertIn(people, self.obs[k]["estimate"])
+            self.assertIn(episodes, self.obs[k]["estimate"])
+        self.assertIn("overlap", self.sources["26240793"]["catalog_note"])
+        self.assertIn("32 and 33", self.obs["matic-brazil"]["denominator"])
+        self.assertIn("34 active and 31", self.obs["matic-brazil"]["denominator"])
 
     def test_full_text_error_labels_follow_figures(self):
         self.assertIn("SD", self.sources["41611123"]["catalog_note"])

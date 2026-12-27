@@ -1701,6 +1701,13 @@
     "change": "Individual dates and adjudicated causes for the same symptoms would clarify whether reporting practices explain the apparent pattern."
   },
   {
+    "id": "mite-comparisons",
+    "host": "matic-block",
+    "clinical": "matic-upper",
+    "reading": "The blocking result describes 243 children in two countries. The safety table describes 1,458 children and a reporting period that began before the final blood test. The two summaries do not show whether the same children had both findings.",
+    "change": "A comparison of independently assessed respiratory illness after the blood measurement, with the sampled children identified, could test whether the two outcomes are related."
+  },
+  {
     "id": "regulatory-function",
     "host": "ipex-suppression",
     "clinical": "ipex-infections",

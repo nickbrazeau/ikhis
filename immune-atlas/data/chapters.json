@@ -1190,6 +1190,15 @@
         ]
       },
       {
+        "heading": "When two respiratory labels point in different directions",
+        "text": "In the mite allergy trial, 185 children on active treatment and 164 on placebo had a report of nasopharyngitis. The separate upper respiratory infection row counted 22 and 37. One child could have more than one report or appear under both labels. A blood test in a subset cannot settle whether the treatment changed the number of infections.",
+        "observations": [
+          "matic-nose",
+          "matic-upper",
+          "matic-block"
+        ]
+      },
+      {
         "heading": "A fraction and a functional effect",
         "text": "A small study tested whether cells from patients with sepsis and from controls differed in their ability to suppress T-cell division. It found no clear difference. In other cohorts, the fraction of cells meeting a regulatory definition varied with clinical course. These measurements have different meanings.",
         "observations": [

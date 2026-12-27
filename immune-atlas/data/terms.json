@@ -2706,6 +2706,17 @@
     ]
   },
   {
+    "id": "read.rhinitis-combined",
+    "label": "Combined rhinitis symptom and medication score",
+    "definition": "A daily score that adds reported nasal symptoms to a score for medicines taken for relief. Trials can average diary days over a specified interval.",
+    "apart": "A lower score can reflect symptoms, medicine use or both. It does not count clinical infection episodes. Compare scores only after checking the scale and diary window.",
+    "type": "host measurement",
+    "aliases": [
+      "TCRS",
+      "Total combined rhinitis score"
+    ]
+  },
+  {
     "id": "state.food-allergy",
     "label": "Peanut allergy",
     "definition": "Clinical reactivity to peanut established by study criteria such as a supervised food challenge or an adjudicated history.",

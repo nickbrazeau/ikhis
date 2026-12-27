@@ -269,6 +269,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 26187412	Adults|Older adults	Study description	United States	Adult|Aged|Middle Aged|Young Adult	-
 26212007	Older adults	Study description	Canada and the United States	Aged|Aged, 80 and over	NCT01427309
 26228813	Adults|Older adults	Study description	Multi-country	Adult|Aged|Middle Aged|Young Adult	-
+26240793	Children and adolescents	Study description	Italy	-	-
 26261239	Adults	Study description	France	Adult	-
 26337493	-	-	-	Aged|Aged, 80 and over	NCT01500733
 26387577	-	-	-	Adult|Aged|Middle Aged	-
@@ -708,6 +709,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 39470951	Infants and toddlers|Children and adolescents|Adults	Study description	Multi-country	Adolescent|Adult|Child|Child, Preschool|Infant|Young Adult	-
 39567784	Prenatal tissue|Infants and toddlers|Children and adolescents	Study description	-	Infant, Newborn	-
 39616603	Adults	Study description	Multi-country	Adult|Middle Aged	NCT04193189
+39678704	Children and adolescents	Study description	Multi-country	-	NCT04145219 EUDRACT-2019-000560-22
 39700502	Adults|Older adults	Study description	Multi-country	Adult|Aged|Middle Aged	NCT04469465
 39729995	-	-	Sweden	-	-
 39739363	Infants and toddlers|Children and adolescents	Study description	Denmark	Child, Preschool|Infant	-
@@ -716,6 +718,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 39798981	Adults|Older adults	Study description	United States	Adult|Aged|Middle Aged	NCT04245722
 39803386	Children and adolescents|Adults|Older adults	Study description	-	-	-
 39927887	Infants and toddlers|Children and adolescents|Adults	Study description	Switzerland	Adolescent|Adult|Child|Child, Preschool|Infant|Young Adult	-
+39944634	Children and adolescents|Adults	Study description	Brazil	-	-
 39975482	-	-	China	-	-
 39998305	Infants and toddlers	Study description	France	Infant|Infant, Newborn	-
 40175001	Adults|Older adults	Study description	United Kingdom	Adult|Aged|Middle Aged	ISRCTN14197181
@@ -842,6 +845,7 @@ NCT03464136	Adults	Registry baseline	Multi-country	-	NCT03464136
 NCT03500549	Adults|Older adults	Registry baseline	Multi-country	-	NCT03500549
 NCT03562377	Adults	Registry baseline	Canada and the United States	-	NCT03562377
 NCT03688074	Adults|Older adults	Registry baseline	Multi-country	-	NCT03688074
+NCT04145219	Children and adolescents	Study description	Multi-country	-	NCT04145219 EUDRACT-2019-000560-22
 NCT04193189	Adults	Registry baseline	Multi-country	-	NCT04193189
 NCT04447417	Children and adolescents|Adults	Study description	Canada and the United States	-	NCT04447417 EUDRACT-2020-000314-15
 NCT04469465	Adults	Registry baseline	Multi-country	-	NCT04469465

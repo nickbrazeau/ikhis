@@ -485,6 +485,20 @@
     ]
   },
   {
+    "id": "mite-respiratory",
+    "name": "Two names for respiratory events during mite allergy treatment",
+    "entry": "mite-comparisons",
+    "start": "Why did fewer treated children have an upper respiratory infection report while more had a record of nasopharyngitis?",
+    "reading": "Compare people with occurrences. The two trial categories can overlap. Then compare the six-month diary definition with the safety table. The end-of-treatment blood assessment covered a smaller group and came after some of the reporting period.",
+    "observations": [
+      "matic-upper",
+      "matic-nose",
+      "mite-diary",
+      "matic-block",
+      "matic-symptoms"
+    ]
+  },
+  {
     "id": "food-safety",
     "name": "Illness reports during allergy prevention",
     "entry": "food-tolerance",

@@ -2068,7 +2068,7 @@ Definitions · [Respiratory infection reported in clinical follow-up](DICTIONARY
 
 Related · [Respiratory detection and duration](#respiratory-detection) · [Lower respiratory illness in adults and infants](#lower-airway) · [Upper respiratory, ear and sinus illness](#ear-nose-throat)
 
-### Reported finding · 38
+### Reported finding · 39
 
 - **PMID-11897281** · [Lower respiratory involvement at the first detected rhinovirus infection](EVIDENCE.md#asthma-lower) · Symptoms or diary
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
@@ -2132,7 +2132,7 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Lowe
   - Both arms · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
 - **PMID-26605703** · [Respiratory infection episodes during allergen immunotherapy](EVIDENCE.md#mite-illness) · Recorded clinical history
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
-  - Both arms · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
+  - Both arms · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes) · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
 - **PMID-42910897** · [Initial categories based on respiratory microbiology and illness](EVIDENCE.md#pcd-baseline) · Clinical and laboratory criteria
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
   - Both arms · [Ciliary transport](ATLAS.md#ciliary-transport)
@@ -2184,6 +2184,9 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Lowe
 - **DHAKA-MORBIDITY** · [Frequency and duration of reported respiratory tract infection](EVIDENCE.md#zinc-respiratory) · Symptoms or diary
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
   - Both arms · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes)
+- **PMID-26240793** · [Clinically defined respiratory infection episodes during follow-up](EVIDENCE.md#mite-diary) · Symptoms or diary
+  - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+  - Both arms · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
 
 ### Part of a broader result · 6
 
@@ -2320,7 +2323,7 @@ Definitions · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respir
 
 Related · [Respiratory illness and exacerbations](#airway) · [Oral infections and periodontal disease](#mouth) · [Reported infection histories](#history)
 
-### Reported finding · 30
+### Reported finding · 32
 
 - **AID-SIBLINGS** · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis) · Recorded clinical history
   - Matched · [Otitis media](DICTIONARY.md#og.otitis-media)
@@ -2412,6 +2415,12 @@ Related · [Respiratory illness and exacerbations](#airway) · [Oral infections 
 - **ITALY-WAS-IPINET** · [Otitis before diagnosis in classic Wiskott–Aldrich syndrome](EVIDENCE.md#was-italy) · Records, registry or codes
   - Matched · [Otitis media](DICTIONARY.md#og.otitis-media)
   - Both arms · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
+- **NCT04145219** · [Children with reported nasopharyngitis](EVIDENCE.md#matic-nose) · Trial adverse event
+  - Matched · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis)
+  - Both arms · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
+- **NCT04145219** · [Children with reported upper respiratory tract infection](EVIDENCE.md#matic-upper) · Trial adverse event
+  - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+  - Both arms · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
 
 ### Part of a broader result · 14
 
@@ -3775,7 +3784,7 @@ Definitions · [Infection reported as an adverse event](DICTIONARY.md#ev.infecti
 
 Related · [Serious and severe infection](#severe) · [Coded encounters and hospital records](#coding) · [Severity scales and lower-grade events](#clinical-score)
 
-### Reported finding · 100
+### Reported finding · 102
 
 - **VARSITY** · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
@@ -4077,6 +4086,12 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **NCT04851964** · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#waypoint-respiratory) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Regaining the sense of smell](ATLAS.md#nasal-course)
+- **NCT04145219** · [Children with reported nasopharyngitis](EVIDENCE.md#matic-nose) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
+- **NCT04145219** · [Children with reported upper respiratory tract infection](EVIDENCE.md#matic-upper) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
 
 <a id="opportunistic"></a>
 ## Opportunistic illness and related composites

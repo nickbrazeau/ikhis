@@ -3292,6 +3292,19 @@
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4854652/"
   },
   {
+    "id": "26240793",
+    "title": "Effect of high-dose sublingual immunotherapy on respiratory infections in children allergic to house dust mite.",
+    "author": "Barberi",
+    "year": "2015",
+    "journal": "Asia Pac Allergy",
+    "doi": "10.5415/apallergy.2015.5.3.163",
+    "pmc": "PMC4521165",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26240793/",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4521165/",
+    "access": "Article and tables",
+    "catalog_note": "This study and PMID 26605703 share a first author, the same mean age, the same number of boys and a group of 20 children receiving symptomatic care. The active groups and treatment periods differ. Participant overlap could not be established."
+  },
+  {
     "title": "Severe chronic primary neutropenia in adults: report on a series of 108 patients.",
     "author": "Sicre de Fontbrune",
     "year": "2015",
@@ -3402,7 +3415,8 @@
     "pmc": "",
     "id": "26605703",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26605703/",
-    "access": "Abstract"
+    "access": "Abstract",
+    "catalog_note": "Compare the shorter series in PMID 26240793. The reports share several participant characteristics. It is unclear whether either comparison group overlaps. No pooled participant count or episode rate is warranted."
   },
   {
     "title": "Early-life compartmentalization of human T cell differentiation and regulatory function in mucosal and lymphoid tissues.",
@@ -8712,6 +8726,29 @@
     "access": "Article and figures"
   },
   {
+    "id": "39678704",
+    "title": "Efficacy and safety of SQ house dust mite sublingual immunotherapy-tablet (12 SQ-HDM) in children with allergic rhinitis/rhinoconjunctivitis with or without asthma (MT-12): a randomised, double-blind, placebo-controlled, phase III trial.",
+    "author": "Schuster",
+    "year": "2025",
+    "journal": "Lancet Reg Health Eur",
+    "doi": "10.1016/j.lanepe.2024.101136",
+    "pmc": "PMC11638617",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39678704/",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11638617/",
+    "access": "Article and tables",
+    "catalog_note": "The MATIC article and results for NCT04145219 describe the same trial. The antibody analyses used samples from Canada and Poland. The main comparison and safety tables covered more countries. The supplementary plots show 95% confidence intervals. The registered antibody tables give standard deviations.",
+    "checks": [
+      {
+        "label": "Supplement, Figure S3",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11638617.1/mmc1.pdf#page=166"
+      },
+      {
+        "label": "Supplement, Table S13",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11638617.1/mmc1.pdf#page=170"
+      }
+    ]
+  },
+  {
     "title": "Long-term efficacy and safety of danicopan as add-on therapy to ravulizumab or eculizumab in PNH with significant EVH.",
     "author": "Kulasekararaj",
     "year": "2025",
@@ -8809,6 +8846,19 @@
     "access": "Article and tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12813736/",
     "notice": "The Table 1 row for severe illness following chickenpox gives a count and percentage that do not agree. The atlas uses the repeated-infection row and vaccine serology, not that severity estimate."
+  },
+  {
+    "id": "39944634",
+    "title": "Efficacy and safety of sublingual immunotherapy using a combination of Dermatophagoides pteronyssinus and Blomia tropicalis extracts in patients with allergic rhinitis: A randomized, double-blind, placebo-controlled trial.",
+    "author": "Macedo",
+    "year": "2025",
+    "journal": "World Allergy Organ J",
+    "doi": "10.1016/j.waojou.2024.101020",
+    "pmc": "PMC11815642",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39944634/",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11815642/",
+    "access": "Article and tables",
+    "catalog_note": "The Results text allocates the 65 completers as 34 active and 31 placebo. Table 1 labels the same total as 32 and 33. Preserve both counts. No assay-specific denominator was assigned from these inconsistent labels."
   },
   {
     "title": "Risk factors and clinical characteristics of Clostridium difficile colonization and infection in patients with inflammatory bowel disease exposed to Vedolizumab: a multicenter retrospective study.",
@@ -10420,6 +10470,18 @@
     "catalog_note": "This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts.",
     "notice": "The journal report has a separate correction. Only the primary registry results are extracted here. The numerical scope of the journal correction was not verified.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/34739888/"
+  },
+  {
+    "id": "NCT04145219",
+    "title": "MATIC · Antibody measures, rhinitis and respiratory safety reports",
+    "author": "MATIC",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT04145219?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results",
+    "catalog_note": "The participant flow explains the difference between 1,460 randomized children and 1,458 treated. Two in the active arm were randomized in error and never started. Compare the registered participant counts with the antibody and adverse event tables in PMID 39678704."
   },
   {
     "id": "NCT04193189",

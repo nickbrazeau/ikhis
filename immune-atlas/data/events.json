@@ -1350,7 +1350,8 @@
         "turku-respiratory",
         "ureca-colds",
         "vitiligo-nose",
-        "zinc-respiratory"
+        "zinc-respiratory",
+        "mite-diary"
       ],
       "Part of a broader result": [
         "cat-respiratory",
@@ -1470,7 +1471,9 @@
         "ureca-colds",
         "visara-sinus",
         "vitiligo-nose",
-        "was-italy"
+        "was-italy",
+        "matic-nose",
+        "matic-upper"
       ],
       "Part of a broader result": [
         "cat-respiratory",
@@ -2294,7 +2297,9 @@
         "vexas-uk-safety",
         "visara-sinus",
         "vitiligo-nose",
-        "waypoint-respiratory"
+        "waypoint-respiratory",
+        "matic-nose",
+        "matic-upper"
       ]
     }
   },

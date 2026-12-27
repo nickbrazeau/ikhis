@@ -8226,7 +8226,46 @@
       "food-tolerance",
       "allergy-withdrawal",
       "allergen-sensing",
-      "nasal-time"
+      "nasal-time",
+      "mite-comparisons"
+    ]
+  },
+  {
+    "id": "mite-comparisons",
+    "family": "F11",
+    "name": "Mite allergy and respiratory reports",
+    "question": "Do antibody changes and relief of mite allergy explain how often children had respiratory infections?",
+    "link": "Shared trial",
+    "observations": [
+      "matic-ige",
+      "matic-igg4",
+      "matic-block",
+      "matic-symptoms",
+      "matic-brazil",
+      "matic-nose",
+      "matic-upper",
+      "mite-diary",
+      "mite-illness"
+    ],
+    "terms": [
+      "fn.allergen",
+      "state.rhinitis",
+      "pt.mite-allergen",
+      "mol.ige",
+      "mol.igg4",
+      "read.ige-inhibition",
+      "read.rhinitis-combined",
+      "ev.respiratory-illness",
+      "event.nasopharyngitis"
+    ],
+    "host": "MATIC found increases in mite-specific IgE and IgG4 alongside greater inhibition of IgE binding in a smaller sample. The full trial reported less combined symptom and medication burden. A smaller Brazilian trial used a different formulation and found no clear difference in antibody change.",
+    "clinical": "In MATIC, more treated children had a report of nasopharyngitis and fewer had the separate label of upper respiratory tract infection. The same child could contribute to both categories. Two small observational studies reported fewer episodes with immunotherapy.",
+    "reading": "The antibody results describe a subset at the end of treatment. The trial counted respiratory events over a longer period, while the Milan study used a diary and required fever. These comparisons cannot establish that a change in serum activity explained a particular illness.",
+    "boundary": "Adverse event reporting, diary criteria and the symptom score capture different experiences. The smaller series may share participants. Differences between reports can arise from case definitions or selection into treatment.",
+    "related": [
+      "rhinitis-outcomes",
+      "grass-pollen",
+      "allergy-withdrawal"
     ]
   },
   {

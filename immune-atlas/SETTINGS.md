@@ -1256,7 +1256,7 @@ The studies include early dietary exposure in children, treatment of established
 
 Dictionary · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Grass pollen immunotherapy](DICTIONARY.md#pt.grass) · [House dust mite allergen immunotherapy](DICTIONARY.md#pt.mite-allergen)
 
-Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance) · [Desensitization after treatment](ATLAS.md#allergy-withdrawal) · [Allergic responses across tissues](ATLAS.md#grass-pollen) · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
+Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance) · [Desensitization after treatment](ATLAS.md#allergy-withdrawal) · [Allergic responses across tissues](ATLAS.md#grass-pollen) · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes) · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
 
 - NCT00329784 · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri)
 - NCT00329784 · [Children with a lower respiratory tract infection report](EVIDENCE.md#leap-lri)
@@ -1266,6 +1266,9 @@ Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance) · [Desens
 - NCT01061203 · [Nonserious nasopharyngitis reports](EVIDENCE.md#gap-nose)
 - NCT01061203 · [Nonserious upper respiratory tract infection reports](EVIDENCE.md#gap-uri)
 - PMID-26605703 · [Respiratory infection episodes during allergen immunotherapy](EVIDENCE.md#mite-illness)
+- NCT04145219 · [Children with reported upper respiratory tract infection](EVIDENCE.md#matic-upper)
+- NCT04145219 · [Children with reported nasopharyngitis](EVIDENCE.md#matic-nose)
+- PMID-26240793 · [Clinically defined respiratory infection episodes during follow-up](EVIDENCE.md#mite-diary)
 
 <a id="airway-tslp"></a>
 ### Asthma, rhinitis and nasal polyps during TSLP treatment
