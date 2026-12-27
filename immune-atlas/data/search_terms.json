@@ -1,0 +1,91 @@
+{
+  "ev.c-difficile-infection": [
+    "CDI"
+  ],
+  "ev.herpes-zoster": [
+    "Shingles"
+  ],
+  "ev.herpes-zoster-confirmed": [
+    "Confirmed shingles"
+  ],
+  "hm.absolute-neutrophil-count": [
+    "ANC"
+  ],
+  "hm.tewl-basal": [
+    "TEWL"
+  ],
+  "is.after-allogeneic-hsct": [
+    "Allo-HCT",
+    "Allogeneic stem cell transplant"
+  ],
+  "is.after-autologous-hsct": [
+    "Auto-HSCT",
+    "Autologous stem cell transplant"
+  ],
+  "is.after-hsct": [
+    "HSCT",
+    "Hematopoietic stem cell transplantation"
+  ],
+  "is.atopic-dermatitis": [
+    "Atopic eczema"
+  ],
+  "is.chronic-lymphocytic-leukaemia": [
+    "CLL",
+    "Chronic lymphocytic leukemia"
+  ],
+  "is.common-variable-immunodeficiency": [
+    "CVID"
+  ],
+  "is.hypogammaglobulinaemia": [
+    "Hypogammaglobulinemia"
+  ],
+  "is.inborn-antibody-deficiency": [
+    "Primary antibody deficiency",
+    "PAD"
+  ],
+  "is.inflammatory-bowel-disease": [
+    "IBD"
+  ],
+  "is.severe-chronic-neutropenia": [
+    "SCN"
+  ],
+  "is.systemic-lupus-erythematosus": [
+    "SLE",
+    "Lupus"
+  ],
+  "is.ulcerative-colitis": [
+    "UC"
+  ],
+  "og.clostridioides-difficile": [
+    "C. difficile",
+    "C diff",
+    "Clostridium difficile"
+  ],
+  "og.cytomegalovirus": [
+    "CMV"
+  ],
+  "og.furuncle": [
+    "Boil"
+  ],
+  "og.varicella-zoster-virus": [
+    "VZV",
+    "Varicella zoster virus"
+  ],
+  "pt.anti-tnf-therapy": [
+    "TNF inhibitors"
+  ],
+  "pt.g-csf": [
+    "GCSF",
+    "Filgrastim"
+  ],
+  "pt.immunoglobulin-replacement": [
+    "IVIG",
+    "Immunoglobulin replacement therapy"
+  ],
+  "pt.influenza-vaccine": [
+    "Flu vaccine"
+  ],
+  "pt.vedolizumab": [
+    "VDZ"
+  ]
+}

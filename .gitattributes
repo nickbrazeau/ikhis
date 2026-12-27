@@ -5,3 +5,8 @@ research/pilot-v2/** -text
 research/triangulation/** text eol=lf
 research/pilot-v3/** text eol=lf
 output/pdf/*.pdf binary
+immune-atlas/** text eol=lf
+immune-atlas/index.html linguist-generated=true
+immune-atlas/ATLAS.md linguist-generated=true
+immune-atlas/EVIDENCE.md linguist-generated=true
+immune-atlas/DICTIONARY.md linguist-generated=true

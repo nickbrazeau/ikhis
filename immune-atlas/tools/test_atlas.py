@@ -1,0 +1,137 @@
+"""Run from any directory with python3 -I path/to/test_atlas.py."""
+
+import copy
+import json
+import re
+import sys
+import unittest
+from collections import Counter
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build  # noqa: E402
+
+
+class AtlasTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = build.validate(build.collection())
+        cls.markdown = build.markdown(cls.data)
+        cls.obs = build.index(cls.data["observations"])
+        cls.entries = build.index(cls.data["entries"])
+        cls.sources = build.index(cls.data["studies"])
+        cls.terms = build.index(cls.data["terms"])
+
+    def test_committed_edition_matches_inputs(self):
+        for name, content in {**self.markdown, "index.html": build.offline(self.data)}.items():
+            with self.subTest(name=name):
+                self.assertTrue((build.ROOT / name).read_bytes() == content.encode(), name)
+
+    def test_offline_catalog_and_no_remote_assets(self):
+        page = build.offline(self.data)
+        encoded = page.split('id="data">', 1)[1].split("</script>", 1)[0]
+        self.assertEqual(json.loads(encoded), self.data)
+        self.assertNotRegex(page, r"<(?:script|link|img)\b[^>]+(?:src|href)=")
+        self.assertNotIn("fetch(", page)
+
+    def test_html_text_is_data(self):
+        example = copy.deepcopy(self.data)
+        example["terms"][0]["definition"] = "</script><script>alert(1)</script>"
+        page = build.offline(example)
+        self.assertEqual(page.count("</script>"), 2)
+        self.assertNotIn("</script><script>alert", page)
+
+    def test_all_markdown_references_resolve(self):
+        anchors = {}
+        for name, content in self.markdown.items():
+            matches = re.findall(r'<a id="([^"]+)"></a>', content)
+            self.assertEqual(len(set(matches)), len(matches))
+            anchors[name] = set(matches)
+        for name, content in self.markdown.items():
+            for filename, anchor in re.findall(r"\]\(([A-Z]*\.md|)#([a-z0-9.-]+)\)", content):
+                self.assertIn(anchor, anchors[filename or name])
+            for path in re.findall(r"\]\((?!https?:|#)([^#)]+)(?:#[^)]*)?\)", content):
+                self.assertTrue((build.ROOT / path).is_file(), path)
+
+    def test_prior_extractions_preserved(self):
+        old = build.table("pilot-v2/results/evidence.csv")
+        self.assertEqual(len(old), 24)
+        for row in old:
+            for key in build.DETAILS:
+                self.assertEqual(self.obs[row["obs_id"]][key], row[key])
+        self.assertEqual(self.obs["P01-H2"]["source"], "8490166")
+        self.assertNotIn("og.cytomegalovirus", self.obs["P02-P3"]["terms"])
+        self.assertNotIn("ev.respiratory-virus-detection", self.obs["pad-swabs"]["terms"])
+
+    def test_separate_record_sets(self):
+        self.assertEqual(len(self.data["history"]), 160)
+        self.assertEqual(len(self.data["families"]), 12)
+        self.assertNotIn("C1-O1", self.obs)
+        self.assertIn("C1-O1", build.index(self.data["history"]))
+        self.assertNotEqual(self.obs["P02-P1"]["outcome"], self.obs["uc-detection"]["outcome"])
+        self.assertEqual(self.obs["P02-P1"]["source"], self.obs["uc-detection"]["source"])
+        self.assertEqual(self.obs["uc-detection"]["access"], "Abstract")
+        self.assertNotEqual(self.obs["P02-P1"]["access"], self.obs["uc-detection"]["access"])
+
+    def test_one_record_can_support_multiple_questions(self):
+        obs_entries, term_obs, _, _ = build.linked(self.data)
+        self.assertIn("cell-recruitment", obs_entries["lad-skin"])
+        self.assertIn("wound-repair", obs_entries["lad-skin"])
+        self.assertEqual(term_obs["state.lad"].count("lad-skin"), 1)
+        self.assertEqual(self.markdown["EVIDENCE.md"].count('<a id="lad-skin">'), 1)
+        self.assertIn("Shingles", self.terms["ev.herpes-zoster"]["aliases"])
+        self.assertIn("CVID", self.terms["is.common-variable-immunodeficiency"]["aliases"])
+
+    def test_research_draft_counts(self):
+        if self.data["edition"]["version"] != "0.1.0":
+            self.skipTest("Only the initial edition has these counts")
+        self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
+                         (27, 91, 67, 356))
+        self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
+                         {"HOST": 51, "PATHOGEN": 35, "CONTEXT": 5})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 42)
+
+    def test_invalid_records_fail_closed(self):
+        for name, field, value, reason in [
+            ("entries", "observations", ["unknown-id"], "unknown observations"),
+            ("entries", "observations", ["P01-H2", "P01-H2"], "duplicates"),
+            ("entries", "link", "HOST only", "wrong arms"),
+            ("entries", "link", "Separate studies", "overlapping studies"),
+            ("observations", "arm", "BOTH", "unknown arm"),
+            ("observations", "denominator", "", "missing denominator"),
+            ("observations", "locator", "", "missing locator"),
+            ("observations", "uncertainty", "", "missing uncertainty"),
+            ("observations", "terms", ["missing"], "unknown terms"),
+            ("observations", "source", "123", "unknown source"),
+            ("studies", "url", "https://example.com/", "Wrong PMID"),
+            ("studies", "reading", "invalid", "HTTPS"),
+            ("terms", "parent", "missing", "unknown parent"),
+        ]:
+            with self.subTest(field=field, reason=reason):
+                data = copy.deepcopy(self.data)
+                data[name][0][field] = value
+                with self.assertRaisesRegex(ValueError, reason):
+                    build.validate(data)
+
+    def test_invalid_plot_values(self):
+        for values in [["0.21", "6.10"], ["6.20", "0.21"]]:
+            data = copy.deepcopy(self.data)
+            data["plots"]["P01-H2"]["values"] = values
+            with self.assertRaisesRegex(ValueError, "plotted value"):
+                build.validate(data)
+
+    def test_duplicate_observation(self):
+        data = copy.deepcopy(self.data)
+        data["observations"].append(data["observations"][0])
+        with self.assertRaisesRegex(ValueError, "Duplicate id"):
+            build.validate(data)
+
+    def test_shared_trial_requires_same_study(self):
+        data = copy.deepcopy(self.data)
+        build.index(data["observations"])["P01-H2"]["study"] = "another trial"
+        with self.assertRaisesRegex(ValueError, "lacks a shared study"):
+            build.validate(data)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

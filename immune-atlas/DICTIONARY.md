@@ -1,0 +1,5101 @@
+# IKHIS · Dictionary
+
+**Research draft · 2026-12-26 · v0.1.0**
+
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Dictionary](DICTIONARY.md) · [Offline edition](index.html)
+
+Selected human studies. Independent clinical review is pending. This edition is for research and education.
+
+An entry can have a definition before it has a study in this collection. Older record identifiers refer to the [prior inventory](../research/pilot-v2/results/inventory.csv). Use the offline edition to search the source wording and inspect those records.
+
+<a id="da.active-comparator-contrast"></a>
+### Active-comparator contrast
+
+*Design or analysis term · First dictionary* · `da.active-comparator-contrast`
+
+A comparison of one active treatment with another, with no untreated or placebo group. It shows a difference between the two agents, not the effect of either against no treatment.
+
+**Distinguish** — a placebo-controlled comparison; Endpoint measured under prophylaxis
+
+Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3)
+
+Prior inventory · C1-O1, C1-O2, P02-H1, P02-H2, P02-H3, P02-P1, P02-P2, P02-P3, P02-P4, P02-P5, P02-P6, P02-P8, P02-P9, P02-P11, P02-C2, P03-H9, P03-P11, P03-P12, P04-C3
+
+<a id="da.actual-duration-of-prophylaxis"></a>
+### Actual duration of antiviral prophylaxis
+
+*Design or analysis term · First dictionary* · `da.actual-duration-of-prophylaxis`
+
+The number of days a participant in fact received antiviral prophylaxis during follow-up, as opposed to the duration planned at enrolment.
+
+**Distinguish** — anticipated duration (eligibility and minimization factor); antiviral treatment of an episode
+
+Source wording · ZOE-HSCT: days of prophylaxis in the period starting 1 month after dose 2 \[P04-P6\]
+
+Prior inventory · P04-P6
+
+<a id="ev.skin-infection-adjudicated"></a>
+### Adjudicated skin infection
+
+*Clinical event · First dictionary* · `ev.skin-infection-adjudicated`
+
+A skin infection outcome built from the skin-related adverse-event terms that medically qualified reviewers selected before unblinding, with herpesviral terms left out.
+
+**Distinguish** — adjudication of individual cases; Organism-confirmed infection; Skin and soft tissue infections (coded high-level term)
+
+Source wording · Adult seven-trial pool: skin-related preferred terms selected before unblinding by medically qualified personnel, herpesviral terms excluded (ESM Table E2) \[P03-P3\]
+
+Broader concept · [Skin infection](#ev.skin-infection)
+
+Evidence · [P03-P3](EVIDENCE.md#p03-p3)
+
+Prior inventory · P03-P3, P03-P7
+
+<a id="da.adverse-event-listing-threshold"></a>
+### Adverse-event listing threshold
+
+*Design or analysis term · First dictionary* · `da.adverse-event-listing-threshold`
+
+The minimum frequency above which a registry or publication table lists an adverse-event term. A term absent from the table may still have occurred below the threshold.
+
+**Distinguish** — zero events
+
+Source wording · ADRN-09 and AD-1307 EXPLORE: non-serious events listed only if they reached a 5% frequency threshold \[P03-P8, P03-P18\] \| BALISTAD: 2% listing threshold, stated in the limits of a HOST record that is not tagged here \[P03-H10\] \| PELISTAD: 0% listing threshold, stated in the same way \[P03-H7\]
+
+Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P03-P8](EVIDENCE.md#p03-p8)
+
+Prior inventory · P02-P3, P03-P8, P03-P16, P03-P17, P03-P18
+
+<a id="pt.anti-tnf-therapy"></a>
+### Anti-TNF therapy
+
+*Perturbation · First dictionary* · `pt.anti-tnf-therapy`
+
+A drug that blocks tumour necrosis factor, such as adalimumab or infliximab.
+
+**Distinguish** — Vedolizumab (anti-α4β7 integrin)
+
+Also indexed under · TNF inhibitors
+
+Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
+
+Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3) · [uc-detection](EVIDENCE.md#uc-detection)
+
+Prior inventory · C3-O4, P02-H1, P02-H2, P02-H3, P02-H6, P02-H7, P02-P1, P02-P2, P02-P3, P02-P4, P02-P5, P02-P6, P02-P8, P02-P9, P02-P11, P02-C2
+
+<a id="ev.antibiotic-use"></a>
+### Antibiotic use
+
+*Clinical event · First dictionary* · `ev.antibiotic-use`
+
+Days or courses of antibiotic treatment, counted as an indirect measure of infection.
+
+**Distinguish** — Any infection; Organism-confirmed infection
+
+Prior inventory · P01-P1, P01-P2, P03-P10, P05-P3
+
+<a id="mol.antibody"></a>
+### Antibody
+
+*Molecule or complex · Atlas draft* · `mol.antibody`
+
+An immunoglobulin that recognizes an antigen. Antibody in a person may originate from their own cells, maternal transfer or a supplied product.
+
+**Distinguish** — Amount, binding specificity and functional activity answer different questions.
+
+Also indexed under · Immunoglobulin · Antibodies
+
+Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
+
+Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-H6](EVIDENCE.md#p04-h6) · [node-affinity](EVIDENCE.md#node-affinity) · [cvid-serology](EVIDENCE.md#cvid-serology) · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide) · [rsv-neutralization](EVIDENCE.md#rsv-neutralization)
+
+<a id="hm.antibody-threshold-attainment"></a>
+### Antibody at or above a set threshold
+
+*Host measurement · First dictionary* · `hm.antibody-threshold-attainment`
+
+Antigen-specific antibody at or above a fixed concentration or titre at one visit, by a binding or a functional assay, as in seropositivity or a level that a source calls protective. A serological status, not observed protection.
+
+**Distinguish** — Humoral vaccine response (fold rise); clinical protection against infection
+
+Also indexed under · "Globally protected", "global responder"
+
+Source wording · REIMS-PID-PCV13: "globally protected": five or more tested serotypes at IgG of 1 µg/mL or more, or at a titre at or above the quantification limit \[P05-H4\] \| NCT01981616 healthy-volunteer vaccine trial: seroconversion: serum hepatitis B surface antibody (anti-HBs) ≥10 IU/L \[P02-H5\]
+
+Evidence · [gut-injected](EVIDENCE.md#gut-injected)
+
+Prior inventory · P02-H5, P04-H9, P05-H2, P05-H4, P05-H5
+
+<a id="read.elispot"></a>
+### Antibody-secreting cell ELISpot
+
+*Host measurement · Atlas draft* · `read.elispot`
+
+A test counting spots formed by cells that secrete a detectable antibody under the assay conditions.
+
+**Distinguish** — It measures cells responding in a sample. It differs from a serum concentration or a cytokine ELISpot.
+
+Also indexed under · B-cell ELISpot · Memory B-cell assay
+
+Questions · [Persistence in blood](ATLAS.md#b-cell-memory)
+
+Evidence · [cvid-memory](EVIDENCE.md#cvid-memory)
+
+<a id="pt.antifungal-prophylaxis"></a>
+### Antifungal prophylaxis
+
+*Perturbation · First dictionary* · `pt.antifungal-prophylaxis`
+
+An antifungal drug given to people without fungal disease in order to prevent it. Acts on the fungus, not on the host.
+
+**Distinguish** — empirical antifungal treatment
+
+Broader concept · [Antimicrobial chemoprophylaxis](#pt.antimicrobial-chemoprophylaxis)
+
+Prior inventory · C1-O1, C1-O2
+
+<a id="hm.antigen-specific-cd4-t-cell-frequency"></a>
+### Antigen-specific CD4 T-cell frequency
+
+*Host measurement · First dictionary* · `hm.antigen-specific-cd4-t-cell-frequency`
+
+The number of CD4 T cells that express activation markers after stimulation with a given antigen in culture, per set number of CD4 T cells.
+
+**Distinguish** — Blood leukocyte subset counts; Interferon gamma ELISPOT count; Lymphocyte proliferation stimulation index
+
+Also indexed under · CD4\[2+\] T cells; cell-mediated vaccine response
+
+Source wording · ZOE-HSCT: "CD4\[2+\]": gE-specific CD4 T cells expressing at least 2 of 4 activation markers per 10^6 CD4 T cells \[P04-H2\]
+
+Broader concept · [Antigen-specific T-cell response ex vivo](#hm.antigen-specific-t-cell-response)
+
+Prior inventory · P04-C2, P04-H2, P04-H3, P04-H4, P04-H10
+
+<a id="hm.antigen-specific-tcr-clonotypes"></a>
+### Antigen-specific T-cell receptor clonotypes
+
+*Host measurement · First dictionary* · `hm.antigen-specific-tcr-clonotypes`
+
+The distinct T-cell receptor sequences found among T cells that respond to an antigen, each of which can be traced to naive or memory cells sampled before vaccination.
+
+**Distinguish** — Antigen-specific CD4 T-cell frequency
+
+Broader concept · [Antigen-specific T-cell response ex vivo](#hm.antigen-specific-t-cell-response)
+
+Prior inventory · P04-C3
+
+<a id="hm.antigen-specific-t-cell-response"></a>
+### Antigen-specific T-cell response ex vivo
+
+*Host measurement · First dictionary* · `hm.antigen-specific-t-cell-response`
+
+Any measure of the T cells that respond when a person's blood cells are stimulated in culture with a given antigen.
+
+**Distinguish** — Blood leukocyte subset counts; T-cell activation marker expression
+
+Evidence · [cvid-tcells](EVIDENCE.md#cvid-tcells)
+
+Prior inventory · P05-H3
+
+<a id="pt.antimicrobial-chemoprophylaxis"></a>
+### Antimicrobial chemoprophylaxis
+
+*Perturbation · First dictionary* · `pt.antimicrobial-chemoprophylaxis`
+
+A medicine that acts on an organism, given at set intervals to people without the disease to prevent an infection or its progression to disease. Not an intervention on the host immune system.
+
+**Distinguish** — an intervention on the host immune system; treatment of an episode
+
+Also indexed under · Chemoprophylaxis (WHO)
+
+Source wording · WHO malaria terminology: "Administration of a medicine, at predefined intervals, to prevent either the development of an infection or progression of an infection to manifest disease" \[page 10\]
+
+Prior inventory · P05-P1, P05-P3, P05-P5
+
+<a id="pt.antiviral-prophylaxis"></a>
+### Antiviral prophylaxis
+
+*Perturbation · First dictionary* · `pt.antiviral-prophylaxis`
+
+An antiviral drug given to people without active disease to prevent reactivation of a herpesvirus.
+
+**Distinguish** — antiviral treatment of an episode
+
+Broader concept · [Antimicrobial chemoprophylaxis](#pt.antimicrobial-chemoprophylaxis)
+
+Evidence · [P04-H6](EVIDENCE.md#p04-h6) · [cmv-disease](EVIDENCE.md#cmv-disease)
+
+Prior inventory · P04-P5, P04-P6, P04-P9, P04-P11, P04-H6
+
+<a id="ev.infection-any"></a>
+### Any infection
+
+*Clinical event · First dictionary* · `ev.infection-any`
+
+Any clinical infection counted by a study without restriction as to site, organism or severity.
+
+**Distinguish** — Serious, severe or major infection; Organism detection without clinical criteria
+
+Evidence · [P05-P9](EVIDENCE.md#p05-p9) · [graft-infection](EVIDENCE.md#graft-infection)
+
+Prior inventory · P01-P2, P01-C3, P03-P12, P05-P2, P05-P9, P05-P11, P05-P12
+
+<a id="og.aspergillus"></a>
+### Aspergillus
+
+*Organism or syndrome · First dictionary* · `og.aspergillus`
+
+A genus of moulds; the commonest cause of invasive mould disease in people with lowered immunity.
+
+**Distinguish** — Candida
+
+Prior inventory · P04-P8
+
+<a id="pt.aspirin"></a>
+### Aspirin
+
+*Perturbation · First dictionary* · `pt.aspirin`
+
+A non-steroidal anti-inflammatory drug that inhibits cyclooxygenase enzymes and so lowers the synthesis of prostaglandins and thromboxane.
+
+Prior inventory · H3-O1
+
+<a id="da.assigned-cell-type"></a>
+### Assigned cell type (by expression)
+
+*Design or analysis term · First dictionary* · `da.assigned-cell-type`
+
+A cell-type label given to a cell by computation, from how its gene expression matches a reference profile.
+
+**Distinguish** — a population sorted or gated by surface markers
+
+Also indexed under · Cell type (assigned)
+
+Source wording · KANG2018-SLE-PBMC-IFNB: the reference cell type with which a cell's marker-gene counts correlate most strongly \[H1-O3\]
+
+Prior inventory · H1-O3, H1-O4
+
+<a id="ev.asymptomatic-parasitaemia"></a>
+### Asymptomatic parasitaemia
+
+*Clinical event · First dictionary* · `ev.asymptomatic-parasitaemia`
+
+Asexual malaria parasites present in blood in a person without symptoms of illness.
+
+**Distinguish** — Episode as unit of count; Clinical malaria (fever plus parasitaemia); Submicroscopic malaria infection
+
+Also indexed under · Asymptomatic parasitaemia; submicroscopic infection (WHO)
+
+Source wording · WHO malaria terminology: "The presence of asexual parasites in the blood without symptoms of illness" \[page 18\]
+
+Broader concept · [Organism detection without clinical criteria](#ev.organism-detection)
+
+<a id="ev.asymptomatic-tb-disease"></a>
+### Asymptomatic tuberculosis disease
+
+*Clinical event · First dictionary* · `ev.asymptomatic-tb-disease`
+
+Tuberculosis disease in a person who did not report symptoms when screened.
+
+**Distinguish** — Tuberculosis infection without disease
+
+Also indexed under · Asymptomatic (two senses)
+
+Source wording · WHO web page on asymptomatic TB (Global tuberculosis report 2024): "asymptomatic TB": TB disease in a person who did not report symptoms during screening \[C3-O2, limits\] \| IDSA-2026-IMMUNOMODULATORS: uses "asymptomatic" in another sense, for infection without disease \[mycobacterial manuscript, page 9; C3-O1\]
+
+Broader concept · [Tuberculosis disease](#ev.tb-disease)
+
+Prior inventory · C3-O2
+
+<a id="is.atopic-dermatitis"></a>
+### Atopic dermatitis
+
+*Immune state · First dictionary* · `is.atopic-dermatitis`
+
+Chronic, relapsing inflammatory skin disease with itch, a weakened skin barrier and type 2 inflammation.
+
+**Distinguish** — Filaggrin null variant carriage
+
+Also indexed under · Atopic eczema
+
+Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [P03-P3](EVIDENCE.md#p03-p3) · [P03-P8](EVIDENCE.md#p03-p8)
+
+Prior inventory · P03-H1, P03-H2, P03-H3, P03-H4, P03-H5, P03-H6, P03-H7, P03-H8, P03-H9, P03-H10, P03-H11, P03-P1, P03-P2, P03-P3, P03-P4, P03-P5, P03-P6, P03-P7, P03-P8, P03-P9, P03-P10, P03-P11, P03-P12, P03-P13, P03-P14, P03-P15, P03-P16, P03-P17, P03-P18
+
+<a id="cell.b"></a>
+### B cell
+
+*Cell or cell state · Atlas draft* · `cell.b`
+
+A lymphocyte bearing a receptor for antigen. Responding B cells can enter several states including antibody secretion and memory.
+
+**Distinguish** — Total B-cell count, antigen binding and antibody secretion require different readouts.
+
+Also indexed under · B lymphocyte
+
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
+
+Evidence · [gut-display](EVIDENCE.md#gut-display) · [gut-machinery](EVIDENCE.md#gut-machinery) · [node-binding](EVIDENCE.md#node-binding) · [node-overlap](EVIDENCE.md#node-overlap) · [node-persistence](EVIDENCE.md#node-persistence) · [node-affinity](EVIDENCE.md#node-affinity) · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide)
+
+<a id="ev.bacterial-infection"></a>
+### Bacterial infection
+
+*Clinical event · First dictionary* · `ev.bacterial-infection`
+
+An infection that the source classes as bacterial. The basis may be clinical judgement and does not require that an organism was identified.
+
+**Distinguish** — Organism-confirmed infection; Non-bacterial infection
+
+Also indexed under · Bacterial and non-bacterial infection (CLL trial)
+
+Source wording · CLL-IVIG-1988: "bacterial infections", not defined in the abstract \[P05-P7\]
+
+Broader concept · [Any infection](#ev.infection-any)
+
+Evidence · [P05-P7](EVIDENCE.md#p05-p7)
+
+Prior inventory · P01-P10, P05-P7
+
+<a id="og.bacteroides-fragilis"></a>
+### Bacteroides fragilis
+
+*Organism or syndrome · First dictionary* · `og.bacteroides-fragilis`
+
+An anaerobic Gram-negative bacterium of the gut.
+
+Prior inventory · H2-O1
+
+<a id="hm.tewl-basal"></a>
+### Basal transepidermal water loss
+
+*Host measurement · First dictionary* · `hm.tewl-basal`
+
+Water vapour passing outward through a fixed area of skin per unit time, measured before any tape stripping. A higher value indicates a weaker permeability barrier.
+
+**Distinguish** — Transepidermal water loss after tape stripping; Skin hydration; antimicrobial defence
+
+Also indexed under · Transepidermal water loss (TEWL), basal · TEWL
+
+Source wording · ADRN-09: measured before tape stripping, in g/m²/hour; "An increase in TEWL values shows damage to the skin barrier function" \[registry record, TEWL outcome description; P03-H1\] \| Chang 2025 trial: "transepidermal water loss", with no word on whether it was measured before tape stripping (abstract) \[P03-H9\]
+
+Questions · [Skin permeability](ATLAS.md#skin-barrier)
+
+Evidence · [P03-H1](EVIDENCE.md#p03-h1)
+
+Prior inventory · P03-H1, P03-H2, P03-H7, P03-H8, P03-H9, P03-H10, P03-H11
+
+<a id="da.between-arm-difference"></a>
+### Between-arm difference (controlled)
+
+*Design or analysis term · First dictionary* · `da.between-arm-difference`
+
+The difference in an outcome between randomized arms at a given visit.
+
+**Distinguish** — Change from baseline (uncontrolled)
+
+Also indexed under · Controlled difference and change from baseline
+
+Source wording · ADRN-09: the difference between randomized arms at a visit \[P03-H1\]
+
+Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P03-H1](EVIDENCE.md#p03-h1)
+
+Prior inventory · C2-O3, P01-H2, P02-H3, P03-H1, P03-H2, P03-H3, P03-H4, P03-H5, P03-H6
+
+<a id="read.affinity"></a>
+### Binding affinity
+
+*Host measurement · Atlas draft* · `read.affinity`
+
+Strength of an interaction between an antibody binding site and an antigen under defined conditions.
+
+**Distinguish** — The total amount bound also depends on concentration and how many sites interact.
+
+Also indexed under · Affinity maturation
+
+Evidence · [node-affinity](EVIDENCE.md#node-affinity)
+
+<a id="hm.binding-antibody-concentration"></a>
+### Binding antibody concentration
+
+*Host measurement · First dictionary* · `hm.binding-antibody-concentration`
+
+The amount of antibody that binds a given antigen in an immunoassay, reported as a concentration or titre. Shows binding, not what the antibody does.
+
+**Distinguish** — Functional antibody activity; Serum immunoglobulin concentration
+
+Source wording · ZOE-HSCT: serum anti-glycoprotein E antibody by ELISA, in mIU/mL \[P04-H1\] \| V212-001: serum VZV antibody by glycoprotein ELISA, in gpELISA units/mL \[P04-H5\]
+
+Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-H6](EVIDENCE.md#p04-h6)
+
+Prior inventory · P02-H4, P02-H5, P04-H1, P04-H3, P04-H4, P04-H5, P04-H6, P04-H8, P04-H9, P04-H10, P05-H2, P05-H4, P05-H5, P05-H8
+
+<a id="da.biological-replicate"></a>
+### Biological replicate (a person)
+
+*Design or analysis term · First dictionary* · `da.biological-replicate`
+
+One person as the unit of replication. Measurements from that person's cells are combined into one value before any statistical test.
+
+**Distinguish** — a cell or droplet; a pool of samples; Synthetic replicate
+
+Also indexed under · Biological replicate
+
+Source wording · KANG2018-SLE-PBMC-IFNB: one of "the 8 individuals within each pool"; counts are summed per individual before testing \[Results, paragraph beginning 'Demultiplexing individuals enables'; H1-O3\]
+
+Prior inventory · H1-O3
+
+<a id="da.blister-fluid-sample"></a>
+### Blister fluid and blister leukocytes
+
+*Design or analysis term · First dictionary* · `da.blister-fluid-sample`
+
+The fluid, and the cells suspended in it, drawn from the cavity of a skin blister raised by a challenge. The sample from which blister readouts are made.
+
+**Distinguish** — skin tissue (biopsy); blood leukocytes
+
+Also indexed under · Blister fluid; blister leukocytes
+
+Source wording · JENNER2014 and EVANS2013 cantharidin blister studies: fluid and cells aspirated from the blister cavity \[H3-O2, H3-O3\]
+
+Prior inventory · H3-O1, H3-O2, H3-O3, H3-O4
+
+<a id="hm.blister-fluid-mediators"></a>
+### Blister fluid mediators
+
+*Host measurement · First dictionary* · `hm.blister-fluid-mediators`
+
+The concentrations of cytokines, chemokines or lipid mediators in fluid drawn from a skin blister raised by a challenge.
+
+**Distinguish** — Blood marker of systemic inflammation; Cytokine production by stimulated blood cells
+
+Prior inventory · H3-O1
+
+<a id="hm.blister-fluid-volume"></a>
+### Blister fluid volume
+
+*Host measurement · First dictionary* · `hm.blister-fluid-volume`
+
+The volume of fluid drawn from a skin blister raised by a challenge, read as a measure of local oedema.
+
+**Distinguish** — Blister leukocyte number
+
+Prior inventory · H3-O2, H3-O4
+
+<a id="hm.blister-leukocyte-number"></a>
+### Blister leukocyte number
+
+*Host measurement · First dictionary* · `hm.blister-leukocyte-number`
+
+The number of leukocytes, in total or of one type, recovered from one skin blister raised by a challenge.
+
+**Distinguish** — Blister leukocyte proportion; cells per unit volume
+
+Also indexed under · Leukocyte number; leukocyte proportion
+
+Source wording · EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER: number: cells per blister \[H3-O4\]
+
+Evidence · [skin-neutrophils](EVIDENCE.md#skin-neutrophils) · [skin-monocytes](EVIDENCE.md#skin-monocytes)
+
+Prior inventory · H3-O1, H3-O2, H3-O4
+
+<a id="hm.blister-leukocyte-proportion"></a>
+### Blister leukocyte proportion
+
+*Host measurement · First dictionary* · `hm.blister-leukocyte-proportion`
+
+The share of all cells recovered from a skin blister raised by a challenge that belong to one leukocyte type.
+
+**Distinguish** — Blister leukocyte number; cells per unit volume
+
+Also indexed under · Leukocyte number; leukocyte proportion
+
+Source wording · EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER: proportion: share of all blister cells, as in Table 1 \[H3-O4\]
+
+Prior inventory · H3-O2, H3-O4
+
+<a id="hm.blister-macrophage-phenotype"></a>
+### Blister macrophage phenotype
+
+*Host measurement · First dictionary* · `hm.blister-macrophage-phenotype`
+
+The share of monocytes and macrophages in a skin blister raised by a challenge that carry a given surface marker, such as the scavenger receptor CD163.
+
+**Distinguish** — Blister leukocyte proportion; macrophage function
+
+Source wording · EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER: proportion of CD14+CD163+ double-positive cells in the CD14-gated monocyte/macrophage population \[H3-O3\]
+
+Prior inventory · H3-O3
+
+<a id="hm.absolute-neutrophil-count"></a>
+### Blood absolute neutrophil count
+
+*Host measurement · First dictionary* · `hm.absolute-neutrophil-count`
+
+The number of neutrophils per unit volume of blood.
+
+**Distinguish** — Neutrophil function ex vivo; Bone marrow neutrophil production
+
+Also indexed under · ANC
+
+Broader concept · [Blood leukocyte subset counts](#hm.blood-leukocyte-subset-counts)
+
+Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
+
+Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P01-P6](EVIDENCE.md#p01-p6)
+
+Prior inventory · P01-H1, P01-H2, P01-H5, P01-H7, P01-H8, P01-P6, P01-P9, P01-P10, P01-P11, P01-C1, P01-C3
+
+<a id="v2.compartment"></a>
+### Blood and airway compartments
+
+*Study distinction · Second dictionary* · `v2.compartment`
+
+The sample location constrains interpretation of the observed signal.
+
+**Distinguish** — Interchangeable serum, plasma, nasal protein and nasal transcript measurements.
+
+Prior inventory · P06-H3, P06-H4, P06-H6, P06-H7
+
+<a id="ev.blood-culture-drawn"></a>
+### Blood culture drawn (proxy for infection)
+
+*Clinical event · First dictionary* · `ev.blood-culture-drawn`
+
+The drawing of a blood culture, counted as an infection event whether or not an organism grew.
+
+**Distinguish** — a positive blood culture; bacteraemia; Organism-confirmed infection
+
+Also indexed under · Infection (Danish cohort)
+
+Source wording · DANISH-CLL-REGISTRY: first blood culture drawn before CLL therapy, "regardless of whether an infectious agent was identified" \[P05-P6\]
+
+Evidence · [P05-P6](EVIDENCE.md#p05-p6)
+
+Prior inventory · P05-P6
+
+<a id="hm.blood-leukocyte-subset-counts"></a>
+### Blood leukocyte subset counts
+
+*Host measurement · First dictionary* · `hm.blood-leukocyte-subset-counts`
+
+The number or proportion of cells of a given type or subset in blood, by differential count or flow cytometry. Counts cells; says nothing about what they can do.
+
+**Distinguish** — Neutrophil function ex vivo; Antigen-specific T-cell response ex vivo
+
+Prior inventory · H2-O4, P01-H8, P01-C1, P01-C3, P02-H6, P05-H3
+
+<a id="hm.lps-host-response-marker"></a>
+### Blood marker of host response to lipopolysaccharide
+
+*Host measurement · First dictionary* · `hm.lps-host-response-marker`
+
+A host molecule measured in blood and read as a sign of the body's response to circulating lipopolysaccharide, such as soluble CD14 or antibody to the endotoxin core. Not the microbial product itself.
+
+**Distinguish** — Blood marker of microbial translocation; Blood marker of systemic inflammation; Blood marker of intestinal barrier damage
+
+Also indexed under · Marker of microbial translocation; of intestinal barrier damage
+
+Source wording · COSTOP: soluble CD14 labelled a marker of monocyte activation or response to LPS; EndoCAb IgM a marker of control of circulating LPS \[C2-O3\]
+
+Evidence · [costop-primary](EVIDENCE.md#costop-primary)
+
+Prior inventory · C2-O3
+
+<a id="hm.intestinal-barrier-damage-marker"></a>
+### Blood marker of intestinal barrier damage
+
+*Host measurement · First dictionary* · `hm.intestinal-barrier-damage-marker`
+
+A protein released from damaged intestinal epithelial cells, such as intestinal fatty acid binding protein, measured in blood.
+
+**Distinguish** — a direct measure of gut permeability; Blood marker of microbial translocation
+
+Also indexed under · Marker of microbial translocation; of intestinal barrier damage
+
+Source wording · COSTOP: the substudy's label for IFABP, measured in blood \[C2-O3\]
+
+Prior inventory · C2-O3
+
+<a id="hm.microbial-translocation-marker"></a>
+### Blood marker of microbial translocation
+
+*Host measurement · First dictionary* · `hm.microbial-translocation-marker`
+
+A microbial product, such as lipopolysaccharide, measured in blood and read as a sign that gut contents have crossed the intestinal lining. A marker of the host response to that product is a different readout.
+
+**Distinguish** — a direct measure of gut permeability; Blood marker of intestinal barrier damage; Blood marker of host response to lipopolysaccharide; immunity to malaria
+
+Also indexed under · Marker of microbial translocation; of intestinal barrier damage
+
+Source wording · COSTOP: the substudy's label for LPS \[C2-O3\]
+
+Evidence · [costop-primary](EVIDENCE.md#costop-primary) · [costop-inflammation](EVIDENCE.md#costop-inflammation)
+
+Prior inventory · C2-O3
+
+<a id="hm.systemic-inflammation-marker"></a>
+### Blood marker of systemic inflammation
+
+*Host measurement · First dictionary* · `hm.systemic-inflammation-marker`
+
+A circulating protein, such as C-reactive protein or interleukin 6, whose concentration is read as the level of body-wide inflammatory activity.
+
+**Distinguish** — a mediator of a clinical effect; a response to a named organism; T-cell activation marker expression
+
+Also indexed under · Marker of inflammation; of T-cell activation
+
+Source wording · COSTOP: the substudy's labels for IL-6, TNF-α and CRP \[C2-O3\]
+
+Prior inventory · C2-O3
+
+<a id="hm.marrow-neutrophil-production"></a>
+### Bone marrow neutrophil production
+
+*Host measurement · First dictionary* · `hm.marrow-neutrophil-production`
+
+Measures of how the marrow is making neutrophils: the proportions of neutrophil-lineage cells at each stage of maturation, the size of marrow pools, or the time cells take to pass through them.
+
+**Distinguish** — Blood absolute neutrophil count
+
+Prior inventory · P01-H4, P01-C2
+
+<a id="ev.c-difficile-coded-term"></a>
+### C. difficile adverse-event or diagnosis code
+
+*Clinical event · First dictionary* · `ev.c-difficile-coded-term`
+
+A coded term for Clostridioides difficile colitis or infection, reported by an investigator or taken from a diagnosis record, with no microbiological criterion applied by the study.
+
+**Distinguish** — Clostridioides difficile infection; Clostridial infections (coded high-level term)
+
+Also indexed under · "Clostridium difficile colitis", "Clostridium difficile infection"
+
+Source wording · VARSITY: MedDRA 21.0 preferred terms "Clostridium difficile colitis" and "Clostridium difficile infection" reported by investigators, no microbiological definition \[P02-P3\] \| Karlqvist 2024 Swedish registers: "Infection with C. difficile": a count among discharge diagnoses of serious infection, with no test-based definition \[P02-P9\]
+
+Evidence · [P02-P3](EVIDENCE.md#p02-p3)
+
+Prior inventory · P02-P3, P02-P6, P02-P9
+
+<a id="ev.c-difficile-test-positivity"></a>
+### C. difficile test positivity
+
+*Clinical event · First dictionary* · `ev.c-difficile-test-positivity`
+
+A stool test positive for toxigenic Clostridioides difficile or its toxin gene, counted whether or not the person has symptoms.
+
+**Distinguish** — Clostridioides difficile infection; Colonization or carriage
+
+Also indexed under · C. difficile nucleic acid positivity · Colonization, carriage
+
+Source wording · Huang J 2026 cohort: a positive test after a negative baseline test; companion paper: positive nucleic acid test for toxigenic C. difficile regardless of symptoms \[P02-P2, P02-C2\] \| Xu and Xie 2026 Shengjing cohort: nucleic acid amplification test and toxin B gene both positive \[P02-P8\] \| Li 2025 four-hospital vedolizumab cohort: any positive test after starting treatment, CDI included; the paper calls this colonization \[P02-P10\]
+
+Broader concept · [Organism detection without clinical criteria](#ev.organism-detection)
+
+Evidence · [uc-detection](EVIDENCE.md#uc-detection)
+
+Prior inventory · P02-P2, P02-P8, P02-P10, P02-C2
+
+<a id="drug.canakinumab"></a>
+### Canakinumab
+
+*Perturbation · Atlas draft* · `drug.canakinumab`
+
+A monoclonal antibody directed against interleukin-1β. The studies here distinguish assigned therapy from prior response to it.
+
+**Distinguish** — Disease flares and suspected infections were counted separately in the withdrawal trial.
+
+Also indexed under · IL-1β antibody
+
+Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
+
+Evidence · [caps-followup](EVIDENCE.md#caps-followup) · [caps-activity](EVIDENCE.md#caps-activity) · [caps-suspected](EVIDENCE.md#caps-suspected)
+
+<a id="og.candida"></a>
+### Candida
+
+*Organism or syndrome · First dictionary* · `og.candida`
+
+A genus of yeasts that live on mucosal surfaces and can cause mucosal or invasive disease.
+
+**Distinguish** — Aspergillus
+
+Prior inventory · H2-O1, H2-O4
+
+<a id="da.case-definition-version"></a>
+### Case definition version
+
+*Design or analysis term · First dictionary* · `da.case-definition-version`
+
+Which dated revision of a consensus case definition a study applied. Revisions change who counts as a case, so the version is needed to compare studies.
+
+**Distinguish** — the publication year of the study
+
+Also indexed under · Definition version
+
+Source wording · EORTC-MSG-CONSENSUS: the 2002, 2008 or 2020 set; not named in the Park abstract \[C1-O1, C1-O4\]
+
+Prior inventory · C1-O1, C1-O3, C1-O4
+
+<a id="cell.cd4"></a>
+### CD4 T cell
+
+*Cell or cell state · Atlas draft* · `cell.cd4`
+
+A T cell expressing CD4. This population includes cells with helper and regulatory functions.
+
+**Distinguish** — Proliferation after stimulation, circulating abundance and in vivo function are distinct.
+
+Also indexed under · CD4+ T lymphocyte
+
+Evidence · [P04-H7](EVIDENCE.md#p04-h7)
+
+<a id="state.celiac"></a>
+### Celiac disease
+
+*Immune state · Atlas draft* · `state.celiac`
+
+A gluten-associated immune disorder of the small intestine. The biopsy studies compare patients with different disease and dietary states.
+
+**Distinguish** — Diet, histology and a T-cell response in an assay are different variables.
+
+Also indexed under · Coeliac disease
+
+Evidence · [gut-activation](EVIDENCE.md#gut-activation) · [gut-display](EVIDENCE.md#gut-display) · [gut-machinery](EVIDENCE.md#gut-machinery)
+
+<a id="read.turnover"></a>
+### Cell turnover
+
+*Host measurement · Atlas draft* · `read.turnover`
+
+An estimate of how a cell population is renewed or leaves a measured compartment, often inferred from a tracer time course.
+
+**Distinguish** — A mean residence time, a half-life and an absolute count have different definitions.
+
+Also indexed under · Lifespan · Residence time · Half-life · Kinetics
+
+Questions · [Cell turnover](ATLAS.md#cell-turnover)
+
+Evidence · [turnover-mean](EVIDENCE.md#turnover-mean) · [turnover-half](EVIDENCE.md#turnover-half) · [monocyte-return](EVIDENCE.md#monocyte-return)
+
+<a id="hm.cell-type-specific-response"></a>
+### Cell type-specific response in mixed culture
+
+*Host measurement · First dictionary* · `hm.cell-type-specific-response`
+
+A difference between stimulated and control samples computed within one assigned cell type, when the cell types were cultured together.
+
+**Distinguish** — a response of isolated cells; a direct response of that cell type to the stimulus
+
+Also indexed under · Cell type-specific response
+
+Source wording · KANG2018-SLE-PBMC-IFNB: a stimulated versus control difference within an assigned cell type, in cells cultured together \[H1-O3\]
+
+Evidence · [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted)
+
+Prior inventory · H1-O3
+
+<a id="da.cell-containing-droplet"></a>
+### Cell-containing droplet
+
+*Design or analysis term · First dictionary* · `da.cell-containing-droplet`
+
+A droplet in a droplet-based single-cell assay whose reads carry a cell barcode. It may hold one cell or more.
+
+**Distinguish** — a verified single cell; a person; Singlet (genotype-assigned droplet)
+
+Also indexed under · Cell-containing droplet; singlet
+
+Source wording · KANG2018-SLE-PBMC-IFNB: a droplet with a cell barcode \[H1-O2\]
+
+Prior inventory · H1-O2
+
+<a id="hm.cell-mediated-vaccine-response"></a>
+### Cell-mediated vaccine response (fold rise)
+
+*Host measurement · First dictionary* · `hm.cell-mediated-vaccine-response`
+
+A rise in antigen-specific T-cell frequency after vaccination that reaches a set multiple of the pre-vaccination value. A yes or no for each person.
+
+**Distinguish** — Humoral vaccine response (fold rise); Antigen-specific CD4 T-cell frequency; Vaccine efficacy
+
+Also indexed under · CD4\[2+\] T cells; cell-mediated vaccine response
+
+Source wording · ZOE-HSCT: a rise of 2-fold or more in gE-specific CD4\[2+\] T cells \[P04-H2\]
+
+Broader concept · [Antigen-specific T-cell response ex vivo](#hm.antigen-specific-t-cell-response)
+
+Prior inventory · P04-C2, P04-H2, P04-H4, P04-H10
+
+<a id="og.cellulitis"></a>
+### Cellulitis
+
+*Organism or syndrome · First dictionary* · `og.cellulitis`
+
+Spreading bacterial infection of the skin and the tissue beneath it, counted as a clinical syndrome.
+
+Prior inventory · P01-P4, P03-P16, P05-P16
+
+<a id="da.change-from-baseline"></a>
+### Change from baseline (uncontrolled)
+
+*Design or analysis term · First dictionary* · `da.change-from-baseline`
+
+A comparison of values in treated people at follow-up with their values before treatment, with no untreated comparison group.
+
+**Distinguish** — Between-arm difference (controlled)
+
+Also indexed under · Controlled difference and change from baseline
+
+Source wording · PELISTAD: the change from baseline in treated patients (open-label study) \[P03-H7\]
+
+Prior inventory · P01-H5, P01-H8, P02-H6, P02-H7, P03-H6, P03-H7, P03-H8, P03-H10, P03-H11, P05-P11, P05-H6
+
+<a id="is.chronic-lymphocytic-leukaemia"></a>
+### Chronic lymphocytic leukaemia
+
+*Immune state · First dictionary* · `is.chronic-lymphocytic-leukaemia`
+
+A malignancy of mature B lymphocytes, often accompanied by low immunoglobulin levels and a weakened antibody response.
+
+**Distinguish** — Hypogammaglobulinaemia
+
+Also indexed under · CLL · Chronic lymphocytic leukemia
+
+Broader concept · [Haematological malignancy](#is.haematological-malignancy)
+
+Evidence · [P05-P7](EVIDENCE.md#p05-p7) · [P05-P6](EVIDENCE.md#p05-p6)
+
+Prior inventory · P05-P6, P05-P7, P05-P8, P05-P11, P05-P15, P05-H6
+
+<a id="hm.circulating-plasmablasts"></a>
+### Circulating plasmablast frequency
+
+*Host measurement · First dictionary* · `hm.circulating-plasmablasts`
+
+The number or proportion of plasmablasts in blood, in total or of a subset defined by a surface marker.
+
+**Distinguish** — Binding antibody concentration
+
+Broader concept · [Blood leukocyte subset counts](#hm.blood-leukocyte-subset-counts)
+
+Evidence · [cvid-blasts](EVIDENCE.md#cvid-blasts)
+
+Prior inventory · P02-H7, P05-H3
+
+<a id="ev.clinical-malaria"></a>
+### Clinical malaria (fever plus parasitaemia)
+
+*Clinical event · First dictionary* · `ev.clinical-malaria`
+
+An episode of fever, measured or reported, together with malaria parasites seen in blood.
+
+**Distinguish** — Asymptomatic parasitaemia; a fever of another cause with incidental parasitaemia; Uncomplicated malaria
+
+Also indexed under · Clinical malaria (trial)
+
+Source wording · COSTOP: fever, present or reported for the previous 2 weeks, plus parasites on microscopy; no density threshold \[C2-O1\]
+
+Broader concept · [Malaria](#ev.malaria)
+
+Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
+
+Evidence · [costop-malaria](EVIDENCE.md#costop-malaria)
+
+Prior inventory · C2-O1, C2-O2, C2-O5
+
+<a id="ev.clinically-documented-infection"></a>
+### Clinically documented infection
+
+*Clinical event · First dictionary* · `ev.clinically-documented-infection`
+
+An infection diagnosed on clinical findings and recorded as such.
+
+**Distinguish** — Episode as unit of count; Organism-confirmed infection
+
+Source wording · COCHRANE-2026-HAEM-IG: counted as participants with at least one \[P05-P14\] \| RAANANI-2009-META: definition and unit not stated in the abstract \[P05-P15\]
+
+Broader concept · [Any infection](#ev.infection-any)
+
+Prior inventory · P05-P14, P05-P15
+
+<a id="ev.clinically-important-herpesviral-infection"></a>
+### Clinically important herpesviral infection
+
+*Clinical event · First dictionary* · `ev.clinically-important-herpesviral-infection`
+
+A combined adverse-event outcome that counts eczema herpeticum and herpes zoster and leaves out other herpesviral terms such as oral herpes.
+
+**Distinguish** — Eczema herpeticum; Herpes zoster
+
+Source wording · Adult seven-trial pool: combined preferred terms for eczema herpeticum or herpes zoster (ESM Table E2) \[P03-P6\]
+
+Broader concept · [Herpesviral infection, any](#ev.herpesviral-infection-total)
+
+Prior inventory · P03-P6
+
+<a id="read.clone"></a>
+### Clonal overlap
+
+*Host measurement · Atlas draft* · `read.clone`
+
+The share of sampled cell lineages detected in two sets, using a specified definition of relatedness and reference set.
+
+**Distinguish** — The direction of the denominator matters. Shared lineage does not establish movement of the same cell.
+
+Also indexed under · Clonotype · B-cell clone
+
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+
+Evidence · [node-binding](EVIDENCE.md#node-binding) · [node-overlap](EVIDENCE.md#node-overlap) · [node-persistence](EVIDENCE.md#node-persistence) · [node-affinity](EVIDENCE.md#node-affinity)
+
+<a id="ev.clostridial-infections-hlt"></a>
+### Clostridial infections (coded high-level term)
+
+*Clinical event · First dictionary* · `ev.clostridial-infections-hlt`
+
+A grouping in an adverse-event coding dictionary that gathers several preferred terms for infections with clostridial species, of which Clostridioides difficile infection is one.
+
+**Distinguish** — Clostridioides difficile infection; C. difficile adverse-event or diagnosis code
+
+Also indexed under · "Clostridial infections"
+
+Source wording · GEMINI programme: MedDRA high-level term grouping several adverse-event terms (Colombel 2017) \[P02-P7\]
+
+Prior inventory · P02-P7
+
+<a id="og.clostridioides-difficile"></a>
+### Clostridioides difficile
+
+*Organism or syndrome · First dictionary* · `og.clostridioides-difficile`
+
+A spore-forming, toxin-producing bacterium of the gut that causes diarrhoea and colitis. Formerly named Clostridium difficile.
+
+**Distinguish** — Clostridioides difficile infection; C. difficile test positivity
+
+Also indexed under · C. difficile · C diff · Clostridium difficile
+
+Questions · [Intestinal inflammation](ATLAS.md#gut-regulation)
+
+Evidence · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3) · [uc-detection](EVIDENCE.md#uc-detection)
+
+Prior inventory · P02-P1, P02-P2, P02-P3, P02-P5, P02-P6, P02-P8, P02-C1, P02-P9, P02-P10, P02-C2, P02-C3
+
+<a id="ev.c-difficile-infection"></a>
+### Clostridioides difficile infection
+
+*Clinical event · First dictionary* · `ev.c-difficile-infection`
+
+Illness attributed to Clostridioides difficile: a positive stool test together with diarrhoea or another clinical sign. Sources differ on the test and on what stands for the illness.
+
+**Distinguish** — C. difficile test positivity; Colonization or carriage; C. difficile adverse-event or diagnosis code
+
+Also indexed under · CDI
+
+Source wording · Xu and Xie 2026 Shengjing cohort: positive test plus diarrhoea 3 or more times a day \[P02-P8\] \| Dalal 2023 Boston cohort: positive toxin or toxigenic PCR plus a treatment prescription \[P02-P5\] \| Li 2025 four-hospital vedolizumab cohort: symptoms plus a positive toxin test, toxigenic organism or pseudomembranous colitis \[P02-P10\]
+
+Evidence · [P02-P1](EVIDENCE.md#p02-p1)
+
+Prior inventory · P02-P1, P02-P5, P02-P8, P02-C1, P02-P10, P02-C2
+
+<a id="read.cmv"></a>
+### CMV-specific interferon release assay
+
+*Host measurement · Atlas draft* · `read.cmv`
+
+A blood test that measures an interferon response to cytomegalovirus antigens. The study distinguishes reactive, nonreactive and indeterminate results.
+
+**Distinguish** — An indeterminate result cannot automatically be merged with a negative result. The assay does not diagnose disease.
+
+Also indexed under · QuantiFERON-CMV · QFT-CMV · CMV-CMI
+
+Questions · [Cell response and later disease](ATLAS.md#transplant-response)
+
+Evidence · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cmv-disease](EVIDENCE.md#cmv-disease)
+
+<a id="pt.cotrimoxazole-prophylaxis"></a>
+### Co-trimoxazole prophylaxis
+
+*Perturbation · First dictionary* · `pt.cotrimoxazole-prophylaxis`
+
+The antimicrobial co-trimoxazole taken continuously to prevent infections, as in people with HIV. It acts on bacteria and on some fungi and parasites, not on the host immune system.
+
+**Distinguish** — co-trimoxazole given to treat an infection
+
+Broader concept · [Antimicrobial chemoprophylaxis](#pt.antimicrobial-chemoprophylaxis)
+
+Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
+
+Evidence · [costop-primary](EVIDENCE.md#costop-primary) · [costop-inflammation](EVIDENCE.md#costop-inflammation) · [costop-malaria](EVIDENCE.md#costop-malaria)
+
+Prior inventory · C2-O1, C2-O2, C2-O3, C2-O4, C2-O5
+
+<a id="ev.colonization-or-carriage"></a>
+### Colonization or carriage
+
+*Clinical event · First dictionary* · `ev.colonization-or-carriage`
+
+An organism detected in a person who does not have the illness it can cause.
+
+**Distinguish** — Clostridioides difficile infection; C. difficile test positivity; Non-tuberculous mycobacterial infection or disease; Staphylococcus aureus abundance on skin
+
+Also indexed under · Colonization, carriage · NTM infection; NTM disease; colonization
+
+Source wording · Xu and Xie 2026 Shengjing cohort: positive C. difficile test with diarrhoea fewer than 3 times a day \[P02-P8\] \| Clayton 2009 and Allegretti 2026 studies: toxigenic C. difficile in stool of people in remission (Clayton); detected in people without symptoms prompting a test (Allegretti) \[P02-C1, P02-C3\] \| IDSA-2026-IMMUNOMODULATORS: reports may not separate active NTM disease from colonization \[introduction manuscript, page 4\]
+
+Broader concept · [Organism detection without clinical criteria](#ev.organism-detection)
+
+Prior inventory · P02-P8, P02-C1, P02-P10, P02-C3
+
+<a id="is.common-variable-immunodeficiency"></a>
+### Common variable immunodeficiency
+
+*Immune state · First dictionary* · `is.common-variable-immunodeficiency`
+
+An inborn antibody deficiency with low IgG, low IgA or IgM, and a poor antibody response to vaccines, usually diagnosed after early childhood.
+
+**Distinguish** — X-linked agammaglobulinaemia
+
+Also indexed under · CVID
+
+Broader concept · [Inborn antibody deficiency](#is.inborn-antibody-deficiency)
+
+Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
+
+Evidence · [cvid-serology](EVIDENCE.md#cvid-serology) · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [cvid-blasts](EVIDENCE.md#cvid-blasts) · [cvid-memory](EVIDENCE.md#cvid-memory) · [cvid-diary](EVIDENCE.md#cvid-diary)
+
+Prior inventory · P05-P2, P05-P3, P05-P4, P05-P12, P05-H2, P05-H3, P05-H4, P05-H7, P05-H8
+
+<a id="da.competing-risks-analysis"></a>
+### Competing-risks analysis
+
+*Design or analysis term · First dictionary* · `da.competing-risks-analysis`
+
+A time-to-event analysis that treats another event, which would prevent the event of interest, as a competing outcome and not as censoring.
+
+**Distinguish** — a Kaplan-Meier estimate that censors people at the competing event
+
+Evidence · [P01-P6](EVIDENCE.md#p01-p6) · [P05-P6](EVIDENCE.md#p05-p6)
+
+Prior inventory · P01-P6, P05-P6
+
+<a id="mol.complement"></a>
+### Complement
+
+*Molecule or complex · Atlas draft* · `mol.complement`
+
+A set of circulating and tissue proteins involved in marking and clearing material and in inflammatory signaling.
+
+**Distinguish** — A measured protein concentration is different from pathway function or deposition on a specific target.
+
+Also indexed under · Complement proteins
+
+Questions · [Removal of dying cells](ATLAS.md#clearing-debris)
+
+Evidence · [uptake-serum](EVIDENCE.md#uptake-serum) · [complex-blood](EVIDENCE.md#complex-blood) · [complex-spleen](EVIDENCE.md#complex-spleen)
+
+<a id="ev.herpes-zoster-confirmed"></a>
+### Confirmed herpes zoster
+
+*Clinical event · First dictionary* · `ev.herpes-zoster-confirmed`
+
+A suspected case of herpes zoster that met a stated confirmation rule: a laboratory test for the virus, review by a committee of physicians, or defined clinical criteria.
+
+**Distinguish** — a suspected case; Investigator-reported herpes zoster; Postherpetic neuralgia
+
+Also indexed under · Confirmed shingles
+
+Source wording · ZOE-HSCT: a suspected case confirmed either by PCR or by the HZ Ascertainment Committee of physicians with HZ expertise \[P04-P1\] \| V212-001: confirmed by skin lesion PCR if available or by a masked committee's adjudication of the clinical description \[P04-P9\] \| Hall 2026: confirmed episode "defined by clinical and/or molecular criteria" \[P04-P11\]
+
+Broader concept · [Herpes zoster](#ev.herpes-zoster)
+
+Evidence · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6)
+
+Prior inventory · P04-P1, P04-P2, P04-P3, P04-P5, P04-P6, P04-P7, P04-P9, P04-P11, P04-C1, P04-H6
+
+<a id="pt.conventional-systemic-immunosuppressant"></a>
+### Conventional systemic immunosuppressant
+
+*Perturbation · First dictionary* · `pt.conventional-systemic-immunosuppressant`
+
+A broadly acting immunosuppressive drug taken by mouth or injection, such as ciclosporin or methotrexate, as distinct from an agent with a single molecular target.
+
+**Distinguish** — Targeted immunomodulatory drug
+
+Prior inventory · P03-H11, P03-P12
+
+<a id="hm.tst-igra-conversion"></a>
+### Conversion of a tuberculosis immune test
+
+*Host measurement · First dictionary* · `hm.tst-igra-conversion`
+
+A tuberculin skin test or interferon gamma release assay that was negative at baseline and is positive at a later test. A change in an immune test, not proof of new infection.
+
+**Distinguish** — new infection; Tuberculosis disease
+
+Also indexed under · Conversion (IDSA)
+
+Source wording · IDSA-2026-IMMUNOMODULATORS: a skin test or release assay negative at baseline and positive on follow-up during therapy (page 19) \[C3-O1\]
+
+Prior inventory · C3-O1
+
+<a id="v2.early-response"></a>
+### Coordinate an early inflammatory response
+
+*Study distinction · Second dictionary* · `v2.early-response`
+
+Changes in cell activity and soluble signals before or early in illness, assessed within a named compartment and time window.
+
+**Distinguish** — A signature across different illnesses alone cannot identify the early response of an individual.
+
+Questions · [Early inflammatory signals](ATLAS.md#early-signals)
+
+Evidence · [P06-H2](EVIDENCE.md#p06-h2)
+
+Prior inventory · P06-H1, P06-H2, P06-H3, P06-H4, P06-H5, P06-H7
+
+<a id="da.correlate-of-protection-analysis"></a>
+### Correlate of protection analysis
+
+*Design or analysis term · First dictionary* · `da.correlate-of-protection-analysis`
+
+An analysis within an intervention study that relates an immune marker measured after the intervention to later disease and estimates how much of the intervention's effect the marker accounts for.
+
+**Distinguish** — immunogenicity (a group difference in a marker); a marker-to-risk association with no estimate of the effect explained, which is METHOD kind L3; an author statement that a response drives protection
+
+Also indexed under · Correlate of protection assessment
+
+Source wording · ZOE-HSCT: a separate analysis for which sera were taken from all participants, not reported (Stadtmauer 2021) \[P04-H3\] \| V212-001: a Cox model with the marker as covariate (Boeckh 2020) \[P04-H6\]
+
+Evidence · [P04-H6](EVIDENCE.md#p04-h6)
+
+Prior inventory · P04-H3, P04-H6, P04-H8
+
+<a id="event.covid"></a>
+### COVID-19
+
+*Clinical event · Atlas draft* · `event.covid`
+
+The clinical condition attributed to SARS-CoV-2. The recovery records start after a documented diagnosis.
+
+**Distinguish** — Detection, illness, hospital admission, survival and recovery are different events.
+
+Also indexed under · COVID · Coronavirus disease 2019 · SARS-CoV-2
+
+Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
+
+Evidence · [recovery-survival](EVIDENCE.md#recovery-survival) · [recovery-function](EVIDENCE.md#recovery-function) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms)
+
+<a id="is.crohns-disease"></a>
+### Crohn's disease
+
+*Immune state · First dictionary* · `is.crohns-disease`
+
+Chronic inflammatory bowel disease in which inflammation can involve the full thickness of the wall at any part of the gut.
+
+**Distinguish** — Ulcerative colitis
+
+Broader concept · [Inflammatory bowel disease](#is.inflammatory-bowel-disease)
+
+Prior inventory · P02-P6, P02-C1, P02-P10, P02-P11, P02-C2, P02-C3
+
+<a id="state.caps"></a>
+### Cryopyrin-associated periodic syndromes
+
+*Immune state · Atlas draft* · `state.caps`
+
+A group of inherited autoinflammatory conditions with recurrent or persistent inflammatory symptoms. Studies may include several phenotypes.
+
+**Distinguish** — The combined spectrum and the cold-associated subgroup are different populations.
+
+Also indexed under · CAPS
+
+Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Control of inflammatory flares](ATLAS.md#fever-control)
+
+Evidence · [cold-symptoms](EVIDENCE.md#cold-symptoms) · [cold-sites](EVIDENCE.md#cold-sites) · [cold-secretion](EVIDENCE.md#cold-secretion) · [caps-followup](EVIDENCE.md#caps-followup) · [caps-activity](EVIDENCE.md#caps-activity) · [caps-suspected](EVIDENCE.md#caps-suspected)
+
+<a id="is.cyclic-neutropenia"></a>
+### Cyclic neutropenia
+
+*Immune state · First dictionary* · `is.cyclic-neutropenia`
+
+Chronic neutropenia in which the neutrophil count falls and recovers in regular cycles, so that severe neutropenia is present for some days of each cycle.
+
+**Distinguish** — Severe congenital neutropenia
+
+Broader concept · [Severe chronic neutropenia](#is.severe-chronic-neutropenia)
+
+Prior inventory · P01-H3, P01-H5, P01-P4, P01-P5, P01-P7, P01-P8
+
+<a id="state.cf"></a>
+### Cystic fibrosis
+
+*Immune state · Atlas draft* · `state.cf`
+
+An inherited condition affecting epithelial transport and secretions. The airway studies enter the atlas because they measure a surface defense.
+
+**Distinguish** — Changes in mucus transport, lung function and clinical infection are distinct. This entry concerns a barrier disorder.
+
+Also indexed under · CF
+
+Questions · [Airway clearance](ATLAS.md#airway-clearance)
+
+Evidence · [airway-transport](EVIDENCE.md#airway-transport) · [airway-flare](EVIDENCE.md#airway-flare) · [airway-swabs](EVIDENCE.md#airway-swabs)
+
+<a id="hm.stimulated-cytokine-production"></a>
+### Cytokine production by stimulated blood cells
+
+*Host measurement · First dictionary* · `hm.stimulated-cytokine-production`
+
+The concentration of a cytokine in the culture supernatant of a person's blood cells after a stimulus is added. Also called production capacity.
+
+**Distinguish** — circulating cytokine concentration; cytokine RNA; production per cell
+
+Also indexed under · Cytokine production; production capacity
+
+Source wording · HFGP-200FG: concentration of a cytokine in the supernatant of stimulated PBMC, per person \[H2-O1\]
+
+Prior inventory · H2-O1, H2-O2, H2-O3, H2-O4
+
+<a id="da.cqtl"></a>
+### Cytokine quantitative trait locus (cQTL)
+
+*Design or analysis term · First dictionary* · `da.cqtl`
+
+A genetic variant associated with the amount of a cytokine that a person's cells release after a given stimulus.
+
+**Distinguish** — an expression QTL (RNA); a variant associated with disease
+
+Also indexed under · cQTL
+
+Source wording · HFGP-500FG: a genetic variant associated with supernatant cytokine level after a given stimulus \[H2-O4\]
+
+Prior inventory · H2-O4
+
+<a id="da.attributed-source-cell"></a>
+### Cytokine source cell assigned from prior knowledge
+
+*Design or analysis term · First dictionary* · `da.attributed-source-cell`
+
+A label that assigns a cytokine measured in mixed-cell culture to one cell type as its source, on prior knowledge and not on measurement in a separated population.
+
+**Distinguish** — a cytokine measured in a sorted, depleted or stained population
+
+Also indexed under · Monocyte-derived cytokine; T cell-derived cytokine
+
+Source wording · HFGP-200FG: "monocyte-derived", "T cell-derived": assigned by the authors from prior knowledge; the two groups were also cultured for different times \[H2-O3\]
+
+Prior inventory · H2-O3
+
+<a id="og.cytomegalovirus"></a>
+### Cytomegalovirus
+
+*Organism or syndrome · First dictionary* · `og.cytomegalovirus`
+
+A herpesvirus that stays latent after first infection and can reactivate and cause disease when immunity is lowered.
+
+Also indexed under · CMV
+
+Questions · [Cell response and later disease](ATLAS.md#transplant-response)
+
+Evidence · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cmv-disease](EVIDENCE.md#cmv-disease)
+
+Prior inventory · P02-P3, P04-P8
+
+<a id="event.cmv"></a>
+### Cytomegalovirus disease
+
+*Clinical event · Atlas draft* · `event.cmv`
+
+Illness attributed to cytomegalovirus according to the study’s clinical criteria. The trial here reports investigator and adjudicated assessments separately.
+
+**Distinguish** — Evidence of prior exposure, a reactive immune assay or detection alone cannot define clinical disease.
+
+Also indexed under · CMV disease
+
+Questions · [Cell response and later disease](ATLAS.md#transplant-response)
+
+Evidence · [cmv-disease](EVIDENCE.md#cmv-disease)
+
+<a id="ev.death-any-cause"></a>
+### Death from any cause
+
+*Clinical event · First dictionary* · `ev.death-any-cause`
+
+Death during follow-up, whatever the cause.
+
+**Distinguish** — Death from infection
+
+Prior inventory · C1-O2, P01-P10, P05-P6, P05-P14, P05-P15, P05-P16
+
+<a id="ev.death-from-infection"></a>
+### Death from infection
+
+*Clinical event · First dictionary* · `ev.death-from-infection`
+
+A death that the source attributes to an infection.
+
+**Distinguish** — Death from any cause; death during treatment from another cause
+
+Prior inventory · P01-P5, P01-P7
+
+<a id="ev.sepsis-death"></a>
+### Death from sepsis
+
+*Clinical event · First dictionary* · `ev.sepsis-death`
+
+A death that the source attributes to sepsis, without stating the criteria for the attribution.
+
+**Distinguish** — infection deaths that complicated transplant or chemotherapy; Infection requiring hospital admission
+
+Also indexed under · Sepsis death, septic death
+
+Source wording · SCNIR: "sepsis death": registry outcome, not defined in the passages read \[P01-P6\] \| FRENCH-SCN-REGISTRY: "septic deaths": death related to sepsis; no case definition is given \[P01-P8\]
+
+Broader concept · [Death from infection](#ev.death-from-infection)
+
+Evidence · [P01-P6](EVIDENCE.md#p01-p6)
+
+Prior inventory · P01-P6, P01-P8
+
+<a id="read.degranulation"></a>
+### Degranulation
+
+*Host measurement · Atlas draft* · `read.degranulation`
+
+Release of stored granule contents from a responding cell. Some assays use a surface marker of granule exposure.
+
+**Distinguish** — It is an intermediate step. A separate readout is needed to establish loss of target cells.
+
+Also indexed under · Granule release
+
+Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
+
+Evidence · [nk-release](EVIDENCE.md#nk-release) · [nk-cytokine](EVIDENCE.md#nk-cytokine)
+
+<a id="cell.dc"></a>
+### Dendritic cell
+
+*Cell or cell state · Atlas draft* · `cell.dc`
+
+An immune cell that can take up antigen and display it for recognition by T cells. Studies often identify subsets by combinations of surface markers.
+
+**Distinguish** — A single marker cannot establish which cell activated a T cell.
+
+Also indexed under · DC · CD11c-positive dendritic cell
+
+Questions · [Antigen display and recognition](ATLAS.md#antigen-display)
+
+Evidence · [gut-activation](EVIDENCE.md#gut-activation)
+
+<a id="pt.diagnostic-vaccine-challenge"></a>
+### Diagnostic vaccine challenge
+
+*Perturbation · First dictionary* · `pt.diagnostic-vaccine-challenge`
+
+A vaccine given to a person under assessment for antibody deficiency in order to measure whether they can make specific antibody.
+
+**Distinguish** — vaccination given for protection; controlled human challenge with an organism
+
+Prior inventory · P05-H5
+
+<a id="ev.symptom-diary-respiratory-episode"></a>
+### Diary-defined respiratory episode or exacerbation
+
+*Clinical event · First dictionary* · `ev.symptom-diary-respiratory-episode`
+
+An episode of new respiratory symptoms that is defined from a symptom diary kept by the patient, not by a test for an organism or a clinician's diagnosis.
+
+**Distinguish** — an exacerbation treated with antibiotics; Organism-confirmed infection; Respiratory virus detection during symptoms
+
+Also indexed under · Symptomatic exacerbation
+
+Source wording · ROYAL-FREE-CVID: symptomatic exacerbation: "2 or more new symptoms lasting for 2 or more consecutive days" in a patient diary \[P05-P3\] \| TURKU-HYPOGAMMA: episode of acute respiratory tract infection from symptom diaries \[P05-P4\]
+
+Prior inventory · P05-P3, P05-P4
+
+<a id="da.dose-comparison"></a>
+### Dose comparison
+
+*Design or analysis term · First dictionary* · `da.dose-comparison`
+
+A comparison of outcomes between different doses of the same agent.
+
+**Distinguish** — Active-comparator contrast; a comparison with placebo or no treatment
+
+Evidence · [P05-H1](EVIDENCE.md#p05-h1) · [P05-P9](EVIDENCE.md#p05-p9)
+
+Prior inventory · P01-C2, P05-P9, P05-P12, P05-H1
+
+<a id="site.node"></a>
+### Draining lymph node
+
+*Tissue or compartment · Atlas draft* · `site.node`
+
+A lymph node receiving lymph from the region under study. A response can differ from that in an opposite-side node.
+
+**Distinguish** — Blood measurements cannot determine all events in one node.
+
+Also indexed under · Lymph node · Draining node · LN
+
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+
+Evidence · [node-tfh](EVIDENCE.md#node-tfh) · [node-binding](EVIDENCE.md#node-binding) · [node-overlap](EVIDENCE.md#node-overlap) · [node-persistence](EVIDENCE.md#node-persistence) · [node-affinity](EVIDENCE.md#node-affinity)
+
+<a id="pt.dupilumab"></a>
+### Dupilumab (anti-IL-4 receptor α)
+
+*Perturbation · First dictionary* · `pt.dupilumab`
+
+An antibody to the α chain of the interleukin 4 receptor, which blocks signalling by interleukin 4 and interleukin 13.
+
+**Distinguish** — Tralokinumab (anti-IL-13); Janus kinase inhibitor
+
+Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
+
+Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [P03-P3](EVIDENCE.md#p03-p3) · [P03-P8](EVIDENCE.md#p03-p8)
+
+Prior inventory · P03-H1, P03-H2, P03-H3, P03-H4, P03-H5, P03-H6, P03-H7, P03-H8, P03-H9, P03-H10, P03-H11, P03-P1, P03-P2, P03-P3, P03-P4, P03-P5, P03-P6, P03-P7, P03-P8, P03-P11, P03-P12, P03-P13, P03-P14, P03-P15, P03-P16, P03-P17, P03-P18
+
+<a id="hm.resolver-type"></a>
+### Early or delayed resolver
+
+*Host measurement · First dictionary* · `hm.resolver-type`
+
+A grouping of people by when leukocytes accumulate and decline in skin blisters raised by a challenge: early or delayed.
+
+**Distinguish** — an early and a late time point in one person
+
+Also indexed under · Early resolver; delayed resolver
+
+Source wording · MORRIS2010-UCL-CANTHARIDIN-BLISTER: two types of responders that differ in the timing of leukocyte accumulation and of resolution \[H3-O1\]
+
+Prior inventory · H3-O1
+
+<a id="ev.eczema-herpeticum"></a>
+### Eczema herpeticum
+
+*Clinical event · First dictionary* · `ev.eczema-herpeticum`
+
+Widespread infection of eczematous skin with herpes simplex virus.
+
+**Distinguish** — oral herpes; Herpes zoster
+
+Prior inventory · P03-P6, P03-P9, P03-P14
+
+<a id="is.elane-related-neutropenia"></a>
+### ELANE-related neutropenia
+
+*Immune state · First dictionary* · `is.elane-related-neutropenia`
+
+Congenital or cyclic neutropenia in a person who carries a disease-causing variant in ELANE, the gene for neutrophil elastase.
+
+**Distinguish** — Idiopathic or autoimmune chronic neutropenia
+
+Broader concept · [Severe chronic neutropenia](#is.severe-chronic-neutropenia)
+
+Prior inventory · P01-P4, P01-P9
+
+<a id="hm.endoscopic-improvement"></a>
+### Endoscopic improvement
+
+*Host measurement · First dictionary* · `hm.endoscopic-improvement`
+
+An endoscopic appearance of the colonic mucosa graded normal or mildly abnormal on a standard subscore. Some sources call the same finding mucosal healing.
+
+**Distinguish** — Mucosal healing, histologic plus endoscopic composite; Histologic remission
+
+Also indexed under · Endoscopic improvement, "mucosal healing"
+
+Source wording · VARSITY: Mayo endoscopic subscore 0 to 1: "endoscopic improvement" in the Sands 2019 abstract, "Mucosal healing" in the registry \[P02-H3\] \| Li 2025 four-hospital vedolizumab cohort: "mucosal healing" used without a definition \[P02-P10\]
+
+Prior inventory · P02-H3
+
+<a id="da.endpoint-under-prophylaxis"></a>
+### Endpoint measured under prophylaxis
+
+*Design or analysis term · First dictionary* · `da.endpoint-under-prophylaxis`
+
+A disease endpoint counted in people who all receive an antimicrobial drug, so that the comparison is of one drug against another.
+
+**Distinguish** — disease frequency in a host state without antimicrobial cover
+
+Also indexed under · Prophylaxis endpoint
+
+Source wording · PARK2016: proven or probable IFI on one antifungal drug, compared with another antifungal drug \[C1-O1\]
+
+Prior inventory · C1-O1, C1-O2
+
+<a id="read.uptake"></a>
+### Engulfment of apoptotic material
+
+*Host measurement · Atlas draft* · `read.uptake`
+
+Uptake of material from dying cells by another cell. The assay reports an early step in removal.
+
+**Distinguish** — Binding to the surface, internalization, degradation and organ clearance are separate steps.
+
+Also indexed under · Efferocytosis · Phagocytosis · Apoptotic cell uptake
+
+Questions · [Removal of dying cells](ATLAS.md#clearing-debris)
+
+Evidence · [uptake-cells](EVIDENCE.md#uptake-cells) · [uptake-serum](EVIDENCE.md#uptake-serum) · [uptake-without-serum](EVIDENCE.md#uptake-without-serum)
+
+<a id="da.episode"></a>
+### Episode as unit of count
+
+*Design or analysis term · First dictionary* · `da.episode`
+
+One occurrence of an illness. A person can have several, and a rule is needed to say when one ends and the next begins.
+
+**Distinguish** — Person with at least one event; Treatment episode
+
+Also indexed under · Episode; participant; person-years
+
+Source wording · COSTOP: repeat episodes of clinical malaria counted after a not-at-risk window \[C2-O1\]
+
+Prior inventory · C2-O1, C2-O2, P01-P4, P01-P5, P03-P10, P04-P11, P05-P4, P05-P12
+
+<a id="og.escherichia-coli"></a>
+### Escherichia coli
+
+*Organism or syndrome · First dictionary* · `og.escherichia-coli`
+
+A Gram-negative bacterium of the gut that causes urinary, abdominal and bloodstream infections.
+
+Prior inventory · H2-O1, P01-P4
+
+<a id="state.hiv"></a>
+### Established HIV infection
+
+*Immune state · Atlas draft* · `state.hiv`
+
+A population defined by established HIV infection. Treatment history and immune status at the time of study must be specified separately.
+
+**Distinguish** — The broad population can include people with and without stable antiretroviral therapy.
+
+Also indexed under · HIV · Human immunodeficiency virus
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+Evidence · [hiv-hai](EVIDENCE.md#hiv-hai) · [hiv-flu](EVIDENCE.md#hiv-flu)
+
+<a id="da.incidence-rate-episodes"></a>
+### Events or episodes per person-time
+
+*Design or analysis term · First dictionary* · `da.incidence-rate-episodes`
+
+The number of events or episodes, repeat ones included, divided by the person-time at risk.
+
+**Distinguish** — People with an event per person-time; Incidence proportion
+
+Also indexed under · Incidence
+
+Source wording · COSTOP: "incidence": all episodes per 100 person-years \[C2-O2\]
+
+Broader concept · [Incidence (new cases over a period)](#da.incidence)
+
+Prior inventory · C2-O1, C2-O2, P01-C3, P02-P4, P03-P3, P03-P5, P03-P15, P05-P3, P05-P10
+
+<a id="da.ever-treated-exposure"></a>
+### Ever-treated exposure
+
+*Design or analysis term · First dictionary* · `da.ever-treated-exposure`
+
+An exposure recorded as having received a treatment at some point, with no information on whether the person was on it when an event occurred.
+
+**Distinguish** — on treatment at the time of the event
+
+Also indexed under · IgG replacement, ever
+
+Source wording · USIDNET-XLA: registry field: received IgG replacement "at some point" \[P05-P1\]
+
+Prior inventory · P05-P1
+
+<a id="pt.ex-vivo-microbial-stimulation"></a>
+### Ex vivo stimulation with a microbial preparation
+
+*Perturbation · First dictionary* · `pt.ex-vivo-microbial-stimulation`
+
+A bacterial, fungal or purified-ligand preparation added to human cells in an assay to provoke a response. An assay input, not an infection.
+
+**Distinguish** — infection; controlled human challenge with an organism; the cause of an illness; Ex vivo stimulation with interferon beta
+
+Also indexed under · Stimulus (bacterium, fungus or ligand)
+
+Source wording · HFGP-200FG: "stimulus": a preparation added to cells in an assay \[H2-O1\]
+
+Prior inventory · H2-O1, H2-O2, H2-O3, H2-O4, P01-H6
+
+<a id="pt.ex-vivo-interferon-beta"></a>
+### Ex vivo stimulation with interferon beta
+
+*Perturbation · First dictionary* · `pt.ex-vivo-interferon-beta`
+
+Recombinant interferon beta, a type I interferon, added to human cells in culture to provoke a response.
+
+**Distinguish** — Ex vivo stimulation with a microbial preparation; interferon produced by the cells themselves
+
+Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
+
+Evidence · [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted)
+
+Prior inventory · H1-O1, H1-O2, H1-O3, H1-O4
+
+<a id="da.exploratory-endpoint"></a>
+### Exploratory end point
+
+*Design or analysis term · First dictionary* · `da.exploratory-endpoint`
+
+An end point outside the primary and secondary hypotheses of a trial, reported without control of the error rate across tests.
+
+**Distinguish** — primary end point; Post hoc analysis
+
+Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P04-H6](EVIDENCE.md#p04-h6)
+
+Prior inventory · P02-H1, P02-H2, P04-P4, P04-H5, P04-H6, P04-H8
+
+<a id="da.exposure-adjusted-risk-ratio"></a>
+### Exposure-adjusted risk ratio
+
+*Design or analysis term · First dictionary* · `da.exposure-adjusted-risk-ratio`
+
+A ratio of event risk between groups, estimated by a regression that takes each person's time on study into account so that unequal follow-up does not distort the comparison.
+
+**Distinguish** — a ratio of cumulative proportions
+
+Also indexed under · Risk ratio, in the two pooled analyses
+
+Source wording · Adult seven-trial pool: the estimate from a time-to-event exponential regression on exposure-adjusted data \[P03-P1\]
+
+Evidence · [P03-P3](EVIDENCE.md#p03-p3)
+
+Prior inventory · P03-P1, P03-P2, P03-P3, P03-P4, P03-P5, P03-P6, P03-P7, P03-P15
+
+<a id="state.fcas"></a>
+### Familial cold autoinflammatory syndrome
+
+*Immune state · Atlas draft* · `state.fcas`
+
+An inherited autoinflammatory condition in the CAPS spectrum in which cold exposure can precede systemic inflammatory symptoms.
+
+**Distinguish** — Fever during an inflammatory episode does not identify an infectious cause.
+
+Also indexed under · FCAS
+
+Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing)
+
+Evidence · [cold-symptoms](EVIDENCE.md#cold-symptoms) · [cold-sites](EVIDENCE.md#cold-sites) · [cold-secretion](EVIDENCE.md#cold-secretion)
+
+<a id="ev.fever"></a>
+### Fever
+
+*Clinical event · First dictionary* · `ev.fever`
+
+A raised body temperature counted as a clinical outcome in its own right, without a stated cause.
+
+**Distinguish** — Any infection
+
+Prior inventory · P01-P2
+
+<a id="is.filaggrin-null-variant-carriage"></a>
+### Filaggrin null variant carriage
+
+*Immune state · First dictionary* · `is.filaggrin-null-variant-carriage`
+
+Carrying one or more loss-of-function variants in FLG, the gene for the skin barrier protein filaggrin. A genotype, not a measurement of the barrier.
+
+**Distinguish** — a measured barrier defect; Atopic dermatitis
+
+Source wording · ADVN genetics: genotype for the loss-of-function variants R501X and 2282del4 \[P03-P9\] \| Singapore FLG series: 22 FLG loss-of-function variants genotyped \[P03-P10\]
+
+Prior inventory · P03-P9, P03-P10
+
+<a id="cell.tfh"></a>
+### Follicular helper T cell
+
+*Cell or cell state · Atlas draft* · `cell.tfh`
+
+A specialized helper T cell that interacts with B cells during antibody responses in lymphoid tissue.
+
+**Distinguish** — Circulating cells with a similar marker pattern cannot be assumed to report activity inside a particular lymph node.
+
+Also indexed under · Tfh · T follicular helper
+
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+
+Evidence · [node-tfh](EVIDENCE.md#node-tfh)
+
+<a id="og.folliculitis"></a>
+### Folliculitis
+
+*Organism or syndrome · First dictionary* · `og.folliculitis`
+
+Superficial inflammation or infection of hair follicles, reported in trials as a coded adverse-event term.
+
+**Distinguish** — Furuncle
+
+Prior inventory · P03-P17, P03-P18
+
+<a id="hm.functional-antibody-activity"></a>
+### Functional antibody activity
+
+*Host measurement · First dictionary* · `hm.functional-antibody-activity`
+
+What serum antibody does in an assay of function, such as opsonization leading to killing, or neutralization, reported as a titre.
+
+**Distinguish** — Binding antibody concentration
+
+Also indexed under · Measured antibody activity
+
+Source wording · REIMS-PID-PCV13: opsonization titre from an opsonophagocytic killing assay \[P05-H4\]
+
+Evidence · [rsv-neutralization](EVIDENCE.md#rsv-neutralization)
+
+Prior inventory · P05-H4
+
+<a id="read.presentation"></a>
+### Functional antigen presentation
+
+*Host measurement · Atlas draft* · `read.presentation`
+
+An assay of whether cells displaying antigen can elicit a measured response in a recognizing lymphocyte.
+
+**Distinguish** — A surface molecule or bound peptide alone establishes less than a functional recognition assay.
+
+Also indexed under · Antigen presentation · Antigen-presenting cell · APC
+
+Questions · [Antigen display and recognition](ATLAS.md#antigen-display)
+
+Evidence · [gut-activation](EVIDENCE.md#gut-activation) · [gut-display](EVIDENCE.md#gut-display) · [gut-machinery](EVIDENCE.md#gut-machinery)
+
+<a id="read.recovery"></a>
+### Functional recovery
+
+*Clinical event · Atlas draft* · `read.recovery`
+
+Regaining the ability to perform prior activities, assessed relative to a specified baseline after illness.
+
+**Distinguish** — Survival, symptom resolution, organ function and physician-rated recovery have different denominators.
+
+Also indexed under · Return to baseline · Functional status
+
+Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
+
+Evidence · [recovery-survival](EVIDENCE.md#recovery-survival) · [recovery-function](EVIDENCE.md#recovery-function) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms)
+
+<a id="og.furuncle"></a>
+### Furuncle
+
+*Organism or syndrome · First dictionary* · `og.furuncle`
+
+A boil: a deep bacterial infection of a hair follicle, reported in trials as a coded adverse-event term.
+
+**Distinguish** — Folliculitis
+
+Also indexed under · Boil
+
+Evidence · [P03-P8](EVIDENCE.md#p03-p8)
+
+Prior inventory · P03-P8, P03-P16, P03-P17
+
+<a id="da.geometric-mean-concentration"></a>
+### Geometric mean concentration (GMC)
+
+*Design or analysis term · First dictionary* · `da.geometric-mean-concentration`
+
+The geometric mean of antibody concentrations across the people in a group.
+
+**Distinguish** — Geometric mean count (GMC); geometric mean titre; Humoral vaccine response (fold rise)
+
+Also indexed under · GMC
+
+Source wording · ZOE-HSCT: geometric mean concentration of antibody \[P04-H1\]
+
+Evidence · [P04-H1](EVIDENCE.md#p04-h1)
+
+Prior inventory · P02-H4, P02-H5, P04-H1, P04-H9
+
+<a id="da.geometric-mean-count"></a>
+### Geometric mean count (GMC)
+
+*Design or analysis term · First dictionary* · `da.geometric-mean-count`
+
+The geometric mean, across the people in a group, of a count of responding cells such as spot-forming cells.
+
+**Distinguish** — Geometric mean concentration (GMC); geometric mean titre
+
+Also indexed under · GMC
+
+Source wording · V212-001: geometric mean count of spot-forming cells (Boeckh 2020) \[P04-H6\]
+
+Prior inventory · P04-H5, P04-H6, P04-H8
+
+<a id="site.gc"></a>
+### Germinal center
+
+*Tissue or compartment · Atlas draft* · `site.gc`
+
+An organized area of lymphoid tissue where activated B cells proliferate and undergo selection with other cells.
+
+**Distinguish** — A germinal center response is distinct from a transient blood plasmablast peak.
+
+Also indexed under · Germinal centre · GC
+
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+
+Evidence · [node-tfh](EVIDENCE.md#node-tfh) · [node-binding](EVIDENCE.md#node-binding) · [node-overlap](EVIDENCE.md#node-overlap) · [node-persistence](EVIDENCE.md#node-persistence) · [node-affinity](EVIDENCE.md#node-affinity)
+
+<a id="pt.g-csf"></a>
+### Granulocyte colony-stimulating factor (G-CSF)
+
+*Perturbation · First dictionary* · `pt.g-csf`
+
+A growth factor given as a drug to raise the production of neutrophils in the bone marrow and their release to blood.
+
+**Distinguish** — Mavorixafor (CXCR4 antagonist)
+
+Also indexed under · GCSF · Filgrastim
+
+Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P01-P1](EVIDENCE.md#p01-p1) · [P01-H6](EVIDENCE.md#p01-h6) · [P01-P6](EVIDENCE.md#p01-p6)
+
+Prior inventory · P01-H1, P01-H2, P01-H3, P01-H4, P01-H5, P01-H6, P01-H7, P01-H8, P01-P1, P01-P2, P01-P3, P01-P5, P01-P6, P01-P7, P01-P8, P01-P9, P01-P10, P01-C1, P01-C2
+
+<a id="da.symptoms-attributed-to-immune-state"></a>
+### Grouping by symptoms attributed to the immune state
+
+*Design or analysis term · First dictionary* · `da.symptoms-attributed-to-immune-state`
+
+A grouping of people by whether their presenting symptoms are attributed to the immune alteration under study. People grouped as asymptomatic may have had infections that were not attributed to it.
+
+**Distinguish** — Asymptomatic parasitaemia; Asymptomatic tuberculosis disease; infection without symptoms
+
+Also indexed under · Asymptomatic and symptomatic (New Zealand cohort)
+
+Source wording · NZHS: "Patients were considered to be asymptomatic if their clinical presentation and reason for testing was unrelated to their hypogammaglobulinemia" \[Results, 'Patient Demographics and Definitions'; P05-P5\]
+
+Prior inventory · P05-P5, P05-H5
+
+<a id="is.haematological-malignancy"></a>
+### Haematological malignancy
+
+*Immune state · First dictionary* · `is.haematological-malignancy`
+
+A cancer of blood-forming or lymphoid cells. The disease and its treatment can each lower immunity.
+
+**Distinguish** — State after haematopoietic stem cell transplantation
+
+Broader concept · [Malignancy](#is.malignancy)
+
+Prior inventory · P04-H8, P04-H10, P05-P14
+
+<a id="is.haemophagocytic-lymphohistiocytosis"></a>
+### Haemophagocytic lymphohistiocytosis
+
+*Immune state · First dictionary* · `is.haemophagocytic-lymphohistiocytosis`
+
+A syndrome of extreme immune activation with uncontrolled activity of macrophages and T cells, arising as an inborn error or secondary to another disease.
+
+Prior inventory · C3-O4
+
+<a id="is.healthy"></a>
+### Healthy, no known immune alteration
+
+*Immune state · First dictionary* · `is.healthy`
+
+People the source describes as healthy or as a general-population sample, with no inborn error, acquired condition or disease named as altering immunity. How health was established differs by source.
+
+**Distinguish** — Immune state not specified; a control group that shares the disease under study
+
+Also indexed under · Healthy
+
+Source wording · HFGP-200FG: "good health reported by this general population"; no Borrelia infection \[H2-O1\] \| NCT01981616 healthy-volunteer vaccine trial: healthy adults aged 18 to 39 years enrolled in a phase 1 trial \[P02-H4\] \| ZOE-50: adults aged 50 years or older; the trial excluded immunocompromised people \[P04-C1\]
+
+Evidence · [P01-H6](EVIDENCE.md#p01-h6)
+
+Prior inventory · H2-O1, H2-O2, H2-O3, H2-O4, H3-O1, H3-O2, H3-O3, H3-O4, P01-H6, P01-C1, P01-C2, P02-H4, P02-H5, P02-C1, P03-H7, P03-H8, P03-H10, P04-C1, P04-C2, P04-C3, P05-P4, P05-H2, P05-H3, P05-H7, P05-H8
+
+<a id="read.hai"></a>
+### Hemagglutination inhibition
+
+*Host measurement · Atlas draft* · `read.hai`
+
+A serum assay reporting inhibition of red-cell agglutination by influenza antigens. A study may define response by a change in titer.
+
+**Distinguish** — A rise, a fixed titer threshold and protection from illness are separate endpoints.
+
+Also indexed under · HAI · HI titer · Haemagglutination inhibition
+
+Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+Evidence · [cvid-serology](EVIDENCE.md#cvid-serology) · [hiv-hai](EVIDENCE.md#hiv-hai)
+
+<a id="pt.hepatitis-b-vaccine"></a>
+### Hepatitis B vaccine
+
+*Perturbation · First dictionary* · `pt.hepatitis-b-vaccine`
+
+A vaccine against hepatitis B virus given by injection, so that the antigen is met away from the gut. It can serve as a test of the antibody response to a non-mucosal antigen.
+
+**Distinguish** — Oral cholera vaccine
+
+Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines)
+
+Evidence · [gut-injected](EVIDENCE.md#gut-injected)
+
+Prior inventory · P02-H5
+
+<a id="og.herpes-simplex-virus"></a>
+### Herpes simplex virus
+
+*Organism or syndrome · First dictionary* · `og.herpes-simplex-virus`
+
+A herpesvirus that causes oral and genital lesions, stays latent in nerve ganglia, and can spread across eczematous skin.
+
+**Distinguish** — Varicella-zoster virus
+
+Prior inventory · P03-P9, P03-P16, P04-P8
+
+<a id="ev.herpes-zoster"></a>
+### Herpes zoster
+
+*Clinical event · First dictionary* · `ev.herpes-zoster`
+
+Disease caused by reactivation of latent varicella-zoster virus, typically a painful blistering rash in the area of one sensory nerve. Used where the source does not say how cases were confirmed.
+
+**Distinguish** — varicella (new acquisition of the virus); Postherpetic neuralgia
+
+Also indexed under · Shingles
+
+Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10)
+
+Prior inventory · P04-P10, P04-H7, P04-H8, P04-H11
+
+<a id="ev.herpes-zoster-complications"></a>
+### Herpes zoster complications
+
+*Clinical event · First dictionary* · `ev.herpes-zoster-complications`
+
+A composite of complications of a herpes zoster episode, as prespecified by a trial. The components differ by trial and may or may not include postherpetic neuralgia.
+
+**Distinguish** — Postherpetic neuralgia; Confirmed herpes zoster
+
+Prior inventory · P04-P4, P04-P9
+
+<a id="ev.herpesviral-infection-total"></a>
+### Herpesviral infection, any
+
+*Clinical event · First dictionary* · `ev.herpesviral-infection-total`
+
+Any infection attributed to a herpesvirus, counted from coded adverse-event terms or diagnoses, with oral herpes included unless the source says otherwise.
+
+**Distinguish** — Clinically important herpesviral infection
+
+Source wording · Adult seven-trial pool: any preferred term under the MedDRA high-level term "Herpesviral Infections" (ESM Table E2) \[P03-P5\]
+
+Prior inventory · P03-P5, P03-P12, P03-P13, P03-P14
+
+<a id="hm.histologic-remission"></a>
+### Histologic remission
+
+*Host measurement · First dictionary* · `hm.histologic-remission`
+
+Absence of microscopic inflammatory activity in intestinal biopsies, judged as a score below a set threshold on a histologic index.
+
+**Distinguish** — minimal histologic disease activity (a looser threshold on the same indices); Endoscopic improvement; Mucosal healing, histologic plus endoscopic composite
+
+Source wording · VARSITY: Geboes &lt;2 or RHI ≤2 (Peyrin-Biroulet 2021) \[P02-H1\]
+
+Evidence · [P02-H2](EVIDENCE.md#p02-h2)
+
+Prior inventory · P02-H1, P02-H2
+
+<a id="is.treated-hiv-infection"></a>
+### HIV infection on antiretroviral therapy
+
+*Immune state · First dictionary* · `is.treated-hiv-infection`
+
+Infection with HIV in people who are taking antiretroviral therapy. How far immunity has recovered varies between people and is described by the CD4 T-cell count.
+
+**Distinguish** — untreated HIV infection
+
+Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
+
+Evidence · [costop-primary](EVIDENCE.md#costop-primary) · [costop-inflammation](EVIDENCE.md#costop-inflammation) · [costop-malaria](EVIDENCE.md#costop-malaria) · [hiv-hai](EVIDENCE.md#hiv-hai)
+
+Prior inventory · C2-O1, C2-O2, C2-O3, C2-O4, C2-O5
+
+<a id="is.host-factor-for-ifd"></a>
+### Host factor for invasive fungal disease
+
+*Immune state · First dictionary* · `is.host-factor-for-ifd`
+
+A characteristic of a person, such as recent neutropenia or receipt of a transplant, that a consensus case definition lists as clearly predisposing to invasive fungal disease and requires for its probable and possible classes.
+
+**Distinguish** — risk factor; the immune function under study
+
+Also indexed under · Host factor
+
+Source wording · EORTC-MSG-CONSENSUS: "a characteristic of individuals clearly predisposed to, and not simply at risk of, an IFD" \[C1-O3\]
+
+Prior inventory · C1-O3, C1-O4
+
+<a id="hm.humoral-vaccine-response"></a>
+### Humoral vaccine response (fold rise)
+
+*Host measurement · First dictionary* · `hm.humoral-vaccine-response`
+
+A rise in antigen-specific antibody after vaccination that reaches a set multiple of the pre-vaccination value. A yes or no for each person; the multiple and the assay, binding or functional, are set by the source.
+
+**Distinguish** — Antibody at or above a set threshold; Geometric mean concentration (GMC); Vaccine efficacy; protection against infection
+
+Also indexed under · "Globally protected", "global responder" · Humoral vaccine response · Response to an oral vaccine
+
+Source wording · ZOE-HSCT: a rise of 4-fold or more in anti-gE over the pre-vaccination value or the 97 mIU/mL cut-off \[P04-H4\] \| NCT01981616 healthy-volunteer vaccine trial: more than 4-fold rise in serum cholera toxin antibodies (abstract); in IgM, IgG or IgA anticholera antibodies (registry) \[P02-H4\] \| REIMS-PID-PCV13: "global responders": a two-fold IgG rise or a four-fold titre rise \[P05-H4\]
+
+Evidence · [cvid-serology](EVIDENCE.md#cvid-serology) · [gut-oral](EVIDENCE.md#gut-oral)
+
+Prior inventory · P02-H4, P04-C2, P04-H4, P04-H9, P04-H10, P05-P13, P05-H4, P05-H5
+
+<a id="is.hypogammaglobulinaemia"></a>
+### Hypogammaglobulinaemia
+
+*Immune state · First dictionary* · `is.hypogammaglobulinaemia`
+
+A serum IgG concentration below a lower limit set by the source, whatever the cause. Sources use different limits.
+
+**Distinguish** — antibody deficiency defined by vaccine response; Inborn antibody deficiency; Trough IgG
+
+Also indexed under · Hypogammaglobulinemia
+
+Source wording · NZHS: IgG &lt; 7 g/l \[P05-P5\] \| DANISH-CLL-REGISTRY: "low" IgG, &lt;6.1 g/L; the cohort does not use the word \[P05-P6\] \| MGB-RPDR-CLL-NHL: IgG &lt;500 mg/dL \[P05-H6\]
+
+Evidence · [P05-P7](EVIDENCE.md#p05-p7) · [P05-P6](EVIDENCE.md#p05-p6) · [ms-ig](EVIDENCE.md#ms-ig)
+
+Prior inventory · P05-P5, P05-P6, P05-P7, P05-P10, P05-H5, P05-H6, P05-H8
+
+<a id="is.idiopathic-or-autoimmune-neutropenia"></a>
+### Idiopathic or autoimmune chronic neutropenia
+
+*Immune state · First dictionary* · `is.idiopathic-or-autoimmune-neutropenia`
+
+Chronic neutropenia with no congenital or cyclic cause found, including cases attributed to antibodies against neutrophils.
+
+**Distinguish** — Severe congenital neutropenia
+
+Source wording · FRENCH-SCN-REGISTRY: "Severe chronic primary neutropenia" in adults; the words idiopathic and autoimmune are not in the abstract \[P01-P10\]
+
+Broader concept · [Severe chronic neutropenia](#is.severe-chronic-neutropenia)
+
+Prior inventory · P01-H5, P01-H7, P01-H8, P01-P7, P01-P10
+
+<a id="is.igg-subclass-deficiency"></a>
+### IgG subclass deficiency
+
+*Immune state · First dictionary* · `is.igg-subclass-deficiency`
+
+A low serum level of one or more IgG subclasses with a normal or near-normal total IgG, counted with the inborn antibody deficiencies when it comes with infections.
+
+**Distinguish** — Common variable immunodeficiency; Hypogammaglobulinaemia
+
+Broader concept · [Inborn antibody deficiency](#is.inborn-antibody-deficiency)
+
+Prior inventory · P05-H4
+
+<a id="hm.intestinal-biopsy-immune-cells"></a>
+### Immune cells in intestinal biopsies
+
+*Host measurement · First dictionary* · `hm.intestinal-biopsy-immune-cells`
+
+The proportions of immune cell subsets among cells from intestinal biopsies, by flow cytometry or tissue staining, including the share that carries a given homing receptor and the size of lymphoid aggregates.
+
+**Distinguish** — Blood leukocyte subset counts; Histologic remission
+
+Prior inventory · P02-H6, P02-H7
+
+<a id="read.complex"></a>
+### Immune complex handling
+
+*Host measurement · Atlas draft* · `read.complex`
+
+Movement and retention of antibody-bound material across blood and tissues. Tracer studies follow a defined model complex.
+
+**Distinguish** — Signal lost from blood can reappear in a different compartment.
+
+Also indexed under · Immune complex clearance · Immune complexes
+
+Questions · [Immune complex handling](ATLAS.md#complex-clearance)
+
+Evidence · [complex-blood](EVIDENCE.md#complex-blood) · [complex-spleen](EVIDENCE.md#complex-spleen) · [complex-liver](EVIDENCE.md#complex-liver)
+
+<a id="is.not-specified"></a>
+### Immune state not specified
+
+*Immune state · First dictionary* · `is.not-specified`
+
+No immune state of a study population is described, as in a definition document or a guidance statement written to apply across patient groups.
+
+**Distinguish** — Healthy, no known immune alteration
+
+Prior inventory · C3-O1, C3-O2, C3-O3, C3-O4
+
+<a id="pt.immunoglobulin-replacement"></a>
+### Immunoglobulin (IgG) replacement
+
+*Perturbation · First dictionary* · `pt.immunoglobulin-replacement`
+
+Regular infusion of IgG pooled from donors, into a vein or under the skin, to supply antibodies that a person does not make.
+
+**Distinguish** — Own antibody production
+
+Also indexed under · IVIG · Immunoglobulin replacement therapy
+
+Questions · [Replacement antibodies](ATLAS.md#replacement)
+
+Evidence · [P05-H1](EVIDENCE.md#p05-h1) · [P05-P9](EVIDENCE.md#p05-p9) · [P05-P7](EVIDENCE.md#p05-p7)
+
+Prior inventory · P05-P1, P05-P2, P05-P3, P05-P4, P05-P5, P05-P7, P05-P8, P05-P9, P05-P10, P05-P11, P05-P12, P05-P13, P05-P14, P05-P15, P05-H1, P05-H2, P05-H4, P05-H6, P05-H7, P05-H8
+
+<a id="mol.iga"></a>
+### Immunoglobulin A
+
+*Molecule or complex · Atlas draft* · `mol.iga`
+
+An antibody class found in blood and at mucosal surfaces.
+
+**Distinguish** — A serum concentration is distinct from a measurement of secretion at a mucosal site.
+
+Also indexed under · IgA
+
+Evidence · [P05-P6](EVIDENCE.md#p05-p6)
+
+<a id="mol.igg"></a>
+### Immunoglobulin G
+
+*Molecule or complex · Atlas draft* · `mol.igg`
+
+An antibody class commonly measured in serum and supplied by many replacement products.
+
+**Distinguish** — A total IgG concentration cannot identify how much binds a particular antigen or who made it.
+
+Also indexed under · IgG
+
+Questions · [Replacement antibodies](ATLAS.md#replacement)
+
+Evidence · [P05-H1](EVIDENCE.md#p05-h1) · [P05-P9](EVIDENCE.md#p05-p9) · [P05-P7](EVIDENCE.md#p05-p7) · [gut-oral](EVIDENCE.md#gut-oral)
+
+<a id="og.impetigo"></a>
+### Impetigo
+
+*Organism or syndrome · First dictionary* · `og.impetigo`
+
+A superficial bacterial infection of the skin with crusting, reported in trials as a coded adverse-event term.
+
+Prior inventory · P03-P17
+
+<a id="pt.inactivated-vzv-vaccine"></a>
+### Inactivated varicella-zoster virus vaccine
+
+*Perturbation · First dictionary* · `pt.inactivated-vzv-vaccine`
+
+A whole-virus varicella-zoster vaccine that cannot replicate, intended for people for whom a live vaccine is unsuitable.
+
+**Distinguish** — Recombinant zoster vaccine (adjuvanted gE subunit); Live attenuated zoster vaccine
+
+Evidence · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10)
+
+Prior inventory · P04-P9, P04-P10, P04-H5, P04-H6, P04-H7, P04-H8
+
+<a id="is.inborn-antibody-deficiency"></a>
+### Inborn antibody deficiency
+
+*Immune state · First dictionary* · `is.inborn-antibody-deficiency`
+
+An inborn error of immunity in which the main defect is reduced or absent production of antibodies. Also called primary antibody deficiency.
+
+**Distinguish** — Hypogammaglobulinaemia; antibody deficiency acquired through another disease or its treatment
+
+Also indexed under · Primary antibody deficiency · PAD
+
+Evidence · [P05-H1](EVIDENCE.md#p05-h1) · [P05-P9](EVIDENCE.md#p05-p9) · [cvid-serology](EVIDENCE.md#cvid-serology) · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [pad-swabs](EVIDENCE.md#pad-swabs)
+
+Prior inventory · P05-P5, P05-P9, P05-P10, P05-H1, P05-H5
+
+<a id="da.incidence"></a>
+### Incidence (new cases over a period)
+
+*Design or analysis term · First dictionary* · `da.incidence`
+
+New cases of a disease arising in a specified population during a defined period. Reports express it as a count, a proportion of people or a rate per person-time, and these are not interchangeable.
+
+**Distinguish** — Person with at least one event; Proportion of tested people positive; prevalence (existing cases at one time)
+
+Also indexed under · Incidence
+
+Source wording · WHO malaria terminology: "Number of newly diagnosed malaria cases during a defined period in a specified population" \[page 13\] \| DALE1993-SCN-RCT: "incidence" of infection-related events; the unit is not defined in the abstract \[P01-P1\] \| Karlqvist 2024 Swedish registers: first serious infection per 100 person-years, counted per treatment episode \[P02-P9\]
+
+Evidence · [P01-P1](EVIDENCE.md#p01-p1)
+
+Prior inventory · P01-P1, P01-P2, P02-P6, P02-P9
+
+<a id="da.incidence-proportion"></a>
+### Incidence proportion
+
+*Design or analysis term · First dictionary* · `da.incidence-proportion`
+
+The share of people at risk who have at least one event within a fixed period.
+
+**Distinguish** — People with an event per person-time; Events or episodes per person-time; Proportion of tested people positive; a count of episodes
+
+Also indexed under · Incidence (Park abstract)
+
+Source wording · PARK2016: "incidence": percentage of patients with an event within 100 days of HSCT \[C1-O1, C1-O2\]
+
+Broader concept · [Incidence (new cases over a period)](#da.incidence)
+
+Evidence · [P01-P6](EVIDENCE.md#p01-p6) · [P04-P10](EVIDENCE.md#p04-p10) · [P05-P6](EVIDENCE.md#p05-p6)
+
+Prior inventory · C1-O2, P01-P6, P02-P10, P04-P10, P05-P6
+
+<a id="og.infected-dermatitis"></a>
+### Infected dermatitis
+
+*Organism or syndrome · First dictionary* · `og.infected-dermatitis`
+
+Eczematous skin judged to be secondarily infected, reported in trials as the coded adverse-event term "dermatitis infected".
+
+**Distinguish** — Eczema herpeticum
+
+Prior inventory · P03-P17, P03-P18
+
+<a id="ev.syndrome-defined-infection"></a>
+### Infection counted by clinical syndrome
+
+*Clinical event · First dictionary* · `ev.syndrome-defined-infection`
+
+An infection outcome defined by the clinical syndrome or site, such as pneumonia or sepsis, with no requirement that an organism was identified. The syndrome itself is given by an organism or syndrome term.
+
+**Distinguish** — Organism-confirmed infection; Infection reported as an adverse event
+
+Broader concept · [Any infection](#ev.infection-any)
+
+Prior inventory · P05-P1, P05-P2, P05-P5, P05-P10, P05-P13, P05-P16
+
+<a id="ev.registry-reported-infection-history"></a>
+### Infection ever reported to a registry
+
+*Clinical event · First dictionary* · `ev.registry-reported-infection-history`
+
+A type of infection entered in a patient registry as having occurred at some time in the person's life, without a date or the treatment status at the time.
+
+**Distinguish** — an incident episode with a date and a treatment status; Episode as unit of count
+
+Also indexed under · Reported infection (registry)
+
+Source wording · USIDNET-XLA: an infection type entered in the registry at any time \[P05-P1\]
+
+Prior inventory · P05-P1, P05-P16
+
+<a id="ev.infection-adverse-event"></a>
+### Infection reported as an adverse event
+
+*Clinical event · First dictionary* · `ev.infection-adverse-event`
+
+An infection recorded through the adverse-event reporting of a trial and coded with a standard dictionary, with no case definition applied by the study.
+
+**Distinguish** — Organism-confirmed infection; an infection endpoint with a case definition
+
+Broader concept · [Any infection](#ev.infection-any)
+
+Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [caps-followup](EVIDENCE.md#caps-followup)
+
+Prior inventory · P01-P3, P02-P3, P02-P4, P02-P7, P03-P1, P03-P8, P03-P11, P03-P14, P03-P16, P03-P17, P03-P18
+
+<a id="ev.infection-requiring-hospitalization"></a>
+### Infection requiring hospital admission
+
+*Clinical event · First dictionary* · `ev.infection-requiring-hospitalization`
+
+An infection for which a person was admitted to hospital, identified from a discharge diagnosis code or a clinical report.
+
+**Distinguish** — Serious or severe infection adverse event; Death from sepsis
+
+Also indexed under · Serious infection · Serious infection (Victorian cohort) · Severe infection (SCNIR, cyclic neutropenia)
+
+Source wording · SCNIR: "hospitalization for infection requiring antibiotics (e.g., febrile neutropenia, pneumonia, bacteremia, and peritonitis)" \[P01-P5\] \| Singh S 2022 OptumLabs cohort: infection requiring hospitalization, by principal discharge diagnosis code \[P02-P6\] \| VICTORIA-CLL-IGRT: "multi-day infection-related hospitalizations" with an infection code \[P05-P8\]
+
+Broader concept · [Serious, severe or major infection](#ev.serious-or-severe-infection)
+
+Evidence · [lupus-admission](EVIDENCE.md#lupus-admission) · [lupus-recurrence](EVIDENCE.md#lupus-recurrence) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance)
+
+Prior inventory · P01-P5, P02-P5, P02-P6, P02-P9, P04-P4, P04-P5, P05-P4, P05-P8
+
+<a id="v2.admission"></a>
+### Infection-related admission
+
+*Study distinction · Second dictionary* · `v2.admission`
+
+A hospitalization attributed to infection by the study criteria.
+
+**Distinguish** — Positive tests alone, first affected person or severity among previously admitted patients.
+
+Prior inventory · P06-P2, P06-P4
+
+<a id="ev.infection-related-event"></a>
+### Infection-related event
+
+*Clinical event · First dictionary* · `ev.infection-related-event`
+
+A composite clinical outcome that groups events attributed to infection under one count.
+
+**Distinguish** — Organism-confirmed infection; Person with at least one event; clinical parameters that a drug label lists separately
+
+Source wording · DALE1993-SCN-RCT: trial abstract term for the clinical outcome; components not defined at abstract level \[P01-P1\]
+
+Evidence · [P01-P1](EVIDENCE.md#p01-p1)
+
+Prior inventory · P01-P1, P01-P3
+
+<a id="da.infections-per-infusion"></a>
+### Infections per infusion (morbidity score)
+
+*Design or analysis term · First dictionary* · `da.infections-per-infusion`
+
+A score formed by dividing the number of infections by the number of infusions given.
+
+**Distinguish** — infections per patient; Events or episodes per person-time
+
+Also indexed under · Morbidity score (Toronto trial)
+
+Source wording · TORONTO-CVID-DOSE: "infection/infusion" \[P05-P12\]
+
+Prior inventory · P05-P12
+
+<a id="is.inflammatory-bowel-disease"></a>
+### Inflammatory bowel disease
+
+*Immune state · First dictionary* · `is.inflammatory-bowel-disease`
+
+Chronic immune-mediated inflammation of the intestine, comprising ulcerative colitis and Crohn's disease.
+
+**Distinguish** — the drugs used to treat it, which are perturbation terms; infectious colitis
+
+Also indexed under · IBD
+
+Prior inventory · P02-P6, P02-C1, P02-P10, P02-P11, P02-C3
+
+<a id="event.influenza"></a>
+### Influenza
+
+*Clinical event · Atlas draft* · `event.influenza`
+
+Influenza can be a specified stimulus, laboratory detection or an illness meeting a clinical and laboratory definition. Read the observation for its role.
+
+**Distinguish** — A surveillance episode and symptomatic laboratory-confirmed illness use different populations.
+
+Also indexed under · Flu · Influenza illness
+
+Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+Evidence · [P06-H2](EVIDENCE.md#p06-h2) · [P06-P1](EVIDENCE.md#p06-p1) · [P06-P3](EVIDENCE.md#p06-p3) · [hiv-flu](EVIDENCE.md#hiv-flu)
+
+<a id="v2.inpatient"></a>
+### Inpatient outcome
+
+*Study distinction · Second dictionary* · `v2.inpatient`
+
+A result conditional on already having the infection and being admitted.
+
+**Distinguish** — Population incidence or the risk of first admission.
+
+Evidence · [P06-P3](EVIDENCE.md#p06-p3)
+
+Prior inventory · P06-P3
+
+<a id="da.inter-individual-variability"></a>
+### Inter-individual variability
+
+*Design or analysis term · First dictionary* · `da.inter-individual-variability`
+
+Variation in a measured response between people, as distinct from variation between cells, between repeat samples of one person, or from the assay.
+
+**Distinguish** — variation between cells; variation due to cell-type composition; variation within a person over time; assay variation
+
+Source wording · KANG2018-SLE-PBMC-IFNB: variation in expression between people, judged against synthetic replicates of the same person \[H1-O4\] \| HFGP-200FG: spread of supernatant concentration across people in one sampling year, tested as unequal variance against unstimulated culture \[H2-O2\]
+
+Prior inventory · H1-O4, H2-O2
+
+<a id="pt.interferon-gamma-blockade"></a>
+### Interferon gamma blockade
+
+*Perturbation · First dictionary* · `pt.interferon-gamma-blockade`
+
+A drug that neutralizes interferon gamma.
+
+**Distinguish** — Anti-TNF therapy
+
+Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
+
+Prior inventory · C3-O4
+
+<a id="hm.ifn-gamma-elispot"></a>
+### Interferon gamma ELISPOT count
+
+*Host measurement · First dictionary* · `hm.ifn-gamma-elispot`
+
+The number of blood mononuclear cells that secrete interferon gamma when stimulated with an antigen in culture, counted as spots per set number of cells.
+
+**Distinguish** — Antigen-specific CD4 T-cell frequency; Lymphocyte proliferation stimulation index
+
+Source wording · V212-001: VZV-specific interferon-γ ELISPOT on blood mononuclear cells, spot-forming cells per 10^6 cells \[P04-H5\]
+
+Broader concept · [Antigen-specific T-cell response ex vivo](#hm.antigen-specific-t-cell-response)
+
+Prior inventory · P04-H5, P04-H6, P04-H8, P05-H2, P05-H7
+
+<a id="mol.ifng"></a>
+### Interferon-γ
+
+*Molecule or complex · Atlas draft* · `mol.ifng`
+
+A cytokine produced by several lymphocyte populations. Release after stimulation is used in some cell response assays.
+
+**Distinguish** — A cytokine release test cannot establish that target cells were killed.
+
+Also indexed under · IFN-γ · IFNG · Interferon gamma
+
+Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
+
+Evidence · [nk-release](EVIDENCE.md#nk-release) · [nk-cytokine](EVIDENCE.md#nk-cytokine) · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cvid-tcells](EVIDENCE.md#cvid-tcells)
+
+<a id="mol.il1"></a>
+### Interleukin-1
+
+*Molecule or complex · Atlas draft* · `mol.il1`
+
+A family name used for related inflammatory signals. Some reports describe IL-1 without distinguishing the particular form measured.
+
+**Distinguish** — An unspecified IL-1 result should retain its original level of specificity.
+
+Also indexed under · IL-1 · Interleukin 1
+
+Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing)
+
+Evidence · [cold-sites](EVIDENCE.md#cold-sites)
+
+<a id="mol.il1b"></a>
+### Interleukin-1β
+
+*Molecule or complex · Atlas draft* · `mol.il1b`
+
+A particular interleukin-1 family cytokine. It can be measured as secreted protein, in cells or through the corresponding transcript.
+
+**Distinguish** — Transcription, protein processing and extracellular release need separate measurements.
+
+Also indexed under · IL-1β · IL-1 beta · IL1B · Interleukin-1 beta
+
+Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Early inflammatory signals](ATLAS.md#early-signals)
+
+Evidence · [P06-H2](EVIDENCE.md#p06-h2) · [cold-secretion](EVIDENCE.md#cold-secretion)
+
+<a id="mol.il6"></a>
+### Interleukin-6
+
+*Molecule or complex · Atlas draft* · `mol.il6`
+
+A cytokine measured in blood or tissue during a range of inflammatory responses.
+
+**Distinguish** — A systemic concentration does not identify the stimulus or the tissue of origin.
+
+Also indexed under · IL-6 · IL6
+
+Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
+
+Evidence · [costop-inflammation](EVIDENCE.md#costop-inflammation)
+
+<a id="site.intestine"></a>
+### Intestinal mucosa
+
+*Tissue or compartment · Atlas draft* · `site.intestine`
+
+The lining of the intestine together with its local cellular environment, sampled for example by biopsy.
+
+**Distinguish** — Duodenum, colon, luminal contents and circulating markers have distinct meanings.
+
+Also indexed under · Gut mucosa · Bowel · Intestinal biopsy
+
+Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Intestinal inflammation](ATLAS.md#gut-regulation)
+
+Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [gut-activation](EVIDENCE.md#gut-activation) · [gut-display](EVIDENCE.md#gut-display) · [gut-machinery](EVIDENCE.md#gut-machinery) · [uc-detection](EVIDENCE.md#uc-detection)
+
+<a id="ev.invasive-fungal-disease"></a>
+### Invasive fungal disease
+
+*Clinical event · First dictionary* · `ev.invasive-fungal-disease`
+
+Disease in which a fungus invades deep tissue or blood. Also written invasive fungal infection; consensus definitions grade the certainty of diagnosis as proven, probable or possible.
+
+**Distinguish** — Colonization or carriage; superficial fungal infection
+
+Also indexed under · IFI; IFD
+
+Source wording · PARK2016: "IFIs" in the trial abstract \[C1-O1\] \| EORTC-MSG-CONSENSUS: "invasive fungal disease" in the 2008 and 2020 papers; "IFIs" in the 2002 paper \[C1-O1, C1-O3, C1-O4\]
+
+Prior inventory · C1-O1, C1-O2, C1-O3, C1-O4
+
+<a id="ev.herpes-zoster-investigator-reported"></a>
+### Investigator-reported herpes zoster
+
+*Clinical event · First dictionary* · `ev.herpes-zoster-investigator-reported`
+
+Herpes zoster recorded by an investigator as an adverse event, without the confirmation procedure applied to efficacy end points.
+
+**Distinguish** — Confirmed herpes zoster
+
+Source wording · ZOE-HSCT: serious adverse events by preferred term as reported by investigators; no case definition, confirmation rule or adjudication \[P04-P8\]
+
+Broader concept · [Herpes zoster](#ev.herpes-zoster)
+
+Prior inventory · P03-P6, P04-P8
+
+<a id="pt.jak-inhibitor"></a>
+### Janus kinase inhibitor
+
+*Perturbation · First dictionary* · `pt.jak-inhibitor`
+
+A small-molecule drug that inhibits one or more Janus kinases and so blocks signalling from several cytokine receptors.
+
+**Distinguish** — Dupilumab (anti-IL-4 receptor α)
+
+Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
+
+Prior inventory · P03-H9, P03-P11
+
+<a id="state.kidney"></a>
+### Kidney transplant recipient
+
+*Immune state · Atlas draft* · `state.kidney`
+
+A person with a kidney graft. Immune treatment, preventive care and prior exposure can differ markedly across recipients and over time.
+
+**Distinguish** — Transplant status does not specify the treatment regimen, baseline function or infection history.
+
+Also indexed under · Renal transplant · KTR · Kidney transplantation
+
+Questions · [Cell response and later disease](ATLAS.md#transplant-response) · [Recovery after illness](ATLAS.md#clinical-recovery)
+
+Evidence · [P06-P1](EVIDENCE.md#p06-p1) · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cmv-disease](EVIDENCE.md#cmv-disease) · [recovery-survival](EVIDENCE.md#recovery-survival) · [recovery-function](EVIDENCE.md#recovery-function) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms)
+
+<a id="read.detection"></a>
+### Laboratory detection
+
+*Clinical event · Atlas draft* · `read.detection`
+
+A positive result for an organism or its material in a defined specimen, with or without clinical illness.
+
+**Distinguish** — Repeated positive samples may come from the same episode. A positive specimen does not establish causation.
+
+Also indexed under · PCR positivity · Positive swab
+
+Questions · [Airway clearance](ATLAS.md#airway-clearance)
+
+Evidence · [airway-swabs](EVIDENCE.md#airway-swabs) · [pad-swabs](EVIDENCE.md#pad-swabs) · [uc-detection](EVIDENCE.md#uc-detection)
+
+<a id="da.lesional-and-non-lesional-skin"></a>
+### Lesional and non-lesional skin sites
+
+*Design or analysis term · First dictionary* · `da.lesional-and-non-lesional-skin`
+
+Skin sites with and without active eczema in the same patient, sampled and analysed separately.
+
+**Distinguish** — skin of healthy volunteers
+
+Also indexed under · Lesional and non-lesional skin
+
+Source wording · ADRN-09: sites with and without active eczema in the same patient, analysed in "two linear mixed models", one for each \[registry record, TEWL outcome description; P03-H1, P03-H2\]
+
+Evidence · [P03-H1](EVIDENCE.md#p03-h1)
+
+Prior inventory · P03-H1, P03-H2, P03-H3, P03-H4, P03-H5, P03-H6, P03-H7, P03-H9, P03-H10, P03-H11
+
+<a id="state.lad"></a>
+### Leukocyte adhesion deficiency type I
+
+*Immune state · Atlas draft* · `state.lad`
+
+An inherited disorder affecting leukocyte adhesion and movement. The case series records blood findings and presentations in tissue separately.
+
+**Distinguish** — The level of circulating cells alone cannot establish tissue recruitment.
+
+Also indexed under · LAD-I · LAD1 · CD18 deficiency
+
+Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
+
+Evidence · [lad-count](EVIDENCE.md#lad-count) · [lad-skin](EVIDENCE.md#lad-skin)
+
+<a id="da.lineage-specific-perturbation"></a>
+### Lineage-specific perturbation (label claim)
+
+*Design or analysis term · First dictionary* · `da.lineage-specific-perturbation`
+
+A statement that an agent acts on one blood cell lineage with little direct effect on the production or activity of other lineages.
+
+**Distinguish** — specific to the cell count as against cell function
+
+Also indexed under · Lineage-specific (label)
+
+Source wording · NEUPOGEN-LABEL-PHARMACOLOGY: "minimal direct in vivo or in vitro effects on the production or activity of hematopoietic cell types other than the neutrophil lineage" \[P01-C1\]
+
+Prior inventory · P01-C1
+
+<a id="pt.live-zoster-vaccine"></a>
+### Live attenuated zoster vaccine
+
+*Perturbation · First dictionary* · `pt.live-zoster-vaccine`
+
+A vaccine containing live, weakened varicella-zoster virus.
+
+**Distinguish** — Recombinant zoster vaccine (adjuvanted gE subunit); Inactivated varicella-zoster virus vaccine
+
+Prior inventory · P04-C3
+
+<a id="site.liver"></a>
+### Liver
+
+*Tissue or compartment · Atlas draft* · `site.liver`
+
+An organ that receives and processes circulating material, including some immune complexes in tracer studies.
+
+**Distinguish** — Entry, retention, release and degradation are different processes.
+
+Also indexed under · Hepatic
+
+Questions · [Immune complex handling](ATLAS.md#complex-clearance)
+
+Evidence · [complex-liver](EVIDENCE.md#complex-liver)
+
+<a id="hm.t-cell-proliferation-index"></a>
+### Lymphocyte proliferation stimulation index
+
+*Host measurement · First dictionary* · `hm.t-cell-proliferation-index`
+
+The ratio of the proliferation of blood cells cultured with an antigen to their proliferation without it.
+
+**Distinguish** — Interferon gamma ELISPOT count; Antigen-specific CD4 T-cell frequency
+
+Source wording · Hata 2002: in vitro CD4 T-cell proliferation in response to varicella-zoster virus, expressed as the mean stimulation index \[P04-H7\]
+
+Broader concept · [Antigen-specific T-cell response ex vivo](#hm.antigen-specific-t-cell-response)
+
+Evidence · [P04-H7](EVIDENCE.md#p04-h7)
+
+Prior inventory · P04-H7, P04-H11
+
+<a id="is.lymphoma"></a>
+### Lymphoma
+
+*Immune state · First dictionary* · `is.lymphoma`
+
+A malignancy of lymphocytes arising in lymphoid tissue; includes Hodgkin and non-Hodgkin lymphoma.
+
+**Distinguish** — Chronic lymphocytic leukaemia
+
+Broader concept · [Haematological malignancy](#is.haematological-malignancy)
+
+Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10)
+
+Prior inventory · P04-P7, P04-P10, P04-H4, P04-H7
+
+<a id="cell.macrophage"></a>
+### Macrophage
+
+*Cell or cell state · Atlas draft* · `cell.macrophage`
+
+A cell that takes up material and responds to its local environment. Some studies generate macrophages from blood monocytes for an assay.
+
+**Distinguish** — A cultured monocyte-derived macrophage may behave differently from a resident tissue cell.
+
+Also indexed under · Monocyte-derived macrophage · MDM
+
+Questions · [Removal of dying cells](ATLAS.md#clearing-debris)
+
+Evidence · [skin-monocytes](EVIDENCE.md#skin-monocytes) · [uptake-cells](EVIDENCE.md#uptake-cells) · [uptake-serum](EVIDENCE.md#uptake-serum) · [uptake-without-serum](EVIDENCE.md#uptake-without-serum)
+
+<a id="fn.maintain-intestinal-barrier"></a>
+### Maintain the intestinal barrier
+
+*Function · First dictionary* · `fn.maintain-intestinal-barrier`
+
+Keep the intestinal lining intact so that organisms and their products in the gut lumen do not pass into tissue and blood.
+
+**Distinguish** — Maintain the skin barrier; Regulate intestinal inflammation; a direct measure of gut permeability
+
+Broader concept · [F02](ATLAS.md#f02)
+
+<a id="fn.maintain-skin-barrier"></a>
+### Maintain the skin barrier
+
+*Function · First dictionary* · `fn.maintain-skin-barrier`
+
+Keep the outer layers of the skin intact as a physical and chemical barrier that limits water loss and the entry of organisms and irritants.
+
+**Distinguish** — Maintain the intestinal barrier; Colonization or carriage; Skin infection; antimicrobial defence in the skin
+
+Broader concept · [F02](ATLAS.md#f02)
+
+Questions · [Skin permeability](ATLAS.md#skin-barrier)
+
+<a id="fn.maintain-neutrophil-supply"></a>
+### Maintain the supply of circulating neutrophils
+
+*Function · First dictionary* · `fn.maintain-neutrophil-supply`
+
+Produce neutrophils in the bone marrow and release them to blood so that their number in the circulation is sustained. Concerns how many cells are available, not what each cell can do.
+
+**Distinguish** — Neutrophil function ex vivo; Recruit cells into tissue; cell survival and movement between compartments, which a blood count does not separate from production
+
+Broader concept · [F01](ATLAS.md#f01)
+
+Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
+
+<a id="ev.malaria"></a>
+### Malaria
+
+*Clinical event · First dictionary* · `ev.malaria`
+
+Illness or infection caused by Plasmodium parasites. Used where the source gives no case definition.
+
+**Distinguish** — Clinical malaria (fever plus parasitaemia)
+
+Prior inventory · C2-O4
+
+<a id="ev.malaria-case-who"></a>
+### Malaria case (WHO surveillance sense)
+
+*Clinical event · First dictionary* · `ev.malaria-case-who`
+
+Malaria infection in a person whose blood parasites were confirmed by a diagnostic test. Whether symptoms are required depends on the surveillance setting.
+
+**Distinguish** — Clinical malaria (fever plus parasitaemia); a suspected case
+
+Also indexed under · Malaria case (WHO)
+
+Source wording · WHO malaria terminology: "Occurrence of malaria infection in a person in whom the presence of malaria parasites in the blood has been confirmed by a diagnostic test" \[page 5; C2-O1\]
+
+Broader concept · [Malaria](#ev.malaria)
+
+<a id="ev.malaria-rebound"></a>
+### Malaria rebound
+
+*Clinical event · First dictionary* · `ev.malaria-rebound`
+
+A period of malaria risk above that of comparable people who never had the intervention, following the end of a time-limited protective intervention.
+
+**Distinguish** — loss or re-acquisition of immunity, which needs its own measurement
+
+Also indexed under · Malaria rebound (WHO)
+
+Source wording · WHO malaria terminology: infection "during a period of increased malaria risk after time-limited protection from malaria", relative to untreated people of the same age and population \[page 16\]
+
+<a id="is.malignancy"></a>
+### Malignancy
+
+*Immune state · First dictionary* · `is.malignancy`
+
+Any cancer. The disease and its treatment can each lower immunity, and a source may not say which applies.
+
+**Distinguish** — Healthy, no known immune alteration
+
+Prior inventory · P01-C1
+
+<a id="pt.mavorixafor"></a>
+### Mavorixafor (CXCR4 antagonist)
+
+*Perturbation · First dictionary* · `pt.mavorixafor`
+
+An oral drug that blocks the chemokine receptor CXCR4 and so releases neutrophils and lymphocytes held in the bone marrow.
+
+**Distinguish** — Granulocyte colony-stimulating factor (G-CSF)
+
+Prior inventory · P01-C3
+
+<a id="hm.mayo-score"></a>
+### Mayo score of ulcerative colitis activity
+
+*Host measurement · First dictionary* · `hm.mayo-score`
+
+A clinical score of ulcerative colitis activity that sums subscores for rectal bleeding, stool frequency, endoscopic findings and the physician's global assessment. Modified and partial versions leave out components.
+
+**Distinguish** — Endoscopic improvement; Histologic remission; stool frequency as part of a definition of C. difficile infection
+
+Also indexed under · Mayo score, modified Mayo score, disease activity
+
+Source wording · VARSITY: four subscores (rectal bleeding, stool frequency, findings on endoscopy, physician's global assessment), total 0 to 12 \[registry\] \| Xu and Xie 2026 Shengjing cohort: "modified Mayo score" at admission; components not listed \[P02-P8\] \| GEMINI programme: "Mayo score" in Table 6 and "Partial Mayo score" in Table 1 (Colombel 2017) \[P02-P12\]
+
+Evidence · [P02-P12](EVIDENCE.md#p02-p12)
+
+Prior inventory · P02-P8, P02-P10, P02-P12
+
+<a id="cell.memory-b"></a>
+### Memory B cell
+
+*Cell or cell state · Atlas draft* · `cell.memory-b`
+
+A B cell that persists after an earlier response and can respond again. Studies use surface markers or functional tests to identify these cells.
+
+**Distinguish** — A memory cell measurement differs from the antibody already circulating in serum.
+
+Also indexed under · Memory B lymphocyte
+
+Questions · [Persistence in blood](ATLAS.md#b-cell-memory)
+
+Evidence · [cvid-memory](EVIDENCE.md#cvid-memory)
+
+<a id="og.meningitis-or-encephalitis"></a>
+### Meningitis or encephalitis
+
+*Organism or syndrome · First dictionary* · `og.meningitis-or-encephalitis`
+
+Infection of the membranes around the brain or of the brain itself, counted as a clinical syndrome.
+
+Prior inventory · P05-P1, P05-P16
+
+<a id="mol.mhcii"></a>
+### MHC class II
+
+*Molecule or complex · Atlas draft* · `mol.mhcii`
+
+Cell-surface molecules that can display peptides for recognition by CD4 T cells. Human examples include HLA-DQ molecules.
+
+**Distinguish** — Surface expression, display of a particular peptide and successful T-cell activation require separate evidence.
+
+Also indexed under · MHC-II · MHCII · HLA class II · Major histocompatibility complex class II · HLA-DQ
+
+Questions · [Antigen display and recognition](ATLAS.md#antigen-display)
+
+Evidence · [gut-activation](EVIDENCE.md#gut-activation) · [gut-display](EVIDENCE.md#gut-display) · [gut-machinery](EVIDENCE.md#gut-machinery) · [mhc-pneumonia](EVIDENCE.md#mhc-pneumonia)
+
+<a id="state.mhc-def"></a>
+### MHC class II deficiency
+
+*Immune state · Atlas draft* · `state.mhc-def`
+
+An inherited disorder with impaired expression of class II antigen-presenting molecules across multiple cell populations.
+
+**Distinguish** — The systemic disorder is distinct from an assay of one peptide in one cell type.
+
+Also indexed under · MHC-II deficiency · Bare lymphocyte syndrome type II
+
+Questions · [Antigen display and recognition](ATLAS.md#antigen-display)
+
+Evidence · [mhc-pneumonia](EVIDENCE.md#mhc-pneumonia)
+
+<a id="ev.mild-infection"></a>
+### Mild infectious event
+
+*Clinical event · First dictionary* · `ev.mild-infection`
+
+An infectious event that the source grades as mild, as against severe, without stating the grading criteria.
+
+**Distinguish** — Serious, severe or major infection; Oral infectious event; Person with at least one event
+
+Also indexed under · Severe, mild and oral infectious events
+
+Source wording · FRENCH-SCN-REGISTRY: class used by the registry; definition not in the abstract \[P01-P4\]
+
+Broader concept · [Any infection](#ev.infection-any)
+
+Prior inventory · P01-P4
+
+<a id="da.modified-total-vaccinated-cohort"></a>
+### Modified total vaccinated cohort
+
+*Design or analysis term · First dictionary* · `da.modified-total-vaccinated-cohort`
+
+An efficacy analysis set limited to participants who received every dose of the assigned product and had no case of the disease before a set time after the last dose.
+
+**Distinguish** — Total vaccinated cohort; Per-protocol immunogenicity cohort
+
+Source wording · ZOE-HSCT: received both doses of the assigned product and had no confirmed zoster before 1 month after dose 2 \[P04-P1\]
+
+Evidence · [P04-P1](EVIDENCE.md#p04-p1)
+
+Prior inventory · P04-P1, P04-P2, P04-P3, P04-P4, P04-P6, P04-P7, P04-H3, P04-H4
+
+<a id="og.molluscum-contagiosum"></a>
+### Molluscum contagiosum
+
+*Organism or syndrome · First dictionary* · `og.molluscum-contagiosum`
+
+A skin infection with a poxvirus that gives small raised lesions, reported in trials as a coded adverse-event term.
+
+Prior inventory · P03-P16, P03-P17
+
+<a id="cell.monocyte"></a>
+### Monocyte
+
+*Cell or cell state · Atlas draft* · `cell.monocyte`
+
+A circulating myeloid cell. Blood subsets can differ in how long they circulate and how they change during inflammation.
+
+**Distinguish** — A blood monocyte and a tissue macrophage are distinct sampling populations.
+
+Also indexed under · Classical monocyte · Nonclassical monocyte
+
+Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Sensing a change in temperature](ATLAS.md#cold-sensing)
+
+Evidence · [monocyte-return](EVIDENCE.md#monocyte-return) · [cold-secretion](EVIDENCE.md#cold-secretion) · [skin-monocytes](EVIDENCE.md#skin-monocytes)
+
+<a id="hm.mucosal-healing-composite"></a>
+### Mucosal healing, histologic plus endoscopic composite
+
+*Host measurement · First dictionary* · `hm.mucosal-healing-composite`
+
+A composite outcome met only when both the histologic and the endoscopic criteria for improvement are met.
+
+**Distinguish** — Endoscopic improvement; Histologic remission
+
+Also indexed under · Endoscopic improvement, "mucosal healing"
+
+Source wording · VARSITY: "mucosal healing" as a composite of histologic plus endoscopic improvement (Peyrin-Biroulet 2021) \[P02-H2\]
+
+Prior inventory · P02-H2
+
+<a id="read.mucus"></a>
+### Mucus clearance
+
+*Host measurement · Atlas draft* · `read.mucus`
+
+Movement of material along an airway surface over a specified observation period.
+
+**Distinguish** — Airflow measurements, detection on a swab and an exacerbation are separate endpoints.
+
+Also indexed under · Mucociliary clearance
+
+Questions · [Airway clearance](ATLAS.md#airway-clearance)
+
+Evidence · [airway-transport](EVIDENCE.md#airway-transport)
+
+<a id="is.multiple-myeloma"></a>
+### Multiple myeloma
+
+*Immune state · First dictionary* · `is.multiple-myeloma`
+
+A malignancy of plasma cells, in which production of normal antibodies is commonly reduced.
+
+**Distinguish** — Hypogammaglobulinaemia
+
+Broader concept · [Haematological malignancy](#is.haematological-malignancy)
+
+Prior inventory · P04-P7, P04-H4, P05-P13, P05-P15
+
+<a id="state.ms"></a>
+### Multiple sclerosis
+
+*Immune state · Atlas draft* · `state.ms`
+
+A chronic immune-mediated disorder of the central nervous system. Its clinical form and disability level can affect comparisons between treatment groups.
+
+**Distinguish** — Underlying disease, treatment exposure and measured antibody concentrations must be recorded separately.
+
+Also indexed under · MS · Relapsing multiple sclerosis
+
+Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
+
+Evidence · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide) · [ms-serious](EVIDENCE.md#ms-serious) · [ms-ig](EVIDENCE.md#ms-ig)
+
+<a id="og.mycobacterium-tuberculosis"></a>
+### Mycobacterium tuberculosis
+
+*Organism or syndrome · First dictionary* · `og.mycobacterium-tuberculosis`
+
+The bacterium that causes tuberculosis. It can persist in the body for years without causing disease.
+
+**Distinguish** — Non-tuberculous mycobacteria
+
+Prior inventory · C3-O1, C3-O2, C3-O4, H2-O1
+
+<a id="da.mycologic-evidence"></a>
+### Mycologic evidence
+
+*Design or analysis term · First dictionary* · `da.mycologic-evidence`
+
+Laboratory findings that indicate a fungus, from culture or microscopy of non-sterile samples or from antigen or nucleic acid tests, used as one element of a case definition. Not proof of tissue invasion.
+
+**Distinguish** — proof of tissue invasion; a test whose sensitivity is unaffected by antifungal exposure; Proven invasive fungal disease
+
+Source wording · EORTC-MSG-CONSENSUS: for mold disease: culture or microscopy of respiratory samples, galactomannan antigen, Aspergillus PCR \[C1-O3\]
+
+Prior inventory · C1-O3
+
+<a id="da.natural-history-period"></a>
+### Natural history period
+
+*Design or analysis term · First dictionary* · `da.natural-history-period`
+
+Person-time during which people with a condition were followed without the treatment of interest, used as the untreated reference.
+
+**Distinguish** — time before diagnosis; time off treatment after a treated period
+
+Source wording · FRENCH-SCN-REGISTRY: person-time without G-CSF \[P01-P4\]
+
+Prior inventory · P01-P4, P04-P5
+
+<a id="cell.nk"></a>
+### Natural killer cell
+
+*Cell or cell state · Atlas draft* · `cell.nk`
+
+A lymphocyte whose activities include killing altered cells and producing cytokines. These activities can recover on different schedules.
+
+**Distinguish** — Granule release, target lysis and cytokine production are distinct assays.
+
+Also indexed under · NK · NK cell
+
+Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
+
+Evidence · [nk-lysis](EVIDENCE.md#nk-lysis) · [nk-release](EVIDENCE.md#nk-release) · [nk-cytokine](EVIDENCE.md#nk-cytokine)
+
+<a id="cell.neutrophil"></a>
+### Neutrophil
+
+*Cell or cell state · Atlas draft* · `cell.neutrophil`
+
+A granulocyte found in blood and at sites of inflammation. Its abundance, movement and activity can be measured separately.
+
+**Distinguish** — A circulating count cannot determine tissue recruitment or performance per cell.
+
+Also indexed under · Polymorphonuclear neutrophil · PMN
+
+Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply) · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue](ATLAS.md#cell-recruitment)
+
+Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P01-P1](EVIDENCE.md#p01-p1) · [P01-H6](EVIDENCE.md#p01-h6) · [P01-P6](EVIDENCE.md#p01-p6) · [turnover-mean](EVIDENCE.md#turnover-mean) · [turnover-half](EVIDENCE.md#turnover-half) · [skin-neutrophils](EVIDENCE.md#skin-neutrophils) · [lad-count](EVIDENCE.md#lad-count)
+
+<a id="hm.pmn-clearance-difference"></a>
+### Neutrophil clearance (difference between blisters)
+
+*Host measurement · First dictionary* · `hm.pmn-clearance-difference`
+
+The neutrophil number in a later blister minus that in an earlier blister of the same person. A net change between two lesions, not observed removal of cells.
+
+**Distinguish** — measured apoptosis or uptake of neutrophils by macrophages; change within one lesion
+
+Also indexed under · PMN clearance
+
+Source wording · JENNER2014-UCL-CANTHARIDIN-BLISTER: "calculated as 72 h PMNs - 24 h PMNs", from two different blisters \[Results, 'Correlations in cells profiles from onset to resolution'; H3-O2\]
+
+Prior inventory · H3-O2
+
+<a id="hm.anc-response"></a>
+### Neutrophil count response category
+
+*Host measurement · First dictionary* · `hm.anc-response`
+
+A classification of treated people as complete or partial responders, by whether the blood neutrophil count reaches a set level or rises by a set proportion.
+
+**Distinguish** — a normal neutrophil count; recovery of cell function
+
+Also indexed under · ANC response, complete or partial
+
+Source wording · DALE1993-SCN-RCT: G-CSF label: complete: median ANC above 1,500/mm3; partial: 500 to 1,500/mm3 with an increase of at least 100% \[P01-H3\]
+
+Broader concept · [Blood absolute neutrophil count](#hm.absolute-neutrophil-count)
+
+Prior inventory · P01-H3
+
+<a id="hm.neutrophil-function-ex-vivo"></a>
+### Neutrophil function ex vivo
+
+*Host measurement · First dictionary* · `hm.neutrophil-function-ex-vivo`
+
+What a person's neutrophils do in a laboratory assay, such as migrate, ingest, produce oxidants or kill.
+
+**Distinguish** — Blood absolute neutrophil count
+
+Evidence · [P01-H6](EVIDENCE.md#p01-h6)
+
+Prior inventory · P01-H6, P01-C1
+
+<a id="hm.neutrophil-kinetics"></a>
+### Neutrophil kinetics in vivo
+
+*Host measurement · First dictionary* · `hm.neutrophil-kinetics`
+
+Measures made in the living person of how long neutrophils stay in blood, how many sit at vessel walls, and how many enter a tissue site.
+
+**Distinguish** — Blood absolute neutrophil count; Neutrophil function ex vivo; Bone marrow neutrophil production
+
+Prior inventory · P01-C2
+
+<a id="drug.nirsevimab"></a>
+### Nirsevimab
+
+*Perturbation · Atlas draft* · `drug.nirsevimab`
+
+A long-acting antibody to respiratory syncytial virus given as passive immunization.
+
+**Distinguish** — Activity from the supplied antibody is distinct from an infant’s own immune response.
+
+Also indexed under · RSV monoclonal antibody · Passive RSV immunization
+
+Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
+
+Evidence · [rsv-neutralization](EVIDENCE.md#rsv-neutralization) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance)
+
+<a id="ev.non-bacterial-infection"></a>
+### Non-bacterial infection
+
+*Clinical event · First dictionary* · `ev.non-bacterial-infection`
+
+An infection that the source classes as viral, fungal or otherwise not bacterial, without requiring that an organism was identified.
+
+**Distinguish** — Bacterial infection; Organism-confirmed infection
+
+Also indexed under · Bacterial and non-bacterial infection (CLL trial)
+
+Source wording · CLL-IVIG-1988: "nonbacterial infection", not defined in the abstract \[P05-P7\]
+
+Broader concept · [Any infection](#ev.infection-any)
+
+Prior inventory · P05-P7
+
+<a id="pt.cantharidin-blister-challenge"></a>
+### Non-infectious skin blister challenge (cantharidin)
+
+*Perturbation · First dictionary* · `pt.cantharidin-blister-challenge`
+
+A chemical applied to a small area of skin to raise a blister, giving a local inflammatory response that is not driven by an organism or a defined antigen.
+
+**Distinguish** — controlled human challenge with an organism; antigen challenge
+
+Also indexed under · Non-infectious challenge
+
+Source wording · JENNER2014-UCL-CANTHARIDIN-BLISTER: topical cantharidin, a chemical that raises a blister; "not driven by a defined antigen" \[H3-O2\]
+
+Prior inventory · H3-O1, H3-O2, H3-O3, H3-O4
+
+<a id="da.non-inferiority-comparison"></a>
+### Non-inferiority comparison
+
+*Design or analysis term · First dictionary* · `da.non-inferiority-comparison`
+
+A comparison designed to show that one group is not worse than another by more than a margin fixed in advance.
+
+**Distinguish** — a test for a difference; equivalence of mechanism
+
+Prior inventory · P02-H4, P02-H5
+
+<a id="ev.non-skin-infections-by-exclusion"></a>
+### Non-skin infections (by exclusion)
+
+*Clinical event · First dictionary* · `ev.non-skin-infections-by-exclusion`
+
+All infection adverse events other than those coded under the high-level term for skin structures and soft tissue infections. Defined by coding, so it can include infections that involve the skin.
+
+**Distinguish** — infections at sites other than the skin; Skin and soft tissue infections (coded high-level term)
+
+Also indexed under · "Non-skin infections"
+
+Source wording · Adult seven-trial pool: all infections other than those under the high-level term skin structures and soft tissue infections (Table 1 footnote e) \[P03-P15\]
+
+Prior inventory · P03-P15
+
+<a id="og.non-tuberculous-mycobacteria"></a>
+### Non-tuberculous mycobacteria
+
+*Organism or syndrome · First dictionary* · `og.non-tuberculous-mycobacteria`
+
+Mycobacteria other than the Mycobacterium tuberculosis complex and Mycobacterium leprae, found in the environment and able to cause disease mainly when immunity or lung structure is impaired.
+
+**Distinguish** — Mycobacterium tuberculosis
+
+Prior inventory · C3-O1
+
+<a id="ev.ntm-infection-or-disease"></a>
+### Non-tuberculous mycobacterial infection or disease
+
+*Clinical event · First dictionary* · `ev.ntm-infection-or-disease`
+
+Illness attributed to mycobacteria other than the Mycobacterium tuberculosis complex and Mycobacterium leprae, whether a source words it as infection or as disease.
+
+**Distinguish** — Tuberculosis disease; Colonization or carriage
+
+Also indexed under · NTM infection; NTM disease; colonization
+
+Source wording · IDSA-2026-IMMUNOMODULATORS: "NTM infection" and "NTM disease" used without a stated distinction (pages 24 and 40) \[C3-O1\]
+
+Prior inventory · C3-O1
+
+<a id="da.not-at-risk-window"></a>
+### Not-at-risk window
+
+*Design or analysis term · First dictionary* · `da.not-at-risk-window`
+
+A period after an episode during which a new episode is not counted and the time is taken out of the denominator.
+
+**Distinguish** — proof that the next episode is a new infection
+
+Source wording · COSTOP: time after an episode until symptoms have gone and a repeat slide at the 14-day visit is negative, or 28 days \[C2-O1\]
+
+Prior inventory · C2-O1
+
+<a id="drug.ocrelizumab"></a>
+### Ocrelizumab
+
+*Perturbation · Atlas draft* · `drug.ocrelizumab`
+
+An antibody therapy directed against CD20, studied here in multiple sclerosis.
+
+**Distinguish** — A vaccine-specific response, a total immunoglobulin level and a serious infection are distinct endpoints.
+
+Also indexed under · Anti-CD20 therapy
+
+Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
+
+Evidence · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide) · [ms-serious](EVIDENCE.md#ms-serious) · [ms-ig](EVIDENCE.md#ms-ig)
+
+<a id="da.onset-phase-label"></a>
+### Onset (proinflammatory) phase label
+
+*Design or analysis term · First dictionary* · `da.onset-phase-label`
+
+A study's name for its early sampling time after a challenge, taken to represent the build-up of inflammation. The hour chosen differs between studies.
+
+**Distinguish** — time of blister formation; first symptoms; Resolution (resolving) phase label
+
+Also indexed under · Onset; proinflammatory phase
+
+Source wording · JENNER2014-UCL-CANTHARIDIN-BLISTER: the blister aspirated 24 hours after cantharidin application \[H3-O2\] \| EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER: the blisters aspirated at 16 hours \[H3-O3\]
+
+Prior inventory · H3-O2, H3-O3, H3-O4
+
+<a id="da.open-label-extension"></a>
+### Open-label extension
+
+*Design or analysis term · First dictionary* · `da.open-label-extension`
+
+A period after the controlled phase of a trial in which all participants receive the active treatment and no randomized comparison remains.
+
+**Distinguish** — the placebo-controlled period
+
+Source wording · ADRN-09: period after day 42 when both arms received dupilumab \[P03-P8\]
+
+Evidence · [P03-P8](EVIDENCE.md#p03-p8)
+
+Prior inventory · P03-P8
+
+<a id="pt.oral-cholera-vaccine"></a>
+### Oral cholera vaccine
+
+*Perturbation · First dictionary* · `pt.oral-cholera-vaccine`
+
+A vaccine against cholera taken by mouth, so that the antigen is met at the gut mucosa. It can serve as a test of the antibody response to a mucosal antigen.
+
+**Distinguish** — Hepatitis B vaccine
+
+Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines)
+
+Evidence · [gut-oral](EVIDENCE.md#gut-oral)
+
+Prior inventory · P02-H4
+
+<a id="ev.oral-infection"></a>
+### Oral infectious event
+
+*Clinical event · First dictionary* · `ev.oral-infection`
+
+An infectious event in the mouth, counted as a class separate from severe and mild infections, without stated criteria.
+
+**Distinguish** — Serious, severe or major infection; Mild infectious event; Periodontitis; Oropharyngeal ulcers
+
+Also indexed under · Severe, mild and oral infectious events
+
+Source wording · FRENCH-SCN-REGISTRY: class used by the registry; definition not in the abstract \[P01-P4\]
+
+Broader concept · [Any infection](#ev.infection-any)
+
+Prior inventory · P01-P4
+
+<a id="site.mouth"></a>
+### Oral mucosa
+
+*Tissue or compartment · Atlas draft* · `site.mouth`
+
+The tissue lining the mouth. It provides a site for studying barrier function and repair.
+
+**Distinguish** — The baseline gene expression program differs from skin.
+
+Also indexed under · Buccal mucosa
+
+Questions · [Wound repair](ATLAS.md#wound-repair)
+
+Evidence · [wound-program](EVIDENCE.md#wound-program)
+
+<a id="ev.organism-detection"></a>
+### Organism detection without clinical criteria
+
+*Clinical event · First dictionary* · `ev.organism-detection`
+
+A sample from a person that tests positive for an organism, counted without any requirement for symptoms or disease.
+
+**Distinguish** — Organism-confirmed infection; Any infection
+
+Evidence · [airway-swabs](EVIDENCE.md#airway-swabs) · [pad-swabs](EVIDENCE.md#pad-swabs)
+
+Prior inventory · P04-H11, P05-P3, P05-P4
+
+<a id="ev.organism-confirmed-infection"></a>
+### Organism-confirmed infection
+
+*Clinical event · First dictionary* · `ev.organism-confirmed-infection`
+
+A clinical infection in which the causal organism was identified by a laboratory test on a sample from the patient.
+
+**Distinguish** — Organism detection without clinical criteria; Clinically documented infection
+
+Broader concept · [Any infection](#ev.infection-any)
+
+Prior inventory · P01-P4
+
+<a id="ev.oropharyngeal-ulcers"></a>
+### Oropharyngeal ulcers
+
+*Clinical event · First dictionary* · `ev.oropharyngeal-ulcers`
+
+Ulcers of the mouth and throat, counted by incidence, duration or severity as a clinical outcome.
+
+**Distinguish** — Oral infectious event; Periodontal disease
+
+Prior inventory · P01-P2
+
+<a id="og.otitis-media"></a>
+### Otitis media
+
+*Organism or syndrome · First dictionary* · `og.otitis-media`
+
+Infection of the middle ear, counted as a clinical syndrome.
+
+Prior inventory · P05-P1, P05-P16
+
+<a id="v2.challenge-outcome"></a>
+### Outcome following controlled exposure
+
+*Study distinction · Second dictionary* · `v2.challenge-outcome`
+
+A volunteer result conditional on participation in an assigned exposure study.
+
+**Distinguish** — A natural clinical event or the effect of assigning the baseline marker.
+
+Evidence · [P06-H2](EVIDENCE.md#p06-h2)
+
+Prior inventory · P06-H1, P06-H2, P06-H3, P06-H4, P06-H5, P06-H6, P06-H7
+
+<a id="hm.own-antibody-production"></a>
+### Own antibody production
+
+*Host measurement · First dictionary* · `hm.own-antibody-production`
+
+Antibody that a person makes, as distinct from donor antibody received by infusion; read from the response to a vaccine antigen absent from donor products, or from a vaccine response or immunoglobulin level measured before replacement.
+
+**Distinguish** — donor IgG in serum; Trough IgG
+
+Also indexed under · Own production
+
+Source wording · ROME-NAPLES-PAD-MRNA-VACCINE: response to a new-antigen vaccine \[P05-H2\] \| NZHS: immunoglobulin level before replacement \[P05-P5\] \| DANISH-CLL-REGISTRY: the person's own immunoglobulin levels near diagnosis, before any CLL treatment \[P05-P6\]
+
+Prior inventory · P05-P5, P05-P6, P05-H2, P05-H5, P05-H8
+
+<a id="da.incidence-rate-people"></a>
+### People with an event per person-time
+
+*Design or analysis term · First dictionary* · `da.incidence-rate-people`
+
+The number of people who had at least one event divided by the person-time of follow-up. Each person is counted once, however many events they had.
+
+**Distinguish** — Events or episodes per person-time; Incidence proportion
+
+Also indexed under · Incidence density · Patients with at least one event per 100 patient-years
+
+Source wording · Huang J 2026 cohort: "incidence density": patients with the event per 100 person-years; not stated whether only first events count \[P02-P1\] \| Adult seven-trial pool: patients with at least one event per 100 patient-years; a patient is counted once; exposure-adjusted \[P03-P1\]
+
+Broader concept · [Incidence (new cases over a period)](#da.incidence)
+
+Evidence · [P02-P1](EVIDENCE.md#p02-p1) · [P03-P3](EVIDENCE.md#p03-p3) · [P04-P1](EVIDENCE.md#p04-p1)
+
+Prior inventory · C2-O5, P02-P1, P02-P2, P02-P5, P02-P7, P03-P1, P03-P2, P03-P3, P03-P4, P03-P5, P03-P6, P03-P7, P03-P15, P03-P16, P03-P17, P04-P1, P04-P3, P04-P4, P04-P5, P04-P7, P04-P9, P04-C1
+
+<a id="da.per-protocol-immunogenicity-cohort"></a>
+### Per-protocol immunogenicity cohort
+
+*Design or analysis term · First dictionary* · `da.per-protocol-immunogenicity-cohort`
+
+An analysis set for immune readouts limited to participants who followed the protocol and have results at the visit analysed.
+
+**Distinguish** — Total vaccinated cohort; Modified total vaccinated cohort
+
+Source wording · ZOE-HSCT: "adapted According-to-Protocol (ATP) cohort": received both doses, complied with the protocol and had results \[P04-H1\]
+
+Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-H6](EVIDENCE.md#p04-h6)
+
+Prior inventory · P04-C2, P04-H1, P04-H2, P04-H3, P04-H4, P04-H5, P04-H6, P04-H8, P04-H9
+
+<a id="ev.periodontal-disease"></a>
+### Periodontal disease
+
+*Clinical event · First dictionary* · `ev.periodontal-disease`
+
+Disease of the gums and of the tissues that support the teeth. Used where a source reports it without a case definition.
+
+**Distinguish** — Oral infectious event
+
+Prior inventory · P01-P11
+
+<a id="ev.periodontitis"></a>
+### Periodontitis
+
+*Clinical event · First dictionary* · `ev.periodontitis`
+
+Chronic inflammatory disease of the tissues that support the teeth, with loss of alveolar bone and deepened pockets around the teeth.
+
+**Distinguish** — gingivitis; edentulism
+
+Also indexed under · Periodontitis (Ye 2011)
+
+Source wording · SWEDEN-SCN: alveolar bone loss at more than three teeth with pockets over 4 mm at the same teeth (Ye 2011) \[P01-P9\]
+
+Broader concept · [Periodontal disease](#ev.periodontal-disease)
+
+Prior inventory · P01-P9
+
+<a id="site.blood"></a>
+### Peripheral blood
+
+*Tissue or compartment · Atlas draft* · `site.blood`
+
+A circulating compartment sampled for cells, soluble molecules or both. The material retained depends on sample preparation.
+
+**Distinguish** — Serum, plasma, whole blood and isolated blood cells have different contents.
+
+Also indexed under · Circulation
+
+Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Immune complex handling](ATLAS.md#complex-clearance)
+
+Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P04-H1](EVIDENCE.md#p04-h1) · [P05-H1](EVIDENCE.md#p05-h1) · [P06-H2](EVIDENCE.md#p06-h2) · [P06-C2](EVIDENCE.md#p06-c2) · [turnover-mean](EVIDENCE.md#turnover-mean) · [turnover-half](EVIDENCE.md#turnover-half) · [monocyte-return](EVIDENCE.md#monocyte-return) · [cold-sites](EVIDENCE.md#cold-sites) · [lad-count](EVIDENCE.md#lad-count) · [node-overlap](EVIDENCE.md#node-overlap) · [complex-blood](EVIDENCE.md#complex-blood) · [complex-spleen](EVIDENCE.md#complex-spleen) · [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted)
+
+<a id="da.person-with-event"></a>
+### Person with at least one event
+
+*Design or analysis term · First dictionary* · `da.person-with-event`
+
+A participant counted once if they had the event at all; the unit of a proportion or of a time-to-first-event analysis.
+
+**Distinguish** — Episode as unit of count
+
+Also indexed under · Episode; participant; person-years
+
+Source wording · COSTOP: participants with at least one episode, the unit of a time-to-first-event analysis \[C2-O5\]
+
+Evidence · [P05-P6](EVIDENCE.md#p05-p6)
+
+Prior inventory · C2-O1, C2-O5, P02-P5, P05-P1, P05-P6, P05-P14, P05-P16
+
+<a id="da.person-time-at-risk"></a>
+### Person-time at risk
+
+*Design or analysis term · First dictionary* · `da.person-time-at-risk`
+
+The summed follow-up time during which participants could have a new event counted, used as the denominator of a rate.
+
+**Distinguish** — the number of participants; Not-at-risk window
+
+Also indexed under · Episode; participant; person-years
+
+Source wording · COSTOP: rates per 100 person-years at risk \[C2-O2\]
+
+Prior inventory · C2-O1, C2-O2, C2-O5
+
+<a id="cell.plasma"></a>
+### Plasma cell
+
+*Cell or cell state · Atlas draft* · `cell.plasma`
+
+A differentiated B-lineage cell specialized for antibody secretion. Tissue studies may also examine its surface molecules.
+
+**Distinguish** — Antibody secretion does not establish presentation of a particular peptide to a T cell.
+
+Also indexed under · Antibody-secreting plasma cell
+
+Questions · [Antigen display and recognition](ATLAS.md#antigen-display)
+
+Evidence · [gut-display](EVIDENCE.md#gut-display) · [gut-machinery](EVIDENCE.md#gut-machinery)
+
+<a id="hm.hcap-18"></a>
+### Plasma hCAP-18 (pro-LL-37) level
+
+*Host measurement · First dictionary* · `hm.hcap-18`
+
+The plasma concentration of hCAP-18, the propeptide from which the antimicrobial peptide LL-37 is cut, reported relative to a reference plasma.
+
+**Distinguish** — the LL-37 peptide; Neutrophil function ex vivo
+
+Also indexed under · hCAP-18 (pro-LL-37)
+
+Source wording · SWEDEN-SCN: plasma level of the propeptide of LL-37, as percent of a reference \[P01-H7\]
+
+Prior inventory · P01-H7
+
+<a id="cell.plasmablast"></a>
+### Plasmablast
+
+*Cell or cell state · Atlas draft* · `cell.plasmablast`
+
+An activated antibody-secreting B-lineage cell that can appear transiently in blood during an immune response.
+
+**Distinguish** — A transient rise cannot establish how long serum antibody or memory will persist.
+
+Also indexed under · Circulating plasmablast
+
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
+
+Evidence · [node-overlap](EVIDENCE.md#node-overlap) · [cvid-blasts](EVIDENCE.md#cvid-blasts)
+
+<a id="og.plasmodium"></a>
+### Plasmodium (malaria parasites)
+
+*Organism or syndrome · First dictionary* · `og.plasmodium`
+
+A genus of protozoan parasites, carried by mosquitoes, that infect human red blood cells; Plasmodium falciparum causes most severe disease.
+
+**Distinguish** — Clinical malaria (fever plus parasitaemia); Malaria
+
+Evidence · [costop-malaria](EVIDENCE.md#costop-malaria)
+
+Prior inventory · C2-O1, C2-O2, C2-O4, C2-O5
+
+<a id="pt.pneumococcal-conjugate-vaccine"></a>
+### Pneumococcal conjugate vaccine
+
+*Perturbation · First dictionary* · `pt.pneumococcal-conjugate-vaccine`
+
+A pneumococcal vaccine in which capsular polysaccharides are linked to a carrier protein, so that the response draws on T-cell help.
+
+**Distinguish** — Pneumococcal polysaccharide vaccine
+
+Broader concept · [Pneumococcal vaccine](#pt.pneumococcal-vaccine)
+
+Prior inventory · P05-H4
+
+<a id="pt.pneumococcal-polysaccharide-vaccine"></a>
+### Pneumococcal polysaccharide vaccine
+
+*Perturbation · First dictionary* · `pt.pneumococcal-polysaccharide-vaccine`
+
+A pneumococcal vaccine of plain capsular polysaccharides, antigens to which antibody is made without T-cell help.
+
+**Distinguish** — Pneumococcal conjugate vaccine
+
+Broader concept · [Pneumococcal vaccine](#pt.pneumococcal-vaccine)
+
+Evidence · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide)
+
+Prior inventory · P05-H5
+
+<a id="pt.pneumococcal-vaccine"></a>
+### Pneumococcal vaccine
+
+*Perturbation · First dictionary* · `pt.pneumococcal-vaccine`
+
+A vaccine against capsular types of Streptococcus pneumoniae, of either the conjugate or the plain polysaccharide kind.
+
+Prior inventory · P05-P13
+
+<a id="og.pneumonia"></a>
+### Pneumonia
+
+*Organism or syndrome · First dictionary* · `og.pneumonia`
+
+Infection of the lung tissue, counted as a clinical syndrome whatever the organism.
+
+**Distinguish** — Upper respiratory tract infection
+
+Evidence · [mhc-pneumonia](EVIDENCE.md#mhc-pneumonia)
+
+Prior inventory · P01-P4, P02-P3, P04-P8, P05-P1, P05-P2, P05-P4, P05-P5, P05-P10, P05-P13, P05-P16
+
+<a id="ev.ifd-possible"></a>
+### Possible invasive fungal disease
+
+*Clinical event · First dictionary* · `ev.ifd-possible`
+
+Invasive fungal disease suspected on a host factor and a clinical feature when mycologic evidence was not found.
+
+**Distinguish** — Probable invasive fungal disease; empirical antifungal treatment
+
+Also indexed under · Possible IFD
+
+Source wording · EORTC-MSG-CONSENSUS: a host factor and a clinical feature, with mycologic evidence not found \[C1-O3\] \| PARK2016: counted in a secondary endpoint only \[C1-O1\]
+
+Broader concept · [Invasive fungal disease](#ev.invasive-fungal-disease)
+
+Prior inventory · C1-O1, C1-O3, C1-O4
+
+<a id="da.post-hoc-analysis"></a>
+### Post hoc analysis
+
+*Design or analysis term · First dictionary* · `da.post-hoc-analysis`
+
+An analysis chosen after the data were seen, not specified in the protocol.
+
+**Distinguish** — Exploratory end point
+
+Prior inventory · P03-P17, P04-P5, P04-P6, P04-P7, P04-H4
+
+<a id="ev.postherpetic-neuralgia"></a>
+### Postherpetic neuralgia
+
+*Clinical event · First dictionary* · `ev.postherpetic-neuralgia`
+
+Pain that persists or appears in the area of a herpes zoster rash long after the rash began. Sources set different pain thresholds and time points.
+
+**Distinguish** — Zoster-associated pain; Confirmed herpes zoster
+
+Source wording · ZOE-HSCT: registry: a count of participants, with no criterion given there \[P04-P4\] \| ZOE-HSCT: Curran 2022: clinically significant pain persisting beyond 3 months, a Kaplan-Meier estimate \[P04-P5\] \| V212-001: pain score 3 or greater persisting or appearing 90 days or more after rash onset \[P04-P9\]
+
+Prior inventory · P04-P4, P04-P5, P04-P9
+
+<a id="ev.presumptive-tb"></a>
+### Presumptive tuberculosis
+
+*Clinical event · First dictionary* · `ev.presumptive-tb`
+
+A person with symptoms or signs that suggest tuberculosis disease, before a diagnosis is made. Not a case.
+
+**Distinguish** — Tuberculosis infection without disease; Tuberculosis disease, clinically diagnosed; Tuberculosis disease, suspected
+
+Also indexed under · TB case; person with presumptive TB (WHO)
+
+Source wording · WHO-TB-SURVEILLANCE-2024: "A person with symptoms or signs suggestive of TB disease." (Table 3.2, page 13) \[C3-O2\]
+
+Prior inventory · C3-O2
+
+<a id="is.prior-vzv-infection"></a>
+### Prior varicella-zoster virus infection
+
+*Immune state · First dictionary* · `is.prior-vzv-infection`
+
+Having been infected with varicella-zoster virus in the past, so that the virus persists in latent form and virus-specific memory exists. The state from which herpes zoster can arise.
+
+**Distinguish** — Herpes zoster; Reactivation of a latent infection
+
+Prior inventory · P04-P9, P04-C3, P04-H11
+
+<a id="ev.ifd-probable"></a>
+### Probable invasive fungal disease
+
+*Clinical event · First dictionary* · `ev.ifd-probable`
+
+Invasive fungal disease classed on three elements together: a host factor, a clinical feature and mycologic evidence, without proof from a sterile site.
+
+**Distinguish** — Proven invasive fungal disease; Possible invasive fungal disease; a diagnosis in a patient without a listed host factor
+
+Also indexed under · Probable IFD
+
+Source wording · EORTC-MSG-CONSENSUS: at least 1 host factor, a clinical feature and mycologic evidence; for immunocompromised patients only, except endemic mycoses \[C1-O3\]
+
+Broader concept · [Invasive fungal disease](#ev.invasive-fungal-disease)
+
+Prior inventory · C1-O1, C1-O2, C1-O3, C1-O4
+
+<a id="fn.produce-and-deploy-antibodies"></a>
+### Produce and deploy antibodies
+
+*Function · First dictionary* · `fn.produce-and-deploy-antibodies`
+
+Generate antibodies, sustain their secretion, and have them bind, neutralize or recruit other effectors where they are needed.
+
+**Distinguish** — Recall a previously encountered antigen; antibody supplied by replacement, which is not the person's own production; binding as against measured function
+
+Broader concept · [F09](ATLAS.md#f09)
+
+Questions · [Replacement antibodies](ATLAS.md#replacement)
+
+<a id="da.proportion-of-tested-people"></a>
+### Proportion of tested people positive
+
+*Design or analysis term · First dictionary* · `da.proportion-of-tested-people`
+
+The share of people tested who were positive at the time of testing: a prevalence among those tested, with no follow-up time. It depends on who was tested.
+
+**Distinguish** — Incidence proportion; People with an event per person-time; Incidence (new cases over a period)
+
+Source wording · Xu and Xie 2026 Shengjing cohort: positivity and infection as shares of tested patients; untested patients were excluded \[P02-P8\] \| Clayton 2009 outpatient carriage study: carriage as a share of outpatients sampled \[P02-C1\] \| Allegretti 2026 colonoscopy screening study: detection as a share of people sampled at colonoscopy \[P02-C3\]
+
+Prior inventory · P02-P8, P02-C1, P02-C3
+
+<a id="ev.ifd-proven"></a>
+### Proven invasive fungal disease
+
+*Clinical event · First dictionary* · `ev.ifd-proven`
+
+Invasive fungal disease in which the fungus is shown in material from a normally sterile site or in blood, by microscopy, culture or a specified antigen or nucleic acid test. Needs no host factor.
+
+**Distinguish** — Probable invasive fungal disease; a positive galactomannan or Aspergillus PCR test, which is mycologic evidence and does not make a case proven
+
+Also indexed under · Proven IFD
+
+Source wording · EORTC-MSG-CONSENSUS: fungus shown by microscopy or culture from a normally sterile site, blood culture, cryptococcal antigen, or tissue nucleic acid diagnosis \[C1-O3\]
+
+Broader concept · [Invasive fungal disease](#ev.invasive-fungal-disease)
+
+Prior inventory · C1-O1, C1-O2, C1-O3, C1-O4
+
+<a id="og.pseudomonas-aeruginosa"></a>
+### Pseudomonas aeruginosa
+
+*Organism or syndrome · First dictionary* · `og.pseudomonas-aeruginosa`
+
+A Gram-negative environmental bacterium that causes infections mainly in people with lowered defences.
+
+Prior inventory · P01-P4
+
+<a id="da.randomized-withdrawal"></a>
+### Randomized withdrawal
+
+*Design or analysis term · First dictionary* · `da.randomized-withdrawal`
+
+A trial in which people already taking a treatment are randomized to continue it or to stop. It shows what stopping does, in people who tolerated and stayed on the treatment.
+
+**Distinguish** — a trial that starts the treatment in untreated people
+
+Prior inventory · C2-O1, C2-O2, C2-O3, C2-O4, C2-O5
+
+<a id="read.withdrawal"></a>
+### Randomized withdrawal
+
+*Design or analysis term · Atlas draft* · `read.withdrawal`
+
+A trial stage in which participants who have already received an intervention are assigned to continue it or switch comparison group.
+
+**Distinguish** — Selection into that stage can restrict conclusions to initial responders. Relapse may change time at risk.
+
+Also indexed under · Withdrawal study
+
+Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
+
+Evidence · [caps-activity](EVIDENCE.md#caps-activity) · [caps-suspected](EVIDENCE.md#caps-suspected)
+
+<a id="ev.reactivation"></a>
+### Reactivation of a latent infection
+
+*Clinical event · First dictionary* · `ev.reactivation`
+
+Return to activity of an organism that had persisted in the body in a latent state after an earlier infection, as distinct from a newly acquired infection. Activity found only by a test, without symptoms, has its own term.
+
+**Distinguish** — Subclinical reactivation (detection only); Reinfection; Recurrence after treatment; a mechanism that was shown
+
+Also indexed under · Reactivation · Reactivation (IDSA)
+
+Source wording · ZOE-HSCT: zoster as disease from latent VZV \[trial reports\] \| Wilson 1992: reactivation defined as herpes zoster and/or subclinical viraemia \[P04-H11\] \| IDSA-2026-IMMUNOMODULATORS: TB disease on therapy "due to reactivation of prior M.tb infection", as opposed to new infection; no criterion stated \[mycobacterial manuscript, page 19; C3-O1\]
+
+Prior inventory · C3-O1, C3-O4, P04-H11
+
+<a id="fn.recall-antigen"></a>
+### Recall a previously encountered antigen
+
+*Function · First dictionary* · `fn.recall-antigen`
+
+Mount an antigen-specific response, through memory lymphocytes, when an antigen met before is met again or reappears from a latent infection.
+
+**Distinguish** — Produce and deploy antibodies; a first response to a new antigen; a response measured at one visit; persistence of a response; clinical protection
+
+Broader concept · [F10](ATLAS.md#f10)
+
+Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
+
+<a id="pt.recombinant-zoster-vaccine"></a>
+### Recombinant zoster vaccine (adjuvanted gE subunit)
+
+*Perturbation · First dictionary* · `pt.recombinant-zoster-vaccine`
+
+A non-live vaccine containing glycoprotein E of varicella-zoster virus with an adjuvant, given to raise immunity to the virus.
+
+**Distinguish** — Inactivated varicella-zoster virus vaccine; Live attenuated zoster vaccine
+
+Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1)
+
+Prior inventory · P04-P1, P04-P2, P04-P3, P04-P4, P04-P6, P04-P7, P04-P8, P04-P11, P04-C1, P04-C2, P04-C3, P04-H1, P04-H2, P04-H3, P04-H4, P04-H9, P04-H10
+
+<a id="ev.recrudescence"></a>
+### Recrudescence
+
+*Clinical event · First dictionary* · `ev.recrudescence`
+
+Reappearance of malaria parasitaemia after treatment, with the same parasite genotype as the original infection, because treatment did not clear the parasites.
+
+**Distinguish** — Reinfection; Reactivation of a latent infection
+
+Also indexed under · Recurrence; recrudescence; reinfection (WHO)
+
+Source wording · WHO malaria terminology: requires the same genotype as the original infection \[page 20\]
+
+Broader concept · [Recurrence after treatment](#ev.recurrence)
+
+<a id="fn.recruit-cells-into-tissue"></a>
+### Recruit cells into tissue
+
+*Function · First dictionary* · `fn.recruit-cells-into-tissue`
+
+Bring leukocytes from blood into a tissue site in response to local signals.
+
+**Distinguish** — Resolve inflammation; Retain and organize cells at a site; Maintain the supply of circulating neutrophils
+
+Broader concept · [F04](ATLAS.md#f04)
+
+Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
+
+Evidence · [skin-neutrophils](EVIDENCE.md#skin-neutrophils) · [skin-monocytes](EVIDENCE.md#skin-monocytes)
+
+<a id="ev.recurrence"></a>
+### Recurrence after treatment
+
+*Clinical event · First dictionary* · `ev.recurrence`
+
+Reappearance of an infection or disease in a person after an earlier episode was treated, with no claim about whether the same organism persisted or a new one was acquired.
+
+**Distinguish** — Reactivation of a latent infection; a repeat episode that was not classified
+
+Also indexed under · Recurrence; recrudescence; reinfection (WHO) · Recurrent case; new episode (WHO)
+
+Source wording · WHO malaria terminology: "Reappearance of asexual parasitaemia after treatment due to recrudescence, relapse (in P. vivax and P. ovale infections only) or a new infection" \[page 20\] \| WHO-TB-SURVEILLANCE-2024: recurrent case: previously treated, declared cured or treatment completed, and now diagnosed with a new episode (Table 3.6, page 14) \[C3-O2\]
+
+Prior inventory · C3-O2, P02-P5, P02-P8
+
+<a id="v2.detection"></a>
+### Registry-recorded influenza episode
+
+*Study distinction · Second dictionary* · `v2.detection`
+
+A laboratory-confirmed episode known to surveillance under the study definition.
+
+**Distinguish** — Unique people, infections that went undetected or admissions.
+
+Evidence · [P06-P1](EVIDENCE.md#p06-p1)
+
+Prior inventory · P06-P1
+
+<a id="fn.regulate-intestinal-inflammation"></a>
+### Regulate intestinal inflammation
+
+*Function · First dictionary* · `fn.regulate-intestinal-inflammation`
+
+Limit immune activation in the wall of the intestine while keeping enough local defence to contain the organisms in the gut lumen.
+
+**Distinguish** — Maintain the intestinal barrier; Resolve inflammation; control of intestinal infection; immune tolerance to an antigen
+
+Broader concept · [F11](ATLAS.md#f11)
+
+Questions · [Intestinal inflammation](ATLAS.md#gut-regulation)
+
+<a id="ev.reinfection"></a>
+### Reinfection
+
+*Clinical event · First dictionary* · `ev.reinfection`
+
+A new infection acquired after an earlier one was treated, distinguished from recrudescence by a different parasite genotype.
+
+**Distinguish** — Recrudescence; Reactivation of a latent infection
+
+Also indexed under · Recurrence; recrudescence; reinfection (WHO)
+
+Source wording · WHO malaria terminology: told from recrudescence by genotype \[page 20\]
+
+Broader concept · [Recurrence after treatment](#ev.recurrence)
+
+<a id="fn.release-mediators"></a>
+### Release mediators
+
+*Function · First dictionary* · `fn.release-mediators`
+
+Secrete cytokines and other soluble signals through which immune cells communicate with one another and with tissue.
+
+**Distinguish** — Respond to a type I interferon signal; recognition of a microbial signal (sensing), the upstream step; mediator RNA as against secreted protein
+
+Broader concept · [F04](ATLAS.md#f04)
+
+<a id="da.resolution-phase-label"></a>
+### Resolution (resolving) phase label
+
+*Design or analysis term · First dictionary* · `da.resolution-phase-label`
+
+A study's name for its later sampling time after a challenge, taken to represent the decline of inflammation. The hour chosen and the evidence offered for resolution differ between studies.
+
+**Distinguish** — a blister that has healed or disappeared; falling inflammatory markers in blood; clinical recovery; Onset (proinflammatory) phase label
+
+Also indexed under · Resolution; resolving phase
+
+Source wording · JENNER2014-UCL-CANTHARIDIN-BLISTER: the blister aspirated at 72 hours, with fewer PMN than at 24 hours \[H3-O2\] \| EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER: 40 hours, with CD163 on macrophages \[H3-O3\] \| MORRIS2010-UCL-CANTHARIDIN-BLISTER: "early" or "delayed", criteria not in the abstract \[H3-O1\]
+
+Prior inventory · H3-O1, H3-O2, H3-O3, H3-O4
+
+<a id="fn.resolve-inflammation"></a>
+### Resolve inflammation
+
+*Function · First dictionary* · `fn.resolve-inflammation`
+
+End an inflammatory response and return the tissue towards its resting state, including the removal of recruited neutrophils.
+
+**Distinguish** — Recruit cells into tissue; Regulate intestinal inflammation; falling inflammatory markers in blood; clinical recovery
+
+Broader concept · [F12](ATLAS.md#f12)
+
+<a id="event.exacerbation"></a>
+### Respiratory exacerbation
+
+*Clinical event · Atlas draft* · `event.exacerbation`
+
+A worsening of respiratory symptoms meeting a particular study definition. Some definitions require a change in care.
+
+**Distinguish** — A symptomatic flare may have no identified organism. An antibiotic-treated episode is a selected subset.
+
+Also indexed under · Pulmonary exacerbation · Respiratory flare
+
+Questions · [Airway clearance](ATLAS.md#airway-clearance)
+
+Evidence · [airway-flare](EVIDENCE.md#airway-flare) · [cvid-diary](EVIDENCE.md#cvid-diary)
+
+<a id="event.rsv"></a>
+### Respiratory syncytial virus
+
+*Organism or syndrome · Atlas draft* · `event.rsv`
+
+A respiratory virus studied here through antibody measurements and clinical events with laboratory evidence of RSV.
+
+**Distinguish** — An antibody result, a positive respiratory sample and admission for RSV-associated illness are distinct.
+
+Also indexed under · RSV · RSV-associated admission
+
+Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
+
+Evidence · [rsv-neutralization](EVIDENCE.md#rsv-neutralization) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance)
+
+<a id="site.airway"></a>
+### Respiratory tract
+
+*Tissue or compartment · Atlas draft* · `site.airway`
+
+Air passages in which secretions, transport, local testing and respiratory symptoms may be assessed.
+
+**Distinguish** — Nasal detection, lower airway physiology and a clinical pneumonia diagnosis refer to different sites or outcomes.
+
+Also indexed under · Airways · Nasal · Respiratory secretions
+
+Questions · [Airway clearance](ATLAS.md#airway-clearance)
+
+Evidence · [airway-transport](EVIDENCE.md#airway-transport) · [airway-flare](EVIDENCE.md#airway-flare) · [airway-swabs](EVIDENCE.md#airway-swabs) · [cvid-diary](EVIDENCE.md#cvid-diary) · [pad-swabs](EVIDENCE.md#pad-swabs) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms)
+
+<a id="ev.respiratory-virus-detection"></a>
+### Respiratory virus detection during symptoms
+
+*Clinical event · First dictionary* · `ev.respiratory-virus-detection`
+
+A respiratory sample, taken while a person has symptoms, that tests positive for a virus by a nucleic acid test. Detection alone does not show that the virus caused the illness or that the infection is new.
+
+**Distinguish** — infection caused by that virus; a new infection, because a test can stay positive for weeks; Diary-defined respiratory episode or exacerbation
+
+Also indexed under · Detection of a virus
+
+Source wording · ROYAL-FREE-CVID and TURKU-HYPOGAMMA: PCR-positive swab or sputum taken during symptoms \[P05-P3, P05-P4\]
+
+Broader concept · [Organism detection without clinical criteria](#ev.organism-detection)
+
+Prior inventory · P05-P3, P05-P4
+
+<a id="fn.respond-to-type-i-interferon"></a>
+### Respond to a type I interferon signal
+
+*Function · First dictionary* · `fn.respond-to-type-i-interferon`
+
+Change gene expression and cell state in cells that receive a type I interferon signal. Concerns the receiving cell, not the release of interferon or an antiviral effect.
+
+**Distinguish** — Release mediators; interferon release; antiviral activity
+
+Broader concept · [F04](ATLAS.md#f04)
+
+Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
+
+<a id="fn.retain-and-organize-cells-at-a-site"></a>
+### Retain and organize cells at a site
+
+*Function · First dictionary* · `fn.retain-and-organize-cells-at-a-site`
+
+Hold immune cells at a tissue site and arrange them into an organized structure, such as a granuloma, that walls off an organism.
+
+**Distinguish** — Recruit cells into tissue; killing of an organism inside cells (cellular control)
+
+Broader concept · [F04](ATLAS.md#f04)
+
+<a id="og.rhinovirus"></a>
+### Rhinovirus
+
+*Organism or syndrome · First dictionary* · `og.rhinovirus`
+
+A respiratory virus that is the commonest cause of the common cold.
+
+Prior inventory · P05-P3, P05-P4
+
+<a id="da.idsa-no-known-risk"></a>
+### Risk category: no known risk
+
+*Design or analysis term · First dictionary* · `da.idsa-no-known-risk`
+
+A guidance category for an immunomodulator meaning that evidence is insufficient to indicate an increased risk of an infection; it includes agents with no published data.
+
+**Distinguish** — no risk; a measured low rate
+
+Also indexed under · No known risk (IDSA)
+
+Source wording · IDSA-2026-IMMUNOMODULATORS: "Insufficient evidence to indicate an increased risk of infection"; page 19 calls the same group "low or no identified risk" \[C3-O3\]
+
+Prior inventory · C3-O3
+
+<a id="da.idsa-possible-risk"></a>
+### Risk category: possible risk
+
+*Design or analysis term · First dictionary* · `da.idsa-possible-risk`
+
+A guidance category meaning that limited clinical reports or observational data suggest an infection risk but attribution to the drug is uncertain.
+
+**Distinguish** — a rate between low and high
+
+Also indexed under · Possible risk (IDSA)
+
+Source wording · IDSA-2026-IMMUNOMODULATORS: limited clinical reports or observational data in which attribution to the drug is uncertain (introduction manuscript, page 16) \[C3-O3\]
+
+Prior inventory · C3-O3
+
+<a id="da.idsa-probable-definite-risk"></a>
+### Risk category: probable or definite risk
+
+*Design or analysis term · First dictionary* · `da.idsa-probable-definite-risk`
+
+A guidance category meaning a clinically meaningful increase in infection risk, supported by trial or population data, a regulatory label or strong mechanistic plausibility.
+
+**Distinguish** — observed events; a high rate
+
+Also indexed under · Probable/definite risk (IDSA)
+
+Source wording · IDSA-2026-IMMUNOMODULATORS: "Clinically meaningful increased risk" supported by trial data, population-based studies, FDA label and/or "strong mechanistic plausibility"; also covers severe infections with low incidence \[C3-O3\]
+
+Prior inventory · C3-O3, C3-O4
+
+<a id="da.idsa-theoretical-risk"></a>
+### Risk designation: theoretical risk
+
+*Design or analysis term · First dictionary* · `da.idsa-theoretical-risk`
+
+A designation for infection risk inferred from a drug's class, target or mechanism when direct clinical evidence for that drug is absent or limited.
+
+**Distinguish** — Risk category: probable or definite risk
+
+Also indexed under · Theoretical risk (IDSA web page)
+
+Source wording · IDSA-2026-IMMUNOMODULATORS: risk inferred from class, target or mechanism "when direct clinical evidence for the individual drug is absent or limited"; not in the manuscript tables \[IDSA web page; C3-O3, limits\]
+
+Prior inventory · C3-O3
+
+<a id="da.idsa-mixed-heading"></a>
+### Risk heading: mixed
+
+*Design or analysis term · First dictionary* · `da.idsa-mixed-heading`
+
+A heading over a class-level conclusion whose individual agents receive different risk categories. Not itself a risk category.
+
+**Distinguish** — a fourth category
+
+Also indexed under · "Mixed" (IDSA)
+
+Source wording · IDSA-2026-IMMUNOMODULATORS: heading of two class-level conclusions whose agents receive different categories (pages 26 and 29) \[C3-O3\]
+
+Prior inventory · C3-O3
+
+<a id="da.sampling-round"></a>
+### Sampling round of one cohort
+
+*Design or analysis term · First dictionary* · `da.sampling-round`
+
+One round of sample collection from a cohort in a given year, with some of the same people sampled in other rounds.
+
+**Distinguish** — an independent population
+
+Also indexed under · Cohort (2009, 2011, 2013)
+
+Source wording · HFGP-200FG: "cohort" (2009, 2011, 2013): a sampling year of one cohort, with people in common across years \[H2-O1\]
+
+Prior inventory · H2-O1, H2-O2, H2-O3
+
+<a id="pt.sars-cov-2-mrna-vaccine"></a>
+### SARS-CoV-2 mRNA vaccine
+
+*Perturbation · First dictionary* · `pt.sars-cov-2-mrna-vaccine`
+
+A vaccine that delivers messenger RNA coding for the spike protein of SARS-CoV-2.
+
+Prior inventory · P05-H2, P05-H7
+
+<a id="da.scheduled-testing"></a>
+### Scheduled testing
+
+*Design or analysis term · First dictionary* · `da.scheduled-testing`
+
+Testing every participant at fixed times whether or not they have symptoms, so that positives without symptoms are found.
+
+**Distinguish** — Symptom-led (passive) case ascertainment; Testing at hospital admission
+
+Also indexed under · Scheduled and symptom-led testing
+
+Source wording · Li 2025 four-hospital vedolizumab cohort: tests at fixed weeks and on suspicion \[P02-P10\]
+
+Prior inventory · C2-O1, P02-P10
+
+<a id="pt.influenza-vaccine"></a>
+### Seasonal influenza vaccine
+
+*Perturbation · First dictionary* · `pt.influenza-vaccine`
+
+A vaccine against the influenza strains expected to circulate in a season.
+
+Also indexed under · Flu vaccine
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+Evidence · [node-tfh](EVIDENCE.md#node-tfh) · [node-binding](EVIDENCE.md#node-binding) · [node-overlap](EVIDENCE.md#node-overlap) · [node-persistence](EVIDENCE.md#node-persistence) · [node-affinity](EVIDENCE.md#node-affinity) · [cvid-serology](EVIDENCE.md#cvid-serology) · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [cvid-blasts](EVIDENCE.md#cvid-blasts) · [cvid-memory](EVIDENCE.md#cvid-memory) · [hiv-hai](EVIDENCE.md#hiv-hai) · [hiv-flu](EVIDENCE.md#hiv-flu)
+
+Prior inventory · P05-H3
+
+<a id="og.sepsis"></a>
+### Sepsis or septicaemia
+
+*Organism or syndrome · First dictionary* · `og.sepsis`
+
+A severe systemic illness caused by infection, or organisms in the blood with illness, as a source uses either word.
+
+**Distinguish** — Death from sepsis; Blood culture drawn (proxy for infection)
+
+Prior inventory · P01-P5, P04-P8, P05-P1, P05-P13, P05-P16
+
+<a id="ev.serious-infection-adverse-event"></a>
+### Serious or severe infection adverse event
+
+*Clinical event · First dictionary* · `ev.serious-infection-adverse-event`
+
+An infection reported as an adverse event in a trial and classed as serious by regulatory criteria or graded severe by the investigator.
+
+**Distinguish** — Infection requiring hospital admission; Infection reported as an adverse event
+
+Also indexed under · Serious infection · Serious or severe infection
+
+Source wording · Adult seven-trial pool: regulatory seriousness, or investigator-graded severity with significant impairment of functioning (ESM Table E2) \[P03-P4\] \| VARSITY and GEMINI programme: "serious infection": a serious adverse event \[P02-P4, P02-P7\]
+
+Broader concept · [Serious, severe or major infection](#ev.serious-or-severe-infection)
+
+Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [ms-serious](EVIDENCE.md#ms-serious)
+
+Prior inventory · P02-P3, P02-P4, P02-P7, P02-P12, P03-P4, P04-P8
+
+<a id="ev.serious-or-severe-infection"></a>
+### Serious, severe or major infection
+
+*Clinical event · First dictionary* · `ev.serious-or-severe-infection`
+
+An infection that the source grades as serious, severe or major. The criterion differs by source or is not stated; where it is hospital admission or regulatory seriousness, the narrower term applies.
+
+**Distinguish** — Mild infectious event
+
+Also indexed under · Serious infection · Serious infection (myeloma trial); major infection (2009 meta-analysis) · Severe infection (French registry, 2005) · Severe, mild and oral infectious events
+
+Source wording · FRENCH-SCN-REGISTRY: "severe bacterial or fungal infections (septicemia, cellulitis, pneumonia, osteitis, and liver abscess)"; the two tagged registry abstracts give no definition \[quote: 2005 registry report, Design and Methods, held in the septic-death record P01-P8, which is not tagged here; abstracts: P01-P4, P01-P10\] \| MYELOMA-IVIG-1994 and RAANANI-2009-META: "serious infections" and "major infections", not defined in the abstracts \[P05-P13, P05-P15\] \| Kirchgesner 2022 claims cohorts: "serious infections", undefined in the abstract \[P02-P11\]
+
+Broader concept · [Any infection](#ev.infection-any)
+
+Prior inventory · P01-P4, P01-P10, P02-P11, P05-P5, P05-P7, P05-P11, P05-P13, P05-P14, P05-P15
+
+<a id="hm.serum-immunoglobulin-concentration"></a>
+### Serum immunoglobulin concentration
+
+*Host measurement · First dictionary* · `hm.serum-immunoglobulin-concentration`
+
+The concentration of total IgG, IgA or IgM in serum, without regard to antigen specificity or to whether the antibody is the person's own or from donors.
+
+**Distinguish** — Binding antibody concentration; Own antibody production
+
+Evidence · [P05-P6](EVIDENCE.md#p05-p6)
+
+Prior inventory · P05-P2, P05-P5, P05-P6, P05-H6, P05-H8
+
+<a id="read.neutralization"></a>
+### Serum neutralizing activity
+
+*Host measurement · Atlas draft* · `read.neutralization`
+
+A functional measure of how strongly serum inhibits a defined biological interaction in a laboratory test.
+
+**Distinguish** — A binding result alone cannot establish neutralization. The serum may contain passively supplied antibodies.
+
+Also indexed under · Neutralizing antibody · Neutralisation · NAb
+
+Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
+
+Evidence · [rsv-neutralization](EVIDENCE.md#rsv-neutralization)
+
+<a id="is.severe-chronic-neutropenia"></a>
+### Severe chronic neutropenia
+
+*Immune state · First dictionary* · `is.severe-chronic-neutropenia`
+
+A blood neutrophil count that stays, or cyclically falls, far below normal for months or longer, with causes grouped as congenital, cyclic or idiopathic. Sources set the count threshold and how it is confirmed.
+
+**Distinguish** — Severe congenital neutropenia; neutropenia after chemotherapy
+
+Also indexed under · SCN
+
+Source wording · DALE1993-SCN-RCT: ANC below 0.5 × 10^9/L with recurrent infections, due to idiopathic, cyclic or congenital neutropenia \[P01-P1\] \| DALE1993-SCN-RCT: G-CSF label: ANC below 500/mm3 on three occasions in 6 months, or 5 consecutive days per cycle in cyclic neutropenia \[P01-H3\]
+
+Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P01-P1](EVIDENCE.md#p01-p1)
+
+Prior inventory · P01-H1, P01-H2, P01-H3, P01-H4, P01-H5, P01-P1, P01-P2, P01-P3, P01-P7, P01-P10
+
+<a id="is.severe-congenital-neutropenia"></a>
+### Severe congenital neutropenia
+
+*Immune state · First dictionary* · `is.severe-congenital-neutropenia`
+
+Severe chronic neutropenia present from early life and caused by an inherited or newly arisen genetic defect of neutrophil production.
+
+**Distinguish** — Cyclic neutropenia; Idiopathic or autoimmune chronic neutropenia; severe chronic neutropenia as a whole, which shares the abbreviation SCN
+
+Broader concept · [Severe chronic neutropenia](#is.severe-chronic-neutropenia)
+
+Evidence · [P01-H6](EVIDENCE.md#p01-h6) · [P01-P6](EVIDENCE.md#p01-p6)
+
+Prior inventory · P01-H5, P01-H6, P01-H7, P01-P6, P01-P7, P01-P8, P01-P9, P01-P11
+
+<a id="ev.severe-malaria"></a>
+### Severe malaria
+
+*Clinical event · First dictionary* · `ev.severe-malaria`
+
+Malaria with signs of severe illness or evidence of vital organ dysfunction. Sources differ on the criteria that count.
+
+**Distinguish** — Uncomplicated malaria; hospital admission as a sign of organ dysfunction
+
+Also indexed under · Severe malaria (trial); severe falciparum malaria (WHO)
+
+Source wording · COSTOP: P. falciparum parasitaemia, no other obvious cause, and one or more listed criteria, one of which is hospital admission \[C2-O1\] \| WHO malaria terminology: "Acute falciparum malaria with signs of severe illness and/or evidence of vital organ dysfunction" \[page 21\]
+
+Broader concept · [Malaria](#ev.malaria)
+
+Prior inventory · C2-O1
+
+<a id="v2.presentation"></a>
+### Severity score at presentation
+
+*Study distinction · Second dictionary* · `v2.presentation`
+
+A blood expression score evaluated for contemporaneous severity in the named population.
+
+**Distinguish** — Prospective prediction from a pre-illness biological measurement.
+
+Evidence · [P06-C2](EVIDENCE.md#p06-c2)
+
+Prior inventory · P06-C1, P06-C2
+
+<a id="hm.single-cell-rna-expression"></a>
+### Single-cell RNA expression
+
+*Host measurement · First dictionary* · `hm.single-cell-rna-expression`
+
+RNA counts per gene measured in individual cells by sequencing, which allows a response to be read separately in each cell type of a mixed sample.
+
+**Distinguish** — Skin biopsy gene expression; Cytokine production by stimulated blood cells
+
+Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
+
+Evidence · [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted)
+
+Prior inventory · H1-O1, H1-O2, H1-O3, H1-O4
+
+<a id="da.singlet"></a>
+### Singlet (genotype-assigned droplet)
+
+*Design or analysis term · First dictionary* · `da.singlet`
+
+A cell-containing droplet whose reads fit the genotype of a single donor, and which is therefore treated as one cell from that donor.
+
+**Distinguish** — a verified single cell; Cell-containing droplet
+
+Also indexed under · Cell-containing droplet; singlet
+
+Source wording · KANG2018-SLE-PBMC-IFNB: a droplet whose reads fit one donor's genotype \[H1-O2\]
+
+Prior inventory · H1-O2
+
+<a id="og.sinusitis"></a>
+### Sinusitis
+
+*Organism or syndrome · First dictionary* · `og.sinusitis`
+
+Infection or inflammation of the sinuses around the nose, counted as a clinical syndrome.
+
+**Distinguish** — Upper respiratory tract infection
+
+Prior inventory · P05-P1, P05-P16
+
+<a id="site.skin"></a>
+### Skin
+
+*Tissue or compartment · Atlas draft* · `site.skin`
+
+A layered surface tissue. Water loss, blister fluid, biopsy findings and lesion histories sample different aspects of its function.
+
+**Distinguish** — Intact, inflamed and experimentally injured skin have different baseline properties.
+
+Also indexed under · Cutaneous · Epidermis
+
+Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Wound repair](ATLAS.md#wound-repair)
+
+Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [P03-P3](EVIDENCE.md#p03-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [cold-symptoms](EVIDENCE.md#cold-symptoms) · [cold-sites](EVIDENCE.md#cold-sites) · [skin-neutrophils](EVIDENCE.md#skin-neutrophils) · [skin-monocytes](EVIDENCE.md#skin-monocytes) · [lad-skin](EVIDENCE.md#lad-skin) · [wound-program](EVIDENCE.md#wound-program) · [wound-time](EVIDENCE.md#wound-time)
+
+<a id="ev.skin-infection-coded-hlt"></a>
+### Skin and soft tissue infections (coded high-level term)
+
+*Clinical event · First dictionary* · `ev.skin-infection-coded-hlt`
+
+Any adverse event whose preferred term falls under the coding-dictionary high-level term for skin structures and soft tissue infections.
+
+**Distinguish** — Adjudicated skin infection
+
+Also indexed under · Skin structures and soft tissue infections
+
+Source wording · Adult seven-trial pool: any preferred term under that MedDRA high-level term (ESM Table E2) \[P03-P2\]
+
+Broader concept · [Skin infection](#ev.skin-infection)
+
+Prior inventory · P03-P2
+
+<a id="hm.skin-biopsy-gene-expression"></a>
+### Skin biopsy gene expression
+
+*Host measurement · First dictionary* · `hm.skin-biopsy-gene-expression`
+
+RNA levels in a skin biopsy, often summarized over a set of genes that differ between diseased and normal-appearing skin. A molecular readout of the tissue, not a physical measurement of the barrier.
+
+**Distinguish** — Basal transepidermal water loss; Single-cell RNA expression
+
+Prior inventory · P03-H5
+
+<a id="hm.skin-hydration"></a>
+### Skin hydration
+
+*Host measurement · First dictionary* · `hm.skin-hydration`
+
+The water content of the outer layer of the skin, measured at the surface with a probe.
+
+**Distinguish** — Basal transepidermal water loss
+
+Prior inventory · P03-H9
+
+<a id="ev.skin-infection"></a>
+### Skin infection
+
+*Clinical event · First dictionary* · `ev.skin-infection`
+
+A clinical infection of the skin or soft tissue, however the source identifies it.
+
+**Distinguish** — Staphylococcus aureus abundance on skin; Non-skin infections (by exclusion)
+
+Evidence · [P03-P8](EVIDENCE.md#p03-p8) · [lad-skin](EVIDENCE.md#lad-skin)
+
+Prior inventory · P03-P8, P03-P10, P03-P11, P03-P12, P03-P13, P03-P14, P03-P16, P03-P17, P03-P18
+
+<a id="is.solid-tumour-on-chemotherapy"></a>
+### Solid tumour on chemotherapy
+
+*Immune state · First dictionary* · `is.solid-tumour-on-chemotherapy`
+
+A cancer of a solid organ in a person receiving cytotoxic chemotherapy, which lowers blood cell production and immune responses.
+
+**Distinguish** — Haematological malignancy
+
+Broader concept · [Malignancy](#is.malignancy)
+
+Prior inventory · P04-H8
+
+<a id="site.spleen"></a>
+### Spleen
+
+*Tissue or compartment · Atlas draft* · `site.spleen`
+
+A lymphoid organ that samples circulating material. Tracer imaging can follow uptake and retention there.
+
+**Distinguish** — A fall in the blood signal does not specify the organ receiving the material.
+
+Also indexed under · Splenic
+
+Questions · [Immune complex handling](ATLAS.md#complex-clearance)
+
+Evidence · [complex-spleen](EVIDENCE.md#complex-spleen)
+
+<a id="og.staphylococcus-aureus"></a>
+### Staphylococcus aureus
+
+*Organism or syndrome · First dictionary* · `og.staphylococcus-aureus`
+
+A Gram-positive bacterium that colonizes the skin and nose and causes skin, soft tissue and invasive infections.
+
+**Distinguish** — Staphylococcus aureus abundance on skin
+
+Prior inventory · H2-O1, P01-H6, P01-P4, P03-H4, P03-H6
+
+<a id="hm.s-aureus-abundance"></a>
+### Staphylococcus aureus abundance on skin
+
+*Host measurement · First dictionary* · `hm.s-aureus-abundance`
+
+The amount of Staphylococcus aureus on a skin swab, measured by a quantitative molecular or culture method. A measure of colonization, not a diagnosis of infection.
+
+**Distinguish** — Skin infection; Organism-confirmed infection
+
+Also indexed under · \*S. aureus\* abundance
+
+Source wording · ADRN-09: femA qPCR signal on a skin swab, in relative colony-forming units per cm² \[P03-H4\]
+
+Prior inventory · P03-H4, P03-H6
+
+<a id="is.after-allogeneic-hsct"></a>
+### State after allogeneic stem cell transplantation
+
+*Immune state · First dictionary* · `is.after-allogeneic-hsct`
+
+The state after a person receives haematopoietic stem cells from a donor; immunity rebuilds from donor cells, and immunosuppression or graft-versus-host disease can add to the deficit.
+
+**Distinguish** — State after autologous stem cell transplantation
+
+Also indexed under · Allo-HCT · Allogeneic stem cell transplant
+
+Broader concept · [State after haematopoietic stem cell transplantation](#is.after-hsct)
+
+Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
+
+Evidence · [nk-lysis](EVIDENCE.md#nk-lysis) · [nk-release](EVIDENCE.md#nk-release) · [nk-cytokine](EVIDENCE.md#nk-cytokine) · [graft-infection](EVIDENCE.md#graft-infection)
+
+Prior inventory · C1-O1, C1-O2, P04-P11
+
+<a id="is.after-autologous-hsct"></a>
+### State after autologous stem cell transplantation
+
+*Immune state · First dictionary* · `is.after-autologous-hsct`
+
+The state after a person receives their own stored haematopoietic stem cells following high-dose treatment, usually for a malignancy.
+
+**Distinguish** — State after allogeneic stem cell transplantation
+
+Also indexed under · Auto-HSCT · Autologous stem cell transplant
+
+Broader concept · [State after haematopoietic stem cell transplantation](#is.after-hsct)
+
+Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
+
+Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10)
+
+Prior inventory · C1-O1, C1-O2, P04-P1, P04-P2, P04-P3, P04-P4, P04-P5, P04-P6, P04-P7, P04-P8, P04-P9, P04-P10, P04-H1, P04-H2, P04-H3, P04-H4, P04-H5, P04-H6, P04-H7, P04-H9, P04-H10
+
+<a id="is.after-hsct"></a>
+### State after haematopoietic stem cell transplantation
+
+*Immune state · First dictionary* · `is.after-hsct`
+
+The period after a person's blood-forming system has been rebuilt from infused stem cells following conditioning treatment, while immune cell populations and immune memory recover.
+
+**Distinguish** — solid organ transplantation
+
+Also indexed under · HSCT · Hematopoietic stem cell transplantation
+
+Prior inventory · C1-O1, C1-O2, P04-H11
+
+<a id="v2.cell-response"></a>
+### Stimulated blood-cell IL-1β response
+
+*Study distinction · Second dictionary* · `v2.cell-response`
+
+Protein output from a mixed blood-cell preparation under the assay comparison.
+
+**Distinguish** — Plasma concentration, a particular cell of origin or a blood RNA score.
+
+Evidence · [P06-H2](EVIDENCE.md#p06-h2)
+
+Prior inventory · P06-H2, P06-H5
+
+<a id="ev.subclinical-reactivation"></a>
+### Subclinical reactivation (detection only)
+
+*Clinical event · First dictionary* · `ev.subclinical-reactivation`
+
+A latent organism found active again by a test on a sample, in a person without symptoms of the disease it causes. Detection, not disease.
+
+**Distinguish** — Reactivation of a latent infection; Herpes zoster; Organism detection without clinical criteria; a newly acquired infection
+
+Also indexed under · Reactivation
+
+Source wording · Wilson 1992: subclinical VZV viraemia by polymerase chain reaction on blood mononuclear cells \[P04-H11\]
+
+Broader concept · [Reactivation of a latent infection](#ev.reactivation)
+
+Prior inventory · P04-H11
+
+<a id="ev.submicroscopic-malaria-infection"></a>
+### Submicroscopic malaria infection
+
+*Clinical event · First dictionary* · `ev.submicroscopic-malaria-infection`
+
+A blood-stage malaria infection of such low density that conventional microscopy does not detect it.
+
+**Distinguish** — absence of infection when a slide is negative; Asymptomatic parasitaemia
+
+Also indexed under · Asymptomatic parasitaemia; submicroscopic infection (WHO)
+
+Source wording · WHO malaria terminology: "Low-density blood-stage malaria infections that are not detected by conventional microscopy" \[page 14\]
+
+Broader concept · [Organism detection without clinical criteria](#ev.organism-detection)
+
+<a id="da.symptom-led-ascertainment"></a>
+### Symptom-led (passive) case ascertainment
+
+*Design or analysis term · First dictionary* · `da.symptom-led-ascertainment`
+
+Finding cases only when a person's symptoms prompt a test or a visit to a health service. Infections without symptoms are missed, so a rate differs in meaning from one obtained by scheduled testing.
+
+**Distinguish** — Scheduled testing; Testing at hospital admission; reports from other clinics
+
+Also indexed under · Passive case detection (WHO) · Scheduled and symptom-led testing
+
+Source wording · Dalal 2023 Boston cohort: tests for acute or worsening symptoms \[P02-P5\] \| WHO malaria terminology: passive case detection: among patients who, "on their own initiative, visit health services for diagnosis and treatment, usually for a febrile illness" \[page 9\] \| COSTOP: the trial combined scheduled slides with sick visits \[C2-O1\]
+
+Prior inventory · C2-O1, P02-P5
+
+<a id="v2.symptom-subset"></a>
+### Symptoms among infected participants
+
+*Study distinction · Second dictionary* · `v2.symptom-subset`
+
+Study-defined symptomatic status restricted to infected volunteers with the required measurement.
+
+**Distinguish** — Acquisition in all exposed people or hospitalization after natural exposure.
+
+Evidence · [P06-H2](EVIDENCE.md#p06-h2)
+
+Prior inventory · P06-H1, P06-H2, P06-H5
+
+<a id="da.synthetic-replicate"></a>
+### Synthetic replicate
+
+*Design or analysis term · First dictionary* · `da.synthetic-replicate`
+
+A random subsample of one person's cells of one type, with counts summed into one profile, made to estimate variation within a single sample.
+
+**Distinguish** — a second sample from the same person; a second person; Biological replicate (a person)
+
+Source wording · KANG2018-SLE-PBMC-IFNB: a random subsample of one person's cells of one type, with counts summed into one profile \[H1-O4\]
+
+Prior inventory · H1-O4
+
+<a id="is.systemic-lupus-erythematosus"></a>
+### Systemic lupus erythematosus
+
+*Immune state · First dictionary* · `is.systemic-lupus-erythematosus`
+
+A systemic autoimmune disease marked by autoantibodies against components of the cell nucleus and by inflammation in several organs.
+
+Also indexed under · SLE · Lupus
+
+Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Removal of dying cells](ATLAS.md#clearing-debris) · [Immune complex handling](ATLAS.md#complex-clearance)
+
+Evidence · [uptake-cells](EVIDENCE.md#uptake-cells) · [uptake-serum](EVIDENCE.md#uptake-serum) · [uptake-without-serum](EVIDENCE.md#uptake-without-serum) · [complex-blood](EVIDENCE.md#complex-blood) · [complex-spleen](EVIDENCE.md#complex-spleen) · [complex-liver](EVIDENCE.md#complex-liver) · [lupus-admission](EVIDENCE.md#lupus-admission) · [lupus-recurrence](EVIDENCE.md#lupus-recurrence) · [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted)
+
+Prior inventory · H1-O1, H1-O2, H1-O3, H1-O4
+
+<a id="cell.t"></a>
+### T cell
+
+*Cell or cell state · Atlas draft* · `cell.t`
+
+A lymphocyte whose receptor recognizes a particular molecular signal. T-cell subsets have different roles in coordination, regulation and cellular control.
+
+**Distinguish** — Identifying a T cell does not establish its antigen specificity or current activity.
+
+Also indexed under · T lymphocyte
+
+Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
+
+Evidence · [gut-activation](EVIDENCE.md#gut-activation) · [cvid-tcells](EVIDENCE.md#cvid-tcells)
+
+<a id="hm.t-cell-activation-marker"></a>
+### T-cell activation marker expression
+
+*Host measurement · First dictionary* · `hm.t-cell-activation-marker`
+
+The share of blood T cells that carry surface markers of activation, measured by flow cytometry without antigen stimulation.
+
+**Distinguish** — Blood marker of systemic inflammation; Antigen-specific T-cell response ex vivo
+
+Also indexed under · Marker of inflammation; of T-cell activation
+
+Source wording · COSTOP: "markers of CD4 and CD8 T-cell activation": CD38 and HLA-DR on CD4 and CD8 T cells \[C2-O3\]
+
+Prior inventory · C2-O3
+
+<a id="read.lysis"></a>
+### Target cell lysis
+
+*Host measurement · Atlas draft* · `read.lysis`
+
+A laboratory endpoint measuring loss of integrity of a specified target cell in a functional assay.
+
+**Distinguish** — Release of granules alone does not demonstrate death of the target.
+
+Also indexed under · Cytotoxicity · Cell killing
+
+Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
+
+Evidence · [nk-lysis](EVIDENCE.md#nk-lysis)
+
+<a id="pt.targeted-immunomodulator"></a>
+### Targeted immunomodulatory drug
+
+*Perturbation · First dictionary* · `pt.targeted-immunomodulator`
+
+A biologic or small-molecule drug that blocks a named cytokine, receptor, adhesion molecule or signalling enzyme of the immune system. The class under which the named agents sit.
+
+**Distinguish** — Conventional systemic immunosuppressant; Antimicrobial chemoprophylaxis
+
+Prior inventory · C3-O1, C3-O3
+
+<a id="da.testing-at-admission"></a>
+### Testing at hospital admission
+
+*Design or analysis term · First dictionary* · `da.testing-at-admission`
+
+Testing people when they are admitted to hospital. Who is tested depends on who is admitted, so it is neither testing at fixed times nor testing led by symptoms.
+
+**Distinguish** — Scheduled testing; Symptom-led (passive) case ascertainment
+
+Also indexed under · Scheduled and symptom-led testing
+
+Source wording · Huang J 2026 Crohn's disease companion cohort: stool taken within 48 hours of an admission \[P02-C2\]
+
+Prior inventory · P02-P8, P02-C2
+
+<a id="pt.tick-borne-encephalitis-vaccine"></a>
+### Tick-borne encephalitis vaccine
+
+*Perturbation · First dictionary* · `pt.tick-borne-encephalitis-vaccine`
+
+A vaccine against tick-borne encephalitis virus.
+
+Prior inventory · P05-H8
+
+<a id="pt.topical-corticosteroid"></a>
+### Topical corticosteroid
+
+*Perturbation · First dictionary* · `pt.topical-corticosteroid`
+
+A corticosteroid applied to the skin to reduce local inflammation.
+
+**Distinguish** — systemic corticosteroid
+
+Prior inventory · P03-H11, P03-P3
+
+<a id="da.total-vaccinated-cohort"></a>
+### Total vaccinated cohort
+
+*Design or analysis term · First dictionary* · `da.total-vaccinated-cohort`
+
+An analysis set of all participants who received at least one dose of the assigned product.
+
+**Distinguish** — Modified total vaccinated cohort; Per-protocol immunogenicity cohort
+
+Source wording · ZOE-HSCT: everyone vaccinated: received at least the first dose \[P04-P3\]
+
+Prior inventory · P04-P3, P04-P8, P04-H3
+
+<a id="pt.tralokinumab"></a>
+### Tralokinumab (anti-IL-13)
+
+*Perturbation · First dictionary* · `pt.tralokinumab`
+
+An antibody that neutralizes interleukin 13.
+
+**Distinguish** — Dupilumab (anti-IL-4 receptor α)
+
+Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
+
+Prior inventory · P03-P11
+
+<a id="hm.tewl-after-tape-stripping"></a>
+### Transepidermal water loss after tape stripping
+
+*Host measurement · First dictionary* · `hm.tewl-after-tape-stripping`
+
+Transepidermal water loss measured after set numbers of adhesive tape strips, alone or summarized with the value before stripping as an area under the curve; a test of how easily the stratum corneum is disrupted.
+
+**Distinguish** — Basal transepidermal water loss
+
+Also indexed under · TEWL area under the curve (stratum corneum integrity)
+
+Source wording · ADRN-09: TEWL before and after 5, 10 and 15 tape strips, summarized by the trapezoidal rule \[P03-H3\] \| PELISTAD: percent change from baseline in TEWL after 5 tape strips on lesional skin \[P03-H7\]
+
+Prior inventory · P03-H3, P03-H7, P03-H8, P03-H10
+
+<a id="v2.recipient"></a>
+### Transplant recipient in clinical follow-up
+
+*Study distinction · Second dictionary* · `v2.recipient`
+
+An immunologically altered clinical population defined by the study’s organ and eligibility criteria.
+
+**Distinguish** — Healthy volunteers or all recipient populations pooled across settings.
+
+Evidence · [P06-P1](EVIDENCE.md#p06-p1) · [P06-P3](EVIDENCE.md#p06-p3)
+
+Prior inventory · P06-P1, P06-P2, P06-P3, P06-P4
+
+<a id="da.treatment-episode"></a>
+### Treatment episode
+
+*Design or analysis term · First dictionary* · `da.treatment-episode`
+
+A continuous period on one treatment, used as the unit of analysis. One person can contribute more than one.
+
+**Distinguish** — Person with at least one event; Episode as unit of count
+
+Source wording · Karlqvist 2024 Swedish registers: unit of analysis; one person can contribute more than one \[P02-P9\]
+
+Prior inventory · P02-P9, P03-P11
+
+<a id="hm.trough-igg"></a>
+### Trough IgG
+
+*Host measurement · First dictionary* · `hm.trough-igg`
+
+Serum IgG concentration measured just before the next dose of immunoglobulin replacement, the lowest point of the dosing interval.
+
+**Distinguish** — Own antibody production; IgG at any time after a first dose; Functional antibody activity
+
+Source wording · ROYAL-FREE-CVID: "Serum IgG level measured immediately before the next immunoglobulin replacement is administered" \[Table II, footnote; P05-P3\]
+
+Broader concept · [Serum immunoglobulin concentration](#hm.serum-immunoglobulin-concentration)
+
+Evidence · [P05-H1](EVIDENCE.md#p05-h1)
+
+Prior inventory · P05-P2, P05-P3, P05-P4, P05-P10, P05-H1
+
+<a id="ev.tb-disease"></a>
+### Tuberculosis disease
+
+*Clinical event · First dictionary* · `ev.tb-disease`
+
+Illness caused by Mycobacterium tuberculosis, with clinical, radiologic or laboratory findings. Surveillance counts each occurrence in a person as a case.
+
+**Distinguish** — Tuberculosis infection without disease; Presumptive tuberculosis
+
+Also indexed under · TB case; person with presumptive TB (WHO)
+
+Source wording · WHO-TB-SURVEILLANCE-2024: TB case: "The occurrence of TB disease in a person." (Table 3.3, page 14) \[C3-O2\]
+
+Prior inventory · C3-O1, C3-O2, C3-O4
+
+<a id="ev.tb-disease-confirmed"></a>
+### Tuberculosis disease, bacteriologically confirmed
+
+*Clinical event · First dictionary* · `ev.tb-disease-confirmed`
+
+Tuberculosis disease in which the organism was shown by a laboratory test on a specimen. Sources differ on which tests count.
+
+**Distinguish** — Tuberculosis disease, suspected; Tuberculosis disease, clinically diagnosed
+
+Also indexed under · Bacteriologically confirmed (WHO) · TB disease, confirmed or suspected (IDSA)
+
+Source wording · IDSA-2026-IMMUNOMODULATORS: confirmed: M.tb identified by culture or molecular testing (page 9) \[C3-O1\] \| WHO-TB-SURVEILLANCE-2024: "A person from whom a biological specimen is positive by a WHO-recommended rapid diagnostic test, culture, or smear microscopy." \[Table 3.4, page 14; C3-O2\]
+
+Broader concept · [Tuberculosis disease](#ev.tb-disease)
+
+Prior inventory · C3-O1, C3-O2
+
+<a id="ev.tb-disease-clinically-diagnosed"></a>
+### Tuberculosis disease, clinically diagnosed
+
+*Clinical event · First dictionary* · `ev.tb-disease-clinically-diagnosed`
+
+Tuberculosis disease that does not meet the criteria for bacteriological confirmation but that a medical practitioner has diagnosed and decided to treat with a full course.
+
+**Distinguish** — Tuberculosis disease, suspected; a diagnosis without a treatment decision; Tuberculosis disease, bacteriologically confirmed
+
+Also indexed under · Clinically diagnosed (WHO)
+
+Source wording · WHO-TB-SURVEILLANCE-2024: criteria for bacteriological confirmation not met; a practitioner has diagnosed TB disease and decided to give a full course of treatment \[C3-O2\]
+
+Broader concept · [Tuberculosis disease](#ev.tb-disease)
+
+Prior inventory · C3-O2
+
+<a id="ev.tb-disease-suspected"></a>
+### Tuberculosis disease, suspected
+
+*Clinical event · First dictionary* · `ev.tb-disease-suspected`
+
+Tuberculosis disease reported on compatible clinical or radiologic findings when microbiological tests are not positive.
+
+**Distinguish** — Tuberculosis disease, bacteriologically confirmed; Tuberculosis disease, clinically diagnosed; Presumptive tuberculosis
+
+Also indexed under · TB disease, confirmed or suspected (IDSA)
+
+Source wording · IDSA-2026-IMMUNOMODULATORS: suspected: compatible clinical or radiologic findings, microbiology not positive (page 9) \[C3-O1\]
+
+Broader concept · [Tuberculosis disease](#ev.tb-disease)
+
+Prior inventory · C3-O1
+
+<a id="ev.tb-infection"></a>
+### Tuberculosis infection without disease
+
+*Clinical event · First dictionary* · `ev.tb-infection`
+
+A state in which a person shows an immune response to Mycobacterium tuberculosis antigens on a skin or blood test and has no clinical or radiologic sign of tuberculosis disease. Formerly called latent.
+
+**Distinguish** — Tuberculosis disease; Conversion of a tuberculosis immune test; direct detection of the organism; a new infection; exposure; Asymptomatic tuberculosis disease
+
+Also indexed under · Asymptomatic (two senses) · M.tb infection; latent TB infection (IDSA) · TB infection (WHO)
+
+Source wording · IDSA-2026-IMMUNOMODULATORS: asymptomatic, no radiologic or clinical findings of TB disease, positive tuberculin skin test or interferon gamma release assay (page 9) \[C3-O1\] \| WHO-TB-SURVEILLANCE-2024: "A state of persistent immune response to stimulation by M. tuberculosis antigens with no evidence of the clinical manifestations of TB disease." \[C3-O2\]
+
+Prior inventory · C3-O1, C3-O2, C3-O4
+
+<a id="is.ulcerative-colitis"></a>
+### Ulcerative colitis
+
+*Immune state · First dictionary* · `is.ulcerative-colitis`
+
+Chronic inflammatory bowel disease in which inflammation is confined to the mucosa of the colon and rectum.
+
+**Distinguish** — Crohn's disease
+
+Also indexed under · UC
+
+Broader concept · [Inflammatory bowel disease](#is.inflammatory-bowel-disease)
+
+Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [uc-detection](EVIDENCE.md#uc-detection)
+
+Prior inventory · P02-H1, P02-H2, P02-H3, P02-H6, P02-H7, P02-P1, P02-P2, P02-P3, P02-P4, P02-P5, P02-P6, P02-P7, P02-P8, P02-C1, P02-P9, P02-P10, P02-P11, P02-P12, P02-C3
+
+<a id="ev.uncomplicated-malaria"></a>
+### Uncomplicated malaria
+
+*Clinical event · First dictionary* · `ev.uncomplicated-malaria`
+
+Symptomatic malaria parasitaemia without signs of severity or of vital organ dysfunction.
+
+**Distinguish** — Clinical malaria (fever plus parasitaemia); Severe malaria
+
+Also indexed under · Uncomplicated malaria (WHO)
+
+Source wording · WHO malaria terminology: "Symptomatic malaria parasitaemia without signs of severity or evidence of vital organ dysfunction" \[page 23\]
+
+Broader concept · [Malaria](#ev.malaria)
+
+<a id="da.unstimulated-control-culture"></a>
+### Unstimulated control culture
+
+*Design or analysis term · First dictionary* · `da.unstimulated-control-culture`
+
+A portion of the same person's cells cultured for the same time without the stimulus, used as the reference for the stimulated portion.
+
+**Distinguish** — a healthy control person; a value measured in blood before culture
+
+Also indexed under · Control · Unstimulated; basal
+
+Source wording · KANG2018-SLE-PBMC-IFNB: "control": the untreated aliquot of the same donor's PBMC, cultured for the same time and pooled separately \[H1-O1\] \| HFGP-200FG: "unstimulated", "basal": the same person's PBMC cultured without a stimulus \[H2-O2\]
+
+Prior inventory · H1-O1, H1-O2, H1-O3, H2-O1, H2-O2
+
+<a id="og.upper-respiratory-tract-infection"></a>
+### Upper respiratory tract infection
+
+*Organism or syndrome · First dictionary* · `og.upper-respiratory-tract-infection`
+
+Infection of the nose, throat or sinuses, counted as a clinical syndrome or a coded adverse-event term whatever the organism.
+
+**Distinguish** — Pneumonia
+
+Prior inventory · P01-P3, P02-P3
+
+<a id="og.urinary-tract-infection"></a>
+### Urinary tract infection
+
+*Organism or syndrome · First dictionary* · `og.urinary-tract-infection`
+
+Infection of the bladder or kidneys, counted as a clinical syndrome or a coded adverse-event term.
+
+Prior inventory · P01-P3
+
+<a id="pt.ustekinumab"></a>
+### Ustekinumab (anti-IL-12/23)
+
+*Perturbation · First dictionary* · `pt.ustekinumab`
+
+An antibody to the subunit shared by interleukin 12 and interleukin 23.
+
+Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
+
+Prior inventory · P02-C2
+
+<a id="pt.new-antigen-vaccination"></a>
+### Vaccination with a new antigen
+
+*Perturbation · First dictionary* · `pt.new-antigen-vaccination`
+
+A vaccine whose antigen the person has not met before, so that antibody measured afterwards was made by that person as a first response.
+
+**Distinguish** — booster response; antibody carried in donor IgG
+
+Also indexed under · New antigen
+
+Source wording · ROME-NAPLES-PAD-MRNA-VACCINE: Spike in an mRNA vaccine \[P05-H2\] \| VIENNA-HYPOGAMMA: tick-borne encephalitis virus vaccine, with the infused lots checked for low specific antibody \[P05-H8\]
+
+Prior inventory · P05-H2, P05-H8
+
+<a id="da.vaccine-efficacy"></a>
+### Vaccine efficacy
+
+*Design or analysis term · First dictionary* · `da.vaccine-efficacy`
+
+The proportional reduction in the rate of a clinical event in vaccinated people compared with unvaccinated people: one minus the rate ratio.
+
+**Distinguish** — Vaccine response rate
+
+Source wording · ZOE-HSCT: 1 minus the rate ratio for first confirmed zoster \[P04-P1\]
+
+Evidence · [P04-P1](EVIDENCE.md#p04-p1)
+
+Prior inventory · P04-P1, P04-P3, P04-P7, P04-P9, P04-C1
+
+<a id="da.vaccine-response-rate"></a>
+### Vaccine response rate
+
+*Design or analysis term · First dictionary* · `da.vaccine-response-rate`
+
+The share of vaccinated people who meet a stated response definition for antibody or T cells.
+
+**Distinguish** — Vaccine efficacy
+
+Source wording · ZOE-HSCT: share of people who meet the response definition for antibody or CD4 T cells \[P04-H9, P04-H2\]
+
+Prior inventory · P02-H4, P02-H5, P04-C2, P04-H2, P04-H4, P04-H9, P04-H10, P05-H4, P05-H7
+
+<a id="og.varicella-zoster-virus"></a>
+### Varicella-zoster virus
+
+*Organism or syndrome · First dictionary* · `og.varicella-zoster-virus`
+
+The herpesvirus that causes varicella on first infection, stays latent in nerve ganglia, and causes herpes zoster when it reactivates.
+
+**Distinguish** — Herpes simplex virus
+
+Also indexed under · VZV · Varicella zoster virus
+
+Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
+
+Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10)
+
+Prior inventory · P04-P1, P04-P2, P04-P3, P04-P4, P04-P5, P04-P6, P04-P7, P04-P8, P04-P9, P04-P10, P04-P11, P04-C1, P04-C2, P04-C3, P04-H1, P04-H2, P04-H3, P04-H4, P04-H5, P04-H6, P04-H7, P04-H8, P04-H9, P04-H10, P04-H11
+
+<a id="pt.vedolizumab"></a>
+### Vedolizumab (anti-α4β7 integrin)
+
+*Perturbation · First dictionary* · `pt.vedolizumab`
+
+An antibody to the α4β7 integrin that limits the homing of lymphocytes to the gut, given for inflammatory bowel disease.
+
+**Distinguish** — Anti-TNF therapy
+
+Also indexed under · VDZ
+
+Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
+
+Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Intestinal inflammation](ATLAS.md#gut-regulation)
+
+Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [gut-oral](EVIDENCE.md#gut-oral) · [gut-injected](EVIDENCE.md#gut-injected) · [uc-detection](EVIDENCE.md#uc-detection)
+
+Prior inventory · P02-H1, P02-H2, P02-H3, P02-H4, P02-H5, P02-H6, P02-H7, P02-P1, P02-P2, P02-P3, P02-P4, P02-P5, P02-P6, P02-P7, P02-P8, P02-P9, P02-P10, P02-P11, P02-P12
+
+<a id="is.whim-syndrome"></a>
+### WHIM syndrome
+
+*Immune state · First dictionary* · `is.whim-syndrome`
+
+An inborn error of immunity in which mature neutrophils and lymphocytes are held back in the bone marrow, giving low blood counts; named for warts, hypogammaglobulinaemia, infections and myelokathexis.
+
+**Distinguish** — Severe congenital neutropenia
+
+Prior inventory · P01-C3
+
+<a id="da.within-person-contrast"></a>
+### Within-person contrast
+
+*Design or analysis term · First dictionary* · `da.within-person-contrast`
+
+A comparison of periods or conditions within the same people, as in a crossover or an on-treatment against off-treatment comparison, so that each person is their own reference.
+
+**Distinguish** — Between-arm difference (controlled); Change from baseline (uncontrolled)
+
+Evidence · [P05-H1](EVIDENCE.md#p05-h1) · [P05-P9](EVIDENCE.md#p05-p9)
+
+Prior inventory · H1-O1, H3-O2, H3-O3, H3-O4, P05-P8, P05-P9, P05-P12, P05-H1
+
+<a id="read.repair"></a>
+### Wound repair
+
+*Host measurement · Atlas draft* · `read.repair`
+
+Restoration of a tissue after injury, assessed with defined measures such as time to closure or change in local tissue state.
+
+**Distinguish** — Expression of wound-associated genes, a decline in inflammatory cells and clinical closure are different outcomes.
+
+Also indexed under · Wound healing · Wound closure
+
+Questions · [Wound repair](ATLAS.md#wound-repair)
+
+Evidence · [wound-program](EVIDENCE.md#wound-program) · [wound-time](EVIDENCE.md#wound-time)
+
+<a id="is.x-linked-agammaglobulinaemia"></a>
+### X-linked agammaglobulinaemia
+
+*Immune state · First dictionary* · `is.x-linked-agammaglobulinaemia`
+
+An inborn error caused by variants in the BTK gene, in which B cells fail to mature and almost no antibody of any class is made.
+
+**Distinguish** — Common variable immunodeficiency
+
+Broader concept · [Inborn antibody deficiency](#is.inborn-antibody-deficiency)
+
+Prior inventory · P05-P1, P05-P2, P05-P4, P05-P16, P05-H2, P05-H7
+
+<a id="ev.zoster-associated-pain"></a>
+### Zoster-associated pain
+
+*Clinical event · First dictionary* · `ev.zoster-associated-pain`
+
+Pain during an episode of herpes zoster, scored for intensity or duration by the patient.
+
+**Distinguish** — Postherpetic neuralgia
+
+Source wording · ZOE-HSCT: duration of severe "worst" pain: Zoster Brief Pain Inventory score 3 or greater \[P04-P4\]
+
+Prior inventory · P04-P4, P04-P5

@@ -2,19 +2,29 @@
 
 **An atlas and dictionary of human immune functions.** Start with a measured response or a clinical infection. Follow the evidence in either direction and see how much of the explanation holds up.
 
+## Working atlas · 26 December 2026
+
+**[Read the atlas](immune-atlas/ATLAS.md)** · [Open the offline browser](immune-atlas/index.html) · [Dictionary](immune-atlas/DICTIONARY.md) · [Observation ledger](immune-atlas/EVIDENCE.md) · [Scope and rebuild](immune-atlas/README.md)
+
+The first research draft covers 27 questions across the [12 function families](research/BLUEPRINT.md#the-first-function-map). It links 91 observations to 67 source records and indexes 356 dictionary terms. To search locally, open `immune-atlas/index.html` in a browser. It works without a server.
+
+Try [neutrophil supply](immune-atlas/ATLAS.md#neutrophil-supply) for two outcomes in a single trial, [intestinal inflammation](immune-atlas/ATLAS.md#gut-regulation) for the distinction between a positive test and clinical illness, or [recovery](immune-atlas/ATLAS.md#clinical-recovery) for a question with clinical evidence and an open HOST side.
+
+**Review status** · The selection is illustrative. Independent clinical review is pending and 42 source records rely on abstracts alone. Earlier pilot decisions remain attached to their original analyses. New descriptive entries carry no presumption of validation.
+
 | Perspective | Question |
 |---|---|
 | HOST · Artificial experiment | What changes in a person, tissue or human cell preparation after a defined perturbation? |
 | PATHOGEN · Natural experiment | Which clinical infections occur during immunomodulatory therapy or with an inborn or acquired alteration of immunity? |
 | Integration | Was a measurement linked to an outcome in the same people? Do independent methods with different sources of bias support the same claim? |
 
-## Current method · 2.1 · 25 December 2026 UTC
+## Earlier review method · 2.1 · 25 December 2026 UTC
 
 **[Read the triangulation protocol](research/triangulation/README.md)** · [Use the independent review sheet](research/triangulation/REVIEW.md) · [Inspect the six examples](research/triangulation/PILOT.md) · [Executive review](research/EXECUTIVE_REVIEW_2026-12-25.md) ([PDF](output/pdf/IKHIS-executive-review-2026-12-25.pdf))
 
 Review each claim twice. First establish what the study tested in individuals. Then ask whether other approaches address the same question with different likely errors. Independent evidence for a treatment effect can be useful even when no study measures the proposed mediator. Evidence for the mediator requires a separate assessment.
 
-The examples revisit the fixed pilot material. They introduce no new clinical findings or independent readings. The original pilot results stand, human review remains pending and expansion is on hold.
+The examples revisit the fixed pilot material. They introduce no new clinical findings or independent readings. The original pilot decisions and review requirements still apply to those claims.
 
 ## Third pilot, chosen for triangulation · 26 December 2026 UTC
 
@@ -22,13 +32,13 @@ The examples revisit the fixed pilot material. They introduce no new clinical fi
 
 Three of six questions had studies suitable for comparing methods. Different methods agreed on fewer RSV admissions in infants who received nirsevimab and fewer cases of febrile neutropenia with primary G-CSF support during docetaxel and cyclophosphamide treatment for breast cancer. The influenza vaccination question in adults with HIV remained unresolved.
 
-**Expansion stays on hold.** The two machine readers agreed on 17 of 18 pair labels, but 11 studies were available only as abstracts, above the limit of six. Neither finding retained enough comparable evidence after excluding those studies or after excluding studies the reviewers already knew. Clinical review is pending.
+**Pilot decision · Hold.** The two machine readers agreed on 17 of 18 pair labels, but 11 studies were available only as abstracts, above the limit of six. Neither finding retained enough comparable evidence after excluding those studies or after excluding studies the reviewers already knew. Clinical review is pending.
 
 ## Revised six-question pilot · 25 December 2026 UTC
 
 **[Read the rerun](research/pilot-v2/README.md)** · [Open the searchable atlas](research/pilot-v2/results/atlas.html) · [Read the six answers](research/pilot-v2/results/QUESTIONS.md) · [Inspect the evidence](research/pilot-v2/results/EVIDENCE.md)
 
-**Hold expansion.** Two independent machine readers agreed on 17 of 18 specified comparison designs. Five comparisons relate a measurement to an outcome in the same people. One vaccine study links a controlled cell response to subsequent zoster, with an unresolved risk-set question. None established that changing the measured response explained the clinical outcome.
+**Pilot decision · Hold.** Two independent machine readers agreed on 17 of 18 specified comparison designs. Five comparisons relate a measurement to an outcome in the same people. One vaccine study links a controlled cell response to subsequent zoster, with an unresolved risk-set question. None established that changing the measured response explained the clinical outcome.
 
 The [revised method](research/pilot-v2/METHODS.md) distinguishes study exposure, laboratory comparison and outcome timing. The [sensitivity checks](research/pilot-v2/results/SENSITIVITY.md) show which conclusions change under stricter readings. The [clinical review guide](research/pilot-v2/REVIEW.md) records what remains open. All six questions received independent machine readings.
 
@@ -51,7 +61,7 @@ These are research findings pending clinical review. The pilot offers no clinica
 
 **[Read the working plan](research/PLAN.md)** · [Eight-page plan and fillable review sheets](output/pdf/IKHIS-plan.pdf) · [Start from an event or a measurement](research/FIRST_REVIEW.md#starting-from-an-event-or-a-measurement)
 
-The proposed first collection covers neutrophil supply, intestinal inflammation, skin barrier function, immune recall, antibody function and early inflammatory responses. It includes clinical definition checks for fungal, parasitic and mycobacterial disease. Respiratory studies are one part of that range.
+The opening collection covered neutrophil supply, intestinal inflammation, skin barrier function, immune recall, antibody function and early inflammatory responses. It included clinical definition checks for fungal, parasitic and mycobacterial disease. Respiratory studies are one part of that range.
 
 **Manual review.** The original plan PDF contains two examples on pages 4 and 5 and reading sheets on pages 7 and 8. Use the [current protocol](research/PROTOCOL.md#what-to-record) and [claim review sheet](research/triangulation/REVIEW.md) for new readings.
 

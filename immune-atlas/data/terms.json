@@ -1,0 +1,701 @@
+[
+  {
+    "id": "cell.neutrophil",
+    "label": "Neutrophil",
+    "type": "cell or cell state",
+    "definition": "A granulocyte found in blood and at sites of inflammation. Its abundance, movement and activity can be measured separately.",
+    "apart": "A circulating count cannot determine tissue recruitment or performance per cell.",
+    "aliases": [
+      "Polymorphonuclear neutrophil",
+      "PMN"
+    ]
+  },
+  {
+    "id": "cell.monocyte",
+    "label": "Monocyte",
+    "type": "cell or cell state",
+    "definition": "A circulating myeloid cell. Blood subsets can differ in how long they circulate and how they change during inflammation.",
+    "apart": "A blood monocyte and a tissue macrophage are distinct sampling populations.",
+    "aliases": [
+      "Classical monocyte",
+      "Nonclassical monocyte"
+    ]
+  },
+  {
+    "id": "cell.macrophage",
+    "label": "Macrophage",
+    "type": "cell or cell state",
+    "definition": "A cell that takes up material and responds to its local environment. Some studies generate macrophages from blood monocytes for an assay.",
+    "apart": "A cultured monocyte-derived macrophage may behave differently from a resident tissue cell.",
+    "aliases": [
+      "Monocyte-derived macrophage",
+      "MDM"
+    ]
+  },
+  {
+    "id": "cell.dc",
+    "label": "Dendritic cell",
+    "type": "cell or cell state",
+    "definition": "An immune cell that can take up antigen and display it for recognition by T cells. Studies often identify subsets by combinations of surface markers.",
+    "apart": "A single marker cannot establish which cell activated a T cell.",
+    "aliases": [
+      "DC",
+      "CD11c-positive dendritic cell"
+    ]
+  },
+  {
+    "id": "cell.b",
+    "label": "B cell",
+    "type": "cell or cell state",
+    "definition": "A lymphocyte bearing a receptor for antigen. Responding B cells can enter several states including antibody secretion and memory.",
+    "apart": "Total B-cell count, antigen binding and antibody secretion require different readouts.",
+    "aliases": [
+      "B lymphocyte"
+    ]
+  },
+  {
+    "id": "cell.t",
+    "label": "T cell",
+    "type": "cell or cell state",
+    "definition": "A lymphocyte whose receptor recognizes a particular molecular signal. T-cell subsets have different roles in coordination, regulation and cellular control.",
+    "apart": "Identifying a T cell does not establish its antigen specificity or current activity.",
+    "aliases": [
+      "T lymphocyte"
+    ]
+  },
+  {
+    "id": "cell.cd4",
+    "label": "CD4 T cell",
+    "type": "cell or cell state",
+    "definition": "A T cell expressing CD4. This population includes cells with helper and regulatory functions.",
+    "apart": "Proliferation after stimulation, circulating abundance and in vivo function are distinct.",
+    "aliases": [
+      "CD4+ T lymphocyte"
+    ]
+  },
+  {
+    "id": "cell.tfh",
+    "label": "Follicular helper T cell",
+    "type": "cell or cell state",
+    "definition": "A specialized helper T cell that interacts with B cells during antibody responses in lymphoid tissue.",
+    "apart": "Circulating cells with a similar marker pattern cannot be assumed to report activity inside a particular lymph node.",
+    "aliases": [
+      "Tfh",
+      "T follicular helper"
+    ]
+  },
+  {
+    "id": "cell.nk",
+    "label": "Natural killer cell",
+    "type": "cell or cell state",
+    "definition": "A lymphocyte whose activities include killing altered cells and producing cytokines. These activities can recover on different schedules.",
+    "apart": "Granule release, target lysis and cytokine production are distinct assays.",
+    "aliases": [
+      "NK",
+      "NK cell"
+    ]
+  },
+  {
+    "id": "cell.plasma",
+    "label": "Plasma cell",
+    "type": "cell or cell state",
+    "definition": "A differentiated B-lineage cell specialized for antibody secretion. Tissue studies may also examine its surface molecules.",
+    "apart": "Antibody secretion does not establish presentation of a particular peptide to a T cell.",
+    "aliases": [
+      "Antibody-secreting plasma cell"
+    ]
+  },
+  {
+    "id": "cell.plasmablast",
+    "label": "Plasmablast",
+    "type": "cell or cell state",
+    "definition": "An activated antibody-secreting B-lineage cell that can appear transiently in blood during an immune response.",
+    "apart": "A transient rise cannot establish how long serum antibody or memory will persist.",
+    "aliases": [
+      "Circulating plasmablast"
+    ]
+  },
+  {
+    "id": "cell.memory-b",
+    "label": "Memory B cell",
+    "type": "cell or cell state",
+    "definition": "A B cell that persists after an earlier response and can respond again. Studies use surface markers or functional tests to identify these cells.",
+    "apart": "A memory cell measurement differs from the antibody already circulating in serum.",
+    "aliases": [
+      "Memory B lymphocyte"
+    ]
+  },
+  {
+    "id": "site.blood",
+    "label": "Peripheral blood",
+    "type": "tissue or compartment",
+    "definition": "A circulating compartment sampled for cells, soluble molecules or both. The material retained depends on sample preparation.",
+    "apart": "Serum, plasma, whole blood and isolated blood cells have different contents.",
+    "aliases": [
+      "Circulation"
+    ]
+  },
+  {
+    "id": "site.skin",
+    "label": "Skin",
+    "type": "tissue or compartment",
+    "definition": "A layered surface tissue. Water loss, blister fluid, biopsy findings and lesion histories sample different aspects of its function.",
+    "apart": "Intact, inflamed and experimentally injured skin have different baseline properties.",
+    "aliases": [
+      "Cutaneous",
+      "Epidermis"
+    ]
+  },
+  {
+    "id": "site.intestine",
+    "label": "Intestinal mucosa",
+    "type": "tissue or compartment",
+    "definition": "The lining of the intestine together with its local cellular environment, sampled for example by biopsy.",
+    "apart": "Duodenum, colon, luminal contents and circulating markers have distinct meanings.",
+    "aliases": [
+      "Gut mucosa",
+      "Bowel",
+      "Intestinal biopsy"
+    ]
+  },
+  {
+    "id": "site.airway",
+    "label": "Respiratory tract",
+    "type": "tissue or compartment",
+    "definition": "Air passages in which secretions, transport, local testing and respiratory symptoms may be assessed.",
+    "apart": "Nasal detection, lower airway physiology and a clinical pneumonia diagnosis refer to different sites or outcomes.",
+    "aliases": [
+      "Airways",
+      "Nasal",
+      "Respiratory secretions"
+    ]
+  },
+  {
+    "id": "site.node",
+    "label": "Draining lymph node",
+    "type": "tissue or compartment",
+    "definition": "A lymph node receiving lymph from the region under study. A response can differ from that in an opposite-side node.",
+    "apart": "Blood measurements cannot determine all events in one node.",
+    "aliases": [
+      "Lymph node",
+      "Draining node",
+      "LN"
+    ]
+  },
+  {
+    "id": "site.gc",
+    "label": "Germinal center",
+    "type": "tissue or compartment",
+    "definition": "An organized area of lymphoid tissue where activated B cells proliferate and undergo selection with other cells.",
+    "apart": "A germinal center response is distinct from a transient blood plasmablast peak.",
+    "aliases": [
+      "Germinal centre",
+      "GC"
+    ]
+  },
+  {
+    "id": "site.spleen",
+    "label": "Spleen",
+    "type": "tissue or compartment",
+    "definition": "A lymphoid organ that samples circulating material. Tracer imaging can follow uptake and retention there.",
+    "apart": "A fall in the blood signal does not specify the organ receiving the material.",
+    "aliases": [
+      "Splenic"
+    ]
+  },
+  {
+    "id": "site.liver",
+    "label": "Liver",
+    "type": "tissue or compartment",
+    "definition": "An organ that receives and processes circulating material, including some immune complexes in tracer studies.",
+    "apart": "Entry, retention, release and degradation are different processes.",
+    "aliases": [
+      "Hepatic"
+    ]
+  },
+  {
+    "id": "site.mouth",
+    "label": "Oral mucosa",
+    "type": "tissue or compartment",
+    "definition": "The tissue lining the mouth. It provides a site for studying barrier function and repair.",
+    "apart": "The baseline gene expression program differs from skin.",
+    "aliases": [
+      "Buccal mucosa"
+    ]
+  },
+  {
+    "id": "mol.il1",
+    "label": "Interleukin-1",
+    "type": "molecule or complex",
+    "definition": "A family name used for related inflammatory signals. Some reports describe IL-1 without distinguishing the particular form measured.",
+    "apart": "An unspecified IL-1 result should retain its original level of specificity.",
+    "aliases": [
+      "IL-1",
+      "Interleukin 1"
+    ]
+  },
+  {
+    "id": "mol.il1b",
+    "label": "Interleukin-1β",
+    "type": "molecule or complex",
+    "definition": "A particular interleukin-1 family cytokine. It can be measured as secreted protein, in cells or through the corresponding transcript.",
+    "apart": "Transcription, protein processing and extracellular release need separate measurements.",
+    "aliases": [
+      "IL-1β",
+      "IL-1 beta",
+      "IL1B",
+      "Interleukin-1 beta"
+    ]
+  },
+  {
+    "id": "mol.il6",
+    "label": "Interleukin-6",
+    "type": "molecule or complex",
+    "definition": "A cytokine measured in blood or tissue during a range of inflammatory responses.",
+    "apart": "A systemic concentration does not identify the stimulus or the tissue of origin.",
+    "aliases": [
+      "IL-6",
+      "IL6"
+    ]
+  },
+  {
+    "id": "mol.ifng",
+    "label": "Interferon-γ",
+    "type": "molecule or complex",
+    "definition": "A cytokine produced by several lymphocyte populations. Release after stimulation is used in some cell response assays.",
+    "apart": "A cytokine release test cannot establish that target cells were killed.",
+    "aliases": [
+      "IFN-γ",
+      "IFNG",
+      "Interferon gamma"
+    ]
+  },
+  {
+    "id": "mol.mhcii",
+    "label": "MHC class II",
+    "type": "molecule or complex",
+    "definition": "Cell-surface molecules that can display peptides for recognition by CD4 T cells. Human examples include HLA-DQ molecules.",
+    "apart": "Surface expression, display of a particular peptide and successful T-cell activation require separate evidence.",
+    "aliases": [
+      "MHC-II",
+      "MHCII",
+      "HLA class II",
+      "Major histocompatibility complex class II",
+      "HLA-DQ"
+    ]
+  },
+  {
+    "id": "mol.antibody",
+    "label": "Antibody",
+    "type": "molecule or complex",
+    "definition": "An immunoglobulin that recognizes an antigen. Antibody in a person may originate from their own cells, maternal transfer or a supplied product.",
+    "apart": "Amount, binding specificity and functional activity answer different questions.",
+    "aliases": [
+      "Immunoglobulin",
+      "Antibodies"
+    ]
+  },
+  {
+    "id": "mol.igg",
+    "label": "Immunoglobulin G",
+    "type": "molecule or complex",
+    "definition": "An antibody class commonly measured in serum and supplied by many replacement products.",
+    "apart": "A total IgG concentration cannot identify how much binds a particular antigen or who made it.",
+    "aliases": [
+      "IgG"
+    ]
+  },
+  {
+    "id": "mol.iga",
+    "label": "Immunoglobulin A",
+    "type": "molecule or complex",
+    "definition": "An antibody class found in blood and at mucosal surfaces.",
+    "apart": "A serum concentration is distinct from a measurement of secretion at a mucosal site.",
+    "aliases": [
+      "IgA"
+    ]
+  },
+  {
+    "id": "mol.complement",
+    "label": "Complement",
+    "type": "molecule or complex",
+    "definition": "A set of circulating and tissue proteins involved in marking and clearing material and in inflammatory signaling.",
+    "apart": "A measured protein concentration is different from pathway function or deposition on a specific target.",
+    "aliases": [
+      "Complement proteins"
+    ]
+  },
+  {
+    "id": "read.turnover",
+    "label": "Cell turnover",
+    "type": "host measurement",
+    "definition": "An estimate of how a cell population is renewed or leaves a measured compartment, often inferred from a tracer time course.",
+    "apart": "A mean residence time, a half-life and an absolute count have different definitions.",
+    "aliases": [
+      "Lifespan",
+      "Residence time",
+      "Half-life",
+      "Kinetics"
+    ]
+  },
+  {
+    "id": "read.mucus",
+    "label": "Mucus clearance",
+    "type": "host measurement",
+    "definition": "Movement of material along an airway surface over a specified observation period.",
+    "apart": "Airflow measurements, detection on a swab and an exacerbation are separate endpoints.",
+    "aliases": [
+      "Mucociliary clearance"
+    ]
+  },
+  {
+    "id": "read.presentation",
+    "label": "Functional antigen presentation",
+    "type": "host measurement",
+    "definition": "An assay of whether cells displaying antigen can elicit a measured response in a recognizing lymphocyte.",
+    "apart": "A surface molecule or bound peptide alone establishes less than a functional recognition assay.",
+    "aliases": [
+      "Antigen presentation",
+      "Antigen-presenting cell",
+      "APC"
+    ]
+  },
+  {
+    "id": "read.clone",
+    "label": "Clonal overlap",
+    "type": "host measurement",
+    "definition": "The share of sampled cell lineages detected in two sets, using a specified definition of relatedness and reference set.",
+    "apart": "The direction of the denominator matters. Shared lineage does not establish movement of the same cell.",
+    "aliases": [
+      "Clonotype",
+      "B-cell clone"
+    ]
+  },
+  {
+    "id": "read.affinity",
+    "label": "Binding affinity",
+    "type": "host measurement",
+    "definition": "Strength of an interaction between an antibody binding site and an antigen under defined conditions.",
+    "apart": "The total amount bound also depends on concentration and how many sites interact.",
+    "aliases": [
+      "Affinity maturation"
+    ]
+  },
+  {
+    "id": "read.uptake",
+    "label": "Engulfment of apoptotic material",
+    "type": "host measurement",
+    "definition": "Uptake of material from dying cells by another cell. The assay reports an early step in removal.",
+    "apart": "Binding to the surface, internalization, degradation and organ clearance are separate steps.",
+    "aliases": [
+      "Efferocytosis",
+      "Phagocytosis",
+      "Apoptotic cell uptake"
+    ]
+  },
+  {
+    "id": "read.complex",
+    "label": "Immune complex handling",
+    "type": "host measurement",
+    "definition": "Movement and retention of antibody-bound material across blood and tissues. Tracer studies follow a defined model complex.",
+    "apart": "Signal lost from blood can reappear in a different compartment.",
+    "aliases": [
+      "Immune complex clearance",
+      "Immune complexes"
+    ]
+  },
+  {
+    "id": "read.lysis",
+    "label": "Target cell lysis",
+    "type": "host measurement",
+    "definition": "A laboratory endpoint measuring loss of integrity of a specified target cell in a functional assay.",
+    "apart": "Release of granules alone does not demonstrate death of the target.",
+    "aliases": [
+      "Cytotoxicity",
+      "Cell killing"
+    ]
+  },
+  {
+    "id": "read.degranulation",
+    "label": "Degranulation",
+    "type": "host measurement",
+    "definition": "Release of stored granule contents from a responding cell. Some assays use a surface marker of granule exposure.",
+    "apart": "It is an intermediate step. A separate readout is needed to establish loss of target cells.",
+    "aliases": [
+      "Granule release"
+    ]
+  },
+  {
+    "id": "read.cmv",
+    "label": "CMV-specific interferon release assay",
+    "type": "host measurement",
+    "definition": "A blood test that measures an interferon response to cytomegalovirus antigens. The study distinguishes reactive, nonreactive and indeterminate results.",
+    "apart": "An indeterminate result cannot automatically be merged with a negative result. The assay does not diagnose disease.",
+    "aliases": [
+      "QuantiFERON-CMV",
+      "QFT-CMV",
+      "CMV-CMI"
+    ]
+  },
+  {
+    "id": "read.hai",
+    "label": "Hemagglutination inhibition",
+    "type": "host measurement",
+    "definition": "A serum assay reporting inhibition of red-cell agglutination by influenza antigens. A study may define response by a change in titer.",
+    "apart": "A rise, a fixed titer threshold and protection from illness are separate endpoints.",
+    "aliases": [
+      "HAI",
+      "HI titer",
+      "Haemagglutination inhibition"
+    ]
+  },
+  {
+    "id": "read.elispot",
+    "label": "Antibody-secreting cell ELISpot",
+    "type": "host measurement",
+    "definition": "A test counting spots formed by cells that secrete a detectable antibody under the assay conditions.",
+    "apart": "It measures cells responding in a sample. It differs from a serum concentration or a cytokine ELISpot.",
+    "aliases": [
+      "B-cell ELISpot",
+      "Memory B-cell assay"
+    ]
+  },
+  {
+    "id": "read.neutralization",
+    "label": "Serum neutralizing activity",
+    "type": "host measurement",
+    "definition": "A functional measure of how strongly serum inhibits a defined biological interaction in a laboratory test.",
+    "apart": "A binding result alone cannot establish neutralization. The serum may contain passively supplied antibodies.",
+    "aliases": [
+      "Neutralizing antibody",
+      "Neutralisation",
+      "NAb"
+    ]
+  },
+  {
+    "id": "read.repair",
+    "label": "Wound repair",
+    "type": "host measurement",
+    "definition": "Restoration of a tissue after injury, assessed with defined measures such as time to closure or change in local tissue state.",
+    "apart": "Expression of wound-associated genes, a decline in inflammatory cells and clinical closure are different outcomes.",
+    "aliases": [
+      "Wound healing",
+      "Wound closure"
+    ]
+  },
+  {
+    "id": "event.cmv",
+    "label": "Cytomegalovirus disease",
+    "type": "clinical event",
+    "definition": "Illness attributed to cytomegalovirus according to the study’s clinical criteria. The trial here reports investigator and adjudicated assessments separately.",
+    "apart": "Evidence of prior exposure, a reactive immune assay or detection alone cannot define clinical disease.",
+    "aliases": [
+      "CMV disease"
+    ]
+  },
+  {
+    "id": "event.covid",
+    "label": "COVID-19",
+    "type": "clinical event",
+    "definition": "The clinical condition attributed to SARS-CoV-2. The recovery records start after a documented diagnosis.",
+    "apart": "Detection, illness, hospital admission, survival and recovery are different events.",
+    "aliases": [
+      "COVID",
+      "Coronavirus disease 2019",
+      "SARS-CoV-2"
+    ]
+  },
+  {
+    "id": "event.exacerbation",
+    "label": "Respiratory exacerbation",
+    "type": "clinical event",
+    "definition": "A worsening of respiratory symptoms meeting a particular study definition. Some definitions require a change in care.",
+    "apart": "A symptomatic flare may have no identified organism. An antibiotic-treated episode is a selected subset.",
+    "aliases": [
+      "Pulmonary exacerbation",
+      "Respiratory flare"
+    ]
+  },
+  {
+    "id": "event.influenza",
+    "label": "Influenza",
+    "type": "clinical event",
+    "definition": "Influenza can be a specified stimulus, laboratory detection or an illness meeting a clinical and laboratory definition. Read the observation for its role.",
+    "apart": "A surveillance episode and symptomatic laboratory-confirmed illness use different populations.",
+    "aliases": [
+      "Flu",
+      "Influenza illness"
+    ]
+  },
+  {
+    "id": "event.rsv",
+    "label": "Respiratory syncytial virus",
+    "type": "organism or syndrome",
+    "definition": "A respiratory virus studied here through antibody measurements and clinical events with laboratory evidence of RSV.",
+    "apart": "An antibody result, a positive respiratory sample and admission for RSV-associated illness are distinct.",
+    "aliases": [
+      "RSV",
+      "RSV-associated admission"
+    ]
+  },
+  {
+    "id": "read.detection",
+    "label": "Laboratory detection",
+    "type": "clinical event",
+    "definition": "A positive result for an organism or its material in a defined specimen, with or without clinical illness.",
+    "apart": "Repeated positive samples may come from the same episode. A positive specimen does not establish causation.",
+    "aliases": [
+      "PCR positivity",
+      "Positive swab"
+    ]
+  },
+  {
+    "id": "read.recovery",
+    "label": "Functional recovery",
+    "type": "clinical event",
+    "definition": "Regaining the ability to perform prior activities, assessed relative to a specified baseline after illness.",
+    "apart": "Survival, symptom resolution, organ function and physician-rated recovery have different denominators.",
+    "aliases": [
+      "Return to baseline",
+      "Functional status"
+    ]
+  },
+  {
+    "id": "read.withdrawal",
+    "label": "Randomized withdrawal",
+    "type": "design or analysis term",
+    "definition": "A trial stage in which participants who have already received an intervention are assigned to continue it or switch comparison group.",
+    "apart": "Selection into that stage can restrict conclusions to initial responders. Relapse may change time at risk.",
+    "aliases": [
+      "Withdrawal study"
+    ]
+  },
+  {
+    "id": "state.caps",
+    "label": "Cryopyrin-associated periodic syndromes",
+    "type": "immune state",
+    "definition": "A group of inherited autoinflammatory conditions with recurrent or persistent inflammatory symptoms. Studies may include several phenotypes.",
+    "apart": "The combined spectrum and the cold-associated subgroup are different populations.",
+    "aliases": [
+      "CAPS"
+    ]
+  },
+  {
+    "id": "state.fcas",
+    "label": "Familial cold autoinflammatory syndrome",
+    "type": "immune state",
+    "definition": "An inherited autoinflammatory condition in the CAPS spectrum in which cold exposure can precede systemic inflammatory symptoms.",
+    "apart": "Fever during an inflammatory episode does not identify an infectious cause.",
+    "aliases": [
+      "FCAS"
+    ]
+  },
+  {
+    "id": "state.cf",
+    "label": "Cystic fibrosis",
+    "type": "immune state",
+    "definition": "An inherited condition affecting epithelial transport and secretions. The airway studies enter the atlas because they measure a surface defense.",
+    "apart": "Changes in mucus transport, lung function and clinical infection are distinct. This entry concerns a barrier disorder.",
+    "aliases": [
+      "CF"
+    ]
+  },
+  {
+    "id": "state.lad",
+    "label": "Leukocyte adhesion deficiency type I",
+    "type": "immune state",
+    "definition": "An inherited disorder affecting leukocyte adhesion and movement. The case series records blood findings and presentations in tissue separately.",
+    "apart": "The level of circulating cells alone cannot establish tissue recruitment.",
+    "aliases": [
+      "LAD-I",
+      "LAD1",
+      "CD18 deficiency"
+    ]
+  },
+  {
+    "id": "state.mhc-def",
+    "label": "MHC class II deficiency",
+    "type": "immune state",
+    "definition": "An inherited disorder with impaired expression of class II antigen-presenting molecules across multiple cell populations.",
+    "apart": "The systemic disorder is distinct from an assay of one peptide in one cell type.",
+    "aliases": [
+      "MHC-II deficiency",
+      "Bare lymphocyte syndrome type II"
+    ]
+  },
+  {
+    "id": "state.celiac",
+    "label": "Celiac disease",
+    "type": "immune state",
+    "definition": "A gluten-associated immune disorder of the small intestine. The biopsy studies compare patients with different disease and dietary states.",
+    "apart": "Diet, histology and a T-cell response in an assay are different variables.",
+    "aliases": [
+      "Coeliac disease"
+    ]
+  },
+  {
+    "id": "state.kidney",
+    "label": "Kidney transplant recipient",
+    "type": "immune state",
+    "definition": "A person with a kidney graft. Immune treatment, preventive care and prior exposure can differ markedly across recipients and over time.",
+    "apart": "Transplant status does not specify the treatment regimen, baseline function or infection history.",
+    "aliases": [
+      "Renal transplant",
+      "KTR",
+      "Kidney transplantation"
+    ]
+  },
+  {
+    "id": "state.hiv",
+    "label": "Established HIV infection",
+    "type": "immune state",
+    "definition": "A population defined by established HIV infection. Treatment history and immune status at the time of study must be specified separately.",
+    "apart": "The broad population can include people with and without stable antiretroviral therapy.",
+    "aliases": [
+      "HIV",
+      "Human immunodeficiency virus"
+    ]
+  },
+  {
+    "id": "state.ms",
+    "label": "Multiple sclerosis",
+    "type": "immune state",
+    "definition": "A chronic immune-mediated disorder of the central nervous system. Its clinical form and disability level can affect comparisons between treatment groups.",
+    "apart": "Underlying disease, treatment exposure and measured antibody concentrations must be recorded separately.",
+    "aliases": [
+      "MS",
+      "Relapsing multiple sclerosis"
+    ]
+  },
+  {
+    "id": "drug.canakinumab",
+    "label": "Canakinumab",
+    "type": "perturbation",
+    "definition": "A monoclonal antibody directed against interleukin-1β. The studies here distinguish assigned therapy from prior response to it.",
+    "apart": "Disease flares and suspected infections were counted separately in the withdrawal trial.",
+    "aliases": [
+      "IL-1β antibody"
+    ]
+  },
+  {
+    "id": "drug.ocrelizumab",
+    "label": "Ocrelizumab",
+    "type": "perturbation",
+    "definition": "An antibody therapy directed against CD20, studied here in multiple sclerosis.",
+    "apart": "A vaccine-specific response, a total immunoglobulin level and a serious infection are distinct endpoints.",
+    "aliases": [
+      "Anti-CD20 therapy"
+    ]
+  },
+  {
+    "id": "drug.nirsevimab",
+    "label": "Nirsevimab",
+    "type": "perturbation",
+    "definition": "A long-acting antibody to respiratory syncytial virus given as passive immunization.",
+    "apart": "Activity from the supplied antibody is distinct from an infant’s own immune response.",
+    "aliases": [
+      "RSV monoclonal antibody",
+      "Passive RSV immunization"
+    ]
+  }
+]

@@ -1,0 +1,419 @@
+[
+  {
+    "id": "P01-H2",
+    "source": "8490166",
+    "design": "Randomized treatment",
+    "setting": "Immunomodulatory therapy",
+    "population": "Severe chronic neutropenia, filgrastim trial",
+    "compartment": "Peripheral blood",
+    "role": "Cell count",
+    "terms": [
+      "is.severe-chronic-neutropenia",
+      "pt.g-csf",
+      "hm.absolute-neutrophil-count",
+      "da.between-arm-difference",
+      "cell.neutrophil",
+      "site.blood"
+    ]
+  },
+  {
+    "id": "P01-P1",
+    "source": "8490166",
+    "design": "Randomized treatment follow-up",
+    "setting": "Immunomodulatory therapy",
+    "population": "Severe chronic neutropenia, filgrastim trial",
+    "compartment": "Clinical follow-up",
+    "role": "Illness episodes",
+    "terms": [
+      "is.severe-chronic-neutropenia",
+      "pt.g-csf",
+      "ev.infection-related-event",
+      "da.incidence",
+      "cell.neutrophil"
+    ]
+  },
+  {
+    "id": "P01-H6",
+    "source": "1704852",
+    "design": "Patient cell assay",
+    "setting": "Inborn disorder",
+    "population": "Congenital neutropenia after treatment",
+    "compartment": "Blood neutrophils",
+    "role": "Cell activity",
+    "terms": [
+      "is.severe-congenital-neutropenia",
+      "is.healthy",
+      "pt.g-csf",
+      "hm.neutrophil-function-ex-vivo",
+      "cell.neutrophil"
+    ]
+  },
+  {
+    "id": "P01-P6",
+    "source": "20456363",
+    "design": "Longitudinal registry",
+    "setting": "Inborn disorder",
+    "population": "Severe congenital neutropenia receiving growth factor",
+    "compartment": "Clinical follow-up",
+    "role": "Mortality",
+    "terms": [
+      "is.severe-congenital-neutropenia",
+      "pt.g-csf",
+      "hm.absolute-neutrophil-count",
+      "ev.sepsis-death",
+      "da.competing-risks-analysis",
+      "da.incidence-proportion",
+      "cell.neutrophil"
+    ]
+  },
+  {
+    "id": "P02-H2",
+    "source": "34144047",
+    "design": "Randomized active comparator",
+    "setting": "Immunomodulatory therapy",
+    "population": "Ulcerative colitis in VARSITY",
+    "compartment": "Colon biopsy",
+    "role": "Histology",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "pt.anti-tnf-therapy",
+      "hm.histologic-remission",
+      "da.exploratory-endpoint",
+      "da.active-comparator-contrast",
+      "site.intestine"
+    ]
+  },
+  {
+    "id": "P02-P1",
+    "source": "42897030",
+    "design": "Treatment cohort",
+    "setting": "Immunomodulatory therapy",
+    "population": "Patients with ulcerative colitis and a negative baseline C. difficile test",
+    "compartment": "Stool and clinical assessment",
+    "role": "Symptomatic infection",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "pt.anti-tnf-therapy",
+      "ev.c-difficile-infection",
+      "og.clostridioides-difficile",
+      "da.incidence-rate-people",
+      "da.active-comparator-contrast",
+      "site.intestine"
+    ]
+  },
+  {
+    "id": "P02-P3",
+    "source": "NCT02497469",
+    "design": "Randomized treatment follow-up",
+    "setting": "Immunomodulatory therapy",
+    "population": "Ulcerative colitis in VARSITY",
+    "compartment": "Clinical follow-up",
+    "role": "Reported adverse event",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "pt.anti-tnf-therapy",
+      "ev.c-difficile-coded-term",
+      "ev.serious-infection-adverse-event",
+      "ev.infection-adverse-event",
+      "og.clostridioides-difficile",
+      "da.adverse-event-listing-threshold",
+      "da.active-comparator-contrast",
+      "site.intestine"
+    ]
+  },
+  {
+    "id": "P02-P12",
+    "source": "26893500",
+    "design": "Pooled safety analysis",
+    "setting": "Immunomodulatory therapy",
+    "population": "Ulcerative colitis in the GEMINI safety programme",
+    "compartment": "Clinical follow-up",
+    "role": "Serious infection",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "hm.mayo-score",
+      "ev.serious-infection-adverse-event",
+      "site.intestine"
+    ]
+  },
+  {
+    "id": "P03-H1",
+    "source": "NCT03389893",
+    "design": "Randomized treatment",
+    "setting": "Immunomodulatory therapy",
+    "population": "Atopic dermatitis in ADRN-09",
+    "compartment": "Lesional skin",
+    "role": "Barrier readout",
+    "terms": [
+      "is.atopic-dermatitis",
+      "pt.dupilumab",
+      "hm.tewl-basal",
+      "da.between-arm-difference",
+      "da.lesional-and-non-lesional-skin",
+      "site.skin"
+    ]
+  },
+  {
+    "id": "P03-P3",
+    "source": "31066001",
+    "design": "Pooled randomized trials",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with atopic dermatitis",
+    "compartment": "Skin and clinical assessment",
+    "role": "Adjudicated infection",
+    "terms": [
+      "is.atopic-dermatitis",
+      "pt.dupilumab",
+      "ev.skin-infection-adjudicated",
+      "da.incidence-rate-people",
+      "da.exposure-adjusted-risk-ratio",
+      "site.skin"
+    ]
+  },
+  {
+    "id": "P03-P8",
+    "source": "NCT03389893",
+    "design": "Adverse event listing",
+    "setting": "Immunomodulatory therapy",
+    "population": "Atopic dermatitis in ADRN-09",
+    "compartment": "Skin and clinical follow-up",
+    "role": "Reported adverse event",
+    "terms": [
+      "is.atopic-dermatitis",
+      "pt.dupilumab",
+      "ev.infection-adverse-event",
+      "ev.skin-infection",
+      "og.furuncle",
+      "da.adverse-event-listing-threshold",
+      "da.open-label-extension",
+      "site.skin"
+    ]
+  },
+  {
+    "id": "P04-H1",
+    "source": "NCT01610414",
+    "design": "Randomized vaccine probe",
+    "setting": "Acquired dysfunction",
+    "population": "Autologous stem cell transplant recipients in ZOE-HSCT",
+    "compartment": "Serum",
+    "role": "Binding antibody",
+    "terms": [
+      "is.after-autologous-hsct",
+      "pt.recombinant-zoster-vaccine",
+      "hm.binding-antibody-concentration",
+      "og.varicella-zoster-virus",
+      "da.geometric-mean-concentration",
+      "da.per-protocol-immunogenicity-cohort",
+      "mol.antibody",
+      "site.blood"
+    ]
+  },
+  {
+    "id": "P04-P1",
+    "source": "31287523",
+    "design": "Randomized vaccine follow-up",
+    "setting": "Acquired dysfunction",
+    "population": "Autologous stem cell transplant recipients in ZOE-HSCT",
+    "compartment": "Clinical follow-up",
+    "role": "Reactivation",
+    "terms": [
+      "is.after-autologous-hsct",
+      "pt.recombinant-zoster-vaccine",
+      "ev.herpes-zoster-confirmed",
+      "og.varicella-zoster-virus",
+      "da.modified-total-vaccinated-cohort",
+      "da.vaccine-efficacy",
+      "da.incidence-rate-people"
+    ]
+  },
+  {
+    "id": "P04-H6",
+    "source": "32665955",
+    "design": "Longitudinal marker analysis",
+    "setting": "Acquired dysfunction",
+    "population": "Autologous transplant recipients, inactivated vaccine study",
+    "compartment": "Serum and clinical follow-up",
+    "role": "Marker–event association",
+    "terms": [
+      "is.after-autologous-hsct",
+      "pt.inactivated-vzv-vaccine",
+      "pt.antiviral-prophylaxis",
+      "hm.binding-antibody-concentration",
+      "ev.herpes-zoster-confirmed",
+      "og.varicella-zoster-virus",
+      "da.correlate-of-protection-analysis",
+      "da.exploratory-endpoint",
+      "da.per-protocol-immunogenicity-cohort",
+      "mol.antibody"
+    ]
+  },
+  {
+    "id": "P04-H7",
+    "source": "12097537",
+    "design": "Longitudinal marker analysis",
+    "setting": "Acquired dysfunction",
+    "population": "Autologous transplant recipients in the Hata trial",
+    "compartment": "Blood cells and clinical follow-up",
+    "role": "Marker–event association",
+    "terms": [
+      "is.after-autologous-hsct",
+      "is.lymphoma",
+      "pt.inactivated-vzv-vaccine",
+      "hm.t-cell-proliferation-index",
+      "ev.herpes-zoster",
+      "og.varicella-zoster-virus",
+      "cell.cd4"
+    ]
+  },
+  {
+    "id": "P04-P10",
+    "source": "12097537",
+    "design": "Randomized vaccine follow-up",
+    "setting": "Acquired dysfunction",
+    "population": "People undergoing autologous transplantation in the Hata trial",
+    "compartment": "Clinical follow-up",
+    "role": "Reactivation",
+    "terms": [
+      "is.after-autologous-hsct",
+      "is.lymphoma",
+      "pt.inactivated-vzv-vaccine",
+      "ev.herpes-zoster",
+      "og.varicella-zoster-virus",
+      "da.incidence-proportion"
+    ]
+  },
+  {
+    "id": "P05-H1",
+    "source": "11487483",
+    "design": "Randomized crossover",
+    "setting": "Inborn disorder",
+    "population": "Primary hypogammaglobulinemia on immunoglobulin replacement",
+    "compartment": "Serum",
+    "role": "Antibody concentration",
+    "terms": [
+      "is.inborn-antibody-deficiency",
+      "pt.immunoglobulin-replacement",
+      "hm.trough-igg",
+      "da.dose-comparison",
+      "da.within-person-contrast",
+      "mol.igg",
+      "site.blood"
+    ]
+  },
+  {
+    "id": "P05-P9",
+    "source": "11487483",
+    "design": "Crossover follow-up",
+    "setting": "Inborn disorder",
+    "population": "Primary hypogammaglobulinemia on immunoglobulin replacement",
+    "compartment": "Clinical follow-up",
+    "role": "Illness episodes",
+    "terms": [
+      "is.inborn-antibody-deficiency",
+      "pt.immunoglobulin-replacement",
+      "ev.infection-any",
+      "da.dose-comparison",
+      "da.within-person-contrast",
+      "mol.igg"
+    ]
+  },
+  {
+    "id": "P05-P7",
+    "source": "2901668",
+    "design": "Randomized prophylaxis follow-up",
+    "setting": "Acquired dysfunction",
+    "population": "People with chronic lymphocytic leukemia at increased infection risk",
+    "compartment": "Clinical follow-up",
+    "role": "Bacterial infections",
+    "terms": [
+      "is.chronic-lymphocytic-leukaemia",
+      "is.hypogammaglobulinaemia",
+      "pt.immunoglobulin-replacement",
+      "ev.bacterial-infection",
+      "mol.igg"
+    ]
+  },
+  {
+    "id": "P05-P6",
+    "source": "29519862",
+    "design": "Registry cohort",
+    "setting": "Acquired dysfunction",
+    "population": "Chronic lymphocytic leukemia before treatment",
+    "compartment": "Serum and clinical records",
+    "role": "Care-use proxy",
+    "terms": [
+      "is.chronic-lymphocytic-leukaemia",
+      "is.hypogammaglobulinaemia",
+      "hm.serum-immunoglobulin-concentration",
+      "ev.blood-culture-drawn",
+      "da.competing-risks-analysis",
+      "da.person-with-event",
+      "da.incidence-proportion",
+      "mol.iga"
+    ]
+  },
+  {
+    "id": "P06-H2",
+    "source": "42387215",
+    "design": "Human challenge and cell assay",
+    "setting": "Healthy volunteers",
+    "population": "Volunteers with confirmed infection after influenza challenge",
+    "compartment": "Blood cells",
+    "role": "Cytokine response",
+    "terms": [
+      "v2.early-response",
+      "v2.challenge-outcome",
+      "v2.cell-response",
+      "v2.symptom-subset",
+      "mol.il1b",
+      "site.blood",
+      "event.influenza"
+    ]
+  },
+  {
+    "id": "P06-P1",
+    "source": "33252189",
+    "design": "National register linkage",
+    "setting": "Acquired dysfunction",
+    "population": "Kidney transplant recipients in Finland",
+    "compartment": "National surveillance",
+    "role": "Laboratory detection",
+    "terms": [
+      "v2.detection",
+      "v2.recipient",
+      "state.kidney",
+      "event.influenza"
+    ]
+  },
+  {
+    "id": "P06-C2",
+    "source": "40532705",
+    "design": "Pooled cross-sectional analysis",
+    "setting": "Mixed populations",
+    "population": "Patients presenting with bacterial illness",
+    "compartment": "Blood",
+    "role": "Severity discrimination",
+    "terms": [
+      "v2.presentation",
+      "site.blood"
+    ]
+  },
+  {
+    "id": "P06-P3",
+    "source": "21577178",
+    "design": "Inpatient comparison",
+    "setting": "Acquired dysfunction",
+    "population": "Hospitalized influenza cases in solid organ transplant recipients and comparison patients",
+    "compartment": "Hospital records",
+    "role": "Hospital course",
+    "terms": [
+      "v2.inpatient",
+      "v2.recipient",
+      "event.influenza"
+    ]
+  }
+]

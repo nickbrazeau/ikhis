@@ -2,7 +2,9 @@
 
 **Working plan for NFB · 25 December 2026 UTC · Method 2.1**
 
-**Current position.** The [six-question rerun](pilot-v2/README.md) is complete. Independent clinical and methods review is pending. The [triangulation protocol](triangulation/README.md) responds to the [executive review](EXECUTIVE_REVIEW_2026-12-25.md). The [worked examples](triangulation/PILOT.md) reuse the fixed evidence. The opening schedule and PDF below describe the original plan. Expansion remains on hold.
+**26 December 2026 · Atlas drafting resumed.** Use the [working atlas](../immune-atlas/ATLAS.md) and [dictionary](../immune-atlas/DICTIONARY.md) to explore the [original function map](BLUEPRINT.md#the-first-function-map). This page preserves the earlier plan. Independent clinical and methods review remains pending.
+
+The [six-question rerun](pilot-v2/README.md) and [triangulation pilot](pilot-v3/README.md) retain their original decisions. The [triangulation protocol](triangulation/README.md) responds to the [executive review](EXECUTIVE_REVIEW_2026-12-25.md). The [worked examples](triangulation/PILOT.md) reuse the fixed evidence. The opening schedule and PDF below describe the original plan.
 
 [Function map](BLUEPRINT.md#the-first-function-map) · [Six opening questions](FIRST_REVIEW.md) · [Review method](PROTOCOL.md) · [Sources](SOURCE_REVIEW.md) · [Printable plan](../output/pdf/IKHIS-plan.pdf)
 

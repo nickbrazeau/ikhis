@@ -1,0 +1,733 @@
+[
+  {
+    "id": "neutrophil-supply",
+    "family": "F01",
+    "name": "Circulating neutrophils",
+    "question": "Does a higher neutrophil count tell us how often people become ill?",
+    "link": "Shared trial",
+    "observations": [
+      "P01-H2",
+      "P01-P1",
+      "P01-H6",
+      "P01-P6"
+    ],
+    "terms": [
+      "fn.maintain-neutrophil-supply",
+      "cell.neutrophil",
+      "hm.absolute-neutrophil-count"
+    ],
+    "host": "In severe chronic neutropenia, immediate filgrastim raised the circulating neutrophil count relative to observation. A separate study measured how well the cells moved.",
+    "clinical": "The same randomized trial recorded fewer infection-related events with filgrastim. Its definition included fever. A longer registry study asked about death from sepsis in congenital disease.",
+    "reading": "Randomization links the treatment to changes in both the blood count and the burden of illness. The migration assay asks whether the recovered cells can perform a particular task.",
+    "boundary": "The trial did not isolate how much of the clinical difference was explained by the count. The later registry grouped people by treatment response, which can also reflect disease severity.",
+    "related": [
+      "cell-recruitment",
+      "cell-turnover"
+    ]
+  },
+  {
+    "id": "cell-turnover",
+    "family": "F01",
+    "name": "Cell turnover",
+    "question": "How long do cells stay in the circulation?",
+    "link": "HOST only",
+    "observations": [
+      "turnover-mean",
+      "turnover-half",
+      "monocyte-return"
+    ],
+    "terms": [
+      "read.turnover",
+      "cell.neutrophil",
+      "cell.monocyte",
+      "site.blood"
+    ],
+    "host": "Human tracer studies produced different estimates for neutrophil turnover. One reported a 5.4-day average lifespan. A later analysis estimated a half-life of about 19 hours. Another study recorded the order in which monocyte subsets returned after inflammation.",
+    "clinical": "No clinical follow-up in this entry links a measured residence time to subsequent illness.",
+    "reading": "An isotope label provides a time signal. Estimating a lifespan requires assumptions about the size of the precursor pool and the delay before cells enter blood.",
+    "boundary": "Mean lifespan and half-life are different quantities. Part of the later work reanalyzed earlier data. The monocyte study concerns another cell lineage and a response to perturbation.",
+    "related": [
+      "neutrophil-supply",
+      "cell-recruitment"
+    ]
+  },
+  {
+    "id": "skin-barrier",
+    "family": "F02",
+    "name": "Skin permeability",
+    "question": "Does less water loss through skin explain fewer skin infections?",
+    "link": "Shared trial",
+    "observations": [
+      "P03-H1",
+      "P03-P8",
+      "P03-P3"
+    ],
+    "terms": [
+      "fn.maintain-skin-barrier",
+      "site.skin",
+      "hm.tewl-basal"
+    ],
+    "host": "In atopic dermatitis, lesional skin lost less water with dupilumab than with placebo at day 42. The estimated difference was −7.99 g/m²/h. Differences varied across visits.",
+    "clinical": "The same trial listed two people with boils, both in the placebo-first group. A separate pooled analysis found a lower rate of adjudicated non-herpetic skin infection with dupilumab.",
+    "reading": "Water loss measures one property of the skin barrier. The pooled trials give a clearer estimate of clinical events than the individual trial’s adverse event list.",
+    "boundary": "Exact dates of the boils are unavailable and follow-up included open treatment. Improvement in the underlying dermatitis could affect both measurements. The pooled result cannot identify water loss as the explanation.",
+    "related": [
+      "wound-repair",
+      "cell-recruitment"
+    ]
+  },
+  {
+    "id": "airway-clearance",
+    "family": "F02",
+    "name": "Airway clearance",
+    "question": "How do mucus transport, a positive swab and a respiratory flare differ?",
+    "link": "Separate studies",
+    "observations": [
+      "airway-transport",
+      "airway-swabs",
+      "airway-flare"
+    ],
+    "terms": [
+      "read.mucus",
+      "site.airway",
+      "state.cf",
+      "read.detection",
+      "event.exacerbation"
+    ],
+    "host": "In a small randomized cystic fibrosis study, one-hour mucus clearance was 14% versus 7% under two pretreatments. Both groups received hypertonic saline.",
+    "clinical": "A separate study found respiratory viruses in 86 of 193 routine samples from 19 young children. A longer trial in older participants counted pulmonary exacerbations, with a different comparator.",
+    "reading": "The transport assay measures movement along an airway surface. Repeated swabs reveal detection, while flare criteria capture a change in clinical condition.",
+    "boundary": "The designs differ in age, comparison and time. A positive sample can occur without symptoms. A flare may have several causes. Cystic fibrosis is included here for its inherited barrier physiology.",
+    "related": [
+      "antibody-response",
+      "clinical-recovery"
+    ]
+  },
+  {
+    "id": "cold-sensing",
+    "family": "F03",
+    "name": "Sensing a change in temperature",
+    "question": "Can an environmental change produce an inflammatory signal without infection?",
+    "link": "Related observations",
+    "observations": [
+      "cold-symptoms",
+      "cold-sites",
+      "cold-secretion",
+      "caps-followup"
+    ],
+    "terms": [
+      "state.fcas",
+      "state.caps",
+      "mol.il1",
+      "mol.il1b",
+      "cell.monocyte"
+    ],
+    "host": "After cold exposure, people with familial cold autoinflammatory syndrome developed rash, fever and joint pain. Skin and blood gave different IL-1 signals. A separate monocyte assay distinguished early protein release from transcription.",
+    "clinical": "A broader treatment cohort with cryopyrin-associated periodic syndromes recorded infection adverse events during follow-up. It did not classify those events by an individual cold response.",
+    "reading": "The challenge gives a concrete example of fever following a noninfectious trigger. It also shows why the compartment and type of cytokine measurement matter.",
+    "boundary": "The clinical series spans several phenotypes and has no untreated comparison. It cannot tell whether the cold response predicts infection. The cell study measures a downstream response to the stimulus.",
+    "related": [
+      "fever-control",
+      "early-signals"
+    ]
+  },
+  {
+    "id": "early-signals",
+    "family": "F04",
+    "name": "Early inflammatory signals",
+    "question": "Does a blood-cell response before illness distinguish who later has symptoms?",
+    "link": "Separate studies",
+    "observations": [
+      "P06-H2",
+      "P06-P1",
+      "P06-P3",
+      "P06-C2"
+    ],
+    "terms": [
+      "v2.early-response",
+      "mol.il1b",
+      "event.influenza"
+    ],
+    "host": "Among infected influenza challenge volunteers with a baseline assay, the 14 who developed symptoms showed a stronger IL-1β response than the four without symptoms.",
+    "clinical": "Finnish surveillance counted laboratory-confirmed influenza after kidney transplantation. A separate study followed people already hospitalized with influenza. Neither report evaluated this pre-illness assay.",
+    "reading": "The challenge compares symptoms conditional on infection. The registry counts detected episodes in a population at risk. The inpatient comparison begins after two additional events, illness and admission.",
+    "boundary": "Different testing practices, care settings and selection into admission can change these comparisons. A blood signature measured during bacterial illness also has a different time origin.",
+    "related": [
+      "cold-sensing",
+      "transplant-response",
+      "clinical-recovery"
+    ]
+  },
+  {
+    "id": "cell-recruitment",
+    "family": "F04",
+    "name": "Recruitment into tissue",
+    "question": "What does a blood count reveal about cells arriving at a skin injury?",
+    "link": "Separate studies",
+    "observations": [
+      "skin-neutrophils",
+      "skin-monocytes",
+      "P01-H6",
+      "lad-count",
+      "lad-skin"
+    ],
+    "terms": [
+      "fn.recruit-cells-into-tissue",
+      "cell.neutrophil",
+      "site.skin",
+      "state.lad"
+    ],
+    "host": "Paired skin samples in healthy adults had fewer neutrophils at 72 hours than at 24 hours. The combined monocyte and macrophage count was relatively stable. A separate cell assay measured directed movement.",
+    "clinical": "In a pediatric series of leukocyte adhesion deficiency, high blood neutrophil counts coexisted with frequent reports of skin infection and poor ulcer healing.",
+    "reading": "Blood abundance, movement in an assay and the number of cells present in a tissue are three separate observations. Each answers a different part of the recruitment question.",
+    "boundary": "The children did not undergo the volunteer skin study. Falling tissue counts can reflect less arrival, more loss or both. The clinical series gives no standardized wound denominator.",
+    "related": [
+      "neutrophil-supply",
+      "wound-repair"
+    ]
+  },
+  {
+    "id": "interferon-response",
+    "family": "F04",
+    "name": "Cell-specific signal reception",
+    "question": "Which parts of a blood-cell response are shared across cell types?",
+    "link": "Related observations",
+    "observations": [
+      "interferon-shared",
+      "interferon-restricted",
+      "lupus-admission"
+    ],
+    "terms": [
+      "fn.respond-to-type-i-interferon",
+      "pt.ex-vivo-interferon-beta",
+      "hm.single-cell-rna-expression",
+      "is.systemic-lupus-erythematosus"
+    ],
+    "host": "After the same interferon-β stimulus, one gene cluster increased across leukocyte groups and another increased only in myeloid cells. The paired comparison involved eight donors with lupus.",
+    "clinical": "The Swedish registry also indexed under clearance counted hospital admissions for infection in lupus. It did not measure these donor-specific cellular responses.",
+    "reading": "A shared stimulus can produce both a common and a cell-specific transcriptional response. Patient-level outcomes have a different unit of analysis.",
+    "boundary": "The number of measured cells cannot increase the number of independent donors. Pooling, cell assignment and the single time point affect interpretation. The registry cannot identify which response mattered for illness.",
+    "related": [
+      "early-signals",
+      "clearing-debris"
+    ]
+  },
+  {
+    "id": "antigen-display",
+    "family": "F05",
+    "name": "Antigen display and recognition",
+    "question": "Which intestinal cells display a peptide, and which activate a T cell?",
+    "link": "Related observations",
+    "observations": [
+      "gut-activation",
+      "gut-display",
+      "gut-machinery",
+      "mhc-pneumonia"
+    ],
+    "terms": [
+      "read.presentation",
+      "site.intestine",
+      "mol.mhcii",
+      "cell.dc",
+      "cell.plasma",
+      "state.mhc-def"
+    ],
+    "host": "In tissue from three people with untreated celiac disease, fractions enriched for dendritic cells elicited stronger T-cell responses than those enriched for macrophages. A separate study found B cells and plasma cells were the most abundant cells displaying the particular peptide–HLA complex it tested.",
+    "clinical": "In a separate multicenter series of inherited MHC class II deficiency, 29 of 35 patients had a history of pneumonia. The history describes a syndrome across a selected group.",
+    "reading": "The two gut findings can coexist. Expressing presentation machinery, carrying a specific peptide and activating another cell require different measurements.",
+    "boundary": "The clinical series concerns a systemic disorder and a different organ. It cannot assign pneumonia to a particular gut cell or resolve which cell is most effective in living tissue.",
+    "related": [
+      "b-cell-selection",
+      "gut-regulation"
+    ]
+  },
+  {
+    "id": "gut-vaccines",
+    "family": "F05",
+    "name": "Responses to oral and injected antigens",
+    "question": "Can two vaccine probes localize where an immune response changed?",
+    "link": "Related observations",
+    "observations": [
+      "gut-oral",
+      "gut-injected",
+      "P02-P1"
+    ],
+    "terms": [
+      "pt.vedolizumab",
+      "pt.oral-cholera-vaccine",
+      "pt.hepatitis-b-vaccine",
+      "site.intestine"
+    ],
+    "host": "Healthy volunteers in one randomized trial received two different vaccine probes. The between-group difference in serum response was larger for the oral vaccine criterion than for the injected vaccine criterion.",
+    "clinical": "A separate ulcerative colitis cohort compared symptomatic C. difficile infection during biologic treatment. That case definition required both a positive test and symptoms.",
+    "reading": "The vaccine trial distinguishes two downstream responses affected by how an antigen was encountered. It measured serum antibodies, leaving the actual presenting cells and site of recognition unresolved.",
+    "boundary": "The probes differ in route, antigen and response definition. The clinical cohort had a different underlying condition, treatment history and endpoint. Its clinical results cannot validate either probe.",
+    "related": [
+      "antigen-display",
+      "gut-regulation",
+      "treatment-antibodies"
+    ]
+  },
+  {
+    "id": "b-cell-selection",
+    "family": "F06",
+    "name": "Selection in a lymph node",
+    "question": "How much of a lymph-node response can we see in blood?",
+    "link": "HOST only",
+    "observations": [
+      "node-tfh",
+      "node-binding",
+      "node-overlap",
+      "node-persistence",
+      "node-affinity"
+    ],
+    "terms": [
+      "site.node",
+      "site.gc",
+      "cell.b",
+      "cell.tfh",
+      "cell.plasmablast",
+      "read.clone"
+    ],
+    "host": "After influenza vaccination, helper T-cell activation differed between the draining and opposite nodes. In another study the share of responding B-cell clones also seen among early blood plasmablasts ranged from 12% to 88%.",
+    "clinical": "No infection follow-up in these records links a sampled clone or the duration of a node response to later illness.",
+    "reading": "Serial node sampling captures local persistence and changes in binding within selected lineages. An early blood sample captures only part of that history.",
+    "boundary": "Sparse tissue samples can miss clones. The reports may share participants. Antigen binding and maturation of selected lineages cannot establish clinical protection.",
+    "related": [
+      "antibody-response",
+      "b-cell-memory",
+      "antigen-display"
+    ]
+  },
+  {
+    "id": "clearing-debris",
+    "family": "F07",
+    "name": "Removal of dying cells",
+    "question": "How much of a macrophage uptake result depends on the surrounding serum?",
+    "link": "Related observations",
+    "observations": [
+      "uptake-cells",
+      "uptake-serum",
+      "uptake-without-serum",
+      "lupus-admission"
+    ],
+    "terms": [
+      "cell.macrophage",
+      "read.uptake",
+      "mol.complement",
+      "is.systemic-lupus-erythematosus"
+    ],
+    "host": "One lupus study found less uptake of dying cells when healthy macrophages were tested in patient serum. Another found lower uptake by patient-derived cells even in a serum-free assay.",
+    "clinical": "In a Swedish registry, people with newly diagnosed lupus experienced more hospitalizations for infection than general population comparators. The registry did not measure uptake.",
+    "reading": "The serum comparison shows that the extracellular environment can influence the assay. The second study leaves room for differences retained by the cells in a selected patient group.",
+    "boundary": "The studies used different target material, preparations and disease states. Hospital contact, medications and underlying disease can influence clinical outcomes. These observations do not identify a route from debris uptake to infection.",
+    "related": [
+      "complex-clearance"
+    ]
+  },
+  {
+    "id": "complex-clearance",
+    "family": "F07",
+    "name": "Immune complex handling",
+    "question": "Where does material go when it disappears from blood?",
+    "link": "Related observations",
+    "observations": [
+      "complex-blood",
+      "complex-spleen",
+      "complex-liver",
+      "lupus-admission",
+      "lupus-recurrence"
+    ],
+    "terms": [
+      "read.complex",
+      "site.blood",
+      "site.liver",
+      "site.spleen",
+      "is.systemic-lupus-erythematosus"
+    ],
+    "host": "In one human tracer study of lupus, model complexes left blood faster while splenic retention was lower. Another study saw similar early clearance in both groups but lower retention in the liver in lupus at one hour.",
+    "clinical": "The same Swedish registry indexed under dying-cell removal also examined recurrent serious infection. Its recurrence analysis describes repeat events in a different population from the tracer studies.",
+    "reading": "A blood curve describes disappearance from one compartment. Organ imaging adds a second observation about where the tracer goes and how long it stays.",
+    "boundary": "The tracer preparations differ. Early clearance estimates are not interchangeable, and retention cannot establish final degradation. The clinical records cannot attribute an event to this process.",
+    "related": [
+      "clearing-debris"
+    ]
+  },
+  {
+    "id": "nk-recovery",
+    "family": "F08",
+    "name": "Natural killer cell recovery",
+    "question": "When has natural killer cell function returned after a transplant?",
+    "link": "Separate studies",
+    "observations": [
+      "nk-lysis",
+      "nk-release",
+      "nk-cytokine",
+      "graft-infection"
+    ],
+    "terms": [
+      "cell.nk",
+      "read.lysis",
+      "read.degranulation",
+      "mol.ifng",
+      "is.after-allogeneic-hsct"
+    ],
+    "host": "After marrow transplantation, the time course of measured killing depended on the laboratory target. A later study found that release of granules and production of interferon-γ could recover differently.",
+    "clinical": "Across four US centers, 415 of 444 allogeneic transplant procedures were followed by a recorded infection. There were 431 people, some contributing more than one transplant.",
+    "reading": "Recovery depends on the activity being measured. A broad clinical infection count spans many processes that an individual cell assay cannot capture.",
+    "boundary": "These cohorts differ by era, graft type, preventive care and follow-up. They lack a common pre-event measurement and a matched clinical endpoint.",
+    "related": [
+      "transplant-response",
+      "zoster-recall"
+    ]
+  },
+  {
+    "id": "transplant-response",
+    "family": "F08",
+    "name": "Cell response and later disease",
+    "question": "Did a blood-cell assay distinguish later CMV disease after kidney transplantation?",
+    "link": "Individual follow-up",
+    "observations": [
+      "cmv-reactivity",
+      "cmv-disease"
+    ],
+    "terms": [
+      "state.kidney",
+      "og.cytomegalovirus",
+      "read.cmv",
+      "event.cmv"
+    ],
+    "host": "The proportion of positive cytomegalovirus (CMV) blood tests rose over successive visits. At week 28, 7.7% of tests were positive across the two prophylaxis groups.",
+    "clinical": "Among 460 recipients eligible for later follow-up, investigators recorded disease in 4 of 32 with reactive tests, 66 of 377 with nonreactive tests and 14 of 51 with indeterminate tests.",
+    "reading": "These measurements and events came from the same individuals in a defined order. The crude comparison of reactive and nonreactive groups was imprecise. The data leave substantially different associations possible.",
+    "boundary": "The blood test measures cytokine release. It does not directly measure target-cell removal. Assignment to preventive therapy was randomized, assay status was observational, and earlier disease changed eligibility.",
+    "related": [
+      "nk-recovery",
+      "zoster-recall",
+      "clinical-recovery"
+    ]
+  },
+  {
+    "id": "replacement",
+    "family": "F09",
+    "name": "Replacement antibodies",
+    "question": "What changes when immunoglobulin is supplied from outside the body?",
+    "link": "Shared trial",
+    "observations": [
+      "P05-H1",
+      "P05-P9",
+      "P05-P7",
+      "P05-P6"
+    ],
+    "terms": [
+      "fn.produce-and-deploy-antibodies",
+      "pt.immunoglobulin-replacement",
+      "mol.igg"
+    ],
+    "host": "In a crossover trial in primary hypogammaglobulinemia, mean trough IgG was 6.6 g/L in the standard replacement period and 9.4 g/L in the higher replacement period.",
+    "clinical": "The trial reported 1.1 fewer infections per patient in the higher period. A separate leukemia trial counted bacterial episodes. A registry used the first blood culture order, even when no organism grew.",
+    "reading": "The crossover connects passive supply and clinical events within a trial. It does not show that recipients recovered the ability to make antibodies or that a particular concentration explained the clinical difference.",
+    "boundary": "The published paired estimate and the crude episode totals cannot be fully reconciled from the report. The leukemia evidence concerns an acquired disorder and different event definitions.",
+    "related": [
+      "antibody-response",
+      "treatment-antibodies",
+      "infant-antibody"
+    ]
+  },
+  {
+    "id": "antibody-response",
+    "family": "F09",
+    "name": "Responses in antibody deficiency",
+    "question": "Can a cellular vaccine response coexist with a weak serum response?",
+    "link": "Separate studies",
+    "observations": [
+      "cvid-serology",
+      "cvid-tcells",
+      "cvid-blasts",
+      "cvid-diary",
+      "pad-swabs"
+    ],
+    "terms": [
+      "is.common-variable-immunodeficiency",
+      "cell.plasmablast",
+      "cell.t",
+      "read.hai"
+    ],
+    "host": "After influenza vaccination, one of eight participants with common variable immunodeficiency (CVID) met the serum response criterion. Seven of eight had vaccine-responsive T-cell frequencies described as similar to controls.",
+    "clinical": "Separate diary data in CVID distinguished 170 respiratory flares from 76 antibiotic-treated flares. A household study in broader primary antibody deficiency compared viral detection on scheduled swabs.",
+    "reading": "The assays show that different components can respond differently in one group. Clinical surveillance shows how much the observed burden depends on the definition and frequency of testing.",
+    "boundary": "These are small vaccine samples and separate clinical cohorts. Group counts do not identify each person’s joint test results. Respiratory symptoms and repeated detection cannot establish influenza vaccine efficacy.",
+    "related": [
+      "replacement",
+      "b-cell-selection",
+      "b-cell-memory",
+      "airway-clearance"
+    ]
+  },
+  {
+    "id": "treatment-antibodies",
+    "family": "F09",
+    "name": "Antibody responses during therapy",
+    "question": "How do responses to specific vaccines relate to overall immunoglobulin levels?",
+    "link": "Separate studies",
+    "observations": [
+      "ms-toxoid",
+      "ms-polysaccharide",
+      "ms-ig",
+      "ms-serious"
+    ],
+    "terms": [
+      "drug.ocrelizumab",
+      "state.ms",
+      "cell.b",
+      "mol.antibody"
+    ],
+    "host": "In VELOCE, a smaller fraction of participants receiving ocrelizumab met response criteria to tetanus toxoid and pneumococcal vaccination than in the comparison group. The criteria differed by vaccine.",
+    "clinical": "A separate clinic cohort recorded 21 serious infections and detected no association with developing low immunoglobulin levels. A pooled follow-up described both affected people and recurrent events.",
+    "reading": "The trial tested the capacity to respond to a particular antigen. Total immunoglobulin concentration, vaccine-specific changes and emergency care are different measurements.",
+    "boundary": "The cohort comparison was imprecisely reported. The pooled treated group has no concurrent untreated comparator in this analysis. No individual vaccine response was linked to a later event here.",
+    "related": [
+      "replacement",
+      "antibody-response"
+    ]
+  },
+  {
+    "id": "infant-antibody",
+    "family": "F09",
+    "name": "Passive antibody in infancy",
+    "question": "How does serum neutralizing activity relate to RSV admissions?",
+    "link": "Separate studies",
+    "observations": [
+      "rsv-neutralization",
+      "rsv-admissions",
+      "rsv-surveillance"
+    ],
+    "terms": [
+      "drug.nirsevimab",
+      "event.rsv",
+      "read.neutralization"
+    ],
+    "host": "After passive immunization, serum neutralizing activity against respiratory syncytial virus (RSV) remained above baseline at successive visits. This includes supplied antibody.",
+    "clinical": "A separate trial counted 11 versus 60 RSV-associated admissions. US clinical surveillance also estimated fewer admissions among immunized infants, using a different comparison.",
+    "reading": "The experiments show that measurable activity persists. The clinical comparisons address hospital admission in the first season. The two sources do not define an individual protective threshold.",
+    "boundary": "The serum series and admission trial used different populations. The trial publication and registry counts differ. Selection into testing affects surveillance. Both admission estimates here rely on abstracts.",
+    "related": [
+      "replacement",
+      "antibody-response"
+    ]
+  },
+  {
+    "id": "zoster-recall",
+    "family": "F10",
+    "name": "Recall after transplantation",
+    "question": "Does a vaccine response explain protection against shingles?",
+    "link": "Shared trial",
+    "observations": [
+      "P04-H1",
+      "P04-P1",
+      "P04-H7",
+      "P04-P10",
+      "P04-H6"
+    ],
+    "terms": [
+      "fn.recall-antigen",
+      "og.varicella-zoster-virus",
+      "is.after-autologous-hsct"
+    ],
+    "host": "After autologous transplantation, a randomized recombinant vaccine trial found higher month-two binding antibody concentrations in an immune substudy. Other studies used cellular proliferation or serial antibody measurements.",
+    "clinical": "The primary efficacy analysis recorded 49 versus 135 first confirmed zoster cases with vaccine and placebo. Earlier trials used different vaccines and follow-up windows.",
+    "reading": "The randomized trial establishes a group difference in both measurements. A separate analysis linked pre-event cell proliferation to later disease, raising an individual-level question.",
+    "boundary": "The immune substudy and efficacy population differ. The proliferation analysis has unresolved risk-set selection. Another antibody model was consistent with no association. No assay here explains the vaccine effect on its own.",
+    "related": [
+      "transplant-response",
+      "b-cell-memory"
+    ]
+  },
+  {
+    "id": "b-cell-memory",
+    "family": "F10",
+    "name": "Persistence in blood",
+    "question": "What does a later memory B-cell measurement add to an early response?",
+    "link": "Separate studies",
+    "observations": [
+      "cvid-blasts",
+      "cvid-memory",
+      "node-persistence",
+      "cvid-diary"
+    ],
+    "terms": [
+      "cell.memory-b",
+      "cell.plasmablast",
+      "read.elispot",
+      "is.common-variable-immunodeficiency"
+    ],
+    "host": "One study of common variable immunodeficiency (CVID) measured a plasmablast rise at one week. Another followed antigen-specific memory B cells to 16 weeks. A separate node study in volunteers measured ongoing selection in tissue.",
+    "clinical": "The CVID diary cohort counted symptomatic episodes. Its records do not link late memory-cell results to a later influenza diagnosis.",
+    "reading": "The studies distinguish an early wave of responding cells from persistence of a measurable response. A node sample and a circulating memory B-cell assay also interrogate different populations.",
+    "boundary": "The three experiments involve different participants and cell types. A low blood signal cannot rule out tissue memory. The diary population provides no direct test of whether the later response predicts illness.",
+    "related": [
+      "b-cell-selection",
+      "antibody-response",
+      "zoster-recall"
+    ]
+  },
+  {
+    "id": "influenza-hiv",
+    "family": "F10",
+    "name": "Vaccination in adults living with HIV",
+    "question": "How do vaccine responses and confirmed influenza illness compare in one trial?",
+    "link": "Shared trial",
+    "observations": [
+      "hiv-hai",
+      "hiv-flu"
+    ],
+    "terms": [
+      "state.hiv",
+      "pt.influenza-vaccine",
+      "event.influenza",
+      "read.hai"
+    ],
+    "host": "In a Johannesburg trial, roughly half to three fifths of vaccine recipients in an immune substudy met the seroconversion criterion, depending on the vaccine component.",
+    "clinical": "The parent trial measured confirmed influenza at illness visits. Estimated efficacy was 75.5%, with a wide 95% confidence interval from 9.2% to 95.6%.",
+    "reading": "One assignment gives group-level evidence on a serum response and on illness. The laboratory endpoint does not separate a first response from recall of prior exposure.",
+    "boundary": "The trial included people with different treatment histories. The available summary does not link each participant’s serum response to a later event. This study alone cannot resolve the broader question of effectiveness across settings.",
+    "related": [
+      "early-signals",
+      "antibody-response",
+      "inflammation-followup"
+    ]
+  },
+  {
+    "id": "gut-regulation",
+    "family": "F11",
+    "name": "Intestinal inflammation",
+    "question": "Does better tissue remission tell us who develops a clinical intestinal infection?",
+    "link": "Shared trial",
+    "observations": [
+      "P02-H2",
+      "P02-P3",
+      "P02-P1",
+      "uc-detection",
+      "P02-P12"
+    ],
+    "terms": [
+      "fn.regulate-intestinal-inflammation",
+      "site.intestine",
+      "og.clostridioides-difficile",
+      "pt.vedolizumab"
+    ],
+    "host": "In the VARSITY trial in ulcerative colitis, 29.2% receiving vedolizumab and 8.3% receiving adalimumab met the histologic remission criterion at week 52.",
+    "clinical": "VARSITY listed one serious C. difficile infection versus none. A separate ulcerative colitis cohort recorded 33 vs 8 patients with a positive test and 22 vs 8 with clinical infection requiring diarrhea. Both comparisons used the same 156 vs 58 patients.",
+    "reading": "In the cohort, the adjusted hazard ratio was 1.40 for any positive test and 0.95 for symptomatic infection. Changing the definition changes the estimate. The two analyses share patients and events.",
+    "boundary": "The trial events were sparse and the cohort used a broader anti-TNF comparison group. Both confidence intervals include 1. Neither analysis establishes that histologic remission explains the infection outcome.",
+    "related": [
+      "antigen-display",
+      "gut-vaccines",
+      "inflammation-followup"
+    ]
+  },
+  {
+    "id": "fever-control",
+    "family": "F11",
+    "name": "Control of inflammatory flares",
+    "question": "Can a trial separate inflammatory flares from suspected infections?",
+    "link": "Shared trial",
+    "observations": [
+      "caps-activity",
+      "caps-suspected",
+      "caps-followup"
+    ],
+    "terms": [
+      "state.caps",
+      "drug.canakinumab",
+      "read.withdrawal"
+    ],
+    "host": "Among initial responders with cryopyrin-associated periodic syndromes, none of 15 continuing canakinumab had an inflammatory flare during randomized withdrawal. Thirteen of 16 assigned placebo did.",
+    "clinical": "The authors reported more suspected infections in the continuation group. The abstract omits the event counts. A separate, longer study reported adverse events across a wider treated population.",
+    "reading": "Counting flares and suspected infections separately preserves an important clinical distinction. The randomized comparison begins after a complete initial response.",
+    "boundary": "Relapse could end follow-up in the randomized period. Infection confirmation and group-specific person-time are unclear, and prior participants may reappear in the longer study.",
+    "related": [
+      "cold-sensing",
+      "early-signals"
+    ]
+  },
+  {
+    "id": "inflammation-followup",
+    "family": "F11",
+    "name": "Inflammation during preventive care",
+    "question": "Do circulating inflammatory markers explain a difference in malaria episodes?",
+    "link": "Shared trial",
+    "observations": [
+      "costop-primary",
+      "costop-inflammation",
+      "costop-malaria"
+    ],
+    "terms": [
+      "is.treated-hiv-infection",
+      "pt.cotrimoxazole-prophylaxis",
+      "ev.clinical-malaria",
+      "mol.il6"
+    ],
+    "host": "In a substudy of adults with HIV in Uganda, the primary plasma marker did not clearly differ between groups at one year. A separate longitudinal model suggested a difference in IL-6.",
+    "clinical": "The parent trial recorded 453 episodes of clinical malaria in 362 people. Fever and blood microscopy were both required. Episode rates differed between the randomized groups.",
+    "reading": "Shared treatment assignment connects these reports. The host substudy asks about inflammation. The clinical analysis includes recurrent illness and a much larger population.",
+    "boundary": "The prevention strategy can affect clinical events independently of the biomarkers. No analysis here tests whether the marker in a given person preceded or mediated a later event.",
+    "related": [
+      "gut-regulation",
+      "influenza-hiv"
+    ]
+  },
+  {
+    "id": "wound-repair",
+    "family": "F12",
+    "name": "Wound repair",
+    "question": "How do tissue state and time to wound closure relate?",
+    "link": "Related observations",
+    "observations": [
+      "wound-program",
+      "wound-time",
+      "skin-neutrophils",
+      "lad-skin"
+    ],
+    "terms": [
+      "read.repair",
+      "site.skin",
+      "site.mouth"
+    ],
+    "host": "In paired samples, oral mucosa already expressed some wound-associated genes before injury. A separate matched study found longer healing times in caregivers than in controls. Another measured changing cell counts after a sterile skin injury.",
+    "clinical": "Children with leukocyte adhesion deficiency had reports of poorly healing ulcers with skin infection. This records a clinical presentation without standardized time to closure.",
+    "reading": "Baseline gene expression, inflammatory cell counts and the time until a wound meets a healing criterion describe different parts of repair.",
+    "boundary": "The studies differ in tissue, age, wound type and selection. They cannot determine whether a molecular change or a cell count caused the observed difference in healing time.",
+    "related": [
+      "cell-recruitment",
+      "skin-barrier",
+      "clinical-recovery"
+    ]
+  },
+  {
+    "id": "clinical-recovery",
+    "family": "F12",
+    "name": "Recovery after illness",
+    "question": "Who has regained previous function three months after COVID-19?",
+    "link": "Clinical only",
+    "observations": [
+      "recovery-survival",
+      "recovery-function",
+      "recovery-symptoms"
+    ],
+    "terms": [
+      "read.recovery",
+      "state.kidney",
+      "event.covid"
+    ],
+    "host": "No controlled host assay here measures tissue repair in the kidney transplant recipients whose recovery was recorded.",
+    "clinical": "In a European registry, 82.3% were alive at three months. Among survivors, physicians reported that 83.3% had regained prior function. A separate comparison counted ongoing respiratory symptoms in recovering recipients and transplant controls.",
+    "reading": "Survival determines who can contribute a later functional assessment. The respiratory symptom endpoint answers a narrower question than the overall physician rating.",
+    "boundary": "The two percentages use different denominators. The studies do not identify which immune processes explain recovery. These early-pandemic cohorts cannot describe all later settings.",
+    "related": [
+      "wound-repair",
+      "early-signals",
+      "transplant-response"
+    ]
+  }
+]

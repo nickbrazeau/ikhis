@@ -1,0 +1,16 @@
+{
+  "name": "IKHIS",
+  "title": "Human immune atlas",
+  "version": "0.1.0",
+  "date": "2026-12-26",
+  "status": "Research draft",
+  "guidance": "https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/",
+  "links": {
+    "Individual follow-up": "A test in a person precedes that person’s clinical follow-up. Selection and confounding can still affect the association.",
+    "Shared trial": "At least one trial contributed both a measurement and clinical events. The groups and follow-up periods may differ.",
+    "Separate studies": "Different studies address related questions. No identity of individual participants is assumed.",
+    "Related observations": "A shared topic motivates a comparison. The settings or outcomes differ too much for a combined estimate.",
+    "HOST only": "The collection has a human experiment for this question and no corresponding clinical record.",
+    "Clinical only": "The collection has clinical follow-up for this question and no corresponding host experiment."
+  }
+}
