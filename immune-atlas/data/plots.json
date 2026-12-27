@@ -647,5 +647,38 @@
       "35.7",
       "10.7"
     ]
+  },
+  "costop-episodes": {
+    "label": "Malaria episodes per 100 person-years",
+    "groups": [
+      "Placebo",
+      "Continued prophylaxis"
+    ],
+    "values": [
+      "14.1",
+      "4.1"
+    ]
+  },
+  "cord-expanded-anc": {
+    "label": "Median time to engraftment in days",
+    "groups": [
+      "Omidubicel",
+      "Standard cord blood"
+    ],
+    "values": [
+      "12",
+      "22"
+    ]
+  },
+  "cord-expanded-risk": {
+    "label": "First qualifying infection by day 100 (%)",
+    "groups": [
+      "Omidubicel",
+      "Standard cord blood"
+    ],
+    "values": [
+      "37",
+      "57"
+    ]
   }
 }

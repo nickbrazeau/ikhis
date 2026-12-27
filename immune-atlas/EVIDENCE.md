@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-426 HOST · 371 PATHOGEN · 82 CONTEXT
+429 HOST · 385 PATHOGEN · 82 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -8690,6 +8690,66 @@ Questions · [Local and circulating responses](ATLAS.md#airway-timing)
 
 [Measurement index and dictionary terms](MEASURES.md#cold-nasal-time)
 
+<a id="cord-expanded-anc"></a>
+### cord-expanded-anc · Time to neutrophil engraftment with donor cells
+
+**Median 12 vs 22 days. The registry definition includes evidence of donor origin.** 95% CIs 10–14 and 19–25 days.
+
+- Randomized phase 3 trial · People with hematologic cancers in an international cord blood transplant trial · Circulating neutrophils
+- Index · Acquired dysfunction · Reconstitution or replacement · Cell abundance · Blood or serum
+- Comparison — Omidubicel vs standard cord blood transplantation
+- Denominator — 62 vs 63 assigned, 125 in the intention-to-treat analysis
+- Window — Through 42 days after transplantation
+- Limits — Time to engraftment and the proportion of graft recipients who ultimately engraft describe distinct outcomes. Other graft properties also differed.
+
+[Gamida Cell](SOURCES.md#nct02730299) · NCT02730299 · [NCT02730299](https://clinicaltrials.gov/study/NCT02730299?tab=results)
+
+Registry results · Posted results, outcome 1, intention-to-treat analysis
+
+Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+
+[Measurement index and dictionary terms](MEASURES.md#cord-expanded-anc)
+
+<a id="marrow-anc"></a>
+### marrow-anc · Time to reach the trial’s neutrophil count threshold
+
+**Median time to an absolute neutrophil count of at least 0.5 × 10⁹/L was 15 vs 19 days.** Interquartile ranges 13–16 vs 17–22 days. P &lt; .0001.
+
+- Randomized placebo-controlled trial · People receiving matched sibling marrow grafts for hematologic malignancies in five countries · Blood
+- Index · Acquired dysfunction · Reconstitution or replacement · Cell abundance · Blood or serum
+- Comparison — Filgrastim vs placebo
+- Denominator — 66 enrolled. After 15 protocol exclusions, 25 vs 26 were evaluable. Table 2 shows 25 per group for time to recovery.
+- Window — Early recovery after transplantation
+- Limits — The comparison uses the final efficacy population, which excluded protocol violations. The control arm has one fewer observation for recovery time than for fever.
+
+[Ernst 2008](SOURCES.md#19639030) · PMID-19639030 · [PMID 19639030](https://pubmed.ncbi.nlm.nih.gov/19639030/)
+
+Article and tables · Final analysis, patient disposition and Table 2
+
+Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
+
+[Measurement index and dictionary terms](MEASURES.md#marrow-anc)
+
+<a id="lenograstim-anc"></a>
+### lenograstim-anc · Time to recovery at two neutrophil thresholds
+
+**Recovery above 0.5 × 10⁹/L took 14 vs 20 days. Sustained counts above 1 × 10⁹/L for three days took 16 vs 27 days.** P &lt; .001 for both contrasts. No intervals in the abstract.
+
+- Multicenter randomized trial · Children and adults with neoplastic disease receiving autologous or allogeneic marrow transplants · Blood
+- Index · Acquired dysfunction · Reconstitution or replacement · Cell abundance · Blood or serum
+- Comparison — Lenograstim vs placebo
+- Denominator — 163 assigned lenograstim and 152 placebo
+- Window — During recovery after marrow transplantation
+- Limits — Changing the threshold and persistence rule changes the measured time. These are correlated outcomes in the same people.
+
+[Gisselbrecht 1994](SOURCES.md#7510813) · PMID-7510813 · [PMID 7510813](https://pubmed.ncbi.nlm.nih.gov/7510813/)
+
+Abstract · Abstract, count recovery and treatment groups
+
+Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
+
+[Measurement index and dictionary terms](MEASURES.md#lenograstim-anc)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -16271,6 +16331,286 @@ Abstract · Abstract, Results on case fatality
 Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#ch-sot-deaths)
+
+<a id="costop-episodes"></a>
+### costop-episodes · Rate of clinical malaria including repeat episodes
+
+**350 vs 103 episodes. The fitted rates were 14.1 vs 4.1 per 100 person-years.** Rate 95% CIs 12.5–15.0 and 3.3–5.0. For the ratio, Table 2 prints 2.5–4.4, Results 2.7–4.4 and the abstract 2.74–4.39.
+
+- Randomized prevention follow-up · Ugandan adults with HIV stable on antiretroviral therapy in COSTOP · Clinical assessment and blood microscopy
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Parasitic · Assigned prevention or vaccine · Randomized groups
+- Comparison — Placebo vs continued cotrimoxazole
+- Denominator — 1,091 assigned placebo, 1,089 continued prophylaxis. The malaria analysis reports 2,515 and 2,540 person-years respectively.
+- Window — Median follow-up 2.5 years in the malaria report
+- Limits — The model accounts for multiple events per participant. The three intervals refer to the same comparison. Percentages with any episode in the text (24% vs 9%) differ from the parent report.
+
+[Kasirye 2016](SOURCES.md#26558729) · COSTOP · [PMID 26558729](https://pubmed.ncbi.nlm.nih.gov/26558729/)
+
+Article and tables · Results, follow-up and clinical malaria, Table 2 and footnote a, and abstract
+
+Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#costop-episodes)
+
+<a id="costop-first"></a>
+### costop-first · First episode of confirmed clinical malaria in the parent report
+
+**276 vs 86 people had at least one episode (25.3% vs 7.9%). First-event rates were 13 vs 3.6 per 100 person-years. Adjusted hazard ratio 3.62.** 95% CI 2.84–4.61 for the hazard ratio. Stratified log-rank P &lt; .0001.
+
+- Randomized prevention follow-up · Ugandan adults with HIV stable on antiretroviral therapy in COSTOP · Clinical assessment and blood microscopy
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Parasitic · Assigned prevention or vaccine · Randomized groups
+- Comparison — Placebo vs continued cotrimoxazole
+- Denominator — 1,091 assigned placebo and 1,089 continued prophylaxis. Of 2,180 enrolled, 2,175 contributed follow-up.
+- Window — Median follow-up 2.1 vs 2.3 years in the main report
+- Limits — The percentages match the assigned totals. The companion paper gives different percentages although it reports the same 453 events in 362 people. The follow-up time and event rules differ between analyses.
+
+[Anywaine 2018](SOURCES.md#30596666) · COSTOP · [PMID 30596666](https://pubmed.ncbi.nlm.nih.gov/30596666/)
+
+Article and tables · Results, follow-up, Secondary Outcomes and Table 3, confirmed clinical malaria
+
+Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#costop-first)
+
+<a id="costop-small"></a>
+### costop-small · Malaria cases during the immunology substudy
+
+**The substudy reported four cases, two per group.** Counts only. No rate or interval for this subset.
+
+- Randomized prevention follow-up · Ugandan adults with HIV stable on antiretroviral therapy in COSTOP · Clinical follow-up in Masaka
+- Index · Acquired dysfunction · Clinical follow-up · Any infection · Clinical assessment · Parasitic · Assigned prevention or vaccine · Randomized groups
+- Comparison — Placebo vs continued cotrimoxazole
+- Denominator — 86 assigned to each arm, 162 of 172 attended the last visit
+- Window — One year
+- Limits — The report does not relate individual biomarker results to subsequent malaria. Equal counts in this small subset do not establish equal rates or provide independent replication.
+
+[Kyosiimire-Lugemwa 2020](SOURCES.md#31714954) · COSTOP · [PMID 31714954](https://pubmed.ncbi.nlm.nih.gov/31714954/)
+
+Article and tables · Results, opening paragraph and Supplementary Figure 1 as described in text
+
+Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#costop-small)
+
+<a id="cord-expanded-events"></a>
+### cord-expanded-events · Participants with a qualifying bacterial or fungal infection
+
+**The registry reports 24 vs 38 participants with a first grade 2–3 bacterial or invasive fungal infection.** Counts, with no interval in this registry result.
+
+- Randomized phase 3 trial · People with hematologic cancers in an international cord blood transplant trial · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Several specified classes · Care after immune reconstitution · Randomized groups
+- Comparison — Omidubicel vs standard cord blood transplantation
+- Denominator — 62 vs 63 assigned, 125 in the intention-to-treat analysis
+- Window — By 100 days following transplantation
+- Limits — The article reports cumulative incidence. The crude fractions here do not reproduce its percentages. The registry count alone does not explain the difference.
+
+[Gamida Cell](SOURCES.md#nct02730299) · NCT02730299 · [NCT02730299](https://clinicaltrials.gov/study/NCT02730299?tab=results)
+
+Registry results · Posted results, outcome 2, intention-to-treat population
+
+Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+
+[Measurement index and dictionary terms](MEASURES.md#cord-expanded-events)
+
+<a id="cord-expanded-risk"></a>
+### cord-expanded-risk · Cumulative incidence of the first qualifying infection
+
+**37% vs 57% for first grade 2–3 bacterial or invasive fungal infection.** P = .027 in the abstract, rounded to .03 in Results. No difference interval extracted.
+
+- Randomized phase 3 trial · People with hematologic cancers in an international cord blood transplant trial · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Several specified classes · Care after immune reconstitution · Randomized groups
+- Comparison — Omidubicel vs standard cord blood transplantation
+- Denominator — 62 vs 63 assigned, 125 in the intention-to-treat analysis
+- Window — Randomization through day 100 after transplantation
+- Limits — The two published percentages are estimates for a combined outcome. The registry gives participant counts for this same trial. Neither report supplies a second independent group.
+
+[Horwitz 2021](SOURCES.md#34157093) · NCT02730299 · [PMID 34157093](https://pubmed.ncbi.nlm.nih.gov/34157093/)
+
+Article result excerpt · Results on infections and Figure 7A as described in text, abstract for P value
+
+Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+
+[Measurement index and dictionary terms](MEASURES.md#cord-expanded-risk)
+
+<a id="cord-expanded-days"></a>
+### cord-expanded-days · Days alive outside the hospital
+
+**Registry medians 60.5 vs 48 days.** Ranges 0–89 and 0–79 days.
+
+- Randomized phase 3 trial · People with hematologic cancers in an international cord blood transplant trial · Hospital records
+- Index · Acquired dysfunction · Clinical follow-up · Health care use · Defined study endpoint · No organism assigned · Care after immune reconstitution · Randomized groups
+- Comparison — Omidubicel vs standard cord blood transplantation
+- Denominator — 62 vs 63 assigned, 125 in the intention-to-treat analysis
+- Window — First 100 days after transplantation
+- Limits — The paper gives 61 vs 48 days and reports a control range ending at 84. This difference in the upper limit remains unresolved. Hospital days can reflect reasons other than infection.
+
+[Gamida Cell](SOURCES.md#nct02730299) · NCT02730299 · [NCT02730299](https://clinicaltrials.gov/study/NCT02730299?tab=results)
+
+Registry results · Posted results, outcome 3, and comparison with published hospital use results
+
+Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
+
+[Measurement index and dictionary terms](MEASURES.md#cord-expanded-days)
+
+<a id="park-ifd"></a>
+### park-ifd · Proven or probable invasive fungal infection
+
+**19 of 250 met the endpoint (7.6%). The percentages were 7.3% vs 8.2%.** P = .786. No between-group interval in the abstract.
+
+- Randomized phase 2 active-comparator trial · Adults aged 20–64 after allogeneic or autologous stem cell transplantation at one South Korean center · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · New event · Defined study endpoint · Fungal · Care after immune reconstitution · Randomized groups
+- Comparison — Micafungin (165) vs fluconazole (85) as prevention
+- Denominator — 257 enrolled. Seven received no study drug. Of 250 analyzed, 140 had allogeneic and 110 autologous grafts.
+- Window — First 100 days after transplant
+- Limits — Possible cases entered a broader secondary endpoint. The abstract does not specify the consensus revision. The comparison between two preventive strategies does not establish equivalence.
+
+[Park 2016](SOURCES.md#27394404) · PARK2016 · [PMID 27394404](https://pubmed.ncbi.nlm.nih.gov/27394404/)
+
+Abstract · Abstract, Methods and Results, primary endpoint
+
+Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+
+[Measurement index and dictionary terms](MEASURES.md#park-ifd)
+
+<a id="park-switch"></a>
+### park-switch · Participants who needed to change antifungal agents before engraftment
+
+**13 (7.9%) vs eight (9.4%) changed antifungal agents.** P = .824. No effect interval in the abstract.
+
+- Randomized phase 2 active-comparator trial · Adults aged 20–64 after allogeneic or autologous stem cell transplantation at one South Korean center · Treatment records
+- Index · Acquired dysfunction · Clinical follow-up · Indirect indicator · Defined study endpoint · No organism assigned · Care after immune reconstitution · Randomized groups
+- Comparison — Micafungin vs fluconazole as prevention
+- Denominator — 165 vs 85 people in the efficacy analysis
+- Window — Before engraftment
+- Limits — Treatment change does not require a proven infection. The report does not identify the reason for each change.
+
+[Park 2016](SOURCES.md#27394404) · PARK2016 · [PMID 27394404](https://pubmed.ncbi.nlm.nih.gov/27394404/)
+
+Abstract · Abstract, Results on change of antifungal agent
+
+Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+
+[Measurement index and dictionary terms](MEASURES.md#park-switch)
+
+<a id="park-survival"></a>
+### park-survival · Deaths in the first 100 days
+
+**Mortality was 9.1% vs 12.9%.** P = .345. No difference interval in the abstract.
+
+- Randomized phase 2 active-comparator trial · Adults aged 20–64 after allogeneic or autologous stem cell transplantation at one South Korean center · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Death or survival · Defined study endpoint · No organism assigned · Care after immune reconstitution · Randomized groups
+- Comparison — Micafungin vs fluconazole as prevention
+- Denominator — 165 vs 85 in the efficacy analysis. The abstract gives percentages.
+- Window — First 100 days after transplantation
+- Limits — All-cause mortality includes deaths unrelated to fungal disease. The reported contrast does not measure fungal case fatality.
+
+[Park 2016](SOURCES.md#27394404) · PARK2016 · [PMID 27394404](https://pubmed.ncbi.nlm.nih.gov/27394404/)
+
+Abstract · Abstract, Results on mortality
+
+Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+
+[Measurement index and dictionary terms](MEASURES.md#park-survival)
+
+<a id="marrow-fever"></a>
+### marrow-fever · Days with neutropenic fever
+
+**Median five vs six days with neutropenic fever.** Ranges 0–16 and 0–18 days. P = .2214.
+
+- Randomized placebo-controlled trial · People receiving matched sibling marrow grafts for hematologic malignancies in five countries · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Burden or frequency · Defined study endpoint · No organism assigned · Care after immune reconstitution · Randomized groups
+- Comparison — Filgrastim vs placebo
+- Denominator — 25 vs 26 participants in the efficacy population
+- Window — Early recovery after transplantation
+- Limits — This secondary endpoint had a smaller study population than planned for some clinical comparisons. Fever in a neutropenic person does not require microbiological confirmation.
+
+[Ernst 2008](SOURCES.md#19639030) · PMID-19639030 · [PMID 19639030](https://pubmed.ncbi.nlm.nih.gov/19639030/)
+
+Article and tables · Efficacy endpoints and Table 2, days with neutropenic fever
+
+Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
+
+[Measurement index and dictionary terms](MEASURES.md#marrow-fever)
+
+<a id="marrow-antibiotics"></a>
+### marrow-antibiotics · Days on intravenous antibiotics outside prophylaxis
+
+**Median 11.5 vs 18 days of antibiotic treatment.** Ranges 0–42 and 0–43 days. P = .1791.
+
+- Randomized placebo-controlled trial · People receiving matched sibling marrow grafts for hematologic malignancies in five countries · Hospital treatment records
+- Index · Acquired dysfunction · Clinical follow-up · Indirect indicator · Defined study endpoint · No organism assigned · Care after immune reconstitution · Randomized groups
+- Comparison — Filgrastim vs placebo
+- Denominator — 24 vs 26 with treatment data
+- Window — Early recovery after transplantation
+- Limits — Treatment is an indirect measure of illness that also reflects local practice. One fewer patient contributed in the active arm than for the fever outcome.
+
+[Ernst 2008](SOURCES.md#19639030) · PMID-19639030 · [PMID 19639030](https://pubmed.ncbi.nlm.nih.gov/19639030/)
+
+Article and tables · Efficacy endpoints and Table 2, days on antibiotics
+
+Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
+
+[Measurement index and dictionary terms](MEASURES.md#marrow-antibiotics)
+
+<a id="lenograstim-illness"></a>
+### lenograstim-illness · Days with infection and the separate sepsis comparison
+
+**The authors report fewer infection and antibiotic days with lenograstim. They describe similar clinical and microbiological sepsis between groups.** No group estimates, tests or intervals for these endpoints in the abstract.
+
+- Multicenter randomized trial · Children and adults with neoplastic disease receiving autologous or allogeneic marrow transplants · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Randomized groups
+- Comparison — Lenograstim vs placebo
+- Denominator — 315 randomized. Outcome-specific denominators absent from the abstract.
+- Window — Follow-up after marrow transplantation, exact infection window unavailable
+- Limits — Duration, occurrence and severity describe different endpoints. The qualitative statement about sepsis cannot establish equivalence.
+
+[Gisselbrecht 1994](SOURCES.md#7510813) · PMID-7510813 · [PMID 7510813](https://pubmed.ncbi.nlm.nih.gov/7510813/)
+
+Abstract · Abstract, clinical outcomes after hematologic recovery
+
+Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
+
+[Measurement index and dictionary terms](MEASURES.md#lenograstim-illness)
+
+<a id="wan-fungal"></a>
+### wan-fungal · Cumulative incidence of proven or probable disease
+
+**The intention-to-treat analysis found no significant difference in proven or probable invasive fungal disease across the three groups.** No absolute values or interval for this endpoint in the abstract.
+
+- Three-group randomized prevention trial · Recipients of allogeneic hematopoietic stem cell transplants · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · New event · Defined study endpoint · Fungal · Care after immune reconstitution · Randomized groups
+- Comparison — GM-CSF, GM-CSF plus G-CSF and G-CSF alone
+- Denominator — 206 randomized. Group-specific endpoint counts are unavailable in the abstract.
+- Window — First 100 days after transplant
+- Limits — A separate analysis concerned response to treatment in participants who developed infection. It uses a selected subset.
+
+[Wan 2015](SOURCES.md#26392095) · PMID-26392095 · [PMID 26392095](https://pubmed.ncbi.nlm.nih.gov/26392095/)
+
+Abstract · Abstract, primary outcomes and Results
+
+Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+
+[Measurement index and dictionary terms](MEASURES.md#wan-fungal)
+
+<a id="wan-mortality"></a>
+### wan-mortality · Deaths attributed to invasive fungal disease
+
+**Reported mortality attributed to fungal disease was 1.47%, 1.45% and 11.59%, respectively.** Three-group P = .016. No effect interval in the abstract.
+
+- Three-group randomized prevention trial · Recipients of allogeneic hematopoietic stem cell transplants · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Death or survival · Defined study endpoint · Fungal · Care after immune reconstitution · Randomized groups
+- Comparison — GM-CSF, GM-CSF plus G-CSF and G-CSF alone
+- Denominator — Three groups drawn from 206 randomized recipients. The abstract omits numbers at risk by visit.
+- Window — Median follow-up 600 days
+- Limits — This longer analysis has a different endpoint from disease incidence through day 100. It does not give the proportion of diagnosed patients who died.
+
+[Wan 2015](SOURCES.md#26392095) · PMID-26392095 · [PMID 26392095](https://pubmed.ncbi.nlm.nih.gov/26392095/)
+
+Abstract · Abstract, later cause-specific mortality
+
+Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+
+[Measurement index and dictionary terms](MEASURES.md#wan-mortality)
 
 ## CONTEXT
 

@@ -739,6 +739,18 @@
     "access": "Abstract"
   },
   {
+    "title": "A Phase 3, Randomized, Placebo-controlled Trial of Filgrastim in Patients with Haematological Malignancies Undergoing Matched-related Allogeneic Bone Marrow Transplantation.",
+    "author": "Ernst",
+    "year": "2008",
+    "journal": "Arch Drug Inf",
+    "doi": "10.1111/j.1753-5174.2008.00013.x",
+    "pmc": "PMC2710993",
+    "id": "19639030",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19639030/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2710993/"
+  },
+  {
     "title": "Varicella-zoster virus-specific immune responses to herpes zoster in elderly participants in a trial of a clinically effective zoster vaccine.",
     "author": "Weinberg",
     "year": "2009",
@@ -1947,6 +1959,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Effect of Granulocyte-Macrophage Colony-Stimulating Factor on Prevention and Treatment of Invasive Fungal Disease in Recipients of Allogeneic Stem-Cell Transplantation: A Prospective Multicenter Randomized Phase IV Trial.",
+    "author": "Wan",
+    "year": "2015",
+    "journal": "J Clin Oncol",
+    "doi": "10.1200/jco.2014.60.5121",
+    "pmc": "",
+    "id": "26392095",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26392095/",
+    "access": "Abstract"
+  },
+  {
     "title": "Infection-Related Hospitalizations in Home Hemodialysis Patients.",
     "author": "Bi",
     "year": "2015",
@@ -2141,6 +2164,17 @@
     "id": "27367877",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27367877/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Randomized trial of micafungin versus fluconazole as prophylaxis against invasive fungal infections in hematopoietic stem cell transplant recipients.",
+    "author": "Park",
+    "year": "2016",
+    "journal": "J Infect",
+    "doi": "10.1016/j.jinf.2016.06.011",
+    "pmc": "",
+    "id": "27394404",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27394404/",
+    "access": "Abstract"
   },
   {
     "title": "High-dose influenza vaccine favors acute plasmablast responses rather than long-term cellular responses.",
@@ -2835,6 +2869,17 @@
     "pmc": "PMC6441630",
     "id": "30593798",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30593798/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Discontinuing cotrimoxazole preventive therapy in HIV-infected adults who are stable on antiretroviral treatment in Uganda (COSTOP): A randomised placebo controlled trial.",
+    "author": "Anywaine",
+    "year": "2018",
+    "journal": "PLoS One",
+    "doi": "10.1371/journal.pone.0206907",
+    "pmc": "PMC6312229",
+    "id": "30596666",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30596666/",
     "access": "Article and tables"
   },
   {
@@ -3759,6 +3804,18 @@
     "id": "34147519",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34147519/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Omidubicel vs standard myeloablative umbilical cord blood transplantation: results of a phase 3 randomized study.",
+    "author": "Horwitz",
+    "year": "2021",
+    "journal": "Blood",
+    "doi": "10.1182/blood.2021011719",
+    "pmc": "PMC9710469",
+    "id": "34157093",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34157093/",
+    "access": "Article result excerpt",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710469/"
   },
   {
     "title": "SARS-CoV-2 mRNA vaccines induce persistent human germinal centre responses.",
@@ -5553,6 +5610,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Placebo-controlled phase III trial of lenograstim in bone-marrow transplantation.",
+    "author": "Gisselbrecht",
+    "year": "1994",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(94)91579-2",
+    "pmc": "",
+    "id": "7510813",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7510813/",
+    "access": "Abstract"
+  },
+  {
     "title": "Immunological factors and risk of infection in plateau phase myeloma.",
     "author": "Hargreaves",
     "year": "1995",
@@ -5834,6 +5902,17 @@
     "access": "Registry results",
     "doi": "",
     "pmc": ""
+  },
+  {
+    "id": "NCT02730299",
+    "title": "Omidubicel compared with standard umbilical cord blood transplantation in hematologic malignancies",
+    "author": "Gamida Cell",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT02730299?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results"
   },
   {
     "id": "NCT02847598",

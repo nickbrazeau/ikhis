@@ -878,3 +878,20 @@ ch-sot-burden	-	-	Clinical follow-up	Health care use	Clinical and laboratory cri
 ch-sot-people	-	-	Clinical follow-up	Any infection	Clinical and laboratory criteria	Viral	Established immune alteration	Observational groups
 ch-sot-icu	-	-	Clinical follow-up	Health care use	Clinical and laboratory criteria	Viral	Course in diagnosed cases	Descriptive follow-up
 ch-sot-deaths	-	-	Clinical follow-up	Death or survival	Clinical and laboratory criteria	Viral	Course in diagnosed cases	Descriptive follow-up
+costop-episodes	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Randomized groups
+costop-first	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Randomized groups
+costop-small	-	-	Clinical follow-up	Any infection	Clinical assessment	Parasitic	Assigned prevention or vaccine	Randomized groups
+cord-expanded-anc	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-
+cord-expanded-events	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Several specified classes	Care after immune reconstitution	Randomized groups
+cord-expanded-risk	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Several specified classes	Care after immune reconstitution	Randomized groups
+cord-expanded-days	-	-	Clinical follow-up	Health care use	Defined study endpoint	No organism assigned	Care after immune reconstitution	Randomized groups
+park-ifd	-	-	Clinical follow-up	New event	Defined study endpoint	Fungal	Care after immune reconstitution	Randomized groups
+park-switch	-	-	Clinical follow-up	Indirect indicator	Defined study endpoint	No organism assigned	Care after immune reconstitution	Randomized groups
+park-survival	-	-	Clinical follow-up	Death or survival	Defined study endpoint	No organism assigned	Care after immune reconstitution	Randomized groups
+marrow-anc	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-
+marrow-fever	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	No organism assigned	Care after immune reconstitution	Randomized groups
+marrow-antibiotics	-	-	Clinical follow-up	Indirect indicator	Defined study endpoint	No organism assigned	Care after immune reconstitution	Randomized groups
+lenograstim-anc	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-
+lenograstim-illness	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Care after immune reconstitution	Randomized groups
+wan-fungal	-	-	Clinical follow-up	New event	Defined study endpoint	Fungal	Care after immune reconstitution	Randomized groups
+wan-mortality	-	-	Clinical follow-up	Death or survival	Defined study endpoint	Fungal	Care after immune reconstitution	Randomized groups

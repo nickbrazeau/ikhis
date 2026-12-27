@@ -440,5 +440,34 @@
       "fi-kt-mortality",
       "renal-recall"
     ]
+  },
+  {
+    "id": "malaria-first",
+    "name": "First illness and repeat episodes in preventive care",
+    "entry": "inflammation-followup",
+    "start": "Why does one trial give several different numbers for malaria?",
+    "reading": "The first-event analysis stops counting after the first illness. The episode analysis counts recurrences. The smaller immunology study observed four cases. None of these comparisons establishes a link from a person’s inflammatory marker to later illness.",
+    "observations": [
+      "costop-first",
+      "costop-episodes",
+      "costop-small",
+      "costop-primary",
+      "costop-inflammation"
+    ]
+  },
+  {
+    "id": "cord-early",
+    "name": "Early infections after cord blood transplantation",
+    "entry": "engraftment-time",
+    "start": "The trial reports earlier count recovery alongside fewer combined infections. What connects them?",
+    "reading": "The treatment assignment is shared. Check the registry counts against the article’s time-based estimate, then compare the separate marrow trial where fever and antibiotic days were imprecise.",
+    "observations": [
+      "cord-expanded-risk",
+      "cord-expanded-events",
+      "cord-expanded-anc",
+      "marrow-anc",
+      "marrow-fever",
+      "marrow-antibiotics"
+    ]
   }
 ]

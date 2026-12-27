@@ -25,7 +25,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | BLANTYRE-MENINGITIS | [12133656](#12133656) · [14670782](#14670782) |
 | BLANTYRE-PTB | [32102951](#32102951) · [34937802](#34937802) |
 | COMMUNITY-2022 | [36103621](#36103621) · [36949041](#36949041) |
-| COSTOP | [31714954](#31714954) · [26558729](#26558729) |
+| COSTOP | [31714954](#31714954) · [26558729](#26558729) · [30596666](#30596666) |
 | DUKE-ATHYMIA | [34362576](#34362576) · [42205539](#42205539) |
 | FRENCH-SCN-REGISTRY | [34340247](#34340247) · [15642668](#15642668) · [26261239](#26261239) |
 | ISRCTN10980107 | [35472304](#35472304) · [39351379](#39351379) |
@@ -57,6 +57,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT02247739 | [28754491](#28754491) · [NCT02247739](#nct02247739) |
 | NCT02297542 | [32500087](#32500087) · [33430191](#33430191) · [35441156](#35441156) |
 | NCT02435849 | [29385370](#29385370) · [36399695](#36399695) · [42525896](#42525896) |
+| NCT02730299 | [NCT02730299](#nct02730299) · [34157093](#34157093) |
 | NCT02847598-A | [40488251](#40488251) · [36069871](#36069871) · [NCT02847598](#nct02847598) |
 | NCT04038047 | [37845149](#37845149) · [36976651](#36976651) |
 | NCT04193189 | [39616603](#39616603) · [40601334](#40601334) · [NCT04193189](#nct04193189) |
@@ -165,6 +166,19 @@ Haematologica · [PMID 29519862](https://pubmed.ncbi.nlm.nih.gov/29519862/) · [
 - Study · DANISH-CLL-REGISTRY · [First pretreatment blood culture](EVIDENCE.md#p05-p6)
 - Participant groups · Older adults (study description)
 - Reported setting · Denmark
+
+<a id="30596666"></a>
+### Anywaine 2018 · 30596666
+
+**Discontinuing cotrimoxazole preventive therapy in HIV-infected adults who are stable on antiretroviral treatment in Uganda (COSTOP): A randomised placebo controlled trial.**
+
+PLoS One · [PMID 30596666](https://pubmed.ncbi.nlm.nih.gov/30596666/) · [DOI](https://doi.org/10.1371/journal.pone.0206907) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6312229/) · Article and tables
+
+- Study · COSTOP · [First episode of confirmed clinical malaria in the parent report](EVIDENCE.md#costop-first)
+- Participant groups · Adults (study description)
+- Reported setting · Uganda
+- PubMed age headings · Adult · Middle Aged
+- Registered studies · [ISRCTN44723643](#reg-isrctn44723643)
 
 <a id="17109348"></a>
 ### Auckland 2006 · 17109348
@@ -1653,6 +1667,16 @@ Arch Surg · [PMID 17178961](https://pubmed.ncbi.nlm.nih.gov/17178961/) · [DOI]
 - Reported setting · United States
 - PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Middle Aged
 
+<a id="19639030"></a>
+### Ernst 2008 · 19639030
+
+**A Phase 3, Randomized, Placebo-controlled Trial of Filgrastim in Patients with Haematological Malignancies Undergoing Matched-related Allogeneic Bone Marrow Transplantation.**
+
+Arch Drug Inf · [PMID 19639030](https://pubmed.ncbi.nlm.nih.gov/19639030/) · [DOI](https://doi.org/10.1111/j.1753-5174.2008.00013.x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2710993/) · Article and tables
+
+- Study · PMID-19639030 · [Time to reach the trial’s neutrophil count threshold](EVIDENCE.md#marrow-anc) · [Days with neutropenic fever](EVIDENCE.md#marrow-fever) · [Days on intravenous antibiotics outside prophylaxis](EVIDENCE.md#marrow-antibiotics)
+- Reported setting · Multi-country
+
 <a id="28608756"></a>
 ### Esquivel 2017 · 28608756
 
@@ -1899,6 +1923,18 @@ BMJ Open · [PMID 30413497](https://pubmed.ncbi.nlm.nih.gov/30413497/) · [DOI](
 - Reported setting · United Kingdom
 - PubMed age headings · Adolescent · Child · Child, Preschool · Infant
 
+<a id="nct02730299"></a>
+### Gamida Cell · NCT02730299
+
+**Omidubicel compared with standard umbilical cord blood transplantation in hematologic malignancies**
+
+ClinicalTrials.gov · [NCT02730299](https://clinicaltrials.gov/study/NCT02730299?tab=results) · Registry results
+
+- Study · NCT02730299 · [Time to neutrophil engraftment with donor cells](EVIDENCE.md#cord-expanded-anc) · [Participants with a qualifying bacterial or fungal infection](EVIDENCE.md#cord-expanded-events) · [Days alive outside the hospital](EVIDENCE.md#cord-expanded-days)
+- Participant groups · Children and adolescents, Adults (registry baseline)
+- Reported setting · Multi-country
+- Registered studies · [NCT02730299](#reg-nct02730299)
+
 <a id="40532705"></a>
 ### Ganesan 2025 · 40532705
 
@@ -1966,6 +2002,17 @@ J Allergy Clin Immunol · [PMID 28870461](https://pubmed.ncbi.nlm.nih.gov/288704
 - Reported setting · United States
 - PubMed age headings · Adolescent · Child
 - Registered studies · [NCT01430403](#reg-nct01430403)
+
+<a id="7510813"></a>
+### Gisselbrecht 1994 · 7510813
+
+**Placebo-controlled phase III trial of lenograstim in bone-marrow transplantation.**
+
+Lancet · [PMID 7510813](https://pubmed.ncbi.nlm.nih.gov/7510813/) · [DOI](https://doi.org/10.1016/s0140-6736%2894%2991579-2) · Abstract
+
+- Study · PMID-7510813 · [Time to recovery at two neutrophil thresholds](EVIDENCE.md#lenograstim-anc) · [Days with infection and the separate sepsis comparison](EVIDENCE.md#lenograstim-illness)
+- Participant groups · Children and adolescents, Adults (study description)
+- PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Child · Child, Preschool
 
 <a id="nct00226499"></a>
 ### GlaxoSmithKline · NCT00226499
@@ -2404,6 +2451,19 @@ Surgery · [PMID 1641768](https://pubmed.ncbi.nlm.nih.gov/1641768/) · Abstract
 - Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged
 
+<a id="34157093"></a>
+### Horwitz 2021 · 34157093
+
+**Omidubicel vs standard myeloablative umbilical cord blood transplantation: results of a phase 3 randomized study.**
+
+Blood · [PMID 34157093](https://pubmed.ncbi.nlm.nih.gov/34157093/) · [DOI](https://doi.org/10.1182/blood.2021011719) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9710469/) · Article result excerpt
+
+- Study · NCT02730299 · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
+- Registered studies · [NCT02730299](#reg-nct02730299)
+
 <a id="37362086"></a>
 ### Hovd 2023 · 37362086
 
@@ -2716,7 +2776,7 @@ Am J Gastroenterol · [PMID 38994835](https://pubmed.ncbi.nlm.nih.gov/38994835/)
 
 AIDS · [PMID 26558729](https://pubmed.ncbi.nlm.nih.gov/26558729/) · [DOI](https://doi.org/10.1097/qad.0000000000000956) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4732005/) · Prior full-text extraction
 
-- Study · COSTOP · [Clinical malaria episodes with fever and microscopy evidence](EVIDENCE.md#costop-malaria)
+- Study · COSTOP · [Clinical malaria episodes with fever and microscopy evidence](EVIDENCE.md#costop-malaria) · [Rate of clinical malaria including repeat episodes](EVIDENCE.md#costop-episodes)
 - Participant groups · Adults (study description)
 - Reported setting · Uganda
 - PubMed age headings · Adult · Middle Aged
@@ -2975,7 +3035,7 @@ N Engl J Med · [PMID 33264546](https://pubmed.ncbi.nlm.nih.gov/33264546/) · [D
 
 J Infect Dis · [PMID 31714954](https://pubmed.ncbi.nlm.nih.gov/31714954/) · [DOI](https://doi.org/10.1093/infdis/jiz494) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7336573/) · Prior full-text extraction
 
-- Study · COSTOP · [Plasma lipopolysaccharide at month 12](EVIDENCE.md#costop-primary) · [Plasma interleukin-6 during follow-up](EVIDENCE.md#costop-inflammation)
+- Study · COSTOP · [Plasma lipopolysaccharide at month 12](EVIDENCE.md#costop-primary) · [Plasma interleukin-6 during follow-up](EVIDENCE.md#costop-inflammation) · [Malaria cases during the immunology substudy](EVIDENCE.md#costop-small)
 - Participant groups · Adults (study description)
 - Reported setting · Uganda
 - PubMed age headings · Adult · Middle Aged
@@ -4219,6 +4279,18 @@ Nat Med · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [DOI](h
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Young Adult
 - Registered studies · [NCT02755948](#reg-nct02755948) · [NCT04204993](#reg-nct04204993)
+
+<a id="27394404"></a>
+### Park 2016 · 27394404
+
+**Randomized trial of micafungin versus fluconazole as prophylaxis against invasive fungal infections in hematopoietic stem cell transplant recipients.**
+
+J Infect · [PMID 27394404](https://pubmed.ncbi.nlm.nih.gov/27394404/) · [DOI](https://doi.org/10.1016/j.jinf.2016.06.011) · Abstract
+
+- Study · PARK2016 · [Proven or probable invasive fungal infection](EVIDENCE.md#park-ifd) · [Participants who needed to change antifungal agents before engraftment](EVIDENCE.md#park-switch) · [Deaths in the first 100 days](EVIDENCE.md#park-survival)
+- Participant groups · Adults (study description)
+- Reported setting · South Korea
+- PubMed age headings · Adult · Middle Aged · Young Adult
 
 <a id="31874182"></a>
 ### Passerini 2020 · 31874182
@@ -5810,6 +5882,16 @@ Pediatrics · [PMID 7770303](https://pubmed.ncbi.nlm.nih.gov/7770303/) · [DOI](
 - Reported setting · United States
 - PubMed age headings · Child · Child, Preschool · Infant
 
+<a id="26392095"></a>
+### Wan 2015 · 26392095
+
+**Effect of Granulocyte-Macrophage Colony-Stimulating Factor on Prevention and Treatment of Invasive Fungal Disease in Recipients of Allogeneic Stem-Cell Transplantation: A Prospective Multicenter Randomized Phase IV Trial.**
+
+J Clin Oncol · [PMID 26392095](https://pubmed.ncbi.nlm.nih.gov/26392095/) · [DOI](https://doi.org/10.1200/jco.2014.60.5121) · Abstract
+
+- Study · PMID-26392095 · [Cumulative incidence of proven or probable disease](EVIDENCE.md#wan-fungal) · [Deaths attributed to invasive fungal disease](EVIDENCE.md#wan-mortality)
+- PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
+
 <a id="21571150"></a>
 ### Wang 2011 · 21571150
 
@@ -6303,7 +6385,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ISRCTN
 - Age eligibility · 18 Years – 59 Years
 - Registry location summary · Uganda
-- Linked reports · [26558729](#26558729) · [31714954](#31714954)
+- Linked reports · [26558729](#26558729) · [30596666](#30596666) · [31714954](#31714954)
 
 <a id="reg-isrctn45176516"></a>
 ### [ISRCTN45176516](https://www.isrctn.com/ISRCTN45176516) · CLARITY IBD · Infection and antibody responses during biologic treatment
@@ -6964,6 +7046,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 60 Months
 - Registry location summary · Multi-country
 - Linked reports · [33264546](#33264546)
+
+<a id="reg-nct02730299"></a>
+### [NCT02730299](https://clinicaltrials.gov/study/NCT02730299) · Stem Cell Transplantation With NiCord® (Omidubicel) vs Standard UCB in Patients With Leukemia, Lymphoma, and MDS
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 12 Years – 65 Years
+- Registry location summary · Multi-country
+- Linked reports · [34157093](#34157093) · [NCT02730299](#nct02730299)
 
 <a id="reg-nct02755649"></a>
 ### [NCT02755649](https://clinicaltrials.gov/study/NCT02755649) · A Study to Assess the Efficacy and Safety of Dupilumab in Participants With Severe Atopic Dermatitis (AD) That Are Not Controlled With Oral Cyclosporine A (CSA) or for Those Who Cannot Take Oral CSA Because it is Not Medically Advisable

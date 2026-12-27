@@ -82,6 +82,16 @@
           "scn-dental",
           "scn-exam"
         ]
+      },
+      {
+        "heading": "Which recovery did the trial measure?",
+        "text": "One cord blood trial reported earlier donor neutrophil recovery and fewer first qualifying infections. The combined endpoint included bacterial and fungal events. In a marrow trial, count recovery separated the groups more clearly than days with fever.",
+        "observations": [
+          "cord-expanded-anc",
+          "cord-expanded-risk",
+          "marrow-anc",
+          "marrow-fever"
+        ]
       }
     ]
   },

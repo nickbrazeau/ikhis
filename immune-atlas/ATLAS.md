@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-165 questions across 12 families · 879 observations · 516 source records · 850 terms
+167 questions across 12 families · 896 observations · 523 source records · 856 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 516 source records, 163 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 523 source records, 166 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
-| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) |
+| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
@@ -92,6 +92,12 @@ Read the comparisons · [Cumulative incidence and time to neutrophil recovery](E
 In a family affected by congenital neutropenia, three relatives had gum disease despite normal reported blood counts. Another series included two people who had lost all their teeth. A current blood count and accumulated tissue damage cover different periods. Neither series tested the plasma marker as a predictor of future disease.
 
 Read the comparisons · [Plasma concentration of the neutrophil granule protein hCAP-18](EVIDENCE.md#scn-plasma) · [Periodontal disease with a normal reported blood count](EVIDENCE.md#scn-dental) · [Periodontal status and history of tooth loss](EVIDENCE.md#scn-exam)
+
+**Which recovery did the trial measure?**
+
+One cord blood trial reported earlier donor neutrophil recovery and fewer first qualifying infections. The combined endpoint included bacterial and fungal events. In a marrow trial, count recovery separated the groups more clearly than days with fever.
+
+Read the comparisons · [Time to neutrophil engraftment with donor cells](EVIDENCE.md#cord-expanded-anc) · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk) · [Time to reach the trial’s neutrophil count threshold](EVIDENCE.md#marrow-anc) · [Days with neutropenic fever](EVIDENCE.md#marrow-fever)
 
 **Open question** — Does a change in cell function explain the clinical effect among people whose circulating counts recover to similar levels?
 
@@ -268,7 +274,7 @@ Shared study labels · KOSAKA-TC
 
 Dictionary · [Maintain the supply of circulating neutrophils](DICTIONARY.md#fn.maintain-neutrophil-supply) · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemotherapy) · [Febrile neutropenia](DICTIONARY.md#event.fn) · [Pegfilgrastim](DICTIONARY.md#drug.pegfilgrastim)
 
-Related questions · [Circulating neutrophils](#neutrophil-supply) · [CD4 recovery and clinical benefit](#cd4-restoration)
+Related questions · [Circulating neutrophils](#neutrophil-supply) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Timing of neutrophil recovery](#engraftment-time)
 
 [Back to Renewal](#f01) · [All questions](ATLAS.md)
 
@@ -372,7 +378,57 @@ Shared study labels · NCT00412360
 
 Dictionary · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [Maintain the supply of circulating neutrophils](DICTIONARY.md#fn.maintain-neutrophil-supply) · [Umbilical cord blood transplantation](DICTIONARY.md#pt.cord-graft) · [Neutrophil engraftment](DICTIONARY.md#read.engraftment) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct)
 
-Related questions · [Rebuilding the adult T-cell pool](#adult-renewal) · [New T cells in infancy](#infant-reconstitution) · [Natural killer cell recovery](#nk-recovery)
+Related questions · [Rebuilding the adult T-cell pool](#adult-renewal) · [New T cells in infancy](#infant-reconstitution) · [Natural killer cell recovery](#nk-recovery) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
+<a id="engraftment-time"></a>
+### Timing of neutrophil recovery
+
+**When neutrophils return sooner, does the clinical course change too?**
+
+**HOST** — In a randomized cord blood trial, neutrophil engraftment took a median of 12 vs 22 days. Two trials of growth factors after marrow transplantation also found earlier count recovery.
+
+Evidence · [Time to neutrophil engraftment with donor cells](EVIDENCE.md#cord-expanded-anc) · [Time to reach the trial’s neutrophil count threshold](EVIDENCE.md#marrow-anc) · [Time to recovery at two neutrophil thresholds](EVIDENCE.md#lenograstim-anc)
+
+**PATHOGEN** — In the cord blood trial, cumulative incidence of a first qualifying infection was 37% vs 57%. A marrow trial found no clear difference in days with neutropenic fever or antibiotic use. Another reported fewer days with infection but described similar sepsis outcomes.
+
+Evidence · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk) · [Participants with a qualifying bacterial or fungal infection](EVIDENCE.md#cord-expanded-events) · [Days alive outside the hospital](EVIDENCE.md#cord-expanded-days) · [Days with neutropenic fever](EVIDENCE.md#marrow-fever) · [Days on intravenous antibiotics outside prophylaxis](EVIDENCE.md#marrow-antibiotics) · [Days with infection and the separate sepsis comparison](EVIDENCE.md#lenograstim-illness)
+
+Shared study labels · NCT02730299 · PMID-19639030 · PMID-7510813
+
+**Shared trial** — Count recovery, febrile illness and a documented infection measure different stages of recovery. Even within a trial, the clinical analysis may include a different set of participants.
+
+**Limits** — The graft comparison changes multiple cell populations. Group-level changes in two endpoints cannot establish that the earlier count recovery explained fewer infections. The infection endpoint combines two disease classes.
+
+Dictionary · [Maintain the supply of circulating neutrophils](DICTIONARY.md#fn.maintain-neutrophil-supply) · [Neutrophil engraftment](DICTIONARY.md#read.engraftment) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [Omidubicel](DICTIONARY.md#pt.expanded-cord) · [First qualifying bacterial or fungal infection](DICTIONARY.md#event.bacterial-fungal) · [Febrile neutropenia](DICTIONARY.md#event.fn)
+
+Related questions · [Recovery after cord blood transplantation](#cord-blood) · [Infection during marrow recovery](#post-graft-infection) · [Supply during chemotherapy](#chemotherapy-recovery) · [Circulating neutrophils](#neutrophil-supply)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
+<a id="post-graft-infection"></a>
+### Infection during marrow recovery
+
+**Do post-transplant infection endpoints describe the same event across trials?**
+
+**HOST** — A graft trial measured recovery of the donor neutrophil population and recorded infections in the same randomized groups.
+
+Evidence · [Time to neutrophil engraftment with donor cells](EVIDENCE.md#cord-expanded-anc)
+
+**PATHOGEN** — The cord trial combined specified bacterial infections and invasive fungal disease. A separate antifungal trial counted proven or probable cases in its primary endpoint. A growth-factor trial distinguished early occurrence from later deaths attributed to fungal disease.
+
+Evidence · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk) · [Participants with a qualifying bacterial or fungal infection](EVIDENCE.md#cord-expanded-events) · [Proven or probable invasive fungal infection](EVIDENCE.md#park-ifd) · [Participants who needed to change antifungal agents before engraftment](EVIDENCE.md#park-switch) · [Deaths in the first 100 days](EVIDENCE.md#park-survival) · [Cumulative incidence of proven or probable disease](EVIDENCE.md#wan-fungal) · [Deaths attributed to invasive fungal disease](EVIDENCE.md#wan-mortality)
+
+Shared study labels · NCT02730299
+
+**Shared trial** — A treatment change before engraftment can occur without a confirmed case. Among patients receiving preventive care, a study can count fewer deaths without detecting fewer incident cases.
+
+**Limits** — Keep case certainty, time at risk and treatment strategy visible. The reports do not establish an isolated effect of neutrophil count on fungal disease or a common definition across trials.
+
+Dictionary · [Maintain the supply of circulating neutrophils](DICTIONARY.md#fn.maintain-neutrophil-supply) · [Neutrophil engraftment](DICTIONARY.md#read.engraftment) · [Invasive fungal disease](DICTIONARY.md#ev.invasive-fungal-disease) · [Case definition version](DICTIONARY.md#da.case-definition-version) · [Antifungal prophylaxis](DICTIONARY.md#pt.antifungal-prophylaxis)
+
+Related questions · [Timing of neutrophil recovery](#engraftment-time) · [Recovery after cord blood transplantation](#cord-blood) · [Activity after ingestion](#after-engulfment)
 
 [Back to Renewal](#f01) · [All questions](ATLAS.md)
 
@@ -4022,13 +4078,13 @@ Related questions · [Sensing a change in temperature](#cold-sensing) · [Early 
 
 Evidence · [Plasma lipopolysaccharide at month 12](EVIDENCE.md#costop-primary) · [Plasma interleukin-6 during follow-up](EVIDENCE.md#costop-inflammation)
 
-**PATHOGEN** — The parent trial recorded 453 episodes of clinical malaria in 362 people. Fever and blood microscopy were both required. Episode rates differed between the randomized groups.
+**PATHOGEN** — The substudy recorded two cases in each group. Across the parent trial, 362 participants experienced 453 episodes. One paper compared time to the first episode. Another counted repeated episodes.
 
-Evidence · [Clinical malaria episodes with fever and microscopy evidence](EVIDENCE.md#costop-malaria)
+Evidence · [Malaria cases during the immunology substudy](EVIDENCE.md#costop-small) · [First episode of confirmed clinical malaria in the parent report](EVIDENCE.md#costop-first) · [Rate of clinical malaria including repeat episodes](EVIDENCE.md#costop-episodes) · [Clinical malaria episodes with fever and microscopy evidence](EVIDENCE.md#costop-malaria)
 
 Shared study labels · COSTOP
 
-**Shared trial** — Shared treatment assignment connects these reports. The host substudy asks about inflammation. The clinical analysis includes recurrent illness and a much larger population.
+**Shared trial** — The main report gives group percentages of 25.3% and 7.9% with any episode. The malaria report gives 24% and 9%. Both describe the same trial. The hazard ratio for a first event and the rate ratio for all events answer different questions.
 
 **Limits** — The prevention strategy can affect clinical events independently of the biomarkers. No analysis here tests whether the marker in a given person preceded or mediated a later event.
 

@@ -5584,5 +5584,68 @@
     "aliases": [
       "ICU admission"
     ]
+  },
+  {
+    "id": "design.first-event",
+    "label": "Time to first event",
+    "definition": "The interval from a specified starting point to the first qualifying occurrence. People without an observed event may contribute time up to a censoring date.",
+    "apart": "A person contributes at most one event. An analysis of all episodes can keep counting subsequent illness in the same person.",
+    "type": "design or analysis term",
+    "aliases": [
+      "First occurrence",
+      "Time to event"
+    ]
+  },
+  {
+    "id": "pt.expanded-cord",
+    "label": "Omidubicel",
+    "definition": "A cord blood graft containing an expanded progenitor cell component alongside other cells from the same cord blood unit.",
+    "apart": "The comparison between grafts changes more than the number of circulating neutrophils. It cannot isolate the effect of an individual cell type.",
+    "type": "perturbation",
+    "aliases": [
+      "NiCord",
+      "Omisirge"
+    ]
+  },
+  {
+    "id": "design.cumulative-risk",
+    "label": "Cumulative incidence with competing events",
+    "definition": "Estimated probability that a given event occurs by a stated time when another event can prevent it from occurring.",
+    "apart": "A ratio of recorded cases to everyone randomized can differ from a time-based estimate. Check the time origin and handling of deaths, follow-up and transplant receipt.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Cumulative incidence function",
+      "Competing risk"
+    ]
+  },
+  {
+    "id": "event.bacterial-fungal",
+    "label": "First qualifying bacterial or fungal infection",
+    "definition": "A combined endpoint that counts the first bacterial infection meeting the trial’s severity rule or an invasive fungal infection within the study window.",
+    "apart": "A difference in the combined outcome need not apply to both components. The study must specify bacterial severity and how it identifies fungal disease.",
+    "type": "clinical event",
+    "aliases": [
+      "Combined bacterial and fungal endpoint"
+    ]
+  },
+  {
+    "id": "event.alive-out",
+    "label": "Days alive and out of hospital",
+    "definition": "Days a participant spends alive outside an inpatient setting over a specified period.",
+    "apart": "Death, length of initial stay and repeat admissions all contribute. It cannot identify the number of days with infection.",
+    "type": "clinical event",
+    "aliases": [
+      "Hospital-free days alive"
+    ]
+  },
+  {
+    "id": "event.drug-change",
+    "label": "Change of anti-infective treatment",
+    "definition": "A change in the agent used to prevent or treat infection during a defined interval of care.",
+    "apart": "Toxicity, interactions and clinical concern can change treatment without a confirmed infection.",
+    "type": "clinical event",
+    "aliases": [
+      "Switch of antifungal agent"
+    ]
   }
 ]

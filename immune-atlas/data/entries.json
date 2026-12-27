@@ -206,7 +206,8 @@
     "boundary": "The comparison applies to one regimen, case definition and analysis population. The three outcomes share patients. They cannot be counted as three replications.",
     "related": [
       "neutrophil-supply",
-      "cd4-restoration"
+      "cd4-restoration",
+      "engraftment-time"
     ]
   },
   {
@@ -337,7 +338,78 @@
     "related": [
       "adult-renewal",
       "infant-reconstitution",
-      "nk-recovery"
+      "nk-recovery",
+      "engraftment-time",
+      "post-graft-infection"
+    ]
+  },
+  {
+    "id": "engraftment-time",
+    "family": "F01",
+    "name": "Timing of neutrophil recovery",
+    "question": "When neutrophils return sooner, does the clinical course change too?",
+    "link": "Shared trial",
+    "observations": [
+      "cord-expanded-anc",
+      "cord-expanded-risk",
+      "cord-expanded-events",
+      "cord-expanded-days",
+      "marrow-anc",
+      "marrow-fever",
+      "marrow-antibiotics",
+      "lenograstim-anc",
+      "lenograstim-illness"
+    ],
+    "terms": [
+      "fn.maintain-neutrophil-supply",
+      "read.engraftment",
+      "pt.g-csf",
+      "pt.expanded-cord",
+      "event.bacterial-fungal",
+      "event.fn"
+    ],
+    "host": "In a randomized cord blood trial, neutrophil engraftment took a median of 12 vs 22 days. Two trials of growth factors after marrow transplantation also found earlier count recovery.",
+    "clinical": "In the cord blood trial, cumulative incidence of a first qualifying infection was 37% vs 57%. A marrow trial found no clear difference in days with neutropenic fever or antibiotic use. Another reported fewer days with infection but described similar sepsis outcomes.",
+    "reading": "Count recovery, febrile illness and a documented infection measure different stages of recovery. Even within a trial, the clinical analysis may include a different set of participants.",
+    "boundary": "The graft comparison changes multiple cell populations. Group-level changes in two endpoints cannot establish that the earlier count recovery explained fewer infections. The infection endpoint combines two disease classes.",
+    "related": [
+      "cord-blood",
+      "post-graft-infection",
+      "chemotherapy-recovery",
+      "neutrophil-supply"
+    ]
+  },
+  {
+    "id": "post-graft-infection",
+    "family": "F01",
+    "name": "Infection during marrow recovery",
+    "question": "Do post-transplant infection endpoints describe the same event across trials?",
+    "link": "Shared trial",
+    "observations": [
+      "cord-expanded-anc",
+      "cord-expanded-risk",
+      "cord-expanded-events",
+      "park-ifd",
+      "park-switch",
+      "park-survival",
+      "wan-fungal",
+      "wan-mortality"
+    ],
+    "terms": [
+      "fn.maintain-neutrophil-supply",
+      "read.engraftment",
+      "ev.invasive-fungal-disease",
+      "da.case-definition-version",
+      "pt.antifungal-prophylaxis"
+    ],
+    "host": "A graft trial measured recovery of the donor neutrophil population and recorded infections in the same randomized groups.",
+    "clinical": "The cord trial combined specified bacterial infections and invasive fungal disease. A separate antifungal trial counted proven or probable cases in its primary endpoint. A growth-factor trial distinguished early occurrence from later deaths attributed to fungal disease.",
+    "reading": "A treatment change before engraftment can occur without a confirmed case. Among patients receiving preventive care, a study can count fewer deaths without detecting fewer incident cases.",
+    "boundary": "Keep case certainty, time at risk and treatment strategy visible. The reports do not establish an isolated effect of neutrophil count on fungal disease or a common definition across trials.",
+    "related": [
+      "engraftment-time",
+      "cord-blood",
+      "after-engulfment"
     ]
   },
   {
@@ -4308,6 +4380,9 @@
     "observations": [
       "costop-primary",
       "costop-inflammation",
+      "costop-small",
+      "costop-first",
+      "costop-episodes",
       "costop-malaria"
     ],
     "terms": [
@@ -4318,8 +4393,8 @@
       "fn.limit-activation"
     ],
     "host": "In a substudy of adults with HIV in Uganda, the primary plasma marker did not clearly differ between groups at one year. A separate longitudinal model suggested a difference in IL-6.",
-    "clinical": "The parent trial recorded 453 episodes of clinical malaria in 362 people. Fever and blood microscopy were both required. Episode rates differed between the randomized groups.",
-    "reading": "Shared treatment assignment connects these reports. The host substudy asks about inflammation. The clinical analysis includes recurrent illness and a much larger population.",
+    "clinical": "The substudy recorded two cases in each group. Across the parent trial, 362 participants experienced 453 episodes. One paper compared time to the first episode. Another counted repeated episodes.",
+    "reading": "The main report gives group percentages of 25.3% and 7.9% with any episode. The malaria report gives 24% and 9%. Both describe the same trial. The hazard ratio for a first event and the rate ratio for all events answer different questions.",
     "boundary": "The prevention strategy can affect clinical events independently of the biomarkers. No analysis here tests whether the marker in a given person preceded or mediated a later event.",
     "related": [
       "gut-regulation",
