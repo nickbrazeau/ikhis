@@ -659,5 +659,19 @@
     "sequence": "The UK study recorded 71 treatment courses in 59 people. One six-month response assessment included only three people still taking the treatment. The safety analysis included all courses for up to a year.",
     "finding": "All three met a composite response criterion. Infection was reported in 25 courses across the full study.",
     "limit": "An adverse event could precede the response assessment or end a course. The totals do not say how many of the three responders experienced an infection."
+  },
+  {
+    "id": "srl-window",
+    "name": "Influenza after the Cambridge vaccine assessment",
+    "questions": [
+      "maintenance-vaccine"
+    ],
+    "measurement": "srl-flu-breadth",
+    "clinical": "srl-flu-season",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "Investigators assessed titers four weeks after vaccination and described the following influenza season.",
+    "finding": "Nine and five recipients in the two groups reached all three thresholds. No influenza illness was reported in the cohort.",
+    "limit": "The reporting method, number under complete surveillance and any link between infection and an individual result are unspecified."
   }
 ]

@@ -748,6 +748,24 @@
     "limit": "A survivor comparison omits early deaths. Follow-up after diagnosis cannot establish which immune alteration changed the chance of acquiring infection."
   },
   {
+    "id": "organ-regimen",
+    "name": "Maintenance therapy and CMV after kidney transplantation",
+    "group": "Transplantation and cell therapy",
+    "observations": [
+      "srl-antigen",
+      "srl-recurrence"
+    ],
+    "terms": [
+      "state.kidney",
+      "drug.sirolimus",
+      "drug.mpa",
+      "og.cytomegalovirus"
+    ],
+    "who": "One trial began in older kidney recipients. The other began only after successful treatment of a first episode in selected CMV-positive adults.",
+    "comparison": "Distinguish the first post-transplant year from a year following randomization after a first CMV episode.",
+    "limit": "The first trial used antigen surveillance. The second grouped recurrent infection and disease. A shared drug name does not make the denominators interchangeable."
+  },
+  {
     "id": "kidney-care",
     "name": "Maintenance treatment after kidney transplantation",
     "group": "Transplantation and cell therapy",
@@ -803,7 +821,8 @@
       "sot-flu-symptoms",
       "sot-flu-screen",
       "sot-flu-admit",
-      "sot-boost-illness"
+      "sot-boost-illness",
+      "srl-flu-season"
     ],
     "terms": [
       "state.sot",

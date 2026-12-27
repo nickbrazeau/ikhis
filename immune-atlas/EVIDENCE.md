@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-560 HOST · 505 PATHOGEN · 111 CONTEXT
+564 HOST · 508 PATHOGEN · 111 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -11790,6 +11790,96 @@ Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
 
 [Measurement index and dictionary terms](MEASURES.md#reach3-lee-any)
 
+<a id="srl-flu-change"></a>
+### srl-flu-change · Rise in influenza antibody activity
+
+**Mean titers increased in each group for each of the three influenza antigens. The authors found no clear difference in the size of the rise between groups.** Within-group P &lt; 0.0005. The text provides no equivalence bound for the between-group comparison.
+
+- Volunteer vaccine substudy of two randomized comparisons. Background treatments and prior vaccination varied. · Liver or kidney transplant recipients from two randomized maintenance therapy studies in Cambridge · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Sirolimus versus a calcineurin inhibitor (tacrolimus or ciclosporin)
+- Denominator — 32 vaccinated recipients. Follow-up influenza titers were available for 15 taking sirolimus and 16 taking a calcineurin inhibitor.
+- Window — Before and four weeks after vaccination
+- Limits — The direction of change and the final level answer different questions. Most participants had been vaccinated previously.
+
+[Willcocks 2007](SOURCES.md#17578505) · CAMBRIDGE-GRAFT-VACCINE · [PMID 17578505](https://pubmed.ncbi.nlm.nih.gov/17578505/)
+
+Article and tables · Results, influenza comparison and Figure 2A–C
+
+> Catalog note · The influenza results give fewer controls with a qualifying titer to any antigen than with one to H3N2 alone. The discordant totals and the all-three comparison are kept separate.
+
+Questions · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine) · [A treatment name across three transplant studies](ATLAS.md#graft-regimen)
+
+[Measurement index and dictionary terms](MEASURES.md#srl-flu-change)
+
+<a id="srl-flu-breadth"></a>
+### srl-flu-breadth · Influenza antibody threshold for all three antigens
+
+**Nobody met the study threshold for all three antigens at baseline. At four weeks, 9/15 versus 5/16 met it for all three.** Reported logistic regression P = 0.221. No confidence interval for the treatment difference appears with this comparison.
+
+- Volunteer vaccine substudy of two randomized comparisons. Background treatments and prior vaccination varied. · Liver or kidney transplant recipients from two randomized maintenance therapy studies in Cambridge · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Sirolimus versus a calcineurin inhibitor (tacrolimus or ciclosporin)
+- Denominator — 32 vaccinated recipients. Follow-up influenza titers were available for 15 taking sirolimus and 16 taking a calcineurin inhibitor.
+- Window — Before and four weeks after vaccination
+- Limits — The unit is a person. Counting each antigen separately would give several correlated measurements per recipient.
+
+[Willcocks 2007](SOURCES.md#17578505) · CAMBRIDGE-GRAFT-VACCINE · [PMID 17578505](https://pubmed.ncbi.nlm.nih.gov/17578505/)
+
+Article and tables · Results, third influenza outcome, paragraph on all three antigens
+
+> Catalog note · The influenza results give fewer controls with a qualifying titer to any antigen than with one to H3N2 alone. The discordant totals and the all-three comparison are kept separate.
+
+Follow-up · [Influenza after the Cambridge vaccine assessment](FOLLOWUP.md#srl-window)
+
+Questions · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#srl-flu-breadth)
+
+<a id="srl-flu-any"></a>
+### srl-flu-any · Influenza antibody threshold for any antigen
+
+**The report gives 15/15 versus 12/16 with a qualifying titer to at least one antigen, but 15/15 versus 13/16 for H3N2 alone.** These counts cannot both describe the same control group using the stated rule. No comparison is endorsed here.
+
+- Volunteer vaccine substudy of two randomized comparisons. Background treatments and prior vaccination varied. · Liver or kidney transplant recipients from two randomized maintenance therapy studies in Cambridge · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Sirolimus versus a calcineurin inhibitor (tacrolimus or ciclosporin)
+- Denominator — 32 vaccinated recipients. Follow-up influenza titers were available for 15 taking sirolimus and 16 taking a calcineurin inhibitor.
+- Window — Four weeks after vaccination
+- Limits — The any-antigen count should include those reaching the threshold for H3N2 alone. The discrepancy remains unresolved.
+
+[Willcocks 2007](SOURCES.md#17578505) · CAMBRIDGE-GRAFT-VACCINE · [PMID 17578505](https://pubmed.ncbi.nlm.nih.gov/17578505/)
+
+Article and tables · Results, second influenza outcome, consecutive any-antigen and type-specific results
+
+> Catalog note · The influenza results give fewer controls with a qualifying titer to any antigen than with one to H3N2 alone. The discordant totals and the all-three comparison are kept separate.
+
+Questions · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#srl-flu-any)
+
+<a id="srl-pneumo"></a>
+### srl-pneumo · Pneumococcal serotypes meeting two antibody criteria
+
+**Of seven serotypes, a mean of 4.9 versus 5.0 already reached the study threshold before vaccination and 6.3 versus 6.4 afterward. A mean of 4.1 versus 4.5 showed a doubling.** The report found no clear between-group difference in the number of doublings. Prior vaccination was associated with fewer doublings (P = 0.0019).
+
+- Volunteer vaccine substudy of two randomized comparisons. Background treatments and prior vaccination varied. · Liver or kidney transplant recipients from two randomized maintenance therapy studies in Cambridge · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Sirolimus versus a calcineurin inhibitor at pneumococcal vaccination
+- Denominator — 27 recipients in the pneumococcal comparison, 12 with a previous pneumococcal vaccination
+- Window — Before and eight weeks after vaccination
+- Limits — Both the high baseline and switches in maintenance treatment between the two vaccine visits limit interpretation. These means count serotypes per person.
+
+[Willcocks 2007](SOURCES.md#17578505) · CAMBRIDGE-GRAFT-VACCINE · [PMID 17578505](https://pubmed.ncbi.nlm.nih.gov/17578505/)
+
+Article and tables · Results, Figure 1 and text on absolute titers and doubling
+
+> Catalog note · The influenza results give fewer controls with a qualifying titer to any antigen than with one to H3N2 alone. The discordant totals and the all-three comparison are kept separate.
+
+Questions · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine) · [A treatment name across three transplant studies](ATLAS.md#graft-regimen)
+
+[Measurement index and dictionary terms](MEASURES.md#srl-pneumo)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -23515,6 +23605,80 @@ Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
 
 [Measurement index and dictionary terms](MEASURES.md#reach3-reactivation)
+
+<a id="srl-flu-season"></a>
+### srl-flu-season · Reported influenza in the following season
+
+**The investigators report no influenza infections among participants.** No comparison of rates or interval is given. There were too few participants to estimate protection by response category.
+
+- Volunteer vaccine substudy of two randomized comparisons. Background treatments and prior vaccination varied. · Liver or kidney transplant recipients from two randomized maintenance therapy studies in Cambridge · Seasonal follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Recorded clinical history · Viral · Therapy or care strategy · Descriptive follow-up
+- Comparison — Whole substudy, with no arm-specific illness estimate
+- Denominator — 32 enrolled vaccine recipients. The authors give no separate denominator for complete clinical surveillance.
+- Window — Influenza season following vaccination
+- Limits — The report does not specify a screening schedule or a case definition for this statement. An absence of reported illness cannot exclude undetected infection.
+
+[Willcocks 2007](SOURCES.md#17578505) · CAMBRIDGE-GRAFT-VACCINE · [PMID 17578505](https://pubmed.ncbi.nlm.nih.gov/17578505/)
+
+Article and tables · Results, seasonal illness statement after influenza titers
+
+> Catalog note · The influenza results give fewer controls with a qualifying titer to any antigen than with one to H3N2 alone. The discordant totals and the all-three comparison are kept separate.
+
+Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
+
+Follow-up · [Influenza after the Cambridge vaccine assessment](FOLLOWUP.md#srl-window)
+
+Questions · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#srl-flu-season)
+
+<a id="srl-antigen"></a>
+### srl-antigen · CMV antigen detection after kidney transplantation
+
+**Table 2 reports CMV infection in 16.7% versus 60.9%.** P = 0.004 as published. The 16.7% does not resolve to a whole count out of 21, even allowing for rounding.
+
+- Single-center randomized comparison with masked outcome assessment · Kidney graft recipients older than 60 receiving maintenance therapy with tacrolimus · Blood
+- Index · Immunomodulatory therapy · Blood or serum · Detection or carriage · Laboratory detection · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Tacrolimus with sirolimus versus tacrolimus with mycophenolate sodium
+- Denominator — 44 randomized recipients, 21 assigned the sirolimus regimen and 23 the mycophenolate regimen
+- Window — First year after transplantation
+- Limits — The methods distinguish positive blood antigen in an asymptomatic recipient from symptomatic disease. The displayed percentages are for infection. The analysis denominator remains uncertain.
+
+[Kojima 2018](SOURCES.md#28836934) · NCT02683291 · [PMID 28836934](https://pubmed.ncbi.nlm.nih.gov/28836934/)
+
+Article and tables · Methods, clinical outcomes and CMV surveillance. Results, Tables 1–2
+
+> Catalog note · The sirolimus percentage in Table 2 does not give a whole number of participants when multiplied by the displayed group size. Use the printed percentage only.
+
+Clinical setting · [Maintenance therapy and CMV after kidney transplantation](SETTINGS.md#organ-regimen)
+
+Questions · [A treatment name across three transplant studies](ATLAS.md#graft-regimen)
+
+[Measurement index and dictionary terms](MEASURES.md#srl-antigen)
+
+<a id="srl-recurrence"></a>
+### srl-recurrence · Recurrence of CMV infection or disease
+
+**No recurrence was reported among 35 recipients assigned to change, compared with 16 of 37 (43%) assigned to continue.** P &lt; 0.0001. The abstract gives no interval. Zero recurrences in a group of 35 leaves sampling uncertainty.
+
+- Single-center randomized comparison after treatment of infection or disease · CMV-positive adult kidney recipients at low immunologic risk after treatment of a first CMV episode · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Recurrence or reinfection · Defined study endpoint · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Changing the antimetabolite to sirolimus versus continuing the previous regimen
+- Denominator — Of 3,247 adult transplants, 1,309 had treatment for a first episode. The trial randomized 72 recipients, 35 and 37 by group.
+- Window — Twelve months after randomization
+- Limits — The comparison starts after treatment for an initial event. Recurrence can include infection or disease. Several participants had repeated events, and some controls later changed treatment.
+
+[Viana 2023](SOURCES.md#37046380) · STOP-CMV · [PMID 37046380](https://pubmed.ncbi.nlm.nih.gov/37046380/)
+
+Abstract · Abstract, eligibility and recurrence results
+
+> Catalog note · The register links to this paper. The planned enrollment of 250 in the unupdated registry record differs from the 72 people randomized in the report.
+
+Clinical setting · [Maintenance therapy and CMV after kidney transplantation](SETTINGS.md#organ-regimen)
+
+Questions · [A treatment name across three transplant studies](ATLAS.md#graft-regimen)
+
+[Measurement index and dictionary terms](MEASURES.md#srl-recurrence)
 
 ## CONTEXT
 

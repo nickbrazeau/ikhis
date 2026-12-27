@@ -61,6 +61,7 @@ drug.azacitidine	Ingredient	RxNorm:1251	azacitidine	07-Dec-2026	2026-12-27	Ingre
 drug.belatacept	Ingredient	RxNorm:1112973	belatacept	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.bimekizumab	Ingredient	RxNorm:2668041	bimekizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.canakinumab	Ingredient	RxNorm:853491	canakinumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.ciclosporin	Ingredient	RxNorm:3008	cyclosporine	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.dexamethasone	Ingredient	RxNorm:3264	dexamethasone	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.eculizumab	Ingredient	RxNorm:591781	eculizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.emapalumab	Ingredient	RxNorm:2104604	emapalumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
@@ -69,6 +70,7 @@ drug.hydroxyurea	Ingredient	RxNorm:5552	hydroxyurea	07-Dec-2026	2026-12-27	Ingre
 drug.infliximab	Ingredient	RxNorm:191831	infliximab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.ipilimumab	Ingredient	RxNorm:1094833	ipilimumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.methylprednisolone	Ingredient	RxNorm:6902	methylprednisolone	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.mpa	Ingredient	RxNorm:7145	mycophenolic acid	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.nirsevimab	Ingredient	RxNorm:2642401	nirsevimab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.nivolumab	Ingredient	RxNorm:1597876	nivolumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.ocrelizumab	Ingredient	RxNorm:1876366	ocrelizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-

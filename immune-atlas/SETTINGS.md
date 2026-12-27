@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 88 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 89 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -20,7 +20,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Transplantation and cell therapy
 
-[Blood-forming cell transplantation](#hematopoietic) · [CD19-directed cellular therapy](#cart) · [CMV follow-up after donor cell transplantation](#hct-cmv) · [CMV prevention after kidney, liver or lung transplantation](#organ-cmv) · [Early preventive care after transplantation](#hct-prevent) · [Kidney recipients after COVID-19 diagnosis](#kidney-course) · [Maintenance treatment after kidney transplantation](#kidney-care) · [Mucosal injury during intensive treatment](#conditioning) · [Solid organ transplantation and respiratory illness](#organ) · [Treatment of graft-versus-host disease](#gvhd) · [Vaccination during recovery from transplantation](#hct-vaccination)
+[Blood-forming cell transplantation](#hematopoietic) · [CD19-directed cellular therapy](#cart) · [CMV follow-up after donor cell transplantation](#hct-cmv) · [CMV prevention after kidney, liver or lung transplantation](#organ-cmv) · [Early preventive care after transplantation](#hct-prevent) · [Kidney recipients after COVID-19 diagnosis](#kidney-course) · [Maintenance therapy and CMV after kidney transplantation](#organ-regimen) · [Maintenance treatment after kidney transplantation](#kidney-care) · [Mucosal injury during intensive treatment](#conditioning) · [Solid organ transplantation and respiratory illness](#organ) · [Treatment of graft-versus-host disease](#gvhd) · [Vaccination during recovery from transplantation](#hct-vaccination)
 
 ## Immune-directed treatment
 
@@ -753,6 +753,22 @@ Questions · [Recovery after illness](ATLAS.md#clinical-recovery) · [Who return
 - PMID-36523681 · [Serum creatinine over the hospital and follow-up period](EVIDENCE.md#graft-course)
 - PMID-34805494 · [Deaths among diagnosed patients before post-illness testing](EVIDENCE.md#renal-survivors)
 
+<a id="organ-regimen"></a>
+### Maintenance therapy and CMV after kidney transplantation
+
+One trial began in older kidney recipients. The other began only after successful treatment of a first episode in selected CMV-positive adults.
+
+**Comparison** — Distinguish the first post-transplant year from a year following randomization after a first CMV episode.
+
+**Limits** — The first trial used antigen surveillance. The second grouped recurrent infection and disease. A shared drug name does not make the denominators interchangeable.
+
+Dictionary · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Sirolimus](DICTIONARY.md#drug.sirolimus) · [Mycophenolic acid](DICTIONARY.md#drug.mpa) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
+
+Questions · [A treatment name across three transplant studies](ATLAS.md#graft-regimen)
+
+- NCT02683291 · [CMV antigen detection after kidney transplantation](EVIDENCE.md#srl-antigen)
+- STOP-CMV · [Recurrence of CMV infection or disease](EVIDENCE.md#srl-recurrence)
+
 <a id="kidney-care"></a>
 ### Maintenance treatment after kidney transplantation
 
@@ -799,7 +815,7 @@ Population studies follow kidney and other organ recipients. Influenza trials co
 
 Dictionary · [Solid organ transplantation](DICTIONARY.md#state.sot) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [High-dose influenza vaccine](DICTIONARY.md#pt.enhanced-flu) · [MF59-adjuvanted influenza vaccination](DICTIONARY.md#pt.mf59) · [Additional vaccine dose](DICTIONARY.md#pt.booster)
 
-Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection) · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu) · [When does the booster comparison start?](ATLAS.md#organ-booster)
+Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection) · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu) · [When does the booster comparison start?](ATLAS.md#organ-booster) · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine)
 
 - FI-KT · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1)
 - FI-KT · [Admissions with a main or secondary diagnosis of influenza](EVIDENCE.md#fi-kt-admission)
@@ -814,6 +830,7 @@ Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and 
 - NCT03699839 · [Influenza identified only by surveillance](EVIDENCE.md#sot-flu-screen)
 - NCT03699839 · [Hospital admissions among the influenza outcomes](EVIDENCE.md#sot-flu-admit)
 - NCT05663463 · [Reports of influenza-like illness and laboratory confirmation](EVIDENCE.md#sot-boost-illness)
+- CAMBRIDGE-GRAFT-VACCINE · [Reported influenza in the following season](EVIDENCE.md#srl-flu-season)
 
 <a id="gvhd"></a>
 ### Treatment of graft-versus-host disease

@@ -6622,5 +6622,27 @@
       "GVHD overall response",
       "GVHD organ response"
     ]
+  },
+  {
+    "id": "drug.ciclosporin",
+    "label": "Ciclosporin",
+    "definition": "A calcineurin inhibitor used in studies of maintenance therapy after organ transplantation.",
+    "apart": "Some studies group it with tacrolimus. A pooled comparison cannot isolate either drug.",
+    "type": "perturbation",
+    "aliases": [
+      "Cyclosporine",
+      "Cyclosporin A"
+    ]
+  },
+  {
+    "id": "drug.mpa",
+    "label": "Mycophenolic acid",
+    "definition": "An inhibitor of purine synthesis used in maintenance therapy. Some trials studied mycophenolate sodium, while others grouped different formulations by their active moiety.",
+    "apart": "Check which formulation was assigned or continued. Mycophenolate mofetil is a prodrug and has its own entry.",
+    "type": "perturbation",
+    "aliases": [
+      "Mycophenolate sodium",
+      "MPA"
+    ]
   }
 ]

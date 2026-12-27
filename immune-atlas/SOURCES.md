@@ -3623,6 +3623,20 @@ Clin Microbiol Infect · [PMID 36736662](https://pubmed.ncbi.nlm.nih.gov/3673666
 - PubMed age headings · Aged
 - Registered studies · [NCT04537663](#reg-nct04537663)
 
+<a id="28836934"></a>
+### Kojima 2018 · 28836934
+
+**Sirolimus Associated with Tacrolimus at Low Doses in Elderly Kidney Transplant Patients: A Prospective Randomized Controlled Trial.**
+
+Exp Clin Transplant · [PMID 28836934](https://pubmed.ncbi.nlm.nih.gov/28836934/) · [DOI](https://doi.org/10.6002/ect.2016.0335) · [Reviewed copy](https://www.ectrx.org/class/pdfPreview.php?issue=3&spage_number=301makale_no%3D0&supplement=0&volume=16&year=2018) · Article and tables
+
+> Catalog note · The sirolimus percentage in Table 2 does not give a whole number of participants when multiplied by the displayed group size. Use the printed percentage only.
+
+- Study · NCT02683291 · [CMV antigen detection after kidney transplantation](EVIDENCE.md#srl-antigen)
+- Participant groups · Adults, Older adults (study description)
+- PubMed age headings · Aged · Middle Aged
+- Registered studies · [NCT02683291](#reg-nct02683291)
+
 <a id="33846960"></a>
 ### Konishi 2021 · 33846960
 
@@ -7210,6 +7224,20 @@ Lancet Respir Med · [PMID 29631857](https://pubmed.ncbi.nlm.nih.gov/29631857/) 
 - PubMed age headings · Child, Preschool · Infant
 - Registered studies · [NCT01964989](#reg-nct01964989)
 
+<a id="37046380"></a>
+### Viana 2023 · 37046380
+
+**Conversion to mTOR Inhibitor to Reduce the Incidence of Cytomegalovirus Recurrence in Kidney Transplant Recipients Receiving Preemptive Treatment: A Prospective, Randomized Trial.**
+
+Transplantation · [PMID 37046380](https://pubmed.ncbi.nlm.nih.gov/37046380/) · [DOI](https://doi.org/10.1097/tp.0000000000004559) · Abstract
+
+> Catalog note · The register links to this paper. The planned enrollment of 250 in the unupdated registry record differs from the 72 people randomized in the report.
+
+- Study · STOP-CMV · [Recurrence of CMV infection or disease](EVIDENCE.md#srl-recurrence)
+- Participant groups · Adults (study description)
+- PubMed age headings · Adult
+- Registered studies · [NCT02671318](#reg-nct02671318)
+
 <a id="9927101"></a>
 ### Vivino 1999 · 9927101
 
@@ -7454,6 +7482,20 @@ Nat Med · [PMID 22286307](https://pubmed.ncbi.nlm.nih.gov/22286307/) · [DOI](h
 - Study · PMID-22286307 · [Influenza-responsive T cells in relation to symptoms after controlled exposure](EVIDENCE.md#flu-challenge-memory)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
+
+<a id="17578505"></a>
+### Willcocks 2007 · 17578505
+
+**The effect of sirolimus therapy on vaccine responses in transplant recipients.**
+
+Am J Transplant · [PMID 17578505](https://pubmed.ncbi.nlm.nih.gov/17578505/) · [DOI](https://doi.org/10.1111/j.1600-6143.2007.01869.x) · [Reviewed copy](https://www.amjtransplant.org/article/S160061352212592X/pdf) · Article and tables
+
+> Catalog note · The influenza results give fewer controls with a qualifying titer to any antigen than with one to H3N2 alone. The discordant totals and the all-three comparison are kept separate.
+
+- Study · CAMBRIDGE-GRAFT-VACCINE · [Rise in influenza antibody activity](EVIDENCE.md#srl-flu-change) · [Influenza antibody threshold for all three antigens](EVIDENCE.md#srl-flu-breadth) · [Influenza antibody threshold for any antigen](EVIDENCE.md#srl-flu-any) · [Pneumococcal serotypes meeting two antibody criteria](EVIDENCE.md#srl-pneumo) · [Reported influenza in the following season](EVIDENCE.md#srl-flu-season)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United Kingdom
+- PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="1309369"></a>
 ### Wilson 1992 · 1309369
@@ -8704,6 +8746,21 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 60 Months
 - Registry location summary · Multi-country
 - Linked reports · [33264546](#33264546)
+
+<a id="reg-nct02671318"></a>
+### [NCT02671318](https://clinicaltrials.gov/study/NCT02671318) · Conversion to Sirolimus: Effects in Cytomegalovirus Infection Recurrence
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Brazil
+- Linked reports · [37046380](#37046380)
+
+<a id="reg-nct02683291"></a>
+### [NCT02683291](https://clinicaltrials.gov/study/NCT02683291) · Sirolimus Associated With Tacrolimus at Low Doses in Elderly Kidney Transplant Patients
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 60 Years
+- Linked reports · [28836934](#28836934)
 
 <a id="reg-nct02730299"></a>
 ### [NCT02730299](https://clinicaltrials.gov/study/NCT02730299) · Stem Cell Transplantation With NiCord® (Omidubicel) vs Standard UCB in Patients With Leukemia, Lymphoma, and MDS

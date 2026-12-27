@@ -675,6 +675,19 @@
     "access": "Abstract"
   },
   {
+    "title": "The effect of sirolimus therapy on vaccine responses in transplant recipients.",
+    "author": "Willcocks",
+    "year": "2007",
+    "journal": "Am J Transplant",
+    "doi": "10.1111/j.1600-6143.2007.01869.x",
+    "pmc": "",
+    "id": "17578505",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17578505/",
+    "access": "Article and tables",
+    "reading": "https://www.amjtransplant.org/article/S160061352212592X/pdf",
+    "catalog_note": "The influenza results give fewer controls with a qualifying titer to any antigen than with one to H3N2 alone. The discordant totals and the all-three comparison are kept separate."
+  },
+  {
     "title": "Impact of zinc supplementation on subsequent morbidity and growth in Bangladeshi children with persistent diarrhoea.",
     "author": "Roy",
     "year": "2007",
@@ -2979,6 +2992,19 @@
     "id": "28754491",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28754491/",
     "access": "Article results"
+  },
+  {
+    "title": "Sirolimus Associated with Tacrolimus at Low Doses in Elderly Kidney Transplant Patients: A Prospective Randomized Controlled Trial.",
+    "author": "Kojima",
+    "year": "2018",
+    "journal": "Exp Clin Transplant",
+    "doi": "10.6002/ect.2016.0335",
+    "pmc": "",
+    "id": "28836934",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28836934/",
+    "access": "Article and tables",
+    "reading": "https://www.ectrx.org/class/pdfPreview.php?issue=3&spage_number=301makale_no%3D0&supplement=0&volume=16&year=2018",
+    "catalog_note": "The sirolimus percentage in Table 2 does not give a whole number of participants when multiplied by the displayed group size. Use the printed percentage only."
   },
   {
     "title": "Different Adjuvants Induce Common Innate Pathways That Are Associated with Enhanced Adaptive Responses against a Model Antigen in Humans.",
@@ -5554,6 +5580,18 @@
     "access": "Article and tables",
     "reading": "https://researchonline.lshtm.ac.uk/id/eprint/4669944/7/Kampmann-etal-2023-Bivalent-prefusion-f-vaccine-in.pdf",
     "catalog_note": "The interim analysis enrolled 7,128 infants and evaluated 6,975 in Figure 2. The later trial report updates the same cohort. Severe cases also contribute to the broader endpoint."
+  },
+  {
+    "title": "Conversion to mTOR Inhibitor to Reduce the Incidence of Cytomegalovirus Recurrence in Kidney Transplant Recipients Receiving Preemptive Treatment: A Prospective, Randomized Trial.",
+    "author": "Viana",
+    "year": "2023",
+    "journal": "Transplantation",
+    "doi": "10.1097/tp.0000000000004559",
+    "pmc": "",
+    "id": "37046380",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37046380/",
+    "access": "Abstract",
+    "catalog_note": "The register links to this paper. The planned enrollment of 250 in the unupdated registry record differs from the 72 people randomized in the report."
   },
   {
     "title": "Durability of neutralizing RSV antibodies following nirsevimab administration and elicitation of the natural immune response to RSV infection in infants.",

@@ -3453,7 +3453,8 @@
       "transplant-response",
       "liver-cmv",
       "adoptive-recovery",
-      "lung-cmv"
+      "lung-cmv",
+      "graft-regimen"
     ]
   },
   {
@@ -4761,7 +4762,76 @@
     "related": [
       "organ-flu",
       "influenza-recall",
-      "post-transplant-recall"
+      "post-transplant-recall",
+      "maintenance-vaccine"
+    ]
+  },
+  {
+    "id": "maintenance-vaccine",
+    "family": "F10",
+    "name": "Antibody breadth during maintenance treatment",
+    "question": "Does a larger fraction reaching an antibody threshold imply a larger rise or fewer infections?",
+    "link": "Shared trial",
+    "observations": [
+      "srl-flu-change",
+      "srl-flu-breadth",
+      "srl-flu-any",
+      "srl-pneumo",
+      "srl-flu-season"
+    ],
+    "terms": [
+      "fn.recall-antigen",
+      "drug.sirolimus",
+      "drug.tacrolimus",
+      "drug.ciclosporin",
+      "state.sot",
+      "state.liver-graft",
+      "state.kidney",
+      "pt.influenza-vaccine",
+      "read.hai",
+      "hm.antibody-threshold-attainment",
+      "pt.pneumococcal-polysaccharide-vaccine",
+      "event.influenza"
+    ],
+    "host": "The Cambridge study found antibody rises under both regimens. The number of people reaching all three influenza thresholds differed numerically. The comparison for any threshold has conflicting counts.",
+    "clinical": "Investigators reported no influenza in the following season. A separate denominator for illness ascertainment was unavailable.",
+    "reading": "Change, threshold and breadth depend differently on prior immunity. The pneumococcal results illustrate how many antigens can meet the threshold before a dose.",
+    "boundary": "The study recruited volunteers from two trials. One person can contribute several measurements, but cannot be counted as several independent recipients. The clinical follow-up cannot compare responders with nonresponders.",
+    "related": [
+      "organ-booster",
+      "organ-flu",
+      "graft-regimen"
+    ]
+  },
+  {
+    "id": "graft-regimen",
+    "family": "F10",
+    "name": "A treatment name across three transplant studies",
+    "question": "Can a vaccine response during sirolimus therapy explain CMV events in other transplant studies?",
+    "link": "Related observations",
+    "observations": [
+      "srl-flu-change",
+      "srl-pneumo",
+      "srl-antigen",
+      "srl-recurrence"
+    ],
+    "terms": [
+      "fn.recall-antigen",
+      "state.kidney",
+      "drug.sirolimus",
+      "drug.tacrolimus",
+      "drug.mpa",
+      "ev.cmv-blood",
+      "ev.recurrence"
+    ],
+    "host": "Liver and kidney recipients mounted measurable influenza and pneumococcal antibody responses under both maintenance regimens.",
+    "clinical": "Two kidney trials reported fewer CMV events in the sirolimus groups. One used blood surveillance after transplantation. The other followed selected people after their first treated CMV episode.",
+    "reading": "The clinical studies ask different questions about timing and eligibility. Neither vaccine measured CMV-specific recall. The common drug cannot establish a mechanism.",
+    "boundary": "No participants are linked across the three reports. The older-recipient trial percentage has an unresolved denominator. The recurrence trial enrolled only a small fraction of those treated initially.",
+    "related": [
+      "maintenance-vaccine",
+      "cmv-strategy",
+      "transplant-response"
     ]
   },
   {

@@ -1175,3 +1175,10 @@ reach3-lee-any	Assigned treatment or comparison	Symptoms or reactivity	Whole per
 reach3-unspecified	-	-	Clinical follow-up	Any infection	Trial adverse event	No organism assigned	Therapy or care strategy	Randomized groups
 reach3-viral	-	-	Clinical follow-up	Any infection	Trial adverse event	Viral	Therapy or care strategy	Randomized groups
 reach3-reactivation	-	-	Clinical follow-up	Reactivation	Trial adverse event	Viral	Therapy or care strategy	Randomized start with extension
+srl-flu-change	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+srl-flu-breadth	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+srl-flu-any	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+srl-pneumo	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+srl-flu-season	-	-	Clinical follow-up	Any infection	Recorded clinical history	Viral	Therapy or care strategy	Descriptive follow-up
+srl-antigen	-	-	Blood or serum	Detection or carriage	Laboratory detection	Viral	Therapy or care strategy	Randomized regimens or strategies
+srl-recurrence	-	-	Clinical follow-up	Recurrence or reinfection	Defined study endpoint	Viral	Therapy or care strategy	Randomized regimens or strategies

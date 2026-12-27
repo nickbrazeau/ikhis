@@ -126,7 +126,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 47)
+        self.assertEqual(len(pairs), 48)
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
         self.assertEqual(len(eligible), 33)
         questions = {k for x in eligible for k in x["questions"] if self.obs[x["measurement"]]["arm"] == "HOST"}
@@ -246,8 +246,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_external_concepts_are_qualified(self):
         mapped = [t for t in self.terms.values() if t["mappings"]]
-        self.assertEqual(len(mapped), 311)
-        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 369)
+        self.assertEqual(len(mapped), 313)
+        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 371)
         for term in self.terms.values():
             if term["type"] in ("cell or cell state", "tissue or compartment"):
                 self.assertTrue(term["mappings"])
@@ -296,13 +296,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (211, 1176, 641, 948))
+                         (213, 1183, 644, 950))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 560, "PATHOGEN": 505, "CONTEXT": 111})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 210)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 307)
-        self.assertEqual(len(self.data["registrations"]), 182)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 220)
+                         {"HOST": 564, "PATHOGEN": 508, "CONTEXT": 111})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 211)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 308)
+        self.assertEqual(len(self.data["registrations"]), 184)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 222)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):
