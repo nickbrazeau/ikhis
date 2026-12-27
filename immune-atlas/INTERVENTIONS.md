@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 150 interventions. 127 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 150 interventions. 128 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -1920,13 +1920,15 @@ Care differed between the two small pediatric groups. Upper respiratory symptoms
 <a id="tx-pt.iron"></a>
 ### Iron supplementation
 
-The pediatric study compared timing of iron during recovery. Ferritin and hepcidin reflect inflammation as well as iron handling.
+The larger Kampala study assessed iron markers and recorded malaria in the same randomized groups. The later marker comparison in severe anemia was one of several outcomes. A separate trial counted repeat visits.
 
-- **HOST** · Direct comparison · [Ferritin and hepcidin in the randomized groups](EVIDENCE.md#iron-markers) · NCT01093989
-  - Children in Kampala with cerebral malaria, severe malarial anemia or community enrollment who met the study’s zinc protoporphyrin criterion · No concurrent iron versus concurrent iron
-- **PATHOGEN** · No directly indexed observation in this edition.
+- **HOST** · Direct comparison · [Zinc protoporphyrin after severe malarial anemia](EVIDENCE.md#iron-year-status) · NCT01093989
+  - Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Delayed vs immediate iron
+- **PATHOGEN** · Direct comparison · [Febrile malaria after severe malarial anemia](EVIDENCE.md#iron-malaria-sma) · NCT01093989
+  - Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Delayed vs immediate iron
+- Population · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
 
-[All indexed observations](DICTIONARY.md#pt.iron) · 2 HOST · 0 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.iron) · 10 HOST · 7 PATHOGEN · 0 context
 
 <a id="tx-pt.peanut-oit"></a>
 ### Peanut oral immunotherapy

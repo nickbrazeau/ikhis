@@ -1146,5 +1146,19 @@
       "whim-cross-sites",
       "whim-cross-admissions"
     ]
+  },
+  {
+    "id": "malaria-visits",
+    "name": "A return visit after malaria",
+    "entry": "iron-uptake",
+    "start": "Compare the number of children who returned with the number of visits they made.",
+    "reading": "A trial of iron timing had a broader illness endpoint alongside a narrower malaria endpoint. Check which order of groups was used in each report.",
+    "observations": [
+      "iron-fever",
+      "iron-tracer",
+      "iron-visits",
+      "iron-severity",
+      "iron-recovery"
+    ]
   }
 ]

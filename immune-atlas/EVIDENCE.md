@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-740 HOST · 631 PATHOGEN · 114 CONTEXT
+748 HOST · 639 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -5468,7 +5468,7 @@ Article and tables · Tables 2–3, day 28 and pooled effect footnotes
 
 > Catalog note · Table 3 reports adjusted geometric means for ferritin and hepcidin, although the abstract describes these values as medians. The hemoglobin contrast uses arithmetic means. Table 2 gives the group sizes for the descriptive comparison.
 
-Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
+Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery) · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 
 [Measurement index and dictionary terms](MEASURES.md#iron-markers)
 
@@ -5490,7 +5490,7 @@ Article and tables · Tables 2–3, hemoglobin and treatment contrast footnotes
 
 > Catalog note · Table 3 reports adjusted geometric means for ferritin and hepcidin, although the abstract describes these values as medians. The hemoglobin contrast uses arithmetic means. Table 2 gives the group sizes for the descriptive comparison.
 
-Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
+Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery) · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 
 [Measurement index and dictionary terms](MEASURES.md#iron-hgb)
 
@@ -15537,6 +15537,182 @@ Article and tables · Figure 5C, Methods on count measurement times and fixed-se
 Questions · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
 
 [Measurement index and dictionary terms](MEASURES.md#whim-cross-alc)
+
+<a id="iron-six-status"></a>
+### iron-six-status · Hemoglobin and iron status at six months
+
+**The authors found no significant difference in hemoglobin or in the proportion meeting the zinc protoporphyrin criterion in any of the three groups.** The available text gives the conclusion but no contrast interval for each six-month result.
+
+- Randomized timing of iron, with separate analyses by enrollment diagnosis · Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Blood
+- Index · Children recovering from malaria · Assigned treatment or comparison · Multiple readouts · Blood or serum
+- Comparison — Delayed vs immediate iron within each enrollment group
+- Denominator — 79 with cerebral malaria, 77 with severe malarial anemia and 35 community children randomized. Outcome counts can be smaller.
+- Window — Six months
+- Limits — These were primary measures. A nonsignificant comparison cannot establish that recovery was equivalent.
+
+[Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
+
+Article result excerpt · Results, primary iron outcomes accompanying Table 3
+
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+
+Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-six-status)
+
+<a id="iron-year-status"></a>
+### iron-year-status · Zinc protoporphyrin after severe malarial anemia
+
+**10/34 (29.4%) vs 21/32 (65.6%) met the threshold of 80 µmol/mol heme or more.** P = .006. No interval for the difference in the results passage.
+
+- Randomized timing of iron, with separate analyses by enrollment diagnosis · Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Blood
+- Index · Children recovering from malaria · Assigned treatment or comparison · Response classification · Blood or serum
+- Comparison — Delayed vs immediate iron
+- Denominator — 34 vs 32 assessed of 38 vs 39 randomized with severe malarial anemia
+- Window — Twelve months
+- Limits — Later subgroup comparison. The prevalence of iron deficiency using the ferritin or soluble transferrin receptor definitions did not separate the groups at this visit.
+
+[Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
+
+Article result excerpt · Results on 12-month iron status, discussion of Supplemental Table 2
+
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+
+Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-year-status)
+
+<a id="iron-year-receptor"></a>
+### iron-year-receptor · Soluble transferrin receptor after severe malarial anemia
+
+**Mean soluble transferrin receptor concentrations were 6.1 vs 7.8 mg/L.** Reported P = .03. No interval in the abstract.
+
+- Randomized timing of iron, with separate analyses by enrollment diagnosis · Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Blood
+- Index · Children recovering from malaria · Assigned treatment or comparison · Soluble marker · Blood or serum
+- Comparison — Delayed vs immediate iron
+- Denominator — 38 vs 39 assigned with severe malarial anemia. The available passage gives no separate count for this test.
+- Window — Twelve months
+- Limits — A change in the group average can coexist with no detectable difference in the fraction above a cutoff. This is a later subgroup outcome.
+
+[Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
+
+Article result excerpt · Abstract and Results on 12-month measurements accompanying Table 4
+
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+
+Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-year-receptor)
+
+<a id="iron-cognition-cm"></a>
+### iron-cognition-cm · General cognitive ability after cerebral malaria
+
+**Mean cognitive z scores were −0.46 vs −0.49. Reported difference 0.03.** SE 0.33, P = .92.
+
+- Developmental follow-up of the randomized iron timing comparison · Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Developmental testing
+- Index · Children recovering from malaria · Assigned treatment or comparison · Daily function or performance · Whole person
+- Comparison — Immediate vs delayed iron
+- Denominator — 30 vs 23 tested
+- Window — Twelve months after enrollment
+- Limits — Age-adjusted test scores. The tests applied to children under five, so older children left the tested group. The order of treatment groups reverses the clinical report.
+
+[Ssemata 2020](SOURCES.md#32403115) · NCT01093989 · [PMID 32403115](https://pubmed.ncbi.nlm.nih.gov/32403115/)
+
+Article and tables · Table 1, Cognitive ability, cerebral malaria
+
+> Catalog note · The methods identify the parent iron and malaria comparison, PMID 32005992. In the cognitive tables a positive difference favors the immediate group. Counts change as children age out of testing.
+
+Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-cognition-cm)
+
+<a id="iron-cognition-sma"></a>
+### iron-cognition-sma · General cognitive ability after severe malarial anemia
+
+**Mean cognitive z scores were −0.82 vs −0.62. Reported difference −0.20.** SE 0.39, P = .61.
+
+- Developmental follow-up of the randomized iron timing comparison · Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Developmental testing
+- Index · Children recovering from malaria · Assigned treatment or comparison · Daily function or performance · Whole person
+- Comparison — Immediate vs delayed iron
+- Denominator — 29 vs 32 tested
+- Window — Twelve months after enrollment
+- Limits — Age-adjusted test scores. The tests applied to children under five, so older children left the tested group. The order of treatment groups reverses the clinical report.
+
+[Ssemata 2020](SOURCES.md#32403115) · NCT01093989 · [PMID 32403115](https://pubmed.ncbi.nlm.nih.gov/32403115/)
+
+Article and tables · Table 1, Cognitive ability, severe malarial anemia
+
+> Catalog note · The methods identify the parent iron and malaria comparison, PMID 32005992. In the cognitive tables a positive difference favors the immediate group. Counts change as children age out of testing.
+
+Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-cognition-sma)
+
+<a id="iron-tracer"></a>
+### iron-tracer · Iron incorporated into red cells near the start of supplementation
+
+**Mean incorporation was 16.5% vs 7.9%.** SE 1.7 and 0.5 percentage points, respectively. P &lt; .001.
+
+- Randomized comparison of immediate and delayed iron · Children aged 6–59 months in Kampala with malaria, anemia and elevated zinc protoporphyrin · Circulating red cells
+- Index · Malaria with anemia · Physiology or tracer study · Movement or uptake · Blood or serum
+- Comparison — Delayed group at day 28 vs immediate group at day 0
+- Denominator — 50 assigned to each group, 41 delayed and 46 immediate with the primary assessment
+- Window — Each group assessed for incorporation of the label given at its own starting point
+- Limits — The two estimates refer to different stages of recovery. They do not measure total iron uptake over the full course or establish a clinical benefit.
+
+[Cusick 2016](SOURCES.md#27358418) · NCT01754701 · [PMID 27358418](https://pubmed.ncbi.nlm.nih.gov/27358418/)
+
+Article result excerpt · Results, study flow and Figure 1, and abstract, primary incorporation comparison
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31263880/) · The published correction revises the method for calculating growth indices, two Table 1 entries and wording in a later results paragraph. The primary incorporation contrast here uses the abstract and the sample counts in the participant flow paragraph. No corrected growth values or later associations are used.
+
+Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-tracer)
+
+<a id="iron-midpoint"></a>
+### iron-midpoint · Hemoglobin at the interim visit
+
+**Mean hemoglobin was 105 vs 112 g/L.** SD 15.9 and 12.4 g/L, P = .04.
+
+- Randomized comparison of immediate and delayed iron · Children aged 6–59 months in Kampala with malaria, anemia and elevated zinc protoporphyrin · Peripheral blood
+- Index · Malaria with anemia · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
+- Comparison — Delayed vs immediate iron
+- Denominator — 50 assigned per group. The abstract does not specify how many contributed to this measurement.
+- Window — Day 28
+- Limits — At this visit children assigned to delay were only starting supplementation. A common visit date and a common stage of treatment answer different questions.
+
+[Cusick 2016](SOURCES.md#27358418) · NCT01754701 · [PMID 27358418](https://pubmed.ncbi.nlm.nih.gov/27358418/)
+
+Article result excerpt · Abstract, interim hematologic outcomes
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31263880/) · The published correction revises the method for calculating growth indices, two Table 1 entries and wording in a later results paragraph. The primary incorporation contrast here uses the abstract and the sample counts in the participant flow paragraph. No corrected growth values or later associations are used.
+
+Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-midpoint)
+
+<a id="iron-recovery"></a>
+### iron-recovery · Hemoglobin and laboratory measures of iron status
+
+**The authors reported no significant difference in hemoglobin, zinc protoporphyrin, ferritin, soluble transferrin receptor, hepcidin or C-reactive protein.** No contrast intervals in the abstract.
+
+- Randomized comparison of immediate and delayed iron · Children aged 6–59 months in Kampala with malaria, anemia and elevated zinc protoporphyrin · Peripheral blood
+- Index · Malaria with anemia · Assigned treatment or comparison · Multiple readouts · Blood or serum
+- Comparison — Delayed vs immediate iron
+- Denominator — 100 randomized, 4 withdrawn and 2 lost to follow-up. Exact numbers per marker unavailable in the passage.
+- Window — Day 56
+- Limits — These findings do not by themselves demonstrate equivalence. The study of 100 children is distinct from the larger severe malaria trial in the same city.
+
+[Cusick 2016](SOURCES.md#27358418) · NCT01754701 · [PMID 27358418](https://pubmed.ncbi.nlm.nih.gov/27358418/)
+
+Article result excerpt · Abstract, day 56 results, and Results, participant flow
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31263880/) · The published correction revises the method for calculating growth indices, two Table 1 entries and wording in a later results paragraph. The primary incorporation contrast here uses the abstract and the sample counts in the participant flow paragraph. No corrected growth values or later associations are used.
+
+Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-recovery)
 
 ## PATHOGEN
 
@@ -30165,6 +30341,198 @@ Clinical setting · [WHIM syndrome over time](SETTINGS.md#whim-course)
 Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
 
 [Measurement index and dictionary terms](MEASURES.md#whim-organ)
+
+<a id="iron-early-loss"></a>
+### iron-early-loss · Deaths before study treatment in cerebral malaria
+
+**8 vs 1 children died before receiving the study intervention.** Descriptive flow counts. No comparison of received iron is possible at this stage.
+
+- Randomized timing of iron, with separate analyses by enrollment diagnosis · Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Initial hospital admission
+- Index · Children recovering from malaria · Clinical follow-up · Death or survival · Records, registry or codes · Parasitic · Course in diagnosed cases · Randomized groups
+- Comparison — Delayed vs immediate iron
+- Denominator — 40 vs 39 children assigned at enrollment with cerebral malaria
+- Window — Before the initial discharge and before study-specific treatment
+- Limits — These losses change who could contribute later measurements. An effect of the timing of iron cannot be assigned to deaths before study treatment.
+
+[Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
+
+Article result excerpt · Results on participant flow and Figure 1
+
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+
+Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
+
+Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-early-loss)
+
+<a id="iron-malaria-cm"></a>
+### iron-malaria-cm · Febrile malaria after cerebral malaria
+
+**The rates were 30.4 vs 28.5 per 100 person-years. Rate ratio 1.07.** 95% CI 0.43–2.67, P = .89.
+
+- Randomized timing of iron, with separate analyses by enrollment diagnosis · Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Inpatient and outpatient visits
+- Index · Children recovering from malaria · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Comparison — Delayed vs immediate iron
+- Denominator — 40 vs 39 assigned. Eight vs one died before receiving the study intervention.
+- Window — Twelve months
+- Limits — Cases required measured fever and a positive P. falciparum blood smear. The groups differed in survival before initial discharge. Assigned counts are not denominators of a simple proportion of returning children.
+
+[Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
+
+Article result excerpt · Table 5, Cerebral malaria, all visits and footnote 1
+
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+
+Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
+
+Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-malaria-cm)
+
+<a id="iron-malaria-sma"></a>
+### iron-malaria-sma · Febrile malaria after severe malarial anemia
+
+**The rates were 47.0 vs 63.2 per 100 person-years. Rate ratio 0.74.** 95% CI 0.36–1.53, P = .42.
+
+- Randomized timing of iron, with separate analyses by enrollment diagnosis · Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Inpatient and outpatient visits
+- Index · Children recovering from malaria · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Comparison — Delayed vs immediate iron
+- Denominator — 38 vs 39 assigned with severe malarial anemia
+- Window — Twelve months
+- Limits — Cases required measured fever and a positive P. falciparum blood smear. The interval includes substantial differences in both directions despite separation on one later marker of iron availability.
+
+[Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
+
+Article result excerpt · Table 5, Severe malarial anemia, all visits and footnote 1
+
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+
+Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
+
+Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-malaria-sma)
+
+<a id="iron-malaria-cc"></a>
+### iron-malaria-cc · Febrile malaria after community enrollment
+
+**The rates were 32.7 vs 16.5 per 100 person-years. Rate ratio 1.98.** 95% CI 0.28–14.27, P = .50.
+
+- Randomized timing of iron, with separate analyses by enrollment diagnosis · Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Inpatient and outpatient visits
+- Index · Children recovering from malaria · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Comparison — Delayed vs immediate iron
+- Denominator — 16 vs 19 assigned from 83 community children screened
+- Window — Twelve months
+- Limits — Cases required measured fever and a positive P. falciparum blood smear. Only community children who met the iron marker threshold were randomized. The interval is very wide.
+
+[Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
+
+Article result excerpt · Table 5, Community children, all visits and footnote 1
+
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+
+Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
+
+Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-malaria-cc)
+
+<a id="iron-malaria-stay"></a>
+### iron-malaria-stay · Malaria admissions after severe malarial anemia
+
+**Inpatient rates were 14.7 vs 37.3 per 100 person-years. Rate ratio 0.39.** 95% CI 0.14–1.12, P = .08. Outpatient rate ratio 1.28, 95% CI 0.46–3.58.
+
+- Randomized timing of iron, with separate analyses by enrollment diagnosis · Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Hospital encounters
+- Index · Children recovering from malaria · Clinical follow-up · Health care use · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Comparison — Delayed vs immediate iron
+- Denominator — 38 vs 39 randomized with severe malarial anemia
+- Window — Twelve months
+- Limits — These are subsets of the same visits. The inpatient label is a measure of care use. It does not itself establish a particular severity criterion.
+
+[Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
+
+Article result excerpt · Table 5, Severe malarial anemia, inpatient and outpatient rows
+
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+
+Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
+
+Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-malaria-stay)
+
+<a id="iron-visits"></a>
+### iron-visits · Children returning sick and total visits
+
+**25/50 vs 16/50 children attended at least once. There were 36 vs 19 visits. Incidence rate ratio 1.76.** 95% CI 1.05–3.03, P = .033 for the rate. P = .07 for the proportion attending.
+
+- Secondary analysis of illness visits in a randomized iron study · Children aged 6–59 months in Kampala with malaria, anemia and elevated zinc protoporphyrin · Outpatient clinic
+- Index · Malaria with anemia · Clinical follow-up · Health care use · Clinical assessment · No organism assigned · Therapy or care strategy · Randomized groups
+- Comparison — Immediate vs delayed iron
+- Denominator — 50 assigned per group, contributing 378 vs 351 person-weeks
+- Window — 56 days of follow-up
+- Limits — An all-cause visit can reflect a noninfectious problem. A child could visit repeatedly. This secondary comparison includes visits also counted as malaria.
+
+[Jaramillo 2017](SOURCES.md#28854208) · NCT01754701 · [PMID 28854208](https://pubmed.ncbi.nlm.nih.gov/28854208/)
+
+Article and tables · Table 2, all-cause illness visit, and associated Results
+
+> Catalog note · The secondary report links its enrollment and assignments to reference 8, the 100-child iron incorporation trial. It counts visits and children separately. The larger cerebral malaria and severe anemia trial is a different registration.
+
+Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
+
+Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-visits)
+
+<a id="iron-fever"></a>
+### iron-fever · Visits attributed to malaria
+
+**12/50 vs 8/50 children had at least one malaria visit. There were 13 vs 9 visits. Incidence rate ratio 1.34.** 95% CI 0.59–3.19, P = .49 for rates. P = .32 for proportions.
+
+- Secondary analysis of illness visits in a randomized iron study · Children aged 6–59 months in Kampala with malaria, anemia and elevated zinc protoporphyrin · Outpatient clinic
+- Index · Malaria with anemia · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Comparison — Immediate vs delayed iron
+- Denominator — 50 assigned per group, contributing 378 vs 351 person-weeks
+- Window — 56 days of follow-up
+- Limits — Diagnosis used a positive smear or rapid test with current or reported fever. Visits can include a secondary malaria diagnosis. The trial was small for illness comparisons.
+
+[Jaramillo 2017](SOURCES.md#28854208) · NCT01754701 · [PMID 28854208](https://pubmed.ncbi.nlm.nih.gov/28854208/)
+
+Article and tables · Methods, diagnosis criteria, and Table 2, malaria visit
+
+> Catalog note · The secondary report links its enrollment and assignments to reference 8, the 100-child iron incorporation trial. It counts visits and children separately. The larger cerebral malaria and severe anemia trial is a different registration.
+
+Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
+
+Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-fever)
+
+<a id="iron-severity"></a>
+### iron-severity · Uncomplicated and severe malaria diagnoses at visits
+
+**13 uncomplicated malaria diagnoses included 6 primary, 4 secondary and 3 other diagnoses. All 9 severe malaria diagnoses were primary. Eight children were admitted for severe malaria, 5 vs 3.** Hospitalization comparison P = .72. Counts by diagnosis are descriptive.
+
+- Secondary analysis of illness visits in a randomized iron study · Children aged 6–59 months in Kampala with malaria, anemia and elevated zinc protoporphyrin · Clinic and hospital
+- Index · Malaria with anemia · Clinical follow-up · Serious or severe illness · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Comparison — Combined diagnostic counts, then hospitalizations by immediate vs delayed assignment
+- Denominator — 22 visits involving malaria among 100 enrolled children
+- Window — 56 days of follow-up
+- Limits — A child in the immediate group was admitted twice. The same 22 visits appear in the analysis of malaria rates.
+
+[Jaramillo 2017](SOURCES.md#28854208) · NCT01754701 · [PMID 28854208](https://pubmed.ncbi.nlm.nih.gov/28854208/)
+
+Article and tables · Methods, diagnostic criteria, Table 3 and preceding text on admission
+
+> Catalog note · The secondary report links its enrollment and assignments to reference 8, the 100-child iron incorporation trial. It counts visits and children separately. The larger cerebral malaria and severe anemia trial is a different registration.
+
+Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
+
+Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-severity)
 
 ## CONTEXT
 

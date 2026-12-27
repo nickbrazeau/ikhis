@@ -3072,6 +3072,20 @@
     "access": "Abstract"
   },
   {
+    "title": "Delaying Iron Therapy until 28 Days after Antimalarial Treatment Is Associated with Greater Iron Incorporation and Equivalent Hematologic Recovery after 56 Days in Children: A Randomized Controlled Trial.",
+    "author": "Cusick",
+    "year": "2016",
+    "journal": "J Nutr",
+    "doi": "10.3945/jn.116.233239",
+    "pmc": "PMC4997284",
+    "id": "27358418",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27358418/",
+    "access": "Article result excerpt",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4997284/",
+    "notice": "The published correction revises the method for calculating growth indices, two Table 1 entries and wording in a later results paragraph. The primary incorporation contrast here uses the abstract and the sample counts in the participant flow paragraph. No corrected growth values or later associations are used.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/31263880/"
+  },
+  {
     "title": "Effect of a Primary Care Management Intervention on Mental Health-Related Quality of Life Among Survivors of Sepsis: A Randomized Clinical Trial.",
     "author": "Schmidt",
     "year": "2016",
@@ -3517,6 +3531,19 @@
     "access": "Article and tables",
     "reading": "https://www.ectrx.org/class/pdfPreview.php?issue=3&spage_number=301makale_no%3D0&supplement=0&volume=16&year=2018",
     "catalog_note": "The sirolimus percentage in Table 2 does not give a whole number of participants when multiplied by the displayed group size. Use the printed percentage only."
+  },
+  {
+    "title": "Delaying the start of iron until 28 days after antimalarial treatment is associated with lower incidence of subsequent illness in children with malaria and iron deficiency.",
+    "author": "Jaramillo",
+    "year": "2017",
+    "journal": "PLoS One",
+    "doi": "10.1371/journal.pone.0183977",
+    "pmc": "PMC5576757",
+    "id": "28854208",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28854208/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5576757/",
+    "catalog_note": "The secondary report links its enrollment and assignments to reference 8, the 100-child iron incorporation trial. It counts visits and children separately. The larger cerebral malaria and severe anemia trial is a different registration."
   },
   {
     "title": "Different Adjuvants Induce Common Innate Pathways That Are Associated with Enhanced Adaptive Responses against a Model Antigen in Humans.",
@@ -4620,6 +4647,19 @@
     "notice": "The French registry also contributed to the clinical histories reported under PMID 34340247. The transplant cohort is a selected subset."
   },
   {
+    "title": "Delayed iron improves iron status without altering malaria risk in severe malarial anemia.",
+    "author": "Cusick",
+    "year": "2020",
+    "journal": "Am J Clin Nutr",
+    "doi": "10.1093/ajcn/nqaa004",
+    "pmc": "PMC7198296",
+    "id": "32005992",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32005992/",
+    "access": "Article result excerpt",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7198296/",
+    "catalog_note": "The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other."
+  },
+  {
     "title": "Use of CAR-Transduced Natural Killer Cells in CD19-Positive Lymphoid Tumors.",
     "author": "Liu",
     "year": "2020",
@@ -4766,6 +4806,19 @@
     "id": "32380069",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32380069/",
     "access": "Article results and figures"
+  },
+  {
+    "title": "Delayed iron does not alter cognition or behavior among children with severe malaria and iron deficiency.",
+    "author": "Ssemata",
+    "year": "2020",
+    "journal": "Pediatr Res",
+    "doi": "10.1038/s41390-020-0957-8",
+    "pmc": "PMC7483848",
+    "id": "32403115",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32403115/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7483848/",
+    "catalog_note": "The methods identify the parent iron and malaria comparison, PMID 32005992. In the cognitive tables a positive difference favors the immediate group. Counts change as children age out of testing."
   },
   {
     "title": "Frailty Is Associated With Increased Hemagglutination-Inhibition Titers in a 4-Year Randomized Trial Comparing Standard- and High-Dose Influenza Vaccination.",

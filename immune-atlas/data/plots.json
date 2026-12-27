@@ -1058,5 +1058,27 @@
       "11",
       "10"
     ]
+  },
+  "iron-year-status": {
+    "label": "Above or at the marker threshold (%)",
+    "groups": [
+      "Delayed",
+      "Immediate"
+    ],
+    "values": [
+      "29.4",
+      "65.6"
+    ]
+  },
+  "iron-tracer": {
+    "label": "Mean labeled iron incorporation (%)",
+    "groups": [
+      "Delayed",
+      "Immediate"
+    ],
+    "values": [
+      "16.5",
+      "7.9"
+    ]
   }
 }

@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-267 questions across 12 families · 1485 observations · 772 source records · 1072 terms
+269 questions across 12 families · 1501 observations · 776 source records · 1077 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 772 source records, 245 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 776 source records, 245 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -25,7 +25,7 @@ Of the 772 source records, 245 rely on abstracts alone. Shared study populations
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Antibody recovery and overlapping illness](#cll-iga) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Antibody response after changes in cell populations](#care-vaccine) · [Existing antibody and a new vaccine response](#baff-vaccine) · [Serious infections in lupus trials and clinical care](#baff-safety) · [Two vaccine probes during treatment](#tralo-vaccines) · [Two vaccine probes during IL-6 receptor treatment](#visara) · [Starting treatment and interrupting treatment](#jak-timing) · [Which definition makes someone a responder?](#jak-responses) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibodies against the graft](#transplant-dsa) · [One trial, several CMV definitions](#transplant-reporting) · [Detection and injury in the graft](#bk-organ) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [Normal plasma cells and vaccination during treatment](#myeloma-vaccines) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Two measures of recall in leukemia](#rzv-cll) · [A randomized comparison among treated patients](#improve-booster) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Vaccine responses after an organ transplant](#organ-flu) · [When does the booster comparison start?](#organ-booster) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [A cell count, a first response and recall](#transplant-probes) · [A treatment name across three transplant studies](#graft-regimen) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Measures of response in primary HLH](#hlh-activation) · [Control of acute graft-versus-host disease](#acute-gvhd) · [Whose assessment, and which visit?](#chronic-gvhd) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Different signs of improvement in arthritis](#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](#toci-arthritis) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
-| [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Regaining the sense of smell](#nasal-course) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
+| [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Regaining the sense of smell](#nasal-course) · [Recovery after severe anemia](#anemia-recovery) · [Iron status and malaria during recovery](#iron-long) · [Iron incorporation and later illness](#iron-uptake) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
 ## How the observations connect
 
@@ -7565,7 +7565,57 @@ Shared study labels · NCT02671175
 
 Dictionary · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Hemoglobin concentration](DICTIONARY.md#read.hgb) · [Hospital readmission](DICTIONARY.md#read.admission) · [Severe malaria](DICTIONARY.md#ev.severe-malaria) · [Hepcidin](DICTIONARY.md#mol.hepcidin)
 
-Related questions · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Independence after sepsis](#sepsis-recovery) · [Size and function of the spleen](#infant-spleen) · [Organ injury during acute illness](#kidney-injury)
+Related questions · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Independence after sepsis](#sepsis-recovery) · [Size and function of the spleen](#infant-spleen) · [Organ injury during acute illness](#kidney-injury) · [Iron status and malaria during recovery](#iron-long) · [Iron incorporation and later illness](#iron-uptake)
+
+[Back to Recovery](#f12) · [All questions](ATLAS.md)
+
+<a id="iron-long"></a>
+### Iron status and malaria during recovery
+
+**When a marker improves at a later visit, does illness over the year also differ?**
+
+**HOST** — The main iron measures did not clearly separate the groups at six months. After severe malarial anemia, fewer children in the delayed group met the zinc protoporphyrin criterion at twelve months. Other definitions gave a different answer.
+
+Evidence · [Ferritin and hepcidin in the randomized groups](EVIDENCE.md#iron-markers) · [Hemoglobin concentration](EVIDENCE.md#iron-hgb) · [Hemoglobin and iron status at six months](EVIDENCE.md#iron-six-status) · [Zinc protoporphyrin after severe malarial anemia](EVIDENCE.md#iron-year-status) · [Soluble transferrin receptor after severe malarial anemia](EVIDENCE.md#iron-year-receptor) · [General cognitive ability after cerebral malaria](EVIDENCE.md#iron-cognition-cm) · [General cognitive ability after severe malarial anemia](EVIDENCE.md#iron-cognition-sma)
+
+**PATHOGEN** — The malaria rate intervals included no difference within each enrollment group. Nine children with cerebral malaria died before study iron. Some survivors aged out of cognitive testing.
+
+Evidence · [Deaths before study treatment in cerebral malaria](EVIDENCE.md#iron-early-loss) · [Febrile malaria after severe malarial anemia](EVIDENCE.md#iron-malaria-sma) · [Malaria admissions after severe malarial anemia](EVIDENCE.md#iron-malaria-stay) · [Febrile malaria after cerebral malaria](EVIDENCE.md#iron-malaria-cm) · [Febrile malaria after community enrollment](EVIDENCE.md#iron-malaria-cc)
+
+Shared study labels · NCT01093989
+
+**Shared trial** — One trial contributed a short-term blood comparison, later laboratory outcomes, illness surveillance and developmental testing. The marker, timing and population determine which contrast is available.
+
+**Limits** — A later subgroup finding does not establish an effect on clinical malaria or cognitive recovery. The publications share children, use different denominators and sometimes reverse the order of groups.
+
+Dictionary · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Iron supplementation](DICTIONARY.md#pt.iron) · [Zinc protoporphyrin](DICTIONARY.md#read.zpp) · [Blood markers of iron regulation](DICTIONARY.md#read.iron-status) · [Cognitive function assessment](DICTIONARY.md#read.cognition) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
+
+Related questions · [Iron incorporation and later illness](#iron-uptake) · [Recovery after severe anemia](#anemia-recovery) · [Illness at a given infection burden](#disease-tolerance)
+
+[Back to Recovery](#f12) · [All questions](ATLAS.md)
+
+<a id="iron-uptake"></a>
+### Iron incorporation and later illness
+
+**How can greater red cell incorporation coexist with less hemoglobin at the interim visit?**
+
+**HOST** — At the start of supplementation each group was at a different stage of recovery. Incorporation was greater at the later start. At the same calendar visit the delayed group had lower hemoglobin. By day 56 the authors reported no clear separation.
+
+Evidence · [Iron incorporated into red cells near the start of supplementation](EVIDENCE.md#iron-tracer) · [Hemoglobin at the interim visit](EVIDENCE.md#iron-midpoint) · [Hemoglobin and laboratory measures of iron status](EVIDENCE.md#iron-recovery)
+
+**PATHOGEN** — A secondary analysis found more all-cause visits per week in the immediate group. The comparison limited to malaria visits was less precise. Repeat visits affected both measures.
+
+Evidence · [Children returning sick and total visits](EVIDENCE.md#iron-visits) · [Visits attributed to malaria](EVIDENCE.md#iron-fever) · [Uncomplicated and severe malaria diagnoses at visits](EVIDENCE.md#iron-severity)
+
+Shared study labels · NCT01754701
+
+**Shared trial** — Iron entering new red cells, hemoglobin already circulating, children who returned sick and the total number of visits have different denominators.
+
+**Limits** — The count of visits depends on care seeking and repeated illness. This secondary analysis cannot assign later symptoms to the tracer result. The other Kampala study used different eligibility criteria.
+
+Dictionary · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Iron incorporation into red cells](DICTIONARY.md#read.iron-incorporation) · [Hemoglobin concentration](DICTIONARY.md#read.hgb) · [Iron supplementation](DICTIONARY.md#pt.iron) · [Unscheduled visit for illness](DICTIONARY.md#event.sick-visit) · [Uncomplicated malaria](DICTIONARY.md#ev.uncomplicated-malaria)
+
+Related questions · [Iron status and malaria during recovery](#iron-long) · [Recovery after severe anemia](#anemia-recovery)
 
 [Back to Recovery](#f12) · [All questions](ATLAS.md)
 

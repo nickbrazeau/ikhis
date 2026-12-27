@@ -7899,5 +7899,59 @@
     "aliases": [
       "TISS in the WHIM crossover trial"
     ]
+  },
+  {
+    "id": "read.zpp",
+    "label": "Zinc protoporphyrin",
+    "definition": "A red-cell marker of restricted iron availability for heme production. The studies express it relative to heme.",
+    "apart": "Inflammation and red cell turnover complicate interpretation. This threshold is distinct from low ferritin and from low hemoglobin.",
+    "type": "host measurement",
+    "aliases": [
+      "ZPP",
+      "Zinc protoporphyrin to heme ratio"
+    ]
+  },
+  {
+    "id": "read.iron-incorporation",
+    "label": "Iron incorporation into red cells",
+    "definition": "Fraction of a labeled amount of iron later detected in circulating red cells.",
+    "apart": "This combines uptake and use during red cell production. It does not give the concentration of hemoglobin or the frequency of later illness.",
+    "type": "host measurement",
+    "aliases": [
+      "Erythrocyte iron incorporation"
+    ]
+  },
+  {
+    "id": "event.sick-visit",
+    "label": "Unscheduled visit for illness",
+    "definition": "An illness that brings someone to clinical attention, counted as a visit under a study definition.",
+    "apart": "One person can attend several times and receive multiple diagnoses. Care seeking can differ even for similar illness.",
+    "type": "clinical event",
+    "aliases": [
+      "Sick-child visit",
+      "Illness visit"
+    ]
+  },
+  {
+    "id": "design.incidence-rate-ratio",
+    "label": "Incidence rate ratio",
+    "definition": "An event rate in one group divided by the rate in a reference group. Each rate relates event counts to time under observation.",
+    "apart": "A rate can include repeated events. A risk ratio uses a proportion of people with an outcome in a defined interval.",
+    "type": "design or analysis term",
+    "aliases": [
+      "IRR",
+      "Rate ratio"
+    ]
+  },
+  {
+    "id": "design.followup-loss",
+    "label": "Loss from an analysis over time",
+    "definition": "People who entered a study may no longer contribute to an assessment because of death, withdrawal, missed measurements or age limits. The reason matters.",
+    "apart": "A smaller denominator may also reflect a planned substudy. Death before assessment differs from missing data in a survivor.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Attrition",
+      "Follow-up denominator"
+    ]
   }
 ]

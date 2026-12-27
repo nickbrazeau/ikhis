@@ -8704,7 +8704,78 @@
       "malaria-memory-cohort",
       "sepsis-recovery",
       "infant-spleen",
-      "kidney-injury"
+      "kidney-injury",
+      "iron-long",
+      "iron-uptake"
+    ]
+  },
+  {
+    "id": "iron-long",
+    "family": "F12",
+    "name": "Iron status and malaria during recovery",
+    "question": "When a marker improves at a later visit, does illness over the year also differ?",
+    "link": "Shared trial",
+    "observations": [
+      "iron-markers",
+      "iron-hgb",
+      "iron-six-status",
+      "iron-year-status",
+      "iron-year-receptor",
+      "iron-early-loss",
+      "iron-malaria-sma",
+      "iron-malaria-stay",
+      "iron-malaria-cm",
+      "iron-malaria-cc",
+      "iron-cognition-cm",
+      "iron-cognition-sma"
+    ],
+    "terms": [
+      "fn.replace-loss",
+      "pt.iron",
+      "read.zpp",
+      "read.iron-status",
+      "read.cognition",
+      "ev.clinical-malaria"
+    ],
+    "host": "The main iron measures did not clearly separate the groups at six months. After severe malarial anemia, fewer children in the delayed group met the zinc protoporphyrin criterion at twelve months. Other definitions gave a different answer.",
+    "clinical": "The malaria rate intervals included no difference within each enrollment group. Nine children with cerebral malaria died before study iron. Some survivors aged out of cognitive testing.",
+    "reading": "One trial contributed a short-term blood comparison, later laboratory outcomes, illness surveillance and developmental testing. The marker, timing and population determine which contrast is available.",
+    "boundary": "A later subgroup finding does not establish an effect on clinical malaria or cognitive recovery. The publications share children, use different denominators and sometimes reverse the order of groups.",
+    "related": [
+      "iron-uptake",
+      "anemia-recovery",
+      "disease-tolerance"
+    ]
+  },
+  {
+    "id": "iron-uptake",
+    "family": "F12",
+    "name": "Iron incorporation and later illness",
+    "question": "How can greater red cell incorporation coexist with less hemoglobin at the interim visit?",
+    "link": "Shared trial",
+    "observations": [
+      "iron-tracer",
+      "iron-midpoint",
+      "iron-recovery",
+      "iron-visits",
+      "iron-fever",
+      "iron-severity"
+    ],
+    "terms": [
+      "fn.replace-loss",
+      "read.iron-incorporation",
+      "read.hgb",
+      "pt.iron",
+      "event.sick-visit",
+      "ev.uncomplicated-malaria"
+    ],
+    "host": "At the start of supplementation each group was at a different stage of recovery. Incorporation was greater at the later start. At the same calendar visit the delayed group had lower hemoglobin. By day 56 the authors reported no clear separation.",
+    "clinical": "A secondary analysis found more all-cause visits per week in the immediate group. The comparison limited to malaria visits was less precise. Repeat visits affected both measures.",
+    "reading": "Iron entering new red cells, hemoglobin already circulating, children who returned sick and the total number of visits have different denominators.",
+    "boundary": "The count of visits depends on care seeking and repeated illness. This secondary analysis cannot assign later symptoms to the tracer result. The other Kampala study used different eligibility criteria.",
+    "related": [
+      "iron-long",
+      "anemia-recovery"
     ]
   },
   {

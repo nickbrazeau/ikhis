@@ -66,12 +66,14 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT00973154 | [34031890](#34031890) · [25608756](#25608756) · [38082273](#38082273) |
 | NCT01057771 | [24096366](#24096366) · [22778122](#22778122) |
 | NCT01061203 | [28689794](#28689794) · [EUDRACT-2009-011235-12](#eudract-2009-011235-12) |
+| NCT01093989 | [26843153](#26843153) · [32005992](#32005992) · [32403115](#32403115) |
 | NCT01405963 | [24846652](#24846652) · [NCT01405963](#nct01405963) |
 | NCT01427309 | [25119609](#25119609) · [26212007](#26212007) |
 | NCT01430403 | [28870461](#28870461) · [28608756](#28608756) |
 | NCT01446289 | [26942345](#26942345) · [29374589](#29374589) |
 | NCT01552369 | [39099206](#39099206) · [32286644](#32286644) |
 | NCT01590095 | [30963177](#30963177) · [29396217](#29396217) |
+| NCT01754701 | [27358418](#27358418) · [28854208](#28854208) |
 | NCT01818492 | [NCT01818492](#nct01818492) · [32374962](#32374962) · [34935183](#34935183) |
 | NCT01912456 | [28328347](#28328347) · [NCT01912456](#nct01912456) |
 | NCT01964989 | [NCT01964989](#nct01964989) · [29631857](#29631857) |
@@ -1797,6 +1799,36 @@ Am J Clin Nutr · [PMID 26843153](https://pubmed.ncbi.nlm.nih.gov/26843153/) · 
 - Participant groups · Children and adolescents (study description)
 - Reported setting · Uganda
 - PubMed age headings · Child, Preschool
+- Registered studies · [NCT01093989](#reg-nct01093989)
+
+<a id="27358418"></a>
+### Cusick 2016 · 27358418
+
+**Delaying Iron Therapy until 28 Days after Antimalarial Treatment Is Associated with Greater Iron Incorporation and Equivalent Hematologic Recovery after 56 Days in Children: A Randomized Controlled Trial.**
+
+J Nutr · [PMID 27358418](https://pubmed.ncbi.nlm.nih.gov/27358418/) · [DOI](https://doi.org/10.3945/jn.116.233239) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4997284/) · Article result excerpt
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31263880/) · The published correction revises the method for calculating growth indices, two Table 1 entries and wording in a later results paragraph. The primary incorporation contrast here uses the abstract and the sample counts in the participant flow paragraph. No corrected growth values or later associations are used.
+
+- Study · NCT01754701 · [Iron incorporated into red cells near the start of supplementation](EVIDENCE.md#iron-tracer) · [Hemoglobin at the interim visit](EVIDENCE.md#iron-midpoint) · [Hemoglobin and laboratory measures of iron status](EVIDENCE.md#iron-recovery)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Uganda
+- PubMed age headings · Child, Preschool · Infant
+- Registered studies · [NCT01754701](#reg-nct01754701)
+
+<a id="32005992"></a>
+### Cusick 2020 · 32005992
+
+**Delayed iron improves iron status without altering malaria risk in severe malarial anemia.**
+
+Am J Clin Nutr · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/) · [DOI](https://doi.org/10.1093/ajcn/nqaa004) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7198296/) · Article result excerpt
+
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+
+- Study · NCT01093989 · [Hemoglobin and iron status at six months](EVIDENCE.md#iron-six-status) · [Zinc protoporphyrin after severe malarial anemia](EVIDENCE.md#iron-year-status) · [Soluble transferrin receptor after severe malarial anemia](EVIDENCE.md#iron-year-receptor) · [Deaths before study treatment in cerebral malaria](EVIDENCE.md#iron-early-loss) · [Febrile malaria after cerebral malaria](EVIDENCE.md#iron-malaria-cm) · [Febrile malaria after severe malarial anemia](EVIDENCE.md#iron-malaria-sma) · [Febrile malaria after community enrollment](EVIDENCE.md#iron-malaria-cc) · [Malaria admissions after severe malarial anemia](EVIDENCE.md#iron-malaria-stay)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Uganda
+- PubMed age headings · Child, Preschool · Infant
 - Registered studies · [NCT01093989](#reg-nct01093989)
 
 <a id="39739363"></a>
@@ -4005,6 +4037,21 @@ Crit Care Med · [PMID 25474535](https://pubmed.ncbi.nlm.nih.gov/25474535/) · [
 - Reported setting · United States
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT01739361](#reg-nct01739361)
+
+<a id="28854208"></a>
+### Jaramillo 2017 · 28854208
+
+**Delaying the start of iron until 28 days after antimalarial treatment is associated with lower incidence of subsequent illness in children with malaria and iron deficiency.**
+
+PLoS One · [PMID 28854208](https://pubmed.ncbi.nlm.nih.gov/28854208/) · [DOI](https://doi.org/10.1371/journal.pone.0183977) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5576757/) · Article and tables
+
+> Catalog note · The secondary report links its enrollment and assignments to reference 8, the 100-child iron incorporation trial. It counts visits and children separately. The larger cerebral malaria and severe anemia trial is a different registration.
+
+- Study · NCT01754701 · [Children returning sick and total visits](EVIDENCE.md#iron-visits) · [Visits attributed to malaria](EVIDENCE.md#iron-fever) · [Uncomplicated and severe malaria diagnoses at visits](EVIDENCE.md#iron-severity)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Uganda
+- PubMed age headings · Child, Preschool · Infant
+- Registered studies · [NCT01754701](#reg-nct01754701)
 
 <a id="21863400"></a>
 ### Jawad 2011 · 21863400
@@ -8019,6 +8066,21 @@ Aliment Pharmacol Ther · [PMID 41321173](https://pubmed.ncbi.nlm.nih.gov/413211
 - Study · PMID-41321173 · [Uptake and oxidative activity measured in donor neutrophils](EVIDENCE.md#liver-plasma-assay) · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasma-followup)
 - PubMed age headings · Adult · Aged · Middle Aged
 
+<a id="32403115"></a>
+### Ssemata 2020 · 32403115
+
+**Delayed iron does not alter cognition or behavior among children with severe malaria and iron deficiency.**
+
+Pediatr Res · [PMID 32403115](https://pubmed.ncbi.nlm.nih.gov/32403115/) · [DOI](https://doi.org/10.1038/s41390-020-0957-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7483848/) · Article and tables
+
+> Catalog note · The methods identify the parent iron and malaria comparison, PMID 32005992. In the cognitive tables a positive difference favors the immediate group. Counts change as children age out of testing.
+
+- Study · NCT01093989 · [General cognitive ability after cerebral malaria](EVIDENCE.md#iron-cognition-cm) · [General cognitive ability after severe malarial anemia](EVIDENCE.md#iron-cognition-sma)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Uganda
+- PubMed age headings · Child, Preschool · Infant
+- Registered studies · [NCT01093989](#reg-nct01093989)
+
 <a id="25237196"></a>
 ### Stadtmauer 2014 · 25237196
 
@@ -9999,7 +10061,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Age eligibility · 18 Months – 5 Years
 - Registry location summary · Uganda
-- Linked reports · [26843153](#26843153)
+- Linked reports · [26843153](#26843153) · [32005992](#32005992) · [32403115](#32403115)
 
 <a id="reg-nct01163747"></a>
 ### [NCT01163747](https://clinicaltrials.gov/study/NCT01163747) · A Study of the Effects of RoActemra/Actemra on Vaccination in Patients With Rheumatoid Arthritis on Background Methotrexate (VISARA)
@@ -10297,6 +10359,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · United States
 - Linked reports · [25474535](#25474535)
+
+<a id="reg-nct01754701"></a>
+### [NCT01754701](https://clinicaltrials.gov/study/NCT01754701) · Acute vs. Delayed Iron: Effect on Red Cell Iron Incorporation in Severe Malaria
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 6 Months – 59 Months
+- Registry location summary · Uganda
+- Linked reports · [27358418](#27358418) · [28854208](#28854208)
 
 <a id="reg-nct01761435"></a>
 ### [NCT01761435](https://clinicaltrials.gov/study/NCT01761435) · Clinical Trial Evaluating Efficacy and Safety of One Dose Versus Two Doses of Influenza Vaccination

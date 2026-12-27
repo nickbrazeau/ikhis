@@ -1484,3 +1484,19 @@ whim-cross-sites	-	-	Clinical follow-up	Burden or frequency	Records, registry or
 whim-cross-admissions	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Crossover periods
 whim-course	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Established immune alteration	Descriptive follow-up
 whim-organ	-	-	Clinical follow-up	Organ complication	Recorded clinical history	Broad infection grouping	Established immune alteration	Descriptive follow-up
+iron-six-status	Assigned treatment or comparison	Multiple readouts	Blood or serum	-	-	-	-	-
+iron-year-status	Assigned treatment or comparison	Response classification	Blood or serum	-	-	-	-	-
+iron-year-receptor	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+iron-early-loss	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Parasitic	Course in diagnosed cases	Randomized groups
+iron-malaria-cm	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
+iron-malaria-sma	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
+iron-malaria-cc	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
+iron-malaria-stay	-	-	Clinical follow-up	Health care use	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
+iron-cognition-cm	Assigned treatment or comparison	Daily function or performance	Whole person	-	-	-	-	-
+iron-cognition-sma	Assigned treatment or comparison	Daily function or performance	Whole person	-	-	-	-	-
+iron-tracer	Physiology or tracer study	Movement or uptake	Blood or serum	-	-	-	-	-
+iron-midpoint	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+iron-recovery	Assigned treatment or comparison	Multiple readouts	Blood or serum	-	-	-	-	-
+iron-visits	-	-	Clinical follow-up	Health care use	Clinical assessment	No organism assigned	Therapy or care strategy	Randomized groups
+iron-fever	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
+iron-severity	-	-	Clinical follow-up	Serious or severe illness	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups

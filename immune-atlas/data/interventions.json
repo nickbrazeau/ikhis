@@ -1276,9 +1276,11 @@
   {
     "id": "pt.iron",
     "group": "Allergen exposure and nutrition",
-    "note": "The pediatric study compared timing of iron during recovery. Ferritin and hepcidin reflect inflammation as well as iron handling.",
-    "host": "iron-markers",
-    "host_role": "Direct comparison"
+    "note": "The larger Kampala study assessed iron markers and recorded malaria in the same randomized groups. The later marker comparison in severe anemia was one of several outcomes. A separate trial counted repeat visits.",
+    "host": "iron-year-status",
+    "host_role": "Direct comparison",
+    "clinical": "iron-malaria-sma",
+    "clinical_role": "Direct comparison"
   },
   {
     "id": "pt.peanut-oit",

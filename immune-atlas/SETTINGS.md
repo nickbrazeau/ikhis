@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 113 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 114 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -36,7 +36,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Course during or after illness
 
-[Acute respiratory illness and later function](#pulmonary-course) · [An established foot ulcer in diabetes](#diabetic-ulcer) · [Children returning home after severe illness](#postdischarge) · [Kidney outcomes during malaria illness](#malaria-renal) · [Neurological outcomes after meningitis](#meningitis) · [New infections during intensive care](#secondary) · [Survival, recovery and organ support after sepsis](#sepsis-course)
+[Acute respiratory illness and later function](#pulmonary-course) · [An established foot ulcer in diabetes](#diabetic-ulcer) · [Children returning home after severe illness](#postdischarge) · [Kidney outcomes during malaria illness](#malaria-renal) · [Neurological outcomes after meningitis](#meningitis) · [New infections during intensive care](#secondary) · [Recovery, iron status and later illness in Kampala](#iron-kampala) · [Survival, recovery and organ support after sepsis](#sepsis-course)
 
 ## Primary immune disorders and related conditions · Study populations
 
@@ -2239,6 +2239,28 @@ Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness
 - NCT02186522 · [Regulatory T cells among CD4 cells before a secondary infection](EVIDENCE.md#infect-treg)
 - NCT02186522 · [Secondary infection by a combined classification at enrollment](EVIDENCE.md#infect-early)
 - NCT02186522 · [Secondary infection by the same combined classification later in admission](EVIDENCE.md#infect-later)
+
+<a id="iron-kampala"></a>
+### Recovery, iron status and later illness in Kampala
+
+Two trials randomized the timing of iron. The larger included hospital and community groups. The 100-child trial enrolled children with malaria and anemia.
+
+**Comparison** — The year-long report gives rates within three enrollment groups. The separate 56-day study counted sick visits, malaria visits and affected children.
+
+**Limits** — Check the reference group. The larger study reports delayed relative to immediate treatment. The shorter clinical study reports the reverse. Deaths before exposure only describe participant flow.
+
+Dictionary · [Iron supplementation](DICTIONARY.md#pt.iron) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
+
+Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long) · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
+
+- NCT01093989 · [Deaths before study treatment in cerebral malaria](EVIDENCE.md#iron-early-loss)
+- NCT01093989 · [Febrile malaria after cerebral malaria](EVIDENCE.md#iron-malaria-cm)
+- NCT01093989 · [Febrile malaria after severe malarial anemia](EVIDENCE.md#iron-malaria-sma)
+- NCT01093989 · [Febrile malaria after community enrollment](EVIDENCE.md#iron-malaria-cc)
+- NCT01093989 · [Malaria admissions after severe malarial anemia](EVIDENCE.md#iron-malaria-stay)
+- NCT01754701 · [Children returning sick and total visits](EVIDENCE.md#iron-visits)
+- NCT01754701 · [Visits attributed to malaria](EVIDENCE.md#iron-fever)
+- NCT01754701 · [Uncomplicated and severe malaria diagnoses at visits](EVIDENCE.md#iron-severity)
 
 <a id="sepsis-course"></a>
 ### Survival, recovery and organ support after sepsis

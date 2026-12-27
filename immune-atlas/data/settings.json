@@ -2312,6 +2312,29 @@
     "limit": "Early discharge or death changes the time available for observation. A measurement made during a developing complication may be a consequence rather than an earlier predictor."
   },
   {
+    "id": "iron-kampala",
+    "name": "Recovery, iron status and later illness in Kampala",
+    "group": "Course during or after illness",
+    "observations": [
+      "iron-early-loss",
+      "iron-malaria-cm",
+      "iron-malaria-sma",
+      "iron-malaria-cc",
+      "iron-malaria-stay",
+      "iron-visits",
+      "iron-fever",
+      "iron-severity"
+    ],
+    "terms": [
+      "pt.iron",
+      "og.plasmodium",
+      "ev.clinical-malaria"
+    ],
+    "who": "Two trials randomized the timing of iron. The larger included hospital and community groups. The 100-child trial enrolled children with malaria and anemia.",
+    "comparison": "The year-long report gives rates within three enrollment groups. The separate 56-day study counted sick visits, malaria visits and affected children.",
+    "limit": "Check the reference group. The larger study reports delayed relative to immediate treatment. The shorter clinical study reports the reverse. Deaths before exposure only describe participant flow."
+  },
+  {
     "id": "sepsis-course",
     "name": "Survival, recovery and organ support after sepsis",
     "group": "Course during or after illness",
