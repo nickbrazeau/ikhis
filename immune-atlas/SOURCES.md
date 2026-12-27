@@ -38,13 +38,14 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT00142389 | [23967126](#23967126) · [18799552](#18799552) · [23249922](#23249922) |
 | NCT00226499 | [NCT00226499](#nct00226499) · [33736915](#33736915) · [34435933](#34435933) |
 | NCT00267046 | [20855800](#20855800) · [NCT00267046](#nct00267046) |
-| NCT00329784 | [25705822](#25705822) · [33592205](#33592205) · [29097103](#29097103) |
+| NCT00329784 | [25705822](#25705822) · [33592205](#33592205) · [29097103](#29097103) · [NCT00329784](#nct00329784) |
 | NCT00505375 | [21719096](#21719096) · [23962535](#23962535) |
 | NCT00744263 | [29017280](#29017280) · [25785969](#25785969) |
 | NCT00866619 | [28878775](#28878775) · [25913272](#25913272) |
 | NCT00920218 | [25237196](#25237196) · [NCT00920218](#nct00920218) |
 | NCT00973154 | [34031890](#34031890) · [25608756](#25608756) · [38082273](#38082273) |
 | NCT01057771 | [24096366](#24096366) · [22778122](#22778122) |
+| NCT01061203 | [28689794](#28689794) · [EUDRACT-2009-011235-12](#eudract-2009-011235-12) |
 | NCT01427309 | [25119609](#25119609) · [26212007](#26212007) |
 | NCT01430403 | [28870461](#28870461) · [28608756](#28608756) |
 | NCT01446289 | [26942345](#26942345) · [29374589](#29374589) |
@@ -57,6 +58,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT02247739 | [28754491](#28754491) · [NCT02247739](#nct02247739) |
 | NCT02297542 | [32500087](#32500087) · [33430191](#33430191) · [35441156](#35441156) |
 | NCT02435849 | [29385370](#29385370) · [36399695](#36399695) · [42525896](#42525896) |
+| NCT02635776 | [30449234](#30449234) · [NCT02635776](#nct02635776) |
 | NCT02730299 | [NCT02730299](#nct02730299) · [34157093](#34157093) |
 | NCT02847598-A | [40488251](#40488251) · [36069871](#36069871) · [NCT02847598](#nct02847598) |
 | NCT04038047 | [37845149](#37845149) · [36976651](#36976651) |
@@ -97,6 +99,18 @@ ClinicalTrials.gov · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893
 - Participant groups · Adults (registry baseline)
 - Registered studies · [NCT03389893](#reg-nct03389893)
 
+<a id="nct02635776"></a>
+### Aimmune Therapeutics · NCT02635776
+
+**PALISADE · Oral immunotherapy for peanut allergy in children and adults**
+
+ClinicalTrials.gov · [NCT02635776](https://clinicaltrials.gov/study/NCT02635776?tab=results) · Registry results
+
+- Study · NCT02635776 · [Upper respiratory tract infection as a nonserious adverse event](EVIDENCE.md#palisade-uri) · [Gastroenteritis as a nonserious adverse event](EVIDENCE.md#palisade-ge)
+- Participant groups · Children and adolescents, Adults (registry baseline)
+- Reported setting · Multi-country
+- Registered studies · [NCT02635776](#reg-nct02635776)
+
 <a id="30824640"></a>
 ### Alberts 2019 · 30824640
 
@@ -105,6 +119,20 @@ ClinicalTrials.gov · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893
 J Rheumatol · [PMID 30824640](https://pubmed.ncbi.nlm.nih.gov/30824640/) · [DOI](https://doi.org/10.3899/jrheum.180855) · Abstract
 
 - Study · PMID-30824640 · [IL-1β release and inflammasome measurements](EVIDENCE.md#urate-monocytes)
+
+<a id="eudract-2009-011235-12"></a>
+### ALK · EUDRACT-2009-011235-12
+
+**GAP · Grazax Asthma Prevention, results version 2, 20 July 2016**
+
+EU Clinical Trials Register · [EUDRACT-2009-011235-12](https://www.clinicaltrialsregister.eu/ctr-search/trial/2009-011235-12/results) · Registry results
+
+> Source note · The register identifies version 2 as a correction of the dataset. This edition uses the posted version 2 safety table.
+
+- Study · NCT01061203 · [Nonserious nasopharyngitis reports](EVIDENCE.md#gap-nose) · [Nonserious upper respiratory tract infection reports](EVIDENCE.md#gap-uri)
+- Participant groups · Children and adolescents (registry baseline)
+- Reported setting · Multi-country
+- Registered studies · [NCT01061203](#reg-nct01061203) · [EUDRACT-2009-011235-12](#reg-eudract-2009-011235-12)
 
 <a id="42999039"></a>
 ### Allegretti 2026 · 42999039
@@ -261,6 +289,17 @@ Neurology · [PMID 32727835](https://pubmed.ncbi.nlm.nih.gov/32727835/) · [DOI]
 - Reported setting · United States and Canada
 - PubMed age headings · Adult
 - Registered studies · [NCT02545868](#reg-nct02545868)
+
+<a id="26605703"></a>
+### Barberi 2018 · 26605703
+
+**Allergen immunotherapy and respiratory infections in children: an encouraging experience.**
+
+Minerva Pediatr · [PMID 26605703](https://pubmed.ncbi.nlm.nih.gov/26605703/) · [DOI](https://doi.org/10.23736/s0026-4946.16.04394-2) · Abstract
+
+- Study · PMID-26605703 · [Respiratory infection episodes during allergen immunotherapy](EVIDENCE.md#mite-illness)
+- Participant groups · Children and adolescents (study description)
+- PubMed age headings · Adolescent · Child
 
 <a id="22778122"></a>
 ### Barrett 2012 · 22778122
@@ -4087,6 +4126,18 @@ PLoS One · [PMID 20442853](https://pubmed.ncbi.nlm.nih.gov/20442853/) · [DOI](
 - Reported setting · Belgium
 - PubMed age headings · Adult · Child · Infant
 
+<a id="nct00329784"></a>
+### NIAID · NCT00329784
+
+**LEAP · Early exposure and tolerance in children with severe eczema, egg allergy or both**
+
+ClinicalTrials.gov · [NCT00329784](https://clinicaltrials.gov/study/NCT00329784?tab=results) · Registry results
+
+- Study · NCT00329784 · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri) · [Children with a lower respiratory tract infection report](EVIDENCE.md#leap-lri) · [Children with a gastroenteritis report](EVIDENCE.md#leap-ge)
+- Participant groups · Infants and toddlers (registry baseline)
+- Reported setting · United Kingdom
+- Registered studies · [NCT00329784](#reg-nct00329784)
+
 <a id="36976651"></a>
 ### Nichols 2023 · 36976651
 
@@ -4986,6 +5037,17 @@ Am J Gastroenterol · [PMID 35973180](https://pubmed.ncbi.nlm.nih.gov/35973180/)
 - Study · SWEDEN-CELIAC-ESPRESSO · [Infection coded during hospital-based care](EVIDENCE.md#celiac-register)
 - Reported setting · Sweden
 
+<a id="17321581"></a>
+### Röder 2007 · 17321581
+
+**Sublingual immunotherapy with grass pollen is not effective in symptomatic youngsters in primary care.**
+
+J Allergy Clin Immunol · [PMID 17321581](https://pubmed.ncbi.nlm.nih.gov/17321581/) · [DOI](https://doi.org/10.1016/j.jaci.2006.12.651) · Abstract
+
+- Study · PMID-17321581 · [Daily combined nasal and eye symptom score](EVIDENCE.md#grass-pediatric)
+- Participant groups · Children and adolescents (study description)
+- PubMed age headings · Adolescent · Child
+
 <a id="38578558"></a>
 ### Saad 2024 · 38578558
 
@@ -5725,6 +5787,19 @@ Clin Transl Immunology · [PMID 31763042](https://pubmed.ncbi.nlm.nih.gov/317630
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Hong Kong
 
+<a id="28689794"></a>
+### Valovirta 2018 · 28689794
+
+**Results from the 5-year SQ grass sublingual immunotherapy tablet asthma prevention (GAP) trial in children with grass pollen allergy.**
+
+J Allergy Clin Immunol · [PMID 28689794](https://pubmed.ncbi.nlm.nih.gov/28689794/) · [DOI](https://doi.org/10.1016/j.jaci.2017.06.014) · [Reviewed copy](https://findresearcher.sdu.dk/ws/portalfiles/portal/135561845/Results_from_the_5_year_SQ_grass_sublingual_immunotherapy_tablet_asthma_prevention_GAP_trial_in_children_with_grass_pollen_allergy.pdf) · Article and tables
+
+- Study · NCT01061203 · [Grass pollen antibodies and skin-test responses during and after treatment](EVIDENCE.md#gap-markers) · [Onset of asthma by prespecified criteria](EVIDENCE.md#gap-onset) · [Asthma symptoms or use of asthma medication near the final visit](EVIDENCE.md#gap-symptom)
+- Participant groups · Children and adolescents (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Child · Child, Preschool
+- Registered studies · [NCT01061203](#reg-nct01061203) · [EUDRACT-2009-011235-12](#reg-eudract-2009-011235-12)
+
 <a id="19242513"></a>
 ### van den Boorn 2009 · 19242513
 
@@ -6261,6 +6336,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [25916341](#25916341) · [27626517](#27626517) · [29529222](#29529222) · [36322332](#36322332)
 
+<a id="reg-eudract-2009-011235-12"></a>
+### [EUDRACT-2009-011235-12](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2009-011235-12) · GAP · Grazax Asthma Prevention
+
+- Register · EU Clinical Trials Register
+- Age eligibility · 5 Years – 12 Years
+- Registry location summary · Multi-country
+- Linked reports · [28689794](#28689794) · [EUDRACT-2009-011235-12](#eudract-2009-011235-12)
+
 <a id="reg-eudract-2009-015791-94"></a>
 ### [EUDRACT-2009-015791-94](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2009-015791-94) · ZOE-70 · Prevention of zoster from age 70
 
@@ -6535,7 +6618,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Age eligibility · 4 Months – 10 Months
 - Registry location summary · United Kingdom
-- Linked reports · [25705822](#25705822) · [29097103](#29097103) · [33592205](#33592205)
+- Linked reports · [25705822](#25705822) · [29097103](#29097103) · [33592205](#33592205) · [NCT00329784](#nct00329784)
 
 <a id="reg-nct00412360"></a>
 ### [NCT00412360](https://clinicaltrials.gov/study/NCT00412360) · Single vs Double Umbilical Cord Blood Transplants in Children With High Risk Leukemia and Myelodysplasia (BMT CTN 0501)
@@ -6684,6 +6767,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 50 Years
 - Registry location summary · United States
 - Linked reports · [22778122](#22778122) · [24096366](#24096366)
+
+<a id="reg-nct01061203"></a>
+### [NCT01061203](https://clinicaltrials.gov/study/NCT01061203) · Grazax Asthma Prevention
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 5 Years – 12 Years
+- Registry location summary · Finland
+- Linked reports · [28689794](#28689794) · [EUDRACT-2009-011235-12](#eudract-2009-011235-12)
 
 <a id="reg-nct01078467"></a>
 ### [NCT01078467](https://clinicaltrials.gov/study/NCT01078467) · The Molecular Anatomy of Oral Wound Healing
@@ -7061,7 +7152,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Age eligibility · 4 Years – 55 Years
 - Registry location summary · Multi-country
-- Linked reports · [30449234](#30449234)
+- Linked reports · [30449234](#30449234) · [NCT02635776](#nct02635776)
 
 <a id="reg-nct02671175"></a>
 ### [NCT02671175](https://clinicaltrials.gov/study/NCT02671175) · Post-discharge Malaria Chemoprevention(PMC) Study

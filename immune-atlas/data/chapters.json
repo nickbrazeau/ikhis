@@ -925,6 +925,16 @@
           "bowel-tested",
           "bowel-colonoscopy"
         ]
+      },
+      {
+        "heading": "An allergy outcome and an infection report",
+        "text": "The LEAP and GAP trials provide both immune measurements and adverse-event counts. The allergy endpoints relied on planned evaluations. A listed respiratory event can reflect a report without a diagnostic test, and several reports can concern one child.",
+        "observations": [
+          "leap-negative",
+          "leap-uri",
+          "gap-markers",
+          "gap-nose"
+        ]
       }
     ]
   },

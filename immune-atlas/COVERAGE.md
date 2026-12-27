@@ -22,7 +22,7 @@ The denominator is this dated edition, a purposive selection of public human stu
 | [Cellular control](ATLAS.md#f08) | 10 | 10 | 22 | 25 | 4 | 32 | 7 |
 | [Antibody function](ATLAS.md#f09) | 19 | 19 | 48 | 58 | 5 | 64 | 23 |
 | [Memory](ATLAS.md#f10) | 23 | 23 | 57 | 53 | 15 | 68 | 24 |
-| [Regulation](ATLAS.md#f11) | 18 | 15 | 52 | 43 | 8 | 69 | 16 |
+| [Regulation](ATLAS.md#f11) | 19 | 19 | 56 | 51 | 8 | 75 | 18 |
 | [Recovery](ATLAS.md#f12) | 18 | 17 | 50 | 61 | 5 | 66 | 17 |
 
 <a id="family-populations"></a>
@@ -42,9 +42,9 @@ Count each source once per family. A report can describe several participant gro
 | [Cellular control](TISSUES.md#f08) | 32 | 0 | 2 | 2 | 13 | 17 | 10 | 6 | 13 |
 | [Antibody function](TISSUES.md#f09) | 64 | 0 | 9 | 17 | 16 | 31 | 6 | 14 | 21 |
 | [Memory](TISSUES.md#f10) | 68 | 0 | 0 | 12 | 17 | 35 | 18 | 13 | 27 |
-| [Regulation](TISSUES.md#f11) | 69 | 1 | 0 | 7 | 22 | 37 | 7 | 23 | 29 |
+| [Regulation](TISSUES.md#f11) | 75 | 1 | 0 | 8 | 27 | 38 | 7 | 23 | 31 |
 | [Recovery](TISSUES.md#f12) | 66 | 0 | 2 | 12 | 18 | 42 | 10 | 8 | 18 |
-| All distinct reports | 525 | 2 | 17 | 79 | 140 | 265 | 80 | 141 | 222 |
+| All distinct reports | 531 | 2 | 17 | 80 | 145 | 266 | 80 | 141 | 224 |
 
 Use [Sources](SOURCES.md) to check the population and location of a report. The [offline reader](index.html) can filter sources by family, participant group and location. Counts describe the scope of a report. An individual analysis may cover a smaller subset.
 
@@ -55,10 +55,10 @@ Each question has one main relationship. A question may also contain contextual 
 | Relationship | Questions | Scope |
 |---|---:|---|
 | Individual follow-up | 14 | A test in a person precedes that person’s clinical follow-up. Selection and confounding can still affect the association. |
-| Shared trial | 60 | At least one trial contributed both a measurement and clinical events. The groups and follow-up periods may differ. |
+| Shared trial | 64 | At least one trial contributed both a measurement and clinical events. The groups and follow-up periods may differ. |
 | Separate studies | 45 | Different studies address related questions. No identity of individual participants is assumed. |
 | Related observations | 13 | A shared topic motivates a comparison. The settings or outcomes differ too much for a combined estimate. |
-| HOST only | 9 | The collection has a human experiment for this question and no corresponding clinical record. |
+| HOST only | 6 | The collection has a human experiment for this question and no corresponding clinical record. |
 | Clinical only | 0 | The collection has clinical follow-up for this question and no corresponding host experiment. |
 | Shared cohort | 24 | At least one cohort measured a response to a defined intervention and observed clinical events. Treatment choice, timing and subgroup selection can differ. |
 | Overlapping trials | 3 | The results share one or more trial populations. A pooled or extension analysis changes the denominator or observation period. Count the people only within the stated analysis. |
@@ -72,9 +72,6 @@ No corresponding record in this edition means only that the comparison is missin
 - [Organization of a follicle](ATLAS.md#follicular-contact) — Some participants had HIV. These particular studies contributed immune measurements and no follow-up of new infections for this question.
 - [From protein to T-cell recognition](ATLAS.md#protein-processing) — The tumor studies address human antigen recognition. This set has no paired infection outcome.
 - [Selection in a lymph node](ATLAS.md#b-cell-selection) — No infection follow-up in these records links a sampled clone or the duration of a node response to later illness.
-- [Specificity of oral tolerance](ATLAS.md#food-tolerance) — These follow-ups measure allergy in the original trial population. Infection outcomes are outside this comparison. The same program found no clear reduction in asthma or overall allergic disease burden.
-- [Desensitization after treatment](ATLAS.md#allergy-withdrawal) — The clinical observations are responses to treatment and a planned food challenge. Neither trial supplies a comparison of naturally acquired infection here.
-- [Allergic responses across tissues](ATLAS.md#grass-pollen) — The challenge symptoms and seasonal symptoms describe allergic disease. No infection endpoint is included.
 - [Resolving sterile inflammation](ATLAS.md#skin-resolution) — These sterile challenges did not follow infections. The related question on infected wounds gives a clinical comparison in a different population without a paired clearance assay.
 
 ## Observation context
@@ -91,12 +88,12 @@ The main clinical or experimental setting.
 | Acquired dysfunction | 58 | 81 | 11 |
 | Chronic neutropenia | 2 | 5 | 1 |
 | Community cohort | 9 | 25 | 4 |
-| Disease cohort | 72 | 52 | 6 |
+| Disease cohort | 76 | 58 | 6 |
 | Healthy volunteers | 76 | 11 | 2 |
 | Human physiology | 1 | 0 | 0 |
 | Human tissue samples | 10 | 0 | 20 |
 | Immune reconstitution | 1 | 1 | 0 |
-| Immunomodulatory therapy | 101 | 88 | 7 |
+| Immunomodulatory therapy | 101 | 90 | 7 |
 | Inborn antibody deficiency | 6 | 6 | 1 |
 | Inborn disorder | 45 | 58 | 20 |
 | Inflammatory bowel disease | 0 | 2 | 0 |
@@ -112,7 +109,7 @@ The main probe or comparison for this response. Assignment to a clinical treatme
 
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
-| Assigned treatment or comparison | 101 | 0 | 0 |
+| Assigned treatment or comparison | 105 | 0 | 0 |
 | Cell or tissue assay | 61 | 0 | 0 |
 | Controlled human infection | 14 | 0 | 0 |
 | Functional test on a sample | 21 | 0 | 0 |
@@ -137,7 +134,7 @@ The level of the result, from a count to a functional response or a model estima
 | Cell state or expression | 19 | 0 | 19 |
 | Cellular activity | 63 | 0 | 0 |
 | Clinical association | 12 | 0 | 8 |
-| Clinical course | 8 | 0 | 4 |
+| Clinical course | 9 | 0 | 4 |
 | Clinical decision or exposure | 1 | 0 | 5 |
 | Clonal composition | 12 | 0 | 4 |
 | Daily function or performance | 7 | 0 | 0 |
@@ -145,12 +142,12 @@ The level of the result, from a count to a functional response or a model estima
 | Gene expression | 12 | 0 | 1 |
 | Model or inferred quantity | 12 | 0 | 3 |
 | Movement or uptake | 15 | 0 | 0 |
-| Multiple readouts | 29 | 0 | 1 |
+| Multiple readouts | 30 | 0 | 1 |
 | Organ function | 16 | 0 | 0 |
 | Organism or burden | 2 | 0 | 1 |
 | Response classification | 42 | 0 | 1 |
 | Soluble marker | 24 | 0 | 4 |
-| Symptoms or reactivity | 20 | 0 | 4 |
+| Symptoms or reactivity | 22 | 0 | 4 |
 | Tissue structure | 10 | 0 | 5 |
 
 ### Compartment
@@ -161,10 +158,10 @@ Where the measurement or clinical observation took place. The original compartme
 |---|---:|---:|---:|
 | Airway | 9 | 40 | 7 |
 | Blood or serum | 248 | 15 | 30 |
-| Blood with paired assessment | 28 | 6 | 7 |
+| Blood with paired assessment | 29 | 6 | 7 |
 | Bone marrow | 6 | 0 | 1 |
 | Cerebrospinal fluid | 1 | 0 | 0 |
-| Clinical follow-up | 0 | 254 | 4 |
+| Clinical follow-up | 0 | 262 | 4 |
 | Decidua | 1 | 0 | 2 |
 | Fecal sample | 1 | 3 | 0 |
 | Human cells or tissue | 3 | 0 | 0 |
@@ -182,7 +179,7 @@ Where the measurement or clinical observation took place. The original compartme
 | Spleen | 3 | 0 | 2 |
 | Thymus | 1 | 0 | 2 |
 | Tonsil | 0 | 0 | 1 |
-| Whole person | 34 | 7 | 2 |
+| Whole person | 37 | 7 | 2 |
 
 ### Clinical outcome
 
@@ -190,8 +187,8 @@ What counted as an event. A detected organism, a new illness and recovery after 
 
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
-| Any infection | 0 | 39 | 0 |
-| Burden or frequency | 0 | 32 | 0 |
+| Any infection | 0 | 46 | 0 |
+| Burden or frequency | 0 | 33 | 0 |
 | Clinical history | 0 | 23 | 0 |
 | Composite or mixed endpoints | 0 | 26 | 0 |
 | Course after diagnosis | 0 | 9 | 0 |
@@ -222,12 +219,12 @@ The primary way the event was identified. Read the case definition for additiona
 | Laboratory detection | 0 | 35 | 0 |
 | Pooled or reviewed reports | 0 | 17 | 0 |
 | Post-discharge assessment | 0 | 7 | 0 |
-| Recorded clinical history | 0 | 21 | 0 |
+| Recorded clinical history | 0 | 22 | 0 |
 | Records, registry or codes | 0 | 59 | 0 |
 | Spontaneous or safety reports | 0 | 1 | 0 |
 | Surveillance | 0 | 12 | 0 |
 | Symptoms or diary | 0 | 17 | 0 |
-| Trial adverse event | 0 | 36 | 0 |
+| Trial adverse event | 0 | 43 | 0 |
 
 ### Reported cause or grouping
 
@@ -242,7 +239,7 @@ The scope of the recorded clinical event. A bacterial or viral detection need no
 | No organism assigned | 0 | 12 | 0 |
 | Parasitic | 0 | 18 | 0 |
 | Several specified classes | 0 | 6 | 0 |
-| Syndrome without specified cause | 0 | 59 | 0 |
+| Syndrome without specified cause | 0 | 67 | 0 |
 | Viral | 0 | 121 | 0 |
 
 ### Clinical setting in time
@@ -260,7 +257,7 @@ How the immune state, intervention or preceding illness relates to clinical obse
 | Earlier immune marker | 0 | 30 | 0 |
 | Established immune alteration | 0 | 29 | 0 |
 | New event after illness | 0 | 10 | 0 |
-| Therapy or care strategy | 0 | 111 | 0 |
+| Therapy or care strategy | 0 | 119 | 0 |
 
 ### Clinical comparison
 
@@ -272,10 +269,10 @@ The basis of comparison for this outcome. Randomization can assign a preventive 
 | Descriptive follow-up | 0 | 59 | 0 |
 | Marker association | 0 | 2 | 0 |
 | Marker-defined groups | 0 | 29 | 0 |
-| Observational groups | 0 | 80 | 0 |
+| Observational groups | 0 | 81 | 0 |
 | One series or uncontrolled exposure | 0 | 17 | 0 |
 | Pooled or mixed designs | 0 | 27 | 0 |
-| Randomized groups | 0 | 121 | 0 |
+| Randomized groups | 0 | 128 | 0 |
 | Randomized regimens or strategies | 0 | 10 | 0 |
 | Randomized start with extension | 0 | 1 | 0 |
 | Selected cases | 0 | 18 | 0 |
@@ -290,9 +287,9 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 
 | Description | Reports |
 |---|---:|
-| Adults | 265 |
-| Children and adolescents | 140 |
-| Infants and toddlers | 79 |
+| Adults | 266 |
+| Children and adolescents | 145 |
+| Infants and toddlers | 80 |
 | Older adults | 80 |
 | Pregnancy or postpartum | 17 |
 | Prenatal tissue | 2 |
@@ -338,7 +335,7 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Malaysia | 1 |
 | Mali | 2 |
 | Mozambique and Tanzania | 1 |
-| Multi-country | 54 |
+| Multi-country | 57 |
 | Nepal | 1 |
 | Netherlands | 11 |
 | Netherlands (outpatient cohort) | 1 |
@@ -361,11 +358,11 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | The Gambia | 1 |
 | Türkiye | 3 |
 | Uganda | 6 |
-| United Kingdom | 25 |
+| United Kingdom | 26 |
 | United Kingdom and the Netherlands | 2 |
 | United States | 62 |
 | United States and Canada | 4 |
-| Unspecified in this extraction | 222 |
+| Unspecified in this extraction | 224 |
 
 ## Reading depth
 
@@ -373,11 +370,11 @@ A report can contain results read at different levels. The observation record sp
 
 | Material used | Source records | Observations |
 |---|---:|---:|
-| Abstract | 166 | 234 |
+| Abstract | 168 | 236 |
 | Abstract and prior registry extraction | 1 | 2 |
 | Abstract and registry results | 0 | 2 |
 | Article and figures | 4 | 5 |
-| Article and tables | 241 | 466 |
+| Article and tables | 242 | 469 |
 | Article result excerpt | 11 | 14 |
 | Article results | 3 | 3 |
 | Article results and abstract | 3 | 3 |
@@ -386,7 +383,7 @@ A report can contain results read at different levels. The observation record sp
 | Author manuscript | 3 | 7 |
 | Prior full-text extraction | 15 | 37 |
 | Prior indexed extraction | 3 | 4 |
-| Registry results | 19 | 43 |
+| Registry results | 22 | 50 |
 | Regulatory review | 0 | 1 |
 
 ## Dictionary coverage
@@ -396,14 +393,14 @@ A definition may serve as a reference without a corresponding record. Counts of 
 | Term type | All terms | On a question or observation |
 |---|---:|---:|
 | Cell or cell state | 49 | 49 |
-| Clinical event | 121 | 106 |
-| Design or analysis term | 86 | 71 |
+| Clinical event | 123 | 108 |
+| Design or analysis term | 87 | 72 |
 | Function | 75 | 75 |
 | Host measurement | 186 | 181 |
 | Immune state | 83 | 81 |
 | Molecule or complex | 60 | 60 |
 | Organism or syndrome | 47 | 40 |
-| Perturbation | 103 | 101 |
+| Perturbation | 104 | 102 |
 | Study distinction | 10 | 10 |
 | Tissue or compartment | 36 | 36 |
 

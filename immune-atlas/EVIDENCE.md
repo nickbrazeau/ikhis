@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-439 HOST · 385 PATHOGEN · 82 CONTEXT
+443 HOST · 393 PATHOGEN · 82 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -9122,6 +9122,86 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Resolv
 
 [Measurement index and dictionary terms](MEASURES.md#skin-late-proteins)
 
+<a id="gap-markers"></a>
+### gap-markers · Grass pollen antibodies and skin-test responses during and after treatment
+
+**Grass-specific IgE rose less and IgG4 rose more in the active group. Skin-test reactivity was lower at the end of follow-up.** Reported P &lt; .001 for between-group differences in antibody change and P &lt; .05 for skin reactivity. No common interval.
+
+- Randomized double-blind placebo-controlled trial · Children aged 5–12 with grass pollen rhinoconjunctivitis and no asthma at entry in the European GAP trial · Serum and skin
+- Index · Disease cohort · Assigned treatment or comparison · Multiple readouts · Blood with paired assessment
+- Comparison — Grass pollen immunotherapy tablet vs placebo
+- Denominator — 812 children in the full analysis set. Numbers with each assay at each visit differ.
+- Window — Three treatment years followed by two years off treatment
+- Limits — An attenuated increase differs from an absolute fall in IgE. The markers use different scales and do not establish why a symptom changed.
+
+[Valovirta 2018](SOURCES.md#28689794) · NCT01061203 · [PMID 28689794](https://pubmed.ncbi.nlm.nih.gov/28689794/)
+
+Article and tables · Results on immunologic outcomes and study-end skin testing, Figures E5–E8 as described in text
+
+Questions · [Allergic responses across tissues](ATLAS.md#grass-pollen) · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#gap-markers)
+
+<a id="gap-onset"></a>
+### gap-onset · Onset of asthma by prespecified criteria
+
+**34 of 398 vs 39 of 414 met the asthma definition. Hazard ratio 0.90.** 95% CI 0.57–1.43. P = .667.
+
+- Randomized double-blind placebo-controlled trial · Children aged 5–12 with grass pollen rhinoconjunctivitis and no asthma at entry in the European GAP trial · Clinical and lung function assessments
+- Index · Disease cohort · Assigned treatment or comparison · Clinical course · Whole person
+- Comparison — Grass pollen immunotherapy tablet vs placebo
+- Denominator — 398 vs 414 children in the full analysis set
+- Window — Three treatment years followed by two years off treatment
+- Limits — Protocol-defined asthma required evidence of reversible impairment of lung function. The interval remains compatible with benefit or harm.
+
+[Valovirta 2018](SOURCES.md#28689794) · NCT01061203 · [PMID 28689794](https://pubmed.ncbi.nlm.nih.gov/28689794/)
+
+Article and tables · Table I, primary endpoint and definition in Methods
+
+Questions · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#gap-onset)
+
+<a id="gap-symptom"></a>
+### gap-symptom · Asthma symptoms or use of asthma medication near the final visit
+
+**59 of 377 vs 81 of 398 reported symptoms or medication use. Odds ratio 0.66.** 95% CI 0.45–0.97. P = .036.
+
+- Randomized double-blind placebo-controlled trial · Children aged 5–12 with grass pollen rhinoconjunctivitis and no asthma at entry in the European GAP trial · Clinical history and medication records
+- Index · Disease cohort · Assigned treatment or comparison · Symptoms or reactivity · Whole person
+- Comparison — Grass pollen immunotherapy tablet vs placebo
+- Denominator — 377 vs 398 with information for the analysis
+- Window — Three treatment years followed by two years off treatment
+- Limits — This outcome did not require the objective criteria used for incident asthma. The trial carried the last observation forward for some withdrawals. Children without data were excluded.
+
+[Valovirta 2018](SOURCES.md#28689794) · NCT01061203 · [PMID 28689794](https://pubmed.ncbi.nlm.nih.gov/28689794/)
+
+Article and tables · Table I, end of year five secondary endpoint and footnote
+
+Questions · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#gap-symptom)
+
+<a id="grass-pediatric"></a>
+### grass-pediatric · Daily combined nasal and eye symptom score
+
+**The mean difference on a 0–15 scale was −0.08 points.** 95% CI −0.66 to 0.50. P = .78.
+
+- Randomized double-blind primary care trial · Children and adolescents aged 6–18 with hay fever recruited from general practice · Nasal and ocular symptoms
+- Index · Disease cohort · Assigned treatment or comparison · Symptoms or reactivity · Whole person
+- Comparison — Grass pollen immunotherapy vs placebo
+- Denominator — 204 randomized. The published intention-to-treat analysis included 91 vs 77.
+- Window — Second treatment year, May through August
+- Limits — The abstract does not account for each of the 36 people outside the analysis. The children reported symptoms during exposure to seasonal pollen, a different outcome from a supervised nasal assessment.
+
+[Röder 2007](SOURCES.md#17321581) · PMID-17321581 · [PMID 17321581](https://pubmed.ncbi.nlm.nih.gov/17321581/)
+
+Abstract · Abstract, Methods and Results
+
+Questions · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#grass-pediatric)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -17153,6 +17233,170 @@ Abstract · Abstract, later cause-specific mortality
 Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
 [Measurement index and dictionary terms](MEASURES.md#wan-mortality)
+
+<a id="leap-uri"></a>
+### leap-uri · Children with an upper respiratory tract infection report
+
+**Negative stratum, 191 vs 160 children (399 vs 282 events). Positive stratum, 31 vs 26 children (71 vs 53 events).** Descriptive safety counts. The registry gives no comparative interval for this term.
+
+- Prespecified skin-test strata in a randomized trial, safety reporting · UK infants at high risk of peanut allergy in the randomized LEAP trial · Respiratory adverse events
+- Index · Disease cohort · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Early consumption vs avoidance, separately within each baseline stratum
+- Denominator — Initially skin-test negative, 272 vs 270. Initially positive, 47 vs 51. The safety table covers 640 children.
+- Window — Enrollment through last visit, up to five years
+- Limits — Children with multiple reports contribute more events than people. Serious and nonserious events appear separately. The listing threshold was 5%.
+
+[NIAID](SOURCES.md#nct00329784) · NCT00329784 · [NCT00329784](https://clinicaltrials.gov/study/NCT00329784?tab=results)
+
+Registry results · Posted results, other adverse events, Infections and infestations, Upper respiratory tract infection (MedDRA 11.1)
+
+Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+
+[Measurement index and dictionary terms](MEASURES.md#leap-uri)
+
+<a id="leap-lri"></a>
+### leap-lri · Children with a lower respiratory tract infection report
+
+**Negative stratum, 83 vs 98 children (134 vs 164 events). Positive stratum, 20 vs 19 children (30 vs 32 events).** Descriptive safety counts. The registry gives no comparative interval for this term.
+
+- Prespecified skin-test strata in a randomized trial, safety reporting · UK infants at high risk of peanut allergy in the randomized LEAP trial · Respiratory adverse events
+- Index · Disease cohort · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Early consumption vs avoidance, separately within each baseline stratum
+- Denominator — Initially skin-test negative, 272 vs 270. Initially positive, 47 vs 51. The safety table covers 640 children.
+- Window — Enrollment through last visit, up to five years
+- Limits — These are coded events. A child may also appear under upper respiratory illness, so adding rows would overcount people. The listing threshold was 5%.
+
+[NIAID](SOURCES.md#nct00329784) · NCT00329784 · [NCT00329784](https://clinicaltrials.gov/study/NCT00329784?tab=results)
+
+Registry results · Posted results, other adverse events, Infections and infestations, Lower respiratory tract infection (MedDRA 11.1)
+
+Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+
+[Measurement index and dictionary terms](MEASURES.md#leap-lri)
+
+<a id="leap-ge"></a>
+### leap-ge · Children with a gastroenteritis report
+
+**Negative stratum, 173 vs 139 children (308 vs 227 events). Positive stratum, 27 vs 29 children (37 vs 44 events).** Descriptive safety counts. The registry gives no comparative interval for this term.
+
+- Prespecified skin-test strata in a randomized trial, safety reporting · UK infants at high risk of peanut allergy in the randomized LEAP trial · Gastrointestinal adverse events
+- Index · Disease cohort · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Early consumption vs avoidance, separately within each baseline stratum
+- Denominator — Initially skin-test negative, 272 vs 270. Initially positive, 47 vs 51. The safety table covers 640 children.
+- Window — Enrollment through last visit, up to five years
+- Limits — The smaller positive stratum has few children. The term does not specify an organism. The registry separates serious events. The listing threshold was 5%.
+
+[NIAID](SOURCES.md#nct00329784) · NCT00329784 · [NCT00329784](https://clinicaltrials.gov/study/NCT00329784?tab=results)
+
+Registry results · Posted results, other adverse events, Infections and infestations, Gastroenteritis (MedDRA 11.1)
+
+Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+
+[Measurement index and dictionary terms](MEASURES.md#leap-ge)
+
+<a id="palisade-uri"></a>
+### palisade-uri · Upper respiratory tract infection as a nonserious adverse event
+
+**110 of 372 vs 39 of 124 children and adolescents. Nine of 41 vs one of 14 adults.** Counts of people affected. No event-specific comparative interval in the registry.
+
+- Randomized placebo-controlled trial, age-specific adverse events · Children and adolescents aged 4–17 and adults aged 18–55 in the PALISADE safety analysis · Respiratory adverse events
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Peanut oral immunotherapy vs placebo, by age
+- Denominator — 496 children and adolescents, 55 adults. Each age group has its own placebo comparison.
+- Window — 12 months
+- Limits — The adult control group was small. The 5% threshold applies to the displayed list. The coded event does not identify a pathogen or indicate durable nonreactivity after stopping treatment.
+
+[Aimmune Therapeutics](SOURCES.md#nct02635776) · NCT02635776 · [NCT02635776](https://clinicaltrials.gov/study/NCT02635776?tab=results)
+
+Registry results · Posted results, other adverse events, Infections and infestations, Upper respiratory tract infection (MedDRA 18.1)
+
+Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
+
+[Measurement index and dictionary terms](MEASURES.md#palisade-uri)
+
+<a id="palisade-ge"></a>
+### palisade-ge · Gastroenteritis as a nonserious adverse event
+
+**24 of 372 vs five of 124 children and adolescents. Two of 41 vs one of 14 adults.** Counts of people affected. No event-specific comparative interval in the registry.
+
+- Randomized placebo-controlled trial, age-specific adverse events · Children and adolescents aged 4–17 and adults aged 18–55 in the PALISADE safety analysis · Gastrointestinal adverse events
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Peanut oral immunotherapy vs placebo, by age
+- Denominator — 496 children and adolescents, 55 adults. Each age group has its own placebo comparison.
+- Window — 12 months
+- Limits — The adult control group was small. The 5% threshold applies to the displayed list. The coded event does not identify a pathogen or indicate durable nonreactivity after stopping treatment.
+
+[Aimmune Therapeutics](SOURCES.md#nct02635776) · NCT02635776 · [NCT02635776](https://clinicaltrials.gov/study/NCT02635776?tab=results)
+
+Registry results · Posted results, other adverse events, Infections and infestations, Gastroenteritis (MedDRA 18.1)
+
+Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
+
+[Measurement index and dictionary terms](MEASURES.md#palisade-ge)
+
+<a id="gap-nose"></a>
+### gap-nose · Nonserious nasopharyngitis reports
+
+**211 of 398 (53.02%) vs 248 of 414 (59.90%) children had a report. The register lists 655 vs 781 occurrences.** Descriptive counts without an effect interval for this term.
+
+- Randomized double-blind placebo-controlled trial · Children aged 5–12 with grass pollen rhinoconjunctivitis and no asthma at entry in the European GAP trial · Respiratory illness reports
+- Index · Disease cohort · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Grass pollen immunotherapy tablet vs placebo
+- Denominator — 398 vs 414 in the safety population
+- Window — Throughout the five-year trial, treatment and later follow-up combined
+- Limits — The register describes nonsystematic ascertainment and a 5% reporting threshold. Related categories may overlap. The table does not isolate events after treatment ended or establish their cause.
+
+[ALK](SOURCES.md#eudract-2009-011235-12) · NCT01061203 · [EUDRACT-2009-011235-12](https://www.clinicaltrialsregister.eu/ctr-search/trial/2009-011235-12/results)
+
+Registry results · EU results v2, nonserious adverse events, Infections and infestations, Nasopharyngitis (MedDRA 18.0)
+
+> Source note · The register identifies version 2 as a correction of the dataset. This edition uses the posted version 2 safety table.
+
+Questions · [Allergic responses across tissues](ATLAS.md#grass-pollen) · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#gap-nose)
+
+<a id="gap-uri"></a>
+### gap-uri · Nonserious upper respiratory tract infection reports
+
+**23 of 398 (5.78%) vs 21 of 414 (5.07%) children had a report. The register lists 34 vs 29 occurrences.** Descriptive counts without an effect interval for this term.
+
+- Randomized double-blind placebo-controlled trial · Children aged 5–12 with grass pollen rhinoconjunctivitis and no asthma at entry in the European GAP trial · Respiratory illness reports
+- Index · Disease cohort · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Grass pollen immunotherapy tablet vs placebo
+- Denominator — 398 vs 414 in the safety population
+- Window — Throughout the five-year trial, treatment and later follow-up combined
+- Limits — The register describes nonsystematic ascertainment and a 5% reporting threshold. Related categories may overlap. The table does not isolate events after treatment ended or establish their cause.
+
+[ALK](SOURCES.md#eudract-2009-011235-12) · NCT01061203 · [EUDRACT-2009-011235-12](https://www.clinicaltrialsregister.eu/ctr-search/trial/2009-011235-12/results)
+
+Registry results · EU results v2, nonserious adverse events, Infections and infestations, Upper respiratory tract infection (MedDRA 18.0)
+
+> Source note · The register identifies version 2 as a correction of the dataset. This edition uses the posted version 2 safety table.
+
+Questions · [Allergic responses across tissues](ATLAS.md#grass-pollen) · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#gap-uri)
+
+<a id="mite-illness"></a>
+### mite-illness · Respiratory infection episodes during allergen immunotherapy
+
+**The report gives 3.6 vs 5.4 respiratory episodes.** P = .01. No effect interval in the abstract.
+
+- Retrospective treatment comparison · 33 children with house dust mite allergy and rhinitis, mean age 9.3 years · Clinical history
+- Index · Disease cohort · Clinical follow-up · Burden or frequency · Recorded clinical history · Syndrome without specified cause · Therapy or care strategy · Observational groups
+- Comparison — Mite allergen immunotherapy vs symptomatic medication alone
+- Denominator — 13 children receiving immunotherapy vs 20 receiving symptomatic care
+- Window — Three-year treatment comparison. The abstract does not specify the time unit of the episode summary.
+- Limits — Treatment choice, recall and definitions of an episode can affect this small comparison. The allergen differs from the grass trial. The result does not establish prevention of confirmed infection.
+
+[Barberi 2018](SOURCES.md#26605703) · PMID-26605703 · [PMID 26605703](https://pubmed.ncbi.nlm.nih.gov/26605703/)
+
+Abstract · Abstract, Methods and Results
+
+Questions · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#mite-illness)
 
 ## CONTEXT
 

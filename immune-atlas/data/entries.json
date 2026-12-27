@@ -1201,7 +1201,8 @@
       "mast-cell-response",
       "grass-pollen",
       "skin-barrier",
-      "interferon-source"
+      "interferon-source",
+      "rhinitis-outcomes"
     ]
   },
   {
@@ -4448,7 +4449,7 @@
     "family": "F11",
     "name": "Specificity of oral tolerance",
     "question": "Does an early change in allergic reactivity persist, and how broadly does it apply?",
-    "link": "HOST only",
+    "link": "Shared trial",
     "observations": [
       "leap-serum",
       "leap-negative",
@@ -4456,7 +4457,10 @@
       "leap-specificity",
       "leap-avoidance",
       "leap-teen",
-      "leap-other"
+      "leap-other",
+      "leap-uri",
+      "leap-lri",
+      "leap-ge"
     ],
     "terms": [
       "fn.allergen",
@@ -4467,9 +4471,9 @@
       "mol.igg4"
     ],
     "host": "An infant prevention trial measured antibody profiles and clinical reactivity. Lower peanut allergy prevalence in the original consumption group persisted during a year of planned avoidance and into adolescence.",
-    "clinical": "These follow-ups measure allergy in the original trial population. Infection outcomes are outside this comparison. The same program found no clear reduction in asthma or overall allergic disease burden.",
-    "reading": "The repeated measurements support an antigen-specific interpretation. Recognition of an allergen and symptoms on exposure were measured separately.",
-    "boundary": "Follow-up depended on returning participants and later dietary choices. The evidence addresses prevention in a selected population. It does not test treatment of established allergy.",
+    "clinical": "The original LEAP safety report also counted respiratory and gastrointestinal illnesses during follow-up. More children had upper respiratory reports in the consumption group in both baseline strata. The lower respiratory counts did not follow the same pattern.",
+    "reading": "The trial measured peanut allergy with a planned evaluation. It collected illnesses through adverse-event reporting. A durable difference in reactivity to peanut does not imply a general change in resistance to infection.",
+    "boundary": "The safety counts and age-five allergy analysis have different denominators. Multiple categories were recorded, with repeated episodes and no requirement for microbiological confirmation. Follow-up into adolescence depended on who returned.",
     "related": [
       "allergy-withdrawal",
       "grass-pollen",
@@ -4481,13 +4485,15 @@
     "family": "F11",
     "name": "Desensitization after treatment",
     "question": "Does tolerance of an allergen on treatment persist when treatment stops?",
-    "link": "HOST only",
+    "link": "Shared trial",
     "observations": [
       "palisade-challenge",
       "palisade-events",
       "poised-early",
       "poised-late",
-      "poised-basophils"
+      "poised-basophils",
+      "palisade-uri",
+      "palisade-ge"
     ],
     "terms": [
       "fn.allergen",
@@ -4498,8 +4504,8 @@
       "cell.basophil"
     ],
     "host": "More participants passed a supervised food challenge during treatment than on placebo. In the withdrawal trial, the fraction passing declined over time. Baseline basophil responses were only modestly informative.",
-    "clinical": "The clinical observations are responses to treatment and a planned food challenge. Neither trial supplies a comparison of naturally acquired infection here.",
-    "reading": "Treatment-related desensitization and sustained nonreactivity after stopping require measurements at different times. Adverse events during therapy also belong in the comparison.",
+    "clinical": "During the PALISADE treatment trial, the registry recorded nonserious upper respiratory illnesses and gastroenteritis by age. The separate withdrawal study assessed the duration of clinical nonreactivity.",
+    "reading": "Treatment-related desensitization and sustained nonreactivity after stopping require different follow-up. Respiratory illness recorded during treatment cannot tell us who retained tolerance after withdrawal.",
     "boundary": "The trials used different challenge thresholds, populations and schedules. These were medically supervised trials and do not establish safety of exposure outside study care.",
     "related": [
       "food-tolerance",
@@ -4511,11 +4517,14 @@
     "family": "F11",
     "name": "Allergic responses across tissues",
     "question": "What can an antibody or skin response tell us about nasal symptoms after stopping immunotherapy?",
-    "link": "HOST only",
+    "link": "Shared trial",
     "observations": [
       "grass-nose",
       "grass-other",
-      "grass-inhibition"
+      "grass-inhibition",
+      "gap-markers",
+      "gap-nose",
+      "gap-uri"
     ],
     "terms": [
       "fn.allergen",
@@ -4525,12 +4534,47 @@
       "mol.igg4"
     ],
     "host": "A year off treatment, serum IgG4 and skin responses still differed from placebo. The primary nasal symptom comparison was inconclusive. A much smaller withdrawal study measured antibody blocking activity separately.",
-    "clinical": "The challenge symptoms and seasonal symptoms describe allergic disease. No infection endpoint is included.",
-    "reading": "A functional assay can follow a different course from antibody quantity. A skin change does not guarantee a detectable change in nasal symptoms.",
-    "boundary": "Provoked symptoms, seasonal burden and in vitro inhibition have different scales. The small study cannot resolve the larger trial’s uncertainty.",
+    "clinical": "In the pediatric GAP trial, the register lists nasopharyngitis and upper respiratory infection under separate terms. The direction of the group difference depended on the term. The reports span treatment and follow-up.",
+    "reading": "Children in GAP had differences in serum antibodies and skin testing two years after treatment. In the adult study a persistent immune response did not guarantee a difference on nasal challenge. The pediatric safety table does not isolate the period after withdrawal.",
+    "boundary": "A symptom, a skin response and a reported infection describe different observations. The trials also differ by age, preparation and observation period.",
     "related": [
       "allergy-withdrawal",
-      "food-tolerance"
+      "food-tolerance",
+      "rhinitis-outcomes"
+    ]
+  },
+  {
+    "id": "rhinitis-outcomes",
+    "family": "F11",
+    "name": "Allergy, airflow and recorded illness",
+    "question": "Can changes in allergic symptoms establish a change in respiratory illness?",
+    "link": "Shared trial",
+    "observations": [
+      "gap-markers",
+      "gap-onset",
+      "gap-symptom",
+      "grass-pediatric",
+      "gap-nose",
+      "gap-uri",
+      "mite-illness"
+    ],
+    "terms": [
+      "fn.allergen",
+      "pt.grass",
+      "state.rhinitis",
+      "state.asthma",
+      "read.allergy-test",
+      "event.nasopharyngitis"
+    ],
+    "host": "The pediatric GAP trial found differences in antibody profiles and skin responses. Symptoms or medication use were less common near the end of follow-up, while time to asthma by lung-function criteria showed no clear difference. A different grass trial found little difference in seasonal symptoms.",
+    "clinical": "The GAP safety record counted more occurrences than children. A small retrospective study of another allergen reported fewer respiratory episodes in children receiving immunotherapy. It lacked a randomized comparison.",
+    "reading": "The primary and secondary GAP analyses used different rules for deciding who had asthma. Adverse-event codes can capture some of the same symptoms for other reasons. A protocol diagnosis, symptom report and infection record should remain separate.",
+    "boundary": "A registry term may lack laboratory confirmation. Differences in reporting, healthcare use, treatment selection and the time window can all affect these comparisons.",
+    "related": [
+      "grass-pollen",
+      "food-tolerance",
+      "allergy-withdrawal",
+      "allergen-sensing"
     ]
   },
   {

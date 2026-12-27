@@ -188,6 +188,17 @@ def trial_register(key):
     raise ValueError(f"Invalid trial identifier {key}")
 
 
+def registry_results(key):
+    """Only results pages supply evidence. A registration alone is metadata."""
+    trial_register(key)
+    if key.startswith("NCT"):
+        return f"https://clinicaltrials.gov/study/{key}?tab=results"
+    if key.startswith("EUDRACT-"):
+        number = key.removeprefix("EUDRACT-")
+        return f"https://www.clinicaltrialsregister.eu/ctr-search/trial/{number}/results"
+    raise ValueError(f"No results page defined for {key}")
+
+
 def enrich(observations, studies, fields):
     context = annotations("context", fields, "observation")
     profiles = annotations("source_context", ("population_groups", "population_basis",
@@ -374,8 +385,7 @@ def validate(data):
             require(s["url"] == f"https://pubmed.ncbi.nlm.nih.gov/{k}/", f"Wrong PMID for {k}")
             nonempty(s, ("year",))
         else:
-            require(re.fullmatch("NCT[0-9]{8}", k) and
-                    s["url"] == f"https://clinicaltrials.gov/study/{k}?tab=results",
+            require(s["url"] == registry_results(k) and s["access"] == "Registry results",
                     f"Wrong registry for {k}")
         for field in ("url", "reading", "notice_url"):
             if s.get(field):

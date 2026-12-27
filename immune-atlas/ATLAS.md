@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-168 questions across 12 families · 906 observations · 525 source records · 856 terms
+169 questions across 12 families · 918 observations · 531 source records · 860 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 525 source records, 166 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 531 source records, 168 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -24,7 +24,7 @@ Of the 525 source records, 166 rely on abstracts alone. Shared study populations
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
-| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Counting regulatory cells and testing function](#regulatory-function) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
+| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
 ## How the observations connect
@@ -1167,7 +1167,7 @@ Shared study labels · NCT01430403
 
 Dictionary · [Detect an allergen at a tissue surface](DICTIONARY.md#fn.recognize-allergen) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [High-affinity IgE receptor](DICTIONARY.md#mol.fcer1) · [Mast cell](DICTIONARY.md#cell.mast) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Allergic asthma](DICTIONARY.md#state.asthma)
 
-Related questions · [Mast cells in chronic urticaria](#mast-cell-response) · [Allergic responses across tissues](#grass-pollen) · [Skin permeability](#skin-barrier) · [Sources of a tissue interferon response](#interferon-source)
+Related questions · [Mast cells in chronic urticaria](#mast-cell-response) · [Allergic responses across tissues](#grass-pollen) · [Skin permeability](#skin-barrier) · [Sources of a tissue interferon response](#interferon-source) · [Allergy, airflow and recorded illness](#rhinitis-outcomes)
 
 [Back to Sensing](#f03) · [All questions](ATLAS.md)
 
@@ -3973,6 +3973,12 @@ Among 23 people with ulcerative colitis who tested positive in a four-hospital c
 
 Read the comparisons · [Positive C. difficile tests split by symptoms](EVIDENCE.md#bowel-silent) · [Positive tests and symptomatic C. difficile infection in tested patients](EVIDENCE.md#bowel-tested) · [C. difficile at colonoscopy](EVIDENCE.md#bowel-colonoscopy)
 
+**An allergy outcome and an infection report**
+
+The LEAP and GAP trials provide both immune measurements and adverse-event counts. The allergy endpoints relied on planned evaluations. A listed respiratory event can reflect a report without a diagnostic test, and several reports can concern one child.
+
+Read the comparisons · [Peanut allergy at age five, initially skin-test negative](EVIDENCE.md#leap-negative) · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri) · [Grass pollen antibodies and skin-test responses during and after treatment](EVIDENCE.md#gap-markers) · [Nonserious nasopharyngitis reports](EVIDENCE.md#gap-nose)
+
 **Open question** — Does an apparent improvement persist after treatment stops, and does it extend beyond the antigen or tissue that was tested?
 
 Start here · [Intestinal inflammation](#gut-regulation) · Across families · [Illness at a given infection burden](#disease-tolerance)
@@ -4134,11 +4140,15 @@ Related questions · [Intestinal inflammation](#gut-regulation) · [Vaccination 
 
 Evidence · [Peanut-specific IgG4 over time](EVIDENCE.md#leap-serum) · [Peanut allergy at age five, initially skin-test negative](EVIDENCE.md#leap-negative) · [Peanut allergy at age five, initially skin-test positive within trial eligibility](EVIDENCE.md#leap-positive) · [Change in IgG4 recognition of selected peanut epitopes](EVIDENCE.md#leap-specificity) · [Peanut allergy after the avoidance year](EVIDENCE.md#leap-avoidance) · [Peanut allergy at the adolescent assessment](EVIDENCE.md#leap-teen) · [Asthma diagnosis and broader allergic disease burden](EVIDENCE.md#leap-other)
 
-**PATHOGEN** — These follow-ups measure allergy in the original trial population. Infection outcomes are outside this comparison. The same program found no clear reduction in asthma or overall allergic disease burden.
+**PATHOGEN** — The original LEAP safety report also counted respiratory and gastrointestinal illnesses during follow-up. More children had upper respiratory reports in the consumption group in both baseline strata. The lower respiratory counts did not follow the same pattern.
 
-**HOST only** — The repeated measurements support an antigen-specific interpretation. Recognition of an allergen and symptoms on exposure were measured separately.
+Evidence · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri) · [Children with a lower respiratory tract infection report](EVIDENCE.md#leap-lri) · [Children with a gastroenteritis report](EVIDENCE.md#leap-ge)
 
-**Limits** — Follow-up depended on returning participants and later dietary choices. The evidence addresses prevention in a selected population. It does not test treatment of established allergy.
+Shared study labels · NCT00329784
+
+**Shared trial** — The trial measured peanut allergy with a planned evaluation. It collected illnesses through adverse-event reporting. A durable difference in reactivity to peanut does not imply a general change in resistance to infection.
+
+**Limits** — The safety counts and age-five allergy analysis have different denominators. Multiple categories were recorded, with repeated episodes and no requirement for microbiological confirmation. Follow-up into adolescence depended on who returned.
 
 Dictionary · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Oral food challenge outcome](DICTIONARY.md#read.ofc) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [Immunoglobulin G4](DICTIONARY.md#mol.igg4)
 
@@ -4155,9 +4165,13 @@ Related questions · [Desensitization after treatment](#allergy-withdrawal) · [
 
 Evidence · [Participants tolerating the prespecified challenge threshold without dose-limiting symptoms](EVIDENCE.md#palisade-challenge) · [Participants whose maximum adverse event severity was severe during treatment](EVIDENCE.md#palisade-events) · [Success at the study challenge threshold on treatment and after withdrawal](EVIDENCE.md#poised-early) · [Success at study threshold a year after changing the maintenance plan](EVIDENCE.md#poised-late) · [Baseline basophil activation and subsequent challenge response in the withdrawal group](EVIDENCE.md#poised-basophils)
 
-**PATHOGEN** — The clinical observations are responses to treatment and a planned food challenge. Neither trial supplies a comparison of naturally acquired infection here.
+**PATHOGEN** — During the PALISADE treatment trial, the registry recorded nonserious upper respiratory illnesses and gastroenteritis by age. The separate withdrawal study assessed the duration of clinical nonreactivity.
 
-**HOST only** — Treatment-related desensitization and sustained nonreactivity after stopping require measurements at different times. Adverse events during therapy also belong in the comparison.
+Evidence · [Upper respiratory tract infection as a nonserious adverse event](EVIDENCE.md#palisade-uri) · [Gastroenteritis as a nonserious adverse event](EVIDENCE.md#palisade-ge)
+
+Shared study labels · NCT02635776
+
+**Shared trial** — Treatment-related desensitization and sustained nonreactivity after stopping require different follow-up. Respiratory illness recorded during treatment cannot tell us who retained tolerance after withdrawal.
 
 **Limits** — The trials used different challenge thresholds, populations and schedules. These were medically supervised trials and do not establish safety of exposure outside study care.
 
@@ -4174,17 +4188,46 @@ Related questions · [Specificity of oral tolerance](#food-tolerance) · [Allerg
 
 **HOST** — A year off treatment, serum IgG4 and skin responses still differed from placebo. The primary nasal symptom comparison was inconclusive. A much smaller withdrawal study measured antibody blocking activity separately.
 
-Evidence · [Time-averaged nasal symptom score at year three](EVIDENCE.md#grass-nose) · [Allergen-specific IgG4 and allergen-induced skin reaction at year three](EVIDENCE.md#grass-other) · [Inhibition of allergen–IgE binding after withdrawal](EVIDENCE.md#grass-inhibition)
+Evidence · [Time-averaged nasal symptom score at year three](EVIDENCE.md#grass-nose) · [Allergen-specific IgG4 and allergen-induced skin reaction at year three](EVIDENCE.md#grass-other) · [Inhibition of allergen–IgE binding after withdrawal](EVIDENCE.md#grass-inhibition) · [Grass pollen antibodies and skin-test responses during and after treatment](EVIDENCE.md#gap-markers)
 
-**PATHOGEN** — The challenge symptoms and seasonal symptoms describe allergic disease. No infection endpoint is included.
+**PATHOGEN** — In the pediatric GAP trial, the register lists nasopharyngitis and upper respiratory infection under separate terms. The direction of the group difference depended on the term. The reports span treatment and follow-up.
 
-**HOST only** — A functional assay can follow a different course from antibody quantity. A skin change does not guarantee a detectable change in nasal symptoms.
+Evidence · [Nonserious nasopharyngitis reports](EVIDENCE.md#gap-nose) · [Nonserious upper respiratory tract infection reports](EVIDENCE.md#gap-uri)
 
-**Limits** — Provoked symptoms, seasonal burden and in vitro inhibition have different scales. The small study cannot resolve the larger trial’s uncertainty.
+Shared study labels · NCT01061203
+
+**Shared trial** — Children in GAP had differences in serum antibodies and skin testing two years after treatment. In the adult study a persistent immune response did not guarantee a difference on nasal challenge. The pediatric safety table does not isolate the period after withdrawal.
+
+**Limits** — A symptom, a skin response and a reported infection describe different observations. The trials also differ by age, preparation and observation period.
 
 Dictionary · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Grass pollen immunotherapy](DICTIONARY.md#pt.grass) · [Nasal symptom score](DICTIONARY.md#read.nasal) · [Immunoglobulin G4](DICTIONARY.md#mol.igg4)
 
-Related questions · [Desensitization after treatment](#allergy-withdrawal) · [Specificity of oral tolerance](#food-tolerance)
+Related questions · [Desensitization after treatment](#allergy-withdrawal) · [Specificity of oral tolerance](#food-tolerance) · [Allergy, airflow and recorded illness](#rhinitis-outcomes)
+
+[Back to Regulation](#f11) · [All questions](ATLAS.md)
+
+<a id="rhinitis-outcomes"></a>
+### Allergy, airflow and recorded illness
+
+**Can changes in allergic symptoms establish a change in respiratory illness?**
+
+**HOST** — The pediatric GAP trial found differences in antibody profiles and skin responses. Symptoms or medication use were less common near the end of follow-up, while time to asthma by lung-function criteria showed no clear difference. A different grass trial found little difference in seasonal symptoms.
+
+Evidence · [Grass pollen antibodies and skin-test responses during and after treatment](EVIDENCE.md#gap-markers) · [Onset of asthma by prespecified criteria](EVIDENCE.md#gap-onset) · [Asthma symptoms or use of asthma medication near the final visit](EVIDENCE.md#gap-symptom) · [Daily combined nasal and eye symptom score](EVIDENCE.md#grass-pediatric)
+
+**PATHOGEN** — The GAP safety record counted more occurrences than children. A small retrospective study of another allergen reported fewer respiratory episodes in children receiving immunotherapy. It lacked a randomized comparison.
+
+Evidence · [Nonserious nasopharyngitis reports](EVIDENCE.md#gap-nose) · [Nonserious upper respiratory tract infection reports](EVIDENCE.md#gap-uri) · [Respiratory infection episodes during allergen immunotherapy](EVIDENCE.md#mite-illness)
+
+Shared study labels · NCT01061203
+
+**Shared trial** — The primary and secondary GAP analyses used different rules for deciding who had asthma. Adverse-event codes can capture some of the same symptoms for other reasons. A protocol diagnosis, symptom report and infection record should remain separate.
+
+**Limits** — A registry term may lack laboratory confirmation. Differences in reporting, healthcare use, treatment selection and the time window can all affect these comparisons.
+
+Dictionary · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Grass pollen immunotherapy](DICTIONARY.md#pt.grass) · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Allergic asthma](DICTIONARY.md#state.asthma) · [Skin test reactivity](DICTIONARY.md#read.allergy-test) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis)
+
+Related questions · [Allergic responses across tissues](#grass-pollen) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [IgE and tissue sensitivity](#allergen-sensing)
 
 [Back to Regulation](#f11) · [All questions](ATLAS.md)
 

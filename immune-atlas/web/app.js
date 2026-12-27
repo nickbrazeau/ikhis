@@ -46,7 +46,7 @@ const paths = {
 const icon = name => `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[name]}"/></svg>`;
 const ext = (url, name) => `<a class="external" target="_blank" rel="noopener noreferrer" href="${esc(url)}">${esc(name)} ${icon("external")}</a>`;
 const role = arm => `<span class="role ${arm}">${icon(arm)}${armName[arm]}</span>`;
-const sourceLabel = s => s.id.startsWith("NCT") ? s.author : `${s.author} · ${s.year}`;
+const sourceLabel = s => s.access==="Registry results" ? s.author : `${s.author} · ${s.year}`;
 const termChip = key => `<a class="chip" href="#term/${key}">${esc(T.get(key).label)}</a>`;
 const chips = keys => `<div class="tokens">${join(keys, termChip)}</div>`;
 const sectionHead = (kicker, title, description="") => `<div class="heading">
@@ -129,7 +129,7 @@ function reader(q) {
 }
 
 function sourceNote(s, access=s.access) {
-  const ref = s.id.startsWith("NCT") ? s.id : "PMID "+s.id;
+  const ref = s.access==="Registry results" ? s.id : "PMID "+s.id;
   const links = [ext(s.url,ref)];
   if (s.doi) links.push(ext("https://doi.org/"+s.doi,"DOI"));
   if (s.pmc) links.push(ext("https://pmc.ncbi.nlm.nih.gov/articles/"+s.pmc+"/","PMC"));

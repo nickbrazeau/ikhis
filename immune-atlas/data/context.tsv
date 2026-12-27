@@ -905,3 +905,15 @@ hfgp-counts	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
 skin-phenotype	Noninfectious challenge	Cell state or expression	Skin	-	-	-	-	-
 skin-composition	Noninfectious challenge	Cell abundance	Skin	-	-	-	-	-
 skin-late-proteins	Noninfectious challenge	Soluble marker	Skin	-	-	-	-	-
+leap-uri	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+leap-lri	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+leap-ge	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+palisade-uri	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+palisade-ge	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+gap-markers	Assigned treatment or comparison	Multiple readouts	Blood with paired assessment	-	-	-	-	-
+gap-onset	Assigned treatment or comparison	Clinical course	Whole person	-	-	-	-	-
+gap-symptom	Assigned treatment or comparison	Symptoms or reactivity	Whole person	-	-	-	-	-
+gap-nose	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+gap-uri	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+grass-pediatric	Assigned treatment or comparison	Symptoms or reactivity	Whole person	-	-	-	-	-
+mite-illness	-	-	Clinical follow-up	Burden or frequency	Recorded clinical history	Syndrome without specified cause	Therapy or care strategy	Observational groups

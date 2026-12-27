@@ -469,5 +469,33 @@
       "marrow-fever",
       "marrow-antibiotics"
     ]
+  },
+  {
+    "id": "allergy-respiratory",
+    "name": "Respiratory reports in an allergy trial",
+    "entry": "rhinitis-outcomes",
+    "start": "Which children were counted by symptom, lung testing and safety reporting?",
+    "reading": "Check the two respiratory categories before comparing them with the primary asthma endpoint. The registry lists affected children and repeat occurrences. The secondary symptom analysis used a smaller population than the primary endpoint.",
+    "observations": [
+      "gap-nose",
+      "gap-uri",
+      "gap-onset",
+      "gap-symptom",
+      "gap-markers"
+    ]
+  },
+  {
+    "id": "food-safety",
+    "name": "Illness reports during allergy prevention",
+    "entry": "food-tolerance",
+    "start": "A safety table reports hundreds of illnesses. How many individual children contributed?",
+    "reading": "Read the initial skin-test strata separately. A child can contribute multiple events and more than one illness category. The supervised assessment of peanut allergy at age five has its own denominator.",
+    "observations": [
+      "leap-uri",
+      "leap-lri",
+      "leap-ge",
+      "leap-negative",
+      "leap-positive"
+    ]
   }
 ]

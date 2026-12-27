@@ -5647,5 +5647,47 @@
     "aliases": [
       "Switch of antifungal agent"
     ]
+  },
+  {
+    "id": "event.lrt-reported",
+    "label": "Lower respiratory tract infection report",
+    "definition": "A study record of an illness assigned to the lower respiratory tract. The event can be based on a clinical assessment or a safety reporting term.",
+    "apart": "An adverse event label alone does not establish pneumonia, a particular organism or laboratory confirmation.",
+    "type": "clinical event",
+    "aliases": [
+      "Lower respiratory tract infection",
+      "LRTI"
+    ]
+  },
+  {
+    "id": "event.ge-reported",
+    "label": "Gastroenteritis report",
+    "definition": "A clinical episode recorded as gastroenteritis in a study or safety assessment.",
+    "apart": "This label alone does not confirm an infectious cause. Specific viral codes, diarrhea reports and confirmed enteric syndromes can have different definitions.",
+    "type": "clinical event",
+    "aliases": [
+      "Gastroenteritis"
+    ]
+  },
+  {
+    "id": "design.report-threshold",
+    "label": "Threshold for listing adverse events",
+    "definition": "A frequency rule that determines which events a study displays in a published list of nonserious events.",
+    "apart": "Absence from a thresholded table cannot show absence of events. The threshold governs display, not the clinical diagnosis or causal attribution.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Reporting threshold"
+    ]
+  },
+  {
+    "id": "pt.mite-allergen",
+    "label": "House dust mite allergen immunotherapy",
+    "definition": "An intervention intended to reduce reactivity to a dust mite allergen in people with allergic symptoms.",
+    "apart": "The target allergen, treatment route and clinical endpoints vary. Respiratory symptoms alone do not identify infection.",
+    "type": "perturbation",
+    "aliases": [
+      "Mite immunotherapy",
+      "HDM immunotherapy"
+    ]
   }
 ]

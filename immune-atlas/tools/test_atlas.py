@@ -64,6 +64,20 @@ class AtlasTests(unittest.TestCase):
         self.assertNotIn("og.cytomegalovirus", self.obs["P02-P3"]["terms"])
         self.assertNotIn("ev.respiratory-virus-detection", self.obs["pad-swabs"]["terms"])
 
+    def test_allergy_trial_results_cross_two_registers(self):
+        s = self.sources["EUDRACT-2009-011235-12"]
+        self.assertEqual(s["url"], build.registry_results(s["id"]))
+        self.assertEqual(s["registrations"], ["NCT01061203", s["id"]])
+        self.assertEqual(self.obs["gap-markers"]["study"], self.obs["gap-nose"]["study"])
+        self.assertNotEqual(self.obs["gap-markers"]["source"], self.obs["gap-nose"]["source"])
+        for a, b in [("leap-negative", "leap-uri"), ("palisade-challenge", "palisade-ge")]:
+            self.assertEqual(self.obs[a]["study"], self.obs[b]["study"])
+            self.assertEqual(self.obs[b]["context"]["ascertainment"], "Trial adverse event")
+        with self.assertRaisesRegex(ValueError, "No results page"):
+            build.registry_results("ISRCTN44723643")
+        with self.assertRaisesRegex(ValueError, "Invalid trial identifier"):
+            build.registry_results("EUDRACT-2009-011235-12/test")
+
     def test_separate_record_sets(self):
         self.assertEqual(len(self.data["history"]), 160)
         self.assertEqual(len(self.data["families"]), 12)
@@ -154,14 +168,14 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (168, 906, 525, 856))
+                         (169, 918, 531, 860))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 439, "PATHOGEN": 385, "CONTEXT": 82})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 166)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 234)
-        self.assertEqual(len(self.data["registrations"]), 148)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 179)
-        self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 9)
+                         {"HOST": 443, "PATHOGEN": 393, "CONTEXT": 82})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 168)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 236)
+        self.assertEqual(len(self.data["registrations"]), 150)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 183)
+        self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 6)
 
     def test_measurements_cover_each_observation_once(self):
         page = self.markdown["MEASURES.md"]
@@ -351,7 +365,7 @@ class AtlasTests(unittest.TestCase):
         found = re.findall(r"\]\(EVIDENCE.md#([a-z0-9.-]+)\)", index)
         expected = [k.lower() for k, v in self.obs.items() if v["arm"] == "PATHOGEN"]
         self.assertCountEqual(found, expected)
-        self.assertEqual(len(self.data["clinical"]), 35)
+        self.assertEqual(len(self.data["clinical"]), 37)
         for route in self.data["clinical"]:
             ids = route["observations"]
             self.assertEqual(self.obs[ids[0]]["arm"], "PATHOGEN")
