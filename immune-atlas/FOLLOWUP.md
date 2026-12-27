@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 81 comparisons trace who was measured and who contributed an event. In 46, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 84 comparisons trace who was measured and who contributed an event. In 47, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
-## Earlier measurement · 35
+## Earlier measurement · 36
 
 People had a measurement before the recorded outcome or before follow-up for it began. Some analyses use only those with a sample or a previous episode.
 
-[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly) · [A blood response before routine infection surveillance](#prism-detect) · [Disease present at testing and later diagnoses](#cortis-episodes) · [Blood response and disease after screening](#predict-blood) · [Skin classification and later tuberculosis](#predict-skin) · [Serum binding and later symptoms](#serum-screen) · [Mucosal IgA alongside serum IgG](#joint-screen)
+[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly) · [A blood response before routine infection surveillance](#prism-detect) · [Disease present at testing and later diagnoses](#cortis-episodes) · [Blood response and disease after screening](#predict-blood) · [Skin classification and later tuberculosis](#predict-skin) · [Serum binding and later symptoms](#serum-screen) · [Mucosal IgA alongside serum IgG](#joint-screen) · [Uptake and subsequent infection in a plasma donor](#plasma-uptake)
 
 ## Updated measurement · 4
 
@@ -28,17 +28,17 @@ The measurement preceded the event. The analysis concerns a subset such as peopl
 
 [Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness among exposed household contacts](#household) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Lysis before and during CMV in kidney recipients](#kidney-peaks) · [Clinical malaria around a later positive smear](#prism-condition)
 
-## Illness before testing · 1
+## Illness before testing · 2
 
 The reported clinical episode began before the linked immune assessment. The later test may reflect that episode.
 
-[Immune tests after suspected shingles](#rzv-cll-time)
+[Immune tests after suspected shingles](#rzv-cll-time) · [Antibody measurement after meningococcal disease](#menc-after)
 
-## Uncertain order · 15
+## Uncertain order · 16
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order)
+[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order) · [Citrulline around the onset of fever](#gut-fever)
 
 ## Group results only · 19
 
@@ -329,7 +329,7 @@ Questions · [Vaccination in different immune states](ATLAS.md#node-immunization
 
 **Limits** — Previous infection and acute deterioration could shape both the plasma sample and later illness. A donor-cell result cannot establish a defect intrinsic to the contributor’s cells.
 
-- HOST · [Uptake and oxidative activity measured in donor neutrophils](EVIDENCE.md#liver-plasma-assay)
+- HOST · [Donor-cell oxidative activity by later illness of the plasma contributor](EVIDENCE.md#liver-plasma-oxidant)
 - PATHOGEN · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasma-followup) · Association reported here
 
 Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
@@ -1011,14 +1011,14 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 
 **Uncertain order** · CMV-CENTRAL
 
-**Who and when** — The phenotype was measured at day 30. The abstract does not show whether all participants were event-free then.
+**Who and when** — Recipients were grouped at day 30, but first CMV reactivation ranged from days 9 to 76. All 107 survived beyond three months.
 
-**Finding** — The study associated lower central memory measurements with refractory and recurrent CMV.
+**Finding** — 37 of 54 in the lower central memory group and 7 of 53 in the higher group met either the refractory or the recurrence criterion. Of the 44 people in this combined endpoint, 23 met both criteria.
 
-**Limits** — This may describe the evolution of an existing episode. It does not establish prediction of the first event.
+**Limits** — The day-30 sample can reflect an earlier episode. This comparison concerns a selected clinical course and cannot establish prediction of the first event.
 
 - HOST · [Central memory phenotype among CMV-specific CD8 cells](EVIDENCE.md#cmv-central)
-- PATHOGEN · [Refractory and recurrent CMV reactivation as defined in the study](EVIDENCE.md#cmv-central-event) · Association reported here
+- PATHOGEN · [Refractory or recurrent CMV reactivation by day-30 phenotype](EVIDENCE.md#cmv-central-event) · Association reported here
 
 Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)
 
@@ -1341,3 +1341,51 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 - PATHOGEN · [Adding a mucosal measure to the serum analysis](EVIDENCE.md#community-joint) · Association reported here
 
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
+
+<a id="menc-after"></a>
+### Antibody measurement after meningococcal disease
+
+**Illness before testing** · MEN-C-ENGLAND-WALES
+
+**Who and when** — The surveillance cohort classified cases in England and Wales. The antibody comparison added three cases from Northern Ireland. Blood sampling occurred after illness began.
+
+**Finding** — Adjusted avidity in acute samples and bactericidal activity in convalescence were higher among vaccinated cases than among unvaccinated cases. The two assays used different subsets.
+
+**Limits** — Small sample counts and limited pairing prevent an individual estimate of change. Case selection also precludes comparison of incidence in all vaccinated and unvaccinated people.
+
+- CONTEXT · [Avidity in acute samples and bactericidal activity during convalescence](EVIDENCE.md#menc-recall) · Association reported here
+- PATHOGEN · [Cases meeting the study definition of vaccine failure](EVIDENCE.md#menc-breakthrough)
+
+Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
+
+<a id="gut-fever"></a>
+### Citrulline around the onset of fever
+
+**Uncertain order** · HERBERS-2008
+
+**Who and when** — Of 29 patients, 20 had fever. Ten had bacteremia. The comparison used the day of fever where available and could use the previous or following day.
+
+**Finding** — Mean citrulline around fever onset was lower among those with bacteremia. Both the conditioning calendar and transplant calendar describe the same course.
+
+**Limits** — A result obtained after fever begins may already reflect illness. Selecting febrile patients and allowing adjacent days precludes interpretation as a baseline prediction of bloodstream infection.
+
+- HOST · [Citrulline trajectory during intensive treatment](EVIDENCE.md#gut-citrulline)
+- PATHOGEN · [Bacteremia during fever after conditioning](EVIDENCE.md#gut-bloodstream) · Association reported here
+
+Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
+
+<a id="plasma-uptake"></a>
+### Uptake and subsequent infection in a plasma donor
+
+**Earlier measurement** · PMID-41321173
+
+**Who and when** — The same 160 people provided plasma at baseline and were followed for 90 days. Investigators compared uptake in donor cells by whether the contributor subsequently developed infection.
+
+**Finding** — The uptake comparisons were imprecise, especially in the subgroup with liver failure and a later infection. The adjusted hazard ratios in the clinical record refer to the separate oxidative readout.
+
+**Limits** — Both measurements use the same clinical outcome. Differences between the two sets of estimates cannot show that one assay is a better predictor without comparing them directly.
+
+- HOST · [Donor-cell uptake by later illness of the plasma contributor](EVIDENCE.md#liver-plasma-ingestion) · Association reported here
+- PATHOGEN · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasma-followup)
+
+Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)

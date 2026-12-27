@@ -395,7 +395,8 @@ Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation) 
 - NZHS · [Recorded pneumonia in groups defined by symptoms and subsequent care](EVIDENCE.md#nz-pneumonia)
 - US-XLA-2006 · [Initial presentation and lifetime infection history](EVIDENCE.md#xla-earlier)
 - USIDNET-XLA · [Ever having a recorded infection and reported sites](EVIDENCE.md#xla-usid)
-- OXFORD-IG · [Trough IgG observed during periods without breakthrough bacterial infections](EVIDENCE.md#xla-periods)
+- OXFORD-IG · [Trough IgG during periods with no scored bacterial infections](EVIDENCE.md#xla-periods)
+- OXFORD-IG · [Trough IgG after allowing some scored infections](EVIDENCE.md#xla-thresholds)
 
 <a id="iga"></a>
 ### Selective IgA deficiency
@@ -921,8 +922,9 @@ Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) �
 - UTRECHT-RECOVERY · [Positive viral DNA surveillance result](EVIDENCE.md#utrecht-event)
 - UTRECHT-RECOVERY · [Association of serial NK cell measurements with recorded CMV reactivation](EVIDENCE.md#utrecht-updated)
 - HANNOVER-NK · [CMV reactivation by blood antigen surveillance](EVIDENCE.md#hanno-event)
-- CMV-CENTRAL · [Refractory and recurrent CMV reactivation as defined in the study](EVIDENCE.md#cmv-central-event)
+- CMV-CENTRAL · [Refractory or recurrent CMV reactivation by day-30 phenotype](EVIDENCE.md#cmv-central-event)
 - CMV-RECONSTITUTION · [Infection during T-cell recovery](EVIDENCE.md#cmv-recovery-event)
+- CMV-CENTRAL · [First reactivation and later course in the same CMV cohort](EVIDENCE.md#cmv-central-first)
 
 <a id="organ-cmv"></a>
 ### CMV prevention after kidney, liver or lung transplantation
@@ -1157,10 +1159,14 @@ Dictionary · [Graft-versus-host disease](DICTIONARY.md#state.gvhd) · [After he
 
 Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd) · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
 
-- REACH2 · [Cytomegalovirus infection during acute graft treatment](EVIDENCE.md#reach2-cmv)
+- REACH2 · [CMV infection or reactivation of any grade](EVIDENCE.md#reach2-cmv)
 - REACH3 · [Infections with no pathogen specified during randomized treatment](EVIDENCE.md#reach3-unspecified)
 - REACH3 · [Viral infections during randomized treatment](EVIDENCE.md#reach3-viral)
 - REACH3 · [Nonserious CMV reactivation over extended observation](EVIDENCE.md#reach3-reactivation)
+- REACH2 · [CMV infection or reactivation of grade 3 or higher](EVIDENCE.md#reach2-cmv-grade)
+- REACH2 · [Epstein–Barr virus events by grade](EVIDENCE.md#reach2-ebv)
+- REACH2 · [Pneumonia adverse events by grade](EVIDENCE.md#reach2-pneumonia)
+- REACH2 · [Urinary infection adverse events by grade](EVIDENCE.md#reach2-urinary)
 
 <a id="hct-vaccination"></a>
 ### Vaccination during recovery from transplantation
@@ -1986,6 +1992,7 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) · [Changin
 - NCT04417335 · [Cumulative incidence of a respiratory infection requiring medical intervention](EVIDENCE.md#bcg-respiratory)
 - NCT04537663 · [COVID-19 events](EVIDENCE.md#prime-covid)
 - NCT04537663 · [COVID-19-related admissions](EVIDENCE.md#prime-admit)
+- NCT00744263 · [First nonbacteremic, noninvasive vaccine-type pneumonia](EVIDENCE.md#capita-noninvasive)
 
 <a id="newborn-illness"></a>
 ### Early invasive disease and maternal antibody

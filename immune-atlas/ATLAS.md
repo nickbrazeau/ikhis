@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-283 questions across 12 families · 1629 observations · 814 source records · 1100 terms
+283 questions across 12 families · 1639 observations · 814 source records · 1100 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 814 source records, 250 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 814 source records, 236 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -375,7 +375,7 @@ Evidence · [Size and transit of the postmitotic pool](EVIDENCE.md#marrow-pool) 
 
 Evidence · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history)
 
-> Both arms rely on abstracts alone for this question.
+> PATHOGEN relies on abstracts alone for this question.
 
 Shared study labels · JOYCE1980-FELTY
 
@@ -932,9 +932,9 @@ Evidence · [Bacteremia during fever after conditioning](EVIDENCE.md#gut-bloodst
 
 Supporting context · [Regimen-level correlation with bloodstream infection](EVIDENCE.md#bsi-duration)
 
-> Both arms rely on abstracts alone for this question.
-
 Shared study labels · HERBERS-2008
+
+Follow-up · [Citrulline around the onset of fever](FOLLOWUP.md#gut-fever)
 
 **Shared cohort** — Both reports connect an epithelial marker with clinical illness. One compares people around the time of fever. The other also compares average patterns across treatment regimens.
 
@@ -1074,15 +1074,13 @@ Related questions · [Filaggrin and the skin barrier](#skin-inheritance) · [Cou
 
 **Do measures of the skin barrier and clinical events describe the same treatment response?**
 
-**HOST** — Water loss fell from baseline in a small study of lesions. A randomized substudy found a shift in gene expression relative to placebo. These measurements address physical permeability and tissue activity separately.
+**HOST** — In a small study, target lesions lost water more slowly and their outer layer held more water at week 16. A separate expression analysis used biopsies from 13 participants who continued therapy for two years, with a placebo comparison only at week 16.
 
-Evidence · [Water loss across target lesions during treatment](EVIDENCE.md#tralo-tewl) · [Change in the skin gene expression profile](EVIDENCE.md#tralo-transcript)
+Evidence · [Water loss across target lesions during treatment](EVIDENCE.md#tralo-tewl) · [Water content in the outer skin layer](EVIDENCE.md#tralo-hydration) · [Change in the skin gene expression profile](EVIDENCE.md#tralo-transcript)
 
 **PATHOGEN** — A trial pool recorded fewer skin infections requiring systemic therapy with tralokinumab than with placebo. A registry found a higher unadjusted hazard of skin infection with tralokinumab than with dupilumab.
 
 Evidence · [Skin infections requiring systemic treatment](EVIDENCE.md#tralo-skin) · [Reports of eczema herpeticum](EVIDENCE.md#tralo-eczema) · [Recurrent skin infections including herpetic events](EVIDENCE.md#ad-bioday)
-
-> HOST relies on abstracts alone for this question.
 
 Study overlap · NCT03131648
 
@@ -1305,9 +1303,7 @@ Read the comparisons · [Onset of symptoms after cold exposure](EVIDENCE.md#cold
 
 After an intervention affecting IgE, receptor staining and immediate skin reactivity fell while the count of cells marked by tryptase showed no clear fall. A separate withdrawal study showed that skin responsiveness could return. The comparison concerns a reversible cellular response.
 
-Read the comparisons · [High-affinity IgE receptor staining, tryptase-positive cells and wheal response](EVIDENCE.md#mast-receptor) · [Free IgE and immediate skin test reactivity](EVIDENCE.md#mast-return)
-
-> This comparison draws on abstracts alone.
+Read the comparisons · [High-affinity IgE receptor staining, tryptase-positive cells and wheal response](EVIDENCE.md#mast-receptor) · [Skin reactivity and the measurement limit for free IgE](EVIDENCE.md#mast-return)
 
 **Different responses in one patient group**
 
@@ -1560,7 +1556,7 @@ Related questions · [Sensing a change in temperature](#cold-sensing) · [IgE an
 
 **HOST** — In skin, receptor staining and immediate reactivity fell without a detectable reduction in tryptase-positive cells. In the asthma trial, the receptor changed at the cell surface without a clear parallel change in RNA.
 
-Evidence · [High-affinity IgE receptor staining, tryptase-positive cells and wheal response](EVIDENCE.md#mast-receptor) · [Free IgE and immediate skin test reactivity](EVIDENCE.md#mast-return) · [Immediate skin response and clinical disease activity](EVIDENCE.md#mast-dermatitis) · [IgE receptor alpha chain at the cell surface and in RNA](EVIDENCE.md#prose-surface)
+Evidence · [High-affinity IgE receptor staining, tryptase-positive cells and wheal response](EVIDENCE.md#mast-receptor) · [Skin reactivity and the measurement limit for free IgE](EVIDENCE.md#mast-return) · [Immediate skin response and clinical disease activity](EVIDENCE.md#mast-dermatitis) · [IgE receptor alpha chain at the cell surface and in RNA](EVIDENCE.md#prose-surface)
 
 **PATHOGEN** — In the asthma trial, treatment was associated with fewer rhinovirus illnesses. A substudy associated larger receptor changes with fewer asthma flares.
 
@@ -2002,7 +1998,7 @@ Evidence · [Macrophages in the lining of an inflamed joint](EVIDENCE.md#synovia
 
 Evidence · [Nontuberculous mycobacterial disease at entry and during treatment](EVIDENCE.md#yoo-ntm) · [Tuberculosis at entry and during treatment](EVIDENCE.md#yoo-tb)
 
-> Both arms rely on abstracts alone for this question.
+> HOST relies on abstracts alone for this question.
 
 **Related observations** — The tissue data narrow the explanation of a falling count. They leave cell movement, residence and sampling unresolved. An infection history in another population cannot distinguish these explanations.
 
@@ -3537,11 +3533,9 @@ Related questions · [Size and function of the spleen](#infant-spleen) · [Splen
 
 Evidence · [Serum antibody rise to the tested pneumococcal types](EVIDENCE.md#pneumo-binding) · [Functional comparison using type 3](EVIDENCE.md#pneumo-functional) · [Functional titers and binding IgG for vaccine serotypes](EVIDENCE.md#capita-opsonic)
 
-**PATHOGEN** — The large trial reported fewer vaccine-type pneumonias and invasive cases. The interval for all-cause pneumonia included little or no difference.
+**PATHOGEN** — In CAPiTA, the estimate favored vaccination for vaccine-type pneumonia, including the subset without bacteremia or invasive disease. The trial also found fewer invasive episodes. The interval for pneumonia from any cause included no benefit.
 
-Evidence · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia) · [First vaccine-type invasive pneumococcal disease](EVIDENCE.md#capita-invasive) · [Community-acquired pneumonia from any cause](EVIDENCE.md#capita-all)
-
-> Both arms rely on abstracts alone for this question.
+Evidence · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia) · [First nonbacteremic, noninvasive vaccine-type pneumonia](EVIDENCE.md#capita-noninvasive) · [First vaccine-type invasive pneumococcal disease](EVIDENCE.md#capita-invasive) · [Community-acquired pneumonia from any cause](EVIDENCE.md#capita-all)
 
 Shared study labels · NCT00744263
 
@@ -3567,8 +3561,6 @@ Evidence · [Functional hemolytic activity during treatment](EVIDENCE.md#pnh-act
 **PATHOGEN** — US case review describes meningococcal disease during therapy. A global safety database supplied estimated exposure time across clinical indications.
 
 Evidence · [Documented meningococcal disease during treatment](EVIDENCE.md#c5-us-history) · [Reports of meningococcal infection during cumulative exposure](EVIDENCE.md#c5-global)
-
-> HOST relies on abstracts alone for this question.
 
 **Separate studies** — The randomized comparison establishes an effect on a specified red cell outcome. Safety reports characterize observed disease, with a different denominator and different underlying illnesses.
 
@@ -3768,7 +3760,7 @@ Related questions · [Mixed neutrophil populations and clinical history](#carrie
 
 **HOST** — One cirrhosis study tested patients’ cells. Another examined donor neutrophils in the presence of plasma from different people. Both reported differences in uptake.
 
-Evidence · [Neutrophil uptake in participants with cirrhosis](EVIDENCE.md#liver-patient-uptake) · [Uptake and oxidative activity measured in donor neutrophils](EVIDENCE.md#liver-plasma-assay) · [Share of tested neutrophils ingesting at least two particles](EVIDENCE.md#resection-uptake)
+Evidence · [Neutrophil uptake in participants with cirrhosis](EVIDENCE.md#liver-patient-uptake) · [Uptake and oxidative activity measured in donor neutrophils](EVIDENCE.md#liver-plasma-assay) · [Donor-cell oxidative activity by later illness of the plasma contributor](EVIDENCE.md#liver-plasma-oxidant) · [Donor-cell uptake by later illness of the plasma contributor](EVIDENCE.md#liver-plasma-ingestion) · [Share of tested neutrophils ingesting at least two particles](EVIDENCE.md#resection-uptake)
 
 **PATHOGEN** — The plasma study documented new infections in 28 of 160 people within 90 days. The association concerned an oxidative response in donor cells. The other study related uptake in patients’ own cells to survival.
 
@@ -3778,7 +3770,7 @@ Supporting context · [Survival in relation to phagocytic capacity](EVIDENCE.md#
 
 Shared study labels · JONES-RESECTION · PMID-41321173
 
-Follow-up · [A donor-cell assay and the plasma contributor](FOLLOWUP.md#plasma)
+Follow-up · [A donor-cell assay and the plasma contributor](FOLLOWUP.md#plasma) · [Uptake and subsequent infection in a plasma donor](FOLLOWUP.md#plasma-uptake)
 
 **Individual follow-up** — The person followed clinically and the source of the cells need not be identical. The plasma comparison shows that the environment of a cell matters to the result.
 
@@ -3948,11 +3940,9 @@ Related questions · [Natural killer cell recovery](#nk-recovery) · [Cell respo
 
 Evidence · [Central memory phenotype among CMV-specific CD8 cells](EVIDENCE.md#cmv-central) · [Recovery of CMV-specific interferon-producing T cells](EVIDENCE.md#cmv-recovery)
 
-**PATHOGEN** — The first cohort grouped persistent or repeated reactivation. In the second cohort both recorded infection and later cellular responses were more common among people already seropositive.
+**PATHOGEN** — First reactivation occurred in 79 of 107 recipients, at a median of 33 days. Either a refractory or a recurrent episode occurred in 44, including 23 who met both definitions. In the second cohort, infection and later cellular responses were more frequent among people already seropositive.
 
-Evidence · [Refractory and recurrent CMV reactivation as defined in the study](EVIDENCE.md#cmv-central-event) · [Infection during T-cell recovery](EVIDENCE.md#cmv-recovery-event)
-
-> Both arms rely on abstracts alone for this question.
+Evidence · [First reactivation and later course in the same CMV cohort](EVIDENCE.md#cmv-central-first) · [Refractory or recurrent CMV reactivation by day-30 phenotype](EVIDENCE.md#cmv-central-event) · [Infection during T-cell recovery](EVIDENCE.md#cmv-recovery-event)
 
 Shared study labels · CMV-CENTRAL · CMV-RECONSTITUTION
 
@@ -3960,7 +3950,7 @@ Follow-up · [Day 30 central memory phenotype and repeated events](FOLLOWUP.md#c
 
 **Shared cohort** — The clinical event can supply the stimulus for a subsequent immune measurement. A test at day 30 may reflect both early reconstitution and prior exposure.
 
-**Limits** — The dates of first events relative to day 30 are unclear in the abstract. No event-free cohort at that time is established. The transplant populations and tests differ.
+**Limits** — First reactivations began on days 9–76. Only people surviving beyond three months entered the first analysis. The groups do not form an event-free cohort at day 30, and the two studies use different populations and tests.
 
 Dictionary · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [Central memory T cell](DICTIONARY.md#cell.tcm) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Antigen-binding T cells by multimer staining](DICTIONARY.md#read.multimer) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Measurement after an event](DICTIONARY.md#design.reverse-time)
 
@@ -5439,11 +5429,9 @@ Related questions · [Antibodies at a mucosal surface](#surface-antibodies) · [
 
 Evidence · [Influenza-responsive CD4 T cells after immunization](EVIDENCE.md#xla-response)
 
-**PATHOGEN** — Separate cohorts counted infections over several years and measured serum IgG during periods without bacterial illness. A single group concentration did not capture every course.
+**PATHOGEN** — The replacement cohort reported trough IgG ranges of 5–16 g/L in CVID and 8–13 g/L in XLA during periods with a zero infection score. Allowing a low burden of scored infection broadened the CVID range to 5–17 g/L. Other cohorts report clinical histories over years.
 
-Evidence · [Participants with no reported infection during the study](EVIDENCE.md#xla-followup) · [Pneumonia during replacement follow-up](EVIDENCE.md#xla-pneumonia) · [Trough IgG observed during periods without breakthrough bacterial infections](EVIDENCE.md#xla-periods)
-
-> PATHOGEN relies on abstracts alone for this question.
+Evidence · [Participants with no reported infection during the study](EVIDENCE.md#xla-followup) · [Pneumonia during replacement follow-up](EVIDENCE.md#xla-pneumonia) · [Trough IgG during periods with no scored bacterial infections](EVIDENCE.md#xla-periods) · [Trough IgG after allowing some scored infections](EVIDENCE.md#xla-thresholds)
 
 **Separate studies** — The host response and the clinical observations concern different arms of immunity. Repeated clinical follow-up adds information that a single blood test lacks.
 
@@ -5540,8 +5528,6 @@ Read the comparisons · [Surface antibody still at least 10 mIU/mL](EVIDENCE.md#
 In a meningococcal disease series, vaccinated people developed illness despite evidence consistent with earlier priming. Responses during convalescence describe what happened after symptoms began. Those measurements cannot reconstruct how much functional antibody was present at the moment of exposure.
 
 Read the comparisons · [Cases meeting the study definition of vaccine failure](EVIDENCE.md#menc-breakthrough) · [Avidity in acute samples and bactericidal activity during convalescence](EVIDENCE.md#menc-recall) · [Antibody activity, avidity and recall at age four](EVIDENCE.md#menc-child) · [Serum bactericidal antibody before and after immunization](EVIDENCE.md#menc-adolescent)
-
-> This comparison draws on abstracts alone.
 
 **Breadth and total amount can diverge**
 
@@ -6012,7 +5998,7 @@ Evidence · [Cases meeting the study definition of vaccine failure](EVIDENCE.md#
 
 Supporting context · [Avidity in acute samples and bactericidal activity during convalescence](EVIDENCE.md#menc-recall)
 
-> Both arms rely on abstracts alone for this question.
+Follow-up · [Antibody measurement after meningococcal disease](FOLLOWUP.md#menc-after)
 
 **Separate studies** — Pre-existing antibody activity and the capacity to recall a response reflect different points in time. Illness and evidence of priming can coexist.
 
@@ -6878,17 +6864,15 @@ Related questions · [Delivery and target loss](#granule-release) · [Inflammati
 
 Evidence · [Acute graft-versus-host disease response at day 28](EVIDENCE.md#reach2-day) · [Durable response in acute graft-versus-host disease](EVIDENCE.md#reach2-later)
 
-**PATHOGEN** — CMV infection was recorded through day 28 in roughly a quarter and a fifth of the two treated groups.
+**PATHOGEN** — By day 28 the safety table combined CMV infection and reactivation in 39 of 152 versus 31 of 150 treated participants. Grade 3 or higher events occurred in 11 versus 12. Separate rows describe Epstein–Barr virus, pneumonia and urinary events.
 
-Evidence · [Cytomegalovirus infection during acute graft treatment](EVIDENCE.md#reach2-cmv)
-
-> Both arms rely on abstracts alone for this question.
+Evidence · [CMV infection or reactivation of any grade](EVIDENCE.md#reach2-cmv) · [CMV infection or reactivation of grade 3 or higher](EVIDENCE.md#reach2-cmv-grade) · [Epstein–Barr virus events by grade](EVIDENCE.md#reach2-ebv) · [Pneumonia adverse events by grade](EVIDENCE.md#reach2-pneumonia) · [Urinary infection adverse events by grade](EVIDENCE.md#reach2-urinary)
 
 Shared study labels · REACH2
 
 **Shared trial** — By day 28, the trial reports both control of inflammation and an infection outcome. Only the response figures here extend to day 56.
 
-**Limits** — CMV was a safety event. The arm totals do not show whether people with a durable response were also the ones who had infection.
+**Limits** — Response used all 309 randomized recipients. Safety used 302 who received treatment. The groups do not identify which responders had an infection. A person can qualify for several adverse event rows.
 
 Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Oral ruxolitinib](DICTIONARY.md#drug.ruxolitinib) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Graft-versus-host disease](DICTIONARY.md#state.gvhd) · [Response of graft-versus-host disease](DICTIONARY.md#read.gvhd-response) · [CMV infection as reported by a study](DICTIONARY.md#event.cmv-reported)
 

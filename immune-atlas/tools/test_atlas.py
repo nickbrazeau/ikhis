@@ -289,11 +289,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 81)
+        self.assertEqual(len(pairs), 84)
         self.assertEqual(tuple(self.data["edition"]["earlier"]), build.FOLLOWUP)
         self.assertEqual(build.index(pairs)["rzv-cll-time"]["timing"], "Illness before testing")
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
-        self.assertEqual(len(eligible), 46)
+        self.assertEqual(len(eligible), 47)
         questions = {k for x in eligible for k in x["questions"] if self.obs[x["measurement"]]["arm"] == "HOST"}
         self.assertEqual({self.entries[k]["family"] for k in questions}, set(build.index(self.data["families"])))
         for row in pairs:
@@ -461,11 +461,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (283, 1629, 814, 1100))
+                         (283, 1639, 814, 1100))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 789, "PATHOGEN": 726, "CONTEXT": 114})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 250)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 370)
+                         {"HOST": 792, "PATHOGEN": 733, "CONTEXT": 114})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 236)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 348)
         self.assertEqual(len(self.data["registrations"]), 254)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 322)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)

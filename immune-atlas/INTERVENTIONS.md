@@ -300,7 +300,7 @@ A vaccine trial measured a serum response. A pooled safety analysis counted skin
 - Population · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 - IDSA · Supplementary Table 2, row 39 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#pt.tralokinumab) · 5 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.tralokinumab) · 6 HOST · 4 PATHOGEN · 0 context
 
 <a id="tx-pt.ustekinumab"></a>
 ### Ustekinumab (anti-IL-12/23)
@@ -749,12 +749,12 @@ The acute graft-versus-host disease trial compared one treatment with a choice o
 
 - **HOST** · Direct comparison · [Acute graft-versus-host disease response at day 28](EVIDENCE.md#reach2-day) · REACH2
   - Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease · Oral ruxolitinib versus investigator-selected therapy
-- **PATHOGEN** · Direct comparison · [Cytomegalovirus infection during acute graft treatment](EVIDENCE.md#reach2-cmv) · REACH2
+- **PATHOGEN** · Direct comparison · [CMV infection or reactivation of any grade](EVIDENCE.md#reach2-cmv) · REACH2
   - Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease · Oral ruxolitinib versus investigator-selected therapy
 - Population · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 - IDSA · Supplementary Table 2, row 213 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.ruxolitinib) · 8 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.ruxolitinib) · 8 HOST · 8 PATHOGEN · 0 context
 
 <a id="tx-drug.sirolimus"></a>
 ### Sirolimus
@@ -1014,7 +1014,7 @@ The same participants crossed between two replacement amounts. A measured trough
   - Primary hypogammaglobulinemia on immunoglobulin replacement · Standard vs higher replacement period, difference standard minus higher
 - Population · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
-[All indexed observations](DICTIONARY.md#pt.immunoglobulin-replacement) · 9 HOST · 27 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.immunoglobulin-replacement) · 9 HOST · 28 PATHOGEN · 1 context
 
 <a id="tx-drug.iptacopan"></a>
 ### Iptacopan
@@ -1621,7 +1621,7 @@ The trial tested sera in a substudy and counted first episodes of vaccine-type p
   - Community-dwelling adults aged at least 65 years in the Netherlands · 13-valent conjugate vaccine versus placebo
 - Population · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
-[All indexed observations](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · 8 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · 8 HOST · 4 PATHOGEN · 0 context
 
 <a id="tx-pt.pneumococcal-polysaccharide-vaccine"></a>
 ### Pneumococcal polysaccharide vaccine

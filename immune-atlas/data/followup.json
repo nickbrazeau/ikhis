@@ -245,7 +245,7 @@
     "questions": [
       "cirrhosis-uptake"
     ],
-    "measurement": "liver-plasma-assay",
+    "measurement": "liver-plasma-oxidant",
     "clinical": "liver-plasma-followup",
     "association": "liver-plasma-followup",
     "timing": "Earlier measurement",
@@ -852,9 +852,9 @@
     "clinical": "cmv-central-event",
     "association": "cmv-central-event",
     "timing": "Uncertain order",
-    "sequence": "The phenotype was measured at day 30. The abstract does not show whether all participants were event-free then.",
-    "finding": "The study associated lower central memory measurements with refractory and recurrent CMV.",
-    "limit": "This may describe the evolution of an existing episode. It does not establish prediction of the first event."
+    "sequence": "Recipients were grouped at day 30, but first CMV reactivation ranged from days 9 to 76. All 107 survived beyond three months.",
+    "finding": "37 of 54 in the lower central memory group and 7 of 53 in the higher group met either the refractory or the recurrence criterion. Of the 44 people in this combined endpoint, 23 met both criteria.",
+    "limit": "The day-30 sample can reflect an earlier episode. This comparison concerns a selected clinical course and cannot establish prediction of the first event."
   },
   {
     "id": "ibr-time",
@@ -1138,5 +1138,47 @@
     "sequence": "An analysis from the same Swedish screening program added the entry mucosal measurements to a model for subsequent detection that already included serum IgG and infection history.",
     "finding": "Including mucosal IgA improved fit. The estimate for previous infection moved closer to one and the serum IgG estimate changed little.",
     "limit": "The two reports start with different denominators. The joint analysis does not give a separate count for the model comparison. Better fit can arise if IgA marks other consequences of prior exposure."
+  },
+  {
+    "id": "menc-after",
+    "name": "Antibody measurement after meningococcal disease",
+    "questions": [
+      "meningococcal-recall"
+    ],
+    "measurement": "menc-recall",
+    "clinical": "menc-breakthrough",
+    "association": "menc-recall",
+    "timing": "Illness before testing",
+    "sequence": "The surveillance cohort classified cases in England and Wales. The antibody comparison added three cases from Northern Ireland. Blood sampling occurred after illness began.",
+    "finding": "Adjusted avidity in acute samples and bactericidal activity in convalescence were higher among vaccinated cases than among unvaccinated cases. The two assays used different subsets.",
+    "limit": "Small sample counts and limited pairing prevent an individual estimate of change. Case selection also precludes comparison of incidence in all vaccinated and unvaccinated people."
+  },
+  {
+    "id": "gut-fever",
+    "name": "Citrulline around the onset of fever",
+    "questions": [
+      "gut-injury"
+    ],
+    "measurement": "gut-citrulline",
+    "clinical": "gut-bloodstream",
+    "association": "gut-bloodstream",
+    "timing": "Uncertain order",
+    "sequence": "Of 29 patients, 20 had fever. Ten had bacteremia. The comparison used the day of fever where available and could use the previous or following day.",
+    "finding": "Mean citrulline around fever onset was lower among those with bacteremia. Both the conditioning calendar and transplant calendar describe the same course.",
+    "limit": "A result obtained after fever begins may already reflect illness. Selecting febrile patients and allowing adjacent days precludes interpretation as a baseline prediction of bloodstream infection."
+  },
+  {
+    "id": "plasma-uptake",
+    "name": "Uptake and subsequent infection in a plasma donor",
+    "questions": [
+      "cirrhosis-uptake"
+    ],
+    "measurement": "liver-plasma-ingestion",
+    "clinical": "liver-plasma-followup",
+    "association": "liver-plasma-ingestion",
+    "timing": "Earlier measurement",
+    "sequence": "The same 160 people provided plasma at baseline and were followed for 90 days. Investigators compared uptake in donor cells by whether the contributor subsequently developed infection.",
+    "finding": "The uptake comparisons were imprecise, especially in the subgroup with liver failure and a later infection. The adjusted hazard ratios in the clinical record refer to the separate oxidative readout.",
+    "limit": "Both measurements use the same clinical outcome. Differences between the two sets of estimates cannot show that one assay is a better predictor without comparing them directly."
   }
 ]

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-789 HOST · 726 PATHOGEN · 114 CONTEXT
+792 HOST · 733 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -1233,18 +1233,20 @@ Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 <a id="gut-citrulline"></a>
 ### gut-citrulline · Citrulline trajectory during intensive treatment
 
-**Mean citrulline reached a low point around day 12 and had only partly recovered at discharge.** Descriptive result. No interval was extracted.
+**Mean citrulline reached its nadir 12 days after conditioning began, corresponding to day eight after transplantation. Concentrations had recovered only partly by discharge.** The authors present means with 95% confidence intervals. Unit symbols in the available text are ambiguous, so absolute concentrations were not transcribed.
 
 - Longitudinal treatment cohort · People receiving conditioning for an autologous blood stem cell transplant · Plasma
 - Index · Acquired dysfunction · Treatment in clinical care · Soluble marker · Blood or serum
 - Comparison — During conditioning vs preconditioning baseline
-- Denominator — 29 transplant recipients
-- Window — Serial sampling from before treatment through discharge
-- Limits — The abstract’s concentration units require verification. The direction and timing are retained without transcribing a potentially misleading scale.
+- Denominator — 29 adults aged 30–65 undergoing autologous transplantation
+- Window — Before treatment through discharge, relative to both conditioning and transplantation
+- Limits — The systemic marker does not localize a specific lesion or establish an organism’s route into blood.
 
 [Herbers 2008](SOURCES.md#18587437) · HERBERS-2008 · [PMID 18587437](https://pubmed.ncbi.nlm.nih.gov/18587437/)
 
-Abstract · Abstract, serial measurements
+Article and tables · Results on serum citrulline, Figure 1
+
+Follow-up · [Citrulline around the onset of fever](FOLLOWUP.md#gut-fever)
 
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
@@ -2843,18 +2845,18 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 <a id="capita-opsonic"></a>
 ### capita-opsonic · Functional titers and binding IgG for vaccine serotypes
 
-**Both measures were higher for all 13 serotypes than baseline and placebo at each post-vaccination time in all three age categories.** At least 93.4% of samples collected at each time. No separate effect intervals in the abstract.
+**Both measures were higher for all 13 serotypes than baseline and placebo at each post-vaccination time in all three age categories.** At least 93.4% of samples collected at each time. No single interval represents all serotypes and visits.
 
 - CAPiTA nested immunogenicity study · Vaccine-naive adults aged 65 and older in the Netherlands, including an 80-plus stratum · Serum
 - Index · Healthy volunteers · Vaccine probe · Antibody activity · Blood or serum
 - Comparison — 13-valent pneumococcal conjugate vaccine versus placebo and baseline
-- Denominator — 1,006 vaccine recipients and 1,005 controls
+- Denominator — 2,011 enrolled in the substudy, 1,006 vaccine and 1,005 placebo. Table 1 has 981 vs 974 evaluable participants, a reduction of 56 overall.
 - Window — Before and 1, 12 and 24 months after vaccination
-- Limits — The study was not powered for differences between age or comorbidity subgroups. These are group comparisons in a nested sample.
+- Limits — Assay and visit denominators can differ from the 1,955 evaluable participants. Comparisons by age or comorbidity were exploratory. The nested study did not relate each person’s assay result to later pneumonia.
 
 [van Deursen 2017](SOURCES.md#29017280) · NCT00744263 · [PMID 29017280](https://pubmed.ncbi.nlm.nih.gov/29017280/)
 
-Abstract · Abstract, age groups and serotype-specific outcomes
+Article and table excerpts · Study population, Figure 1 and Table 1, with longitudinal immunogenicity results
 
 Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 
@@ -2863,18 +2865,18 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 <a id="pnh-activity"></a>
 ### pnh-activity · Functional hemolytic activity during treatment
 
-**184 samples (51%) met the study definition for undetectable activity. These samples were associated with lower LDH.** P = 0.002 for the LDH association.
+**184 of 364 samples (51%) met the study criterion for undetectable activity. These measurements tracked with lower LDH.** P = .002 for the association. The report also describes a longitudinal analysis accounting for repeated measurements.
 
 - Serial clinical and functional monitoring · People with hemolytic paroxysmal nocturnal hemoglobinuria receiving eculizumab · Serum and blood markers
 - Index · Immunomodulatory therapy · Functional test on a sample · Cellular activity · Blood or serum
 - Comparison — Samples with activity below the study criterion versus those with measurable residual activity
-- Denominator — 22 patients with multiple samples per person
+- Denominator — 364 samples from 22 people. Median 18 per participant, range 1–31. The median follow-up from the first sample was 13 months, IQR 10–15.
 - Window — Repeated visits from 2010 through 2012
-- Limits — The denominator is serial samples. One person may contribute observations in both groups. The clinical consequence assessed was hemolysis.
+- Limits — Sample counts differ by person. The same person can contribute to both activity groups. These 22 patients belong to a separate study from the randomized hemoglobin comparison.
 
 [Peffault de Latour 2015](SOURCES.md#25477495) · PMID-25477495 · [PMID 25477495](https://pubmed.ncbi.nlm.nih.gov/25477495/)
 
-Abstract · Abstract, serial functional results
+Article and table excerpts · Results on serial complement activity and hemolysis, p. 778
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
@@ -2883,18 +2885,18 @@ Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complem
 <a id="pnh-stable"></a>
 ### pnh-stable · Hemoglobin stability without transfusion
 
-**21/43 (49%) versus 0/44 (0%) achieved the endpoint.** P &lt; 0.001.
+**21/43 (49%) versus 0/44 maintained hemoglobin above their own qualifying threshold without transfusion. The median qualifying threshold was 7.7 g/dL in both groups.** P &lt; 0.001.
 
 - Double-blind randomized phase III trial · Patients with paroxysmal nocturnal hemoglobinuria · Blood
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
 - Comparison — Eculizumab versus placebo
 - Denominator — 43 and 44 randomized
 - Window — 26 weeks
-- Limits — The observed zero refers to this endpoint in a finite placebo group. Stability and transfusion decisions also depend on the trial definition.
+- Limits — The median summarizes individual thresholds. It was not a common threshold imposed on all participants. The observed zero concerns the stabilization endpoint in the placebo group.
 
 [Hillmen 2006](SOURCES.md#16990386) · TRIUMPH-PNH · [PMID 16990386](https://pubmed.ncbi.nlm.nih.gov/16990386/)
 
-Abstract · Abstract, primary outcomes
+Article and table excerpts · Results on hemoglobin stabilization, Table 2 and Figure 1A
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
@@ -2903,18 +2905,18 @@ Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complem
 <a id="pnh-damage"></a>
 ### pnh-damage · Cumulative lactate dehydrogenase over follow-up
 
-**Median area under the LDH curve was 85.8% lower in the active group.** P &lt; 0.001.
+**The median area under the LDH curve was 58,587 versus 411,822 on the study scale, an 85.8% lower value in the active group.** P &lt; 0.001.
 
 - Double-blind randomized phase III trial · Patients with paroxysmal nocturnal hemoglobinuria · Blood
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Soluble marker · Blood or serum
 - Comparison — Eculizumab versus placebo
 - Denominator — 43 and 44 randomized
 - Window — 26 weeks
-- Limits — A continuous marker of red cell damage and a transfusion-free response were measured in the same people. They are correlated outcomes.
+- Limits — The integral summarizes serial measurements over 26 weeks. Hemoglobin stabilization and this LDH endpoint use the same randomized groups. Neither measures a clinical infection.
 
 [Hillmen 2006](SOURCES.md#16990386) · TRIUMPH-PNH · [PMID 16990386](https://pubmed.ncbi.nlm.nih.gov/16990386/)
 
-Abstract · Abstract, intravascular hemolysis
+Article and table excerpts · Efficacy results, Table 2
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
@@ -3825,18 +3827,18 @@ Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 <a id="menc-adolescent"></a>
 ### menc-adolescent · Serum bactericidal antibody before and after immunization
 
-**75% met the study activity threshold at baseline. In the polysaccharide group the first detected increase in the geometric mean titer was on day 5.** No contrast interval reported in the abstract.
+**At baseline, 75% met the bactericidal titer criterion of at least 1:8, a mean of 3.7 years after prior vaccination. The first reported rise in geometric mean titer occurred on day five.** No common interval across visits. Numbers with samples varied by assay and visit.
 
 - Randomized comparison of two repeat immunizations · Previously vaccinated adolescents aged 13–15 years · Serum
 - Index · Healthy volunteers · Vaccine probe · Antibody activity · Blood or serum
 - Comparison — Before and after repeat immunization, with conjugate and polysaccharide groups
-- Denominator — 274 adolescents. Average of 3.7 years since their prior vaccination.
+- Denominator — 274 randomized, 264 with a baseline sample and 262 immunized. The treatment-received analysis included 260 adolescents, 171 polysaccharide and 89 conjugate.
 - Window — Baseline, two visits during days 2–7 and day 28
-- Limits — Early sampling days varied among participants. The observation describes a group change and does not give a time of protection for an individual.
+- Limits — Four group assignments changed for logistical reasons. The authors used different sampling days across groups. A group rise cannot date an individual’s clinical protection.
 
 [Snape 2006](SOURCES.md#17083009) · PMID-17083009 · [PMID 17083009](https://pubmed.ncbi.nlm.nih.gov/17083009/)
 
-Abstract · Abstract, results
+Article and table excerpts · Figure 1 and footnotes, Results on immunogenicity and Figures 2–3
 
 Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 
@@ -5859,20 +5861,22 @@ Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 [Measurement index and dictionary terms](MEASURES.md#mast-receptor)
 
 <a id="mast-return"></a>
-### mast-return · Free IgE and immediate skin test reactivity
+### mast-return · Skin reactivity and the measurement limit for free IgE
 
-**Free IgE fell by 96–99% by day 98. Skin reactions diminished and then rose with falling treatment exposure. Both returned to baseline after cessation.** No contrast interval reported in the abstract.
+**Median wheal area fell by 84% at day 98 and 86% at day 182 across the four groups. Skin reactivity returned to baseline by day 378.** IQRs for the reductions were 27–98% at day 98 and 43–100% at day 182.
 
 - Open-label study with randomized initial schedules and subsequent withdrawal · People with perennial allergic rhinitis · Serum and skin
 - Index · Disease cohort · Treatment in clinical care · Multiple readouts · Blood with paired assessment
 - Comparison — During treatment, after reduction and after withdrawal of omalizumab
-- Denominator — 40 participants at enrollment
-- Window — Days 98, 322 and 378
-- Limits — A reversible change during therapy does not establish durable tolerance. The endpoint here is an immediate skin test.
+- Denominator — The abstract says 40 randomized. Results describe 45 starting, 17 with quantifiable free IgE after cessation and 28 above the assay range.
+- Window — During treatment and reduction through day 322, with a final assessment at day 378
+- Limits — Values above the assay range prevent verification of the abstract’s claim of free IgE recovery throughout the cohort. The text and Table IV also summarize the measurable subset differently.
 
 [Corren 2008](SOURCES.md#18269927) · PMID-18269927 · [PMID 18269927](https://pubmed.ncbi.nlm.nih.gov/18269927/)
 
-Abstract · Abstract, results
+Article and table excerpts · Results on skin tests and free IgE, Tables IV–V
+
+> Source note · The abstract describes 40 randomized participants and return of both measures to baseline. Results describe 45 starting participants and a ceiling on free IgE measurement after withdrawal. The skin outcome and laboratory limitation are retained separately.
 
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 
@@ -9782,9 +9786,7 @@ Article and table excerpts · Methods and Table 1 for controls, functional resul
 
 > Source note · The report gives 74 stable controls in the abstract and Methods. Table 1 prints 72. The 160-person clinical group is consistent across these sections.
 
-> Checked against · [Subsequent infection definition, p. 3](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=3) · [Table 2, p. 9](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=9)
-
-Follow-up · [A donor-cell assay and the plasma contributor](FOLLOWUP.md#plasma)
+> Checked against · [Subsequent infection definition, p. 3](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=3) · [Table 2, p. 9](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=9) · [Table 3A–B, p. 12](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=12)
 
 Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
 
@@ -11171,18 +11173,18 @@ Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
 <a id="tralo-transcript"></a>
 ### tralo-transcript · Change in the skin gene expression profile
 
-**The authors report mean improvement in the expression profile of 39% with tralokinumab and worsening of 15% with placebo.** No interval for this contrast in the abstract.
+**At week 16, the summary of expression in lesional skin improved by 39% in the selected treatment group. Placebo showed 15% worsening. The treated subset showed 85% improvement at two years.** The percentages summarize an expression profile. No single effect interval extracted.
 
 - Randomized trial substudy with a separate extension · A biopsy subset from adults with atopic dermatitis in ECZTRA 1. Some analyses also used a long-term extension. · Lesion biopsy
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Gene expression · Skin
-- Comparison — Tralokinumab versus placebo, changes in the profile of genes that differed in dermatitis
-- Denominator — Biopsy subset. The abstract does not give counts by treatment.
-- Window — Week 16 of ECZTRA 1
-- Limits — The percentages refer to an expression summary. They are neither responder fractions nor a measure of water loss. The two-year extension does not preserve the same control group.
+- Comparison — Change in a skin expression profile at week 16 with a placebo comparison, and later change among treatment continuers
+- Denominator — 50 consented to biopsy, 35 on active treatment and 15 on placebo. The transcriptome analysis followed 13 treated participants with both week-16 and two-year biopsies.
+- Window — Week 16 in ECZTRA 1 and two years in the extension
+- Limits — The 13 participants with later samples were selected after randomization. The full 35 cannot serve as their denominator. Only the week-16 comparison includes placebo. None of the percentages is a fraction of patients responding.
 
 [Guttman-Yassky 2024](SOURCES.md#38563683) · NCT03131648 · [PMID 38563683](https://pubmed.ncbi.nlm.nih.gov/38563683/)
 
-Abstract · Abstract, Methods and Results, week 16 gene expression
+Article and table excerpts · Table 1, biopsy selection in Figure S1B and expression results in Figure 3B
 
 > Source note · The ECZTRA 1 population also contributed to a pooled safety analysis under PMID 36082590. The extension does not retain the original randomized comparison.
 
@@ -11680,13 +11682,15 @@ Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
 - Open-label randomized trial with nine available control options · Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease · Whole person
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
 - Comparison — Oral ruxolitinib versus investigator-selected therapy
-- Denominator — 309 randomized recipients, 154 assigned ruxolitinib and 155 control
+- Denominator — 309 participants aged 12–73 at 105 centers in 22 countries, 154 assigned ruxolitinib and 155 control
 - Window — Day 28
 - Limits — This comparison uses the full randomized population. Patients who improved by day 28 could subsequently lose their response.
 
 [Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
 
-Abstract · Abstract, primary outcome and response counts
+Article and table excerpts · Results on randomized participants and response at day 28
+
+> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9)
 
 Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 
@@ -11700,13 +11704,15 @@ Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 - Open-label randomized trial with nine available control options · Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease · Whole person
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
 - Comparison — Oral ruxolitinib versus investigator-selected therapy
-- Denominator — 309 randomized recipients, 154 assigned ruxolitinib and 155 control
+- Denominator — 309 participants aged 12–73 at 105 centers in 22 countries, 154 assigned ruxolitinib and 155 control
 - Window — Day 56
 - Limits — These percentages use all randomized recipients as the denominator. They cannot be read as percentages of day 28 responders.
 
 [Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
 
-Abstract · Abstract, key secondary endpoint
+Article and table excerpts · Results on randomized participants and durable response at day 56
+
+> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9)
 
 Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 
@@ -14511,18 +14517,20 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 <a id="cmv-central"></a>
 ### cmv-central · Central memory phenotype among CMV-specific CD8 cells
 
-**A lower value at day 30 was associated with poorer long-term reconstitution of CMV-specific CD8 cells.** P = 0.026. No quantitative difference supplied in the abstract.
+**The lower day-30 central memory group showed poorer reconstitution of CMV-specific CD8 cells over the first six months.** Longitudinal comparison P = .026. No common effect interval extracted.
 
 - Assessment of a phenotype within CMV-binding CD8 cells · Recipients of allogeneic blood-forming cell grafts followed prospectively · Peripheral blood
 - Index · Acquired dysfunction · Functional test on a sample · Cell state or expression · Blood or serum
 - Comparison — Lower versus higher early central memory subset
-- Denominator — 107 in the prospective study. Group sizes are not given in the abstract.
-- Window — Day 30 and later cellular follow-up
+- Denominator — 107 recipients aged 2–57 who survived more than three months. Day-30 comparison of 54 in the lower group and 53 in the higher group.
+- Window — Day 30 and cellular recovery through month six
 - Limits — The multimer identifies a defined binding population. Memory phenotype adds a second criterion and does not establish target lysis.
 
 [Liu 2016](SOURCES.md#27311748) · CMV-CENTRAL · [PMID 27311748](https://pubmed.ncbi.nlm.nih.gov/27311748/)
 
-Abstract · Abstract, phenotypic measurements and long-term cellular results
+Article and table excerpts · Eligibility and Table 1, response over six months and Figure 3
+
+> Checked against · [Cohort and episodes, Tables 1–2](https://www.journalofinfection.com/article/S0163445316301190/pdf#page=3) · [Day-30 comparison](https://www.journalofinfection.com/article/S0163445316301190/pdf#page=5)
 
 Follow-up · [Day 30 central memory phenotype and repeated events](FOLLOWUP.md#cmv-central)
 
@@ -15345,18 +15353,20 @@ Questions · [Antibody response after changes in cell populations](ATLAS.md#care
 <a id="marrow-pool"></a>
 ### marrow-pool · Size and transit of the postmitotic pool
 
-**The estimated postmitotic pool was 5.59 billion cells/kg and the dividing pool 2.11 billion/kg. A transit estimate of 6.60 days gave a production estimate of 0.85 billion/kg per day.** Reported spreads were ±0.90 and ±0.36 billion/kg for the pools and ±0.03 days for transit. The abstract does not name the spread statistic.
+**The estimated postmitotic pool was 5.59 billion cells/kg and the dividing pool 2.11 billion/kg. A transit estimate of 6.60 days gave a production estimate of 0.85 billion/kg per day.** Reported spreads of ±0.90 and ±0.36 billion/kg for the two pools and ±0.03 days for transit. Marrow counts are described with SD. The SE in Figure 3 refers to plotted activity.
 
 - Marrow cell estimates with a blood tracer measurement · People studied for normal marrow neutrophil production · Marrow and blood
 - Index · Human physiology · Physiology or tracer study · Model or inferred quantity · Bone marrow
 - Comparison — Neutrophils past their last division, compared with the dividing pool
-- Denominator — 13 people in the marrow cell measurements. The abstract does not give a separate transit sample size.
+- Denominator — 13 contributed marrow pool measurements, eight contributed to the transit estimate. Three additional people had both measured.
 - Window — Transit into blood during the tracer study
-- Limits — The production rate uses the size of the postmitotic pool divided by transit time. It is sensitive to both estimates.
+- Limits — The rate divides the postmitotic pool estimate by transit time from a separate group. The authors reported similar paired results in three additional volunteers. The graph’s error bars do not define the uncertainty of the derived rate.
 
 [Dancey 1976](SOURCES.md#956397) · DANCEY1976-MARROW · [PMID 956397](https://pubmed.ncbi.nlm.nih.gov/956397/)
 
-Abstract · Abstract, pool estimates and calculation of production
+Article and tables · Methods, pp. 705–706. Tables III–IV and Figures 2–3, pp. 709–710
+
+> Checked against · [Original tables and figures](https://dm5migu4zj3pb.cloudfront.net/manuscripts/108000/108517/JCI76108517.pdf#page=5)
 
 Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
@@ -16670,6 +16680,78 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
 [Measurement index and dictionary terms](MEASURES.md#community-igg)
 
+<a id="tralo-hydration"></a>
+### tralo-hydration · Water content in the outer skin layer
+
+**Mean hydration in the stratum corneum of target lesions increased by 58%.** P = .004. No interval for the change reported in the abstract.
+
+- Repeated measurements in a treatment series · People with moderate-to-severe atopic dermatitis receiving tralokinumab. · Lesional skin
+- Index · Immunomodulatory therapy · Treatment in clinical care · Organ function · Skin
+- Comparison — Target lesions at follow-up versus their own baseline
+- Denominator — 16 patients in the study. The abstract gives no paired sample count for this measure.
+- Window — 16 weeks
+- Limits — The study measured hydration and water loss at the same lesions. The amount of water present and its rate of passage through skin describe separate properties.
+
+[Sander 2024](SOURCES.md#38531691) · PMID-38531691 · [PMID 38531691](https://pubmed.ncbi.nlm.nih.gov/38531691/)
+
+Abstract · Abstract, Results on water loss and stratum corneum hydration
+
+Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
+
+[Measurement index and dictionary terms](MEASURES.md#tralo-hydration)
+
+<a id="liver-plasma-oxidant"></a>
+### liver-plasma-oxidant · Donor-cell oxidative activity by later illness of the plasma contributor
+
+**Relative to healthy control plasma, mean changes in the oxidative readout were 11.0% versus −36.6% without acute-on-chronic liver failure and 18.3% versus 6.5% with liver failure.** SDs were 69.1 and 45.3, then 82.5 and 58.2 percentage points. Unadjusted P = .005 and .936, respectively.
+
+- Prospective clinical cohort linked to a study of the effect of patient plasma on donor cells · People with acute deterioration of cirrhosis, with comparison samples from people with stable cirrhosis and healthy volunteers · Blood plasma and donor cells
+- Index · Acquired dysfunction · Cell or tissue assay · Cellular activity · Human cells or tissue
+- Comparison — Without vs with a subsequent infection within 90 days, separately by acute-on-chronic liver failure
+- Denominator — Without acute-on-chronic liver failure, 98 had no subsequent infection and 19 had an infection. With liver failure, the corresponding groups were 34 and 9.
+- Window — At baseline with 90-day clinical follow-up
+- Limits — The bacterial stimulus was part of the assay. The clinical outcome pooled infections of different causes. Comparing the two P values cannot test an interaction.
+
+[Sriphoosanaphan 2026](SOURCES.md#41321173) · PMID-41321173 · [PMID 41321173](https://pubmed.ncbi.nlm.nih.gov/41321173/)
+
+Article and table excerpts · Table 3A–B, percentage change in E. coli response relative to healthy controls, p. 12
+
+> Source note · The report gives 74 stable controls in the abstract and Methods. Table 1 prints 72. The 160-person clinical group is consistent across these sections.
+
+> Checked against · [Subsequent infection definition, p. 3](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=3) · [Table 2, p. 9](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=9) · [Table 3A–B, p. 12](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=12)
+
+Follow-up · [A donor-cell assay and the plasma contributor](FOLLOWUP.md#plasma)
+
+Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#liver-plasma-oxidant)
+
+<a id="liver-plasma-ingestion"></a>
+### liver-plasma-ingestion · Donor-cell uptake by later illness of the plasma contributor
+
+**Mean changes in phagocytosis relative to healthy controls were −48.2% versus −62.7% without acute-on-chronic liver failure and −53.0% versus 32.3% with liver failure.** SDs were 41.9 and 22.9, then 46.5 and 239.4 percentage points. P = .082 and .370, respectively.
+
+- Prospective clinical cohort linked to a study of the effect of patient plasma on donor cells · People with acute deterioration of cirrhosis, with comparison samples from people with stable cirrhosis and healthy volunteers · Blood plasma and donor cells
+- Index · Acquired dysfunction · Cell or tissue assay · Movement or uptake · Human cells or tissue
+- Comparison — Without vs with a subsequent infection within 90 days, separately by acute-on-chronic liver failure
+- Denominator — Without acute-on-chronic liver failure, 98 had no subsequent infection and 19 had an infection. With liver failure, the corresponding groups were 34 and 9.
+- Window — At baseline with 90-day clinical follow-up
+- Limits — The last group has nine participants and a large spread. These comparisons by later infection differ from comparing acutely ill contributors with stable controls.
+
+[Sriphoosanaphan 2026](SOURCES.md#41321173) · PMID-41321173 · [PMID 41321173](https://pubmed.ncbi.nlm.nih.gov/41321173/)
+
+Article and table excerpts · Table 3A–B, phagocytosis as percentage change relative to healthy controls, p. 12
+
+> Source note · The report gives 74 stable controls in the abstract and Methods. Table 1 prints 72. The 160-person clinical group is consistent across these sections.
+
+> Checked against · [Subsequent infection definition, p. 3](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=3) · [Table 2, p. 9](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=9) · [Table 3A–B, p. 12](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=12)
+
+Follow-up · [Uptake and subsequent infection in a plasma donor](FOLLOWUP.md#plasma-uptake)
+
+Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#liver-plasma-ingestion)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -17697,20 +17779,22 @@ Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 <a id="gut-bloodstream"></a>
 ### gut-bloodstream · Bacteremia during fever after conditioning
 
-**Ten of the 20 febrile participants had bacteremia. Mean citrulline was lower in the group with bacteremia.** No contrast interval reported in the abstract.
+**Mean citrulline near fever onset was lower in the bacteremia group.** Two-sided P = .02 in Table 1. The primary text reports P &lt; .05.
 
 - Longitudinal treatment cohort · People receiving conditioning for an autologous blood stem cell transplant · Clinical records, blood culture and plasma
 - Index · Acquired dysfunction · Blood or serum · Symptomatic illness · Clinical and laboratory criteria · Bacterial · Therapy or care strategy · Descriptive follow-up
 - Comparison — Febrile participants with vs without bacteremia
-- Denominator — 20 with fever among 29 participants
-- Window — During the treatment admission, near fever onset
-- Limits — The marker was compared around fever. The blood result does not establish that the infection originated in the intestine or that injury preceded the event.
+- Denominator — 20 with fever among 29 participants. Ten had bacteremia and ten did not.
+- Window — Fever onset, with adjacent days allowed for missing measurements
+- Limits — Missing same-day values could be replaced by those from the day before or after fever began. Coagulase-negative staphylococci required repeated identification. The association cannot place the injury before the event.
 
 [Herbers 2008](SOURCES.md#18587437) · HERBERS-2008 · [PMID 18587437](https://pubmed.ncbi.nlm.nih.gov/18587437/)
 
-Abstract · Abstract, fever and bacteremia comparison
+Article and tables · Methods and statistical analysis of fever, Results and Table 1
 
 Clinical setting · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
+
+Follow-up · [Citrulline around the onset of fever](FOLLOWUP.md#gut-fever)
 
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
@@ -18736,13 +18820,13 @@ Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
 - CAPiTA randomized double-blind trial · Community-dwelling adults aged at least 65 years in the Netherlands · Lower respiratory tract
 - Index · Healthy volunteers · Lung · Symptomatic illness · Clinical and laboratory criteria · Bacterial · Assigned prevention or vaccine · Randomized groups
 - Comparison — 13-valent conjugate vaccine versus placebo
-- Denominator — 84,496 randomized. The reported counts use the per-protocol population.
+- Denominator — 84,496 enrolled, 42,240 received vaccine and 42,256 placebo. Case exclusions for the per-protocol analysis were endpoint specific.
 - Window — Mean 3.97 years
 - Limits — This is a serotype-specific endpoint. The published confidence level differs from the invasive-disease comparison.
 
 [Bonten 2015](SOURCES.md#25785969) · NCT00744263 · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/)
 
-Abstract · Abstract, per-protocol results
+Article and table excerpts · Figure 1, Statistical Analysis and efficacy results by endpoint
 
 Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
@@ -18758,13 +18842,13 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 - CAPiTA randomized double-blind trial · Community-dwelling adults aged at least 65 years in the Netherlands · Normally sterile sites
 - Index · Healthy volunteers · Clinical follow-up · Serious or severe illness · Clinical and laboratory criteria · Bacterial · Assigned prevention or vaccine · Randomized groups
 - Comparison — 13-valent conjugate vaccine versus placebo
-- Denominator — 84,496 randomized. The reported counts use the per-protocol population.
+- Denominator — 84,496 enrolled, 42,240 received vaccine and 42,256 placebo. Case exclusions for the per-protocol analysis were endpoint specific.
 - Window — Mean 3.97 years
 - Limits — A vaccine-type invasive case may also meet a respiratory definition. The outcomes cannot be added.
 
 [Bonten 2015](SOURCES.md#25785969) · NCT00744263 · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/)
 
-Abstract · Abstract, invasive disease
+Article and table excerpts · Figure 1, Statistical Analysis and efficacy results by endpoint
 
 Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
@@ -18780,13 +18864,13 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 - CAPiTA randomized double-blind trial · Community-dwelling adults aged at least 65 years in the Netherlands · Lower respiratory tract
 - Index · Healthy volunteers · Lung · Symptomatic illness · Defined study endpoint · Syndrome without specified cause · Assigned prevention or vaccine · Randomized groups
 - Comparison — 13-valent conjugate vaccine versus placebo
-- Denominator — 84,496 randomized. Modified intention-to-treat analysis.
+- Denominator — 42,240 received vaccine and 42,256 received placebo. Modified intention-to-treat analysis.
 - Window — Mean 3.97 years
 - Limits — Both case definition and analysis population differ from the primary per-protocol comparison. The interval includes zero.
 
 [Bonten 2015](SOURCES.md#25785969) · NCT00744263 · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/)
 
-Abstract · Abstract, modified intention-to-treat results
+Article and table excerpts · Figure 1, Statistical Analysis and efficacy results by endpoint
 
 Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
@@ -19837,20 +19921,24 @@ Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 [Measurement index and dictionary terms](MEASURES.md#xla-pneumonia)
 
 <a id="xla-periods"></a>
-### xla-periods · Trough IgG observed during periods without breakthrough bacterial infections
+### xla-periods · Trough IgG during periods with no scored bacterial infections
 
-**Reported values varied from 5 to 17 g/L in CVID and from 8 to 13 g/L in X-linked agammaglobulinemia.** Descriptive result. No interval was extracted.
+**For periods with a zero annual score, the reported trough IgG ranges were 5–16 g/L in CVID and 8–13 g/L in XLA.** Means were 9.0 and 10.5 g/L, respectively. These ranges are across people, without an interval estimating a protective threshold.
 
 - Longitudinal single-center cohort with treatment adjusted according to clinical events · Patients with common variable immunodeficiency and a smaller comparison group with X-linked agammaglobulinemia · Serum and clinical follow-up
 - Index · Inborn disorder · Clinical follow-up · Clinical history · Clinical assessment · Bacterial · Established immune alteration · Descriptive follow-up
-- Comparison — Individual infection-free periods during replacement
-- Denominator — 90 people with CVID. Comparison group size unavailable in abstract.
+- Comparison — Periods with an annual bacterial infection score of zero, by diagnosis
+- Denominator — 90 participants with CVID and 15 with X-linked agammaglobulinemia (XLA) remained after exclusions from 115 and 17. The zero-score analysis included 59 and 9.
 - Window — Observation program spanning 22 years
-- Limits — CVID periods were defined by freedom from breakthrough bacterial infections. The abstract calls the smaller comparison group infection-free without repeating that definition. Neither range supplies a rate denominator or a protective threshold.
+- Limits — Minor infections were excluded from analysis. Therapy changed in response to clinical history. The absence of a scored infection cannot establish a universally protective concentration.
 
 [Lucas 2010](SOURCES.md#20471071) · OXFORD-IG · [PMID 20471071](https://pubmed.ncbi.nlm.nih.gov/20471071/)
 
-Abstract · Abstract, follow-up results
+Article and table excerpts · Methods on scoring, Table I and supplementary Table E2, score of zero
+
+> Source note · The range for CVID in the abstract spans a broader definition than the zero-score analysis in Table E2. The three rows have different denominators.
+
+> Checked against · [Cohort and exclusions](https://www.jacionline.org/article/S0091674910005063/pdf#page=3)
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
@@ -19932,15 +20020,19 @@ Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 - National case surveillance with an immune substudy · People with laboratory-confirmed group C meningococcal disease in England and Wales who were eligible for vaccination · Clinical surveillance
 - Index · Mixed populations · Clinical follow-up · New event · Clinical and laboratory criteria · Bacterial · Clinical history or selected cases · Selected cases
 - Comparison — Vaccination status among confirmed cases
-- Denominator — 465 eligible cases, vaccination history known for 462
+- Denominator — 465 vaccine-eligible cases. The abstract and Table 1 classify 462, with an inconsistent total in the prose.
 - Window — January 2000 through December 2003
-- Limits — This fraction is among people with disease. It cannot be used as a risk among vaccinated people or to estimate efficacy without population denominators.
+- Limits — This describes vaccination histories among cases. Population denominators for vaccinated and unvaccinated people are absent. The antibody substudy added three cases from Northern Ireland.
 
 [Auckland 2006](SOURCES.md#17109348) · MEN-C-ENGLAND-WALES · [PMID 17109348](https://pubmed.ncbi.nlm.nih.gov/17109348/)
 
-Abstract · Abstract, case definition and count
+Article and tables · Results on vaccine history and Table 1, England and Wales
+
+> Source note · The abstract and Table 1 give 462 classified cases. The Results text gives 463 in one sentence, but its components (387, 53 and 22) sum to 462. The case comparison also included three people from Northern Ireland.
 
 Clinical setting · [Longer observation after vaccination](SETTINGS.md#vaccine-time)
+
+Follow-up · [Antibody measurement after meningococcal disease](FOLLOWUP.md#menc-after)
 
 Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 
@@ -26425,22 +26517,22 @@ Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
 
 - Prospective clinical cohort linked to a study of the effect of patient plasma on donor cells · People with acute deterioration of cirrhosis, with comparison samples from people with stable cirrhosis and healthy volunteers · Clinical follow-up
 - Index · Acquired dysfunction · Clinical follow-up · New event · Defined study endpoint · Broad infection grouping · Earlier immune marker · Marker association
-- Comparison — Association of a donor-cell oxidative response with later infection in the plasma contributor
+- Comparison — Oxidative response as a percent change from healthy control values, related to later infection in the plasma contributor
 - Denominator — 160 participants with acute decompensation, including 117 without and 43 with acute-on-chronic liver failure. A later infection had to be a distinct episode after resolution of any presenting infection.
 - Window — 90 days after baseline
 - Limits — The overall interval has a rounded upper bound. These overlapping models do not test whether an association differs between subgroups. The study did not show a clear association in the smaller group. The effect scale belongs to this assay.
 
 [Sriphoosanaphan 2026](SOURCES.md#41321173) · PMID-41321173 · [PMID 41321173](https://pubmed.ncbi.nlm.nih.gov/41321173/)
 
-Article and table excerpts · Methods on new infections, section 3.3 and Table 2
+Article and table excerpts · Methods on new infections, section 3.3, Tables 2 and 3
 
 > Source note · The report gives 74 stable controls in the abstract and Methods. Table 1 prints 72. The 160-person clinical group is consistent across these sections.
 
-> Checked against · [Subsequent infection definition, p. 3](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=3) · [Table 2, p. 9](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=9)
+> Checked against · [Subsequent infection definition, p. 3](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=3) · [Table 2, p. 9](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=9) · [Table 3A–B, p. 12](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=12)
 
 Clinical setting · [Acute deterioration of cirrhosis](SETTINGS.md#cirrhosis)
 
-Follow-up · [A donor-cell assay and the plasma contributor](FOLLOWUP.md#plasma)
+Follow-up · [A donor-cell assay and the plasma contributor](FOLLOWUP.md#plasma) · [Uptake and subsequent infection in a plasma donor](FOLLOWUP.md#plasma-uptake)
 
 Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
 
@@ -28467,20 +28559,22 @@ Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
 [Measurement index and dictionary terms](MEASURES.md#sot-boost-illness)
 
 <a id="reach2-cmv"></a>
-### reach2-cmv · Cytomegalovirus infection during acute graft treatment
+### reach2-cmv · CMV infection or reactivation of any grade
 
-**39/152 (26%) versus 31/150 (21%) had a reported cytomegalovirus infection.** The abstract gives counts without an interval for the arm difference.
+**39/152 (26%) versus 31/150 (21%) were recorded with a CMV event of any grade.** No contrast interval in the safety table.
 
 - Open-label randomized trial with nine available control options · Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease · Trial safety follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Viral · Therapy or care strategy · Randomized groups
 - Comparison — Oral ruxolitinib versus investigator-selected therapy
-- Denominator — 302 treated recipients, 152 and 150 respectively
+- Denominator — 302 recipients who received at least one dose, 152 versus 150. The randomized analysis included 309.
 - Window — Through day 28
-- Limits — The safety report groups these events as CMV infection. It does not give a separate estimate for symptomatic organ disease or link events to individual response status.
+- Limits — The footnote explicitly combines infection and reactivation. The report does not give a separate contrast for symptomatic organ disease or link the events to individual graft response.
 
 [Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
 
-Abstract · Abstract, most frequent adverse events through day 28
+Article and table excerpts · Table 2 and footnotes, day 28 safety population
+
+> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9)
 
 Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 
@@ -30559,20 +30653,22 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 [Measurement index and dictionary terms](MEASURES.md#liver-tetramer-course)
 
 <a id="cmv-central-event"></a>
-### cmv-central-event · Refractory and recurrent CMV reactivation as defined in the study
+### cmv-central-event · Refractory or recurrent CMV reactivation by day-30 phenotype
 
-**Reported percentages for refractory and recurrent CMV were 68.5% versus 13.2%.** P &lt; 0.001. An association persisted in multivariable analysis, P = 0.002. No adjusted contrast recovered from the abstract.
+**37/54 (68.5%) versus 7/53 (13.2%) had refractory or recurrent CMV reactivation. The two components overlapped.** P &lt; .001. The multivariable model reports a hazard ratio of 0.207 (95% CI 0.066–0.558, P = .002) for the day-30 marker. The model reference coding is not verified here.
 
 - Assessment of a phenotype within CMV-binding CD8 cells · Recipients of allogeneic blood-forming cell grafts followed prospectively · Surveillance follow-up
 - Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Viral · Care after immune reconstitution · Marker-defined groups
 - Comparison — Lower versus higher day 30 central memory measurement
-- Denominator — 107 enrolled in the cohort. Absolute numbers per comparison group unavailable in the abstract.
-- Window — Comparison using a day 30 test. First detection relative to sampling is not given.
-- Limits — It is unclear which first episodes had already begun by day 30. Selection for persistent or repeated events differs from studying first reactivation.
+- Denominator — 107 recipients aged 2–57 who survived more than three months. Day-30 comparison of 54 in the lower group and 53 in the higher group.
+- Window — Day-30 groups with post-transplant observation, median follow-up 240 days
+- Limits — The raw proportions are in lower-to-higher order. Avoid applying that order to the adjusted hazard ratio. First reactivation occurred as early as day nine, so some events could influence the marker. The analysis excludes early deaths.
 
 [Liu 2016](SOURCES.md#27311748) · CMV-CENTRAL · [PMID 27311748](https://pubmed.ncbi.nlm.nih.gov/27311748/)
 
-Abstract · Abstract, recurrence and multivariable analysis
+Article and table excerpts · Figures 3–4 and associated Results, Table 2 for the overlap of events
+
+> Checked against · [Cohort and episodes, Tables 1–2](https://www.journalofinfection.com/article/S0163445316301190/pdf#page=3) · [Day-30 comparison](https://www.journalofinfection.com/article/S0163445316301190/pdf#page=5)
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
@@ -32761,18 +32857,18 @@ Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacter
 <a id="yoo-ntm"></a>
 ### yoo-ntm · Nontuberculous mycobacterial disease at entry and during treatment
 
-**3 cases at screening and 6 during treatment. The reported incidence rate during treatment was 238.2 per 100,000 person-years.** No interval or person-time denominator in the abstract.
+**3 cases at screening and 6 during treatment. The reported incidence rate during treatment was 238.2 per 100,000 person-years.** No separate person-time total or rate interval verified in the extracted text.
 
 - Clinical series separating baseline screening from diagnoses during treatment · People screened before TNF inhibitor treatment for inflammatory disease · Clinical records
 - Index · Immunomodulatory therapy · Clinical follow-up · New event · Clinical assessment · Mycobacterial · Therapy or care strategy · One series or uncontrolled exposure
 - Comparison — Disease present at screening vs disease developing during treatment
-- Denominator — 1,165 screened and treated. The three named indication counts in the abstract do not exhaust the total.
+- Denominator — 1,165 treated participants, including 422 with inflammatory bowel disease, 320 with rheumatoid arthritis, 389 with ankylosing spondylitis and 34 with other indications.
 - Window — Series from July 2004 to July 2013
-- Limits — Screening counts concern existing disease. Only new diagnoses contribute to the incidence estimate. There was no concurrent untreated group.
+- Limits — The report required the 2007 ATS/IDSA disease definition. An isolate alone did not qualify. Only cases during treatment entered the incidence rate. Cases found at screening were counted separately. No concurrent untreated comparison.
 
 [Yoo 2014](SOURCES.md#25102962) · YOO2014-TNF · [PMID 25102962](https://pubmed.ncbi.nlm.nih.gov/25102962/)
 
-Abstract · Abstract, baseline and on-treatment diagnoses and rates
+Article result excerpt · Methods on study population, case definitions and incidence, Results on diagnoses
 
 Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
 
@@ -32783,18 +32879,18 @@ Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity) · [
 <a id="yoo-tb"></a>
 ### yoo-tb · Tuberculosis at entry and during treatment
 
-**4 cases at screening and 19 during treatment. The reported incidence rate during treatment was 747.7 per 100,000 person-years.** No interval or person-time denominator in the abstract.
+**4 cases at screening and 19 during treatment. The reported incidence rate during treatment was 747.7 per 100,000 person-years.** No separate person-time total or rate interval verified in the extracted text.
 
 - Clinical series separating baseline screening from diagnoses during treatment · People screened before TNF inhibitor treatment for inflammatory disease · Clinical records
 - Index · Immunomodulatory therapy · Clinical follow-up · New event · Clinical assessment · Mycobacterial · Therapy or care strategy · One series or uncontrolled exposure
 - Comparison — Disease present at screening vs disease developing during treatment
-- Denominator — 1,165 screened and treated. The three named indication counts in the abstract do not exhaust the total.
+- Denominator — 1,165 treated participants, including 422 with inflammatory bowel disease, 320 with rheumatoid arthritis, 389 with ankylosing spondylitis and 34 with other indications.
 - Window — Series from July 2004 to July 2013
-- Limits — Screening counts concern existing disease. Only new diagnoses contribute to the incidence estimate. There was no concurrent untreated group.
+- Limits — The case definition included both bacteriologically confirmed and clinically diagnosed tuberculosis. Only cases during treatment entered the incidence rate. Cases found at screening were counted separately. No concurrent untreated comparison.
 
 [Yoo 2014](SOURCES.md#25102962) · YOO2014-TNF · [PMID 25102962](https://pubmed.ncbi.nlm.nih.gov/25102962/)
 
-Abstract · Abstract, baseline and on-treatment diagnoses and rates
+Article result excerpt · Methods on study population, case definitions and incidence, Results on diagnoses
 
 Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
 
@@ -33624,6 +33720,174 @@ Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
 [Measurement index and dictionary terms](MEASURES.md#props-deaths)
 
+<a id="xla-thresholds"></a>
+### xla-thresholds · Trough IgG after allowing some scored infections
+
+**For both thresholds the observed trough ranges were 5–17 g/L in CVID and 8–13 g/L in XLA.** Mean concentrations in CVID and XLA respectively were 9.3 and 10.2 g/L for scores ≤2.5 and 9.2 and 9.7 g/L for scores ≤4.5.
+
+- Longitudinal single-center cohort with treatment adjusted according to clinical events · Patients with common variable immunodeficiency and a smaller comparison group with X-linked agammaglobulinemia · Serum and clinical follow-up
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Clinical assessment · Bacterial · Established immune alteration · Descriptive follow-up
+- Comparison — Two broader annual score thresholds, by diagnosis
+- Denominator — 90 with CVID and 15 with XLA. For scores ≤2.5 the table includes 72 and 10. For scores ≤4.5 it includes 79 and 13.
+- Window — Observation program spanning 22 years
+- Limits — The same cohort supplies both analyses. Lower and higher score limits allow different burdens of infection. Neither analysis assigned a trough concentration.
+
+[Lucas 2010](SOURCES.md#20471071) · OXFORD-IG · [PMID 20471071](https://pubmed.ncbi.nlm.nih.gov/20471071/)
+
+Article and table excerpts · Table E2 and its threshold definitions, p. 11
+
+> Source note · The range for CVID in the abstract spans a broader definition than the zero-score analysis in Table E2. The three rows have different denominators.
+
+> Checked against · [Cohort and exclusions](https://www.jacionline.org/article/S0091674910005063/pdf#page=3)
+
+Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
+
+Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#xla-thresholds)
+
+<a id="capita-noninvasive"></a>
+### capita-noninvasive · First nonbacteremic, noninvasive vaccine-type pneumonia
+
+**33 vaccine recipients and 60 controls. Reported efficacy 45.0%.** 95.2% CI 14.2–65.3%. P = .007.
+
+- CAPiTA randomized double-blind trial · Community-dwelling adults aged at least 65 years in the Netherlands · Lung
+- Index · Healthy volunteers · Lung · Symptomatic illness · Clinical and laboratory criteria · Bacterial · Assigned prevention or vaccine · Randomized groups
+- Comparison — 13-valent conjugate vaccine versus placebo
+- Denominator — 84,496 enrolled, 42,240 received vaccine and 42,256 placebo. Case exclusions for the per-protocol analysis were endpoint specific.
+- Window — Mean 3.97 years
+- Limits — These events also contribute to the broader vaccine-type pneumonia comparison. A noninvasive pneumonia cannot be added to that total as an independent event.
+
+[Bonten 2015](SOURCES.md#25785969) · NCT00744263 · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/)
+
+Article and table excerpts · Secondary efficacy results, confirmed nonbacteremic and noninvasive community-acquired pneumonia
+
+Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
+
+Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#capita-noninvasive)
+
+<a id="reach2-cmv-grade"></a>
+### reach2-cmv-grade · CMV infection or reactivation of grade 3 or higher
+
+**11/152 (7%) versus 12/150 (8%) met the grade criterion.** Descriptive participant counts. No contrast interval supplied. The table lists events meeting a 5% reporting rule in either group.
+
+- Open-label randomized trial with nine available control options · Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Viral · Therapy or care strategy · Randomized groups
+- Comparison — Oral ruxolitinib versus investigator-selected therapy
+- Denominator — 302 recipients who received at least one dose, 152 versus 150. The randomized analysis included 309.
+- Window — Through day 28
+- Limits — The higher-grade events are included in the any-grade result. The table combines infection and reactivation.
+
+[Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
+
+Article and table excerpts · Table 2 and footnotes, day 28 safety population
+
+> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9)
+
+Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
+
+Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach2-cmv-grade)
+
+<a id="reach2-ebv"></a>
+### reach2-ebv · Epstein–Barr virus events by grade
+
+**9/152 (6%) versus 8/150 (5%) at any grade. No events of grade 3 or higher were reported in either group.** Descriptive participant counts. No contrast interval supplied. The table lists events meeting a 5% reporting rule in either group.
+
+- Open-label randomized trial with nine available control options · Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Viral · Therapy or care strategy · Randomized groups
+- Comparison — Oral ruxolitinib versus investigator-selected therapy
+- Denominator — 302 recipients who received at least one dose, 152 versus 150. The randomized analysis included 309.
+- Window — Through day 28
+- Limits — Reported zero higher-grade events does not establish equal risk, and the event label alone does not establish organ disease.
+
+[Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
+
+Article and table excerpts · Table 2 and footnotes, day 28 safety population
+
+> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9)
+
+Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
+
+Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach2-ebv)
+
+<a id="reach2-pneumonia"></a>
+### reach2-pneumonia · Pneumonia adverse events by grade
+
+**6/152 (4%) versus 8/150 (5%) at any grade. Grade 3 or higher in 5/152 (3%) versus 7/150 (5%).** Descriptive participant counts. No contrast interval supplied. The table lists events meeting a 5% reporting rule in either group.
+
+- Open-label randomized trial with nine available control options · Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Oral ruxolitinib versus investigator-selected therapy
+- Denominator — 302 recipients who received at least one dose, 152 versus 150. The randomized analysis included 309.
+- Window — Through day 28
+- Limits — The table does not specify an organism. The higher-grade events are nested within the broader counts.
+
+[Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
+
+Article and table excerpts · Table 2 and footnotes, day 28 safety population
+
+> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9)
+
+Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
+
+Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach2-pneumonia)
+
+<a id="reach2-urinary"></a>
+### reach2-urinary · Urinary infection adverse events by grade
+
+**8/152 (5%) versus 6/150 (4%) at any grade. Grade 3 or higher in 3/152 (2%) versus 4/150 (3%).** Descriptive participant counts. No contrast interval supplied. The table lists events meeting a 5% reporting rule in either group.
+
+- Open-label randomized trial with nine available control options · Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Oral ruxolitinib versus investigator-selected therapy
+- Denominator — 302 recipients who received at least one dose, 152 versus 150. The randomized analysis included 309.
+- Window — Through day 28
+- Limits — The table supplies neither a uniform microbiological definition nor a separate estimate for treatment response among those with a urinary event.
+
+[Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
+
+Article and table excerpts · Table 2 and footnotes, day 28 safety population
+
+> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9)
+
+Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
+
+Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach2-urinary)
+
+<a id="cmv-central-first"></a>
+### cmv-central-first · First reactivation and later course in the same CMV cohort
+
+**79/107 had a first reactivation. Among 39 with refractory illness and 28 with recurrence, 23 met both criteria. The union counted 44 people. Six developed CMV disease.** First reactivation at median day 33 (range 9–76). Recurrence at median day 86 (range 66–187).
+
+- Assessment of a phenotype within CMV-binding CD8 cells · Recipients of allogeneic blood-forming cell grafts followed prospectively · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Reactivation · Defined study endpoint · Viral · Care after immune reconstitution · Descriptive follow-up
+- Comparison — First qualifying reactivation versus refractory or recurrent course in the cohort
+- Denominator — 107 recipients meeting survival and immunologic eligibility criteria
+- Window — After transplantation, median follow-up 240 days, range 112–372
+- Limits — Reactivation, persistence, recurrence and clinical disease may refer to the same recipients. First events did not all occur after the day-30 measurement.
+
+[Liu 2016](SOURCES.md#27311748) · CMV-CENTRAL · [PMID 27311748](https://pubmed.ncbi.nlm.nih.gov/27311748/)
+
+Article and table excerpts · Methods on survival, Tables 1–2 and Results on initial and recurrent episodes
+
+> Checked against · [Cohort and episodes, Tables 1–2](https://www.journalofinfection.com/article/S0163445316301190/pdf#page=3) · [Day-30 comparison](https://www.journalofinfection.com/article/S0163445316301190/pdf#page=5)
+
+Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
+
+Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)
+
+[Measurement index and dictionary terms](MEASURES.md#cmv-central-first)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -34093,18 +34357,22 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 <a id="menc-recall"></a>
 ### menc-recall · Avidity in acute samples and bactericidal activity during convalescence
 
-**In vaccinated cases the acute avidity index was 3.2 times higher and convalescent activity 6.1 times higher than in unvaccinated cases.** P = 0.001 and P = 0.03, respectively.
+**Adjusted fold differences were 3.2 for acute avidity and 6.1 for convalescent bactericidal activity, vaccinated relative to unvaccinated cases.** 95% CIs 1.8–5.7 (P = .001) and 1.2–32.4 (P = .03), adjusting for age at onset and time to sampling.
 
-- National case surveillance with an immune substudy · People with laboratory-confirmed group C meningococcal disease in England and Wales who were eligible for vaccination · Serum
+- National case surveillance with an immune substudy · Selected UK cases of confirmed meningococcal group C disease, including cases from Northern Ireland · Serum
 - Index · Mixed populations · Antibody activity · Blood or serum
 - Comparison — Vaccinated versus unvaccinated patients with confirmed disease
-- Denominator — Subsets of cases with serum available, counts unavailable in abstract
+- Denominator — 56 cases after complete immunization, including three from Northern Ireland, vs 55 unvaccinated controls with illness. Acute avidity used 6 vs 9 samples and convalescent activity 27 vs 32.
 - Window — Acute illness and convalescence
-- Limits — Both samples were obtained after disease began. Pre-illness antibody levels were not observed in this comparison.
+- Limits — The comparison excluded one very late sample at day 274. Too few people provided paired specimens to estimate a within-person rise. Measurements after onset cannot reconstruct pre-illness titers.
 
 [Auckland 2006](SOURCES.md#17109348) · MEN-C-ENGLAND-WALES · [PMID 17109348](https://pubmed.ncbi.nlm.nih.gov/17109348/)
 
-Abstract · Abstract, immune comparisons
+Article and tables · Results on immunologic investigation and Tables 2 and 4, adjusted rows and footnotes
+
+> Source note · The abstract and Table 1 give 462 classified cases. The Results text gives 463 in one sentence, but its components (387, 53 and 22) sum to 462. The case comparison also included three people from Northern Ireland.
+
+Follow-up · [Antibody measurement after meningococcal disease](FOLLOWUP.md#menc-after)
 
 Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 

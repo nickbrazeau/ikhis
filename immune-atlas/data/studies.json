@@ -732,7 +732,8 @@
     "pmc": "",
     "id": "16990386",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16990386/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "reading": "https://www.nejm.org/doi/full/10.1056/NEJMoa061648"
   },
   {
     "title": "Serum antibody decay in adults following natural respiratory syncytial virus infection.",
@@ -765,7 +766,8 @@
     "pmc": "",
     "id": "17083009",
     "url": "https://pubmed.ncbi.nlm.nih.gov/17083009/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "reading": "https://academic.oup.com/cid/article-pdf/43/11/1387/1228800/43-11-1387.pdf#page=3"
   },
   {
     "title": "Clinical and immunologic risk factors for meningococcal C conjugate vaccine failure in the United Kingdom.",
@@ -776,7 +778,9 @@
     "pmc": "",
     "id": "17109348",
     "url": "https://pubmed.ncbi.nlm.nih.gov/17109348/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.researchgate.net/publication/6689160_Clinical_and_Immunologic_Risk_Factors_for_Meningococcal_C_Conjugate_Vaccine_Failure_in_the_United_Kingdom",
+    "notice": "The abstract and Table 1 give 462 classified cases. The Results text gives 463 in one sentence, but its components (387, 53 and 22) sum to 462. The case comparison also included three people from Northern Ireland."
   },
   {
     "title": "Mucosal wound healing: the roles of age and sex.",
@@ -891,7 +895,9 @@
     "pmc": "",
     "id": "18269927",
     "url": "https://pubmed.ncbi.nlm.nih.gov/18269927/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "reading": "https://www.jacionline.org/article/S0091674907022646/pdf#page=3",
+    "notice": "The abstract describes 40 randomized participants and return of both measures to baseline. Results describe 45 starting participants and a ceiling on free IgE measurement after withdrawal. The skin outcome and laboratory limitation are retained separately."
   },
   {
     "title": "Varicella-zoster virus-specific immune responses in elderly recipients of a herpes zoster vaccine.",
@@ -924,7 +930,8 @@
     "pmc": "",
     "id": "18587437",
     "url": "https://pubmed.ncbi.nlm.nih.gov/18587437/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.researchgate.net/publication/5267383_Bacteraemia_coincides_with_low_citrulline_concentrations_after_high-dose_melphalan_in_autologous_HSCT_recipients"
   },
   {
     "title": "Gene expression profiles during in vivo human rhinovirus infection: insights into the host response.",
@@ -1332,7 +1339,15 @@
     "pmc": "",
     "id": "20471071",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20471071/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "reading": "https://www.jacionline.org/article/S0091674910005063/pdf#page=11",
+    "checks": [
+      {
+        "label": "Cohort and exclusions",
+        "url": "https://www.jacionline.org/article/S0091674910005063/pdf#page=3"
+      }
+    ],
+    "notice": "The range for CVID in the abstract spans a broader definition than the zero-score analysis in Table E2. The three rows have different denominators."
   },
   {
     "title": "Skin collagen synthesis is depressed in patients with severe sepsis.",
@@ -2605,7 +2620,8 @@
     "pmc": "",
     "id": "25102962",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25102962/",
-    "access": "Abstract"
+    "access": "Article result excerpt",
+    "reading": "https://publications.ersnet.org/content/erj/44/5/1289.full"
   },
   {
     "title": "Efficacy of high-dose versus standard-dose influenza vaccine in older adults.",
@@ -2699,7 +2715,8 @@
     "pmc": "",
     "id": "25477495",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25477495/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "reading": "https://ashpublications.org/blood/article-pdf/125/5/775/1388132/775.pdf#page=4"
   },
   {
     "title": "Serial characterisation of monocyte and neutrophil function after lung resection.",
@@ -2825,7 +2842,8 @@
     "pmc": "",
     "id": "25785969",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25785969/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "reading": "https://www.nejm.org/doi/full/10.1056/NEJMoa1408544"
   },
   {
     "title": "The effect of tofacitinib on pneumococcal and influenza vaccine responses in rheumatoid arthritis.",
@@ -3307,7 +3325,18 @@
     "pmc": "",
     "id": "27311748",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27311748/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "reading": "https://www.journalofinfection.com/article/S0163-4453(16)30119-0/fulltext",
+    "checks": [
+      {
+        "label": "Cohort and episodes, Tables 1–2",
+        "url": "https://www.journalofinfection.com/article/S0163445316301190/pdf#page=3"
+      },
+      {
+        "label": "Day-30 comparison",
+        "url": "https://www.journalofinfection.com/article/S0163445316301190/pdf#page=5"
+      }
+    ]
   },
   {
     "title": "Seven-Year Efficacy of RTS,S/AS01 Malaria Vaccine among Young African Children.",
@@ -3897,7 +3926,8 @@
     "pmc": "",
     "id": "29017280",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29017280/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "reading": "https://academic.oup.com/cid/article/65/5/787/3920608"
   },
   {
     "title": "Immune reconstitution and survival of 100 SCID patients post-hematopoietic cell transplant: a PIDTC natural history study.",
@@ -5136,7 +5166,14 @@
     "pmc": "",
     "id": "32320566",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32320566/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "reading": "https://www.nejm.org/doi/full/10.1056/NEJMoa1917635",
+    "checks": [
+      {
+        "label": "Safety population and definitions",
+        "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9"
+      }
+    ]
   },
   {
     "title": "Persistence of Varicella-Zoster Virus-Specific Plasma Cells in Adult Human Bone Marrow following Childhood Vaccination.",
@@ -7700,8 +7737,9 @@
     "pmc": "",
     "id": "38563683",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38563683/",
-    "access": "Abstract",
-    "notice": "The ECZTRA 1 population also contributed to a pooled safety analysis under PMID 36082590. The extension does not retain the original randomized comparison."
+    "access": "Article and table excerpts",
+    "notice": "The ECZTRA 1 population also contributed to a pooled safety analysis under PMID 36082590. The extension does not retain the original randomized comparison.",
+    "reading": "https://onlinelibrary.wiley.com/doi/full/10.1111/all.16108"
   },
   {
     "title": "Analysis of Clinical, Immunological and Molecular Features of Leukocyte Adhesion Deficiency Type I in Egyptian Children.",
@@ -8439,6 +8477,10 @@
       {
         "label": "Table 2, p. 9",
         "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=9"
+      },
+      {
+        "label": "Table 3A–B, p. 12",
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=12"
       }
     ],
     "notice": "The report gives 74 stable controls in the abstract and Methods. Table 1 prints 72. The 160-person clinical group is consistent across these sections."
@@ -9047,7 +9089,14 @@
     "pmc": "PMC333229",
     "id": "956397",
     "url": "https://pubmed.ncbi.nlm.nih.gov/956397/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.jci.org/articles/view/108517",
+    "checks": [
+      {
+        "label": "Original tables and figures",
+        "url": "https://dm5migu4zj3pb.cloudfront.net/manuscripts/108000/108517/JCI76108517.pdf#page=5"
+      }
+    ]
   },
   {
     "title": "Complement-dependent clearance of apoptotic cells by human macrophages.",

@@ -1628,3 +1628,13 @@ community-variant	-	-	Airway	Detection or carriage	Laboratory detection	Viral	Ea
 capsil-late	-	-	Clinical follow-up	Symptomatic illness	Adjudicated outcome	Viral	Earlier immune marker	Descriptive follow-up
 caps-infection-code	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
 props-deaths	-	-	Clinical follow-up	Death or survival	Defined study endpoint	Bacterial	Assigned prevention or vaccine	Randomized groups
+xla-thresholds	-	-	Clinical follow-up	Clinical history	Clinical assessment	Bacterial	Established immune alteration	Descriptive follow-up
+capita-noninvasive	-	-	Lung	Symptomatic illness	Clinical and laboratory criteria	Bacterial	Assigned prevention or vaccine	Randomized groups
+reach2-cmv-grade	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Viral	Therapy or care strategy	Randomized groups
+reach2-ebv	-	-	Clinical follow-up	Any infection	Trial adverse event	Viral	Therapy or care strategy	Randomized groups
+reach2-pneumonia	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+reach2-urinary	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+cmv-central-first	-	-	Clinical follow-up	Reactivation	Defined study endpoint	Viral	Care after immune reconstitution	Descriptive follow-up
+tralo-hydration	Treatment in clinical care	Organ function	Skin	-	-	-	-	-
+liver-plasma-oxidant	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+liver-plasma-ingestion	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-

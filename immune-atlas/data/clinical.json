@@ -1032,11 +1032,12 @@
   },
   {
     "id": "cmv-recurrence",
-    "name": "Recurrent CMV in relation to a day 30 sample",
+    "name": "CMV recurrence and persistence around a day-30 test",
     "entry": "cmv-central-memory",
-    "start": "Read the recurrent and refractory endpoint before the day 30 cellular measurement.",
-    "reading": "An earlier event can change the measured cell population. A second cohort explicitly followed cellular recovery after infection.",
+    "start": "Start with the time of first reactivation. The marker comparison counts people who met either of two overlapping criteria.",
+    "reading": "Initial events began as early as day nine. The day-30 test can reflect that event. A second cohort followed cellular recovery after infection.",
     "observations": [
+      "cmv-central-first",
       "cmv-central-event",
       "cmv-central",
       "cmv-recovery-event",

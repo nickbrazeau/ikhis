@@ -2193,9 +2193,9 @@
     "population": "People receiving conditioning for an autologous blood stem cell transplant",
     "design": "Longitudinal treatment cohort",
     "compartment": "Plasma",
-    "denominator": "29 transplant recipients",
+    "denominator": "29 adults aged 30–65 undergoing autologous transplantation",
     "contrast": "During conditioning vs preconditioning baseline",
-    "window": "Serial sampling from before treatment through discharge",
+    "window": "Before treatment through discharge, relative to both conditioning and transplantation",
     "terms": [
       "is.after-autologous-hsct",
       "read.citrulline",
@@ -2205,10 +2205,10 @@
     "arm": "HOST",
     "role": "Circulating marker",
     "outcome": "Citrulline trajectory during intensive treatment",
-    "estimate": "Mean citrulline reached a low point around day 12 and had only partly recovered at discharge.",
-    "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "The abstract’s concentration units require verification. The direction and timing are retained without transcribing a potentially misleading scale.",
-    "locator": "Abstract, serial measurements"
+    "estimate": "Mean citrulline reached its nadir 12 days after conditioning began, corresponding to day eight after transplantation. Concentrations had recovered only partly by discharge.",
+    "uncertainty": "The authors present means with 95% confidence intervals. Unit symbols in the available text are ambiguous, so absolute concentrations were not transcribed.",
+    "qualification": "The systemic marker does not localize a specific lesion or establish an organism’s route into blood.",
+    "locator": "Results on serum citrulline, Figure 1"
   },
   {
     "source": "18587437",
@@ -2217,9 +2217,9 @@
     "population": "People receiving conditioning for an autologous blood stem cell transplant",
     "design": "Longitudinal treatment cohort",
     "compartment": "Clinical records, blood culture and plasma",
-    "denominator": "20 with fever among 29 participants",
+    "denominator": "20 with fever among 29 participants. Ten had bacteremia and ten did not.",
     "contrast": "Febrile participants with vs without bacteremia",
-    "window": "During the treatment admission, near fever onset",
+    "window": "Fever onset, with adjacent days allowed for missing measurements",
     "terms": [
       "is.after-autologous-hsct",
       "read.citrulline",
@@ -2231,10 +2231,10 @@
     "arm": "PATHOGEN",
     "role": "Bloodstream infection",
     "outcome": "Bacteremia during fever after conditioning",
-    "estimate": "Ten of the 20 febrile participants had bacteremia. Mean citrulline was lower in the group with bacteremia.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The marker was compared around fever. The blood result does not establish that the infection originated in the intestine or that injury preceded the event.",
-    "locator": "Abstract, fever and bacteremia comparison"
+    "estimate": "Mean citrulline near fever onset was lower in the bacteremia group.",
+    "uncertainty": "Two-sided P = .02 in Table 1. The primary text reports P < .05.",
+    "qualification": "Missing same-day values could be replaced by those from the day before or after fever began. Coagulase-negative staphylococci required repeated identification. The association cannot place the injury before the event.",
+    "locator": "Methods and statistical analysis of fever, Results and Table 1"
   },
   {
     "source": "35661156",
@@ -5846,7 +5846,7 @@
     "population": "Vaccine-naive adults aged 65 and older in the Netherlands, including an 80-plus stratum",
     "design": "CAPiTA nested immunogenicity study",
     "compartment": "Serum",
-    "denominator": "1,006 vaccine recipients and 1,005 controls",
+    "denominator": "2,011 enrolled in the substudy, 1,006 vaccine and 1,005 placebo. Table 1 has 981 vs 974 evaluable participants, a reduction of 56 overall.",
     "contrast": "13-valent pneumococcal conjugate vaccine versus placebo and baseline",
     "window": "Before and 1, 12 and 24 months after vaccination",
     "terms": [
@@ -5861,9 +5861,9 @@
     "role": "Opsonophagocytic activity",
     "outcome": "Functional titers and binding IgG for vaccine serotypes",
     "estimate": "Both measures were higher for all 13 serotypes than baseline and placebo at each post-vaccination time in all three age categories.",
-    "uncertainty": "At least 93.4% of samples collected at each time. No separate effect intervals in the abstract.",
-    "qualification": "The study was not powered for differences between age or comorbidity subgroups. These are group comparisons in a nested sample.",
-    "locator": "Abstract, age groups and serotype-specific outcomes"
+    "uncertainty": "At least 93.4% of samples collected at each time. No single interval represents all serotypes and visits.",
+    "qualification": "Assay and visit denominators can differ from the 1,955 evaluable participants. Comparisons by age or comorbidity were exploratory. The nested study did not relate each person’s assay result to later pneumonia.",
+    "locator": "Study population, Figure 1 and Table 1, with longitudinal immunogenicity results"
   },
   {
     "source": "25785969",
@@ -5872,7 +5872,7 @@
     "population": "Community-dwelling adults aged at least 65 years in the Netherlands",
     "design": "CAPiTA randomized double-blind trial",
     "compartment": "Lower respiratory tract",
-    "denominator": "84,496 randomized. The reported counts use the per-protocol population.",
+    "denominator": "84,496 enrolled, 42,240 received vaccine and 42,256 placebo. Case exclusions for the per-protocol analysis were endpoint specific.",
     "contrast": "13-valent conjugate vaccine versus placebo",
     "window": "Mean 3.97 years",
     "terms": [
@@ -5889,7 +5889,7 @@
     "estimate": "49 versus 90 people. Vaccine efficacy 45.6%.",
     "uncertainty": "95.2% CI 21.8–62.5%.",
     "qualification": "This is a serotype-specific endpoint. The published confidence level differs from the invasive-disease comparison.",
-    "locator": "Abstract, per-protocol results"
+    "locator": "Figure 1, Statistical Analysis and efficacy results by endpoint"
   },
   {
     "source": "25785969",
@@ -5898,7 +5898,7 @@
     "population": "Community-dwelling adults aged at least 65 years in the Netherlands",
     "design": "CAPiTA randomized double-blind trial",
     "compartment": "Normally sterile sites",
-    "denominator": "84,496 randomized. The reported counts use the per-protocol population.",
+    "denominator": "84,496 enrolled, 42,240 received vaccine and 42,256 placebo. Case exclusions for the per-protocol analysis were endpoint specific.",
     "contrast": "13-valent conjugate vaccine versus placebo",
     "window": "Mean 3.97 years",
     "terms": [
@@ -5914,7 +5914,7 @@
     "estimate": "7 versus 28 people. Vaccine efficacy 75.0%.",
     "uncertainty": "95% CI 41.4–90.8%.",
     "qualification": "A vaccine-type invasive case may also meet a respiratory definition. The outcomes cannot be added.",
-    "locator": "Abstract, invasive disease"
+    "locator": "Figure 1, Statistical Analysis and efficacy results by endpoint"
   },
   {
     "source": "25785969",
@@ -5923,7 +5923,7 @@
     "population": "Community-dwelling adults aged at least 65 years in the Netherlands",
     "design": "CAPiTA randomized double-blind trial",
     "compartment": "Lower respiratory tract",
-    "denominator": "84,496 randomized. Modified intention-to-treat analysis.",
+    "denominator": "42,240 received vaccine and 42,256 received placebo. Modified intention-to-treat analysis.",
     "contrast": "13-valent conjugate vaccine versus placebo",
     "window": "Mean 3.97 years",
     "terms": [
@@ -5938,7 +5938,7 @@
     "estimate": "747 versus 787 people. Vaccine efficacy 5.1%.",
     "uncertainty": "95% CI −5.1 to 14.2%.",
     "qualification": "Both case definition and analysis population differ from the primary per-protocol comparison. The interval includes zero.",
-    "locator": "Abstract, modified intention-to-treat results"
+    "locator": "Figure 1, Statistical Analysis and efficacy results by endpoint"
   },
   {
     "source": "25477495",
@@ -5947,7 +5947,7 @@
     "population": "People with hemolytic paroxysmal nocturnal hemoglobinuria receiving eculizumab",
     "design": "Serial clinical and functional monitoring",
     "compartment": "Serum and blood markers",
-    "denominator": "22 patients with multiple samples per person",
+    "denominator": "364 samples from 22 people. Median 18 per participant, range 1–31. The median follow-up from the first sample was 13 months, IQR 10–15.",
     "contrast": "Samples with activity below the study criterion versus those with measurable residual activity",
     "window": "Repeated visits from 2010 through 2012",
     "terms": [
@@ -5962,10 +5962,10 @@
     "arm": "HOST",
     "role": "Serum activity",
     "outcome": "Functional hemolytic activity during treatment",
-    "estimate": "184 samples (51%) met the study definition for undetectable activity. These samples were associated with lower LDH.",
-    "uncertainty": "P = 0.002 for the LDH association.",
-    "qualification": "The denominator is serial samples. One person may contribute observations in both groups. The clinical consequence assessed was hemolysis.",
-    "locator": "Abstract, serial functional results"
+    "estimate": "184 of 364 samples (51%) met the study criterion for undetectable activity. These measurements tracked with lower LDH.",
+    "uncertainty": "P = .002 for the association. The report also describes a longitudinal analysis accounting for repeated measurements.",
+    "qualification": "Sample counts differ by person. The same person can contribute to both activity groups. These 22 patients belong to a separate study from the randomized hemoglobin comparison.",
+    "locator": "Results on serial complement activity and hemolysis, p. 778"
   },
   {
     "source": "16990386",
@@ -5988,10 +5988,10 @@
     "arm": "HOST",
     "role": "Clinical response",
     "outcome": "Hemoglobin stability without transfusion",
-    "estimate": "21/43 (49%) versus 0/44 (0%) achieved the endpoint.",
+    "estimate": "21/43 (49%) versus 0/44 maintained hemoglobin above their own qualifying threshold without transfusion. The median qualifying threshold was 7.7 g/dL in both groups.",
     "uncertainty": "P < 0.001.",
-    "qualification": "The observed zero refers to this endpoint in a finite placebo group. Stability and transfusion decisions also depend on the trial definition.",
-    "locator": "Abstract, primary outcomes"
+    "qualification": "The median summarizes individual thresholds. It was not a common threshold imposed on all participants. The observed zero concerns the stabilization endpoint in the placebo group.",
+    "locator": "Results on hemoglobin stabilization, Table 2 and Figure 1A"
   },
   {
     "source": "16990386",
@@ -6014,10 +6014,10 @@
     "arm": "HOST",
     "role": "Circulating marker",
     "outcome": "Cumulative lactate dehydrogenase over follow-up",
-    "estimate": "Median area under the LDH curve was 85.8% lower in the active group.",
+    "estimate": "The median area under the LDH curve was 58,587 versus 411,822 on the study scale, an 85.8% lower value in the active group.",
     "uncertainty": "P < 0.001.",
-    "qualification": "A continuous marker of red cell damage and a transfusion-free response were measured in the same people. They are correlated outcomes.",
-    "locator": "Abstract, intravascular hemolysis"
+    "qualification": "The integral summarizes serial measurements over 26 weeks. Hemoglobin stabilization and this LDH endpoint use the same randomized groups. Neither measures a clinical infection.",
+    "locator": "Efficacy results, Table 2"
   },
   {
     "source": "28704351",
@@ -8281,8 +8281,8 @@
     "population": "Patients with common variable immunodeficiency and a smaller comparison group with X-linked agammaglobulinemia",
     "design": "Longitudinal single-center cohort with treatment adjusted according to clinical events",
     "compartment": "Serum and clinical follow-up",
-    "denominator": "90 people with CVID. Comparison group size unavailable in abstract.",
-    "contrast": "Individual infection-free periods during replacement",
+    "denominator": "90 participants with CVID and 15 with X-linked agammaglobulinemia (XLA) remained after exclusions from 115 and 17. The zero-score analysis included 59 and 9.",
+    "contrast": "Periods with an annual bacterial infection score of zero, by diagnosis",
     "window": "Observation program spanning 22 years",
     "terms": [
       "is.x-linked-agammaglobulinaemia",
@@ -8294,11 +8294,11 @@
     "id": "xla-periods",
     "arm": "PATHOGEN",
     "role": "Infection-free follow-up",
-    "outcome": "Trough IgG observed during periods without breakthrough bacterial infections",
-    "estimate": "Reported values varied from 5 to 17 g/L in CVID and from 8 to 13 g/L in X-linked agammaglobulinemia.",
-    "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "CVID periods were defined by freedom from breakthrough bacterial infections. The abstract calls the smaller comparison group infection-free without repeating that definition. Neither range supplies a rate denominator or a protective threshold.",
-    "locator": "Abstract, follow-up results"
+    "outcome": "Trough IgG during periods with no scored bacterial infections",
+    "estimate": "For periods with a zero annual score, the reported trough IgG ranges were 5–16 g/L in CVID and 8–13 g/L in XLA.",
+    "uncertainty": "Means were 9.0 and 10.5 g/L, respectively. These ranges are across people, without an interval estimating a protective threshold.",
+    "qualification": "Minor infections were excluded from analysis. Therapy changed in response to clinical history. The absence of a scored infection cannot establish a universally protective concentration.",
+    "locator": "Methods on scoring, Table I and supplementary Table E2, score of zero"
   },
   {
     "source": "7730490",
@@ -8538,7 +8538,7 @@
     "population": "Previously vaccinated adolescents aged 13–15 years",
     "design": "Randomized comparison of two repeat immunizations",
     "compartment": "Serum",
-    "denominator": "274 adolescents. Average of 3.7 years since their prior vaccination.",
+    "denominator": "274 randomized, 264 with a baseline sample and 262 immunized. The treatment-received analysis included 260 adolescents, 171 polysaccharide and 89 conjugate.",
     "contrast": "Before and after repeat immunization, with conjugate and polysaccharide groups",
     "window": "Baseline, two visits during days 2–7 and day 28",
     "terms": [
@@ -8551,10 +8551,10 @@
     "arm": "HOST",
     "role": "Recall kinetics",
     "outcome": "Serum bactericidal antibody before and after immunization",
-    "estimate": "75% met the study activity threshold at baseline. In the polysaccharide group the first detected increase in the geometric mean titer was on day 5.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Early sampling days varied among participants. The observation describes a group change and does not give a time of protection for an individual.",
-    "locator": "Abstract, results"
+    "estimate": "At baseline, 75% met the bactericidal titer criterion of at least 1:8, a mean of 3.7 years after prior vaccination. The first reported rise in geometric mean titer occurred on day five.",
+    "uncertainty": "No common interval across visits. Numbers with samples varied by assay and visit.",
+    "qualification": "Four group assignments changed for logistical reasons. The authors used different sampling days across groups. A group rise cannot date an individual’s clinical protection.",
+    "locator": "Figure 1 and footnotes, Results on immunogenicity and Figures 2–3"
   },
   {
     "source": "17109348",
@@ -8563,7 +8563,7 @@
     "population": "People with laboratory-confirmed group C meningococcal disease in England and Wales who were eligible for vaccination",
     "design": "National case surveillance with an immune substudy",
     "compartment": "Clinical surveillance",
-    "denominator": "465 eligible cases, vaccination history known for 462",
+    "denominator": "465 vaccine-eligible cases. The abstract and Table 1 classify 462, with an inconsistent total in the prose.",
     "contrast": "Vaccination status among confirmed cases",
     "window": "January 2000 through December 2003",
     "terms": [
@@ -8577,17 +8577,17 @@
     "outcome": "Cases meeting the study definition of vaccine failure",
     "estimate": "53 of 462 with vaccination histories had disease at least ten days after the last scheduled vaccine dose.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "This fraction is among people with disease. It cannot be used as a risk among vaccinated people or to estimate efficacy without population denominators.",
-    "locator": "Abstract, case definition and count"
+    "qualification": "This describes vaccination histories among cases. Population denominators for vaccinated and unvaccinated people are absent. The antibody substudy added three cases from Northern Ireland.",
+    "locator": "Results on vaccine history and Table 1, England and Wales"
   },
   {
     "source": "17109348",
     "study": "MEN-C-ENGLAND-WALES",
     "setting": "Mixed populations",
-    "population": "People with laboratory-confirmed group C meningococcal disease in England and Wales who were eligible for vaccination",
+    "population": "Selected UK cases of confirmed meningococcal group C disease, including cases from Northern Ireland",
     "design": "National case surveillance with an immune substudy",
     "compartment": "Serum",
-    "denominator": "Subsets of cases with serum available, counts unavailable in abstract",
+    "denominator": "56 cases after complete immunization, including three from Northern Ireland, vs 55 unvaccinated controls with illness. Acute avidity used 6 vs 9 samples and convalescent activity 27 vs 32.",
     "contrast": "Vaccinated versus unvaccinated patients with confirmed disease",
     "window": "Acute illness and convalescence",
     "terms": [
@@ -8600,10 +8600,10 @@
     "arm": "CONTEXT",
     "role": "Response after illness",
     "outcome": "Avidity in acute samples and bactericidal activity during convalescence",
-    "estimate": "In vaccinated cases the acute avidity index was 3.2 times higher and convalescent activity 6.1 times higher than in unvaccinated cases.",
-    "uncertainty": "P = 0.001 and P = 0.03, respectively.",
-    "qualification": "Both samples were obtained after disease began. Pre-illness antibody levels were not observed in this comparison.",
-    "locator": "Abstract, immune comparisons"
+    "estimate": "Adjusted fold differences were 3.2 for acute avidity and 6.1 for convalescent bactericidal activity, vaccinated relative to unvaccinated cases.",
+    "uncertainty": "95% CIs 1.8–5.7 (P = .001) and 1.2–32.4 (P = .03), adjusting for age at onset and time to sampling.",
+    "qualification": "The comparison excluded one very late sample at day 274. Too few people provided paired specimens to estimate a within-person rise. Measurements after onset cannot reconstruct pre-illness titers.",
+    "locator": "Results on immunologic investigation and Tables 2 and 4, adjusted rows and footnotes"
   },
   {
     "source": "39616603",
@@ -13715,9 +13715,9 @@
     "population": "People with perennial allergic rhinitis",
     "design": "Open-label study with randomized initial schedules and subsequent withdrawal",
     "compartment": "Serum and skin",
-    "denominator": "40 participants at enrollment",
+    "denominator": "The abstract says 40 randomized. Results describe 45 starting, 17 with quantifiable free IgE after cessation and 28 above the assay range.",
     "contrast": "During treatment, after reduction and after withdrawal of omalizumab",
-    "window": "Days 98, 322 and 378",
+    "window": "During treatment and reduction through day 322, with a final assessment at day 378",
     "terms": [
       "state.rhinitis",
       "drug.omalizumab",
@@ -13729,11 +13729,11 @@
     "id": "mast-return",
     "arm": "HOST",
     "role": "Reversibility",
-    "outcome": "Free IgE and immediate skin test reactivity",
-    "estimate": "Free IgE fell by 96–99% by day 98. Skin reactions diminished and then rose with falling treatment exposure. Both returned to baseline after cessation.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "A reversible change during therapy does not establish durable tolerance. The endpoint here is an immediate skin test.",
-    "locator": "Abstract, results"
+    "outcome": "Skin reactivity and the measurement limit for free IgE",
+    "estimate": "Median wheal area fell by 84% at day 98 and 86% at day 182 across the four groups. Skin reactivity returned to baseline by day 378.",
+    "uncertainty": "IQRs for the reductions were 27–98% at day 98 and 43–100% at day 182.",
+    "qualification": "Values above the assay range prevent verification of the abstract’s claim of free IgE recovery throughout the cohort. The text and Table IV also summarize the measurable subset differently.",
+    "locator": "Results on skin tests and free IgE, Tables IV–V"
   },
   {
     "source": "20678148",
@@ -25961,7 +25961,7 @@
     "design": "Prospective clinical cohort linked to a study of the effect of patient plasma on donor cells",
     "compartment": "Clinical follow-up",
     "denominator": "160 participants with acute decompensation, including 117 without and 43 with acute-on-chronic liver failure. A later infection had to be a distinct episode after resolution of any presenting infection.",
-    "contrast": "Association of a donor-cell oxidative response with later infection in the plasma contributor",
+    "contrast": "Oxidative response as a percent change from healthy control values, related to later infection in the plasma contributor",
     "window": "90 days after baseline",
     "terms": [
       "cell.neutrophil",
@@ -25976,7 +25976,7 @@
     "estimate": "28 of 160 developed a subsequent infection, 21 in hospital and 7 after discharge. Counts were 19/117 without and 9/43 with acute-on-chronic liver failure. For the donor-cell oxidative response as modeled, the adjusted hazard ratio was 0.99 overall and 0.98 in the group without liver failure.",
     "uncertainty": "Median 23 days to infection (IQR 13–44). Overall 95% CI 0.98–1.00, P = .043. Without acute-on-chronic liver failure 0.97–0.99, P = .013.",
     "qualification": "The overall interval has a rounded upper bound. These overlapping models do not test whether an association differs between subgroups. The study did not show a clear association in the smaller group. The effect scale belongs to this assay.",
-    "locator": "Methods on new infections, section 3.3 and Table 2"
+    "locator": "Methods on new infections, section 3.3, Tables 2 and 3"
   },
   {
     "source": "21996297",
@@ -29458,9 +29458,9 @@
     "population": "A biopsy subset from adults with atopic dermatitis in ECZTRA 1. Some analyses also used a long-term extension.",
     "design": "Randomized trial substudy with a separate extension",
     "compartment": "Lesion biopsy",
-    "denominator": "Biopsy subset. The abstract does not give counts by treatment.",
-    "contrast": "Tralokinumab versus placebo, changes in the profile of genes that differed in dermatitis",
-    "window": "Week 16 of ECZTRA 1",
+    "denominator": "50 consented to biopsy, 35 on active treatment and 15 on placebo. The transcriptome analysis followed 13 treated participants with both week-16 and two-year biopsies.",
+    "contrast": "Change in a skin expression profile at week 16 with a placebo comparison, and later change among treatment continuers",
+    "window": "Week 16 in ECZTRA 1 and two years in the extension",
     "terms": [
       "pt.tralokinumab",
       "is.atopic-dermatitis",
@@ -29471,10 +29471,10 @@
     "arm": "HOST",
     "role": "Tissue response",
     "outcome": "Change in the skin gene expression profile",
-    "estimate": "The authors report mean improvement in the expression profile of 39% with tralokinumab and worsening of 15% with placebo.",
-    "uncertainty": "No interval for this contrast in the abstract.",
-    "qualification": "The percentages refer to an expression summary. They are neither responder fractions nor a measure of water loss. The two-year extension does not preserve the same control group.",
-    "locator": "Abstract, Methods and Results, week 16 gene expression"
+    "estimate": "At week 16, the summary of expression in lesional skin improved by 39% in the selected treatment group. Placebo showed 15% worsening. The treated subset showed 85% improvement at two years.",
+    "uncertainty": "The percentages summarize an expression profile. No single effect interval extracted.",
+    "qualification": "The 13 participants with later samples were selected after randomization. The full 35 cannot serve as their denominator. Only the week-16 comparison includes placebo. None of the percentages is a fraction of patients responding.",
+    "locator": "Table 1, biopsy selection in Figure S1B and expression results in Figure 3B"
   },
   {
     "source": "36082590",
@@ -30653,7 +30653,7 @@
     "population": "Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease",
     "design": "Open-label randomized trial with nine available control options",
     "compartment": "Whole person",
-    "denominator": "309 randomized recipients, 154 assigned ruxolitinib and 155 control",
+    "denominator": "309 participants aged 12–73 at 105 centers in 22 countries, 154 assigned ruxolitinib and 155 control",
     "contrast": "Oral ruxolitinib versus investigator-selected therapy",
     "window": "Day 28",
     "terms": [
@@ -30670,7 +30670,7 @@
     "estimate": "96/154 (62%) versus 61/155 (39%) met the complete or partial response criteria.",
     "uncertainty": "Odds ratio 2.64, 95% CI 1.65 to 4.22. P < 0.001.",
     "qualification": "This comparison uses the full randomized population. Patients who improved by day 28 could subsequently lose their response.",
-    "locator": "Abstract, primary outcome and response counts"
+    "locator": "Results on randomized participants and response at day 28"
   },
   {
     "source": "32320566",
@@ -30679,7 +30679,7 @@
     "population": "Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease",
     "design": "Open-label randomized trial with nine available control options",
     "compartment": "Whole person",
-    "denominator": "309 randomized recipients, 154 assigned ruxolitinib and 155 control",
+    "denominator": "309 participants aged 12–73 at 105 centers in 22 countries, 154 assigned ruxolitinib and 155 control",
     "contrast": "Oral ruxolitinib versus investigator-selected therapy",
     "window": "Day 56",
     "terms": [
@@ -30696,7 +30696,7 @@
     "estimate": "61/154 (40%) versus 34/155 (22%) met the durable response endpoint.",
     "uncertainty": "Odds ratio 2.38, 95% CI 1.43 to 3.94. P < 0.001.",
     "qualification": "These percentages use all randomized recipients as the denominator. They cannot be read as percentages of day 28 responders.",
-    "locator": "Abstract, key secondary endpoint"
+    "locator": "Results on randomized participants and durable response at day 56"
   },
   {
     "source": "32320566",
@@ -30705,7 +30705,7 @@
     "population": "Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease",
     "design": "Open-label randomized trial with nine available control options",
     "compartment": "Trial safety follow-up",
-    "denominator": "302 treated recipients, 152 and 150 respectively",
+    "denominator": "302 recipients who received at least one dose, 152 versus 150. The randomized analysis included 309.",
     "contrast": "Oral ruxolitinib versus investigator-selected therapy",
     "window": "Through day 28",
     "terms": [
@@ -30720,11 +30720,11 @@
     "id": "reach2-cmv",
     "arm": "PATHOGEN",
     "role": "Safety surveillance",
-    "outcome": "Cytomegalovirus infection during acute graft treatment",
-    "estimate": "39/152 (26%) versus 31/150 (21%) had a reported cytomegalovirus infection.",
-    "uncertainty": "The abstract gives counts without an interval for the arm difference.",
-    "qualification": "The safety report groups these events as CMV infection. It does not give a separate estimate for symptomatic organ disease or link events to individual response status.",
-    "locator": "Abstract, most frequent adverse events through day 28"
+    "outcome": "CMV infection or reactivation of any grade",
+    "estimate": "39/152 (26%) versus 31/150 (21%) were recorded with a CMV event of any grade.",
+    "uncertainty": "No contrast interval in the safety table.",
+    "qualification": "The footnote explicitly combines infection and reactivation. The report does not give a separate contrast for symptomatic organ disease or link the events to individual graft response.",
+    "locator": "Table 2 and footnotes, day 28 safety population"
   },
   {
     "source": "NCT03112603",
@@ -36953,9 +36953,9 @@
     "population": "Recipients of allogeneic blood-forming cell grafts followed prospectively",
     "design": "Assessment of a phenotype within CMV-binding CD8 cells",
     "compartment": "Peripheral blood",
-    "denominator": "107 in the prospective study. Group sizes are not given in the abstract.",
+    "denominator": "107 recipients aged 2–57 who survived more than three months. Day-30 comparison of 54 in the lower group and 53 in the higher group.",
     "contrast": "Lower versus higher early central memory subset",
-    "window": "Day 30 and later cellular follow-up",
+    "window": "Day 30 and cellular recovery through month six",
     "terms": [
       "og.cytomegalovirus",
       "fn.monitor-cellular",
@@ -36969,10 +36969,10 @@
     "arm": "HOST",
     "role": "Day 30 phenotype",
     "outcome": "Central memory phenotype among CMV-specific CD8 cells",
-    "estimate": "A lower value at day 30 was associated with poorer long-term reconstitution of CMV-specific CD8 cells.",
-    "uncertainty": "P = 0.026. No quantitative difference supplied in the abstract.",
+    "estimate": "The lower day-30 central memory group showed poorer reconstitution of CMV-specific CD8 cells over the first six months.",
+    "uncertainty": "Longitudinal comparison P = .026. No common effect interval extracted.",
     "qualification": "The multimer identifies a defined binding population. Memory phenotype adds a second criterion and does not establish target lysis.",
-    "locator": "Abstract, phenotypic measurements and long-term cellular results"
+    "locator": "Eligibility and Table 1, response over six months and Figure 3"
   },
   {
     "source": "27311748",
@@ -36981,9 +36981,9 @@
     "population": "Recipients of allogeneic blood-forming cell grafts followed prospectively",
     "design": "Assessment of a phenotype within CMV-binding CD8 cells",
     "compartment": "Surveillance follow-up",
-    "denominator": "107 enrolled in the cohort. Absolute numbers per comparison group unavailable in the abstract.",
+    "denominator": "107 recipients aged 2–57 who survived more than three months. Day-30 comparison of 54 in the lower group and 53 in the higher group.",
     "contrast": "Lower versus higher day 30 central memory measurement",
-    "window": "Comparison using a day 30 test. First detection relative to sampling is not given.",
+    "window": "Day-30 groups with post-transplant observation, median follow-up 240 days",
     "terms": [
       "og.cytomegalovirus",
       "fn.monitor-cellular",
@@ -36996,11 +36996,11 @@
     "id": "cmv-central-event",
     "arm": "PATHOGEN",
     "role": "Repeated or refractory episodes",
-    "outcome": "Refractory and recurrent CMV reactivation as defined in the study",
-    "estimate": "Reported percentages for refractory and recurrent CMV were 68.5% versus 13.2%.",
-    "uncertainty": "P < 0.001. An association persisted in multivariable analysis, P = 0.002. No adjusted contrast recovered from the abstract.",
-    "qualification": "It is unclear which first episodes had already begun by day 30. Selection for persistent or repeated events differs from studying first reactivation.",
-    "locator": "Abstract, recurrence and multivariable analysis"
+    "outcome": "Refractory or recurrent CMV reactivation by day-30 phenotype",
+    "estimate": "37/54 (68.5%) versus 7/53 (13.2%) had refractory or recurrent CMV reactivation. The two components overlapped.",
+    "uncertainty": "P < .001. The multivariable model reports a hazard ratio of 0.207 (95% CI 0.066–0.558, P = .002) for the day-30 marker. The model reference coding is not verified here.",
+    "qualification": "The raw proportions are in lower-to-higher order. Avoid applying that order to the adjusted hazard ratio. First reactivation occurred as early as day nine, so some events could influence the marker. The analysis excludes early deaths.",
+    "locator": "Figures 3–4 and associated Results, Table 2 for the overlap of events"
   },
   {
     "source": "19239337",
@@ -38970,7 +38970,7 @@
     "population": "People studied for normal marrow neutrophil production",
     "design": "Marrow cell estimates with a blood tracer measurement",
     "compartment": "Marrow and blood",
-    "denominator": "13 people in the marrow cell measurements. The abstract does not give a separate transit sample size.",
+    "denominator": "13 contributed marrow pool measurements, eight contributed to the transit estimate. Three additional people had both measured.",
     "contrast": "Neutrophils past their last division, compared with the dividing pool",
     "window": "Transit into blood during the tracer study",
     "terms": [
@@ -38988,9 +38988,9 @@
     "role": "Production estimate",
     "outcome": "Size and transit of the postmitotic pool",
     "estimate": "The estimated postmitotic pool was 5.59 billion cells/kg and the dividing pool 2.11 billion/kg. A transit estimate of 6.60 days gave a production estimate of 0.85 billion/kg per day.",
-    "uncertainty": "Reported spreads were ±0.90 and ±0.36 billion/kg for the pools and ±0.03 days for transit. The abstract does not name the spread statistic.",
-    "qualification": "The production rate uses the size of the postmitotic pool divided by transit time. It is sensitive to both estimates.",
-    "locator": "Abstract, pool estimates and calculation of production"
+    "uncertainty": "Reported spreads of ±0.90 and ±0.36 billion/kg for the two pools and ±0.03 days for transit. Marrow counts are described with SD. The SE in Figure 3 refers to plotted activity.",
+    "qualification": "The rate divides the postmitotic pool estimate by transit time from a separate group. The authors reported similar paired results in three additional volunteers. The graph’s error bars do not define the uncertainty of the derived rate.",
+    "locator": "Methods, pp. 705–706. Tables III–IV and Figures 2–3, pp. 709–710"
   },
   {
     "source": "2480603",
@@ -42204,7 +42204,7 @@
     "population": "People screened before TNF inhibitor treatment for inflammatory disease",
     "design": "Clinical series separating baseline screening from diagnoses during treatment",
     "compartment": "Clinical records",
-    "denominator": "1,165 screened and treated. The three named indication counts in the abstract do not exhaust the total.",
+    "denominator": "1,165 treated participants, including 422 with inflammatory bowel disease, 320 with rheumatoid arthritis, 389 with ankylosing spondylitis and 34 with other indications.",
     "contrast": "Disease present at screening vs disease developing during treatment",
     "window": "Series from July 2004 to July 2013",
     "terms": [
@@ -42218,9 +42218,9 @@
     "role": "Timing relative to treatment",
     "outcome": "Nontuberculous mycobacterial disease at entry and during treatment",
     "estimate": "3 cases at screening and 6 during treatment. The reported incidence rate during treatment was 238.2 per 100,000 person-years.",
-    "uncertainty": "No interval or person-time denominator in the abstract.",
-    "qualification": "Screening counts concern existing disease. Only new diagnoses contribute to the incidence estimate. There was no concurrent untreated group.",
-    "locator": "Abstract, baseline and on-treatment diagnoses and rates"
+    "uncertainty": "No separate person-time total or rate interval verified in the extracted text.",
+    "qualification": "The report required the 2007 ATS/IDSA disease definition. An isolate alone did not qualify. Only cases during treatment entered the incidence rate. Cases found at screening were counted separately. No concurrent untreated comparison.",
+    "locator": "Methods on study population, case definitions and incidence, Results on diagnoses"
   },
   {
     "source": "25102962",
@@ -42229,23 +42229,25 @@
     "population": "People screened before TNF inhibitor treatment for inflammatory disease",
     "design": "Clinical series separating baseline screening from diagnoses during treatment",
     "compartment": "Clinical records",
-    "denominator": "1,165 screened and treated. The three named indication counts in the abstract do not exhaust the total.",
+    "denominator": "1,165 treated participants, including 422 with inflammatory bowel disease, 320 with rheumatoid arthritis, 389 with ankylosing spondylitis and 34 with other indications.",
     "contrast": "Disease present at screening vs disease developing during treatment",
     "window": "Series from July 2004 to July 2013",
     "terms": [
       "og.mycobacterium-tuberculosis",
       "ev.tb-disease",
       "pt.anti-tnf-therapy",
-      "da.person-time-at-risk"
+      "da.person-time-at-risk",
+      "ev.tb-disease-confirmed",
+      "ev.tb-disease-clinically-diagnosed"
     ],
     "id": "yoo-tb",
     "arm": "PATHOGEN",
     "role": "Timing relative to treatment",
     "outcome": "Tuberculosis at entry and during treatment",
     "estimate": "4 cases at screening and 19 during treatment. The reported incidence rate during treatment was 747.7 per 100,000 person-years.",
-    "uncertainty": "No interval or person-time denominator in the abstract.",
-    "qualification": "Screening counts concern existing disease. Only new diagnoses contribute to the incidence estimate. There was no concurrent untreated group.",
-    "locator": "Abstract, baseline and on-treatment diagnoses and rates"
+    "uncertainty": "No separate person-time total or rate interval verified in the extracted text.",
+    "qualification": "The case definition included both bacteriologically confirmed and clinically diagnosed tuberculosis. Only cases during treatment entered the incidence rate. Cases found at screening were counted separately. No concurrent untreated comparison.",
+    "locator": "Methods on study population, case definitions and incidence, Results on diagnoses"
   },
   {
     "source": "19576745",
@@ -43279,5 +43281,272 @@
     "uncertainty": "Three attributed deaths in total. No effect interval reported in the abstract.",
     "qualification": "The deaths occurred within the same trial that assessed septicemia. An observed zero in one group does not establish absence of risk. This result does not represent all-cause death.",
     "locator": "Abstract, deaths by random assignment"
+  },
+  {
+    "source": "20471071",
+    "study": "OXFORD-IG",
+    "setting": "Inborn disorder",
+    "population": "Patients with common variable immunodeficiency and a smaller comparison group with X-linked agammaglobulinemia",
+    "design": "Longitudinal single-center cohort with treatment adjusted according to clinical events",
+    "compartment": "Serum and clinical follow-up",
+    "denominator": "90 with CVID and 15 with XLA. For scores ≤2.5 the table includes 72 and 10. For scores ≤4.5 it includes 79 and 13.",
+    "contrast": "Two broader annual score thresholds, by diagnosis",
+    "window": "Observation program spanning 22 years",
+    "terms": [
+      "is.x-linked-agammaglobulinaemia",
+      "is.common-variable-immunodeficiency",
+      "pt.immunoglobulin-replacement",
+      "mol.igg",
+      "ev.bacterial-infection"
+    ],
+    "id": "xla-thresholds",
+    "arm": "PATHOGEN",
+    "role": "Clinical history",
+    "outcome": "Trough IgG after allowing some scored infections",
+    "estimate": "For both thresholds the observed trough ranges were 5–17 g/L in CVID and 8–13 g/L in XLA.",
+    "uncertainty": "Mean concentrations in CVID and XLA respectively were 9.3 and 10.2 g/L for scores ≤2.5 and 9.2 and 9.7 g/L for scores ≤4.5.",
+    "qualification": "The same cohort supplies both analyses. Lower and higher score limits allow different burdens of infection. Neither analysis assigned a trough concentration.",
+    "locator": "Table E2 and its threshold definitions, p. 11"
+  },
+  {
+    "source": "25785969",
+    "study": "NCT00744263",
+    "setting": "Healthy volunteers",
+    "population": "Community-dwelling adults aged at least 65 years in the Netherlands",
+    "design": "CAPiTA randomized double-blind trial",
+    "compartment": "Lung",
+    "denominator": "84,496 enrolled, 42,240 received vaccine and 42,256 placebo. Case exclusions for the per-protocol analysis were endpoint specific.",
+    "contrast": "13-valent conjugate vaccine versus placebo",
+    "window": "Mean 3.97 years",
+    "terms": [
+      "pt.pneumococcal-conjugate-vaccine",
+      "event.pneumococcus",
+      "og.pneumonia",
+      "ev.bacterial-infection",
+      "ev.respiratory-illness"
+    ],
+    "id": "capita-noninvasive",
+    "arm": "PATHOGEN",
+    "role": "Clinical disease",
+    "outcome": "First nonbacteremic, noninvasive vaccine-type pneumonia",
+    "estimate": "33 vaccine recipients and 60 controls. Reported efficacy 45.0%.",
+    "uncertainty": "95.2% CI 14.2–65.3%. P = .007.",
+    "qualification": "These events also contribute to the broader vaccine-type pneumonia comparison. A noninvasive pneumonia cannot be added to that total as an independent event.",
+    "locator": "Secondary efficacy results, confirmed nonbacteremic and noninvasive community-acquired pneumonia"
+  },
+  {
+    "source": "32320566",
+    "study": "REACH2",
+    "setting": "Immunomodulatory therapy",
+    "population": "Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease",
+    "design": "Open-label randomized trial with nine available control options",
+    "compartment": "Trial safety follow-up",
+    "denominator": "302 recipients who received at least one dose, 152 versus 150. The randomized analysis included 309.",
+    "contrast": "Oral ruxolitinib versus investigator-selected therapy",
+    "window": "Through day 28",
+    "terms": [
+      "drug.ruxolitinib",
+      "state.hct",
+      "state.gvhd",
+      "ev.infection-adverse-event",
+      "event.grade-infection",
+      "event.cmv-reported",
+      "og.cytomegalovirus"
+    ],
+    "id": "reach2-cmv-grade",
+    "arm": "PATHOGEN",
+    "role": "Safety surveillance",
+    "outcome": "CMV infection or reactivation of grade 3 or higher",
+    "estimate": "11/152 (7%) versus 12/150 (8%) met the grade criterion.",
+    "uncertainty": "Descriptive participant counts. No contrast interval supplied. The table lists events meeting a 5% reporting rule in either group.",
+    "qualification": "The higher-grade events are included in the any-grade result. The table combines infection and reactivation.",
+    "locator": "Table 2 and footnotes, day 28 safety population"
+  },
+  {
+    "source": "32320566",
+    "study": "REACH2",
+    "setting": "Immunomodulatory therapy",
+    "population": "Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease",
+    "design": "Open-label randomized trial with nine available control options",
+    "compartment": "Trial safety follow-up",
+    "denominator": "302 recipients who received at least one dose, 152 versus 150. The randomized analysis included 309.",
+    "contrast": "Oral ruxolitinib versus investigator-selected therapy",
+    "window": "Through day 28",
+    "terms": [
+      "drug.ruxolitinib",
+      "state.hct",
+      "state.gvhd",
+      "ev.infection-adverse-event",
+      "event.grade-infection",
+      "event.ebv"
+    ],
+    "id": "reach2-ebv",
+    "arm": "PATHOGEN",
+    "role": "Safety surveillance",
+    "outcome": "Epstein–Barr virus events by grade",
+    "estimate": "9/152 (6%) versus 8/150 (5%) at any grade. No events of grade 3 or higher were reported in either group.",
+    "uncertainty": "Descriptive participant counts. No contrast interval supplied. The table lists events meeting a 5% reporting rule in either group.",
+    "qualification": "Reported zero higher-grade events does not establish equal risk, and the event label alone does not establish organ disease.",
+    "locator": "Table 2 and footnotes, day 28 safety population"
+  },
+  {
+    "source": "32320566",
+    "study": "REACH2",
+    "setting": "Immunomodulatory therapy",
+    "population": "Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease",
+    "design": "Open-label randomized trial with nine available control options",
+    "compartment": "Trial safety follow-up",
+    "denominator": "302 recipients who received at least one dose, 152 versus 150. The randomized analysis included 309.",
+    "contrast": "Oral ruxolitinib versus investigator-selected therapy",
+    "window": "Through day 28",
+    "terms": [
+      "drug.ruxolitinib",
+      "state.hct",
+      "state.gvhd",
+      "ev.infection-adverse-event",
+      "event.grade-infection",
+      "og.pneumonia"
+    ],
+    "id": "reach2-pneumonia",
+    "arm": "PATHOGEN",
+    "role": "Safety surveillance",
+    "outcome": "Pneumonia adverse events by grade",
+    "estimate": "6/152 (4%) versus 8/150 (5%) at any grade. Grade 3 or higher in 5/152 (3%) versus 7/150 (5%).",
+    "uncertainty": "Descriptive participant counts. No contrast interval supplied. The table lists events meeting a 5% reporting rule in either group.",
+    "qualification": "The table does not specify an organism. The higher-grade events are nested within the broader counts.",
+    "locator": "Table 2 and footnotes, day 28 safety population"
+  },
+  {
+    "source": "32320566",
+    "study": "REACH2",
+    "setting": "Immunomodulatory therapy",
+    "population": "Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease",
+    "design": "Open-label randomized trial with nine available control options",
+    "compartment": "Trial safety follow-up",
+    "denominator": "302 recipients who received at least one dose, 152 versus 150. The randomized analysis included 309.",
+    "contrast": "Oral ruxolitinib versus investigator-selected therapy",
+    "window": "Through day 28",
+    "terms": [
+      "drug.ruxolitinib",
+      "state.hct",
+      "state.gvhd",
+      "ev.infection-adverse-event",
+      "event.grade-infection",
+      "og.urinary-tract-infection"
+    ],
+    "id": "reach2-urinary",
+    "arm": "PATHOGEN",
+    "role": "Safety surveillance",
+    "outcome": "Urinary infection adverse events by grade",
+    "estimate": "8/152 (5%) versus 6/150 (4%) at any grade. Grade 3 or higher in 3/152 (2%) versus 4/150 (3%).",
+    "uncertainty": "Descriptive participant counts. No contrast interval supplied. The table lists events meeting a 5% reporting rule in either group.",
+    "qualification": "The table supplies neither a uniform microbiological definition nor a separate estimate for treatment response among those with a urinary event.",
+    "locator": "Table 2 and footnotes, day 28 safety population"
+  },
+  {
+    "source": "27311748",
+    "study": "CMV-CENTRAL",
+    "setting": "Acquired dysfunction",
+    "population": "Recipients of allogeneic blood-forming cell grafts followed prospectively",
+    "design": "Assessment of a phenotype within CMV-binding CD8 cells",
+    "compartment": "Clinical follow-up",
+    "denominator": "107 recipients meeting survival and immunologic eligibility criteria",
+    "contrast": "First qualifying reactivation versus refractory or recurrent course in the cohort",
+    "window": "After transplantation, median follow-up 240 days, range 112–372",
+    "terms": [
+      "og.cytomegalovirus",
+      "is.after-allogeneic-hsct",
+      "ev.reactivation",
+      "ev.recurrence",
+      "event.cmv"
+    ],
+    "id": "cmv-central-first",
+    "arm": "PATHOGEN",
+    "role": "First and subsequent episodes",
+    "outcome": "First reactivation and later course in the same CMV cohort",
+    "estimate": "79/107 had a first reactivation. Among 39 with refractory illness and 28 with recurrence, 23 met both criteria. The union counted 44 people. Six developed CMV disease.",
+    "uncertainty": "First reactivation at median day 33 (range 9–76). Recurrence at median day 86 (range 66–187).",
+    "qualification": "Reactivation, persistence, recurrence and clinical disease may refer to the same recipients. First events did not all occur after the day-30 measurement.",
+    "locator": "Methods on survival, Tables 1–2 and Results on initial and recurrent episodes"
+  },
+  {
+    "source": "38531691",
+    "study": "PMID-38531691",
+    "setting": "Immunomodulatory therapy",
+    "population": "People with moderate-to-severe atopic dermatitis receiving tralokinumab.",
+    "design": "Repeated measurements in a treatment series",
+    "compartment": "Lesional skin",
+    "denominator": "16 patients in the study. The abstract gives no paired sample count for this measure.",
+    "contrast": "Target lesions at follow-up versus their own baseline",
+    "window": "16 weeks",
+    "terms": [
+      "pt.tralokinumab",
+      "is.atopic-dermatitis",
+      "site.skin",
+      "hm.skin-hydration",
+      "da.change-from-baseline",
+      "da.lesional-and-non-lesional-skin"
+    ],
+    "id": "tralo-hydration",
+    "arm": "HOST",
+    "role": "Barrier physiology",
+    "outcome": "Water content in the outer skin layer",
+    "estimate": "Mean hydration in the stratum corneum of target lesions increased by 58%.",
+    "uncertainty": "P = .004. No interval for the change reported in the abstract.",
+    "qualification": "The study measured hydration and water loss at the same lesions. The amount of water present and its rate of passage through skin describe separate properties.",
+    "locator": "Abstract, Results on water loss and stratum corneum hydration"
+  },
+  {
+    "source": "41321173",
+    "study": "PMID-41321173",
+    "setting": "Acquired dysfunction",
+    "population": "People with acute deterioration of cirrhosis, with comparison samples from people with stable cirrhosis and healthy volunteers",
+    "design": "Prospective clinical cohort linked to a study of the effect of patient plasma on donor cells",
+    "compartment": "Blood plasma and donor cells",
+    "denominator": "Without acute-on-chronic liver failure, 98 had no subsequent infection and 19 had an infection. With liver failure, the corresponding groups were 34 and 9.",
+    "contrast": "Without vs with a subsequent infection within 90 days, separately by acute-on-chronic liver failure",
+    "window": "At baseline with 90-day clinical follow-up",
+    "terms": [
+      "cell.neutrophil",
+      "state.cirrhosis",
+      "site.blood",
+      "design.donor",
+      "read.burst",
+      "og.escherichia-coli"
+    ],
+    "id": "liver-plasma-oxidant",
+    "arm": "HOST",
+    "role": "Oxidative response",
+    "outcome": "Donor-cell oxidative activity by later illness of the plasma contributor",
+    "estimate": "Relative to healthy control plasma, mean changes in the oxidative readout were 11.0% versus −36.6% without acute-on-chronic liver failure and 18.3% versus 6.5% with liver failure.",
+    "uncertainty": "SDs were 69.1 and 45.3, then 82.5 and 58.2 percentage points. Unadjusted P = .005 and .936, respectively.",
+    "qualification": "The bacterial stimulus was part of the assay. The clinical outcome pooled infections of different causes. Comparing the two P values cannot test an interaction.",
+    "locator": "Table 3A–B, percentage change in E. coli response relative to healthy controls, p. 12"
+  },
+  {
+    "source": "41321173",
+    "study": "PMID-41321173",
+    "setting": "Acquired dysfunction",
+    "population": "People with acute deterioration of cirrhosis, with comparison samples from people with stable cirrhosis and healthy volunteers",
+    "design": "Prospective clinical cohort linked to a study of the effect of patient plasma on donor cells",
+    "compartment": "Blood plasma and donor cells",
+    "denominator": "Without acute-on-chronic liver failure, 98 had no subsequent infection and 19 had an infection. With liver failure, the corresponding groups were 34 and 9.",
+    "contrast": "Without vs with a subsequent infection within 90 days, separately by acute-on-chronic liver failure",
+    "window": "At baseline with 90-day clinical follow-up",
+    "terms": [
+      "cell.neutrophil",
+      "state.cirrhosis",
+      "site.blood",
+      "design.donor",
+      "read.particle-uptake"
+    ],
+    "id": "liver-plasma-ingestion",
+    "arm": "HOST",
+    "role": "Uptake",
+    "outcome": "Donor-cell uptake by later illness of the plasma contributor",
+    "estimate": "Mean changes in phagocytosis relative to healthy controls were −48.2% versus −62.7% without acute-on-chronic liver failure and −53.0% versus 32.3% with liver failure.",
+    "uncertainty": "SDs were 41.9 and 22.9, then 46.5 and 239.4 percentage points. P = .082 and .370, respectively.",
+    "qualification": "The last group has nine participants and a large spread. These comparisons by later infection differ from comparing acutely ill contributors with stable controls.",
+    "locator": "Table 3A–B, phagocytosis as percentage change relative to healthy controls, p. 12"
   }
 ]

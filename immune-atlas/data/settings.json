@@ -352,7 +352,8 @@
       "nz-pneumonia",
       "xla-earlier",
       "xla-usid",
-      "xla-periods"
+      "xla-periods",
+      "xla-thresholds"
     ],
     "terms": [
       "is.inborn-antibody-deficiency",
@@ -904,7 +905,8 @@
       "utrecht-updated",
       "hanno-event",
       "cmv-central-event",
-      "cmv-recovery-event"
+      "cmv-recovery-event",
+      "cmv-central-first"
     ],
     "terms": [
       "state.hct",
@@ -1171,7 +1173,11 @@
       "reach2-cmv",
       "reach3-unspecified",
       "reach3-viral",
-      "reach3-reactivation"
+      "reach3-reactivation",
+      "reach2-cmv-grade",
+      "reach2-ebv",
+      "reach2-pneumonia",
+      "reach2-urinary"
     ],
     "terms": [
       "state.gvhd",
@@ -2050,7 +2056,8 @@
       "activate-return",
       "bcg-respiratory",
       "prime-covid",
-      "prime-admit"
+      "prime-admit",
+      "capita-noninvasive"
     ],
     "terms": [
       "pt.pneumococcal-conjugate-vaccine",

@@ -118,7 +118,7 @@ A blood concentration, binding strength, response to a vaccine and illness recor
 - PATHOGEN · [Ever having a recorded infection and reported sites](EVIDENCE.md#xla-usid) · USIDNET-XLA
 - Population · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
-[All indexed observations](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · 3 HOST · 6 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · 3 HOST · 7 PATHOGEN · 0 context
 
 <a id="dx-is.common-variable-immunodeficiency"></a>
 ### Common variable immunodeficiency
@@ -129,7 +129,7 @@ A blood concentration, binding strength, response to a vaccine and illness recor
 - PATHOGEN · [Respiratory viral detection during illness](EVIDENCE.md#cvid-viral) · ROYAL-FREE-CVID
 - Population · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
-[All indexed observations](DICTIONARY.md#is.common-variable-immunodeficiency) · 9 HOST · 8 PATHOGEN · 3 context
+[All indexed observations](DICTIONARY.md#is.common-variable-immunodeficiency) · 9 HOST · 9 PATHOGEN · 3 context
 
 <a id="dx-state.cd19"></a>
 ### CD19 deficiency
