@@ -8254,7 +8254,7 @@
     ],
     "id": "xla-followup",
     "arm": "PATHOGEN",
-    "role": "Clinical infection",
+    "role": "Composite outcome",
     "outcome": "Participants without the study-defined major respiratory complications",
     "estimate": "42/201 (21%) with CVID and 24/101 (24%) with XLA fell outside the major complication group.",
     "uncertainty": "Table I reports 159 and 77 patients with the grouped complications. These complementary counts do not give an infection rate.",
@@ -8270,7 +8270,7 @@
     "design": "Multicenter prospective cohort on antibody replacement",
     "compartment": "Clinical follow-up",
     "denominator": "201 with CVID and 101 with XLA in the Italian replacement cohort",
-    "contrast": "Before and after replacement and by trough antibody during care",
+    "contrast": "Pneumonia during follow-up by diagnosis, with a separate comparison before and after starting replacement",
     "window": "Five years",
     "terms": [
       "is.x-linked-agammaglobulinaemia",
@@ -15663,9 +15663,9 @@
     "population": "Allogeneic transplant recipients with full donor chimerism at one year and their donors",
     "design": "Observational analysis of receptor diversity in recipients surviving to the one-year assessment",
     "compartment": "T-cell repertoire",
-    "denominator": "116 transplant recipients with their donors",
-    "contrast": "One-year repertoire in relation to age and CMV status or history",
-    "window": "At one year, with earlier donor comparison",
+    "denominator": "116 recipients with full donor chimerism and no sign of relapse at one year. Donor age was available for 106. There were 43/116 recipients with CMV infection or reactivation in the first year.",
+    "contrast": "Change in clonality from donor before grafting to recipient at one year, by age and clinical history",
+    "window": "Donor before transplantation, recipient at one year, CMV history during the intervening year",
     "terms": [
       "is.after-allogeneic-hsct",
       "read.repertoire",
@@ -15676,10 +15676,10 @@
     "arm": "CONTEXT",
     "role": "Repertoire diversity",
     "outcome": "Association of clinical history with receptor diversity",
-    "estimate": "Older age and CMV seropositivity, particularly with infection or reactivation, were associated with lower diversity.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The abstract provides no prospective threshold or effect size. A different sampling year or paper alone cannot establish independence between transplant cohorts.",
-    "locator": "Abstract, results"
+    "estimate": "Clonality increased more in older recipients and in those with CMV infection or reactivation. The latter difference in change was +0.06 on a scale from 0 to 1 after accounting for donor and recipient CMV antibody status.",
+    "uncertainty": "P = .043 for first-year CMV history. In a separate model adjusting for antibody status, the coefficient for recipients older than 20 years versus younger recipients was +0.08 (P = .026). Table 3 provides no contrast intervals.",
+    "qualification": "Higher clonality means less diversity. The baseline sample was from the donor. The one-year comparison selects survivors, and earlier clinical events may have changed their repertoire.",
+    "locator": "Patients and methods, Parameters influencing repertoire reconstitution, Figure 2 and Tables 1–3"
   },
   {
     "source": "717062",
@@ -18394,9 +18394,9 @@
     "population": "Infants in a healthy birth cohort",
     "design": "Prospective cohort with neonatal immune measurements",
     "compartment": "Whole blood",
-    "denominator": "291 infants with neonatal measurements",
-    "contrast": "Cell counts and stimulated cytokine measurements across later outcome groups",
-    "window": "Blood at one month",
+    "denominator": "291 infants with one-month measurements. Physicians identified dermatitis in 45, with 246 in the comparison group.",
+    "contrast": "One-month stimulated cytokine response by later physician diagnosis of atopic dermatitis",
+    "window": "Blood at one month, physician questionnaire at one year",
     "terms": [
       "mol.tlr",
       "mol.il10",
@@ -18408,10 +18408,10 @@
     "arm": "HOST",
     "role": "Cell response",
     "outcome": "Stimulated IL-10 response by later dermatitis status",
-    "estimate": "Infants later classified with atopic dermatitis had approximately half the IL-10 response of the comparison group.",
-    "uncertainty": "P = .001. No contrast interval in the abstract.",
-    "qualification": "The association is with a dermatitis definition. It does not describe infection and cannot be transferred to a respiratory endpoint.",
-    "locator": "Abstract, Methods and Results"
+    "estimate": "The study found a lower stimulated IL-10 response in infants with a subsequent dermatitis diagnosis. The chapter reports geometric means of 533 vs 954 pg/mL.",
+    "uncertainty": "The journal abstract gives P = .001. The chapter gives P = .003 for the physician-defined comparison and P = .001 for a sensitivity analysis using parental reports. The authors also report an adjusted association.",
+    "qualification": "The abstract does not identify the reason for the P-value difference. The two case definitions should remain separate. This comparison concerns dermatitis, not respiratory disease.",
+    "locator": "Journal abstract and dissertation chapter 7, pp. 108–111, Table 2 and Figure 3"
   },
   {
     "source": "22092594",
@@ -18420,9 +18420,9 @@
     "population": "Infants in a healthy birth cohort",
     "design": "Prospective cohort with neonatal immune measurements",
     "compartment": "Respiratory symptoms with nose or throat sampling",
-    "denominator": "291 infants with neonatal measurements",
+    "denominator": "291 infants with blood measurements at one month. The primary analysis compared 41 cases with 250 other infants.",
     "contrast": "Illness according to earlier whole-blood measurements",
-    "window": "Infant follow-up after the one-month assessment. Exact surveillance end for this outcome is unclear in the abstract.",
+    "window": "Symptom diaries and respiratory testing through the first year of life. Blood was collected at one month.",
     "terms": [
       "mol.tlr",
       "mol.il10",
@@ -18435,10 +18435,10 @@
     "arm": "PATHOGEN",
     "role": "Illness after baseline",
     "outcome": "RSV lower respiratory illness with symptoms and a positive respiratory test",
-    "estimate": "41 of 291 infants (14%) met the illness definition. The paper found no clear association with the earlier cell counts or stimulated cytokine measurements.",
-    "uncertainty": "The abstract gives no interval for this association.",
-    "qualification": "The group result cannot exclude smaller differences. The study assessed a narrower syndrome than all reported colds and used other measures at a different age.",
-    "locator": "Abstract, Methods and Results"
+    "estimate": "41/291 (14%) met the symptom and respiratory test definition. There was no clear association with the earlier cytokine panel for that outcome. The chapter separately reports 22 infants with a physician-attended RSV infection.",
+    "uncertainty": "No overall contrast interval for the primary panel comparison was identified. The chapter describes a secondary association for one cytokine using the physician-visit definition.",
+    "qualification": "A medical visit and the study’s lower respiratory symptom criteria select different groups. The 22 and 41 counts cannot be added. The primary comparison does not exclude smaller differences.",
+    "locator": "Journal abstract and dissertation chapter 7, Clinical outcomes, Table 1 and Figures 2–3"
   },
   {
     "source": "24352044",
@@ -26339,10 +26339,10 @@
     "arm": "CONTEXT",
     "role": "Cell composition",
     "outcome": "Fraction of T cells with regulatory features",
-    "estimate": "The fraction of CD4 T cells with regulatory features was higher in patients than in healthy donors. Within intensive care it was higher in patients who went on to develop infection.",
-    "uncertainty": "P = .018 for comparison with donors. In the serial patient analysis, P = .012 between outcome groups and P = .025 for time. No contrast interval extracted.",
+    "estimate": "The authors reported a higher fraction of CD4 T cells with regulatory features than in healthy donors at days 6–10. The serial comparison within intensive care also found a higher fraction in patients who went on to develop infection.",
+    "uncertainty": "P = .018 in the comparison across visits with healthy donors. In the serial patient analysis, P = .012 between outcome groups and P = .025 for time. No contrast interval extracted.",
     "qualification": "A higher percentage does not establish greater suppressive function. The later visits represent people still under observation.",
-    "locator": "Methods, Recruitment, Regulatory T-cells and Figure 1A"
+    "locator": "Abstract for the donor comparison at days 6–10. Methods, Recruitment, Regulatory T-cells and Figure 1A for the serial analyses."
   },
   {
     "source": "23756248",
@@ -29575,7 +29575,7 @@
     "outcome": "Participants meeting the tetanus antibody criterion",
     "estimate": "80/87 versus 73/76 responded. The adjusted difference was −4.1 percentage points.",
     "uncertainty": "95% CI −11.3 to 3.1 points. The lower bound exceeded the prespecified −25 point margin.",
-    "qualification": "The analysis stratified by baseline severity. The register specifies a baseline-dependent criterion that the publication abstract abbreviates. The per-protocol set omits some randomized participants.",
+    "qualification": "The registry specifies a baseline-dependent response rule and an analysis stratified by severity. Table 10 of the European assessment uses 79/86 for tralokinumab. The records describe the same trial.",
     "locator": "Posted results, primary outcome 1 and its statistical analysis"
   },
   {
@@ -29612,7 +29612,7 @@
     "population": "Adults with moderate-to-severe atopic dermatitis in ECZTRA 5.",
     "design": "Double-blind randomized treatment trial with vaccine probes",
     "compartment": "Serum",
-    "denominator": "215 randomized, 107 to tralokinumab and 108 to placebo. Per-protocol sets were smaller.",
+    "denominator": "215 randomized, 107 to tralokinumab and 108 to placebo. The European assessment lists per-protocol groups of 88 and 78, with 86 and 76 contributing to each row.",
     "contrast": "Response rates compared against a margin of 25 percentage points",
     "window": "Four weeks after vaccination",
     "terms": [
@@ -29629,10 +29629,10 @@
     "arm": "HOST",
     "role": "Joint interpretation of vaccine endpoints",
     "outcome": "Trial finding for two prespecified noninferiority comparisons",
-    "estimate": "Both comparisons met the study margin. Reported response rates were 91.9% versus 96.1% for tetanus and 86.0% versus 84.2% for meningococcal antibody.",
-    "uncertainty": "See the posted primary outcomes for confidence intervals and assay-specific denominators.",
-    "qualification": "This summarizes the same two endpoints as the registered results. Meeting a margin this wide does not establish identical responses or clinical protection.",
-    "locator": "Abstract, Methods and Results, primary endpoints"
+    "estimate": "Both comparisons met the study margin. For tetanus, the European assessment gives 79/86 vs 73/76 and the registry gives 80/87 vs 73/76. Both sources give 74/86 vs 64/76 for the meningococcal response.",
+    "uncertainty": "Tetanus differences in percentage points (95% CI) were −4.2 (−11.4 to 3.1) in the regulatory assessment and −4.1 (−11.3 to 3.1) in the registry. Both give 1.8 (−9.2 to 12.8) for the other endpoint.",
+    "qualification": "The records differ by one tetanus responder and one participant. They describe one trial. Meeting the 25-point margin does not establish identical responses or clinical protection.",
+    "locator": "Merola abstract and European Medicines Agency assessment of Adtralza, ECZTRA 5, Table 10"
   },
   {
     "source": "NCT03562377",
@@ -37235,9 +37235,9 @@
     "population": "People with the recessive form of hyper-IgM syndrome attributed to AID deficiency",
     "design": "Human genetic and immunologic report with separate animal work",
     "compartment": "Lymph node and B-cell compartment",
-    "denominator": "Human cases in the report. The abstract gives no patient count by assay.",
-    "contrast": "Findings in the reported recessive form",
-    "window": "Diagnostic characterization",
+    "denominator": "18 patients from 12 families, diagnosed at ages 1–13 years. The switching assay included 15 patients. Variable-region analysis of selected B cells compared five patients with three controls. Tissue came from three patients.",
+    "contrast": "Patient findings versus comparison tissue and control B cells, with a separate analysis for each readout",
+    "window": "Clinical characterization and laboratory comparisons on available samples",
     "terms": [
       "state.aid",
       "mol.aid",
@@ -37252,10 +37252,10 @@
     "arm": "HOST",
     "role": "Initial human phenotype",
     "outcome": "Germinal centers, switching and variable-region change",
-    "estimate": "The report described very large germinal centers alongside absent class switching and somatic hypermutation in the cases studied.",
-    "uncertainty": "Qualitative human findings in the abstract.",
-    "qualification": "The general description cannot be applied to every later genotype. Only the human observations are included here.",
-    "locator": "Abstract, three abnormalities in the human cases"
+    "estimate": "The study found very large germinal centers and little induced switching. In the selected B-cell comparison, variable-region changes ranged from 0–0.9% of bases in patients and 2.6–6.3% in controls.",
+    "uncertainty": "Table 3 gives clone counts by participant. The ranges are across people. Two of five patients had no changes in the sequences examined.",
+    "qualification": "The tissue, antibody production and sequencing results come from overlapping subsets. Some sequences carried changes even in this early report. The comparison concerns a selected region and cell population.",
+    "locator": "Results, Tables 1–3 and Figure 4, human observations"
   },
   {
     "source": "35246784",
@@ -43596,8 +43596,8 @@
     "population": "Infants in a healthy birth cohort",
     "design": "Prospective cohort with neonatal immune measurements",
     "compartment": "Whole blood",
-    "denominator": "291 infants in the cohort, including 41 who later met the respiratory definition. Per-assay sample counts were unavailable in the abstract.",
-    "contrast": "Infants with vs without a later symptomatic RSV lower respiratory illness",
+    "denominator": "402 families consented. Of those, 47 missed a visit and 64 lacked usable measurements for technical reasons. The analysis compared 41 infants with RSV lower respiratory illness and 250 without.",
+    "contrast": "Blood measurements at one month by subsequent symptomatic RSV lower respiratory illness",
     "window": "Blood measured at one month",
     "terms": [
       "site.blood",
@@ -43611,10 +43611,10 @@
     "arm": "HOST",
     "role": "Panel before respiratory follow-up",
     "outcome": "Cell counts and stimulated cytokine responses by later RSV illness",
-    "estimate": "No clear association was reported for the innate cell counts or for production of TNF-α, IL-12p70, IL-10 or IFN-α after stimulation.",
-    "uncertainty": "No group contrasts or intervals for the RSV comparison in the abstract.",
-    "qualification": "This comparison uses respiratory follow-up. The separate IL-10 difference in the same infants concerned atopic dermatitis.",
-    "locator": "Abstract, Methods and Results, last respiratory comparison"
+    "estimate": "The authors found no clear association of the primary respiratory outcome with the stimulated cytokine panel. Initial differences in two cell counts were no longer clear after adjustment.",
+    "uncertainty": "The unadjusted comparisons for monocytes and eosinophils each had P = .05. No interval for an adjusted between-group difference in the cytokine panel was identified.",
+    "qualification": "Blood measurements were available for 291/402 infants. A separate result for physician-attended RSV illness used a different case definition, as did the dermatitis analysis.",
+    "locator": "Journal abstract and dissertation chapter 7, cohort flow, Figures 2–3 and Results"
   },
   {
     "source": "33341870",

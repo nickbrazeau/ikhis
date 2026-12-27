@@ -98,6 +98,8 @@ Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions 
 
 Registry results · Secondary basal water loss, Day 42 Lesional, mixed model
 
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 [Earlier record · P03-H1](INVENTORY.md#p03-h1)
 
 Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance) · [Counting skin infection](ATLAS.md#skin-outcomes)
@@ -120,7 +122,9 @@ Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Filaggrin and the sk
 
 Registry results · Secondary anti-gE concentrations, Month 2 class and denominators
 
-> Catalog note · The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts.
+> Catalog note · The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts. The parent study included centers in 28 countries. Assay subsets can have narrower geographic coverage.
+
+> Checked against · [ZOE-HSCT, study design](https://pmc.ncbi.nlm.nih.gov/articles/PMC8828160/)
 
 [Earlier record · P04-H1](INVENTORY.md#p04-h1)
 
@@ -1298,6 +1302,8 @@ Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
 Registry results · Primary outcome at day 28, ClinicalTrials.gov results and earlier P03-H4 extraction.
 
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 [Earlier record · P03-H4](INVENTORY.md#p03-h4)
 
 Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
@@ -1550,6 +1556,10 @@ Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
 
 Registry results · Primary outcome, Epoch 2, FMF pair of groups
 
+> Catalog note · The CLUSTER trial involved centers in 16 countries. Subgroup analyses need not represent all centers.
+
+> Checked against · [CLUSTER trial description](https://ard.bmj.com/content/79/10/1362)
+
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
 [Measurement index and dictionary terms](MEASURES.md#fmf-control)
@@ -1570,6 +1580,10 @@ Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
 Registry results · Primary outcome, Epoch 2, MKD pair of groups
 
+> Catalog note · The CLUSTER trial involved centers in 16 countries. Subgroup analyses need not represent all centers.
+
+> Checked against · [CLUSTER trial description](https://ard.bmj.com/content/79/10/1362)
+
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
 [Measurement index and dictionary terms](MEASURES.md#mkd-control)
@@ -1589,6 +1603,10 @@ Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 [CLUSTER](SOURCES.md#nct02059291) · NCT02059291 · [NCT02059291](https://clinicaltrials.gov/study/NCT02059291?tab=results)
 
 Registry results · Primary outcome, Epoch 2, TRAPS pair of groups
+
+> Catalog note · The CLUSTER trial involved centers in 16 countries. Subgroup analyses need not represent all centers.
+
+> Checked against · [CLUSTER trial description](https://ard.bmj.com/content/79/10/1362)
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
@@ -2134,7 +2152,7 @@ Questions · [Class II function after transplantation](ATLAS.md#class-ii-recover
 
 [Meisel 2009](SOURCES.md#19590022) · NCT00252915 · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/)
 
-Abstract and linked dissertations · Journal abstract and Baumann dissertation, pp. 55–56, response during treatment.
+Abstract and dissertation evidence · Journal abstract and Baumann dissertation, pp. 55–56, response during treatment.
 
 > Catalog note · The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants.
 
@@ -2160,7 +2178,7 @@ Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
 [Meisel 2009](SOURCES.md#19590022) · NCT00252915 · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/)
 
-Abstract and linked dissertations · Journal abstract, Baumann Table 11 (p. 80) and Zimmer Table 10.
+Abstract and dissertation evidence · Journal abstract, Baumann Table 11 (p. 80) and Zimmer Table 10.
 
 > Catalog note · The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants.
 
@@ -5198,6 +5216,8 @@ Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
 Abstract · Abstract, primary efficacy results and registry outcome 1
 
+> Catalog note · The enrollment setting comes from the baseline table of NCT00267046.
+
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#pal-sarcoma)
@@ -5217,6 +5237,8 @@ Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 [MD Anderson](SOURCES.md#nct00267046) · NCT00267046 · [NCT00267046](https://clinicaltrials.gov/study/NCT00267046?tab=results)
 
 Registry results · Results, outcome 2, mouth pain row
+
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
@@ -7487,18 +7509,22 @@ Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
 <a id="neonatal-stimulus"></a>
 ### neonatal-stimulus · Stimulated IL-10 response by later dermatitis status
 
-**Infants later classified with atopic dermatitis had approximately half the IL-10 response of the comparison group.** P = .001. No contrast interval in the abstract.
+**The study found a lower stimulated IL-10 response in infants with a subsequent dermatitis diagnosis. The chapter reports geometric means of 533 vs 954 pg/mL.** The journal abstract gives P = .001. The chapter gives P = .003 for the physician-defined comparison and P = .001 for a sensitivity analysis using parental reports. The authors also report an adjusted association.
 
 - Prospective cohort with neonatal immune measurements · Infants in a healthy birth cohort · Whole blood
 - Index · Community cohort · Cell or tissue assay · Cellular activity · Blood or serum
-- Comparison — Cell counts and stimulated cytokine measurements across later outcome groups
-- Denominator — 291 infants with neonatal measurements
-- Window — Blood at one month
-- Limits — The association is with a dermatitis definition. It does not describe infection and cannot be transferred to a respiratory endpoint.
+- Comparison — One-month stimulated cytokine response by later physician diagnosis of atopic dermatitis
+- Denominator — 291 infants with one-month measurements. Physicians identified dermatitis in 45, with 246 in the comparison group.
+- Window — Blood at one month, physician questionnaire at one year
+- Limits — The abstract does not identify the reason for the P-value difference. The two case definitions should remain separate. This comparison concerns dermatitis, not respiratory disease.
 
 [Belderbos 2012](SOURCES.md#22092594) · PMID-22092594 · [PMID 22092594](https://pubmed.ncbi.nlm.nih.gov/22092594/)
 
-Abstract · Abstract, Methods and Results
+Abstract and dissertation evidence · Journal abstract and dissertation chapter 7, pp. 108–111, Table 2 and Figure 3
+
+> Catalog note · Chapter 7 of M. E. Belderbos’s Utrecht dissertation covers this study. It reports the same 291 infants, 45 cases of dermatitis and 41 cases of RSV lower respiratory illness. Its methods and tables supply the denominators, surveillance period and secondary analyses. The journal abstract and chapter give different levels of detail for the dermatitis contrast.
+
+> Checked against · [Utrecht dissertation record](https://researchinformation.umcutrecht.nl/en/publications/neonatal-innate-immunity-a-translational-perspective/)
 
 Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
 
@@ -7966,6 +7992,8 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission)
 
 Registry results · Secondary outcome 1, mucosal healing. Also PMID 31553834.
 
+> Catalog note · The baseline table reports enrollment in multiple countries and regions. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 [Earlier record · P02-H3](INVENTORY.md#p02-h3)
 
 Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital)
@@ -7988,6 +8016,8 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital r
 
 Registry results · Primary outcome, clinical remission. Also PMID 31553834.
 
+> Catalog note · The baseline table reports enrollment in multiple countries and regions. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 [Earlier record · P02-H3](INVENTORY.md#p02-h3)
 
 Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [When the observation period begins](ATLAS.md#inflammation-intervals)
@@ -8009,6 +8039,8 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [When the o
 [VARSITY](SOURCES.md#nct02497469) · VARSITY · [NCT02497469](https://clinicaltrials.gov/study/NCT02497469?tab=results)
 
 Registry results · Secondary outcome 2, corticosteroid discontinuation and remission. Also PMID 31553834.
+
+> Catalog note · The baseline table reports enrollment in multiple countries and regions. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 [Earlier record · P02-H3](INVENTORY.md#p02-h3)
 
@@ -8182,6 +8214,10 @@ Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 
 Registry results · Registry, absolute change in TEWL before challenge through week 16, both sites
 
+> Catalog note · The linked supplement reports enrollment at two sites. Its safety table identifies six adolescents and 20 adults in each cohort. These are observed groups. Individual measurements can have fewer participants.
+
+> Checked against · [BALISTAD supplement, study design and Table III](https://prod-dcd-datasets-public-files-eu-west-1.s3.eu-west-1.amazonaws.com/582bbd14-2e68-4292-a9a1-fa77e596ca0f)
+
 [Earlier record · P03-H10](INVENTORY.md#p03-h10)
 
 Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
@@ -8203,6 +8239,10 @@ Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 [BALISTAD](SOURCES.md#nct04447417) · NCT04447417 · [NCT04447417](https://clinicaltrials.gov/study/NCT04447417?tab=results)
 
 Registry results · Registered primary outcome, percentage change after challenge
+
+> Catalog note · The linked supplement reports enrollment at two sites. Its safety table identifies six adolescents and 20 adults in each cohort. These are observed groups. Individual measurements can have fewer participants.
+
+> Checked against · [BALISTAD supplement, study design and Table III](https://prod-dcd-datasets-public-files-eu-west-1.s3.eu-west-1.amazonaws.com/582bbd14-2e68-4292-a9a1-fa77e596ca0f)
 
 [Earlier record · P03-H10](INVENTORY.md#p03-h10)
 
@@ -8226,6 +8266,8 @@ Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 
 Registry results · Registered water-loss outcome, nonlesional day 42 and corresponding analysis
 
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 [Earlier record · P03-H2](INVENTORY.md#p03-h2)
 
 Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Counting skin infection](ATLAS.md#skin-outcomes)
@@ -8247,6 +8289,8 @@ Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Counting skin infect
 [ADRN-09](SOURCES.md#nct03389893) · ADRN-09 · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893?tab=results)
 
 Registry results · Registry, area under the TEWL curve at day 42, estimate and analysis
+
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 [Earlier record · P03-H3](INVENTORY.md#p03-h3)
 
@@ -11278,13 +11322,13 @@ Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
 - Comparison — Assigned tralokinumab versus placebo. A threefold rise for baseline IgG at or below 1.0 IU/mL, or a final level of at least 2.5 IU/mL for higher baseline values.
 - Denominator — 87 tralokinumab and 76 placebo recipients in the per-protocol analysis
 - Window — Weeks 12 to 16
-- Limits — The analysis stratified by baseline severity. The register specifies a baseline-dependent criterion that the publication abstract abbreviates. The per-protocol set omits some randomized participants.
+- Limits — The registry specifies a baseline-dependent response rule and an analysis stratified by severity. Table 10 of the European assessment uses 79/86 for tralokinumab. The records describe the same trial.
 
 [ECZTRA 5](SOURCES.md#nct03562377) · NCT03562377 · [NCT03562377](https://clinicaltrials.gov/study/NCT03562377?tab=results)
 
 Registry results · Posted results, primary outcome 1 and its statistical analysis
 
-> Catalog note · The trial article is PMID 33744356. Use the individual registered outcomes for exact responder definitions. The placebo group has 108 assigned and 107 in the adverse-event table.
+> Catalog note · The trial article is PMID 33744356. Use the individual registered outcomes for exact responder definitions. The placebo group has 108 assigned and 107 in the adverse-event table. The baseline table reports enrollment in Canada and the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
 
@@ -11306,7 +11350,7 @@ Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
 
 Registry results · Posted results, primary outcome 2 and its statistical analysis
 
-> Catalog note · The trial article is PMID 33744356. Use the individual registered outcomes for exact responder definitions. The placebo group has 108 assigned and 107 in the adverse-event table.
+> Catalog note · The trial article is PMID 33744356. Use the individual registered outcomes for exact responder definitions. The placebo group has 108 assigned and 107 in the adverse-event table. The baseline table reports enrollment in Canada and the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
 
@@ -11315,20 +11359,22 @@ Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
 <a id="tralo-trial-summary"></a>
 ### tralo-trial-summary · Trial finding for two prespecified noninferiority comparisons
 
-**Both comparisons met the study margin. Reported response rates were 91.9% versus 96.1% for tetanus and 86.0% versus 84.2% for meningococcal antibody.** See the posted primary outcomes for confidence intervals and assay-specific denominators.
+**Both comparisons met the study margin. For tetanus, the European assessment gives 79/86 vs 73/76 and the registry gives 80/87 vs 73/76. Both sources give 74/86 vs 64/76 for the meningococcal response.** Tetanus differences in percentage points (95% CI) were −4.2 (−11.4 to 3.1) in the regulatory assessment and −4.1 (−11.3 to 3.1) in the registry. Both give 1.8 (−9.2 to 12.8) for the other endpoint.
 
 - Double-blind randomized treatment trial with vaccine probes · Adults with moderate-to-severe atopic dermatitis in ECZTRA 5. · Serum
 - Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
 - Comparison — Response rates compared against a margin of 25 percentage points
-- Denominator — 215 randomized, 107 to tralokinumab and 108 to placebo. Per-protocol sets were smaller.
+- Denominator — 215 randomized, 107 to tralokinumab and 108 to placebo. The European assessment lists per-protocol groups of 88 and 78, with 86 and 76 contributing to each row.
 - Window — Four weeks after vaccination
-- Limits — This summarizes the same two endpoints as the registered results. Meeting a margin this wide does not establish identical responses or clinical protection.
+- Limits — The records differ by one tetanus responder and one participant. They describe one trial. Meeting the 25-point margin does not establish identical responses or clinical protection.
 
 [Merola 2021](SOURCES.md#33744356) · NCT03562377 · [PMID 33744356](https://pubmed.ncbi.nlm.nih.gov/33744356/)
 
-Abstract · Abstract, Methods and Results, primary endpoints
+Abstract and regulatory review · Merola abstract and European Medicines Agency assessment of Adtralza, ECZTRA 5, Table 10
 
 > [Source notice](https://clinicaltrials.gov/study/NCT03562377?tab=results) · The abstract gives a simplified responder definition. The posted ECZTRA 5 results specify a baseline-dependent rule for tetanus and separate analysis sets for the two vaccine responses and for adverse events.
+
+> Catalog note · Table 10 of the European Medicines Agency assessment of Adtralza identifies study LP0162-1341 (ECZTRA 5). It reports one fewer tralokinumab recipient and one fewer responder for tetanus than the posted trial results. Both sources describe the same experiment. The enrollment setting comes from the baseline table of NCT03562377.
 
 Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
 
@@ -11414,7 +11460,7 @@ Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#c
 
 Registry results · Posted results, outcome measure 6, endoscopic remission at week 52
 
-> Catalog note · PMID 35691323 reports the clinical and safety outcomes. The posted endoscopy result uses baseline score eligibility and lists adalimumab first.
+> Catalog note · PMID 35691323 reports the clinical and safety outcomes. The posted endoscopy result uses baseline score eligibility and lists adalimumab first. The baseline table reports enrollment in 18 countries. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy)
 
@@ -11462,7 +11508,7 @@ Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 
 Registry results · Posted results, outcome measure 7, mucosal healing at week 48
 
-> Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct.
+> Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct. The baseline table reports enrollment in twelve countries. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 
@@ -11528,7 +11574,7 @@ Questions · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-cou
 
 Registry results · Posted results, primary outcome 1, initial cutoff and confidence interval
 
-> Catalog note · The 27 participants previously given conventional therapy are included in the 34 treated by the initial cutoff. The registry has additional later analyses. See PMID 32374962 for the clinical report.
+> Catalog note · The 27 participants previously given conventional therapy are included in the 34 treated by the initial cutoff. The registry has additional later analyses. See PMID 32374962 for the clinical report. The baseline table reports enrollment in Europe and the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
 
@@ -11550,7 +11596,7 @@ Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
 
 Registry results · Posted results, primary outcome 2, initial cutoff and confidence interval
 
-> Catalog note · The 27 participants previously given conventional therapy are included in the 34 treated by the initial cutoff. The registry has additional later analyses. See PMID 32374962 for the clinical report.
+> Catalog note · The 27 participants previously given conventional therapy are included in the 34 treated by the initial cutoff. The registry has additional later analyses. See PMID 32374962 for the clinical report. The baseline table reports enrollment in Europe and the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
 
@@ -11814,7 +11860,9 @@ Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 
 Registry results · Posted primary outcome, full analysis set, 8 May 2020 cutoff
 
-> Catalog note · The posted outcomes include the 2020 primary analysis and longer safety follow-up. The FDA reanalysis and the published trial are from the same study.
+> Catalog note · The posted outcomes include the 2020 primary analysis and longer safety follow-up. The FDA reanalysis and the published trial are from the same study. The initial REACH3 publication reports randomization at 149 centers in 28 countries.
+
+> Checked against · [REACH3 randomized population](https://doi.org/10.1056/NEJMoa2033122)
 
 Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
 
@@ -11836,7 +11884,9 @@ Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
 
 Registry results · Posted secondary outcome, best overall response at cycle 7 day 1, May 2020 cutoff
 
-> Catalog note · The posted outcomes include the 2020 primary analysis and longer safety follow-up. The FDA reanalysis and the published trial are from the same study.
+> Catalog note · The posted outcomes include the 2020 primary analysis and longer safety follow-up. The FDA reanalysis and the published trial are from the same study. The initial REACH3 publication reports randomization at 149 centers in 28 countries.
+
+> Checked against · [REACH3 randomized population](https://doi.org/10.1056/NEJMoa2033122)
 
 Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
 
@@ -13516,7 +13566,9 @@ Abstract and regulatory review · Abstract and CADTH clinical review, Table 14, 
 
 > [Source notice](https://www.nejm.org/doi/full/10.1056/NEJMx240003) · The 2024 correction fixes the last author’s surname and initials in print. Trial results are unchanged.
 
-> Catalog note · Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study.
+> Catalog note · Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study. PEGASUS took place in 11 countries.
+
+> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30)
 
 Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 
@@ -13538,6 +13590,10 @@ Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 
 Registry results · Registry outcome 1, week 16 estimates
 
+> Catalog note · PEGASUS took place in 11 countries.
+
+> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30)
+
 Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 
 [Measurement index and dictionary terms](MEASURES.md#pegasus-hgb)
@@ -13558,6 +13614,10 @@ Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 
 Registry results · Registry outcome 3, week 16 estimates
 
+> Catalog note · PEGASUS took place in 11 countries.
+
+> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30)
+
 Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 
 [Measurement index and dictionary terms](MEASURES.md#pegasus-reticulocytes)
@@ -13577,6 +13637,10 @@ Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 [PEGASUS](SOURCES.md#nct03500549) · PEGASUS-PNH · [NCT03500549](https://clinicaltrials.gov/study/NCT03500549?tab=results)
 
 Registry results · Registry outcome 4, week 16 estimates
+
+> Catalog note · PEGASUS took place in 11 countries.
+
+> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30)
 
 Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 
@@ -13618,6 +13682,10 @@ Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-c
 
 Registry results · Registry primary outcome, Full Analysis and difference in LS means
 
+> Catalog note · The FDA review lists study centers in 18 countries. The number of listed centers is not a count of participants or of centers contributing to any particular outcome.
+
+> Checked against · [FDA integrated review, ALPHA trial summary](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218037Orig1s000IntegratedR.pdf#page=32)
+
 Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
 
 [Measurement index and dictionary terms](MEASURES.md#alpha-blood)
@@ -13637,6 +13705,10 @@ Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-c
 [ALPHA](SOURCES.md#nct04469465) · ALPHA-PNH · [NCT04469465](https://clinicaltrials.gov/study/NCT04469465?tab=results)
 
 Registry results · Registry outcome 16, C3d PNH type 3 cells, class-specific denominators and Full Analysis
+
+> Catalog note · The FDA review lists study centers in 18 countries. The number of listed centers is not a count of participants or of centers contributing to any particular outcome.
+
+> Checked against · [FDA integrated review, ALPHA trial summary](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218037Orig1s000IntegratedR.pdf#page=32)
 
 Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
 
@@ -13678,6 +13750,10 @@ Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 
 Registry results · Registry primary outcome 1, full analysis and marginal difference
 
+> Catalog note · APPLY-PNH enrolled participants at 39 sites in 12 countries.
+
+> Checked against · [Iptacopan trial report, study populations](https://doi.org/10.1056/NEJMoa2308695)
+
 Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 
 [Measurement index and dictionary terms](MEASURES.md#apply-estimate)
@@ -13717,6 +13793,10 @@ Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 [APPOINT-PNH](SOURCES.md#nct04820530) · APPOINT-PNH · [NCT04820530](https://clinicaltrials.gov/study/NCT04820530?tab=results)
 
 Registry results · Registry primary outcome 1, definition and full analysis
+
+> Catalog note · APPOINT-PNH enrolled participants at 12 sites in eight countries.
+
+> Checked against · [Iptacopan trial report, study populations](https://doi.org/10.1056/NEJMoa2308695)
 
 Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 
@@ -14090,6 +14170,8 @@ Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
 
 Registry results · Registry outcome 2, final group in part 2
 
+> Catalog note · The baseline table reports enrollment in Denmark, the Netherlands, Sweden and the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 Questions · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
 
 [Measurement index and dictionary terms](MEASURES.md#gen501-response)
@@ -14109,6 +14191,8 @@ Questions · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
 [SIRIUS](SOURCES.md#nct01985126) · NCT01985126 · [NCT01985126](https://clinicaltrials.gov/study/NCT01985126?tab=results)
 
 Registry results · Registry outcome 1, second reporting group
+
+> Catalog note · The baseline table reports enrollment in Canada, Spain and the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 Questions · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
 
@@ -14422,6 +14506,8 @@ Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup) ·
 
 Registry results · Registry outcome 2, Complete Response, Partial Response and Not Evaluable
 
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#carnk-registry)
@@ -14705,18 +14791,18 @@ Questions · [Counting helper cells and testing their function](ATLAS.md#follicl
 <a id="aid-early"></a>
 ### aid-early · Germinal centers, switching and variable-region change
 
-**The report described very large germinal centers alongside absent class switching and somatic hypermutation in the cases studied.** Qualitative human findings in the abstract.
+**The study found very large germinal centers and little induced switching. In the selected B-cell comparison, variable-region changes ranged from 0–0.9% of bases in patients and 2.6–6.3% in controls.** Table 3 gives clone counts by participant. The ranges are across people. Two of five patients had no changes in the sequences examined.
 
 - Human genetic and immunologic report with separate animal work · People with the recessive form of hyper-IgM syndrome attributed to AID deficiency · Lymph node and B-cell compartment
 - Index · Inborn antibody deficiency · Cell or tissue assay · Multiple readouts · Human cells or tissue
-- Comparison — Findings in the reported recessive form
-- Denominator — Human cases in the report. The abstract gives no patient count by assay.
-- Window — Diagnostic characterization
-- Limits — The general description cannot be applied to every later genotype. Only the human observations are included here.
+- Comparison — Patient findings versus comparison tissue and control B cells, with a separate analysis for each readout
+- Denominator — 18 patients from 12 families, diagnosed at ages 1–13 years. The switching assay included 15 patients. Variable-region analysis of selected B cells compared five patients with three controls. Tissue came from three patients.
+- Window — Clinical characterization and laboratory comparisons on available samples
+- Limits — The tissue, antibody production and sequencing results come from overlapping subsets. Some sequences carried changes even in this early report. The comparison concerns a selected region and cell population.
 
 [Revy 2000](SOURCES.md#11007475) · AID-ORIGINAL · [PMID 11007475](https://pubmed.ncbi.nlm.nih.gov/11007475/)
 
-Abstract · Abstract, three abnormalities in the human cases
+Article and tables · Results, Tables 1–3 and Figure 4, human observations
 
 Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
 
@@ -16851,18 +16937,22 @@ Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
 <a id="neonatal-panel"></a>
 ### neonatal-panel · Cell counts and stimulated cytokine responses by later RSV illness
 
-**No clear association was reported for the innate cell counts or for production of TNF-α, IL-12p70, IL-10 or IFN-α after stimulation.** No group contrasts or intervals for the RSV comparison in the abstract.
+**The authors found no clear association of the primary respiratory outcome with the stimulated cytokine panel. Initial differences in two cell counts were no longer clear after adjustment.** The unadjusted comparisons for monocytes and eosinophils each had P = .05. No interval for an adjusted between-group difference in the cytokine panel was identified.
 
 - Prospective cohort with neonatal immune measurements · Infants in a healthy birth cohort · Whole blood
 - Index · Community cohort · Response linked to later events · Multiple readouts · Blood or serum
-- Comparison — Infants with vs without a later symptomatic RSV lower respiratory illness
-- Denominator — 291 infants in the cohort, including 41 who later met the respiratory definition. Per-assay sample counts were unavailable in the abstract.
+- Comparison — Blood measurements at one month by subsequent symptomatic RSV lower respiratory illness
+- Denominator — 402 families consented. Of those, 47 missed a visit and 64 lacked usable measurements for technical reasons. The analysis compared 41 infants with RSV lower respiratory illness and 250 without.
 - Window — Blood measured at one month
-- Limits — This comparison uses respiratory follow-up. The separate IL-10 difference in the same infants concerned atopic dermatitis.
+- Limits — Blood measurements were available for 291/402 infants. A separate result for physician-attended RSV illness used a different case definition, as did the dermatitis analysis.
 
 [Belderbos 2012](SOURCES.md#22092594) · PMID-22092594 · [PMID 22092594](https://pubmed.ncbi.nlm.nih.gov/22092594/)
 
-Abstract · Abstract, Methods and Results, last respiratory comparison
+Abstract and dissertation evidence · Journal abstract and dissertation chapter 7, cohort flow, Figures 2–3 and Results
+
+> Catalog note · Chapter 7 of M. E. Belderbos’s Utrecht dissertation covers this study. It reports the same 291 infants, 45 cases of dermatitis and 41 cases of RSV lower respiratory illness. Its methods and tables supply the denominators, surveillance period and secondary analyses. The journal abstract and chapter give different levels of detail for the dermatitis contrast.
+
+> Checked against · [Utrecht dissertation record](https://researchinformation.umcutrecht.nl/en/publications/neonatal-innate-immunity-a-translational-perspective/)
 
 Follow-up · [Blood at one month and later respiratory illness](FOLLOWUP.md#first-month)
 
@@ -17012,7 +17102,7 @@ Questions · [Cell mixture and activity across visits](ATLAS.md#cll-time-windows
 
 Registry results · Registered results, outcome 2, week 48.
 
-> Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct.
+> Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct. The baseline table reports enrollment in twelve countries. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 
@@ -17034,7 +17124,7 @@ Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 
 Registry results · Registered results, outcome 3, week 48.
 
-> Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct.
+> Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct. The baseline table reports enrollment in twelve countries. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 
@@ -17798,6 +17888,8 @@ Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses
 
 Registry results · Serious events, infection term, EG001 then EG000
 
+> Catalog note · The baseline table reports enrollment in multiple countries and regions. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
 [Clostridioides difficile](EVENTS.md#c-difficile) · Reported finding
@@ -17879,6 +17971,8 @@ Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinica
 [ADRN-09](SOURCES.md#nct03389893) · ADRN-09 · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893?tab=results)
 
 Registry results · Other adverse events, furuncle, EG000 then EG001
+
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
@@ -19122,6 +19216,10 @@ Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
 
 Article and tables · Table 2, cumulative canakinumab columns, infection rows
 
+> Catalog note · The CLUSTER trial involved centers in 16 countries. Subgroup analyses need not represent all centers.
+
+> Checked against · [CLUSTER trial description](https://ard.bmj.com/content/79/10/1362)
+
 Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
 [Broad groupings of infections](EVENTS.md#mixed) · Reported finding
@@ -19150,6 +19248,10 @@ Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
 Article and tables · Table 2, cumulative canakinumab columns, infection rows
 
+> Catalog note · The CLUSTER trial involved centers in 16 countries. Subgroup analyses need not represent all centers.
+
+> Checked against · [CLUSTER trial description](https://ard.bmj.com/content/79/10/1362)
+
 Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
 [Broad groupings of infections](EVENTS.md#mixed) · Reported finding
@@ -19177,6 +19279,10 @@ Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 [De Benedetti 2018](SOURCES.md#29768139) · NCT02059291 · [PMID 29768139](https://pubmed.ncbi.nlm.nih.gov/29768139/)
 
 Article and tables · Table 2, cumulative canakinumab columns, infection rows
+
+> Catalog note · The CLUSTER trial involved centers in 16 countries. Subgroup analyses need not represent all centers.
+
+> Checked against · [CLUSTER trial description](https://ard.bmj.com/content/79/10/1362)
 
 Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
@@ -21331,7 +21437,7 @@ Questions · [Antibody concentration and function](ATLAS.md#antibody-function) �
 
 - Multicenter prospective cohort on antibody replacement · People with common variable immunodeficiency or X-linked agammaglobulinemia in specialist care · Clinical follow-up
 - Index · Inborn disorder · Lung · Symptomatic illness · Clinical assessment · Syndrome without specified cause · Established immune alteration · Within-person change
-- Comparison — Before and after replacement and by trough antibody during care
+- Comparison — Pneumonia during follow-up by diagnosis, with a separate comparison before and after starting replacement
 - Denominator — 201 with CVID and 101 with XLA in the Italian replacement cohort
 - Window — Five years
 - Limits — The before-and-after percentages and the later five-year counts cover different periods. Overlap with the major complication groups precludes counting them twice. Changes in care also affected follow-up.
@@ -23922,6 +24028,8 @@ Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
 Registry results · Other adverse events, EG000 versus EG003 and EG001 versus EG002
 
+> Catalog note · The baseline table reports enrollment in ten countries. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 Clinical setting · [Hereditary angioedema with C1 inhibitor deficiency](SETTINGS.md#angioedema)
 
 [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
@@ -23947,6 +24055,8 @@ Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 [Recombinant C1 inhibitor study](SOURCES.md#nct02247739) · NCT02247739 · [NCT02247739](https://clinicaltrials.gov/study/NCT02247739?tab=results)
 
 Registry results · Other adverse events, nasopharyngitis, EG000–EG002
+
+> Catalog note · The baseline table reports enrollment in eight countries. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 Clinical setting · [Hereditary angioedema with C1 inhibitor deficiency](SETTINGS.md#angioedema)
 
@@ -25607,18 +25717,22 @@ Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
 <a id="neonatal-rsv"></a>
 ### neonatal-rsv · RSV lower respiratory illness with symptoms and a positive respiratory test
 
-**41 of 291 infants (14%) met the illness definition. The paper found no clear association with the earlier cell counts or stimulated cytokine measurements.** The abstract gives no interval for this association.
+**41/291 (14%) met the symptom and respiratory test definition. There was no clear association with the earlier cytokine panel for that outcome. The chapter separately reports 22 infants with a physician-attended RSV infection.** No overall contrast interval for the primary panel comparison was identified. The chapter describes a secondary association for one cytokine using the physician-visit definition.
 
 - Prospective cohort with neonatal immune measurements · Infants in a healthy birth cohort · Respiratory symptoms with nose or throat sampling
 - Index · Community cohort · Airway · Symptomatic illness · Clinical and laboratory criteria · Viral · Earlier immune marker · Marker-defined groups
 - Comparison — Illness according to earlier whole-blood measurements
-- Denominator — 291 infants with neonatal measurements
-- Window — Infant follow-up after the one-month assessment. Exact surveillance end for this outcome is unclear in the abstract.
-- Limits — The group result cannot exclude smaller differences. The study assessed a narrower syndrome than all reported colds and used other measures at a different age.
+- Denominator — 291 infants with blood measurements at one month. The primary analysis compared 41 cases with 250 other infants.
+- Window — Symptom diaries and respiratory testing through the first year of life. Blood was collected at one month.
+- Limits — A medical visit and the study’s lower respiratory symptom criteria select different groups. The 22 and 41 counts cannot be added. The primary comparison does not exclude smaller differences.
 
 [Belderbos 2012](SOURCES.md#22092594) · PMID-22092594 · [PMID 22092594](https://pubmed.ncbi.nlm.nih.gov/22092594/)
 
-Abstract · Abstract, Methods and Results
+Abstract and dissertation evidence · Journal abstract and dissertation chapter 7, Clinical outcomes, Table 1 and Figures 2–3
+
+> Catalog note · Chapter 7 of M. E. Belderbos’s Utrecht dissertation covers this study. It reports the same 291 infants, 45 cases of dermatitis and 41 cases of RSV lower respiratory illness. Its methods and tables supply the denominators, surveillance period and secondary analyses. The journal abstract and chapter give different levels of detail for the dermatitis contrast.
+
+> Checked against · [Utrecht dissertation record](https://researchinformation.umcutrecht.nl/en/publications/neonatal-innate-immunity-a-translational-perspective/)
 
 Clinical setting · [Immune measurements at birth or in infancy](SETTINGS.md#newborn-response)
 
@@ -26898,7 +27012,9 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 Registry results · Registry, serious adverse events, four terms beginning with herpes zoster
 
-> Catalog note · The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts.
+> Catalog note · The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts. The parent study included centers in 28 countries. Assay subsets can have narrower geographic coverage.
+
+> Checked against · [ZOE-HSCT, study design](https://pmc.ncbi.nlm.nih.gov/articles/PMC8828160/)
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
@@ -27013,6 +27129,10 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 [V212-011](SOURCES.md#nct01254630) · V212-011 · [NCT01254630](https://clinicaltrials.gov/study/NCT01254630?tab=results)
 
 Registry results · Registry, primary outcome, solid tumor groups and efficacy analysis
+
+> Catalog note · The parent trial enrolled at 329 centers in 40 countries. The solid tumor analysis is one part of that trial.
+
+> Checked against · [Primary trial report, Methods](https://pubmed.ncbi.nlm.nih.gov/31399378/)
 
 Clinical setting · [Immune intervention during cancer care](SETTINGS.md#malignancy)
 
@@ -30686,7 +30806,7 @@ Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
 
 Registry results · Posted results, participant flow and other adverse events, Upper respiratory tract infection
 
-> Catalog note · The trial article is PMID 33744356. Use the individual registered outcomes for exact responder definitions. The placebo group has 108 assigned and 107 in the adverse-event table.
+> Catalog note · The trial article is PMID 33744356. Use the individual registered outcomes for exact responder definitions. The placebo group has 108 assigned and 107 in the adverse-event table. The baseline table reports enrollment in Canada and the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
@@ -31296,7 +31416,9 @@ Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
 
 Registry results · Posted adverse events, other events, cytomegalovirus infection reactivation
 
-> Catalog note · The posted outcomes include the 2020 primary analysis and longer safety follow-up. The FDA reanalysis and the published trial are from the same study.
+> Catalog note · The posted outcomes include the 2020 primary analysis and longer safety follow-up. The FDA reanalysis and the published trial are from the same study. The initial REACH3 publication reports randomization at 149 centers in 28 countries.
+
+> Checked against · [REACH3 randomized population](https://doi.org/10.1056/NEJMoa2033122)
 
 Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 
@@ -31894,7 +32016,9 @@ Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
 
 Registry results · Posted outcome 12, clinical signs of CMV infection, safety set
 
-> Catalog note · The same participants appear in the journal analyses. Outcome 12 corresponds to the CMV clinical sign and any BK event categories in the two-year report.
+> Catalog note · The same participants appear in the journal analyses. Outcome 12 corresponds to the CMV clinical sign and any BK event categories in the two-year report. TRANSFORM recruited at 186 centers in 42 countries.
+
+> Checked against · [TRANSFORM, study design](https://pmc.ncbi.nlm.nih.gov/articles/PMC6050928/)
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
 
@@ -31946,7 +32070,9 @@ Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
 
 Registry results · Posted outcome 12, any BKV infection, safety set
 
-> Catalog note · The same participants appear in the journal analyses. Outcome 12 corresponds to the CMV clinical sign and any BK event categories in the two-year report.
+> Catalog note · The same participants appear in the journal analyses. Outcome 12 corresponds to the CMV clinical sign and any BK event categories in the two-year report. TRANSFORM recruited at 186 centers in 42 countries.
+
+> Checked against · [TRANSFORM, study design](https://pmc.ncbi.nlm.nih.gov/articles/PMC6050928/)
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
 
@@ -32632,6 +32758,10 @@ Questions · [A changing repertoire in blood and tissue](ATLAS.md#prostate-clone
 
 Registry results · Registry adverse events, Other, upper respiratory tract infection, RCP columns
 
+> Catalog note · PEGASUS took place in 11 countries.
+
+> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30)
+
 Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
 
 [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
@@ -32657,6 +32787,10 @@ Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 [ALPHA](SOURCES.md#nct04469465) · ALPHA-PNH · [NCT04469465](https://clinicaltrials.gov/study/NCT04469465?tab=results)
 
 Registry results · Registry adverse events, Other, urinary tract infection, TP1 columns
+
+> Catalog note · The FDA review lists study centers in 18 countries. The number of listed centers is not a count of participants or of centers contributing to any particular outcome.
+
+> Checked against · [FDA integrated review, ALPHA trial summary](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218037Orig1s000IntegratedR.pdf#page=32)
 
 Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
 
@@ -32710,6 +32844,10 @@ Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-c
 
 Registry results · Registry adverse events, Other, upper respiratory tract infection, first two groups
 
+> Catalog note · APPLY-PNH enrolled participants at 39 sites in 12 countries.
+
+> Checked against · [Iptacopan trial report, study populations](https://doi.org/10.1056/NEJMoa2308695)
+
 Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
 
 [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
@@ -32735,6 +32873,10 @@ Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 [APPOINT-PNH](SOURCES.md#nct04820530) · APPOINT-PNH · [NCT04820530](https://clinicaltrials.gov/study/NCT04820530?tab=results)
 
 Registry results · Registry adverse events, Other, upper respiratory tract infection
+
+> Catalog note · APPOINT-PNH enrolled participants at 12 sites in eight countries.
+
+> Checked against · [Iptacopan trial report, study populations](https://doi.org/10.1056/NEJMoa2308695)
 
 Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
 
@@ -33178,6 +33320,8 @@ Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
 
 Registry results · Registry adverse events, Other, upper respiratory tract infection, final group in part 2
 
+> Catalog note · The baseline table reports enrollment in Denmark, the Netherlands, Sweden and the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
 
 [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
@@ -33203,6 +33347,8 @@ Questions · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
 [SIRIUS](SOURCES.md#nct01985126) · NCT01985126 · [NCT01985126](https://clinicaltrials.gov/study/NCT01985126?tab=results)
 
 Registry results · Registry adverse events, Other, upper respiratory tract infection, second reporting group
+
+> Catalog note · The baseline table reports enrollment in Canada, Spain and the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
 
@@ -33393,6 +33539,8 @@ Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup) ·
 [CAR-NK registry](SOURCES.md#nct03056339) · NCT03056339 · [NCT03056339](https://clinicaltrials.gov/study/NCT03056339?tab=results)
 
 Registry results · Registry adverse events, Other, infections and infestations row
+
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 Clinical setting · [CD19-directed natural killer cell therapy](SETTINGS.md#car-nk)
 
@@ -40765,18 +40913,18 @@ Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 <a id="graft-cmv-diversity"></a>
 ### graft-cmv-diversity · Association of clinical history with receptor diversity
 
-**Older age and CMV seropositivity, particularly with infection or reactivation, were associated with lower diversity.** No contrast interval reported in the abstract.
+**Clonality increased more in older recipients and in those with CMV infection or reactivation. The latter difference in change was +0.06 on a scale from 0 to 1 after accounting for donor and recipient CMV antibody status.** P = .043 for first-year CMV history. In a separate model adjusting for antibody status, the coefficient for recipients older than 20 years versus younger recipients was +0.08 (P = .026). Table 3 provides no contrast intervals.
 
 - Observational analysis of receptor diversity in recipients surviving to the one-year assessment · Allogeneic transplant recipients with full donor chimerism at one year and their donors · T-cell repertoire
 - Index · Acquired dysfunction · Clonal composition · Blood or serum
-- Comparison — One-year repertoire in relation to age and CMV status or history
-- Denominator — 116 transplant recipients with their donors
-- Window — At one year, with earlier donor comparison
-- Limits — The abstract provides no prospective threshold or effect size. A different sampling year or paper alone cannot establish independence between transplant cohorts.
+- Comparison — Change in clonality from donor before grafting to recipient at one year, by age and clinical history
+- Denominator — 116 recipients with full donor chimerism and no sign of relapse at one year. Donor age was available for 106. There were 43/116 recipients with CMV infection or reactivation in the first year.
+- Window — Donor before transplantation, recipient at one year, CMV history during the intervening year
+- Limits — Higher clonality means less diversity. The baseline sample was from the donor. The one-year comparison selects survivors, and earlier clinical events may have changed their repertoire.
 
 [Buhler 2020](SOURCES.md#31772297) · PMID-31772297 · [PMID 31772297](https://pubmed.ncbi.nlm.nih.gov/31772297/)
 
-Abstract · Abstract, results
+Author manuscript · Patients and methods, Parameters influencing repertoire reconstitution, Figure 2 and Tables 1–3
 
 Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
@@ -41482,7 +41630,9 @@ Questions · [Counting vaccine responders](ATLAS.md#zoster-responders) · [Who c
 
 Regulatory review · FDA clinical review, efficacy summary for Zoster-002, paragraph on 184 confirmed cases
 
-> Catalog note · The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts.
+> Catalog note · The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts. The parent study included centers in 28 countries. Assay subsets can have narrower geographic coverage.
+
+> Checked against · [ZOE-HSCT, study design](https://pmc.ncbi.nlm.nih.gov/articles/PMC8828160/)
 
 [Earlier record · P04-P2](INVENTORY.md#p04-p2)
 
@@ -41999,7 +42149,7 @@ Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 <a id="icu-regulatory-first"></a>
 ### icu-regulatory-first · Fraction of T cells with regulatory features
 
-**The fraction of CD4 T cells with regulatory features was higher in patients than in healthy donors. Within intensive care it was higher in patients who went on to develop infection.** P = .018 for comparison with donors. In the serial patient analysis, P = .012 between outcome groups and P = .025 for time. No contrast interval extracted.
+**The authors reported a higher fraction of CD4 T cells with regulatory features than in healthy donors at days 6–10. The serial comparison within intensive care also found a higher fraction in patients who went on to develop infection.** P = .018 in the comparison across visits with healthy donors. In the serial patient analysis, P = .012 between outcome groups and P = .025 for time. No contrast interval extracted.
 
 - Single-center prospective cohort with serial cell phenotyping · Critically ill people in a teaching hospital intensive care unit · Blood
 - Index · Acquired dysfunction · Cell abundance · Blood or serum
@@ -42010,7 +42160,7 @@ Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 
 [Conway Morris 2013](SOURCES.md#23756248) · PMID-23756248 · [PMID 23756248](https://pubmed.ncbi.nlm.nih.gov/23756248/)
 
-Article and tables · Methods, Recruitment, Regulatory T-cells and Figure 1A
+Article and tables · Abstract for the donor comparison at days 6–10. Methods, Recruitment, Regulatory T-cells and Figure 1A for the serial analyses.
 
 Follow-up · [A cell fraction that changed during intensive care](FOLLOWUP.md#icu-changing-fraction)
 

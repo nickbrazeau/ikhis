@@ -48,6 +48,9 @@ function checkPages() {
         all(".source-limit").length===C.get(r.id).sections.filter(s=>s.source_limit).length,"chapter notes "+r.id);
     }
     for (const [name,expected] of [
+      ["support=includes",q=>members(q).some(o=>o.access==="Abstract")],
+      ["support=none",q=>members(q).every(o=>o.access!=="Abstract")],
+      ["support=includes&pairAccess=beyond",q=>members(q).some(o=>o.access==="Abstract") && !q.focus.abstract_arms.length],
       ["pairAccess=abstract",q=>q.focus.abstract_arms.length>0],
       ["pairAccess=both",q=>q.focus.abstract_arms.length===2],
       ["pairAccess=beyond",q=>!q.focus.abstract_arms.length],

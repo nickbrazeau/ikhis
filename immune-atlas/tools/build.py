@@ -1271,12 +1271,19 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
                     " | " + (" · ".join(link("SOURCES.md", key, "PMID " + key)
                                          for key in r["corrections"]) or "—") + " |"]
     abstract = [q for q in questions.values() if q["abstract_arms"]]
-    out += ["", anchor("abstract-arms"), "## Questions relying on abstracts", "",
-            f"For {len(abstract)} of {len(questions)} questions, at least one arm draws entirely on abstracts. "
-            f"Both arms draw entirely on abstracts in {sum(len(q['abstract_arms']) == 2 for q in abstract)} questions. "
-            "The count uses the access recorded for each observation. A result excerpt or a registry "
-            "table can supply other evidence without providing a full article.", "",
-            "| Family | Question | Arm supported by abstracts alone |", "|---|---|---|"]
+    mixed = sum(any(obs[k]["access"] == "Abstract" for k in q["observations"])
+                for q in questions.values())
+    out += ["", anchor("abstract-arms"), "## How much depends on abstracts?", "",
+            f"{mixed} of {len(questions)} questions include at least one observation read only in an abstract. "
+            f"The other {len(questions) - mixed} have a source beyond the abstract for every observation.", ""]
+    if abstract:
+        out += [f"In {len(abstract)} questions, at least one arm draws entirely on abstracts. "
+                f"Both arms do so in {sum(len(q['abstract_arms']) == 2 for q in abstract)} questions.", "",
+                "| Family | Question | Arm supported by abstracts alone |", "|---|---|---|"]
+    else:
+        out += ["Every question has evidence beyond the abstract in each arm. The two highlighted results "
+                "can still include an abstract-only observation. A table, figure, results excerpt or registry "
+                "record can support a finding even when the full article was unavailable."]
     for q in abstract:
         out += ["| " + q["family"] + " | " + link("ATLAS.md", q["id"], q["name"]) +
                 " | " + " and ".join(q["abstract_arms"]) + " |"]

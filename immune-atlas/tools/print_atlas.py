@@ -495,10 +495,13 @@ class Book:
         page.para(f"Of {len(self.Q)} questions, {len(self.Q)-links['HOST only']-links['Clinical only']} "
                   "include evidence from both arms. These relationships describe study design. "
                   "They do not grade certainty, verify mediation or establish causation.", SERIF, 10.7, after=8)
-        page.para(f"Abstracts alone support {n} observation readings across the collection. "
-                  f"{a} of {len(self.S)} report records have abstract-only access. "
-                  "Individual observations can have a different reading depth from their source. "
-                  "A missing confidence interval or event count stays unknown.", SANS, 9.9, SUB)
+        limited = sum(any(self.O[k]["access"] == "Abstract" for k in q["observations"])
+                      for q in self.Q.values())
+        selected = sum(bool(q["focus"]["abstract_arms"]) for q in self.Q.values())
+        page.para(f"Abstracts alone support {n} observations across {limited} questions. "
+                  f"{selected} highlighted pairs include an abstract-only result. We read "
+                  f"{a} of {len(self.S)} sources only in abstract. Individual results can have "
+                  "a different reading depth from their source.", SANS, 9.9, SUB)
         self.store(page)
         self.family_index()
 
@@ -1532,14 +1535,12 @@ class Book:
                "trial. Use the actual outcome and comparator to distinguish detection, symptoms, "
                "progression and recovery. An immune measurement taken after illness begins can reflect "
                "the illness itself.", SANS, 10.35, after=7)
-        p.para("Results keep the units, time window and uncertainty available in the cited reading. "
-               "When a group was never tested, its outcome remains unknown. No observed events and "
-               "an unreported event count have different meanings. This edition does not pool estimates "
-               "or grade individual risk.", SANS, 10.35, after=13)
+        p.para("Results retain the units, time window and reported uncertainty. A missing event count "
+               "is unknown. Zero means the authors observed no events. This edition does not pool "
+               "estimates or grade individual risk.", SANS, 10.35, after=13)
         p.para("How much of each report was read?", SERIF, 15.6, after=6)
-        p.para("These labels describe the material used for extraction. They do not grade study quality. "
-               "A report can supply several results with different reading depths. Check the source "
-               "line on the observation before citing a number.", SANS, 10.35, after=8)
+        p.para("These counts describe reading depth. Check the source line for each result. "
+               "Two results from one paper can rely on different material.", SANS, 10.35, after=8)
         for label, count in Counter(s["access"] for s in self.S.values()).most_common():
             p.pair(f"{count:,}", label, col=49, size=9.9, after=3.6)
         p.rule(pad=9)

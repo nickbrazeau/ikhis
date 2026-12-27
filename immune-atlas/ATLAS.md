@@ -10,7 +10,7 @@ Selected human studies. Independent clinical review is pending. This edition is 
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 850 source records, 169 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 850 source records, 165 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -2248,7 +2248,7 @@ Related questions · [Airflow early and late in an allergic response](#allergen-
 
 Evidence · [Induced surface HLA-DR on three blood cell populations](EVIDENCE.md#neonatal-display) · [Interferon-γ RNA response in cord blood cells](EVIDENCE.md#ureca-transcript) · [Stimulated IL-10 response by later dermatitis status](EVIDENCE.md#neonatal-stimulus) · [Cell counts and stimulated cytokine responses by later RSV illness](EVIDENCE.md#neonatal-panel)
 
-**PATHOGEN** — An earlier RNA measurement correlated with the number of reported colds in one cohort. In another, 41 infants had symptomatic, laboratory-supported RSV illness. The investigators found no clear association with the blood measurements studied there.
+**PATHOGEN** — At birth, one RNA measurement correlated with the subsequent count of reported colds. In a separate cohort, 41 infants met the study definition for RSV lower respiratory illness during the first year. The stimulated blood panel at one month showed no clear association with that primary endpoint.
 
 Evidence · [Number of reported upper respiratory illnesses in the first year](EVIDENCE.md#ureca-colds) · [Respiratory virus detected at illness and routine visits](EVIDENCE.md#ureca-visits) · [RSV lower respiratory illness with symptoms and a positive respiratory test](EVIDENCE.md#neonatal-rsv)
 
@@ -2267,7 +2267,7 @@ Shared study labels · PMID-22092594 · URECA-STLOUIS
 
 Follow-up · [Cord blood and the first year of life](FOLLOWUP.md#ureca) · [Blood at one month and later respiratory illness](FOLLOWUP.md#first-month)
 
-**Individual follow-up** — The birth association concerned the number of reported colds. The one-month measurements showed no clear association with the narrower RSV definition. The IL-10 finding concerned later dermatitis, a different outcome in the second cohort.
+**Individual follow-up** — The birth and one-month comparisons used different outcomes. Even within the second cohort, a physician visit selected a different group from the lower respiratory symptom definition. A result for the visit outcome cannot be transferred to all 41 primary cases.
 
 **Limits** — The participants, ages, readouts and case definitions differ. Neither analysis estimates how changing an infant’s measurement would change clinical illness. Neither establishes an individual prediction rule.
 
@@ -3348,7 +3348,7 @@ Supporting context · [Monocyte HLA-DR abundance at the first sample](EVIDENCE.m
 
 **Two results in detail** · [Group results only](FOLLOWUP.md#gm-illness)
 
-- **HOST** · [Participants with normalization of monocyte HLA-DR](EVIDENCE.md#gm-expression) · [Meisel 2009](SOURCES.md#19590022) · Abstract and linked dissertations
+- **HOST** · [Participants with normalization of monocyte HLA-DR](EVIDENCE.md#gm-expression) · [Meisel 2009](SOURCES.md#19590022) · Abstract and dissertation evidence
 - **PATHOGEN** · [Participants with a secondary infection after study entry](EVIDENCE.md#gm-people) · [Zimmer 2019](SOURCES.md#dnb-1202043739) · Doctoral dissertation
 
 The trial showed more marker recovery during treatment. A later chart review counted infections from enrollment, so illness could start before recovery was known.
@@ -3961,7 +3961,7 @@ Changes in variable regions were documented in a sequenced subset. Recurrent inf
 
 Shared study labels · AID-SIBLINGS · HIGM4-SERIES
 
-**Related observations** — Class switching changes the antibody constant region. A count of variable-region changes addresses a different process. The original AID series described loss of both. The later family limits how far that description travels.
+**Related observations** — Class switching changes the antibody constant region. A count of variable-region changes addresses a different process. In the early AID series, both were markedly reduced. Some later families retained more sequence variation despite little switching.
 
 **Limits** — The reports differ in molecular diagnosis, sequencing denominator and cell selection. A changed sequence need not encode a better-binding antibody. None of these assays linked a mutation count to later protection.
 
@@ -5461,7 +5461,7 @@ Shared study labels · NCT01084252
 
 **Shared trial** — Randomization compared two care regimens. Even the monotherapy group received corticosteroid premedication. Changes common to both groups cannot isolate the antibody effect.
 
-**Limits** — A tumor response, a change in cell composition and an infection report have different ascertainment. The summaries do not show individual mediation or infection equivalence. Its two reports share denominators and event counts. The UK study does not isolate an effect of dexamethasone.
+**Limits** — A tumor response, a change in cell composition and an infection report have different ascertainment. The summaries do not show individual mediation or infection equivalence. The overlapping UK reports agree on 107 participants and 31 episodes but differ on how many people were affected, 24 versus 25. The UK study does not isolate an effect of dexamethasone.
 
 Dictionary · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Isatuximab](DICTIONARY.md#drug.isatuximab) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Methylprednisolone](DICTIONARY.md#drug.methylprednisolone) · [T-cell receptor clonality](DICTIONARY.md#read.clonality) · [Objective tumor response](DICTIONARY.md#read.tumor-response)
 
@@ -6377,9 +6377,9 @@ The lower confidence limit for the binding response cleared the prespecified mar
 
 Shared study labels · NCT03562377
 
-**Shared trial** — A margin of 25 percentage points permits appreciable differences. The observed intervals narrow that range but still allow lower response rates. The registry and paper describe the same trial.
+**Shared trial** — A margin of 25 percentage points permits appreciable differences. The observed intervals narrow that range but still allow lower response rates. The registry and regulatory assessment differ by one tetanus responder and one participant. Both describe ECZTRA 5.
 
-**Limits** — The respiratory events were collected nonsystematically. They do not measure clinical protection against either vaccine target. No registered comparison here links an individual antibody result to a later event. The registry used a different active comparator and denominators. It did not link illness to vaccine responses.
+**Limits** — The trial collected respiratory events nonsystematically. They do not measure protection against either vaccine target. The observational BioDay registry used a different comparator and person-time denominator. Neither comparison links an individual antibody result to a later event.
 
 Dictionary · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Tralokinumab (anti-IL-13)](DICTIONARY.md#pt.tralokinumab) · [Toxoid immunization](DICTIONARY.md#pt.toxoid) · [Meningococcal vaccination](DICTIONARY.md#pt.meningococcal) · [Non-inferiority comparison](DICTIONARY.md#da.non-inferiority-comparison)
 
@@ -9466,7 +9466,7 @@ Related questions · [Thymic output after early surgery](#thymic-selection) · [
 
 Evidence · [Cytokine secretion and division of blood cells during sepsis](EVIDENCE.md#icu-secretion-division) · [T-cell division in the presence of a myeloid population](EVIDENCE.md#icu-myeloid-assay)
 
-**PATHOGEN** — The first study linked entry tests to a combined endpoint of death or a second infection. Other cohorts related cell fractions to hospital-acquired illness. In the UK study the combined classification at entry did not clearly separate later cases.
+**PATHOGEN** — The first study linked entry tests to a combined endpoint of death or a second infection. Other cohorts related cell fractions to hospital-acquired illness. In the four-center UK INFECT study, the combined classification at entry did not clearly separate later cases.
 
 Evidence · [Second infection or death after enrollment with severe sepsis](EVIDENCE.md#icu-combined-course) · [Hospital-acquired infection by the course of the blood-cell fraction](EVIDENCE.md#icu-myeloid-illness) · [Infections during single-center follow-up](EVIDENCE.md#icu-regulatory-first-cases) · [Confirmed and clinically likely secondary infections](EVIDENCE.md#infect-outcomes) · [Regulatory T cells among CD4 cells before a secondary infection](EVIDENCE.md#infect-treg) · [Secondary infection by a combined classification at enrollment](EVIDENCE.md#infect-early) · [Secondary infection by the same combined classification later in admission](EVIDENCE.md#infect-later)
 
@@ -9487,7 +9487,7 @@ Follow-up · [Entry measurements and a combined outcome](FOLLOWUP.md#critical-co
 
 **Individual follow-up** — The ability of cells to suppress a response, their abundance, and the date of testing are distinct. A result based on later specimens can differ from an admission comparison.
 
-**Limits** — The functional assays and the UK follow-up involved different patients. Some whole-stay profiles include measurements after clinical change. Nine early infections were omitted from one marker analysis.
+**Limits** — The functional assays and the two UK studies involved different groups. Some whole-stay profiles include measurements after clinical change. The INFECT marker analysis excluded nine early infections.
 
 Dictionary · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) · [Suppressive function](DICTIONARY.md#read.inhibit) · [Regulatory T-cell fraction](DICTIONARY.md#read.regulatory-share) · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
 

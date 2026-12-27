@@ -216,8 +216,11 @@ N Engl J Med · [PMID 23190222](https://pubmed.ncbi.nlm.nih.gov/23190222/) · [D
 
 ClinicalTrials.gov · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893?tab=results) · Registry results
 
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 - Study · ADRN-09 · [Lesional transepidermal water loss](EVIDENCE.md#p03-h1) · [Participants with a furuncle](EVIDENCE.md#p03-p8) · [Surface Staphylococcus aureus abundance](EVIDENCE.md#dermatitis-burden) · [Basal water loss on skin without a visible lesion](EVIDENCE.md#adrn-intact) · [Area under the water-loss curve during a surface challenge](EVIDENCE.md#adrn-curve)
 - Participant groups · Adults (registry baseline)
+- Reported setting · United States
 - Registered studies · [NCT03389893](#reg-nct03389893)
 
 <a id="nct02635776"></a>
@@ -301,8 +304,13 @@ Gut Microbes · [PMID 42999039](https://pubmed.ncbi.nlm.nih.gov/42999039/) · [D
 
 ClinicalTrials.gov · [NCT04469465](https://clinicaltrials.gov/study/NCT04469465?tab=results) · Registry results
 
+> Catalog note · The FDA review lists study centers in 18 countries. The number of listed centers is not a count of participants or of centers contributing to any particular outcome.
+
+> Checked against · [FDA integrated review, ALPHA trial summary](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218037Orig1s000IntegratedR.pdf#page=32)
+
 - Study · ALPHA-PNH · [Change in hemoglobin](EVIDENCE.md#alpha-blood) · [Change in the percentage with detectable C3 fragments on type III PNH red cells](EVIDENCE.md#alpha-c3) · [Participants with a nonserious urinary tract infection report](EVIDENCE.md#alpha-uti)
 - Participant groups · Adults (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT04469465](#reg-nct04469465)
 
 <a id="24295807"></a>
@@ -451,8 +459,13 @@ PLoS One · [PMID 30596666](https://pubmed.ncbi.nlm.nih.gov/30596666/) · [DOI](
 
 ClinicalTrials.gov · [NCT04558918](https://clinicaltrials.gov/study/NCT04558918?tab=results) · Registry results
 
+> Catalog note · APPLY-PNH enrolled participants at 39 sites in 12 countries.
+
+> Checked against · [Iptacopan trial report, study populations](https://doi.org/10.1056/NEJMoa2308695)
+
 - Study · APPLY-PNH · [Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion](EVIDENCE.md#apply-estimate) · [Participants with nonserious upper respiratory infection](EVIDENCE.md#apply-airway)
 - Participant groups · Adults (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT04558918](#reg-nct04558918)
 
 <a id="nct04820530"></a>
@@ -462,8 +475,13 @@ ClinicalTrials.gov · [NCT04558918](https://clinicaltrials.gov/study/NCT04558918
 
 ClinicalTrials.gov · [NCT04820530](https://clinicaltrials.gov/study/NCT04820530?tab=results) · Registry results
 
+> Catalog note · APPOINT-PNH enrolled participants at 12 sites in eight countries.
+
+> Checked against · [Iptacopan trial report, study populations](https://doi.org/10.1056/NEJMoa2308695)
+
 - Study · APPOINT-PNH · [Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion](EVIDENCE.md#appoint-estimate) · [Participants with nonserious upper respiratory infection](EVIDENCE.md#appoint-airway)
 - Participant groups · Adults (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT04820530](#reg-nct04820530)
 
 <a id="35193873"></a>
@@ -576,8 +594,13 @@ Ann Rheum Dis · [PMID 35922124](https://pubmed.ncbi.nlm.nih.gov/35922124/) · [
 
 ClinicalTrials.gov · [NCT04447417](https://clinicaltrials.gov/study/NCT04447417?tab=results) · Registry results
 
+> Catalog note · The linked supplement reports enrollment at two sites. Its safety table identifies six adolescents and 20 adults in each cohort. These are observed groups. Individual measurements can have fewer participants.
+
+> Checked against · [BALISTAD supplement, study design and Table III](https://prod-dcd-datasets-public-files-eu-west-1.s3.eu-west-1.amazonaws.com/582bbd14-2e68-4292-a9a1-fa77e596ca0f)
+
 - Study · NCT04447417 · [Absolute change in basal water loss at two types of site](EVIDENCE.md#bali-basal) · [Relative change in water loss after a surface challenge](EVIDENCE.md#bali-challenge)
-- Reported setting · Multi-country
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Canada and the United States
 - Registered studies · [NCT04447417](#reg-nct04447417) · [EUDRACT-2020-000314-15](#reg-eudract-2020-000314-15)
 
 <a id="38714197"></a>
@@ -781,10 +804,15 @@ N Engl J Med · [PMID 19064627](https://pubmed.ncbi.nlm.nih.gov/19064627/) · [D
 
 **Low neonatal Toll-like receptor 4-mediated interleukin-10 production is associated with subsequent atopic dermatitis.**
 
-Clin Exp Allergy · [PMID 22092594](https://pubmed.ncbi.nlm.nih.gov/22092594/) · [DOI](https://doi.org/10.1111/j.1365-2222.2011.03857.x) · Abstract
+Clin Exp Allergy · [PMID 22092594](https://pubmed.ncbi.nlm.nih.gov/22092594/) · [DOI](https://doi.org/10.1111/j.1365-2222.2011.03857.x) · [Reviewed copy](https://www.academia.edu/22081015/Low_neonatal_Toll_like_receptor_4_mediated_interleukin_10_production_is_associated_with_subsequent_atopic_dermatitis) · Abstract and dissertation evidence
+
+> Catalog note · Chapter 7 of M. E. Belderbos’s Utrecht dissertation covers this study. It reports the same 291 infants, 45 cases of dermatitis and 41 cases of RSV lower respiratory illness. Its methods and tables supply the denominators, surveillance period and secondary analyses. The journal abstract and chapter give different levels of detail for the dermatitis contrast.
+
+> Checked against · [Utrecht dissertation record](https://researchinformation.umcutrecht.nl/en/publications/neonatal-innate-immunity-a-translational-perspective/)
 
 - Study · PMID-22092594 · [Stimulated IL-10 response by later dermatitis status](EVIDENCE.md#neonatal-stimulus) · [RSV lower respiratory illness with symptoms and a positive respiratory test](EVIDENCE.md#neonatal-rsv) · [Cell counts and stimulated cytokine responses by later RSV illness](EVIDENCE.md#neonatal-panel)
 - Participant groups · Infants and toddlers (study description)
+- Reported setting · Netherlands
 - PubMed age headings · Infant
 
 <a id="31152476"></a>
@@ -1198,9 +1226,11 @@ Blood · [PMID 22294731](https://pubmed.ncbi.nlm.nih.gov/22294731/) · [DOI](htt
 
 **Genetic T-cell receptor diversity at 1 year following allogeneic hematopoietic stem cell transplantation.**
 
-Leukemia · [PMID 31772297](https://pubmed.ncbi.nlm.nih.gov/31772297/) · [DOI](https://doi.org/10.1038/s41375-019-0654-y) · Abstract
+Leukemia · [PMID 31772297](https://pubmed.ncbi.nlm.nih.gov/31772297/) · [DOI](https://doi.org/10.1038/s41375-019-0654-y) · [Reviewed copy](https://scispace.com/pdf/genetic-t-cell-receptor-diversity-at-1-year-following-1pi32vlhrp.pdf) · Author manuscript
 
 - Study · PMID-31772297 · [Association of clinical history with receptor diversity](EVIDENCE.md#graft-cmv-diversity)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults, Older adults (study description)
+- Reported setting · Switzerland
 - PubMed age headings · Adolescent · Adult · Aged · Child · Child, Preschool · Infant · Infant, Newborn · Middle Aged · Young Adult
 
 <a id="21955319"></a>
@@ -1354,8 +1384,11 @@ Sci Immunol · [PMID 38640252](https://pubmed.ncbi.nlm.nih.gov/38640252/) · [DO
 
 ClinicalTrials.gov · [NCT03056339](https://clinicaltrials.gov/study/NCT03056339?tab=results) · Registry results
 
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 - Study · NCT03056339 · [Day 30 tumor response categories](EVIDENCE.md#carnk-registry) · [Participants with the nonserious adverse-event term for infections and infestations](EVIDENCE.md#carnk-registered-events)
 - Participant groups · Adults, Older adults (registry baseline)
+- Reported setting · United States
 - Registered studies · [NCT03056339](#reg-nct03056339)
 
 <a id="16584360"></a>
@@ -1635,8 +1668,13 @@ Am J Gastroenterol · [PMID 19319128](https://pubmed.ncbi.nlm.nih.gov/19319128/)
 
 ClinicalTrials.gov · [NCT02059291](https://clinicaltrials.gov/study/NCT02059291?tab=results) · Registry results
 
+> Catalog note · The CLUSTER trial involved centers in 16 countries. Subgroup analyses need not represent all centers.
+
+> Checked against · [CLUSTER trial description](https://ard.bmj.com/content/79/10/1362)
+
 - Study · NCT02059291 · [Resolution of the initial flare without a new flare during the randomized period](EVIDENCE.md#fmf-control) · [Resolution of the initial flare without a new flare during the randomized period](EVIDENCE.md#mkd-control) · [Resolution of the initial flare without a new flare during the randomized period](EVIDENCE.md#traps-control)
 - Participant groups · Children and adolescents, Adults, Older adults (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT02059291](#reg-nct02059291)
 
 <a id="25141276"></a>
@@ -1737,8 +1775,11 @@ Gut · [PMID 26893500](https://pubmed.ncbi.nlm.nih.gov/26893500/) · [DOI](https
 
 ClinicalTrials.gov · [NCT01912456](https://clinicaltrials.gov/study/NCT01912456?tab=results) · Registry results
 
+> Catalog note · The baseline table reports enrollment in ten countries. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 - Study · NCT01912456 · [Participants with reported upper respiratory tract infection and nasopharyngitis](EVIDENCE.md#hae-respiratory)
 - Participant groups · Children and adolescents, Adults, Older adults (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT01912456](#reg-nct01912456)
 
 <a id="37421943"></a>
@@ -2276,8 +2317,13 @@ Sci Immunol · [PMID 35089814](https://pubmed.ncbi.nlm.nih.gov/35089814/) · [DO
 
 N Engl J Med · [PMID 29768139](https://pubmed.ncbi.nlm.nih.gov/29768139/) · [DOI](https://doi.org/10.1056/nejmoa1706314) · [Reviewed copy](https://orbi.uliege.be/bitstream/2268/233446/1/nejmoa1706314.pdf) · Article and tables
 
+> Catalog note · The CLUSTER trial involved centers in 16 countries. Subgroup analyses need not represent all centers.
+
+> Checked against · [CLUSTER trial description](https://ard.bmj.com/content/79/10/1362)
+
 - Study · NCT02059291 · [Infections and serious infections during active treatment](EVIDENCE.md#fmf-infections) · [Infections and serious infections during active treatment](EVIDENCE.md#mkd-infections) · [Infections and serious infections during active treatment](EVIDENCE.md#traps-infections)
 - Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Young Adult
 - Registered studies · [NCT02059291](#reg-nct02059291)
 
@@ -2767,10 +2813,11 @@ J Virol · [PMID 32321817](https://pubmed.ncbi.nlm.nih.gov/32321817/) · [DOI](h
 
 ClinicalTrials.gov · [NCT03562377](https://clinicaltrials.gov/study/NCT03562377?tab=results) · Registry results
 
-> Catalog note · The trial article is PMID 33744356. Use the individual registered outcomes for exact responder definitions. The placebo group has 108 assigned and 107 in the adverse-event table.
+> Catalog note · The trial article is PMID 33744356. Use the individual registered outcomes for exact responder definitions. The placebo group has 108 assigned and 107 in the adverse-event table. The baseline table reports enrollment in Canada and the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 - Study · NCT03562377 · [Participants meeting the tetanus antibody criterion](EVIDENCE.md#tralo-tetanus) · [Participants with a meningococcal IgG response](EVIDENCE.md#tralo-mening) · [Upper respiratory tract infection in the nonserious adverse-event table](EVIDENCE.md#tralo-urti)
 - Participant groups · Adults (registry baseline)
+- Reported setting · Canada and the United States
 - Registered studies · [NCT03562377](#reg-nct03562377)
 
 <a id="24374533"></a>
@@ -3442,8 +3489,11 @@ J Clin Immunol · [PMID 35947323](https://pubmed.ncbi.nlm.nih.gov/35947323/) · 
 
 ClinicalTrials.gov · [NCT00574288](https://clinicaltrials.gov/study/NCT00574288?tab=results) · Registry results
 
+> Catalog note · The baseline table reports enrollment in Denmark, the Netherlands, Sweden and the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 - Study · NCT00574288 · [Overall myeloma response](EVIDENCE.md#gen501-response) · [Participants with a nonserious upper respiratory tract infection report](EVIDENCE.md#gen501-airway)
 - Participant groups · Adults, Older adults (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT00574288](#reg-nct00574288)
 
 <a id="12023174"></a>
@@ -4131,10 +4181,13 @@ N Engl J Med · [PMID 33730455](https://pubmed.ncbi.nlm.nih.gov/33730455/) · [D
 
 > [Source notice](https://www.nejm.org/doi/full/10.1056/NEJMx240003) · The 2024 correction fixes the last author’s surname and initials in print. Trial results are unchanged.
 
-> Catalog note · Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study.
+> Catalog note · Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study. PEGASUS took place in 11 countries.
+
+> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30)
 
 - Study · PEGASUS-PNH · [Trial-defined transfusion avoidance](EVIDENCE.md#pegasus-transfusion)
 - Participant groups · Adults (study description)
+- Reported setting · Multi-country
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
 - Registered studies · [NCT03500549](#reg-nct03500549)
 
@@ -6316,8 +6369,11 @@ MMWR Morb Mortal Wkly Rep · [PMID 28704351](https://pubmed.ncbi.nlm.nih.gov/287
 
 ClinicalTrials.gov · [NCT00267046](https://clinicaltrials.gov/study/NCT00267046?tab=results) · Registry results
 
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 - Study · NCT00267046 · [Median maximum mouth pain score on a scale from 0 to 10, higher worse](EVIDENCE.md#pal-pain)
 - Participant groups · Children and adolescents, Adults (registry baseline)
+- Reported setting · United States
 - Registered studies · [NCT00267046](#reg-nct00267046)
 
 <a id="31131994"></a>
@@ -6401,7 +6457,7 @@ Vaccine · [PMID 29042204](https://pubmed.ncbi.nlm.nih.gov/29042204/) · [DOI](h
 
 **Granulocyte-macrophage colony-stimulating factor to reverse sepsis-associated immunosuppression: a double-blind, randomized, placebo-controlled multicenter trial.**
 
-Am J Respir Crit Care Med · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/) · [DOI](https://doi.org/10.1164/rccm.200903-0363oc) · Abstract and linked dissertations
+Am J Respir Crit Care Med · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/) · [DOI](https://doi.org/10.1164/rccm.200903-0363oc) · Abstract and dissertation evidence
 
 > Catalog note · The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants.
 
@@ -6455,12 +6511,15 @@ J Immunol · [PMID 12193745](https://pubmed.ncbi.nlm.nih.gov/12193745/) · [DOI]
 
 **Tralokinumab does not impact vaccine-induced immune responses: Results from a 30-week, randomized, placebo-controlled trial in adults with moderate-to-severe atopic dermatitis.**
 
-J Am Acad Dermatol · [PMID 33744356](https://pubmed.ncbi.nlm.nih.gov/33744356/) · [DOI](https://doi.org/10.1016/j.jaad.2021.03.032) · Abstract
+J Am Acad Dermatol · [PMID 33744356](https://pubmed.ncbi.nlm.nih.gov/33744356/) · [DOI](https://doi.org/10.1016/j.jaad.2021.03.032) · [Reviewed copy](https://www.ema.europa.eu/en/documents/assessment-report/adtralza-epar-public-assessment-report_en.pdf) · Abstract and regulatory review
 
 > [Source notice](https://clinicaltrials.gov/study/NCT03562377?tab=results) · The abstract gives a simplified responder definition. The posted ECZTRA 5 results specify a baseline-dependent rule for tetanus and separate analysis sets for the two vaccine responses and for adverse events.
 
+> Catalog note · Table 10 of the European Medicines Agency assessment of Adtralza identifies study LP0162-1341 (ECZTRA 5). It reports one fewer tralokinumab recipient and one fewer responder for tetanus than the posted trial results. Both sources describe the same experiment. The enrollment setting comes from the baseline table of NCT03562377.
+
 - Study · NCT03562377 · [Trial finding for two prespecified noninferiority comparisons](EVIDENCE.md#tralo-trial-summary)
 - Participant groups · Adults (study description)
+- Reported setting · Canada and the United States
 - PubMed age headings · Adult · Middle Aged · Young Adult
 - Registered studies · [NCT03562377](#reg-nct03562377)
 
@@ -6949,10 +7008,11 @@ PLoS One · [PMID 20442853](https://pubmed.ncbi.nlm.nih.gov/20442853/) · [DOI](
 
 ClinicalTrials.gov · [NCT01818492](https://clinicaltrials.gov/study/NCT01818492?tab=results) · Registry results
 
-> Catalog note · The 27 participants previously given conventional therapy are included in the 34 treated by the initial cutoff. The registry has additional later analyses. See PMID 32374962 for the clinical report.
+> Catalog note · The 27 participants previously given conventional therapy are included in the 34 treated by the initial cutoff. The registry has additional later analyses. See PMID 32374962 for the clinical report. The baseline table reports enrollment in Europe and the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 - Study · NCT01818492 · [Overall response after prior treatment](EVIDENCE.md#ema-previous) · [Overall response in the initial treated group](EVIDENCE.md#ema-all)
 - Participant groups · Infants and toddlers, Children and adolescents (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT01818492](#reg-nct01818492)
 
 <a id="nct00329784"></a>
@@ -7360,8 +7420,13 @@ N Engl J Med · [PMID 38477987](https://pubmed.ncbi.nlm.nih.gov/38477987/) · [D
 
 ClinicalTrials.gov · [NCT03500549](https://clinicaltrials.gov/study/NCT03500549?tab=results) · Registry results
 
+> Catalog note · PEGASUS took place in 11 countries.
+
+> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30)
+
 - Study · PEGASUS-PNH · [Change in hemoglobin](EVIDENCE.md#pegasus-hgb) · [Change in absolute reticulocyte count](EVIDENCE.md#pegasus-reticulocytes) · [Change in LDH](EVIDENCE.md#pegasus-ldh) · [Participants with a nonserious upper respiratory infection report](EVIDENCE.md#pegasus-airway)
 - Participant groups · Adults, Older adults (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT03500549](#reg-nct03500549)
 
 <a id="42842170"></a>
@@ -7787,10 +7852,13 @@ Eur Respir J · [PMID 40210411](https://pubmed.ncbi.nlm.nih.gov/40210411/) · [D
 
 ClinicalTrials.gov · [NCT03112603](https://clinicaltrials.gov/study/NCT03112603?tab=results) · Registry results
 
-> Catalog note · The posted outcomes include the 2020 primary analysis and longer safety follow-up. The FDA reanalysis and the published trial are from the same study.
+> Catalog note · The posted outcomes include the 2020 primary analysis and longer safety follow-up. The FDA reanalysis and the published trial are from the same study. The initial REACH3 publication reports randomization at 149 centers in 28 countries.
+
+> Checked against · [REACH3 randomized population](https://doi.org/10.1056/NEJMoa2033122)
 
 - Study · REACH3 · [Investigator response at the week 24 visit](EVIDENCE.md#reach3-visit) · [Investigator response at any visit through week 24](EVIDENCE.md#reach3-best) · [Nonserious CMV reactivation over extended observation](EVIDENCE.md#reach3-reactivation)
 - Participant groups · Adults (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT03112603](#reg-nct03112603)
 
 <a id="38364841"></a>
@@ -7813,8 +7881,11 @@ Lancet · [PMID 38364841](https://pubmed.ncbi.nlm.nih.gov/38364841/) · [DOI](ht
 
 ClinicalTrials.gov · [NCT02247739](https://clinicaltrials.gov/study/NCT02247739?tab=results) · Registry results
 
+> Catalog note · The baseline table reports enrollment in eight countries. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 - Study · NCT02247739 · [Participants with nasopharyngitis](EVIDENCE.md#hae-rhinitis)
 - Participant groups · Children and adolescents, Adults, Older adults (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT02247739](#reg-nct02247739)
 
 <a id="32678530"></a>
@@ -7875,9 +7946,10 @@ Clin Immunol · [PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/) · [D
 
 **Activation-induced cytidine deaminase (AID) deficiency causes the autosomal recessive form of the Hyper-IgM syndrome (HIGM2).**
 
-Cell · [PMID 11007475](https://pubmed.ncbi.nlm.nih.gov/11007475/) · [DOI](https://doi.org/10.1016/s0092-8674%2800%2900079-9) · Abstract
+Cell · [PMID 11007475](https://pubmed.ncbi.nlm.nih.gov/11007475/) · [DOI](https://doi.org/10.1016/s0092-8674%2800%2900079-9) · [Reviewed copy](https://openaccess.hacettepe.edu.tr/bitstreams/428e0cc8-cfed-4a2c-937c-b56b7d0cb3ec/download) · Article and tables
 
 - Study · AID-ORIGINAL · [Germinal centers, switching and variable-region change](EVIDENCE.md#aid-early)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
 - PubMed age headings · Adolescent · Child · Child, Preschool · Infant
 
 <a id="31127812"></a>
@@ -8580,10 +8652,11 @@ Blood Adv · [PMID 39047210](https://pubmed.ncbi.nlm.nih.gov/39047210/) · [DOI]
 
 ClinicalTrials.gov · [NCT03464136](https://clinicaltrials.gov/study/NCT03464136?tab=results) · Registry results
 
-> Catalog note · PMID 35691323 reports the clinical and safety outcomes. The posted endoscopy result uses baseline score eligibility and lists adalimumab first.
+> Catalog note · PMID 35691323 reports the clinical and safety outcomes. The posted endoscopy result uses baseline score eligibility and lists adalimumab first. The baseline table reports enrollment in 18 countries. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 - Study · NCT03464136 · [Remission by a low endoscopic score](EVIDENCE.md#seavue-scope)
 - Participant groups · Adults (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT03464136](#reg-nct03464136)
 
 <a id="22560445"></a>
@@ -8876,8 +8949,11 @@ Transplantation · [PMID 10868622](https://pubmed.ncbi.nlm.nih.gov/10868622/) ·
 
 ClinicalTrials.gov · [NCT01985126](https://clinicaltrials.gov/study/NCT01985126?tab=results) · Registry results
 
+> Catalog note · The baseline table reports enrollment in Canada, Spain and the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 - Study · NCT01985126 · [Overall myeloma response](EVIDENCE.md#sirius-response) · [Participants with a nonserious upper respiratory tract infection report](EVIDENCE.md#sirius-airway)
 - Participant groups · Adults, Older adults (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT01985126](#reg-nct01985126)
 
 <a id="12905468"></a>
@@ -9091,10 +9167,11 @@ Hum Vaccin Immunother · [PMID 34406911](https://pubmed.ncbi.nlm.nih.gov/3440691
 
 ClinicalTrials.gov · [NCT03107793](https://clinicaltrials.gov/study/NCT03107793?tab=results) · Registry results
 
-> Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct.
+> Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct. The baseline table reports enrollment in twelve countries. This describes the trial as a whole. Individual analyses may use smaller groups.
 
 - Study · NCT03107793 · [No visible ulcer in any assessed ileal or colonic segment](EVIDENCE.md#stardust-ulcers) · [Excluding early withdrawals for endoscopic response](EVIDENCE.md#stardust-observed) · [Last observation carried forward for endoscopic response](EVIDENCE.md#stardust-carried)
 - Participant groups · Adults (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT03107793](#reg-nct03107793)
 
 <a id="42319091"></a>
@@ -9454,10 +9531,13 @@ Clin Infect Dis · [PMID 23487390](https://pubmed.ncbi.nlm.nih.gov/23487390/) ·
 
 ClinicalTrials.gov · [NCT01950819](https://clinicaltrials.gov/study/NCT01950819?tab=results) · Registry results
 
-> Catalog note · The same participants appear in the journal analyses. Outcome 12 corresponds to the CMV clinical sign and any BK event categories in the two-year report.
+> Catalog note · The same participants appear in the journal analyses. Outcome 12 corresponds to the CMV clinical sign and any BK event categories in the two-year report. TRANSFORM recruited at 186 centers in 42 countries.
+
+> Checked against · [TRANSFORM, study design](https://pmc.ncbi.nlm.nih.gov/articles/PMC6050928/)
 
 - Study · TRANSFORM · [Clinical signs of CMV in the two-year registry results](EVIDENCE.md#transform-cmv-signs) · [Any BK virus infection at two years](EVIDENCE.md#transform-bk-any)
 - Participant groups · Adults (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT01950819](#reg-nct01950819)
 
 <a id="eudract-2011-003243-21"></a>
@@ -9544,8 +9624,13 @@ J Clin Immunol · [PMID 24789743](https://pubmed.ncbi.nlm.nih.gov/24789743/) · 
 
 ClinicalTrials.gov · [NCT01254630](https://clinicaltrials.gov/study/NCT01254630?tab=results) · Registry results
 
+> Catalog note · The parent trial enrolled at 329 centers in 40 countries. The solid tumor analysis is one part of that trial.
+
+> Checked against · [Primary trial report, Methods](https://pubmed.ncbi.nlm.nih.gov/31399378/)
+
 - Study · V212-011 · [Incidence of confirmed zoster in the solid tumor population](EVIDENCE.md#v212-cancer-illness)
 - Participant groups · Adults (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT01254630](#reg-nct01254630) · [EUDRACT-2010-023156-89](#reg-eudract-2010-023156-89)
 
 <a id="37267804"></a>
@@ -9568,8 +9653,11 @@ J Crit Care · [PMID 37267804](https://pubmed.ncbi.nlm.nih.gov/37267804/) · [DO
 
 Ann Intern Med · [PMID 20855800](https://pubmed.ncbi.nlm.nih.gov/20855800/) · [DOI](https://doi.org/10.7326/0003-4819-153-6-201009210-00003) · Abstract
 
+> Catalog note · The enrollment setting comes from the baseline table of NCT00267046.
+
 - Study · NCT00267046 · [Cumulative occurrence of moderate or worse oral mucositis](EVIDENCE.md#pal-sarcoma)
 - Participant groups · Children and adolescents, Adults (registry baseline)
+- Reported setting · United States
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Young Adult
 - Registered studies · [NCT00267046](#reg-nct00267046)
 
@@ -9731,8 +9819,11 @@ J Infect Dis · [PMID 29106590](https://pubmed.ncbi.nlm.nih.gov/29106590/) · [D
 
 ClinicalTrials.gov · [NCT02497469](https://clinicaltrials.gov/study/NCT02497469?tab=results) · Registry results
 
+> Catalog note · The baseline table reports enrollment in multiple countries and regions. This describes the trial as a whole. Individual analyses may use smaller groups.
+
 - Study · VARSITY · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3) · [Mayo endoscopic subscore 0 or 1](EVIDENCE.md#varsity-scope) · [Clinical remission by the complete Mayo score](EVIDENCE.md#varsity-remission) · [Clinical remission after discontinuing oral corticosteroids](EVIDENCE.md#varsity-withdrawal)
 - Participant groups · Adults (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT02497469](#reg-nct02497469) · [EUDRACT-2015-000939-33](#reg-eudract-2015-000939-33)
 
 <a id="nct01981616"></a>
@@ -10604,10 +10695,13 @@ Charité – Universitätsmedizin Berlin · [DNB-1202043739](https://d-nb.info/1
 
 ClinicalTrials.gov · [NCT01610414](https://clinicaltrials.gov/study/NCT01610414?tab=results) · [Reviewed copy](https://www.fda.gov/media/151234/download#page=9) · Registry results
 
-> Catalog note · The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts.
+> Catalog note · The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts. The parent study included centers in 28 countries. Assay subsets can have narrower geographic coverage.
+
+> Checked against · [ZOE-HSCT, study design](https://pmc.ncbi.nlm.nih.gov/articles/PMC8828160/)
 
 - Study · ZOE-HSCT · [Geometric mean anti-gE antibody concentration](EVIDENCE.md#p04-h1) · [Laboratory and committee confirmation among cases](EVIDENCE.md#zoe-review) · [Serious reports under selected zoster terms](EVIDENCE.md#zoe-serious)
 - Participant groups · Adults (registry baseline)
+- Reported setting · Multi-country
 - Registered studies · [NCT01610414](#reg-nct01610414) · [EUDRACT-2012-000138-20](#reg-eudract-2012-000138-20)
 
 <a id="nct00920218"></a>

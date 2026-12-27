@@ -217,11 +217,11 @@ Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
 
 **Earlier measurement** · PMID-22092594
 
-**Who and when** — A cohort of 291 infants had neonatal blood measurements. Subsequent follow-up identified 41 infants with the study’s RSV lower respiratory illness endpoint.
+**Who and when** — Of 402 consenting families, 291 contributed one-month blood measurements. The investigators followed respiratory symptoms through the first year of life. Forty-one infants met the primary RSV illness definition.
 
-**Finding** — The one-month cell counts and stimulated cytokine panel showed no clear association with later symptomatic RSV illness. The IL-10 comparison with dermatitis used a different outcome.
+**Finding** — The measured cell counts and stimulated cytokine responses showed no clear association with the primary respiratory outcome after adjustment. The IL-10 comparison with dermatitis concerned a different outcome.
 
-**Limits** — The abstract leaves the end of respiratory surveillance and contrast intervals unclear. The dermatitis finding should stay with that outcome.
+**Limits** — The chapter also reports 22 infants with physician-attended RSV illness. The definitions can overlap. A secondary association with visits does not establish an association with the primary outcome.
 
 - HOST · [Cell counts and stimulated cytokine responses by later RSV illness](EVIDENCE.md#neonatal-panel)
 - PATHOGEN · [RSV lower respiratory illness with symptoms and a positive respiratory test](EVIDENCE.md#neonatal-rsv) · Association reported here

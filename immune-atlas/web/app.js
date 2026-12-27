@@ -463,6 +463,8 @@ function populationTable() {
 }
 
 function coverage() {
+  const includesAbstract = entries.filter(q=>members(q).some(o=>o.access==="Abstract")).length;
+  const wholeArm = entries.filter(q=>q.abstract_arms.length).length;
   const counts = setFor(studies,"access").map(a=>[a, studies.filter(s=>s.access===a).length]);
   const mapped = new Set(observations.map(o=>o.prior).filter(Boolean));
   const qs = f => entries.filter(q=>q.family===f.id);
@@ -501,9 +503,13 @@ function coverage() {
       <a href="#questions?pairAccess=pending">${entries.filter(q=>q.focus.corrections.length).length} pairs</a>
       include a report with an unresolved correction.</p>
     <h2>How much depends on abstracts?</h2>
-    <p>In <a href="#questions?support=any">${entries.filter(q=>q.abstract_arms.length).length} questions</a>,
-      one or both arms draw only on abstracts. In <a href="#questions?support=both">${entries.filter(q=>q.abstract_arms.length===2).length} of these</a>,
-      this applies to both arms. Open a record to check whether we used an abstract, a result excerpt, an article or registry results.</p>
+    <p><a href="#questions?support=includes">${includesAbstract} questions</a> include at least one result read only in an abstract.
+      In the <a href="#questions?support=none">other ${entries.length-includesAbstract} questions</a>,
+      every observation has support beyond the abstract.</p>
+    <p>${wholeArm ? `In <a href="#questions?support=any">${wholeArm} questions</a>,
+      at least one arm relies entirely on abstracts.` :
+      "Every question includes evidence beyond the abstract in each arm. A highlighted result can still rely on an abstract alone."}
+      Check the individual observation to see whether we used a figure, table, result excerpt, article or registry record.</p>
     <h2>Who contributed to each family?</h2>
     <p>Select a count to see the reports. A report counts once per family and may include several groups.
       A subgroup analysis may include fewer people. Missing means this edition has no description for that field.

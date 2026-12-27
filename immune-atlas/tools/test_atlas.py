@@ -340,6 +340,20 @@ class AtlasTests(unittest.TestCase):
                 if self.sources[o["source"]].get("pending_correction"):
                     self.assertIn(o["source"], section["source_limit"])
 
+    def test_coverage_distinguishes_whole_questions_from_selected_pairs(self):
+        limited = [q for q in self.entries.values() if any(
+            self.obs[k]["access"] == "Abstract" for k in q["observations"])]
+        selected = [q for q in self.entries.values() if q["focus"]["abstract_arms"]]
+        self.assertGreater(len(limited), len(selected))
+        self.assertTrue(selected)
+        self.assertTrue(all(q in limited for q in selected))
+        text = self.markdown["COVERAGE.md"]
+        self.assertIn(f"{len(limited)} of {len(self.entries)} questions include at least one", text)
+        self.assertIn(f"{len(selected)} selections use at least one", text)
+        self.assertFalse(any(q["abstract_arms"] for q in self.entries.values()))
+        self.assertIn("Every question has evidence beyond the abstract in each arm", text)
+        self.assertNotIn("| Arm supported by abstracts alone |", text)
+
     def test_clinical_capture_and_selection_notes(self):
         for q in self.entries.values():
             ctx = [self.obs[k]["context"] for k in q["observations"] if self.obs[k]["arm"] == "PATHOGEN"]
@@ -586,8 +600,8 @@ class AtlasTests(unittest.TestCase):
                          (285, 1770, 850, 1134))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
                          {"HOST": 828, "PATHOGEN": 827, "CONTEXT": 115})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 169)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 253)
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 165)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 247)
         self.assertEqual(len(self.data["registrations"]), 254)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 324)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
@@ -826,6 +840,18 @@ class AtlasTests(unittest.TestCase):
         self.assertCountEqual(reports["28296257"], self.entries["gland-response"]["observations"])
         self.assertEqual(groups["TRACTISS"], ["28296257"])
 
+    def test_registry_setting_and_participant_evidence(self):
+        registries = [s for s in self.sources.values() if s["id"].startswith("NCT")]
+        for s in registries:
+            with self.subTest(source=s["id"]):
+                self.assertTrue(s["study_setting"])
+                self.assertTrue(s["population_groups"])
+        self.assertEqual(self.sources["NCT03562377"]["study_setting"], "Canada and the United States")
+        balistad = self.sources["NCT04447417"]
+        self.assertEqual(balistad["population_groups"], ["Children and adolescents", "Adults"])
+        self.assertIn("safety table", balistad["catalog_note"])
+        self.assertIn("Table III", balistad["checks"][0]["label"])
+
     def test_population_counts_use_reports_and_reported_participants(self):
         reports = build.family_sources("F02", self.entries, self.obs, self.sources)
         self.assertEqual(sum(r["id"] == "28296257" for r in reports), 1)
@@ -919,6 +945,21 @@ class AtlasTests(unittest.TestCase):
             self.assertIn(fragment, self.obs["vexas-japan-events"]["estimate"])
         for fragment in ("1.46–5.77", "P = .002", "P < .001"):
             self.assertIn(fragment, self.obs["sot-independent"]["uncertainty"])
+
+    def test_links_to_additional_analyses_preserve_differences(self):
+        trial = self.obs["tralo-trial-summary"]
+        self.assertEqual(trial["study"], self.obs["tralo-tetanus"]["study"])
+        self.assertEqual(trial["access"], "Abstract and regulatory review")
+        for fragment in ("79/86", "80/87"):
+            self.assertIn(fragment, trial["estimate"])
+        self.assertIn("Table 10", trial["locator"])
+        self.assertIn("physician-attended", self.obs["neonatal-rsv"]["estimate"])
+        self.assertIn("41/291", self.obs["neonatal-rsv"]["estimate"])
+        self.assertIn("22", self.obs["neonatal-rsv"]["estimate"])
+        self.assertIn("402", self.obs["neonatal-panel"]["denominator"])
+        self.assertIn("five patients", self.obs["aid-early"]["denominator"])
+        self.assertIn("6–10", self.obs["icu-regulatory-first"]["estimate"])
+        self.assertEqual(self.obs["xla-followup"]["role"], "Composite outcome")
 
     def test_full_text_error_labels_follow_figures(self):
         self.assertIn("SD", self.sources["41611123"]["catalog_note"])

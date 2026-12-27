@@ -65,7 +65,8 @@
     "pmc": "",
     "id": "11007475",
     "url": "https://pubmed.ncbi.nlm.nih.gov/11007475/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://openaccess.hacettepe.edu.tr/bitstreams/428e0cc8-cfed-4a2c-937c-b56b7d0cb3ec/download"
   },
   {
     "title": "Immune reconstitution after allogeneic marrow transplantation compared with blood stem cell transplantation.",
@@ -1188,7 +1189,7 @@
     "pmc": "",
     "id": "19590022",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19590022/",
-    "access": "Abstract and linked dissertations",
+    "access": "Abstract and dissertation evidence",
     "catalog_note": "The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants.",
     "checks": [
       {
@@ -1549,7 +1550,8 @@
     "pmc": "",
     "id": "20855800",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20855800/",
-    "access": "Abstract"
+    "access": "Abstract",
+    "catalog_note": "The enrollment setting comes from the baseline table of NCT00267046."
   },
   {
     "title": "Long-term cognitive impairment and functional disability among survivors of severe sepsis.",
@@ -1911,7 +1913,15 @@
     "pmc": "",
     "id": "22092594",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22092594/",
-    "access": "Abstract"
+    "access": "Abstract and dissertation evidence",
+    "reading": "https://www.academia.edu/22081015/Low_neonatal_Toll_like_receptor_4_mediated_interleukin_10_production_is_associated_with_subsequent_atopic_dermatitis",
+    "catalog_note": "Chapter 7 of M. E. Belderbos’s Utrecht dissertation covers this study. It reports the same 291 infants, 45 cases of dermatitis and 41 cases of RSV lower respiratory illness. Its methods and tables supply the denominators, surveillance period and secondary analyses. The journal abstract and chapter give different levels of detail for the dermatitis contrast.",
+    "checks": [
+      {
+        "label": "Utrecht dissertation record",
+        "url": "https://researchinformation.umcutrecht.nl/en/publications/neonatal-innate-immunity-a-translational-perspective/"
+      }
+    ]
   },
   {
     "title": "A phase III, randomized, placebo-controlled study of belimumab, a monoclonal antibody that inhibits B lymphocyte stimulator, in patients with systemic lupus erythematosus.",
@@ -4562,7 +4572,14 @@
     "id": "29768139",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29768139/",
     "access": "Article and tables",
-    "reading": "https://orbi.uliege.be/bitstream/2268/233446/1/nejmoa1706314.pdf"
+    "reading": "https://orbi.uliege.be/bitstream/2268/233446/1/nejmoa1706314.pdf",
+    "catalog_note": "The CLUSTER trial involved centers in 16 countries. Subgroup analyses need not represent all centers.",
+    "checks": [
+      {
+        "label": "CLUSTER trial description",
+        "url": "https://ard.bmj.com/content/79/10/1362"
+      }
+    ]
   },
   {
     "title": "Inactivated varicella zoster vaccine in autologous haemopoietic stem-cell transplant recipients: an international, multicentre, randomised, double-blind, placebo-controlled trial.",
@@ -5303,7 +5320,8 @@
     "pmc": "",
     "id": "31772297",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31772297/",
-    "access": "Abstract"
+    "access": "Author manuscript",
+    "reading": "https://scispace.com/pdf/genetic-t-cell-receptor-diversity-at-1-year-following-1pi32vlhrp.pdf"
   },
   {
     "title": "Febrile neutropenia and its associated hospitalization in breast cancer patients on docetaxel-containing regimen: A retrospective cohort study on duration of prophylactic GCSF administration.",
@@ -6191,7 +6209,13 @@
     "reading": "https://www.ncbi.nlm.nih.gov/books/NBK594399/table/t14a/",
     "notice": "The 2024 correction fixes the last author’s surname and initials in print. Trial results are unchanged.",
     "notice_url": "https://www.nejm.org/doi/full/10.1056/NEJMx240003",
-    "catalog_note": "Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study."
+    "catalog_note": "Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study. PEGASUS took place in 11 countries.",
+    "checks": [
+      {
+        "label": "NIHR assessment of PEGASUS, trial setting",
+        "url": "https://njl-admin.nihr.ac.uk/document/download/2039855#page=30"
+      }
+    ]
   },
   {
     "title": "Correlation of protection against varicella in a randomized Phase III varicella-containing vaccine efficacy trial in healthy infants.",
@@ -6216,9 +6240,11 @@
     "pmc": "",
     "id": "33744356",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33744356/",
-    "access": "Abstract",
+    "access": "Abstract and regulatory review",
     "notice": "The abstract gives a simplified responder definition. The posted ECZTRA 5 results specify a baseline-dependent rule for tetanus and separate analysis sets for the two vaccine responses and for adverse events.",
-    "notice_url": "https://clinicaltrials.gov/study/NCT03562377?tab=results"
+    "notice_url": "https://clinicaltrials.gov/study/NCT03562377?tab=results",
+    "reading": "https://www.ema.europa.eu/en/documents/assessment-report/adtralza-epar-public-assessment-report_en.pdf",
+    "catalog_note": "Table 10 of the European Medicines Agency assessment of Adtralza identifies study LP0162-1341 (ECZTRA 5). It reports one fewer tralokinumab recipient and one fewer responder for tetanus than the posted trial results. Both sources describe the same experiment. The enrollment setting comes from the baseline table of NCT03562377."
   },
   {
     "title": "Incidence and Risk of Infection Associated With Fingolimod in Patients With Multiple Sclerosis: A Systematic Review and Meta-Analysis of 8,448 Patients From 12 Randomized Controlled Trials.",
@@ -9964,7 +9990,8 @@
     "access": "Registry results",
     "url": "https://clinicaltrials.gov/study/NCT00267046?tab=results",
     "doi": "",
-    "pmc": ""
+    "pmc": "",
+    "catalog_note": "The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups."
   },
   {
     "id": "NCT00329784",
@@ -9986,7 +10013,8 @@
     "year": "",
     "doi": "",
     "pmc": "",
-    "access": "Registry results"
+    "access": "Registry results",
+    "catalog_note": "The baseline table reports enrollment in Denmark, the Netherlands, Sweden and the United States. This describes the trial as a whole. Individual analyses may use smaller groups."
   },
   {
     "id": "NCT00715104",
@@ -10033,7 +10061,14 @@
     "year": "",
     "doi": "",
     "pmc": "",
-    "access": "Registry results"
+    "access": "Registry results",
+    "catalog_note": "The parent trial enrolled at 329 centers in 40 countries. The solid tumor analysis is one part of that trial.",
+    "checks": [
+      {
+        "label": "Primary trial report, Methods",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31399378/"
+      }
+    ]
   },
   {
     "id": "NCT01405963",
@@ -10069,7 +10104,13 @@
     "doi": "",
     "pmc": "",
     "reading": "https://www.fda.gov/media/151234/download#page=9",
-    "catalog_note": "The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts."
+    "catalog_note": "The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts. The parent study included centers in 28 countries. Assay subsets can have narrower geographic coverage.",
+    "checks": [
+      {
+        "label": "ZOE-HSCT, study design",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8828160/"
+      }
+    ]
   },
   {
     "id": "NCT01818492",
@@ -10081,7 +10122,7 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results",
-    "catalog_note": "The 27 participants previously given conventional therapy are included in the 34 treated by the initial cutoff. The registry has additional later analyses. See PMID 32374962 for the clinical report."
+    "catalog_note": "The 27 participants previously given conventional therapy are included in the 34 treated by the initial cutoff. The registry has additional later analyses. See PMID 32374962 for the clinical report. The baseline table reports enrollment in Europe and the United States. This describes the trial as a whole. Individual analyses may use smaller groups."
   },
   {
     "id": "NCT01912456",
@@ -10092,7 +10133,8 @@
     "access": "Registry results",
     "url": "https://clinicaltrials.gov/study/NCT01912456?tab=results",
     "doi": "",
-    "pmc": ""
+    "pmc": "",
+    "catalog_note": "The baseline table reports enrollment in ten countries. This describes the trial as a whole. Individual analyses may use smaller groups."
   },
   {
     "id": "NCT01950819",
@@ -10104,7 +10146,13 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results",
-    "catalog_note": "The same participants appear in the journal analyses. Outcome 12 corresponds to the CMV clinical sign and any BK event categories in the two-year report."
+    "catalog_note": "The same participants appear in the journal analyses. Outcome 12 corresponds to the CMV clinical sign and any BK event categories in the two-year report. TRANSFORM recruited at 186 centers in 42 countries.",
+    "checks": [
+      {
+        "label": "TRANSFORM, study design",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6050928/"
+      }
+    ]
   },
   {
     "id": "NCT01964989",
@@ -10150,7 +10198,8 @@
     "year": "",
     "doi": "",
     "pmc": "",
-    "access": "Registry results"
+    "access": "Registry results",
+    "catalog_note": "The baseline table reports enrollment in Canada, Spain and the United States. This describes the trial as a whole. Individual analyses may use smaller groups."
   },
   {
     "id": "NCT02059291",
@@ -10161,7 +10210,14 @@
     "access": "Registry results",
     "url": "https://clinicaltrials.gov/study/NCT02059291?tab=results",
     "doi": "",
-    "pmc": ""
+    "pmc": "",
+    "catalog_note": "The CLUSTER trial involved centers in 16 countries. Subgroup analyses need not represent all centers.",
+    "checks": [
+      {
+        "label": "CLUSTER trial description",
+        "url": "https://ard.bmj.com/content/79/10/1362"
+      }
+    ]
   },
   {
     "id": "NCT02237196",
@@ -10184,7 +10240,8 @@
     "access": "Registry results",
     "url": "https://clinicaltrials.gov/study/NCT02247739?tab=results",
     "doi": "",
-    "pmc": ""
+    "pmc": "",
+    "catalog_note": "The baseline table reports enrollment in eight countries. This describes the trial as a whole. Individual analyses may use smaller groups."
   },
   {
     "id": "NCT02497469",
@@ -10195,7 +10252,8 @@
     "url": "https://clinicaltrials.gov/study/NCT02497469?tab=results",
     "access": "Registry results",
     "doi": "",
-    "pmc": ""
+    "pmc": "",
+    "catalog_note": "The baseline table reports enrollment in multiple countries and regions. This describes the trial as a whole. Individual analyses may use smaller groups."
   },
   {
     "id": "NCT02635776",
@@ -10239,7 +10297,8 @@
     "year": "",
     "doi": "",
     "pmc": "",
-    "access": "Registry results"
+    "access": "Registry results",
+    "catalog_note": "The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups."
   },
   {
     "id": "NCT03107793",
@@ -10251,7 +10310,7 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results",
-    "catalog_note": "The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct."
+    "catalog_note": "The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct. The baseline table reports enrollment in twelve countries. This describes the trial as a whole. Individual analyses may use smaller groups."
   },
   {
     "id": "NCT03112603",
@@ -10263,7 +10322,13 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results",
-    "catalog_note": "The posted outcomes include the 2020 primary analysis and longer safety follow-up. The FDA reanalysis and the published trial are from the same study."
+    "catalog_note": "The posted outcomes include the 2020 primary analysis and longer safety follow-up. The FDA reanalysis and the published trial are from the same study. The initial REACH3 publication reports randomization at 149 centers in 28 countries.",
+    "checks": [
+      {
+        "label": "REACH3 randomized population",
+        "url": "https://doi.org/10.1056/NEJMoa2033122"
+      }
+    ]
   },
   {
     "id": "NCT03345914",
@@ -10297,7 +10362,8 @@
     "url": "https://clinicaltrials.gov/study/NCT03389893?tab=results",
     "access": "Registry results",
     "doi": "",
-    "pmc": ""
+    "pmc": "",
+    "catalog_note": "The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups."
   },
   {
     "id": "NCT03464136",
@@ -10309,7 +10375,7 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results",
-    "catalog_note": "PMID 35691323 reports the clinical and safety outcomes. The posted endoscopy result uses baseline score eligibility and lists adalimumab first."
+    "catalog_note": "PMID 35691323 reports the clinical and safety outcomes. The posted endoscopy result uses baseline score eligibility and lists adalimumab first. The baseline table reports enrollment in 18 countries. This describes the trial as a whole. Individual analyses may use smaller groups."
   },
   {
     "id": "NCT03500549",
@@ -10320,7 +10386,14 @@
     "year": "",
     "doi": "",
     "pmc": "",
-    "access": "Registry results"
+    "access": "Registry results",
+    "catalog_note": "PEGASUS took place in 11 countries.",
+    "checks": [
+      {
+        "label": "NIHR assessment of PEGASUS, trial setting",
+        "url": "https://njl-admin.nihr.ac.uk/document/download/2039855#page=30"
+      }
+    ]
   },
   {
     "id": "NCT03562377",
@@ -10332,7 +10405,7 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results",
-    "catalog_note": "The trial article is PMID 33744356. Use the individual registered outcomes for exact responder definitions. The placebo group has 108 assigned and 107 in the adverse-event table."
+    "catalog_note": "The trial article is PMID 33744356. Use the individual registered outcomes for exact responder definitions. The placebo group has 108 assigned and 107 in the adverse-event table. The baseline table reports enrollment in Canada and the United States. This describes the trial as a whole. Individual analyses may use smaller groups."
   },
   {
     "id": "NCT03688074",
@@ -10368,7 +10441,14 @@
     "year": "",
     "doi": "",
     "pmc": "",
-    "access": "Registry results"
+    "access": "Registry results",
+    "catalog_note": "The linked supplement reports enrollment at two sites. Its safety table identifies six adolescents and 20 adults in each cohort. These are observed groups. Individual measurements can have fewer participants.",
+    "checks": [
+      {
+        "label": "BALISTAD supplement, study design and Table III",
+        "url": "https://prod-dcd-datasets-public-files-eu-west-1.s3.eu-west-1.amazonaws.com/582bbd14-2e68-4292-a9a1-fa77e596ca0f"
+      }
+    ]
   },
   {
     "id": "NCT04469465",
@@ -10379,7 +10459,14 @@
     "year": "",
     "doi": "",
     "pmc": "",
-    "access": "Registry results"
+    "access": "Registry results",
+    "catalog_note": "The FDA review lists study centers in 18 countries. The number of listed centers is not a count of participants or of centers contributing to any particular outcome.",
+    "checks": [
+      {
+        "label": "FDA integrated review, ALPHA trial summary",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218037Orig1s000IntegratedR.pdf#page=32"
+      }
+    ]
   },
   {
     "id": "NCT04558918",
@@ -10390,7 +10477,14 @@
     "year": "",
     "doi": "",
     "pmc": "",
-    "access": "Registry results"
+    "access": "Registry results",
+    "catalog_note": "APPLY-PNH enrolled participants at 39 sites in 12 countries.",
+    "checks": [
+      {
+        "label": "Iptacopan trial report, study populations",
+        "url": "https://doi.org/10.1056/NEJMoa2308695"
+      }
+    ]
   },
   {
     "id": "NCT04718870",
@@ -10412,7 +10506,14 @@
     "year": "",
     "doi": "",
     "pmc": "",
-    "access": "Registry results"
+    "access": "Registry results",
+    "catalog_note": "APPOINT-PNH enrolled participants at 12 sites in eight countries.",
+    "checks": [
+      {
+        "label": "Iptacopan trial report, study populations",
+        "url": "https://doi.org/10.1056/NEJMoa2308695"
+      }
+    ]
   },
   {
     "id": "NCT04851964",

@@ -1888,8 +1888,8 @@
       "event.infant-lri"
     ],
     "host": "Circulating cytokines changed within a week of birth. A separate study found differences between cell types in the timing of surface responses. The two follow-up cohorts measured induced RNA at birth and whole-blood responses at one month, respectively.",
-    "clinical": "An earlier RNA measurement correlated with the number of reported colds in one cohort. In another, 41 infants had symptomatic, laboratory-supported RSV illness. The investigators found no clear association with the blood measurements studied there.",
-    "reading": "The birth association concerned the number of reported colds. The one-month measurements showed no clear association with the narrower RSV definition. The IL-10 finding concerned later dermatitis, a different outcome in the second cohort.",
+    "clinical": "At birth, one RNA measurement correlated with the subsequent count of reported colds. In a separate cohort, 41 infants met the study definition for RSV lower respiratory illness during the first year. The stimulated blood panel at one month showed no clear association with that primary endpoint.",
+    "reading": "The birth and one-month comparisons used different outcomes. Even within the second cohort, a physician visit selected a different group from the lower respiratory symptom definition. A result for the visit outcome cannot be transferred to all 41 primary cases.",
     "boundary": "The participants, ages, readouts and case definitions differ. Neither analysis estimates how changing an infant’s measurement would change clinical illness. Neither establishes an individual prediction rule.",
     "related": [
       "blood-responsiveness",
@@ -3354,7 +3354,7 @@
     ],
     "host": "Two sisters had enlarged germinal centers and almost no switched memory cells, yet many IgM sequences carried changes. A separate series also showed substantial sequence variation despite little induced production of other classes.",
     "clinical": "The sisters had early ear disease. All 15 people in the other series had recurrent upper respiratory infections before replacement. Clinical histories do not distinguish these laboratory phenotypes.",
-    "reading": "Class switching changes the antibody constant region. A count of variable-region changes addresses a different process. The original AID series described loss of both. The later family limits how far that description travels.",
+    "reading": "Class switching changes the antibody constant region. A count of variable-region changes addresses a different process. In the early AID series, both were markedly reduced. Some later families retained more sequence variation despite little switching.",
     "boundary": "The reports differ in molecular diagnosis, sequencing denominator and cell selection. A changed sequence need not encode a better-binding antibody. None of these assays linked a mutation count to later protection.",
     "related": [
       "switch-selection",
@@ -4631,7 +4631,7 @@
     "host": "NK cell counts fell and receptor clonality rose in both groups. The independent review committee recorded more tumor responses with the dexamethasone regimen.",
     "clinical": "The percentages with grade 3 or higher infections were similar. The combination group had longer median exposure. The UK clinical cohort used a three-drug regimen and recorded 22 higher-grade episodes in 20 of 107 people.",
     "reading": "Randomization compared two care regimens. Even the monotherapy group received corticosteroid premedication. Changes common to both groups cannot isolate the antibody effect.",
-    "boundary": "A tumor response, a change in cell composition and an infection report have different ascertainment. The summaries do not show individual mediation or infection equivalence. Its two reports share denominators and event counts. The UK study does not isolate an effect of dexamethasone.",
+    "boundary": "A tumor response, a change in cell composition and an infection report have different ascertainment. The summaries do not show individual mediation or infection equivalence. The overlapping UK reports agree on 107 participants and 31 episodes but differ on how many people were affected, 24 versus 25. The UK study does not isolate an effect of dexamethasone.",
     "related": [
       "myeloma-nk",
       "tracking-clones"
@@ -5441,8 +5441,8 @@
     ],
     "host": "The trial met its margin for both antigens. The tetanus rule depended on baseline antibody, while the meningococcal rule specified a fold change. Each analysis omitted some randomized participants.",
     "clinical": "The same trial listed upper respiratory illness among nonserious adverse events. Five placebo recipients accounted for seven reports. The safety denominator differs from both vaccine analyses. The BioDay registry reported three upper respiratory infections in 195.7 patient-years on tralokinumab.",
-    "reading": "A margin of 25 percentage points permits appreciable differences. The observed intervals narrow that range but still allow lower response rates. The registry and paper describe the same trial.",
-    "boundary": "The respiratory events were collected nonsystematically. They do not measure clinical protection against either vaccine target. No registered comparison here links an individual antibody result to a later event. The registry used a different active comparator and denominators. It did not link illness to vaccine responses.",
+    "reading": "A margin of 25 percentage points permits appreciable differences. The observed intervals narrow that range but still allow lower response rates. The registry and regulatory assessment differ by one tetanus responder and one participant. Both describe ECZTRA 5.",
+    "boundary": "The trial collected respiratory events nonsystematically. They do not measure protection against either vaccine target. The observational BioDay registry used a different comparator and person-time denominator. Neither comparison links an individual antibody result to a later event.",
     "related": [
       "treatment-antibodies",
       "skin-il13",
@@ -8293,9 +8293,9 @@
       "event.secondary"
     ],
     "host": "After severe sepsis one study found reduced cytokine secretion with similar average cell division. A second showed that myeloid cells from both patients and controls could suppress division in a small functional comparison.",
-    "clinical": "The first study linked entry tests to a combined endpoint of death or a second infection. Other cohorts related cell fractions to hospital-acquired illness. In the UK study the combined classification at entry did not clearly separate later cases.",
+    "clinical": "The first study linked entry tests to a combined endpoint of death or a second infection. Other cohorts related cell fractions to hospital-acquired illness. In the four-center UK INFECT study, the combined classification at entry did not clearly separate later cases.",
     "reading": "The ability of cells to suppress a response, their abundance, and the date of testing are distinct. A result based on later specimens can differ from an admission comparison.",
-    "boundary": "The functional assays and the UK follow-up involved different patients. Some whole-stay profiles include measurements after clinical change. Nine early infections were omitted from one marker analysis.",
+    "boundary": "The functional assays and the two UK studies involved different groups. Some whole-stay profiles include measurements after clinical change. The INFECT marker analysis excluded nine early infections.",
     "related": [
       "regulatory-function",
       "blood-responsiveness",

@@ -85,7 +85,9 @@ function browse(path) {
         ["pairRelation","Selected pair",options(unique(entries.map(q=>q.focus.relation)).sort())],
         ["pairAccess","Sources of the pair",[["abstract","At least one abstract only"],
           ["both","Both abstracts only"],["beyond","Both checked beyond abstracts"],["pending","Unresolved correction"]]],
-        ["support","Reading level",[["any","Any arm based on abstracts alone"],["both","Both arms based on abstracts alone"],
+        ["support","Whole question",[
+          ["includes","Includes an abstract-only result"],["none","Every result checked beyond abstracts"],
+          ["any","Any arm based on abstracts alone"],["both","Both arms based on abstracts alone"],
           ["HOST","HOST based on abstracts alone"],["PATHOGEN","Clinical arm based on abstracts alone"]]],
         ["clinicalScope","Clinical evidence",[["trial","Trial adverse events only"],
           ["safety","Any safety reports only"],["course","Follow-up of diagnosed cases only"]]]]],
@@ -139,8 +141,12 @@ function matches(row,field,val,params) {
   if (field==="pairAccess") return ({abstract:row.focus.abstract_arms.length>0,both:row.focus.abstract_arms.length===2,
     beyond:!row.focus.abstract_arms.length,pending:row.focus.corrections.length>0})[val];
   if (field==="clinicalScope") return val==="safety"?["trial","safety"].includes(row.clinical_limit):row.clinical_limit===val;
-  if (field==="support") return val==="any"?row.abstract_arms.length>0:
-    val==="both"?row.abstract_arms.length===2:row.abstract_arms.includes(val);
+  if (field==="support") {
+    if (val==="includes" || val==="none")
+      return members(row).some(o=>o.access==="Abstract")===(val==="includes");
+    return val==="any"?row.abstract_arms.length>0:
+      val==="both"?row.abstract_arms.length===2:row.abstract_arms.includes(val);
+  }
   if (field==="scope") return ({both:!!(row.host && row.clinical),host:!row.clinical,clinical:!row.host,idsa:!!row.reference_row})[val];
   if (field==="clinicalRole") return (row.clinical_role || "none")===val;
   if (field==="hostRole") return (row.host_role || "none")===val;
