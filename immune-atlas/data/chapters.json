@@ -563,7 +563,7 @@
       },
       {
         "heading": "What a surgical comparison reveals",
-        "text": "In one pediatric cardiac surgery cohort, complete thymic removal was followed by sustained reductions in circulating CD4 and CD8 counts and more infection-related admissions. B-cell counts followed a different pattern. The comparison cannot show which individual T-cell lineages would otherwise have survived selection.",
+        "text": "A surgical study compared 17 infants with complete thymic removal against nine with partial and six with no removal, grouped together. Complete removal was followed by lower CD4 and CD8 counts, weaker vaccine antibody responses and more infection-related admissions. The general T-cell proliferation test was similar across groups. These comparisons do not identify individual cell lineages lost during selection.",
         "observations": [
           "infant-thymus-count",
           "infant-thymus-antibody",
@@ -1090,10 +1090,11 @@
       },
       {
         "heading": "A flare can resemble an infection",
-        "text": "In a withdrawal trial for a periodic fever syndrome, continued therapy limited inflammatory relapses among initial responders. Suspected infections were recorded separately. A count that combines all febrile episodes would erase the distinction between control of the syndrome and illness recorded during follow-up.",
+        "text": "In a randomized withdrawal trial, inflammatory flares were less frequent on continued treatment. Investigators suspected infections in 10 of 15 participants continuing treatment versus 4 of 16 receiving placebo. Broader safety coding yielded 12 versus 9. Relapse could shorten observation on placebo. Counting all fevers together would obscure the distinction.",
         "observations": [
           "caps-activity",
           "caps-suspected",
+          "caps-infection-code",
           "caps-followup"
         ]
       },

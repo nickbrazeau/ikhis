@@ -298,7 +298,8 @@
       "fmf-extension-infection",
       "caps-suspected",
       "caps-registry-serious",
-      "fcas-registry-serious"
+      "fcas-registry-serious",
+      "caps-infection-code"
     ],
     "terms": [
       "state.caps",
@@ -1820,7 +1821,7 @@
     ],
     "who": "Plasma from people with acute deterioration was examined alongside samples from participants with stable disease and healthy comparators.",
     "comparison": "Follow the plasma contributor when interpreting subsequent infection. The functional measurement concerns cells from a donor and the plasma environment in the assay.",
-    "limit": "Severity and concurrent clinical care can affect both plasma and outcome. The abstract gives limited information on who had an event and when."
+    "limit": "Severity and concurrent care may affect both the plasma sample and outcome. Follow-up includes 21 new infections in hospital and seven after discharge. Surveillance intensity may differ."
   },
   {
     "id": "eczema-history",

@@ -325,9 +325,9 @@ Questions · [Vaccination in different immune states](ATLAS.md#node-immunization
 
 **Who and when** — Plasma came from 160 people with acute deterioration of cirrhosis. The investigators related a response in donor cells exposed to that plasma to subsequent infection in the contributor.
 
-**Finding** — One oxidative response was associated with later infection in the full group and in an overlapping subgroup. The separate uptake result concerns a different measurement.
+**Finding** — 28 of 160 contributors developed a distinct infection over 90 days. A donor-cell oxidative response tracked subsequent infection. The uptake comparison concerned a different measurement.
 
-**Limits** — The abstract gives no follow-up interval, infection count or effect size. This assay measures the influence of plasma on donor cells. It cannot isolate an intrinsic defect in the contributor’s cells.
+**Limits** — Previous infection and acute deterioration could shape both the plasma sample and later illness. A donor-cell result cannot establish a defect intrinsic to the contributor’s cells.
 
 - HOST · [Uptake and oxidative activity measured in donor neutrophils](EVIDENCE.md#liver-plasma-assay)
 - PATHOGEN · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasma-followup) · Association reported here

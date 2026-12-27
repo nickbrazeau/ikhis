@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-283 questions across 12 families · 1627 observations · 814 source records · 1099 terms
+283 questions across 12 families · 1628 observations · 814 source records · 1099 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 814 source records, 253 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 814 source records, 250 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -2676,11 +2676,9 @@ Read the comparisons · [Receptor sequences increasing in frequency after vaccin
 
 **What a surgical comparison reveals**
 
-In one pediatric cardiac surgery cohort, complete thymic removal was followed by sustained reductions in circulating CD4 and CD8 counts and more infection-related admissions. B-cell counts followed a different pattern. The comparison cannot show which individual T-cell lineages would otherwise have survived selection.
+A surgical study compared 17 infants with complete thymic removal against nine with partial and six with no removal, grouped together. Complete removal was followed by lower CD4 and CD8 counts, weaker vaccine antibody responses and more infection-related admissions. The general T-cell proliferation test was similar across groups. These comparisons do not identify individual cell lineages lost during selection.
 
 Read the comparisons · [Changes in circulating T cells and B cells](EVIDENCE.md#infant-thymus-count) · [Vaccine antibody titers and broad T-cell proliferation](EVIDENCE.md#infant-thymus-antibody) · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission)
-
-> This comparison draws on abstracts alone.
 
 **A threshold changes who counts as a responder**
 
@@ -3064,7 +3062,7 @@ Related questions · [A blood response and an oral test](#fanconi-antibodies) ·
 
 Evidence · [Changes in circulating T cells and B cells](EVIDENCE.md#infant-thymus-count) · [Vaccine antibody titers and broad T-cell proliferation](EVIDENCE.md#infant-thymus-antibody) · [Median change in lymphocyte count](EVIDENCE.md#neonate-thymus-count) · [T-cell receptor excision circles in adults and children](EVIDENCE.md#thymus-late)
 
-**PATHOGEN** — One series described more admissions related to infection. In the 105 neonates, counting any infection gave a smaller difference than counting at least two. The adjusted comparison for multiple episodes was imprecise.
+**PATHOGEN** — In the three-year study, infection-related admissions were more frequent after complete removal than in the combined partial and no-removal group. In a separate series of 105 neonates, counting any infection gave a smaller difference than counting at least two. The adjusted comparison for multiple episodes was imprecise.
 
 Evidence · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission) · [Any documented infection after the initial 90 days](EVIDENCE.md#neonate-thymus-any) · [At least two clinically distinct infections](EVIDENCE.md#neonate-thymus-illness)
 
@@ -3228,8 +3226,6 @@ Read the comparisons · [Antibody-supported phagocyte activity in maternal and c
 In one study people with cirrhosis contributed neutrophils. In another they contributed plasma, and the cells came from healthy donors. Clinical follow-up in the second series concerned the plasma contributor. The readout linked to infection was oxidative activity, which differs from the amount of material ingested.
 
 Read the comparisons · [Neutrophil uptake in participants with cirrhosis](EVIDENCE.md#liver-patient-uptake) · [Uptake and oxidative activity measured in donor neutrophils](EVIDENCE.md#liver-plasma-assay) · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasma-followup)
-
-> This comparison draws on abstracts alone.
 
 **What did the spleen contribute?**
 
@@ -3774,7 +3770,7 @@ Related questions · [Mixed neutrophil populations and clinical history](#carrie
 
 Evidence · [Neutrophil uptake in participants with cirrhosis](EVIDENCE.md#liver-patient-uptake) · [Uptake and oxidative activity measured in donor neutrophils](EVIDENCE.md#liver-plasma-assay) · [Share of tested neutrophils ingesting at least two particles](EVIDENCE.md#resection-uptake)
 
-**PATHOGEN** — The second study linked an oxidative readout in donor cells to later infection in the person who contributed plasma. In the first, the specific outcome reported with uptake was survival.
+**PATHOGEN** — The plasma study documented new infections in 28 of 160 people within 90 days. The association concerned an oxidative response in donor cells. The other study related uptake in patients’ own cells to survival.
 
 Evidence · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasma-followup) · [New radiographic infiltrates together with at least two ancillary clinical, laboratory or culture findings](EVIDENCE.md#resection-pneumonia)
 
@@ -3786,7 +3782,7 @@ Follow-up · [A donor-cell assay and the plasma contributor](FOLLOWUP.md#plasma)
 
 **Individual follow-up** — The person followed clinically and the source of the cells need not be identical. The plasma comparison shows that the environment of a cell matters to the result.
 
-**Limits** — The two series used different populations and outcomes. The follow-up abstract gives no infection counts or duration. In a separate surgical cohort, uptake changed without clearly separating pneumonia groups.
+**Limits** — The plasma study distinguishes the donor cells from the patient being followed. Prior infection and illness severity may shape the plasma sample and the later outcome. In a separate surgical cohort, uptake changed without clearly separating pneumonia groups.
 
 Dictionary · [Ingest material into a cell](DICTIONARY.md#fn.engulf) · [Process material after engulfment](DICTIONARY.md#fn.after-uptake) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Cirrhosis](DICTIONARY.md#state.cirrhosis) · [Particle uptake by phagocytes](DICTIONARY.md#read.particle-uptake) · [Oxidative burst](DICTIONARY.md#read.burst)
 
@@ -6592,11 +6588,9 @@ Read the comparisons · [Change in IgG4 recognition of selected peanut epitopes]
 
 **A flare can resemble an infection**
 
-In a withdrawal trial for a periodic fever syndrome, continued therapy limited inflammatory relapses among initial responders. Suspected infections were recorded separately. A count that combines all febrile episodes would erase the distinction between control of the syndrome and illness recorded during follow-up.
+In a randomized withdrawal trial, inflammatory flares were less frequent on continued treatment. Investigators suspected infections in 10 of 15 participants continuing treatment versus 4 of 16 receiving placebo. Broader safety coding yielded 12 versus 9. Relapse could shorten observation on placebo. Counting all fevers together would obscure the distinction.
 
-Read the comparisons · [Recurrence of inflammatory disease activity](EVIDENCE.md#caps-activity) · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected) · [Infection adverse events](EVIDENCE.md#caps-followup)
-
-> This comparison draws on abstracts alone.
+Read the comparisons · [Recurrence of inflammatory disease activity](EVIDENCE.md#caps-activity) · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected) · [Any coded infectious adverse event during withdrawal](EVIDENCE.md#caps-infection-code) · [Infection adverse events](EVIDENCE.md#caps-followup)
 
 **A test and a clinical case give different estimates**
 
@@ -6936,15 +6930,15 @@ Related questions · [Control of acute graft-versus-host disease](#acute-gvhd) �
 
 Evidence · [Recurrence of inflammatory disease activity](EVIDENCE.md#caps-activity) · [C-reactive protein during clinical care](EVIDENCE.md#caps-registry-crp)
 
-**PATHOGEN** — The trial reported more suspected infections with continuation, without event counts in the abstract. A separate registry recorded 43 serious infections in 32 people during treatment. Suspected and serious events use different definitions.
+**PATHOGEN** — Investigators suspected infection in 10 of 15 continuing treatment versus 4 of 16 receiving placebo. A broader safety coding category included 12 versus 9. In a longer registry, 43 serious infections occurred in 32 people.
 
-Evidence · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected) · [Infection adverse events](EVIDENCE.md#caps-followup) · [Reported serious infections during registry follow-up](EVIDENCE.md#caps-registry-serious)
+Evidence · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected) · [Any coded infectious adverse event during withdrawal](EVIDENCE.md#caps-infection-code) · [Infection adverse events](EVIDENCE.md#caps-followup) · [Reported serious infections during registry follow-up](EVIDENCE.md#caps-registry-serious)
 
 Shared study labels · BETA-CONFIDENT · PMID-19494217
 
 **Shared trial** — Counting flares and suspected infections separately preserves an important clinical distinction. The randomized comparison begins after a complete initial response.
 
-**Limits** — Relapse could end follow-up in the randomized period. Infection confirmation and group-specific person-time are unclear, and prior participants may reappear in the longer study.
+**Limits** — Mean exposure in the randomized period was 169 versus 118 days. Relapse could shorten observation. The study reports participants with events, without a common time denominator. Some participants could reappear in the registry.
 
 Dictionary · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Randomized withdrawal](DICTIONARY.md#da.randomized-withdrawal) · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation)
 

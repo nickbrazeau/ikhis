@@ -346,6 +346,7 @@ Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Contro
 - PMID-19494217 · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected)
 - BETA-CONFIDENT · [Reported serious infections during registry follow-up](EVIDENCE.md#caps-registry-serious)
 - BETA-CONFIDENT · [Reported serious infection in the familial cold syndrome subgroup](EVIDENCE.md#fcas-registry-serious)
+- PMID-19494217 · [Any coded infectious adverse event during withdrawal](EVIDENCE.md#caps-infection-code)
 
 <a id="adhesion"></a>
 ### Leukocyte adhesion disorders
@@ -1741,7 +1742,7 @@ Plasma from people with acute deterioration was examined alongside samples from 
 
 **Comparison** — Follow the plasma contributor when interpreting subsequent infection. The functional measurement concerns cells from a donor and the plasma environment in the assay.
 
-**Limits** — Severity and concurrent clinical care can affect both plasma and outcome. The abstract gives limited information on who had an event and when.
+**Limits** — Severity and concurrent care may affect both the plasma sample and outcome. Follow-up includes 21 new infections in hospital and seven after discharge. Surveillance intensity may differ.
 
 Dictionary · [Cirrhosis](DICTIONARY.md#state.cirrhosis)
 

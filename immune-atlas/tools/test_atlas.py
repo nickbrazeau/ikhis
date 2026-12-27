@@ -448,11 +448,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (283, 1627, 814, 1099))
+                         (283, 1628, 814, 1099))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 789, "PATHOGEN": 724, "CONTEXT": 114})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 253)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 376)
+                         {"HOST": 789, "PATHOGEN": 725, "CONTEXT": 114})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 250)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 369)
         self.assertEqual(len(self.data["registrations"]), 254)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 322)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)

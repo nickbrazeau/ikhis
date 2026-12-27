@@ -124,7 +124,7 @@ The trial randomized initial responders to continue or withdraw therapy. The saf
 - Population · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 - IDSA · Supplementary Table 2, row 15 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.canakinumab) · 7 HOST · 9 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.canakinumab) · 7 HOST · 10 PATHOGEN · 0 context
 
 <a id="tx-pt.dupilumab"></a>
 ### Dupilumab (anti-IL-4 receptor α)
@@ -1251,9 +1251,9 @@ The donor-source trial recorded both people and total episodes. Repeated infecti
 Removal varied during cardiac surgery. Anatomy and the complexity of surgery could affect both the amount of tissue removed and later admissions.
 
 - **HOST** · Direct comparison · [Changes in circulating T cells and B cells](EVIDENCE.md#infant-thymus-count) · PMID-23312343
-  - Infants undergoing surgery for congenital cardiac disease before three months of age · Complete, partial or no thymic removal at cardiac surgery
+  - Infants undergoing surgery for congenital cardiac disease before three months of age · Complete removal vs partial or no removal combined at cardiac surgery
 - **PATHOGEN** · Direct comparison · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission) · PMID-23312343
-  - Infants undergoing surgery for congenital cardiac disease before three months of age · Complete, partial or no thymic removal at cardiac surgery
+  - Infants undergoing surgery for congenital cardiac disease before three months of age · Complete removal vs partial or no removal combined at cardiac surgery
 - Population · [Thymus removal during cardiac surgery](SETTINGS.md#thymus-surgery)
 
 [All indexed observations](DICTIONARY.md#pt.thymectomy) · 4 HOST · 3 PATHOGEN · 0 context

@@ -347,7 +347,7 @@ Read the definitions of inflammatory attacks and suspected infections side by si
 - PATHOGEN · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected) · PMID-19494217
 - Population · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
-[All indexed observations](DICTIONARY.md#state.caps) · 5 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#state.caps) · 5 HOST · 5 PATHOGEN · 0 context
 
 <a id="dx-state.fcas"></a>
 ### Familial cold autoinflammatory syndrome

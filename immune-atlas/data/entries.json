@@ -3372,7 +3372,7 @@
       "fn.thymic-output"
     ],
     "host": "Short studies reported differences in lymphocyte numbers and some vaccine responses. In the neonatal series with 105 eligible children, only 46 had paired counts. A separate late study measured markers of thymic output.",
-    "clinical": "One series described more admissions related to infection. In the 105 neonates, counting any infection gave a smaller difference than counting at least two. The adjusted comparison for multiple episodes was imprecise.",
+    "clinical": "In the three-year study, infection-related admissions were more frequent after complete removal than in the combined partial and no-removal group. In a separate series of 105 neonates, counting any infection gave a smaller difference than counting at least two. The adjusted comparison for multiple episodes was imprecise.",
     "reading": "The natural experiment addresses the contribution of thymic tissue. The data distinguish output and function but cannot tell which developing T cells were retained or eliminated.",
     "boundary": "Removal was not randomized. Early deaths, surgical complexity, bypass and subsequent care matter. Infections were counted from day 90 to 12 months, so some could precede the six-month blood test.",
     "related": [
@@ -4147,9 +4147,9 @@
       "read.burst"
     ],
     "host": "One cirrhosis study tested patients’ cells. Another examined donor neutrophils in the presence of plasma from different people. Both reported differences in uptake.",
-    "clinical": "The second study linked an oxidative readout in donor cells to later infection in the person who contributed plasma. In the first, the specific outcome reported with uptake was survival.",
+    "clinical": "The plasma study documented new infections in 28 of 160 people within 90 days. The association concerned an oxidative response in donor cells. The other study related uptake in patients’ own cells to survival.",
     "reading": "The person followed clinically and the source of the cells need not be identical. The plasma comparison shows that the environment of a cell matters to the result.",
-    "boundary": "The two series used different populations and outcomes. The follow-up abstract gives no infection counts or duration. In a separate surgical cohort, uptake changed without clearly separating pneumonia groups.",
+    "boundary": "The plasma study distinguishes the donor cells from the patient being followed. Prior infection and illness severity may shape the plasma sample and the later outcome. In a separate surgical cohort, uptake changed without clearly separating pneumonia groups.",
     "related": [
       "after-engulfment",
       "clearing-debris",
@@ -7806,6 +7806,7 @@
     "observations": [
       "caps-activity",
       "caps-suspected",
+      "caps-infection-code",
       "caps-followup",
       "caps-registry-crp",
       "caps-registry-serious"
@@ -7817,9 +7818,9 @@
       "fn.limit-activation"
     ],
     "host": "Among initial responders with cryopyrin-associated periodic syndromes, none of 15 continuing canakinumab had an inflammatory flare during randomized withdrawal. Thirteen of 16 assigned placebo did.",
-    "clinical": "The trial reported more suspected infections with continuation, without event counts in the abstract. A separate registry recorded 43 serious infections in 32 people during treatment. Suspected and serious events use different definitions.",
+    "clinical": "Investigators suspected infection in 10 of 15 continuing treatment versus 4 of 16 receiving placebo. A broader safety coding category included 12 versus 9. In a longer registry, 43 serious infections occurred in 32 people.",
     "reading": "Counting flares and suspected infections separately preserves an important clinical distinction. The randomized comparison begins after a complete initial response.",
-    "boundary": "Relapse could end follow-up in the randomized period. Infection confirmation and group-specific person-time are unclear, and prior participants may reappear in the longer study.",
+    "boundary": "Mean exposure in the randomized period was 169 versus 118 days. Relapse could shorten observation. The study reports participants with events, without a common time denominator. Some participants could reappear in the registry.",
     "related": [
       "cold-sensing",
       "early-signals",

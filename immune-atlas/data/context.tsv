@@ -1626,3 +1626,4 @@ community-symptoms	-	-	Blood with paired assessment	Symptomatic illness	Clinical
 community-joint	-	-	Blood with paired assessment	Detection or carriage	Laboratory detection	Viral	Earlier immune marker	Marker-defined groups
 community-variant	-	-	Airway	Detection or carriage	Laboratory detection	Viral	Earlier immune marker	Marker-defined groups
 capsil-late	-	-	Clinical follow-up	Symptomatic illness	Adjudicated outcome	Viral	Earlier immune marker	Descriptive follow-up
+caps-infection-code	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups

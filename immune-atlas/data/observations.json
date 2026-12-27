@@ -275,9 +275,9 @@
     "denominator": "15 vs 16 randomized responders, drawn from 35 initially treated",
     "window": "Part 2, up to 24 weeks",
     "estimate": "0 of 15 vs 13 of 16 had a disease flare.",
-    "uncertainty": "P < .001. No contrast interval in abstract.",
+    "uncertainty": "P < .001. No contrast interval extracted.",
     "qualification": "This is a withdrawal comparison among responders. The study distinguished return of autoinflammation from suspected infection.",
-    "locator": "Abstract, part 2 disease flares"
+    "locator": "Results on disease flares, part 2"
   },
   {
     "source": "19494217",
@@ -297,12 +297,12 @@
     "role": "Suspected infection",
     "outcome": "Suspected infection during the randomized period",
     "contrast": "Continued canakinumab vs placebo",
-    "denominator": "15 vs 16 assigned. Event counts absent from abstract.",
+    "denominator": "31 randomized initial responders, 15 continuing therapy vs 16 assigned placebo.",
     "window": "Part 2, up to 24 weeks or relapse",
-    "estimate": "The authors reported more suspected infection in the continuation group.",
-    "uncertainty": "P = .03. No effect size or interval in abstract.",
-    "qualification": "Confirmation criteria and group-specific observation time are unavailable here. Earlier relapse could shorten the time under observation.",
-    "locator": "Abstract, part 2 safety findings"
+    "estimate": "10/15 (67%) vs 4/16 (25%) had at least one event the investigator suspected was infectious.",
+    "uncertainty": "P = .03. Mean study drug exposure 169 vs 118 days.",
+    "qualification": "The unit is a participant with an event. Suspicion did not require laboratory confirmation. Earlier relapse could shorten observation on placebo, increasing the apparent difference in cumulative reporting.",
+    "locator": "Safety results and Table 3, part 2 and footnotes"
   },
   {
     "source": "24603711",
@@ -4928,8 +4928,8 @@
     "population": "Infants undergoing surgery for congenital cardiac disease before three months of age",
     "design": "Nonrandomized comparison with prospective immune follow-up",
     "compartment": "Peripheral blood",
-    "denominator": "17 with complete and 15 without thymectomy. Partial group size unclear in abstract.",
-    "contrast": "Complete, partial or no thymic removal at cardiac surgery",
+    "denominator": "32 infants, 17 with complete removal vs 15 comparators (9 partial, 6 without removal). The age-restricted comparison involved 14 vs 6.",
+    "contrast": "Complete removal vs partial or no removal combined at cardiac surgery",
     "window": "Six months to three years after surgery",
     "terms": [
       "site.thymus",
@@ -4944,10 +4944,10 @@
     "arm": "HOST",
     "role": "Cell count",
     "outcome": "Changes in circulating T cells and B cells",
-    "estimate": "After complete removal, CD4 and CD8 numbers declined by six months and remained reduced for three years. B-cell numbers did not show the same pattern.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Surgical indication and extent are related. Counts cannot show which receptor specificities were selected.",
-    "locator": "Abstract, cellular follow-up"
+    "estimate": "After complete removal the CD4 and CD8 counts declined by six months and remained lower through three years. The authors did not see the same decline in B cells.",
+    "uncertainty": "The direction persisted among infants operated on before 20 days of age. No contrast interval extracted.",
+    "qualification": "Surgical indication, age, bypass and the extent of resection were related. A lower cell count cannot identify which receptor specificities were selected.",
+    "locator": "Patients and Tables 1–2 for groups, Figure 1 for cell counts"
   },
   {
     "source": "23312343",
@@ -4956,9 +4956,9 @@
     "population": "Infants undergoing surgery for congenital cardiac disease before three months of age",
     "design": "Nonrandomized comparison with prospective immune follow-up",
     "compartment": "Peripheral blood",
-    "denominator": "17 with complete and 15 without thymectomy. Partial group size unclear in abstract.",
-    "contrast": "Complete, partial or no thymic removal at cardiac surgery",
-    "window": "Six months to three years after surgery",
+    "denominator": "32 infants, 17 with complete removal vs 15 comparators (9 partial, 6 without removal). The age-restricted comparison involved 14 vs 6.",
+    "contrast": "Complete removal vs partial or no removal combined at cardiac surgery",
+    "window": "Vaccination between ages one and two years, antibody assessment at age three",
     "terms": [
       "site.thymus",
       "fn.select-thymus",
@@ -4970,10 +4970,10 @@
     "arm": "HOST",
     "role": "Antibody response",
     "outcome": "Vaccine antibody titers and broad T-cell proliferation",
-    "estimate": "The complete-removal group had lower measles and rubella IgG responses, while the general proliferation test showed no clear impairment.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "A broad proliferation test and an antigen-specific response can diverge. The abstract gives no individual-level linkage.",
-    "locator": "Abstract, vaccine and cellular testing"
+    "estimate": "At age three, the complete-removal group had lower measles and rubella IgG responses. T-cell proliferation in response to a general stimulus was similar across the groups.",
+    "uncertainty": "No contrast interval extracted. The age-restricted analysis showed a similar pattern.",
+    "qualification": "An antigen-specific antibody response and a broad proliferation test can diverge. Neither comparison directly relates the antibody result of an individual child to later hospitalization.",
+    "locator": "Tables 1–2, antibody assessment and Figure 2A–D"
   },
   {
     "source": "23312343",
@@ -4982,8 +4982,8 @@
     "population": "Infants undergoing surgery for congenital cardiac disease before three months of age",
     "design": "Nonrandomized comparison with prospective immune follow-up",
     "compartment": "Clinical follow-up",
-    "denominator": "17 with complete and 15 without thymectomy. Partial group size unclear in abstract.",
-    "contrast": "Complete, partial or no thymic removal at cardiac surgery",
+    "denominator": "32 infants, 17 with complete removal vs 15 comparators (9 partial, 6 without removal). The age-restricted comparison involved 14 vs 6.",
+    "contrast": "Complete removal vs partial or no removal combined at cardiac surgery",
     "window": "Up to three years after surgery",
     "terms": [
       "site.thymus",
@@ -4995,10 +4995,10 @@
     "arm": "PATHOGEN",
     "role": "Hospitalization",
     "outcome": "Admissions associated with infectious diseases",
-    "estimate": "Hospitalization frequency increased in the complete-removal group. This was not reported for partial removal.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Event counts and group-specific person-time are unavailable in the abstract. Clinical care after surgery could influence hospitalization.",
-    "locator": "Abstract, hospitalization comparison"
+    "estimate": "Hospitalizations associated with infections such as bronchitis and pneumonia were more frequent after complete removal. The authors did not see a corresponding difference in outpatient visits.",
+    "uncertainty": "Group comparison in the figure. No admission rate ratio or contrast interval extracted.",
+    "qualification": "Scheduled visits were excluded. Cardiac disease, the operation and later care could affect admission. A comparison against the pooled group cannot isolate the effect of partial removal.",
+    "locator": "Tables 1–2 and Figure 3A–B, including the definition of unscheduled visits"
   },
   {
     "source": "42999988",
@@ -25928,7 +25928,7 @@
     "population": "People with acute deterioration of cirrhosis, with comparison samples from people with stable cirrhosis and healthy volunteers",
     "design": "Prospective clinical cohort linked to a study of the effect of patient plasma on donor cells",
     "compartment": "Blood plasma and donor cells",
-    "denominator": "160 patients with acute deterioration, 74 with stable cirrhosis and 21 healthy controls. The number of cell donors is unspecified.",
+    "denominator": "160 people with acute decompensation, 21 healthy controls and either 74 or 72 with stable cirrhosis. Control totals vary across the report.",
     "contrast": "Donor-cell readouts by the clinical source of the plasma",
     "window": "During clinical assessment",
     "terms": [
@@ -25944,10 +25944,10 @@
     "arm": "HOST",
     "role": "Cell function",
     "outcome": "Uptake and oxidative activity measured in donor neutrophils",
-    "estimate": "Plasma from patients with acute deterioration was associated with lower phagocytic capacity in the donor-cell comparison. Resting and stimulated oxidative measurements did not all move in the same direction.",
-    "uncertainty": "Group magnitudes and confidence intervals are absent from the abstract.",
-    "qualification": "The study varied the source of plasma. The readouts describe donor cells and do not measure each patient’s own neutrophil activity.",
-    "locator": "Abstract, study groups and functional findings"
+    "estimate": "In the donor-cell assay, plasma from the acute group was associated with lower phagocytic capacity. Resting and stimulated oxidative readouts varied in direction.",
+    "uncertainty": "No common effect interval across readouts. The number of independent cell donors is unresolved in this extraction.",
+    "qualification": "The assay characterizes the effect of the plasma environment on donor cells. It does not measure the contributor’s intrinsic neutrophil function.",
+    "locator": "Methods and Table 1 for controls, functional results before section 3.3"
   },
   {
     "source": "41321173",
@@ -25956,9 +25956,9 @@
     "population": "People with acute deterioration of cirrhosis, with comparison samples from people with stable cirrhosis and healthy volunteers",
     "design": "Prospective clinical cohort linked to a study of the effect of patient plasma on donor cells",
     "compartment": "Clinical follow-up",
-    "denominator": "160 people with acute deterioration, 117 without and 43 with acute-on-chronic liver failure. Numbers of subsequent infections are absent from the abstract.",
+    "denominator": "160 participants with acute decompensation, including 117 without and 43 with acute-on-chronic liver failure. A later infection had to be a distinct episode after resolution of any presenting infection.",
     "contrast": "Association of a donor-cell oxidative response with later infection in the plasma contributor",
-    "window": "Subsequent follow-up. The infection window is not specified in the abstract.",
+    "window": "90 days after baseline",
     "terms": [
       "cell.neutrophil",
       "state.cirrhosis",
@@ -25969,10 +25969,10 @@
     "arm": "PATHOGEN",
     "role": "Subsequent infection",
     "outcome": "Infection recorded after the plasma sample",
-    "estimate": "One oxidative readout was associated with later infection in the entire group and the subgroup without acute-on-chronic liver failure. There was no clear association reported in the smaller group with liver failure.",
-    "uncertainty": "P = 0.043 and 0.013, respectively. No effect size or interval was reported in the abstract.",
-    "qualification": "These are overlapping groups. A different level of statistical evidence is not a test of a subgroup difference. The association refers to oxidative activity, not the separate uptake finding.",
-    "locator": "Abstract, subsequent infection results"
+    "estimate": "28 of 160 developed a subsequent infection, 21 in hospital and 7 after discharge. Counts were 19/117 without and 9/43 with acute-on-chronic liver failure. For the donor-cell oxidative response as modeled, the adjusted hazard ratio was 0.99 overall and 0.98 in the group without liver failure.",
+    "uncertainty": "Median 23 days to infection (IQR 13–44). Overall 95% CI 0.98–1.00, P = .043. Without acute-on-chronic liver failure 0.97–0.99, P = .013.",
+    "qualification": "The overall interval has a rounded upper bound. These overlapping models do not test whether an association differs between subgroups. The study did not show a clear association in the smaller group. The effect scale belongs to this assay.",
+    "locator": "Methods on new infections, section 3.3 and Table 2"
   },
   {
     "source": "21996297",
@@ -43221,5 +43221,30 @@
     "uncertainty": "Interquartile range 142–173 days for delayed events.",
     "qualification": "The 18 later cases belong to the immune substudy. The number represented in each fitted model can differ. The 29 cases in the full randomized comparison include earlier events and additional participants.",
     "locator": "Results, first paragraph on the immune substudy population and adjudicated cases"
+  },
+  {
+    "source": "19494217",
+    "study": "PMID-19494217",
+    "setting": "Immunomodulatory therapy",
+    "population": "The same randomized responder population with cryopyrin-associated periodic syndromes",
+    "design": "Randomized withdrawal follow-up",
+    "compartment": "Adverse event follow-up",
+    "denominator": "31 randomized initial responders, 15 continuing therapy vs 16 assigned placebo.",
+    "contrast": "Continued canakinumab vs placebo",
+    "window": "Part 2, up to 24 weeks or relapse",
+    "terms": [
+      "state.caps",
+      "drug.canakinumab",
+      "da.randomized-withdrawal",
+      "ev.infection-adverse-event"
+    ],
+    "id": "caps-infection-code",
+    "arm": "PATHOGEN",
+    "role": "Trial safety",
+    "outcome": "Any coded infectious adverse event during withdrawal",
+    "estimate": "12/15 (80%) vs 9/16 (56%) had at least one infectious adverse event in the broader safety category.",
+    "uncertainty": "No contrast interval extracted. Mean treatment exposure 169 vs 118 days.",
+    "qualification": "This coding category and the investigator-suspected category use the same participants. A person can contribute to both. The group proportions do not account for the difference in time on study drug.",
+    "locator": "Table 3, any infectious adverse event and definition in the footnote"
   }
 ]

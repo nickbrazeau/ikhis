@@ -1095,7 +1095,14 @@
     "pmc": "",
     "id": "19494217",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19494217/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "reading": "https://www.nejm.org/doi/full/10.1056/NEJMoa0810787",
+    "checks": [
+      {
+        "label": "Safety table and footnotes, p. 9",
+        "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa0810787#page=9"
+      }
+    ]
   },
   {
     "title": "Epidermal wound healing in severe sepsis and septic shock in humans.",
@@ -2122,7 +2129,9 @@
     "pmc": "",
     "id": "23312343",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23312343/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://www.academia.edu/25097618/Complete_but_not_partial_thymectomy_in_early_infancy_reduces_T_cell_mediated_immune_response_Three_year_tracing_study_after_pediatric_cardiac_surgery",
+    "notice": "The abstract is ambiguous about the comparator. The published text and Tables 1–2 group nine partial removals with six operations without removal. The main comparison uses these 15 children together."
   },
   {
     "title": "Adalimumab added to a treat-to-target strategy with methotrexate and intra-articular triamcinolone in early rheumatoid arthritis increased remission rates, function and quality of life. The OPERA Study: an investigator-initiated, randomised, double-blind, parallel-group, placebo-controlled trial.",
@@ -8413,7 +8422,19 @@
     "pmc": "",
     "id": "41321173",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41321173/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "reading": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=7",
+    "checks": [
+      {
+        "label": "Subsequent infection definition, p. 3",
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=3"
+      },
+      {
+        "label": "Table 2, p. 9",
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=9"
+      }
+    ],
+    "notice": "The report gives 74 stable controls in the abstract and Methods. Table 1 prints 72. The 160-person clinical group is consistent across these sections."
   },
   {
     "title": "Hematopoietic cell transplantation for Wiskott-Aldrich syndrome: a PIDTC report.",

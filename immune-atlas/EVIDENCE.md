@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-789 HOST · 724 PATHOGEN · 114 CONTEXT
+789 HOST · 725 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -363,7 +363,7 @@ Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing)
 <a id="caps-activity"></a>
 ### caps-activity · Recurrence of inflammatory disease activity
 
-**0 of 15 vs 13 of 16 had a disease flare.** P &lt; .001. No contrast interval in abstract.
+**0 of 15 vs 13 of 16 had a disease flare.** P &lt; .001. No contrast interval extracted.
 
 - Randomized withdrawal · Complete responders with cryopyrin-associated periodic syndromes in part 2 of the trial · Systemic disease activity
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Symptoms or reactivity · Whole person
@@ -374,7 +374,9 @@ Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing)
 
 [Lachmann 2009](SOURCES.md#19494217) · PMID-19494217 · [PMID 19494217](https://pubmed.ncbi.nlm.nih.gov/19494217/)
 
-Abstract · Abstract, part 2 disease flares
+Article and table excerpts · Results on disease flares, part 2
+
+> Checked against · [Safety table and footnotes, p. 9](https://www.nejm.org/doi/pdf/10.1056/NEJMoa0810787#page=9)
 
 Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
 
@@ -2387,18 +2389,20 @@ Questions · [Class switching and selection](ATLAS.md#switch-selection)
 <a id="infant-thymus-count"></a>
 ### infant-thymus-count · Changes in circulating T cells and B cells
 
-**After complete removal, CD4 and CD8 numbers declined by six months and remained reduced for three years. B-cell numbers did not show the same pattern.** No contrast interval reported in the abstract.
+**After complete removal the CD4 and CD8 counts declined by six months and remained lower through three years. The authors did not see the same decline in B cells.** The direction persisted among infants operated on before 20 days of age. No contrast interval extracted.
 
 - Nonrandomized comparison with prospective immune follow-up · Infants undergoing surgery for congenital cardiac disease before three months of age · Peripheral blood
 - Index · Acquired dysfunction · Treatment in clinical care · Cell abundance · Blood or serum
-- Comparison — Complete, partial or no thymic removal at cardiac surgery
-- Denominator — 17 with complete and 15 without thymectomy. Partial group size unclear in abstract.
+- Comparison — Complete removal vs partial or no removal combined at cardiac surgery
+- Denominator — 32 infants, 17 with complete removal vs 15 comparators (9 partial, 6 without removal). The age-restricted comparison involved 14 vs 6.
 - Window — Six months to three years after surgery
-- Limits — Surgical indication and extent are related. Counts cannot show which receptor specificities were selected.
+- Limits — Surgical indication, age, bypass and the extent of resection were related. A lower cell count cannot identify which receptor specificities were selected.
 
 [Kurobe 2013](SOURCES.md#23312343) · PMID-23312343 · [PMID 23312343](https://pubmed.ncbi.nlm.nih.gov/23312343/)
 
-Abstract · Abstract, cellular follow-up
+Article results and figures · Patients and Tables 1–2 for groups, Figure 1 for cell counts
+
+> Source note · The abstract is ambiguous about the comparator. The published text and Tables 1–2 group nine partial removals with six operations without removal. The main comparison uses these 15 children together.
 
 Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
@@ -2407,18 +2411,20 @@ Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 <a id="infant-thymus-antibody"></a>
 ### infant-thymus-antibody · Vaccine antibody titers and broad T-cell proliferation
 
-**The complete-removal group had lower measles and rubella IgG responses, while the general proliferation test showed no clear impairment.** No contrast interval reported in the abstract.
+**At age three, the complete-removal group had lower measles and rubella IgG responses. T-cell proliferation in response to a general stimulus was similar across the groups.** No contrast interval extracted. The age-restricted analysis showed a similar pattern.
 
 - Nonrandomized comparison with prospective immune follow-up · Infants undergoing surgery for congenital cardiac disease before three months of age · Peripheral blood
 - Index · Acquired dysfunction · Vaccine probe · Multiple readouts · Blood or serum
-- Comparison — Complete, partial or no thymic removal at cardiac surgery
-- Denominator — 17 with complete and 15 without thymectomy. Partial group size unclear in abstract.
-- Window — Six months to three years after surgery
-- Limits — A broad proliferation test and an antigen-specific response can diverge. The abstract gives no individual-level linkage.
+- Comparison — Complete removal vs partial or no removal combined at cardiac surgery
+- Denominator — 32 infants, 17 with complete removal vs 15 comparators (9 partial, 6 without removal). The age-restricted comparison involved 14 vs 6.
+- Window — Vaccination between ages one and two years, antibody assessment at age three
+- Limits — An antigen-specific antibody response and a broad proliferation test can diverge. Neither comparison directly relates the antibody result of an individual child to later hospitalization.
 
 [Kurobe 2013](SOURCES.md#23312343) · PMID-23312343 · [PMID 23312343](https://pubmed.ncbi.nlm.nih.gov/23312343/)
 
-Abstract · Abstract, vaccine and cellular testing
+Article results and figures · Tables 1–2, antibody assessment and Figure 2A–D
+
+> Source note · The abstract is ambiguous about the comparator. The published text and Tables 1–2 group nine partial removals with six operations without removal. The main comparison uses these 15 children together.
 
 Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
@@ -9761,18 +9767,22 @@ Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
 <a id="liver-plasma-assay"></a>
 ### liver-plasma-assay · Uptake and oxidative activity measured in donor neutrophils
 
-**Plasma from patients with acute deterioration was associated with lower phagocytic capacity in the donor-cell comparison. Resting and stimulated oxidative measurements did not all move in the same direction.** Group magnitudes and confidence intervals are absent from the abstract.
+**In the donor-cell assay, plasma from the acute group was associated with lower phagocytic capacity. Resting and stimulated oxidative readouts varied in direction.** No common effect interval across readouts. The number of independent cell donors is unresolved in this extraction.
 
 - Prospective clinical cohort linked to a study of the effect of patient plasma on donor cells · People with acute deterioration of cirrhosis, with comparison samples from people with stable cirrhosis and healthy volunteers · Blood plasma and donor cells
 - Index · Acquired dysfunction · Cell or tissue assay · Multiple readouts · Human cells or tissue
 - Comparison — Donor-cell readouts by the clinical source of the plasma
-- Denominator — 160 patients with acute deterioration, 74 with stable cirrhosis and 21 healthy controls. The number of cell donors is unspecified.
+- Denominator — 160 people with acute decompensation, 21 healthy controls and either 74 or 72 with stable cirrhosis. Control totals vary across the report.
 - Window — During clinical assessment
-- Limits — The study varied the source of plasma. The readouts describe donor cells and do not measure each patient’s own neutrophil activity.
+- Limits — The assay characterizes the effect of the plasma environment on donor cells. It does not measure the contributor’s intrinsic neutrophil function.
 
 [Sriphoosanaphan 2026](SOURCES.md#41321173) · PMID-41321173 · [PMID 41321173](https://pubmed.ncbi.nlm.nih.gov/41321173/)
 
-Abstract · Abstract, study groups and functional findings
+Article and table excerpts · Methods and Table 1 for controls, functional results before section 3.3
+
+> Source note · The report gives 74 stable controls in the abstract and Methods. Table 1 prints 72. The 160-person clinical group is consistent across these sections.
+
+> Checked against · [Subsequent infection definition, p. 3](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=3) · [Table 2, p. 9](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=9)
 
 Follow-up · [A donor-cell assay and the plasma contributor](FOLLOWUP.md#plasma)
 
@@ -17055,18 +17065,20 @@ Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Contro
 <a id="caps-suspected"></a>
 ### caps-suspected · Suspected infection during the randomized period
 
-**The authors reported more suspected infection in the continuation group.** P = .03. No effect size or interval in abstract.
+**10/15 (67%) vs 4/16 (25%) had at least one event the investigator suspected was infectious.** P = .03. Mean study drug exposure 169 vs 118 days.
 
 - Randomized withdrawal follow-up · The same randomized responder population with cryopyrin-associated periodic syndromes · Adverse event follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
 - Comparison — Continued canakinumab vs placebo
-- Denominator — 15 vs 16 assigned. Event counts absent from abstract.
+- Denominator — 31 randomized initial responders, 15 continuing therapy vs 16 assigned placebo.
 - Window — Part 2, up to 24 weeks or relapse
-- Limits — Confirmation criteria and group-specific observation time are unavailable here. Earlier relapse could shorten the time under observation.
+- Limits — The unit is a participant with an event. Suspicion did not require laboratory confirmation. Earlier relapse could shorten observation on placebo, increasing the apparent difference in cumulative reporting.
 
 [Lachmann 2009](SOURCES.md#19494217) · PMID-19494217 · [PMID 19494217](https://pubmed.ncbi.nlm.nih.gov/19494217/)
 
-Abstract · Abstract, part 2 safety findings
+Article and table excerpts · Safety results and Table 3, part 2 and footnotes
+
+> Checked against · [Safety table and footnotes, p. 9](https://www.nejm.org/doi/pdf/10.1056/NEJMoa0810787#page=9)
 
 Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
@@ -18455,18 +18467,20 @@ Questions · [Class switching and selection](ATLAS.md#switch-selection)
 <a id="infant-thymus-admission"></a>
 ### infant-thymus-admission · Admissions associated with infectious diseases
 
-**Hospitalization frequency increased in the complete-removal group. This was not reported for partial removal.** No contrast interval reported in the abstract.
+**Hospitalizations associated with infections such as bronchitis and pneumonia were more frequent after complete removal. The authors did not see a corresponding difference in outpatient visits.** Group comparison in the figure. No admission rate ratio or contrast interval extracted.
 
 - Nonrandomized comparison with prospective immune follow-up · Infants undergoing surgery for congenital cardiac disease before three months of age · Clinical follow-up
 - Index · Acquired dysfunction · Clinical follow-up · Health care use · Clinical assessment · Broad infection grouping · Established immune alteration · Observational groups
-- Comparison — Complete, partial or no thymic removal at cardiac surgery
-- Denominator — 17 with complete and 15 without thymectomy. Partial group size unclear in abstract.
+- Comparison — Complete removal vs partial or no removal combined at cardiac surgery
+- Denominator — 32 infants, 17 with complete removal vs 15 comparators (9 partial, 6 without removal). The age-restricted comparison involved 14 vs 6.
 - Window — Up to three years after surgery
-- Limits — Event counts and group-specific person-time are unavailable in the abstract. Clinical care after surgery could influence hospitalization.
+- Limits — Scheduled visits were excluded. Cardiac disease, the operation and later care could affect admission. A comparison against the pooled group cannot isolate the effect of partial removal.
 
 [Kurobe 2013](SOURCES.md#23312343) · PMID-23312343 · [PMID 23312343](https://pubmed.ncbi.nlm.nih.gov/23312343/)
 
-Abstract · Abstract, hospitalization comparison
+Article results and figures · Tables 1–2 and Figure 3A–B, including the definition of unscheduled visits
+
+> Source note · The abstract is ambiguous about the comparator. The published text and Tables 1–2 group nine partial removals with six operations without removal. The main comparison uses these 15 children together.
 
 Clinical setting · [Thymus removal during cardiac surgery](SETTINGS.md#thymus-surgery)
 
@@ -26399,18 +26413,22 @@ Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
 <a id="liver-plasma-followup"></a>
 ### liver-plasma-followup · Infection recorded after the plasma sample
 
-**One oxidative readout was associated with later infection in the entire group and the subgroup without acute-on-chronic liver failure. There was no clear association reported in the smaller group with liver failure.** P = 0.043 and 0.013, respectively. No effect size or interval was reported in the abstract.
+**28 of 160 developed a subsequent infection, 21 in hospital and 7 after discharge. Counts were 19/117 without and 9/43 with acute-on-chronic liver failure. For the donor-cell oxidative response as modeled, the adjusted hazard ratio was 0.99 overall and 0.98 in the group without liver failure.** Median 23 days to infection (IQR 13–44). Overall 95% CI 0.98–1.00, P = .043. Without acute-on-chronic liver failure 0.97–0.99, P = .013.
 
 - Prospective clinical cohort linked to a study of the effect of patient plasma on donor cells · People with acute deterioration of cirrhosis, with comparison samples from people with stable cirrhosis and healthy volunteers · Clinical follow-up
 - Index · Acquired dysfunction · Clinical follow-up · New event · Defined study endpoint · Broad infection grouping · Earlier immune marker · Marker association
 - Comparison — Association of a donor-cell oxidative response with later infection in the plasma contributor
-- Denominator — 160 people with acute deterioration, 117 without and 43 with acute-on-chronic liver failure. Numbers of subsequent infections are absent from the abstract.
-- Window — Subsequent follow-up. The infection window is not specified in the abstract.
-- Limits — These are overlapping groups. A different level of statistical evidence is not a test of a subgroup difference. The association refers to oxidative activity, not the separate uptake finding.
+- Denominator — 160 participants with acute decompensation, including 117 without and 43 with acute-on-chronic liver failure. A later infection had to be a distinct episode after resolution of any presenting infection.
+- Window — 90 days after baseline
+- Limits — The overall interval has a rounded upper bound. These overlapping models do not test whether an association differs between subgroups. The study did not show a clear association in the smaller group. The effect scale belongs to this assay.
 
 [Sriphoosanaphan 2026](SOURCES.md#41321173) · PMID-41321173 · [PMID 41321173](https://pubmed.ncbi.nlm.nih.gov/41321173/)
 
-Abstract · Abstract, subsequent infection results
+Article and table excerpts · Methods on new infections, section 3.3 and Table 2
+
+> Source note · The report gives 74 stable controls in the abstract and Methods. Table 1 prints 72. The 160-person clinical group is consistent across these sections.
+
+> Checked against · [Subsequent infection definition, p. 3](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=3) · [Table 2, p. 9](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=9)
 
 Clinical setting · [Acute deterioration of cirrhosis](SETTINGS.md#cirrhosis)
 
@@ -33547,6 +33565,30 @@ Follow-up · [Day 100 after liver transplantation](FOLLOWUP.md#liver-day100)
 Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
 [Measurement index and dictionary terms](MEASURES.md#capsil-late)
+
+<a id="caps-infection-code"></a>
+### caps-infection-code · Any coded infectious adverse event during withdrawal
+
+**12/15 (80%) vs 9/16 (56%) had at least one infectious adverse event in the broader safety category.** No contrast interval extracted. Mean treatment exposure 169 vs 118 days.
+
+- Randomized withdrawal follow-up · The same randomized responder population with cryopyrin-associated periodic syndromes · Adverse event follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Continued canakinumab vs placebo
+- Denominator — 31 randomized initial responders, 15 continuing therapy vs 16 assigned placebo.
+- Window — Part 2, up to 24 weeks or relapse
+- Limits — This coding category and the investigator-suspected category use the same participants. A person can contribute to both. The group proportions do not account for the difference in time on study drug.
+
+[Lachmann 2009](SOURCES.md#19494217) · PMID-19494217 · [PMID 19494217](https://pubmed.ncbi.nlm.nih.gov/19494217/)
+
+Article and table excerpts · Table 3, any infectious adverse event and definition in the footnote
+
+> Checked against · [Safety table and footnotes, p. 9](https://www.nejm.org/doi/pdf/10.1056/NEJMoa0810787#page=9)
+
+Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
+
+Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
+
+[Measurement index and dictionary terms](MEASURES.md#caps-infection-code)
 
 ## CONTEXT
 

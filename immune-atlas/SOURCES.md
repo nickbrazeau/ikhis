@@ -4815,10 +4815,13 @@ Blood · [PMID 39700502](https://pubmed.ncbi.nlm.nih.gov/39700502/) · [DOI](htt
 
 **Complete but not partial thymectomy in early infancy reduces T-cell-mediated immune response: three-year tracing study after pediatric cardiac surgery.**
 
-J Thorac Cardiovasc Surg · [PMID 23312343](https://pubmed.ncbi.nlm.nih.gov/23312343/) · [DOI](https://doi.org/10.1016/j.jtcvs.2012.12.015) · Abstract
+J Thorac Cardiovasc Surg · [PMID 23312343](https://pubmed.ncbi.nlm.nih.gov/23312343/) · [DOI](https://doi.org/10.1016/j.jtcvs.2012.12.015) · [Reviewed copy](https://www.academia.edu/25097618/Complete_but_not_partial_thymectomy_in_early_infancy_reduces_T_cell_mediated_immune_response_Three_year_tracing_study_after_pediatric_cardiac_surgery) · Article results and figures
+
+> Source note · The abstract is ambiguous about the comparator. The published text and Tables 1–2 group nine partial removals with six operations without removal. The main comparison uses these 15 children together.
 
 - Study · PMID-23312343 · [Changes in circulating T cells and B cells](EVIDENCE.md#infant-thymus-count) · [Vaccine antibody titers and broad T-cell proliferation](EVIDENCE.md#infant-thymus-antibody) · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission)
-- Participant groups · Infants and toddlers (study description)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Japan
 - PubMed age headings · Infant · Infant, Newborn
 
 <a id="14872179"></a>
@@ -4875,9 +4878,13 @@ J Autoimmun · [PMID 20805020](https://pubmed.ncbi.nlm.nih.gov/20805020/) · [DO
 
 **Use of canakinumab in the cryopyrin-associated periodic syndrome.**
 
-N Engl J Med · [PMID 19494217](https://pubmed.ncbi.nlm.nih.gov/19494217/) · [DOI](https://doi.org/10.1056/nejmoa0810787) · Abstract
+N Engl J Med · [PMID 19494217](https://pubmed.ncbi.nlm.nih.gov/19494217/) · [DOI](https://doi.org/10.1056/nejmoa0810787) · [Reviewed copy](https://www.nejm.org/doi/full/10.1056/NEJMoa0810787) · Article and table excerpts
 
-- Study · PMID-19494217 · [Recurrence of inflammatory disease activity](EVIDENCE.md#caps-activity) · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected)
+> Checked against · [Safety table and footnotes, p. 9](https://www.nejm.org/doi/pdf/10.1056/NEJMoa0810787#page=9)
+
+- Study · PMID-19494217 · [Recurrence of inflammatory disease activity](EVIDENCE.md#caps-activity) · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected) · [Any coded infectious adverse event during withdrawal](EVIDENCE.md#caps-infection-code)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Aged · Child · Middle Aged · Young Adult
 - Registered studies · [NCT00465985](#reg-nct00465985)
 
@@ -8496,9 +8503,14 @@ Nat Med · [PMID 24056771](https://pubmed.ncbi.nlm.nih.gov/24056771/) · [DOI](h
 
 **Patient Plasma-Induced Neutrophil Dysfunction Is Associated With Infection Risk and Mortality in Patients With Acute Decompensation of Cirrhosis.**
 
-Aliment Pharmacol Ther · [PMID 41321173](https://pubmed.ncbi.nlm.nih.gov/41321173/) · [DOI](https://doi.org/10.1111/apt.70480) · Abstract
+Aliment Pharmacol Ther · [PMID 41321173](https://pubmed.ncbi.nlm.nih.gov/41321173/) · [DOI](https://doi.org/10.1111/apt.70480) · [Reviewed copy](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=7) · Article and table excerpts
+
+> Source note · The report gives 74 stable controls in the abstract and Methods. Table 1 prints 72. The 160-person clinical group is consistent across these sections.
+
+> Checked against · [Subsequent infection definition, p. 3](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=3) · [Table 2, p. 9](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70480#page=9)
 
 - Study · PMID-41321173 · [Uptake and oxidative activity measured in donor neutrophils](EVIDENCE.md#liver-plasma-assay) · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasma-followup)
+- Participant groups · Adults (study description)
 - PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="32403115"></a>
