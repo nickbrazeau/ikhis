@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 87 comparisons trace who was measured and who contributed an event. In 50, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 89 comparisons trace who was measured and who contributed an event. In 52, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
-## Earlier measurement · 39
+## Earlier measurement · 41
 
 People had a measurement before the recorded outcome or before follow-up for it began. Some analyses use only those with a sample or a previous episode.
 
-[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly) · [A blood response before routine infection surveillance](#prism-detect) · [Disease present at testing and later diagnoses](#cortis-episodes) · [Blood response and disease after screening](#predict-blood) · [Skin classification and later tuberculosis](#predict-skin) · [Serum binding and later symptoms](#serum-screen) · [Mucosal IgA alongside serum IgG](#joint-screen) · [Uptake and subsequent infection in a plasma donor](#plasma-uptake) · [Before the booster and before the test report](#aiid-entry) · [Response at day 14 and later reported tests](#aiid-later) · [Day-14 circulating antibody and later test reports](#aiid-titer)
+[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly) · [A blood response before routine infection surveillance](#prism-detect) · [Disease present at testing and later diagnoses](#cortis-episodes) · [Blood response and disease after screening](#predict-blood) · [Skin classification and later tuberculosis](#predict-skin) · [Serum binding and later symptoms](#serum-screen) · [Mucosal IgA alongside serum IgG](#joint-screen) · [Uptake and subsequent infection in a plasma donor](#plasma-uptake) · [Before the booster and before the test report](#aiid-entry) · [Response at day 14 and later reported tests](#aiid-later) · [Day-14 circulating antibody and later test reports](#aiid-titer) · [Estimated cell mixture and the next three months](#pmcc-count) · [Stimulated response at separate visits](#pmcc-panel)
 
 ## Updated measurement · 4
 
@@ -1437,3 +1437,35 @@ Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secre
 - PATHOGEN · [Day-14 antibody concentration by later test report](EVIDENCE.md#aiid-titer-groups) · Association reported here
 
 Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+
+<a id="pmcc-count"></a>
+### Estimated cell mixture and the next three months
+
+**Earlier measurement** · PMCC-CLL
+
+**Who and when** — A baseline sample or a sample during leukemia treatment began an interval of three months. Some people contributed more than one sample.
+
+**Finding** — Estimated cell proportions did not clearly separate those with a recorded infection in the next interval.
+
+**Limits** — RNA-based estimates differ from actual cell counts. Few events and unclear sample denominators limit precision.
+
+- HOST · [Relative cell populations inferred from blood RNA](EVIDENCE.md#pmcc-amounts)
+- PATHOGEN · [Subsequent infection by estimated composition at sampling](EVIDENCE.md#pmcc-mixture-events) · Association reported here
+
+Questions · [Cell mixture and activity across visits](ATLAS.md#cll-time-windows)
+
+<a id="pmcc-panel"></a>
+### Stimulated response at separate visits
+
+**Earlier measurement** · PMCC-CLL
+
+**Who and when** — The same cohort had a protein panel at entry and during therapy, with infection ascertained in the three months after a sample.
+
+**Finding** — The between-group difference was reported at month three. A month-six difference within one group did not establish separation between groups.
+
+**Limits** — These are overlapping participants and several analyses in one small study. The visit counts differ by figure.
+
+- HOST · [Combined protein response in the blood assay](EVIDENCE.md#pmcc-panel)
+- PATHOGEN · [Protein panel result by subsequent infection](EVIDENCE.md#pmcc-panel-events) · Association reported here
+
+Questions · [Cell mixture and activity across visits](ATLAS.md#cll-time-windows)

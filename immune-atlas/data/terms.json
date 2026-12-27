@@ -8310,5 +8310,47 @@
       "Same-interval association",
       "Concurrent measurement and outcome"
     ]
+  },
+  {
+    "id": "read.inferred-composition",
+    "label": "Cell mixture estimated from RNA",
+    "definition": "Estimated representation of different cell types from the mixture of transcripts in a sample. Each method depends on reference information and assumptions about expression per cell.",
+    "apart": "Transcript estimates need not equal fractions of cells by direct counting. Changes in expression and in the mix of cells can both affect the result.",
+    "type": "host measurement",
+    "aliases": [
+      "RNA deconvolution",
+      "Estimated cell composition"
+    ]
+  },
+  {
+    "id": "read.panel-sum",
+    "label": "Combined signal across measured proteins",
+    "definition": "An aggregate of measured protein concentrations in a study panel, reported on the scale defined by the investigators.",
+    "apart": "An aggregate can be dominated by a few contributors and depends on the chosen panel. It cannot identify the mix of cells responsible.",
+    "type": "host measurement",
+    "aliases": [
+      "Summed protein response"
+    ]
+  },
+  {
+    "id": "design.visit-sample",
+    "label": "Participants and repeated samples",
+    "definition": "One person can provide several samples or observation intervals. Eligibility for a specific analysis depends on timing, follow-up and sample availability.",
+    "apart": "A difference between summaries at two visits is not necessarily a paired change. The number of specimens is not the number of independent people.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Samples per participant",
+      "Visit denominator"
+    ]
+  },
+  {
+    "id": "design.phase-window",
+    "label": "Observation before and during treatment",
+    "definition": "The study tabulates outcomes in one group over periods defined relative to treatment initiation.",
+    "apart": "The periods can differ in length and in testing intensity. Separate totals do not give the number of people who changed status.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Before and during treatment"
+    ]
   }
 ]

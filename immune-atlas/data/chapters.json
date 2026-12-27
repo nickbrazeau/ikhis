@@ -124,6 +124,16 @@
           "tc-admit",
           "tc-hk-admit"
         ]
+      },
+      {
+        "heading": "A denominator at each visit",
+        "text": "In one pilot cohort, the relative cell mixture estimated from blood RNA showed little separation by later infection. A whole-sample response differed at one visit. Episodes after each sample were few. In a larger Italian cohort, 193 infections involved 156 people. The number of episodes, the number of participants and the number of samples answer different questions.",
+        "observations": [
+          "pmcc-amounts",
+          "pmcc-windows",
+          "pmcc-panel-events",
+          "italy-ibr-events"
+        ]
       }
     ]
   },
@@ -213,6 +223,17 @@
           "ad-pool-coded",
           "P03-P3",
           "ad-pool-overall"
+        ]
+      },
+      {
+        "heading": "Barrier measurements and recorded diagnoses",
+        "text": "Water loss in children with dermatitis changed during treatment. A separate US study compared clinical records from children starting different treatments. The record study counted skin and respiratory infections, but it could not link a child’s change in water loss to later illness.",
+        "observations": [
+          "peli-basal",
+          "peli-challenge",
+          "peli-events",
+          "peds-us-skin",
+          "peds-us-airway"
         ]
       }
     ]
@@ -1182,6 +1203,15 @@
           "swibreg-first",
           "espresso-periods",
           "espresso-codes"
+        ]
+      },
+      {
+        "heading": "Who was already positive?",
+        "text": "A report on chronic graft-versus-host disease counted CMV reactivation in 15 of 56 people before treatment and 11 during treatment. Without paired transitions and comparable follow-up, the totals do not show how many people first developed reactivation or cleared it. The randomized trial reports adverse events under different definitions.",
+        "observations": [
+          "spain-chronic",
+          "gvhd-chronic",
+          "reach3-reactivation"
         ]
       }
     ]

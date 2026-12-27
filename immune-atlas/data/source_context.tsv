@@ -261,6 +261,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 26179226	Children and adolescents|Adults|Older adults	Study description	Denmark	-	-
 26187412	Adults|Older adults	Study description	United States	Adult|Aged|Middle Aged|Young Adult	-
 26212007	Older adults	Study description	Canada and the United States	Aged|Aged, 80 and over	NCT01427309
+26228813	Adults|Older adults	Study description	Multi-country	Adult|Aged|Middle Aged|Young Adult	-
 26261239	Adults	Study description	-	Adult	-
 26337493	-	-	-	Aged|Aged, 80 and over	NCT01500733
 26387577	-	-	-	Adult|Aged|Middle Aged	-
@@ -312,6 +313,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 28400115	Infants and toddlers|Children and adolescents	Study description	United Kingdom	Child|Child, Preschool|Infant	-
 28411047	Infants and toddlers|Children and adolescents	Study description	-	Child, Preschool|Infant	-
 28467293	Adults	Study description	United States	Adult|Middle Aged	NCT01597492
+28469154	Adults|Older adults	Study description	United Kingdom	Aged|Middle Aged	-
 28491889	Adults	Study description	United States	-	-
 28528201	-	-	-	Adolescent|Adult|Aged|Aged, 80 and over|Middle Aged|Child|Child, Preschool|Infant|Young Adult	-
 28557197	Children and adolescents|Adults	Study description	United States	Adolescent|Adult|Child|Child, Preschool|Young Adult	-
@@ -417,6 +419,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 31672891	Infants and toddlers|Children and adolescents	Study description	-	Adolescent|Child|Child, Preschool	-
 31693077	Children and adolescents	Study description	Multi-country	Adolescent	NCT03054428 EUDRACT-2015-004458-16
 31697873	Children and adolescents|Adults	Study description	Multi-country	Adolescent|Adult|Child|Young Adult	NCT03525444
+31700138	Infants and toddlers|Children and adolescents|Adults|Older adults	Study description	Spain	-	-
 31714954	Adults	Study description	Uganda	Adult|Middle Aged	ISRCTN44723643
 31763042	Children and adolescents|Adults	Study description	Hong Kong	-	-
 31772297	-	-	-	Adolescent|Adult|Aged|Child|Child, Preschool|Infant|Infant, Newborn|Middle Aged|Young Adult	-
@@ -503,6 +506,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 34147519	-	-	-	-	-
 34157093	Children and adolescents|Adults	Study description	Multi-country	Adolescent|Adult|Middle Aged|Young Adult	NCT02730299
 34182569	Adults	Study description	-	Adult|Aged|Middle Aged	-
+34209515	Adults|Older adults	Study description	Italy	-	-
 34228099	Adults|Older adults	Study description	Spain	-	NCT03123627
 34260836	-	-	-	Adolescent|Adult|Aged|Middle Aged|Child|Young Adult	NCT03112603
 34290713	Adults	Study description	France	Adult|Aged|Middle Aged|Young Adult	-
@@ -675,6 +679,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 39091672	Adults|Older adults	Study description	Multi-country	-	NCT03347422
 39099206	Adults	Study description	United States	Adult|Aged|Middle Aged	NCT01552369
 39164477	Adults	Study description	United States	Adult|Middle Aged|Young Adult	-
+39166365	Children and adolescents	Study description	United States	Adolescent|Child|Child, Preschool|Infant|Infant, Newborn	-
 39308983	Adults|Older adults	Study description	Germany	-	DRKS00010050
 39340799	Adults|Older adults	Study description	Japan	Adult|Aged|Aged, 80 and over|Middle Aged	-
 39351379	Adults	Study description	United Kingdom	-	ISRCTN10980107
@@ -709,6 +714,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 40601334	Adults	Study description	Multi-country	-	NCT04193189
 40737539	Children and adolescents|Adults	Study description	-	Adolescent|Adult|Child|Child, Preschool|Young Adult	-
 40742276	-	-	Australia	Aged|Aged, 80 and over|Middle Aged	-
+40766049	Adults|Older adults	Study description	Australia	-	-
 40938812	Children and adolescents|Adults|Older adults	Study description	Multi-country	Adolescent|Adult|Child|Middle Aged|Young Adult	-
 41072729	Adults	Study description	Multi-country	Adult|Aged|Middle Aged	NCT02054130 NCT03347279
 41109258	Adults	Study description	South Africa	Adolescent|Adult|Middle Aged|Young Adult	-

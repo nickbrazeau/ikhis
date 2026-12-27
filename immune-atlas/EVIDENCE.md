@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-796 HOST · 751 PATHOGEN · 114 CONTEXT
+798 HOST · 767 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -16850,6 +16850,54 @@ Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secre
 
 [Measurement index and dictionary terms](MEASURES.md#aiid-spike)
 
+<a id="pmcc-amounts"></a>
+### pmcc-amounts · Relative cell populations inferred from blood RNA
+
+**The study found no clear shift in estimated relative cell abundance, including B, T and NK cell subsets.** Reported P > .05. No group intervals in the main text.
+
+- Pilot analysis of repeated blood measurements and a clinical record review · People with previously treated chronic lymphocytic leukemia starting ibrutinib at an Australian cancer center · Blood mononuclear cells
+- Index · Immunomodulatory therapy · Treatment in clinical care · Model or inferred quantity · Blood or serum
+- Comparison — On-treatment visits compared with the pretreatment group
+- Denominator — 26 people. The text describes 12 samples per visit. Table 1 and the assay panels have differing totals.
+- Window — Before treatment and at three and six months
+- Limits — Relative composition can be stable while the absolute count changes. Different people can contribute at each visit.
+
+[Williams 2025](SOURCES.md#40766049) · PMCC-CLL · [PMID 40766049](https://pubmed.ncbi.nlm.nih.gov/40766049/)
+
+Article and tables · Results on cell numbers, supplementary Figure 1 as described in the text
+
+> Catalog note · The Results describe 26 participants, 12 sampled per visit and 11 infectious episodes. Table 1 lists sample sizes 9, 11 and 11 alongside episode percentages that use 12 per visit. The Results also give 46% with infection. The relationship between these totals is unresolved. Figure 1 gives 9, 11 and 11 for its assay. Read the visit counts separately.
+
+Follow-up · [Estimated cell mixture and the next three months](FOLLOWUP.md#pmcc-count)
+
+Questions · [Cell mixture and activity across visits](ATLAS.md#cll-time-windows)
+
+[Measurement index and dictionary terms](MEASURES.md#pmcc-amounts)
+
+<a id="pmcc-panel"></a>
+### pmcc-panel · Combined protein response in the blood assay
+
+**The combined concentration rose from 2,116 to 8,197 pg/mL.** P = .0005. No interval for the change was extracted.
+
+- Pilot analysis of repeated blood measurements and a clinical record review · People with previously treated chronic lymphocytic leukemia starting ibrutinib at an Australian cancer center · Blood mononuclear cells
+- Index · Immunomodulatory therapy · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Stimulated vs unstimulated samples at month three
+- Denominator — Figure 1 gives 9 baseline, 11 month-three and 11 month-six samples. The study involved 26 people.
+- Window — Three months after treatment began
+- Limits — The aggregate describes a panel of proteins. It cannot attribute the change to one cell population, and the specimens are a subset of the cohort.
+
+[Williams 2025](SOURCES.md#40766049) · PMCC-CLL · [PMID 40766049](https://pubmed.ncbi.nlm.nih.gov/40766049/)
+
+Article and tables · Results on stimulation and Figure 1
+
+> Catalog note · The Results describe 26 participants, 12 sampled per visit and 11 infectious episodes. Table 1 lists sample sizes 9, 11 and 11 alongside episode percentages that use 12 per visit. The Results also give 46% with infection. The relationship between these totals is unresolved. Figure 1 gives 9, 11 and 11 for its assay. Read the visit counts separately.
+
+Follow-up · [Stimulated response at separate visits](FOLLOWUP.md#pmcc-panel)
+
+Questions · [Cell mixture and activity across visits](ATLAS.md#cll-time-windows)
+
+[Measurement index and dictionary terms](MEASURES.md#pmcc-panel)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -32958,7 +33006,7 @@ Clinical setting · [Biologic treatment in UK lupus care](SETTINGS.md#bilag)
 
 [Serious and severe infection](EVENTS.md#severe) · Reported finding
 
-Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
+Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subsets) · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccine) · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
 
 [Measurement index and dictionary terms](MEASURES.md#bilag-infection)
 
@@ -32982,21 +33030,21 @@ Clinical setting · [Biologic treatment in UK lupus care](SETTINGS.md#bilag)
 
 [Serious and severe infection](EVENTS.md#severe) · Reported finding
 
-Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
+Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subsets) · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccine) · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
 
 [Measurement index and dictionary terms](MEASURES.md#bilag-adjusted)
 
 <a id="ibr-rate"></a>
 ### ibr-rate · Infections per observed time during therapy
 
-**Infection rates were 16.3 and 6.9 per 100 patient-months, respectively. The 25 grade 3–4 episodes occurred in 20 people.** No interval for the period contrast in the result excerpt.
+**Infection rates were 16.3 and 6.9 per 100 patient-months. Among the 177 episodes, 25 were grade 3–4 in 20 people. The authors also recorded four grade 5 events.** No interval for the period contrast in the result excerpt.
 
 - Phase 2 cohort with paired laboratory subsets · People with chronic lymphocytic leukemia in the NIH ibrutinib study · Clinical adverse-event records
 - Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Broad infection grouping · Therapy or care strategy · One series or uncontrolled exposure
 - Comparison — First six months and remaining observation on treatment
 - Denominator — 84 evaluable of 86 enrolled. 69 experienced 177 infections.
 - Window — Median follow-up 27.8 months
-- Limits — The risk set changes. People who continue treatment have already passed through the first six months. These counts reappear in the later report.
+- Limits — Do not add the grade 5 events to the number of people with other grades. The population changes as people leave follow-up. Prior treatment also differed between participants. These episodes reappear in the extension.
 
 [Sun 2015](SOURCES.md#26337493) · NIH-IBR · [PMID 26337493](https://pubmed.ncbi.nlm.nih.gov/26337493/)
 
@@ -33005,6 +33053,8 @@ Article result excerpt · Infection results and supplementary Figure 4A as descr
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31265506/) · The correction replaces an erroneous trial number with NCT01500733. The corrected identifier is used here.
 
 Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
 
 [Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
@@ -36801,6 +36851,438 @@ Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
 [Measurement index and dictionary terms](MEASURES.md#jir-traps)
+
+<a id="ibr-history"></a>
+### ibr-history · Recorded infections by previous leukemia treatment
+
+**The reported risk ratio was 1.58 for infections of any grade and 2.23 for infections of grade 3 or higher.** P = .002 and P = .03, respectively. No intervals in the extracted text.
+
+- Phase 2 cohort with paired laboratory subsets · People with chronic lymphocytic leukemia in the NIH ibrutinib study · Clinical adverse-event records
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Relapsed or refractory disease vs previously untreated disease
+- Denominator — 84 evaluable of 86 enrolled. 69 experienced 177 infections.
+- Window — Median follow-up 27.8 months
+- Limits — The comparison involves the same episodes as the time analysis. Prior treatment can also indicate differences in disease course, clinical care and time at risk.
+
+[Sun 2015](SOURCES.md#26337493) · NIH-IBR · [PMID 26337493](https://pubmed.ncbi.nlm.nih.gov/26337493/)
+
+Article result excerpt · Results on infections, Figure 4A and supplementary Figure 4B as described
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31265506/) · The correction replaces an erroneous trial number with NCT01500733. The corrected identifier is used here.
+
+Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
+
+Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery) · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga)
+
+[Measurement index and dictionary terms](MEASURES.md#ibr-history)
+
+<a id="italy-ibr-events"></a>
+### italy-ibr-events · Infections meeting the cohort definition and repeated episodes
+
+**156 of 494 (32%) had an infection meeting study criteria, including 35 people with an additional infection. The study counted 193 episodes.** Median time to infection was six months among those with an event. No contrast interval.
+
+- Retrospective multicenter clinical cohort · People with chronic lymphocytic leukemia receiving ibrutinib in 16 Italian institutions · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — People with one or more qualifying infections and total episodes
+- Denominator — 494 people, median age 69 years. First and additional infections were counted separately.
+- Window — Median time on treatment 35 months
+- Limits — The categories were pneumonia, severe nonopportunistic infections and infections considered opportunistic. This is narrower than a count of every adverse event. Median onset among cases does not give a rate among all treated people.
+
+[Mauro 2021](SOURCES.md#34209515) · ITALY-CLL-16 · [PMID 34209515](https://pubmed.ncbi.nlm.nih.gov/34209515/)
+
+Article and tables · Methods and infection results, Table 2
+
+Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+[Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
+
+[Opportunistic illness and related composites](EVENTS.md#opportunistic) · Part of a broader result
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Part of a broader result
+
+Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery) · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga)
+
+[Measurement index and dictionary terms](MEASURES.md#italy-ibr-events)
+
+<a id="italy-ibr-pneumonia"></a>
+### italy-ibr-pneumonia · People with at least one pneumonia episode
+
+**100 of 494 (20%) experienced pneumonia. The median time to pneumonia was seven months.** Descriptive results. No contrast interval.
+
+- Retrospective multicenter clinical cohort · People with chronic lymphocytic leukemia receiving ibrutinib in 16 Italian institutions · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Records, registry or codes · Syndrome without specified cause · Therapy or care strategy · Descriptive follow-up
+- Comparison — Occurrence under the investigators’ pneumonia definition
+- Denominator — 494 people, median age 69 years. First and additional infections were counted separately.
+- Window — Median time on treatment 35 months
+- Limits — The authors assigned some lung infections to other categories on the basis of the identified cause. The series included people with different treatment histories.
+
+[Mauro 2021](SOURCES.md#34209515) · ITALY-CLL-16 · [PMID 34209515](https://pubmed.ncbi.nlm.nih.gov/34209515/)
+
+Article and tables · Methods and infection results, Table 2
+
+Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
+
+Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#italy-ibr-pneumonia)
+
+<a id="italy-ibr-mortality"></a>
+### italy-ibr-mortality · Deaths attributed to infection
+
+**29 of 494 (6%) died of infection.** No mortality contrast or uncertainty interval extracted.
+
+- Retrospective multicenter clinical cohort · People with chronic lymphocytic leukemia receiving ibrutinib in 16 Italian institutions · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Death or survival · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Infections considered the direct cause of death
+- Denominator — 494 people, median age 69 years. First and additional infections were counted separately.
+- Window — Median time on treatment 35 months
+- Limits — The denominator is the treated cohort. This differs from the proportion dying among people with infection, and from all deaths after an infection.
+
+[Mauro 2021](SOURCES.md#34209515) · ITALY-CLL-16 · [PMID 34209515](https://pubmed.ncbi.nlm.nih.gov/34209515/)
+
+Article and tables · Methods and infection results, Table 2
+
+Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#italy-ibr-mortality)
+
+<a id="pmcc-windows"></a>
+### pmcc-windows · Clinical or microbiologically documented infections in the next interval
+
+**Table 1 lists 3, 3 and 5 infectious episodes following baseline, month three and month six.** Descriptive counts. The listed sample sizes and the percentages in the table do not agree.
+
+- Pilot analysis of repeated blood measurements and a clinical record review · People with previously treated chronic lymphocytic leukemia starting ibrutinib at an Australian cancer center · Blood with paired assessment
+- Index · Immunomodulatory therapy · Blood with paired assessment · Burden or frequency · Clinical and laboratory criteria · Broad infection grouping · Earlier immune marker · Descriptive follow-up
+- Comparison — Three successive sampling visits
+- Denominator — 26 people. The text describes 12 samples per visit. Table 1 and the assay panels have differing totals.
+- Window — Three months after each blood sample
+- Limits — Patients can contribute at multiple visits. The study is too small and the denominators too uncertain to interpret these counts as comparable rates.
+
+[Williams 2025](SOURCES.md#40766049) · PMCC-CLL · [PMID 40766049](https://pubmed.ncbi.nlm.nih.gov/40766049/)
+
+Article and tables · Results, Table 1 and note a
+
+> Catalog note · The Results describe 26 participants, 12 sampled per visit and 11 infectious episodes. Table 1 lists sample sizes 9, 11 and 11 alongside episode percentages that use 12 per visit. The Results also give 46% with infection. The relationship between these totals is unresolved. Figure 1 gives 9, 11 and 11 for its assay. Read the visit counts separately.
+
+Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
+
+Questions · [Cell mixture and activity across visits](ATLAS.md#cll-time-windows)
+
+[Measurement index and dictionary terms](MEASURES.md#pmcc-windows)
+
+<a id="pmcc-mixture-events"></a>
+### pmcc-mixture-events · Subsequent infection by estimated composition at sampling
+
+**No clear separation of the groups was reported for estimated relative cell abundance.** Reported P > .05. No contrast interval extracted.
+
+- Pilot analysis of repeated blood measurements and a clinical record review · People with previously treated chronic lymphocytic leukemia starting ibrutinib at an Australian cancer center · Blood with paired assessment
+- Index · Immunomodulatory therapy · Blood with paired assessment · Any infection · Clinical and laboratory criteria · Broad infection grouping · Earlier immune marker · Marker association
+- Comparison — Samples from people with vs without infection in the following interval
+- Denominator — 26 people. The text describes 12 samples per visit. Table 1 and the assay panels have differing totals.
+- Window — Three months after each sample
+- Limits — Small and changing groups leave large uncertainty. The study cannot establish equivalence or rule out a difference in absolute counts.
+
+[Williams 2025](SOURCES.md#40766049) · PMCC-CLL · [PMID 40766049](https://pubmed.ncbi.nlm.nih.gov/40766049/)
+
+Article and tables · Results on subsequent infection, supplementary Figure 2 as described
+
+> Catalog note · The Results describe 26 participants, 12 sampled per visit and 11 infectious episodes. Table 1 lists sample sizes 9, 11 and 11 alongside episode percentages that use 12 per visit. The Results also give 46% with infection. The relationship between these totals is unresolved. Figure 1 gives 9, 11 and 11 for its assay. Read the visit counts separately.
+
+Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
+
+Follow-up · [Estimated cell mixture and the next three months](FOLLOWUP.md#pmcc-count)
+
+Questions · [Cell mixture and activity across visits](ATLAS.md#cll-time-windows)
+
+[Measurement index and dictionary terms](MEASURES.md#pmcc-mixture-events)
+
+<a id="pmcc-panel-events"></a>
+### pmcc-panel-events · Protein panel result by subsequent infection
+
+**At the month-three visit the reported totals were 5,175 vs 16,256 pg/mL. There was no clear between-group difference at baseline or at month six.** P = .0008 at month three. P > .05 at the other visits. No interval for the contrast extracted.
+
+- Pilot analysis of repeated blood measurements and a clinical record review · People with previously treated chronic lymphocytic leukemia starting ibrutinib at an Australian cancer center · Blood with paired assessment
+- Index · Immunomodulatory therapy · Blood with paired assessment · Any infection · Clinical and laboratory criteria · Broad infection grouping · Earlier immune marker · Marker association
+- Comparison — Stimulated response in those without vs those with a reported infection during the next interval
+- Denominator — 26 people. The text describes 12 samples per visit. Table 1 and the assay panels have differing totals. Figure 3 describes 12 in its caption.
+- Window — Three months after each sample
+- Limits — The paper describes a response within a subgroup at month six. That comparison differs from a difference between groups. Multiple measurements, few events and inconsistent sample counts limit interpretation.
+
+[Williams 2025](SOURCES.md#40766049) · PMCC-CLL · [PMID 40766049](https://pubmed.ncbi.nlm.nih.gov/40766049/)
+
+Article and tables · Results on subsequent episodes, Figure 3A–C
+
+> Catalog note · The Results describe 26 participants, 12 sampled per visit and 11 infectious episodes. Table 1 lists sample sizes 9, 11 and 11 alongside episode percentages that use 12 per visit. The Results also give 46% with infection. The relationship between these totals is unresolved. Figure 1 gives 9, 11 and 11 for its assay. Read the visit counts separately.
+
+Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
+
+Follow-up · [Stimulated response at separate visits](FOLLOWUP.md#pmcc-panel)
+
+Questions · [Cell mixture and activity across visits](ATLAS.md#cll-time-windows)
+
+[Measurement index and dictionary terms](MEASURES.md#pmcc-panel-events)
+
+<a id="peds-us-skin"></a>
+### peds-us-skin · Coded skin and soft tissue infection during follow-up
+
+**600 of 3,575 (16.8%) vs 863 of 3,575 (24.1%). Risk ratio 0.70.** 95% CI 0.63–0.76.
+
+- Active-comparator observational cohort after one-to-one propensity score matching · US children and adolescents under 18 with atopic dermatitis starting systemic treatment · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Dupilumab vs a group starting other systemic agents, including corticosteroids
+- Denominator — 3,575 matched pairs. Prior infection did not exclude children from the infection analysis.
+- Window — After the first prescription through the available follow-up, study period April 2017–December 2023
+- Limits — Treatment choice and disease severity can affect both care and recording. This estimate covers the full pediatric sample. It is not specific to ages 6–11 and does not relate events to measured barrier function.
+
+[Tsai 2024](SOURCES.md#39166365) · TRINETX-US-CHILDREN · [PMID 39166365](https://pubmed.ncbi.nlm.nih.gov/39166365/)
+
+Article and tables · Methods, Tables 1 and 2, infections after the index date
+
+> Catalog note · This US pediatric cohort and PMID 40415482 use TriNetX. The source population and study dates may overlap. The inclusion rules, age range and comparator definitions differ.
+
+Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Reported finding
+
+[Coded encounters and hospital records](EVENTS.md#coding) · Case or testing criterion
+
+Questions · [Thickness and permeability](ATLAS.md#child-skin-structure) · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts)
+
+[Measurement index and dictionary terms](MEASURES.md#peds-us-skin)
+
+<a id="peds-us-airway"></a>
+### peds-us-airway · Coded respiratory tract infection in the pediatric treatment cohort
+
+**559 of 3,575 (15.6%) vs 998 of 3,575 (27.9%). Risk ratio 0.56.** 95% CI 0.51–0.61.
+
+- Active-comparator observational cohort after one-to-one propensity score matching · US children and adolescents under 18 with atopic dermatitis starting systemic treatment · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Dupilumab vs a group starting other systemic agents, including corticosteroids
+- Denominator — 3,575 matched pairs. Prior infection did not exclude children from the infection analysis.
+- Window — After the first prescription through the available follow-up, study period April 2017–December 2023
+- Limits — The same person may have several outcomes. Matching does not remove differences in treatment indication, health care use or time available for diagnosis.
+
+[Tsai 2024](SOURCES.md#39166365) · TRINETX-US-CHILDREN · [PMID 39166365](https://pubmed.ncbi.nlm.nih.gov/39166365/)
+
+Article and tables · Methods, Tables 1 and 2, infections after the index date
+
+> Catalog note · This US pediatric cohort and PMID 40415482 use TriNetX. The source population and study dates may overlap. The inclusion rules, age range and comparator definitions differ.
+
+Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Coded encounters and hospital records](EVENTS.md#coding) · Case or testing criterion
+
+Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
+
+[Measurement index and dictionary terms](MEASURES.md#peds-us-airway)
+
+<a id="bioday-upper"></a>
+### bioday-upper · Upper respiratory infections per unit of observed treatment time
+
+**3 vs 25 upper respiratory infections. Crude rates were 15.3 and 7.4 per 1,000 patient-years.** 95% CIs 3.9–41.7 and 4.9–10.8 per 1,000 patient-years. These are separate intervals for each rate.
+
+- Prospective treatment registry with repeated events and treatment episodes · Dutch registry participants aged 12 or older receiving systemic eczema treatment · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Records, registry or codes · Syndrome without specified cause · Therapy or care strategy · Observational groups
+- Comparison — Tralokinumab vs dupilumab in routine care
+- Denominator — Tralokinumab, 212 people and 213 treatment episodes over 195.7 patient-years. Dupilumab, 1,599 people and 1,673 episodes over 3,365.1 patient-years.
+- Window — Start to discontinuation of a treatment episode or July 2024
+- Limits — Patient reporting, treatment choice, repeated episodes and unequal observation time limit comparison. The skin event model in this registry addresses a different outcome.
+
+[van der Gang 2025](SOURCES.md#40176741) · BIODAY-AD · [PMID 40176741](https://pubmed.ncbi.nlm.nih.gov/40176741/)
+
+Article results and figures · Table 2, upper respiratory tract infection row and exposure totals
+
+Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
+
+[Measurement index and dictionary terms](MEASURES.md#bioday-upper)
+
+<a id="gout-pneumonia"></a>
+### gout-pneumonia · First pneumonia diagnosis in primary care
+
+**1,538 vs 2,048 events. Adjusted hazard ratio 1.27.** 95% CI 1.18–1.36.
+
+- Primary care cohort with up to two controls per case of gout · UK adults with a first recorded gout diagnosis and controls matched on birth year, sex and general practice · Clinical follow-up
+- Index · Community cohort · Clinical follow-up · New event · Records, registry or codes · Syndrome without specified cause · Disease cohort under follow-up · Observational groups
+- Comparison — Recorded gout vs matched controls without gout
+- Denominator — 131,565 patients with gout and 252,763 matched controls. Prior use of colchicine or urate-lowering drugs excluded people at entry.
+- Window — 1987–2014 study period. Mean follow-up 6.7 years in both groups.
+- Limits — The reference group is larger. This is a disease comparison using recorded diagnoses. It does not isolate urate concentration, crystal state or treatment.
+
+[Spaetgens 2017](SOURCES.md#28469154) · CPRD-GOUT · [PMID 28469154](https://pubmed.ncbi.nlm.nih.gov/28469154/)
+
+Article and tables · Methods and Table 2, gout vs no gout
+
+Clinical setting · [Gout in UK primary care](SETTINGS.md#gout-matched)
+
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Coded encounters and hospital records](EVENTS.md#coding) · Case or testing criterion
+
+Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
+
+[Measurement index and dictionary terms](MEASURES.md#gout-pneumonia)
+
+<a id="gout-urinary"></a>
+### gout-urinary · First urinary infection identified using codes or prescriptions
+
+**13,088 vs 22,719 events. Adjusted hazard ratio 0.99.** 95% CI 0.97–1.01.
+
+- Primary care cohort with up to two controls per case of gout · UK adults with a first recorded gout diagnosis and controls matched on birth year, sex and general practice · Clinical follow-up
+- Index · Community cohort · Clinical follow-up · New event · Records, registry or codes · Syndrome without specified cause · Disease cohort under follow-up · Observational groups
+- Comparison — Recorded gout vs matched controls without gout
+- Denominator — 131,565 patients with gout and 252,763 matched controls. Prior use of colchicine or urate-lowering drugs excluded people at entry.
+- Window — 1987–2014 study period. Mean follow-up 6.7 years in both groups.
+- Limits — The definition allowed a diagnostic code or specified prescriptions. It has a different opportunity for misclassification from the pneumonia definition. A near-null adjusted comparison need not apply to every clinical subgroup.
+
+[Spaetgens 2017](SOURCES.md#28469154) · CPRD-GOUT · [PMID 28469154](https://pubmed.ncbi.nlm.nih.gov/28469154/)
+
+Article and tables · Methods and Table 3, gout vs no gout
+
+Clinical setting · [Gout in UK primary care](SETTINGS.md#gout-matched)
+
+[Urinary tract infection](EVENTS.md#urinary) · Reported finding
+
+[Coded encounters and hospital records](EVENTS.md#coding) · Case or testing criterion
+
+Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
+
+[Measurement index and dictionary terms](MEASURES.md#gout-urinary)
+
+<a id="gvhd-acute"></a>
+### gvhd-acute · Reported CMV reactivation during treatment of acute disease
+
+**18 of 54 (33.3%) had a reported CMV reactivation.** Descriptive proportion. No interval extracted.
+
+- Retrospective survey of participating centers in Europe and the United States · Adults after allogeneic transplantation with graft-versus-host disease refractory to corticosteroids · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Reactivation · Records, registry or codes · Viral · Therapy or care strategy · Descriptive follow-up
+- Comparison — Recipients with a reported reactivation during treatment
+- Denominator — 54 patients with acute disease among 95 in the survey
+- Window — January 2012–April 2015 cohort. Median follow-up 26.5 weeks.
+- Limits — No untreated comparison. Surveillance and time available to detect reactivation can differ across centers and disease groups. This count does not require tissue disease.
+
+[Zeiser 2015](SOURCES.md#26228813) · GVHD-MULTICENTER-2015 · [PMID 26228813](https://pubmed.ncbi.nlm.nih.gov/26228813/)
+
+Article and tables · Population and outcome sections, Table 2 and text on cytomegalovirus
+
+Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+[Reactivation and subclinical events](EVENTS.md#reactivation) · Reported finding
+
+Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#gvhd-acute)
+
+<a id="spain-acute"></a>
+### spain-acute · CMV reactivation before and during treatment of acute disease
+
+**12 of 23 before treatment and 12 of 23 during treatment.** No paired table, comparable duration at risk or contrast interval reported in this result.
+
+- Retrospective study of 79 patients at 13 Spanish centers receiving ruxolitinib in October 2015–July 2017 · Children and adults after stem cell transplantation with steroid-resistant graft-versus-host disease · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Reactivation · Surveillance · Viral · Therapy or care strategy · Descriptive follow-up
+- Comparison — Before vs during treatment in the same clinical group
+- Denominator — 23 patients with acute disease among 79 in the cohort
+- Window — Separate retrospective observation windows around treatment initiation
+- Limits — A participant can be counted in both periods. Marginal counts cannot identify how many people first became positive during treatment. Ascertainment differed across centers.
+
+[Escamilla Gómez 2020](SOURCES.md#31700138) · GVHD-SPAIN-13 · [PMID 31700138](https://pubmed.ncbi.nlm.nih.gov/31700138/)
+
+Article and tables · Safety results on CMV before and during treatment and plasma surveillance
+
+Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+[Reactivation and subclinical events](EVENTS.md#reactivation) · Reported finding
+
+Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#spain-acute)
+
+<a id="gvhd-chronic"></a>
+### gvhd-chronic · Reported CMV reactivation during treatment of chronic disease
+
+**6 of 41 (14.6%) had a reported CMV reactivation.** Descriptive proportion. No interval extracted.
+
+- Retrospective survey of participating centers in Europe and the United States · Adults after allogeneic transplantation with graft-versus-host disease refractory to corticosteroids · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Reactivation · Records, registry or codes · Viral · Therapy or care strategy · Descriptive follow-up
+- Comparison — Recipients with a reported reactivation during treatment
+- Denominator — 41 patients with chronic disease among 95 in the survey
+- Window — January 2012–April 2015 cohort. Median follow-up 22.4 weeks.
+- Limits — No untreated comparison. Surveillance and time available to detect reactivation can differ across centers and disease groups. This count does not require tissue disease.
+
+[Zeiser 2015](SOURCES.md#26228813) · GVHD-MULTICENTER-2015 · [PMID 26228813](https://pubmed.ncbi.nlm.nih.gov/26228813/)
+
+Article and tables · Population and outcome sections, Table 2 and text on cytomegalovirus
+
+Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+[Reactivation and subclinical events](EVENTS.md#reactivation) · Reported finding
+
+Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#gvhd-chronic)
+
+<a id="spain-chronic"></a>
+### spain-chronic · CMV reactivation before and during treatment of chronic disease
+
+**15 of 56 before treatment and 11 of 56 during treatment.** No paired table, comparable duration at risk or contrast interval reported in this result.
+
+- Retrospective study of 79 patients at 13 Spanish centers receiving ruxolitinib in October 2015–July 2017 · Children and adults after stem cell transplantation with steroid-resistant graft-versus-host disease · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Reactivation · Surveillance · Viral · Therapy or care strategy · Descriptive follow-up
+- Comparison — Before vs during treatment in the same clinical group
+- Denominator — 56 patients with chronic disease among 79 in the cohort
+- Window — Separate retrospective observation windows around treatment initiation
+- Limits — A participant can be counted in both periods. Marginal counts cannot identify how many people first became positive during treatment. Ascertainment differed across centers.
+
+[Escamilla Gómez 2020](SOURCES.md#31700138) · GVHD-SPAIN-13 · [PMID 31700138](https://pubmed.ncbi.nlm.nih.gov/31700138/)
+
+Article and tables · Safety results on CMV before and during treatment and plasma surveillance
+
+Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+[Reactivation and subclinical events](EVENTS.md#reactivation) · Reported finding
+
+Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#spain-chronic)
 
 ## CONTEXT
 

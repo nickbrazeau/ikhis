@@ -1224,5 +1224,33 @@
     "sequence": "Day-14 antibody was compared by later reports of a positive test. Results and Table 1 give 47 workers with a report and 85 without one.",
     "finding": "Circulating antibody rose after vaccination. There was no clear difference in the day-14 antibody by later test status.",
     "limit": "The full study included more people than the cellular subset. Figure 1 gives a different infection count. A weak group contrast does not rule out an association."
+  },
+  {
+    "id": "pmcc-count",
+    "name": "Estimated cell mixture and the next three months",
+    "questions": [
+      "cll-time-windows"
+    ],
+    "measurement": "pmcc-amounts",
+    "clinical": "pmcc-mixture-events",
+    "association": "pmcc-mixture-events",
+    "timing": "Earlier measurement",
+    "sequence": "A baseline sample or a sample during leukemia treatment began an interval of three months. Some people contributed more than one sample.",
+    "finding": "Estimated cell proportions did not clearly separate those with a recorded infection in the next interval.",
+    "limit": "RNA-based estimates differ from actual cell counts. Few events and unclear sample denominators limit precision."
+  },
+  {
+    "id": "pmcc-panel",
+    "name": "Stimulated response at separate visits",
+    "questions": [
+      "cll-time-windows"
+    ],
+    "measurement": "pmcc-panel",
+    "clinical": "pmcc-panel-events",
+    "association": "pmcc-panel-events",
+    "timing": "Earlier measurement",
+    "sequence": "The same cohort had a protein panel at entry and during therapy, with infection ascertained in the three months after a sample.",
+    "finding": "The between-group difference was reported at month three. A month-six difference within one group did not establish separation between groups.",
+    "limit": "These are overlapping participants and several analyses in one small study. The visit counts differ by figure."
   }
 ]

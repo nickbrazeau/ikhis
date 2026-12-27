@@ -2723,6 +2723,17 @@ Arch Drug Inf · [PMID 19639030](https://pubmed.ncbi.nlm.nih.gov/19639030/) · [
 - Study · PMID-19639030 · [Time to reach the trial’s neutrophil count threshold](EVIDENCE.md#marrow-anc) · [Days with neutropenic fever](EVIDENCE.md#marrow-fever) · [Days on intravenous antibiotics outside prophylaxis](EVIDENCE.md#marrow-antibiotics)
 - Reported setting · Multi-country
 
+<a id="31700138"></a>
+### Escamilla Gómez 2020 · 31700138
+
+**Ruxolitinib in refractory acute and chronic graft-versus-host disease: a multicenter survey study.**
+
+Bone Marrow Transplant · [PMID 31700138](https://pubmed.ncbi.nlm.nih.gov/31700138/) · [DOI](https://doi.org/10.1038/s41409-019-0731-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7051903/) · Article and tables
+
+- Study · GVHD-SPAIN-13 · [CMV reactivation before and during treatment of acute disease](EVIDENCE.md#spain-acute) · [CMV reactivation before and during treatment of chronic disease](EVIDENCE.md#spain-chronic)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults, Older adults (study description)
+- Reported setting · Spain
+
 <a id="42614627"></a>
 ### Escandón 2026 · 42614627
 
@@ -5861,6 +5872,17 @@ Allergy · [PMID 40415544](https://pubmed.ncbi.nlm.nih.gov/40415544/) · [DOI](h
 - PubMed age headings · Adult · Aged · Middle Aged · Young Adult
 - Registered studies · [NCT04538794](#reg-nct04538794)
 
+<a id="34209515"></a>
+### Mauro 2021 · 34209515
+
+**Prognostic Impact and Risk Factors of Infections in Patients with Chronic Lymphocytic Leukemia Treated with Ibrutinib.**
+
+Cancers (Basel) · [PMID 34209515](https://pubmed.ncbi.nlm.nih.gov/34209515/) · [DOI](https://doi.org/10.3390/cancers13133240) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8269042/) · Article and tables
+
+- Study · ITALY-CLL-16 · [Infections meeting the cohort definition and repeated episodes](EVIDENCE.md#italy-ibr-events) · [People with at least one pneumonia episode](EVIDENCE.md#italy-ibr-pneumonia) · [Deaths attributed to infection](EVIDENCE.md#italy-ibr-mortality)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Italy
+
 <a id="23925762"></a>
 ### McCarthy 2013 · 23925762
 
@@ -8521,6 +8543,18 @@ Blood Adv · [PMID 38904477](https://pubmed.ncbi.nlm.nih.gov/38904477/) · [DOI]
 - Reported setting · United States
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
 
+<a id="28469154"></a>
+### Spaetgens 2017 · 28469154
+
+**Risk of infections in patients with gout: a population-based cohort study.**
+
+Sci Rep · [PMID 28469154](https://pubmed.ncbi.nlm.nih.gov/28469154/) · [DOI](https://doi.org/10.1038/s41598-017-01588-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5431148/) · Article and tables
+
+- Study · CPRD-GOUT · [First pneumonia diagnosis in primary care](EVIDENCE.md#gout-pneumonia) · [First urinary infection identified using codes or prescriptions](EVIDENCE.md#gout-urinary)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United Kingdom
+- PubMed age headings · Aged · Middle Aged
+
 <a id="20842051"></a>
 ### Speiser 2010 · 20842051
 
@@ -8765,7 +8799,7 @@ Blood · [PMID 26337493](https://pubmed.ncbi.nlm.nih.gov/26337493/) · [DOI](htt
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31265506/) · The correction replaces an erroneous trial number with NCT01500733. The corrected identifier is used here.
 
-- Study · NIH-IBR · [Relative change in IgA](EVIDENCE.md#ibr-iga) · [Detection and absolute counts of nonmalignant B cells](EVIDENCE.md#ibr-blood) · [Infections per observed time during therapy](EVIDENCE.md#ibr-rate) · [Recurrent infections by IgA change at one year](EVIDENCE.md#ibr-iga-events)
+- Study · NIH-IBR · [Relative change in IgA](EVIDENCE.md#ibr-iga) · [Detection and absolute counts of nonmalignant B cells](EVIDENCE.md#ibr-blood) · [Infections per observed time during therapy](EVIDENCE.md#ibr-rate) · [Recurrent infections by IgA change at one year](EVIDENCE.md#ibr-iga-events) · [Recorded infections by previous leukemia treatment](EVIDENCE.md#ibr-history)
 - PubMed age headings · Aged · Aged, 80 and over
 - Registered studies · [NCT01500733](#reg-nct01500733)
 
@@ -8998,6 +9032,20 @@ EU Clinical Trials Register · [EUDRACT-2011-003243-21](https://www.clinicaltria
 - Reported setting · Spain
 - Registered studies · [NCT01761435](#reg-nct01761435) · [EUDRACT-2011-003243-21](#reg-eudract-2011-003243-21)
 
+<a id="39166365"></a>
+### Tsai 2024 · 39166365
+
+**Evaluation of dupilumab on the disease burden in children and adolescents with atopic dermatitis: A population-based cohort study.**
+
+Allergy · [PMID 39166365](https://pubmed.ncbi.nlm.nih.gov/39166365/) · [DOI](https://doi.org/10.1111/all.16265) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11608558/) · Article and tables
+
+> Catalog note · This US pediatric cohort and PMID 40415482 use TriNetX. The source population and study dates may overlap. The inclusion rules, age range and comparator definitions differ.
+
+- Study · TRINETX-US-CHILDREN · [Coded skin and soft tissue infection during follow-up](EVIDENCE.md#peds-us-skin) · [Coded respiratory tract infection in the pediatric treatment cohort](EVIDENCE.md#peds-us-airway)
+- Participant groups · Children and adolescents (study description)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Child · Child, Preschool · Infant · Infant, Newborn
+
 <a id="37620741"></a>
 ### Tsilifis 2023 · 37620741
 
@@ -9119,9 +9167,9 @@ J Invest Dermatol · [PMID 19242513](https://pubmed.ncbi.nlm.nih.gov/19242513/) 
 
 **Infection risk in atopic dermatitis patients treated with biologics and JAK inhibitors: BioDay results.**
 
-J Eur Acad Dermatol Venereol · [PMID 40176741](https://pubmed.ncbi.nlm.nih.gov/40176741/) · [DOI](https://doi.org/10.1111/jdv.20674) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12645187/) · Article results and figures
+J Eur Acad Dermatol Venereol · [PMID 40176741](https://pubmed.ncbi.nlm.nih.gov/40176741/) · [DOI](https://doi.org/10.1111/jdv.20674) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12645187/) · [Reviewed copy](https://onlinelibrary.wiley.com/doi/full/10.1111/jdv.20674) · Article results and figures
 
-- Study · BIODAY-AD · [Recurrent skin infections including herpetic events](EVIDENCE.md#ad-bioday)
+- Study · BIODAY-AD · [Recurrent skin infections including herpetic events](EVIDENCE.md#ad-bioday) · [Upper respiratory infections per unit of observed treatment time](EVIDENCE.md#bioday-upper)
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Netherlands
 - PubMed age headings · Adolescent · Adult · Middle Aged · Child · Young Adult
@@ -9652,6 +9700,19 @@ Am J Transplant · [PMID 17578505](https://pubmed.ncbi.nlm.nih.gov/17578505/) ·
 - Reported setting · United Kingdom
 - PubMed age headings · Adult · Aged · Middle Aged
 
+<a id="40766049"></a>
+### Williams 2025 · 40766049
+
+**Elucidating novel immune profiles for predicting infection in high-risk cohorts: a pilot study in patients with relapsed and refractory chronic lymphocytic leukaemia.**
+
+Clin Transl Immunology · [PMID 40766049](https://pubmed.ncbi.nlm.nih.gov/40766049/) · [DOI](https://doi.org/10.1002/cti2.70049) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12318685/) · Article and tables
+
+> Catalog note · The Results describe 26 participants, 12 sampled per visit and 11 infectious episodes. Table 1 lists sample sizes 9, 11 and 11 alongside episode percentages that use 12 per visit. The Results also give 46% with infection. The relationship between these totals is unresolved. Figure 1 gives 9, 11 and 11 for its assay. Read the visit counts separately.
+
+- Study · PMCC-CLL · [Relative cell populations inferred from blood RNA](EVIDENCE.md#pmcc-amounts) · [Combined protein response in the blood assay](EVIDENCE.md#pmcc-panel) · [Clinical or microbiologically documented infections in the next interval](EVIDENCE.md#pmcc-windows) · [Subsequent infection by estimated composition at sampling](EVIDENCE.md#pmcc-mixture-events) · [Protein panel result by subsequent infection](EVIDENCE.md#pmcc-panel-events)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Australia
+
 <a id="1309369"></a>
 ### Wilson 1992 · 1309369
 
@@ -9959,6 +10020,18 @@ JCI Insight · [PMID 39099206](https://pubmed.ncbi.nlm.nih.gov/39099206/) · [DO
 - Reported setting · United States
 - PubMed age headings · Adult · Aged · Middle Aged
 - Registered studies · [NCT01552369](#reg-nct01552369)
+
+<a id="26228813"></a>
+### Zeiser 2015 · 26228813
+
+**Ruxolitinib in corticosteroid-refractory graft-versus-host disease after allogeneic stem cell transplantation: a multicenter survey.**
+
+Leukemia · [PMID 26228813](https://pubmed.ncbi.nlm.nih.gov/26228813/) · [DOI](https://doi.org/10.1038/leu.2015.212) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4854652/) · Article and tables
+
+- Study · GVHD-MULTICENTER-2015 · [Reported CMV reactivation during treatment of acute disease](EVIDENCE.md#gvhd-acute) · [Reported CMV reactivation during treatment of chronic disease](EVIDENCE.md#gvhd-chronic)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Aged · Middle Aged · Young Adult
 
 <a id="32320566"></a>
 ### Zeiser 2020 · 32320566

@@ -1183,7 +1183,11 @@
       "reach2-cmv-grade",
       "reach2-ebv",
       "reach2-pneumonia",
-      "reach2-urinary"
+      "reach2-urinary",
+      "gvhd-acute",
+      "spain-acute",
+      "gvhd-chronic",
+      "spain-chronic"
     ],
     "terms": [
       "state.gvhd",
@@ -1191,7 +1195,7 @@
       "drug.ruxolitinib"
     ],
     "who": "Allogeneic transplant recipients needing further therapy for acute or chronic graft-versus-host disease.",
-    "comparison": "REACH2 and REACH3 compared oral ruxolitinib with investigator-selected care. The first gives a 28-day CMV report. The second includes a 24-week comparison and longer registry surveillance.",
+    "comparison": "REACH2 and REACH3 compared oral ruxolitinib with investigator-selected care. The first gives a 28-day CMV report. The second includes a 24-week comparison and longer registry surveillance. The Spanish series reported totals both before and during treatment. The earlier international survey counted events during treatment.",
     "limit": "Acute and chronic disease were studied separately. Crossovers appear in more than one period of extended follow-up."
   },
   {
@@ -1288,15 +1292,22 @@
       "acal-rate",
       "btk-association",
       "elevate-high",
-      "elevate-density"
+      "elevate-density",
+      "ibr-history",
+      "italy-ibr-events",
+      "italy-ibr-pneumonia",
+      "italy-ibr-mortality",
+      "pmcc-windows",
+      "pmcc-mixture-events",
+      "pmcc-panel-events"
     ],
     "terms": [
       "drug.ibrutinib",
       "drug.acalabrutinib",
       "is.chronic-lymphocytic-leukaemia"
     ],
-    "who": "People with CLL in two phase 2 series and a separate randomized comparison.",
-    "comparison": "The series compare periods or groups defined by a later measurement. ELEVATE-RR compares drugs and uses a treated safety population.",
+    "who": "Two phase 2 series, a separate randomized comparison, an Italian clinical cohort and an Australian study of repeated samples during leukemia treatment.",
+    "comparison": "The series compare periods or groups defined by a later measurement. ELEVATE-RR compares drugs and uses a treated safety population. In Italy, the study specified a narrower set of infections. In Australia the study started follow-up at the blood draw.",
     "limit": "The early ibrutinib study recurs in the extension. The two ELEVATE-RR reports also share patients. Count each study population once."
   },
   {
@@ -1672,7 +1683,10 @@
       "ad-meta-mono",
       "tralo-skin",
       "tralo-eczema",
-      "tralo-urti"
+      "tralo-urti",
+      "peds-us-skin",
+      "peds-us-airway",
+      "bioday-upper"
     ],
     "terms": [
       "is.atopic-dermatitis",
@@ -1682,7 +1696,7 @@
     ],
     "who": "Children, adolescents and adults entered treatment trials, extensions and clinical cohorts with differing eczema severity. Background topical treatment varied.",
     "comparison": "Separate any infection from a skin event, a specific diagnosis and a serious event. Compare randomized arms, pooled trials and treatment starts in routine care on their own terms.",
-    "limit": "Several analyses revisit the same trials. Skin improvement can change the chance of recording a skin infection. Assignment to one medicine does not isolate the effect of a single immune function."
+    "limit": "Several analyses revisit the same trials. Skin improvement can change the chance of recording a skin infection. Assignment to one medicine does not isolate the effect of a single immune function. The two TriNetX analyses may share patients."
   },
   {
     "id": "inflammatory-trials",
@@ -1950,6 +1964,23 @@
     "who": "Inherited conditions affecting airway clearance were established before repeated airway assessments. Some cystic fibrosis studies followed a change in treatment.",
     "comparison": "Compare scheduled sampling, any prior detection, repeated negative cultures and treatment follow-up. Keep each disease and sampling site separate.",
     "limit": "The availability and type of specimen may change with clinical improvement. A negative sample need not mean sustained clearance throughout the airway."
+  },
+  {
+    "id": "gout-matched",
+    "name": "Gout in UK primary care",
+    "group": "Chronic disease and surgery",
+    "observations": [
+      "gout-pneumonia",
+      "gout-urinary"
+    ],
+    "terms": [
+      "state.gout",
+      "og.pneumonia",
+      "og.urinary-tract-infection"
+    ],
+    "who": "People with a first recorded gout diagnosis were matched with up to two controls from the same general practice.",
+    "comparison": "The pneumonia diagnosis required a code. The urinary definition also accepted selected prescriptions.",
+    "limit": "The disease comparison cannot isolate an effect of urate, deposits or medicines. The larger control group means counts should not be compared directly."
   },
   {
     "id": "tonsil-history",

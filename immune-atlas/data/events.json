@@ -92,6 +92,8 @@
         "cmv-recovery-event",
         "cmv-transfer-timing",
         "cmv-treatment-use",
+        "gvhd-acute",
+        "gvhd-chronic",
         "hanno-event",
         "liver-poly-event",
         "lung-dual-test",
@@ -103,6 +105,8 @@
         "reach2-cmv",
         "reach2-cmv-grade",
         "reach3-reactivation",
+        "spain-acute",
+        "spain-chronic",
         "srl-antigen",
         "srl-recurrence",
         "tac-cmv",
@@ -1195,6 +1199,8 @@
         "cvid-trough",
         "elo-pneumonia",
         "flu-age-pneumonia",
+        "gout-pneumonia",
+        "italy-ibr-pneumonia",
         "lad-pneumonia",
         "mhc-initial",
         "mhc-pneumonia",
@@ -1208,6 +1214,7 @@
         "cart-infections-late",
         "dara-vax-course",
         "french-episodes",
+        "italy-ibr-events",
         "myeloma-invasive",
         "siga-history",
         "skin-series-infection",
@@ -1277,6 +1284,7 @@
       "Reported finding": [
         "asthma-lower",
         "bcg-respiratory",
+        "bioday-upper",
         "cap-resolve",
         "capita-all",
         "capita-noninvasive",
@@ -1295,6 +1303,7 @@
         "mite-illness",
         "pcd-baseline",
         "pcd-state",
+        "peds-us-airway",
         "pertussis-clinical",
         "prose-illness",
         "rsv-older-cases",
@@ -1356,6 +1365,7 @@
         "lad-india-skin",
         "lad-skin",
         "peds-pooled",
+        "peds-us-skin",
         "petite-eczema",
         "petite-impetigo",
         "tralo-skin"
@@ -1396,6 +1406,7 @@
         "amg-illness",
         "apply-airway",
         "appoint-airway",
+        "bioday-upper",
         "cap-resolve",
         "cascade-nose",
         "elo-upper",
@@ -1457,6 +1468,7 @@
       "Reported finding": [
         "alpha-extension",
         "alpha-uti",
+        "gout-urinary",
         "ipi-urinary",
         "reach2-urinary",
         "sip-infections"
@@ -1514,6 +1526,7 @@
         "improve-clinical",
         "ipex-transplant",
         "iron-early-loss",
+        "italy-ibr-mortality",
         "meningitis-malawi",
         "meningitis-survivors",
         "metcovid-survival",
@@ -1546,6 +1559,7 @@
         "dci-severe",
         "esprit-events",
         "french-adults",
+        "ibr-rate",
         "icu-combined-course",
         "injury-late",
         "pdmc-events",
@@ -1708,9 +1722,13 @@
         "bmt-reactivation",
         "cmv-central-first",
         "cmv-transfer-timing",
+        "gvhd-acute",
+        "gvhd-chronic",
         "hanno-event",
         "mhc-post-cmv",
-        "reach3-reactivation"
+        "reach3-reactivation",
+        "spain-acute",
+        "spain-chronic"
       ],
       "Part of a broader result": [
         "adult-fever",
@@ -1897,6 +1915,7 @@
         "graft-infection",
         "hct-ipd",
         "hlh-timing",
+        "ibr-history",
         "ibr-iga-events",
         "ibr-rate",
         "informs-all",
@@ -1913,6 +1932,9 @@
         "p47-infections",
         "pawar-bacterial",
         "pidtc-cgd",
+        "pmcc-mixture-events",
+        "pmcc-panel-events",
+        "pmcc-windows",
         "props-later",
         "siga-registry",
         "spleen-ica-history",
@@ -1965,11 +1987,15 @@
         "celiac-healing",
         "celiac-register",
         "espresso-codes",
+        "gout-pneumonia",
+        "gout-urinary",
         "nhis-arthritis",
         "nhis-index-ntm",
         "nhis-index-tb",
         "nhis-same-date",
-        "nhis-serology"
+        "nhis-serology",
+        "peds-us-airway",
+        "peds-us-skin"
       ]
     }
   },
@@ -2213,6 +2239,7 @@
       "Part of a broader result": [
         "esprit-events",
         "fmf-extension-infection",
+        "italy-ibr-events",
         "silcaat-events"
       ]
     }
@@ -2387,6 +2414,7 @@
         "elevate-high",
         "ft-events",
         "good-clinical",
+        "ibr-history",
         "isa-infection",
         "mind-safety",
         "reach2-cmv-grade",
@@ -2403,6 +2431,7 @@
         "french-episodes",
         "ibr-rate",
         "ipi-urinary",
+        "italy-ibr-events",
         "reach3-unspecified",
         "reach3-viral",
         "rzv-cll-history"
@@ -2434,12 +2463,16 @@
       "Case or testing criterion": [
         "cvid-trough",
         "icu-secondary",
+        "italy-ibr-pneumonia",
         "lad-pneumonia",
         "lenograstim-illness",
         "mhc-initial",
         "mhc-pneumonia",
         "myeloma-invasive",
         "nz-pneumonia",
+        "pmcc-mixture-events",
+        "pmcc-panel-events",
+        "pmcc-windows",
         "resection-pneumonia",
         "saliva-disease",
         "sepsis-secondary",

@@ -138,7 +138,7 @@ The eczema score combines several signs. Individual safety labels in the trial a
 - Population · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 - IDSA · Supplementary Table 2, row 21 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#pt.dupilumab) · 18 HOST · 20 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.dupilumab) · 18 HOST · 23 PATHOGEN · 0 context
 
 <a id="tx-drug.emapalumab"></a>
 ### Emapalumab
@@ -300,7 +300,7 @@ A vaccine trial measured a serum response. A pooled safety analysis counted skin
 - Population · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 - IDSA · Supplementary Table 2, row 39 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#pt.tralokinumab) · 6 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.tralokinumab) · 6 HOST · 5 PATHOGEN · 0 context
 
 <a id="tx-pt.ustekinumab"></a>
 ### Ustekinumab (anti-IL-12/23)
@@ -675,7 +675,7 @@ Paired IgA responses were selected by time on treatment. The randomized drug com
 - Population · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
 - IDSA · Supplementary Table 2, row 181 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.ibrutinib) · 12 HOST · 10 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.ibrutinib) · 14 HOST · 17 PATHOGEN · 0 context
 
 <a id="tx-pt.jak-inhibitor"></a>
 ### Janus kinase inhibitor
@@ -754,7 +754,7 @@ The acute graft-versus-host disease trial compared one treatment with a choice o
 - Population · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 - IDSA · Supplementary Table 2, row 213 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.ruxolitinib) · 8 HOST · 8 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.ruxolitinib) · 8 HOST · 12 PATHOGEN · 0 context
 
 <a id="tx-drug.sirolimus"></a>
 ### Sirolimus

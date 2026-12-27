@@ -1267,5 +1267,17 @@
       "cibmtr-tisa-time",
       "eliana-aplasia"
     ]
+  },
+  {
+    "id": "gvhd-reactivation",
+    "name": "CMV documented before treatment",
+    "entry": "acute-gvhd",
+    "start": "A Spanish series reported reactivation in 12 of 23 people before treatment and 12 of 23 during it. Did the same 12 people contribute both times?",
+    "reading": "The publication gives the two totals without the individual transitions. The REACH2 trial used a different window and combined infection with reactivation. Neither number identifies who first became positive in the series.",
+    "observations": [
+      "spain-acute",
+      "reach2-cmv",
+      "reach2-day"
+    ]
   }
 ]

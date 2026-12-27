@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 126 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 127 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -28,7 +28,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Chronic disease and surgery
 
-[Absent or impaired splenic function](#splenic) · [Acute deterioration of cirrhosis](#cirrhosis) · [Atopic dermatitis and inherited barrier variation](#eczema-history) · [Cardiac, lung and other surgery](#operation) · [Chronic airway disease and respiratory episodes](#airway-history) · [Chronic intestinal disease and tissue findings](#mucosal-history) · [Clinical follow-up after a lupus diagnosis](#lupus-register) · [Cystic fibrosis and primary ciliary dyskinesia](#airway-clearance) · [Recurrent tonsillitis and surgical referral](#tonsil-history) · [Rheumatoid arthritis and pulmonary diagnoses](#arthritis-background) · [Sjögren disease and oral findings](#dry-mouth) · [Trauma and the early critical care course](#trauma)
+[Absent or impaired splenic function](#splenic) · [Acute deterioration of cirrhosis](#cirrhosis) · [Atopic dermatitis and inherited barrier variation](#eczema-history) · [Cardiac, lung and other surgery](#operation) · [Chronic airway disease and respiratory episodes](#airway-history) · [Chronic intestinal disease and tissue findings](#mucosal-history) · [Clinical follow-up after a lupus diagnosis](#lupus-register) · [Cystic fibrosis and primary ciliary dyskinesia](#airway-clearance) · [Gout in UK primary care](#gout-matched) · [Recurrent tonsillitis and surgical referral](#tonsil-history) · [Rheumatoid arthritis and pulmonary diagnoses](#arthritis-background) · [Sjögren disease and oral findings](#dry-mouth) · [Trauma and the early critical care course](#trauma)
 
 ## Prevention and community follow-up
 
@@ -1157,7 +1157,7 @@ Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and 
 
 Allogeneic transplant recipients needing further therapy for acute or chronic graft-versus-host disease.
 
-**Comparison** — REACH2 and REACH3 compared oral ruxolitinib with investigator-selected care. The first gives a 28-day CMV report. The second includes a 24-week comparison and longer registry surveillance.
+**Comparison** — REACH2 and REACH3 compared oral ruxolitinib with investigator-selected care. The first gives a 28-day CMV report. The second includes a 24-week comparison and longer registry surveillance. The Spanish series reported totals both before and during treatment. The earlier international survey counted events during treatment.
 
 **Limits** — Acute and chronic disease were studied separately. Crossovers appear in more than one period of extended follow-up.
 
@@ -1173,6 +1173,10 @@ Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd) �
 - REACH2 · [Epstein–Barr virus events by grade](EVIDENCE.md#reach2-ebv)
 - REACH2 · [Pneumonia adverse events by grade](EVIDENCE.md#reach2-pneumonia)
 - REACH2 · [Urinary infection adverse events by grade](EVIDENCE.md#reach2-urinary)
+- GVHD-MULTICENTER-2015 · [Reported CMV reactivation during treatment of acute disease](EVIDENCE.md#gvhd-acute)
+- GVHD-SPAIN-13 · [CMV reactivation before and during treatment of acute disease](EVIDENCE.md#spain-acute)
+- GVHD-MULTICENTER-2015 · [Reported CMV reactivation during treatment of chronic disease](EVIDENCE.md#gvhd-chronic)
+- GVHD-SPAIN-13 · [CMV reactivation before and during treatment of chronic disease](EVIDENCE.md#spain-chronic)
 
 <a id="hct-vaccination"></a>
 ### Vaccination during recovery from transplantation
@@ -1249,15 +1253,15 @@ Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-c
 <a id="btki"></a>
 ### BTK inhibitor treatment in leukemia
 
-People with CLL in two phase 2 series and a separate randomized comparison.
+Two phase 2 series, a separate randomized comparison, an Italian clinical cohort and an Australian study of repeated samples during leukemia treatment.
 
-**Comparison** — The series compare periods or groups defined by a later measurement. ELEVATE-RR compares drugs and uses a treated safety population.
+**Comparison** — The series compare periods or groups defined by a later measurement. ELEVATE-RR compares drugs and uses a treated safety population. In Italy, the study specified a narrower set of infections. In Australia the study started follow-up at the blood draw.
 
 **Limits** — The early ibrutinib study recurs in the extension. The two ELEVATE-RR reports also share patients. Count each study population once.
 
 Dictionary · [Ibrutinib](DICTIONARY.md#drug.ibrutinib) · [Acalabrutinib](DICTIONARY.md#drug.acalabrutinib) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia)
 
-Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery) · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga)
+Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery) · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga) · [Cell mixture and activity across visits](ATLAS.md#cll-time-windows)
 
 - NIH-IBR · [Infections per observed time during therapy](EVIDENCE.md#ibr-rate)
 - NIH-IBR · [Recurrent infections by IgA change at one year](EVIDENCE.md#ibr-iga-events)
@@ -1265,6 +1269,13 @@ Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery) �
 - NIH-BTK-EXT · [Infections classified by change in serum IgA](EVIDENCE.md#btk-association)
 - ELEVATE-RR · [Grade 3 or higher infections](EVIDENCE.md#elevate-high)
 - ELEVATE-RR · [People affected and events per time exposed](EVIDENCE.md#elevate-density)
+- NIH-IBR · [Recorded infections by previous leukemia treatment](EVIDENCE.md#ibr-history)
+- ITALY-CLL-16 · [Infections meeting the cohort definition and repeated episodes](EVIDENCE.md#italy-ibr-events)
+- ITALY-CLL-16 · [People with at least one pneumonia episode](EVIDENCE.md#italy-ibr-pneumonia)
+- ITALY-CLL-16 · [Deaths attributed to infection](EVIDENCE.md#italy-ibr-mortality)
+- PMCC-CLL · [Clinical or microbiologically documented infections in the next interval](EVIDENCE.md#pmcc-windows)
+- PMCC-CLL · [Subsequent infection by estimated composition at sampling](EVIDENCE.md#pmcc-mixture-events)
+- PMCC-CLL · [Protein panel result by subsequent infection](EVIDENCE.md#pmcc-panel-events)
 
 <a id="baff-trials"></a>
 ### Belimumab trials in lupus
@@ -1332,7 +1343,7 @@ People with lupus starting rituximab, belimumab or a new standard treatment.
 
 Dictionary · [Belimumab](DICTIONARY.md#drug.belimumab) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
 
-Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
+Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subsets) · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccine) · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
 
 - BILAG-BR · [Serious infection episodes and people affected](EVIDENCE.md#bilag-infection)
 - BILAG-BR · [Relative hazards of serious infection in clinical care](EVIDENCE.md#bilag-adjusted)
@@ -1596,7 +1607,7 @@ Children, adolescents and adults entered treatment trials, extensions and clinic
 
 **Comparison** — Separate any infection from a skin event, a specific diagnosis and a serious event. Compare randomized arms, pooled trials and treatment starts in routine care on their own terms.
 
-**Limits** — Several analyses revisit the same trials. Skin improvement can change the chance of recording a skin infection. Assignment to one medicine does not isolate the effect of a single immune function.
+**Limits** — Several analyses revisit the same trials. Skin improvement can change the chance of recording a skin infection. Assignment to one medicine does not isolate the effect of a single immune function. The two TriNetX analyses may share patients.
 
 Dictionary · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Tralokinumab (anti-IL-13)](DICTIONARY.md#pt.tralokinumab) · [Janus kinase inhibitor](DICTIONARY.md#pt.jak-inhibitor)
 
@@ -1625,6 +1636,9 @@ Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinica
 - ECZTRA-POOL · [Skin infections requiring systemic treatment](EVIDENCE.md#tralo-skin)
 - ECZTRA-POOL · [Reports of eczema herpeticum](EVIDENCE.md#tralo-eczema)
 - NCT03562377 · [Upper respiratory tract infection in the nonserious adverse-event table](EVIDENCE.md#tralo-urti)
+- TRINETX-US-CHILDREN · [Coded skin and soft tissue infection during follow-up](EVIDENCE.md#peds-us-skin)
+- TRINETX-US-CHILDREN · [Coded respiratory tract infection in the pediatric treatment cohort](EVIDENCE.md#peds-us-airway)
+- BIODAY-AD · [Upper respiratory infections per unit of observed treatment time](EVIDENCE.md#bioday-upper)
 
 <a id="inflammatory-trials"></a>
 ### Targeted treatment in distinct inflammatory conditions
@@ -1875,6 +1889,22 @@ Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Ciliary transport
 - LIVING-WITH-PCD · [Samples reported positive for Pseudomonas aeruginosa](EVIDENCE.md#pcd-detections)
 - NCT04038047 · [Repeatedly negative Pseudomonas aeruginosa cultures after a positive baseline](EVIDENCE.md#promise-persistence)
 - PMID-36807558 · [Respiratory cultures positive for two bacterial species](EVIDENCE.md#iowa-detection)
+
+<a id="gout-matched"></a>
+### Gout in UK primary care
+
+People with a first recorded gout diagnosis were matched with up to two controls from the same general practice.
+
+**Comparison** — The pneumonia diagnosis required a code. The urinary definition also accepted selected prescriptions.
+
+**Limits** — The disease comparison cannot isolate an effect of urate, deposits or medicines. The larger control group means counts should not be compared directly.
+
+Dictionary · [Gout](DICTIONARY.md#state.gout) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Urinary tract infection](DICTIONARY.md#og.urinary-tract-infection)
+
+Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
+
+- CPRD-GOUT · [First pneumonia diagnosis in primary care](EVIDENCE.md#gout-pneumonia)
+- CPRD-GOUT · [First urinary infection identified using codes or prescriptions](EVIDENCE.md#gout-urinary)
 
 <a id="tonsil-history"></a>
 ### Recurrent tonsillitis and surgical referral

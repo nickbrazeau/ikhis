@@ -1660,3 +1660,21 @@ cibmtr-tisa-death	-	-	Clinical follow-up	Death or survival	Records, registry or 
 jir-fmf	-	-	Clinical follow-up	Burden or frequency	Spontaneous or safety reports	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
 jir-mkd	-	-	Clinical follow-up	Burden or frequency	Spontaneous or safety reports	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
 jir-traps	-	-	Clinical follow-up	Burden or frequency	Spontaneous or safety reports	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+ibr-history	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Broad infection grouping	Therapy or care strategy	Observational groups
+italy-ibr-events	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+italy-ibr-pneumonia	-	-	Clinical follow-up	New event	Records, registry or codes	Syndrome without specified cause	Therapy or care strategy	Descriptive follow-up
+italy-ibr-mortality	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+pmcc-amounts	Treatment in clinical care	Model or inferred quantity	Blood or serum	-	-	-	-	-
+pmcc-panel	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+pmcc-windows	-	-	Blood with paired assessment	Burden or frequency	Clinical and laboratory criteria	Broad infection grouping	Earlier immune marker	Descriptive follow-up
+pmcc-mixture-events	-	-	Blood with paired assessment	Any infection	Clinical and laboratory criteria	Broad infection grouping	Earlier immune marker	Marker association
+pmcc-panel-events	-	-	Blood with paired assessment	Any infection	Clinical and laboratory criteria	Broad infection grouping	Earlier immune marker	Marker association
+peds-us-skin	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
+peds-us-airway	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
+bioday-upper	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Syndrome without specified cause	Therapy or care strategy	Observational groups
+gout-pneumonia	-	-	Clinical follow-up	New event	Records, registry or codes	Syndrome without specified cause	Disease cohort under follow-up	Observational groups
+gout-urinary	-	-	Clinical follow-up	New event	Records, registry or codes	Syndrome without specified cause	Disease cohort under follow-up	Observational groups
+gvhd-acute	-	-	Clinical follow-up	Reactivation	Records, registry or codes	Viral	Therapy or care strategy	Descriptive follow-up
+spain-acute	-	-	Clinical follow-up	Reactivation	Surveillance	Viral	Therapy or care strategy	Descriptive follow-up
+gvhd-chronic	-	-	Clinical follow-up	Reactivation	Records, registry or codes	Viral	Therapy or care strategy	Descriptive follow-up
+spain-chronic	-	-	Clinical follow-up	Reactivation	Surveillance	Viral	Therapy or care strategy	Descriptive follow-up

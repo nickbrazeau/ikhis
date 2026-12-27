@@ -571,7 +571,11 @@
       "ibr-rate",
       "acal-rate",
       "elevate-high",
-      "elevate-density"
+      "elevate-density",
+      "ibr-history",
+      "italy-ibr-events",
+      "italy-ibr-pneumonia",
+      "italy-ibr-mortality"
     ],
     "terms": [
       "fn.rebuild-lymphocytes",
@@ -582,13 +586,45 @@
       "read.polyclonal"
     ],
     "host": "The initial series described a larger proportion of normal cells, but most counts remained low. Extended observation found low absolute polyclonal counts with either drug even as serum IgA rose.",
-    "clinical": "In both treatment series, infections were more frequent per unit of time early than later. A separate randomized comparison reported similar proportions experiencing high-grade infection with the two agents.",
+    "clinical": "In both treatment series, infections were more frequent per unit of time early than later. A separate randomized comparison reported similar proportions experiencing high-grade infection with the two agents. An Italian cohort counted 193 episodes among 156 of 494 people using a narrower definition.",
     "reading": "The denominator for a cell proportion includes the malignant population. A reduction in that population can raise the relative share of normal cells without expanding their numbers. Serum antibody follows its own time course.",
-    "boundary": "The longer study includes the first trial and uses different subsets. The randomized comparison was separate. Differences over time in a treated cohort do not estimate the outcome without treatment.",
+    "boundary": "The longer study includes the first trial and uses different subsets. The randomized comparison was separate. Differences over time in a treated cohort do not estimate the outcome without treatment. Prior treatment also distinguished infection burden. The Italian study did not compare people by B-cell recovery.",
     "related": [
       "cll-iga",
       "cll-strata",
-      "cll-cycles"
+      "cll-cycles",
+      "cll-time-windows"
+    ]
+  },
+  {
+    "id": "cll-time-windows",
+    "family": "F01",
+    "name": "Cell mixture and activity across visits",
+    "question": "Do the relative amounts of immune cells and the response of a blood sample tell the same story before an infection?",
+    "link": "Individual follow-up",
+    "observations": [
+      "pmcc-amounts",
+      "pmcc-panel",
+      "pmcc-windows",
+      "pmcc-mixture-events",
+      "pmcc-panel-events"
+    ],
+    "terms": [
+      "fn.rebuild-lymphocytes",
+      "read.inferred-composition",
+      "read.panel-sum",
+      "design.visit-sample",
+      "drug.ibrutinib",
+      "is.chronic-lymphocytic-leukaemia"
+    ],
+    "host": "Investigators estimated the cell mixture from blood RNA and measured protein output in a stimulation assay. The first measurement is relative. The second combines secreted products from several sources.",
+    "clinical": "Investigators reviewed the three months after each sample. Estimated cell composition did not clearly distinguish the groups. The combined response differed at the middle visit, with no clear difference at the other two.",
+    "reading": "An increase after stimulation within a group is different from a difference between people with and without subsequent infection. At month six the authors describe the first and found no clear evidence for the second.",
+    "boundary": "Twenty-six people contributed across time. Counts of samples and events disagree within the report. This exploratory pattern cannot validate a predictor, and neither assay establishes recovery of absolute cell numbers.",
+    "related": [
+      "cll-recovery",
+      "cll-iga",
+      "response-spread"
     ]
   },
   {
@@ -870,7 +906,9 @@
       "peli-challenge",
       "bali-basal",
       "bali-challenge",
-      "peli-events"
+      "peli-events",
+      "peds-us-skin",
+      "peds-us-airway"
     ],
     "terms": [
       "fn.maintain-skin-barrier",
@@ -880,13 +918,14 @@
       "site.epidermis"
     ],
     "host": "In one childhood study, thickness and basal water loss fell in affected skin. At unaffected sites the average thickness changed little between weeks 16 and 28 while water loss continued to fall.",
-    "clinical": "The study listed infected dermatitis in one treated child and an upper respiratory illness in four. The report does not link individual events to barrier measurements.",
+    "clinical": "The study listed infected dermatitis in one treated child and an upper respiratory illness in four. The report does not link individual events to barrier measurements. Across a broader pediatric age range a matched US study compared recorded infections after starting systemic treatment.",
     "reading": "The optical scan measures a distance. Water loss measures a function. The report also describes how water loss changed after a surface challenge.",
-    "boundary": "The childhood study and a separate barrier study had healthy reference groups. Neither included an untreated group with eczema. Only 18 of 23 children and 21 of 26 in the other study contributed to the challenge endpoint.",
+    "boundary": "The childhood study and a separate barrier study had healthy reference groups. Neither included an untreated group with eczema. Only 18 of 23 children and 21 of 26 in the other study contributed to the challenge endpoint. The US cohort lacked the barrier measurements and used active comparators. Its result cannot explain how individual changes in water loss relate to illness.",
     "related": [
       "child-eczema",
       "skin-barrier",
-      "skin-carriage"
+      "skin-carriage",
+      "skin-comparators"
     ]
   },
   {
@@ -1024,7 +1063,8 @@
       "explore-rna",
       "explore-easi",
       "explore-surface",
-      "explore-terms"
+      "explore-terms",
+      "peds-us-skin"
     ],
     "terms": [
       "fn.maintain-skin-barrier",
@@ -1034,9 +1074,9 @@
       "read.easi"
     ],
     "host": "In one randomized study, the average improvement in a tissue expression score exceeded 100%. Two thirds of treated participants met a clinical response threshold. A surface bacterial signal fell during treatment and later returned toward baseline.",
-    "clinical": "The adverse-event table listed two people with infected dermatitis in the placebo group and none in the active group. Folliculitis showed the reverse pattern.",
+    "clinical": "The adverse-event table listed two people with infected dermatitis in the placebo group and none in the active group. Folliculitis showed the reverse pattern. A separate pediatric cohort counted coded skin and soft tissue diagnoses during systemic care.",
     "reading": "The molecular percentage describes distance along an expression scale. The clinical percentage counts people whose eczema score improved. The event table covers a longer period.",
-    "boundary": "This small trial cannot establish whether the biopsy pattern or the surface measurement explained infection outcomes. A single person could appear in multiple adverse-event categories.",
+    "boundary": "This small trial cannot establish whether the biopsy pattern or the surface measurement explained infection outcomes. A single person could appear in multiple adverse-event categories. The cohort used a broader diagnosis and other systemic agents as the comparator. It did not measure the tissue score.",
     "related": [
       "skin-carriage",
       "skin-barrier",
@@ -1517,7 +1557,9 @@
       "urate-history",
       "urate-monocytes",
       "gout-recurrence",
-      "gout-infection"
+      "gout-infection",
+      "gout-pneumonia",
+      "gout-urinary"
     ],
     "terms": [
       "fn.sense-injury",
@@ -1527,9 +1569,9 @@
       "mol.il1b"
     ],
     "host": "Whole blood responded to crystals. Studies of prior exposure to soluble urate disagree about a later response. A trial of downstream IL-1β blockade recorded fewer people with a flare than the active comparator.",
-    "clinical": "The gout trial also recorded infectious adverse events over a longer interval. Participants in the cell experiments were separate.",
+    "clinical": "The gout trial also recorded infectious adverse events over a longer interval. Participants in the cell experiments were separate. In a separate primary care cohort, recorded gout was associated with subsequent pneumonia. The adjusted estimate for urinary infection was near one.",
     "reading": "The cell studies distinguish the immediate stimulus from a change in responsiveness. The clinical study tests inflammation downstream of recognition.",
-    "boundary": "Neither the flare comparison nor infection reporting settles the discordance over soluble urate. Cell preparation, exposure history and which protein was measured differ.",
+    "boundary": "Neither the flare comparison nor infection reporting settles the discordance over soluble urate. Cell preparation, exposure history and which protein was measured differ. A diagnosis of gout does not identify the form of urate to which cells were exposed. The cohort and the treatment trial have different comparisons.",
     "related": [
       "cold-sensing",
       "fever-control"
@@ -3055,7 +3097,9 @@
       "baff-cytometry",
       "bliss-redistribution",
       "bliss-serious",
-      "bliss-severe"
+      "bliss-severe",
+      "bilag-infection",
+      "bilag-adjusted"
     ],
     "terms": [
       "fn.differentiate",
@@ -3067,9 +3111,9 @@
       "is.systemic-lupus-erythematosus"
     ],
     "host": "The small extension and a Swedish cohort found early reductions in naive cells with relative preservation of switched memory cells. In BLISS-76 the broader CD27-positive memory group rose early and moved back toward baseline.",
-    "clinical": "Two parent trials recorded serious infections. In BLISS-76, the group ordering for serious events was different from that for infections graded severe. Both rows come from the same patients.",
+    "clinical": "Two parent trials recorded serious infections. In BLISS-76, the group ordering for serious events was different from that for infections graded severe. Both rows come from the same patients. A UK registry found an imprecise comparison of serious infections between belimumab and standard care.",
     "reading": "A total count hides changes in composition. Separating switched from unswitched cells and fixing the visit can reconcile apparently different memory-cell results. Blood alone cannot distinguish migration from changes in survival or birth.",
-    "boundary": "The two extensions of the evidence have different limits. Late phase 2 sampling selected continuers, and the post hoc responder analysis reuses BLISS-76. No individual pretreatment cell trajectory was tested against a subsequent infection here.",
+    "boundary": "The two extensions of the evidence have different limits. Late phase 2 sampling selected continuers, and the post hoc responder analysis reuses BLISS-76. No individual pretreatment cell trajectory was tested against a subsequent infection here. The registry did not compare serious infection according to the laboratory response studied here.",
     "related": [
       "follicle-help",
       "baff-vaccine",
@@ -4989,7 +5033,9 @@
       "ibr-iga-events",
       "btk-iga",
       "acal-rate",
-      "btk-association"
+      "btk-association",
+      "ibr-history",
+      "italy-ibr-events"
     ],
     "terms": [
       "fn.produce-and-deploy-antibodies",
@@ -5000,13 +5046,14 @@
       "design.reverse-time"
     ],
     "host": "Both clinical series found a rise in serum IgA. The original 12-month analysis used paired samples from 43 people in a clinical group of 84.",
-    "clinical": "A larger rise was associated with fewer infections in the original analysis and its extension. Both studies describe a substantial burden in the first six months.",
+    "clinical": "A larger rise was associated with fewer infections in the original analysis and its extension. Both studies describe a substantial burden in the first six months. Prior treatment also distinguished infection burden. In a separate Italian series the median onset among cases was six months.",
     "reading": "A measurement defined by a year of treatment cannot precede an episode in the first six months. The association describes groups with different courses during therapy.",
-    "boundary": "The reports overlap and do not establish that every event followed the second sample. A prospective estimate would need a later risk period and a denominator limited to those still under observation at that time.",
+    "boundary": "The reports overlap and do not establish that every event followed the second sample. A prospective estimate would need a later risk period and a denominator limited to those still under observation at that time. The Italian outcomes illustrate timing. They do not test the original antibody association.",
     "related": [
       "cll-recovery",
       "cll-cycles",
-      "cll-strata"
+      "cll-strata",
+      "cll-time-windows"
     ]
   },
   {
@@ -5263,7 +5310,9 @@
       "baff-pps",
       "baff-breadth",
       "bliss52-infection",
-      "bliss-serious"
+      "bliss-serious",
+      "bilag-infection",
+      "bilag-adjusted"
     ],
     "terms": [
       "fn.produce-and-deploy-antibodies",
@@ -5275,9 +5324,9 @@
       "read.vaccine-antibody"
     ],
     "host": "Total IgG fell more with belimumab in two pooled trials. Earlier vaccine titers were often retained in a subset. In another trial almost everyone responded to at least one pneumococcal type, while far fewer responded to 16 or more.",
-    "clinical": "BLISS-52 and BLISS-76 counted serious infections across causes. The vaccine timing trial supplies the broader serotype response data.",
+    "clinical": "BLISS-52 and BLISS-76 counted serious infections across causes. The vaccine timing trial supplies the broader serotype response data. A UK registry found an imprecise comparison of serious infections between belimumab and standard care.",
     "reading": "Maintenance of existing antibodies, acquisition of a new response and breadth across a panel require separate denominators. A permissive response threshold obscures variation across serotypes.",
-    "boundary": "The vaccine-specific analyses cannot measure a reduction in pneumococcal disease. The two reports of earlier immunization overlap. The pooled IgG analysis also reuses the trial populations.",
+    "boundary": "The vaccine-specific analyses cannot measure a reduction in pneumococcal disease. The two reports of earlier immunization overlap. The pooled IgG analysis also reuses the trial populations. The registry did not compare serious infection according to the laboratory response studied here.",
     "related": [
       "baff-subsets",
       "treatment-antibodies",
@@ -5329,7 +5378,8 @@
       "tralo-tetanus",
       "tralo-mening",
       "tralo-trial-summary",
-      "tralo-urti"
+      "tralo-urti",
+      "bioday-upper"
     ],
     "terms": [
       "fn.produce-and-deploy-antibodies",
@@ -5339,13 +5389,14 @@
       "da.non-inferiority-comparison"
     ],
     "host": "The trial met its margin for both antigens. The tetanus rule depended on baseline antibody, while the meningococcal rule specified a fold change. Each analysis omitted some randomized participants.",
-    "clinical": "The same trial listed upper respiratory illness among nonserious adverse events. Five placebo recipients accounted for seven reports. The safety denominator differs from both vaccine analyses.",
+    "clinical": "The same trial listed upper respiratory illness among nonserious adverse events. Five placebo recipients accounted for seven reports. The safety denominator differs from both vaccine analyses. The BioDay registry reported three upper respiratory infections in 195.7 patient-years on tralokinumab.",
     "reading": "A margin of 25 percentage points permits appreciable differences. The observed intervals narrow that range but still allow lower response rates. The registry and paper describe the same trial.",
-    "boundary": "The respiratory events were collected nonsystematically. They do not measure clinical protection against either vaccine target. No registered comparison here links an individual antibody result to a later event.",
+    "boundary": "The respiratory events were collected nonsystematically. They do not measure clinical protection against either vaccine target. No registered comparison here links an individual antibody result to a later event. The registry used a different active comparator and denominators. It did not link illness to vaccine responses.",
     "related": [
       "treatment-antibodies",
       "skin-il13",
-      "methotrexate-response"
+      "methotrexate-response",
+      "skin-comparators"
     ]
   },
   {
@@ -7809,7 +7860,9 @@
       "reach2-cmv-grade",
       "reach2-ebv",
       "reach2-pneumonia",
-      "reach2-urinary"
+      "reach2-urinary",
+      "gvhd-acute",
+      "spain-acute"
     ],
     "terms": [
       "fn.limit-activation",
@@ -7820,9 +7873,9 @@
       "event.cmv-reported"
     ],
     "host": "In REACH2 more recipients met the initial and durable response criteria on ruxolitinib than on investigator-selected therapy. In both arms fewer met the durable endpoint.",
-    "clinical": "By day 28 the safety table combined CMV infection and reactivation in 39 of 152 versus 31 of 150 treated participants. Grade 3 or higher events occurred in 11 versus 12. Separate rows describe Epstein–Barr virus, pneumonia and urinary events.",
+    "clinical": "By day 28 the safety table combined CMV infection and reactivation in 39 of 152 versus 31 of 150 treated participants. Grade 3 or higher events occurred in 11 versus 12. Separate rows describe Epstein–Barr virus, pneumonia and urinary events. The Spanish series reported reactivation in 12 of 23 before treatment and 12 of 23 during treatment.",
     "reading": "By day 28, the trial reports both control of inflammation and an infection outcome. Only the response figures here extend to day 56.",
-    "boundary": "Response used all 309 randomized recipients. Safety used 302 who received treatment. The groups do not identify which responders had an infection. A person can qualify for several adverse event rows.",
+    "boundary": "Response used all 309 randomized recipients. Safety used 302 who received treatment. The groups do not identify which responders had an infection. A person can qualify for several adverse event rows. The two clinical series have different follow-up. The before and during counts cannot distinguish recurrence from a first recorded reactivation.",
     "related": [
       "chronic-gvhd",
       "graft-source",
@@ -7844,7 +7897,9 @@
       "reach3-lee-any",
       "reach3-unspecified",
       "reach3-viral",
-      "reach3-reactivation"
+      "reach3-reactivation",
+      "gvhd-chronic",
+      "spain-chronic"
     ],
     "terms": [
       "fn.limit-activation",
@@ -7856,9 +7911,9 @@
       "ev.infection-adverse-event"
     ],
     "host": "Investigators and FDA reviewers both counted more responses on ruxolitinib. Both counted substantially more when any qualifying visit through week 24 was eligible. Fewer recipients met the symptom criterion at week 24.",
-    "clinical": "In the treated population, 5% in each arm had a grade 3 or higher viral infection through week 24. The registry also reports later surveillance by treatment period.",
+    "clinical": "In the treated population, 5% in each arm had a grade 3 or higher viral infection through week 24. The registry also reports later surveillance by treatment period. The Spanish series reported reactivation in 15 of 56 before treatment and 11 of 56 during treatment.",
     "reading": "Holding the assessor fixed isolates the change in window. Holding the visit fixed shows the change with review of organ data. These are four readings of one trial.",
-    "boundary": "Patient ratings, investigator organ scores and safety categories measure different experiences. Safety denominators exclude six untreated controls. There is no person-level link between response and infection here.",
+    "boundary": "Patient ratings, investigator organ scores and safety categories measure different experiences. Safety denominators exclude six untreated controls. There is no person-level link between response and infection here. The two clinical series have different follow-up. The before and during counts cannot distinguish recurrence from a first recorded reactivation.",
     "related": [
       "acute-gvhd",
       "graft-survivors",

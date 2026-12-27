@@ -3035,6 +3035,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Ruxolitinib in corticosteroid-refractory graft-versus-host disease after allogeneic stem cell transplantation: a multicenter survey.",
+    "author": "Zeiser",
+    "year": "2015",
+    "journal": "Leukemia",
+    "doi": "10.1038/leu.2015.212",
+    "pmc": "PMC4854652",
+    "id": "26228813",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26228813/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4854652/"
+  },
+  {
     "title": "Severe chronic primary neutropenia in adults: report on a series of 108 patients.",
     "author": "Sicre de Fontbrune",
     "year": "2015",
@@ -3650,6 +3662,18 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/28467293/",
     "access": "Article and tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5673008/"
+  },
+  {
+    "title": "Risk of infections in patients with gout: a population-based cohort study.",
+    "author": "Spaetgens",
+    "year": "2017",
+    "journal": "Sci Rep",
+    "doi": "10.1038/s41598-017-01588-5",
+    "pmc": "PMC5431148",
+    "id": "28469154",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28469154/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5431148/"
   },
   {
     "title": "Infections in Hematopoietic Cell Transplant Recipients: Results From the Organ Transplant Infection Project, a Multicenter, Prospective, Cohort Study.",
@@ -4897,6 +4921,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "Ruxolitinib in refractory acute and chronic graft-versus-host disease: a multicenter survey study.",
+    "author": "Escamilla Gómez",
+    "year": "2020",
+    "journal": "Bone Marrow Transplant",
+    "doi": "10.1038/s41409-019-0731-x",
+    "pmc": "PMC7051903",
+    "id": "31700138",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31700138/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7051903/"
+  },
+  {
     "title": "Effect of Stopping Cotrimoxazole Preventive Therapy on Microbial Translocation and Inflammatory Markers Among Human Immunodeficiency Virus-Infected Ugandan Adults on Antiretroviral Therapy: The COSTOP Trial Immunology Substudy.",
     "author": "Kyosiimire-Lugemwa",
     "year": "2020",
@@ -5923,6 +5959,18 @@
     "id": "34182569",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34182569/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Prognostic Impact and Risk Factors of Infections in Patients with Chronic Lymphocytic Leukemia Treated with Ibrutinib.",
+    "author": "Mauro",
+    "year": "2021",
+    "journal": "Cancers (Basel)",
+    "doi": "10.3390/cancers13133240",
+    "pmc": "PMC8269042",
+    "id": "34209515",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34209515/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8269042/"
   },
   {
     "title": "Immunoguided Discontinuation of Prophylaxis for Cytomegalovirus Disease in Kidney Transplant Recipients Treated With Antithymocyte Globulin: A Randomized Clinical Trial.",
@@ -7985,6 +8033,19 @@
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11362011/"
   },
   {
+    "title": "Evaluation of dupilumab on the disease burden in children and adolescents with atopic dermatitis: A population-based cohort study.",
+    "author": "Tsai",
+    "year": "2024",
+    "journal": "Allergy",
+    "doi": "10.1111/all.16265",
+    "pmc": "PMC11608558",
+    "id": "39166365",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39166365/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11608558/",
+    "catalog_note": "This US pediatric cohort and PMID 40415482 use TriNetX. The source population and study dates may overlap. The inclusion rules, age range and comparator definitions differ."
+  },
+  {
     "title": "Functional dependence following intensive care unit-treated sepsis: three-year follow-up results from the prospective Mid-German Sepsis Cohort (MSC).",
     "author": "Fleischmann-Struzek",
     "year": "2024",
@@ -8225,7 +8286,8 @@
     "pmc": "PMC12645187",
     "id": "40176741",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40176741/",
-    "access": "Article results and figures"
+    "access": "Article results and figures",
+    "reading": "https://onlinelibrary.wiley.com/doi/full/10.1111/jdv.20674"
   },
   {
     "title": "Relationship between theratyping in nasal epithelial cells and clinical outcomes in people with cystic fibrosis.",
@@ -8408,6 +8470,19 @@
     "id": "40742276",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40742276/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Elucidating novel immune profiles for predicting infection in high-risk cohorts: a pilot study in patients with relapsed and refractory chronic lymphocytic leukaemia.",
+    "author": "Williams",
+    "year": "2025",
+    "journal": "Clin Transl Immunology",
+    "doi": "10.1002/cti2.70049",
+    "pmc": "PMC12318685",
+    "id": "40766049",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40766049/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12318685/",
+    "catalog_note": "The Results describe 26 participants, 12 sampled per visit and 11 infectious episodes. Table 1 lists sample sizes 9, 11 and 11 alongside episode percentages that use 12 per visit. The Results also give 46% with infection. The relationship between these totals is unresolved. Figure 1 gives 9, 11 and 11 for its assay. Read the visit counts separately."
   },
   {
     "title": "Eculizumab and ravulizumab clinical trial and real-world pharmacovigilance of meningococcal infections across indications.",

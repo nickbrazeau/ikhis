@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-284 questions across 12 families · 1661 observations · 818 source records · 1111 terms
+285 questions across 12 families · 1679 observations · 824 source records · 1115 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 818 source records, 237 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 824 source records, 237 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
-| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [CD4 recovery and recurrent illness during HIV care](#promote-recovery) · [Interpreting a return of malaria](#malaria-return) · [Marrow release and circulating supply](#marrow-release) · [From marrow to blood and skin](#marrow-egress) · [Blood and marrow in WHIM syndrome](#whim-mobilization) · [Two active treatments for WHIM syndrome](#whim-crossover) · [Supply during chemotherapy](#chemotherapy-recovery) · [Counting fever during neutropenia](#fever-comparators) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Normal B cells during leukemia treatment](#cll-recovery) · [Recovery after a second treatment assignment](#cll-strata) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor) |
+| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [CD4 recovery and recurrent illness during HIV care](#promote-recovery) · [Interpreting a return of malaria](#malaria-return) · [Marrow release and circulating supply](#marrow-release) · [From marrow to blood and skin](#marrow-egress) · [Blood and marrow in WHIM syndrome](#whim-mobilization) · [Two active treatments for WHIM syndrome](#whim-crossover) · [Supply during chemotherapy](#chemotherapy-recovery) · [Counting fever during neutropenia](#fever-comparators) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Normal B cells during leukemia treatment](#cll-recovery) · [Cell mixture and activity across visits](#cll-time-windows) · [Recovery after a second treatment assignment](#cll-strata) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Water loss, skin RNA and treated infections](#skin-il13) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Bronchial inflammation and epithelial integrity](#airway-cells) · [Airway signals, asthma attacks and respiratory illness](#airway-attacks) · [Airflow early and late in an allergic response](#allergen-time) · [Peak symptoms and the full response](#nasal-time) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Adhesion markers after treatment](#adhesion-restoration) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Fewer cells in a joint lining](#synovial-cellularity) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
@@ -118,6 +118,12 @@ Read the comparisons · [Recovery of circulating neutrophils after transplantati
 In a randomized chemotherapy study the denominator for hospital admission was the full comparison group. A chart study instead counted the fraction admitted among people who developed fever with neutropenia. Even similar wording can conceal this difference.
 
 Read the comparisons · [At least one grade 4 neutropenia episode](EVIDENCE.md#tc-grade4) · [At least one episode of fever with neutropenia](EVIDENCE.md#tc-febrile) · [Admission associated with febrile neutropenia](EVIDENCE.md#tc-admit) · [Hospital use among patients who developed febrile neutropenia](EVIDENCE.md#tc-hk-admit)
+
+**A denominator at each visit**
+
+In one pilot cohort, the relative cell mixture estimated from blood RNA showed little separation by later infection. A whole-sample response differed at one visit. Episodes after each sample were few. In a larger Italian cohort, 193 infections involved 156 people. The number of episodes, the number of participants and the number of samples answer different questions.
+
+Read the comparisons · [Relative cell populations inferred from blood RNA](EVIDENCE.md#pmcc-amounts) · [Clinical or microbiologically documented infections in the next interval](EVIDENCE.md#pmcc-windows) · [Protein panel result by subsequent infection](EVIDENCE.md#pmcc-panel-events) · [Infections meeting the cohort definition and repeated episodes](EVIDENCE.md#italy-ibr-events)
 
 **Open question** — Does a change in cell function explain the clinical effect among people whose circulating counts recover to similar levels?
 
@@ -577,19 +583,46 @@ Related questions · [New T cells and survival](#thymus-replacement) · [Trackin
 
 Evidence · [Detection and absolute counts of nonmalignant B cells](EVIDENCE.md#ibr-blood) · [Relative change in IgA](EVIDENCE.md#ibr-iga) · [Absolute polyclonal B cells and their proportion](EVIDENCE.md#btk-count) · [IgA changes in two treatment cohorts](EVIDENCE.md#btk-iga)
 
-**PATHOGEN** — In both treatment series, infections were more frequent per unit of time early than later. A separate randomized comparison reported similar proportions experiencing high-grade infection with the two agents.
+**PATHOGEN** — In both treatment series, infections were more frequent per unit of time early than later. A separate randomized comparison reported similar proportions experiencing high-grade infection with the two agents. An Italian cohort counted 193 episodes among 156 of 494 people using a narrower definition.
 
-Evidence · [Infections per observed time during therapy](EVIDENCE.md#ibr-rate) · [Infection episodes in the acalabrutinib cohort](EVIDENCE.md#acal-rate) · [Grade 3 or higher infections](EVIDENCE.md#elevate-high) · [People affected and events per time exposed](EVIDENCE.md#elevate-density)
+Evidence · [Infections per observed time during therapy](EVIDENCE.md#ibr-rate) · [Infection episodes in the acalabrutinib cohort](EVIDENCE.md#acal-rate) · [Grade 3 or higher infections](EVIDENCE.md#elevate-high) · [People affected and events per time exposed](EVIDENCE.md#elevate-density) · [Recorded infections by previous leukemia treatment](EVIDENCE.md#ibr-history) · [Infections meeting the cohort definition and repeated episodes](EVIDENCE.md#italy-ibr-events) · [People with at least one pneumonia episode](EVIDENCE.md#italy-ibr-pneumonia) · [Deaths attributed to infection](EVIDENCE.md#italy-ibr-mortality)
 
 Shared study labels · NIH-BTK-EXT · NIH-IBR
 
 **Shared cohort** — The denominator for a cell proportion includes the malignant population. A reduction in that population can raise the relative share of normal cells without expanding their numbers. Serum antibody follows its own time course.
 
-**Limits** — The longer study includes the first trial and uses different subsets. The randomized comparison was separate. Differences over time in a treated cohort do not estimate the outcome without treatment.
+**Limits** — The longer study includes the first trial and uses different subsets. The randomized comparison was separate. Differences over time in a treated cohort do not estimate the outcome without treatment. Prior treatment also distinguished infection burden. The Italian study did not compare people by B-cell recovery.
 
 Dictionary · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia) · [Bruton tyrosine kinase](DICTIONARY.md#mol.btk) · [Ibrutinib](DICTIONARY.md#drug.ibrutinib) · [Acalabrutinib](DICTIONARY.md#drug.acalabrutinib) · [Nonmalignant B-cell count](DICTIONARY.md#read.polyclonal)
 
-Related questions · [Antibody recovery and overlapping illness](#cll-iga) · [Recovery after a second treatment assignment](#cll-strata) · [Starting and continuing replacement](#cll-cycles)
+Related questions · [Antibody recovery and overlapping illness](#cll-iga) · [Recovery after a second treatment assignment](#cll-strata) · [Starting and continuing replacement](#cll-cycles) · [Cell mixture and activity across visits](#cll-time-windows)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
+<a id="cll-time-windows"></a>
+### Cell mixture and activity across visits
+
+**Do the relative amounts of immune cells and the response of a blood sample tell the same story before an infection?**
+
+**HOST** — Investigators estimated the cell mixture from blood RNA and measured protein output in a stimulation assay. The first measurement is relative. The second combines secreted products from several sources.
+
+Evidence · [Relative cell populations inferred from blood RNA](EVIDENCE.md#pmcc-amounts) · [Combined protein response in the blood assay](EVIDENCE.md#pmcc-panel)
+
+**PATHOGEN** — Investigators reviewed the three months after each sample. Estimated cell composition did not clearly distinguish the groups. The combined response differed at the middle visit, with no clear difference at the other two.
+
+Evidence · [Clinical or microbiologically documented infections in the next interval](EVIDENCE.md#pmcc-windows) · [Subsequent infection by estimated composition at sampling](EVIDENCE.md#pmcc-mixture-events) · [Protein panel result by subsequent infection](EVIDENCE.md#pmcc-panel-events)
+
+Shared study labels · PMCC-CLL
+
+Follow-up · [Estimated cell mixture and the next three months](FOLLOWUP.md#pmcc-count) · [Stimulated response at separate visits](FOLLOWUP.md#pmcc-panel)
+
+**Individual follow-up** — An increase after stimulation within a group is different from a difference between people with and without subsequent infection. At month six the authors describe the first and found no clear evidence for the second.
+
+**Limits** — Twenty-six people contributed across time. Counts of samples and events disagree within the report. This exploratory pattern cannot validate a predictor, and neither assay establishes recovery of absolute cell numbers.
+
+Dictionary · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [Cell mixture estimated from RNA](DICTIONARY.md#read.inferred-composition) · [Combined signal across measured proteins](DICTIONARY.md#read.panel-sum) · [Participants and repeated samples](DICTIONARY.md#design.visit-sample) · [Ibrutinib](DICTIONARY.md#drug.ibrutinib) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia)
+
+Related questions · [Normal B cells during leukemia treatment](#cll-recovery) · [Antibody recovery and overlapping illness](#cll-iga) · [Variation across people](#response-spread)
 
 [Back to Renewal](#f01) · [All questions](ATLAS.md)
 
@@ -809,6 +842,12 @@ A seven-trial report counted 40 vs 55 people using a skin and soft-tissue coding
 
 Read the comparisons · [Nonherpetic skin and soft-tissue infections by coding hierarchy](EVIDENCE.md#ad-pool-coded) · [At least one adjudicated non-herpetic skin infection](EVIDENCE.md#p03-p3) · [People with any infection reported during treatment](EVIDENCE.md#ad-pool-overall)
 
+**Barrier measurements and recorded diagnoses**
+
+Water loss in children with dermatitis changed during treatment. A separate US study compared clinical records from children starting different treatments. The record study counted skin and respiratory infections, but it could not link a child’s change in water loss to later illness.
+
+Read the comparisons · [Mean basal water loss, affected and unaffected sites](EVIDENCE.md#peli-basal) · [Relative change in water loss after a standardized surface challenge](EVIDENCE.md#peli-challenge) · [Nonserious infectious adverse events during observation](EVIDENCE.md#peli-events) · [Coded skin and soft tissue infection during follow-up](EVIDENCE.md#peds-us-skin) · [Coded respiratory tract infection in the pediatric treatment cohort](EVIDENCE.md#peds-us-airway)
+
 **Open question** — How much of the apparent change in detection remains when sampling site, frequency and availability are comparable?
 
 Start here · [Skin permeability](#skin-barrier) · Across families · [Sustaining antibody production](#secretion-persistence)
@@ -874,19 +913,19 @@ Related questions · [Thickness and permeability](#child-skin-structure) · [Ski
 
 Evidence · [Mean basal water loss, affected and unaffected sites](EVIDENCE.md#peli-basal) · [Thickness measured by optical coherence tomography](EVIDENCE.md#peli-structure) · [Relative change in water loss after a standardized surface challenge](EVIDENCE.md#peli-challenge) · [Absolute change in basal water loss at two types of site](EVIDENCE.md#bali-basal) · [Relative change in water loss after a surface challenge](EVIDENCE.md#bali-challenge)
 
-**PATHOGEN** — The study listed infected dermatitis in one treated child and an upper respiratory illness in four. The report does not link individual events to barrier measurements.
+**PATHOGEN** — The study listed infected dermatitis in one treated child and an upper respiratory illness in four. The report does not link individual events to barrier measurements. Across a broader pediatric age range a matched US study compared recorded infections after starting systemic treatment.
 
-Evidence · [Nonserious infectious adverse events during observation](EVIDENCE.md#peli-events)
+Evidence · [Nonserious infectious adverse events during observation](EVIDENCE.md#peli-events) · [Coded skin and soft tissue infection during follow-up](EVIDENCE.md#peds-us-skin) · [Coded respiratory tract infection in the pediatric treatment cohort](EVIDENCE.md#peds-us-airway)
 
 Shared study labels · NCT04718870
 
 **Shared trial** — The optical scan measures a distance. Water loss measures a function. The report also describes how water loss changed after a surface challenge.
 
-**Limits** — The childhood study and a separate barrier study had healthy reference groups. Neither included an untreated group with eczema. Only 18 of 23 children and 21 of 26 in the other study contributed to the challenge endpoint.
+**Limits** — The childhood study and a separate barrier study had healthy reference groups. Neither included an untreated group with eczema. Only 18 of 23 children and 21 of 26 in the other study contributed to the challenge endpoint. The US cohort lacked the barrier measurements and used active comparators. Its result cannot explain how individual changes in water loss relate to illness.
 
 Dictionary · [Maintain the skin barrier](DICTIONARY.md#fn.maintain-skin-barrier) · [Epidermal thickness](DICTIONARY.md#read.epidermal-thickness) · [Basal transepidermal water loss](DICTIONARY.md#hm.tewl-basal) · [Transepidermal water loss after tape stripping](DICTIONARY.md#hm.tewl-after-tape-stripping) · [Epidermis](DICTIONARY.md#site.epidermis)
 
-Related questions · [Eczema in children and adolescents](#child-eczema) · [Skin permeability](#skin-barrier) · [Carriage and clinical disease](#skin-carriage)
+Related questions · [Eczema in children and adolescents](#child-eczema) · [Skin permeability](#skin-barrier) · [Carriage and clinical disease](#skin-carriage) · [Comparing eczema treatments](#skin-comparators)
 
 [Back to Interfaces](#f02) · [All questions](ATLAS.md)
 
@@ -1007,15 +1046,15 @@ Related questions · [Skin permeability](#skin-barrier) · [Recruitment into tis
 
 Evidence · [Average improvement on a composite lesional gene expression scale](EVIDENCE.md#explore-rna) · [At least a 75% reduction in eczema severity](EVIDENCE.md#explore-easi) · [Abundance of S. aureus in lesional skin over time](EVIDENCE.md#explore-surface)
 
-**PATHOGEN** — The adverse-event table listed two people with infected dermatitis in the placebo group and none in the active group. Folliculitis showed the reverse pattern.
+**PATHOGEN** — The adverse-event table listed two people with infected dermatitis in the placebo group and none in the active group. Folliculitis showed the reverse pattern. A separate pediatric cohort counted coded skin and soft tissue diagnoses during systemic care.
 
-Evidence · [Selected reported infections by adverse-event term](EVIDENCE.md#explore-terms)
+Evidence · [Selected reported infections by adverse-event term](EVIDENCE.md#explore-terms) · [Coded skin and soft tissue infection during follow-up](EVIDENCE.md#peds-us-skin)
 
 Shared study labels · NCT01979016
 
 **Shared trial** — The molecular percentage describes distance along an expression scale. The clinical percentage counts people whose eczema score improved. The event table covers a longer period.
 
-**Limits** — This small trial cannot establish whether the biopsy pattern or the surface measurement explained infection outcomes. A single person could appear in multiple adverse-event categories.
+**Limits** — This small trial cannot establish whether the biopsy pattern or the surface measurement explained infection outcomes. A single person could appear in multiple adverse-event categories. The cohort used a broader diagnosis and other systemic agents as the comparator. It did not measure the tissue score.
 
 Dictionary · [Maintain the skin barrier](DICTIONARY.md#fn.maintain-skin-barrier) · [Epidermis](DICTIONARY.md#site.epidermis) · [Filaggrin](DICTIONARY.md#mol.flg) · [Skin biopsy gene expression](DICTIONARY.md#hm.skin-biopsy-gene-expression) · [Eczema Area and Severity Index](DICTIONARY.md#read.easi)
 
@@ -1458,15 +1497,15 @@ Related questions · [Responses after tissue injury](#surgery-response) · [Bloo
 
 Evidence · [Release of inflammatory proteins according to the physical state of urate](EVIDENCE.md#urate-protein) · [Cytokine output on subsequent stimulation](EVIDENCE.md#urate-history) · [IL-1β release and inflammasome measurements](EVIDENCE.md#urate-monocytes) · [Participants reporting at least one new gout flare](EVIDENCE.md#gout-recurrence)
 
-**PATHOGEN** — The gout trial also recorded infectious adverse events over a longer interval. Participants in the cell experiments were separate.
+**PATHOGEN** — The gout trial also recorded infectious adverse events over a longer interval. Participants in the cell experiments were separate. In a separate primary care cohort, recorded gout was associated with subsequent pneumonia. The adjusted estimate for urinary infection was near one.
 
-Evidence · [Participants with at least one infectious adverse event](EVIDENCE.md#gout-infection)
+Evidence · [Participants with at least one infectious adverse event](EVIDENCE.md#gout-infection) · [First pneumonia diagnosis in primary care](EVIDENCE.md#gout-pneumonia) · [First urinary infection identified using codes or prescriptions](EVIDENCE.md#gout-urinary)
 
 Shared study labels · NCT00819585
 
 **Shared trial** — The cell studies distinguish the immediate stimulus from a change in responsiveness. The clinical study tests inflammation downstream of recognition.
 
-**Limits** — Neither the flare comparison nor infection reporting settles the discordance over soluble urate. Cell preparation, exposure history and which protein was measured differ.
+**Limits** — Neither the flare comparison nor infection reporting settles the discordance over soluble urate. Cell preparation, exposure history and which protein was measured differ. A diagnosis of gout does not identify the form of urate to which cells were exposed. The cohort and the treatment trial have different comparisons.
 
 Dictionary · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury) · [Urate](DICTIONARY.md#mol.urate) · [Gout](DICTIONARY.md#state.gout) · [Inflammasome](DICTIONARY.md#mol.inflammasome) · [Interleukin-1β](DICTIONARY.md#mol.il1b)
 
@@ -2835,15 +2874,15 @@ Related questions · [Selection in a lymph node](#b-cell-selection) · [Structur
 
 Evidence · [Counts of transitional, naive and memory B cells](EVIDENCE.md#baff-long) · [Total, naive and memory B-cell changes](EVIDENCE.md#bliss-b-cells) · [Naive and switched memory cells during follow-up](EVIDENCE.md#baff-cytometry) · [Time course of circulating memory B cells](EVIDENCE.md#bliss-redistribution)
 
-**PATHOGEN** — Two parent trials recorded serious infections. In BLISS-76, the group ordering for serious events was different from that for infections graded severe. Both rows come from the same patients.
+**PATHOGEN** — Two parent trials recorded serious infections. In BLISS-76, the group ordering for serious events was different from that for infections graded severe. Both rows come from the same patients. A UK registry found an imprecise comparison of serious infections between belimumab and standard care.
 
-Evidence · [At least one serious infection](EVIDENCE.md#baff-phase2-events) · [At least one infection classified as serious](EVIDENCE.md#bliss-serious) · [At least one grade 3 or 4 infection](EVIDENCE.md#bliss-severe)
+Evidence · [At least one serious infection](EVIDENCE.md#baff-phase2-events) · [At least one infection classified as serious](EVIDENCE.md#bliss-serious) · [At least one grade 3 or 4 infection](EVIDENCE.md#bliss-severe) · [Serious infection episodes and people affected](EVIDENCE.md#bilag-infection) · [Relative hazards of serious infection in clinical care](EVIDENCE.md#bilag-adjusted)
 
 Shared study labels · BEL-PHASE2 · BLISS-76
 
 **Shared trial** — A total count hides changes in composition. Separating switched from unswitched cells and fixing the visit can reconcile apparently different memory-cell results. Blood alone cannot distinguish migration from changes in survival or birth.
 
-**Limits** — The two extensions of the evidence have different limits. Late phase 2 sampling selected continuers, and the post hoc responder analysis reuses BLISS-76. No individual pretreatment cell trajectory was tested against a subsequent infection here.
+**Limits** — The two extensions of the evidence have different limits. Late phase 2 sampling selected continuers, and the post hoc responder analysis reuses BLISS-76. No individual pretreatment cell trajectory was tested against a subsequent infection here. The registry did not compare serious infection according to the laboratory response studied here.
 
 Dictionary · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [B-cell activating factor](DICTIONARY.md#mol.baff) · [Belimumab](DICTIONARY.md#drug.belimumab) · [Naive B cell](DICTIONARY.md#cell.naive-b) · [Transitional B cell](DICTIONARY.md#cell.transitional-b) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
 
@@ -4583,9 +4622,9 @@ Related questions · [Replacement antibodies](#replacement) · [Replacement in m
 
 Evidence · [Relative change in IgA](EVIDENCE.md#ibr-iga) · [IgA changes in two treatment cohorts](EVIDENCE.md#btk-iga)
 
-**PATHOGEN** — A larger rise was associated with fewer infections in the original analysis and its extension. Both studies describe a substantial burden in the first six months.
+**PATHOGEN** — A larger rise was associated with fewer infections in the original analysis and its extension. Both studies describe a substantial burden in the first six months. Prior treatment also distinguished infection burden. In a separate Italian series the median onset among cases was six months.
 
-Evidence · [Infections per observed time during therapy](EVIDENCE.md#ibr-rate) · [Recurrent infections by IgA change at one year](EVIDENCE.md#ibr-iga-events) · [Infection episodes in the acalabrutinib cohort](EVIDENCE.md#acal-rate) · [Infections classified by change in serum IgA](EVIDENCE.md#btk-association)
+Evidence · [Infections per observed time during therapy](EVIDENCE.md#ibr-rate) · [Recurrent infections by IgA change at one year](EVIDENCE.md#ibr-iga-events) · [Infection episodes in the acalabrutinib cohort](EVIDENCE.md#acal-rate) · [Infections classified by change in serum IgA](EVIDENCE.md#btk-association) · [Recorded infections by previous leukemia treatment](EVIDENCE.md#ibr-history) · [Infections meeting the cohort definition and repeated episodes](EVIDENCE.md#italy-ibr-events)
 
 Shared study labels · NIH-BTK-EXT · NIH-IBR
 
@@ -4593,11 +4632,11 @@ Follow-up · [IgA after a year on ibrutinib](FOLLOWUP.md#ibr-time)
 
 **Shared cohort** — A measurement defined by a year of treatment cannot precede an episode in the first six months. The association describes groups with different courses during therapy.
 
-**Limits** — The reports overlap and do not establish that every event followed the second sample. A prospective estimate would need a later risk period and a denominator limited to those still under observation at that time.
+**Limits** — The reports overlap and do not establish that every event followed the second sample. A prospective estimate would need a later risk period and a denominator limited to those still under observation at that time. The Italian outcomes illustrate timing. They do not test the original antibody association.
 
 Dictionary · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia) · [Ibrutinib](DICTIONARY.md#drug.ibrutinib) · [Acalabrutinib](DICTIONARY.md#drug.acalabrutinib) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Measurement after an event](DICTIONARY.md#design.reverse-time)
 
-Related questions · [Normal B cells during leukemia treatment](#cll-recovery) · [Starting and continuing replacement](#cll-cycles) · [Recovery after a second treatment assignment](#cll-strata)
+Related questions · [Normal B cells during leukemia treatment](#cll-recovery) · [Starting and continuing replacement](#cll-cycles) · [Recovery after a second treatment assignment](#cll-strata) · [Cell mixture and activity across visits](#cll-time-windows)
 
 [Back to Antibody function](#f09) · [All questions](ATLAS.md)
 
@@ -4783,15 +4822,15 @@ Related questions · [Populations that return at different times](#care-recovery
 
 Evidence · [Change in total IgG](EVIDENCE.md#bliss-igg) · [Change in IgG against pneumococcal serotype 14](EVIDENCE.md#bliss-old-titers) · [Retention of earlier vaccine antibody responses](EVIDENCE.md#bliss-earlier) · [Response to at least one of 23 pneumococcal serotypes](EVIDENCE.md#baff-pps) · [Response to at least 12 or at least 16 of 23 serotypes](EVIDENCE.md#baff-breadth)
 
-**PATHOGEN** — BLISS-52 and BLISS-76 counted serious infections across causes. The vaccine timing trial supplies the broader serotype response data.
+**PATHOGEN** — BLISS-52 and BLISS-76 counted serious infections across causes. The vaccine timing trial supplies the broader serotype response data. A UK registry found an imprecise comparison of serious infections between belimumab and standard care.
 
-Evidence · [Serious infections in a separate 52-week trial](EVIDENCE.md#bliss52-infection) · [At least one infection classified as serious](EVIDENCE.md#bliss-serious)
+Evidence · [Serious infections in a separate 52-week trial](EVIDENCE.md#bliss52-infection) · [At least one infection classified as serious](EVIDENCE.md#bliss-serious) · [Serious infection episodes and people affected](EVIDENCE.md#bilag-infection) · [Relative hazards of serious infection in clinical care](EVIDENCE.md#bilag-adjusted)
 
 Shared study labels · BLISS-76
 
 **Shared trial** — Maintenance of existing antibodies, acquisition of a new response and breadth across a panel require separate denominators. A permissive response threshold obscures variation across serotypes.
 
-**Limits** — The vaccine-specific analyses cannot measure a reduction in pneumococcal disease. The two reports of earlier immunization overlap. The pooled IgG analysis also reuses the trial populations.
+**Limits** — The vaccine-specific analyses cannot measure a reduction in pneumococcal disease. The two reports of earlier immunization overlap. The pooled IgG analysis also reuses the trial populations. The registry did not compare serious infection according to the laboratory response studied here.
 
 Dictionary · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [B-cell activating factor](DICTIONARY.md#mol.baff) · [Belimumab](DICTIONARY.md#drug.belimumab) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Antibody response to a vaccine probe](DICTIONARY.md#read.vaccine-antibody)
 
@@ -4831,19 +4870,19 @@ Related questions · [Which B cells change during BAFF inhibition?](#baff-subset
 
 Evidence · [Participants meeting the tetanus antibody criterion](EVIDENCE.md#tralo-tetanus) · [Participants with a meningococcal IgG response](EVIDENCE.md#tralo-mening) · [Trial finding for two prespecified noninferiority comparisons](EVIDENCE.md#tralo-trial-summary)
 
-**PATHOGEN** — The same trial listed upper respiratory illness among nonserious adverse events. Five placebo recipients accounted for seven reports. The safety denominator differs from both vaccine analyses.
+**PATHOGEN** — The same trial listed upper respiratory illness among nonserious adverse events. Five placebo recipients accounted for seven reports. The safety denominator differs from both vaccine analyses. The BioDay registry reported three upper respiratory infections in 195.7 patient-years on tralokinumab.
 
-Evidence · [Upper respiratory tract infection in the nonserious adverse-event table](EVIDENCE.md#tralo-urti)
+Evidence · [Upper respiratory tract infection in the nonserious adverse-event table](EVIDENCE.md#tralo-urti) · [Upper respiratory infections per unit of observed treatment time](EVIDENCE.md#bioday-upper)
 
 Shared study labels · NCT03562377
 
 **Shared trial** — A margin of 25 percentage points permits appreciable differences. The observed intervals narrow that range but still allow lower response rates. The registry and paper describe the same trial.
 
-**Limits** — The respiratory events were collected nonsystematically. They do not measure clinical protection against either vaccine target. No registered comparison here links an individual antibody result to a later event.
+**Limits** — The respiratory events were collected nonsystematically. They do not measure clinical protection against either vaccine target. No registered comparison here links an individual antibody result to a later event. The registry used a different active comparator and denominators. It did not link illness to vaccine responses.
 
 Dictionary · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Tralokinumab (anti-IL-13)](DICTIONARY.md#pt.tralokinumab) · [Toxoid immunization](DICTIONARY.md#pt.toxoid) · [Meningococcal vaccination](DICTIONARY.md#pt.meningococcal) · [Non-inferiority comparison](DICTIONARY.md#da.non-inferiority-comparison)
 
-Related questions · [Antibody responses during therapy](#treatment-antibodies) · [Water loss, skin RNA and treated infections](#skin-il13) · [Antibody response and inflammatory disease](#methotrexate-response)
+Related questions · [Antibody responses during therapy](#treatment-antibodies) · [Water loss, skin RNA and treated infections](#skin-il13) · [Antibody response and inflammatory disease](#methotrexate-response) · [Comparing eczema treatments](#skin-comparators)
 
 [Back to Antibody function](#f09) · [All questions](ATLAS.md)
 
@@ -6661,6 +6700,12 @@ One study counted admissions required for infection before and after treatment. 
 
 Read the comparisons · [Circulating C-reactive protein around treatment initiation](EVIDENCE.md#swibreg-crp) · [First infection requiring hospitalization in each treatment period](EVIDENCE.md#swibreg-first) · [Periods with histologic inflammation or remission](EVIDENCE.md#espresso-periods) · [Inpatient infection diagnosis following an intestinal biopsy](EVIDENCE.md#espresso-codes)
 
+**Who was already positive?**
+
+A report on chronic graft-versus-host disease counted CMV reactivation in 15 of 56 people before treatment and 11 during treatment. Without paired transitions and comparable follow-up, the totals do not show how many people first developed reactivation or cleared it. The randomized trial reports adverse events under different definitions.
+
+Read the comparisons · [CMV reactivation before and during treatment of chronic disease](EVIDENCE.md#spain-chronic) · [Reported CMV reactivation during treatment of chronic disease](EVIDENCE.md#gvhd-chronic) · [Nonserious CMV reactivation over extended observation](EVIDENCE.md#reach3-reactivation)
+
 **Open question** — Does an apparent improvement persist after treatment stops, and does it extend beyond the antigen or tissue that was tested?
 
 Start here · [Intestinal inflammation](#gut-regulation) · Across families · [Illness at a given infection burden](#disease-tolerance)
@@ -6905,15 +6950,15 @@ Related questions · [Delivery and target loss](#granule-release) · [Inflammati
 
 Evidence · [Acute graft-versus-host disease response at day 28](EVIDENCE.md#reach2-day) · [Durable response in acute graft-versus-host disease](EVIDENCE.md#reach2-later)
 
-**PATHOGEN** — By day 28 the safety table combined CMV infection and reactivation in 39 of 152 versus 31 of 150 treated participants. Grade 3 or higher events occurred in 11 versus 12. Separate rows describe Epstein–Barr virus, pneumonia and urinary events.
+**PATHOGEN** — By day 28 the safety table combined CMV infection and reactivation in 39 of 152 versus 31 of 150 treated participants. Grade 3 or higher events occurred in 11 versus 12. Separate rows describe Epstein–Barr virus, pneumonia and urinary events. The Spanish series reported reactivation in 12 of 23 before treatment and 12 of 23 during treatment.
 
-Evidence · [CMV infection or reactivation of any grade](EVIDENCE.md#reach2-cmv) · [CMV infection or reactivation of grade 3 or higher](EVIDENCE.md#reach2-cmv-grade) · [Epstein–Barr virus events by grade](EVIDENCE.md#reach2-ebv) · [Pneumonia adverse events by grade](EVIDENCE.md#reach2-pneumonia) · [Urinary infection adverse events by grade](EVIDENCE.md#reach2-urinary)
+Evidence · [CMV infection or reactivation of any grade](EVIDENCE.md#reach2-cmv) · [CMV infection or reactivation of grade 3 or higher](EVIDENCE.md#reach2-cmv-grade) · [Epstein–Barr virus events by grade](EVIDENCE.md#reach2-ebv) · [Pneumonia adverse events by grade](EVIDENCE.md#reach2-pneumonia) · [Urinary infection adverse events by grade](EVIDENCE.md#reach2-urinary) · [Reported CMV reactivation during treatment of acute disease](EVIDENCE.md#gvhd-acute) · [CMV reactivation before and during treatment of acute disease](EVIDENCE.md#spain-acute)
 
 Shared study labels · REACH2
 
 **Shared trial** — By day 28, the trial reports both control of inflammation and an infection outcome. Only the response figures here extend to day 56.
 
-**Limits** — Response used all 309 randomized recipients. Safety used 302 who received treatment. The groups do not identify which responders had an infection. A person can qualify for several adverse event rows.
+**Limits** — Response used all 309 randomized recipients. Safety used 302 who received treatment. The groups do not identify which responders had an infection. A person can qualify for several adverse event rows. The two clinical series have different follow-up. The before and during counts cannot distinguish recurrence from a first recorded reactivation.
 
 Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Oral ruxolitinib](DICTIONARY.md#drug.ruxolitinib) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Graft-versus-host disease](DICTIONARY.md#state.gvhd) · [Response of graft-versus-host disease](DICTIONARY.md#read.gvhd-response) · [CMV infection as reported by a study](DICTIONARY.md#event.cmv-reported)
 
@@ -6930,15 +6975,15 @@ Related questions · [Whose assessment, and which visit?](#chronic-gvhd) · [Two
 
 Evidence · [Investigator response at the week 24 visit](EVIDENCE.md#reach3-visit) · [FDA response at the week 24 visit](EVIDENCE.md#reach3-review) · [Investigator response at any visit through week 24](EVIDENCE.md#reach3-best) · [FDA response at any visit through week 24](EVIDENCE.md#reach3-any) · [Patient-reported symptom response at week 24](EVIDENCE.md#reach3-lee) · [Patient-reported symptom response through week 24](EVIDENCE.md#reach3-lee-any)
 
-**PATHOGEN** — In the treated population, 5% in each arm had a grade 3 or higher viral infection through week 24. The registry also reports later surveillance by treatment period.
+**PATHOGEN** — In the treated population, 5% in each arm had a grade 3 or higher viral infection through week 24. The registry also reports later surveillance by treatment period. The Spanish series reported reactivation in 15 of 56 before treatment and 11 of 56 during treatment.
 
-Evidence · [Infections with no pathogen specified during randomized treatment](EVIDENCE.md#reach3-unspecified) · [Viral infections during randomized treatment](EVIDENCE.md#reach3-viral) · [Nonserious CMV reactivation over extended observation](EVIDENCE.md#reach3-reactivation)
+Evidence · [Infections with no pathogen specified during randomized treatment](EVIDENCE.md#reach3-unspecified) · [Viral infections during randomized treatment](EVIDENCE.md#reach3-viral) · [Nonserious CMV reactivation over extended observation](EVIDENCE.md#reach3-reactivation) · [Reported CMV reactivation during treatment of chronic disease](EVIDENCE.md#gvhd-chronic) · [CMV reactivation before and during treatment of chronic disease](EVIDENCE.md#spain-chronic)
 
 Shared study labels · REACH3
 
 **Shared trial** — Holding the assessor fixed isolates the change in window. Holding the visit fixed shows the change with review of organ data. These are four readings of one trial.
 
-**Limits** — Patient ratings, investigator organ scores and safety categories measure different experiences. Safety denominators exclude six untreated controls. There is no person-level link between response and infection here.
+**Limits** — Patient ratings, investigator organ scores and safety categories measure different experiences. Safety denominators exclude six untreated controls. There is no person-level link between response and infection here. The two clinical series have different follow-up. The before and during counts cannot distinguish recurrence from a first recorded reactivation.
 
 Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Oral ruxolitinib](DICTIONARY.md#drug.ruxolitinib) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Graft-versus-host disease](DICTIONARY.md#state.gvhd) · [Response of graft-versus-host disease](DICTIONARY.md#read.gvhd-response) · [Symptoms of chronic graft-versus-host disease](DICTIONARY.md#read.gvhd-symptoms) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
 
