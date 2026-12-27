@@ -94,6 +94,23 @@
     "limit": "Detection near a flare cannot by itself establish a trigger. Later findings may also reflect critical illness, treatment and more intensive surveillance."
   },
   {
+    "id": "fanconi",
+    "name": "Fanconi anemia and marrow failure",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "fa-oral-baseline",
+      "fa-oral-test",
+      "fa-oral-new"
+    ],
+    "terms": [
+      "state.fanconi",
+      "event.hpv-oral"
+    ],
+    "who": "The earlier immune study enrolled people without prior transplant or severe marrow failure. A larger oral screening cohort included participants with and without previous transplant.",
+    "comparison": "Read the enrollment result separately from the larger cohort. For the latter, distinguish any positive visit from a new positive test among initially negative people who returned.",
+    "limit": "The recruitment networks overlap. Neither the age mix nor the number of testing opportunities was uniform across groups. Detection alone does not indicate tissue injury."
+  },
+  {
     "id": "angioedema",
     "name": "Hereditary angioedema with C1 inhibitor deficiency",
     "group": "Primary immune disorders and related conditions",

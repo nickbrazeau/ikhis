@@ -714,5 +714,17 @@
       "lung-assay-agreement",
       "lung-strategy"
     ]
+  },
+  {
+    "id": "oral-hpv",
+    "name": "A positive oral sample",
+    "entry": "fanconi-antibodies",
+    "start": "Was the denominator everyone tested or only those initially negative who returned?",
+    "reading": "Compare the two definitions before looking at the antibody measurement. Antibody values come from vaccinated subsets grouped by transplant history.",
+    "observations": [
+      "fa-oral-test",
+      "fa-oral-new",
+      "fa-oral-titer"
+    ]
   }
 ]

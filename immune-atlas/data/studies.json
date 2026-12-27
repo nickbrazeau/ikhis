@@ -1698,6 +1698,19 @@
     "catalog_note": "The first MEPARI trial recruited 154 adults. This immune response report describes the same three group sizes as the 149 completers in the clinical report."
   },
   {
+    "title": "Antibody response to human papillomavirus vaccine in subjects with inherited bone marrow failure syndromes.",
+    "author": "Alter",
+    "year": "2014",
+    "journal": "Vaccine",
+    "doi": "10.1016/j.vaccine.2013.11.048",
+    "pmc": "PMC3944909",
+    "id": "24295807",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24295807/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3944909/",
+    "notice": "The paper prints a shortened trial number. Its NCI protocol 02-C-0052 identifies the same inherited marrow failure cohort as PMID 25963299. Individuals with samples before and after vaccination contribute to both group descriptions."
+  },
+  {
     "title": "A three-dimensional atlas of human dermal leukocytes, lymphatics, and blood vessels.",
     "author": "Wang",
     "year": "2014",
@@ -2106,6 +2119,19 @@
     "id": "25916341",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25916341/",
     "access": "Abstract"
+  },
+  {
+    "title": "Immune status of patients with inherited bone marrow failure syndromes.",
+    "author": "Giri",
+    "year": "2015",
+    "journal": "Am J Hematol",
+    "doi": "10.1002/ajh.24046",
+    "pmc": "PMC4509864",
+    "id": "25963299",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25963299/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4509864/",
+    "notice": "This report includes several marrow failure syndromes and relatives in the NCI protocol. It can overlap with the vaccination report from that program."
   },
   {
     "title": "Effect of Preexisting Serum and Mucosal Antibody on Experimental Respiratory Syncytial Virus (RSV) Challenge and Infection of Adults.",
@@ -2697,6 +2723,19 @@
     "access": "Article and tables"
   },
   {
+    "title": "Impaired immune function in children and adults with Fanconi anemia.",
+    "author": "Myers",
+    "year": "2017",
+    "journal": "Pediatr Blood Cancer",
+    "doi": "10.1002/pbc.26599",
+    "pmc": "PMC5639938",
+    "id": "28557197",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28557197/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5639938/",
+    "notice": "The CD4 mean and P value and the sign of the NK mean differ between the Results prose and Table 2. The entries use the B-cell row and Table 3, which do not depend on resolving those differences. The recruitment sources overlap with the later Cincinnati reports."
+  },
+  {
     "title": "The fate and lifespan of human monocyte subsets in steady state and systemic inflammation.",
     "author": "Patel",
     "year": "2017",
@@ -2886,6 +2925,19 @@
     "id": "29021228",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29021228/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Antibody response to human papillomavirus vaccination and natural exposure in individuals with Fanconi Anemia.",
+    "author": "Mehta",
+    "year": "2017",
+    "journal": "Vaccine",
+    "doi": "10.1016/j.vaccine.2017.10.015",
+    "pmc": "PMC5696100",
+    "id": "29042204",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29042204/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5696100/",
+    "notice": "Participants were recruited from the Cincinnati clinic and family meetings. Individual overlap with the earlier immune study and later oral sampling report is unresolved. Compare the summaries within each report."
   },
   {
     "title": "Prognosis of the infected diabetic foot ulcer: a 12-month prospective observational study.",
@@ -4221,6 +4273,19 @@
       "NCT00731692"
     ],
     "notice": "Includes the INFORMS trial. Participant totals differ between enrollment and the infection analysis. See the observation for scope."
+  },
+  {
+    "title": "Human Papillomavirus Oral- and Sero- Positivity in Fanconi Anemia.",
+    "author": "Sauter",
+    "year": "2021",
+    "journal": "Cancers (Basel)",
+    "doi": "10.3390/cancers13061368",
+    "pmc": "PMC8003090",
+    "id": "33803570",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33803570/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8003090/",
+    "notice": "The recruitment sites overlap with earlier Cincinnati reports. For consecutive results Table 2 implies 129 affected participants but recruitment text describes 128 with repeated samples. Keep the published event counts separate from the clearly specified 114 initially negative participants in the incidence analysis."
   },
   {
     "title": "Changes in vaccination strategies contribute to the development of invasive pneumococcal disease in allogeneic hematopoietic stem cell transplantation recipients: a retrospective study for promoting vaccination.",

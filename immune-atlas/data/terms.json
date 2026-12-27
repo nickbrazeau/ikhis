@@ -6136,5 +6136,68 @@
       "Lung allograft recipient",
       "LTx recipient"
     ]
+  },
+  {
+    "id": "state.fanconi",
+    "label": "Fanconi anemia",
+    "definition": "An inherited disorder of DNA repair with variable blood cell production, bone marrow failure and other systemic features. Several genetic forms share the clinical name.",
+    "apart": "Marrow failure severity, prior transplant and current immune measurements are distinct facts. The name also differs from renal Fanconi syndrome.",
+    "type": "immune state",
+    "aliases": [
+      "Fanconi anaemia",
+      "FA marrow failure"
+    ]
+  },
+  {
+    "id": "og.hpv",
+    "label": "Human papillomavirus",
+    "definition": "A group of viruses distinguished by type. These studies measured viral DNA at a sampled site or antibodies in blood.",
+    "apart": "A positive oral sample alone cannot establish persistent infection, tissue disease or a causal role in a tumor.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "HPV",
+      "Human papillomaviruses"
+    ]
+  },
+  {
+    "id": "pt.hpv-vaccine",
+    "label": "Human papillomavirus vaccination",
+    "definition": "A vaccine exposure directed at selected human papillomavirus types. The formulation, history of earlier vaccination and sampling interval affect the interpretation.",
+    "apart": "A vaccinated group can include several formulations and people with incomplete vaccination histories.",
+    "type": "perturbation",
+    "aliases": [
+      "HPV vaccination"
+    ]
+  },
+  {
+    "id": "event.hpv-oral",
+    "label": "Oral HPV DNA detection",
+    "definition": "A laboratory result indicating at least one tested papillomavirus type in an oral specimen. The unit can be a person ever positive, a new result or a repeat finding.",
+    "apart": "Repeated detection of any type can include different types. Even repeated detection of the same type leaves the interval between visits unobserved.",
+    "type": "clinical event",
+    "aliases": [
+      "Oral HPV positivity"
+    ]
+  },
+  {
+    "id": "read.lymph-prolif",
+    "label": "Lymphocyte proliferative response",
+    "definition": "A measure of cell division or growth after a stimulus, expressed on the scale used by the study. A recall response can depend on previous exposure and the number of responding cells.",
+    "apart": "Some studies report an index and others a percentage below a reference limit. Neither directly measures expansion in a living tissue.",
+    "type": "host measurement",
+    "aliases": [
+      "Lymphoproliferation",
+      "Proliferation response"
+    ]
+  },
+  {
+    "id": "design.low-tail",
+    "label": "Below the reference range",
+    "definition": "A result below a specified lower point of a reference distribution. Some healthy reference participants will also be below this point.",
+    "apart": "A tail proportion and the shift in a group average can disagree. The age range and laboratory providing the reference matter.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Lower reference limit"
+    ]
   }
 ]

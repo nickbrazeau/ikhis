@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-490 HOST · 456 PATHOGEN · 106 CONTEXT
+496 HOST · 459 PATHOGEN · 107 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -10283,6 +10283,138 @@ Follow-up · [Two assays on different dates](FOLLOWUP.md#lung-both)
 Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 
 [Measurement index and dictionary terms](MEASURES.md#lung-assay-agreement)
+
+<a id="fa-proliferation"></a>
+### fa-proliferation · Low proliferative response to tetanus antigen
+
+**19% had a low recall response.** Exact binomial P = 0.019. No interval reported in the table.
+
+- Cross-sectional clinical and immune evaluation · Children and adults with Fanconi anemia, ages 2–47, without previous transplant, cancer or severe marrow failure · Peripheral blood cells
+- Index · Inborn disorder · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Proportion below the laboratory reference limit against an expected 5%
+- Denominator — 21 with results out of 29 enrolled
+- Window — Enrollment evaluation
+- Limits — The test depends on previous priming. The clinical record review did not establish which individuals had both a low result and an infection.
+
+[Myers 2017](SOURCES.md#28557197) · CINCINNATI-FA-IMMUNE · [PMID 28557197](https://pubmed.ncbi.nlm.nih.gov/28557197/)
+
+Article and tables · Table 3, Tetanus row and §§2.7, 3.2
+
+> Source note · The CD4 mean and P value and the sign of the NK mean differ between the Results prose and Table 2. The entries use the B-cell row and Table 3, which do not depend on resolving those differences. The recruitment sources overlap with the later Cincinnati reports.
+
+Questions · [Lymphocyte responses in Fanconi anemia](ATLAS.md#marrow-proliferation)
+
+[Measurement index and dictionary terms](MEASURES.md#fa-proliferation)
+
+<a id="fa-mitogen"></a>
+### fa-mitogen · Low proliferative response to a mitogen
+
+**5% had a low response to phytohemagglutinin.** Exact binomial P = 0.64.
+
+- Cross-sectional clinical and immune evaluation · Children and adults with Fanconi anemia, ages 2–47, without previous transplant, cancer or severe marrow failure · Peripheral blood cells
+- Index · Inborn disorder · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Proportion below the reference limit against an expected 5%
+- Denominator — 20 with results out of 29 enrolled
+- Window — Enrollment evaluation
+- Limits — This is a different stimulus from a recall antigen. The small set with measurements cannot establish equivalence to the reference population.
+
+[Myers 2017](SOURCES.md#28557197) · CINCINNATI-FA-IMMUNE · [PMID 28557197](https://pubmed.ncbi.nlm.nih.gov/28557197/)
+
+Article and tables · Table 3, Phytohemagglutinin row and §§2.7, 3.2
+
+> Source note · The CD4 mean and P value and the sign of the NK mean differ between the Results prose and Table 2. The entries use the B-cell row and Table 3, which do not depend on resolving those differences. The recruitment sources overlap with the later Cincinnati reports.
+
+Questions · [Lymphocyte responses in Fanconi anemia](ATLAS.md#marrow-proliferation)
+
+[Measurement index and dictionary terms](MEASURES.md#fa-mitogen)
+
+<a id="fa-adjustment"></a>
+### fa-adjustment · Age-stratified lymphocyte proliferation to a mitogen
+
+**Children in all four diagnostic groups had lower crude responses to phytohemagglutinin. The study reported no detectable group difference after adjustment.** Crude P ≤ 0.0002 for each comparison. Adjusted effect sizes are absent from this paragraph.
+
+- Family cohort with laboratory comparisons · Participants with four inherited marrow failure syndromes without previous transplant, and unaffected first-degree relatives · Peripheral blood
+- Index · Inborn disorder · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Each of four pediatric groups vs pediatric relatives before and after adjustment
+- Denominator — 22 with Fanconi anemia, 51 with three other disorders and 58 relatives had proliferation testing. Child counts by diagnosis are absent from the results paragraph.
+- Window — Study evaluation before any transplant
+- Limits — Adjustment included age, sex, corticosteroid treatment and severe marrow failure. Conditioning on severity changes the question. Adults were analyzed separately.
+
+[Giri 2015](SOURCES.md#25963299) · NCT00027274 · [PMID 25963299](https://pubmed.ncbi.nlm.nih.gov/25963299/)
+
+Article and tables · Results, Lymphoproliferative responses and Methods, Statistical analyses
+
+> Source note · This report includes several marrow failure syndromes and relatives in the NCI protocol. It can overlap with the vaccination report from that program.
+
+Questions · [Lymphocyte responses in Fanconi anemia](ATLAS.md#marrow-proliferation)
+
+[Measurement index and dictionary terms](MEASURES.md#fa-adjustment)
+
+<a id="fa-vaccine-follow"></a>
+### fa-vaccine-follow · Antibody to both HPV16 and HPV18 several years after vaccination
+
+**Seven had elevated antibody to both types at 2–5 years. Six of the seven had measurements more than four years after vaccination.** No interval for a common visit. Only three participants with Fanconi anemia had serial post-vaccination samples.
+
+- Serologic follow-up with stored and prospective samples · Vaccinated people with Fanconi anemia in the NCI marrow failure cohort · Serum
+- Index · Inborn disorder · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Descriptive follow-up among quadrivalent vaccine recipients
+- Denominator — 12 vaccinated participants with Fanconi anemia. Eleven received the quadrivalent vaccine. Eight of the 12 had serum before and after vaccination.
+- Window — Two to five years after vaccination for the seven described
+- Limits — The long-interval subset is descriptive. The sampling times differ across the 11 recipients, so seven is not a fixed-time response rate.
+
+[Alter 2014](SOURCES.md#24295807) · NCT00027274 · [PMID 24295807](https://pubmed.ncbi.nlm.nih.gov/24295807/)
+
+Article and tables · Table 1, Fanconi Anemia results and Figure 1B–C
+
+> Source note · The paper prints a shortened trial number. Its NCI protocol 02-C-0052 identifies the same inherited marrow failure cohort as PMID 25963299. Individuals with samples before and after vaccination contribute to both group descriptions.
+
+Questions · [A blood response and an oral test](ATLAS.md#fanconi-antibodies)
+
+[Measurement index and dictionary terms](MEASURES.md#fa-vaccine-follow)
+
+<a id="fa-titer-prior"></a>
+### fa-titer-prior · Median HPV16 antibody after vaccination
+
+**Median HPV16 antibody was 683.2 vs 100.3 IU/mL.** IQR 446.3–1238.3 vs 49.0–693.2. P = 0.018.
+
+- Cross-sectional antibody comparison · Vaccinated people with Fanconi anemia and different transplant histories · Serum
+- Index · Inborn disorder · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — No transplant vs hematopoietic stem cell transplant before vaccination
+- Denominator — 10 vaccinated without prior graft and 14 vaccinated after a graft
+- Window — Median 2 and 3 years after vaccination, respectively
+- Limits — Observational groups differ in medical history. A later report from this recruitment network uses a geometric mean, so its values cannot be pooled as medians.
+
+[Mehta 2017](SOURCES.md#29042204) · CINCINNATI-FA-SEROLOGY · [PMID 29042204](https://pubmed.ncbi.nlm.nih.gov/29042204/)
+
+Article and tables · Table 6, HPV16 and timing rows
+
+> Source note · Participants were recruited from the Cincinnati clinic and family meetings. Individual overlap with the earlier immune study and later oral sampling report is unresolved. Compare the summaries within each report.
+
+Questions · [A blood response and an oral test](ATLAS.md#fanconi-antibodies)
+
+[Measurement index and dictionary terms](MEASURES.md#fa-titer-prior)
+
+<a id="fa-oral-titer"></a>
+### fa-oral-titer · Geometric mean HPV16 antibody in vaccinated participants
+
+**Geometric means were 117.60 vs 44.97 IU/mL.** 95% CIs 38.26–361.20 vs 17.28–117.00. P = 0.19.
+
+- Observational cohort with uneven repeat sampling · People with Fanconi anemia, relatives and unrelated controls recruited through meetings or a specialty center · Serum
+- Index · Inborn disorder · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — No transplant vs transplant before vaccination
+- Denominator — 23 without and 37 with a preceding transplant among vaccinated participants with Fanconi anemia
+- Window — Median three years after vaccination in each group
+- Limits — The comparison has wide intervals. Earlier and later reports from the same centers need not contain independent participants. The titers do not give each person’s subsequent oral test result.
+
+[Sauter 2021](SOURCES.md#33803570) · CINCINNATI-FA-ORAL · [PMID 33803570](https://pubmed.ncbi.nlm.nih.gov/33803570/)
+
+Article and tables · Table 7, vaccinated HPV16 and §3.4, sampling interval
+
+> Source note · The recruitment sites overlap with earlier Cincinnati reports. For consecutive results Table 2 implies 129 affected participants but recruitment text describes 128 with repeated samples. Keep the published event counts separate from the clearly specified 114 initially negative participants in the incidence analysis.
+
+Questions · [A blood response and an oral test](ATLAS.md#fanconi-antibodies)
+
+[Measurement index and dictionary terms](MEASURES.md#fa-oral-titer)
 
 ## PATHOGEN
 
@@ -20842,6 +20974,78 @@ Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 
 [Measurement index and dictionary terms](MEASURES.md#lung-dual-test)
 
+<a id="fa-oral-baseline"></a>
+### fa-oral-baseline · Positive oral HPV DNA test for one or more types
+
+**9 of 29 (31%) had detectable oral HPV.** No interval given for the proportion.
+
+- Cross-sectional clinical and immune evaluation · Children and adults with Fanconi anemia, ages 2–47, without previous transplant, cancer or severe marrow failure · Oral specimen
+- Index · Inborn disorder · Oral or salivary · Detection or carriage · Laboratory detection · Viral · Established immune alteration · One series or uncontrolled exposure
+- Comparison — One cohort without a concurrent control group
+- Denominator — All 29 participants
+- Window — Enrollment assessment
+- Limits — This is detection at sampling. Participants varied in age and vaccination history. The result does not establish disease or persistence.
+
+[Myers 2017](SOURCES.md#28557197) · CINCINNATI-FA-IMMUNE · [PMID 28557197](https://pubmed.ncbi.nlm.nih.gov/28557197/)
+
+Article and tables · §3.5, Infections, oral testing paragraph
+
+> Source note · The CD4 mean and P value and the sign of the NK mean differ between the Results prose and Table 2. The entries use the B-cell row and Table 3, which do not depend on resolving those differences. The recruitment sources overlap with the later Cincinnati reports.
+
+Clinical setting · [Fanconi anemia and marrow failure](SETTINGS.md#fanconi)
+
+Questions · [Lymphocyte responses in Fanconi anemia](ATLAS.md#marrow-proliferation)
+
+[Measurement index and dictionary terms](MEASURES.md#fa-oral-baseline)
+
+<a id="fa-oral-test"></a>
+### fa-oral-test · At least one positive oral HPV DNA sample
+
+**At least one oral test was positive in 41 of 201 (20%) vs 6 of 107 (6%).** Fisher exact P &lt; 0.001. The table gives no interval.
+
+- Observational cohort with uneven repeat sampling · People with Fanconi anemia, relatives and unrelated controls recruited through meetings or a specialty center · Oral rinse
+- Index · Inborn disorder · Oral or salivary · Detection or carriage · Laboratory detection · Viral · Established immune alteration · Observational groups
+- Comparison — Fanconi anemia vs unrelated controls, regardless of vaccination
+- Denominator — 201 of 212 enrolled with Fanconi anemia and 107 of 111 unrelated controls had an oral result
+- Window — Any sampled visit in an eight-year study
+- Limits — Only six unrelated controls had repeat testing. More visits create more chances for detection. Age also differed between groups.
+
+[Sauter 2021](SOURCES.md#33803570) · CINCINNATI-FA-ORAL · [PMID 33803570](https://pubmed.ncbi.nlm.nih.gov/33803570/)
+
+Article and tables · §§2.1 and 2.5, Table 2, Any Oral HPV Positive
+
+> Source note · The recruitment sites overlap with earlier Cincinnati reports. For consecutive results Table 2 implies 129 affected participants but recruitment text describes 128 with repeated samples. Keep the published event counts separate from the clearly specified 114 initially negative participants in the incidence analysis.
+
+Clinical setting · [Fanconi anemia and marrow failure](SETTINGS.md#fanconi)
+
+Questions · [A blood response and an oral test](ATLAS.md#fanconi-antibodies)
+
+[Measurement index and dictionary terms](MEASURES.md#fa-oral-test)
+
+<a id="fa-oral-new"></a>
+### fa-oral-new · First positive oral HPV result after a negative entry sample
+
+**New detection occurred in 21 of 114 (18%) vs 3 of 35 (9%).** Fisher exact P = 0.20.
+
+- Observational cohort with uneven repeat sampling · People with Fanconi anemia, relatives and unrelated controls recruited through meetings or a specialty center · Oral rinse
+- Index · Inborn disorder · Oral or salivary · New event · Laboratory detection · Viral · Established immune alteration · Observational groups
+- Comparison — Fanconi anemia vs siblings within those retested
+- Denominator — 114 initially negative participants with Fanconi anemia and 35 initially negative siblings with repeat tests
+- Window — After the initial negative test. Median time between repeat samples was 1.13 years across the study.
+- Limits — The fraction applies to retested participants. Visits were uneven and a first positive result does not date acquisition. The authors excluded unrelated controls from their incidence analysis because so few had repeat samples.
+
+[Sauter 2021](SOURCES.md#33803570) · CINCINNATI-FA-ORAL · [PMID 33803570](https://pubmed.ncbi.nlm.nih.gov/33803570/)
+
+Article and tables · §§2.5 and 3.2, Table 2, incidence row and footnote f
+
+> Source note · The recruitment sites overlap with earlier Cincinnati reports. For consecutive results Table 2 implies 129 affected participants but recruitment text describes 128 with repeated samples. Keep the published event counts separate from the clearly specified 114 initially negative participants in the incidence analysis.
+
+Clinical setting · [Fanconi anemia and marrow failure](SETTINGS.md#fanconi)
+
+Questions · [A blood response and an oral test](ATLAS.md#fanconi-antibodies)
+
+[Measurement index and dictionary terms](MEASURES.md#fa-oral-new)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -23015,3 +23219,25 @@ Article and tables · Study population, definition of exposure periods, Figure 1
 Questions · [When the observation period begins](ATLAS.md#inflammation-intervals)
 
 [Measurement index and dictionary terms](MEASURES.md#espresso-periods)
+
+<a id="fa-bcell"></a>
+### fa-bcell · Absolute CD19-positive cell count on a reference scale
+
+**The mean B-cell count z score was −1.41.** SD 1.92. P &lt; 0.001.
+
+- Cross-sectional clinical and immune evaluation · Children and adults with Fanconi anemia, ages 2–47, without previous transplant, cancer or severe marrow failure · Peripheral blood
+- Index · Inborn disorder · Cell abundance · Blood or serum
+- Comparison — Standardized difference from the age reference for people without Fanconi anemia
+- Denominator — 29 enrolled for blood evaluation. Table 2 has no separate row count.
+- Window — Enrollment evaluation
+- Limits — A standardized difference describes the position of the count relative to a laboratory reference. It does not identify the rate of marrow output.
+
+[Myers 2017](SOURCES.md#28557197) · CINCINNATI-FA-IMMUNE · [PMID 28557197](https://pubmed.ncbi.nlm.nih.gov/28557197/)
+
+Article and tables · Table 2, CD19 total B cells and §3.3
+
+> Source note · The CD4 mean and P value and the sign of the NK mean differ between the Results prose and Table 2. The entries use the B-cell row and Table 3, which do not depend on resolving those differences. The recruitment sources overlap with the later Cincinnati reports.
+
+Questions · [Lymphocyte responses in Fanconi anemia](ATLAS.md#marrow-proliferation)
+
+[Measurement index and dictionary terms](MEASURES.md#fa-bcell)

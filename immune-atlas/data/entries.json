@@ -2422,7 +2422,39 @@
     "related": [
       "b-cell-selection",
       "replacement",
-      "antibody-response"
+      "antibody-response",
+      "marrow-proliferation"
+    ]
+  },
+  {
+    "id": "marrow-proliferation",
+    "family": "F06",
+    "name": "Lymphocyte responses in Fanconi anemia",
+    "question": "How does the interpretation change with a recall antigen, a broad stimulus or a different reference group?",
+    "link": "Shared cohort",
+    "observations": [
+      "fa-proliferation",
+      "fa-mitogen",
+      "fa-adjustment",
+      "fa-bcell",
+      "fa-oral-baseline"
+    ],
+    "terms": [
+      "fn.expand",
+      "state.fanconi",
+      "read.lymph-prolif",
+      "cell.t",
+      "cell.b",
+      "design.low-tail"
+    ],
+    "host": "In a Cincinnati cohort the frequency of a low result differed by stimulus. In an NCI family study, a difference in pediatric responses observed before adjustment was no longer apparent after it.",
+    "clinical": "The Cincinnati team also recorded oral viral DNA in a subset of the cohort. It did not relate that finding to the earlier history of priming or to individual proliferation results.",
+    "reading": "A fraction below a laboratory limit asks a different question from a comparison of average responses in relatives. Cell counts and functional results provide separate information.",
+    "boundary": "Only subsets completed the functional tests. Neither response supplies a measure of oral protection, and adjustment for marrow failure can remove differences of biological interest.",
+    "related": [
+      "fanconi-antibodies",
+      "effector-memory",
+      "tracking-clones"
     ]
   },
   {
@@ -3415,6 +3447,39 @@
       "airway-clearance",
       "selective-iga",
       "xla-followup",
+      "antibody-function",
+      "fanconi-antibodies"
+    ]
+  },
+  {
+    "id": "fanconi-antibodies",
+    "family": "F09",
+    "name": "A blood response and an oral test",
+    "question": "How do post-vaccination antibody levels relate to the way oral detection was counted in Fanconi anemia?",
+    "link": "Shared cohort",
+    "observations": [
+      "fa-oral-titer",
+      "fa-titer-prior",
+      "fa-vaccine-follow",
+      "fa-oral-test",
+      "fa-oral-new"
+    ],
+    "terms": [
+      "fn.bind",
+      "state.fanconi",
+      "is.after-hsct",
+      "pt.hpv-vaccine",
+      "og.hpv",
+      "hm.binding-antibody-concentration",
+      "event.hpv-oral"
+    ],
+    "host": "Two reports from the same recruitment network compared blood antibody after vaccination by transplant history. The later estimate for HPV16 was imprecise. A separate NCI series found antibody several years after vaccination in some people.",
+    "clinical": "The main oral comparison counted anyone ever positive, and most unrelated controls were tested just once. The analysis of a new result instead required an initially negative sample and repeat visits.",
+    "reading": "Testing opportunities change the observed proportion. Detectable antibody to one vaccine type cannot explain a result defined by any oral type tested.",
+    "boundary": "The antibody and oral groups overlap at the study level. These data do not estimate an individual protective threshold or separate transplant history from earlier illness and care.",
+    "related": [
+      "marrow-proliferation",
+      "post-transplant-recall",
       "antibody-function"
     ]
   },

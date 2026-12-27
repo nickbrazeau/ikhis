@@ -291,8 +291,8 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Lymphatic vessel](DICTIONARY.md#site.lymphatic) | 1 | 0 | 0 |
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
-| [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 11 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 163 | 19 | 30 |
+| [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 14 | 0 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 166 | 19 | 31 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 16 | 47 | 8 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
@@ -316,7 +316,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar macrophage](DICTIONARY.md#cell.alveolar) | 0 | 0 | 1 |
-| [B cell](DICTIONARY.md#cell.b) | 30 | 2 | 9 |
+| [B cell](DICTIONARY.md#cell.b) | 30 | 2 | 10 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
 | [CD4 T cell](DICTIONARY.md#cell.cd4) | 47 | 8 | 8 |
@@ -361,7 +361,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Red blood cell](DICTIONARY.md#cell.red) | 6 | 0 | 0 |
 | [Regulatory T cell](DICTIONARY.md#cell.treg) | 8 | 7 | 5 |
 | [Stromal cell](DICTIONARY.md#cell.stromal) | 0 | 0 | 2 |
-| [T cell](DICTIONARY.md#cell.t) | 12 | 2 | 7 |
+| [T cell](DICTIONARY.md#cell.t) | 15 | 2 | 7 |
 | [Thymic epithelial cell](DICTIONARY.md#cell.tec) | 0 | 0 | 1 |
 | [Thymocyte](DICTIONARY.md#cell.thymocyte) | 0 | 0 | 1 |
 | [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) | 5 | 0 | 3 |

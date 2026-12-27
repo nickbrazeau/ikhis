@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-189 questions across 12 families · 1052 observations · 586 source records · 902 terms
+191 questions across 12 families · 1062 observations · 591 source records · 908 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 586 source records, 192 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 591 source records, 192 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -19,10 +19,10 @@ Of the 586 source records, 192 rely on abstracts alone. Shared study populations
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Test agreement and later illness](#cmv-assay-pairs) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
-| [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
+| [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
-| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Antibody response and inflammatory disease](#methotrexate-response) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
+| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Antibody response and inflammatory disease](#methotrexate-response) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
@@ -2294,7 +2294,34 @@ Supporting context · [Memory phenotype in activation-induced deaminase deficien
 
 Dictionary · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-class) · [Somatic hypermutation](DICTIONARY.md#read.somatic) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [CD40 ligand](DICTIONARY.md#mol.cd40l) · [CD19 deficiency](DICTIONARY.md#state.cd19)
 
-Related questions · [Selection in a lymph node](#b-cell-selection) · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response)
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation)
+
+[Back to Selection](#f06) · [All questions](ATLAS.md)
+
+<a id="marrow-proliferation"></a>
+### Lymphocyte responses in Fanconi anemia
+
+**How does the interpretation change with a recall antigen, a broad stimulus or a different reference group?**
+
+**HOST** — In a Cincinnati cohort the frequency of a low result differed by stimulus. In an NCI family study, a difference in pediatric responses observed before adjustment was no longer apparent after it.
+
+Evidence · [Low proliferative response to tetanus antigen](EVIDENCE.md#fa-proliferation) · [Low proliferative response to a mitogen](EVIDENCE.md#fa-mitogen) · [Age-stratified lymphocyte proliferation to a mitogen](EVIDENCE.md#fa-adjustment)
+
+**PATHOGEN** — The Cincinnati team also recorded oral viral DNA in a subset of the cohort. It did not relate that finding to the earlier history of priming or to individual proliferation results.
+
+Evidence · [Positive oral HPV DNA test for one or more types](EVIDENCE.md#fa-oral-baseline)
+
+Supporting context · [Absolute CD19-positive cell count on a reference scale](EVIDENCE.md#fa-bcell)
+
+Shared study labels · CINCINNATI-FA-IMMUNE
+
+**Shared cohort** — A fraction below a laboratory limit asks a different question from a comparison of average responses in relatives. Cell counts and functional results provide separate information.
+
+**Limits** — Only subsets completed the functional tests. Neither response supplies a measure of oral protection, and adjustment for marrow failure can remove differences of biological interest.
+
+Dictionary · [Expand a responding population](DICTIONARY.md#fn.expand) · [Fanconi anemia](DICTIONARY.md#state.fanconi) · [Lymphocyte proliferative response](DICTIONARY.md#read.lymph-prolif) · [T cell](DICTIONARY.md#cell.t) · [B cell](DICTIONARY.md#cell.b) · [Below the reference range](DICTIONARY.md#design.low-tail)
+
+Related questions · [A blood response and an oral test](#fanconi-antibodies) · [From effector to memory state](#effector-memory) · [Tracking T-cell clones](#tracking-clones)
 
 [Back to Selection](#f06) · [All questions](ATLAS.md)
 
@@ -3279,7 +3306,32 @@ Supporting context · [Respiratory exacerbations recorded in diaries](EVIDENCE.m
 
 Dictionary · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [T cell](DICTIONARY.md#cell.t) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind)
 
-Related questions · [Replacement antibodies](#replacement) · [Selection in a lymph node](#b-cell-selection) · [Persistence in blood](#b-cell-memory) · [Airway clearance](#airway-clearance) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Antibody concentration and function](#antibody-function)
+Related questions · [Replacement antibodies](#replacement) · [Selection in a lymph node](#b-cell-selection) · [Persistence in blood](#b-cell-memory) · [Airway clearance](#airway-clearance) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Antibody concentration and function](#antibody-function) · [A blood response and an oral test](#fanconi-antibodies)
+
+[Back to Antibody function](#f09) · [All questions](ATLAS.md)
+
+<a id="fanconi-antibodies"></a>
+### A blood response and an oral test
+
+**How do post-vaccination antibody levels relate to the way oral detection was counted in Fanconi anemia?**
+
+**HOST** — Two reports from the same recruitment network compared blood antibody after vaccination by transplant history. The later estimate for HPV16 was imprecise. A separate NCI series found antibody several years after vaccination in some people.
+
+Evidence · [Geometric mean HPV16 antibody in vaccinated participants](EVIDENCE.md#fa-oral-titer) · [Median HPV16 antibody after vaccination](EVIDENCE.md#fa-titer-prior) · [Antibody to both HPV16 and HPV18 several years after vaccination](EVIDENCE.md#fa-vaccine-follow)
+
+**PATHOGEN** — The main oral comparison counted anyone ever positive, and most unrelated controls were tested just once. The analysis of a new result instead required an initially negative sample and repeat visits.
+
+Evidence · [At least one positive oral HPV DNA sample](EVIDENCE.md#fa-oral-test) · [First positive oral HPV result after a negative entry sample](EVIDENCE.md#fa-oral-new)
+
+Shared study labels · CINCINNATI-FA-ORAL
+
+**Shared cohort** — Testing opportunities change the observed proportion. Detectable antibody to one vaccine type cannot explain a result defined by any oral type tested.
+
+**Limits** — The antibody and oral groups overlap at the study level. These data do not estimate an individual protective threshold or separate transplant history from earlier illness and care.
+
+Dictionary · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Fanconi anemia](DICTIONARY.md#state.fanconi) · [State after haematopoietic stem cell transplantation](DICTIONARY.md#is.after-hsct) · [Human papillomavirus vaccination](DICTIONARY.md#pt.hpv-vaccine) · [Human papillomavirus](DICTIONARY.md#og.hpv) · [Binding antibody concentration](DICTIONARY.md#hm.binding-antibody-concentration) · [Oral HPV DNA detection](DICTIONARY.md#event.hpv-oral)
+
+Related questions · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody concentration and function](#antibody-function)
 
 [Back to Antibody function](#f09) · [All questions](ATLAS.md)
 

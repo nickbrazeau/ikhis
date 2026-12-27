@@ -73,6 +73,7 @@ Begin with the event, its definition and the people under observation. Ask when 
 - [Infection on scheduled blood tests](#vroom)
 - [Respiratory symptoms and confirmed influenza](#flu-illness)
 - [CMV in a lung sample](#lung-cmv-sites)
+- [A positive oral sample](#oral-hpv)
 
 <a id="tested"></a>
 ### A respiratory flare in antibody deficiency
@@ -774,6 +775,19 @@ Different sampling schedules, treatment directed by the test and which recipient
 
 Return to function · [Does a blood response tell the same story as testing the transplanted lung?](ATLAS.md#lung-cmv)
 
+<a id="oral-hpv"></a>
+### A positive oral sample
+
+Was the denominator everyone tested or only those initially negative who returned?
+
+**Clinical observation** · [At least one positive oral HPV DNA sample](EVIDENCE.md#fa-oral-test) · [First positive oral HPV result after a negative entry sample](EVIDENCE.md#fa-oral-new)
+
+**Host measurement** · [Geometric mean HPV16 antibody in vaccinated participants](EVIDENCE.md#fa-oral-titer)
+
+Compare the two definitions before looking at the antibody measurement. Antibody values come from vaccinated subsets grouped by transplant history.
+
+Return to function · [How do post-vaccination antibody levels relate to the way oral detection was counted in Fanconi anemia?](ATLAS.md#fanconi-antibodies)
+
 <a id="organisms"></a>
 ## Organisms and syndromes
 
@@ -797,6 +811,7 @@ Terms explicitly attached to clinical observations. They can identify the study 
 | [Group B streptococcus](DICTIONARY.md#og.gbs) | [gbs-matched-a](EVIDENCE.md#gbs-matched-a) · [gbs-matched-b](EVIDENCE.md#gbs-matched-b) · [gbs-surveillance](EVIDENCE.md#gbs-surveillance) | [Antibody function at birth](ATLAS.md#cord-function) |
 | [Hepatitis B virus infection](DICTIONARY.md#event.hbv) | [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-incident](EVIDENCE.md#dialysis-incident) | [Hepatitis B memory across decades](ATLAS.md#hepb-decades) · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv) · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence) |
 | [Herpes simplex virus](DICTIONARY.md#og.herpes-simplex-virus) | [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-flg-history](EVIDENCE.md#ad-flg-history) | [Viral events in eczema](ATLAS.md#skin-viral) · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance) |
+| [Human papillomavirus](DICTIONARY.md#og.hpv) | [fa-oral-baseline](EVIDENCE.md#fa-oral-baseline) · [fa-oral-test](EVIDENCE.md#fa-oral-test) · [fa-oral-new](EVIDENCE.md#fa-oral-new) | [Lymphocyte responses in Fanconi anemia](ATLAS.md#marrow-proliferation) · [A blood response and an oral test](ATLAS.md#fanconi-antibodies) |
 | [Impetigo](DICTIONARY.md#og.impetigo) | [petite-impetigo](EVIDENCE.md#petite-impetigo) · [peds-terms](EVIDENCE.md#peds-terms) | [Cell contact in the epidermis](ATLAS.md#skin-presentation) · [Eczema in children and adolescents](ATLAS.md#child-eczema) |
 | [Infected dermatitis](DICTIONARY.md#og.infected-dermatitis) | [peds-terms](EVIDENCE.md#peds-terms) · [peli-events](EVIDENCE.md#peli-events) · [explore-terms](EVIDENCE.md#explore-terms) | [Eczema in children and adolescents](ATLAS.md#child-eczema) · [Thickness and permeability](ATLAS.md#child-skin-structure) · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts) |
 | [Measles](DICTIONARY.md#event.measles) | [measles-later](EVIDENCE.md#measles-later) · [measles-admission](EVIDENCE.md#measles-admission) · [measles-berlin](EVIDENCE.md#measles-berlin) · [measles-donors](EVIDENCE.md#measles-donors) · [measles-workplace](EVIDENCE.md#measles-workplace) | [Breadth of memory after measles](ATLAS.md#post-measles) · [Antibody before and after illness](ATLAS.md#measles-paired) |
@@ -906,6 +921,7 @@ Terms explicitly attached to clinical observations. They can identify the study 
 | [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new) | [alaska-core](EVIDENCE.md#alaska-core) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-incident](EVIDENCE.md#dialysis-incident) | [Hepatitis B memory across decades](ATLAS.md#hepb-decades) · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv) · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence) |
 | [Non-skin infections (by exclusion)](DICTIONARY.md#ev.non-skin-infections-by-exclusion) | [ad-pool-other](EVIDENCE.md#ad-pool-other) | [Counting skin infection](ATLAS.md#skin-outcomes) |
 | [Opportunistic disease](DICTIONARY.md#event.oi) | [silcaat-events](EVIDENCE.md#silcaat-events) · [silcaat-illness](EVIDENCE.md#silcaat-illness) · [esprit-events](EVIDENCE.md#esprit-events) · [esprit-illness](EVIDENCE.md#esprit-illness) · [fmf-extension-infection](EVIDENCE.md#fmf-extension-infection) | [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Recovery by six months](ATLAS.md#cd4-landmark) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation) · [Inherited inflammatory flares](ATLAS.md#periodic-fevers) |
+| [Oral HPV DNA detection](DICTIONARY.md#event.hpv-oral) | [fa-oral-baseline](EVIDENCE.md#fa-oral-baseline) · [fa-oral-test](EVIDENCE.md#fa-oral-test) · [fa-oral-new](EVIDENCE.md#fa-oral-new) | [Lymphocyte responses in Fanconi anemia](ATLAS.md#marrow-proliferation) · [A blood response and an oral test](ATLAS.md#fanconi-antibodies) |
 | [Oral infectious event](DICTIONARY.md#ev.oral-infection) | [french-episodes](EVIDENCE.md#french-episodes) | [Neutropenia over time](ATLAS.md#neutropenia-course) |
 | [Oral mucositis](DICTIONARY.md#event.mucositis) | [pal-fever](EVIDENCE.md#pal-fever) | [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery) |
 | [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) | [airway-swabs](EVIDENCE.md#airway-swabs) · [pad-swabs](EVIDENCE.md#pad-swabs) · [community-followup](EVIDENCE.md#community-followup) · [community-serum](EVIDENCE.md#community-serum) · [xhigm-parasite](EVIDENCE.md#xhigm-parasite) · [cvid-viral](EVIDENCE.md#cvid-viral) · [cvid-bacteria](EVIDENCE.md#cvid-bacteria) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [mali-detection](EVIDENCE.md#mali-detection) · [pcd-ever](EVIDENCE.md#pcd-ever) · [pcd-detections](EVIDENCE.md#pcd-detections) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection) · [ureca-visits](EVIDENCE.md#ureca-visits) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [turku-respiratory](EVIDENCE.md#turku-respiratory) | [Airway clearance](ATLAS.md#airway-clearance) · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [Class switching and selection](ATLAS.md#switch-selection) · [Structure and output in antibody deficiency](ATLAS.md#node-output) · [Persistence in blood](ATLAS.md#b-cell-memory) · [Illness at a given infection burden](ATLAS.md#disease-tolerance) · [Ciliary transport](ATLAS.md#ciliary-transport) · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration) · [Signals in early infancy](ATLAS.md#neonatal-response) · [Timing of reactivation](ATLAS.md#zoster-order) · [Antibody concentration and function](ATLAS.md#antibody-function) |
@@ -984,6 +1000,7 @@ Terms explicitly attached to clinical observations. They can identify the study 
 | [Established HIV infection](DICTIONARY.md#state.hiv) | [hiv-flu](EVIDENCE.md#hiv-flu) · [silcaat-events](EVIDENCE.md#silcaat-events) · [silcaat-illness](EVIDENCE.md#silcaat-illness) · [esprit-events](EVIDENCE.md#esprit-events) · [esprit-illness](EVIDENCE.md#esprit-illness) · [sa-mothers-hiv](EVIDENCE.md#sa-mothers-hiv) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors) · [canada-influenza](EVIDENCE.md#canada-influenza) · [uptake-illness](EVIDENCE.md#uptake-illness) · [clinic-symptoms](EVIDENCE.md#clinic-symptoms) · [clinic-influenza](EVIDENCE.md#clinic-influenza) | [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Recovery by six months](ATLAS.md#cd4-landmark) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation) · [Influenza antibody in early life](ATLAS.md#placental-influenza) · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv) · [Hearing after meningitis](ATLAS.md#meningitis-hearing) · [Influenza schedules and illness](ATLAS.md#influenza-comparators) |
 | [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) | [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [hlh-timing](EVIDENCE.md#hlh-timing) · [hlh-fatal](EVIDENCE.md#hlh-fatal) | [Delivery and target loss](ATLAS.md#granule-release) |
 | [Familial Mediterranean fever](DICTIONARY.md#state.fmf) | [fmf-infections](EVIDENCE.md#fmf-infections) · [fmf-extension-infection](EVIDENCE.md#fmf-extension-infection) | [Inherited inflammatory flares](ATLAS.md#periodic-fevers) |
+| [Fanconi anemia](DICTIONARY.md#state.fanconi) | [fa-oral-baseline](EVIDENCE.md#fa-oral-baseline) · [fa-oral-test](EVIDENCE.md#fa-oral-test) · [fa-oral-new](EVIDENCE.md#fa-oral-new) | [Lymphocyte responses in Fanconi anemia](ATLAS.md#marrow-proliferation) · [A blood response and an oral test](ATLAS.md#fanconi-antibodies) |
 | [Filaggrin null variant carriage](DICTIONARY.md#is.filaggrin-null-variant-carriage) | [ad-flg-history](EVIDENCE.md#ad-flg-history) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) | [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance) |
 | [Gout](DICTIONARY.md#state.gout) | [gout-infection](EVIDENCE.md#gout-infection) | [Urate and sterile inflammation](ATLAS.md#urate-form) |
 | [Haematological malignancy](DICTIONARY.md#is.haematological-malignancy) | [bsi-class](EVIDENCE.md#bsi-class) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [ig-meta-current](EVIDENCE.md#ig-meta-current) · [ig-meta-transplant](EVIDENCE.md#ig-meta-transplant) | [Intestinal injury during treatment](ATLAS.md#gut-injury) · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery) · [Splenic filtration](ATLAS.md#splenic-filter) · [Episodes, people and observation time](ATLAS.md#replacement-endpoints) |
@@ -1141,10 +1158,10 @@ Each result appears once below under its main endpoint. The evidence ledger prov
 - [Composite or mixed endpoints](#category-composite-or-mixed-endpoints) (33)
 - [Course after diagnosis](#category-course-after-diagnosis) (9)
 - [Death or survival](#category-death-or-survival) (25)
-- [Detection or carriage](#category-detection-or-carriage) (37)
+- [Detection or carriage](#category-detection-or-carriage) (39)
 - [Health care use](#category-health-care-use) (35)
 - [Indirect indicator](#category-indirect-indicator) (7)
-- [New event](#category-new-event) (57)
+- [New event](#category-new-event) (58)
 - [Organ complication](#category-organ-complication) (10)
 - [Persistence or clearance](#category-persistence-or-clearance) (6)
 - [Reactivation](#category-reactivation) (15)
@@ -1372,6 +1389,7 @@ Each result appears once below under its main endpoint. The evidence ledger prov
 | Observed event | Population | Ascertainment | Question |
 |---|---|---|---|
 | [At least one new positive core antibody result in the vaccinated cohort](EVIDENCE.md#alaska-core) | Children and adults who responded to hepatitis B vaccination in Alaska in 1981–1982 | Laboratory detection | [Hepatitis B memory across decades](ATLAS.md#hepb-decades) |
+| [At least one positive oral HPV DNA sample](EVIDENCE.md#fa-oral-test) | People with Fanconi anemia, relatives and unrelated controls recruited through meetings or a specialty center | Laboratory detection | [A blood response and an oral test](ATLAS.md#fanconi-antibodies) |
 | [Bacterial growth classified as pathogenic in expectorated sputum](EVIDENCE.md#cvid-bacteria) | People with common variable immunodeficiency and acute respiratory symptoms at a UK clinic | Laboratory detection | [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory) |
 | [Blood detection by cellular test result in recipients stopping prophylaxis at five months](EVIDENCE.md#lung-five-month) | Lung transplant recipients enrolled in a trial of antiviral prophylaxis. | Laboratory detection | [Blood testing after lung transplantation](ATLAS.md#lung-cmv) |
 | [C. difficile at colonoscopy](EVIDENCE.md#bowel-colonoscopy) | Outpatients with inflammatory bowel disease undergoing colonoscopy | Laboratory detection | [Carriage and symptomatic illness](ATLAS.md#bowel-detection) |
@@ -1395,6 +1413,7 @@ Each result appears once below under its main endpoint. The evidence ledger prov
 | [Positive C. difficile nucleic acid test at presentation with diarrhea](EVIDENCE.md#checkpoint-cdi) | Checkpoint-treated patients with new diarrhea who underwent stool testing at a US cancer center | Laboratory detection | [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis) |
 | [Positive C. difficile nucleic acid test regardless of symptoms](EVIDENCE.md#uc-detection) | Patients with ulcerative colitis and a negative baseline C. difficile test | Laboratory detection | [Intestinal inflammation](ATLAS.md#gut-regulation) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection) |
 | [Positive C. difficile tests split by symptoms](EVIDENCE.md#bowel-silent) | People starting vedolizumab for inflammatory bowel disease at four hospitals in China | Clinical and laboratory criteria | [Carriage and symptomatic illness](ATLAS.md#bowel-detection) |
+| [Positive oral HPV DNA test for one or more types](EVIDENCE.md#fa-oral-baseline) | Children and adults with Fanconi anemia, ages 2–47, without previous transplant, cancer or severe marrow failure | Laboratory detection | [Lymphocyte responses in Fanconi anemia](ATLAS.md#marrow-proliferation) |
 | [Positive tests and symptomatic C. difficile infection in tested patients](EVIDENCE.md#bowel-tested) | People with ulcerative colitis tested while receiving a biologic at one hospital in China | Clinical and laboratory criteria | [Carriage and symptomatic illness](ATLAS.md#bowel-detection) |
 | [Recorded identification of Cryptosporidium](EVIDENCE.md#xhigm-parasite) | People in an international X-linked hyper-IgM cohort with and without transplantation | Records, registry or codes | [Class switching and selection](ATLAS.md#switch-selection) |
 | [Respiratory cultures positive for two bacterial species](EVIDENCE.md#iowa-detection) | People aged at least 12 with cystic fibrosis at the University of Iowa receiving triple CFTR modulation for at least one year | Laboratory detection | [Epithelial ion transport and breathing](ATLAS.md#airway-hydration) |
@@ -1483,6 +1502,7 @@ Each result appears once below under its main endpoint. The evidence ledger prov
 | [First C. difficile episode with a positive test and linked prescription](EVIDENCE.md#bowel-weighting) | Adults starting a first biologic for ulcerative colitis at two Boston centers | Clinical and laboratory criteria | [Hospital records and infection](ATLAS.md#bowel-hospital) |
 | [First confirmed influenza among the youngest participants](EVIDENCE.md#mf-young) | Children aged 6 months to under 6 years in a two-season trial in nine countries | Clinical and laboratory criteria | [Early signals after vaccination](ATLAS.md#adjuvant-response) |
 | [First episode of PCR-confirmed influenza from any strain](EVIDENCE.md#mf-cases) | Children aged 6 months to under 6 years in a two-season trial in nine countries | Clinical and laboratory criteria | [Early signals after vaccination](ATLAS.md#adjuvant-response) |
+| [First positive oral HPV result after a negative entry sample](EVIDENCE.md#fa-oral-new) | People with Fanconi anemia, relatives and unrelated controls recruited through meetings or a specialty center | Laboratory detection | [A blood response and an oral test](ATLAS.md#fanconi-antibodies) |
 | [First subsequent clinical malaria episode by baseline circulating antibody breadth](EVIDENCE.md#junju-ab-event) | Kenyan children aged 1–12 years with prior clinical malaria in the Junju cohort | Clinical and laboratory criteria | [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort) |
 | [First subsequent clinical malaria episode by baseline memory B-cell breadth](EVIDENCE.md#junju-mbc-event) | Kenyan children aged 1–12 years with prior clinical malaria in the Junju cohort | Clinical and laboratory criteria | [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort) |
 | [First-day response classification by infection status](EVIDENCE.md#mott-day) | Children undergoing cardiac surgery with cardiopulmonary bypass at a US children’s hospital in 2005–2009 | Clinical and laboratory criteria | [Blood signals around surgery](ATLAS.md#signals-surgery) |

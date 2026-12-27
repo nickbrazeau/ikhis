@@ -319,6 +319,7 @@ state.cirrhosis	Concept	MONDO:0005155	cirrhosis of liver	2026-12-01	2026-12-27	-
 state.copd	Concept	MONDO:0005002	chronic obstructive pulmonary disease	2026-12-01	2026-12-27	-	-
 state.ctcl	Concept	MONDO:0000607	primary cutaneous T-cell non-Hodgkin lymphoma	2026-12-01	2026-12-27	-	-
 state.dialysis	Broader category	MONDO:0004375	end stage renal failure	2026-12-01	2026-12-27	The disease term omits current dialysis treatment.	-
+state.fanconi	Concept	MONDO:0019391	Fanconi anemia	2026-12-01	2026-12-27	Includes several genetic forms. The studies use a clinical or laboratory diagnosis and report varying marrow status.	-
 state.fcas	Concept	MONDO:0018768	familial cold autoinflammatory syndrome	2026-12-01	2026-12-27	-	-
 state.fmf	Concept	MONDO:0018088	familial Mediterranean fever	2026-12-01	2026-12-27	-	-
 state.food-allergy	Broader category	MONDO:0700226	food allergy	2026-12-01	2026-12-27	The atlas term specifies clinical reactivity to peanut.	-

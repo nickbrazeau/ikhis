@@ -6,13 +6,13 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 79 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 80 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
 ## Primary immune disorders and related conditions
 
-[CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial hemophagocytic syndromes](#cytotoxic-disorders) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [WHIM syndrome](#whim)
+[CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [WHIM syndrome](#whim)
 
 ## Acquired immune changes
 
@@ -131,6 +131,23 @@ Questions · [Delivery and target loss](ATLAS.md#granule-release)
 - PMID-8391350 · [Clinical or laboratory signs of infection at presentation](EVIDENCE.md#hlh-concurrent)
 - PMID-11595993 · [Identified infection at onset and significant illness during therapy](EVIDENCE.md#hlh-timing)
 - PMID-11595993 · [Fatal invasive infection among deaths](EVIDENCE.md#hlh-fatal)
+
+<a id="fanconi"></a>
+### Fanconi anemia and marrow failure
+
+The earlier immune study enrolled people without prior transplant or severe marrow failure. A larger oral screening cohort included participants with and without previous transplant.
+
+**Comparison** — Read the enrollment result separately from the larger cohort. For the latter, distinguish any positive visit from a new positive test among initially negative people who returned.
+
+**Limits** — The recruitment networks overlap. Neither the age mix nor the number of testing opportunities was uniform across groups. Detection alone does not indicate tissue injury.
+
+Dictionary · [Fanconi anemia](DICTIONARY.md#state.fanconi) · [Oral HPV DNA detection](DICTIONARY.md#event.hpv-oral)
+
+Questions · [Lymphocyte responses in Fanconi anemia](ATLAS.md#marrow-proliferation) · [A blood response and an oral test](ATLAS.md#fanconi-antibodies)
+
+- CINCINNATI-FA-IMMUNE · [Positive oral HPV DNA test for one or more types](EVIDENCE.md#fa-oral-baseline)
+- CINCINNATI-FA-ORAL · [At least one positive oral HPV DNA sample](EVIDENCE.md#fa-oral-test)
+- CINCINNATI-FA-ORAL · [First positive oral HPV result after a negative entry sample](EVIDENCE.md#fa-oral-new)
 
 <a id="angioedema"></a>
 ### Hereditary angioedema with C1 inhibitor deficiency

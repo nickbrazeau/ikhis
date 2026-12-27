@@ -36,6 +36,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | MAL-ED | [30287125](#30287125) · [31127812](#31127812) |
 | NASHVILLE-2010-IIV | [27919633](#27919633) · [27473306](#27473306) |
 | NCT00006400 | [21606305](#21606305) · [21217080](#21217080) · [21571150](#21571150) |
+| NCT00027274 | [25963299](#25963299) · [24295807](#24295807) |
 | NCT00120523 | [25802354](#25802354) · [NCT00120523](#nct00120523) |
 | NCT00142389 | [23967126](#23967126) · [18799552](#18799552) · [23249922](#23249922) |
 | NCT00226499 | [NCT00226499](#nct00226499) · [33736915](#33736915) · [34435933](#34435933) |
@@ -192,6 +193,21 @@ Gut Microbes · [PMID 42999039](https://pubmed.ncbi.nlm.nih.gov/42999039/) · [D
 
 - Study · ALLEGRETTI-COLONOSCOPY · [C. difficile at colonoscopy](EVIDENCE.md#bowel-colonoscopy)
 - PubMed age headings · Adult · Middle Aged
+
+<a id="24295807"></a>
+### Alter 2014 · 24295807
+
+**Antibody response to human papillomavirus vaccine in subjects with inherited bone marrow failure syndromes.**
+
+Vaccine · [PMID 24295807](https://pubmed.ncbi.nlm.nih.gov/24295807/) · [DOI](https://doi.org/10.1016/j.vaccine.2013.11.048) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3944909/) · Article and tables
+
+> Source note · The paper prints a shortened trial number. Its NCI protocol 02-C-0052 identifies the same inherited marrow failure cohort as PMID 25963299. Individuals with samples before and after vaccination contribute to both group descriptions.
+
+- Study · NCT00027274 · [Antibody to both HPV16 and HPV18 several years after vaccination](EVIDENCE.md#fa-vaccine-follow)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults, Older adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Adult · Middle Aged · Child · Child, Preschool · Young Adult
+- Registered studies · [NCT00027274](#reg-nct00027274)
 
 <a id="30683812"></a>
 ### Amatuni 2019 · 30683812
@@ -2267,6 +2283,21 @@ J Allergy Clin Immunol · [PMID 28870461](https://pubmed.ncbi.nlm.nih.gov/288704
 - PubMed age headings · Adolescent · Child
 - Registered studies · [NCT01430403](#reg-nct01430403)
 
+<a id="25963299"></a>
+### Giri 2015 · 25963299
+
+**Immune status of patients with inherited bone marrow failure syndromes.**
+
+Am J Hematol · [PMID 25963299](https://pubmed.ncbi.nlm.nih.gov/25963299/) · [DOI](https://doi.org/10.1002/ajh.24046) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4509864/) · Article and tables
+
+> Source note · This report includes several marrow failure syndromes and relatives in the NCI protocol. It can overlap with the vaccination report from that program.
+
+- Study · NCT00027274 · [Age-stratified lymphocyte proliferation to a mitogen](EVIDENCE.md#fa-adjustment)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults, Older adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Adult · Aged · Child · Child, Preschool · Infant
+- Registered studies · [NCT00027274](#reg-nct00027274)
+
 <a id="7510813"></a>
 ### Gisselbrecht 1994 · 7510813
 
@@ -4299,6 +4330,20 @@ Thorax · [PMID 32102951](https://pubmed.ncbi.nlm.nih.gov/32102951/) · [DOI](ht
 - Reported setting · Malawi
 - PubMed age headings · Adult · Young Adult
 
+<a id="29042204"></a>
+### Mehta 2017 · 29042204
+
+**Antibody response to human papillomavirus vaccination and natural exposure in individuals with Fanconi Anemia.**
+
+Vaccine · [PMID 29042204](https://pubmed.ncbi.nlm.nih.gov/29042204/) · [DOI](https://doi.org/10.1016/j.vaccine.2017.10.015) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5696100/) · Article and tables
+
+> Source note · Participants were recruited from the Cincinnati clinic and family meetings. Individual overlap with the earlier immune study and later oral sampling report is unresolved. Compare the summaries within each report.
+
+- Study · CINCINNATI-FA-SEROLOGY · [Median HPV16 antibody after vaccination](EVIDENCE.md#fa-titer-prior)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Child · Child, Preschool · Infant · Infant, Newborn · Young Adult
+
 <a id="19590022"></a>
 ### Meisel 2009 · 19590022
 
@@ -4567,6 +4612,20 @@ Front Immunol · [PMID 37662953](https://pubmed.ncbi.nlm.nih.gov/37662953/) · [
 - Participant groups · Adults (study description)
 - Reported setting · Brazil
 - Registered studies · [NCT04343729](#reg-nct04343729)
+
+<a id="28557197"></a>
+### Myers 2017 · 28557197
+
+**Impaired immune function in children and adults with Fanconi anemia.**
+
+Pediatr Blood Cancer · [PMID 28557197](https://pubmed.ncbi.nlm.nih.gov/28557197/) · [DOI](https://doi.org/10.1002/pbc.26599) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5639938/) · Article and tables
+
+> Source note · The CD4 mean and P value and the sign of the NK mean differ between the Results prose and Table 2. The entries use the B-cell row and Table 3, which do not depend on resolving those differences. The recruitment sources overlap with the later Cincinnati reports.
+
+- Study · CINCINNATI-FA-IMMUNE · [Low proliferative response to tetanus antigen](EVIDENCE.md#fa-proliferation) · [Low proliferative response to a mitogen](EVIDENCE.md#fa-mitogen) · [Absolute CD19-positive cell count on a reference scale](EVIDENCE.md#fa-bcell) · [Positive oral HPV DNA test for one or more types](EVIDENCE.md#fa-oral-baseline)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Young Adult
 
 <a id="37913937"></a>
 ### Mårild 2024 · 37913937
@@ -5622,6 +5681,19 @@ N Engl J Med · [PMID 31553834](https://pubmed.ncbi.nlm.nih.gov/31553834/) · [D
 Gastroenterology · [PMID 34147519](https://pubmed.ncbi.nlm.nih.gov/34147519/) · [DOI](https://doi.org/10.1053/j.gastro.2021.06.025) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8527886/) · Article and tables
 
 - Study · CHECKPOINT-MUCOSA · [Median activated fraction within the CD8 and CD103 double-positive population](EVIDENCE.md#checkpoint-cd8)
+
+<a id="33803570"></a>
+### Sauter 2021 · 33803570
+
+**Human Papillomavirus Oral- and Sero- Positivity in Fanconi Anemia.**
+
+Cancers (Basel) · [PMID 33803570](https://pubmed.ncbi.nlm.nih.gov/33803570/) · [DOI](https://doi.org/10.3390/cancers13061368) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8003090/) · Article and tables
+
+> Source note · The recruitment sites overlap with earlier Cincinnati reports. For consecutive results Table 2 implies 129 affected participants but recruitment text describes 128 with repeated samples. Keep the published event counts separate from the clearly specified 114 initially negative participants in the incidence analysis.
+
+- Study · CINCINNATI-FA-ORAL · [Geometric mean HPV16 antibody in vaccinated participants](EVIDENCE.md#fa-oral-titer) · [At least one positive oral HPV DNA sample](EVIDENCE.md#fa-oral-test) · [First positive oral HPV result after a negative entry sample](EVIDENCE.md#fa-oral-new)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Multi-country
 
 <a id="28196255"></a>
 ### Scadding 2017 · 28196255
@@ -7248,6 +7320,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · United States
 - Linked reports · [19828532](#19828532)
+
+<a id="reg-nct00027274"></a>
+### [NCT00027274](https://clinicaltrials.gov/study/NCT00027274) · Cancer in Inherited Bone Marrow Failure Syndromes
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 1 Day – 100 Years
+- Registry location summary · United States
+- Linked reports · [24295807](#24295807) · [25963299](#25963299)
 
 <a id="reg-nct00075816"></a>
 ### [NCT00075816](https://clinicaltrials.gov/study/NCT00075816) · Peripheral Blood Stem Cell Transplant vs Bone Marrow Transplant in Individuals With Hematologic Cancers (BMT CTN 0201)

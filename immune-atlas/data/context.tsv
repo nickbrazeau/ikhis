@@ -1051,3 +1051,13 @@ lung-five-month	-	-	Blood or serum	Detection or carriage	Laboratory detection	Vi
 lung-assay-agreement	Functional test on a sample	Response classification	Blood or serum	-	-	-	-	-
 lung-paired-sites	-	-	Multiple sites	Detection or carriage	Laboratory detection	Viral	Therapy or care strategy	Descriptive follow-up
 lung-dual-test	-	-	Multiple sites	Detection or carriage	Laboratory detection	Viral	Therapy or care strategy	Marker-defined groups
+fa-proliferation	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+fa-mitogen	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+fa-bcell	-	Cell abundance	Blood or serum	-	-	-	-	-
+fa-oral-baseline	-	-	Oral or salivary	Detection or carriage	Laboratory detection	Viral	Established immune alteration	One series or uncontrolled exposure
+fa-adjustment	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+fa-vaccine-follow	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+fa-titer-prior	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+fa-oral-titer	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+fa-oral-test	-	-	Oral or salivary	Detection or carriage	Laboratory detection	Viral	Established immune alteration	Observational groups
+fa-oral-new	-	-	Oral or salivary	New event	Laboratory detection	Viral	Established immune alteration	Observational groups
