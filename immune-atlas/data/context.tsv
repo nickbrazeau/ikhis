@@ -576,7 +576,7 @@ siga-history-other	-	-	Clinical follow-up	Clinical history	Recorded clinical his
 siga-igg2	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 siga-nasal	-	Cell state or expression	Airway	-	-	-	-	-
 siga-nasal-history	-	-	Airway	Clinical history	Recorded clinical history	Syndrome without specified cause	Clinical history or selected cases	Marker-defined groups
-siga-registry	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Established immune alteration	Observational groups
+siga-registry	-	-	Clinical follow-up	Clinical history	Records, registry or codes	Broad infection grouping	Timing uncertain	Observational groups
 siga-response	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 silcaat-cd4	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
 silcaat-events	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Infectious and noninfectious conditions	Therapy or care strategy	Randomized groups
@@ -1678,3 +1678,12 @@ gvhd-acute	-	-	Clinical follow-up	Reactivation	Records, registry or codes	Viral	
 spain-acute	-	-	Clinical follow-up	Reactivation	Surveillance	Viral	Therapy or care strategy	Descriptive follow-up
 gvhd-chronic	-	-	Clinical follow-up	Reactivation	Records, registry or codes	Viral	Therapy or care strategy	Descriptive follow-up
 spain-chronic	-	-	Clinical follow-up	Reactivation	Surveillance	Viral	Therapy or care strategy	Descriptive follow-up
+siga-respiratory	-	-	Clinical follow-up	Clinical history	Records, registry or codes	Syndrome without specified cause	Timing uncertain	Observational groups
+dub-people	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+dub-periods	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+dub-deaths	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+uk-isa-all	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+uk-isa-grade	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+uk-isa-admit	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+claims-zoster	-	-	Clinical follow-up	New event	Records, registry or codes	Viral	Therapy or care strategy	Observational groups
+bsrbr-serious	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups

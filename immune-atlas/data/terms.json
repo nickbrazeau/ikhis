@@ -8352,5 +8352,35 @@
     "aliases": [
       "Before and during treatment"
     ]
+  },
+  {
+    "id": "state.low-iga",
+    "label": "Low serum IgA on laboratory testing",
+    "definition": "A serum IgA result below the threshold specified by a study. The classification can be made from a single laboratory system.",
+    "apart": "Selective deficiency also requires evidence about other immunoglobulins, age and possible secondary causes. A low result in a hospital record alone need not establish that diagnosis.",
+    "type": "immune state",
+    "aliases": [
+      "Low serum IgA"
+    ]
+  },
+  {
+    "id": "design.ratio-prevalence",
+    "label": "Prevalence ratio",
+    "definition": "The proportion meeting an outcome definition in one group divided by the proportion in the reference group. A fitted or standardized comparison can use different weights from a crude calculation.",
+    "apart": "The odds ratio uses events relative to non-events. Neither ratio supplies an incidence rate when the data describe prevalence.",
+    "type": "design or analysis term",
+    "aliases": [
+      "PR for prevalence"
+    ]
+  },
+  {
+    "id": "design.dependent-reports",
+    "label": "Closely overlapping clinical reports",
+    "definition": "Reports with matching cohorts, dates or highly specific outcome totals that appear to describe some or all of the same people.",
+    "apart": "Repeated publication can provide new measurements or a different outcome, but matching counts do not create independent corroboration. Participant identity may be unavailable.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Probable cohort overlap"
+    ]
   }
 ]

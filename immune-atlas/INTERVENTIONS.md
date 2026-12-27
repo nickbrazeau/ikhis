@@ -166,7 +166,7 @@ Psoriatic arthritis trial participants received etanercept or placebo. A separat
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 - IDSA · Supplementary Table 2, row 62 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.etanercept) · 1 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.etanercept) · 1 HOST · 4 PATHOGEN · 0 context
 
 <a id="tx-drug.infliximab"></a>
 ### Infliximab
@@ -286,7 +286,7 @@ The vaccine visit preceded a change in treatment. Over full follow-up both group
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 - IDSA · Supplementary Table 2, row 33 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.tocilizumab) · 8 HOST · 6 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.tocilizumab) · 8 HOST · 7 PATHOGEN · 0 context
 
 <a id="tx-pt.tralokinumab"></a>
 ### Tralokinumab (anti-IL-13)
@@ -331,7 +331,7 @@ In recent-onset type 1 diabetes, the trial measured residual insulin secretion a
 - Population · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
 - IDSA · Supplementary Table 2, row 135 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.abatacept) · 10 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.abatacept) · 10 HOST · 4 PATHOGEN · 0 context
 
 <a id="tx-drug.alemtuzumab"></a>
 ### Alemtuzumab
@@ -386,7 +386,7 @@ Pooled monotherapy data compare cells and infections by blood-count measures. Th
 - Population · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
 - IDSA · Supplementary Table 2, row 128 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.daratumumab) · 10 HOST · 6 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.daratumumab) · 10 HOST · 9 PATHOGEN · 0 context
 
 <a id="tx-drug.elotuzumab"></a>
 ### Elotuzumab
@@ -455,7 +455,7 @@ Both groups received isatuximab. They differed in dexamethasone treatment and me
 - Population · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
 - IDSA · Supplementary Table 2, row 129 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.isatuximab) · 3 HOST · 1 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.isatuximab) · 3 HOST · 4 PATHOGEN · 0 context
 
 <a id="tx-drug.litifilimab"></a>
 ### Litifilimab
@@ -688,7 +688,7 @@ The water-loss study compared abrocitinib with dupilumab. The registry estimated
   - Dutch registry participants aged 12 or older receiving systemic eczema treatment · Each therapy compared with dupilumab
 - Population · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
-[All indexed observations](DICTIONARY.md#pt.jak-inhibitor) · 9 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.jak-inhibitor) · 9 HOST · 4 PATHOGEN · 0 context
 
 <a id="tx-drug.lenalidomide"></a>
 ### Lenalidomide
@@ -795,7 +795,7 @@ The starting trial used placebo. The separate safety trial enrolled participants
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 - IDSA · Supplementary Table 2, row 214 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.tofacitinib) · 4 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.tofacitinib) · 4 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-drug.upadacitinib"></a>
 ### Upadacitinib
@@ -839,7 +839,7 @@ In children treated for bacterial meningitis, the study measured an early fluid 
   - Infants and children with acute bacterial meningitis in Switzerland · Adjunctive dexamethasone versus placebo with antibiotics in both arms
 - Population · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
 
-[All indexed observations](DICTIONARY.md#drug.dexamethasone) · 7 HOST · 9 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.dexamethasone) · 7 HOST · 12 PATHOGEN · 0 context
 
 <a id="tx-drug.methylprednisolone"></a>
 ### Methylprednisolone
@@ -1632,7 +1632,7 @@ The probe classified responders in two diagnostic groups. The highlighted clinic
   - Patients with selective IgA deficiency or ataxia-telangiectasia · Response after pneumococcal polysaccharide vaccination in the two referral groups
 - **PATHOGEN** · Response groups · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history) · PMID-35135457
   - Patients with selective IgA deficiency or ataxia-telangiectasia · Inadequate versus adequate antibody response
-- Population · [Selective IgA deficiency](SETTINGS.md#iga)
+- Population · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
 [All indexed observations](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · 19 HOST · 3 PATHOGEN · 0 context
 
@@ -1645,7 +1645,7 @@ In patients referred for low IgA, the study related vaccine responses to IgG2 an
   - Children and adults with low IgA referred to an immunology clinic · Variation in vaccine response by IgG2 concentration
 - **PATHOGEN** · Response groups · [Recurrent infection history and vaccine response](EVIDENCE.md#siga-history-other) · PMID-15093556
   - Children and adults with low IgA referred to an immunology clinic · Clinical history in relation to antibody response
-- Population · [Selective IgA deficiency](SETTINGS.md#iga)
+- Population · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
 [All indexed observations](DICTIONARY.md#pt.pneumococcal-vaccine) · 7 HOST · 2 PATHOGEN · 0 context
 

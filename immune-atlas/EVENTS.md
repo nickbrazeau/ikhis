@@ -865,7 +865,7 @@ Definitions · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus)
 
 Related · [Grouped herpesvirus reports](#herpes-group) · [Reactivation and subclinical events](#reactivation)
 
-### Reported finding · 22
+### Reported finding · 23
 
 - **ZOE-HSCT** · [First confirmed zoster](EVIDENCE.md#p04-p1) · Adjudicated outcome
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Confirmed herpes zoster](DICTIONARY.md#ev.herpes-zoster-confirmed)
@@ -876,6 +876,9 @@ Related · [Grouped herpesvirus reports](#herpes-group) · [Reactivation and sub
 - **WILSON-BMT** · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation) · Clinical and laboratory criteria
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster)
   - Both arms · [Timing of reactivation](ATLAS.md#zoster-order)
+- **US-RA-CLAIMS** · [Time to a first coded herpes zoster event](EVIDENCE.md#claims-zoster) · Records, registry or codes
+  - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster)
+  - Both arms · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing)
 - **NCT02092467** · [Patients with herpes zoster using a single term or an expanded event definition](EVIDENCE.md#oral-surveillance-zoster) · Trial adverse event
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster) · [Investigator-reported herpes zoster](DICTIONARY.md#ev.herpes-zoster-investigator-reported)
   - Both arms · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing)
@@ -1987,7 +1990,7 @@ Definitions · [Respiratory infection reported in clinical follow-up](DICTIONARY
 
 Related · [Respiratory detection and duration](#respiratory-detection) · [Lower respiratory illness in adults and infants](#lower-airway) · [Upper respiratory, ear and sinus illness](#ear-nose-throat)
 
-### Reported finding · 34
+### Reported finding · 35
 
 - **PMID-11897281** · [Lower respiratory involvement at the first detected rhinovirus infection](EVIDENCE.md#asthma-lower) · Symptoms or diary
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
@@ -2067,6 +2070,9 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Lowe
 - **NCT03621930** · [Admissions or deaths attributed to RSV in the observed seasons](EVIDENCE.md#rsv-older-hospital) · Clinical assessment
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
   - Both arms · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
+- **SWEDEN-IGA** · [Respiratory infection codes](EVIDENCE.md#siga-respiratory) · Records, registry or codes
+  - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+  - Both arms · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 - **NCT05663463** · [Reports of influenza-like illness and laboratory confirmation](EVIDENCE.md#sot-boost-illness) · Clinical and laboratory criteria
   - Matched · [Reported respiratory symptoms](DICTIONARY.md#event.respiratory-symptoms)
   - Both arms · [When does the booster comparison start?](ATLAS.md#organ-booster)
@@ -2413,7 +2419,7 @@ Definitions · [Death from any cause](DICTIONARY.md#ev.death-any-cause) · [Deat
 
 Related · [Organ support, discharge and clinical stability](#support) · [Sepsis and shock](#sepsis) · [Serious and severe infection](#severe)
 
-### Reported finding · 40
+### Reported finding · 41
 
 - **SCNIR** · [Sepsis death by response subgroup](EVIDENCE.md#p01-p6) · Records, registry or codes
   - Matched · [Death from sepsis](DICTIONARY.md#ev.sepsis-death)
@@ -2427,6 +2433,9 @@ Related · [Organ support, discharge and clinical stability](#support) · [Sepsi
 - **CIBMTR-TISA** · [Deaths attributed to infection in the presence of competing events](EVIDENCE.md#cibmtr-tisa-death) · Records, registry or codes
   - Matched · [Death from infection](DICTIONARY.md#ev.death-from-infection)
   - Both arms · [Early remission and later follow-up](ATLAS.md#target-remission)
+- **DUBRAVA-MYELOMA** · [Attribution when myeloma progression and infection coincide](EVIDENCE.md#dub-deaths) · Records, registry or codes
+  - Matched · [Death from infection](DICTIONARY.md#ev.death-from-infection)
+  - Both arms · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
 - **FRENCH-SCN-REGISTRY** · [Deaths after transplantation](EVIDENCE.md#elane-graft-course) · Records, registry or codes
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause) · [Death from sepsis](DICTIONARY.md#ev.sepsis-death)
   - Both arms · [Neutropenia over time](ATLAS.md#neutropenia-course)
@@ -3019,7 +3028,7 @@ Definitions · [Any infection](DICTIONARY.md#ev.infection-any) · [Infection-rel
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Severity scales and lower-grade events](#clinical-score) · [Coded encounters and hospital records](#coding)
 
-### Reported finding · 78
+### Reported finding · 79
 
 - **DALE1993-SCN-RCT** · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · Defined study endpoint
   - Matched · [Infection-related event](DICTIONARY.md#ev.infection-related-event)
@@ -3117,6 +3126,9 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **DARA-CMV-EBV** · [CMV and EBV infection as reported in the study](EVIDENCE.md#dara-virus) · Defined study endpoint
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
+- **DUBRAVA-MYELOMA** · [People and episodes at two levels of severity](EVIDENCE.md#dub-people) · Records, registry or codes
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
 - **ELIANA-ENSIGN** · [Participants with a reported infection in each interval](EVIDENCE.md#eliana-early) · Trial adverse event
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Early remission and later follow-up](ATLAS.md#target-remission)
@@ -3301,7 +3313,7 @@ Related · [Hospital and intensive care use](#admissions) · [Suspected and clin
   - Matched · [Recorded infection diagnosis](DICTIONARY.md#ev.infection-code)
   - Both arms · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
-### Case or testing criterion · 12
+### Case or testing criterion · 15
 
 - **SWEDEN-CELIAC-REBIOPSY** · [Recorded infection after the follow-up biopsy](EVIDENCE.md#celiac-healing) · Records, registry or codes
   - Matched · [Recorded infection diagnosis](DICTIONARY.md#ev.infection-code)
@@ -3309,6 +3321,9 @@ Related · [Hospital and intensive care use](#admissions) · [Suspected and clin
 - **SWEDEN-CELIAC-ESPRESSO** · [Infection coded during hospital-based care](EVIDENCE.md#celiac-register) · Records, registry or codes
   - Matched · [Recorded infection diagnosis](DICTIONARY.md#ev.infection-code)
   - Both arms · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
+- **US-RA-CLAIMS** · [Time to a first coded herpes zoster event](EVIDENCE.md#claims-zoster) · Records, registry or codes
+  - Matched · [Recorded infection diagnosis](DICTIONARY.md#ev.infection-code)
+  - Both arms · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing)
 - **ESPRESSO-IBD-1990** · [Inpatient infection diagnosis following an intestinal biopsy](EVIDENCE.md#espresso-codes) · Records, registry or codes
   - Matched · [Infection recorded during a hospital admission](DICTIONARY.md#event.inpatient-code)
   - Both arms · [When the observation period begins](ATLAS.md#inflammation-intervals)
@@ -3339,6 +3354,12 @@ Related · [Hospital and intensive care use](#admissions) · [Suspected and clin
 - **TRINETX-US-CHILDREN** · [Coded skin and soft tissue infection during follow-up](EVIDENCE.md#peds-us-skin) · Records, registry or codes
   - Matched · [Recorded infection diagnosis](DICTIONARY.md#ev.infection-code)
   - Both arms · [Thickness and permeability](ATLAS.md#child-skin-structure) · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts)
+- **SWEDEN-IGA** · [At least one coded infection in hospital care](EVIDENCE.md#siga-registry) · Records, registry or codes
+  - Matched · [Recorded infection diagnosis](DICTIONARY.md#ev.infection-code)
+  - Both arms · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+- **SWEDEN-IGA** · [Respiratory infection codes](EVIDENCE.md#siga-respiratory) · Records, registry or codes
+  - Matched · [Recorded infection diagnosis](DICTIONARY.md#ev.infection-code)
+  - Both arms · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
 <a id="admissions"></a>
 ## Hospital and intensive care use
@@ -3349,7 +3370,7 @@ Definitions · [Infection requiring hospital admission](DICTIONARY.md#ev.infecti
 
 Related · [Serious and severe infection](#severe) · [Coded encounters and hospital records](#coding) · [Organ support, discharge and clinical stability](#support)
 
-### Reported finding · 39
+### Reported finding · 40
 
 - **CHEN-MARKETSCAN** · [First infection-related hospitalization during treatment](EVIDENCE.md#abatacept-admissions) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
@@ -3462,6 +3483,9 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **SWIBREG-FIVE** · [First infection admission after longer exposure](EVIDENCE.md#swibreg-late) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [When the observation period begins](ATLAS.md#inflammation-intervals)
+- **ISA-UK-24** · [Total time in hospital attributed to infections](EVIDENCE.md#uk-isa-admit) · Records, registry or codes
+  - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+  - Both arms · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab)
 - **NCT02231879** · [Infections requiring hospital admission](EVIDENCE.md#whim-cross-admissions) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
@@ -3502,11 +3526,14 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Who counts as a case?](ATLAS.md#zoster-populations)
 
-### Case or testing criterion · 5
+### Case or testing criterion · 6
 
 - **CGD-IFNG** · [People with infection requiring hospitalization and parenteral antibiotics](EVIDENCE.md#cgd-serious) · Defined study endpoint
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Activity after ingestion](ATLAS.md#after-engulfment)
+- **DUBRAVA-MYELOMA** · [People and episodes at two levels of severity](EVIDENCE.md#dub-people) · Records, registry or codes
+  - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+  - Both arms · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
 - **NCT01754701** · [Uncomplicated and severe malaria diagnoses at visits](EVIDENCE.md#iron-severity) · Clinical and laboratory criteria
   - Matched · [Unscheduled visit for illness](DICTIONARY.md#event.sick-visit)
   - Both arms · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
@@ -4009,7 +4036,7 @@ Definitions · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-
 
 Related · [Severity scales and lower-grade events](#clinical-score) · [Infections in safety reports](#safety) · [Hospital and intensive care use](#admissions)
 
-### Reported finding · 53
+### Reported finding · 56
 
 - **GEMINI programme** · [Serious infection of any type](EVIDENCE.md#p02-p12) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
@@ -4056,6 +4083,9 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
 - **KIRCHGESNER-IBD** · [First serious infection by underlying bowel disease](EVIDENCE.md#bowel-multinational) · Records, registry or codes
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Hospital records and infection](ATLAS.md#bowel-hospital)
+- **BSRBR-RA-BIOLOGICS** · [Serious infection on new treatment courses](EVIDENCE.md#bsrbr-serious) · Records, registry or codes
+  - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+  - Both arms · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara)
 - **C1Q-EBMT-18** · [Severe or recurrent infection before transplant](EVIDENCE.md#c1q-prehistory) · Recorded clinical history
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Complement recovery after transplantation](ATLAS.md#c1q-function)
@@ -4080,6 +4110,9 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
 - **NEWCASTLE-22Q** · [Severe or recurrent infections in the clinical history](EVIDENCE.md#deletion-history) · Recorded clinical history
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Recall in 22q11.2 deletion syndrome](ATLAS.md#deletion-recall)
+- **DUBRAVA-MYELOMA** · [Serious infections by time under observation](EVIDENCE.md#dub-periods) · Records, registry or codes
+  - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+  - Both arms · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
 - **ELIANA-ENSIGN** · [Grade 3 or 4 infections at least a year after infusion without leukemia relapse](EVIDENCE.md#eliana-late) · Trial adverse event
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Early remission and later follow-up](ATLAS.md#target-remission)
@@ -4161,6 +4194,9 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
 - **TRACTISS** · [Serious events listed under infections and infestations](EVIDENCE.md#tractiss-events) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [Symptoms and gland function](ATLAS.md#gland-response)
+- **ISA-UK-24** · [Infection at grade 3 or higher](EVIDENCE.md#uk-isa-grade) · Records, registry or codes
+  - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+  - Both arms · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab)
 - **TRUE-V-POOLED** · [Serious infections during treatment](EVIDENCE.md#vitiligo-serious) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [Cell loss and visible recovery](ATLAS.md#skin-targets)
@@ -4171,7 +4207,7 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [Who counts as a case?](ATLAS.md#zoster-populations)
 
-### Part of a broader result · 13
+### Part of a broader result · 14
 
 - **CADENZA** · [Infections recorded as treatment-emergent adverse events](EVIDENCE.md#cadenza-events) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
@@ -4182,6 +4218,9 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
 - **GEN501-SIRIUS** · [Infection reports and association with NK cell counts](EVIDENCE.md#dara-infections) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk) · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
+- **DUBRAVA-MYELOMA** · [People and episodes at two levels of severity](EVIDENCE.md#dub-people) · Records, registry or codes
+  - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+  - Both arms · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
 - **NCT02655458** · [Upper respiratory infection during an autologous transplant regimen](EVIDENCE.md#elo-upper) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.md#myeloma-slamf7)
@@ -4228,7 +4267,7 @@ Definitions · [Total infection severity score](DICTIONARY.md#event.tiss) · [In
 
 Related · [Serious and severe infection](#severe) · [Infections in safety reports](#safety)
 
-### Reported finding · 17
+### Reported finding · 20
 
 - **BLISS-76** · [At least one grade 3 or 4 infection](EVIDENCE.md#bliss-severe) · Trial adverse event
   - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
@@ -4245,6 +4284,9 @@ Related · [Serious and severe infection](#severe) · [Infections in safety repo
 - **NCT02730299** · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk) · Defined study endpoint
   - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
   - Both arms · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+- **DUBRAVA-MYELOMA** · [Serious infections by time under observation](EVIDENCE.md#dub-periods) · Records, registry or codes
+  - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
+  - Both arms · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
 - **ELEVATE-RR** · [People affected and events per time exposed](EVIDENCE.md#elevate-density) · Trial adverse event
   - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
   - Both arms · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery)
@@ -4278,11 +4320,17 @@ Related · [Serious and severe infection](#severe) · [Infections in safety repo
 - **REACH2** · [Urinary infection adverse events by grade](EVIDENCE.md#reach2-urinary) · Trial adverse event
   - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
   - Both arms · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
+- **ISA-UK-24** · [Episodes of grade 2–5 infection](EVIDENCE.md#uk-isa-all) · Records, registry or codes
+  - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
+  - Both arms · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab)
+- **ISA-UK-24** · [Infection at grade 3 or higher](EVIDENCE.md#uk-isa-grade) · Records, registry or codes
+  - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
+  - Both arms · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab)
 - **NCT02231879** · [Total infection severity score across treatment periods](EVIDENCE.md#whim-cross-score) · Defined study endpoint
   - Matched · [Total infection severity score](DICTIONARY.md#event.tiss)
   - Both arms · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
 
-### Part of a broader result · 11
+### Part of a broader result · 12
 
 - **NIH-BTK-EXT** · [Infection episodes in the acalabrutinib cohort](EVIDENCE.md#acal-rate) · Trial adverse event
   - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
@@ -4290,6 +4338,9 @@ Related · [Serious and severe infection](#severe) · [Infections in safety repo
 - **GEN501-SIRIUS** · [Infection reports and association with NK cell counts](EVIDENCE.md#dara-infections) · Trial adverse event
   - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
   - Both arms · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk) · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
+- **DUBRAVA-MYELOMA** · [People and episodes at two levels of severity](EVIDENCE.md#dub-people) · Records, registry or codes
+  - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
+  - Both arms · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
 - **ELIANA-ENSIGN** · [Participants with a reported infection in each interval](EVIDENCE.md#eliana-early) · Trial adverse event
   - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
   - Both arms · [Early remission and later follow-up](ATLAS.md#target-remission)

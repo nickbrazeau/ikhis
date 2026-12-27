@@ -12,7 +12,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Primary immune disorders and related conditions
 
-[22q11.2 deletion and earlier illness](#deletion-22q) · [AID deficiency](#aid) · [CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Class-switch defect reported as HIGM4](#higm4) · [Congenital absence of the spleen](#congenital-asplenia) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial and primary hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [ICOS deficiency](#icos) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited CD4 deficiency](#cd4-inherited) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim) · [WHIM syndrome and active treatment periods](#whim-treatment) · [WHIM syndrome over time](#whim-course) · [Wiskott–Aldrich syndrome before and after transplant](#wiskott) · [X-linked CGD carrier status and clinical history](#cgd-carrier)
+[22q11.2 deletion and earlier illness](#deletion-22q) · [AID deficiency](#aid) · [CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Class-switch defect reported as HIGM4](#higm4) · [Congenital absence of the spleen](#congenital-asplenia) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial and primary hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [ICOS deficiency](#icos) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited CD4 deficiency](#cd4-inherited) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency and low serum measurements](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim) · [WHIM syndrome and active treatment periods](#whim-treatment) · [WHIM syndrome over time](#whim-course) · [Wiskott–Aldrich syndrome before and after transplant](#wiskott) · [X-linked CGD carrier status and clinical history](#cgd-carrier)
 
 ## Acquired immune changes
 
@@ -402,7 +402,7 @@ Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation) 
 - OXFORD-IG · [Trough IgG after allowing some scored infections](EVIDENCE.md#xla-thresholds)
 
 <a id="iga"></a>
-### Selective IgA deficiency
+### Selective IgA deficiency and low serum measurements
 
 Participants entered studies through a clinical diagnosis, a low serum result or a registry. Tissue studies also examined local cell patterns.
 
@@ -410,7 +410,7 @@ Participants entered studies through a clinical diagnosis, a low serum result or
 
 **Limits** — The timing of previous illness relative to testing can be unclear. Selection for biopsy and selection into a registry are different processes.
 
-Dictionary · [Selective IgA deficiency](DICTIONARY.md#state.siga)
+Dictionary · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Low serum IgA on laboratory testing](DICTIONARY.md#state.low-iga)
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
@@ -418,6 +418,7 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 - PMID-15093556 · [Recurrent infection history and vaccine response](EVIDENCE.md#siga-history-other)
 - PMID-3570518 · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history)
 - SWEDEN-IGA · [At least one coded infection in hospital care](EVIDENCE.md#siga-registry)
+- SWEDEN-IGA · [Respiratory infection codes](EVIDENCE.md#siga-respiratory)
 
 <a id="tcell-development"></a>
 ### Severe combined immunodeficiency and congenital athymia
@@ -1494,7 +1495,7 @@ Trials and clinical cohorts include people with relapsed or refractory disease. 
 
 **Comparison** — Distinguish counts under assigned treatment, comparisons of event histories, and analyses of people available for vaccination or immune measurements.
 
-**Limits** — Previous treatment and duration on therapy differ. Counts from an access program, a trial registry and a combined study do not share one event definition.
+**Limits** — Previous treatment and duration on therapy differ. Counts from an access program, a trial registry and a combined study do not share one event definition. Two UK publications appear to describe the same 107 people.
 
 Dictionary · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Daratumumab](DICTIONARY.md#drug.daratumumab) · [CD38](DICTIONARY.md#mol.cd38)
 
@@ -1507,6 +1508,12 @@ Questions · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool) �
 - DARA-CMV-EBV · [CMV and EBV infection as reported in the study](EVIDENCE.md#dara-virus)
 - DARA-VACCINES · [Participants with infectious complications after entering the vaccination comparison](EVIDENCE.md#dara-vax-course)
 - NCT01084252 · [Participants with a grade 3 or higher infection](EVIDENCE.md#isa-infection)
+- DUBRAVA-MYELOMA · [People and episodes at two levels of severity](EVIDENCE.md#dub-people)
+- DUBRAVA-MYELOMA · [Serious infections by time under observation](EVIDENCE.md#dub-periods)
+- DUBRAVA-MYELOMA · [Attribution when myeloma progression and infection coincide](EVIDENCE.md#dub-deaths)
+- ISA-UK-24 · [Episodes of grade 2–5 infection](EVIDENCE.md#uk-isa-all)
+- ISA-UK-24 · [Infection at grade 3 or higher](EVIDENCE.md#uk-isa-grade)
+- ISA-UK-24 · [Total time in hospital attributed to infections](EVIDENCE.md#uk-isa-admit)
 
 <a id="pnh-anemia"></a>
 ### Persistent anemia during treatment for PNH
@@ -1722,6 +1729,8 @@ Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · 
 - VISARA · [Nonserious sinusitis over full VISARA follow-up](EVIDENCE.md#visara-sinus)
 - NCT02092467 · [Patients with at least one serious infection event](EVIDENCE.md#oral-surveillance-serious)
 - NCT02092467 · [Patients with herpes zoster using a single term or an expanded event definition](EVIDENCE.md#oral-surveillance-zoster)
+- US-RA-CLAIMS · [Time to a first coded herpes zoster event](EVIDENCE.md#claims-zoster)
+- BSRBR-RA-BIOLOGICS · [Serious infection on new treatment courses](EVIDENCE.md#bsrbr-serious)
 
 <a id="topical"></a>
 ### Topical care in eczema and vitiligo

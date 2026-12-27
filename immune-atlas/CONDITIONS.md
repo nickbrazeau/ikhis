@@ -160,9 +160,9 @@ A blood concentration, binding strength, response to a vaccine and illness recor
 
 - HOST · [Proportion meeting the study definition of inadequate antibody response](EVIDENCE.md#siga-response) · PMID-35135457
 - PATHOGEN · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history) · PMID-35135457
-- Population · [Selective IgA deficiency](SETTINGS.md#iga)
+- Population · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
-[All indexed observations](DICTIONARY.md#state.siga) · 2 HOST · 4 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#state.siga) · 2 HOST · 3 PATHOGEN · 1 context
 
 <a id="dx-state.sad"></a>
 ### Specific antibody deficiency

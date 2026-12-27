@@ -522,6 +522,7 @@
         "P04-P1",
         "P04-P10",
         "bmt-reactivation",
+        "claims-zoster",
         "oral-surveillance-zoster",
         "rzv-cll-history",
         "sps-neuralgia",
@@ -1308,6 +1309,7 @@
         "prose-illness",
         "rsv-older-cases",
         "rsv-older-hospital",
+        "siga-respiratory",
         "sot-boost-illness",
         "sot-flu-symptoms",
         "tez-overlap",
@@ -1516,6 +1518,7 @@
         "am-survival",
         "ch-sot-deaths",
         "cibmtr-tisa-death",
+        "dub-deaths",
         "elane-graft-course",
         "fi-kt-mortality",
         "french-sepsis",
@@ -1905,6 +1908,7 @@
         "dara-access",
         "dara-vax-course",
         "dara-virus",
+        "dub-people",
         "eliana-early",
         "fingolimod-synthesis",
         "fmf-infections",
@@ -1986,6 +1990,7 @@
       "Case or testing criterion": [
         "celiac-healing",
         "celiac-register",
+        "claims-zoster",
         "espresso-codes",
         "gout-pneumonia",
         "gout-urinary",
@@ -1995,7 +2000,9 @@
         "nhis-same-date",
         "nhis-serology",
         "peds-us-airway",
-        "peds-us-skin"
+        "peds-us-skin",
+        "siga-registry",
+        "siga-respiratory"
       ]
     }
   },
@@ -2055,6 +2062,7 @@
         "sot-flu-admit",
         "swibreg-first",
         "swibreg-late",
+        "uk-isa-admit",
         "whim-cross-admissions",
         "zoe-admissions"
       ],
@@ -2072,6 +2080,7 @@
       ],
       "Case or testing criterion": [
         "cgd-serious",
+        "dub-people",
         "iron-severity",
         "pawar-bacterial",
         "rsv-very-severe",
@@ -2330,6 +2339,7 @@
         "bliss-serious",
         "bliss52-infection",
         "bowel-multinational",
+        "bsrbr-serious",
         "c1q-prehistory",
         "cadenza-later",
         "caps-registry-serious",
@@ -2338,6 +2348,7 @@
         "cgd-repeats",
         "cll-before-after",
         "deletion-history",
+        "dub-periods",
         "eliana-late",
         "ema-safety",
         "fcas-registry-serious",
@@ -2365,6 +2376,7 @@
         "sip-line",
         "subclass-severe",
         "tractiss-events",
+        "uk-isa-grade",
         "vitiligo-serious",
         "was-infections",
         "zoe-serious"
@@ -2373,6 +2385,7 @@
         "cadenza-events",
         "cord-infection",
         "dara-infections",
+        "dub-people",
         "elo-upper",
         "fingolimod-synthesis",
         "fmf-infections",
@@ -2410,6 +2423,7 @@
         "carnk-early",
         "cord-expanded-events",
         "cord-expanded-risk",
+        "dub-periods",
         "elevate-density",
         "elevate-high",
         "ft-events",
@@ -2421,11 +2435,14 @@
         "reach2-ebv",
         "reach2-pneumonia",
         "reach2-urinary",
+        "uk-isa-all",
+        "uk-isa-grade",
         "whim-cross-score"
       ],
       "Part of a broader result": [
         "acal-rate",
         "dara-infections",
+        "dub-people",
         "eliana-early",
         "elo-upper",
         "french-episodes",

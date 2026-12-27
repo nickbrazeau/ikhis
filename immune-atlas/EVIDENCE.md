@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-798 HOST · 767 PATHOGEN · 114 CONTEXT
+798 HOST · 776 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -20372,7 +20372,7 @@ Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituxima
 
 Abstract · Abstract, clinical histories
 
-Clinical setting · [Selective IgA deficiency](SETTINGS.md#iga)
+Clinical setting · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
 [Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
 
@@ -20398,7 +20398,7 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
 Abstract · Abstract, clinical correlates
 
-Clinical setting · [Selective IgA deficiency](SETTINGS.md#iga)
+Clinical setting · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
 [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
 
@@ -20424,7 +20424,7 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
 Abstract · Abstract, clinical examination
 
-Clinical setting · [Selective IgA deficiency](SETTINGS.md#iga)
+Clinical setting · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
 [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
 
@@ -20437,22 +20437,26 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 <a id="siga-registry"></a>
 ### siga-registry · At least one coded infection in hospital care
 
-**36.1% versus 18.8% had a recorded infection. Respiratory diagnoses occurred in 17.8% versus 6.3%.** No contrast interval reported in the abstract.
+**36.1% vs 18.8% had at least one hospital-recorded infection. The authors reported a prevalence ratio of 2.4.** Reported 95% CI 2.2–2.6. The displayed percentages alone give a crude ratio near 1.92. The abstract does not resolve the difference.
 
-- Nationwide linkage to inpatient and hospital outpatient records · Individuals identified by low serum IgA in six Swedish university hospitals and matched population controls · Hospital diagnoses
-- Index · Inborn disorder · Clinical follow-up · Any infection · Records, registry or codes · Broad infection grouping · Established immune alteration · Observational groups
+- Nationwide linkage to inpatient and hospital outpatient records · People with serum IgA below 0.07 g/L in six Swedish university hospitals and matched population controls · Hospital diagnoses
+- Index · Laboratory-defined immune state · Clinical follow-up · Clinical history · Records, registry or codes · Broad infection grouping · Timing uncertain · Observational groups
 - Comparison — Low IgA versus population controls
 - Denominator — 2,100 with low IgA and 18,653 matched controls
 - Window — Hospital infection records in 2001–2010
-- Limits — Care outside hospital is missing. People who were tested for IgA may differ in referral patterns. Neither mucosal histology nor vaccine responses were measured here.
+- Limits — The selection criterion was serum IgA. Full diagnostic criteria for selective deficiency were not verified. Testing and referral can differ. Diagnoses from outside hospital care were not captured.
 
 [Ludvigsson 2016](SOURCES.md#26739713) · SWEDEN-IGA · [PMID 26739713](https://pubmed.ncbi.nlm.nih.gov/26739713/)
 
-Abstract · Abstract, unadjusted proportions
+Abstract · Abstract, Methods and Results on hospital diagnosis codes
 
-Clinical setting · [Selective IgA deficiency](SETTINGS.md#iga)
+> Catalog note · The stated prevalence ratios for any and respiratory infection differ from division of the printed percentages. The abstract does not establish whether the differences reflect modeling or a reporting issue. Laboratory ascertainment and clinical record periods can overlap.
+
+Clinical setting · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
 [Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Coded encounters and hospital records](EVENTS.md#coding) · Case or testing criterion
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
@@ -37283,6 +37287,246 @@ Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
 
 [Measurement index and dictionary terms](MEASURES.md#spain-chronic)
+
+<a id="siga-respiratory"></a>
+### siga-respiratory · Respiratory infection codes
+
+**17.8% vs 6.3% had a respiratory diagnosis. The reported prevalence ratio was 3.2.** No interval for the respiratory outcome in the abstract. The crude ratio from the displayed percentages is about 2.83.
+
+- Nationwide linkage to inpatient and hospital outpatient records · People with serum IgA below 0.07 g/L in six Swedish university hospitals and matched population controls · Hospital diagnoses
+- Index · Laboratory-defined immune state · Clinical follow-up · Clinical history · Records, registry or codes · Syndrome without specified cause · Timing uncertain · Observational groups
+- Comparison — Low IgA versus population controls
+- Denominator — 2,100 with low IgA and 18,653 matched controls
+- Window — Hospital infection records in 2001–2010
+- Limits — The reported ratio and the crude calculation differ. Hospital contacts can reflect referral patterns, prior illness and follow-up. The study did not examine mucosal function.
+
+[Ludvigsson 2016](SOURCES.md#26739713) · SWEDEN-IGA · [PMID 26739713](https://pubmed.ncbi.nlm.nih.gov/26739713/)
+
+Abstract · Abstract, respiratory infection comparison
+
+> Catalog note · The stated prevalence ratios for any and respiratory infection differ from division of the printed percentages. The abstract does not establish whether the differences reflect modeling or a reporting issue. Laboratory ascertainment and clinical record periods can overlap.
+
+Clinical setting · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Coded encounters and hospital records](EVENTS.md#coding) · Case or testing criterion
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+[Measurement index and dictionary terms](MEASURES.md#siga-respiratory)
+
+<a id="dub-people"></a>
+### dub-people · People and episodes at two levels of severity
+
+**70 people had 232 infectious episodes. Of these, 35 people had 66 serious episodes, all requiring hospitalization.** Reported densities 123.7 and 35.2 per 100 person-years, respectively. No intervals in this comparison.
+
+- Retrospective review of diagnoses and clinical severity from 2019 to 2026 · 117 people with multiple myeloma receiving daratumumab-containing regimens in a Croatian hospital · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — All recognized infections and those of grade 3 or higher
+- Denominator — 117 people, median age 71.9 years, receiving treatment at different stages of myeloma.
+- Window — From treatment initiation to death or last contact. Median follow-up 16.1 months.
+- Limits — The severe episodes are a subset. The study joined diagnoses at the same site within 30 days. It used an additional severity rule for COVID-19. Regimens and line of therapy varied.
+
+[Jonjić 2026](SOURCES.md#43175153) · DUBRAVA-MYELOMA · [PMID 43175153](https://pubmed.ncbi.nlm.nih.gov/43175153/)
+
+Article and tables · Methods 2.2 and Results on the incidence and timing of infections
+
+Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Case or testing criterion
+
+[Serious and severe infection](EVENTS.md#severe) · Part of a broader result
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Part of a broader result
+
+Questions · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
+
+[Measurement index and dictionary terms](MEASURES.md#dub-people)
+
+<a id="dub-periods"></a>
+### dub-periods · Serious infections by time under observation
+
+**Reported rates were 67.2 and 25.2 per 100 person-years. Rate ratio for later vs earlier time 0.37.** P &lt; .001. No interval for the rate ratio extracted.
+
+- Retrospective review of diagnoses and clinical severity from 2019 to 2026 · 117 people with multiple myeloma receiving daratumumab-containing regimens in a Croatian hospital · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — First six months vs later observation
+- Denominator — 117 people, median age 71.9 years, receiving treatment at different stages of myeloma.
+- Window — First six months and the remaining time at risk
+- Limits — Follow-up, disease progression and survival change the group contributing time. The study did not link serial natural killer cell counts to these episodes.
+
+[Jonjić 2026](SOURCES.md#43175153) · DUBRAVA-MYELOMA · [PMID 43175153](https://pubmed.ncbi.nlm.nih.gov/43175153/)
+
+Article and tables · Results on time periods and Figure 3B
+
+Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
+
+Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
+
+[Measurement index and dictionary terms](MEASURES.md#dub-periods)
+
+<a id="dub-deaths"></a>
+### dub-deaths · Attribution when myeloma progression and infection coincide
+
+**Infection contributed to 14 deaths. Ten occurred without concurrent progression and four with progression.** The 36-month cumulative incidence attributed to infection without progression was 11.0%. No interval extracted.
+
+- Retrospective review of diagnoses and clinical severity from 2019 to 2026 · 117 people with multiple myeloma receiving daratumumab-containing regimens in a Croatian hospital · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Death or survival · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Infection contributing to death vs infection alone without recorded concurrent progression
+- Denominator — 28 deaths in the 117-person cohort
+- Window — From treatment initiation to death or last contact. Median follow-up 16.1 months.
+- Limits — The time analysis assigned all four overlapping deaths to progression. A fraction of deaths and the estimated cumulative incidence among patients use different denominators.
+
+[Jonjić 2026](SOURCES.md#43175153) · DUBRAVA-MYELOMA · [PMID 43175153](https://pubmed.ncbi.nlm.nih.gov/43175153/)
+
+Article and tables · Methods on competing causes and Figure 3A
+
+Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
+
+[Measurement index and dictionary terms](MEASURES.md#dub-deaths)
+
+<a id="uk-isa-all"></a>
+### uk-isa-all · Episodes of grade 2–5 infection
+
+**The authors counted 31 episodes. Table 4 lists 24 affected people and 23.4%.** 24 of 107 is about 22.4%. The discrepancy with 23.4% remains unresolved.
+
+- Retrospective multicenter clinical cohort · People with relapsed or refractory myeloma receiving isatuximab, pomalidomide and dexamethasone at 24 UK centers · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Reported episodes and the fraction of recipients affected
+- Denominator — 107 recipients evaluable for adverse events after at least one treatment cycle.
+- Window — Starts from January 2020 to May 2021. Median four cycles before this safety analysis.
+- Limits — The authors included grades 2–5 in the broad category. These events occurred during a different regimen from the trial comparing isatuximab with and without dexamethasone.
+
+[Djebbari 2022](SOURCES.md#35651713) · ISA-UK-24 · [PMID 35651713](https://pubmed.ncbi.nlm.nih.gov/35651713/)
+
+Article and tables · Treatment safety, Table 4 and infection paragraph
+
+> Catalog note · Table 4 gives 24 people and 23.4% in the infection row, with a denominator of 107. Those figures do not reconcile. Retain the reported count and discrepancy. The 31 episodes, 22 higher-grade episodes and median 29 days to onset also appear in PMID 35666686.
+
+Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
+
+Questions · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab)
+
+[Measurement index and dictionary terms](MEASURES.md#uk-isa-all)
+
+<a id="uk-isa-grade"></a>
+### uk-isa-grade · Infection at grade 3 or higher
+
+**22 episodes affected 20 of 107 recipients (18.7%).** No contrast interval extracted.
+
+- Retrospective multicenter clinical cohort · People with relapsed or refractory myeloma receiving isatuximab, pomalidomide and dexamethasone at 24 UK centers · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Higher-grade episodes within the same series
+- Denominator — 107 recipients evaluable for adverse events after at least one treatment cycle.
+- Window — Starts from January 2020 to May 2021. Median four cycles before this safety analysis.
+- Limits — The 22 are included in the larger episode count. The shorter report on infections uses the same numbers.
+
+[Djebbari 2022](SOURCES.md#35651713) · ISA-UK-24 · [PMID 35651713](https://pubmed.ncbi.nlm.nih.gov/35651713/)
+
+Article and tables · Treatment safety, Table 4 and infection paragraph
+
+> Catalog note · Table 4 gives 24 people and 23.4% in the infection row, with a denominator of 107. Those figures do not reconcile. Retain the reported count and discrepancy. The 31 episodes, 22 higher-grade episodes and median 29 days to onset also appear in PMID 35666686.
+
+Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
+
+Questions · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab)
+
+[Measurement index and dictionary terms](MEASURES.md#uk-isa-grade)
+
+<a id="uk-isa-admit"></a>
+### uk-isa-admit · Total time in hospital attributed to infections
+
+**Hospital stays for infection totaled 159 days. Median time to a first episode was 29 days.** Interquartile range for time to first episode 16–75 days. No interval for the total.
+
+- Retrospective multicenter clinical cohort · People with relapsed or refractory myeloma receiving isatuximab, pomalidomide and dexamethasone at 24 UK centers · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Cumulative hospital use and reported time to first infection
+- Denominator — 107 recipients at 24 centers. The abstract does not give the number of people admitted.
+- Window — Median four cycles, interquartile range 2–8
+- Limits — Cumulative days cannot be divided by the 31 episodes to obtain length of stay among admissions. The two publications are treated as overlapping.
+
+[Djebbari 2022](SOURCES.md#35666686) · ISA-UK-24 · [PMID 35666686](https://pubmed.ncbi.nlm.nih.gov/35666686/)
+
+Abstract · Abstract, Results on clinical burden
+
+> Catalog note · The 107 people, 24 centers, combination regimen and episode counts match PMID 35651713. Treat these as overlapping reports of one cohort, with no claim that each person was matched across papers.
+
+Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
+Questions · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab)
+
+[Measurement index and dictionary terms](MEASURES.md#uk-isa-admit)
+
+<a id="claims-zoster"></a>
+### claims-zoster · Time to a first coded herpes zoster event
+
+**Adjusted hazard ratio 2.01. The crude tofacitinib rate was 3.87 per 100 person-years.** 95% CI 1.40–2.88 for the hazard ratio and 2.82–5.32 per 100 person-years for the rate.
+
+- Medicare and MarketScan study of new treatment starts · US rheumatoid arthritis patients initiating treatment, with earlier coded herpes diagnoses excluded · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Records, registry or codes · Viral · Therapy or care strategy · Observational groups
+- Comparison — Tofacitinib vs abatacept in clinical practice
+- Denominator — Table 1 in the public manuscript lists 1,746 and 11,434 initiators, with 982 and 8,960 person-years. The abstract gives 2,526 and 12,305 initiators.
+- Window — Prescription or infusion follow-up after initiation in 2010–2014
+- Limits — The result uses diagnosis codes. The group counts differ between abstract and table. Treatment history, vaccination and clinical indication may still differ. Neither group was selected by vaccine response.
+
+[Curtis 2016](SOURCES.md#27113415) · US-RA-CLAIMS · [PMID 27113415](https://pubmed.ncbi.nlm.nih.gov/27113415/)
+
+Article and tables · Methods on first zoster code, Table 1 and Figure 1
+
+> Catalog note · The abstract gives 2,526 tofacitinib and 12,305 abatacept initiators. Table 1 in the public manuscript gives 1,746 and 11,434. The main text and abstract agree on the hazard ratio. The reason for the difference in group totals remains unresolved.
+
+Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
+[Coded encounters and hospital records](EVENTS.md#coding) · Case or testing criterion
+
+Questions · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing)
+
+[Measurement index and dictionary terms](MEASURES.md#claims-zoster)
+
+<a id="bsrbr-serious"></a>
+### bsrbr-serious · Serious infection on new treatment courses
+
+**Adjusted hazard ratio 1.22. Across all biologics the rate was 5.51 per 100 person-years.** 95% CI 1.02–1.47 for the hazard ratio and 5.29–5.71 per 100 person-years for the overall rate.
+
+- Prospective treatment registry · UK rheumatoid arthritis patients initiating biologic treatment · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Tocilizumab vs etanercept in a multivariable analysis
+- Denominator — 19,282 participants and 46,771 person-years across all biologics. Drug-specific group sizes unavailable in the abstract.
+- Window — Follow-up after starting a biologic
+- Limits — The endpoint required admission, intravenous antibiotics or death. This is a broader and more serious endpoint than a sinusitis report. Treatment choice can reflect illness severity.
+
+[Rutherford 2018](SOURCES.md#29592917) · BSRBR-RA-BIOLOGICS · [PMID 29592917](https://pubmed.ncbi.nlm.nih.gov/29592917/)
+
+Abstract · Abstract, Methods and Results
+
+Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara)
+
+[Measurement index and dictionary terms](MEASURES.md#bsrbr-serious)
 
 ## CONTEXT
 

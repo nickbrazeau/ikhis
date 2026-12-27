@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-285 questions across 12 families · 1679 observations · 824 source records · 1115 terms
+285 questions across 12 families · 1688 observations · 829 source records · 1118 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 824 source records, 237 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 829 source records, 239 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -4128,9 +4128,9 @@ Related questions · [Natural killer cell recovery](#nk-recovery) · [Vaccinatio
 
 Evidence · [Total and activated natural killer cells](EVIDENCE.md#dara-nk) · [Antibody-dependent lysis of a Daudi cell target by patient mononuclear cells](EVIDENCE.md#dara-lysis) · [Counts of natural killer cells, T cells and CD8 T cells](EVIDENCE.md#dara-month)
 
-**PATHOGEN** — Pooled trial data did not show clear separation of reported infections by NK count measures. In a different series the one-month count was lower among patients with viral events.
+**PATHOGEN** — Pooled trial data did not show clear separation of reported infections by NK count measures. In a different series the one-month count was lower among patients with viral events. A separate cohort found that the rate of serious episodes declined over time, without a measurement of natural killer cells in that comparison.
 
-Evidence · [Infection reports and association with NK cell counts](EVIDENCE.md#dara-infections) · [Infectious complications during single-agent treatment](EVIDENCE.md#dara-access) · [CMV and EBV infection as reported in the study](EVIDENCE.md#dara-virus)
+Evidence · [Infection reports and association with NK cell counts](EVIDENCE.md#dara-infections) · [Infectious complications during single-agent treatment](EVIDENCE.md#dara-access) · [CMV and EBV infection as reported in the study](EVIDENCE.md#dara-virus) · [Serious infections by time under observation](EVIDENCE.md#dub-periods) · [Attribution when myeloma progression and infection coincide](EVIDENCE.md#dub-deaths)
 
 Shared study labels · DARA-CMV-EBV · GEN501-SIRIUS
 
@@ -4155,15 +4155,15 @@ Related questions · [Antibodies and effector cells](#antibody-effector) · [Nat
 
 Evidence · [Overall myeloma response](EVIDENCE.md#gen501-response) · [Overall myeloma response](EVIDENCE.md#sirius-response) · [Total and activated natural killer cells](EVIDENCE.md#dara-nk) · [Antibody-dependent lysis of a Daudi cell target by patient mononuclear cells](EVIDENCE.md#dara-lysis)
 
-**PATHOGEN** — The pooled safety population at that schedule includes three more participants from dose finding. The separate registries also count a particular respiratory term.
+**PATHOGEN** — The pooled safety population at that schedule includes three more participants from dose finding. The separate registries also count a particular respiratory term. In a separate Croatian series, 70 of 117 people accounted for 232 episodes.
 
-Evidence · [Participants with a nonserious upper respiratory tract infection report](EVIDENCE.md#gen501-airway) · [Participants with a nonserious upper respiratory tract infection report](EVIDENCE.md#sirius-airway) · [Infection reports and association with NK cell counts](EVIDENCE.md#dara-infections)
+Evidence · [Participants with a nonserious upper respiratory tract infection report](EVIDENCE.md#gen501-airway) · [Participants with a nonserious upper respiratory tract infection report](EVIDENCE.md#sirius-airway) · [Infection reports and association with NK cell counts](EVIDENCE.md#dara-infections) · [People and episodes at two levels of severity](EVIDENCE.md#dub-people)
 
 Shared study labels · GEN501-SIRIUS · NCT00574288 · NCT01985126
 
 **Overlapping trials** — Study identity and analytic population are separate. The pooled 151 and the two registry groups cannot be added together.
 
-**Limits** — Neither a broad infection category nor a registry event list establishes that a laboratory function changed before an infection. Follow-up differs between the trial records.
+**Limits** — Neither a broad infection category nor a registry event list establishes that a laboratory function changed before an infection. Follow-up differs between the trial records. The Croatian counts concern combination regimens. They cannot add people to the original pooled safety denominator.
 
 Dictionary · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell) · [Objective tumor response](DICTIONARY.md#read.tumor-response) · [Antibody-dependent cellular cytotoxicity readout](DICTIONARY.md#read.adcc) · [Daratumumab](DICTIONARY.md#drug.daratumumab) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma)
 
@@ -4180,15 +4180,15 @@ Related questions · [Cell numbers and antibody-dependent killing](#myeloma-nk) 
 
 Evidence · [Circulating NK cell numbers and subsets](EVIDENCE.md#isa-nk) · [Relative increase in T-cell receptor clonality](EVIDENCE.md#isa-tcr) · [Independent committee assessment of overall tumor response](EVIDENCE.md#isa-response)
 
-**PATHOGEN** — The percentages with grade 3 or higher infections were similar. The combination group had longer median exposure.
+**PATHOGEN** — The percentages with grade 3 or higher infections were similar. The combination group had longer median exposure. The UK clinical cohort used a three-drug regimen and recorded 22 higher-grade episodes in 20 of 107 people.
 
-Evidence · [Participants with a grade 3 or higher infection](EVIDENCE.md#isa-infection)
+Evidence · [Participants with a grade 3 or higher infection](EVIDENCE.md#isa-infection) · [Episodes of grade 2–5 infection](EVIDENCE.md#uk-isa-all) · [Infection at grade 3 or higher](EVIDENCE.md#uk-isa-grade) · [Total time in hospital attributed to infections](EVIDENCE.md#uk-isa-admit)
 
 Shared study labels · NCT01084252
 
 **Shared trial** — Randomization compared two care regimens. Even the monotherapy group received corticosteroid premedication. Changes common to both groups cannot isolate the antibody effect.
 
-**Limits** — A tumor response, a change in cell composition and an infection report have different ascertainment. The summaries do not show individual mediation or infection equivalence.
+**Limits** — A tumor response, a change in cell composition and an infection report have different ascertainment. The summaries do not show individual mediation or infection equivalence. Its two reports share denominators and event counts. The UK study does not isolate an effect of dexamethasone.
 
 Dictionary · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Isatuximab](DICTIONARY.md#drug.isatuximab) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Methylprednisolone](DICTIONARY.md#drug.methylprednisolone) · [T-cell receptor clonality](DICTIONARY.md#read.clonality) · [Objective tumor response](DICTIONARY.md#read.tumor-response)
 
@@ -4895,9 +4895,9 @@ Related questions · [Antibody responses during therapy](#treatment-antibodies) 
 
 Evidence · [Pneumococcal antibody response during short-term treatment](EVIDENCE.md#visara-ppv) · [Tetanus antibody response during short-term treatment](EVIDENCE.md#visara-tt)
 
-**PATHOGEN** — Six participants had a nonserious report of sinusitis over the full study period. The initial control group began combination treatment after the antibody assessment.
+**PATHOGEN** — Six participants had a nonserious report of sinusitis over the full study period. The initial control group began combination treatment after the antibody assessment. A UK registry examined serious infections during biologic treatment, using etanercept as the comparator.
 
-Evidence · [Nonserious sinusitis over full VISARA follow-up](EVIDENCE.md#visara-sinus)
+Evidence · [Nonserious sinusitis over full VISARA follow-up](EVIDENCE.md#visara-sinus) · [Serious infection on new treatment courses](EVIDENCE.md#bsrbr-serious)
 
 Shared study labels · VISARA
 
@@ -4905,7 +4905,7 @@ Follow-up · [Vaccination and a longer safety window in arthritis](FOLLOWUP.md#v
 
 **Shared trial** — The initial randomized comparison covers the antibody assessment. It cannot be extended unchanged to the entire period for reporting symptoms.
 
-**Limits** — Individual event dates, causes and paired immune measurements are missing. A syndrome after an immune probe does not constitute a documented vaccine failure.
+**Limits** — Individual event dates, causes and paired immune measurements are missing. A syndrome after an immune probe does not constitute a documented vaccine failure. The registry neither measured vaccine responses nor isolated sinusitis.
 
 Dictionary · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Tocilizumab](DICTIONARY.md#drug.tocilizumab) · [Methotrexate treatment](DICTIONARY.md#pt.methotrexate) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Tetanus toxoid vaccination](DICTIONARY.md#pt.tetanus) · [Antibody response to a vaccine probe](DICTIONARY.md#read.vaccine-antibody) · [Sinusitis](DICTIONARY.md#og.sinusitis)
 
@@ -4922,13 +4922,13 @@ Related questions · [Measuring a change during IL-6 receptor blockade](#toci-ar
 
 Evidence · [At least a twofold rise for six or more of twelve pneumococcal serotypes](EVIDENCE.md#tofa-start-ppv) · [Fourfold rise in hemagglutination inhibition for at least two of three influenza antigens](EVIDENCE.md#tofa-start-flu) · [At least a twofold rise for six or more of twelve pneumococcal serotypes](EVIDENCE.md#tofa-continue-ppv) · [Fourfold rise in hemagglutination inhibition for at least two of three influenza antigens](EVIDENCE.md#tofa-continue-flu)
 
-**PATHOGEN** — A separate safety trial in older adults with an additional cardiovascular risk factor compared two initial treatment assignments with a TNF inhibitor. The serious infection estimates differed in precision. Counting a broader set of zoster diagnoses changed the number of affected people.
+**PATHOGEN** — A separate safety trial in older adults with an additional cardiovascular risk factor compared two initial treatment assignments with a TNF inhibitor. The serious infection estimates differed in precision. Counting a broader set of zoster diagnoses changed the number of affected people. A separate US study compared first coded zoster diagnoses with abatacept as the reference.
 
-Evidence · [Patients with at least one serious infection event](EVIDENCE.md#oral-surveillance-serious) · [Patients with herpes zoster using a single term or an expanded event definition](EVIDENCE.md#oral-surveillance-zoster)
+Evidence · [Patients with at least one serious infection event](EVIDENCE.md#oral-surveillance-serious) · [Patients with herpes zoster using a single term or an expanded event definition](EVIDENCE.md#oral-surveillance-zoster) · [Time to a first coded herpes zoster event](EVIDENCE.md#claims-zoster)
 
 **Related observations** — The starting trial changes exposure in previously untreated participants. The interruption study asks whether a short change alters responses in people who have already continued therapy. The latter estimate cannot be deduced by reversing the former.
 
-**Limits** — None of the vaccine studies linked measured responses to the later safety events. The safety trial had a different comparator, a selected population and a treatment change during follow-up.
+**Limits** — None of the vaccine studies linked measured responses to the later safety events. The safety trial had a different comparator, a selected population and a treatment change during follow-up. That comparison concerns starting treatment. It does not test short interruptions around vaccination.
 
 Dictionary · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Janus kinase inhibitor](DICTIONARY.md#pt.jak-inhibitor) · [Tofacitinib](DICTIONARY.md#drug.tofacitinib) · [Methotrexate treatment](DICTIONARY.md#pt.methotrexate) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Hemagglutination inhibition](DICTIONARY.md#read.hai)
 
@@ -5482,7 +5482,7 @@ Evidence · [Proportion meeting the study definition of inadequate antibody resp
 
 **PATHOGEN** — One clinic study reported more past illness among vaccine nonresponders. Another found no association. Registry linkage showed more hospital-recorded infections overall in people with low IgA.
 
-Evidence · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history) · [Recurrent infection history and vaccine response](EVIDENCE.md#siga-history-other) · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history) · [At least one coded infection in hospital care](EVIDENCE.md#siga-registry)
+Evidence · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history) · [Recurrent infection history and vaccine response](EVIDENCE.md#siga-history-other) · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history) · [At least one coded infection in hospital care](EVIDENCE.md#siga-registry) · [Respiratory infection codes](EVIDENCE.md#siga-respiratory)
 
 Supporting context · [Local immunoglobulin-producing cell patterns](EVIDENCE.md#siga-nasal)
 
@@ -5492,7 +5492,7 @@ Shared study labels · PMID-15093556 · PMID-35135457
 
 **Shared cohort** — The studies address local tissue composition, antigen-specific function and group-level burden. Their disagreement cautions against treating any single test as a summary of prior illness.
 
-**Limits** — The surveys use retrospectively ascertained histories and selected groups. Differences in who was referred and how a response was defined could explain the discrepancy.
+**Limits** — The surveys use retrospectively ascertained histories and selected groups. Differences in who was referred and how a response was defined could explain the discrepancy. The Swedish classification is based on a low serum result. The reported ratios differ from simple ratios of the displayed percentages.
 
 Dictionary · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Respiratory tract](DICTIONARY.md#site.airway) · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies)
 

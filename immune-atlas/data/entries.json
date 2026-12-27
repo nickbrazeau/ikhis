@@ -4503,7 +4503,9 @@
       "dara-infections",
       "dara-access",
       "dara-month",
-      "dara-virus"
+      "dara-virus",
+      "dub-periods",
+      "dub-deaths"
     ],
     "terms": [
       "fn.antibody-cell",
@@ -4516,7 +4518,7 @@
       "is.multiple-myeloma"
     ],
     "host": "Counts fell during treatment but most mixed-cell preparations still showed some target lysis. The assay combines the number and function of several populations.",
-    "clinical": "Pooled trial data did not show clear separation of reported infections by NK count measures. In a different series the one-month count was lower among patients with viral events.",
+    "clinical": "Pooled trial data did not show clear separation of reported infections by NK count measures. In a different series the one-month count was lower among patients with viral events. A separate cohort found that the rate of serious episodes declined over time, without a measurement of natural killer cells in that comparison.",
     "reading": "The observations can coexist. The studies used different events and the latter measurement can follow infection, which was first reported at a median of 27 days.",
     "boundary": "Response groups are not randomized. Neither a count nor an assay with mixed cells estimates how much one cell type contributed to the clinical outcome.",
     "related": [
@@ -4541,7 +4543,8 @@
       "dara-lysis",
       "gen501-airway",
       "sirius-airway",
-      "dara-infections"
+      "dara-infections",
+      "dub-people"
     ],
     "terms": [
       "fn.antibody-cell",
@@ -4552,9 +4555,9 @@
       "is.multiple-myeloma"
     ],
     "host": "The two principal groups contributed 42 and 106 people. These are the same groups behind the pooled account of blood and marrow samples at that schedule. Individual assays can involve fewer samples.",
-    "clinical": "The pooled safety population at that schedule includes three more participants from dose finding. The separate registries also count a particular respiratory term.",
+    "clinical": "The pooled safety population at that schedule includes three more participants from dose finding. The separate registries also count a particular respiratory term. In a separate Croatian series, 70 of 117 people accounted for 232 episodes.",
     "reading": "Study identity and analytic population are separate. The pooled 151 and the two registry groups cannot be added together.",
-    "boundary": "Neither a broad infection category nor a registry event list establishes that a laboratory function changed before an infection. Follow-up differs between the trial records.",
+    "boundary": "Neither a broad infection category nor a registry event list establishes that a laboratory function changed before an infection. Follow-up differs between the trial records. The Croatian counts concern combination regimens. They cannot add people to the original pooled safety denominator.",
     "related": [
       "myeloma-nk",
       "target-remission"
@@ -4570,7 +4573,10 @@
       "isa-nk",
       "isa-tcr",
       "isa-response",
-      "isa-infection"
+      "isa-infection",
+      "uk-isa-all",
+      "uk-isa-grade",
+      "uk-isa-admit"
     ],
     "terms": [
       "fn.antibody-cell",
@@ -4582,9 +4588,9 @@
       "read.tumor-response"
     ],
     "host": "NK cell counts fell and receptor clonality rose in both groups. The independent review committee recorded more tumor responses with the dexamethasone regimen.",
-    "clinical": "The percentages with grade 3 or higher infections were similar. The combination group had longer median exposure.",
+    "clinical": "The percentages with grade 3 or higher infections were similar. The combination group had longer median exposure. The UK clinical cohort used a three-drug regimen and recorded 22 higher-grade episodes in 20 of 107 people.",
     "reading": "Randomization compared two care regimens. Even the monotherapy group received corticosteroid premedication. Changes common to both groups cannot isolate the antibody effect.",
-    "boundary": "A tumor response, a change in cell composition and an infection report have different ascertainment. The summaries do not show individual mediation or infection equivalence.",
+    "boundary": "A tumor response, a change in cell composition and an infection report have different ascertainment. The summaries do not show individual mediation or infection equivalence. Its two reports share denominators and event counts. The UK study does not isolate an effect of dexamethasone.",
     "related": [
       "myeloma-nk",
       "tracking-clones"
@@ -5408,7 +5414,8 @@
     "observations": [
       "visara-ppv",
       "visara-tt",
-      "visara-sinus"
+      "visara-sinus",
+      "bsrbr-serious"
     ],
     "terms": [
       "fn.bind",
@@ -5421,9 +5428,9 @@
       "og.sinusitis"
     ],
     "host": "The pneumococcal and tetanus response estimates came from different subsets. Both comparisons were imprecise.",
-    "clinical": "Six participants had a nonserious report of sinusitis over the full study period. The initial control group began combination treatment after the antibody assessment.",
+    "clinical": "Six participants had a nonserious report of sinusitis over the full study period. The initial control group began combination treatment after the antibody assessment. A UK registry examined serious infections during biologic treatment, using etanercept as the comparator.",
     "reading": "The initial randomized comparison covers the antibody assessment. It cannot be extended unchanged to the entire period for reporting symptoms.",
-    "boundary": "Individual event dates, causes and paired immune measurements are missing. A syndrome after an immune probe does not constitute a documented vaccine failure.",
+    "boundary": "Individual event dates, causes and paired immune measurements are missing. A syndrome after an immune probe does not constitute a documented vaccine failure. The registry neither measured vaccine responses nor isolated sinusitis.",
     "related": [
       "toci-arthritis",
       "tralo-vaccines",
@@ -5443,7 +5450,8 @@
       "tofa-continue-ppv",
       "tofa-continue-flu",
       "oral-surveillance-serious",
-      "oral-surveillance-zoster"
+      "oral-surveillance-zoster",
+      "claims-zoster"
     ],
     "terms": [
       "fn.bind",
@@ -5455,9 +5463,9 @@
       "read.hai"
     ],
     "host": "Starting tofacitinib reduced the proportion meeting the pneumococcal response criterion relative to placebo. In established users, the comparison of continuation with temporary interruption was less precise. Both influenza intervals included no difference.",
-    "clinical": "A separate safety trial in older adults with an additional cardiovascular risk factor compared two initial treatment assignments with a TNF inhibitor. The serious infection estimates differed in precision. Counting a broader set of zoster diagnoses changed the number of affected people.",
+    "clinical": "A separate safety trial in older adults with an additional cardiovascular risk factor compared two initial treatment assignments with a TNF inhibitor. The serious infection estimates differed in precision. Counting a broader set of zoster diagnoses changed the number of affected people. A separate US study compared first coded zoster diagnoses with abatacept as the reference.",
     "reading": "The starting trial changes exposure in previously untreated participants. The interruption study asks whether a short change alters responses in people who have already continued therapy. The latter estimate cannot be deduced by reversing the former.",
-    "boundary": "None of the vaccine studies linked measured responses to the later safety events. The safety trial had a different comparator, a selected population and a treatment change during follow-up.",
+    "boundary": "None of the vaccine studies linked measured responses to the later safety events. The safety trial had a different comparator, a selected population and a treatment change during follow-up. That comparison concerns starting treatment. It does not test short interruptions around vaccination.",
     "related": [
       "jak-responses",
       "visara",
@@ -6201,7 +6209,8 @@
       "siga-history-other",
       "siga-nasal",
       "siga-nasal-history",
-      "siga-registry"
+      "siga-registry",
+      "siga-respiratory"
     ],
     "terms": [
       "state.siga",
@@ -6215,7 +6224,7 @@
     "host": "Responses to pneumococcal vaccination varied within low-IgA groups. Nasal tissue showed variation in other antibody-producing cells.",
     "clinical": "One clinic study reported more past illness among vaccine nonresponders. Another found no association. Registry linkage showed more hospital-recorded infections overall in people with low IgA.",
     "reading": "The studies address local tissue composition, antigen-specific function and group-level burden. Their disagreement cautions against treating any single test as a summary of prior illness.",
-    "boundary": "The surveys use retrospectively ascertained histories and selected groups. Differences in who was referred and how a response was defined could explain the discrepancy.",
+    "boundary": "The surveys use retrospectively ascertained histories and selected groups. Differences in who was referred and how a response was defined could explain the discrepancy. The Swedish classification is based on a low serum result. The reported ratios differ from simple ratios of the displayed percentages.",
     "related": [
       "surface-antibodies",
       "antibody-response",

@@ -43,6 +43,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | ERASMUS-TAC | [38432583](#38432583) · [36353052](#36353052) |
 | FR-SNDS-RSV-2023 | [39998305](#39998305) · [42573985](#42573985) |
 | FRENCH-SCN-REGISTRY | [34340247](#34340247) · [15642668](#15642668) · [26261239](#26261239) · [31992846](#31992846) |
+| ISA-UK-24 | [35651713](#35651713) · [35666686](#35666686) |
 | ISRCTN10980107 | [35472304](#35472304) · [39351379](#39351379) |
 | ISRCTN61744782 | [27367877](#27367877) · [31521666](#31521666) |
 | KILIFI-RSV | [23983183](#23983183) · [23059788](#23059788) |
@@ -1911,6 +1912,20 @@ Infect Dis Ther · [PMID 36322332](https://pubmed.ncbi.nlm.nih.gov/36322332/) ·
 - Reported setting · Multi-country
 - Registered studies · [NCT01165177](#reg-nct01165177) · [NCT01165229](#reg-nct01165229) · [NCT01610414](#reg-nct01610414) · [EUDRACT-2012-000138-20](#reg-eudract-2012-000138-20) · [EUDRACT-2008-000367-42](#reg-eudract-2008-000367-42) · [EUDRACT-2009-015791-94](#reg-eudract-2009-015791-94)
 
+<a id="27113415"></a>
+### Curtis 2016 · 27113415
+
+**Real-world comparative risks of herpes virus infections in tofacitinib and biologic-treated patients with rheumatoid arthritis.**
+
+Ann Rheum Dis · [PMID 27113415](https://pubmed.ncbi.nlm.nih.gov/27113415/) · [DOI](https://doi.org/10.1136/annrheumdis-2016-209131) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5553444/) · Article and tables
+
+> Catalog note · The abstract gives 2,526 tofacitinib and 12,305 abatacept initiators. Table 1 in the public manuscript gives 1,746 and 11,434. The main text and abstract agree on the hazard ratio. The reason for the difference in group totals remains unresolved.
+
+- Study · US-RA-CLAIMS · [Time to a first coded herpes zoster event](EVIDENCE.md#claims-zoster)
+- Participant groups · Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult · Aged · Middle Aged
+
 <a id="26843153"></a>
 ### Cusick 2016 · 26843153
 
@@ -2396,6 +2411,32 @@ J Clin Immunol · [PMID 35246784](https://pubmed.ncbi.nlm.nih.gov/35246784/) · 
 
 - Study · AID-SIBLINGS · [Size of germinal centers](EVIDENCE.md#aid-centers) · [Switched memory B cells and serum antibody classes](EVIDENCE.md#aid-switched) · [Fraction of sequences with variable-region changes](EVIDENCE.md#aid-sequence) · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis)
 - Participant groups · Children and adolescents (study description)
+
+<a id="35651713"></a>
+### Djebbari 2022 · 35651713
+
+**Efficacy of Isatuximab With Pomalidomide and Dexamethasone in Relapsed Myeloma: Results of a UK-Wide Real-World Dataset.**
+
+Hemasphere · [PMID 35651713](https://pubmed.ncbi.nlm.nih.gov/35651713/) · [DOI](https://doi.org/10.1097/hs9.0000000000000738) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9148694/) · Article and tables
+
+> Catalog note · Table 4 gives 24 people and 23.4% in the infection row, with a denominator of 107. Those figures do not reconcile. Retain the reported count and discrepancy. The 31 episodes, 22 higher-grade episodes and median 29 days to onset also appear in PMID 35666686.
+
+- Study · ISA-UK-24 · [Episodes of grade 2–5 infection](EVIDENCE.md#uk-isa-all) · [Infection at grade 3 or higher](EVIDENCE.md#uk-isa-grade)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United Kingdom
+
+<a id="35666686"></a>
+### Djebbari 2022 · 35666686
+
+**Infections in relapsed myeloma patients treated with isatuximab plus pomalidomide and dexamethasone during the COVID-19 pandemic: Initial results of a UK-wide real-world study.**
+
+Hematology · [PMID 35666686](https://pubmed.ncbi.nlm.nih.gov/35666686/) · [DOI](https://doi.org/10.1080/16078454.2022.2082725) · Abstract
+
+> Catalog note · The 107 people, 24 centers, combination regimen and episode counts match PMID 35651713. Treat these as overlapping reports of one cohort, with no claim that each person was matched across papers.
+
+- Study · ISA-UK-24 · [Total time in hospital attributed to infections](EVIDENCE.md#uk-isa-admit)
+- Reported setting · United Kingdom
+- PubMed age headings · Aged
 
 <a id="35549406"></a>
 ### Domínguez Conde 2022 · 35549406
@@ -4371,6 +4412,17 @@ BMJ Open Respir Res · [PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/
 - Study · JONES-RESECTION · [Stimulated monocyte TNF release normalized to protein content](EVIDENCE.md#resection-tnf) · [Share of tested neutrophils ingesting at least two particles](EVIDENCE.md#resection-uptake) · [Stimulated monocyte IL-6 release normalized to protein by later pneumonia status](EVIDENCE.md#resection-il6) · [New radiographic infiltrates together with at least two ancillary clinical, laboratory or culture findings](EVIDENCE.md#resection-pneumonia)
 - Participant groups · Adults (study description)
 
+<a id="43175153"></a>
+### Jonjić 2026 · 43175153
+
+**Infections During Daratumumab-Based Therapy in Multiple Myeloma: Incidence, Severity and Competing Risk Mortality.**
+
+J Clin Med · [PMID 43175153](https://pubmed.ncbi.nlm.nih.gov/43175153/) · [DOI](https://doi.org/10.3390/jcm15239198) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13859876/) · Article and tables
+
+- Study · DUBRAVA-MYELOMA · [People and episodes at two levels of severity](EVIDENCE.md#dub-people) · [Serious infections by time under observation](EVIDENCE.md#dub-periods) · [Attribution when myeloma progression and infection coincide](EVIDENCE.md#dub-deaths)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Croatia
+
 <a id="7435511"></a>
 ### Joyce 1980 · 7435511
 
@@ -5473,7 +5525,9 @@ J Allergy Clin Immunol · [PMID 20471071](https://pubmed.ncbi.nlm.nih.gov/204710
 
 J Clin Immunol · [PMID 26739713](https://pubmed.ncbi.nlm.nih.gov/26739713/) · [DOI](https://doi.org/10.1007/s10875-015-0230-9) · Abstract
 
-- Study · SWEDEN-IGA · [At least one coded infection in hospital care](EVIDENCE.md#siga-registry)
+> Catalog note · The stated prevalence ratios for any and respiratory infection differ from division of the printed percentages. The abstract does not establish whether the differences reflect modeling or a reporting issue. Laboratory ascertainment and clinical record periods can overlap.
+
+- Study · SWEDEN-IGA · [At least one coded infection in hospital care](EVIDENCE.md#siga-registry) · [Respiratory infection codes](EVIDENCE.md#siga-respiratory)
 - Reported setting · Sweden
 - PubMed age headings · Adolescent · Adult · Aged · Child · Middle Aged · Young Adult
 
@@ -7819,6 +7873,17 @@ Diabetes Care · [PMID 36920087](https://pubmed.ncbi.nlm.nih.gov/36920087/) · [
 - Study · TRIALNET-STAGE1 · [Activated follicular helper, naive and regulatory CD4 T cells](EVIDENCE.md#stage1-regulators) · [Progression to abnormal glucose tolerance or a type 1 diabetes diagnosis](EVIDENCE.md#stage1-progression)
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Multi-country
+
+<a id="29592917"></a>
+### Rutherford 2018 · 29592917
+
+**Serious infection across biologic-treated patients with rheumatoid arthritis: results from the British Society for Rheumatology Biologics Register for Rheumatoid Arthritis.**
+
+Ann Rheum Dis · [PMID 29592917](https://pubmed.ncbi.nlm.nih.gov/29592917/) · [DOI](https://doi.org/10.1136/annrheumdis-2017-212825) · Abstract
+
+- Study · BSRBR-RA-BIOLOGICS · [Serious infection on new treatment courses](EVIDENCE.md#bsrbr-serious)
+- Reported setting · United Kingdom
+- PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="16890596"></a>
 ### Ráki 2006 · 16890596

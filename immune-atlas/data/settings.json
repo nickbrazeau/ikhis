@@ -371,16 +371,18 @@
   },
   {
     "id": "iga",
-    "name": "Selective IgA deficiency",
+    "name": "Selective IgA deficiency and low serum measurements",
     "group": "Primary immune disorders and related conditions",
     "observations": [
       "siga-history",
       "siga-history-other",
       "siga-nasal-history",
-      "siga-registry"
+      "siga-registry",
+      "siga-respiratory"
     ],
     "terms": [
-      "state.siga"
+      "state.siga",
+      "state.low-iga"
     ],
     "who": "Participants entered studies through a clinical diagnosis, a low serum result or a registry. Tissue studies also examined local cell patterns.",
     "comparison": "Contrast respiratory histories with diagnoses requiring hospital care. Compare local antibody measurements with their own sampling population.",
@@ -1550,7 +1552,13 @@
       "dara-access",
       "dara-virus",
       "dara-vax-course",
-      "isa-infection"
+      "isa-infection",
+      "dub-people",
+      "dub-periods",
+      "dub-deaths",
+      "uk-isa-all",
+      "uk-isa-grade",
+      "uk-isa-admit"
     ],
     "terms": [
       "is.multiple-myeloma",
@@ -1559,7 +1567,7 @@
     ],
     "who": "Trials and clinical cohorts include people with relapsed or refractory disease. The pooled GEN501 and SIRIUS report reuses both trial populations.",
     "comparison": "Distinguish counts under assigned treatment, comparisons of event histories, and analyses of people available for vaccination or immune measurements.",
-    "limit": "Previous treatment and duration on therapy differ. Counts from an access program, a trial registry and a combined study do not share one event definition."
+    "limit": "Previous treatment and duration on therapy differ. Counts from an access program, a trial registry and a combined study do not share one event definition. Two UK publications appear to describe the same 107 people."
   },
   {
     "id": "pnh-anemia",
@@ -1776,7 +1784,9 @@
       "pawar-bacterial",
       "visara-sinus",
       "oral-surveillance-serious",
-      "oral-surveillance-zoster"
+      "oral-surveillance-zoster",
+      "claims-zoster",
+      "bsrbr-serious"
     ],
     "terms": [
       "state.ra",

@@ -3183,7 +3183,8 @@
     "pmc": "",
     "id": "26739713",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26739713/",
-    "access": "Abstract"
+    "access": "Abstract",
+    "catalog_note": "The stated prevalence ratios for any and respiratory infection differ from division of the printed percentages. The abstract does not establish whether the differences reflect modeling or a reporting issue. Laboratory ascertainment and clinical record periods can overlap."
   },
   {
     "title": "NETosis Delays Diabetic Wound Healing in Mice and Humans.",
@@ -3269,6 +3270,19 @@
     "id": "27055021",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27055021/",
     "access": "Abstract"
+  },
+  {
+    "title": "Real-world comparative risks of herpes virus infections in tofacitinib and biologic-treated patients with rheumatoid arthritis.",
+    "author": "Curtis",
+    "year": "2016",
+    "journal": "Ann Rheum Dis",
+    "doi": "10.1136/annrheumdis-2016-209131",
+    "pmc": "PMC5553444",
+    "id": "27113415",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27113415/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5553444/",
+    "catalog_note": "The abstract gives 2,526 tofacitinib and 12,305 abatacept initiators. Table 1 in the public manuscript gives 1,746 and 11,434. The main text and abstract agree on the hazard ratio. The reason for the difference in group totals remains unresolved."
   },
   {
     "title": "Human neutrophil kinetics: modeling of stable isotope labeling data supports short blood neutrophil half-lives.",
@@ -4219,6 +4233,17 @@
     "id": "29538635",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29538635/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Serious infection across biologic-treated patients with rheumatoid arthritis: results from the British Society for Rheumatology Biologics Register for Rheumatoid Arthritis.",
+    "author": "Rutherford",
+    "year": "2018",
+    "journal": "Ann Rheum Dis",
+    "doi": "10.1136/annrheumdis-2017-212825",
+    "pmc": "",
+    "id": "29592917",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29592917/",
+    "access": "Abstract"
   },
   {
     "title": "Efficacy, immunogenicity, and safety evaluation of an MF59-adjuvanted quadrivalent influenza virus vaccine compared with non-adjuvanted influenza vaccine in children: a multicentre, randomised controlled, observer-blinded, phase 3 trial.",
@@ -6646,6 +6671,19 @@
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9096349/"
   },
   {
+    "title": "Efficacy of Isatuximab With Pomalidomide and Dexamethasone in Relapsed Myeloma: Results of a UK-Wide Real-World Dataset.",
+    "author": "Djebbari",
+    "year": "2022",
+    "journal": "Hemasphere",
+    "doi": "10.1097/hs9.0000000000000738",
+    "pmc": "PMC9148694",
+    "id": "35651713",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35651713/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9148694/",
+    "catalog_note": "Table 4 gives 24 people and 23.4% in the infection row, with a denominator of 107. Those figures do not reconcile. Retain the reported count and discrepancy. The 31 episodes, 22 higher-grade episodes and median 29 days to onset also appear in PMID 35666686."
+  },
+  {
     "title": "Grading bloodstream infection risk using citrulline as a biomarker of intestinal mucositis in patients receiving intensive therapy.",
     "author": "de Mooij",
     "year": "2022",
@@ -6655,6 +6693,18 @@
     "id": "35661156",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35661156/",
     "access": "Abstract"
+  },
+  {
+    "title": "Infections in relapsed myeloma patients treated with isatuximab plus pomalidomide and dexamethasone during the COVID-19 pandemic: Initial results of a UK-wide real-world study.",
+    "author": "Djebbari",
+    "year": "2022",
+    "journal": "Hematology",
+    "doi": "10.1080/16078454.2022.2082725",
+    "pmc": "",
+    "id": "35666686",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35666686/",
+    "access": "Abstract",
+    "catalog_note": "The 107 people, 24 centers, combination regimen and episode counts match PMID 35651713. Treat these as overlapping reports of one cohort, with no claim that each person was matched across papers."
   },
   {
     "title": "Sutimlimab in patients with cold agglutinin disease: results of the randomized placebo-controlled phase 3 CADENZA trial.",
@@ -8956,6 +9006,18 @@
     "id": "43152433",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43152433/",
     "access": "Abstract"
+  },
+  {
+    "title": "Infections During Daratumumab-Based Therapy in Multiple Myeloma: Incidence, Severity and Competing Risk Mortality.",
+    "author": "Jonjić",
+    "year": "2026",
+    "journal": "J Clin Med",
+    "doi": "10.3390/jcm15239198",
+    "pmc": "PMC13859876",
+    "id": "43175153",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43175153/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13859876/"
   },
   {
     "title": "Hepatitis B vaccine in patients receiving hemodialysis. Immunogenicity and efficacy.",
