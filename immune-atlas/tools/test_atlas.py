@@ -161,9 +161,9 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 57)
+        self.assertEqual(len(pairs), 61)
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
-        self.assertEqual(len(eligible), 36)
+        self.assertEqual(len(eligible), 39)
         questions = {k for x in eligible for k in x["questions"] if self.obs[x["measurement"]]["arm"] == "HOST"}
         self.assertEqual({self.entries[k]["family"] for k in questions}, set(build.index(self.data["families"])))
         for row in pairs:
@@ -331,11 +331,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (248, 1380, 719, 1038))
+                         (251, 1396, 726, 1041))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 682, "PATHOGEN": 585, "CONTEXT": 113})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 224)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 325)
+                         {"HOST": 689, "PATHOGEN": 593, "CONTEXT": 114})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 229)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 335)
         self.assertEqual(len(self.data["registrations"]), 221)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 277)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
@@ -538,7 +538,7 @@ class AtlasTests(unittest.TestCase):
         found = re.findall(r"\]\(EVIDENCE.md#([a-z0-9.-]+)\)", index)
         expected = [k.lower() for k, v in self.obs.items() if v["arm"] == "PATHOGEN"]
         self.assertCountEqual(found, expected)
-        self.assertEqual(len(self.data["clinical"]), 77)
+        self.assertEqual(len(self.data["clinical"]), 78)
         for route in self.data["clinical"]:
             ids = route["observations"]
             self.assertEqual(self.obs[ids[0]]["arm"], "PATHOGEN")

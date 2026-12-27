@@ -799,5 +799,61 @@
     "sequence": "The publication describes low B cells at enrollment in 31 of 37, further changes after infusion and adverse reactions through day 40.",
     "finding": "Both types of information concern the 37 treated people in the expanded report.",
     "limit": "The report does not link the onset of each infection to a preceding test in that person. The larger registry population cannot supply that link."
+  },
+  {
+    "id": "utrecht-nk",
+    "name": "Updated cell counts during CMV surveillance",
+    "questions": [
+      "nk-cmv-order"
+    ],
+    "measurement": "utrecht-cells",
+    "clinical": "utrecht-updated",
+    "association": "utrecht-updated",
+    "timing": "Updated measurement",
+    "sequence": "The investigators used a time-dependent model of subsequent CMV reactivation. They also summarized trajectories by eventual infection status.",
+    "finding": "The time-dependent association differed in precision by which NK marker was used. The cohort also had higher later CD8 counts among people with CMV.",
+    "limit": "The model uses changing risk sets. Order of same-day sampling is not detailed. The later CD8 comparison is not a baseline result."
+  },
+  {
+    "id": "kidney-peaks",
+    "name": "Lysis before and during CMV in kidney recipients",
+    "questions": [
+      "nk-cmv-order"
+    ],
+    "measurement": "kidney-lysis",
+    "clinical": "kidney-episode",
+    "association": "kidney-episode",
+    "timing": "Among later cases",
+    "sequence": "The prospective series describes activity before and during CMV in 15 people who became cases.",
+    "finding": "Nine cases had a peak during infection above the reference range of the controls.",
+    "limit": "The selection starts from people known to have become cases. Their earlier results do not estimate event rates for the full transplant population."
+  },
+  {
+    "id": "liver-poly",
+    "name": "Several CD4 functions before liver transplantation",
+    "questions": [
+      "liver-polyfunction"
+    ],
+    "measurement": "liver-poly",
+    "clinical": "liver-poly-event",
+    "association": "liver-poly-event",
+    "timing": "Earlier measurement",
+    "sequence": "Investigators related the pretransplant cellular response to subsequent reactivation and recorded infections through one year in 49 recipients.",
+    "finding": "All reported infections occurred in recipients without a detectable polyfunctional CD4 response in this study.",
+    "limit": "The abstract does not supply denominators for both test-defined groups. The infection count includes patients who were seronegative before transplantation."
+  },
+  {
+    "id": "cmv-central",
+    "name": "Day 30 central memory phenotype and repeated events",
+    "questions": [
+      "cmv-central-memory"
+    ],
+    "measurement": "cmv-central",
+    "clinical": "cmv-central-event",
+    "association": "cmv-central-event",
+    "timing": "Uncertain order",
+    "sequence": "The phenotype was measured at day 30. The abstract does not show whether all participants were event-free then.",
+    "finding": "The study associated lower central memory measurements with refractory and recurrent CMV.",
+    "limit": "This may describe the evolution of an existing episode. It does not establish prediction of the first event."
   }
 ]

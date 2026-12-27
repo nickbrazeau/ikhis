@@ -323,9 +323,9 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR natural killer cell](DICTIONARY.md#cell.carnk) | 8 | 3 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
-| [CD4 T cell](DICTIONARY.md#cell.cd4) | 51 | 8 | 8 |
-| [CD8 T cell](DICTIONARY.md#cell.cd8) | 17 | 2 | 4 |
-| [Central memory T cell](DICTIONARY.md#cell.tcm) | 1 | 0 | 0 |
+| [CD4 T cell](DICTIONARY.md#cell.cd4) | 53 | 9 | 8 |
+| [CD8 T cell](DICTIONARY.md#cell.cd8) | 20 | 3 | 5 |
+| [Central memory T cell](DICTIONARY.md#cell.tcm) | 2 | 1 | 0 |
 | [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 3 | 0 | 0 |
 | [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) | 2 | 1 | 0 |
 | [Decidual natural killer cell](DICTIONARY.md#cell.dnk) | 1 | 0 | 3 |
@@ -355,7 +355,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 0 | 0 | 2 |
 | [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) | 1 | 1 | 1 |
 | [Naive T cell](DICTIONARY.md#cell.naive) | 11 | 0 | 2 |
-| [Natural killer cell](DICTIONARY.md#cell.nk) | 25 | 5 | 3 |
+| [Natural killer cell](DICTIONARY.md#cell.nk) | 28 | 7 | 3 |
 | [Neutrophil](DICTIONARY.md#cell.neutrophil) | 47 | 12 | 6 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 3 | 0 | 0 |

@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-248 questions across 12 families · 1380 observations · 719 source records · 1038 terms
+251 questions across 12 families · 1396 observations · 726 source records · 1041 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 719 source records, 224 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 726 source records, 229 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -21,7 +21,7 @@ Of the 719 source records, 224 rely on abstracts alone. Shared study populations
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [First response or recall?](#new-antigen) · [Who had a measurable T-cell response?](#melanoma-testing) · [From a cell product to a response in blood](#cellular-product) · [Test agreement and later illness](#cmv-assay-pairs) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [A changing repertoire in blood and tissue](#prostate-clones) · [Class switching and selection](#switch-selection) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Dying cells in the alveolar space](#alveolar-uptake) · [Macrophage measurements across compartments](#airway-uptake) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Antibody responses with an absent spleen](#splenic-origins) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Red cell survival beyond a serum marker](#red-survival) · [Complement on red cells during add-on treatment](#add-on-complement) · [Observed and estimated responses in PNH](#pnh-response) · [Complement consumption and recovery](#cad-pathway) · [Activity after ingestion](#after-engulfment) · [Mixed neutrophil populations and clinical history](#carrier-function) · [Functional recovery after cell therapy](#oxidative-recovery) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
-| [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell numbers and antibody-dependent killing](#myeloma-nk) · [Reconstructing a pooled myeloma analysis](#myeloma-pool) · [Response to regimens sharing a therapeutic antibody](#myeloma-isatuximab) · [Antibody engagement, marrow recovery and clinical exposure](#myeloma-slamf7) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [One cell therapy trial, three reports](#carnk-followup) · [Tracking treatment and patient response](#carnk-denominators) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
+| [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Counting cells before and after a CMV episode](#nk-cmv-order) · [First detection, persistence and immune recovery](#cmv-central-memory) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell numbers and antibody-dependent killing](#myeloma-nk) · [Reconstructing a pooled myeloma analysis](#myeloma-pool) · [Response to regimens sharing a therapeutic antibody](#myeloma-isatuximab) · [Antibody engagement, marrow recovery and clinical exposure](#myeloma-slamf7) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [One cell therapy trial, three reports](#carnk-followup) · [Tracking treatment and patient response](#carnk-denominators) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [Pretransplant function and later antigen binding](#liver-polyfunction) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Two vaccine probes during treatment](#tralo-vaccines) · [Two vaccine probes during IL-6 receptor treatment](#visara) · [Starting treatment and interrupting treatment](#jak-timing) · [Which definition makes someone a responder?](#jak-responses) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibodies against the graft](#transplant-dsa) · [One trial, several CMV definitions](#transplant-reporting) · [Detection and injury in the graft](#bk-organ) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [Normal plasma cells and vaccination during treatment](#myeloma-vaccines) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Vaccine responses after an organ transplant](#organ-flu) · [When does the booster comparison start?](#organ-booster) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [A cell count, a first response and recall](#transplant-probes) · [A treatment name across three transplant studies](#graft-regimen) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Measures of response in primary HLH](#hlh-activation) · [Control of acute graft-versus-host disease](#acute-gvhd) · [Whose assessment, and which visit?](#chronic-gvhd) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Different signs of improvement in arthritis](#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](#toci-arthritis) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
@@ -3468,6 +3468,12 @@ A lower cell count and residual killing in a mixed-cell assay can coexist. The a
 
 Read the comparisons · [Total and activated natural killer cells](EVIDENCE.md#dara-nk) · [Antibody-dependent lysis of a Daudi cell target by patient mononuclear cells](EVIDENCE.md#dara-lysis) · [NK cells displaying a granule-associated surface marker](EVIDENCE.md#elo-release)
 
+**Did the test or the infection come first?**
+
+A test obtained before liver transplant can be compared with later CMV. In other recipients a cell population expanded after detection. The latter result may describe the response to illness. A cell count obtained after an event cannot be used as a baseline for the same event.
+
+Read the comparisons · [Detection of CMV-specific CD4 cells with multiple functions](EVIDENCE.md#liver-poly) · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event) · [Late CD8 T-cell counts in people with different CMV histories](EVIDENCE.md#utrecht-cd8) · [Change in the NKG2C-positive NK population](EVIDENCE.md#hanno-count)
+
 **Open question** — What does a cellular test add to the clinical information already available at the same visit, including the events that came before it?
 
 Start here · [Cell response and later disease](#transplant-response) · Across families · [Antibody after cellular therapy](#antibody-after-cart)
@@ -3491,7 +3497,63 @@ Evidence · [At least one infection recorded after transplantation](EVIDENCE.md#
 
 Dictionary · [Natural killer cell](DICTIONARY.md#cell.nk) · [Target cell lysis](DICTIONARY.md#read.lysis) · [Degranulation](DICTIONARY.md#read.degranulation) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Recognize an altered cell](DICTIONARY.md#fn.recognize-cell)
 
-Related questions · [Cell response and later disease](#transplant-response) · [Recall after transplantation](#zoster-recall) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector)
+Related questions · [Cell response and later disease](#transplant-response) · [Recall after transplantation](#zoster-recall) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Counting cells before and after a CMV episode](#nk-cmv-order)
+
+[Back to Cellular control](#f08) · [All questions](ATLAS.md)
+
+<a id="nk-cmv-order"></a>
+### Counting cells before and after a CMV episode
+
+**How does an early cell count differ from expansion after a viral episode?**
+
+**HOST** — Utrecht measured several circulating populations during reconstitution. Six-month CD8 counts were higher among recipients with a CMV episode. A Hannover study reported expansion of an NK subset after resolution.
+
+Evidence · [NK cell counts under two marker definitions](EVIDENCE.md#utrecht-cells) · [Change in the NKG2C-positive NK population](EVIDENCE.md#hanno-count) · [Target cell lysis by a peripheral blood preparation](EVIDENCE.md#kidney-lysis)
+
+**PATHOGEN** — Utrecht updated the counts over time and observed a lower hazard of recorded CMV reactivation at higher CD16-defined NK counts. In kidney recipients selected for later CMV, lysis often rose during infection.
+
+Evidence · [Positive viral DNA surveillance result](EVIDENCE.md#utrecht-event) · [Association of serial NK cell measurements with recorded CMV reactivation](EVIDENCE.md#utrecht-updated) · [CMV reactivation by blood antigen surveillance](EVIDENCE.md#hanno-event) · [Participants in whom lysis during CMV rose above the control range](EVIDENCE.md#kidney-episode)
+
+Supporting context · [Late CD8 T-cell counts in people with different CMV histories](EVIDENCE.md#utrecht-cd8)
+
+Shared study labels · HANNOVER-NK · KIDNEY-NK-CMV · UTRECHT-RECOVERY
+
+Follow-up · [Updated cell counts during CMV surveillance](FOLLOWUP.md#utrecht-nk) · [Lysis before and during CMV in kidney recipients](FOLLOWUP.md#kidney-peaks)
+
+**Individual follow-up** — The earlier comparison concerns who has a subsequent surveillance event. The later comparison asks how cell populations changed among those who already had one.
+
+**Limits** — Counts are not functional assays. The studies used different surveillance tests, and a change after resolution cannot explain how the original episode began.
+
+Dictionary · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [Natural killer cell](DICTIONARY.md#cell.nk) · [CD16](DICTIONARY.md#mol.cd16) · [CD56](DICTIONARY.md#mol.cd56) · [NKG2C](DICTIONARY.md#mol.nkg2c) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Updated cell count in follow-up](DICTIONARY.md#design.changing-count) · [Measurement after an event](DICTIONARY.md#design.reverse-time)
+
+Related questions · [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [First detection, persistence and immune recovery](#cmv-central-memory)
+
+[Back to Cellular control](#f08) · [All questions](ATLAS.md)
+
+<a id="cmv-central-memory"></a>
+### First detection, persistence and immune recovery
+
+**What changes if viral detection can precede the first measurement of immune memory?**
+
+**HOST** — In one cohort, a smaller central memory population at day 30 was associated with lower later CD8 recovery. In a second, specific T-cell recovery could follow infection by weeks.
+
+Evidence · [Central memory phenotype among CMV-specific CD8 cells](EVIDENCE.md#cmv-central) · [Recovery of CMV-specific interferon-producing T cells](EVIDENCE.md#cmv-recovery)
+
+**PATHOGEN** — The first cohort grouped persistent or repeated reactivation. In the second cohort both recorded infection and later cellular responses were more common among people already seropositive.
+
+Evidence · [Refractory and recurrent CMV reactivation as defined in the study](EVIDENCE.md#cmv-central-event) · [Infection during T-cell recovery](EVIDENCE.md#cmv-recovery-event)
+
+Shared study labels · CMV-CENTRAL · CMV-RECONSTITUTION
+
+Follow-up · [Day 30 central memory phenotype and repeated events](FOLLOWUP.md#cmv-central)
+
+**Shared cohort** — The clinical event can supply the stimulus for a subsequent immune measurement. A test at day 30 may reflect both early reconstitution and prior exposure.
+
+**Limits** — The dates of first events relative to day 30 are unclear in the abstract. No event-free cohort at that time is established. The transplant populations and tests differ.
+
+Dictionary · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [Central memory T cell](DICTIONARY.md#cell.tcm) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Antigen-binding T cells by multimer staining](DICTIONARY.md#read.multimer) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Measurement after an event](DICTIONARY.md#design.reverse-time)
+
+Related questions · [From effector to memory state](#effector-memory) · [Counting cells before and after a CMV episode](#nk-cmv-order) · [Pretransplant function and later antigen binding](#liver-polyfunction)
 
 [Back to Cellular control](#f08) · [All questions](ATLAS.md)
 
@@ -3882,7 +3944,34 @@ Follow-up · [Day 100 after liver transplantation](FOLLOWUP.md#liver-day100)
 
 Dictionary · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [Polyfunctional cellular response](DICTIONARY.md#read.polyfunction) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv)
 
-Related questions · [A cellular test in a clinical decision](#cmv-strategy) · [Cell response and later disease](#transplant-response) · [Natural killer cell recovery](#nk-recovery)
+Related questions · [A cellular test in a clinical decision](#cmv-strategy) · [Cell response and later disease](#transplant-response) · [Natural killer cell recovery](#nk-recovery) · [Pretransplant function and later antigen binding](#liver-polyfunction)
+
+[Back to Cellular control](#f08) · [All questions](ATLAS.md)
+
+<a id="liver-polyfunction"></a>
+### Pretransplant function and later antigen binding
+
+**Which cellular measurement came before the CMV episode and which emerged during recovery?**
+
+**HOST** — One study assessed several functions in CD4 cells before transplant. Another counted CD8 cells by binding to a specified probe, restricting the population it could describe.
+
+Evidence · [Detection of CMV-specific CD4 cells with multiple functions](EVIDENCE.md#liver-poly) · [CD8 T cells binding the selected CMV probe](EVIDENCE.md#liver-tetramer)
+
+**PATHOGEN** — A pretransplant test was associated with later events. In two other recipients, a detectable CD8 response appeared during recovery on treatment.
+
+Evidence · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event) · [Order of symptoms, treatment, test conversion and CD8 detection](EVIDENCE.md#liver-tetramer-course)
+
+Shared study labels · LIVER-CMV-POLY · LIVER-TETRAMER
+
+Follow-up · [Several CD4 functions before liver transplantation](FOLLOWUP.md#liver-poly)
+
+**Individual follow-up** — A test before transplantation and a response during clinical recovery occupy different positions in the course of illness. Prior infection history changes the meaning of a negative result.
+
+**Limits** — The reports do not give a direct comparison of the assays. A temporal coincidence in two patients cannot establish how much clearance depended on treatment or on cellular recovery.
+
+Dictionary · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [Polyfunctional cellular response](DICTIONARY.md#read.polyfunction) · [Antigen-binding T cells by multimer staining](DICTIONARY.md#read.multimer) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
+
+Related questions · [Timing of cellular recovery after liver transplant](#liver-cmv) · [Counting cells before and after a CMV episode](#nk-cmv-order) · [Cell response and later disease](#transplant-response)
 
 [Back to Cellular control](#f08) · [All questions](ATLAS.md)
 

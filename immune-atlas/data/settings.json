@@ -697,7 +697,12 @@
       "cmv-transfer-timing",
       "cmv-treatment-use",
       "cmv-clearance-first",
-      "cmv-maintained"
+      "cmv-maintained",
+      "utrecht-event",
+      "utrecht-updated",
+      "hanno-event",
+      "cmv-central-event",
+      "cmv-recovery-event"
     ],
     "terms": [
       "state.hct",
@@ -724,7 +729,10 @@
       "lung-paired-sites",
       "lung-dual-test",
       "lung-mixed-cmv",
-      "capsil-disease"
+      "capsil-disease",
+      "kidney-episode",
+      "liver-poly-event",
+      "liver-tetramer-course"
     ],
     "terms": [
       "state.kidney",

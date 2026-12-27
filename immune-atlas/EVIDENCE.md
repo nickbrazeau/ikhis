@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-682 HOST · 585 PATHOGEN · 113 CONTEXT
+689 HOST · 593 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -14354,6 +14354,156 @@ Questions · [Tracking treatment and patient response](ATLAS.md#carnk-denominato
 
 [Measurement index and dictionary terms](MEASURES.md#ft-response)
 
+<a id="utrecht-cells"></a>
+### utrecht-cells · NK cell counts under two marker definitions
+
+**Both CD16-defined and CD56-defined NK cell counts were lower early in the group classified with CMV reactivation.** P = 0.007 and 0.018 respectively in the reported trajectory comparisons.
+
+- Prospective surveillance with serial cell measurements and time-dependent analyses · 116 allogeneic transplant recipients in Utrecht · Peripheral blood
+- Index · Acquired dysfunction · Reconstitution or replacement · Cell abundance · Blood or serum
+- Comparison — Participants with versus without a recorded CMV event
+- Denominator — 116 enrolled. Available serial measurements during early follow-up.
+- Window — First months after transplantation
+- Limits — The curves are grouped using later information and encompass results during illness. They are distinct from the time-dependent analysis.
+
+[Drylewicz 2016](SOURCES.md#27484705) · UTRECHT-RECOVERY · [PMID 27484705](https://pubmed.ncbi.nlm.nih.gov/27484705/)
+
+Article and tables · Longitudinal results, Figure 2 and cell identification methods
+
+> Source note · The study describes six months of follow-up and weekly surveillance through four months. The timing ranges in the results extend beyond six months. Reported counts and the median time are retained without reconstructing a six-month rate.
+
+Follow-up · [Updated cell counts during CMV surveillance](FOLLOWUP.md#utrecht-nk)
+
+Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
+
+[Measurement index and dictionary terms](MEASURES.md#utrecht-cells)
+
+<a id="hanno-count"></a>
+### hanno-count · Change in the NKG2C-positive NK population
+
+**The reported mean expansion of this NK population reached 5.3-fold after resolution.** P &lt; 0.01 for the reported post-resolution expansion.
+
+- Longitudinal cohort with samples matched by time from transplantation · Adults followed after allogeneic transplantation in Hannover · Blood
+- Index · Acquired dysfunction · Reconstitution or replacement · Cell abundance · Blood or serum
+- Comparison — Expansion during the episode and following its resolution
+- Denominator — 70 recipients with longitudinal follow-up. Availability differs by period of reactivation.
+- Window — Weekly measurements through day 100, aligned to reactivation and subsequent clearance
+- Limits — The measurement is anchored to resolution. It cannot have preceded the initial event. The marker defines a population, not an assay of killing by each cell.
+
+[Basílio-Queirós 2022](SOURCES.md#35177828) · HANNOVER-NK · [PMID 35177828](https://pubmed.ncbi.nlm.nih.gov/35177828/)
+
+Article and tables · Results on cell reconstitution and Figure 1
+
+Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
+
+[Measurement index and dictionary terms](MEASURES.md#hanno-count)
+
+<a id="kidney-lysis"></a>
+### kidney-lysis · Target cell lysis by a peripheral blood preparation
+
+**Median lysis was 6% before onset and 7% in controls. During CMV the reported peak summary was 25%.** Ranges 2–18%, 7–21% and 6–60% respectively. During infection P &lt; 0.001 versus controls.
+
+- Prospective monitoring of NK function before and during an episode · Kidney transplant recipients with documented CMV and a noninfected comparison group · Blood-cell functional assay
+- Index · Acquired dysfunction · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Prior specimen versus peak during infection, with noninfected controls
+- Denominator — 15 recipients who developed CMV. The abstract does not supply the number of controls.
+- Window — Before and during the episode
+- Limits — A peak selected from serial assays cannot be compared to an isolated baseline as though the sampling schedules were identical.
+
+[Venema 1994](SOURCES.md#7512614) · KIDNEY-NK-CMV · [PMID 7512614](https://pubmed.ncbi.nlm.nih.gov/7512614/)
+
+Abstract · Abstract, functional results
+
+Follow-up · [Lysis before and during CMV in kidney recipients](FOLLOWUP.md#kidney-peaks)
+
+Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
+
+[Measurement index and dictionary terms](MEASURES.md#kidney-lysis)
+
+<a id="liver-poly"></a>
+### liver-poly · Detection of CMV-specific CD4 cells with multiple functions
+
+**The study related pre-existing CD4 responses to subsequent reactivation. The assay included a marker of granule release.** No marker-group sizes or numerical model coefficients in the abstract.
+
+- Prospective measurement of multiple T-cell functions before transplantation and clinical follow-up · Adult liver transplant recipients followed for CMV · Blood T cells
+- Index · Acquired dysfunction · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Detectable versus undetectable polyfunctional response
+- Denominator — 49 liver recipients, 79.6% initially seropositive
+- Window — Before transplantation
+- Limits — This measurement reflects a combination of functions. A precursor frequency or count of all CD4 cells would measure something different.
+
+[Carvalho-Gomes 2022](SOURCES.md#34864514) · LIVER-CMV-POLY · [PMID 34864514](https://pubmed.ncbi.nlm.nih.gov/34864514/)
+
+Abstract · Article title and abstract, cellular monitoring and pretransplant analysis
+
+Follow-up · [Several CD4 functions before liver transplantation](FOLLOWUP.md#liver-poly)
+
+Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
+
+[Measurement index and dictionary terms](MEASURES.md#liver-poly)
+
+<a id="liver-tetramer"></a>
+### liver-tetramer · CD8 T cells binding the selected CMV probe
+
+**22 of 25 had detectable binding cells, representing 0.1% to 5.8% of CD8 cells. The abstract reports no clear difference between controls and late recipients.** Observed range, without a comparison interval.
+
+- Cross-sectional and longitudinal cell monitoring · Liver transplant recipients and controls eligible for a specified HLA-restricted probe · Peripheral blood
+- Index · Acquired dysfunction · Functional test on a sample · Cell state or expression · Blood or serum
+- Comparison — Detection in seropositive participants and the comparison of late recipients with controls
+- Denominator — 25 seropositive individuals with a matching HLA type, including controls and liver recipients
+- Window — Cross-sectional assessment including recipients more than three years after transplantation
+- Limits — Binding to the chosen probe requires the matching HLA type. It cannot measure the entire response or establish killing.
+
+[Singhal 2000](SOURCES.md#10868622) · LIVER-TETRAMER · [PMID 10868622](https://pubmed.ncbi.nlm.nih.gov/10868622/)
+
+Abstract · Abstract, initial results
+
+Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
+
+[Measurement index and dictionary terms](MEASURES.md#liver-tetramer)
+
+<a id="cmv-central"></a>
+### cmv-central · Central memory phenotype among CMV-specific CD8 cells
+
+**A lower value at day 30 was associated with poorer long-term reconstitution of CMV-specific CD8 cells.** P = 0.026. No quantitative difference supplied in the abstract.
+
+- Assessment of a phenotype within CMV-binding CD8 cells · Recipients of allogeneic blood-forming cell grafts followed prospectively · Peripheral blood
+- Index · Acquired dysfunction · Functional test on a sample · Cell state or expression · Blood or serum
+- Comparison — Lower versus higher early central memory subset
+- Denominator — 107 in the prospective study. Group sizes are not given in the abstract.
+- Window — Day 30 and later cellular follow-up
+- Limits — The multimer identifies a defined binding population. Memory phenotype adds a second criterion and does not establish target lysis.
+
+[Liu 2016](SOURCES.md#27311748) · CMV-CENTRAL · [PMID 27311748](https://pubmed.ncbi.nlm.nih.gov/27311748/)
+
+Abstract · Abstract, phenotypic measurements and long-term cellular results
+
+Follow-up · [Day 30 central memory phenotype and repeated events](FOLLOWUP.md#cmv-central)
+
+Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)
+
+[Measurement index and dictionary terms](MEASURES.md#cmv-central)
+
+<a id="cmv-recovery"></a>
+### cmv-recovery · Recovery of CMV-specific interferon-producing T cells
+
+**Cumulative incidence of a specific cellular response was 83% versus 8%. Median time from detected infection to cellular recovery was 47 days.** The serostatus comparison was reported with P &lt; 0.01. These are cumulative incidences, not raw proportions.
+
+- Prospective study of CMV and specific cellular recovery · Young recipients of T-cell-depleted grafts from HLA-disparate relatives · Blood T cells
+- Index · Acquired dysfunction · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Prior seropositive versus seronegative status
+- Denominator — 48 recipients, including 23 seropositive and 25 seronegative at baseline
+- Window — One year after transplantation
+- Limits — The 47-day interval concerns patients with relevant events. The abstract does not give a full timing table for all 48.
+
+[Lilleri 2009](SOURCES.md#19239337) · CMV-RECONSTITUTION · [PMID 19239337](https://pubmed.ncbi.nlm.nih.gov/19239337/)
+
+Abstract · Abstract, one-year cumulative incidence and time to immune recovery
+
+Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)
+
+[Measurement index and dictionary terms](MEASURES.md#cmv-recovery)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -27944,6 +28094,194 @@ Questions · [Tracking treatment and patient response](ATLAS.md#carnk-denominato
 
 [Measurement index and dictionary terms](MEASURES.md#ft-events)
 
+<a id="utrecht-event"></a>
+### utrecht-event · Positive viral DNA surveillance result
+
+**36 had CMV alone, 9 EBV alone and 9 both. Two CMV infections were described as primary.** 54 of 116 had either event. Reported time ranges extend beyond the stated follow-up.
+
+- Prospective surveillance with serial cell measurements and time-dependent analyses · 116 allogeneic transplant recipients in Utrecht · Plasma
+- Index · Acquired dysfunction · Blood or serum · Detection or carriage · Laboratory detection · Viral · Care after immune reconstitution · Descriptive follow-up
+- Comparison — CMV alone, EBV alone or both counted by participant
+- Denominator — 116 recipients
+- Window — After transplant, median reported time to CMV detection five weeks
+- Limits — The paper uses a study-defined viral DNA criterion. These categories do not count tissue-invasive illness.
+
+[Drylewicz 2016](SOURCES.md#27484705) · UTRECHT-RECOVERY · [PMID 27484705](https://pubmed.ncbi.nlm.nih.gov/27484705/)
+
+Article and tables · Table 1 and paragraph on viral reactivation timing
+
+> Source note · The study describes six months of follow-up and weekly surveillance through four months. The timing ranges in the results extend beyond six months. Reported counts and the median time are retained without reconstructing a six-month rate.
+
+Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
+
+Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
+
+[Measurement index and dictionary terms](MEASURES.md#utrecht-event)
+
+<a id="utrecht-updated"></a>
+### utrecht-updated · Association of serial NK cell measurements with recorded CMV reactivation
+
+**The reported hazard ratios were 0.800 for CD16-defined cells and 0.877 for CD56-defined cells.** 95% CIs 0.664 to 0.963 and 0.727 to 1.058.
+
+- Prospective surveillance with serial cell measurements and time-dependent analyses · 116 allogeneic transplant recipients in Utrecht · Repeated blood counts and surveillance
+- Index · Acquired dysfunction · Blood or serum · Reactivation · Laboratory detection · Viral · Earlier immune marker · Marker association
+- Comparison — Time-dependent estimates for the two NK cell definitions per 50 additional cells per µL
+- Denominator — 116 recipients in the cohort. Risk sets change during follow-up.
+- Window — Measurements updated during surveillance
+- Limits — Overlapping intervals and different P values are not a test of a difference between markers. The study does not detail ordering of same-day samples.
+
+[Drylewicz 2016](SOURCES.md#27484705) · UTRECHT-RECOVERY · [PMID 27484705](https://pubmed.ncbi.nlm.nih.gov/27484705/)
+
+Article and tables · Statistical analysis, Cox models, Table 2 and accompanying results
+
+> Source note · The study describes six months of follow-up and weekly surveillance through four months. The timing ranges in the results extend beyond six months. Reported counts and the median time are retained without reconstructing a six-month rate.
+
+Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
+
+Follow-up · [Updated cell counts during CMV surveillance](FOLLOWUP.md#utrecht-nk)
+
+Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
+
+[Measurement index and dictionary terms](MEASURES.md#utrecht-updated)
+
+<a id="hanno-event"></a>
+### hanno-event · CMV reactivation by blood antigen surveillance
+
+**37 of 70 (52.9%) met the reactivation definition. The median day was 37.** Range of first observed days 17–63.
+
+- Longitudinal cohort with samples matched by time from transplantation · Adults followed after allogeneic transplantation in Hannover · Blood
+- Index · Acquired dysfunction · Blood or serum · Reactivation · Laboratory detection · Viral · Care after immune reconstitution · Descriptive follow-up
+- Comparison — Patients meeting the antigen criterion during follow-up
+- Denominator — 70 recipients
+- Window — First 100 days
+- Limits — The study used circulating antigen and a sequence of negative tests for resolution. This differs from the DNA-based Utrecht comparison and from clinical CMV disease.
+
+[Basílio-Queirós 2022](SOURCES.md#35177828) · HANNOVER-NK · [PMID 35177828](https://pubmed.ncbi.nlm.nih.gov/35177828/)
+
+Article and tables · Table 2 and Figure 1 definition of resolution
+
+Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
+
+Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
+
+[Measurement index and dictionary terms](MEASURES.md#hanno-event)
+
+<a id="kidney-episode"></a>
+### kidney-episode · Participants in whom lysis during CMV rose above the control range
+
+**9 of 15 reached a peak above the control range.** No interval reported. No denominator of all transplant recipients followed.
+
+- Prospective monitoring of NK function before and during an episode · Kidney transplant recipients with documented CMV and a noninfected comparison group · Clinical monitoring and serial blood results
+- Index · Acquired dysfunction · Clinical follow-up · Course after diagnosis · Defined study endpoint · Viral · Course in diagnosed cases · Selected cases
+- Comparison — Peak activity in the clinical episode versus range of noninfected controls
+- Denominator — 15 kidney recipients with CMV infection
+- Window — During CMV infection in patients who also had earlier measurements
+- Limits — Cases were selected for having CMV. The comparison concerns activity during infection and cannot estimate the incidence of CMV or an effect on recovery.
+
+[Venema 1994](SOURCES.md#7512614) · KIDNEY-NK-CMV · [PMID 7512614](https://pubmed.ncbi.nlm.nih.gov/7512614/)
+
+Abstract · Abstract, maximum activity and reference group
+
+Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
+
+Follow-up · [Lysis before and during CMV in kidney recipients](FOLLOWUP.md#kidney-peaks)
+
+Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
+
+[Measurement index and dictionary terms](MEASURES.md#kidney-episode)
+
+<a id="liver-poly-event"></a>
+### liver-poly-event · CMV infection and relation to the pretransplant test
+
+**24 of 49 had CMV infection. The study reports infection only among those lacking a detectable polyfunctional CD4 response.** The 24 included 18 initially seropositive and 6 seronegative recipients. The abstract does not report a complete two-by-two table.
+
+- Prospective measurement of multiple T-cell functions before transplantation and clinical follow-up · Adult liver transplant recipients followed for CMV · Post-transplant monitoring
+- Index · Acquired dysfunction · Clinical follow-up · Any infection · Defined study endpoint · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — Clinical outcomes by earlier response status
+- Denominator — 49 recipients, including people without prior CMV antibody
+- Window — Through one year after transplantation
+- Limits — Primary infection and reactivation differ. The pretransplant model addressed reactivation and cannot simply be extended to every infection or organ disease.
+
+[Carvalho-Gomes 2022](SOURCES.md#34864514) · LIVER-CMV-POLY · [PMID 34864514](https://pubmed.ncbi.nlm.nih.gov/34864514/)
+
+Abstract · Abstract, donor and recipient serology groups and prediction analysis
+
+Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
+
+Follow-up · [Several CD4 functions before liver transplantation](FOLLOWUP.md#liver-poly)
+
+Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
+
+[Measurement index and dictionary terms](MEASURES.md#liver-poly-event)
+
+<a id="liver-tetramer-course"></a>
+### liver-tetramer-course · Order of symptoms, treatment, test conversion and CD8 detection
+
+**Both lacked a detectable CD8 response before symptoms. Viral measurements fell on treatment, with negative PCR reported when a specific CD8 response became detectable.** Two case histories with no untreated comparator.
+
+- Cross-sectional and longitudinal cell monitoring · Liver transplant recipients and controls eligible for a specified HLA-restricted probe · Clinical monitoring and blood tests
+- Index · Acquired dysfunction · Clinical follow-up · Persistence or clearance · Clinical and laboratory criteria · Viral · Course in diagnosed cases · Selected cases
+- Comparison — Before symptoms and during recovery
+- Denominator — 2 initially seronegative recipients of seropositive grafts in the same report
+- Window — Serial follow-up after transplantation
+- Limits — These were not the 25 seropositive people in the binding analysis. Treatment, time and immune recovery changed together.
+
+[Singhal 2000](SOURCES.md#10868622) · LIVER-TETRAMER · [PMID 10868622](https://pubmed.ncbi.nlm.nih.gov/10868622/)
+
+Abstract · Abstract, two symptomatic recipients
+
+Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
+
+Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
+
+[Measurement index and dictionary terms](MEASURES.md#liver-tetramer-course)
+
+<a id="cmv-central-event"></a>
+### cmv-central-event · Refractory and recurrent CMV reactivation as defined in the study
+
+**Reported percentages for refractory and recurrent CMV were 68.5% versus 13.2%.** P &lt; 0.001. An association persisted in multivariable analysis, P = 0.002. No adjusted contrast recovered from the abstract.
+
+- Assessment of a phenotype within CMV-binding CD8 cells · Recipients of allogeneic blood-forming cell grafts followed prospectively · Surveillance follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Viral · Care after immune reconstitution · Marker-defined groups
+- Comparison — Lower versus higher day 30 central memory measurement
+- Denominator — 107 enrolled in the cohort. Absolute numbers per comparison group unavailable in the abstract.
+- Window — Comparison using a day 30 test. First detection relative to sampling is not given.
+- Limits — It is unclear which first episodes had already begun by day 30. Selection for persistent or repeated events differs from studying first reactivation.
+
+[Liu 2016](SOURCES.md#27311748) · CMV-CENTRAL · [PMID 27311748](https://pubmed.ncbi.nlm.nih.gov/27311748/)
+
+Abstract · Abstract, recurrence and multivariable analysis
+
+Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
+
+Follow-up · [Day 30 central memory phenotype and repeated events](FOLLOWUP.md#cmv-central)
+
+Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)
+
+[Measurement index and dictionary terms](MEASURES.md#cmv-central-event)
+
+<a id="cmv-recovery-event"></a>
+### cmv-recovery-event · Infection during T-cell recovery
+
+**Cumulative incidence of CMV infection was 83% versus 4%.** Reported P &lt; 0.01. No group interval in the abstract.
+
+- Prospective study of CMV and specific cellular recovery · Young recipients of T-cell-depleted grafts from HLA-disparate relatives · Clinical and laboratory follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Any infection · Defined study endpoint · Viral · Care after immune reconstitution · Observational groups
+- Comparison — Prior seropositive versus seronegative status
+- Denominator — 23 seropositive and 25 seronegative recipients
+- Window — One year
+- Limits — The same percentage for infection and cellular recovery in the seropositive group does not prove the same individuals met both criteria.
+
+[Lilleri 2009](SOURCES.md#19239337) · CMV-RECONSTITUTION · [PMID 19239337](https://pubmed.ncbi.nlm.nih.gov/19239337/)
+
+Abstract · Abstract, one-year cumulative incidence by pretransplant status
+
+Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
+
+Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)
+
+[Measurement index and dictionary terms](MEASURES.md#cmv-recovery-event)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -30267,3 +30605,25 @@ Article results and figures · Results and Figure 1B–C
 Questions · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
 
 [Measurement index and dictionary terms](MEASURES.md#am-apoptosis)
+
+<a id="utrecht-cd8"></a>
+### utrecht-cd8 · Late CD8 T-cell counts in people with different CMV histories
+
+**Median CD8 counts were 567 versus 188 cells per µL. The time-dependent CD8 estimate for reactivation was 0.982 per 100 additional cells per µL.** Late count comparison P &lt; 0.0001. Hazard ratio 95% CI 0.957 to 1.007.
+
+- Prospective surveillance with serial cell measurements and time-dependent analyses · 116 allogeneic transplant recipients in Utrecht · Blood
+- Index · Acquired dysfunction · Cell abundance · Blood or serum
+- Comparison — With versus without reported CMV reactivation
+- Denominator — 116 enrolled, visit-specific count unstated in the results paragraph
+- Window — Six months after transplant
+- Limits — A high later count can follow viral detection. The two analyses use different times and ask different questions.
+
+[Drylewicz 2016](SOURCES.md#27484705) · UTRECHT-RECOVERY · [PMID 27484705](https://pubmed.ncbi.nlm.nih.gov/27484705/)
+
+Article and tables · Results on CD8 counts at six months and Table 2, CD8 row
+
+> Source note · The study describes six months of follow-up and weekly surveillance through four months. The timing ranges in the results extend beyond six months. Reported counts and the median time are retained without reconstructing a six-month rate.
+
+Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
+
+[Measurement index and dictionary terms](MEASURES.md#utrecht-cd8)

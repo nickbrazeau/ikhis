@@ -617,6 +617,17 @@ JAMA · [PMID 31287523](https://pubmed.ncbi.nlm.nih.gov/31287523/) · [DOI](http
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT01610414](#reg-nct01610414) · [EUDRACT-2012-000138-20](#reg-eudract-2012-000138-20)
 
+<a id="35177828"></a>
+### Basílio-Queirós 2022 · 35177828
+
+**Adaptive NK cells undergo a dynamic modulation in response to human cytomegalovirus and recruit T cells in in vitro migration assays.**
+
+Bone Marrow Transplant · [PMID 35177828](https://pubmed.ncbi.nlm.nih.gov/35177828/) · [DOI](https://doi.org/10.1038/s41409-022-01603-y) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9090630/) · Article and tables
+
+- Study · HANNOVER-NK · [Change in the NKG2C-positive NK population](EVIDENCE.md#hanno-count) · [CMV reactivation by blood antigen surveillance](EVIDENCE.md#hanno-event)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Germany
+
 <a id="9300720"></a>
 ### Beck 1997 · 9300720
 
@@ -1152,6 +1163,17 @@ Clin Cancer Res · [PMID 20460488](https://pubmed.ncbi.nlm.nih.gov/20460488/) ·
 - Study · PMID-20460488 · [CD4 cells with high ICOS expression](EVIDENCE.md#ipi-icos)
 - Participant groups · Adults (study description)
 - PubMed age headings · Aged · Middle Aged
+
+<a id="34864514"></a>
+### Carvalho-Gomes 2022 · 34864514
+
+**Cytomegalovirus specific polyfunctional T-cell responses expressing CD107a predict control of CMV infection after liver transplantation.**
+
+Cell Immunol · [PMID 34864514](https://pubmed.ncbi.nlm.nih.gov/34864514/) · [DOI](https://doi.org/10.1016/j.cellimm.2021.104455) · Abstract
+
+- Study · LIVER-CMV-POLY · [Detection of CMV-specific CD4 cells with multiple functions](EVIDENCE.md#liver-poly) · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event)
+- Participant groups · Adults (study description)
+- PubMed age headings · Middle Aged
 
 <a id="nct03688074"></a>
 ### CASCADE · NCT03688074
@@ -2135,6 +2157,20 @@ Crit Care · [PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/) · [DOI]
 - Study · DREWRY-SEPSIS · [TNF-α released by blood cells following a microbial signal](EVIDENCE.md#sepsis-output) · [Monocyte HLA-DR abundance at the first sample](EVIDENCE.md#sepsis-dr) · [Change in monocyte HLA-DR from the first to the second visit](EVIDENCE.md#sepsis-dr-change) · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
+
+<a id="27484705"></a>
+### Drylewicz 2016 · 27484705
+
+**Rapid reconstitution of CD4 T cells and NK cells protects against CMV-reactivation after allogeneic stem cell transplantation.**
+
+J Transl Med · [PMID 27484705](https://pubmed.ncbi.nlm.nih.gov/27484705/) · [DOI](https://doi.org/10.1186/s12967-016-0988-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4971638/) · Article and tables
+
+> Source note · The study describes six months of follow-up and weekly surveillance through four months. The timing ranges in the results extend beyond six months. Reported counts and the median time are retained without reconstructing a six-month rate.
+
+- Study · UTRECHT-RECOVERY · [NK cell counts under two marker definitions](EVIDENCE.md#utrecht-cells) · [Positive viral DNA surveillance result](EVIDENCE.md#utrecht-event) · [Association of serial NK cell measurements with recorded CMV reactivation](EVIDENCE.md#utrecht-updated) · [Late CD8 T-cell counts in people with different CMV histories](EVIDENCE.md#utrecht-cd8)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
+- Reported setting · Netherlands
+- PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Young Adult
 
 <a id="38157500"></a>
 ### Drysdale 2023 · 38157500
@@ -4635,6 +4671,16 @@ ClinicalTrials.gov · [NCT02847598](https://clinicaltrials.gov/study/NCT02847598
 - Reported setting · Multi-country
 - Registered studies · [NCT02847598](#reg-nct02847598)
 
+<a id="19239337"></a>
+### Lilleri 2009 · 19239337
+
+**Human cytomegalovirus-specific T cell reconstitution in young patients receiving T cell-depleted, allogeneic hematopoietic stem cell transplantation.**
+
+J Infect Dis · [PMID 19239337](https://pubmed.ncbi.nlm.nih.gov/19239337/) · [DOI](https://doi.org/10.1086/597123) · Abstract
+
+- Study · CMV-RECONSTITUTION · [Recovery of CMV-specific interferon-producing T cells](EVIDENCE.md#cmv-recovery) · [Infection during T-cell recovery](EVIDENCE.md#cmv-recovery-event)
+- PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Young Adult
+
 <a id="41321121"></a>
 ### Limaye 2026 · 41321121
 
@@ -4685,6 +4731,16 @@ J Clin Immunol · [PMID 22289994](https://pubmed.ncbi.nlm.nih.gov/22289994/) · 
 - Study · PMID-22289994 · [Influenza-responsive CD4 T cells after immunization](EVIDENCE.md#xla-response)
 - Participant groups · Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Adult · Young Adult
+
+<a id="27311748"></a>
+### Liu 2016 · 27311748
+
+**Poor CMV-specific CD8+ T central memory subset recovery at early stage post-HSCT associates with refractory and recurrent CMV reactivation.**
+
+J Infect · [PMID 27311748](https://pubmed.ncbi.nlm.nih.gov/27311748/) · [DOI](https://doi.org/10.1016/j.jinf.2016.04.033) · Abstract
+
+- Study · CMV-CENTRAL · [Central memory phenotype among CMV-specific CD8 cells](EVIDENCE.md#cmv-central) · [Refractory and recurrent CMV reactivation as defined in the study](EVIDENCE.md#cmv-central-event)
+- PubMed age headings · Adolescent · Adult · Middle Aged · Child · Child, Preschool · Young Adult
 
 <a id="32023374"></a>
 ### Liu 2020 · 32023374
@@ -7351,6 +7407,15 @@ Clin Gastroenterol Hepatol · [PMID 36343846](https://pubmed.ncbi.nlm.nih.gov/36
 - Reported setting · United States
 - PubMed age headings · Adult
 
+<a id="10868622"></a>
+### Singhal 2000 · 10868622
+
+**Direct visualization and quantitation of cytomegalovirus-specific CD8+ cytotoxic T-lymphocytes in liver transplant patients.**
+
+Transplantation · [PMID 10868622](https://pubmed.ncbi.nlm.nih.gov/10868622/) · [DOI](https://doi.org/10.1097/00007890-200006150-00006) · Abstract
+
+- Study · LIVER-TETRAMER · [CD8 T cells binding the selected CMV probe](EVIDENCE.md#liver-tetramer) · [Order of symptoms, treatment, test conversion and CD8 detection](EVIDENCE.md#liver-tetramer-course)
+
 <a id="nct01985126"></a>
 ### SIRIUS · NCT01985126
 
@@ -8051,6 +8116,15 @@ ClinicalTrials.gov · [NCT01981616](https://clinicaltrials.gov/study/NCT01981616
 - Participant groups · Adults (registry baseline)
 - Reported setting · United Kingdom
 - Registered studies · [NCT01981616](#reg-nct01981616)
+
+<a id="7512614"></a>
+### Venema 1994 · 7512614
+
+**Natural killer cell responses in renal transplant patients with cytomegalovirus infection.**
+
+J Med Virol · [PMID 7512614](https://pubmed.ncbi.nlm.nih.gov/7512614/) · [DOI](https://doi.org/10.1002/jmv.1890420216) · Abstract
+
+- Study · KIDNEY-NK-CMV · [Target cell lysis by a peripheral blood preparation](EVIDENCE.md#kidney-lysis) · [Participants in whom lysis during CMV rose above the control range](EVIDENCE.md#kidney-episode)
 
 <a id="32926095"></a>
 ### Veny 2021 · 32926095

@@ -6,33 +6,33 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 57 comparisons trace who was measured and who contributed an event. In 36, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 61 comparisons trace who was measured and who contributed an event. In 39, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
-## Earlier measurement · 28
+## Earlier measurement · 29
 
 People had a measurement before the recorded outcome or before follow-up for it began. Some analyses use only those with a sample or a previous episode.
 
-[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards)
+[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly)
 
-## Updated measurement · 3
+## Updated measurement · 4
 
 The analysis changes a person’s measurement or response status as new results arrive. Only earlier results contribute to the comparison at an event.
 
-[Vaccination and infection in kidney recipients](#norway) · [Cellular response measured over time](#hata) · [Updated binding results and zoster](#v212)
+[Vaccination and infection in kidney recipients](#norway) · [Cellular response measured over time](#hata) · [Updated binding results and zoster](#v212) · [Updated cell counts during CMV surveillance](#utrecht-nk)
 
-## Among later cases · 5
+## Among later cases · 6
 
 The measurement preceded the event. The analysis concerns a subset such as people later infected or people who died. It cannot supply the event rate among everyone enrolled.
 
-[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness among exposed household contacts](#household) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal)
+[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness among exposed household contacts](#household) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Lysis before and during CMV in kidney recipients](#kidney-peaks)
 
-## Uncertain order · 9
+## Uncertain order · 10
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus)
+[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central)
 
 ## Group results only · 12
 
@@ -951,3 +951,67 @@ Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
 - PATHOGEN · [Bacterial and viral adverse reactions by severity grade](EVIDENCE.md#carnk-early)
 
 Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup)
+
+<a id="utrecht-nk"></a>
+### Updated cell counts during CMV surveillance
+
+**Updated measurement** · UTRECHT-RECOVERY
+
+**Who and when** — The investigators used a time-dependent model of subsequent CMV reactivation. They also summarized trajectories by eventual infection status.
+
+**Finding** — The time-dependent association differed in precision by which NK marker was used. The cohort also had higher later CD8 counts among people with CMV.
+
+**Limits** — The model uses changing risk sets. Order of same-day sampling is not detailed. The later CD8 comparison is not a baseline result.
+
+- HOST · [NK cell counts under two marker definitions](EVIDENCE.md#utrecht-cells)
+- PATHOGEN · [Association of serial NK cell measurements with recorded CMV reactivation](EVIDENCE.md#utrecht-updated) · Association reported here
+
+Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
+
+<a id="kidney-peaks"></a>
+### Lysis before and during CMV in kidney recipients
+
+**Among later cases** · KIDNEY-NK-CMV
+
+**Who and when** — The prospective series describes activity before and during CMV in 15 people who became cases.
+
+**Finding** — Nine cases had a peak during infection above the reference range of the controls.
+
+**Limits** — The selection starts from people known to have become cases. Their earlier results do not estimate event rates for the full transplant population.
+
+- HOST · [Target cell lysis by a peripheral blood preparation](EVIDENCE.md#kidney-lysis)
+- PATHOGEN · [Participants in whom lysis during CMV rose above the control range](EVIDENCE.md#kidney-episode) · Association reported here
+
+Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
+
+<a id="liver-poly"></a>
+### Several CD4 functions before liver transplantation
+
+**Earlier measurement** · LIVER-CMV-POLY
+
+**Who and when** — Investigators related the pretransplant cellular response to subsequent reactivation and recorded infections through one year in 49 recipients.
+
+**Finding** — All reported infections occurred in recipients without a detectable polyfunctional CD4 response in this study.
+
+**Limits** — The abstract does not supply denominators for both test-defined groups. The infection count includes patients who were seronegative before transplantation.
+
+- HOST · [Detection of CMV-specific CD4 cells with multiple functions](EVIDENCE.md#liver-poly)
+- PATHOGEN · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event) · Association reported here
+
+Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
+
+<a id="cmv-central"></a>
+### Day 30 central memory phenotype and repeated events
+
+**Uncertain order** · CMV-CENTRAL
+
+**Who and when** — The phenotype was measured at day 30. The abstract does not show whether all participants were event-free then.
+
+**Finding** — The study associated lower central memory measurements with refractory and recurrent CMV.
+
+**Limits** — This may describe the evolution of an existing episode. It does not establish prediction of the first event.
+
+- HOST · [Central memory phenotype among CMV-specific CD8 cells](EVIDENCE.md#cmv-central)
+- PATHOGEN · [Refractory and recurrent CMV reactivation as defined in the study](EVIDENCE.md#cmv-central-event) · Association reported here
+
+Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)

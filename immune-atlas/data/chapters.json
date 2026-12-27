@@ -822,6 +822,16 @@
           "dara-lysis",
           "elo-release"
         ]
+      },
+      {
+        "heading": "Did the test or the infection come first?",
+        "text": "A test obtained before liver transplant can be compared with later CMV. In other recipients a cell population expanded after detection. The latter result may describe the response to illness. A cell count obtained after an event cannot be used as a baseline for the same event.",
+        "observations": [
+          "liver-poly",
+          "liver-poly-event",
+          "utrecht-cd8",
+          "hanno-count"
+        ]
       }
     ]
   },

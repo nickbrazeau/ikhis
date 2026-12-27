@@ -710,7 +710,7 @@ Studies began before a first documented episode, after treatment, at detection w
 
 Dictionary · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
 
-Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Tracking T-cell clones](ATLAS.md#tracking-clones) · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
+Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Tracking T-cell clones](ATLAS.md#tracking-clones) · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery) · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order) · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)
 
 - NCT02156479 · [Episodes requiring treatment and clinical CMV disease in the assay substudy](EVIDENCE.md#cmv-format-course)
 - NCT02156479 · [Patients with reactivation requiring treatment after transplantation](EVIDENCE.md#allo-first)
@@ -722,6 +722,11 @@ Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) �
 - BLYTH-CMV · [Need for CMV-directed medication](EVIDENCE.md#cmv-treatment-use)
 - NCT02927067 · [Confirmed clearance of CMV from blood](EVIDENCE.md#cmv-clearance-first)
 - NCT02927067 · [Confirmed clearance maintained through follow-up without tissue-invasive disease](EVIDENCE.md#cmv-maintained)
+- UTRECHT-RECOVERY · [Positive viral DNA surveillance result](EVIDENCE.md#utrecht-event)
+- UTRECHT-RECOVERY · [Association of serial NK cell measurements with recorded CMV reactivation](EVIDENCE.md#utrecht-updated)
+- HANNOVER-NK · [CMV reactivation by blood antigen surveillance](EVIDENCE.md#hanno-event)
+- CMV-CENTRAL · [Refractory and recurrent CMV reactivation as defined in the study](EVIDENCE.md#cmv-central-event)
+- CMV-RECONSTITUTION · [Infection during T-cell recovery](EVIDENCE.md#cmv-recovery-event)
 
 <a id="organ-cmv"></a>
 ### CMV prevention after kidney, liver or lung transplantation
@@ -734,7 +739,7 @@ Recipients entered different programs according to organ, donor and recipient hi
 
 Dictionary · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Lung transplantation](DICTIONARY.md#state.lung-graft) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Preemptive antiviral strategy](DICTIONARY.md#pt.preemptive)
 
-Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy) · [Blood testing after lung transplantation](ATLAS.md#lung-cmv) · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
+Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy) · [Blood testing after lung transplantation](ATLAS.md#lung-cmv) · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv) · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order) · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
 
 - NCT03443869 · [Investigator-reported CMV disease after the week 28 assay](EVIDENCE.md#cmv-disease)
 - NCT02538172 · [At least one episode of CMV disease or treated asymptomatic infection](EVIDENCE.md#cmv-meaningful)
@@ -747,6 +752,9 @@ Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Ce
 - Westall lung trial · [Higher-level CMV detection by specimen in dual-positive recipients](EVIDENCE.md#lung-dual-test)
 - Campos lung cohort · [Reported CMV disease under a biopsy or blood antigen criterion](EVIDENCE.md#lung-mixed-cmv)
 - NCT01552369 · [CMV disease within one year](EVIDENCE.md#capsil-disease)
+- KIDNEY-NK-CMV · [Participants in whom lysis during CMV rose above the control range](EVIDENCE.md#kidney-episode)
+- LIVER-CMV-POLY · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event)
+- LIVER-TETRAMER · [Order of symptoms, treatment, test conversion and CD8 detection](EVIDENCE.md#liver-tetramer-course)
 
 <a id="cgd-recovery"></a>
 ### Cell therapy for chronic granulomatous disease

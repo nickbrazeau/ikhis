@@ -1379,3 +1379,19 @@ ft-bcells	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
 ft-marker	Treatment in clinical care	Multiple readouts	Blood or serum	-	-	-	-	-
 ft-response	Treatment in clinical care	Response classification	Whole person	-	-	-	-	-
 ft-events	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	One series or uncontrolled exposure
+utrecht-cells	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-
+utrecht-event	-	-	Blood or serum	Detection or carriage	Laboratory detection	Viral	Care after immune reconstitution	Descriptive follow-up
+utrecht-updated	-	-	Blood or serum	Reactivation	Laboratory detection	Viral	Earlier immune marker	Marker association
+utrecht-cd8	-	Cell abundance	Blood or serum	-	-	-	-	-
+hanno-count	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-
+hanno-event	-	-	Blood or serum	Reactivation	Laboratory detection	Viral	Care after immune reconstitution	Descriptive follow-up
+kidney-lysis	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+kidney-episode	-	-	Clinical follow-up	Course after diagnosis	Defined study endpoint	Viral	Course in diagnosed cases	Selected cases
+liver-poly	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+liver-poly-event	-	-	Clinical follow-up	Any infection	Defined study endpoint	Viral	Earlier immune marker	Marker-defined groups
+liver-tetramer	Functional test on a sample	Cell state or expression	Blood or serum	-	-	-	-	-
+liver-tetramer-course	-	-	Clinical follow-up	Persistence or clearance	Clinical and laboratory criteria	Viral	Course in diagnosed cases	Selected cases
+cmv-central	Functional test on a sample	Cell state or expression	Blood or serum	-	-	-	-	-
+cmv-central-event	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Viral	Care after immune reconstitution	Marker-defined groups
+cmv-recovery	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+cmv-recovery-event	-	-	Clinical follow-up	Any infection	Defined study endpoint	Viral	Care after immune reconstitution	Observational groups

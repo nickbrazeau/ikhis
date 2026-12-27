@@ -3750,7 +3750,76 @@
       "transplant-response",
       "zoster-recall",
       "granule-release",
-      "antibody-effector"
+      "antibody-effector",
+      "nk-cmv-order"
+    ]
+  },
+  {
+    "id": "nk-cmv-order",
+    "family": "F08",
+    "name": "Counting cells before and after a CMV episode",
+    "question": "How does an early cell count differ from expansion after a viral episode?",
+    "link": "Individual follow-up",
+    "observations": [
+      "utrecht-cells",
+      "utrecht-event",
+      "utrecht-updated",
+      "utrecht-cd8",
+      "hanno-event",
+      "hanno-count",
+      "kidney-lysis",
+      "kidney-episode"
+    ],
+    "terms": [
+      "fn.monitor-cellular",
+      "cell.nk",
+      "mol.cd16",
+      "mol.cd56",
+      "mol.nkg2c",
+      "cell.cd8",
+      "ev.cmv-blood",
+      "design.changing-count",
+      "design.reverse-time"
+    ],
+    "host": "Utrecht measured several circulating populations during reconstitution. Six-month CD8 counts were higher among recipients with a CMV episode. A Hannover study reported expansion of an NK subset after resolution.",
+    "clinical": "Utrecht updated the counts over time and observed a lower hazard of recorded CMV reactivation at higher CD16-defined NK counts. In kidney recipients selected for later CMV, lysis often rose during infection.",
+    "reading": "The earlier comparison concerns who has a subsequent surveillance event. The later comparison asks how cell populations changed among those who already had one.",
+    "boundary": "Counts are not functional assays. The studies used different surveillance tests, and a change after resolution cannot explain how the original episode began.",
+    "related": [
+      "nk-recovery",
+      "transplant-response",
+      "liver-cmv",
+      "cmv-central-memory"
+    ]
+  },
+  {
+    "id": "cmv-central-memory",
+    "family": "F08",
+    "name": "First detection, persistence and immune recovery",
+    "question": "What changes if viral detection can precede the first measurement of immune memory?",
+    "link": "Shared cohort",
+    "observations": [
+      "cmv-central",
+      "cmv-central-event",
+      "cmv-recovery",
+      "cmv-recovery-event"
+    ],
+    "terms": [
+      "fn.monitor-cellular",
+      "cell.tcm",
+      "cell.cd8",
+      "read.multimer",
+      "og.cytomegalovirus",
+      "design.reverse-time"
+    ],
+    "host": "In one cohort, a smaller central memory population at day 30 was associated with lower later CD8 recovery. In a second, specific T-cell recovery could follow infection by weeks.",
+    "clinical": "The first cohort grouped persistent or repeated reactivation. In the second cohort both recorded infection and later cellular responses were more common among people already seropositive.",
+    "reading": "The clinical event can supply the stimulus for a subsequent immune measurement. A test at day 30 may reflect both early reconstitution and prior exposure.",
+    "boundary": "The dates of first events relative to day 30 are unclear in the abstract. No event-free cohort at that time is established. The transplant populations and tests differ.",
+    "related": [
+      "effector-memory",
+      "nk-cmv-order",
+      "liver-polyfunction"
     ]
   },
   {
@@ -4249,7 +4318,39 @@
     "related": [
       "cmv-strategy",
       "transplant-response",
-      "nk-recovery"
+      "nk-recovery",
+      "liver-polyfunction"
+    ]
+  },
+  {
+    "id": "liver-polyfunction",
+    "family": "F08",
+    "name": "Pretransplant function and later antigen binding",
+    "question": "Which cellular measurement came before the CMV episode and which emerged during recovery?",
+    "link": "Individual follow-up",
+    "observations": [
+      "liver-poly",
+      "liver-poly-event",
+      "liver-tetramer",
+      "liver-tetramer-course"
+    ],
+    "terms": [
+      "fn.monitor-cellular",
+      "read.polyfunction",
+      "read.multimer",
+      "cell.cd4",
+      "cell.cd8",
+      "state.liver-graft",
+      "og.cytomegalovirus"
+    ],
+    "host": "One study assessed several functions in CD4 cells before transplant. Another counted CD8 cells by binding to a specified probe, restricting the population it could describe.",
+    "clinical": "A pretransplant test was associated with later events. In two other recipients, a detectable CD8 response appeared during recovery on treatment.",
+    "reading": "A test before transplantation and a response during clinical recovery occupy different positions in the course of illness. Prior infection history changes the meaning of a negative result.",
+    "boundary": "The reports do not give a direct comparison of the assays. A temporal coincidence in two patients cannot establish how much clearance depended on treatment or on cellular recovery.",
+    "related": [
+      "liver-cmv",
+      "nk-cmv-order",
+      "transplant-response"
     ]
   },
   {

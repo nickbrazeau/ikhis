@@ -1029,5 +1029,18 @@
       "carnk-early",
       "carnk-signal"
     ]
+  },
+  {
+    "id": "cmv-recurrence",
+    "name": "Recurrent CMV in relation to a day 30 sample",
+    "entry": "cmv-central-memory",
+    "start": "Read the recurrent and refractory endpoint before the day 30 cellular measurement.",
+    "reading": "An earlier event can change the measured cell population. A second cohort explicitly followed cellular recovery after infection.",
+    "observations": [
+      "cmv-central-event",
+      "cmv-central",
+      "cmv-recovery-event",
+      "cmv-recovery"
+    ]
   }
 ]

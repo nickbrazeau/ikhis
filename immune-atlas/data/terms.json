@@ -7532,5 +7532,39 @@
     "aliases": [
       "KLRC2"
     ]
+  },
+  {
+    "id": "read.multimer",
+    "label": "Antigen-binding T cells by multimer staining",
+    "definition": "The number or fraction of T cells binding a probe with a defined peptide and HLA molecule. A second marker panel can describe the cells that bind.",
+    "apart": "Only cells detectable by the chosen probe enter the count. Binding does not establish cytokine production, degranulation or target lysis.",
+    "type": "host measurement",
+    "aliases": [
+      "pentamer staining",
+      "tetramer staining",
+      "MHC multimer"
+    ]
+  },
+  {
+    "id": "design.reverse-time",
+    "label": "Measurement after an event",
+    "definition": "A group defined by a clinical event can have immune measurements both before and after that event. Later measurements can describe the response to illness.",
+    "apart": "A peak during an episode or a later reconstitution measurement cannot serve as the baseline for that same episode.",
+    "type": "design or analysis term",
+    "aliases": [
+      "reverse temporality",
+      "post-event measurement"
+    ]
+  },
+  {
+    "id": "design.changing-count",
+    "label": "Updated cell count in follow-up",
+    "definition": "An analysis allows a participant’s cell measurement to change during follow-up. At a given time the comparison concerns people still under observation and at risk.",
+    "apart": "A measurement obtained after an event cannot explain who developed it earlier. Check the treatment of samples taken on the event date.",
+    "type": "design or analysis term",
+    "aliases": [
+      "time-dependent covariate",
+      "time-varying measurement"
+    ]
   }
 ]

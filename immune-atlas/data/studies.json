@@ -46,6 +46,17 @@
     "reading": "https://doi.org/10.1182/blood.V94.12.3976"
   },
   {
+    "title": "Direct visualization and quantitation of cytomegalovirus-specific CD8+ cytotoxic T-lymphocytes in liver transplant patients.",
+    "author": "Singhal",
+    "year": "2000",
+    "journal": "Transplantation",
+    "doi": "10.1097/00007890-200006150-00006",
+    "pmc": "",
+    "id": "10868622",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10868622/",
+    "access": "Abstract"
+  },
+  {
     "title": "Immune reconstitution after allogeneic marrow transplantation compared with blood stem cell transplantation.",
     "author": "Storek",
     "year": "2001",
@@ -836,6 +847,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/19179465/",
     "access": "Article and tables",
     "reading": "https://www.iris.unina.it/retrieve/e268a72e-0c6e-4c8f-e053-1705fe0a812c/%2340%20Risitano%20C3%20Blood%202009.pdf"
+  },
+  {
+    "title": "Human cytomegalovirus-specific T cell reconstitution in young patients receiving T cell-depleted, allogeneic hematopoietic stem cell transplantation.",
+    "author": "Lilleri",
+    "year": "2009",
+    "journal": "J Infect Dis",
+    "doi": "10.1086/597123",
+    "pmc": "",
+    "id": "19239337",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19239337/",
+    "access": "Abstract"
   },
   {
     "title": "Autoimmune destruction of skin melanocytes by perilesional T cells from vitiligo patients.",
@@ -2830,6 +2852,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Poor CMV-specific CD8+ T central memory subset recovery at early stage post-HSCT associates with refractory and recurrent CMV reactivation.",
+    "author": "Liu",
+    "year": "2016",
+    "journal": "J Infect",
+    "doi": "10.1016/j.jinf.2016.04.033",
+    "pmc": "",
+    "id": "27311748",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27311748/",
+    "access": "Abstract"
+  },
+  {
     "title": "Effect of a Primary Care Management Intervention on Mental Health-Related Quality of Life Among Survivors of Sepsis: A Randomized Clinical Trial.",
     "author": "Schmidt",
     "year": "2016",
@@ -2875,6 +2908,19 @@
     "id": "27473306",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27473306/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Rapid reconstitution of CD4 T cells and NK cells protects against CMV-reactivation after allogeneic stem cell transplantation.",
+    "author": "Drylewicz",
+    "year": "2016",
+    "journal": "J Transl Med",
+    "doi": "10.1186/s12967-016-0988-4",
+    "pmc": "PMC4971638",
+    "id": "27484705",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27484705/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4971638/",
+    "notice": "The study describes six months of follow-up and weekly surveillance through four months. The timing ranges in the results extend beyond six months. Reported counts and the median time are retained without reconstructing a six-month rate."
   },
   {
     "title": "The Spectrum of Serious Infections Among Patients Receiving Immune Checkpoint Blockade for the Treatment of Melanoma.",
@@ -5257,6 +5303,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Cytomegalovirus specific polyfunctional T-cell responses expressing CD107a predict control of CMV infection after liver transplantation.",
+    "author": "Carvalho-Gomes",
+    "year": "2022",
+    "journal": "Cell Immunol",
+    "doi": "10.1016/j.cellimm.2021.104455",
+    "pmc": "",
+    "id": "34864514",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34864514/",
+    "access": "Abstract"
+  },
+  {
     "title": "SARS-CoV-2 Vaccine Antibody Response and Breakthrough Infection in Patients Receiving Dialysis.",
     "author": "Anand",
     "year": "2022",
@@ -5414,6 +5471,18 @@
     "id": "3513817",
     "url": "https://pubmed.ncbi.nlm.nih.gov/3513817/",
     "access": "Abstract"
+  },
+  {
+    "title": "Adaptive NK cells undergo a dynamic modulation in response to human cytomegalovirus and recruit T cells in in vitro migration assays.",
+    "author": "Basílio-Queirós",
+    "year": "2022",
+    "journal": "Bone Marrow Transplant",
+    "doi": "10.1038/s41409-022-01603-y",
+    "pmc": "PMC9090630",
+    "id": "35177828",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35177828/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9090630/"
   },
   {
     "title": "The Effect of Regularly Dosed Acetaminophen vs No Acetaminophen on Renal Function in Plasmodium knowlesi Malaria (PACKNOW): A Randomized, Controlled Trial.",
@@ -7715,6 +7784,17 @@
     "pmc": "",
     "id": "7510813",
     "url": "https://pubmed.ncbi.nlm.nih.gov/7510813/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Natural killer cell responses in renal transplant patients with cytomegalovirus infection.",
+    "author": "Venema",
+    "year": "1994",
+    "journal": "J Med Virol",
+    "doi": "10.1002/jmv.1890420216",
+    "pmc": "",
+    "id": "7512614",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7512614/",
     "access": "Abstract"
   },
   {
