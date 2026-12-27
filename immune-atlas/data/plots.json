@@ -482,5 +482,49 @@
       "1,065.19",
       "553.57"
     ]
+  },
+  "ureca-visits": {
+    "label": "Samples with a virus detected · %",
+    "groups": [
+      "Illness",
+      "Scheduled"
+    ],
+    "values": [
+      "74",
+      "48"
+    ]
+  },
+  "petite-eczema": {
+    "label": "Children affected · %",
+    "groups": [
+      "Pimecrolimus strategy",
+      "Corticosteroid strategy"
+    ],
+    "values": [
+      "7.4",
+      "4.5"
+    ]
+  },
+  "petite-impetigo": {
+    "label": "Children affected · %",
+    "groups": [
+      "Pimecrolimus strategy",
+      "Corticosteroid strategy"
+    ],
+    "values": [
+      "11.9",
+      "10.4"
+    ]
+  },
+  "petite-nose": {
+    "label": "Children affected · %",
+    "groups": [
+      "Pimecrolimus strategy",
+      "Corticosteroid strategy"
+    ],
+    "values": [
+      "59.0",
+      "58.9"
+    ]
   }
 }

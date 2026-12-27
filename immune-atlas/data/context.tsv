@@ -706,3 +706,46 @@ xla-response	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
 zinc-probes	Assigned treatment or comparison	Organ function	Intestine	-	-	-	-	-
 zinc-recurrence	-	-	Clinical follow-up	Recurrence or reinfection	Symptoms or diary	Syndrome without specified cause	New event after illness	Randomized groups
 zinc-respiratory	-	-	Clinical follow-up	Burden or frequency	Symptoms or diary	Syndrome without specified cause	New event after illness	Randomized groups
+prenatal-supply	-	Cell abundance	Multiple sites	-	-	-	-	-
+femur-map	-	Tissue structure	Bone marrow	-	-	-	-	-
+bowel-epithelium	-	Cell abundance	Intestine	-	-	-	-	-
+bowel-immune	-	Cell abundance	Intestine	-	-	-	-	-
+airway-cell-map	-	Cell abundance	Airway	-	-	-	-	-
+neonatal-plasma	-	Soluble marker	Blood or serum	-	-	-	-	-
+neonatal-display	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+ureca-transcript	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+ureca-colds	-	-	Clinical follow-up	Burden or frequency	Symptoms or diary	Syndrome without specified cause	Earlier immune marker	Marker association
+ureca-visits	-	-	Airway	Detection or carriage	Laboratory detection	Viral	Community or other follow-up	Observational groups
+neonatal-stimulus	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+neonatal-rsv	-	-	Airway	Symptomatic illness	Clinical and laboratory criteria	Viral	Earlier immune marker	Marker-defined groups
+dermal-depth	-	Tissue structure	Skin	-	-	-	-	-
+dermal-lymphatic	Cell or tissue assay	Movement or uptake	Skin	-	-	-	-	-
+tonsil-border	-	Cell state or expression	Tonsil	-	-	-	-	-
+thymus-lineages	-	Tissue structure	Thymus	-	-	-	-	-
+epidermal-contact	-	Cell state or expression	Skin	-	-	-	-	-
+epidermal-division	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+epidermal-trial	Assigned treatment or comparison	Cell abundance	Skin	-	-	-	-	-
+epidermal-stain	Treatment in clinical care	Cell abundance	Skin	-	-	-	-	-
+petite-coexposure	-	Clinical decision or exposure	Skin	-	-	-	-	-
+petite-tetanus	Assigned treatment or comparison	Antibody amount or binding	Blood or serum	-	-	-	-	-
+petite-eczema	-	-	Skin	New event	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+petite-impetigo	-	-	Skin	New event	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+petite-nose	-	-	Airway	New event	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+thymus-epithelium	-	Cell state or expression	Thymus	-	-	-	-	-
+spleen-switch	-	Cell abundance	Spleen	-	-	-	-	-
+spleen-division	Cell or tissue assay	Cellular activity	Multiple sites	-	-	-	-	-
+macrophage-sites	-	Cell state or expression	Multiple sites	-	-	-	-	-
+liver-signal	-	Cell state or expression	Liver	-	-	-	-	-
+decidua-pairs	-	Cell state or expression	Blood with paired assessment	-	-	-	-	-
+decidua-share	-	Cell abundance	Decidua	-	-	-	-	-
+decidua-granules	-	Cell state or expression	Decidua	-	-	-	-	-
+decidua-release	Cell or tissue assay	Cellular activity	Decidua	-	-	-	-	-
+plasma-geography	-	Cell state or expression	Multiple sites	-	-	-	-	-
+marrow-antigen	Functional test on a sample	Cellular activity	Bone marrow	-	-	-	-	-
+marrow-repeat	Functional test on a sample	Cellular activity	Bone marrow	-	-	-	-	-
+infant-memory-sites	-	Cell abundance	Multiple sites	-	-	-	-	-
+infant-treg-sites	-	Cell abundance	Multiple sites	-	-	-	-	-
+infant-treg-activity	Cell or tissue assay	Cellular activity	Lymph node	-	-	-	-	-
+childhood-memory	-	Cell abundance	Multiple sites	-	-	-	-	-
+childhood-lineage	-	Cell abundance	Multiple sites	-	-	-	-	-
+human-wound-map	Noninfectious challenge	Gene expression	Skin	-	-	-	-	-

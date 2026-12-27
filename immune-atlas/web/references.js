@@ -113,7 +113,7 @@ function withheld(r) {
 function mappingList(t) {
   return !t.mappings.length?"":`<section class="mapping-list"><h2>External references</h2>
     ${join(t.mappings,m=>`<div class="mapping"><span class="tag">${esc(m.relation)}</span>
-      <div>${ext(m.url,m.identifier)} · ${esc(m.label)}<small>${esc(m.basis)} · checked ${esc(m.checked)}</small>
+      <div>${ext(m.url,m.identifier)} · ${esc(m.label)}<small>${esc(m.basis)} · checked ${esc(m.checked)}${m.paired?" · paired with "+esc(m.paired):""}</small>
       ${m.note?`<p>${esc(m.note)}</p>`:""}</div></div>`)}
     <p class="fine">These references describe the term. They do not imply that a study measured every part of it.
       <a href="#vocabulary">About the terminology</a></p></section>`;
@@ -124,7 +124,8 @@ function vocabularyPage() {
       "IKHIS definitions are written for interpreting human evidence. The linked identifiers locate related concepts in specialist vocabularies.")}
     ${summaryFields([["Concept","Names the intended biological concept."],["Broader category","Leaves out a distinction specified in the atlas."],
       ["Example","Names one case within the atlas concept."],["Related process or structure","Provides biological context without asserting equivalence."],
-      ["Human protein","A reviewed human UniProtKB record."],["Encoding gene","The gene identified by its HGNC symbol and identifier in the protein record."]])}
+      ["Human protein","A reviewed human UniProtKB record."],["Encoding gene","The gene identified by its HGNC symbol and identifier in the protein record."],
+      ["Example protein or gene","One qualified pair within a broader group. The study may have measured several products at once."]])}
     <h2>Credits and release dates</h2>
     <p>Local interpretations and scope notes are separate from source labels. The terminology file records a release or record basis and the date checked for every link.</p>
     ${join(data.vocabularies,v=>{

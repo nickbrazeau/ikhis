@@ -5,7 +5,7 @@ function route(fragment=location.hash) {
   const q = path==="q" && Q.get(key);
   const obs = path==="o" && O.get(key);
   const active = q ? "functions" : obs ? obs.arm.toLowerCase() :
-    ({family:"functions",term:"dictionary",vocabulary:"dictionary",source:"sources",registry:"sources",
+    ({family:"functions",tissues:"functions",term:"dictionary",vocabulary:"dictionary",source:"sources",registry:"sources",
       registries:"sources",questions:"functions",archive:"coverage",inventory:"coverage",context:"coverage",
       case:"pathogen",clinical:"pathogen"})[path]||path;
   document.querySelector("#nav").innerHTML = join(routes,([id,name])=>
@@ -14,6 +14,7 @@ function route(fragment=location.hash) {
   if (q) main.innerHTML = reader(q);
   else if (path==="functions") main.innerHTML=home();
   else if (path==="family" && F.has(key)) main.innerHTML=familyPage(F.get(key));
+  else if (path==="tissues" && (!key || F.has(key))) main.innerHTML=tissuePage(key);
   else if (path==="clinical") main.innerHTML=clinicalPage();
   else if (path==="case" && Cases.has(key)) main.innerHTML=casePage(Cases.get(key));
   else if (path==="coverage") main.innerHTML=coverage();

@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Offline edition](index.html)
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -33,6 +33,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | MAL-ED | [30287125](#30287125) · [31127812](#31127812) |
 | NASHVILLE-2010-IIV | [27919633](#27919633) · [27473306](#27473306) |
 | NCT00006400 | [21606305](#21606305) · [21217080](#21217080) · [21571150](#21571150) |
+| NCT00120523 | [25802354](#25802354) · [NCT00120523](#nct00120523) |
 | NCT00142389 | [23967126](#23967126) · [18799552](#18799552) · [23249922](#23249922) |
 | NCT00226499 | [NCT00226499](#nct00226499) · [33736915](#33736915) · [34435933](#34435933) |
 | NCT00267046 | [20855800](#20855800) · [NCT00267046](#nct00267046) |
@@ -168,6 +169,18 @@ Blood · [PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/) · [DOI](htt
 - PubMed age headings · Adolescent · Adult · Child · Middle Aged · Young Adult
 - Registered studies · [NCT03995108](#reg-nct03995108)
 
+<a id="38714197"></a>
+### Bandyopadhyay 2024 · 38714197
+
+**Mapping the cellular biogeography of human bone marrow niches using single-cell transcriptomics and proteomic imaging.**
+
+Cell · [PMID 38714197](https://pubmed.ncbi.nlm.nih.gov/38714197/) · [DOI](https://doi.org/10.1016/j.cell.2024.04.013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11162340/) · Article result excerpt
+
+> Catalog note · The published results excerpt gives the overlap of the sequencing and imaging groups. The reference tissue analysis is distinct from the leukemia image application.
+
+- Study · PMID-38714197 · [Position of progenitors within adult bone marrow](EVIDENCE.md#femur-map)
+- Participant groups · Adults, Older adults (study description)
+
 <a id="32727835"></a>
 ### Bar-Or 2020 · 32727835
 
@@ -296,6 +309,17 @@ ClinicalTrials.gov · [NCT04193189](https://clinicaltrials.gov/study/NCT04193189
 - Participant groups · Adults (registry baseline)
 - Reported setting · Multi-country
 - Registered studies · [NCT04193189](#reg-nct04193189)
+
+<a id="22092594"></a>
+### Belderbos 2012 · 22092594
+
+**Low neonatal Toll-like receptor 4-mediated interleukin-10 production is associated with subsequent atopic dermatitis.**
+
+Clin Exp Allergy · [PMID 22092594](https://pubmed.ncbi.nlm.nih.gov/22092594/) · [DOI](https://doi.org/10.1111/j.1365-2222.2011.03857.x) · Abstract
+
+- Study · PMID-22092594 · [Stimulated IL-10 response by later dermatitis status](EVIDENCE.md#neonatal-stimulus) · [RSV lower respiratory illness with symptoms and a positive respiratory test](EVIDENCE.md#neonatal-rsv)
+- Participant groups · Infants and toddlers (study description)
+- PubMed age headings · Infant
 
 <a id="34805494"></a>
 ### Bertrand 2021 · 34805494
@@ -491,6 +515,15 @@ Hepatology · [PMID 35320592](https://pubmed.ncbi.nlm.nih.gov/35320592/) · [DOI
 - Study · ALASKA-HEPB · [Surface antibody still at least 10 mIU/mL](EVIDENCE.md#alaska-35) · [Return to the surface antibody criterion following a booster](EVIDENCE.md#alaska-35-boost)
 - Reported setting · United States
 - PubMed age headings · Adult · Child · Infant
+
+<a id="31613876"></a>
+### Bruggeman 2019 · 31613876
+
+**Tissue-specific expression of IgG receptors by human macrophages ex vivo.**
+
+PLoS One · [PMID 31613876](https://pubmed.ncbi.nlm.nih.gov/31613876/) · [DOI](https://doi.org/10.1371/journal.pone.0223264) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6793881/) · Article and tables
+
+- Study · PMID-31613876 · [Macrophage IgG receptor profile by organ](EVIDENCE.md#macrophage-sites) · [Hepatic IgG receptor staining outside macrophages](EVIDENCE.md#liver-signal)
 
 <a id="22294731"></a>
 ### Bryceson 2012 · 22294731
@@ -702,6 +735,19 @@ ClinicalTrials.gov · [NCT01912456](https://clinicaltrials.gov/study/NCT01912456
 - Study · NCT01912456 · [Participants with reported upper respiratory tract infection and nasopharyngitis](EVIDENCE.md#hae-respiratory)
 - Participant groups · Children and adolescents, Adults, Older adults (registry baseline)
 - Registered studies · [NCT01912456](#reg-nct01912456)
+
+<a id="37421943"></a>
+### Connors 2023 · 37421943
+
+**Site-specific development and progressive maturation of human tissue-resident memory T cells over infancy and childhood.**
+
+Immunity · [PMID 37421943](https://pubmed.ncbi.nlm.nih.gov/37421943/) · [DOI](https://doi.org/10.1016/j.immuni.2023.06.008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10527943/) · Abstract
+
+> Catalog note · The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis.
+
+- Study · PMID-37421943 · [Anatomic distribution of T-cell memory in childhood](EVIDENCE.md#childhood-memory)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- PubMed age headings · Child · Child, Preschool · Infant · Infant, Newborn
 
 <a id="35180298"></a>
 ### Cooper 2022 · 35180298
@@ -947,6 +993,18 @@ Nat Immunol · [PMID 32251403](https://pubmed.ncbi.nlm.nih.gov/32251403/) · [DO
 - Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Aged
 
+<a id="32376646"></a>
+### de Mendonça Vieira 2020 · 32376646
+
+**Human Term Pregnancy Decidual NK Cells Generate Distinct Cytotoxic Responses.**
+
+J Immunol · [PMID 32376646](https://pubmed.ncbi.nlm.nih.gov/32376646/) · [DOI](https://doi.org/10.4049/jimmunol.1901435) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7322730/) · Article results and figures
+
+- Study · PMID-32376646 · [Natural killer cells as a share of local leukocytes](EVIDENCE.md#decidua-share) · [Detection of stored cytotoxic proteins in NK cells](EVIDENCE.md#decidua-granules) · [Natural killer cell degranulation across pregnancy samples](EVIDENCE.md#decidua-release)
+- Participant groups · Pregnancy or postpartum (study description)
+- Reported setting · United States
+- PubMed age headings · Pregnancy
+
 <a id="35661156"></a>
 ### de Mooij 2022 · 35661156
 
@@ -978,6 +1036,16 @@ Clin Infect Dis · [PMID 27501841](https://pubmed.ncbi.nlm.nih.gov/27501841/) ·
 
 - Study · MELANOMA-SAFETY · [People with serious infections during checkpoint therapy](EVIDENCE.md#melanoma-infection)
 - PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Child · Child, Preschool · Middle Aged · Young Adult
+
+<a id="32726565"></a>
+### Deprez 2020 · 32726565
+
+**A Single-Cell Atlas of the Human Healthy Airways.**
+
+Am J Respir Crit Care Med · [PMID 32726565](https://pubmed.ncbi.nlm.nih.gov/32726565/) · [DOI](https://doi.org/10.1164/rccm.201911-2199oc) · Abstract
+
+- Study · PMID-32726565 · [Cellular composition of airway samples](EVIDENCE.md#airway-cell-map)
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
 
 <a id="39399100"></a>
 ### Derfuss 2024 · 39399100
@@ -1049,6 +1117,16 @@ Diabetes · [PMID 22688339](https://pubmed.ncbi.nlm.nih.gov/22688339/) · [DOI](
 - Study · ULCER-PROSPECTIVE · [Baseline serum markers in people subsequently experiencing delayed healing](EVIDENCE.md#ulcer-before)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Aged · Middle Aged
+
+<a id="35549406"></a>
+### Domínguez Conde 2022 · 35549406
+
+**Cross-tissue immune cell analysis reveals tissue-specific features in humans.**
+
+Science · [PMID 35549406](https://pubmed.ncbi.nlm.nih.gov/35549406/) · [DOI](https://doi.org/10.1126/science.abl5197) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/) · Article results and figures
+
+- Study · PMID-35549406 · [Distribution of antibody-secreting cell populations](EVIDENCE.md#plasma-geography)
+- Participant groups · Adults (study description)
 
 <a id="16421365"></a>
 ### Donaldson 2006 · 16421365
@@ -1601,6 +1679,20 @@ Arthritis Rheum · [PMID 20506353](https://pubmed.ncbi.nlm.nih.gov/20506353/) ·
 - Reported setting · France
 - PubMed age headings · Middle Aged
 
+<a id="38848342"></a>
+### Gray 2024 · 38848342
+
+**Human γδ T cells in diverse tissues exhibit site-specific maturation dynamics across the life span.**
+
+Sci Immunol · [PMID 38848342](https://pubmed.ncbi.nlm.nih.gov/38848342/) · [DOI](https://doi.org/10.1126/sciimmunol.adn3954) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11425769/) · Article results and figures
+
+> Catalog note · The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis.
+
+- Study · PMID-38848342 · [Gamma delta T-cell frequency by childhood age and site](EVIDENCE.md#childhood-lineage)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults, Older adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Child · Child, Preschool · Infant · Infant, Newborn · Young Adult
+
 <a id="42525896"></a>
 ### Grupp 2026 · 42525896
 
@@ -1684,6 +1776,17 @@ J Clin Invest · [PMID 15776111](https://pubmed.ncbi.nlm.nih.gov/15776111/) · [
 - Study · PMID-15776111 · [Thymic enlargement and reconstitution of CD4 populations](EVIDENCE.md#adult-thymus-markers)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Aged · Middle Aged
+
+<a id="26187412"></a>
+### Halliley 2015 · 26187412
+
+**Long-Lived Plasma Cells Are Contained within the CD19(-)CD38(hi)CD138(+) Subset in Human Bone Marrow.**
+
+Immunity · [PMID 26187412](https://pubmed.ncbi.nlm.nih.gov/26187412/) · [DOI](https://doi.org/10.1016/j.immuni.2015.06.016) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4680845/) · Article results and figures
+
+- Study · PMID-26187412 · [Specific antibody-secreting cells in marrow](EVIDENCE.md#marrow-antigen) · [Repeated measles-specific secretion in one returning participant](EVIDENCE.md#marrow-repeat)
+- Participant groups · Adults, Older adults (study description)
+- PubMed age headings · Adult · Aged · Middle Aged · Young Adult
 
 <a id="22795876"></a>
 ### Haniffa 2012 · 22795876
@@ -1851,6 +1954,15 @@ Bone Marrow Transplant · [PMID 18587437](https://pubmed.ncbi.nlm.nih.gov/185874
 - Study · HERBERS-2008 · [Citrulline trajectory during intensive treatment](EVIDENCE.md#gut-citrulline) · [Bacteremia during fever after conditioning](EVIDENCE.md#gut-bloodstream)
 - PubMed age headings · Adult · Aged · Middle Aged
 
+<a id="37468586"></a>
+### Hickey 2023 · 37468586
+
+**Organization of the human intestine at single-cell resolution.**
+
+Nature · [PMID 37468586](https://pubmed.ncbi.nlm.nih.gov/37468586/) · [DOI](https://doi.org/10.1038/s41586-023-05915-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10356619/) · Article results and figures
+
+- Study · PMID-37468586 · [Secretory and absorptive cells across intestinal regions](EVIDENCE.md#bowel-epithelium) · [CD8 T-cell and dendritic-cell fractions by region](EVIDENCE.md#bowel-immune)
+
 <a id="42411720"></a>
 ### Hijano 2026 · 42411720
 
@@ -1893,6 +2005,16 @@ Elife · [PMID 34787567](https://pubmed.ncbi.nlm.nih.gov/34787567/) · [DOI](htt
 - Study · QIV-2018-NODE · [Lineages with measurable changes in antibody sequences over time](EVIDENCE.md#node-evolution)
 - Overlap identified with · QIV-2018-NODE
 - Participant groups · Adults (study description)
+
+<a id="15940147"></a>
+### Hoetzenecker 2005 · 15940147
+
+**Pimecrolimus leads to an apoptosis-induced depletion of T cells but not Langerhans cells in patients with atopic dermatitis.**
+
+J Allergy Clin Immunol · [PMID 15940147](https://pubmed.ncbi.nlm.nih.gov/15940147/) · [DOI](https://doi.org/10.1016/j.jaci.2005.02.011) · Abstract
+
+- Study · PMID-15940147 · [Langerhans cells and inflammatory cells during assigned treatment](EVIDENCE.md#epidermal-trial)
+- PubMed age headings · Adolescent · Adult · Middle Aged
 
 <a id="15541451"></a>
 ### Hoffman 2004 · 15541451
@@ -1957,6 +2079,17 @@ Int J Rheum Dis · [PMID 26692544](https://pubmed.ncbi.nlm.nih.gov/26692544/) ·
 Dig Liver Dis · [PMID 42897030](https://pubmed.ncbi.nlm.nih.gov/42897030/) · [DOI](https://doi.org/10.1016/j.dld.2026.10.007) · [Reviewed copy](https://www.dldjournalonline.com/article/S1590-8658%2826%2900988-6/fulltext) · Prior indexed extraction
 
 - Study · Huang J 2026 cohort · [Incident clinical C. difficile infection](EVIDENCE.md#p02-p1) · [Positive C. difficile nucleic acid test regardless of symptoms](EVIDENCE.md#uc-detection)
+
+<a id="31959757"></a>
+### Huhn 2020 · 31959757
+
+**Distinctive phenotypes and functions of innate lymphoid cells in human decidua during early pregnancy.**
+
+Nat Commun · [PMID 31959757](https://pubmed.ncbi.nlm.nih.gov/31959757/) · [DOI](https://doi.org/10.1038/s41467-019-14123-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6971012/) · Article results and figures
+
+- Study · PMID-31959757 · [Protein profiles of blood and decidual innate lymphoid cells](EVIDENCE.md#decidua-pairs)
+- Participant groups · Pregnancy or postpartum (study description)
+- PubMed age headings · Pregnancy
 
 <a id="30593798"></a>
 ### Høydahl 2019 · 30593798
@@ -2226,6 +2359,17 @@ Intensive Care Med · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/)
 Endocr Metab Immune Disord Drug Targets · [PMID 35135457](https://pubmed.ncbi.nlm.nih.gov/35135457/) · [DOI](https://doi.org/10.2174/1871530322666220208111837) · Abstract
 
 - Study · PMID-35135457 · [Proportion meeting the study definition of inadequate antibody response](EVIDENCE.md#siga-response) · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history)
+
+<a id="33538775"></a>
+### Kibler 2021 · 33538775
+
+**Systematic memory B cell archiving and random display shape the human splenic marginal zone throughout life.**
+
+J Exp Med · [PMID 33538775](https://pubmed.ncbi.nlm.nih.gov/33538775/) · [DOI](https://doi.org/10.1084/jem.20201952) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7868796/) · Article results and figures
+
+- Study · PMID-33538775 · [Marginal zone and class-switched B cells during development](EVIDENCE.md#spleen-switch) · [B-cell proliferation according to tissue and subset](EVIDENCE.md#spleen-division)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults, Older adults (study description)
+- PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Middle Aged · Child · Child, Preschool · Infant · Infant, Newborn · Young Adult
 
 <a id="7475659"></a>
 ### Kiecolt-Glaser 1995 · 7475659
@@ -2604,6 +2748,18 @@ J Clin Immunol · [PMID 22289994](https://pubmed.ncbi.nlm.nih.gov/22289994/) · 
 - Participant groups · Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Adult · Young Adult
 
+<a id="39729995"></a>
+### Liu 2025 · 39729995
+
+**Spatiotemporal single-cell roadmap of human skin wound healing.**
+
+Cell Stem Cell · [PMID 39729995](https://pubmed.ncbi.nlm.nih.gov/39729995/) · [DOI](https://doi.org/10.1016/j.stem.2024.11.013) · Article result excerpt
+
+> Catalog note · The acute series is described in the human wound sample section and GEO GSE241124. The publication also includes comparisons with other wound populations and experimental models. Only the acute human series is represented here.
+
+- Study · PMID-39729995 · [Cellular states at the wound margin over time](EVIDENCE.md#human-wound-map)
+- Reported setting · Sweden
+
 <a id="29346149"></a>
 ### Lockmann 2018 · 29346149
 
@@ -2887,6 +3043,17 @@ JAMA · [PMID 40601334](https://pubmed.ncbi.nlm.nih.gov/40601334/) · [DOI](http
 - Reported setting · Multi-country
 - Registered studies · [NCT04193189](#reg-nct04193189)
 
+<a id="38301653"></a>
+### Massoni-Badosa 2024 · 38301653
+
+**An atlas of cells in the human tonsil.**
+
+Immunity · [PMID 38301653](https://pubmed.ncbi.nlm.nih.gov/38301653/) · [DOI](https://doi.org/10.1016/j.immuni.2024.01.006) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10869140/) · Article results and figures
+
+- Study · PMID-38301653 · [Follicular helper T-cell states in tonsil](EVIDENCE.md#tonsil-border)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
+- PubMed age headings · Adult
+
 <a id="29385370"></a>
 ### Maude 2018 · 29385370
 
@@ -3008,6 +3175,20 @@ Arthritis Rheumatol · [PMID 31131994](https://pubmed.ncbi.nlm.nih.gov/31131994/
 
 - Study · LEEDS-RTX · [Serious infection events per 100 person-years](EVIDENCE.md#rheum-igg) · [Post-vaccination response in the small tested subset](EVIDENCE.md#rheum-challenge)
 - PubMed age headings · Adult · Aged · Middle Aged
+
+<a id="nct00120523"></a>
+### MEDA Pharma GmbH &amp; Co. KG · NCT00120523
+
+**PETITE · Five years of follow-up for infantile atopic dermatitis**
+
+ClinicalTrials.gov · [NCT00120523](https://clinicaltrials.gov/study/NCT00120523?tab=results) · Registry results
+
+> Catalog note · The registry lists children affected by each event. A separate appraisal (PMID 28868633) discusses event comparisons in this same trial. A child may contribute more than one event. The immunology subset is smaller than the safety population.
+
+- Study · NCT00120523 · [Tetanus antibody positivity at year five](EVIDENCE.md#petite-tetanus) · [Eczema infected during five years](EVIDENCE.md#petite-eczema) · [Impetigo during five years](EVIDENCE.md#petite-impetigo) · [Nasopharyngitis during five years](EVIDENCE.md#petite-nose)
+- Participant groups · Infants and toddlers (registry baseline)
+- Reported setting · 28 enrollment regions
+- Registered studies · [NCT00120523](#reg-nct00120523)
 
 <a id="32102951"></a>
 ### Meghji 2020 · 32102951
@@ -3281,6 +3462,18 @@ Diabet Med · [PMID 29083500](https://pubmed.ncbi.nlm.nih.gov/29083500/) · [DOI
 - Reported setting · United Kingdom
 - PubMed age headings · Aged · Middle Aged
 
+<a id="20442853"></a>
+### Nguyen 2010 · 20442853
+
+**Acquisition of adult-like TLR4 and TLR9 responses during the first year of life.**
+
+PLoS One · [PMID 20442853](https://pubmed.ncbi.nlm.nih.gov/20442853/) · [DOI](https://doi.org/10.1371/journal.pone.0010407) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2861003/) · Article results and figures
+
+- Study · PMID-20442853 · [Induced surface HLA-DR on three blood cell populations](EVIDENCE.md#neonatal-display)
+- Participant groups · Infants and toddlers, Adults (study description)
+- Reported setting · Belgium
+- PubMed age headings · Adult · Child · Infant
+
 <a id="36976651"></a>
 ### Nichols 2023 · 36976651
 
@@ -3328,6 +3521,16 @@ Am J Epidemiol · [PMID 23059788](https://pubmed.ncbi.nlm.nih.gov/23059788/) · 
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · Kenya
 - PubMed age headings · Child, Preschool · Infant · Infant, Newborn
+
+<a id="39803386"></a>
+### Oka 2025 · 39803386
+
+**Langerhans Cells Directly Interact with Resident T Cells in the Human Epidermis.**
+
+JID Innov · [PMID 39803386](https://pubmed.ncbi.nlm.nih.gov/39803386/) · [DOI](https://doi.org/10.1016/j.xjidi.2024.100324) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11720605/) · Article and tables
+
+- Study · PMID-39803386 · [Class II and CD86 expression by Langerhans cells](EVIDENCE.md#epidermal-contact)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
 
 <a id="17374134"></a>
 ### Okamoto 2007 · 17374134
@@ -4196,6 +4399,15 @@ Blood Adv · [PMID 39047210](https://pubmed.ncbi.nlm.nih.gov/39047210/) · [DOI]
 - Reported setting · Switzerland
 - PubMed age headings · Adult · Aged · Middle Aged · Young Adult
 
+<a id="22560445"></a>
+### Seneschal 2012 · 22560445
+
+**Human epidermal Langerhans cells maintain immune homeostasis in skin by activating skin resident regulatory T cells.**
+
+Immunity · [PMID 22560445](https://pubmed.ncbi.nlm.nih.gov/22560445/) · [DOI](https://doi.org/10.1016/j.immuni.2012.03.018) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3716276/) · Article results and figures
+
+- Study · PMID-22560445 · [Identity of resident T cells that divided](EVIDENCE.md#epidermal-division)
+
 <a id="nct01964989"></a>
 ### Seqirus · NCT01964989
 
@@ -4254,6 +4466,21 @@ Eur J Clin Invest · [PMID 15948899](https://pubmed.ncbi.nlm.nih.gov/15948899/) 
 - Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged
 
+<a id="25802354"></a>
+### Sigurgeirsson 2015 · 25802354
+
+**Safety and efficacy of pimecrolimus in atopic dermatitis: a 5-year randomized trial.**
+
+Pediatrics · [PMID 25802354](https://pubmed.ncbi.nlm.nih.gov/25802354/) · [DOI](https://doi.org/10.1542/peds.2014-1990) · Abstract
+
+> Catalog note · Primary report for the same trial as the posted registry results. Its overall safety summary covers more events than the individual registry rows.
+
+- Study · NCT00120523 · [Days with topical corticosteroid use](EVIDENCE.md#petite-coexposure)
+- Participant groups · Infants and toddlers (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Child, Preschool · Infant
+- Registered studies · [NCT00120523](#reg-nct00120523)
+
 <a id="34526357"></a>
 ### Simard 2021 · 34526357
 
@@ -4264,6 +4491,16 @@ Lupus Sci Med · [PMID 34526357](https://pubmed.ncbi.nlm.nih.gov/34526357/) · [
 - Study · PMID-34526357 · [Hospitalization for infection during follow-up](EVIDENCE.md#lupus-admission) · [Recurrent serious infection](EVIDENCE.md#lupus-recurrence) · [First admission for serious infection](EVIDENCE.md#lupus-adjustment)
 - Participant groups · Adults (study description)
 - Reported setting · Sweden
+
+<a id="15932386"></a>
+### Simon 2005 · 15932386
+
+**Inflammatory cell numbers and cytokine expression in atopic dermatitis after topical pimecrolimus treatment.**
+
+Allergy · [PMID 15932386](https://pubmed.ncbi.nlm.nih.gov/15932386/) · [DOI](https://doi.org/10.1111/j.1398-9995.2005.00798.x) · Abstract
+
+- Study · PMID-15932386 · [Epidermal CD1a-positive dendritic cells](EVIDENCE.md#epidermal-stain)
+- PubMed age headings · Adolescent · Adult · Aged · Middle Aged
 
 <a id="37315812"></a>
 ### Simpson 2023 · 37315812
@@ -4316,6 +4553,21 @@ J Clin Immunol · [PMID 33206257](https://pubmed.ncbi.nlm.nih.gov/33206257/) · 
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Netherlands
 - PubMed age headings · Child · Middle Aged
+
+<a id="34597920"></a>
+### Smolen 2021 · 34597920
+
+**Ontogeny of plasma cytokine and chemokine concentrations across the first week of human life.**
+
+Cytokine · [PMID 34597920](https://pubmed.ncbi.nlm.nih.gov/34597920/) · [DOI](https://doi.org/10.1016/j.cyto.2021.155704) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8665647/) · Article results and figures
+
+> Catalog note · The article describes the Gambian cohort. The study registration also covers Papua New Guinea. The age range on the registration concerns enrollment.
+
+- Study · NCT03246230 · [Plasma cytokines over the first week](EVIDENCE.md#neonatal-plasma)
+- Participant groups · Infants and toddlers (study description)
+- Reported setting · The Gambia
+- PubMed age headings · Infant, Newborn
+- Registered studies · [NCT03246230](#reg-nct03246230)
 
 <a id="17083009"></a>
 ### Snape 2006 · 17083009
@@ -4423,6 +4675,18 @@ J Allergy Clin Immunol · [PMID 33592205](https://pubmed.ncbi.nlm.nih.gov/335922
 - PubMed age headings · Child, Preschool · Infant
 - Registered studies · [NCT00329784](#reg-nct00329784)
 
+<a id="22460071"></a>
+### Sumino 2012 · 22460071
+
+**Antiviral IFN-γ responses of monocytes at birth predict respiratory tract illness in the first year of life.**
+
+J Allergy Clin Immunol · [PMID 22460071](https://pubmed.ncbi.nlm.nih.gov/22460071/) · [DOI](https://doi.org/10.1016/j.jaci.2012.02.033) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3340511/) · Article results and figures
+
+- Study · URECA-STLOUIS · [Interferon-γ RNA response in cord blood cells](EVIDENCE.md#ureca-transcript) · [Number of reported upper respiratory illnesses in the first year](EVIDENCE.md#ureca-colds) · [Respiratory virus detected at illness and routine visits](EVIDENCE.md#ureca-visits)
+- Participant groups · Infants and toddlers (study description)
+- Reported setting · United States
+- PubMed age headings · Pregnancy · Adolescent · Adult · Child · Infant · Infant, Newborn · Young Adult
+
 <a id="11595993"></a>
 ### Sung 2001 · 11595993
 
@@ -4433,6 +4697,16 @@ Clin Infect Dis · [PMID 11595993](https://pubmed.ncbi.nlm.nih.gov/11595993/) ·
 - Study · PMID-11595993 · [Identified infection at onset and significant illness during therapy](EVIDENCE.md#hlh-timing) · [Fatal invasive infection among deaths](EVIDENCE.md#hlh-fatal)
 - Participant groups · Children and adolescents (study description)
 - PubMed age headings · Child · Child, Preschool · Infant · Infant, Newborn
+
+<a id="35549310"></a>
+### Suo 2022 · 35549310
+
+**Mapping the developing human immune system across organs.**
+
+Science · [PMID 35549310](https://pubmed.ncbi.nlm.nih.gov/35549310/) · [DOI](https://doi.org/10.1126/science.abo0510) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7612819/) · Article results and figures
+
+- Study · PMID-35549310 · [Relative abundance of myeloid progenitors](EVIDENCE.md#prenatal-supply)
+- Participant groups · Prenatal tissue (study description)
 
 <a id="21892006"></a>
 ### Surquin 2011 · 21892006
@@ -4498,6 +4772,19 @@ Arthritis Res Ther · [PMID 17425783](https://pubmed.ncbi.nlm.nih.gov/17425783/)
 Allergy · [PMID 36385701](https://pubmed.ncbi.nlm.nih.gov/36385701/) · [DOI](https://doi.org/10.1111/all.15585) · Abstract
 
 - Study · PMID-36385701 · [Skin mast cells, circulating tryptase and loss of an inducible skin response](EVIDENCE.md#mast-inducible)
+
+<a id="26657141"></a>
+### Thome 2016 · 26657141
+
+**Early-life compartmentalization of human T cell differentiation and regulatory function in mucosal and lymphoid tissues.**
+
+Nat Med · [PMID 26657141](https://pubmed.ncbi.nlm.nih.gov/26657141/) · [DOI](https://doi.org/10.1038/nm.4008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4703455/) · Article results and figures
+
+> Catalog note · The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis.
+
+- Study · PMID-26657141 · [Memory T-cell fractions across early-life tissues](EVIDENCE.md#infant-memory-sites) · [Marker-defined regulatory cells as a fraction of CD4 cells](EVIDENCE.md#infant-treg-sites) · [Cytokine response in cell mixtures from lymphoid tissue](EVIDENCE.md#infant-treg-activity)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- PubMed age headings · Adolescent · Adult · Middle Aged · Infant · Young Adult
 
 <a id="16221232"></a>
 ### Tong 2005 · 16221232
@@ -4759,6 +5046,17 @@ Lancet · [PMID 21571150](https://pubmed.ncbi.nlm.nih.gov/21571150/) · [DOI](ht
 - PubMed age headings · Infant
 - Registered studies · [NCT00006400](#reg-nct00006400)
 
+<a id="24352044"></a>
+### Wang 2014 · 24352044
+
+**A three-dimensional atlas of human dermal leukocytes, lymphatics, and blood vessels.**
+
+J Invest Dermatol · [PMID 24352044](https://pubmed.ncbi.nlm.nih.gov/24352044/) · [DOI](https://doi.org/10.1038/jid.2013.481) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3961477/) · Article results and figures
+
+- Study · PMID-24352044 · [Position of dendritic cells and T cells by depth](EVIDENCE.md#dermal-depth) · [Dendritic cells inside lymphatic channels in a tissue assay](EVIDENCE.md#dermal-lymphatic)
+- Participant groups · Adults, Older adults (study description)
+- PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Young Adult
+
 <a id="30546965"></a>
 ### Wang 2019 · 30546965
 
@@ -4883,6 +5181,17 @@ Gut · [PMID 24763133](https://pubmed.ncbi.nlm.nih.gov/24763133/) · [DOI](https
 - PubMed age headings · Adult · Young Adult
 - Registered studies · [NCT01981616](#reg-nct01981616)
 
+<a id="39567784"></a>
+### Yayon 2024 · 39567784
+
+**A spatial human thymus cell atlas mapped to a continuous tissue axis.**
+
+Nature · [PMID 39567784](https://pubmed.ncbi.nlm.nih.gov/39567784/) · [DOI](https://doi.org/10.1038/s41586-024-07944-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11578893/) · Article results and figures
+
+- Study · PMID-39567784 · [Distribution of immature CD4 and CD8 lineage cells](EVIDENCE.md#thymus-lineages) · [Distribution of epithelial states in cortex and medulla](EVIDENCE.md#thymus-epithelium)
+- Participant groups · Prenatal tissue, Infants and toddlers, Children and adolescents (study description)
+- PubMed age headings · Infant, Newborn
+
 <a id="18799552"></a>
 ### Zaman 2008 · 18799552
 
@@ -4981,6 +5290,13 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · United States
 - Linked reports · [19828532](#19828532)
+
+<a id="reg-nct00120523"></a>
+### [NCT00120523](https://clinicaltrials.gov/study/NCT00120523) · 5-Year Safety Study of Pimecrolimus Cream 1% in Infants 3 - 12 Months of Age With Mild to Moderate Atopic Dermatitis
+
+- Age eligibility · 3 Months – 12 Months
+- Registry location summary · Multi-country
+- Linked reports · [25802354](#25802354) · [NCT00120523](#nct00120523)
 
 <a id="reg-nct00142389"></a>
 ### [NCT00142389](https://clinicaltrials.gov/study/NCT00142389) · Mother's Gift Project
@@ -5501,6 +5817,13 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · Spain
 - Linked reports · [34228099](#34228099)
+
+<a id="reg-nct03246230"></a>
+### [NCT03246230](https://clinicaltrials.gov/study/NCT03246230) · Systems Biology to Identify Biomarkers of Neonatal Vaccine Immunogenicity
+
+- Age eligibility · 0 Days – 1 Day
+- Registry location summary · Multi-country
+- Linked reports · [34597920](#34597920)
 
 <a id="reg-nct03296423"></a>
 ### [NCT03296423](https://clinicaltrials.gov/study/NCT03296423) · Bacillus Calmette-guérin Vaccination to Prevent Infections of the Elderly

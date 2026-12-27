@@ -2,23 +2,23 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Offline edition](index.html)
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-139 questions across 12 families · 707 observations · 421 source records · 721 terms
+141 questions across 12 families · 750 observations · 448 source records · 772 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 421 source records, 186 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 448 source records, 192 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
 | [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
-| [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) |
+| [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
-| [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) |
+| [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
@@ -48,6 +48,14 @@ Keep distinct — cell production, survival, movement and measured abundance.
 ### When does a higher count mean recovery?
 
 A blood sample is a snapshot. New cells enter the circulation, existing cells divide, and cells leave for tissues or die. Each process can change the count. The studies below distinguish the size of that change from its clinical meaning.
+
+**Where blood cells develop**
+
+In prenatal tissue, the share of myeloid progenitors fell in liver and rose in marrow across developmental ages. In adult femoral marrow, early blood-forming cells and cells entering myeloid development occupied different neighborhoods. Both studies locate precursors. Neither counted mature cells entering blood.
+
+Read the comparisons · [Relative abundance of myeloid progenitors](EVIDENCE.md#prenatal-supply) · [Position of progenitors within adult bone marrow](EVIDENCE.md#femur-map)
+
+Tissue guide · [Liver and bone marrow](TISSUES.md#f01)
 
 **One trial, two outcomes**
 
@@ -95,6 +103,8 @@ Evidence · [Median blood neutrophil count](EVIDENCE.md#p01-h2) · [Directed cel
 **PATHOGEN** — The same randomized trial recorded fewer infection-related events with filgrastim. Its definition included fever. A longer registry study asked about death from sepsis in congenital disease.
 
 Evidence · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · [Sepsis death by response subgroup](EVIDENCE.md#p01-p6)
+
+Supporting context · [Relative abundance of myeloid progenitors](EVIDENCE.md#prenatal-supply) · [Position of progenitors within adult bone marrow](EVIDENCE.md#femur-map)
 
 Shared study labels · DALE1993-SCN-RCT
 
@@ -167,6 +177,8 @@ Evidence · [Daily time above the neutrophil threshold](EVIDENCE.md#whim-count) 
 
 Evidence · [Annualized infection rate](EVIDENCE.md#whim-episodes) · [Total infection score](EVIDENCE.md#whim-score)
 
+Supporting context · [Position of progenitors within adult bone marrow](EVIDENCE.md#femur-map)
+
 Shared study labels · NCT03995108
 
 **Shared trial** — Cell availability can change through movement out of marrow. Comparing a rate with a severity-weighted score also shows how the definition of illness changes the answer.
@@ -217,7 +229,7 @@ Evidence · [CD4 recovery following transplantation](EVIDENCE.md#scid-rebuild) �
 
 Evidence · [Survival according to infection status at transplantation](EVIDENCE.md#scid-survival)
 
-Supporting context · [Identification of severe combined immunodeficiency at birth](EVIDENCE.md#trec-screen) · [Receptor repertoire breadth and survival without repeat transplant](EVIDENCE.md#scid-diversity)
+Supporting context · [Identification of severe combined immunodeficiency at birth](EVIDENCE.md#trec-screen) · [Receptor repertoire breadth and survival without repeat transplant](EVIDENCE.md#scid-diversity) · [Distribution of immature CD4 and CD8 lineage cells](EVIDENCE.md#thymus-lineages)
 
 Shared study labels · NCT01186913
 
@@ -320,6 +332,14 @@ Keep distinct — physical integrity, local secretions, colonization and disease
 
 An epithelial surface separates tissues from the outside world. Water movement, secretions, mechanical transport and local antibodies contribute different information. A symptom, a change in microbial abundance and an adjudicated illness can each tell a different story about that surface.
 
+**What a surface sample contains**
+
+In the same bowel series, the researchers counted goblet cells among epithelial cells and CD8 T cells among immune cells. Those fractions have different denominators. The airway study instead reported the mix of cells recovered across 35 locations in ten people. A functional test asks another question about the surface.
+
+Read the comparisons · [Secretory and absorptive cells across intestinal regions](EVIDENCE.md#bowel-epithelium) · [CD8 T-cell and dendritic-cell fractions by region](EVIDENCE.md#bowel-immune) · [Cellular composition of airway samples](EVIDENCE.md#airway-cell-map)
+
+Tissue guide · [Bowel and airways](TISSUES.md#f02)
+
 **Skin has several measurable properties**
 
 A dermatitis trial followed water loss and the amount of Staphylococcus aureus on skin. Separate clinical analyses counted non-herpetic skin infections. In young children the estimate for these infections differed from the estimate for infections of any kind. The latter interval included no difference. None of these contrasts isolates a single mediator.
@@ -392,7 +412,7 @@ Evidence · [One-hour mucus clearance](EVIDENCE.md#airway-transport)
 
 Evidence · [Respiratory viral detection on routine sampling](EVIDENCE.md#airway-swabs)
 
-Supporting context · [Proportion free of pulmonary exacerbation](EVIDENCE.md#airway-flare)
+Supporting context · [Proportion free of pulmonary exacerbation](EVIDENCE.md#airway-flare) · [Cellular composition of airway samples](EVIDENCE.md#airway-cell-map)
 
 **Separate studies** — The transport assay measures movement along an airway surface. Repeated swabs reveal detection, while flare criteria capture a change in clinical condition.
 
@@ -444,7 +464,7 @@ Evidence · [Pulmonary clearance findings during a diagnostic tracer test](EVIDE
 
 Evidence · [Initial categories based on respiratory microbiology and illness](EVIDENCE.md#pcd-baseline) · [Persistence or change of category](EVIDENCE.md#pcd-state) · [Pseudomonas aeruginosa detection and chronic infection during follow-up](EVIDENCE.md#pcd-ever) · [Samples reported positive for Pseudomonas aeruginosa](EVIDENCE.md#pcd-detections)
 
-Supporting context · [Respiratory exacerbations in confirmed ciliary disease](EVIDENCE.md#cilia-exacerbations) · [Exacerbation episodes, weeks with symptoms and contact with a clinician](EVIDENCE.md#pcd-care)
+Supporting context · [Respiratory exacerbations in confirmed ciliary disease](EVIDENCE.md#cilia-exacerbations) · [Exacerbation episodes, weeks with symptoms and contact with a clinician](EVIDENCE.md#pcd-care) · [Cellular composition of airway samples](EVIDENCE.md#airway-cell-map)
 
 **Separate studies** — These studies measure different parts of the clinical course. A test at referral describes transport. Repeated samples distinguish a single finding from persistence. A diary captures felt illness, including episodes that never prompted a visit.
 
@@ -571,6 +591,8 @@ Evidence · [Changes in urinary lactulose, mannitol and the paired ratio](EVIDEN
 
 Evidence · [At least one subsequent episode of diarrhea](EVIDENCE.md#zinc-recurrence) · [Frequency and duration of reported respiratory tract infection](EVIDENCE.md#zinc-respiratory)
 
+Supporting context · [Secretory and absorptive cells across intestinal regions](EVIDENCE.md#bowel-epithelium) · [CD8 T-cell and dendritic-cell fractions by region](EVIDENCE.md#bowel-immune)
+
 **Related observations** — A single permeability measure does not establish that the barrier has recovered. A later symptom history adds a clinical outcome, with different opportunities for misclassification.
 
 **Limits** — Both reports describe 190 children with persistent diarrhea in Bangladesh. Overlap is possible. The reports do not link an individual change in permeability to that child’s later illness. Follow-up was incomplete.
@@ -592,6 +614,14 @@ Keep distinct — presence of a sensor, evidence of recognition and the downstre
 ### Which part of a response has been measured?
 
 A change can be registered at a tissue surface, relayed through a receptor and expressed as secretion or altered cell behavior. The signal detected in blood may differ from the one at the site of the response. These studies separate those steps.
+
+**A changing baseline in the first week**
+
+In The Gambia, 608 infants supplied an initial blood sample and one later sample. Circulating proteins changed in different directions over the first week. A Belgian series compared surface responses in three cell populations. Agreement with the adult measurement at three months depended on which cell was counted.
+
+Read the comparisons · [Plasma cytokines over the first week](EVIDENCE.md#neonatal-plasma) · [Induced surface HLA-DR on three blood cell populations](EVIDENCE.md#neonatal-display)
+
+Tissue guide · [Cord blood and infant plasma](TISSUES.md#f03)
 
 **A local signal can be missed in blood**
 
@@ -829,6 +859,33 @@ Related questions · [Mast cells in chronic urticaria](#mast-cell-response) · [
 
 [Back to Sensing](#f03) · [All questions](ATLAS.md)
 
+<a id="neonatal-response"></a>
+### Signals in early infancy
+
+**Does an immune measurement at birth say the same thing as a measurement one month later?**
+
+**HOST** — Circulating cytokines changed within a week of birth. A separate study found differences between cell types in the timing of surface responses. The two follow-up cohorts measured induced RNA at birth and whole-blood responses at one month, respectively.
+
+Evidence · [Induced surface HLA-DR on three blood cell populations](EVIDENCE.md#neonatal-display) · [Interferon-γ RNA response in cord blood cells](EVIDENCE.md#ureca-transcript) · [Stimulated IL-10 response by later dermatitis status](EVIDENCE.md#neonatal-stimulus)
+
+**PATHOGEN** — An earlier RNA measurement correlated with the number of reported colds in one cohort. In another, 41 infants had symptomatic, laboratory-supported RSV illness. The investigators found no clear association with the blood measurements studied there.
+
+Evidence · [Number of reported upper respiratory illnesses in the first year](EVIDENCE.md#ureca-colds) · [Respiratory virus detected at illness and routine visits](EVIDENCE.md#ureca-visits) · [RSV lower respiratory illness with symptoms and a positive respiratory test](EVIDENCE.md#neonatal-rsv)
+
+Supporting context · [Plasma cytokines over the first week](EVIDENCE.md#neonatal-plasma)
+
+Shared study labels · PMID-22092594 · URECA-STLOUIS
+
+**Individual follow-up** — The first association concerns the frequency of a broad syndrome. The second cohort asked about a particular respiratory illness. An association with dermatitis in the same cohort helps distinguish the outcomes.
+
+**Limits** — The participants, ages, readouts and case definitions differ. Neither analysis estimates how changing an infant’s measurement would change clinical illness. Neither establishes an individual prediction rule.
+
+Dictionary · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) · [Circulating cytokine concentration](DICTIONARY.md#read.plasma-cytokine) · [Induced transcript response](DICTIONARY.md#read.induced-rna) · [Age series](DICTIONARY.md#design.age-series) · [Umbilical cord blood](DICTIONARY.md#site.cord) · [Symptomatic RSV lower respiratory infection in infancy](DICTIONARY.md#event.infant-lri)
+
+Related questions · [Blood responses in critical illness](#blood-responsiveness) · [Antigen display and recognition](#antigen-display) · [Passive antibody in infancy](#infant-antibody)
+
+[Back to Sensing](#f03) · [All questions](ATLAS.md)
+
 
 <a id="f04"></a>
 ## F04 · Coordination
@@ -840,6 +897,14 @@ Keep distinct — rna, secreted protein, recipient activity and movement between
 ### Where are the cells, and who received the signal?
 
 Immune cells can move between sites while a signal changes what cells already there are doing. A count locates cells at one time. Paired samples, measures of cell origin and measurements of the signal itself help distinguish movement from a change of state.
+
+**Where a cell sits and where it goes**
+
+In human skin, the location of dendritic cells relative to blood vessels varied with depth. The picture changed again when researchers examined lymphatic channels after tissue removal. In tonsils, expression patterns distinguished helper T cells assigned to different parts of a follicle. An inferred sequence of cell states is one way to interpret a tissue map.
+
+Read the comparisons · [Position of dendritic cells and T cells by depth](EVIDENCE.md#dermal-depth) · [Dendritic cells inside lymphatic channels in a tissue assay](EVIDENCE.md#dermal-lymphatic) · [Follicular helper T-cell states in tonsil](EVIDENCE.md#tonsil-border)
+
+Tissue guide · [Dermis, lymphatics and tonsil](TISSUES.md#f04)
 
 **A changing population in skin**
 
@@ -955,9 +1020,11 @@ Related questions · [Early inflammatory signals](#early-signals) · [Removal of
 
 **HOST** — Eotaxin exposure was followed by multiple cell types in skin. Neutrophil receptor detection and a cell response test gave different answers. A CCL5 study found different early kinetics despite similar late numbers.
 
-Evidence · [Cells appearing in skin after local chemokine exposure](EVIDENCE.md#skin-eotaxin) · [Neutrophil responsiveness in a separate cell test](EVIDENCE.md#skin-eotaxin-receptor) · [Time course of eosinophil accumulation](EVIDENCE.md#skin-ccl5)
+Evidence · [Cells appearing in skin after local chemokine exposure](EVIDENCE.md#skin-eotaxin) · [Neutrophil responsiveness in a separate cell test](EVIDENCE.md#skin-eotaxin-receptor) · [Time course of eosinophil accumulation](EVIDENCE.md#skin-ccl5) · [Dendritic cells inside lymphatic channels in a tissue assay](EVIDENCE.md#dermal-lymphatic)
 
 **PATHOGEN** — Neither human challenge measured subsequent infection. These experiments address recruitment at an exposed skin site.
+
+Supporting context · [Position of dendritic cells and T cells by depth](EVIDENCE.md#dermal-depth)
 
 **HOST only** — The intact tissue and the isolated response give different information about direct and indirect recruitment. Sampling time also changes the apparent contrast.
 
@@ -1032,6 +1099,8 @@ Evidence · [Remaining skin lymphocytes when circulating T cells were undetectab
 
 Evidence · [Serious infectious complications during observation](EVIDENCE.md#skin-series-infection)
 
+Supporting context · [Position of dendritic cells and T cells by depth](EVIDENCE.md#dermal-depth)
+
 Shared study labels · CLARK-CTCL
 
 **Shared cohort** — The paired compartments establish a discrepancy that blood alone would miss. Transplant chimerism gives additional evidence of persistence.
@@ -1057,6 +1126,8 @@ Evidence · [Share of mucosal CD4 and CD8 T cells expressing α4β7](EVIDENCE.md
 
 Evidence · [Incident clinical C. difficile infection](EVIDENCE.md#p02-p1)
 
+Supporting context · [CD8 T-cell and dendritic-cell fractions by region](EVIDENCE.md#bowel-immune)
+
 **Separate studies** — The studies distinguish a drug binding its target, the composition of a tissue and a clinical event. Changes in one cell population need not extend to its neighbors.
 
 **Limits** — Different cohorts contributed the tissue and clinical outcomes. Selection by response and use of percentages preclude a direct estimate of cell traffic.
@@ -1078,7 +1149,7 @@ Evidence · [Follicular helper cells recovered in needle biopsies](EVIDENCE.md#n
 
 **PATHOGEN** — Some participants had HIV. These particular studies contributed immune measurements and no follow-up of new infections for this question.
 
-Supporting context · [Relationship between the follicular stromal network and helper T cells](EVIDENCE.md#hiv-follicle) · [Regulatory cells within and outside germinal centers](EVIDENCE.md#tfr-location)
+Supporting context · [Relationship between the follicular stromal network and helper T cells](EVIDENCE.md#hiv-follicle) · [Regulatory cells within and outside germinal centers](EVIDENCE.md#tfr-location) · [Follicular helper T-cell states in tonsil](EVIDENCE.md#tonsil-border)
 
 **HOST only** — The physical location, the response of isolated cells and the change after immunization each answer part of the question. A blood count alone misses the tissue organization.
 
@@ -1152,6 +1223,14 @@ Keep distinct — abundance of machinery, displayed material and functional reco
 
 Cells can express presentation molecules, carry particular fragments of antigen and elicit a response in another cell. Each step needs its own evidence. Serum antibodies provide a later readout that also depends on events downstream of presentation.
 
+**What happens at a cell contact?**
+
+In breast skin from 30 women in the older group, Langerhans cells touching T cells more often showed high class II or detectable CD86. A separate study brought cells from the same donor together and identified the T cells that divided. The first study shows a location. The second adds a functional observation.
+
+Read the comparisons · [Class II and CD86 expression by Langerhans cells](EVIDENCE.md#epidermal-contact) · [Identity of resident T cells that divided](EVIDENCE.md#epidermal-division)
+
+Tissue guide · [Epidermis](TISSUES.md#f05)
+
 **From a molecule to recognition**
 
 Intestinal biopsies in celiac disease showed class II molecules on a subset of plasma cells. A more specific measurement detected a particular gluten peptide bound to HLA. In a separate study, enriched cell fractions differed in the T-cell response they elicited. The fraction with detectable machinery cannot substitute for either of the other results.
@@ -1193,13 +1272,13 @@ Start here · [Antigen display and recognition](#antigen-display) · Across fami
 
 **HOST** — In tissue from three people with untreated celiac disease, fractions enriched for dendritic cells elicited stronger T-cell responses than those enriched for macrophages. A separate study found B cells and plasma cells were the most abundant cells displaying the particular peptide–HLA complex it tested.
 
-Evidence · [Activation of gluten-reactive T cells](EVIDENCE.md#gut-activation) · [Circulating CD4 T cells recognizing selected gluten–HLA complexes](EVIDENCE.md#gluten-tetramer)
+Evidence · [Activation of gluten-reactive T cells](EVIDENCE.md#gut-activation) · [Circulating CD4 T cells recognizing selected gluten–HLA complexes](EVIDENCE.md#gluten-tetramer) · [Induced surface HLA-DR on three blood cell populations](EVIDENCE.md#neonatal-display)
 
 **PATHOGEN** — In a separate multicenter series of inherited MHC class II deficiency, 29 of 35 patients had a history of pneumonia. The history describes a syndrome across a selected group.
 
 Evidence · [History of pneumonia](EVIDENCE.md#mhc-pneumonia)
 
-Supporting context · [Detection of a specific gluten peptide–HLA complex](EVIDENCE.md#gut-display) · [MHC class II expression on intestinal plasma cells](EVIDENCE.md#gut-machinery)
+Supporting context · [Detection of a specific gluten peptide–HLA complex](EVIDENCE.md#gut-display) · [MHC class II expression on intestinal plasma cells](EVIDENCE.md#gut-machinery) · [CD8 T-cell and dendritic-cell fractions by region](EVIDENCE.md#bowel-immune)
 
 **Related observations** — The two gut findings can coexist. Expressing presentation machinery, carrying a specific peptide and activating another cell require different measurements.
 
@@ -1405,6 +1484,33 @@ Related questions · [From protein to T-cell recognition](#protein-processing) �
 
 [Back to Presentation](#f05) · [All questions](ATLAS.md)
 
+<a id="skin-presentation"></a>
+### Cell contact in the epidermis
+
+**What does retaining antigen-presenting cells in skin tell us about later infections?**
+
+**HOST** — Imaging associated cell contact with class II and CD86. In a cell assay, most dividing T cells were CD4 cells. Small treatment studies counted epidermal cells. The larger PETITE trial measured vaccine antibodies in a subset.
+
+Evidence · [Identity of resident T cells that divided](EVIDENCE.md#epidermal-division) · [Langerhans cells and inflammatory cells during assigned treatment](EVIDENCE.md#epidermal-trial) · [Epidermal CD1a-positive dendritic cells](EVIDENCE.md#epidermal-stain) · [Tetanus antibody positivity at year five](EVIDENCE.md#petite-tetanus)
+
+**PATHOGEN** — In PETITE, 89 of 1,205 versus 55 of 1,213 children had infected eczema listed as a nonserious event. The impetigo and nasopharyngitis rows use the same groups, so affected children may overlap.
+
+Evidence · [Eczema infected during five years](EVIDENCE.md#petite-eczema) · [Impetigo during five years](EVIDENCE.md#petite-impetigo) · [Nasopharyngitis during five years](EVIDENCE.md#petite-nose)
+
+Supporting context · [Class II and CD86 expression by Langerhans cells](EVIDENCE.md#epidermal-contact) · [Days with topical corticosteroid use](EVIDENCE.md#petite-coexposure)
+
+Shared study labels · NCT00120523
+
+**Shared trial** — Read the overall trial summary alongside individual event definitions. A count of affected children can conceal how often each child had an episode. A serum antibody result does not resolve the local explanation.
+
+**Limits** — The biopsy studies and PETITE involved different people. The shared trial links systemic antibody measurements with safety reporting at group level. It provides no individual pathway from epidermal cell retention to a diagnosis. Rescue treatment and incomplete follow-up complicate interpretation.
+
+Dictionary · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Langerhans cell](DICTIONARY.md#cell.langerhans) · [Epidermis](DICTIONARY.md#site.epidermis) · [CD86](DICTIONARY.md#mol.cd86) · [Topical pimecrolimus](DICTIONARY.md#pt.pimecrolimus) · [Eczema infected](DICTIONARY.md#event.eczema-infected)
+
+Related questions · [Antigen display and recognition](#antigen-display) · [Costimulation and downstream response](#costimulation) · [Persistence in skin](#resident-cells) · [Skin permeability](#skin-barrier)
+
+[Back to Presentation](#f05) · [All questions](ATLAS.md)
+
 
 <a id="f06"></a>
 ## F06 · Selection
@@ -1416,6 +1522,14 @@ Keep distinct — relative frequency, absolute expansion, lineage and specificit
 ### Which cells account for a response?
 
 A response can grow through expansion of a few lineages or participation by many. A receptor sequence helps trace related cells across samples. Its frequency, the number of participating cells and the function of a later descendant answer different questions.
+
+**Selection takes place in a particular region**
+
+The developing thymus contains distinct supporting cells in the cortex and medulla. Immature CD4 and CD8 lineage cells differed in how early their profiles appeared in the medulla. In spleen, investigators could identify a marginal zone B-cell population in infancy, even though class-switched cells remained sparse.
+
+Read the comparisons · [Distribution of epithelial states in cortex and medulla](EVIDENCE.md#thymus-epithelium) · [Distribution of immature CD4 and CD8 lineage cells](EVIDENCE.md#thymus-lineages) · [Marginal zone and class-switched B cells during development](EVIDENCE.md#spleen-switch)
+
+Tissue guide · [Thymus and splenic follicles](TISSUES.md#f06)
 
 **Blood captures part of selection**
 
@@ -1462,6 +1576,8 @@ Evidence · [CD38 signal on germinal center follicular helper T cells](EVIDENCE.
 
 **PATHOGEN** — No infection follow-up in these records links a sampled clone or the duration of a node response to later illness.
 
+Supporting context · [Follicular helper T-cell states in tonsil](EVIDENCE.md#tonsil-border)
+
 **HOST only** — An early blood sample captured only part of the node response. A highlighted lineage showed stronger binding later, while the wider comparison across 13 lineages found no clear overall change.
 
 **Limits** — The two influenza B-cell reports extend one cohort of eight volunteers. Seven provided analyzable node samples, three contributed to the overlap comparison and two to the longer lineage analysis.
@@ -1504,13 +1620,13 @@ Related questions · [Selection in a lymph node](#b-cell-selection) · [Recall a
 
 **HOST** — Investigators separated total memory cells from those with a switched antibody class. A diagnostic immunization tested a later response, and sequencing assessed changes among the cells that had switched.
 
-Evidence · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test)
+Evidence · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test) · [B-cell proliferation according to tissue and subset](EVIDENCE.md#spleen-division)
 
 **PATHOGEN** — A Chinese CD40 ligand series recorded respiratory and severe illness. A separate international series described Pneumocystis at presentation and parasite detection in patients with and without liver involvement.
 
 Evidence · [Presenting respiratory infection and severe infection history](EVIDENCE.md#cd40-history) · [Pneumocystis as a presenting feature](EVIDENCE.md#xhigm-pneumocystis) · [Recorded identification of Cryptosporidium](EVIDENCE.md#xhigm-parasite)
 
-Supporting context · [Memory phenotype in activation-induced deaminase deficiency](EVIDENCE.md#switch-phenotype) · [Class-switched antibody sequences and selection for binding](EVIDENCE.md#switch-transcripts) · [Memory B-cell distribution](EVIDENCE.md#cd40-memory)
+Supporting context · [Memory phenotype in activation-induced deaminase deficiency](EVIDENCE.md#switch-phenotype) · [Class-switched antibody sequences and selection for binding](EVIDENCE.md#switch-transcripts) · [Memory B-cell distribution](EVIDENCE.md#cd40-memory) · [Marginal zone and class-switched B cells during development](EVIDENCE.md#spleen-switch)
 
 **Separate studies** — The antibody pattern describes a component of immune function. CD40 ligand also participates in other interactions, so infection histories cannot be assigned to antibody class alone.
 
@@ -1534,6 +1650,8 @@ Evidence · [Changes in circulating T cells and B cells](EVIDENCE.md#infant-thym
 **PATHOGEN** — One series described more infection-related admissions. In a later cohort the crude comparison for multiple infections weakened after accounting for surgical era and bypass duration.
 
 Evidence · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission) · [Patients with multiple recorded infections](EVIDENCE.md#neonate-thymus-illness)
+
+Supporting context · [Distribution of immature CD4 and CD8 lineage cells](EVIDENCE.md#thymus-lineages) · [Distribution of epithelial states in cortex and medulla](EVIDENCE.md#thymus-epithelium)
 
 Shared study labels · PMID-23312343 · PMID-42999988
 
@@ -1559,6 +1677,8 @@ Evidence · [Early responding clones also found in the memory sample](EVIDENCE.m
 **PATHOGEN** — In the influenza study, the earlier response was associated with symptom scores among infected adults. The studies tracking clones after vaccination did not measure clinical protection for those clones.
 
 Evidence · [Association of an earlier CD8 response with symptoms during subsequent influenza](EVIDENCE.md#pandemic-illness)
+
+Supporting context · [Memory T-cell fractions across early-life tissues](EVIDENCE.md#infant-memory-sites) · [Anatomic distribution of T-cell memory in childhood](EVIDENCE.md#childhood-memory) · [Gamma delta T-cell frequency by childhood age and site](EVIDENCE.md#childhood-lineage)
 
 Shared study labels · UK-PANDEMIC-T-CELLS
 
@@ -1634,6 +1754,14 @@ Keep distinct — binding, deposition, uptake and completed clearance.
 
 Circulating proteins can coat particles or dying cells. Other cells can then take them up. Removal from blood, retention by an organ and the fate of material after uptake are separate steps. Paired measurements reveal where an apparent explanation is incomplete.
 
+**Whose receptor is being measured?**
+
+Macrophages from four tissues had more CD16 staining than macrophages derived from circulating monocytes. In liver sections, another IgG receptor was also visible on cells outside the Kupffer cell population. A study following labeled complexes through blood and organs asks a different question about where the material goes.
+
+Read the comparisons · [Macrophage IgG receptor profile by organ](EVIDENCE.md#macrophage-sites) · [Hepatic IgG receptor staining outside macrophages](EVIDENCE.md#liver-signal) · [Initial half-time of circulating model immune complexes](EVIDENCE.md#complex-blood) · [Liver signal retained relative to the peak](EVIDENCE.md#complex-liver)
+
+Tissue guide · [Spleen, liver, marrow and lung](TISSUES.md#f07)
+
 **The fluid around a cell matters**
 
 One lupus study found little difference in uptake by macrophage origin but lower uptake in patient serum. Another detected less uptake by patient-derived cells in a serum-free comparison. These results leave room for contributions from both the surrounding fluid and the cells. The selected patients and assays differed.
@@ -1704,6 +1832,8 @@ Evidence · [Initial half-time of circulating model immune complexes](EVIDENCE.m
 
 Evidence · [Hospitalization for infection during follow-up](EVIDENCE.md#lupus-admission) · [Recurrent serious infection](EVIDENCE.md#lupus-recurrence)
 
+Supporting context · [Macrophage IgG receptor profile by organ](EVIDENCE.md#macrophage-sites) · [Hepatic IgG receptor staining outside macrophages](EVIDENCE.md#liver-signal)
+
 **Related observations** — A blood curve describes disappearance from one compartment. Organ imaging adds a second observation about where the tracer goes and how long it stays.
 
 **Limits** — The tracer preparations differ. Early clearance estimates are not interchangeable, and retention cannot establish final degradation. The clinical records cannot attribute an event to this process.
@@ -1726,6 +1856,8 @@ Evidence · [Deposition of a complement fragment on dying neutrophils](EVIDENCE.
 **PATHOGEN** — The international survey of C1q deficiency described both overlapping and separate histories of lupus and infection.
 
 Evidence · [Infection histories with or without lupus](EVIDENCE.md#c1q-history)
+
+Supporting context · [Macrophage IgG receptor profile by organ](EVIDENCE.md#macrophage-sites)
 
 **Separate studies** — A marker attached to a dying cell, its ingestion and the clinical presentation of a person with complement deficiency describe three distinct levels.
 
@@ -1790,13 +1922,13 @@ Related questions · [Immune complex handling](#complex-clearance) · [Coating a
 
 **HOST** — Spleen volume poorly distinguished scan categories. Red cell inclusions tracked impaired uptake. The randomized comparison left a wide interval around worsening of the primary scan measure.
 
-Evidence · [Worsening of qualitative splenic tracer uptake](EVIDENCE.md#baby-change)
+Evidence · [Worsening of qualitative splenic tracer uptake](EVIDENCE.md#baby-change) · [B-cell proliferation according to tissue and subset](EVIDENCE.md#spleen-division)
 
 **PATHOGEN** — Sepsis or bacteremia episodes were infrequent in both groups. The clinical counts refer to the trial population, while the primary scan comparison required paired images.
 
 Evidence · [Episodes of sepsis or bacteremia](EVIDENCE.md#baby-sepsis)
 
-Supporting context · [Spleen size and classification of tracer uptake](EVIDENCE.md#baby-imaging) · [Association of red cell inclusions with splenic uptake](EVIDENCE.md#baby-filtration)
+Supporting context · [Spleen size and classification of tracer uptake](EVIDENCE.md#baby-imaging) · [Association of red cell inclusions with splenic uptake](EVIDENCE.md#baby-filtration) · [Marginal zone and class-switched B cells during development](EVIDENCE.md#spleen-switch)
 
 Shared study labels · NCT00006400
 
@@ -1943,6 +2075,14 @@ Keep distinct — expression of effector molecules, measured activity and tissue
 
 A cell may recognize a target, release stored material, secrete a signal or alter a target cell’s fate. Different tests capture different steps. In a recovering immune system those steps can return on different schedules.
 
+**A tissue population changes the comparison**
+
+One study matched blood and tissue within a pregnancy and found different combinations of markers. Another compared gestational groups and used blood from other, nonpregnant donors. In the latter report, nearly all NK cells contained the measured proteins, yet the proportion releasing granules differed by group.
+
+Read the comparisons · [Protein profiles of blood and decidual innate lymphoid cells](EVIDENCE.md#decidua-pairs) · [Natural killer cells as a share of local leukocytes](EVIDENCE.md#decidua-share) · [Detection of stored cytotoxic proteins in NK cells](EVIDENCE.md#decidua-granules) · [Natural killer cell degranulation across pregnancy samples](EVIDENCE.md#decidua-release)
+
+Tissue guide · [Maternal blood and decidua](TISSUES.md#f08)
+
 **Functions recover at different rates**
 
 Following transplantation, the timing of measured natural killer cell activity varied with the target used. A later study found that release of granule contents depended on the graft setting while interferon production was diminished across settings. One recovered readout cannot establish recovery of all these functions.
@@ -2032,11 +2172,13 @@ Related questions · [Natural killer cell recovery](#nk-recovery) · [Recall aft
 
 **HOST** — Granule release differed across familial HLH groups. A second study compared release, stored protein and overall target-cell cytotoxicity against genetic findings.
 
-Evidence · [Granule release in different familial forms](EVIDENCE.md#hlh-release) · [Target-cell cytotoxicity, perforin abundance and CD107a response](EVIDENCE.md#hlh-assays)
+Evidence · [Granule release in different familial forms](EVIDENCE.md#hlh-release) · [Target-cell cytotoxicity, perforin abundance and CD107a response](EVIDENCE.md#hlh-assays) · [Natural killer cell degranulation across pregnancy samples](EVIDENCE.md#decidua-release)
 
 **PATHOGEN** — Pediatric series distinguish infection at presentation from illness arising under treatment. Both inherited disease and infection were documented in the same patients.
 
 Evidence · [Clinical or laboratory signs of infection at presentation](EVIDENCE.md#hlh-concurrent) · [Identified infection at onset and significant illness during therapy](EVIDENCE.md#hlh-timing) · [Fatal invasive infection among deaths](EVIDENCE.md#hlh-fatal)
+
+Supporting context · [Protein profiles of blood and decidual innate lymphoid cells](EVIDENCE.md#decidua-pairs) · [Natural killer cells as a share of local leukocytes](EVIDENCE.md#decidua-share) · [Detection of stored cytotoxic proteins in NK cells](EVIDENCE.md#decidua-granules)
 
 **Separate studies** — Storage, delivery and the final response of another cell are separable steps. The clinical series clarify why the timing of an infection matters.
 
@@ -2236,6 +2378,14 @@ Keep distinct — endogenous production, passive replacement, binding and measur
 ### Who made the antibody, and what can it do?
 
 An antibody can persist after the cells that first responded have disappeared from blood. It can also come from replacement treatment or a parent. The origin, amount, binding and measured activity of that antibody each affect how a clinical observation can be interpreted.
+
+**Where antibody comes from**
+
+The cross-organ study identified different distributions of plasmablasts and plasma cells. In another study, investigators counted marrow cells secreting antibody to particular antigens. One participant returned a year later. That repeat measurement addresses persistence in the person, while the identity of individual surviving cells remains unknown.
+
+Read the comparisons · [Distribution of antibody-secreting cell populations](EVIDENCE.md#plasma-geography) · [Specific antibody-secreting cells in marrow](EVIDENCE.md#marrow-antigen) · [Repeated measles-specific secretion in one returning participant](EVIDENCE.md#marrow-repeat)
+
+Tissue guide · [Jejunum, liver and bone marrow](TISSUES.md#f09)
 
 **Passive supply changes what a blood test means**
 
@@ -2449,11 +2599,13 @@ Related questions · [Influenza antibody in early life](#placental-influenza) ·
 
 **HOST** — Influenza-specific plasma cells increased in marrow, then the group increase faded. Other investigators detected varicella-specific cells years after vaccination. Randomized trials in children also measured serum antibody over time.
 
-Evidence · [Influenza-specific fraction of marrow IgG-secreting plasma cells](EVIDENCE.md#marrow-influenza) · [Fate of clonotypes expanded in the blood antibody-secreting population](EVIDENCE.md#marrow-clones) · [Varicella-zoster-specific plasma cells in marrow](EVIDENCE.md#marrow-varicella) · [Geometric mean varicella antibody concentration at two follow-up visits](EVIDENCE.md#varicella-gmc) · [Measurable antibody above the trial criterion at ten years](EVIDENCE.md#varicella-positive) · [Detectable serum antibody on long-term follow-up](EVIDENCE.md#varicella-earlier)
+Evidence · [Influenza-specific fraction of marrow IgG-secreting plasma cells](EVIDENCE.md#marrow-influenza) · [Fate of clonotypes expanded in the blood antibody-secreting population](EVIDENCE.md#marrow-clones) · [Varicella-zoster-specific plasma cells in marrow](EVIDENCE.md#marrow-varicella) · [Geometric mean varicella antibody concentration at two follow-up visits](EVIDENCE.md#varicella-gmc) · [Measurable antibody above the trial criterion at ten years](EVIDENCE.md#varicella-positive) · [Detectable serum antibody on long-term follow-up](EVIDENCE.md#varicella-earlier) · [Specific antibody-secreting cells in marrow](EVIDENCE.md#marrow-antigen) · [Repeated measles-specific secretion in one returning participant](EVIDENCE.md#marrow-repeat)
 
 **PATHOGEN** — The European study and an earlier trial recorded varicella despite long-term antibody detection in the groups. In the European study, early antibody levels were associated with later disease, but they did not satisfy all criteria for a surrogate endpoint.
 
 Evidence · [Participants with confirmed varicella in the second follow-up phase](EVIDENCE.md#varicella-phase-b) · [Whether antibody concentration captured the clinical vaccine effect](EVIDENCE.md#varicella-marker) · [Confirmed varicella in the trial’s Russian subgroup](EVIDENCE.md#varicella-country) · [Varicella more than 42 days after vaccination](EVIDENCE.md#varicella-clinical)
+
+Supporting context · [Distribution of antibody-secreting cell populations](EVIDENCE.md#plasma-geography)
 
 Shared study labels · NCT00226499 · VARICELLA-1991
 
@@ -2653,6 +2805,14 @@ Keep distinct — a response at one visit, persistence, recall and clinical prot
 ### What survives between encounters?
 
 Memory can appear as persisting antibody, a population of cells or a response that returns on re-exposure. The three need not be visible at the same visit. Clinical follow-up adds a fourth question about the outcome when an encounter occurs.
+
+**Memory appears at different ages in different sites**
+
+In early life, memory T cells were more prominent at some mucosal sites than in blood. In a broader pediatric series, features of tissue residence became more apparent later in childhood. A study separating cells by receptor lineage also showed that the age pattern in blood could differ from the pattern in bowel.
+
+Read the comparisons · [Memory T-cell fractions across early-life tissues](EVIDENCE.md#infant-memory-sites) · [Anatomic distribution of T-cell memory in childhood](EVIDENCE.md#childhood-memory) · [Gamma delta T-cell frequency by childhood age and site](EVIDENCE.md#childhood-lineage)
+
+Tissue guide · [Lung, jejunum and lymphoid tissue](TISSUES.md#f10)
 
 **Waning antibody and retained recall**
 
@@ -2961,6 +3121,8 @@ Evidence · [Resident-phenotype CD4 responses to pertussis antigens](EVIDENCE.md
 
 Evidence · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-clinical)
 
+Supporting context · [Memory T-cell fractions across early-life tissues](EVIDENCE.md#infant-memory-sites) · [Anatomic distribution of T-cell memory in childhood](EVIDENCE.md#childhood-memory) · [Gamma delta T-cell frequency by childhood age and site](EVIDENCE.md#childhood-lineage)
+
 **Separate studies** — The comparison suggests why local sampling could be informative. The clinical data do not establish a specific protective tissue response.
 
 **Limits** — Participants differed in age, place, intervening exposure and the reason for tissue sampling. The clinical cases had no corresponding tissue measurement.
@@ -3158,6 +3320,14 @@ Keep distinct — control of inflammation, immune tolerance to an antigen and co
 
 The body can limit responses to an antigen, dampen inflammation in a tissue or restrain the activity of other cells. These effects can coexist with infection. Distinguishing them depends on the challenge, the time since treatment and the definition of an event.
 
+**Counting regulatory cells and testing their effect**
+
+A marker-defined regulatory population represented a larger share of CD4 cells in infant tissues than in adult tissues. In a smaller functional comparison, the cytokine response of pediatric lymph node cells changed when the cell mixture changed. The frequency measurement and functional result used different sample sets.
+
+Read the comparisons · [Marker-defined regulatory cells as a fraction of CD4 cells](EVIDENCE.md#infant-treg-sites) · [Cytokine response in cell mixtures from lymphoid tissue](EVIDENCE.md#infant-treg-activity)
+
+Tissue guide · [Bowel-draining nodes and spleen](TISSUES.md#f11)
+
 **Recognition can coexist with tolerance**
 
 In LEAP, the groups differed in peanut allergy after a year of planned avoidance and again in adolescence. The trial also measured recognition of peanut components. Follow-up did not show a corresponding reduction in asthma or total allergic disease burden. The durable clinical finding has an antigen-specific scope.
@@ -3337,13 +3507,13 @@ Related questions · [Desensitization after treatment](#allergy-withdrawal) · [
 
 **HOST** — In IPEX, the result of suppression tests depended partly on the responding cells. In a small treated series, improved suppression tracked tissue improvement better than the number of regulatory cells alone.
 
-Evidence · [Regulation of effector T-cell proliferation](EVIDENCE.md#ipex-suppression) · [Change in suppressive function during therapy](EVIDENCE.md#ipex-treatment)
+Evidence · [Regulation of effector T-cell proliferation](EVIDENCE.md#ipex-suppression) · [Change in suppressive function during therapy](EVIDENCE.md#ipex-treatment) · [Identity of resident T cells that divided](EVIDENCE.md#epidermal-division) · [Cytokine response in cell mixtures from lymphoid tissue](EVIDENCE.md#infant-treg-activity)
 
 **PATHOGEN** — An international survey recorded gastrointestinal improvement, persistent autoimmunity and infections during care. Early transplant mortality included infection-related deaths.
 
 Evidence · [Recorded infection frequency during immunosuppression](EVIDENCE.md#ipex-infections) · [Clinical course following transplantation](EVIDENCE.md#ipex-transplant)
 
-Supporting context · [Estimate of the regulatory cell compartment](EVIDENCE.md#ipex-like-marker) · [Persistence of severe diarrhea and control of autoimmunity](EVIDENCE.md#ipex-enteropathy)
+Supporting context · [Estimate of the regulatory cell compartment](EVIDENCE.md#ipex-like-marker) · [Persistence of severe diarrhea and control of autoimmunity](EVIDENCE.md#ipex-enteropathy) · [Marker-defined regulatory cells as a fraction of CD4 cells](EVIDENCE.md#infant-treg-sites)
 
 **Separate studies** — A marker can help identify cells without measuring what they accomplish. Separate observations are needed for autoimmune control and infection.
 
@@ -3368,7 +3538,7 @@ Evidence · [Serum with detectable IL-22 neutralizing activity](EVIDENCE.md#apec
 
 Evidence · [Mucocutaneous candidiasis among participants without detected IL-22 autoantibodies in the clinical comparison](EVIDENCE.md#apeced-exceptions) · [History of chronic mucocutaneous candidiasis](EVIDENCE.md#apeced-cmc)
 
-Supporting context · [Recent thymic emigrants and activated regulatory cells](EVIDENCE.md#aire-regulators)
+Supporting context · [Recent thymic emigrants and activated regulatory cells](EVIDENCE.md#aire-regulators) · [Distribution of epithelial states in cortex and medulla](EVIDENCE.md#thymus-epithelium)
 
 Shared study labels · APECED-MULTICENTER
 
@@ -3567,6 +3737,14 @@ Keep distinct — falling inflammatory markers, reduced infection burden and fun
 
 An inflammatory signal can fall before a tissue heals. Organ function can improve while a person still has symptoms or needs help with everyday activities. Follow-up that begins among survivors captures a different population from follow-up beginning at diagnosis.
 
+**A surface can close while deeper tissue heals**
+
+In five volunteers, wound-margin samples captured changing populations and signals alongside migrating epithelial cells. An oral and skin comparison recorded nearly complete coverage of oral wounds by day three even though deeper tissue was still healing. The observation of a new surface needs a time, a site and a definition of recovery.
+
+Read the comparisons · [Cellular states at the wound margin over time](EVIDENCE.md#human-wound-map) · [Expression of wound-related genes across tissues](EVIDENCE.md#wound-program) · [Histological coverage of the oral wound surface](EVIDENCE.md#wound-cover)
+
+Tissue guide · [Wound margin and oral mucosa](TISSUES.md#f12)
+
 **Closure and repair have separate clocks**
 
 In paired oral and skin wounds, the oral surface was almost covered by day three while deeper tissue was still healing. In a different skin study, fewer cells from older donors bound or ingested material. Among cells that made contact, the proportion internalizing it was similar. A single aggregate measure can conceal which step differs.
@@ -3614,7 +3792,7 @@ Start here · [Recovery after illness](#clinical-recovery) · Across families ·
 
 **HOST** — In paired human wounds, oral epithelium covered the surface before deeper tissue had healed. Gene expression also changed on different schedules in mouth and skin. Separate studies examined age, caregiving stress and early cellular changes.
 
-Evidence · [Expression of wound-related genes across tissues](EVIDENCE.md#wound-program) · [Time to the study-defined skin healing endpoint](EVIDENCE.md#wound-time) · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Histological coverage of the oral wound surface](EVIDENCE.md#wound-cover) · [Change in oral wound area by age and sex](EVIDENCE.md#wound-age-mouth) · [Time to epithelialization and connective tissue markers](EVIDENCE.md#wound-age-skin)
+Evidence · [Expression of wound-related genes across tissues](EVIDENCE.md#wound-program) · [Time to the study-defined skin healing endpoint](EVIDENCE.md#wound-time) · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Histological coverage of the oral wound surface](EVIDENCE.md#wound-cover) · [Change in oral wound area by age and sex](EVIDENCE.md#wound-age-mouth) · [Time to epithelialization and connective tissue markers](EVIDENCE.md#wound-age-skin) · [Cellular states at the wound margin over time](EVIDENCE.md#human-wound-map)
 
 **PATHOGEN** — Children with leukocyte adhesion deficiency had reports of poorly healing ulcers with skin infection. This records a clinical presentation without standardized time to closure.
 

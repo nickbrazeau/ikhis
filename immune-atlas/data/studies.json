@@ -262,6 +262,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Inflammatory cell numbers and cytokine expression in atopic dermatitis after topical pimecrolimus treatment.",
+    "author": "Simon",
+    "year": "2005",
+    "journal": "Allergy",
+    "doi": "10.1111/j.1398-9995.2005.00798.x",
+    "pmc": "",
+    "id": "15932386",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15932386/",
+    "access": "Abstract"
+  },
+  {
     "title": "Effectiveness of recommendations to prevent reactivation of latent tuberculosis infection in patients treated with tumor necrosis factor antagonists.",
     "author": "Carmona",
     "year": "2005",
@@ -284,6 +295,17 @@
     "access": "Article result excerpt",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1142113/",
     "catalog_note": "Figure 5 distinguishes a proliferation assay with nine donors from a suppression comparison with seven. The article focuses on a selected naive-like subset."
+  },
+  {
+    "title": "Pimecrolimus leads to an apoptosis-induced depletion of T cells but not Langerhans cells in patients with atopic dermatitis.",
+    "author": "Hoetzenecker",
+    "year": "2005",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2005.02.011",
+    "pmc": "",
+    "id": "15940147",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15940147/",
+    "access": "Abstract"
   },
   {
     "title": "Age-related thymic activity in adults following chemotherapy-induced lymphopenia.",
@@ -701,6 +723,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Acquisition of adult-like TLR4 and TLR9 responses during the first year of life.",
+    "author": "Nguyen",
+    "year": "2010",
+    "journal": "PLoS One",
+    "doi": "10.1371/journal.pone.0010407",
+    "pmc": "PMC2861003",
+    "id": "20442853",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20442853/",
+    "access": "Article results and figures"
+  },
+  {
     "title": "Stable long-term risk of leukaemia in patients with severe congenital neutropenia maintained on G-CSF therapy.",
     "author": "Rosenberg",
     "year": "2010",
@@ -978,6 +1011,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Low neonatal Toll-like receptor 4-mediated interleukin-10 production is associated with subsequent atopic dermatitis.",
+    "author": "Belderbos",
+    "year": "2012",
+    "journal": "Clin Exp Allergy",
+    "doi": "10.1111/j.1365-2222.2011.03857.x",
+    "pmc": "",
+    "id": "22092594",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22092594/",
+    "access": "Abstract"
+  },
+  {
     "title": "Intermittent preventive therapy for malaria with monthly artemether-lumefantrine for the post-discharge management of severe anaemia in children aged 4-59 months in southern Malawi: a multicentre, randomised, placebo-controlled trial.",
     "author": "Phiri",
     "year": "2012",
@@ -1067,6 +1111,17 @@
     "catalog_note": "Donors supplied blood before the outbreak. The neutralization comparison, immune changes in paired samples and symptom history among noncases have different denominators."
   },
   {
+    "title": "Antiviral IFN-γ responses of monocytes at birth predict respiratory tract illness in the first year of life.",
+    "author": "Sumino",
+    "year": "2012",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2012.02.033",
+    "pmc": "PMC3340511",
+    "id": "22460071",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22460071/",
+    "access": "Article results and figures"
+  },
+  {
     "title": "Quantitative assessment of sensing and sequestration of spherocytic erythrocytes by the human spleen.",
     "author": "Safeukui",
     "year": "2012",
@@ -1076,6 +1131,17 @@
     "id": "22510876",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22510876/",
     "access": "Abstract"
+  },
+  {
+    "title": "Human epidermal Langerhans cells maintain immune homeostasis in skin by activating skin resident regulatory T cells.",
+    "author": "Seneschal",
+    "year": "2012",
+    "journal": "Immunity",
+    "doi": "10.1016/j.immuni.2012.03.018",
+    "pmc": "PMC3716276",
+    "id": "22560445",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22560445/",
+    "access": "Article results and figures"
   },
   {
     "title": "Mechanisms involved in the development and healing of diabetic foot ulceration.",
@@ -1287,6 +1353,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/24096366/",
     "access": "Article and tables",
     "catalog_note": "The first MEPARI trial recruited 154 adults. This immune response report describes the same three group sizes as the 149 completers in the clinical report."
+  },
+  {
+    "title": "A three-dimensional atlas of human dermal leukocytes, lymphatics, and blood vessels.",
+    "author": "Wang",
+    "year": "2014",
+    "journal": "J Invest Dermatol",
+    "doi": "10.1038/jid.2013.481",
+    "pmc": "PMC3961477",
+    "id": "24352044",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24352044/",
+    "access": "Article results and figures"
   },
   {
     "title": "Splenectomy and the risk of sepsis: a population-based cohort study.",
@@ -1547,6 +1624,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Safety and efficacy of pimecrolimus in atopic dermatitis: a 5-year randomized trial.",
+    "author": "Sigurgeirsson",
+    "year": "2015",
+    "journal": "Pediatrics",
+    "doi": "10.1542/peds.2014-1990",
+    "pmc": "",
+    "id": "25802354",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25802354/",
+    "access": "Abstract",
+    "catalog_note": "Primary report for the same trial as the posted registry results. Its overall safety summary covers more events than the individual registry rows."
+  },
+  {
     "title": "Natural T Cell-mediated Protection against Seasonal and Pandemic Influenza. Results of the Flu Watch Cohort Study.",
     "author": "Hayward",
     "year": "2015",
@@ -1628,6 +1717,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Long-Lived Plasma Cells Are Contained within the CD19(-)CD38(hi)CD138(+) Subset in Human Bone Marrow.",
+    "author": "Halliley",
+    "year": "2015",
+    "journal": "Immunity",
+    "doi": "10.1016/j.immuni.2015.06.016",
+    "pmc": "PMC4680845",
+    "id": "26187412",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26187412/",
+    "access": "Article results and figures"
+  },
+  {
     "title": "Prevention of serious events in adults 65 years of age or older: A comparison between high-dose and standard-dose inactivated influenza vaccines.",
     "author": "DiazGranados",
     "year": "2015",
@@ -1670,6 +1770,18 @@
     "id": "26558729",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26558729/",
     "access": "Prior full-text extraction"
+  },
+  {
+    "title": "Early-life compartmentalization of human T cell differentiation and regulatory function in mucosal and lymphoid tissues.",
+    "author": "Thome",
+    "year": "2016",
+    "journal": "Nat Med",
+    "doi": "10.1038/nm.4008",
+    "pmc": "PMC4703455",
+    "id": "26657141",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26657141/",
+    "access": "Article results and figures",
+    "catalog_note": "The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis."
   },
   {
     "title": "Impaired phagocytosis of apoptotic cell material in serologically active clinically quiescent patients with systemic lupus erythematosis.",
@@ -2595,6 +2707,17 @@
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/32771105/"
   },
   {
+    "title": "Tissue-specific expression of IgG receptors by human macrophages ex vivo.",
+    "author": "Bruggeman",
+    "year": "2019",
+    "journal": "PLoS One",
+    "doi": "10.1371/journal.pone.0223264",
+    "pmc": "PMC6793881",
+    "id": "31613876",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31613876/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Incomplete genetic reconstitution of B cell pools contributes to prolonged immunosuppression after measles.",
     "author": "Petrova",
     "year": "2019",
@@ -2695,6 +2818,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Distinctive phenotypes and functions of innate lymphoid cells in human decidua during early pregnancy.",
+    "author": "Huhn",
+    "year": "2020",
+    "journal": "Nat Commun",
+    "doi": "10.1038/s41467-019-14123-z",
+    "pmc": "PMC6971012",
+    "id": "31959757",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31959757/",
+    "access": "Article results and figures"
+  },
+  {
     "title": "Patient outcomes associated with post-tuberculosis lung damage in Malawi: a prospective cohort study.",
     "author": "Meghji",
     "year": "2020",
@@ -2785,6 +2919,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Human Term Pregnancy Decidual NK Cells Generate Distinct Cytotoxic Responses.",
+    "author": "de Mendonça Vieira",
+    "year": "2020",
+    "journal": "J Immunol",
+    "doi": "10.4049/jimmunol.1901435",
+    "pmc": "PMC7322730",
+    "id": "32376646",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32376646/",
+    "access": "Article results and figures"
+  },
+  {
     "title": "Efficacy and safety of azithromycin maintenance therapy in primary ciliary dyskinesia (BESTCILIA): a multicentre, double-blind, randomised, placebo-controlled phase 3 trial.",
     "author": "Kobbernagel",
     "year": "2020",
@@ -2862,6 +3007,17 @@
     "id": "32678530",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32678530/",
     "access": "Article and tables"
+  },
+  {
+    "title": "A Single-Cell Atlas of the Human Healthy Airways.",
+    "author": "Deprez",
+    "year": "2020",
+    "journal": "Am J Respir Crit Care Med",
+    "doi": "10.1164/rccm.201911-2199oc",
+    "pmc": "",
+    "id": "32726565",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32726565/",
+    "access": "Abstract"
   },
   {
     "title": "Effect of ocrelizumab on vaccine responses in patients with multiple sclerosis: The VELOCE study.",
@@ -3087,6 +3243,17 @@
     "catalog_note": "Of the 30 cases in four seasons, this article excluded three A/H1N1 cases and one A/H3N2 case with incomplete laboratory data. Its 26 cases and the granzyme article’s 27 cases come from overlapping observations."
   },
   {
+    "title": "Systematic memory B cell archiving and random display shape the human splenic marginal zone throughout life.",
+    "author": "Kibler",
+    "year": "2021",
+    "journal": "J Exp Med",
+    "doi": "10.1084/jem.20201952",
+    "pmc": "PMC7868796",
+    "id": "33538775",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33538775/",
+    "access": "Article results and figures"
+  },
+  {
     "title": "Evolution of epitope-specific IgE and IgG<sub>4</sub> antibodies in children enrolled in the LEAP trial.",
     "author": "Suarez-Farinas",
     "year": "2021",
@@ -3277,6 +3444,18 @@
     "id": "34526357",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34526357/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Ontogeny of plasma cytokine and chemokine concentrations across the first week of human life.",
+    "author": "Smolen",
+    "year": "2021",
+    "journal": "Cytokine",
+    "doi": "10.1016/j.cyto.2021.155704",
+    "pmc": "PMC8665647",
+    "id": "34597920",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34597920/",
+    "access": "Article results and figures",
+    "catalog_note": "The article describes the Gambian cohort. The study registration also covers Papua New Guinea. The age range on the registration concerns enrollment."
   },
   {
     "title": "Bimekizumab for the treatment of moderate-to-severe plaque psoriasis: efficacy, safety, pharmacokinetics, pharmacodynamics and transcriptomics from a phase IIa, randomized, double-blind multicentre study.",
@@ -3545,6 +3724,28 @@
     "id": "35501173",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35501173/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Mapping the developing human immune system across organs.",
+    "author": "Suo",
+    "year": "2022",
+    "journal": "Science",
+    "doi": "10.1126/science.abo0510",
+    "pmc": "PMC7612819",
+    "id": "35549310",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35549310/",
+    "access": "Article results and figures"
+  },
+  {
+    "title": "Cross-tissue immune cell analysis reveals tissue-specific features in humans.",
+    "author": "Domínguez Conde",
+    "year": "2022",
+    "journal": "Science",
+    "doi": "10.1126/science.abl5197",
+    "pmc": "PMC7612735",
+    "id": "35549406",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35549406/",
+    "access": "Article results and figures"
   },
   {
     "title": "Grading bloodstream infection risk using citrulline as a biomarker of intestinal mucositis in patients receiving intensive therapy.",
@@ -3844,6 +4045,18 @@
     "notice": "The main results give 1,094 infections and 12,702 serum samples. The abstract gives 1,090 and 12,701 respectively. Both report 1,005 breakthrough infections."
   },
   {
+    "title": "Site-specific development and progressive maturation of human tissue-resident memory T cells over infancy and childhood.",
+    "author": "Connors",
+    "year": "2023",
+    "journal": "Immunity",
+    "doi": "10.1016/j.immuni.2023.06.008",
+    "pmc": "PMC10527943",
+    "id": "37421943",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37421943/",
+    "access": "Abstract",
+    "catalog_note": "The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis."
+  },
+  {
     "title": "Potential for Maternally Administered Vaccine for Infant Group B Streptococcus.",
     "author": "Madhi",
     "year": "2023",
@@ -3855,6 +4068,17 @@
     "access": "Article result excerpt",
     "reading": "https://www.nejm.org/doi/full/10.1056/NEJMoa2116045",
     "catalog_note": "Only the six-valent vaccine component corresponds to NCT03765073. The same article reports separate surveillance in a related population. Its cases do not belong to the randomized groups."
+  },
+  {
+    "title": "Organization of the human intestine at single-cell resolution.",
+    "author": "Hickey",
+    "year": "2023",
+    "journal": "Nature",
+    "doi": "10.1038/s41586-023-05915-x",
+    "pmc": "PMC10356619",
+    "id": "37468586",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37468586/",
+    "access": "Article results and figures"
   },
   {
     "title": "Temporal patterns of cytokine and injury biomarkers in hospitalized COVID-19 patients treated with methylprednisolone.",
@@ -3983,6 +4207,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "An atlas of cells in the human tonsil.",
+    "author": "Massoni-Badosa",
+    "year": "2024",
+    "journal": "Immunity",
+    "doi": "10.1016/j.immuni.2024.01.006",
+    "pmc": "PMC10869140",
+    "id": "38301653",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38301653/",
+    "access": "Article results and figures"
+  },
+  {
     "title": "Clinical effectiveness of an online supervised group physical and mental health rehabilitation programme for adults with post-covid-19 condition (REGAIN study): multicentre randomised controlled trial.",
     "author": "McGregor",
     "year": "2024",
@@ -4054,6 +4289,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "Mapping the cellular biogeography of human bone marrow niches using single-cell transcriptomics and proteomic imaging.",
+    "author": "Bandyopadhyay",
+    "year": "2024",
+    "journal": "Cell",
+    "doi": "10.1016/j.cell.2024.04.013",
+    "pmc": "PMC11162340",
+    "id": "38714197",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38714197/",
+    "access": "Article result excerpt",
+    "catalog_note": "The published results excerpt gives the overlap of the sequencing and imaging groups. The reference tissue analysis is distinct from the leukemia image application."
+  },
+  {
     "title": "Hemagglutinin Stalk-Specific Fc-Mediated Functions Are Associated With Protection Against Influenza Illness After Seasonal Influenza Vaccination.",
     "author": "Motsoeneng",
     "year": "2024",
@@ -4095,6 +4342,18 @@
       "NCT00329784",
       "NCT01366846"
     ]
+  },
+  {
+    "title": "Human γδ T cells in diverse tissues exhibit site-specific maturation dynamics across the life span.",
+    "author": "Gray",
+    "year": "2024",
+    "journal": "Sci Immunol",
+    "doi": "10.1126/sciimmunol.adn3954",
+    "pmc": "PMC11425769",
+    "id": "38848342",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38848342/",
+    "access": "Article results and figures",
+    "catalog_note": "The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis."
   },
   {
     "title": "Maturation of germinal center B cells after influenza virus vaccination in humans.",
@@ -4178,6 +4437,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "A spatial human thymus cell atlas mapped to a continuous tissue axis.",
+    "author": "Yayon",
+    "year": "2024",
+    "journal": "Nature",
+    "doi": "10.1038/s41586-024-07944-6",
+    "pmc": "PMC11578893",
+    "id": "39567784",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39567784/",
+    "access": "Article results and figures"
+  },
+  {
     "title": "HepB-CpG vs HepB-Alum Vaccine in People With HIV and Prior Vaccine Nonresponse: The BEe-HIVe Randomized Clinical Trial.",
     "author": "Marks",
     "year": "2025",
@@ -4187,6 +4457,18 @@
     "id": "39616603",
     "url": "https://pubmed.ncbi.nlm.nih.gov/39616603/",
     "access": "Article and figures"
+  },
+  {
+    "title": "Spatiotemporal single-cell roadmap of human skin wound healing.",
+    "author": "Liu",
+    "year": "2025",
+    "journal": "Cell Stem Cell",
+    "doi": "10.1016/j.stem.2024.11.013",
+    "pmc": "",
+    "id": "39729995",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39729995/",
+    "access": "Article result excerpt",
+    "catalog_note": "The acute series is described in the human wound sample section and GEO GSE241124. The publication also includes comparisons with other wound populations and experimental models. Only the acute human series is represented here."
   },
   {
     "title": "Respiratory viruses were frequently detected in young children with cystic fibrosis but had limited clinical significance.",
@@ -4213,6 +4495,17 @@
     "includes": [
       "NCT04424316"
     ]
+  },
+  {
+    "title": "Langerhans Cells Directly Interact with Resident T Cells in the Human Epidermis.",
+    "author": "Oka",
+    "year": "2025",
+    "journal": "JID Innov",
+    "doi": "10.1016/j.xjidi.2024.100324",
+    "pmc": "PMC11720605",
+    "id": "39803386",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39803386/",
+    "access": "Article and tables"
   },
   {
     "title": "Relationship between theratyping in nasal epithelial cells and clinical outcomes in people with cystic fibrosis.",
@@ -4684,6 +4977,18 @@
     "id": "9927101",
     "url": "https://pubmed.ncbi.nlm.nih.gov/9927101/",
     "access": "Abstract"
+  },
+  {
+    "id": "NCT00120523",
+    "title": "PETITE · Five years of follow-up for infantile atopic dermatitis",
+    "author": "MEDA Pharma GmbH & Co. KG",
+    "year": "",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT00120523?tab=results",
+    "access": "Registry results",
+    "doi": "",
+    "pmc": "",
+    "catalog_note": "The registry lists children affected by each event. A separate appraisal (PMID 28868633) discusses event comparisons in this same trial. A child may contribute more than one event. The immunology subset is smaller than the safety population."
   },
   {
     "id": "NCT00226499",

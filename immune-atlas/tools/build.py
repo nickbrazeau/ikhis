@@ -90,13 +90,17 @@ def add_mappings(terms):
         key = item.pop("term")
         require(key in vocab, f"Unmatched term {key}")
         item["url"] = external_id(item["identifier"])
-        if item["note"] == "-":
-            item["note"] = ""
+        for field in ("note", "paired"):
+            if item[field] == "-":
+                item[field] = ""
         vocab[key]["mappings"].append(item)
 
 
 def validate_mappings(t):
     ids = set()
+    pairs = {"Encoding gene": "Human protein", "Example gene": "Example protein"}
+    pairs.update({v: k for k, v in pairs.items()})
+    all_refs = {m["identifier"]: m for m in t["mappings"]}
     for r in t["mappings"]:
         code = r["identifier"]
         db = code.split(":")[0]
@@ -106,16 +110,22 @@ def validate_mappings(t):
         start = {"cell or cell state": {"CL"}, "tissue or compartment": {"UBERON", "GO"},
                  "molecule or complex": {"GO", "HGNC", "UniProtKB"}, "function": {"GO"}}
         require(db in start.get(t["type"], set()), f"{t['id']} invalid identifier type")
-        relations = {"UniProtKB": {"Human protein"}, "HGNC": {"Encoding gene"}}
+        relations = {"UniProtKB": {"Human protein", "Example protein"},
+                     "HGNC": {"Encoding gene", "Example gene"}}
         allowed = relations.get(db, {"Concept", "Example", "Related process", "Related structure",
                                      "Broader category"})
         require(r["relation"] in allowed, f"{t['id']} invalid mapping relation")
         nonempty(dict(r, id=t["id"]), ("label", "basis", "checked"))
         require(re.fullmatch(r"20\d\d-\d\d-\d\d", r["checked"]), f"{code} missing retrieval date")
-        if r["relation"] in ("Example", "Broader category", "Related structure"):
+        if r["relation"] not in ("Concept", "Human protein", "Encoding gene"):
             require(bool(r["note"]), f"{t['id']} missing mapping qualification")
-    require(any(k.startswith("HGNC:") for k in ids) == any(k.startswith("UniProtKB:") for k in ids),
-            f"{t['id']} gene and protein references must be paired")
+        if r["relation"] in pairs:
+            other = all_refs.get(r.get("paired"))
+            require(other and other.get("paired") == code and
+                    other["relation"] == pairs[r["relation"]],
+                    f"{t['id']} gene and protein references must be paired")
+        else:
+            require(not r.get("paired"), f"{t['id']} unexpected identifier pair")
 
 
 def vocabulary_credit():
@@ -207,7 +217,7 @@ def validate_context(data, entries, obs, sources, terms):
         require(re.fullmatch(r"NCT[0-9]{8}", k) and r["url"] == f"https://clinicaltrials.gov/study/{k}",
                 f"Invalid trial identifier {k}")
         nonempty(r, ("name",))
-    groups = {"Pregnancy or postpartum", "Infants and toddlers", "Children and adolescents",
+    groups = {"Prenatal tissue", "Pregnancy or postpartum", "Infants and toddlers", "Children and adolescents",
               "Adults", "Older adults"}
     studies = {o["study"] for o in obs.values()}
     referenced = set()
@@ -392,13 +402,29 @@ def validate(data):
                 f"{k} missing connection to another family")
         pool = {i for q in entries.values() if q["family"] == k for i in q["observations"]}
         covered = set()
+        panel = tissue_section(chapter)
+        info = dict(panel["anatomy"], id=k)
+        nonempty(info, ("place", "question", "limit"))
+        require(info["question"] in entries and entries[info["question"]]["family"] == k,
+                f"{k} tissue reading must link to a question in this family")
+        references(info, "terms", terms)
+        require(any(terms[i]["type"] == "tissue or compartment" for i in info["terms"]),
+                f"{k} missing tissue reference")
         for section in chapter["sections"]:
             item = dict(section, id=k)
             nonempty(item, ("heading", "text"))
             references(item, "observations", pool)
             covered.update(obs[i]["arm"] for i in item["observations"])
         require({"HOST", "PATHOGEN"} <= covered, f"{k} chapter must cite both arms")
+        observed_terms = {t for i in panel["observations"] for t in obs[i]["terms"]}
+        require(set(info["terms"]) <= observed_terms, f"{k} tissue terms need a cited observation")
     return data
+
+
+def tissue_section(chapter):
+    sections = [s for s in chapter["sections"] if "anatomy" in s]
+    require(len(sections) == 1, f"{chapter['id']} needs exactly one tissue reading")
+    return sections[0]
 
 
 def linked(data):
@@ -428,7 +454,7 @@ def start(data, title):
     return [f"# {title}", "",
             f"**{info['status']} · {info['date']} · v{info['version']}**", "",
             "[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
-            "[Measurements](MEASURES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · "
+            "[Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · "
             "[Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Offline edition](index.html)", "",
             "Selected human studies. Independent clinical review is pending. "
             "This edition is for research and education.", ""]
@@ -752,6 +778,56 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
     return out
 
 
+def tissues_md(data, questions, obs, studies, terms, term_obs):
+    """Browse from anatomy to the original sample, its denominator and its source."""
+    families = index(data["families"])
+    out = start(data, "IKHIS · Cells and tissues")
+    out += ["Find a tissue, then check who supplied it, which observations were paired "
+            "and what was actually measured. Counts of cells, sections and people are "
+            "different units. A map of tissue composition is supporting context unless "
+            "the comparison tests a defined change.", "",
+            "[All tissue terms](#places) · [All cell types](#cells) · [Measurements](MEASURES.md)", "",
+            "| Tissue | Function | Question |", "|---|---|---|"]
+    for ch in data["chapters"]:
+        k, panel = ch["id"], tissue_section(ch)
+        info = panel["anatomy"]
+        out.append("| " + link("", k, info["place"]) + " | " +
+                   link("ATLAS.md", k, families[k]["name"]) + " | " +
+                   md(panel["heading"]) + " |")
+    for ch in data["chapters"]:
+        k, panel = ch["id"], tissue_section(ch)
+        info = panel["anatomy"]
+        out += ["", anchor(k), "## " + md(info["place"]), "",
+                "**" + md(panel["heading"]) + "**", "", md(panel["text"]), "",
+                joinlinks("DICTIONARY.md", info["terms"], terms, "label"), "",
+                "| Observation | Specimen and comparison | Who contributed | Report |",
+                "|---|---|---|---|"]
+        for oid in panel["observations"]:
+            o = obs[oid]
+            s = studies[o["source"]]
+            out.append("| " + o["arm"] + " · " + link("EVIDENCE.md", oid, o["outcome"]) +
+                       " | " + md(o["compartment"]) + " · " + md(o["contrast"]) +
+                       " | " + md(o["denominator"]) + " | " +
+                       link("SOURCES.md", s["id"], s["author"] + " " + s["year"]) + " |")
+        q = questions[info["question"]]
+        out += ["", md(info["limit"]), "",
+                "Continue with " + link("ATLAS.md", q["id"], q["question"]), ""]
+    for key, name, kind in (("places", "All tissue terms", "tissue or compartment"),
+                             ("cells", "All cell types", "cell or cell state")):
+        out += ["", anchor(key), "## " + name, "",
+                "Each count includes observations directly tagged with the term. "
+                "A record may have several tags. The count can include background context "
+                "or a clinical site and does not necessarily mean a biopsy was taken.", "",
+                "| Dictionary term | HOST | PATHOGEN | Context |", "|---|---:|---:|---:|"]
+        for i, t in terms.items():
+            if t["type"] != kind:
+                continue
+            counts = Counter(obs[oid]["arm"] for oid in term_obs[i])
+            out.append("| " + link("DICTIONARY.md", i, t["label"]) + " | " +
+                       " | ".join(str(counts[a]) for a in ARMS) + " |")
+    return out
+
+
 def shared_labels(q, obs, studies):
     """Show which study actually contributed to both sides of a question."""
     direct = {arm: {obs[i]["study"] for i in q["observations"] if obs[i]["arm"] == arm}
@@ -796,6 +872,8 @@ def markdown(data):
             atlas += ["**" + md(section["heading"]) + "**", "", md(section["text"]), "",
                       "Read the comparisons · " +
                       joinlinks("EVIDENCE.md", section["observations"], obs, "outcome"), ""]
+            if "anatomy" in section:
+                atlas += ["Tissue guide · " + link("TISSUES.md", ch["id"], section["anatomy"]["place"]), ""]
         atlas += ["**Open question** — " + md(ch["open"]), "",
                   "Start here · " + link("", ch["start"], questions[ch["start"]]["name"]) +
                   " · Across families · " + link("", ch["across"], questions[ch["across"]]["name"]), ""]
@@ -876,6 +954,8 @@ def markdown(data):
             for r in t["mappings"]:
                 text = (f"- {r['relation']} · [{r['identifier']}]({r['url']}) · {md(r['label'])} "
                         f"({md(r['basis'])}, checked {r['checked']})")
+                if r["paired"]:
+                    text += " · paired with " + md(r["paired"])
                 book += [text + (" · " + md(r["note"]) if r["note"] else "")]
             book.append("")
         if term_entries[k]:
@@ -887,6 +967,7 @@ def markdown(data):
     ledgers = {
         "ATLAS.md": atlas, "EVIDENCE.md": ledger, "DICTIONARY.md": book,
         "MEASURES.md": measurements_md(data, obs, studies, terms),
+        "TISSUES.md": tissues_md(data, questions, obs, studies, terms, term_obs),
         "SOURCES.md": sources_md(data, obs, studies),
         "CLINICAL.md": clinical_md(data, questions, obs, terms, obs_entries, term_obs),
         "COVERAGE.md": coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries),

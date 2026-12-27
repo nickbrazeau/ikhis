@@ -2,11 +2,11 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Offline edition](index.html)
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-355 HOST · 298 PATHOGEN · 54 CONTEXT
+369 HOST · 304 PATHOGEN · 77 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -7242,6 +7242,292 @@ Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
 [Measurement index and dictionary terms](MEASURES.md#ulcer-neutrophils)
 
+<a id="neonatal-display"></a>
+### neonatal-display · Induced surface HLA-DR on three blood cell populations
+
+**At three months the myeloid dendritic-cell measurement resembled the adult result. Monocytes and plasmacytoid dendritic cells had lower responses than adult controls.** The paper describes significant differences for the latter two populations. No interval extracted.
+
+- Age-group comparison of responses to a standardized stimulus · Infants and adult controls in a Belgian study · Cord or peripheral blood and circulating antigen-presenting cells
+- Index · Community cohort · Cell or tissue assay · Cell state or expression · Blood or serum
+- Comparison — Infants at three months compared with adult controls after stimulation
+- Denominator — For Figure 1, cord blood from 10 infants, samples from 10 at three months and 16 adult controls, plus later infant groups.
+- Window — Birth through the first year with adult comparison
+- Limits — A measurement on the surface of these cells does not show which fragments they present or whether a T cell responds. The age groups have unequal numbers.
+
+[Nguyen 2010](SOURCES.md#20442853) · PMID-20442853 · [PMID 20442853](https://pubmed.ncbi.nlm.nih.gov/20442853/)
+
+Article results and figures · Figure 1 and text on antigen-presenting cell phenotype
+
+Questions · [Signals in early infancy](ATLAS.md#neonatal-response) · [Antigen display and recognition](ATLAS.md#antigen-display)
+
+[Measurement index and dictionary terms](MEASURES.md#neonatal-display)
+
+<a id="ureca-transcript"></a>
+### ureca-transcript · Interferon-γ RNA response in cord blood cells
+
+**The induced transcript response varied widely among newborns.** The text describes variation. No interval or clinical cutoff extracted.
+
+- Birth cohort with a cord blood test and prospective follow-up · Infants at the St Louis site of the URECA cohort, most with parental allergic disease or asthma · Cord blood monocytes
+- Index · Community cohort · Cell or tissue assay · Gene expression · Blood or serum
+- Comparison — Variation among infants in the induced response relative to the unstimulated sample
+- Denominator — 82 of 178 infants had samples sufficient for study entry. Figure 1 reports this transcript measurement for 66 infants.
+- Window — At birth
+- Limits — This measurement concerns RNA in a monocyte preparation. It cannot quantify the concentration of circulating protein in the infant.
+
+[Sumino 2012](SOURCES.md#22460071) · URECA-STLOUIS · [PMID 22460071](https://pubmed.ncbi.nlm.nih.gov/22460071/)
+
+Article results and figures · Results, Table 3 and Figure 1A
+
+Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
+
+[Measurement index and dictionary terms](MEASURES.md#ureca-transcript)
+
+<a id="neonatal-stimulus"></a>
+### neonatal-stimulus · Stimulated IL-10 response by later dermatitis status
+
+**Infants later classified with atopic dermatitis had approximately half the IL-10 response of the comparison group.** P = .001. No contrast interval in the abstract.
+
+- Prospective cohort with neonatal immune measurements · Infants in a healthy birth cohort · Whole blood
+- Index · Community cohort · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Cell counts and stimulated cytokine measurements across later outcome groups
+- Denominator — 291 infants with neonatal measurements
+- Window — Blood at one month
+- Limits — The association is with a dermatitis definition. It does not describe infection and cannot be transferred to a respiratory endpoint.
+
+[Belderbos 2012](SOURCES.md#22092594) · PMID-22092594 · [PMID 22092594](https://pubmed.ncbi.nlm.nih.gov/22092594/)
+
+Abstract · Abstract, Methods and Results
+
+Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
+
+[Measurement index and dictionary terms](MEASURES.md#neonatal-stimulus)
+
+<a id="dermal-lymphatic"></a>
+### dermal-lymphatic · Dendritic cells inside lymphatic channels in a tissue assay
+
+**Fewer than 1% were in lymphatic channels in fresh skin compared with more than 80% of dendritic cells in the field shown after culture. The investigators did not see macrophages inside those channels.** Descriptive result. No interval was extracted.
+
+- Ex vivo skin study · Human skin obtained during breast surgery in adults aged 18–65 · Superficial and deep dermis
+- Index · Human tissue samples · Cell or tissue assay · Movement or uptake · Skin
+- Comparison — Fresh versus cultured skin
+- Denominator — Dendritic cells in imaged fields. Figure 5 describes more than three experiments and donors without an exact count.
+- Window — Fresh tissue compared with the later ex vivo sample
+- Limits — These are field-level observations after tissue removal. They cannot quantify migration from intact skin into a living person’s lymph nodes.
+
+[Wang 2014](SOURCES.md#24352044) · PMID-24352044 · [PMID 24352044](https://pubmed.ncbi.nlm.nih.gov/24352044/)
+
+Article results and figures · Figure 5f–h, dermal cells in lymphatic vessels
+
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
+
+[Measurement index and dictionary terms](MEASURES.md#dermal-lymphatic)
+
+<a id="epidermal-division"></a>
+### epidermal-division · Identity of resident T cells that divided
+
+**Among dividing T cells, 96.7% were CD4 cells. A separate marker panel assigned 84.8% (SD 8 percentage points) of dividing cells a regulatory phenotype.** Mean CD4 fraction 96.7% with SD 2.7 percentage points. The regulatory marker panel used five experiments.
+
+- Paired human cell assay · Human skin donors providing both resident T cells and Langerhans cells · Skin-derived cells
+- Index · Human tissue samples · Cell or tissue assay · Cellular activity · Human cells or tissue
+- Comparison — Skin T cells with and without Langerhans cells from the same donor
+- Denominator — Four donors for the CD4 fraction in the proliferating group
+- Window — Cell division assessed at day six
+- Limits — This fraction describes the cells that divided. It is not the fraction of all resident T cells that divided. The assay does not identify an infection outcome.
+
+[Seneschal 2012](SOURCES.md#22560445) · PMID-22560445 · [PMID 22560445](https://pubmed.ncbi.nlm.nih.gov/22560445/)
+
+Article results and figures · Figures 2A–B and 3A–B
+
+Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation) · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
+
+[Measurement index and dictionary terms](MEASURES.md#epidermal-division)
+
+<a id="epidermal-trial"></a>
+### epidermal-trial · Langerhans cells and inflammatory cells during assigned treatment
+
+**Langerhans cell numbers were preserved with pimecrolimus and fell with the corticosteroid. Inflammatory dendritic cells and T cells declined with both active treatments.** No contrast interval reported in the abstract.
+
+- Randomized, masked parallel-group biopsy study · Participants with atopic dermatitis assigned topical pimecrolimus, a corticosteroid or vehicle · Skin biopsies
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell abundance · Skin
+- Comparison — Pimecrolimus, topical betamethasone valerate and vehicle
+- Denominator — 22 participants in the clinical comparison. Healthy skin experiments were separate.
+- Window — Baseline and samples during three weeks of treatment
+- Limits — Counting retained cells does not establish preservation of their function. The small biopsy study is separate from the long-term infection trial.
+
+[Hoetzenecker 2005](SOURCES.md#15940147) · PMID-15940147 · [PMID 15940147](https://pubmed.ncbi.nlm.nih.gov/15940147/)
+
+Abstract · Abstract, randomized comparison and biopsy results
+
+Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
+
+[Measurement index and dictionary terms](MEASURES.md#epidermal-trial)
+
+<a id="epidermal-stain"></a>
+### epidermal-stain · Epidermal CD1a-positive dendritic cells
+
+**Numbers of stained cells increased while the inflammatory infiltrate became less dense.** No contrast interval reported in the abstract.
+
+- Paired biopsy series · Patients with acute atopic dermatitis receiving topical pimecrolimus · Affected skin
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cell abundance · Skin
+- Comparison — After treatment compared with baseline
+- Denominator — 10 patients
+- Window — Three weeks
+- Limits — This comparison uses a marker-defined population and has no concurrent control. The change cannot be substituted for the Langerhans cell estimate in a different trial.
+
+[Simon 2005](SOURCES.md#15932386) · PMID-15932386 · [PMID 15932386](https://pubmed.ncbi.nlm.nih.gov/15932386/)
+
+Abstract · Abstract, Methods and Results
+
+Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
+
+[Measurement index and dictionary terms](MEASURES.md#epidermal-stain)
+
+<a id="petite-tetanus"></a>
+### petite-tetanus · Tetanus antibody positivity at year five
+
+**The registry reports 91.1% positive in the pimecrolimus group and 88.9% in the corticosteroid group at week 260.** Descriptive result. No interval was extracted.
+
+- Open-label randomized treatment strategies · Infants with mild to moderate atopic dermatitis followed from enrollment in PETITE · Blood antibody
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Antibody amount or binding · Blood or serum
+- Comparison — Pimecrolimus strategy with rescue corticosteroids versus a topical corticosteroid strategy
+- Denominator — Immunology set of 383 and 391 children. The registry does not give the number tested for this specific visit.
+- Window — Week 260
+- Limits — This is a selected subset and an unrelated vaccine antigen. The percentage cannot be used to infer the function of cells in the skin.
+
+[MEDA Pharma GmbH &amp; Co. KG](SOURCES.md#nct00120523) · NCT00120523 · [NCT00120523](https://clinicaltrials.gov/study/NCT00120523?tab=results)
+
+Registry results · Primary outcome, Potential Effect on the Developing Immune System, Tetanus week 260
+
+> Catalog note · The registry lists children affected by each event. A separate appraisal (PMID 28868633) discusses event comparisons in this same trial. A child may contribute more than one event. The immunology subset is smaller than the safety population.
+
+Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
+
+[Measurement index and dictionary terms](MEASURES.md#petite-tetanus)
+
+<a id="spleen-division"></a>
+### spleen-division · B-cell proliferation according to tissue and subset
+
+**The splenic marginal zone populations divided earlier in the reported comparison than memory populations outside that zone. Blood-derived cells also differed from splenic cells.** No interval extracted for this comparison.
+
+- Ex vivo comparison of B-cell subsets · Individuals from birth through age 89 contributing spleen or blood specimens · Splenic marginal zone and other B-cell populations
+- Index · Human tissue samples · Cell or tissue assay · Cellular activity · Multiple sites
+- Comparison — Splenic marginal zone, other splenic and circulating B cells
+- Denominator — Figure 1D reports two to five spleen samples and four or five blood samples per comparison.
+- Window — Serial measurements during a short cell assay
+- Limits — The functional assay used a small subset of samples. Proliferation in isolated cells cannot establish how effectively the organ removes material from blood.
+
+[Kibler 2021](SOURCES.md#33538775) · PMID-33538775 · [PMID 33538775](https://pubmed.ncbi.nlm.nih.gov/33538775/)
+
+Article results and figures · Figure 1C–E, activation and division
+
+Questions · [Class switching and selection](ATLAS.md#switch-selection) · [Size and function of the spleen](ATLAS.md#infant-spleen)
+
+[Measurement index and dictionary terms](MEASURES.md#spleen-division)
+
+<a id="decidua-release"></a>
+### decidua-release · Natural killer cell degranulation across pregnancy samples
+
+**Release measured by CD107a was greater in both term tissue groups than in the first-trimester samples and was similar to the separate blood group.** The authors report significant differences by gestational group. No contrast interval extracted.
+
+- Functional comparison in human cell preparations · First-trimester and term decidual samples, with blood samples from separate nonpregnant donors · Two decidual regions at term, early decidua and peripheral blood
+- Index · Human tissue samples · Cell or tissue assay · Cellular activity · Decidua
+- Comparison — First trimester versus the two regions at term and blood from other donors
+- Denominator — Figure 3 reports six to 16 biological samples per group.
+- Window — First trimester and term in different pregnancies
+- Limits — A target response in a cell assay cannot establish clinical protection. Sample counts differ from the paired tissue regions and from the marker analysis.
+
+[de Mendonça Vieira 2020](SOURCES.md#32376646) · PMID-32376646 · [PMID 32376646](https://pubmed.ncbi.nlm.nih.gov/32376646/)
+
+Article results and figures · Figure 3 and text on cytolytic capacity
+
+Questions · [Delivery and target loss](ATLAS.md#granule-release)
+
+[Measurement index and dictionary terms](MEASURES.md#decidua-release)
+
+<a id="marrow-antigen"></a>
+### marrow-antigen · Specific antibody-secreting cells in marrow
+
+**The CD19-negative, CD38-high, CD138-positive subset contained a mean of 0.6% measles- or mumps-specific cells among its IgG-secreting cells.** Range 0–1.8%. The contrast with another, sparsely recovered CD19-negative subset was inconclusive.
+
+- Functional antibody secretion measurements in sorted marrow populations · Healthy adults aged 43–70 with high antibody titers to measles or mumps and no reported MMR vaccination · Bone marrow plasma-cell populations
+- Index · Healthy volunteers · Functional test on a sample · Cellular activity · Bone marrow
+- Comparison — Antigen-specific secretion as a fraction of IgG secretion within each marrow subset
+- Denominator — 11 selected adults in the measles and mumps comparison
+- Window — A marrow assessment years after presumed childhood exposure
+- Limits — Selection for high serum titers limits generalization. The experiment identifies a source of secretion but cannot date the birth of individual cells.
+
+[Halliley 2015](SOURCES.md#26187412) · PMID-26187412 · [PMID 26187412](https://pubmed.ncbi.nlm.nih.gov/26187412/)
+
+Article results and figures · Figure 3a,c and Results on long-lived plasma cells
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#marrow-antigen)
+
+<a id="marrow-repeat"></a>
+### marrow-repeat · Repeated measles-specific secretion in one returning participant
+
+**The measured frequencies in the same cell subset were 0.6% and 0.5% one year apart.** Descriptive result. No interval was extracted.
+
+- Functional antibody secretion measurements in sorted marrow populations · Healthy adults aged 43–70 with high antibody titers to measles or mumps and no reported MMR vaccination · Bone marrow plasma-cell populations
+- Index · Healthy volunteers · Functional test on a sample · Cellular activity · Bone marrow
+- Comparison — Two assessments in the same participant
+- Denominator — One returning participant from the marrow study
+- Window — One year between assessments
+- Limits — A repeated proportion in one participant cannot show that exactly the same plasma cells persisted or estimate persistence in the population.
+
+[Halliley 2015](SOURCES.md#26187412) · PMID-26187412 · [PMID 26187412](https://pubmed.ncbi.nlm.nih.gov/26187412/)
+
+Article results and figures · Figure 3c and accompanying Results
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#marrow-repeat)
+
+<a id="infant-treg-activity"></a>
+### infant-treg-activity · Cytokine response in cell mixtures from lymphoid tissue
+
+**The response in pediatric lymph node cells increased when the CD25-positive fraction was absent. Adult lymph node cells responded similarly with or without this fraction.** No interval extracted for this comparison.
+
+- Functional study in cells from donated tissue · Pediatric and older organ donors with several tissues available · Mesenteric nodes and spleen
+- Index · Human tissue samples · Cell or tissue assay · Cellular activity · Lymph node
+- Comparison — Response of the whole T-cell preparation compared with the preparation lacking the marker-defined fraction
+- Denominator — Four pediatric and four adult samples for the cytokine comparison in Figure 4d
+- Window — Short-term cellular response after tissue donation
+- Limits — The functional comparison was small. Removing a marker-defined fraction can change more than one component of the cell mixture. It does not establish immune regulation throughout the body.
+
+[Thome 2016](SOURCES.md#26657141) · PMID-26657141 · [PMID 26657141](https://pubmed.ncbi.nlm.nih.gov/26657141/)
+
+Article results and figures · Figure 4d and Results on regulatory activity
+
+> Catalog note · The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis.
+
+Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
+
+[Measurement index and dictionary terms](MEASURES.md#infant-treg-activity)
+
+<a id="human-wound-map"></a>
+### human-wound-map · Cellular states at the wound margin over time
+
+**The authors described changing macrophage and fibroblast contributions around migrating keratinocytes at successive stages of repair.** No interval extracted for this comparison.
+
+- Serial sampling after defined sterile skin injury · Healthy volunteers in the Swedish acute skin wound series · Wound margins and intact skin
+- Index · Healthy volunteers · Noninfectious challenge · Gene expression · Skin
+- Comparison — Uninjured skin and tissue at different stages of repair in the same volunteers
+- Denominator — Five volunteers in the acute series. Numbers of tissue sections and cells differ from the number of people.
+- Window — Intact skin and days one, seven and 30
+- Limits — The timing and positions of human cells support a sequence of events. The map alone cannot establish which cell is necessary for closure. Comparisons with chronic ulcers involve different people.
+
+[Liu 2025](SOURCES.md#39729995) · PMID-39729995 · [PMID 39729995](https://pubmed.ncbi.nlm.nih.gov/39729995/)
+
+Article result excerpt · Abstract, human wound sample collection section and GEO GSE241124 design
+
+> Catalog note · The acute series is described in the human wound sample section and GEO GSE241124. The publication also includes comparisons with other wound populations and experimental models. Only the acute human series is represented here.
+
+Questions · [Wound repair](ATLAS.md#wound-repair)
+
+[Measurement index and dictionary terms](MEASURES.md#human-wound-map)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -13342,6 +13628,132 @@ Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
 [Measurement index and dictionary terms](MEASURES.md#ulcer-death)
 
+<a id="ureca-colds"></a>
+### ureca-colds · Number of reported upper respiratory illnesses in the first year
+
+**The rank correlation of the earlier RNA response with later cold counts was −0.42.** P &lt; .001 for the correlation. No interval extracted.
+
+- Birth cohort with a cord blood test and prospective follow-up · Infants at the St Louis site of the URECA cohort, most with parental allergic disease or asthma · Quarterly illness histories
+- Index · Community cohort · Clinical follow-up · Burden or frequency · Symptoms or diary · Syndrome without specified cause · Earlier immune marker · Marker association
+- Comparison — Correlation of cord blood response with later reported cold counts
+- Denominator — 66 infants in the correlation. Of 178 children at this site, 82 had enough cord blood for study entry.
+- Window — From birth through the first year
+- Limits — The comparison uses symptom histories in a selected cohort. Individual colds were not all tested and the association cannot establish what caused an episode.
+
+[Sumino 2012](SOURCES.md#22460071) · URECA-STLOUIS · [PMID 22460071](https://pubmed.ncbi.nlm.nih.gov/22460071/)
+
+Article results and figures · Figure 1A–B and results on illness during year one
+
+Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
+
+[Measurement index and dictionary terms](MEASURES.md#ureca-colds)
+
+<a id="ureca-visits"></a>
+### ureca-visits · Respiratory virus detected at illness and routine visits
+
+**Virus was detected at 74% of illness sampling episodes and 48% of routine visits.** Descriptive result. No interval was extracted.
+
+- Birth cohort with a cord blood test and prospective follow-up · Infants at the St Louis site of the URECA cohort, most with parental allergic disease or asthma · Upper respiratory samples
+- Index · Community cohort · Airway · Detection or carriage · Laboratory detection · Viral · Community or other follow-up · Observational groups
+- Comparison — Symptomatic versus scheduled sampling
+- Denominator — 38 symptomatic episodes and 64 routine visits
+- Window — Illness episodes in year one and the routine visit at one year
+- Limits — The denominators are samples at different kinds of visits. A positive test was also common outside a reported illness. These are not the denominators of the correlation with cold counts.
+
+[Sumino 2012](SOURCES.md#22460071) · URECA-STLOUIS · [PMID 22460071](https://pubmed.ncbi.nlm.nih.gov/22460071/)
+
+Article results and figures · Results, respiratory samples and reference to Table 2
+
+Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
+
+[Measurement index and dictionary terms](MEASURES.md#ureca-visits)
+
+<a id="neonatal-rsv"></a>
+### neonatal-rsv · RSV lower respiratory illness with symptoms and a positive respiratory test
+
+**41 of 291 infants (14%) met the illness definition. The paper found no clear association with the earlier cell counts or stimulated cytokine measurements.** The abstract gives no interval for this association.
+
+- Prospective cohort with neonatal immune measurements · Infants in a healthy birth cohort · Respiratory symptoms with nose or throat sampling
+- Index · Community cohort · Airway · Symptomatic illness · Clinical and laboratory criteria · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — Illness according to earlier whole-blood measurements
+- Denominator — 291 infants with neonatal measurements
+- Window — Infant follow-up after the one-month assessment. Exact surveillance end for this outcome is unclear in the abstract.
+- Limits — The group result cannot exclude smaller differences. The study assessed a narrower syndrome than all reported colds and used other measures at a different age.
+
+[Belderbos 2012](SOURCES.md#22092594) · PMID-22092594 · [PMID 22092594](https://pubmed.ncbi.nlm.nih.gov/22092594/)
+
+Abstract · Abstract, Methods and Results
+
+Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
+
+[Measurement index and dictionary terms](MEASURES.md#neonatal-rsv)
+
+<a id="petite-eczema"></a>
+### petite-eczema · Eczema infected during five years
+
+**89/1,205 (7.4%) versus 55/1,213 (4.5%) children affected.** Percentages calculated from registry counts. No adjusted contrast or interval extracted.
+
+- Open-label randomized treatment strategies · Infants with mild to moderate atopic dermatitis followed from enrollment in PETITE · Nonserious adverse event listing
+- Index · Immunomodulatory therapy · Skin · New event · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Pimecrolimus strategy with rescue corticosteroids versus a topical corticosteroid strategy
+- Denominator — 1,205 assigned to pimecrolimus and 1,213 to topical corticosteroids. Five-year completion was 836 and 874, respectively.
+- Window — Five-year study
+- Limits — A coded episode of infected eczema need not have laboratory confirmation. Children with several diagnoses can appear in more than one row. The registry applies a 5% threshold to its nonserious event table.
+
+[MEDA Pharma GmbH &amp; Co. KG](SOURCES.md#nct00120523) · NCT00120523 · [NCT00120523](https://clinicaltrials.gov/study/NCT00120523?tab=results)
+
+Registry results · Other adverse events, Eczema infected and Participant Flow
+
+> Catalog note · The registry lists children affected by each event. A separate appraisal (PMID 28868633) discusses event comparisons in this same trial. A child may contribute more than one event. The immunology subset is smaller than the safety population.
+
+Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
+
+[Measurement index and dictionary terms](MEASURES.md#petite-eczema)
+
+<a id="petite-impetigo"></a>
+### petite-impetigo · Impetigo during five years
+
+**143/1,205 (11.9%) versus 126/1,213 (10.4%) children affected.** Percentages calculated from registry counts. No adjusted contrast or interval extracted.
+
+- Open-label randomized treatment strategies · Infants with mild to moderate atopic dermatitis followed from enrollment in PETITE · Nonserious adverse event listing
+- Index · Immunomodulatory therapy · Skin · New event · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Pimecrolimus strategy with rescue corticosteroids versus a topical corticosteroid strategy
+- Denominator — 1,205 assigned to pimecrolimus and 1,213 to topical corticosteroids. Five-year completion was 836 and 874, respectively.
+- Window — Five-year study
+- Limits — The registry counts each child once within this row. It does not tell whether the same child also had infected eczema. The registry applies a 5% threshold to its nonserious event table.
+
+[MEDA Pharma GmbH &amp; Co. KG](SOURCES.md#nct00120523) · NCT00120523 · [NCT00120523](https://clinicaltrials.gov/study/NCT00120523?tab=results)
+
+Registry results · Other adverse events, Impetigo and Participant Flow
+
+> Catalog note · The registry lists children affected by each event. A separate appraisal (PMID 28868633) discusses event comparisons in this same trial. A child may contribute more than one event. The immunology subset is smaller than the safety population.
+
+Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
+
+[Measurement index and dictionary terms](MEASURES.md#petite-impetigo)
+
+<a id="petite-nose"></a>
+### petite-nose · Nasopharyngitis during five years
+
+**711/1,205 (59.0%) versus 715/1,213 (58.9%) children affected.** Percentages calculated from registry counts. No adjusted contrast or interval extracted.
+
+- Open-label randomized treatment strategies · Infants with mild to moderate atopic dermatitis followed from enrollment in PETITE · Nonserious adverse event listing
+- Index · Immunomodulatory therapy · Airway · New event · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Pimecrolimus strategy with rescue corticosteroids versus a topical corticosteroid strategy
+- Denominator — 1,205 assigned to pimecrolimus and 1,213 to topical corticosteroids. Five-year completion was 836 and 874, respectively.
+- Window — Five-year study
+- Limits — Similar proportions affected can coexist with different numbers of recurrent episodes. This row is outside the skin. The registry applies a 5% threshold to its nonserious event table.
+
+[MEDA Pharma GmbH &amp; Co. KG](SOURCES.md#nct00120523) · NCT00120523 · [NCT00120523](https://clinicaltrials.gov/study/NCT00120523?tab=results)
+
+Registry results · Other adverse events, Nasopharyngitis and Participant Flow
+
+> Catalog note · The registry lists children affected by each event. A separate appraisal (PMID 28868633) discusses event comparisons in this same trial. A child may contribute more than one event. The immunology subset is smaller than the safety population.
+
+Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
+
+[Measurement index and dictionary terms](MEASURES.md#petite-nose)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -14431,3 +14843,477 @@ Abstract · Abstract, Results, assay validity and wound subgroups
 Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
 [Measurement index and dictionary terms](MEASURES.md#ulcer-activity)
+
+<a id="prenatal-supply"></a>
+### prenatal-supply · Relative abundance of myeloid progenitors
+
+**At later developmental ages, myeloid progenitors were less represented in liver and more represented in bone marrow.** No interval extracted for this comparison.
+
+- Cross-sectional integration of human developmental tissue collections · Prenatal human tissues spanning four to 17 weeks after conception · Liver, bone marrow and other tissues
+- Index · Human tissue samples · Cell abundance · Multiple sites
+- Comparison — Cell composition across developmental ages and organs
+- Denominator — 25 donors in the single-cell collection, represented by 221 libraries. Availability differed by organ.
+- Window — Four to 17 weeks after conception
+- Limits — Different donors contributed at different ages. The shift in relative abundance does not track migration or output in one person.
+
+[Suo 2022](SOURCES.md#35549310) · PMID-35549310 · [PMID 35549310](https://pubmed.ncbi.nlm.nih.gov/35549310/)
+
+Article results and figures · Figures 1A and 2A and text on cellular composition across gestation
+
+Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
+
+[Measurement index and dictionary terms](MEASURES.md#prenatal-supply)
+
+<a id="femur-map"></a>
+### femur-map · Position of progenitors within adult bone marrow
+
+**Early stem and progenitor cells were concentrated near fat cells. Early myeloid development localized near arterial and bone-lining structures.** No interval extracted for this comparison.
+
+- Single-cell expression analysis with spatial protein imaging · People aged 52–80 undergoing hip replacement · Marrow in the femoral head
+- Index · Human tissue samples · Tissue structure · Bone marrow
+- Comparison — Neighborhoods of early blood-forming cells and cells entering myeloid development
+- Denominator — 16 people. Twelve contributed tissue for sequencing and 12 for imaging, with eight in both sets.
+- Window — Tissue collected during surgery
+- Limits — The two measurements share some donors. Spatial association alone cannot tell how often new cells enter blood or which neighbor supports development.
+
+[Bandyopadhyay 2024](SOURCES.md#38714197) · PMID-38714197 · [PMID 38714197](https://pubmed.ncbi.nlm.nih.gov/38714197/)
+
+Article result excerpt · Results, femoral head cohort and Figures 1 and 4–6
+
+> Catalog note · The published results excerpt gives the overlap of the sequencing and imaging groups. The reference tissue analysis is distinct from the leukemia image application.
+
+Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply) · [Marrow release and circulating supply](ATLAS.md#marrow-release)
+
+[Measurement index and dictionary terms](MEASURES.md#femur-map)
+
+<a id="bowel-epithelium"></a>
+### bowel-epithelium · Secretory and absorptive cells across intestinal regions
+
+**The colon had a lower proportion of absorptive enterocytes and a higher proportion of goblet cells than the small intestine. Investigators did not identify Paneth cells in the colonic samples.** No interval extracted for this comparison.
+
+- Spatial protein imaging across eight intestinal regions · Human small intestine and colon from organ donors · Small bowel and colon
+- Index · Human tissue samples · Cell abundance · Intestine
+- Comparison — Regional differences within epithelial and immune compartments
+- Denominator — Eight donors in the expanded imaging comparison. A separate sample was used for initial method development.
+- Window — Tissue collection at donation
+- Limits — These are regional fractions within the sampled epithelium. They do not measure permeability, mucus transport or the fate of ingested material.
+
+[Hickey 2023](SOURCES.md#37468586) · PMID-37468586 · [PMID 37468586](https://pubmed.ncbi.nlm.nih.gov/37468586/)
+
+Article results and figures · Figure 1c and Extended Data Figure 1g
+
+Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes)
+
+[Measurement index and dictionary terms](MEASURES.md#bowel-epithelium)
+
+<a id="bowel-immune"></a>
+### bowel-immune · CD8 T-cell and dendritic-cell fractions by region
+
+**Within the immune compartment, the CD8 T-cell fraction was lower and the dendritic-cell fraction higher in colon than in small intestine.** No interval extracted for this comparison.
+
+- Spatial protein imaging across eight intestinal regions · Human small intestine and colon from organ donors · Small bowel and colon
+- Index · Human tissue samples · Cell abundance · Intestine
+- Comparison — Regional differences within epithelial and immune compartments
+- Denominator — Eight donors in the expanded imaging comparison. A separate sample was used for initial method development.
+- Window — Tissue collection at donation
+- Limits — Shares within an immune-cell denominator cannot be read as absolute cell counts. Epithelial fractions in the companion analysis use another denominator.
+
+[Hickey 2023](SOURCES.md#37468586) · PMID-37468586 · [PMID 37468586](https://pubmed.ncbi.nlm.nih.gov/37468586/)
+
+Article results and figures · Figure 1b and Extended Data Figure 1f
+
+Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes) · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Antigen display and recognition](ATLAS.md#antigen-display)
+
+[Measurement index and dictionary terms](MEASURES.md#bowel-immune)
+
+<a id="airway-cell-map"></a>
+### airway-cell-map · Cellular composition of airway samples
+
+**Of recovered cells, 89.1% were epithelial, 6.2% immune and 4.7% stromal. Proportions varied by airway region.** No contrast interval reported in the abstract.
+
+- Single-cell survey of airway samples at multiple levels · Healthy living volunteers · Nasal and lower airway samples
+- Index · Healthy volunteers · Cell abundance · Airway
+- Comparison — Proportions among recovered cells and regional expression profiles
+- Denominator — 10 volunteers, 77,969 recovered cells across 35 locations
+- Window — Cross-sectional airway sampling
+- Limits — The fractions describe this sample collection. They cannot estimate the share of each cell type in an entire lung or measure transport.
+
+[Deprez 2020](SOURCES.md#32726565) · PMID-32726565 · [PMID 32726565](https://pubmed.ncbi.nlm.nih.gov/32726565/)
+
+Abstract · Abstract, Methods and Main Results
+
+Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Ciliary transport](ATLAS.md#ciliary-transport)
+
+[Measurement index and dictionary terms](MEASURES.md#airway-cell-map)
+
+<a id="neonatal-plasma"></a>
+### neonatal-plasma · Plasma cytokines over the first week
+
+**At each later visit, circulating interferon-γ and CXCL10 were higher and IL-6 lower than at the first sample.** The paper reports significant differences. No contrast interval extracted.
+
+- Paired neonatal blood samples at staggered visits · Newborns in the Gambian EPIC-002A cohort · Plasma
+- Index · Community cohort · Soluble marker · Blood or serum
+- Comparison — Each later sample compared with that infant’s first sample
+- Denominator — 608 mother–infant pairs. Second samples at day one in 202, day three in 206 and day seven in 200.
+- Window — Within 24 hours of birth and one later visit in the first week
+- Limits — Each infant contributed to one later visit. These concentrations reflect many influences in the first week and do not isolate the response to an experimental probe.
+
+[Smolen 2021](SOURCES.md#34597920) · NCT03246230 · [PMID 34597920](https://pubmed.ncbi.nlm.nih.gov/34597920/)
+
+Article results and figures · Methods §2.1, Results §§3.4–3.5 and Figure 1C
+
+> Catalog note · The article describes the Gambian cohort. The study registration also covers Papua New Guinea. The age range on the registration concerns enrollment.
+
+Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
+
+[Measurement index and dictionary terms](MEASURES.md#neonatal-plasma)
+
+<a id="dermal-depth"></a>
+### dermal-depth · Position of dendritic cells and T cells by depth
+
+**Dendritic cells were mainly between vessels near the epidermis and clustered around blood vessels deeper in the dermis. T cells surrounded blood vessels at both depths.** Descriptive result. No interval was extracted.
+
+- Three-dimensional imaging of human dermis · Human skin obtained during breast surgery in adults aged 18–65 · Superficial and deep dermis
+- Index · Human tissue samples · Tissue structure · Skin
+- Comparison — Superficial versus deep regions of the dermis
+- Denominator — Skin fields within donors. Figure 4 describes fewer than five separate donors without a precise count.
+- Window — At surgical collection
+- Limits — Position does not distinguish a cell that just arrived from one that has remained at a site.
+
+[Wang 2014](SOURCES.md#24352044) · PMID-24352044 · [PMID 24352044](https://pubmed.ncbi.nlm.nih.gov/24352044/)
+
+Article results and figures · Figure 4a–e and text on dermal blood vessels
+
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Persistence in skin](ATLAS.md#resident-cells)
+
+[Measurement index and dictionary terms](MEASURES.md#dermal-depth)
+
+<a id="tonsil-border"></a>
+### tonsil-border · Follicular helper T-cell states in tonsil
+
+**Investigators distinguished a state associated with the T-cell and B-cell border and another associated with the germinal center light zone. The latter expressed IL-21.** No interval extracted for this comparison.
+
+- Human tonsil single-cell atlas · Children and adults undergoing tonsil surgery · Tonsillar follicles
+- Index · Human tissue samples · Cell state or expression · Tonsil
+- Comparison — CD4 cell states assigned to different regions of the follicle
+- Denominator — 17 tonsils in the main single-cell RNA series. Six from children aged 3–5, eight from adults aged 19–35 and three from adults aged 56–65.
+- Window — At surgery across three age groups
+- Limits — Labels derived from expression and inferred progression cannot establish movement by one cell or functional help to a particular B cell. The series includes tonsils removed for clinical reasons.
+
+[Massoni-Badosa 2024](SOURCES.md#38301653) · PMID-38301653 · [PMID 38301653](https://pubmed.ncbi.nlm.nih.gov/38301653/)
+
+Article results and figures · Figures 1A and 2A–B, follicular helper T-cell states
+
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#tonsil-border)
+
+<a id="thymus-lineages"></a>
+### thymus-lineages · Distribution of immature CD4 and CD8 lineage cells
+
+**Immature CD4 lineage cells were enriched in the medulla. The analysis placed most immature CD8 lineage cells in the cortex, with medullary enrichment more evident at a later stage.** No interval extracted for this comparison.
+
+- Single-cell and spatial integration across developmental stages · Prenatal human thymus from 11–21 weeks after conception and pediatric tissue from birth to three years · Thymic cortex and medulla
+- Index · Human tissue samples · Tissue structure · Thymus
+- Comparison — Distribution of CD4 and CD8 lineage cells at corresponding developmental stages
+- Denominator — 29 donors in the integrated cell reference. The separate spatial series included 12 prenatal and 16 pediatric tissue samples for spatial RNA and eight pediatric imaging samples.
+- Window — Developmental series from prenatal tissue through early childhood
+- Limits — The inferred shift in location uses staged cells and tissue snapshots. The study did not follow one thymocyte through development. Samples and donors cannot be summed.
+
+[Yayon 2024](SOURCES.md#39567784) · PMID-39567784 · [PMID 39567784](https://pubmed.ncbi.nlm.nih.gov/39567784/)
+
+Article results and figures · Figures 1b–c and 6d and Extended Data Figure 8b
+
+Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution) · [Thymic output after early surgery](ATLAS.md#thymic-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#thymus-lineages)
+
+<a id="epidermal-contact"></a>
+### epidermal-contact · Class II and CD86 expression by Langerhans cells
+
+**A greater fraction of the Langerhans cells touching T cells showed high class II expression or CD86 positivity on the respective stains.** Paired comparison. Figure 3 marks P &lt; .001. No difference interval extracted.
+
+- Microscopy of surgically removed human skin · Women aged 53–74 contributing breast skin to the older group · Epidermal cells in contact with each other
+- Index · Human tissue samples · Cell state or expression · Skin
+- Comparison — Langerhans cells touching a T cell versus those without visible contact in the same skin
+- Denominator — 30 skin samples in the older group
+- Window — At surgery
+- Limits — A section can show markers and juxtaposition. It cannot establish whether antigen recognition occurred or what the T cell subsequently did.
+
+[Oka 2025](SOURCES.md#39803386) · PMID-39803386 · [PMID 39803386](https://pubmed.ncbi.nlm.nih.gov/39803386/)
+
+Article and tables · Table 1 and Figure 3b,d
+
+Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
+
+[Measurement index and dictionary terms](MEASURES.md#epidermal-contact)
+
+<a id="petite-coexposure"></a>
+### petite-coexposure · Days with topical corticosteroid use
+
+**Reported corticosteroid use was seven days in the pimecrolimus group versus 178 days in the corticosteroid group.** No contrast interval reported in the abstract.
+
+- Open-label randomized treatment strategies · Infants with mild to moderate atopic dermatitis followed from enrollment in PETITE · Skin treatment histories
+- Index · Immunomodulatory therapy · Clinical decision or exposure · Skin
+- Comparison — Pimecrolimus strategy with rescue corticosteroids versus a topical corticosteroid strategy
+- Denominator — 1,205 assigned to pimecrolimus and 1,213 to topical corticosteroids. Five-year completion was 836 and 874, respectively.
+- Window — Five-year study
+- Limits — Rescue treatment was allowed. Attribution to a single active ingredient is limited, especially in analyses of recurrent flares.
+
+[Sigurgeirsson 2015](SOURCES.md#25802354) · NCT00120523 · [PMID 25802354](https://pubmed.ncbi.nlm.nih.gov/25802354/)
+
+Abstract · Abstract, Methods and Results
+
+> Catalog note · Primary report for the same trial as the posted registry results. Its overall safety summary covers more events than the individual registry rows.
+
+Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
+
+[Measurement index and dictionary terms](MEASURES.md#petite-coexposure)
+
+<a id="thymus-epithelium"></a>
+### thymus-epithelium · Distribution of epithelial states in cortex and medulla
+
+**The investigators distinguished three cortical epithelial states, one detected only in pediatric samples. The medulla included both AIRE-expressing and other epithelial populations.** No interval extracted for this comparison.
+
+- Single-cell and spatial integration across developmental stages · Prenatal human thymus from 11–21 weeks after conception and pediatric tissue from birth to three years · Thymic cortex and medulla
+- Index · Human tissue samples · Cell state or expression · Thymus
+- Comparison — Distribution of CD4 and CD8 lineage cells at corresponding developmental stages
+- Denominator — 29 donors in the integrated cell reference. The separate spatial series included 12 prenatal and 16 pediatric tissue samples for spatial RNA and eight pediatric imaging samples.
+- Window — Developmental series from prenatal tissue through early childhood
+- Limits — Failure to detect a cell state in this prenatal series cannot establish when the state first appears. Neither a state nor its position specifies the fate of a neighboring thymocyte.
+
+[Yayon 2024](SOURCES.md#39567784) · PMID-39567784 · [PMID 39567784](https://pubmed.ncbi.nlm.nih.gov/39567784/)
+
+Article results and figures · Figure 4a–f, cortical and medullary epithelial states
+
+Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection) · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+
+[Measurement index and dictionary terms](MEASURES.md#thymus-epithelium)
+
+<a id="spleen-switch"></a>
+### spleen-switch · Marginal zone and class-switched B cells during development
+
+**A marginal zone population was detectable in the youngest group, aged two to 24 months. Class-switched subsets were scarce before age two and became more frequent between ages two and four.** No interval extracted for this comparison.
+
+- Cross-sectional comparison of splenic B-cell populations · Individuals from birth through age 89 contributing spleen or blood specimens · Splenic marginal zone and other B-cell populations
+- Index · Human tissue samples · Cell abundance · Spleen
+- Comparison — Relative abundance by age and B-cell category
+- Denominator — 141 individuals in the composition series. Figure 1F covers 104 spleen samples. Eight infants or young children contributed the early marginal zone comparison.
+- Window — From infancy through late adulthood
+- Limits — A cross-sectional comparison of recovered cells cannot specify when an individual child acquires a given function. The population definitions rely on surface markers.
+
+[Kibler 2021](SOURCES.md#33538775) · PMID-33538775 · [PMID 33538775](https://pubmed.ncbi.nlm.nih.gov/33538775/)
+
+Article results and figures · Results, Figure 1F and Supplementary Figure 1C–D
+
+Questions · [Class switching and selection](ATLAS.md#switch-selection) · [Size and function of the spleen](ATLAS.md#infant-spleen)
+
+[Measurement index and dictionary terms](MEASURES.md#spleen-switch)
+
+<a id="macrophage-sites"></a>
+### macrophage-sites · Macrophage IgG receptor profile by organ
+
+**Across the tested tissues, resident macrophages showed more CD16 staining than the blood-derived macrophage preparations.** No interval extracted for this comparison.
+
+- Cross-tissue comparison of receptor staining · Human organ donors and donors of blood-derived monocytes · Splenic red pulp, bone marrow, liver, lung and monocyte-derived macrophages
+- Index · Human tissue samples · Cell state or expression · Multiple sites
+- Comparison — Tissue macrophages versus macrophages derived from circulating monocytes
+- Denominator — Receptor series with 83 red pulp, 14 marrow, five liver and five lung preparations. Blood-derived groups ranged from nine to 39 by marker and group.
+- Window — Tissue sampling compared with ex vivo differentiation
+- Limits — Receptor abundance alone cannot establish ingestion or clearance. Sample numbers differ by tissue and marker. Tissue and culture conditions vary together.
+
+[Bruggeman 2019](SOURCES.md#31613876) · PMID-31613876 · [PMID 31613876](https://pubmed.ncbi.nlm.nih.gov/31613876/)
+
+Article and tables · Figure 4D, Tables 1–2 and text on receptor expression
+
+Questions · [Immune complex handling](ATLAS.md#complex-clearance) · [Coating and engulfment](ATLAS.md#coat-and-ingest)
+
+[Measurement index and dictionary terms](MEASURES.md#macrophage-sites)
+
+<a id="liver-signal"></a>
+### liver-signal · Hepatic IgG receptor staining outside macrophages
+
+**Strong staining for an inhibitory IgG receptor was visible in cells distinct from Kupffer cells in the liver sections.** Descriptive result. No interval was extracted.
+
+- Cross-tissue comparison of receptor staining · Human organ donors and donors of blood-derived monocytes · Liver sections
+- Index · Human tissue samples · Cell state or expression · Liver
+- Comparison — Kupffer cells and neighboring cells in sections
+- Denominator — Sections from two liver donors
+- Window — At tissue collection
+- Limits — The sections identify another source of signal. They do not assign an organ-wide rate of immune complex clearance or a unique role to a cell type.
+
+[Bruggeman 2019](SOURCES.md#31613876) · PMID-31613876 · [PMID 31613876](https://pubmed.ncbi.nlm.nih.gov/31613876/)
+
+Article and tables · Figure 2 and description of hepatic staining
+
+Questions · [Immune complex handling](ATLAS.md#complex-clearance)
+
+[Measurement index and dictionary terms](MEASURES.md#liver-signal)
+
+<a id="decidua-pairs"></a>
+### decidua-pairs · Protein profiles of blood and decidual innate lymphoid cells
+
+**Although many markers occurred in both compartments, the combined profiles largely separated by site. CD16 was more prominent among the blood profiles.** No interval extracted for this comparison.
+
+- Within-person comparison by multidimensional protein measurements · First-trimester pregnancies with matched decidual and peripheral blood samples · Maternal blood and decidua
+- Index · Human tissue samples · Cell state or expression · Blood with paired assessment
+- Comparison — Innate lymphoid populations in tissue versus blood in the same pregnancy
+- Denominator — Six matched comparisons for the tissue map in Figure 1
+- Window — First trimester
+- Limits — Separation on an expression map describes a group of markers. It does not measure target cell damage or the course of pregnancy.
+
+[Huhn 2020](SOURCES.md#31959757) · PMID-31959757 · [PMID 31959757](https://pubmed.ncbi.nlm.nih.gov/31959757/)
+
+Article results and figures · Figure 1b–d, matched tissue and blood profiles
+
+Questions · [Delivery and target loss](ATLAS.md#granule-release)
+
+[Measurement index and dictionary terms](MEASURES.md#decidua-pairs)
+
+<a id="decidua-share"></a>
+### decidua-share · Natural killer cells as a share of local leukocytes
+
+**The median NK-cell fraction was 66% early in pregnancy and 24% and 30% in the two decidual regions at term. It was 8% in blood from other donors.** Reported ranges in the same order were 36–84%, 12–65%, 10–49% and 3–15%.
+
+- Cross-sectional comparison across tissue, gestational stage and separate blood controls · First-trimester and term decidual samples, with blood samples from separate nonpregnant donors · Two decidual regions at term, early decidua and peripheral blood
+- Index · Human tissue samples · Cell abundance · Decidua
+- Comparison — First trimester versus the two regions at term and blood from other donors
+- Denominator — Figure 1 reports 12–18 biological samples per group
+- Window — First trimester and term in different pregnancies
+- Limits — The blood donors were not pregnant. The comparison cannot separate pregnancy from sampling site and does not track changes in an individual pregnancy.
+
+[de Mendonça Vieira 2020](SOURCES.md#32376646) · PMID-32376646 · [PMID 32376646](https://pubmed.ncbi.nlm.nih.gov/32376646/)
+
+Article results and figures · Figure 1B–C and Results on NK-cell frequencies
+
+Questions · [Delivery and target loss](ATLAS.md#granule-release)
+
+[Measurement index and dictionary terms](MEASURES.md#decidua-share)
+
+<a id="decidua-granules"></a>
+### decidua-granules · Detection of stored cytotoxic proteins in NK cells
+
+**Almost all NK cells in all groups stained for perforin, granzyme B and granulysin. Staining intensity for perforin and granzyme B was higher in blood cells than in the three decidual groups.** No interval extracted for this comparison.
+
+- Cross-sectional comparison across tissue, gestational stage and separate blood controls · First-trimester and term decidual samples, with blood samples from separate nonpregnant donors · Two decidual regions at term, early decidua and peripheral blood
+- Index · Human tissue samples · Cell state or expression · Decidua
+- Comparison — First trimester versus the two regions at term and blood from other donors
+- Denominator — Figure 2 reports 11–16 biological samples per group.
+- Window — First trimester and term in different pregnancies
+- Limits — The percentage positive and the intensity of a marker answer different questions. Neither measures the release of stored material.
+
+[de Mendonça Vieira 2020](SOURCES.md#32376646) · PMID-32376646 · [PMID 32376646](https://pubmed.ncbi.nlm.nih.gov/32376646/)
+
+Article results and figures · Figure 2A–C
+
+Questions · [Delivery and target loss](ATLAS.md#granule-release)
+
+[Measurement index and dictionary terms](MEASURES.md#decidua-granules)
+
+<a id="plasma-geography"></a>
+### plasma-geography · Distribution of antibody-secreting cell populations
+
+**A plasmablast group with a proliferation marker appeared in spleen, liver, marrow and blood. A plasma-cell population was enriched in jejunum and liver.** No interval extracted for this comparison.
+
+- Cross-organ single-cell reference study · Deceased human organ donors with multiple tissues available · Blood, marrow, gut, liver and other tissues
+- Index · Human tissue samples · Cell state or expression · Multiple sites
+- Comparison — Plasmablast and plasma-cell profiles across sampling sites
+- Denominator — 12 donors across 16 tissues. The investigators retained 329,762 immune cells among 357,211 cells. Not every tissue was available for everyone.
+- Window — Organ donation
+- Limits — Transcriptional profiles and distribution do not establish how long a particular cell persists or which antibodies it secretes.
+
+[Domínguez Conde 2022](SOURCES.md#35549406) · PMID-35549406 · [PMID 35549406](https://pubmed.ncbi.nlm.nih.gov/35549406/)
+
+Article results and figures · Figures 1A–B and 3B–D, B-cell populations
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#plasma-geography)
+
+<a id="infant-memory-sites"></a>
+### infant-memory-sites · Memory T-cell fractions across early-life tissues
+
+**In the younger group, memory T cells exceeded 20% only in lung, jejunum and ileum in the reported site comparison. The main memory phenotype there was effector memory.** The authors report lower frequencies in blood, spleen, nodes and colon (P &lt; .05). No contrast interval extracted.
+
+- Cross-sectional age and tissue comparison · Pediatric and older organ donors with several tissues available · Lungs, bowel, blood and lymphoid tissues
+- Index · Human tissue samples · Cell abundance · Multiple sites
+- Comparison — Frequency of memory populations by tissue in the first two years versus later ages
+- Denominator — 15 donors aged 0–2 and nine aged 15–25 in the memory subset comparison. Other analyses use other subsets.
+- Window — At tissue donation
+- Limits — The proportions refer to sampled T-cell populations. This comparison does not identify the encounters that gave rise to a memory phenotype.
+
+[Thome 2016](SOURCES.md#26657141) · PMID-26657141 · [PMID 26657141](https://pubmed.ncbi.nlm.nih.gov/26657141/)
+
+Article results and figures · Figure 1a–b and Results on early memory
+
+> Catalog note · The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis.
+
+Questions · [From effector to memory state](ATLAS.md#effector-memory) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+
+[Measurement index and dictionary terms](MEASURES.md#infant-memory-sites)
+
+<a id="infant-treg-sites"></a>
+### infant-treg-sites · Marker-defined regulatory cells as a fraction of CD4 cells
+
+**The text gives frequencies across sites of 10–30% in infant tissues and 2–5% in adult tissues.** Ranges across sites. Figure 3c displays means and standard errors.
+
+- Cross-sectional age and tissue comparison · Pediatric and older organ donors with several tissues available · Lungs, bowel, blood and lymphoid tissues
+- Index · Human tissue samples · Cell abundance · Multiple sites
+- Comparison — Marker-defined CD4 fractions across ages and tissues
+- Denominator — 13 pediatric and 24 adult donors for the marker comparison
+- Window — At tissue donation
+- Limits — The proportion depends on the combination of markers and the CD4 denominator. A tissue with a larger share need not have more cells in absolute terms.
+
+[Thome 2016](SOURCES.md#26657141) · PMID-26657141 · [PMID 26657141](https://pubmed.ncbi.nlm.nih.gov/26657141/)
+
+Article results and figures · Figure 3b–c and text on regulatory-cell distribution
+
+> Catalog note · The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis.
+
+Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
+
+[Measurement index and dictionary terms](MEASURES.md#infant-treg-sites)
+
+<a id="childhood-memory"></a>
+### childhood-memory · Anatomic distribution of T-cell memory in childhood
+
+**Memory cells were enriched in lung and intestine in infancy. The age-related increase was earlier at mucosal sites than in blood or lymphoid tissues. Features associated with tissue residence became more evident later in childhood.** No contrast interval reported in the abstract.
+
+- Tissue and age series with cellular and gene expression measurements · Pediatric tissue donors and participants from birth to age ten · Intestine, lungs, lymphoid sites and blood
+- Index · Human tissue samples · Cell abundance · Multiple sites
+- Comparison — Memory T-cell representation in mucosal sites versus blood and lymphoid organs
+- Denominator — 96 pediatric donors across all study components. Each site did not necessarily contribute 96 samples.
+- Window — Infancy and childhood across donors
+- Limits — The series spans different children. A general tissue memory phenotype cannot determine recall to a particular childhood vaccine.
+
+[Connors 2023](SOURCES.md#37421943) · PMID-37421943 · [PMID 37421943](https://pubmed.ncbi.nlm.nih.gov/37421943/)
+
+Abstract · Abstract, tissue distribution and maturation
+
+> Catalog note · The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis.
+
+Questions · [From effector to memory state](ATLAS.md#effector-memory) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+
+[Measurement index and dictionary terms](MEASURES.md#childhood-memory)
+
+<a id="childhood-lineage"></a>
+### childhood-lineage · Gamma delta T-cell frequency by childhood age and site
+
+**Jejunal frequencies fell in early childhood. Higher frequencies persisted in spleen and lung through age 12, while blood frequencies rose across childhood.** No interval extracted for this comparison.
+
+- Age-stratified tissue profiling · Organ donors in the United States and additional blood donors · Blood, spleen, lung, jejunum and lymph nodes
+- Index · Human tissue samples · Cell abundance · Multiple sites
+- Comparison — Tissue-specific patterns in the proportion of gamma delta T cells
+- Denominator — 124 organ donors (70 children and 54 adults) and 52 additional blood samples. Tissue availability varied by participant.
+- Window — Children aged 0–12 and adults aged 20–81
+- Limits — This compares age groups. The receptor-defined lineage is distinct from the memory phenotype used in the other tissue surveys.
+
+[Gray 2024](SOURCES.md#38848342) · PMID-38848342 · [PMID 38848342](https://pubmed.ncbi.nlm.nih.gov/38848342/)
+
+Article results and figures · Figure 1A–C, tissue distribution through childhood
+
+> Catalog note · The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis.
+
+Questions · [From effector to memory state](ATLAS.md#effector-memory) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+
+[Measurement index and dictionary terms](MEASURES.md#childhood-lineage)

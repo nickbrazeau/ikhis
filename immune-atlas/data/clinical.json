@@ -315,5 +315,34 @@
       "ulcer-recurrence",
       "ulcer-neutrophils"
     ]
+  },
+  {
+    "id": "petite",
+    "name": "An infection listed during eczema care",
+    "entry": "skin-presentation",
+    "start": "Start with children reported to have infected eczema. Count the children, then ask whether the table also counts repeat episodes or overlap with impetigo.",
+    "reading": "The trial allowed rescue treatment, and only 774 of 2,418 participants entered the immunology analysis. The study of cells remaining in skin involved a separate group. It cannot identify which child had an infection.",
+    "observations": [
+      "petite-eczema",
+      "petite-impetigo",
+      "petite-nose",
+      "petite-coexposure",
+      "petite-tetanus",
+      "epidermal-trial"
+    ]
+  },
+  {
+    "id": "infant-colds",
+    "name": "A cold reported in the first year",
+    "entry": "neonatal-response",
+    "start": "Who provided samples during reported colds? Compare the 38 illness samples with the 64 routine visits. A positive test occurred under both sampling schemes.",
+    "reading": "The birth measurement was related to the number of reported colds. The infant study that required both symptoms and RSV detection measured different responses and enrolled other families.",
+    "observations": [
+      "ureca-colds",
+      "ureca-visits",
+      "ureca-transcript",
+      "neonatal-rsv",
+      "neonatal-stimulus"
+    ]
   }
 ]

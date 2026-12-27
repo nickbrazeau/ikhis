@@ -184,6 +184,7 @@ function termPage(t) {
   const earlier = inventory.filter(h=>h.terms.includes(t.id));
   const children = terms.filter(x=>x.parent===t.id);
   const family = F.get(t.parent);
+  const tissues = tissuePanels.filter(p=>p.anatomy.terms.includes(t.id));
   return `<div class="page narrow">
     <a class="return" href="#dictionary">${icon("left")} Dictionary</a>
     ${sectionHead(t.type,t.label,t.definition)}
@@ -196,6 +197,7 @@ function termPage(t) {
       <dt>Record</dt><dd>${t.id} · ${esc(t.origin)}</dd>
     </dl>
     ${mappingList(t)}
+    ${tissues.length ? `<h2>Tissue guide</h2>${join(tissues,tissueLink)}`:""}
     ${qs.length ? `<h2>Questions</h2>${join(qs,questionLink)}`:""}
     ${obs.length ? `<h2>${total(obs.length,"observation")}</h2>${evidence(obs)}` :
       "<p>This definition has no directly indexed observation in this edition.</p>"}

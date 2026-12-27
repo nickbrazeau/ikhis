@@ -85,8 +85,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_external_concepts_are_qualified(self):
         mapped = [t for t in self.terms.values() if t["mappings"]]
-        self.assertEqual(len(mapped), 135)
-        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 162)
+        self.assertEqual(len(mapped), 194)
+        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 248)
         for term in self.terms.values():
             if term["type"] in ("cell or cell state", "tissue or compartment"):
                 self.assertTrue(term["mappings"])
@@ -103,15 +103,29 @@ class AtlasTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, message):
                 build.validate_mappings(t)
 
+    def test_multiple_gene_products_keep_their_qualifications_and_pairs(self):
+        for term, codes in (("mol.cd16", {"UniProtKB:P08637", "UniProtKB:O75015"}),
+                            ("mol.c4", {"UniProtKB:P0C0L4", "UniProtKB:P0C0L5"})):
+            t = copy.deepcopy(self.terms[term])
+            refs = {m["identifier"]: m for m in t["mappings"]}
+            self.assertEqual(codes, {k for k in refs if k.startswith("UniProtKB:")})
+            self.assertTrue(all(m["relation"].startswith("Example") and m["note"]
+                                for m in refs.values()))
+            a, b = sorted(codes)
+            refs[a]["paired"] = refs[b]["paired"]
+            with self.assertRaisesRegex(ValueError, "must be paired"):
+                build.validate_mappings(t)
+        self.assertEqual(self.terms["cell.llpc"]["mappings"][0]["relation"], "Broader category")
+
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (139, 707, 421, 721))
+                         (141, 750, 448, 772))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 355, "PATHOGEN": 298, "CONTEXT": 54})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 186)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 264)
-        self.assertEqual(len(self.data["registrations"]), 106)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 130)
+                         {"HOST": 369, "PATHOGEN": 304, "CONTEXT": 77})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 192)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 271)
+        self.assertEqual(len(self.data["registrations"]), 108)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 133)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 9)
 
     def test_measurements_cover_each_observation_once(self):
@@ -199,12 +213,55 @@ class AtlasTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unknown observations"):
             build.validate(d)
 
+    def test_tissue_guide_points_to_measured_terms_and_donors(self):
+        page = self.markdown["TISSUES.md"]
+        for ch in self.data["chapters"]:
+            section = build.tissue_section(ch)
+            tissue = section["anatomy"]
+            self.assertIn(tissue["place"], page)
+            self.assertIn(build.md(tissue["limit"]), page)
+            self.assertEqual(self.entries[tissue["question"]]["family"], ch["id"])
+            for oid in section["observations"]:
+                record = self.obs[oid]
+                self.assertIn(build.md(record["denominator"]), page)
+                self.assertIn("EVIDENCE.md#" + oid.lower(), page)
+        for t in self.terms.values():
+            if t["type"] in ("cell or cell state", "tissue or compartment"):
+                self.assertIn("DICTIONARY.md#" + t["id"], page)
+        d = copy.deepcopy(self.data)
+        t = build.tissue_section(d["chapters"][0])["anatomy"]
+        t["terms"].append("site.decidua")
+        with self.assertRaisesRegex(ValueError, "need a cited observation"):
+            build.validate(d)
+        d["chapters"][0]["sections"] = []
+        with self.assertRaisesRegex(ValueError, "exactly one tissue"):
+            build.validate(d)
+
+    def test_anatomy_and_follow_up_denominators(self):
+        for k, field, expected in (
+            ("femur-map", "denominator", "eight in both sets"),
+            ("neonatal-plasma", "denominator", "202"),
+            ("ureca-colds", "denominator", "66 infants"),
+            ("ureca-visits", "denominator", "38 symptomatic"),
+            ("petite-tetanus", "denominator", "383 and 391"),
+            ("petite-eczema", "estimate", "89/1,205"),
+            ("petite-impetigo", "estimate", "143/1,205"),
+            ("marrow-repeat", "denominator", "One returning participant"),
+            ("turnover-half", "uncertainty", "SD"),
+        ):
+            with self.subTest(record=k):
+                self.assertIn(expected, self.obs[k][field])
+        self.assertEqual(build.shared_labels(self.entries["skin-presentation"],
+                                             self.obs, self.sources), (["NCT00120523"], []))
+        self.assertNotEqual(self.obs["epidermal-trial"]["study"],
+                            self.obs["petite-eczema"]["study"])
+
     def test_all_clinical_observations_have_a_reverse_path(self):
         index = self.markdown["CLINICAL.md"].split('<a id="clinical"></a>')[-1]
         found = re.findall(r"\]\(EVIDENCE.md#([a-z0-9.-]+)\)", index)
         expected = [k.lower() for k, v in self.obs.items() if v["arm"] == "PATHOGEN"]
         self.assertCountEqual(found, expected)
-        self.assertEqual(len(self.data["clinical"]), 24)
+        self.assertEqual(len(self.data["clinical"]), 26)
         for route in self.data["clinical"]:
             ids = route["observations"]
             self.assertEqual(self.obs[ids[0]]["arm"], "PATHOGEN")

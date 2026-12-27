@@ -38,6 +38,7 @@ function tissueGuide() {
     </svg>
     <figcaption>Airway surface · schematic
       <a href="#q/ciliary-transport">Transport</a> <a href="#q/surface-antibodies">Local antibody</a>
+      <a href="#tissues">All tissues</a>
     </figcaption></figure>`;
 }
 
@@ -111,7 +112,8 @@ function familyPage(f) {
       </div>
       ${join(chapter.sections,(s,i)=>`<section class="passage">
         <div><div class="eyebrow">${f.id.slice(1)}.0${i+1}</div>
-          <h2>${esc(s.heading)}</h2><p>${esc(s.text)}</p></div>
+          <h2>${esc(s.heading)}</h2><p>${esc(s.text)}</p>
+          ${s.anatomy?`<a class="anchor" href="#tissues/${f.id}">Tissue guide · ${esc(s.anatomy.place)} ${icon("arrow")}</a>`:""}</div>
         <div><h3>Evidence</h3>${sourcesInline(s.observations)}</div></section>`)}
       <div class="open"><div class="eyebrow">Open question</div><p>${esc(chapter.open)}</p></div>
       <section id="family-questions" tabindex="-1"><h2>Questions in ${esc(f.name.toLowerCase())}</h2>
@@ -151,4 +153,50 @@ function casePage(r) {
 function referenceGuide() {
   return join(edition.references,r=>`<div class="source-guide">${ext(r.url,r.title)}
     <small>${esc(r.date)}</small><p>${esc(r.role)}</p></div>`);
+}
+
+const tissuePanels=chapters.map(ch=>({family:F.get(ch.id), ...ch.sections.find(s=>s.anatomy)}));
+const tissueLink=p=>rowLink("tissues/"+p.family.id,p.anatomy.place,p.family.name+" · "+p.heading);
+
+function tissuePage(key) {
+  if (!key) {
+    const names = group => terms.filter(t=>t.type===group).map(t=>t.id);
+    return `<div class="page tissue-index">
+      <a class="return" href="#functions">${icon("left")} Function families</a>
+      ${sectionHead("Anatomy","Cells and tissues",
+        "Where was the sample taken? Follow a tissue into a human study, check the number of donors and see how the measurement relates to immune function.")}
+      <div class="shortcuts">
+        <button class="anchor" data-scroll="all-sites">All tissues ${icon("down")}</button>
+        <button class="anchor" data-scroll="all-cells">All cell types ${icon("down")}</button>
+      </div>
+      <div class="cases">${join(tissuePanels,tissueLink)}</div>
+      <section id="all-sites" tabindex="-1"><h2>Tissues and compartments</h2>
+        <p>Follow a term to its definition, questions and observations. A site may describe a sample, an assay or the location of an illness.</p>
+        ${chips(names("tissue or compartment"))}</section>
+      <section id="all-cells" tabindex="-1"><h2>Cells and cell states</h2>
+        <p>Check how the authors identified the cells before comparing studies.</p>
+        ${chips(names("cell or cell state"))}</section></div>`;
+  }
+  const p=tissuePanels.find(s=>s.family.id===key), a=p.anatomy;
+  const q=Q.get(a.question), records=getObs(p.observations);
+  const next=tissuePanels[(tissuePanels.indexOf(p)+1)%tissuePanels.length];
+  return `<div class="page narrow tissue-index">
+    <a class="return" href="#tissues">${icon("left")} Cells and tissues</a>
+    ${sectionHead("Tissue guide · "+p.family.name,a.place,p.heading)}
+    <p>${esc(p.text)}</p>
+    <p class="notice">${esc(a.limit)}</p>
+    <h2>Who contributed?</h2>
+    ${join(records,o=>`<article class="specimen">
+      <div class="between">${role(o.arm)} <small>${esc(studyTitle(o.source))}</small></div>
+      <h3><a href="#o/${o.id}">${esc(o.outcome)} ${icon("arrow")}</a></h3>
+      <p>${esc(o.population)}</p>
+      <p><b>Sample</b> · ${esc(o.denominator)}</p>
+      <p><b>Comparison</b> · ${esc(o.contrast)}</p>
+      <p class="fine">${esc(o.compartment)} · ${esc(o.access)}</p>
+    </article>`)}
+    <section><h2>Terms in this reading</h2>${chips(a.terms)}</section>
+    <section><h2>Continue reading</h2>
+      ${rowLink("q/"+q.id,q.question,q.name+" · "+q.link)}
+      ${familyLink(p.family)}${rowLink("tissues/"+next.family.id,next.anatomy.place,"Next tissue reading · "+next.family.name)}
+    </section></div>`;
 }

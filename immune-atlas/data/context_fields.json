@@ -54,6 +54,7 @@
       "Bone marrow",
       "Cerebrospinal fluid",
       "Clinical follow-up",
+      "Decidua",
       "Fecal sample",
       "Human cells or tissue",
       "Human milk",
@@ -69,6 +70,7 @@
       "Skin",
       "Spleen",
       "Thymus",
+      "Tonsil",
       "Whole person"
     ]
   },
@@ -152,6 +154,7 @@
     "values": [
       "Crossover periods",
       "Descriptive follow-up",
+      "Marker association",
       "Marker-defined groups",
       "Observational groups",
       "One series or uncontrolled exposure",

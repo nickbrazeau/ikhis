@@ -1,0 +1,160 @@
+// Runs only in the standalone test copy built by reader_check.py.
+function checkPages() {
+  const check=(ok,why)=>{if(!ok) throw new Error(why)};
+  const $=sel=>main.querySelector(sel), all=sel=>[...main.querySelectorAll(sel)];
+  const errors=[], links=new Set();
+  let pages=0;
+  function checkSize(path){
+    if(main.scrollWidth>main.clientWidth+1)errors.push("overflow "+path+" "+(main.scrollWidth-main.clientWidth));
+  }
+  function jump(path, checkOverflow=true) {
+    route("#"+path);
+    check($("h1") && !$("h1").textContent.includes("unavailable"),"bad page "+path);
+    check(!/(>undefined<|\/undefined"|nan%|>\[object Object\])/i.test(main.innerHTML),"undefined on "+path);
+    check(unique(all("[id]").map(e=>e.id)).length===all("[id]").length,"duplicate IDs "+path);
+    if(checkOverflow) checkSize(path);
+    all("a[href^='#']").forEach(a=>links.add(a.getAttribute("href")));
+    pages++;
+  }
+  { // record
+    for (const [prefix,list] of [["o",observations],["source",studies],["term",terms],["archive",inventory],["registry",registrations]]) {
+      for(const item of list)jump(prefix+"/"+item.id);
+    }
+  }
+  { // reader
+    for (const [prefix,list] of [["case",clinical],["family",families],["tissues",families]]) for(const item of list)jump(prefix+"/"+item.id);
+    jump("tissues");
+    check(all(".cases a").length===12 && all("#all-sites .chip").length===terms.filter(t=>t.type==="tissue or compartment").length &&
+      all("#all-cells .chip").length===terms.filter(t=>t.type==="cell or cell state").length,"tissue directory");
+    for(const panel of tissuePanels){
+      jump("tissues/"+panel.family.id);
+      check(all(".specimen").length===panel.observations.length, "tissue sources "+panel.family.id);
+      check(main.innerText.includes(panel.anatomy.limit),"tissue limits");
+    }
+    for(const q of entries) {
+      jump("q/"+q.id);
+      check(all(".evidence details").length===q.observations.length,"evidence "+q.id);
+      for(const b of all("[data-jump]")){
+        b.click();
+        check(document.getElementById(b.dataset.jump).open,"jump "+q.id);
+      }
+      const expand=$("[data-expand]");
+      if ($(".evidence details:not([open])")) expand.click();
+      checkSize("expanded "+q.id);
+      check(!$(".evidence details:not([open])"),"expand "+q.id);
+      expand.click();
+      check(!$(".evidence details[open]"),"collapse "+q.id);
+    }
+    for(const hash of [...links]){
+      if(hash.startsWith("#compare/")) jump(hash.slice(1));
+    }
+    selected.splice(0);
+    jump("functions");
+    for(const path of ["coverage","questions","pathogen","clinical","host","context","inventory","sources","registries","vocabulary","dictionary","search?q=IgG"]) jump(path);
+  }
+  { // features
+    for(const p of ["functions","clinical","coverage","host","pathogen","context","sources","registries","vocabulary","dictionary","inventory","questions","search"])jump(p);
+    const searches=[
+      "pathogen?q=CVID","pathogen?q=shingles","pathogen?event=og.clostridioides-difficile","pathogen?event=og.cytomegalovirus",
+      "pathogen?state=drug.canakinumab","host?site=cell.nk","host?q=ANC","host?q=IL-1%CE%B2","questions?link=HOST+only","sources?access=Abstract",
+      "dictionary?q=plasmablast","search?q=vedolizumab","search?q=8490166","search?q=neutrophil",
+      "pathogen?endpointFilter=Reactivation","pathogen?frameFilter=Course+in+diagnosed+cases","dictionary?vocabulary=UBERON","search?q=HGNC%3A6018",
+      "sources?mesh=Infant","host?age=Older+adults","pathogen?age=Children+and+adolescents&family=F02","host?registered=yes","pathogen?location=Italy"
+    ];
+    for(const s of searches){
+      jump(s);
+      const count=Number($("#result-list [role=status]").innerText.split(" ")[0]);
+      check(count>0,"no results "+s);
+    }
+    jump("pathogen?q=CVID");
+    check($("#ev-cvid-viral") && !$("#ev-cvid-diary"),"clinical vs context");
+    jump("pathogen?event=og.cytomegalovirus");
+    check(!$("#ev-P02-P3"),"CMV indexed as C difficile");
+    jump("host");
+    $("#filter").value="glyphtest1234";
+    $("#filter").dispatchEvent(new Event("input",{bubbles:true}));
+    check($(".empty"),"no empty state");
+    $("[data-reset]").click();
+    for (let n=0; $("[data-more]") && n<observations.length; n++) $("[data-more]").click();
+    check(all(".evidence details").length===observations.filter(o=>o.arm==="HOST").length,"clean filters");
+    jump("search?q=%3Csvg%20onload%3Dalert(1)%3E");
+    check(!main.querySelector("svg[onload]"),"unsafe search markup");
+    jump("q/neutrophil-supply");
+    $("[data-pick]").click();check(!queue.hidden,"compare queue");
+    jump("o/P01-P1");$("[data-pick]").click();check(queue.querySelector("a.call"),"compare button");
+    jump(queue.querySelector("a.call").getAttribute('href').slice(1));
+    check($(".comparison").innerText.includes("share a study label"),"same study denied");
+    check($('.comparison').innerText.includes("6.10 vs 0.21"),"no result");
+    check(queue.hidden,"compare queue visible");
+    selected.splice(0);
+    const extract=csvRows(observations);
+    check(extract.split("\r\n").length===observations.length+1 && !extract.includes("[object Object]"),"CSV");
+    check(extract.includes("NCT04038047") && extract.includes("CVID") && extract.includes("study_setting"),"CSV incomplete");
+    check(csvValue("=A1").charCodeAt(1)===39, "formula escaping");
+    jump("family/F12");
+  }
+  for(const hash of links){
+    const [prefix,key] = hash.slice(1).split("?")[0].split("/");
+    if(key&&prefix==="compare")check(key.split(",").every(k=>O.has(k)),"bad pair "+hash);
+    else if(key)check(({q:Q,o:O,term:T,archive:H,source:S,family:F,tissues:F,case:Cases,registry:R})[prefix]?.has(key),"bad target "+hash);
+    else check(["functions","host","context","pathogen","dictionary","clinical","registries","inventory","questions","coverage","sources","search","vocabulary","tissues"].includes(prefix),"unknown index "+hash);
+  }
+  jump("functions");
+  check(errors.length===0,errors.slice(0,9).join(", "));
+  return pages+" views and "+links.size+" internal links";
+}
+
+async function checkExports() {
+ const expect=(ok,v)=>{if(!ok)throw new Error(v)};
+ route("#coverage");
+ const files=new Map();
+ let blob;
+ const originalURL=URL.createObjectURL,originalClick=HTMLAnchorElement.prototype.click;
+ URL.createObjectURL=b=>{blob=b;return "blob:local";};
+ HTMLAnchorElement.prototype.click=function(){files.set(this.download,blob)};
+ try {
+   for(const btn of main.querySelectorAll("[data-download]"))btn.click();
+   route("#pathogen?frameFilter=Course+in+diagnosed+cases");
+   main.querySelector("[data-export-list]").click();
+ } finally {URL.createObjectURL=originalURL; HTMLAnchorElement.prototype.click=originalClick;}
+ expect(files.size===3,'files');
+ const records=JSON.parse(await files.get("ikhis-"+edition.version+".json").text());
+ expect(JSON.stringify(records)===JSON.stringify(data),"incomplete JSON");
+ const csv=await files.get("ikhis-"+edition.version+".csv").text();
+ const lines=csv.trim().split(/\r?\n/);
+ const headers=lines.shift().split(',');
+ expect(lines.length===records.observations.length,"row count");
+ const fromLine=line=>Object.fromEntries([...line.matchAll(/"((?:""|[^"])*)"(?:,|$)/g)].map((m,i)=>[headers[i],m[1].replaceAll('""','"')]));
+ const rows=lines.map(fromLine);
+ for(let i=0;i<lines.length;i++){
+    const row=rows[i], o=observations[i];
+    expect(Object.keys(row).length===headers.length,'column length '+i);
+    expect(Object.entries(o.context).every(([k,v])=>row[k]===v),'missing filters '+i);
+    expect(row.source===o.source && row.id===o.id && row.title===S.get(o.source).title,"source "+row.id);
+    expect(row.questions===relatedTo(o).map(q=>q.id).join(" "),'question '+i);
+    expect(row.locator===o.locator && row.access===o.access,"access "+i);
+    expect(row.terms===o.terms.join(" "),"terms "+i);
+    expect(row.estimate===o.estimate || row.estimate==="'"+o.estimate,"estimate "+i);
+    expect(row.arm===o.arm && row.url===S.get(o.source).url,"record "+i);
+ }
+ const filtered=await files.get("ikhis-"+edition.version+"-pathogen.csv").text();
+ const subset=filtered.trim().split(/\r?\n/).slice(1).map(fromLine);
+ const target=rows.filter(o=>o.arm==='PATHOGEN' && o.frame==="Course in diagnosed cases");
+ expect(JSON.stringify(subset)===JSON.stringify(target) && subset.length>40, "incomplete filtered export");
+ expect(headers.length===48,"export fields");
+ route("#functions");
+ return rows.length+" observations, "+headers.length+" fields, "+subset.length+" filtered rows";
+}
+
+(async()=>{
+  const status = document.getElementById("test-report");
+  try {
+    const result = checkPages() + ". Downloads checked for " + await checkExports();
+    status.textContent = "Reader checks passed at " + innerWidth + " px. " + result + ".";
+    console.log(status.textContent);
+  } catch (error) {
+    status.textContent = "Reader check failed. " + error.message;
+    status.style.color = "#a34a2c";
+    console.error(error);
+  }
+})();

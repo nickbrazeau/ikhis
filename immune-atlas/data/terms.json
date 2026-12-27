@@ -4377,5 +4377,499 @@
     "aliases": [
       "Index ulcer"
     ]
+  },
+  {
+    "id": "cell.hspc",
+    "label": "Hematopoietic stem and progenitor cells",
+    "definition": "A group containing self-renewing blood-forming stem cells and descendants with more restricted developmental options.",
+    "apart": "A marker-defined group can contain cells with different abilities to renew themselves or supply particular lineages.",
+    "type": "cell or cell state",
+    "aliases": [
+      "HSPC",
+      "Hematopoietic stem cell"
+    ]
+  },
+  {
+    "id": "cell.myeloid-progenitor",
+    "label": "Myeloid progenitor",
+    "definition": "A developing blood cell with capacity to give rise to cells of the myeloid lineages.",
+    "apart": "A progenitor in tissue differs from a mature cell counted in blood. Transcriptional classification alone does not prove its fate.",
+    "type": "cell or cell state",
+    "aliases": [
+      "Myeloid precursor"
+    ]
+  },
+  {
+    "id": "cell.stromal",
+    "label": "Stromal cell",
+    "definition": "A cell of the supporting tissue of an organ. Stromal populations can organize local spaces and supply signals to neighboring cells.",
+    "apart": "The label covers several populations and its boundaries depend on the organ and study.",
+    "type": "cell or cell state",
+    "aliases": []
+  },
+  {
+    "id": "cell.goblet",
+    "label": "Goblet cell",
+    "definition": "An epithelial cell specialized in producing the mucins that contribute to mucus.",
+    "apart": "A cell count does not establish how much mucus reaches the surface or how fast it moves.",
+    "type": "cell or cell state",
+    "aliases": []
+  },
+  {
+    "id": "cell.paneth",
+    "label": "Paneth cell",
+    "definition": "A secretory epithelial cell typically found near the base of small intestinal crypts.",
+    "apart": "Its presence is a feature of the tissue. The amount of a secreted product requires a separate measurement.",
+    "type": "cell or cell state",
+    "aliases": []
+  },
+  {
+    "id": "design.donor",
+    "label": "Donor as the unit of observation",
+    "definition": "Many cells, fields or samples can originate from one person. Donor counts describe the people represented in a tissue study.",
+    "apart": "Sampling additional cells may improve resolution within a donor without adding an independent person.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Biological replicate",
+      "Pseudoreplication"
+    ]
+  },
+  {
+    "id": "design.spatial",
+    "label": "Spatial neighborhood",
+    "definition": "A local group of cells or structures defined by positions in an image or a spatial expression map.",
+    "apart": "Proximity can suggest contact. Functional communication needs separate evidence.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Colocalization",
+      "Co-localization"
+    ]
+  },
+  {
+    "id": "design.composition",
+    "label": "Cell fraction within a sample",
+    "definition": "Share of a defined cell population among the cells recovered or assessed in a specimen.",
+    "apart": "A higher fraction can reflect loss of another population or the way the tissue was sampled.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Relative abundance",
+      "Cellular composition"
+    ]
+  },
+  {
+    "id": "read.spatial-cell",
+    "label": "Tissue cell map",
+    "definition": "Locations of cells classified by markers or expression in a tissue section.",
+    "apart": "A section samples only part of an organ. Neighboring cells need not have interacted.",
+    "type": "host measurement",
+    "aliases": [
+      "Spatial imaging",
+      "Multiplex tissue imaging"
+    ]
+  },
+  {
+    "id": "read.plasma-cytokine",
+    "label": "Circulating cytokine concentration",
+    "definition": "Amount of a signaling protein per volume of plasma at a specified visit.",
+    "apart": "Concentration depends on production, distribution and removal. It differs from the response of cells to a defined stimulus.",
+    "type": "host measurement",
+    "aliases": [
+      "Plasma cytokine"
+    ]
+  },
+  {
+    "id": "site.crypt",
+    "label": "Intestinal crypt",
+    "definition": "An inward fold of the intestinal epithelium containing progenitor cells and specialized descendants.",
+    "apart": "A crypt and the luminal surface sample different parts of an epithelial structure.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "site.colon",
+    "label": "Colon",
+    "definition": "The large bowel between the small intestine and rectum, with its own epithelial and immune populations.",
+    "apart": "Evidence from the colon need not describe the duodenum or ileum.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Colonic mucosa",
+      "Large bowel"
+    ]
+  },
+  {
+    "id": "site.femur",
+    "label": "Femoral head marrow",
+    "definition": "The blood-forming and supporting tissue in the upper end of the thigh bone.",
+    "apart": "A sample removed at hip surgery may have a different composition from an aspirate taken at another skeletal site.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "mol.tlr",
+    "label": "Toll-like receptor",
+    "definition": "One of a family of sensing receptors that can change cellular activity in response to particular molecular patterns.",
+    "apart": "The readout of a whole-blood response also depends on the cells present and the downstream response they can mount.",
+    "type": "molecule or complex",
+    "aliases": [
+      "TLR",
+      "Toll like receptor"
+    ]
+  },
+  {
+    "id": "mol.cxcl10",
+    "label": "CXCL10",
+    "definition": "A chemokine also called interferon-inducible protein 10.",
+    "apart": "Its concentration in plasma does not establish a source or show that a cell migrated.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IP-10"
+    ]
+  },
+  {
+    "id": "read.induced-rna",
+    "label": "Induced transcript response",
+    "definition": "Change in the abundance of a specified RNA after a defined comparison in cells or tissue.",
+    "apart": "A transcript change does not directly measure the amount of protein secreted or the response of another cell.",
+    "type": "host measurement",
+    "aliases": [
+      "RNA induction"
+    ]
+  },
+  {
+    "id": "event.infant-lri",
+    "label": "Symptomatic RSV lower respiratory infection in infancy",
+    "definition": "An infant illness classified using symptoms and laboratory evidence of respiratory syncytial virus according to the study definition.",
+    "apart": "The combination of symptoms and detection is more specific than counting colds. Definitions of lower respiratory involvement can differ.",
+    "type": "clinical event",
+    "aliases": [
+      "Infant RSV LRTI"
+    ]
+  },
+  {
+    "id": "design.age-series",
+    "label": "Age series",
+    "definition": "Measurements compared across ages, with different participants potentially contributing to each age group.",
+    "apart": "A contrast between ages is a within-person change only for people measured at both ages.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Developmental series"
+    ]
+  },
+  {
+    "id": "site.dermis",
+    "label": "Dermis",
+    "definition": "Connective tissue beneath the epidermis containing blood vessels, lymphatics and resident or passing immune cells.",
+    "apart": "Depth within the dermis affects the structures and cells included in a section.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "site.epidermis",
+    "label": "Epidermis",
+    "definition": "The outer epithelial layer of the skin, populated mainly by keratinocytes and also containing immune cells.",
+    "apart": "A surface sample, an epidermal section and a full skin biopsy need not represent the same populations.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "site.lymphatic",
+    "label": "Lymphatic vessel",
+    "definition": "A channel carrying interstitial fluid and cells from tissue toward draining lymph nodes and eventually the bloodstream.",
+    "apart": "A cell beside a vessel differs from one in its lumen. A location alone gives no transit time.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Lymphatics"
+    ]
+  },
+  {
+    "id": "site.thymic-cortex",
+    "label": "Thymic cortex",
+    "definition": "Outer region of thymic lobules where early developing T cells interact with supporting cells.",
+    "apart": "The location of a cell gives one clue to its developmental stage. A static section cannot time its progress.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "site.thymic-medulla",
+    "label": "Thymic medulla",
+    "definition": "Central region of thymic lobules containing more mature developing T cells and specialized antigen-presenting cells.",
+    "apart": "Medullary localization alone does not establish what happened to a particular self-reactive clone.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "cell.thymocyte",
+    "label": "Thymocyte",
+    "definition": "A developing T cell in the thymus. Developmental stages differ in receptor expression, surface markers and position.",
+    "apart": "A thymocyte is distinct from a recent thymic emigrant already present in the blood.",
+    "type": "cell or cell state",
+    "aliases": []
+  },
+  {
+    "id": "cell.tec",
+    "label": "Thymic epithelial cell",
+    "definition": "A supporting cell of the thymus involved in the development and selection of T cells.",
+    "apart": "Cortical and medullary epithelial cells have distinct positions and roles.",
+    "type": "cell or cell state",
+    "aliases": [
+      "TEC"
+    ]
+  },
+  {
+    "id": "pt.pimecrolimus",
+    "label": "Topical pimecrolimus",
+    "definition": "A calcineurin inhibitor applied to skin in studies of atopic dermatitis.",
+    "apart": "An assigned strategy can include additional treatment for disease flares. Exposure to other agents may differ between groups.",
+    "type": "perturbation",
+    "aliases": [
+      "Pimecrolimus"
+    ]
+  },
+  {
+    "id": "mol.cd86",
+    "label": "CD86",
+    "definition": "A cell-surface molecule on antigen-presenting cells that can interact with stimulatory or inhibitory receptors on T cells.",
+    "apart": "A stain for CD86 cannot determine the net effect of a particular cell contact.",
+    "type": "molecule or complex",
+    "aliases": [
+      "B7-2"
+    ]
+  },
+  {
+    "id": "mol.il21",
+    "label": "Interleukin-21",
+    "definition": "A cytokine produced by several populations including follicular helper T cells.",
+    "apart": "Expression of its RNA in a cluster does not measure secretion or B-cell response.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IL-21",
+      "IL21"
+    ]
+  },
+  {
+    "id": "event.eczema-infected",
+    "label": "Eczema infected",
+    "definition": "An adverse event recorded with this term in the clinical registry. It denotes eczema reported as infected.",
+    "apart": "Keep this particular registry term separate from impetigo, all skin infections and a count of recurrent episodes.",
+    "type": "clinical event",
+    "aliases": [
+      "Infected eczema"
+    ]
+  },
+  {
+    "id": "read.tetanus-titer",
+    "label": "Tetanus antibody positivity",
+    "definition": "Proportion meeting the study definition of a positive antibody titer to tetanus vaccine antigen.",
+    "apart": "A positive titer at a visit does not establish a rise from a preceding sample or local immune function in skin.",
+    "type": "host measurement",
+    "aliases": [
+      "Tetanus antibody"
+    ]
+  },
+  {
+    "id": "site.splenic-marginal",
+    "label": "Splenic marginal zone",
+    "definition": "A region surrounding follicles in the human spleen, containing specialized B-cell populations.",
+    "apart": "The location is defined anatomically. Cells assigned a similar phenotype in blood need not occupy that region.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Marginal zone of spleen"
+    ]
+  },
+  {
+    "id": "site.red-pulp",
+    "label": "Splenic red pulp",
+    "definition": "The region of the spleen through which blood cells pass and where macrophages encounter circulating material.",
+    "apart": "Red pulp filtration and lymphocyte responses in or around follicles are distinct functions.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Red pulp"
+    ]
+  },
+  {
+    "id": "site.alveoli",
+    "label": "Alveolar space",
+    "definition": "Airspace at the gas-exchange surface of the lung, containing resident macrophages.",
+    "apart": "Cells recovered from this compartment need not resemble those in the airway wall or blood.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Pulmonary alveolus"
+    ]
+  },
+  {
+    "id": "cell.mzb",
+    "label": "Marginal zone B cell",
+    "definition": "A B cell assigned to the splenic marginal zone by its location or a stated marker combination.",
+    "apart": "A study may use a marker-defined population from tissue. The same surface profile in blood is a related observation.",
+    "type": "cell or cell state",
+    "aliases": [
+      "Splenic marginal zone B cell"
+    ]
+  },
+  {
+    "id": "cell.kupffer",
+    "label": "Kupffer cell",
+    "definition": "A resident macrophage associated with blood channels in the liver.",
+    "apart": "Other liver cells can express receptors for antibody. An organ-level signal does not identify the cellular source.",
+    "type": "cell or cell state",
+    "aliases": []
+  },
+  {
+    "id": "cell.alveolar",
+    "label": "Alveolar macrophage",
+    "definition": "A macrophage occupying the air-facing alveolar compartment of the lung.",
+    "apart": "A blood monocyte differentiated outside the body is a different preparation.",
+    "type": "cell or cell state",
+    "aliases": [
+      "Pulmonary alveolar macrophage"
+    ]
+  },
+  {
+    "id": "mol.fcg",
+    "label": "Fc gamma receptor",
+    "definition": "A member of a receptor family that recognizes the Fc region of IgG. Family members differ in expression and signaling.",
+    "apart": "A surface measurement of a receptor does not establish what happened to an antibody-bound target.",
+    "type": "molecule or complex",
+    "aliases": [
+      "FcγR",
+      "IgG Fc receptor"
+    ]
+  },
+  {
+    "id": "mol.cd16",
+    "label": "CD16",
+    "definition": "A name used for Fc gamma receptor III. Cell type and receptor form affect its interpretation.",
+    "apart": "A general CD16 signal need not resolve the two principal protein forms or show uptake by a cell.",
+    "type": "molecule or complex",
+    "aliases": [
+      "FcγRIII",
+      "Fc gamma receptor III"
+    ]
+  },
+  {
+    "id": "site.decidua",
+    "label": "Decidua",
+    "definition": "Maternal uterine lining transformed during pregnancy. Its regions include tissue at the placental attachment and along the membranes.",
+    "apart": "Maternal decidua, fetal placental tissue and maternal blood are separate compartments.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Decidual tissue"
+    ]
+  },
+  {
+    "id": "site.jejunum",
+    "label": "Jejunum",
+    "definition": "Middle portion of the small intestine, between the duodenum and ileum.",
+    "apart": "An observation in a jejunal tissue section need not extend to every part of the bowel.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "cell.dnk",
+    "label": "Decidual natural killer cell",
+    "definition": "A natural killer cell in the maternal lining of the pregnant uterus. Several phenotypic groups occur at this site.",
+    "apart": "A blood NK-cell test cannot define the composition or functional state of this population.",
+    "type": "cell or cell state",
+    "aliases": [
+      "Decidual NK cell",
+      "dNK"
+    ]
+  },
+  {
+    "id": "cell.ilc",
+    "label": "Innate lymphoid cell",
+    "definition": "A member of a group of lymphocytes that includes natural killer cells and several other cell populations with distinct functions in tissues.",
+    "apart": "The populations included depend on the study definition. A result for one group need not hold for another.",
+    "type": "cell or cell state",
+    "aliases": [
+      "ILC"
+    ]
+  },
+  {
+    "id": "cell.llpc",
+    "label": "Long-lived plasma cell",
+    "definition": "An antibody-secreting cell that persists over an extended interval. Studies use several combinations of markers and evidence of durable secretion to identify candidate populations.",
+    "apart": "Shared marker expression alone cannot establish the age or survival of one cell.",
+    "type": "cell or cell state",
+    "aliases": [
+      "LLPC"
+    ]
+  },
+  {
+    "id": "og.mumps",
+    "label": "Mumps",
+    "definition": "A viral illness that can involve the salivary glands and other organs.",
+    "apart": "An assay targeting mumps antigens is a measure of immune recognition. It does not document new illness.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "Mumps virus"
+    ]
+  },
+  {
+    "id": "cell.memory-t",
+    "label": "Memory T cell",
+    "definition": "A T cell that retains features of an earlier response and can participate in a subsequent encounter. Studies distinguish several memory states.",
+    "apart": "A phenotype used to count memory cells does not by itself identify their antigen or show recall in an individual.",
+    "type": "cell or cell state",
+    "aliases": [
+      "Memory T lymphocyte"
+    ]
+  },
+  {
+    "id": "cell.gd",
+    "label": "Gamma delta T cell",
+    "definition": "A T lymphocyte bearing a receptor made of gamma and delta chains. The distribution of its subsets varies across tissues.",
+    "apart": "A receptor type is a lineage feature. It does not define a memory state or the response to an individual antigen.",
+    "type": "cell or cell state",
+    "aliases": [
+      "γδ T cell",
+      "TCR gamma delta"
+    ]
+  },
+  {
+    "id": "cell.fibroblast",
+    "label": "Fibroblast",
+    "definition": "A connective tissue cell that contributes to the surrounding matrix and participates in tissue maintenance and repair.",
+    "apart": "Several states can be present within the same wound. A marker change does not establish mechanical strength of the tissue.",
+    "type": "cell or cell state",
+    "aliases": []
+  },
+  {
+    "id": "site.mln",
+    "label": "Mesenteric lymph node",
+    "definition": "A lymph node in the tissues supporting the bowel, receiving lymph from the intestinal region.",
+    "apart": "Cells sampled from a draining node and cells remaining in the bowel wall need not have the same composition.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "MLN"
+    ]
+  },
+  {
+    "id": "site.edge",
+    "label": "Wound edge",
+    "definition": "The boundary of an injured area where intact tissue meets the wound and new epithelial coverage begins.",
+    "apart": "A biopsy of the margin does not describe the entire bed of the wound or the health of the person.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "read.spatial-transcripts",
+    "label": "Spatial gene expression",
+    "definition": "RNA abundance measured at known positions in a tissue section.",
+    "apart": "A position can contain several cells. Comparing RNA maps across time does not trace each migrating cell.",
+    "type": "host measurement",
+    "aliases": [
+      "Spatial transcriptomics"
+    ]
+  },
+  {
+    "id": "design.panel-overlap",
+    "label": "Possible participant overlap between reports",
+    "definition": "Separate publications can draw tissue, blood or follow-up observations from some of the same people.",
+    "apart": "An unresolved overlap cannot be treated as proof of independent replication or proof that the groups are identical.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Donor overlap"
+    ]
   }
 ]

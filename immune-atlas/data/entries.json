@@ -9,7 +9,9 @@
       "P01-H2",
       "P01-P1",
       "P01-H6",
-      "P01-P6"
+      "P01-P6",
+      "prenatal-supply",
+      "femur-map"
     ],
     "terms": [
       "fn.maintain-neutrophil-supply",
@@ -98,7 +100,8 @@
       "whim-count",
       "whim-lymph",
       "whim-episodes",
-      "whim-score"
+      "whim-score",
+      "femur-map"
     ],
     "terms": [
       "fn.release-marrow",
@@ -153,7 +156,8 @@
       "scid-survival",
       "scid-diversity",
       "graft-repertoire",
-      "graft-late"
+      "graft-late",
+      "thymus-lineages"
     ],
     "terms": [
       "fn.maintain-repertoire",
@@ -306,7 +310,8 @@
     "observations": [
       "airway-transport",
       "airway-swabs",
-      "airway-flare"
+      "airway-flare",
+      "airway-cell-map"
     ],
     "terms": [
       "read.mucus",
@@ -369,7 +374,8 @@
       "pcd-state",
       "pcd-ever",
       "pcd-care",
-      "pcd-detections"
+      "pcd-detections",
+      "airway-cell-map"
     ],
     "terms": [
       "fn.clear-surfaces",
@@ -528,7 +534,9 @@
     "observations": [
       "zinc-probes",
       "zinc-recurrence",
-      "zinc-respiratory"
+      "zinc-respiratory",
+      "bowel-epithelium",
+      "bowel-immune"
     ],
     "terms": [
       "fn.maintain-intestinal-barrier",
@@ -804,6 +812,39 @@
     ]
   },
   {
+    "id": "neonatal-response",
+    "family": "F03",
+    "name": "Signals in early infancy",
+    "question": "Does an immune measurement at birth say the same thing as a measurement one month later?",
+    "link": "Individual follow-up",
+    "observations": [
+      "neonatal-plasma",
+      "neonatal-display",
+      "ureca-transcript",
+      "ureca-colds",
+      "ureca-visits",
+      "neonatal-stimulus",
+      "neonatal-rsv"
+    ],
+    "terms": [
+      "fn.sense-microbial",
+      "read.plasma-cytokine",
+      "read.induced-rna",
+      "design.age-series",
+      "site.cord",
+      "event.infant-lri"
+    ],
+    "host": "Circulating cytokines changed within a week of birth. A separate study found differences between cell types in the timing of surface responses. The two follow-up cohorts measured induced RNA at birth and whole-blood responses at one month, respectively.",
+    "clinical": "An earlier RNA measurement correlated with the number of reported colds in one cohort. In another, 41 infants had symptomatic, laboratory-supported RSV illness. The investigators found no clear association with the blood measurements studied there.",
+    "reading": "The first association concerns the frequency of a broad syndrome. The second cohort asked about a particular respiratory illness. An association with dermatitis in the same cohort helps distinguish the outcomes.",
+    "boundary": "The participants, ages, readouts and case definitions differ. Neither analysis estimates how changing an infant’s measurement would change clinical illness. Neither establishes an individual prediction rule.",
+    "related": [
+      "blood-responsiveness",
+      "antigen-display",
+      "infant-antibody"
+    ]
+  },
+  {
     "id": "early-signals",
     "family": "F04",
     "name": "Early inflammatory signals",
@@ -907,7 +948,9 @@
     "observations": [
       "skin-eotaxin",
       "skin-eotaxin-receptor",
-      "skin-ccl5"
+      "skin-ccl5",
+      "dermal-depth",
+      "dermal-lymphatic"
     ],
     "terms": [
       "fn.respond-chemokine",
@@ -998,7 +1041,8 @@
     "observations": [
       "skin-remains",
       "skin-series-infection",
-      "skin-origin"
+      "skin-origin",
+      "dermal-depth"
     ],
     "terms": [
       "cell.trm",
@@ -1029,7 +1073,8 @@
       "gut-integrin-t",
       "gut-integrin-plasma",
       "gut-dendritic",
-      "P02-P1"
+      "P02-P1",
+      "bowel-immune"
     ],
     "terms": [
       "fn.circulate",
@@ -1061,7 +1106,8 @@
       "hiv-follicle",
       "hiv-node-change",
       "tfr-location",
-      "tfr-igg"
+      "tfr-igg",
+      "tonsil-border"
     ],
     "terms": [
       "fn.organize-contact",
@@ -1164,7 +1210,9 @@
       "gut-display",
       "gut-machinery",
       "mhc-pneumonia",
-      "gluten-tetramer"
+      "gluten-tetramer",
+      "bowel-immune",
+      "neonatal-display"
     ],
     "terms": [
       "read.presentation",
@@ -1440,6 +1488,43 @@
     ]
   },
   {
+    "id": "skin-presentation",
+    "family": "F05",
+    "name": "Cell contact in the epidermis",
+    "question": "What does retaining antigen-presenting cells in skin tell us about later infections?",
+    "link": "Shared trial",
+    "observations": [
+      "epidermal-contact",
+      "epidermal-division",
+      "epidermal-trial",
+      "epidermal-stain",
+      "petite-coexposure",
+      "petite-tetanus",
+      "petite-eczema",
+      "petite-impetigo",
+      "petite-nose"
+    ],
+    "terms": [
+      "fn.display",
+      "fn.costimulate",
+      "cell.langerhans",
+      "site.epidermis",
+      "mol.cd86",
+      "pt.pimecrolimus",
+      "event.eczema-infected"
+    ],
+    "host": "Imaging associated cell contact with class II and CD86. In a cell assay, most dividing T cells were CD4 cells. Small treatment studies counted epidermal cells. The larger PETITE trial measured vaccine antibodies in a subset.",
+    "clinical": "In PETITE, 89 of 1,205 versus 55 of 1,213 children had infected eczema listed as a nonserious event. The impetigo and nasopharyngitis rows use the same groups, so affected children may overlap.",
+    "reading": "Read the overall trial summary alongside individual event definitions. A count of affected children can conceal how often each child had an episode. A serum antibody result does not resolve the local explanation.",
+    "boundary": "The biopsy studies and PETITE involved different people. The shared trial links systemic antibody measurements with safety reporting at group level. It provides no individual pathway from epidermal cell retention to a diagnosis. Rescue treatment and incomplete follow-up complicate interpretation.",
+    "related": [
+      "antigen-display",
+      "costimulation",
+      "resident-cells",
+      "skin-barrier"
+    ]
+  },
+  {
     "id": "b-cell-selection",
     "family": "F06",
     "name": "Selection in a lymph node",
@@ -1454,7 +1539,8 @@
       "node-yield",
       "node-b-yield",
       "node-all-lineages",
-      "node-evolution"
+      "node-evolution",
+      "tonsil-border"
     ],
     "terms": [
       "site.node",
@@ -1527,7 +1613,9 @@
       "cd40-memory",
       "cd40-history",
       "xhigm-pneumocystis",
-      "xhigm-parasite"
+      "xhigm-parasite",
+      "spleen-switch",
+      "spleen-division"
     ],
     "terms": [
       "fn.switch-class",
@@ -1559,7 +1647,9 @@
       "infant-thymus-admission",
       "neonate-thymus-count",
       "neonate-thymus-illness",
-      "thymus-late"
+      "thymus-late",
+      "thymus-lineages",
+      "thymus-epithelium"
     ],
     "terms": [
       "site.thymus",
@@ -1591,7 +1681,10 @@
       "tcell-state",
       "tcr-contraction",
       "pandemic-cells",
-      "pandemic-illness"
+      "pandemic-illness",
+      "infant-memory-sites",
+      "childhood-memory",
+      "childhood-lineage"
     ],
     "terms": [
       "fn.differentiate",
@@ -1723,7 +1816,9 @@
       "complex-spleen",
       "complex-liver",
       "lupus-admission",
-      "lupus-recurrence"
+      "lupus-recurrence",
+      "macrophage-sites",
+      "liver-signal"
     ],
     "terms": [
       "read.complex",
@@ -1751,7 +1846,8 @@
       "dying-coat",
       "dying-uptake",
       "complement-uptake",
-      "c1q-history"
+      "c1q-history",
+      "macrophage-sites"
     ],
     "terms": [
       "fn.coat",
@@ -1836,7 +1932,9 @@
       "baby-imaging",
       "baby-filtration",
       "baby-change",
-      "baby-sepsis"
+      "baby-sepsis",
+      "spleen-switch",
+      "spleen-division"
     ],
     "terms": [
       "fn.filter",
@@ -2084,7 +2182,11 @@
       "hlh-assays",
       "hlh-concurrent",
       "hlh-timing",
-      "hlh-fatal"
+      "hlh-fatal",
+      "decidua-pairs",
+      "decidua-share",
+      "decidua-granules",
+      "decidua-release"
     ],
     "terms": [
       "fn.release-granule",
@@ -2570,7 +2672,10 @@
       "varicella-marker",
       "varicella-country",
       "varicella-earlier",
-      "varicella-clinical"
+      "varicella-clinical",
+      "plasma-geography",
+      "marrow-antigen",
+      "marrow-repeat"
     ],
     "terms": [
       "fn.secrete",
@@ -3129,7 +3234,10 @@
     "observations": [
       "pertussis-tonsil",
       "pertussis-nasal",
-      "pertussis-clinical"
+      "pertussis-clinical",
+      "infant-memory-sites",
+      "childhood-memory",
+      "childhood-lineage"
     ],
     "terms": [
       "fn.tissue-memory",
@@ -3564,7 +3672,10 @@
       "ipex-treatment",
       "ipex-enteropathy",
       "ipex-infections",
-      "ipex-transplant"
+      "ipex-transplant",
+      "epidermal-division",
+      "infant-treg-sites",
+      "infant-treg-activity"
     ],
     "terms": [
       "cell.treg",
@@ -3594,7 +3705,8 @@
       "aire-regulators",
       "apeced-activity",
       "apeced-exceptions",
-      "apeced-cmc"
+      "apeced-cmc",
+      "thymus-epithelium"
     ],
     "terms": [
       "fn.self-tolerance",
@@ -3851,7 +3963,8 @@
       "lad-skin",
       "wound-cover",
       "wound-age-mouth",
-      "wound-age-skin"
+      "wound-age-skin",
+      "human-wound-map"
     ],
     "terms": [
       "read.repair",

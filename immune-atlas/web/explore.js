@@ -15,7 +15,7 @@ const searchText = new Map();
 const addSearch = (record,fields) => searchText.set(record,fold(fields.join(" ")));
 for (const o of observations) {
   addSearch(o,[o.id,o.study,o.setting,o.design,o.role,o.outcome,o.population,o.compartment,
-    o.contrast,o.estimate,o.window,termIndex(o.terms),...Object.values(o.context),address(S.get(o.source)),
+    o.contrast,o.estimate,o.window,o.qualification,o.denominator,o.uncertainty,o.locator,termIndex(o.terms),...Object.values(o.context),address(S.get(o.source)),
     ...relatedTo(o).map(q=>q.name)]);
 }
 for (const q of entries) addSearch(q,[q.name,q.question,q.id,q.family,F.get(q.family).name,
@@ -28,7 +28,7 @@ for (const r of registrations) addSearch(r,[r.id,r.name,r.sites,r.eligibility]);
 for (const c of clinical) addSearch(c,[c.name,c.start,c.reading]);
 for (const f of families) {
   const ch=C.get(f.id);
-  addSearch(f,[f.id,f.name,f.capability,ch.title,ch.lead,ch.open,...ch.sections.flatMap(s=>[s.heading,s.text])]);
+  addSearch(f,[f.id,f.name,f.capability,ch.title,ch.lead,ch.open,...ch.sections.flatMap(s=>[s.heading,s.text,s.anatomy?.place,s.anatomy?.limit])]);
 }
 const hasPrior = new Set(observations.map(o=>o.prior).filter(Boolean));
 const hasEvidence = new Set(observations.flatMap(o=>o.terms));

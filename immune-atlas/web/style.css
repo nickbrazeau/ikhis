@@ -473,3 +473,12 @@ article,.page,.arm,summary > *,dd,td,th { overflow-wrap:anywhere; min-width:0; }
   .evidence summary { break-after:avoid; }
   .guide,.notice { break-inside:avoid; }
 }
+
+.tissue-index section { margin:34px 0 0; }
+.tissue-index h2 { margin:28px 0 12px; }
+.tissue-index .tokens { margin-top:16px; }
+.specimen { padding:21px 0; border-top:1px solid var(--line); }
+.specimen h3 { font-size:19px; margin:13px 0 8px; line-height:1.32; }
+.specimen p { font-size:15px; margin-top:6px; }
+.specimen small,.specimen .fine { font-size:13px; color:var(--sub); }
+.passage .anchor { display:inline-block; margin-top:12px; font-size:14px; }

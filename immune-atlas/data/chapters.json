@@ -8,6 +8,26 @@
     "open": "Does a change in cell function explain the clinical effect among people whose circulating counts recover to similar levels?",
     "sections": [
       {
+        "heading": "Where blood cells develop",
+        "text": "In prenatal tissue, the share of myeloid progenitors fell in liver and rose in marrow across developmental ages. In adult femoral marrow, early blood-forming cells and cells entering myeloid development occupied different neighborhoods. Both studies locate precursors. Neither counted mature cells entering blood.",
+        "observations": [
+          "prenatal-supply",
+          "femur-map"
+        ],
+        "anatomy": {
+          "place": "Liver and bone marrow",
+          "terms": [
+            "site.liver",
+            "site.marrow",
+            "cell.hspc",
+            "cell.myeloid-progenitor",
+            "design.donor"
+          ],
+          "question": "neutrophil-supply",
+          "limit": "The prenatal series and the hip surgery series represent different people and stages of life."
+        }
+      },
+      {
         "heading": "One trial, two outcomes",
         "text": "In severe chronic neutropenia, the group assigned immediate treatment had a higher median blood neutrophil count and fewer infection-related events per month. The clinical comparison carries information beyond the count. A separate study still found reduced directed migration in treated participants with congenital disease.",
         "observations": [
@@ -64,6 +84,28 @@
     "across": "secretion-persistence",
     "open": "How much of the apparent change in detection remains when sampling site, frequency and availability are comparable?",
     "sections": [
+      {
+        "heading": "What a surface sample contains",
+        "text": "In the same bowel series, the researchers counted goblet cells among epithelial cells and CD8 T cells among immune cells. Those fractions have different denominators. The airway study instead reported the mix of cells recovered across 35 locations in ten people. A functional test asks another question about the surface.",
+        "observations": [
+          "bowel-epithelium",
+          "bowel-immune",
+          "airway-cell-map"
+        ],
+        "anatomy": {
+          "place": "Bowel and airways",
+          "terms": [
+            "site.colon",
+            "site.intestine",
+            "site.airway",
+            "cell.epithelium",
+            "cell.goblet",
+            "design.composition"
+          ],
+          "question": "intestinal-probes",
+          "limit": "Proportions among sampled cells cannot be converted to organ-wide cell counts or rates of passage across the surface."
+        }
+      },
       {
         "heading": "Skin has several measurable properties",
         "text": "A dermatitis trial followed water loss and the amount of Staphylococcus aureus on skin. Separate clinical analyses counted non-herpetic skin infections. In young children the estimate for these infections differed from the estimate for infections of any kind. The latter interval included no difference. None of these contrasts isolates a single mediator.",
@@ -123,6 +165,27 @@
     "open": "Which samples add information about a later clinical event beyond what illness severity and earlier responses already tell us?",
     "sections": [
       {
+        "heading": "A changing baseline in the first week",
+        "text": "In The Gambia, 608 infants supplied an initial blood sample and one later sample. Circulating proteins changed in different directions over the first week. A Belgian series compared surface responses in three cell populations. Agreement with the adult measurement at three months depended on which cell was counted.",
+        "observations": [
+          "neonatal-plasma",
+          "neonatal-display"
+        ],
+        "anatomy": {
+          "place": "Cord blood and infant plasma",
+          "terms": [
+            "site.cord",
+            "site.blood",
+            "cell.monocyte",
+            "cell.pdc",
+            "read.plasma-cytokine",
+            "design.age-series"
+          ],
+          "question": "neonatal-response",
+          "limit": "A plasma value at rest and a response after stimulation describe different properties. The measurements came from separate cohorts."
+        }
+      },
+      {
         "heading": "A local signal can be missed in blood",
         "text": "In a hereditary cold-triggered syndrome, participants developed fever, rash and joint pain after a noninfectious challenge. Affected skin contained a strong interleukin-1 signal. Serum interleukin-1 did not rise. The tissue result changes how we read the blood finding.",
         "observations": [
@@ -176,6 +239,28 @@
     "across": "skin-resolution",
     "open": "When a signal in blood changes with treatment, does the affected tissue change first, in parallel, or independently?",
     "sections": [
+      {
+        "heading": "Where a cell sits and where it goes",
+        "text": "In human skin, the location of dendritic cells relative to blood vessels varied with depth. The picture changed again when researchers examined lymphatic channels after tissue removal. In tonsils, expression patterns distinguished helper T cells assigned to different parts of a follicle. An inferred sequence of cell states is one way to interpret a tissue map.",
+        "observations": [
+          "dermal-depth",
+          "dermal-lymphatic",
+          "tonsil-border"
+        ],
+        "anatomy": {
+          "place": "Dermis, lymphatics and tonsil",
+          "terms": [
+            "site.dermis",
+            "site.lymphatic",
+            "site.tonsil",
+            "cell.dc",
+            "cell.tfh",
+            "design.spatial"
+          ],
+          "question": "local-signals",
+          "limit": "Position, movement in an isolated tissue and a reconstructed sequence of states provide different kinds of evidence about traffic in the intact body."
+        }
+      },
       {
         "heading": "A changing population in skin",
         "text": "After a local challenge, neutrophils predominated in early samples and declined by the later visit. Monocyte and macrophage numbers showed little change even as their markers shifted. A series of children with an adhesion disorder adds a clinical distinction. High blood counts coexisted with substantial skin disease, a category that included several kinds of lesion.",
@@ -233,6 +318,26 @@
     "open": "In which human studies can the same presentation event be traced through recognition to a later clinical outcome?",
     "sections": [
       {
+        "heading": "What happens at a cell contact?",
+        "text": "In breast skin from 30 women in the older group, Langerhans cells touching T cells more often showed high class II or detectable CD86. A separate study brought cells from the same donor together and identified the T cells that divided. The first study shows a location. The second adds a functional observation.",
+        "observations": [
+          "epidermal-contact",
+          "epidermal-division"
+        ],
+        "anatomy": {
+          "place": "Epidermis",
+          "terms": [
+            "site.epidermis",
+            "cell.langerhans",
+            "mol.mhcii",
+            "mol.cd86",
+            "cell.cd4"
+          ],
+          "question": "skin-presentation",
+          "limit": "The two experiments used different people. Neither identifies a specific antigen from a microscopic contact."
+        }
+      },
+      {
         "heading": "From a molecule to recognition",
         "text": "Intestinal biopsies in celiac disease showed class II molecules on a subset of plasma cells. A more specific measurement detected a particular gluten peptide bound to HLA. In a separate study, enriched cell fractions differed in the T-cell response they elicited. The fraction with detectable machinery cannot substitute for either of the other results.",
         "observations": [
@@ -285,6 +390,28 @@
     "across": "b-cell-memory",
     "open": "Which changes observed in a sampled lineage also hold across participants, and which persist long enough to matter during follow-up?",
     "sections": [
+      {
+        "heading": "Selection takes place in a particular region",
+        "text": "The developing thymus contains distinct supporting cells in the cortex and medulla. Immature CD4 and CD8 lineage cells differed in how early their profiles appeared in the medulla. In spleen, investigators could identify a marginal zone B-cell population in infancy, even though class-switched cells remained sparse.",
+        "observations": [
+          "thymus-epithelium",
+          "thymus-lineages",
+          "spleen-switch"
+        ],
+        "anatomy": {
+          "place": "Thymus and splenic follicles",
+          "terms": [
+            "cell.thymocyte",
+            "cell.tec",
+            "site.thymic-cortex",
+            "site.thymic-medulla",
+            "cell.mzb",
+            "site.splenic-marginal"
+          ],
+          "question": "thymic-selection",
+          "limit": "Position and developmental stage help describe selection. They do not follow a single precursor to its final fate."
+        }
+      },
       {
         "heading": "Blood captures part of selection",
         "text": "After influenza vaccination, the overlap between early blood plasmablasts and lymph-node cells varied markedly across three people. The estimate also changed when the analysis was restricted to vaccine-binding cells. Later antibodies from one lineage showed stronger binding. A comparison across 13 lineages in two participants did not show a clear overall shift.",
@@ -342,6 +469,30 @@
     "across": "antibody-effector",
     "open": "Which step in clearance accounts for the difference between an early blood measurement and a later organ or clinical outcome?",
     "sections": [
+      {
+        "heading": "Whose receptor is being measured?",
+        "text": "Macrophages from four tissues had more CD16 staining than macrophages derived from circulating monocytes. In liver sections, another IgG receptor was also visible on cells outside the Kupffer cell population. A study following labeled complexes through blood and organs asks a different question about where the material goes.",
+        "observations": [
+          "macrophage-sites",
+          "liver-signal",
+          "complex-blood",
+          "complex-liver"
+        ],
+        "anatomy": {
+          "place": "Spleen, liver, marrow and lung",
+          "terms": [
+            "cell.macrophage",
+            "cell.kupffer",
+            "cell.alveolar",
+            "site.red-pulp",
+            "site.liver",
+            "mol.fcg",
+            "mol.cd16"
+          ],
+          "question": "complex-clearance",
+          "limit": "An organ signal can combine several cell types. Receptor detection gives no direct rate of clearance or destruction."
+        }
+      },
       {
         "heading": "The fluid around a cell matters",
         "text": "One lupus study found little difference in uptake by macrophage origin but lower uptake in patient serum. Another detected less uptake by patient-derived cells in a serum-free comparison. These results leave room for contributions from both the surrounding fluid and the cells. The selected patients and assays differed.",
@@ -401,6 +552,29 @@
     "open": "What does a cellular test add to the clinical information already available at the same visit, including the events that came before it?",
     "sections": [
       {
+        "heading": "A tissue population changes the comparison",
+        "text": "One study matched blood and tissue within a pregnancy and found different combinations of markers. Another compared gestational groups and used blood from other, nonpregnant donors. In the latter report, nearly all NK cells contained the measured proteins, yet the proportion releasing granules differed by group.",
+        "observations": [
+          "decidua-pairs",
+          "decidua-share",
+          "decidua-granules",
+          "decidua-release"
+        ],
+        "anatomy": {
+          "place": "Maternal blood and decidua",
+          "terms": [
+            "site.decidua",
+            "cell.dnk",
+            "cell.ilc",
+            "cell.nk",
+            "mol.perforin",
+            "read.degranulation"
+          ],
+          "question": "granule-release",
+          "limit": "Matched samples help separate individuals from compartments. Cross-sectional samples cannot show the trajectory of one pregnancy."
+        }
+      },
+      {
         "heading": "Functions recover at different rates",
         "text": "Following transplantation, the timing of measured natural killer cell activity varied with the target used. A later study found that release of granule contents depended on the graft setting while interferon production was diminished across settings. One recovered readout cannot establish recovery of all these functions.",
         "observations": [
@@ -454,6 +628,28 @@
     "across": "b-cell-selection",
     "open": "When binding and activity change together, which measurement adds information about illness beyond prior exposure and the source of antibody?",
     "sections": [
+      {
+        "heading": "Where antibody comes from",
+        "text": "The cross-organ study identified different distributions of plasmablasts and plasma cells. In another study, investigators counted marrow cells secreting antibody to particular antigens. One participant returned a year later. That repeat measurement addresses persistence in the person, while the identity of individual surviving cells remains unknown.",
+        "observations": [
+          "plasma-geography",
+          "marrow-antigen",
+          "marrow-repeat"
+        ],
+        "anatomy": {
+          "place": "Jejunum, liver and bone marrow",
+          "terms": [
+            "site.jejunum",
+            "site.liver",
+            "site.marrow",
+            "cell.plasmablast",
+            "cell.plasma",
+            "cell.llpc"
+          ],
+          "question": "secretion-persistence",
+          "limit": "There are three denominators here. A count of sequenced cells, a proportion of antibody-secreting cells and a count of returning people answer different questions."
+        }
+      },
       {
         "heading": "Passive supply changes what a blood test means",
         "text": "In a crossover trial of replacement immunoglobulin, mean trough IgG was higher and participants averaged fewer infections in the higher replacement period. The same people contributed to both periods. This comparison addresses supplied antibody. It cannot tell us whether recipients regained the ability to make antibody.",
@@ -511,6 +707,28 @@
     "across": "secretion-persistence",
     "open": "Which clinical outcomes track the amount present before exposure, and which track the speed or magnitude of recall?",
     "sections": [
+      {
+        "heading": "Memory appears at different ages in different sites",
+        "text": "In early life, memory T cells were more prominent at some mucosal sites than in blood. In a broader pediatric series, features of tissue residence became more apparent later in childhood. A study separating cells by receptor lineage also showed that the age pattern in blood could differ from the pattern in bowel.",
+        "observations": [
+          "infant-memory-sites",
+          "childhood-memory",
+          "childhood-lineage"
+        ],
+        "anatomy": {
+          "place": "Lung, jejunum and lymphoid tissue",
+          "terms": [
+            "cell.memory-t",
+            "cell.tem",
+            "cell.gd",
+            "site.lung",
+            "site.jejunum",
+            "design.panel-overlap"
+          ],
+          "question": "pertussis-recall",
+          "limit": "The three reports draw from related donation programs. None of these general tissue maps identifies a response to a particular vaccine."
+        }
+      },
       {
         "heading": "Waning antibody and retained recall",
         "text": "Thirty-five years after hepatitis B vaccination in Alaska, 53 of 112 participants met a surface antibody threshold. Among 38 below the threshold who were tested after boosting, 28 reached it. Later follow-up distinguished evidence of infection from clinical hepatitis. The selected booster sample cannot establish the response of everyone originally vaccinated.",
@@ -577,6 +795,27 @@
     "open": "Does an apparent improvement persist after treatment stops, and does it extend beyond the antigen or tissue that was tested?",
     "sections": [
       {
+        "heading": "Counting regulatory cells and testing their effect",
+        "text": "A marker-defined regulatory population represented a larger share of CD4 cells in infant tissues than in adult tissues. In a smaller functional comparison, the cytokine response of pediatric lymph node cells changed when the cell mixture changed. The frequency measurement and functional result used different sample sets.",
+        "observations": [
+          "infant-treg-sites",
+          "infant-treg-activity"
+        ],
+        "anatomy": {
+          "place": "Bowel-draining nodes and spleen",
+          "terms": [
+            "site.mln",
+            "site.spleen",
+            "cell.treg",
+            "cell.cd4",
+            "mol.foxp3",
+            "fn.regulatory"
+          ],
+          "question": "regulatory-function",
+          "limit": "The frequency comparison includes 13 pediatric and 24 adult donors. Only four samples per group contributed to the cytokine panel."
+        }
+      },
+      {
         "heading": "Recognition can coexist with tolerance",
         "text": "In LEAP, the groups differed in peanut allergy after a year of planned avoidance and again in adolescence. The trial also measured recognition of peanut components. Follow-up did not show a corresponding reduction in asthma or total allergic disease burden. The durable clinical finding has an antigen-specific scope.",
         "observations": [
@@ -632,6 +871,28 @@
     "across": "gut-regulation",
     "open": "How often does early improvement translate into sustained return to a person’s own function when early deaths, missed visits and recurrent illness are counted?",
     "sections": [
+      {
+        "heading": "A surface can close while deeper tissue heals",
+        "text": "In five volunteers, wound-margin samples captured changing populations and signals alongside migrating epithelial cells. An oral and skin comparison recorded nearly complete coverage of oral wounds by day three even though deeper tissue was still healing. The observation of a new surface needs a time, a site and a definition of recovery.",
+        "observations": [
+          "human-wound-map",
+          "wound-program",
+          "wound-cover"
+        ],
+        "anatomy": {
+          "place": "Wound margin and oral mucosa",
+          "terms": [
+            "site.edge",
+            "site.mouth",
+            "site.skin",
+            "cell.fibroblast",
+            "cell.keratinocyte",
+            "read.spatial-transcripts"
+          ],
+          "question": "wound-repair",
+          "limit": "The two reports examined separate groups. Tissue repair, wound closure and return to everyday activity require different outcomes."
+        }
+      },
       {
         "heading": "Closure and repair have separate clocks",
         "text": "In paired oral and skin wounds, the oral surface was almost covered by day three while deeper tissue was still healing. In a different skin study, fewer cells from older donors bound or ingested material. Among cells that made contact, the proportion internalizing it was similar. A single aggregate measure can conceal which step differs.",
