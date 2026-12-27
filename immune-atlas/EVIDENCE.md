@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-179 HOST · 141 PATHOGEN · 21 CONTEXT
+205 HOST · 166 PATHOGEN · 27 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -778,7 +778,7 @@ Bar-Or 2020 · *Effect of ocrelizumab on vaccine responses in patients with mult
 
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
-Terms · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Antibody](DICTIONARY.md#mol.antibody) · [B cell](DICTIONARY.md#cell.b)
+Terms · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Antibody](DICTIONARY.md#mol.antibody) · [B cell](DICTIONARY.md#cell.b) · [Toxoid immunization](DICTIONARY.md#pt.toxoid)
 
 <a id="ms-polysaccharide"></a>
 ### ms-polysaccharide · Response to at least five pneumococcal vaccine serotypes
@@ -1977,7 +1977,7 @@ Tay 2007 · *Vaccination response to tetanus toxoid and 23-valent pneumococcal v
 
 Questions · [Costimulation and downstream response](ATLAS.md#costimulation)
 
-Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [CD28](DICTIONARY.md#mol.cd28) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Humoral vaccine response (fold rise)](DICTIONARY.md#hm.humoral-vaccine-response)
+Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [CD28](DICTIONARY.md#mol.cd28) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Humoral vaccine response (fold rise)](DICTIONARY.md#hm.humoral-vaccine-response) · [Toxoid immunization](DICTIONARY.md#pt.toxoid)
 
 <a id="abatacept-threshold"></a>
 ### abatacept-threshold · Participants with at least a doubling of tetanus antibody
@@ -1996,7 +1996,7 @@ Tay 2007 · *Vaccination response to tetanus toxoid and 23-valent pneumococcal v
 
 Questions · [Costimulation and downstream response](ATLAS.md#costimulation)
 
-Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [CD28](DICTIONARY.md#mol.cd28) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Humoral vaccine response (fold rise)](DICTIONARY.md#hm.humoral-vaccine-response)
+Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [CD28](DICTIONARY.md#mol.cd28) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Humoral vaccine response (fold rise)](DICTIONARY.md#hm.humoral-vaccine-response) · [Toxoid immunization](DICTIONARY.md#pt.toxoid)
 
 <a id="node-yield"></a>
 ### node-yield · Follicular helper cells recovered in needle biopsies
@@ -3296,9 +3296,9 @@ Bingham 2010 · *Immunization responses in rheumatoid arthritis patients treated
 
 [PMID 20039397](https://pubmed.ncbi.nlm.nih.gov/20039397/) · [DOI](https://doi.org/10.1002/art.25034) · Abstract · Abstract, primary endpoint
 
-Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses)
+Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
 
-Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [B cell](DICTIONARY.md#cell.b) · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen)
+Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [B cell](DICTIONARY.md#cell.b) · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [Toxoid immunization](DICTIONARY.md#pt.toxoid)
 
 <a id="ra-capsule"></a>
 ### ra-capsule · At least a twofold rise to one or more pneumococcal serotypes
@@ -3431,7 +3431,507 @@ Hargreaves 1995 · *Immunological factors and risk of infection in plateau phase
 
 Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
-Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine)
+Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Toxoid immunization](DICTIONARY.md#pt.toxoid)
+
+<a id="alaska-35"></a>
+### alaska-35 · Surface antibody still at least 10 mIU/mL
+
+**53 of 112 (47.3%) met the criterion at this visit.** Descriptive result. No interval was extracted.
+
+- Long-term follow-up with a booster substudy · Alaska Native participants who responded to the original vaccination series and did not participate at the 22- or 30-year visits · Serum
+- Comparison — Persistence relative to the study’s anti-HBs threshold
+- Denominator — 112 initial responders in the group 1 analysis
+- Window — 35 years after primary immunization in 1981–1982
+- Limits — The denominator excludes people who took part in either of two earlier follow-ups. A later paper modeled the whole responder cohort.
+
+Bruce 2022 · *Protection and antibody levels 35 years after primary series with hepatitis B vaccine and response to a booster dose.* · Hepatology
+
+[PMID 35320592](https://pubmed.ncbi.nlm.nih.gov/35320592/) · [DOI](https://doi.org/10.1002/hep.32474) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9790192/) · Article and tables · Table 2, group 1
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/39436230/) · A 2024 erratum is indexed at Hepatology 80, E90. Its text was unavailable for this reading. The year 35 subgroup values are from the posted article, pending a check against the correction.
+
+Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
+
+Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist)
+
+<a id="alaska-35-boost"></a>
+### alaska-35-boost · Return to the surface antibody criterion following a booster
+
+**28 of 38 (73.7%) reached the criterion.** Descriptive result. No interval was extracted.
+
+- Long-term follow-up with a booster substudy · Alaska Native participants who responded to the original vaccination series and did not participate at the 22- or 30-year visits · Serum
+- Comparison — After boosting versus a subthreshold pre-booster result
+- Denominator — 38 tested among 59 below the study threshold in group 1
+- Window — Approximately 30 days after boosting at year 35
+- Limits — Only 38 of the 59 below the threshold contributed to this booster comparison. Extrapolating to all 59 assumes that the nonparticipants would respond similarly.
+
+Bruce 2022 · *Protection and antibody levels 35 years after primary series with hepatitis B vaccine and response to a booster dose.* · Hepatology
+
+[PMID 35320592](https://pubmed.ncbi.nlm.nih.gov/35320592/) · [DOI](https://doi.org/10.1002/hep.32474) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9790192/) · Article and tables · Table 3 and group 1 projection
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/39436230/) · A 2024 erratum is indexed at Hepatology 80, E90. Its text was unavailable for this reading. The year 35 subgroup values are from the posted article, pending a check against the correction.
+
+Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
+
+Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Anamnestic response](DICTIONARY.md#read.boost)
+
+<a id="alaska-41"></a>
+### alaska-41 · Proportion estimated to retain antibody, with a separate estimate incorporating recall
+
+**32% for circulating antibody alone. With an estimated additional 59 percentage points from recall, 91% met the composite serologic definition.** 95% CI 29–34% for circulating antibody. The composite combines a survival model and a booster substudy.
+
+- Extended longitudinal cohort with booster subsamples and modeling · Children and adults who responded to hepatitis B vaccination in Alaska in 1981–1982 · Serum
+- Comparison — Modeled proportion retaining anti-HBs of at least 10 mIU/mL since primary response
+- Denominator — 1,351 initial responders among 1,630 who completed the series. 180 participants at the year 41 visit.
+- Window — 41 years after vaccination
+- Limits — The 91% is a population projection. It is neither a measured fraction of the 180 attendees nor a randomized vaccine efficacy estimate.
+
+Steinberg 2026 · *Long-term protection following a primary series of hepatitis B vaccine in Alaska Native children and adults.* · Hepatol Commun
+
+[PMID 42319091](https://pubmed.ncbi.nlm.nih.gov/42319091/) · [DOI](https://doi.org/10.1097/hc9.0000000000000978) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13286331/) · Article and tables · Figures 2–3 and Methods, analysis of immune memory
+
+Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
+
+Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Anamnestic response](DICTIONARY.md#read.boost)
+
+<a id="alaska-41-boost"></a>
+### alaska-41-boost · Surface antibody at least 10 mIU/mL following boosting
+
+**25 of 29 (86%) reached the criterion.** 95% CI 68–96%.
+
+- Extended longitudinal cohort with booster subsamples and modeling · Children and adults who responded to hepatitis B vaccination in Alaska in 1981–1982 · Serum
+- Comparison — Post-booster result following low circulating antibody
+- Denominator — 29 participants evaluated after boosting at year 41
+- Window — Four weeks after the booster
+- Limits — This small subset contributes to the composite estimate. Counting the estimate and these participants as independent information would duplicate evidence.
+
+Steinberg 2026 · *Long-term protection following a primary series of hepatitis B vaccine in Alaska Native children and adults.* · Hepatol Commun
+
+[PMID 42319091](https://pubmed.ncbi.nlm.nih.gov/42319091/) · [DOI](https://doi.org/10.1097/hc9.0000000000000978) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13286331/) · Article and tables · Figure 3 and year 41 booster results
+
+Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
+
+Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Anamnestic response](DICTIONARY.md#read.boost)
+
+<a id="menc-child"></a>
+### menc-child · Antibody activity, avidity and recall at age four
+
+**Average antibody concentration and bactericidal titer had returned to pre-vaccine levels. Avidity remained elevated and both antibody and activity increased again one month after boosting.** No contrast interval reported in the abstract.
+
+- Follow-up with a test immunization in childhood · Children primed against meningococcal group C in infancy in a UK vaccine study · Serum
+- Comparison — Prior primary response versus late antibody, avidity and booster response
+- Denominator — Children followed to age four. Analysis size unavailable in the abstract.
+- Window — After infant immunization, at 13–16 months and age four
+- Limits — The abstract discusses two formulations and separate booster ages. The age-four comparison cannot determine what happened between visits.
+
+Borrow 2002 · *Antibody persistence and immunological memory at age 4 years after meningococcal group C conjugate vaccination in children in the United kingdom.* · J Infect Dis
+
+[PMID 12402208](https://pubmed.ncbi.nlm.nih.gov/12402208/) · [DOI](https://doi.org/10.1086/344324) · Abstract · Abstract, childhood persistence and boosting
+
+Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
+
+Terms · [Meningococcal serogroup C immunization](DICTIONARY.md#pt.menc) · [Serum bactericidal activity](DICTIONARY.md#read.sba) · [Antibody avidity index](DICTIONARY.md#read.avidity) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Anamnestic response](DICTIONARY.md#read.boost)
+
+<a id="menc-adolescent"></a>
+### menc-adolescent · Serum bactericidal antibody before and after immunization
+
+**75% met the study activity threshold at baseline. In the polysaccharide group the first detected increase in the geometric mean titer was on day 5.** No contrast interval reported in the abstract.
+
+- Randomized comparison of two repeat immunizations · Previously vaccinated adolescents aged 13–15 years · Serum
+- Comparison — Before and after repeat immunization, with conjugate and polysaccharide groups
+- Denominator — 274 adolescents. Average of 3.7 years since their prior vaccination.
+- Window — Baseline, two visits during days 2–7 and day 28
+- Limits — Early sampling days varied among participants. The observation describes a group change and does not give a time of protection for an individual.
+
+Snape 2006 · *Serogroup C meningococcal glycoconjugate vaccine in adolescents: persistence of bactericidal antibodies and kinetics of the immune response to a booster vaccine more than 3 years after immunization.* · Clin Infect Dis
+
+[PMID 17083009](https://pubmed.ncbi.nlm.nih.gov/17083009/) · [DOI](https://doi.org/10.1086/508776) · Abstract · Abstract, results
+
+Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
+
+Terms · [Meningococcal serogroup C immunization](DICTIONARY.md#pt.menc) · [Serum bactericidal activity](DICTIONARY.md#read.sba) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Anamnestic response](DICTIONARY.md#read.boost)
+
+<a id="bee-primary"></a>
+### bee-primary · Proportion reaching the anti-HBs criterion at the primary visit
+
+**93.1%, 99.4% and 80.6%, respectively. Stratified differences versus the alum group were 12.5 and 18.4 percentage points.** 97.5% CIs 4.1–20.9 and 10.4–26.2 percentage points.
+
+- BEe-HIVe randomized immunization trial, group A · Adults with treated HIV and prior nonresponse to hepatitis B vaccine at 41 sites in ten countries · Serum
+- Comparison — Two-dose CpG-adjuvanted, three-dose CpG-adjuvanted and three-dose alum-adjuvanted vaccine groups, respectively
+- Denominator — 561 adults randomized. The three primary response analyses included 174, 169 and 165 participants.
+- Window — Week 12 for the first group and week 28 for both three-dose groups
+- Limits — The primary visits occurred at different times. The trial assessed antibody in people with a previous nonresponse and cannot establish clinical efficacy against incident disease.
+
+Marks 2025 · *HepB-CpG vs HepB-Alum Vaccine in People With HIV and Prior Vaccine Nonresponse: The BEe-HIVe Randomized Clinical Trial.* · JAMA
+
+[PMID 39616603](https://pubmed.ncbi.nlm.nih.gov/39616603/) · [DOI](https://doi.org/10.1001/jama.2024.24490) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11610526/) · Abstract · Abstract, primary endpoint. Analysis counts checked in the registry primary outcome table.
+
+Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
+
+Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Adjuvant response](DICTIONARY.md#read.adjuvant)
+
+<a id="bee-late"></a>
+### bee-late · Proportion meeting the serum antibody criterion at the end of the study
+
+**86.1%, 97.2% and 57.5%, respectively.** Group contrast intervals are displayed in the paper’s figure and were not extracted here.
+
+- Prespecified secondary follow-up of a randomized trial · BEe-HIVe group A participants with HIV and prior vaccine nonresponse · Serum
+- Comparison — Two-dose CpG, three-dose CpG and three-dose alum groups, respectively
+- Denominator — Published analysis counts of 173, 177 and 174 participants, respectively
+- Window — Week 72, corresponding to 68 or 48 weeks after the final dose
+- Limits — The publication and registry give different analysis counts. Their populations cannot be assumed identical.
+
+Marks 2025 · *HepB-CpG Vaccine in People With HIV and Prior Nonresponse to HBV Vaccine: The BEe-HIVe Trial End-of-Study Results.* · JAMA
+
+[PMID 40601334](https://pubmed.ncbi.nlm.nih.gov/40601334/) · [DOI](https://doi.org/10.1001/jama.2025.9894) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12224048/) · Article results and figure legend · End-of-study report, results and Figure B
+
+> [Correction](https://clinicaltrials.gov/study/NCT04193189?tab=results) · At week 72, group A in the registry uses 159, 161 and 153 available observations, compared with 173, 177 and 174 in the paper. The second percentage differs by 0.3 percentage points. The exact handling of visit windows and missing measurements remains unresolved.
+
+Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
+
+Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist)
+
+<a id="bee-registry"></a>
+### bee-registry · Registry proportion with a seroprotection response in randomized group A
+
+**86.1%, 96.9% and 57.5%, respectively.** Group-specific intervals are not supplied for group A in this outcome table.
+
+- Registry results for the prespecified time point · Adults with treated HIV included in randomized group A · Serum
+- Comparison — Two-dose CpG, three-dose CpG and three-dose alum groups, respectively
+- Denominator — 159, 161 and 153 participants with observed data for the week 72 visit
+- Window — Week 72 available observations
+- Limits — The separate group B result in the table is a different cohort. The registry’s available-visit counts are smaller than those reported in the paper.
+
+BEe-HIVe  · *B-Enhancement of HBV Vaccination in Persons Living With HIV, group A results* · ClinicalTrials.gov
+
+[NCT04193189](https://clinicaltrials.gov/study/NCT04193189?tab=results) · Registry results · Results, outcome 3, percentage with seroprotection response, week 72, first three groups
+
+Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
+
+Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist)
+
+<a id="mil-hbv-response"></a>
+### mil-hbv-response · Participants reaching the study response criterion
+
+**217 of 626 (34.7%) met the criterion.** Descriptive result. No interval was extracted.
+
+- Longitudinal observational cohort with post-vaccination serum testing · US military HIV cohort participants without evidence of hepatitis B at initial assessment · Serum
+- Comparison — Initial anti-HBs at or above 10 IU/L versus below that criterion
+- Denominator — 626 of 972 vaccinated participants with an initial antibody result
+- Window — Three to nine months after last recorded vaccination
+- Limits — This older cohort used available vaccination records and specimens, with incomplete courses possible. Calendar period and HIV treatment differ from the later randomized trial.
+
+Landrum 2010 · *Hepatitis B vaccination and risk of hepatitis B infection in HIV-infected individuals.* · AIDS
+
+[PMID 19487908](https://pubmed.ncbi.nlm.nih.gov/19487908/) · [DOI](https://doi.org/10.1097/qad.0b013e32832cd99e) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2831117/) · Article and tables · Methods, vaccine response and Table 1 panel C
+
+Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
+
+Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs)
+
+<a id="mmr-breadth"></a>
+### mmr-breadth · Overall diversity of recognized antibody targets
+
+**The diversity measure increased over the interval between samples.** Descriptive result. No interval was extracted.
+
+- Longitudinal comparison group within an antibody repertoire study · Young children sampled before and after first measles, mumps and rubella vaccination · Plasma
+- Comparison — After the first MMR vaccination versus before vaccination
+- Denominator — 33 paired samples from children
+- Window — Paired visits in early childhood
+- Limits — Antibody breadth normally increases during early childhood. This comparison cannot separate maturation and intervening exposures from the vaccine contribution.
+
+Mina 2019 · *Measles virus infection diminishes preexisting antibodies that offer protection from other pathogens.* · Science
+
+[PMID 31672891](https://pubmed.ncbi.nlm.nih.gov/31672891/) · [DOI](https://doi.org/10.1126/science.aay6485) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8590458/) · Article and tables · Figure 1 and section on the MMR vaccine cohort
+
+Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
+
+Terms · [Measles, mumps and rubella vaccination](DICTIONARY.md#pt.mmr) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth)
+
+<a id="rtss-tcells"></a>
+### rtss-tcells · Antigen-responsive CD4 memory subsets
+
+**Both central and effector memory subsets contributed. The effector memory population included more IL-2- and TNF-producing responders to the malaria component in vaccinees than in controls.** Descriptive result. No interval was extracted.
+
+- Nested immune analysis in the phase 3 malaria vaccine trial · Trial participants aged 5–17 months in Mozambique and Tanzania with no reported malaria in the selected follow-up period · Peripheral blood
+- Comparison — Malaria vaccination versus active comparator, accounting for baseline responses
+- Denominator — 179 selected children, including 105 in the malaria vaccine group and 74 active controls
+- Window — Before vaccination and about one month after the primary series
+- Limits — The investigators selected children without detected malaria episodes during 18 months after the primary series. The immune subset cannot compare cases with children without malaria.
+
+Moncunill 2017 · *RTS,S/AS01E Malaria Vaccine Induces Memory and Polyfunctional T Cell Responses in a Pediatric African Phase III Trial.* · Front Immunol
+
+[PMID 28878775](https://pubmed.ncbi.nlm.nih.gov/28878775/) · [DOI](https://doi.org/10.3389/fimmu.2017.01008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5572329/) · Article and tables · Study population and Figure 2A
+
+Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial)
+
+Terms · [RTS,S malaria vaccination](DICTIONARY.md#pt.rtss) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Central memory T cell](DICTIONARY.md#cell.tcm) · [Effector memory T cell](DICTIONARY.md#cell.tem) · [Peripheral blood](DICTIONARY.md#site.blood) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Interleukin-2](DICTIONARY.md#mol.il2) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf)
+
+<a id="junju-mbc"></a>
+### junju-mbc · Breadth of the memory B-cell response in an ex vivo assay
+
+**55 of 90 children had no detectable response to the panel, 16 recognized one antigen, 7 recognized two and 12 recognized three or four.** Descriptive result. No interval was extracted.
+
+- Immune sampling before a season of prospective weekly malaria surveillance · Kenyan children aged 1–12 years with prior clinical malaria in the Junju cohort · Peripheral blood
+- Comparison — Number of recognized antigens across a panel of six
+- Denominator — 96 selected from 316 surveyed children. 90 had evaluable memory B-cell assays.
+- Window — March 2016 before seasonal follow-up
+- Limits — Six samples were excluded and two antigens could be evaluated in only 62 children. An unobserved response is not proof that no memory cells are present.
+
+Jahnmatz 2022 · *Plasmodium falciparum-Specific Memory B-Cell and Antibody Responses Are Associated With Immunity in Children Living in an Endemic Area of Kenya.* · Front Immunol
+
+[PMID 35355994](https://pubmed.ncbi.nlm.nih.gov/35355994/) · [DOI](https://doi.org/10.3389/fimmu.2022.799306) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8959630/) · Article and tables · Figure 3D and Results, proportions responding by breadth
+
+Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
+
+Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Antibody-secreting cell measurement](DICTIONARY.md#read.secreting)
+
+<a id="sps-recall"></a>
+### sps-recall · Cell-mediated immunity and antibody following immunization
+
+**Both increased at six weeks. The cellular increase persisted over three years with diminishing magnitude. The boost was greater at ages 60–69 than at older ages.** No contrast interval reported in the abstract.
+
+- Randomized double-blind vaccine trial with serial immune sampling · Adults aged 60 or older in the two-site immunology substudy of the Shingles Prevention Study · Blood
+- Comparison — Live zoster vaccine versus placebo
+- Denominator — 1,395 enrollees in the immune substudy
+- Window — Baseline, six weeks and years 1, 2 and 3
+- Limits — The report describes parallel age patterns in trial efficacy and immune response. That does not assign individual protection to a particular marker.
+
+Levin 2008 · *Varicella-zoster virus-specific immune responses in elderly recipients of a herpes zoster vaccine.* · J Infect Dis
+
+[PMID 18419349](https://pubmed.ncbi.nlm.nih.gov/18419349/) · [DOI](https://doi.org/10.1086/528696) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4014857/) · Abstract · Abstract, immune substudy
+
+Questions · [Recall in older adults](ATLAS.md#zoster-age)
+
+Terms · [Live attenuated zoster vaccine](DICTIONARY.md#pt.live-zoster-vaccine) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Cell-mediated vaccine response (fold rise)](DICTIONARY.md#hm.cell-mediated-vaccine-response) · [Antibody](DICTIONARY.md#mol.antibody)
+
+<a id="pertussis-tonsil"></a>
+### pertussis-tonsil · Resident-phenotype CD4 responses to pertussis antigens
+
+**Tonsil contained more CD4 cells with a resident phenotype than blood. Within tonsil the whole-cell primed group had higher frequencies of responders producing IFN-γ or IL-17.** Descriptive result. No interval was extracted.
+
+- Comparison of paired tissues with antigen-specific functional testing · Adults undergoing elective tonsillectomy with documented childhood priming histories · Tonsil and blood
+- Comparison — Whole-cell versus acellular childhood priming
+- Denominator — 20 adult surgical patients, 10 in each childhood vaccination group
+- Window — Adult tissue sampling long after childhood vaccination
+- Limits — The tissue comparison and the historical vaccine contrast have different designs. Tissue sampling at surgery selects a clinical population.
+
+McCarthy 2024 · *IL-17 and IFN-γ-producing Respiratory Tissue-Resident Memory CD4 T Cells Persist for Decades in Adults Immunized as Children With Whole-Cell Pertussis Vaccines.* · J Infect Dis
+
+[PMID 38290045](https://pubmed.ncbi.nlm.nih.gov/38290045/) · [DOI](https://doi.org/10.1093/infdis/jiae034) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11420794/) · Article and tables · Figure 2A–B and tonsil results
+
+Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+
+Terms · [Childhood pertussis vaccination](DICTIONARY.md#pt.pertussis) · [Maintain local memory](DICTIONARY.md#fn.tissue-memory) · [Tonsil](DICTIONARY.md#site.tonsil) · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Interleukin-17A](DICTIONARY.md#mol.il17) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="pertussis-nasal"></a>
+### pertussis-nasal · Nasal CD4 memory responses to pertussis antigens
+
+**Responsive cells were detected in 80–90% of donors depending on the antigen. Frequencies producing IFN-γ or IL-17 were higher in the whole-cell primed group.** Descriptive result. No interval was extracted.
+
+- Comparison of paired tissues with antigen-specific functional testing · Healthy adults with childhood vaccination histories · Nasal mucosa
+- Comparison — Whole-cell versus acellular childhood priming
+- Denominator — 20 adult nasal sample donors
+- Window — 20–30 years after childhood vaccination
+- Limits — This is a separate sample of healthy donors. Intervening exposures and age could affect results. No subsequent illness was ascertained here.
+
+McCarthy 2024 · *IL-17 and IFN-γ-producing Respiratory Tissue-Resident Memory CD4 T Cells Persist for Decades in Adults Immunized as Children With Whole-Cell Pertussis Vaccines.* · J Infect Dis
+
+[PMID 38290045](https://pubmed.ncbi.nlm.nih.gov/38290045/) · [DOI](https://doi.org/10.1093/infdis/jiae034) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11420794/) · Article and tables · Figure 2C–D and nasal tissue results
+
+Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+
+Terms · [Childhood pertussis vaccination](DICTIONARY.md#pt.pertussis) · [Maintain local memory](DICTIONARY.md#fn.tissue-memory) · [Tonsil](DICTIONARY.md#site.tonsil) · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Interleukin-17A](DICTIONARY.md#mol.il17) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="flu-challenge-memory"></a>
+### flu-challenge-memory · Influenza-responsive T cells in relation to symptoms after controlled exposure
+
+**T-cell responses increased by day 7. Higher pre-existing CD4 responses were associated with milder illness. The same association was not observed for CD8 in this analysis.** No contrast interval reported in the abstract.
+
+- Controlled human challenge with longitudinal immune observations · Healthy adult volunteers without detectable serum antibody to the study influenza strains · Blood and clinical surveillance
+- Comparison — Baseline response versus change after challenge and variation in subsequent symptoms
+- Denominator — Selected volunteers, analysis size unavailable in abstract
+- Window — Before exposure and through the first week
+- Limits — Exposure was controlled but baseline immunity was not assigned. Participants were selected on their serum antibody status. This is an experimental illness outcome.
+
+Wilkinson 2012 · *Preexisting influenza-specific CD4+ T cells correlate with disease protection against influenza challenge in humans.* · Nat Med
+
+[PMID 22286307](https://pubmed.ncbi.nlm.nih.gov/22286307/) · [DOI](https://doi.org/10.1038/nm.2612) · Abstract · Abstract, controlled exposure findings
+
+Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
+
+Terms · [Influenza](DICTIONARY.md#event.influenza) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="flu-watch-t"></a>
+### flu-watch-t · Detectable influenza-specific T-cell response at baseline
+
+**The study reported a response in 43%.** No contrast interval reported in the abstract.
+
+- Prospective population cohort with baseline functional immune assessment · Unvaccinated participants in community surveillance during seasonal and pandemic influenza · Blood
+- Comparison — Presence versus absence of an influenza-reactive response at baseline
+- Denominator — 1,414 people contributing 1,703 baseline observation sets
+- Window — Before seasonal surveillance, 2006–2010
+- Limits — Repeated seasons can contribute multiple measurements for the same person. This baseline assay assessed pre-existing immunity.
+
+Hayward 2015 · *Natural T Cell-mediated Protection against Seasonal and Pandemic Influenza. Results of the Flu Watch Cohort Study.* · Am J Respir Crit Care Med
+
+[PMID 25844934](https://pubmed.ncbi.nlm.nih.gov/25844934/) · [DOI](https://doi.org/10.1164/rccm.201411-1988oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4476562/) · Abstract · Abstract, baseline immune measurement
+
+Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
+
+Terms · [Influenza](DICTIONARY.md#event.influenza) · [T cell](DICTIONARY.md#cell.t) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="activate-immune"></a>
+### activate-immune · Change in cytokine production after unrelated stimulation
+
+**Several responses including TNF, IL-1β and IL-10 increased more after vaccination. An increase was not reported for IL-6.** Descriptive result. No interval was extracted.
+
+- ACTIVATE randomized double-blind trial, interim report · Older adults receiving BCG or placebo at discharge from hospital in Greece · Peripheral blood
+- Comparison — BCG vaccination versus placebo
+- Denominator — 57 in the immune subgroup, 26 vaccinated and 31 placebo recipients
+- Window — Before vaccination and three months later
+- Limits — Follow-up samples were missing for reasons including illness and death. The authors state that the subgroup was too small to evaluate a clinical correlate.
+
+Giamarellos-Bourboulis 2020 · *Activate: Randomized Clinical Trial of BCG Vaccination against Infection in the Elderly.* · Cell
+
+[PMID 32941801](https://pubmed.ncbi.nlm.nih.gov/32941801/) · [DOI](https://doi.org/10.1016/j.cell.2020.08.051) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7462457/) · Article and tables · Figure 3A–E and cytokine analysis
+
+Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
+
+Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Interleukin-10](DICTIONARY.md#mol.il10) · [Interleukin-6](DICTIONARY.md#mol.il6)
+
+<a id="bcg-responses"></a>
+### bcg-responses · Cellular cytokine response to unrelated respiratory antigens
+
+**The trial reported heightened responses to influenza stimulation and to some measures after SARS-CoV-2 stimulation.** No contrast interval reported in the abstract.
+
+- Multicenter randomized placebo-controlled respiratory infection trial · Volunteers aged 60 or older during the COVID-19 pandemic · Blood
+- Comparison — BCG vaccination versus placebo
+- Denominator — 2,014 randomized. Laboratory subgroup size unavailable in the abstract.
+- Window — Post-vaccine sampling during twelve months of follow-up
+- Limits — The response endpoints differ from those of ACTIVATE. The sample count for each stimulus is unavailable in this reading.
+
+Moorlag 2022 · *Efficacy of BCG Vaccination Against Respiratory Tract Infections in Older Adults During the Coronavirus Disease 2019 Pandemic.* · Clin Infect Dis
+
+[PMID 35247264](https://pubmed.ncbi.nlm.nih.gov/35247264/) · [DOI](https://doi.org/10.1093/cid/ciac182) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8903481/) · Abstract · Abstract, immune measurements
+
+Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
+
+Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output)
+
+<a id="trialnet-existing"></a>
+### trialnet-existing · Pre-existing antibody titers after B-cell treatment
+
+**The authors found no clear change over the year for tetanus, diphtheria, measles, mumps or rubella.** Descriptive result. No interval was extracted.
+
+- Immunization substudy including participants who received the study course · Participants with recent-onset type 1 diabetes in a randomized anti-CD20 trial · Serum
+- Comparison — Rituximab versus placebo
+- Denominator — 75 participants in the report, 46 rituximab and 29 placebo. Subsets vary by assay.
+- Window — Baseline to month 12
+- Limits — The measurements precede the recall immunization. Persistence of already secreted antibody is distinct from a response to a new exposure.
+
+Pescovitz 2011 · *Effect of rituximab on human in vivo antibody immune responses.* · J Allergy Clin Immunol
+
+[PMID 21908031](https://pubmed.ncbi.nlm.nih.gov/21908031/) · [DOI](https://doi.org/10.1016/j.jaci.2011.08.008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3659395/) · Article and tables · Figure 1A–E and preceding results
+
+Questions · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
+
+Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Toxoid immunization](DICTIONARY.md#pt.toxoid) · [B cell](DICTIONARY.md#cell.b) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist)
+
+<a id="trialnet-recall"></a>
+### trialnet-recall · Greater than twofold antibody rise after a booster during B-cell recovery
+
+**67% versus 83% for tetanus and 69% versus 76% for diphtheria.** Between-group P = 0.25 and 0.77, respectively.
+
+- Immunization substudy including participants who received the study course · Participants with recent-onset type 1 diabetes in a randomized anti-CD20 trial · Serum
+- Comparison — Rituximab versus placebo
+- Denominator — 75 participants in the report, 46 rituximab and 29 placebo. Subsets vary by assay.
+- Window — One month after the month 12 immunization
+- Limits — These differences are imprecise. The trial did not establish equivalence of antibody concentrations or clinical outcomes.
+
+Pescovitz 2011 · *Effect of rituximab on human in vivo antibody immune responses.* · J Allergy Clin Immunol
+
+[PMID 21908031](https://pubmed.ncbi.nlm.nih.gov/21908031/) · [DOI](https://doi.org/10.1016/j.jaci.2011.08.008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3659395/) · Article and tables · Figure 1D–E and results, recall response
+
+Questions · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
+
+Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Toxoid immunization](DICTIONARY.md#pt.toxoid) · [B cell](DICTIONARY.md#cell.b) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Anamnestic response](DICTIONARY.md#read.boost)
+
+<a id="trialnet-b-count"></a>
+### trialnet-b-count · Total B-cell abundance and the later toxoid response
+
+**A correlation between the CD19 count at month 12 and the subsequent antibody response was not detected.** P = 0.68 for tetanus and 0.64 for diphtheria.
+
+- Immunization substudy including participants who received the study course · Participants with recent-onset type 1 diabetes in a randomized anti-CD20 trial · Blood and serum
+- Comparison — Individual cell count versus subsequent response
+- Denominator — 75 participants in the report, 46 rituximab and 29 placebo. Subsets vary by assay.
+- Window — Month 12 counts and week 56 response
+- Limits — Absence of a detected correlation in a small substudy cannot rule out an association with particular subsets.
+
+Pescovitz 2011 · *Effect of rituximab on human in vivo antibody immune responses.* · J Allergy Clin Immunol
+
+[PMID 21908031](https://pubmed.ncbi.nlm.nih.gov/21908031/) · [DOI](https://doi.org/10.1016/j.jaci.2011.08.008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3659395/) · Article and tables · Results on B-lymphocyte subpopulations at 12 months
+
+Questions · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
+
+Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Toxoid immunization](DICTIONARY.md#pt.toxoid) · [B cell](DICTIONARY.md#cell.b) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="hct-recall-cells"></a>
+### hct-recall-cells · Early increase in circulating tetanus-specific antibody-secreting cells
+
+**15 of 23 recipients (65.2%) showed an increase. All evaluable healthy donors had an increase.** Descriptive result. No interval was extracted.
+
+- Longitudinal revaccination study with healthy donor comparison · Recipients more than 180 days after allogeneic hematopoietic stem cell transplantation · Peripheral blood
+- Comparison — Change after the first revaccination versus baseline
+- Denominator — 27 enrolled recipients, 23 evaluable for the early tetanus cell response
+- Window — Day 7 after the first immunization
+- Limits — Assay availability differed by antigen. Cells present after transplantation need not originate from the recipient’s earlier immune memory.
+
+Winkler 2020 · *Measuring the cellular memory B cell response after vaccination in patients after allogeneic stem cell transplantation.* · Ann Hematol
+
+[PMID 32519092](https://pubmed.ncbi.nlm.nih.gov/32519092/) · [DOI](https://doi.org/10.1007/s00277-020-04072-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7340644/) · Article and tables · Figure 4C–D and preceding results
+
+Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
+
+Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Toxoid immunization](DICTIONARY.md#pt.toxoid) · [Antibody-secreting cell measurement](DICTIONARY.md#read.secreting)
+
+<a id="hct-recall-serum"></a>
+### hct-recall-serum · Serum tetanus antibody response among evaluable transplant recipients
+
+**13 of 18 (72%) at week 4 and 19 of 19 (100%) at week 52 met the response definition.** Descriptive result. No interval was extracted.
+
+- Longitudinal revaccination study with healthy donor comparison · Recipients more than 180 days after allogeneic hematopoietic stem cell transplantation · Serum
+- Comparison — Change after the first revaccination versus baseline
+- Denominator — 18 at week 4 and 19 at week 52
+- Window — Four and 52 weeks after starting revaccination
+- Limits — Missing visits mean these proportions are not a paired trajectory. Repeated immunizations occurred during follow-up.
+
+Winkler 2020 · *Measuring the cellular memory B cell response after vaccination in patients after allogeneic stem cell transplantation.* · Ann Hematol
+
+[PMID 32519092](https://pubmed.ncbi.nlm.nih.gov/32519092/) · [DOI](https://doi.org/10.1007/s00277-020-04072-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7340644/) · Article and tables · Table 2, tetanus responder row
+
+Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
+
+Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Toxoid immunization](DICTIONARY.md#pt.toxoid) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+
+<a id="hct-pneumococcus"></a>
+### hct-pneumococcus · Serotype 1 pneumococcal response versus an absolute titer criterion
+
+**At week 52, 13 of 19 (68%) were responders and 15 of 19 (79%) met the titer criterion.** Descriptive result. No interval was extracted.
+
+- Longitudinal revaccination study with healthy donor comparison · Recipients more than 180 days after allogeneic hematopoietic stem cell transplantation · Serum
+- Comparison — Two response definitions in the same group
+- Denominator — 19 transplant recipients tested at week 52
+- Window — Week 52
+- Limits — A person with a high pre-existing level might meet the titer criterion without a large rise. The study tested selected serotypes.
+
+Winkler 2020 · *Measuring the cellular memory B cell response after vaccination in patients after allogeneic stem cell transplantation.* · Ann Hematol
+
+[PMID 32519092](https://pubmed.ncbi.nlm.nih.gov/32519092/) · [DOI](https://doi.org/10.1007/s00277-020-04072-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7340644/) · Article and tables · Table 2, pneumococcus serotype 1 rows
+
+Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
+
+Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
 
 ## PATHOGEN
 
@@ -5965,7 +6465,7 @@ Gottenberg 2010 · *Risk factors for severe infections in patients with rheumato
 
 [PMID 20506353](https://pubmed.ncbi.nlm.nih.gov/20506353/) · [DOI](https://doi.org/10.1002/art.27555) · Abstract · Abstract, results
 
-Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses)
+Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
 
 Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
 
@@ -5984,7 +6484,7 @@ Md Yusof 2019 · *Predicting Severe Infection and Effects of Hypogammaglobulinem
 
 [PMID 31131994](https://pubmed.ncbi.nlm.nih.gov/31131994/) · [DOI](https://doi.org/10.1002/art.40937) · Abstract · Abstract, serious infection rates
 
-Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses)
+Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
 
 Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
 
@@ -6139,6 +6639,487 @@ Hargreaves 1995 · *Immunological factors and risk of infection in plateau phase
 Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
 Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+
+<a id="alaska-core"></a>
+### alaska-core · At least one new positive core antibody result in the vaccinated cohort
+
+**16 of 1,351 initial responders (1%) had a positive result, transient in 10 and persistent in 6.** Descriptive result. No interval was extracted.
+
+- Extended longitudinal cohort with booster subsamples and modeling · Children and adults who responded to hepatitis B vaccination in Alaska in 1981–1982 · Serum
+- Comparison — Clinical and serologic follow-up without a contemporary unvaccinated group
+- Denominator — 1,351 original responders, with varying lengths of observation
+- Window — Up to 41 years following primary vaccination
+- Limits — Incomplete and intermittent sampling may miss infections. The serologic endpoint includes transient results and differs from symptomatic disease.
+
+Steinberg 2026 · *Long-term protection following a primary series of hepatitis B vaccine in Alaska Native children and adults.* · Hepatol Commun
+
+[PMID 42319091](https://pubmed.ncbi.nlm.nih.gov/42319091/) · [DOI](https://doi.org/10.1097/hc9.0000000000000978) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13286331/) · Article and tables · Table 3 and accompanying clinical review
+
+Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
+
+Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [Antibody to hepatitis B core antigen](DICTIONARY.md#read.hbc)
+
+<a id="alaska-disease"></a>
+### alaska-disease · Acute symptomatic or chronic hepatitis among core antibody converters
+
+**Review identified no symptomatic acute hepatitis and no chronic hepatitis B in these 16 participants.** Descriptive result. No interval was extracted.
+
+- Extended longitudinal cohort with booster subsamples and modeling · Children and adults who responded to hepatitis B vaccination in Alaska in 1981–1982 · Medical records and follow-up testing
+- Comparison — Disease course after serologic evidence of infection
+- Denominator — 16 participants with a positive core antibody result
+- Window — Cohort follow-up through year 41
+- Limits — The finding is conditional on detection and review of the small group of converters. It does not establish zero risk in other populations.
+
+Steinberg 2026 · *Long-term protection following a primary series of hepatitis B vaccine in Alaska Native children and adults.* · Hepatol Commun
+
+[PMID 42319091](https://pubmed.ncbi.nlm.nih.gov/42319091/) · [DOI](https://doi.org/10.1097/hc9.0000000000000978) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13286331/) · Article and tables · Table 3, clinical review and abstract results
+
+Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
+
+Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [Antibody to hepatitis B core antigen](DICTIONARY.md#read.hbc)
+
+<a id="menc-breakthrough"></a>
+### menc-breakthrough · Cases meeting the study definition of vaccine failure
+
+**53 of 462 with vaccination histories had disease at least ten days after the last scheduled vaccine dose.** Descriptive result. No interval was extracted.
+
+- National case surveillance with an immune substudy · People with laboratory-confirmed group C meningococcal disease in England and Wales who were eligible for vaccination · Clinical surveillance
+- Comparison — Vaccination status among confirmed cases
+- Denominator — 465 eligible cases, vaccination history known for 462
+- Window — January 2000 through December 2003
+- Limits — This fraction is among people with disease. It cannot be used as a risk among vaccinated people or to estimate efficacy without population denominators.
+
+Auckland 2006 · *Clinical and immunologic risk factors for meningococcal C conjugate vaccine failure in the United Kingdom.* · J Infect Dis
+
+[PMID 17109348](https://pubmed.ncbi.nlm.nih.gov/17109348/) · [DOI](https://doi.org/10.1086/509619) · Abstract · Abstract, case definition and count
+
+Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
+
+Terms · [Meningococcal serogroup C immunization](DICTIONARY.md#pt.menc) · [Meningococcal disease](DICTIONARY.md#event.meningococcal)
+
+<a id="mil-hbv-events"></a>
+### mil-hbv-events · New hepatitis B infection by paired or repeated serologic evidence
+
+**11 of 217 (5.1%) among responders and 46 of 409 (11.2%) among nonresponders. Adjusted hazard ratio 0.51.** 95% CI 0.3–1.0.
+
+- Longitudinal observational cohort with post-vaccination serum testing · US military HIV cohort participants without evidence of hepatitis B at initial assessment · Longitudinal infection surveillance
+- Comparison — Initial anti-HBs at or above 10 IU/L versus below that criterion
+- Denominator — 626 vaccinees with a known response, 2,333 person-years
+- Window — Median 3.0 years of follow-up, IQR 1.2–5.4
+- Limits — The comparison conditions on a post-vaccine marker. Differences in prior health, exposure, follow-up and HIV treatment can remain. All 57 observed events were in men.
+
+Landrum 2010 · *Hepatitis B vaccination and risk of hepatitis B infection in HIV-infected individuals.* · AIDS
+
+[PMID 19487908](https://pubmed.ncbi.nlm.nih.gov/19487908/) · [DOI](https://doi.org/10.1097/qad.0b013e32832cd99e) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2831117/) · Article and tables · Table 3 panel C and Figure 2
+
+Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
+
+Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [Antibody to hepatitis B core antigen](DICTIONARY.md#read.hbc)
+
+<a id="mil-hbv-chronic"></a>
+### mil-hbv-chronic · Persistent surface antigen on two occasions at least six months apart
+
+**No chronic cases among 11 infections in responders versus 16 among 46 infections in nonresponders.** P = 0.02 for this comparison.
+
+- Longitudinal observational cohort with post-vaccination serum testing · US military HIV cohort participants without evidence of hepatitis B at initial assessment · Longitudinal serology
+- Comparison — Initial anti-HBs at or above 10 IU/L versus below that criterion
+- Denominator — 57 participants with an incident infection and a recorded vaccine response
+- Window — Repeated assessment following infection
+- Limits — This analysis selects participants with an incident infection. The small denominator precludes a conclusion of complete protection.
+
+Landrum 2010 · *Hepatitis B vaccination and risk of hepatitis B infection in HIV-infected individuals.* · AIDS
+
+[PMID 19487908](https://pubmed.ncbi.nlm.nih.gov/19487908/) · [DOI](https://doi.org/10.1097/qad.0b013e32832cd99e) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2831117/) · Article and tables · Results, chronic HBV infection
+
+Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
+
+Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv)
+
+<a id="mil-hbv-overall"></a>
+### mil-hbv-overall · Hepatitis B incidence by recorded vaccination status in the wider cohort
+
+**In an era-stratified analysis the hazard ratio for vaccination was 1.08.** 95% CI 0.8–1.4.
+
+- Longitudinal observational cohort with post-vaccination serum testing · US military HIV cohort participants without evidence of hepatitis B at initial assessment · Longitudinal infection surveillance
+- Comparison — Any documented vaccination after HIV diagnosis versus none, stratified by era
+- Denominator — 1,853 initially eligible participants, including 972 who received vaccine
+- Window — Follow-up censored by April 2007
+- Limits — The observational exposure includes partial courses. A comparison by recorded vaccination and a comparison restricted to serologic responders estimate different associations.
+
+Landrum 2010 · *Hepatitis B vaccination and risk of hepatitis B infection in HIV-infected individuals.* · AIDS
+
+[PMID 19487908](https://pubmed.ncbi.nlm.nih.gov/19487908/) · [DOI](https://doi.org/10.1097/qad.0b013e32832cd99e) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2831117/) · Article and tables · Table 2 panel A, stratified estimate
+
+Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
+
+Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv)
+
+<a id="measles-later"></a>
+### measles-later · Rate of recorded non-measles infections
+
+**Adjusted incidence rate ratio 1.22.** 95% CI 1.14–1.31.
+
+- Matched longitudinal cohort · Children aged 1–15 years in UK primary care records · Primary and hospital care records
+- Comparison — Children following measles versus matched controls
+- Denominator — 2,228 with a measles diagnosis and 19,930 matched children without measles
+- Window — Days 32–365 after the index date
+- Limits — The study relied on clinical codes. Health care contact, vaccination history and household exposure may differ between groups.
+
+Gadroen 2018 · *Impact and longevity of measles-associated immune suppression: a matched cohort study using data from the THIN general practice database in the UK.* · BMJ Open
+
+[PMID 30413497](https://pubmed.ncbi.nlm.nih.gov/30413497/) · [DOI](https://doi.org/10.1136/bmjopen-2017-021465) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6231568/) · Article and tables · Table 3, primary analysis for days 32–365
+
+Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
+
+Terms · [Measles](DICTIONARY.md#event.measles) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Any infection](DICTIONARY.md#ev.infection-any)
+
+<a id="measles-admission"></a>
+### measles-admission · Rate of hospitalization for any cause over the same period
+
+**Adjusted incidence rate ratio 1.14.** 95% CI 0.88–1.48.
+
+- Matched longitudinal cohort · Children aged 1–15 years in UK primary care records · Primary and hospital care records
+- Comparison — Children following measles versus matched controls
+- Denominator — 2,228 with a measles diagnosis and 19,930 matched children without measles
+- Window — Days 32–365 after the index date
+- Limits — This is all-cause hospital use. The interval includes appreciable increases and little change. It should not be read as a confirmed infection admission rate.
+
+Gadroen 2018 · *Impact and longevity of measles-associated immune suppression: a matched cohort study using data from the THIN general practice database in the UK.* · BMJ Open
+
+[PMID 30413497](https://pubmed.ncbi.nlm.nih.gov/30413497/) · [DOI](https://doi.org/10.1136/bmjopen-2017-021465) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6231568/) · Article and tables · Table 3, primary analysis for days 32–365
+
+Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
+
+Terms · [Measles](DICTIONARY.md#event.measles) · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
+
+<a id="measles-berlin"></a>
+### measles-berlin · Probability of an infectious diagnosis at a repeat emergency visit
+
+**Risk ratio 1.6 relative to the noninfectious comparison group and 1.3 relative to the other-infection group.** 95% CIs 1.4–2.0 and 1.1–1.6, respectively.
+
+- Matched follow-up with two clinical comparator groups · Children attending nine Berlin pediatric hospitals during the 2014–2015 measles outbreak · Emergency department diagnoses
+- Comparison — Measles versus prior noninfectious visits and versus prior visits for other infections
+- Denominator — 250 children with measles, 502 noninfectious and 498 other-infection controls. Repeat visits from 124, 285 and 311 children, respectively.
+- Window — Three years after the first visit
+- Limits — The outcome depends on returning to participating hospitals. Several visits can come from one child. Only 182 of the 250 index cases were laboratory confirmed.
+
+Bühl 2022 · *Specifically Increased Rate of Infections in Children Post Measles in a High Resource Setting.* · Front Pediatr
+
+[PMID 35813375](https://pubmed.ncbi.nlm.nih.gov/35813375/) · [DOI](https://doi.org/10.3389/fped.2022.896086) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9261986/) · Article and tables · Tables 1–3 and comparison of diagnoses on repeat visits
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/36160808/) · A corrigendum corrects reversed dates on the axis in Figure 1. The analysis here uses the corrected article and the results tables.
+
+Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
+
+Terms · [Measles](DICTIONARY.md#event.measles) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Any infection](DICTIONARY.md#ev.infection-any)
+
+<a id="rtss-clinical"></a>
+### rtss-clinical · Recurrent clinical malaria meeting the primary fever and parasitemia definition or severe disease criteria
+
+**6,616 episodes with booster, 7,396 without booster and 9,585 in controls. Corresponding efficacy estimates versus controls were 36.3% and 28.3%.** 95% CIs 31.8–40.5% and 23.3–32.9%.
+
+- Randomized multicenter comparison with passive case surveillance · Children aged 5–17 months at enrollment in the African phase 3 trial · Clinical follow-up
+- Comparison — Primary series with booster and primary series without booster, each versus the control group
+- Denominator — 8,922 children in this age group, modified intention-to-treat analysis
+- Window — Median 48.2 months from first vaccination, IQR 39.4–50.1
+- Limits — Multiple episodes can come from one child. The comparisons share controls and do not estimate a direct contrast between the two vaccination schedules.
+
+RTS,S 2015 · *Efficacy and safety of RTS,S/AS01 malaria vaccine with or without a booster dose in infants and children in Africa: final results of a phase 3, individually randomised, controlled trial.* · Lancet
+
+[PMID 25913272](https://pubmed.ncbi.nlm.nih.gov/25913272/) · [DOI](https://doi.org/10.1016/s0140-6736(15)60721-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5626001/) · Article and tables · Table 1 and Methods, primary case definition
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/26169866/) · The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.
+
+Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial)
+
+Terms · [RTS,S malaria vaccination](DICTIONARY.md#pt.rtss) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
+
+<a id="rtss-severe"></a>
+### rtss-severe · Children with at least one episode meeting the primary severe malaria definition
+
+**116 children with booster, 169 without booster and 171 in controls. Efficacy estimates versus controls were 32.2% and 1.1%.** 95% CIs 13.7–46.9% and −23.0 to 20.5%.
+
+- Randomized multicenter comparison with passive case surveillance · Children aged 5–17 months at enrollment in the African phase 3 trial · Clinical follow-up
+- Comparison — Primary series with booster and primary series without booster, each versus the control group
+- Denominator — 8,922 children in this age group, modified intention-to-treat analysis
+- Window — Median 48.2 months from first vaccination, IQR 39.4–50.1
+- Limits — This analysis counts affected children. Severe episodes may also enter the overall clinical malaria outcome. A separate younger infant stratum is excluded here.
+
+RTS,S 2015 · *Efficacy and safety of RTS,S/AS01 malaria vaccine with or without a booster dose in infants and children in Africa: final results of a phase 3, individually randomised, controlled trial.* · Lancet
+
+[PMID 25913272](https://pubmed.ncbi.nlm.nih.gov/25913272/) · [DOI](https://doi.org/10.1016/s0140-6736(15)60721-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5626001/) · Article and tables · Table 2, children aged 5–17 months
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/26169866/) · The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.
+
+Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial)
+
+Terms · [RTS,S malaria vaccination](DICTIONARY.md#pt.rtss) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria) · [Severe malaria](DICTIONARY.md#ev.severe-malaria)
+
+<a id="junju-mbc-event"></a>
+### junju-mbc-event · First subsequent clinical malaria episode by baseline memory B-cell breadth
+
+**Age-adjusted hazard ratio 0.24. After also accounting for baseline asymptomatic parasitemia the hazard ratio was 0.34.** 95% CIs 0.07–0.84 and 0.09–1.27, respectively.
+
+- Immune sampling before a season of prospective weekly malaria surveillance · Kenyan children aged 1–12 years with prior clinical malaria in the Junju cohort · Clinical surveillance
+- Comparison — At least three recognized antigens versus none
+- Denominator — 90 with memory B-cell data. 12 in the broadest category and 55 in the reference category.
+- Window — Weekly surveillance during the next transmission season
+- Limits — The estimate is sensitive to adjustment. Baseline parasitemia may be related to recent exposure, the measurement and subsequent disease. Multiple immune measures were tested.
+
+Jahnmatz 2022 · *Plasmodium falciparum-Specific Memory B-Cell and Antibody Responses Are Associated With Immunity in Children Living in an Endemic Area of Kenya.* · Front Immunol
+
+[PMID 35355994](https://pubmed.ncbi.nlm.nih.gov/35355994/) · [DOI](https://doi.org/10.3389/fimmu.2022.799306) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8959630/) · Article and tables · Table 3, memory B-cell breadth and Figure 5
+
+Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
+
+Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
+
+<a id="junju-ab-event"></a>
+### junju-ab-event · First subsequent clinical malaria episode by baseline circulating antibody breadth
+
+**Hazard ratio 0.24 after adjustment for age and baseline asymptomatic parasitemia.** 95% CI 0.07–0.84.
+
+- Immune sampling before a season of prospective weekly malaria surveillance · Kenyan children aged 1–12 years with prior clinical malaria in the Junju cohort · Clinical surveillance
+- Comparison — At least three recognized antigens versus none
+- Denominator — 96 selected children. Model-specific denominator not listed in Table 3.
+- Window — Weekly surveillance during the next transmission season
+- Limits — This model reuses the same cohort and outcome as the memory cell analysis. Comparing significance across models cannot demonstrate superiority of one marker.
+
+Jahnmatz 2022 · *Plasmodium falciparum-Specific Memory B-Cell and Antibody Responses Are Associated With Immunity in Children Living in an Endemic Area of Kenya.* · Front Immunol
+
+[PMID 35355994](https://pubmed.ncbi.nlm.nih.gov/35355994/) · [DOI](https://doi.org/10.3389/fimmu.2022.799306) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8959630/) · Article and tables · Table 3, antibody breadth and Figure 5
+
+Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
+
+Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria) · [Antibody](DICTIONARY.md#mol.antibody)
+
+<a id="sps-zoster"></a>
+### sps-zoster · Confirmed herpes zoster in the efficacy analysis
+
+**315 versus 642 cases. Reported reduction in incidence 51.3%.** P &lt; 0.001.
+
+- Randomized double-blind efficacy trial · Adults aged 60 years and older in the Shingles Prevention Study · Active clinical surveillance
+- Comparison — Live zoster vaccine versus placebo
+- Denominator — 38,546 enrolled participants
+- Window — Median surveillance 3.12 years
+- Limits — The efficacy analysis and the analysis of immune responses during zoster used different case sets. This is a historical study of a live formulation.
+
+Oxman 2005 · *A vaccine to prevent herpes zoster and postherpetic neuralgia in older adults.* · N Engl J Med
+
+[PMID 15930418](https://pubmed.ncbi.nlm.nih.gov/15930418/) · [DOI](https://doi.org/10.1056/nejmoa051016) · Abstract · Abstract, efficacy outcomes
+
+Questions · [Recall in older adults](ATLAS.md#zoster-age)
+
+Terms · [Live attenuated zoster vaccine](DICTIONARY.md#pt.live-zoster-vaccine) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Confirmed herpes zoster](DICTIONARY.md#ev.herpes-zoster-confirmed)
+
+<a id="sps-neuralgia"></a>
+### sps-neuralgia · Postherpetic neuralgia in the trial efficacy analysis
+
+**27 versus 80 cases. Reported reduction in incidence 66.5%.** P &lt; 0.001.
+
+- Randomized double-blind efficacy trial · Adults aged 60 years and older in the Shingles Prevention Study · Active clinical surveillance
+- Comparison — Live zoster vaccine versus placebo
+- Denominator — 38,546 enrolled participants
+- Window — Median surveillance 3.12 years
+- Limits — The comparison uses the trial population, so preventing zoster itself can contribute to the difference. It does not isolate pain prevention conditional on an episode.
+
+Oxman 2005 · *A vaccine to prevent herpes zoster and postherpetic neuralgia in older adults.* · N Engl J Med
+
+[PMID 15930418](https://pubmed.ncbi.nlm.nih.gov/15930418/) · [DOI](https://doi.org/10.1056/nejmoa051016) · Abstract · Abstract, efficacy outcomes
+
+Questions · [Recall in older adults](ATLAS.md#zoster-age)
+
+Terms · [Live attenuated zoster vaccine](DICTIONARY.md#pt.live-zoster-vaccine) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Postherpetic neuralgia](DICTIONARY.md#ev.postherpetic-neuralgia)
+
+<a id="pertussis-clinical"></a>
+### pertussis-clinical · Odds of PCR-confirmed pertussis according to childhood vaccine history
+
+**The reported odds ratio for acellular relative to whole-cell priming was 5.63.** 95% CI 2.55–12.46.
+
+- Case-control analysis with test-negative and matched community comparators · Adolescents aged 10–17 years in a Northern California health system who received four pertussis-containing vaccines in early childhood · Respiratory testing and health records
+- Comparison — Four acellular versus four whole-cell childhood vaccinations
+- Denominator — 138 PCR-positive cases, 899 PCR-negative controls and 54,339 matched health system controls
+- Window — 2010–2011 outbreak in adolescents born in 1994–1999
+- Limits — The abstract describes two control sets without reporting both estimates separately. Birth year, testing practice and later vaccination remain important when interpreting this historical contrast.
+
+Klein 2013 · *Comparative effectiveness of acellular versus whole-cell pertussis vaccines in teenagers.* · Pediatrics
+
+[PMID 23690518](https://pubmed.ncbi.nlm.nih.gov/23690518/) · [DOI](https://doi.org/10.1542/peds.2012-3836) · Abstract · Abstract, results
+
+Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+
+Terms · [Childhood pertussis vaccination](DICTIONARY.md#pt.pertussis) · [Pertussis](DICTIONARY.md#event.pertussis) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="flu-watch-serology"></a>
+### flu-watch-serology · Fourfold or greater increase in influenza antibody titer across a season
+
+**205 of 1,431 paired observations (14%) met the infection criterion.** Descriptive result. No interval was extracted.
+
+- Prospective population cohort with baseline functional immune assessment · Unvaccinated participants in community surveillance during seasonal and pandemic influenza · Blood
+- Comparison — End-of-season versus pre-season result
+- Denominator — 1,431 pairs of pre- and post-season sera
+- Window — Across each observed influenza season
+- Limits — The antibody change definition can miss infections. Only symptomatic participants were tested by PCR during illness.
+
+Hayward 2015 · *Natural T Cell-mediated Protection against Seasonal and Pandemic Influenza. Results of the Flu Watch Cohort Study.* · Am J Respir Crit Care Med
+
+[PMID 25844934](https://pubmed.ncbi.nlm.nih.gov/25844934/) · [DOI](https://doi.org/10.1164/rccm.201411-1988oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4476562/) · Abstract · Abstract, paired serology
+
+Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
+
+Terms · [Influenza](DICTIONARY.md#event.influenza) · [T cell](DICTIONARY.md#cell.t) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Seroconversion](DICTIONARY.md#read.seroconversion)
+
+<a id="flu-watch-illness"></a>
+### flu-watch-illness · Symptomatic PCR-positive influenza A among those with evidence of infection
+
+**Adjusted odds ratio 0.27 for a pre-existing cellular response.** 95% CI 0.11–0.68.
+
+- Prospective population cohort with baseline functional immune assessment · Unvaccinated participants in community surveillance during seasonal and pandemic influenza · Symptom follow-up and respiratory testing
+- Comparison — Presence versus absence of the study’s baseline nucleoprotein-specific T-cell response
+- Denominator — 205 observations with serologic evidence of infection. Adjusted model count unavailable in abstract.
+- Window — Follow-up during the corresponding influenza season
+- Limits — This association concerns illness among those classified as infected. It does not directly estimate the effect of memory on acquiring infection.
+
+Hayward 2015 · *Natural T Cell-mediated Protection against Seasonal and Pandemic Influenza. Results of the Flu Watch Cohort Study.* · Am J Respir Crit Care Med
+
+[PMID 25844934](https://pubmed.ncbi.nlm.nih.gov/25844934/) · [DOI](https://doi.org/10.1164/rccm.201411-1988oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4476562/) · Abstract · Abstract, adjusted analysis
+
+Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
+
+Terms · [Influenza](DICTIONARY.md#event.influenza) · [T cell](DICTIONARY.md#cell.t) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="activate-first"></a>
+### activate-first · At least one new infection after discharge
+
+**18 of 72 (25.0%) versus 33 of 78 (42.3%). Hazard ratio 0.55.** 95% CI 0.31–0.97.
+
+- ACTIVATE randomized double-blind trial, interim report · Older adults receiving BCG or placebo at discharge from hospital in Greece · Clinical follow-up
+- Comparison — BCG vaccination versus placebo
+- Denominator — 72 versus 78 in the interim analysis
+- Window — Within twelve months of discharge
+- Limits — This interim analysis comprised 150 of 198 participants in the intention-to-treat population. Forty-eight had not completed follow-up. The outcome combined several clinical syndromes.
+
+Giamarellos-Bourboulis 2020 · *Activate: Randomized Clinical Trial of BCG Vaccination against Infection in the Elderly.* · Cell
+
+[PMID 32941801](https://pubmed.ncbi.nlm.nih.gov/32941801/) · [DOI](https://doi.org/10.1016/j.cell.2020.08.051) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7462457/) · Article and tables · Table 2, first row and Figure 2
+
+Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
+
+Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall) · [Any infection](DICTIONARY.md#ev.infection-any)
+
+<a id="activate-return"></a>
+### activate-return · Second infection during follow-up
+
+**5 of 72 versus 9 of 78. Hazard ratio 0.59.** 95% CI 0.20–1.77.
+
+- ACTIVATE randomized double-blind trial, interim report · Older adults receiving BCG or placebo at discharge from hospital in Greece · Clinical follow-up
+- Comparison — BCG vaccination versus placebo
+- Denominator — 72 versus 78 in the interim analysis
+- Window — Within twelve months of discharge
+- Limits — This counts people reaching a second event in the original groups. The analysis is small and conditional on surviving long enough for recurrence.
+
+Giamarellos-Bourboulis 2020 · *Activate: Randomized Clinical Trial of BCG Vaccination against Infection in the Elderly.* · Cell
+
+[PMID 32941801](https://pubmed.ncbi.nlm.nih.gov/32941801/) · [DOI](https://doi.org/10.1016/j.cell.2020.08.051) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7462457/) · Article and tables · Table 2, second infection
+
+Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
+
+Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall) · [Any infection](DICTIONARY.md#ev.infection-any)
+
+<a id="bcg-respiratory"></a>
+### bcg-respiratory · Cumulative incidence of a respiratory infection requiring medical intervention
+
+**0.029 versus 0.024. Subdistribution hazard ratio 1.26.** 98.2% CI 0.65–2.44.
+
+- Multicenter randomized placebo-controlled respiratory infection trial · Volunteers aged 60 or older during the COVID-19 pandemic · Clinical surveillance
+- Comparison — BCG vaccination versus placebo
+- Denominator — 1,008 versus 1,006 randomized adults
+- Window — Twelve months
+- Limits — The low incidence limits precision. This endpoint requires care and can miss milder illness. The competing-risk analysis estimates the cumulative incidence over time.
+
+Moorlag 2022 · *Efficacy of BCG Vaccination Against Respiratory Tract Infections in Older Adults During the Coronavirus Disease 2019 Pandemic.* · Clin Infect Dis
+
+[PMID 35247264](https://pubmed.ncbi.nlm.nih.gov/35247264/) · [DOI](https://doi.org/10.1093/cid/ciac182) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8903481/) · Abstract · Abstract, primary result
+
+Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
+
+Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="prime-covid"></a>
+### prime-covid · COVID-19 events
+
+**129 versus 115 events. Subdistribution hazard ratio 1.12.** 95% CI 0.87–1.44.
+
+- BCG-PRIME randomized trial · Older Dutch participants with comorbidities, median age 69 · Clinical and laboratory surveillance
+- Comparison — BCG versus placebo
+- Denominator — 3,058 versus 3,054 randomized participants
+- Window — 182 days
+- Limits — The trial separately counted asymptomatic infections. The primary endpoint and follow-up period differ from the post-discharge trial.
+
+Koekenbier 2023 · *Bacillus Calmette-Guérin vaccine for prevention of COVID-19 and other respiratory tract infections in older adults with comorbidities: a randomized controlled trial.* · Clin Microbiol Infect
+
+[PMID 36736662](https://pubmed.ncbi.nlm.nih.gov/36736662/) · [DOI](https://doi.org/10.1016/j.cmi.2023.01.019) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9892323/) · Article and tables · Table 2, COVID-19 row
+
+Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
+
+Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [COVID-19](DICTIONARY.md#event.covid) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="prime-admit"></a>
+### prime-admit · COVID-19-related admissions
+
+**18 versus 21 admissions. Subdistribution hazard ratio 0.86.** 95% CI 0.46–1.61.
+
+- BCG-PRIME randomized trial · Older Dutch participants with comorbidities, median age 69 · Clinical and laboratory surveillance
+- Comparison — BCG versus placebo
+- Denominator — 3,058 versus 3,054 randomized participants
+- Window — 182 days
+- Limits — Few admissions occurred and the interval spans sizeable effects in both directions. These events can also enter the primary outcome.
+
+Koekenbier 2023 · *Bacillus Calmette-Guérin vaccine for prevention of COVID-19 and other respiratory tract infections in older adults with comorbidities: a randomized controlled trial.* · Clin Microbiol Infect
+
+[PMID 36736662](https://pubmed.ncbi.nlm.nih.gov/36736662/) · [DOI](https://doi.org/10.1016/j.cmi.2023.01.019) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9892323/) · Article and tables · Table 2, admission row
+
+Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
+
+Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [COVID-19](DICTIONARY.md#event.covid) · [Respiratory tract](DICTIONARY.md#site.airway) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+
+<a id="hct-ipd"></a>
+### hct-ipd · Patients with invasive pneumococcal disease
+
+**11 people had 13 episodes. Ten people developed disease before vaccination. The median time to the first episode was 686 days.** Time to first episode ranged from 10 to 3,040 days.
+
+- Retrospective cohort · Allogeneic transplant recipients at a Japanese hospital · Clinical records
+- Comparison — Documented vaccination history among invasive cases
+- Denominator — 1,091 transplant recipients
+- Window — April 2005 through December 2018
+- Limits — Vaccination eligibility varied over time. The case series does not provide comparable observed time in vaccinated and unvaccinated states.
+
+Konishi 2021 · *Changes in vaccination strategies contribute to the development of invasive pneumococcal disease in allogeneic hematopoietic stem cell transplantation recipients: a retrospective study for promoting vaccination.* · Int J Hematol
+
+[PMID 33846960](https://pubmed.ncbi.nlm.nih.gov/33846960/) · [DOI](https://doi.org/10.1007/s12185-021-03146-2) · Abstract · Abstract, results
+
+Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
+
+Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Pneumococcal vaccine](DICTIONARY.md#pt.pneumococcal-vaccine)
+
+<a id="sickle-ipd"></a>
+### sickle-ipd · Invasive pneumococcal disease after transplant
+
+**Three participants had bacteremia with sepsis. None had received a post-transplant pneumococcal vaccine before illness. One also had meningitis and died.** Descriptive result. No interval was extracted.
+
+- Retrospective clinical cohort · Children and young adults with sickle cell disease undergoing first allogeneic transplantation at two centers · Clinical records and microbiology
+- Comparison — Documented invasive illness after transplantation
+- Denominator — 182 recipients of allogeneic transplantation
+- Window — First 365 days
+- Limits — Only three events were reported. The role of pre-existing splenic dysfunction, transplant history and time to vaccination cannot be separated. Serotypes were unavailable.
+
+Hijano 2026 · *Invasive Pneumococcal Disease After Hematopoietic Cell Transplantation for Sickle Cell Disease.* · Transpl Infect Dis
+
+[PMID 42411720](https://pubmed.ncbi.nlm.nih.gov/42411720/) · [DOI](https://doi.org/10.1111/tid.70271) · Abstract · Abstract, first-year events
+
+Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
+
+Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Meningitis or encephalitis](DICTIONARY.md#og.meningitis-or-encephalitis) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
 
 ## CONTEXT
 
@@ -6540,3 +7521,117 @@ Brandtzaeg 1987 · *Immunohistochemical study of nasal mucosa in patients with s
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
 Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Respiratory tract](DICTIONARY.md#site.airway) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody)
+
+<a id="menc-recall"></a>
+### menc-recall · Avidity in acute samples and bactericidal activity during convalescence
+
+**In vaccinated cases the acute avidity index was 3.2 times higher and convalescent activity 6.1 times higher than in unvaccinated cases.** P = 0.001 and P = 0.03, respectively.
+
+- National case surveillance with an immune substudy · People with laboratory-confirmed group C meningococcal disease in England and Wales who were eligible for vaccination · Serum
+- Comparison — Vaccinated versus unvaccinated patients with confirmed disease
+- Denominator — Subsets of cases with serum available, counts unavailable in abstract
+- Window — Acute illness and convalescence
+- Limits — Both samples were obtained after disease began. Pre-illness antibody levels were not observed in this comparison.
+
+Auckland 2006 · *Clinical and immunologic risk factors for meningococcal C conjugate vaccine failure in the United Kingdom.* · J Infect Dis
+
+[PMID 17109348](https://pubmed.ncbi.nlm.nih.gov/17109348/) · [DOI](https://doi.org/10.1086/509619) · Abstract · Abstract, immune comparisons
+
+Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
+
+Terms · [Meningococcal serogroup C immunization](DICTIONARY.md#pt.menc) · [Meningococcal disease](DICTIONARY.md#event.meningococcal) · [Antibody avidity index](DICTIONARY.md#read.avidity) · [Serum bactericidal activity](DICTIONARY.md#read.sba)
+
+<a id="measles-breadth"></a>
+### measles-breadth · Previously recognized targets no longer detected after recovery
+
+**Median loss of 40% with severe illness and 33% with mild illness. Control groups retained about 90% of baseline recognition.** Individual ranges 11–62% and 12–73%, respectively.
+
+- Paired observational sampling before and after natural illness · Unvaccinated children sampled around laboratory-confirmed measles in the Netherlands · Plasma
+- Comparison — Recognition after illness of antibody targets detectable before illness
+- Denominator — 77 children, 43 with severe and 34 with mild illness by study classification
+- Window — Average ten weeks between samples, second sample about seven weeks after infection
+- Limits — These are changes in assay recognition. They do not measure the fraction of prior diseases to which protection was lost. The severity groups were not randomized.
+
+Mina 2019 · *Measles virus infection diminishes preexisting antibodies that offer protection from other pathogens.* · Science
+
+[PMID 31672891](https://pubmed.ncbi.nlm.nih.gov/31672891/) · [DOI](https://doi.org/10.1126/science.aay6485) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8590458/) · Article and tables · Figure 2A and Figure S3
+
+Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
+
+Terms · [Measles](DICTIONARY.md#event.measles) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth)
+
+<a id="measles-total"></a>
+### measles-total · Total immunoglobulin concentrations across the same interval
+
+**No clear change was detected in total IgG, IgA or IgM.** Descriptive result. No interval was extracted.
+
+- Paired observational sampling before and after natural illness · Unvaccinated children sampled around laboratory-confirmed measles in the Netherlands · Plasma
+- Comparison — Total concentrations after measles versus before
+- Denominator — 77 children, 43 with severe and 34 with mild illness by study classification
+- Window — Average ten weeks between samples, second sample about seven weeks after infection
+- Limits — The aggregate concentration can remain similar despite a change in what those antibodies recognize.
+
+Mina 2019 · *Measles virus infection diminishes preexisting antibodies that offer protection from other pathogens.* · Science
+
+[PMID 31672891](https://pubmed.ncbi.nlm.nih.gov/31672891/) · [DOI](https://doi.org/10.1126/science.aay6485) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8590458/) · Article and tables · Results accompanying Figure 1
+
+Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
+
+Terms · [Measles](DICTIONARY.md#event.measles) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Immunoglobulin A](DICTIONARY.md#mol.iga)
+
+<a id="measles-bcells"></a>
+### measles-bcells · Naive and previously expanded memory B-cell populations
+
+**The authors observed incomplete restoration of the naive pool and loss of some previously expanded memory lineages.** No contrast interval reported in the abstract.
+
+- Clinical longitudinal repertoire study · Children with paired peripheral blood sampling around natural measles · Peripheral blood
+- Comparison — B-cell repertoire before and after measles
+- Denominator — Paired human samples, number unavailable in abstract
+- Window — Following clinical recovery
+- Limits — The human findings concern cells and cannot establish later disease risk. Participants may overlap with the antibody study. Only human observations are included.
+
+Petrova 2019 · *Incomplete genetic reconstitution of B cell pools contributes to prolonged immunosuppression after measles.* · Sci Immunol
+
+[PMID 31672862](https://pubmed.ncbi.nlm.nih.gov/31672862/) · [DOI](https://doi.org/10.1126/sciimmunol.aay6125) · Abstract · Abstract, human longitudinal findings
+
+Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
+
+Terms · [Measles](DICTIONARY.md#event.measles) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Naive T cell](DICTIONARY.md#cell.naive) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Clonotype frequency](DICTIONARY.md#read.clonotype)
+
+<a id="junju-serum"></a>
+### junju-serum · Breadth of circulating antibody by age
+
+**Median breadth was 1 in children aged 7–12 and 0.5 in those aged 1–6.** P = 0.011.
+
+- Immune sampling before a season of prospective weekly malaria surveillance · Kenyan children aged 1–12 years with prior clinical malaria in the Junju cohort · Plasma
+- Comparison — Older versus younger children
+- Denominator — 96 children selected from Junju. Assay availability varies by measurement.
+- Window — March 2016 before seasonal follow-up
+- Limits — Age is related to prior opportunities for exposure. The antibody assay and the memory cell readout use different positivity criteria.
+
+Jahnmatz 2022 · *Plasmodium falciparum-Specific Memory B-Cell and Antibody Responses Are Associated With Immunity in Children Living in an Endemic Area of Kenya.* · Front Immunol
+
+[PMID 35355994](https://pubmed.ncbi.nlm.nih.gov/35355994/) · [DOI](https://doi.org/10.3389/fimmu.2022.799306) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8959630/) · Article and tables · Figure 3D and Table 2
+
+Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
+
+Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Antibody](DICTIONARY.md#mol.antibody)
+
+<a id="sps-course"></a>
+### sps-course · Cellular responses and antibody in relation to zoster morbidity
+
+**Stronger cellular responses at onset accompanied lower morbidity. Higher antibody at week three accompanied greater illness severity.** No contrast interval reported in the abstract.
+
+- Immune study including cases sampled at and after onset · Older participants in the Shingles Prevention Study with and without zoster · Peripheral blood
+- Comparison — Immune measurements in relation to illness severity among cases
+- Denominator — 981 with zoster and 1,362 without zoster included in the immune study
+- Window — At onset of zoster and three weeks later
+- Limits — The measurements occurred during disease. More severe illness may itself provoke a larger antibody response. The 981 cases in this study differ from the 957 in the efficacy analysis.
+
+Weinberg 2009 · *Varicella-zoster virus-specific immune responses to herpes zoster in elderly participants in a trial of a clinically effective zoster vaccine.* · J Infect Dis
+
+[PMID 19712037](https://pubmed.ncbi.nlm.nih.gov/19712037/) · [DOI](https://doi.org/10.1086/605611) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4014851/) · Abstract · Abstract, illness severity comparison
+
+Questions · [Recall in older adults](ATLAS.md#zoster-age)
+
+Terms · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster) · [T cell](DICTIONARY.md#cell.t) · [Antibody](DICTIONARY.md#mol.antibody) · [Zoster-associated pain](DICTIONARY.md#ev.zoster-associated-pain)

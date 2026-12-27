@@ -166,7 +166,8 @@
     "related": [
       "cd4-restoration",
       "transplant-response",
-      "thymic-selection"
+      "thymic-selection",
+      "post-transplant-recall"
     ]
   },
   {
@@ -393,7 +394,8 @@
     "related": [
       "early-signals",
       "antigen-display",
-      "monocyte-expression"
+      "monocyte-expression",
+      "trained-responses"
     ]
   },
   {
@@ -714,7 +716,8 @@
     "related": [
       "cell-recruitment",
       "circulating-lymphocytes",
-      "skin-barrier"
+      "skin-barrier",
+      "pertussis-recall"
     ]
   },
   {
@@ -1435,7 +1438,8 @@
     "boundary": "A rate of reports per exposure year cannot be read as a causal risk difference. The sources may overlap, and these summaries do not estimate protection from vaccination.",
     "related": [
       "complement-circulation",
-      "coat-and-ingest"
+      "coat-and-ingest",
+      "meningococcal-recall"
     ]
   },
   {
@@ -2009,7 +2013,8 @@
     "related": [
       "treatment-antibodies",
       "antibody-after-cart",
-      "b-cell-memory"
+      "b-cell-memory",
+      "recovered-recall"
     ]
   },
   {
@@ -2097,7 +2102,8 @@
     "boundary": "The immune substudy and efficacy population differ. The proliferation analysis has unresolved risk-set selection. Another antibody model was consistent with no association. No assay here explains the vaccine effect on its own.",
     "related": [
       "transplant-response",
-      "b-cell-memory"
+      "b-cell-memory",
+      "zoster-age"
     ]
   },
   {
@@ -2152,7 +2158,373 @@
     "related": [
       "early-signals",
       "antibody-response",
+      "inflammation-followup",
+      "influenza-recall"
+    ]
+  },
+  {
+    "id": "hepb-decades",
+    "family": "F10",
+    "name": "Hepatitis B memory across decades",
+    "question": "How much does a recall test add to a single late antibody measurement?",
+    "link": "Shared cohort",
+    "observations": [
+      "alaska-35",
+      "alaska-35-boost",
+      "alaska-41",
+      "alaska-41-boost",
+      "alaska-core",
+      "alaska-disease"
+    ],
+    "terms": [
+      "fn.persist",
+      "fn.recall-b",
+      "pt.hepatitis-b-vaccine",
+      "read.hbs",
+      "read.hbc",
+      "event.hbv"
+    ],
+    "host": "A substantial fraction no longer met the serum criterion many years after vaccination. Most of the selected participants tested after a booster reached it again.",
+    "clinical": "Core antibody conversion was observed in some participants. Review of those cases distinguished laboratory evidence of infection from symptomatic and chronic hepatitis.",
+    "reading": "The clinical series supplies context for waning antibody. The estimate including recall uses a model based in part on the small group tested after boosting.",
+    "boundary": "The year 35 paper selected attendees by earlier visit history. The later report reused this cohort with a different denominator. Loss to follow-up, changing exposure and prior boosting constrain interpretation.",
+    "related": [
+      "secretion-persistence",
+      "b-cell-memory",
+      "meningococcal-recall",
+      "hepb-hiv"
+    ]
+  },
+  {
+    "id": "meningococcal-recall",
+    "family": "F10",
+    "name": "Recall and breakthrough illness",
+    "question": "Can evidence of recall be found even after a vaccine-preventable illness has occurred?",
+    "link": "Separate studies",
+    "observations": [
+      "menc-child",
+      "menc-adolescent",
+      "menc-breakthrough",
+      "menc-recall"
+    ],
+    "terms": [
+      "fn.recall-b",
+      "pt.menc",
+      "read.avidity",
+      "read.sba",
+      "event.meningococcal"
+    ],
+    "host": "Previously vaccinated children retained antibody binding quality after average activity fell. Adolescents had measurable activity at baseline and a subsequent rise over several days.",
+    "clinical": "A national case series found higher acute avidity and higher convalescent activity among vaccinated than unvaccinated cases.",
+    "reading": "Pre-existing antibody activity and the capacity to recall a response reflect different points in time. Illness and evidence of priming can coexist.",
+    "boundary": "The adolescent trial and surveillance series studied different people. Case-only measurements after onset cannot reconstruct circulating activity before illness.",
+    "related": [
+      "hepb-decades",
+      "terminal-complement",
+      "opsonic-vaccine"
+    ]
+  },
+  {
+    "id": "hepb-hiv",
+    "family": "F10",
+    "name": "Revaccination and clinical follow-up in HIV",
+    "question": "When a vaccine response is measured, what can we learn about later hepatitis B?",
+    "link": "Individual follow-up",
+    "observations": [
+      "bee-primary",
+      "bee-late",
+      "bee-registry",
+      "mil-hbv-response",
+      "mil-hbv-events",
+      "mil-hbv-chronic",
+      "mil-hbv-overall"
+    ],
+    "terms": [
+      "fn.persist",
+      "pt.hepatitis-b-vaccine",
+      "read.hbs",
+      "event.hbv",
+      "state.hiv"
+    ],
+    "host": "The randomized trial compared responses after prior nonresponse and followed them to week 72. A separate, earlier cohort measured antibody after routine vaccination.",
+    "clinical": "The earlier cohort linked an individual response to later infection. Observed risk differed by antibody response, while the analysis by vaccination status in the wider cohort was inconclusive.",
+    "reading": "The cohort offers a direct link between antibody testing and later events. The trial addresses which study groups reached a marker, without testing their subsequent infection rates here.",
+    "boundary": "Vaccination history, response and treatment era select different groups. The week 72 registry and article use different denominators. Only a small number of cohort infections contributed to the chronic outcome.",
+    "related": [
+      "hepb-decades",
+      "influenza-hiv",
+      "cd4-restoration"
+    ]
+  },
+  {
+    "id": "post-measles",
+    "family": "F10",
+    "name": "Breadth of memory after measles",
+    "question": "Does the total amount of antibody capture a change in what it recognizes?",
+    "link": "Separate studies",
+    "observations": [
+      "mmr-breadth",
+      "measles-breadth",
+      "measles-total",
+      "measles-bcells",
+      "measles-later",
+      "measles-admission",
+      "measles-berlin"
+    ],
+    "terms": [
+      "fn.memory-breadth",
+      "event.measles",
+      "pt.mmr",
+      "cell.memory-b",
+      "read.breadth"
+    ],
+    "host": "In young vaccine recipients the measured breadth increased with time. After natural illness, paired samples showed losses of earlier recognition even when total immunoglobulin was stable. B-cell lineages offered a second view.",
+    "clinical": "UK records showed more non-measles infection diagnoses during the following year, with an imprecise estimate for hospitalization. Berlin records showed how the result varied with the comparison group.",
+    "reading": "The immune measurements provide a plausible explanation for a population association. The studies do not identify which later illness in an individual arose from a particular lost response.",
+    "boundary": "Age and exposure differ between vaccinees and cases. The laboratory cohorts may overlap. The clinical datasets did not measure pre-illness antibody repertoires and are sensitive to health care use.",
+    "related": [
+      "b-cell-memory",
+      "hepb-decades",
+      "secretion-persistence"
+    ]
+  },
+  {
+    "id": "malaria-memory-trial",
+    "family": "F10",
+    "name": "Memory after malaria immunization",
+    "question": "Does a trial with both immune tests and clinical events demonstrate an individual correlate?",
+    "link": "Shared trial",
+    "observations": [
+      "rtss-tcells",
+      "rtss-clinical",
+      "rtss-severe"
+    ],
+    "terms": [
+      "pt.rtss",
+      "cell.tem",
+      "cell.tcm",
+      "fn.recall-t",
+      "og.plasmodium",
+      "ev.clinical-malaria"
+    ],
+    "host": "Both CD4 memory compartments responded after the primary series in a selected group of children.",
+    "clinical": "The larger trial followed recurrent clinical malaria and the proportion of children with severe disease. The two endpoints used different counting units.",
+    "reading": "Clinical benefit in the trial and immune activity in a subset can coexist without establishing which immune feature accounted for the difference.",
+    "boundary": "The laboratory study excluded children with observed malaria over its selection window. It cannot provide a prospective comparison of their responses to those of children who later became ill.",
+    "related": [
+      "malaria-memory-cohort",
+      "effector-memory",
       "inflammation-followup"
+    ]
+  },
+  {
+    "id": "malaria-memory-cohort",
+    "family": "F10",
+    "name": "Immune breadth before a malaria season",
+    "question": "What happens when baseline exposure is included in a study of memory and later illness?",
+    "link": "Individual follow-up",
+    "observations": [
+      "junju-mbc",
+      "junju-serum",
+      "junju-mbc-event",
+      "junju-ab-event"
+    ],
+    "terms": [
+      "cell.memory-b",
+      "fn.memory-breadth",
+      "read.breadth",
+      "og.plasmodium",
+      "ev.clinical-malaria"
+    ],
+    "host": "Blood sampling before the season separated responses of memory cells from circulating antibodies. The breadth of recognition varied with age.",
+    "clinical": "After accounting for asymptomatic parasitemia alongside age, the memory-cell estimate became less precise and its interval spanned one. The antibody model gave a narrower interval.",
+    "reading": "The same children contributed immune and follow-up data. The change with adjustment shows why earlier exposure must be considered alongside a measured response.",
+    "boundary": "Small groups, missing measurements and multiple comparisons limit inference. The natural history cohort and the vaccine trial use different endpoints and study populations.",
+    "related": [
+      "malaria-memory-trial",
+      "post-measles",
+      "inflammation-followup"
+    ]
+  },
+  {
+    "id": "zoster-age",
+    "family": "F10",
+    "name": "Recall in older adults",
+    "question": "How does the timing of a measurement change its meaning in shingles?",
+    "link": "Shared trial",
+    "observations": [
+      "sps-recall",
+      "sps-zoster",
+      "sps-neuralgia",
+      "sps-course"
+    ],
+    "terms": [
+      "fn.recall-t",
+      "pt.live-zoster-vaccine",
+      "og.varicella-zoster-virus",
+      "ev.postherpetic-neuralgia"
+    ],
+    "host": "The immune substudy showed responses to vaccination before illness, with smaller increases at older ages.",
+    "clinical": "The parent trial observed fewer confirmed episodes and fewer cases of persistent pain. An analysis at illness onset linked cellular responses to morbidity. Later antibody levels were higher after more severe illness.",
+    "reading": "The same trial permits three readings of immunity, from the randomized vaccine effect through the change in immune function to the response during illness. Only the first comparison randomizes the clinical exposure to vaccine.",
+    "boundary": "The immune analyses use different samples. A response after onset may reflect disease severity, and the historical live vaccine differs from recombinant vaccination after transplantation.",
+    "related": [
+      "zoster-recall",
+      "secretion-persistence",
+      "hepb-decades"
+    ]
+  },
+  {
+    "id": "pertussis-recall",
+    "family": "F10",
+    "name": "Memory at respiratory surfaces",
+    "question": "How much of a local recall response is visible in blood decades after childhood immunization?",
+    "link": "Separate studies",
+    "observations": [
+      "pertussis-tonsil",
+      "pertussis-nasal",
+      "pertussis-clinical"
+    ],
+    "terms": [
+      "fn.tissue-memory",
+      "cell.trm",
+      "site.tonsil",
+      "site.airway",
+      "pt.pertussis",
+      "event.pertussis"
+    ],
+    "host": "Tonsil and blood differed in their representation of cells with a resident phenotype. Tonsil and nasal assays each showed differences by recorded childhood priming.",
+    "clinical": "A separate study in adolescents linked earlier vaccine history to confirmed pertussis during an outbreak.",
+    "reading": "The comparison suggests why local sampling could be informative. The clinical data do not establish a specific protective tissue response.",
+    "boundary": "Participants differed in age, place, intervening exposure and the reason for tissue sampling. The clinical cases had no corresponding tissue measurement.",
+    "related": [
+      "resident-cells",
+      "influenza-recall",
+      "meningococcal-recall"
+    ]
+  },
+  {
+    "id": "influenza-recall",
+    "family": "F10",
+    "name": "Cellular memory and symptoms",
+    "question": "Among people with evidence of influenza infection, does earlier cellular reactivity distinguish who gets sick?",
+    "link": "Individual follow-up",
+    "observations": [
+      "flu-challenge-memory",
+      "flu-watch-t",
+      "flu-watch-serology",
+      "flu-watch-illness"
+    ],
+    "terms": [
+      "event.influenza",
+      "cell.t",
+      "cell.cd4",
+      "fn.recall-t",
+      "read.seroconversion"
+    ],
+    "host": "Controlled exposure linked pre-existing CD4 responses to milder illness in selected adults. The community study measured T-cell reactivity before the season.",
+    "clinical": "In community surveillance, paired antibody measurements defined infection. Among those with evidence of infection, pre-existing reactivity was associated with lower odds of symptomatic PCR-positive illness.",
+    "reading": "The household cohort connects the timing of a baseline functional assay and later illness in the same people. The experimental study provides a separate check on the relationship with symptoms.",
+    "boundary": "The assays did not identify identical cell populations. Seroconversion and symptom-triggered testing select different groups. Neither design randomly assigned pre-existing immunity.",
+    "related": [
+      "influenza-hiv",
+      "pertussis-recall",
+      "antibody-response"
+    ]
+  },
+  {
+    "id": "trained-responses",
+    "family": "F10",
+    "name": "Changing innate responsiveness",
+    "question": "Do stronger responses to unrelated stimuli imply fewer infections after vaccination?",
+    "link": "Shared trial",
+    "observations": [
+      "activate-immune",
+      "activate-first",
+      "activate-return",
+      "bcg-responses",
+      "bcg-respiratory",
+      "prime-covid",
+      "prime-admit"
+    ],
+    "terms": [
+      "fn.innate-recall",
+      "pt.bcg",
+      "read.challenge-output",
+      "mol.il1b",
+      "event.covid"
+    ],
+    "host": "Two studies observed increased production of selected cytokines after stimulation unrelated to the vaccine. Only a subset of participants had immune testing.",
+    "clinical": "A small interim report in recently hospitalized older people found fewer first infections. Larger trials in other older populations did not demonstrate a reduction in medically attended respiratory illness or COVID-19.",
+    "reading": "Measuring an altered response gives direct evidence about function in a sample. Clinical comparisons test whether that change matters in the particular population and period.",
+    "boundary": "Outcomes differed in their breadth, severity and ascertainment. Combining all infections after discharge with COVID-19 or medically treated illness would obscure these differences.",
+    "related": [
+      "blood-responsiveness",
+      "adjuvant-response",
+      "inflammation-followup"
+    ]
+  },
+  {
+    "id": "recovered-recall",
+    "family": "F10",
+    "name": "Recall during B-cell recovery",
+    "question": "Do returning B-cell counts and remaining antibody predict how much a booster will add?",
+    "link": "Separate studies",
+    "observations": [
+      "trialnet-existing",
+      "trialnet-recall",
+      "trialnet-b-count",
+      "ra-tetanus",
+      "ra-air",
+      "rheum-igg"
+    ],
+    "terms": [
+      "fn.recall-b",
+      "drug.rituximab",
+      "pt.toxoid",
+      "cell.b",
+      "state.t1d"
+    ],
+    "host": "Pre-existing titers were stable on average in a diabetes trial. Many people responded at revaccination, but total B-cell counts did not clearly track the size of that response. A rheumatoid arthritis study used a different response threshold.",
+    "clinical": "Separate rheumatology cohorts linked infection experience to total immunoglobulin and other features of the patient’s health.",
+    "reading": "A concentration that persists, a circulating cell population that recovers and a response that can be recalled need distinct tests.",
+    "boundary": "The diabetes trial and rheumatology cohorts differ in disease, age, concurrent therapy and timing. Clinical infection was not linked to the diabetes trial’s booster result.",
+    "related": [
+      "rituximab-responses",
+      "treatment-antibodies",
+      "post-transplant-recall"
+    ]
+  },
+  {
+    "id": "post-transplant-recall",
+    "family": "F10",
+    "name": "Revaccination after transplantation",
+    "question": "How do early antibody-secreting cells and later serum responses relate to the timing of illness?",
+    "link": "Separate studies",
+    "observations": [
+      "hct-recall-cells",
+      "hct-recall-serum",
+      "hct-pneumococcus",
+      "hct-ipd",
+      "sickle-ipd"
+    ],
+    "terms": [
+      "fn.recall-b",
+      "is.after-allogeneic-hsct",
+      "cell.plasmablast",
+      "pt.toxoid",
+      "pt.pneumococcal-conjugate-vaccine",
+      "event.pneumococcus"
+    ],
+    "host": "A German cohort measured an early wave of responding cells and followed serum antibody through repeated vaccination. Fold change and absolute criteria classified different fractions.",
+    "clinical": "Two separate cohorts recorded invasive pneumococcal illness, often before post-transplant vaccination. The sickle cell series restricted observation to one year.",
+    "reading": "The clinical timeline identifies a period missed by studies beginning with later revaccination. Response among survivors who were tested cannot account for cases that preceded vaccination.",
+    "boundary": "The clinical cohorts supply neither a vaccine effectiveness estimate nor an individual comparison with measured titers. The transplant indications and follow-up windows differ.",
+    "related": [
+      "infant-reconstitution",
+      "recovered-recall",
+      "zoster-recall",
+      "infant-spleen"
     ]
   },
   {

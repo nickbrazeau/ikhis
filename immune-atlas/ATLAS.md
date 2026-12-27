@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-78 questions across 12 families · 341 observations · 205 source records · 514 terms
+90 questions across 12 families · 398 observations · 235 source records · 541 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 205 source records, 112 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 235 source records, 126 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -23,7 +23,7 @@ Of the 205 source records, 112 rely on abstracts alone. Shared study populations
 | F07 · Extracellular clearance | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) |
 | F08 · Cellular control | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) |
 | F09 · Antibody function | [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) |
-| F10 · Memory | [Recall after transplantation](#zoster-recall) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) |
+| F10 · Memory | [Recall after transplantation](#zoster-recall) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) |
 | F11 · Regulation | [Intestinal inflammation](#gut-regulation) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) |
 | F12 · Recovery | [Wound repair](#wound-repair) · [Recovery after illness](#clinical-recovery) |
 
@@ -169,7 +169,7 @@ Supporting context · [Identification of severe combined immunodeficiency at bir
 
 Dictionary · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire) · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire)
 
-Related questions · [CD4 recovery and clinical benefit](#cd4-restoration) · [Cell response and later disease](#transplant-response) · [Thymic output after early surgery](#thymic-selection)
+Related questions · [CD4 recovery and clinical benefit](#cd4-restoration) · [Cell response and later disease](#transplant-response) · [Thymic output after early surgery](#thymic-selection) · [Revaccination after transplantation](#post-transplant-recall)
 
 
 <a id="f02"></a>
@@ -361,7 +361,7 @@ Supporting context · [Monocyte HLA-DR abundance at the first sample](EVIDENCE.m
 
 Dictionary · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Critical illness](DICTIONARY.md#state.icu) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [HLA-DR](DICTIONARY.md#mol.hladr)
 
-Related questions · [Early inflammatory signals](#early-signals) · [Antigen display and recognition](#antigen-display) · [Monocyte class II expression](#monocyte-expression)
+Related questions · [Early inflammatory signals](#early-signals) · [Antigen display and recognition](#antigen-display) · [Monocyte class II expression](#monocyte-expression) · [Changing innate responsiveness](#trained-responses)
 
 <a id="surgery-response"></a>
 ### Responses after tissue injury
@@ -598,7 +598,7 @@ Evidence · [Serious infectious complications during observation](EVIDENCE.md#sk
 
 Dictionary · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) · [Skin](DICTIONARY.md#site.skin) · [Peripheral blood](DICTIONARY.md#site.blood) · [Alemtuzumab](DICTIONARY.md#drug.alemtuzumab) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Retain and organize cells at a site](DICTIONARY.md#fn.retain-and-organize-cells-at-a-site)
 
-Related questions · [Recruitment into tissue](#cell-recruitment) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Skin permeability](#skin-barrier)
+Related questions · [Recruitment into tissue](#cell-recruitment) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Skin permeability](#skin-barrier) · [Memory at respiratory surfaces](#pertussis-recall)
 
 <a id="gut-trafficking"></a>
 ### Immune cells in the colon
@@ -1134,7 +1134,7 @@ Evidence · [Documented meningococcal disease during treatment](EVIDENCE.md#c5-u
 
 Dictionary · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Complement C5](DICTIONARY.md#mol.c5) · [Total hemolytic complement activity](DICTIONARY.md#read.ch50) · [Lactate dehydrogenase](DICTIONARY.md#read.ldh) · [Meningococcal disease](DICTIONARY.md#event.meningococcal)
 
-Related questions · [Complement during dialysis](#complement-circulation) · [Coating and engulfment](#coat-and-ingest)
+Related questions · [Complement during dialysis](#complement-circulation) · [Coating and engulfment](#coat-and-ingest) · [Recall and breakthrough illness](#meningococcal-recall)
 
 <a id="after-engulfment"></a>
 ### Activity after ingestion
@@ -1547,7 +1547,7 @@ Evidence · [Severe infections and their relation to pretreatment IgG](EVIDENCE.
 
 Dictionary · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [B cell](DICTIONARY.md#cell.b) · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen)
 
-Related questions · [Antibody responses during therapy](#treatment-antibodies) · [Antibody after cellular therapy](#antibody-after-cart) · [Persistence in blood](#b-cell-memory)
+Related questions · [Antibody responses during therapy](#treatment-antibodies) · [Antibody after cellular therapy](#antibody-after-cart) · [Persistence in blood](#b-cell-memory) · [Recall during B-cell recovery](#recovered-recall)
 
 <a id="selective-iga"></a>
 ### Variation within IgA deficiency
@@ -1620,7 +1620,7 @@ Evidence · [First confirmed zoster](EVIDENCE.md#p04-p1) · [Zoster by assignmen
 
 Dictionary · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct)
 
-Related questions · [Cell response and later disease](#transplant-response) · [Persistence in blood](#b-cell-memory)
+Related questions · [Cell response and later disease](#transplant-response) · [Persistence in blood](#b-cell-memory) · [Recall in older adults](#zoster-age)
 
 <a id="b-cell-memory"></a>
 ### Persistence in blood
@@ -1662,7 +1662,267 @@ Evidence · [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu)
 
 Dictionary · [Established HIV infection](DICTIONARY.md#state.hiv) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Influenza](DICTIONARY.md#event.influenza) · [Hemagglutination inhibition](DICTIONARY.md#read.hai)
 
-Related questions · [Early inflammatory signals](#early-signals) · [Responses in antibody deficiency](#antibody-response) · [Inflammation during preventive care](#inflammation-followup)
+Related questions · [Early inflammatory signals](#early-signals) · [Responses in antibody deficiency](#antibody-response) · [Inflammation during preventive care](#inflammation-followup) · [Cellular memory and symptoms](#influenza-recall)
+
+<a id="hepb-decades"></a>
+### Hepatitis B memory across decades
+
+**How much does a recall test add to a single late antibody measurement?**
+
+**HOST** — A substantial fraction no longer met the serum criterion many years after vaccination. Most of the selected participants tested after a booster reached it again.
+
+Evidence · [Surface antibody still at least 10 mIU/mL](EVIDENCE.md#alaska-35) · [Return to the surface antibody criterion following a booster](EVIDENCE.md#alaska-35-boost) · [Proportion estimated to retain antibody, with a separate estimate incorporating recall](EVIDENCE.md#alaska-41) · [Surface antibody at least 10 mIU/mL following boosting](EVIDENCE.md#alaska-41-boost)
+
+**PATHOGEN** — Core antibody conversion was observed in some participants. Review of those cases distinguished laboratory evidence of infection from symptomatic and chronic hepatitis.
+
+Evidence · [At least one new positive core antibody result in the vaccinated cohort](EVIDENCE.md#alaska-core) · [Acute symptomatic or chronic hepatitis among core antibody converters](EVIDENCE.md#alaska-disease)
+
+**Shared cohort** — The clinical series supplies context for waning antibody. The estimate including recall uses a model based in part on the small group tested after boosting.
+
+**Limits** — The year 35 paper selected attendees by earlier visit history. The later report reused this cohort with a different denominator. Loss to follow-up, changing exposure and prior boosting constrain interpretation.
+
+Dictionary · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Antibody to hepatitis B core antigen](DICTIONARY.md#read.hbc) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv)
+
+Related questions · [Sustaining antibody production](#secretion-persistence) · [Persistence in blood](#b-cell-memory) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv)
+
+<a id="meningococcal-recall"></a>
+### Recall and breakthrough illness
+
+**Can evidence of recall be found even after a vaccine-preventable illness has occurred?**
+
+**HOST** — Previously vaccinated children retained antibody binding quality after average activity fell. Adolescents had measurable activity at baseline and a subsequent rise over several days.
+
+Evidence · [Antibody activity, avidity and recall at age four](EVIDENCE.md#menc-child) · [Serum bactericidal antibody before and after immunization](EVIDENCE.md#menc-adolescent)
+
+**PATHOGEN** — A national case series found higher acute avidity and higher convalescent activity among vaccinated than unvaccinated cases.
+
+Evidence · [Cases meeting the study definition of vaccine failure](EVIDENCE.md#menc-breakthrough)
+
+Supporting context · [Avidity in acute samples and bactericidal activity during convalescence](EVIDENCE.md#menc-recall)
+
+**Separate studies** — Pre-existing antibody activity and the capacity to recall a response reflect different points in time. Illness and evidence of priming can coexist.
+
+**Limits** — The adolescent trial and surveillance series studied different people. Case-only measurements after onset cannot reconstruct circulating activity before illness.
+
+Dictionary · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Meningococcal serogroup C immunization](DICTIONARY.md#pt.menc) · [Antibody avidity index](DICTIONARY.md#read.avidity) · [Serum bactericidal activity](DICTIONARY.md#read.sba) · [Meningococcal disease](DICTIONARY.md#event.meningococcal)
+
+Related questions · [Hepatitis B memory across decades](#hepb-decades) · [Terminal complement and red cell injury](#terminal-complement) · [Antibody-assisted clearance](#opsonic-vaccine)
+
+<a id="hepb-hiv"></a>
+### Revaccination and clinical follow-up in HIV
+
+**When a vaccine response is measured, what can we learn about later hepatitis B?**
+
+**HOST** — The randomized trial compared responses after prior nonresponse and followed them to week 72. A separate, earlier cohort measured antibody after routine vaccination.
+
+Evidence · [Proportion reaching the anti-HBs criterion at the primary visit](EVIDENCE.md#bee-primary) · [Proportion meeting the serum antibody criterion at the end of the study](EVIDENCE.md#bee-late) · [Registry proportion with a seroprotection response in randomized group A](EVIDENCE.md#bee-registry) · [Participants reaching the study response criterion](EVIDENCE.md#mil-hbv-response)
+
+**PATHOGEN** — The earlier cohort linked an individual response to later infection. Observed risk differed by antibody response, while the analysis by vaccination status in the wider cohort was inconclusive.
+
+Evidence · [New hepatitis B infection by paired or repeated serologic evidence](EVIDENCE.md#mil-hbv-events) · [Persistent surface antigen on two occasions at least six months apart](EVIDENCE.md#mil-hbv-chronic) · [Hepatitis B incidence by recorded vaccination status in the wider cohort](EVIDENCE.md#mil-hbv-overall)
+
+**Individual follow-up** — The cohort offers a direct link between antibody testing and later events. The trial addresses which study groups reached a marker, without testing their subsequent infection rates here.
+
+**Limits** — Vaccination history, response and treatment era select different groups. The week 72 registry and article use different denominators. Only a small number of cohort infections contributed to the chronic outcome.
+
+Dictionary · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [Established HIV infection](DICTIONARY.md#state.hiv)
+
+Related questions · [Hepatitis B memory across decades](#hepb-decades) · [Vaccination in adults living with HIV](#influenza-hiv) · [CD4 recovery and clinical benefit](#cd4-restoration)
+
+<a id="post-measles"></a>
+### Breadth of memory after measles
+
+**Does the total amount of antibody capture a change in what it recognizes?**
+
+**HOST** — In young vaccine recipients the measured breadth increased with time. After natural illness, paired samples showed losses of earlier recognition even when total immunoglobulin was stable. B-cell lineages offered a second view.
+
+Evidence · [Overall diversity of recognized antibody targets](EVIDENCE.md#mmr-breadth)
+
+**PATHOGEN** — UK records showed more non-measles infection diagnoses during the following year, with an imprecise estimate for hospitalization. Berlin records showed how the result varied with the comparison group.
+
+Evidence · [Rate of recorded non-measles infections](EVIDENCE.md#measles-later) · [Rate of hospitalization for any cause over the same period](EVIDENCE.md#measles-admission) · [Probability of an infectious diagnosis at a repeat emergency visit](EVIDENCE.md#measles-berlin)
+
+Supporting context · [Previously recognized targets no longer detected after recovery](EVIDENCE.md#measles-breadth) · [Total immunoglobulin concentrations across the same interval](EVIDENCE.md#measles-total) · [Naive and previously expanded memory B-cell populations](EVIDENCE.md#measles-bcells)
+
+**Separate studies** — The immune measurements provide a plausible explanation for a population association. The studies do not identify which later illness in an individual arose from a particular lost response.
+
+**Limits** — Age and exposure differ between vaccinees and cases. The laboratory cohorts may overlap. The clinical datasets did not measure pre-illness antibody repertoires and are sensitive to health care use.
+
+Dictionary · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Measles](DICTIONARY.md#event.measles) · [Measles, mumps and rubella vaccination](DICTIONARY.md#pt.mmr) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth)
+
+Related questions · [Persistence in blood](#b-cell-memory) · [Hepatitis B memory across decades](#hepb-decades) · [Sustaining antibody production](#secretion-persistence)
+
+<a id="malaria-memory-trial"></a>
+### Memory after malaria immunization
+
+**Does a trial with both immune tests and clinical events demonstrate an individual correlate?**
+
+**HOST** — Both CD4 memory compartments responded after the primary series in a selected group of children.
+
+Evidence · [Antigen-responsive CD4 memory subsets](EVIDENCE.md#rtss-tcells)
+
+**PATHOGEN** — The larger trial followed recurrent clinical malaria and the proportion of children with severe disease. The two endpoints used different counting units.
+
+Evidence · [Recurrent clinical malaria meeting the primary fever and parasitemia definition or severe disease criteria](EVIDENCE.md#rtss-clinical) · [Children with at least one episode meeting the primary severe malaria definition](EVIDENCE.md#rtss-severe)
+
+**Shared trial** — Clinical benefit in the trial and immune activity in a subset can coexist without establishing which immune feature accounted for the difference.
+
+**Limits** — The laboratory study excluded children with observed malaria over its selection window. It cannot provide a prospective comparison of their responses to those of children who later became ill.
+
+Dictionary · [RTS,S malaria vaccination](DICTIONARY.md#pt.rtss) · [Effector memory T cell](DICTIONARY.md#cell.tem) · [Central memory T cell](DICTIONARY.md#cell.tcm) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
+
+Related questions · [Immune breadth before a malaria season](#malaria-memory-cohort) · [From effector to memory state](#effector-memory) · [Inflammation during preventive care](#inflammation-followup)
+
+<a id="malaria-memory-cohort"></a>
+### Immune breadth before a malaria season
+
+**What happens when baseline exposure is included in a study of memory and later illness?**
+
+**HOST** — Blood sampling before the season separated responses of memory cells from circulating antibodies. The breadth of recognition varied with age.
+
+Evidence · [Breadth of the memory B-cell response in an ex vivo assay](EVIDENCE.md#junju-mbc)
+
+**PATHOGEN** — After accounting for asymptomatic parasitemia alongside age, the memory-cell estimate became less precise and its interval spanned one. The antibody model gave a narrower interval.
+
+Evidence · [First subsequent clinical malaria episode by baseline memory B-cell breadth](EVIDENCE.md#junju-mbc-event) · [First subsequent clinical malaria episode by baseline circulating antibody breadth](EVIDENCE.md#junju-ab-event)
+
+Supporting context · [Breadth of circulating antibody by age](EVIDENCE.md#junju-serum)
+
+**Individual follow-up** — The same children contributed immune and follow-up data. The change with adjustment shows why earlier exposure must be considered alongside a measured response.
+
+**Limits** — Small groups, missing measurements and multiple comparisons limit inference. The natural history cohort and the vaccine trial use different endpoints and study populations.
+
+Dictionary · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
+
+Related questions · [Memory after malaria immunization](#malaria-memory-trial) · [Breadth of memory after measles](#post-measles) · [Inflammation during preventive care](#inflammation-followup)
+
+<a id="zoster-age"></a>
+### Recall in older adults
+
+**How does the timing of a measurement change its meaning in shingles?**
+
+**HOST** — The immune substudy showed responses to vaccination before illness, with smaller increases at older ages.
+
+Evidence · [Cell-mediated immunity and antibody following immunization](EVIDENCE.md#sps-recall)
+
+**PATHOGEN** — The parent trial observed fewer confirmed episodes and fewer cases of persistent pain. An analysis at illness onset linked cellular responses to morbidity. Later antibody levels were higher after more severe illness.
+
+Evidence · [Confirmed herpes zoster in the efficacy analysis](EVIDENCE.md#sps-zoster) · [Postherpetic neuralgia in the trial efficacy analysis](EVIDENCE.md#sps-neuralgia)
+
+Supporting context · [Cellular responses and antibody in relation to zoster morbidity](EVIDENCE.md#sps-course)
+
+**Shared trial** — The same trial permits three readings of immunity, from the randomized vaccine effect through the change in immune function to the response during illness. Only the first comparison randomizes the clinical exposure to vaccine.
+
+**Limits** — The immune analyses use different samples. A response after onset may reflect disease severity, and the historical live vaccine differs from recombinant vaccination after transplantation.
+
+Dictionary · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Live attenuated zoster vaccine](DICTIONARY.md#pt.live-zoster-vaccine) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Postherpetic neuralgia](DICTIONARY.md#ev.postherpetic-neuralgia)
+
+Related questions · [Recall after transplantation](#zoster-recall) · [Sustaining antibody production](#secretion-persistence) · [Hepatitis B memory across decades](#hepb-decades)
+
+<a id="pertussis-recall"></a>
+### Memory at respiratory surfaces
+
+**How much of a local recall response is visible in blood decades after childhood immunization?**
+
+**HOST** — Tonsil and blood differed in their representation of cells with a resident phenotype. Tonsil and nasal assays each showed differences by recorded childhood priming.
+
+Evidence · [Resident-phenotype CD4 responses to pertussis antigens](EVIDENCE.md#pertussis-tonsil) · [Nasal CD4 memory responses to pertussis antigens](EVIDENCE.md#pertussis-nasal)
+
+**PATHOGEN** — A separate study in adolescents linked earlier vaccine history to confirmed pertussis during an outbreak.
+
+Evidence · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-clinical)
+
+**Separate studies** — The comparison suggests why local sampling could be informative. The clinical data do not establish a specific protective tissue response.
+
+**Limits** — Participants differed in age, place, intervening exposure and the reason for tissue sampling. The clinical cases had no corresponding tissue measurement.
+
+Dictionary · [Maintain local memory](DICTIONARY.md#fn.tissue-memory) · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) · [Tonsil](DICTIONARY.md#site.tonsil) · [Respiratory tract](DICTIONARY.md#site.airway) · [Childhood pertussis vaccination](DICTIONARY.md#pt.pertussis) · [Pertussis](DICTIONARY.md#event.pertussis)
+
+Related questions · [Persistence in skin](#resident-cells) · [Cellular memory and symptoms](#influenza-recall) · [Recall and breakthrough illness](#meningococcal-recall)
+
+<a id="influenza-recall"></a>
+### Cellular memory and symptoms
+
+**Among people with evidence of influenza infection, does earlier cellular reactivity distinguish who gets sick?**
+
+**HOST** — Controlled exposure linked pre-existing CD4 responses to milder illness in selected adults. The community study measured T-cell reactivity before the season.
+
+Evidence · [Influenza-responsive T cells in relation to symptoms after controlled exposure](EVIDENCE.md#flu-challenge-memory) · [Detectable influenza-specific T-cell response at baseline](EVIDENCE.md#flu-watch-t)
+
+**PATHOGEN** — In community surveillance, paired antibody measurements defined infection. Among those with evidence of infection, pre-existing reactivity was associated with lower odds of symptomatic PCR-positive illness.
+
+Evidence · [Fourfold or greater increase in influenza antibody titer across a season](EVIDENCE.md#flu-watch-serology) · [Symptomatic PCR-positive influenza A among those with evidence of infection](EVIDENCE.md#flu-watch-illness)
+
+**Individual follow-up** — The household cohort connects the timing of a baseline functional assay and later illness in the same people. The experimental study provides a separate check on the relationship with symptoms.
+
+**Limits** — The assays did not identify identical cell populations. Seroconversion and symptom-triggered testing select different groups. Neither design randomly assigned pre-existing immunity.
+
+Dictionary · [Influenza](DICTIONARY.md#event.influenza) · [T cell](DICTIONARY.md#cell.t) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Seroconversion](DICTIONARY.md#read.seroconversion)
+
+Related questions · [Vaccination in adults living with HIV](#influenza-hiv) · [Memory at respiratory surfaces](#pertussis-recall) · [Responses in antibody deficiency](#antibody-response)
+
+<a id="trained-responses"></a>
+### Changing innate responsiveness
+
+**Do stronger responses to unrelated stimuli imply fewer infections after vaccination?**
+
+**HOST** — Two studies observed increased production of selected cytokines after stimulation unrelated to the vaccine. Only a subset of participants had immune testing.
+
+Evidence · [Change in cytokine production after unrelated stimulation](EVIDENCE.md#activate-immune) · [Cellular cytokine response to unrelated respiratory antigens](EVIDENCE.md#bcg-responses)
+
+**PATHOGEN** — A small interim report in recently hospitalized older people found fewer first infections. Larger trials in other older populations did not demonstrate a reduction in medically attended respiratory illness or COVID-19.
+
+Evidence · [At least one new infection after discharge](EVIDENCE.md#activate-first) · [Second infection during follow-up](EVIDENCE.md#activate-return) · [Cumulative incidence of a respiratory infection requiring medical intervention](EVIDENCE.md#bcg-respiratory) · [COVID-19 events](EVIDENCE.md#prime-covid) · [COVID-19-related admissions](EVIDENCE.md#prime-admit)
+
+**Shared trial** — Measuring an altered response gives direct evidence about function in a sample. Clinical comparisons test whether that change matters in the particular population and period.
+
+**Limits** — Outcomes differed in their breadth, severity and ascertainment. Combining all infections after discharge with COVID-19 or medically treated illness would obscure these differences.
+
+Dictionary · [Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall) · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [COVID-19](DICTIONARY.md#event.covid)
+
+Related questions · [Blood responses in critical illness](#blood-responsiveness) · [Early signals after vaccination](#adjuvant-response) · [Inflammation during preventive care](#inflammation-followup)
+
+<a id="recovered-recall"></a>
+### Recall during B-cell recovery
+
+**Do returning B-cell counts and remaining antibody predict how much a booster will add?**
+
+**HOST** — Pre-existing titers were stable on average in a diabetes trial. Many people responded at revaccination, but total B-cell counts did not clearly track the size of that response. A rheumatoid arthritis study used a different response threshold.
+
+Evidence · [Pre-existing antibody titers after B-cell treatment](EVIDENCE.md#trialnet-existing) · [Greater than twofold antibody rise after a booster during B-cell recovery](EVIDENCE.md#trialnet-recall) · [Total B-cell abundance and the later toxoid response](EVIDENCE.md#trialnet-b-count) · [At least a fourfold rise in tetanus IgG](EVIDENCE.md#ra-tetanus)
+
+**PATHOGEN** — Separate rheumatology cohorts linked infection experience to total immunoglobulin and other features of the patient’s health.
+
+Evidence · [Severe infections and their relation to pretreatment IgG](EVIDENCE.md#ra-air) · [Serious infection events per 100 person-years](EVIDENCE.md#rheum-igg)
+
+**Separate studies** — A concentration that persists, a circulating cell population that recovers and a response that can be recalled need distinct tests.
+
+**Limits** — The diabetes trial and rheumatology cohorts differ in disease, age, concurrent therapy and timing. Clinical infection was not linked to the diabetes trial’s booster result.
+
+Dictionary · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Toxoid immunization](DICTIONARY.md#pt.toxoid) · [B cell](DICTIONARY.md#cell.b) · [Type 1 diabetes](DICTIONARY.md#state.t1d)
+
+Related questions · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Antibody responses during therapy](#treatment-antibodies) · [Revaccination after transplantation](#post-transplant-recall)
+
+<a id="post-transplant-recall"></a>
+### Revaccination after transplantation
+
+**How do early antibody-secreting cells and later serum responses relate to the timing of illness?**
+
+**HOST** — A German cohort measured an early wave of responding cells and followed serum antibody through repeated vaccination. Fold change and absolute criteria classified different fractions.
+
+Evidence · [Early increase in circulating tetanus-specific antibody-secreting cells](EVIDENCE.md#hct-recall-cells) · [Serum tetanus antibody response among evaluable transplant recipients](EVIDENCE.md#hct-recall-serum) · [Serotype 1 pneumococcal response versus an absolute titer criterion](EVIDENCE.md#hct-pneumococcus)
+
+**PATHOGEN** — Two separate cohorts recorded invasive pneumococcal illness, often before post-transplant vaccination. The sickle cell series restricted observation to one year.
+
+Evidence · [Patients with invasive pneumococcal disease](EVIDENCE.md#hct-ipd) · [Invasive pneumococcal disease after transplant](EVIDENCE.md#sickle-ipd)
+
+**Separate studies** — The clinical timeline identifies a period missed by studies beginning with later revaccination. Response among survivors who were tested cannot account for cases that preceded vaccination.
+
+**Limits** — The clinical cohorts supply neither a vaccine effectiveness estimate nor an individual comparison with measured titers. The transplant indications and follow-up windows differ.
+
+Dictionary · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Toxoid immunization](DICTIONARY.md#pt.toxoid) · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus)
+
+Related questions · [New T cells in infancy](#infant-reconstitution) · [Recall during B-cell recovery](#recovered-recall) · [Recall after transplantation](#zoster-recall) · [Size and function of the spleen](#infant-spleen)
 
 
 <a id="f11"></a>

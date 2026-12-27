@@ -152,7 +152,7 @@ A change measured after immunization with a component intended to modify the res
 
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
 
-Evidence · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat)
+Evidence · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [bee-primary](EVIDENCE.md#bee-primary)
 
 <a id="da.adverse-event-listing-threshold"></a>
 ### Adverse-event listing threshold
@@ -182,7 +182,7 @@ Also indexed under · HCT recovery
 
 Questions · [Persistence in skin](ATLAS.md#resident-cells) · [Class II function after transplantation](ATLAS.md#class-ii-recovery) · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
-Evidence · [scid-survival](EVIDENCE.md#scid-survival) · [skin-origin](EVIDENCE.md#skin-origin) · [mhc-transplant](EVIDENCE.md#mhc-transplant) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [mhc-survivors](EVIDENCE.md#mhc-survivors) · [graft-repertoire](EVIDENCE.md#graft-repertoire) · [graft-late](EVIDENCE.md#graft-late) · [transfer-frequency](EVIDENCE.md#transfer-frequency) · [transfer-response](EVIDENCE.md#transfer-response) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained)
+Evidence · [scid-survival](EVIDENCE.md#scid-survival) · [skin-origin](EVIDENCE.md#skin-origin) · [mhc-transplant](EVIDENCE.md#mhc-transplant) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [mhc-survivors](EVIDENCE.md#mhc-survivors) · [graft-repertoire](EVIDENCE.md#graft-repertoire) · [graft-late](EVIDENCE.md#graft-late) · [transfer-frequency](EVIDENCE.md#transfer-frequency) · [transfer-response](EVIDENCE.md#transfer-response) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [hct-recall-cells](EVIDENCE.md#hct-recall-cells) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus)
 
 <a id="drug.alemtuzumab"></a>
 ### Alemtuzumab
@@ -196,6 +196,19 @@ An antibody targeting CD52 that can deplete circulating lymphocytes. Studies hav
 Questions · [Persistence in skin](ATLAS.md#resident-cells)
 
 Evidence · [skin-remains](EVIDENCE.md#skin-remains) · [skin-series-infection](EVIDENCE.md#skin-series-infection)
+
+<a id="read.boost"></a>
+### Anamnestic response
+
+*Host measurement · Atlas draft* · `read.boost`
+
+A renewed response following prior immune priming, defined by the study’s marker, timing and threshold.
+
+**Distinguish** — Crossing a threshold after a booster does not show the response was present before exposure.
+
+Also indexed under · booster response · recall response
+
+Evidence · [alaska-35-boost](EVIDENCE.md#alaska-35-boost) · [alaska-41](EVIDENCE.md#alaska-41) · [alaska-41-boost](EVIDENCE.md#alaska-41-boost) · [menc-child](EVIDENCE.md#menc-child) · [menc-adolescent](EVIDENCE.md#menc-adolescent) · [trialnet-recall](EVIDENCE.md#trialnet-recall)
 
 <a id="pt.anti-tnf-therapy"></a>
 ### Anti-TNF therapy
@@ -238,7 +251,7 @@ Also indexed under · Immunoglobulin · Antibodies
 
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
-Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-H6](EVIDENCE.md#p04-h6) · [node-affinity](EVIDENCE.md#node-affinity) · [cvid-serology](EVIDENCE.md#cvid-serology) · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide) · [rsv-neutralization](EVIDENCE.md#rsv-neutralization) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [hiv-node-vaccines](EVIDENCE.md#hiv-node-vaccines) · [pneumo-binding](EVIDENCE.md#pneumo-binding)
+Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-H6](EVIDENCE.md#p04-h6) · [node-affinity](EVIDENCE.md#node-affinity) · [cvid-serology](EVIDENCE.md#cvid-serology) · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide) · [rsv-neutralization](EVIDENCE.md#rsv-neutralization) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [hiv-node-vaccines](EVIDENCE.md#hiv-node-vaccines) · [pneumo-binding](EVIDENCE.md#pneumo-binding) · [junju-serum](EVIDENCE.md#junju-serum) · [junju-ab-event](EVIDENCE.md#junju-ab-event) · [sps-recall](EVIDENCE.md#sps-recall) · [sps-course](EVIDENCE.md#sps-course)
 
 <a id="hm.antibody-threshold-attainment"></a>
 ### Antibody at or above a set threshold
@@ -257,6 +270,21 @@ Evidence · [gut-injected](EVIDENCE.md#gut-injected)
 
 Prior inventory · P02-H5, P04-H9, P05-H2, P05-H4, P05-H5
 
+<a id="read.avidity"></a>
+### Antibody avidity index
+
+*Host measurement · Atlas draft* · `read.avidity`
+
+A measure of the collective binding strength of a population of antibodies in a particular test.
+
+**Distinguish** — Avidity differs from the concentration of antibodies and the affinity of a single binding site.
+
+Also indexed under · avidity
+
+Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
+
+Evidence · [menc-child](EVIDENCE.md#menc-child) · [menc-recall](EVIDENCE.md#menc-recall)
+
 <a id="mol.fc"></a>
 ### Antibody Fc region
 
@@ -271,6 +299,36 @@ Also indexed under · Fc
 Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 
 Evidence · [adcc-older](EVIDENCE.md#adcc-older) · [adcc-age](EVIDENCE.md#adcc-age) · [adcc-household-test](EVIDENCE.md#adcc-household-test) · [sa-fc-activity](EVIDENCE.md#sa-fc-activity) · [sa-fc-disease](EVIDENCE.md#sa-fc-disease)
+
+<a id="read.hbc"></a>
+### Antibody to hepatitis B core antigen
+
+*Host measurement · Atlas draft* · `read.hbc`
+
+A marker of exposure to hepatitis B virus. Studies may require a single positive result or persistent positivity.
+
+**Distinguish** — An isolated positive result does not identify a symptomatic episode or establish chronic infection.
+
+Also indexed under · anti-HBc · HBcAb
+
+Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
+
+Evidence · [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events)
+
+<a id="read.hbs"></a>
+### Antibody to hepatitis B surface antigen
+
+*Host measurement · Atlas draft* · `read.hbs`
+
+A serum measurement often used to describe response to hepatitis B vaccination. Some studies apply a threshold of 10 mIU/mL.
+
+**Distinguish** — A later value below a cutoff cannot by itself establish absence of immune memory or incident infection.
+
+Also indexed under · anti-HBs · HBsAb
+
+Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades) · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
+
+Evidence · [alaska-35](EVIDENCE.md#alaska-35) · [alaska-35-boost](EVIDENCE.md#alaska-35-boost) · [alaska-41](EVIDENCE.md#alaska-41) · [alaska-41-boost](EVIDENCE.md#alaska-41-boost) · [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [bee-primary](EVIDENCE.md#bee-primary) · [bee-late](EVIDENCE.md#bee-late) · [bee-registry](EVIDENCE.md#bee-registry) · [mil-hbv-response](EVIDENCE.md#mil-hbv-response) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall)
 
 <a id="read.adcc"></a>
 ### Antibody-dependent cellular cytotoxicity readout
@@ -313,7 +371,7 @@ A count or frequency of cells releasing a specified antibody in a defined sample
 
 Also indexed under · ASC · antibody-secreting cells
 
-Evidence · [marrow-influenza](EVIDENCE.md#marrow-influenza) · [marrow-clones](EVIDENCE.md#marrow-clones)
+Evidence · [marrow-influenza](EVIDENCE.md#marrow-influenza) · [marrow-clones](EVIDENCE.md#marrow-clones) · [junju-mbc](EVIDENCE.md#junju-mbc) · [hct-recall-cells](EVIDENCE.md#hct-recall-cells)
 
 <a id="pt.antifungal-prophylaxis"></a>
 ### Antifungal prophylaxis
@@ -410,7 +468,7 @@ Any clinical infection counted by a study without restriction as to site, organi
 
 **Distinguish** — Serious, severe or major infection; Organism detection without clinical criteria
 
-Evidence · [P05-P9](EVIDENCE.md#p05-p9) · [graft-infection](EVIDENCE.md#graft-infection) · [whim-episodes](EVIDENCE.md#whim-episodes) · [whim-score](EVIDENCE.md#whim-score) · [child-all-infections](EVIDENCE.md#child-all-infections) · [cart-infections-early](EVIDENCE.md#cart-infections-early) · [siga-registry](EVIDENCE.md#siga-registry) · [xla-followup](EVIDENCE.md#xla-followup)
+Evidence · [P05-P9](EVIDENCE.md#p05-p9) · [graft-infection](EVIDENCE.md#graft-infection) · [whim-episodes](EVIDENCE.md#whim-episodes) · [whim-score](EVIDENCE.md#whim-score) · [child-all-infections](EVIDENCE.md#child-all-infections) · [cart-infections-early](EVIDENCE.md#cart-infections-early) · [siga-registry](EVIDENCE.md#siga-registry) · [xla-followup](EVIDENCE.md#xla-followup) · [measles-later](EVIDENCE.md#measles-later) · [measles-berlin](EVIDENCE.md#measles-berlin) · [activate-first](EVIDENCE.md#activate-first) · [activate-return](EVIDENCE.md#activate-return)
 
 Prior inventory · P01-P2, P01-C3, P03-P12, P05-P2, P05-P9, P05-P11, P05-P12
 
@@ -522,9 +580,9 @@ A lymphocyte bearing a receptor for antigen. Responding B cells can enter severa
 
 Also indexed under · B lymphocyte
 
-Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Antibody responses during therapy](ATLAS.md#treatment-antibodies) · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses)
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Antibody responses during therapy](ATLAS.md#treatment-antibodies) · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
 
-Evidence · [gut-display](EVIDENCE.md#gut-display) · [gut-machinery](EVIDENCE.md#gut-machinery) · [node-binding](EVIDENCE.md#node-binding) · [node-overlap](EVIDENCE.md#node-overlap) · [node-persistence](EVIDENCE.md#node-persistence) · [node-affinity](EVIDENCE.md#node-affinity) · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide) · [mhc-lineage](EVIDENCE.md#mhc-lineage) · [node-b-yield](EVIDENCE.md#node-b-yield) · [node-all-lineages](EVIDENCE.md#node-all-lineages) · [tfr-igg](EVIDENCE.md#tfr-igg) · [infant-thymus-count](EVIDENCE.md#infant-thymus-count) · [node-evolution](EVIDENCE.md#node-evolution) · [mrna-node](EVIDENCE.md#mrna-node) · [graft-node](EVIDENCE.md#graft-node) · [hiv-node-vaccines](EVIDENCE.md#hiv-node-vaccines) · [eliana-aplasia](EVIDENCE.md#eliana-aplasia) · [cart-b-loss](EVIDENCE.md#cart-b-loss) · [cart-isotypes](EVIDENCE.md#cart-isotypes) · [cart-saliva](EVIDENCE.md#cart-saliva) · [cart-infections-early](EVIDENCE.md#cart-infections-early) · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [cart-residual](EVIDENCE.md#cart-residual) · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [ra-capsule](EVIDENCE.md#ra-capsule) · [ra-new](EVIDENCE.md#ra-new)
+Evidence · [gut-display](EVIDENCE.md#gut-display) · [gut-machinery](EVIDENCE.md#gut-machinery) · [node-binding](EVIDENCE.md#node-binding) · [node-overlap](EVIDENCE.md#node-overlap) · [node-persistence](EVIDENCE.md#node-persistence) · [node-affinity](EVIDENCE.md#node-affinity) · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide) · [mhc-lineage](EVIDENCE.md#mhc-lineage) · [node-b-yield](EVIDENCE.md#node-b-yield) · [node-all-lineages](EVIDENCE.md#node-all-lineages) · [tfr-igg](EVIDENCE.md#tfr-igg) · [infant-thymus-count](EVIDENCE.md#infant-thymus-count) · [node-evolution](EVIDENCE.md#node-evolution) · [mrna-node](EVIDENCE.md#mrna-node) · [graft-node](EVIDENCE.md#graft-node) · [hiv-node-vaccines](EVIDENCE.md#hiv-node-vaccines) · [eliana-aplasia](EVIDENCE.md#eliana-aplasia) · [cart-b-loss](EVIDENCE.md#cart-b-loss) · [cart-isotypes](EVIDENCE.md#cart-isotypes) · [cart-saliva](EVIDENCE.md#cart-saliva) · [cart-infections-early](EVIDENCE.md#cart-infections-early) · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [cart-residual](EVIDENCE.md#cart-residual) · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [ra-capsule](EVIDENCE.md#ra-capsule) · [ra-new](EVIDENCE.md#ra-new) · [trialnet-existing](EVIDENCE.md#trialnet-existing) · [trialnet-recall](EVIDENCE.md#trialnet-recall) · [trialnet-b-count](EVIDENCE.md#trialnet-b-count)
 
 <a id="state.ball"></a>
 ### B-cell acute lymphoblastic leukemia
@@ -602,6 +660,21 @@ Questions · [Skin permeability](ATLAS.md#skin-barrier)
 Evidence · [P03-H1](EVIDENCE.md#p03-h1)
 
 Prior inventory · P03-H1, P03-H2, P03-H7, P03-H8, P03-H9, P03-H10, P03-H11
+
+<a id="pt.bcg"></a>
+### BCG vaccination
+
+*Perturbation · Atlas draft* · `pt.bcg`
+
+Bacillus Calmette–Guérin vaccination, examined here in trials of responses to unrelated stimuli and illnesses.
+
+**Distinguish** — An effect in one age group or on one clinical endpoint cannot be assumed for another.
+
+Also indexed under · BCG · Bacillus Calmette-Guérin
+
+Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
+
+Evidence · [activate-immune](EVIDENCE.md#activate-immune) · [activate-first](EVIDENCE.md#activate-first) · [activate-return](EVIDENCE.md#activate-return) · [bcg-responses](EVIDENCE.md#bcg-responses) · [bcg-respiratory](EVIDENCE.md#bcg-respiratory) · [prime-covid](EVIDENCE.md#prime-covid) · [prime-admit](EVIDENCE.md#prime-admit)
 
 <a id="da.between-arm-difference"></a>
 ### Between-arm difference (controlled)
@@ -880,7 +953,7 @@ Also indexed under · Bacteremia · Bacteraemia · BSI
 
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
-Evidence · [gut-bloodstream](EVIDENCE.md#gut-bloodstream) · [bsi-class](EVIDENCE.md#bsi-class) · [bsi-duration](EVIDENCE.md#bsi-duration) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [props-early](EVIDENCE.md#props-early)
+Evidence · [gut-bloodstream](EVIDENCE.md#gut-bloodstream) · [bsi-class](EVIDENCE.md#bsi-class) · [bsi-duration](EVIDENCE.md#bsi-duration) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [props-early](EVIDENCE.md#props-early) · [sickle-ipd](EVIDENCE.md#sickle-ipd)
 
 <a id="site.marrow"></a>
 ### Bone marrow
@@ -905,6 +978,21 @@ Measures of how the marrow is making neutrophils: the proportions of neutrophil-
 **Distinguish** — Blood absolute neutrophil count
 
 Prior inventory · P01-H4, P01-C2
+
+<a id="read.breadth"></a>
+### Breadth of antibody recognition
+
+*Host measurement · Atlas draft* · `read.breadth`
+
+The range of distinct antigenic features recognized in a sample, as measured by a particular test panel.
+
+**Distinguish** — New responses can offset the loss of earlier recognition in a total count. The panel does not capture every immune response.
+
+Also indexed under · antibody repertoire · epitope breadth
+
+Questions · [Breadth of memory after measles](ATLAS.md#post-measles) · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
+
+Evidence · [mmr-breadth](EVIDENCE.md#mmr-breadth) · [measles-breadth](EVIDENCE.md#measles-breadth) · [measles-total](EVIDENCE.md#measles-total) · [junju-mbc](EVIDENCE.md#junju-mbc) · [junju-serum](EVIDENCE.md#junju-serum) · [junju-mbc-event](EVIDENCE.md#junju-mbc-event) · [junju-ab-event](EVIDENCE.md#junju-ab-event)
 
 <a id="fn.organize-contact"></a>
 ### Bring potential partners together in tissue
@@ -1097,9 +1185,9 @@ A T cell expressing CD4. This population includes cells with helper and regulato
 
 Also indexed under · CD4+ T lymphocyte
 
-Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Class II function after transplantation](ATLAS.md#class-ii-recovery) · [Thymic output after early surgery](ATLAS.md#thymic-selection) · [T cells and supplied antibodies](ATLAS.md#xla-followup)
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Class II function after transplantation](ATLAS.md#class-ii-recovery) · [Thymic output after early surgery](ATLAS.md#thymic-selection) · [T cells and supplied antibodies](ATLAS.md#xla-followup) · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
-Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [silcaat-cd4](EVIDENCE.md#silcaat-cd4) · [silcaat-events](EVIDENCE.md#silcaat-events) · [silcaat-illness](EVIDENCE.md#silcaat-illness) · [esprit-cd4](EVIDENCE.md#esprit-cd4) · [esprit-events](EVIDENCE.md#esprit-events) · [esprit-illness](EVIDENCE.md#esprit-illness) · [scid-rebuild](EVIDENCE.md#scid-rebuild) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [skin-remains](EVIDENCE.md#skin-remains) · [gut-integrin-t](EVIDENCE.md#gut-integrin-t) · [gluten-tetramer](EVIDENCE.md#gluten-tetramer) · [mhc-recognition](EVIDENCE.md#mhc-recognition) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [node-yield](EVIDENCE.md#node-yield) · [vz-diversity](EVIDENCE.md#vz-diversity) · [infant-thymus-count](EVIDENCE.md#infant-thymus-count) · [marrow-varicella](EVIDENCE.md#marrow-varicella) · [xla-response](EVIDENCE.md#xla-response)
+Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [silcaat-cd4](EVIDENCE.md#silcaat-cd4) · [silcaat-events](EVIDENCE.md#silcaat-events) · [silcaat-illness](EVIDENCE.md#silcaat-illness) · [esprit-cd4](EVIDENCE.md#esprit-cd4) · [esprit-events](EVIDENCE.md#esprit-events) · [esprit-illness](EVIDENCE.md#esprit-illness) · [scid-rebuild](EVIDENCE.md#scid-rebuild) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [skin-remains](EVIDENCE.md#skin-remains) · [gut-integrin-t](EVIDENCE.md#gut-integrin-t) · [gluten-tetramer](EVIDENCE.md#gluten-tetramer) · [mhc-recognition](EVIDENCE.md#mhc-recognition) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [node-yield](EVIDENCE.md#node-yield) · [vz-diversity](EVIDENCE.md#vz-diversity) · [infant-thymus-count](EVIDENCE.md#infant-thymus-count) · [marrow-varicella](EVIDENCE.md#marrow-varicella) · [xla-response](EVIDENCE.md#xla-response) · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory)
 
 <a id="mol.cd40l"></a>
 ### CD40 ligand
@@ -1144,7 +1232,7 @@ Also indexed under · CD8+ T lymphocyte
 
 Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) · [From effector to memory state](ATLAS.md#effector-memory)
 
-Evidence · [exercise-lymphocytes](EVIDENCE.md#exercise-lymphocytes) · [skin-remains](EVIDENCE.md#skin-remains) · [gut-integrin-t](EVIDENCE.md#gut-integrin-t) · [cross-skin](EVIDENCE.md#cross-skin) · [melanoma-recall](EVIDENCE.md#melanoma-recall) · [tcr-specificity](EVIDENCE.md#tcr-specificity) · [infant-thymus-count](EVIDENCE.md#infant-thymus-count) · [tcell-memory-share](EVIDENCE.md#tcell-memory-share) · [tcell-state](EVIDENCE.md#tcell-state)
+Evidence · [exercise-lymphocytes](EVIDENCE.md#exercise-lymphocytes) · [skin-remains](EVIDENCE.md#skin-remains) · [gut-integrin-t](EVIDENCE.md#gut-integrin-t) · [cross-skin](EVIDENCE.md#cross-skin) · [melanoma-recall](EVIDENCE.md#melanoma-recall) · [tcr-specificity](EVIDENCE.md#tcr-specificity) · [infant-thymus-count](EVIDENCE.md#infant-thymus-count) · [tcell-memory-share](EVIDENCE.md#tcell-memory-share) · [tcell-state](EVIDENCE.md#tcell-state) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory)
 
 <a id="state.celiac"></a>
 ### Celiac disease
@@ -1223,6 +1311,8 @@ Source wording · ZOE-HSCT: a rise of 2-fold or more in gE-specific CD4\[2+\] T 
 
 Broader concept · [Antigen-specific T-cell response ex vivo](#hm.antigen-specific-t-cell-response)
 
+Evidence · [sps-recall](EVIDENCE.md#sps-recall)
+
 Prior inventory · P04-C2, P04-H2, P04-H4, P04-H10
 
 <a id="og.cellulitis"></a>
@@ -1233,6 +1323,21 @@ Prior inventory · P04-C2, P04-H2, P04-H4, P04-H10
 Spreading bacterial infection of the skin and the tissue beneath it, counted as a clinical syndrome.
 
 Prior inventory · P01-P4, P03-P16, P05-P16
+
+<a id="cell.tcm"></a>
+### Central memory T cell
+
+*Cell or cell state · Atlas draft* · `cell.tcm`
+
+A previously activated T cell with a memory phenotype and features consistent with circulation through lymphoid tissues.
+
+**Distinguish** — Marker-defined populations do not guarantee a particular homing history or response capacity.
+
+Also indexed under · TCM · central memory
+
+Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial)
+
+Evidence · [rtss-tcells](EVIDENCE.md#rtss-tcells)
 
 <a id="da.change-from-baseline"></a>
 ### Change from baseline (uncontrolled)
@@ -1280,6 +1385,21 @@ Also indexed under · CCL5 · RANTES · CCL11 · eotaxin · CCL24 · eotaxin-2
 Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 
 Evidence · [skin-eotaxin](EVIDENCE.md#skin-eotaxin) · [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) · [skin-ccl5](EVIDENCE.md#skin-ccl5)
+
+<a id="pt.pertussis"></a>
+### Childhood pertussis vaccination
+
+*Perturbation · Atlas draft* · `pt.pertussis`
+
+Immunization against pertussis with whole-cell or acellular formulations, studied in relation to later recall.
+
+**Distinguish** — Calendar period, childhood priming and subsequent boosters all affect comparisons.
+
+Also indexed under · DTaP · DTwP · pertussis priming
+
+Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+
+Evidence · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal) · [pertussis-clinical](EVIDENCE.md#pertussis-clinical)
 
 <a id="pt.varicella"></a>
 ### Childhood varicella vaccination
@@ -1371,9 +1491,9 @@ Source wording · COSTOP: fever, present or reported for the previous 2 weeks, p
 
 Broader concept · [Malaria](#ev.malaria)
 
-Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
+Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort) · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
 
-Evidence · [costop-malaria](EVIDENCE.md#costop-malaria)
+Evidence · [costop-malaria](EVIDENCE.md#costop-malaria) · [rtss-clinical](EVIDENCE.md#rtss-clinical) · [rtss-severe](EVIDENCE.md#rtss-severe) · [junju-mbc-event](EVIDENCE.md#junju-mbc-event) · [junju-ab-event](EVIDENCE.md#junju-ab-event)
 
 Prior inventory · C2-O1, C2-O2, C2-O5
 
@@ -1435,7 +1555,7 @@ Also indexed under · TCR repertoire
 
 Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones) · [From effector to memory state](ATLAS.md#effector-memory) · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 
-Evidence · [node-overlap](EVIDENCE.md#node-overlap) · [tcr-expansion](EVIDENCE.md#tcr-expansion) · [tcr-specificity](EVIDENCE.md#tcr-specificity) · [tcr-contraction](EVIDENCE.md#tcr-contraction) · [vz-diversity](EVIDENCE.md#vz-diversity) · [graft-repertoire](EVIDENCE.md#graft-repertoire) · [tcell-memory-share](EVIDENCE.md#tcell-memory-share) · [tcell-state](EVIDENCE.md#tcell-state) · [marrow-clones](EVIDENCE.md#marrow-clones)
+Evidence · [node-overlap](EVIDENCE.md#node-overlap) · [tcr-expansion](EVIDENCE.md#tcr-expansion) · [tcr-specificity](EVIDENCE.md#tcr-specificity) · [tcr-contraction](EVIDENCE.md#tcr-contraction) · [vz-diversity](EVIDENCE.md#vz-diversity) · [graft-repertoire](EVIDENCE.md#graft-repertoire) · [tcell-memory-share](EVIDENCE.md#tcell-memory-share) · [tcell-state](EVIDENCE.md#tcell-state) · [marrow-clones](EVIDENCE.md#marrow-clones) · [measles-bcells](EVIDENCE.md#measles-bcells)
 
 <a id="ev.clostridial-infections-hlt"></a>
 ### Clostridial infections (coded high-level term)
@@ -1646,7 +1766,7 @@ Source wording · ZOE-HSCT: a suspected case confirmed either by PCR or by the H
 
 Broader concept · [Herpes zoster](#ev.herpes-zoster)
 
-Evidence · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6)
+Evidence · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [sps-zoster](EVIDENCE.md#sps-zoster)
 
 Prior inventory · P04-P1, P04-P2, P04-P3, P04-P5, P04-P6, P04-P7, P04-P9, P04-P11, P04-C1, P04-H6
 
@@ -1719,9 +1839,9 @@ The clinical condition attributed to SARS-CoV-2. The recovery records start afte
 
 Also indexed under · COVID · Coronavirus disease 2019 · SARS-CoV-2
 
-Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
+Questions · [Changing innate responsiveness](ATLAS.md#trained-responses) · [Recovery after illness](ATLAS.md#clinical-recovery)
 
-Evidence · [recovery-survival](EVIDENCE.md#recovery-survival) · [recovery-function](EVIDENCE.md#recovery-function) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms) · [community-iga](EVIDENCE.md#community-iga) · [community-followup](EVIDENCE.md#community-followup) · [community-serum](EVIDENCE.md#community-serum) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-breakthrough](EVIDENCE.md#nkr-breakthrough) · [nkr-mortality](EVIDENCE.md#nkr-mortality)
+Evidence · [recovery-survival](EVIDENCE.md#recovery-survival) · [recovery-function](EVIDENCE.md#recovery-function) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms) · [community-iga](EVIDENCE.md#community-iga) · [community-followup](EVIDENCE.md#community-followup) · [community-serum](EVIDENCE.md#community-serum) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-breakthrough](EVIDENCE.md#nkr-breakthrough) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [prime-covid](EVIDENCE.md#prime-covid) · [prime-admit](EVIDENCE.md#prime-admit)
 
 <a id="state.icu"></a>
 ### Critical illness
@@ -2119,6 +2239,21 @@ Widespread infection of eczematous skin with herpes simplex virus.
 
 Prior inventory · P03-P6, P03-P9, P03-P14
 
+<a id="cell.tem"></a>
+### Effector memory T cell
+
+*Cell or cell state · Atlas draft* · `cell.tem`
+
+A memory T-cell phenotype commonly distinguished from central memory by differences in homing markers and effector functions.
+
+**Distinguish** — Effector memory and tissue residence are distinct classifications. A cell in blood cannot be assigned tissue residence by this label alone.
+
+Also indexed under · TEM · effector memory
+
+Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial)
+
+Evidence · [rtss-tcells](EVIDENCE.md#rtss-tcells)
+
 <a id="is.elane-related-neutropenia"></a>
 ### ELANE-related neutropenia
 
@@ -2238,9 +2373,9 @@ A population defined by established HIV infection. Treatment history and immune 
 
 Also indexed under · HIV · Human immunodeficiency virus
 
-Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
-Evidence · [hiv-hai](EVIDENCE.md#hiv-hai) · [hiv-flu](EVIDENCE.md#hiv-flu) · [silcaat-cd4](EVIDENCE.md#silcaat-cd4) · [silcaat-events](EVIDENCE.md#silcaat-events) · [silcaat-illness](EVIDENCE.md#silcaat-illness) · [esprit-cd4](EVIDENCE.md#esprit-cd4) · [esprit-events](EVIDENCE.md#esprit-events) · [esprit-illness](EVIDENCE.md#esprit-illness) · [sa-mothers-hiv](EVIDENCE.md#sa-mothers-hiv)
+Evidence · [hiv-hai](EVIDENCE.md#hiv-hai) · [hiv-flu](EVIDENCE.md#hiv-flu) · [silcaat-cd4](EVIDENCE.md#silcaat-cd4) · [silcaat-events](EVIDENCE.md#silcaat-events) · [silcaat-illness](EVIDENCE.md#silcaat-illness) · [esprit-cd4](EVIDENCE.md#esprit-cd4) · [esprit-events](EVIDENCE.md#esprit-events) · [esprit-illness](EVIDENCE.md#esprit-illness) · [sa-mothers-hiv](EVIDENCE.md#sa-mothers-hiv) · [bee-primary](EVIDENCE.md#bee-primary) · [bee-late](EVIDENCE.md#bee-late) · [bee-registry](EVIDENCE.md#bee-registry) · [mil-hbv-response](EVIDENCE.md#mil-hbv-response) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall)
 
 <a id="da.incidence-rate-episodes"></a>
 ### Events or episodes per person-time
@@ -2755,11 +2890,26 @@ A vaccine against hepatitis B virus given by injection, so that the antigen is m
 
 **Distinguish** — Oral cholera vaccine
 
-Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines)
+Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Hepatitis B memory across decades](ATLAS.md#hepb-decades) · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
-Evidence · [gut-injected](EVIDENCE.md#gut-injected) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat)
+Evidence · [gut-injected](EVIDENCE.md#gut-injected) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [alaska-35](EVIDENCE.md#alaska-35) · [alaska-35-boost](EVIDENCE.md#alaska-35-boost) · [alaska-41](EVIDENCE.md#alaska-41) · [alaska-41-boost](EVIDENCE.md#alaska-41-boost) · [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [bee-primary](EVIDENCE.md#bee-primary) · [bee-late](EVIDENCE.md#bee-late) · [bee-registry](EVIDENCE.md#bee-registry) · [mil-hbv-response](EVIDENCE.md#mil-hbv-response) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall)
 
 Prior inventory · P02-H5
+
+<a id="event.hbv"></a>
+### Hepatitis B virus infection
+
+*Organism or syndrome · Atlas draft* · `event.hbv`
+
+Infection with hepatitis B virus, ascertained here by each study’s serologic or clinical criteria.
+
+**Distinguish** — Keep antibody to surface antigen, core antibody conversion, acute hepatitis and chronic infection separate.
+
+Also indexed under · HBV · hepatitis B
+
+Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades) · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
+
+Evidence · [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall)
 
 <a id="og.herpes-simplex-virus"></a>
 ### Herpes simplex virus
@@ -2783,7 +2933,7 @@ Disease caused by reactivation of latent varicella-zoster virus, typically a pai
 
 Also indexed under · Shingles
 
-Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10)
+Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [sps-course](EVIDENCE.md#sps-course)
 
 Prior inventory · P04-P10, P04-H7, P04-H8, P04-H11
 
@@ -3043,7 +3193,7 @@ Also indexed under · IgA
 
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [Antibody in human milk](ATLAS.md#milk-antibodies) · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart) · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
-Evidence · [P05-P6](EVIDENCE.md#p05-p6) · [saliva-iga](EVIDENCE.md#saliva-iga) · [community-iga](EVIDENCE.md#community-iga) · [community-followup](EVIDENCE.md#community-followup) · [switch-transcripts](EVIDENCE.md#switch-transcripts) · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [dhaka-milk-activity](EVIDENCE.md#dhaka-milk-activity) · [cart-isotypes](EVIDENCE.md#cart-isotypes) · [cart-saliva](EVIDENCE.md#cart-saliva) · [cart-residual](EVIDENCE.md#cart-residual)
+Evidence · [P05-P6](EVIDENCE.md#p05-p6) · [saliva-iga](EVIDENCE.md#saliva-iga) · [community-iga](EVIDENCE.md#community-iga) · [community-followup](EVIDENCE.md#community-followup) · [switch-transcripts](EVIDENCE.md#switch-transcripts) · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [dhaka-milk-activity](EVIDENCE.md#dhaka-milk-activity) · [cart-isotypes](EVIDENCE.md#cart-isotypes) · [cart-saliva](EVIDENCE.md#cart-saliva) · [cart-residual](EVIDENCE.md#cart-residual) · [measles-total](EVIDENCE.md#measles-total)
 
 <a id="mol.igg"></a>
 ### Immunoglobulin G
@@ -3058,7 +3208,7 @@ Also indexed under · IgG
 
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [Vaccination in different immune states](ATLAS.md#node-immunization) · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) · [Replacement antibodies](ATLAS.md#replacement) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Variation within IgA deficiency](ATLAS.md#selective-iga) · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
-Evidence · [P05-H1](EVIDENCE.md#p05-h1) · [P05-P9](EVIDENCE.md#p05-p9) · [P05-P7](EVIDENCE.md#p05-p7) · [gut-oral](EVIDENCE.md#gut-oral) · [community-serum](EVIDENCE.md#community-serum) · [tfr-igg](EVIDENCE.md#tfr-igg) · [infant-thymus-antibody](EVIDENCE.md#infant-thymus-antibody) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [capita-opsonic](EVIDENCE.md#capita-opsonic) · [marrow-influenza](EVIDENCE.md#marrow-influenza) · [marrow-clones](EVIDENCE.md#marrow-clones) · [cart-residual](EVIDENCE.md#cart-residual) · [myeloma-challenge](EVIDENCE.md#myeloma-challenge) · [myeloma-serious](EVIDENCE.md#myeloma-serious) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [ra-capsule](EVIDENCE.md#ra-capsule) · [ra-new](EVIDENCE.md#ra-new) · [ra-air](EVIDENCE.md#ra-air) · [rheum-igg](EVIDENCE.md#rheum-igg) · [rheum-challenge](EVIDENCE.md#rheum-challenge) · [siga-response](EVIDENCE.md#siga-response) · [siga-history](EVIDENCE.md#siga-history) · [siga-igg2](EVIDENCE.md#siga-igg2) · [siga-history-other](EVIDENCE.md#siga-history-other) · [siga-nasal](EVIDENCE.md#siga-nasal) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [xla-followup](EVIDENCE.md#xla-followup) · [xla-pneumonia](EVIDENCE.md#xla-pneumonia) · [xla-periods](EVIDENCE.md#xla-periods) · [myeloma-cohort-response](EVIDENCE.md#myeloma-cohort-response) · [myeloma-cohort-stage](EVIDENCE.md#myeloma-cohort-stage)
+Evidence · [P05-H1](EVIDENCE.md#p05-h1) · [P05-P9](EVIDENCE.md#p05-p9) · [P05-P7](EVIDENCE.md#p05-p7) · [gut-oral](EVIDENCE.md#gut-oral) · [community-serum](EVIDENCE.md#community-serum) · [tfr-igg](EVIDENCE.md#tfr-igg) · [infant-thymus-antibody](EVIDENCE.md#infant-thymus-antibody) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [capita-opsonic](EVIDENCE.md#capita-opsonic) · [marrow-influenza](EVIDENCE.md#marrow-influenza) · [marrow-clones](EVIDENCE.md#marrow-clones) · [cart-residual](EVIDENCE.md#cart-residual) · [myeloma-challenge](EVIDENCE.md#myeloma-challenge) · [myeloma-serious](EVIDENCE.md#myeloma-serious) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [ra-capsule](EVIDENCE.md#ra-capsule) · [ra-new](EVIDENCE.md#ra-new) · [ra-air](EVIDENCE.md#ra-air) · [rheum-igg](EVIDENCE.md#rheum-igg) · [rheum-challenge](EVIDENCE.md#rheum-challenge) · [siga-response](EVIDENCE.md#siga-response) · [siga-history](EVIDENCE.md#siga-history) · [siga-igg2](EVIDENCE.md#siga-igg2) · [siga-history-other](EVIDENCE.md#siga-history-other) · [siga-nasal](EVIDENCE.md#siga-nasal) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [xla-followup](EVIDENCE.md#xla-followup) · [xla-pneumonia](EVIDENCE.md#xla-pneumonia) · [xla-periods](EVIDENCE.md#xla-periods) · [myeloma-cohort-response](EVIDENCE.md#myeloma-cohort-response) · [myeloma-cohort-stage](EVIDENCE.md#myeloma-cohort-stage) · [measles-total](EVIDENCE.md#measles-total) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus)
 
 <a id="mol.igm"></a>
 ### Immunoglobulin M
@@ -3073,7 +3223,7 @@ Also indexed under · IgM
 
 Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart) · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
-Evidence · [switch-phenotype](EVIDENCE.md#switch-phenotype) · [switch-test](EVIDENCE.md#switch-test) · [cart-isotypes](EVIDENCE.md#cart-isotypes) · [siga-nasal](EVIDENCE.md#siga-nasal) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history)
+Evidence · [switch-phenotype](EVIDENCE.md#switch-phenotype) · [switch-test](EVIDENCE.md#switch-test) · [cart-isotypes](EVIDENCE.md#cart-isotypes) · [siga-nasal](EVIDENCE.md#siga-nasal) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [measles-total](EVIDENCE.md#measles-total)
 
 <a id="og.impetigo"></a>
 ### Impetigo
@@ -3217,7 +3367,7 @@ Source wording · SCNIR: "hospitalization for infection requiring antibiotics (e
 
 Broader concept · [Serious, severe or major infection](#ev.serious-or-severe-infection)
 
-Evidence · [lupus-admission](EVIDENCE.md#lupus-admission) · [lupus-recurrence](EVIDENCE.md#lupus-recurrence) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance) · [lupus-adjustment](EVIDENCE.md#lupus-adjustment) · [abatacept-admissions](EVIDENCE.md#abatacept-admissions) · [abatacept-comparators](EVIDENCE.md#abatacept-comparators) · [infant-thymus-admission](EVIDENCE.md#infant-thymus-admission) · [home-dialysis](EVIDENCE.md#home-dialysis) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [cgd-serious](EVIDENCE.md#cgd-serious) · [cart-infections-late](EVIDENCE.md#cart-infections-late)
+Evidence · [lupus-admission](EVIDENCE.md#lupus-admission) · [lupus-recurrence](EVIDENCE.md#lupus-recurrence) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance) · [lupus-adjustment](EVIDENCE.md#lupus-adjustment) · [abatacept-admissions](EVIDENCE.md#abatacept-admissions) · [abatacept-comparators](EVIDENCE.md#abatacept-comparators) · [infant-thymus-admission](EVIDENCE.md#infant-thymus-admission) · [home-dialysis](EVIDENCE.md#home-dialysis) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [cgd-serious](EVIDENCE.md#cgd-serious) · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [prime-admit](EVIDENCE.md#prime-admit)
 
 Prior inventory · P01-P5, P02-P5, P02-P6, P02-P9, P04-P4, P04-P5, P05-P4, P05-P8
 
@@ -3303,9 +3453,9 @@ Influenza can be a specified stimulus, laboratory detection or an illness meetin
 
 Also indexed under · Flu · Influenza illness
 
-Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Antibodies and effector cells](ATLAS.md#antibody-effector) · [Influenza antibody in early life](ATLAS.md#placental-influenza) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Antibodies and effector cells](ATLAS.md#antibody-effector) · [Influenza antibody in early life](ATLAS.md#placental-influenza) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
-Evidence · [P06-H2](EVIDENCE.md#p06-h2) · [P06-P1](EVIDENCE.md#p06-p1) · [P06-P3](EVIDENCE.md#p06-p3) · [hiv-flu](EVIDENCE.md#hiv-flu) · [adcc-older](EVIDENCE.md#adcc-older) · [adcc-age](EVIDENCE.md#adcc-age) · [adcc-household-test](EVIDENCE.md#adcc-household-test) · [adcc-household-symptoms](EVIDENCE.md#adcc-household-symptoms) · [adcc-children](EVIDENCE.md#adcc-children) · [mali-titer](EVIDENCE.md#mali-titer) · [mali-flu](EVIDENCE.md#mali-flu) · [mali-syndrome](EVIDENCE.md#mali-syndrome) · [nepal-cord](EVIDENCE.md#nepal-cord) · [nepal-flu](EVIDENCE.md#nepal-flu) · [sa-titers](EVIDENCE.md#sa-titers) · [sa-infant](EVIDENCE.md#sa-infant) · [sa-mothers-hiv](EVIDENCE.md#sa-mothers-hiv) · [pooled-flu-pair](EVIDENCE.md#pooled-flu-pair) · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [dhaka-milk-activity](EVIDENCE.md#dhaka-milk-activity) · [dhaka-infant](EVIDENCE.md#dhaka-infant) · [sa-fc-activity](EVIDENCE.md#sa-fc-activity) · [sa-fc-disease](EVIDENCE.md#sa-fc-disease)
+Evidence · [P06-H2](EVIDENCE.md#p06-h2) · [P06-P1](EVIDENCE.md#p06-p1) · [P06-P3](EVIDENCE.md#p06-p3) · [hiv-flu](EVIDENCE.md#hiv-flu) · [adcc-older](EVIDENCE.md#adcc-older) · [adcc-age](EVIDENCE.md#adcc-age) · [adcc-household-test](EVIDENCE.md#adcc-household-test) · [adcc-household-symptoms](EVIDENCE.md#adcc-household-symptoms) · [adcc-children](EVIDENCE.md#adcc-children) · [mali-titer](EVIDENCE.md#mali-titer) · [mali-flu](EVIDENCE.md#mali-flu) · [mali-syndrome](EVIDENCE.md#mali-syndrome) · [nepal-cord](EVIDENCE.md#nepal-cord) · [nepal-flu](EVIDENCE.md#nepal-flu) · [sa-titers](EVIDENCE.md#sa-titers) · [sa-infant](EVIDENCE.md#sa-infant) · [sa-mothers-hiv](EVIDENCE.md#sa-mothers-hiv) · [pooled-flu-pair](EVIDENCE.md#pooled-flu-pair) · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [dhaka-milk-activity](EVIDENCE.md#dhaka-milk-activity) · [dhaka-infant](EVIDENCE.md#dhaka-infant) · [sa-fc-activity](EVIDENCE.md#sa-fc-activity) · [sa-fc-disease](EVIDENCE.md#sa-fc-disease) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [flu-watch-serology](EVIDENCE.md#flu-watch-serology) · [flu-watch-illness](EVIDENCE.md#flu-watch-illness)
 
 <a id="fn.engulf"></a>
 ### Ingest material into a cell
@@ -3447,7 +3597,7 @@ Also indexed under · IFN-γ · IFNG · Interferon gamma
 
 Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
-Evidence · [nk-release](EVIDENCE.md#nk-release) · [nk-cytokine](EVIDENCE.md#nk-cytokine) · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [mhc-recognition](EVIDENCE.md#mhc-recognition)
+Evidence · [nk-release](EVIDENCE.md#nk-release) · [nk-cytokine](EVIDENCE.md#nk-cytokine) · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [mhc-recognition](EVIDENCE.md#mhc-recognition) · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal)
 
 <a id="mol.il1"></a>
 ### Interleukin-1
@@ -3464,6 +3614,32 @@ Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing)
 
 Evidence · [cold-sites](EVIDENCE.md#cold-sites)
 
+<a id="mol.il10"></a>
+### Interleukin-10
+
+*Molecule or complex · Atlas draft* · `mol.il10`
+
+A cytokine involved in limiting inflammatory responses and regulating cellular activity.
+
+**Distinguish** — The amount released after stimulation does not indicate how much suppression occurred in an organ.
+
+Also indexed under · IL-10 · IL10
+
+Evidence · [activate-immune](EVIDENCE.md#activate-immune)
+
+<a id="mol.il17"></a>
+### Interleukin-17A
+
+*Molecule or complex · Atlas draft* · `mol.il17`
+
+A cytokine produced by several lymphocyte populations and involved in communication with barrier tissues.
+
+**Distinguish** — A count of responding cells, a concentration of secreted protein and the effect of receptor signaling describe different levels.
+
+Also indexed under · IL-17A · IL17A · IL-17
+
+Evidence · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal)
+
 <a id="mol.il1b"></a>
 ### Interleukin-1β
 
@@ -3475,9 +3651,9 @@ A particular interleukin-1 family cytokine. It can be measured as secreted prote
 
 Also indexed under · IL-1β · IL-1 beta · IL1B · Interleukin-1 beta
 
-Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Urate and sterile inflammation](ATLAS.md#urate-form) · [Inherited inflammatory flares](ATLAS.md#periodic-fevers) · [Early inflammatory signals](ATLAS.md#early-signals)
+Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Urate and sterile inflammation](ATLAS.md#urate-form) · [Inherited inflammatory flares](ATLAS.md#periodic-fevers) · [Early inflammatory signals](ATLAS.md#early-signals) · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
-Evidence · [P06-H2](EVIDENCE.md#p06-h2) · [cold-secretion](EVIDENCE.md#cold-secretion) · [icu-output](EVIDENCE.md#icu-output) · [urate-protein](EVIDENCE.md#urate-protein) · [urate-history](EVIDENCE.md#urate-history) · [urate-monocytes](EVIDENCE.md#urate-monocytes) · [gout-recurrence](EVIDENCE.md#gout-recurrence) · [gout-infection](EVIDENCE.md#gout-infection) · [fmf-control](EVIDENCE.md#fmf-control) · [fmf-infections](EVIDENCE.md#fmf-infections) · [mkd-control](EVIDENCE.md#mkd-control) · [mkd-infections](EVIDENCE.md#mkd-infections) · [traps-control](EVIDENCE.md#traps-control) · [traps-infections](EVIDENCE.md#traps-infections) · [fmf-extension](EVIDENCE.md#fmf-extension) · [fmf-extension-infection](EVIDENCE.md#fmf-extension-infection)
+Evidence · [P06-H2](EVIDENCE.md#p06-h2) · [cold-secretion](EVIDENCE.md#cold-secretion) · [icu-output](EVIDENCE.md#icu-output) · [urate-protein](EVIDENCE.md#urate-protein) · [urate-history](EVIDENCE.md#urate-history) · [urate-monocytes](EVIDENCE.md#urate-monocytes) · [gout-recurrence](EVIDENCE.md#gout-recurrence) · [gout-infection](EVIDENCE.md#gout-infection) · [fmf-control](EVIDENCE.md#fmf-control) · [fmf-infections](EVIDENCE.md#fmf-infections) · [mkd-control](EVIDENCE.md#mkd-control) · [mkd-infections](EVIDENCE.md#mkd-infections) · [traps-control](EVIDENCE.md#traps-control) · [traps-infections](EVIDENCE.md#traps-infections) · [fmf-extension](EVIDENCE.md#fmf-extension) · [fmf-extension-infection](EVIDENCE.md#fmf-extension-infection) · [activate-immune](EVIDENCE.md#activate-immune)
 
 <a id="mol.il2"></a>
 ### Interleukin-2
@@ -3490,7 +3666,7 @@ A cytokine involved in lymphocyte proliferation and regulation. It can be measur
 
 Also indexed under · IL-2 · IL2
 
-Evidence · [gluten-il2](EVIDENCE.md#gluten-il2)
+Evidence · [gluten-il2](EVIDENCE.md#gluten-il2) · [rtss-tcells](EVIDENCE.md#rtss-tcells)
 
 <a id="drug.il2"></a>
 ### Interleukin-2 as a treatment
@@ -3520,7 +3696,7 @@ Also indexed under · IL-6 · IL6
 
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
 
-Evidence · [costop-inflammation](EVIDENCE.md#costop-inflammation) · [icu-output](EVIDENCE.md#icu-output) · [resection-il6](EVIDENCE.md#resection-il6) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal)
+Evidence · [costop-inflammation](EVIDENCE.md#costop-inflammation) · [icu-output](EVIDENCE.md#icu-output) · [resection-il6](EVIDENCE.md#resection-il6) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [activate-immune](EVIDENCE.md#activate-immune)
 
 <a id="site.intestine"></a>
 ### Intestinal mucosa
@@ -3724,7 +3900,9 @@ A vaccine containing live, weakened varicella-zoster virus.
 
 **Distinguish** — Recombinant zoster vaccine (adjuvanted gE subunit); Inactivated varicella-zoster virus vaccine
 
-Evidence · [vz-diversity](EVIDENCE.md#vz-diversity)
+Questions · [Recall in older adults](ATLAS.md#zoster-age)
+
+Evidence · [vz-diversity](EVIDENCE.md#vz-diversity) · [sps-recall](EVIDENCE.md#sps-recall) · [sps-zoster](EVIDENCE.md#sps-zoster) · [sps-neuralgia](EVIDENCE.md#sps-neuralgia)
 
 Prior inventory · P04-C3
 
@@ -3804,6 +3982,36 @@ Broader concept · [F01](ATLAS.md#f01)
 Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 
 Evidence · [graft-repertoire](EVIDENCE.md#graft-repertoire) · [graft-late](EVIDENCE.md#graft-late)
+
+<a id="fn.persist"></a>
+### Maintain immunity between exposures
+
+*Function · Atlas draft* · `fn.persist`
+
+Retain antigen-specific cells or circulating antibodies after the initial response contracts.
+
+**Distinguish** — A concentration measured once cannot establish duration or the source of continued production.
+
+Broader concept · [F10](ATLAS.md#f10)
+
+Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades) · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
+
+Evidence · [alaska-35](EVIDENCE.md#alaska-35) · [alaska-35-boost](EVIDENCE.md#alaska-35-boost) · [alaska-41](EVIDENCE.md#alaska-41) · [alaska-41-boost](EVIDENCE.md#alaska-41-boost) · [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [bee-late](EVIDENCE.md#bee-late) · [bee-registry](EVIDENCE.md#bee-registry) · [trialnet-existing](EVIDENCE.md#trialnet-existing)
+
+<a id="fn.tissue-memory"></a>
+### Maintain local memory
+
+*Function · Atlas draft* · `fn.tissue-memory`
+
+Retain previously activated lymphocytes in tissues and support a response at the site of later exposure.
+
+**Distinguish** — Finding a memory marker at one time does not track where the cell formed or how long it stayed.
+
+Broader concept · [F10](ATLAS.md#f10)
+
+Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+
+Evidence · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal)
 
 <a id="fn.maintain-intestinal-barrier"></a>
 ### Maintain the intestinal barrier
@@ -3986,6 +4194,36 @@ Evidence · [P02-P12](EVIDENCE.md#p02-p12)
 
 Prior inventory · P02-P8, P02-P10, P02-P12
 
+<a id="event.measles"></a>
+### Measles
+
+*Organism or syndrome · Atlas draft* · `event.measles`
+
+A viral illness studied here in relation to prior immune memory and subsequent health after recovery.
+
+**Distinguish** — Having measles, showing a change in a blood marker and developing a later unrelated illness are separate events.
+
+Also indexed under · rubeola
+
+Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
+
+Evidence · [measles-breadth](EVIDENCE.md#measles-breadth) · [measles-total](EVIDENCE.md#measles-total) · [measles-bcells](EVIDENCE.md#measles-bcells) · [measles-later](EVIDENCE.md#measles-later) · [measles-admission](EVIDENCE.md#measles-admission) · [measles-berlin](EVIDENCE.md#measles-berlin)
+
+<a id="pt.mmr"></a>
+### Measles, mumps and rubella vaccination
+
+*Perturbation · Atlas draft* · `pt.mmr`
+
+Combined immunization studied here with paired childhood antibody samples.
+
+**Distinguish** — A recently vaccinated child and a child recovering from natural measles have different exposure and sampling histories.
+
+Also indexed under · MMR · MMR vaccine
+
+Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
+
+Evidence · [mmr-breadth](EVIDENCE.md#mmr-breadth)
+
 <a id="read.mrd"></a>
 ### Measurable residual disease
 
@@ -4025,9 +4263,9 @@ A B cell that persists after an earlier response and can respond again. Studies 
 
 Also indexed under · Memory B lymphocyte
 
-Questions · [Class switching and selection](ATLAS.md#switch-selection) · [Persistence in blood](ATLAS.md#b-cell-memory)
+Questions · [Class switching and selection](ATLAS.md#switch-selection) · [Persistence in blood](ATLAS.md#b-cell-memory) · [Breadth of memory after measles](ATLAS.md#post-measles) · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
 
-Evidence · [cvid-memory](EVIDENCE.md#cvid-memory) · [switch-phenotype](EVIDENCE.md#switch-phenotype) · [switch-test](EVIDENCE.md#switch-test) · [switch-transcripts](EVIDENCE.md#switch-transcripts) · [cd40-memory](EVIDENCE.md#cd40-memory)
+Evidence · [cvid-memory](EVIDENCE.md#cvid-memory) · [switch-phenotype](EVIDENCE.md#switch-phenotype) · [switch-test](EVIDENCE.md#switch-test) · [switch-transcripts](EVIDENCE.md#switch-transcripts) · [cd40-memory](EVIDENCE.md#cd40-memory) · [measles-bcells](EVIDENCE.md#measles-bcells) · [junju-mbc](EVIDENCE.md#junju-mbc) · [junju-serum](EVIDENCE.md#junju-serum) · [junju-mbc-event](EVIDENCE.md#junju-mbc-event) · [junju-ab-event](EVIDENCE.md#junju-ab-event)
 
 <a id="og.meningitis-or-encephalitis"></a>
 ### Meningitis or encephalitis
@@ -4036,7 +4274,7 @@ Evidence · [cvid-memory](EVIDENCE.md#cvid-memory) · [switch-phenotype](EVIDENC
 
 Infection of the membranes around the brain or of the brain itself, counted as a clinical syndrome.
 
-Evidence · [cart-infections-late](EVIDENCE.md#cart-infections-late)
+Evidence · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [sickle-ipd](EVIDENCE.md#sickle-ipd)
 
 Prior inventory · P05-P1, P05-P16
 
@@ -4051,9 +4289,24 @@ Illness due to Neisseria meningitidis. Surveillance can include bloodstream dise
 
 Also indexed under · Neisseria meningitidis · meningococcemia
 
-Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement) · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 
-Evidence · [c5-us-history](EVIDENCE.md#c5-us-history) · [c5-global](EVIDENCE.md#c5-global)
+Evidence · [c5-us-history](EVIDENCE.md#c5-us-history) · [c5-global](EVIDENCE.md#c5-global) · [menc-breakthrough](EVIDENCE.md#menc-breakthrough) · [menc-recall](EVIDENCE.md#menc-recall)
+
+<a id="pt.menc"></a>
+### Meningococcal serogroup C immunization
+
+*Perturbation · Atlas draft* · `pt.menc`
+
+A vaccine exposure used in studies of antibody persistence and recall. Prior conjugate priming and later test immunization have different roles.
+
+**Distinguish** — A response measured in convalescence does not represent the pre-illness level.
+
+Also indexed under · MenC vaccine · MCC vaccine
+
+Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
+
+Evidence · [menc-child](EVIDENCE.md#menc-child) · [menc-adolescent](EVIDENCE.md#menc-adolescent) · [menc-breakthrough](EVIDENCE.md#menc-breakthrough) · [menc-recall](EVIDENCE.md#menc-recall)
 
 <a id="state.mkd"></a>
 ### Mevalonate kinase deficiency
@@ -4294,7 +4547,7 @@ A mature T cell without prior activation by its cognate antigen. Studies often i
 
 Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
-Evidence · [thymus-late](EVIDENCE.md#thymus-late)
+Evidence · [thymus-late](EVIDENCE.md#thymus-late) · [measles-bcells](EVIDENCE.md#measles-bcells)
 
 <a id="event.nasopharyngitis"></a>
 ### Nasopharyngitis
@@ -4899,7 +5152,7 @@ Also indexed under · Circulation
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes) · [Rapid shifts in blood cells](ATLAS.md#short-redistribution) · [Persistence in skin](ATLAS.md#resident-cells) · [Immune complex handling](ATLAS.md#complex-clearance)
 
-Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P04-H1](EVIDENCE.md#p04-h1) · [P05-H1](EVIDENCE.md#p05-h1) · [P06-H2](EVIDENCE.md#p06-h2) · [P06-C2](EVIDENCE.md#p06-c2) · [turnover-mean](EVIDENCE.md#turnover-mean) · [turnover-half](EVIDENCE.md#turnover-half) · [monocyte-return](EVIDENCE.md#monocyte-return) · [cold-sites](EVIDENCE.md#cold-sites) · [lad-count](EVIDENCE.md#lad-count) · [node-overlap](EVIDENCE.md#node-overlap) · [complex-blood](EVIDENCE.md#complex-blood) · [complex-spleen](EVIDENCE.md#complex-spleen) · [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted) · [silcaat-cd4](EVIDENCE.md#silcaat-cd4) · [esprit-cd4](EVIDENCE.md#esprit-cd4) · [community-serum](EVIDENCE.md#community-serum) · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [icu-output](EVIDENCE.md#icu-output) · [icu-secondary](EVIDENCE.md#icu-secondary) · [resection-tnf](EVIDENCE.md#resection-tnf) · [resection-uptake](EVIDENCE.md#resection-uptake) · [resection-il6](EVIDENCE.md#resection-il6) · [urate-protein](EVIDENCE.md#urate-protein) · [urate-history](EVIDENCE.md#urate-history) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [lad2-kinetics](EVIDENCE.md#lad2-kinetics) · [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) · [informs-count](EVIDENCE.md#informs-count) · [fingolimod-return](EVIDENCE.md#fingolimod-return) · [exercise-lymphocytes](EVIDENCE.md#exercise-lymphocytes) · [exercise-monocytes](EVIDENCE.md#exercise-monocytes) · [skin-remains](EVIDENCE.md#skin-remains) · [skin-origin](EVIDENCE.md#skin-origin) · [gluten-il2](EVIDENCE.md#gluten-il2) · [gluten-tetramer](EVIDENCE.md#gluten-tetramer) · [mhc-transplant](EVIDENCE.md#mhc-transplant) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [hiv-node-change](EVIDENCE.md#hiv-node-change) · [tcr-expansion](EVIDENCE.md#tcr-expansion) · [tcr-specificity](EVIDENCE.md#tcr-specificity) · [tcr-contraction](EVIDENCE.md#tcr-contraction) · [vz-diversity](EVIDENCE.md#vz-diversity) · [switch-transcripts](EVIDENCE.md#switch-transcripts) · [neonate-thymus-count](EVIDENCE.md#neonate-thymus-count) · [thymus-late](EVIDENCE.md#thymus-late) · [tcell-memory-share](EVIDENCE.md#tcell-memory-share) · [hiv-node-vaccines](EVIDENCE.md#hiv-node-vaccines) · [dialysis-complex](EVIDENCE.md#dialysis-complex) · [dialysis-capacity](EVIDENCE.md#dialysis-capacity) · [transfer-frequency](EVIDENCE.md#transfer-frequency) · [marrow-clones](EVIDENCE.md#marrow-clones) · [cart-b-loss](EVIDENCE.md#cart-b-loss) · [xla-response](EVIDENCE.md#xla-response)
+Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P04-H1](EVIDENCE.md#p04-h1) · [P05-H1](EVIDENCE.md#p05-h1) · [P06-H2](EVIDENCE.md#p06-h2) · [P06-C2](EVIDENCE.md#p06-c2) · [turnover-mean](EVIDENCE.md#turnover-mean) · [turnover-half](EVIDENCE.md#turnover-half) · [monocyte-return](EVIDENCE.md#monocyte-return) · [cold-sites](EVIDENCE.md#cold-sites) · [lad-count](EVIDENCE.md#lad-count) · [node-overlap](EVIDENCE.md#node-overlap) · [complex-blood](EVIDENCE.md#complex-blood) · [complex-spleen](EVIDENCE.md#complex-spleen) · [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted) · [silcaat-cd4](EVIDENCE.md#silcaat-cd4) · [esprit-cd4](EVIDENCE.md#esprit-cd4) · [community-serum](EVIDENCE.md#community-serum) · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [icu-output](EVIDENCE.md#icu-output) · [icu-secondary](EVIDENCE.md#icu-secondary) · [resection-tnf](EVIDENCE.md#resection-tnf) · [resection-uptake](EVIDENCE.md#resection-uptake) · [resection-il6](EVIDENCE.md#resection-il6) · [urate-protein](EVIDENCE.md#urate-protein) · [urate-history](EVIDENCE.md#urate-history) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [lad2-kinetics](EVIDENCE.md#lad2-kinetics) · [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) · [informs-count](EVIDENCE.md#informs-count) · [fingolimod-return](EVIDENCE.md#fingolimod-return) · [exercise-lymphocytes](EVIDENCE.md#exercise-lymphocytes) · [exercise-monocytes](EVIDENCE.md#exercise-monocytes) · [skin-remains](EVIDENCE.md#skin-remains) · [skin-origin](EVIDENCE.md#skin-origin) · [gluten-il2](EVIDENCE.md#gluten-il2) · [gluten-tetramer](EVIDENCE.md#gluten-tetramer) · [mhc-transplant](EVIDENCE.md#mhc-transplant) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [hiv-node-change](EVIDENCE.md#hiv-node-change) · [tcr-expansion](EVIDENCE.md#tcr-expansion) · [tcr-specificity](EVIDENCE.md#tcr-specificity) · [tcr-contraction](EVIDENCE.md#tcr-contraction) · [vz-diversity](EVIDENCE.md#vz-diversity) · [switch-transcripts](EVIDENCE.md#switch-transcripts) · [neonate-thymus-count](EVIDENCE.md#neonate-thymus-count) · [thymus-late](EVIDENCE.md#thymus-late) · [tcell-memory-share](EVIDENCE.md#tcell-memory-share) · [hiv-node-vaccines](EVIDENCE.md#hiv-node-vaccines) · [dialysis-complex](EVIDENCE.md#dialysis-complex) · [dialysis-capacity](EVIDENCE.md#dialysis-capacity) · [transfer-frequency](EVIDENCE.md#transfer-frequency) · [marrow-clones](EVIDENCE.md#marrow-clones) · [cart-b-loss](EVIDENCE.md#cart-b-loss) · [xla-response](EVIDENCE.md#xla-response) · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [trialnet-b-count](EVIDENCE.md#trialnet-b-count)
 
 <a id="da.person-with-event"></a>
 ### Person with at least one event
@@ -4932,6 +5185,21 @@ Also indexed under · Episode; participant; person-years
 Source wording · COSTOP: rates per 100 person-years at risk \[C2-O2\]
 
 Prior inventory · C2-O1, C2-O2, C2-O5
+
+<a id="event.pertussis"></a>
+### Pertussis
+
+*Organism or syndrome · Atlas draft* · `event.pertussis`
+
+Respiratory disease associated with Bordetella pertussis. Clinical reports here use laboratory testing in a defined case population.
+
+**Distinguish** — A response to a vaccine component is a laboratory measurement. Test-negative controls and community controls may have different care-seeking patterns.
+
+Also indexed under · whooping cough · Bordetella pertussis
+
+Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+
+Evidence · [pertussis-clinical](EVIDENCE.md#pertussis-clinical)
 
 <a id="cell.phagocyte"></a>
 ### Phagocyte
@@ -5028,9 +5296,9 @@ An activated antibody-secreting B-lineage cell that can appear transiently in bl
 
 Also indexed under · Circulating plasmablast
 
-Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
+Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory) · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-Evidence · [node-overlap](EVIDENCE.md#node-overlap) · [cvid-blasts](EVIDENCE.md#cvid-blasts) · [marrow-clones](EVIDENCE.md#marrow-clones)
+Evidence · [node-overlap](EVIDENCE.md#node-overlap) · [cvid-blasts](EVIDENCE.md#cvid-blasts) · [marrow-clones](EVIDENCE.md#marrow-clones) · [hct-recall-cells](EVIDENCE.md#hct-recall-cells) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus)
 
 <a id="cell.pdc"></a>
 ### Plasmacytoid dendritic cell
@@ -5052,7 +5320,9 @@ A genus of protozoan parasites, carried by mosquitoes, that infect human red blo
 
 **Distinguish** — Clinical malaria (fever plus parasitaemia); Malaria
 
-Evidence · [costop-malaria](EVIDENCE.md#costop-malaria)
+Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
+
+Evidence · [costop-malaria](EVIDENCE.md#costop-malaria) · [rtss-clinical](EVIDENCE.md#rtss-clinical) · [rtss-severe](EVIDENCE.md#rtss-severe) · [junju-mbc](EVIDENCE.md#junju-mbc) · [junju-serum](EVIDENCE.md#junju-serum) · [junju-mbc-event](EVIDENCE.md#junju-mbc-event) · [junju-ab-event](EVIDENCE.md#junju-ab-event)
 
 Prior inventory · C2-O1, C2-O2, C2-O4, C2-O5
 
@@ -5067,9 +5337,9 @@ A pneumococcal vaccine in which capsular polysaccharides are linked to a carrier
 
 Broader concept · [Pneumococcal vaccine](#pt.pneumococcal-vaccine)
 
-Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-Evidence · [capita-opsonic](EVIDENCE.md#capita-opsonic) · [capita-pneumonia](EVIDENCE.md#capita-pneumonia) · [capita-invasive](EVIDENCE.md#capita-invasive) · [capita-all](EVIDENCE.md#capita-all)
+Evidence · [capita-opsonic](EVIDENCE.md#capita-opsonic) · [capita-pneumonia](EVIDENCE.md#capita-pneumonia) · [capita-invasive](EVIDENCE.md#capita-invasive) · [capita-all](EVIDENCE.md#capita-all) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus)
 
 Prior inventory · P05-H4
 
@@ -5084,9 +5354,9 @@ Disease attributed to Streptococcus pneumoniae. Studies can define endpoints by 
 
 Also indexed under · pneumococcus · Streptococcus pneumoniae · invasive pneumococcal disease
 
-Questions · [Prevention at different ages](ATLAS.md#spleen-prevention) · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+Questions · [Prevention at different ages](ATLAS.md#spleen-prevention) · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-Evidence · [props-early](EVIDENCE.md#props-early) · [props-later](EVIDENCE.md#props-later) · [pneumo-binding](EVIDENCE.md#pneumo-binding) · [pneumo-functional](EVIDENCE.md#pneumo-functional) · [capita-opsonic](EVIDENCE.md#capita-opsonic) · [capita-pneumonia](EVIDENCE.md#capita-pneumonia) · [capita-invasive](EVIDENCE.md#capita-invasive)
+Evidence · [props-early](EVIDENCE.md#props-early) · [props-later](EVIDENCE.md#props-later) · [pneumo-binding](EVIDENCE.md#pneumo-binding) · [pneumo-functional](EVIDENCE.md#pneumo-functional) · [capita-opsonic](EVIDENCE.md#capita-opsonic) · [capita-pneumonia](EVIDENCE.md#capita-pneumonia) · [capita-invasive](EVIDENCE.md#capita-invasive) · [hct-ipd](EVIDENCE.md#hct-ipd) · [sickle-ipd](EVIDENCE.md#sickle-ipd)
 
 <a id="pt.pneumococcal-polysaccharide-vaccine"></a>
 ### Pneumococcal polysaccharide vaccine
@@ -5110,7 +5380,7 @@ Prior inventory · P05-H5
 
 A vaccine against capsular types of Streptococcus pneumoniae, of either the conjugate or the plain polysaccharide kind.
 
-Evidence · [pneumo-binding](EVIDENCE.md#pneumo-binding) · [pneumo-functional](EVIDENCE.md#pneumo-functional) · [siga-igg2](EVIDENCE.md#siga-igg2) · [siga-history-other](EVIDENCE.md#siga-history-other)
+Evidence · [pneumo-binding](EVIDENCE.md#pneumo-binding) · [pneumo-functional](EVIDENCE.md#pneumo-functional) · [siga-igg2](EVIDENCE.md#siga-igg2) · [siga-history-other](EVIDENCE.md#siga-history-other) · [hct-ipd](EVIDENCE.md#hct-ipd)
 
 Prior inventory · P05-P13
 
@@ -5181,6 +5451,10 @@ Pain that persists or appears in the area of a herpes zoster rash long after the
 
 Source wording · ZOE-HSCT: registry: a count of participants, with no criterion given there \[P04-P4\] \| ZOE-HSCT: Curran 2022: clinically significant pain persisting beyond 3 months, a Kaplan-Meier estimate \[P04-P5\] \| V212-001: pain score 3 or greater persisting or appearing 90 days or more after rash onset \[P04-P9\]
 
+Questions · [Recall in older adults](ATLAS.md#zoster-age)
+
+Evidence · [sps-neuralgia](EVIDENCE.md#sps-neuralgia)
+
 Prior inventory · P04-P4, P04-P5, P04-P9
 
 <a id="fn.cross-present"></a>
@@ -5197,6 +5471,21 @@ Broader concept · [F05](ATLAS.md#f05)
 Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing)
 
 Evidence · [cross-skin](EVIDENCE.md#cross-skin) · [melanoma-recall](EVIDENCE.md#melanoma-recall)
+
+<a id="fn.memory-breadth"></a>
+### Preserve the breadth of prior recognition
+
+*Function · Atlas draft* · `fn.memory-breadth`
+
+Retain detectable recognition of a range of previously encountered antigens across time.
+
+**Distinguish** — The number of recognized test targets is assay-dependent and does not directly count protected diseases.
+
+Broader concept · [F10](ATLAS.md#f10)
+
+Questions · [Breadth of memory after measles](ATLAS.md#post-measles) · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
+
+Evidence · [mmr-breadth](EVIDENCE.md#mmr-breadth) · [measles-breadth](EVIDENCE.md#measles-breadth) · [measles-total](EVIDENCE.md#measles-total) · [measles-bcells](EVIDENCE.md#measles-bcells) · [junju-mbc](EVIDENCE.md#junju-mbc) · [junju-serum](EVIDENCE.md#junju-serum) · [junju-mbc-event](EVIDENCE.md#junju-mbc-event) · [junju-ab-event](EVIDENCE.md#junju-ab-event)
 
 <a id="ev.presumptive-tb"></a>
 ### Presumptive tuberculosis
@@ -5462,6 +5751,36 @@ Broader concept · [F10](ATLAS.md#f10)
 Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall after transplantation](ATLAS.md#zoster-recall)
 
 Evidence · [ra-tetanus](EVIDENCE.md#ra-tetanus)
+
+<a id="fn.recall-t"></a>
+### Recall a T-cell response
+
+*Function · Atlas draft* · `fn.recall-t`
+
+Mobilize previously primed T cells on encountering a familiar antigen again.
+
+**Distinguish** — Cells in blood may incompletely represent local tissue populations. Symptoms and infection require clinical assessment.
+
+Broader concept · [F10](ATLAS.md#f10)
+
+Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) · [Recall in older adults](ATLAS.md#zoster-age) · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
+
+Evidence · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [sps-recall](EVIDENCE.md#sps-recall) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [flu-watch-serology](EVIDENCE.md#flu-watch-serology) · [flu-watch-illness](EVIDENCE.md#flu-watch-illness)
+
+<a id="fn.recall-b"></a>
+### Recall an antibody response
+
+*Function · Atlas draft* · `fn.recall-b`
+
+Generate a subsequent antibody response after prior priming, often measured after repeat vaccination.
+
+**Distinguish** — Recall takes time. Pre-existing activity at the moment of exposure is a separate property.
+
+Broader concept · [F10](ATLAS.md#f10)
+
+Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades) · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall) · [Recall during B-cell recovery](ATLAS.md#recovered-recall) · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
+
+Evidence · [alaska-35-boost](EVIDENCE.md#alaska-35-boost) · [alaska-41-boost](EVIDENCE.md#alaska-41-boost) · [menc-child](EVIDENCE.md#menc-child) · [menc-adolescent](EVIDENCE.md#menc-adolescent) · [trialnet-recall](EVIDENCE.md#trialnet-recall) · [trialnet-b-count](EVIDENCE.md#trialnet-b-count) · [hct-recall-cells](EVIDENCE.md#hct-recall-cells) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus)
 
 <a id="read.repertoire"></a>
 ### Receptor repertoire breadth
@@ -5807,9 +6126,9 @@ Air passages in which secretions, transport, local testing and respiratory sympt
 
 Also indexed under · Airways · Nasal · Respiratory secretions
 
-Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [Variation within IgA deficiency](ATLAS.md#selective-iga) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
-Evidence · [airway-transport](EVIDENCE.md#airway-transport) · [airway-flare](EVIDENCE.md#airway-flare) · [airway-swabs](EVIDENCE.md#airway-swabs) · [cvid-diary](EVIDENCE.md#cvid-diary) · [pad-swabs](EVIDENCE.md#pad-swabs) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms) · [cilia-function](EVIDENCE.md#cilia-function) · [cilia-exacerbations](EVIDENCE.md#cilia-exacerbations) · [community-iga](EVIDENCE.md#community-iga) · [community-followup](EVIDENCE.md#community-followup) · [lad-india-chest](EVIDENCE.md#lad-india-chest) · [informs-respiratory](EVIDENCE.md#informs-respiratory) · [cd40-history](EVIDENCE.md#cd40-history) · [cgd-sites](EVIDENCE.md#cgd-sites) · [adcc-household-symptoms](EVIDENCE.md#adcc-household-symptoms) · [matisse-severe-90](EVIDENCE.md#matisse-severe-90) · [matisse-severe-180](EVIDENCE.md#matisse-severe-180) · [matisse-primary](EVIDENCE.md#matisse-primary) · [matisse-primary-severe](EVIDENCE.md#matisse-primary-severe) · [mali-flu](EVIDENCE.md#mali-flu) · [mali-syndrome](EVIDENCE.md#mali-syndrome) · [nepal-flu](EVIDENCE.md#nepal-flu) · [sa-infant](EVIDENCE.md#sa-infant) · [sa-mothers-hiv](EVIDENCE.md#sa-mothers-hiv) · [cvid-viral](EVIDENCE.md#cvid-viral) · [cvid-bacteria](EVIDENCE.md#cvid-bacteria) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [dhaka-infant](EVIDENCE.md#dhaka-infant) · [dhaka-feeding](EVIDENCE.md#dhaka-feeding) · [siga-nasal](EVIDENCE.md#siga-nasal) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [siga-registry](EVIDENCE.md#siga-registry)
+Evidence · [airway-transport](EVIDENCE.md#airway-transport) · [airway-flare](EVIDENCE.md#airway-flare) · [airway-swabs](EVIDENCE.md#airway-swabs) · [cvid-diary](EVIDENCE.md#cvid-diary) · [pad-swabs](EVIDENCE.md#pad-swabs) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms) · [cilia-function](EVIDENCE.md#cilia-function) · [cilia-exacerbations](EVIDENCE.md#cilia-exacerbations) · [community-iga](EVIDENCE.md#community-iga) · [community-followup](EVIDENCE.md#community-followup) · [lad-india-chest](EVIDENCE.md#lad-india-chest) · [informs-respiratory](EVIDENCE.md#informs-respiratory) · [cd40-history](EVIDENCE.md#cd40-history) · [cgd-sites](EVIDENCE.md#cgd-sites) · [adcc-household-symptoms](EVIDENCE.md#adcc-household-symptoms) · [matisse-severe-90](EVIDENCE.md#matisse-severe-90) · [matisse-severe-180](EVIDENCE.md#matisse-severe-180) · [matisse-primary](EVIDENCE.md#matisse-primary) · [matisse-primary-severe](EVIDENCE.md#matisse-primary-severe) · [mali-flu](EVIDENCE.md#mali-flu) · [mali-syndrome](EVIDENCE.md#mali-syndrome) · [nepal-flu](EVIDENCE.md#nepal-flu) · [sa-infant](EVIDENCE.md#sa-infant) · [sa-mothers-hiv](EVIDENCE.md#sa-mothers-hiv) · [cvid-viral](EVIDENCE.md#cvid-viral) · [cvid-bacteria](EVIDENCE.md#cvid-bacteria) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [dhaka-infant](EVIDENCE.md#dhaka-infant) · [dhaka-feeding](EVIDENCE.md#dhaka-feeding) · [siga-nasal](EVIDENCE.md#siga-nasal) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [siga-registry](EVIDENCE.md#siga-registry) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal) · [pertussis-clinical](EVIDENCE.md#pertussis-clinical) · [flu-watch-illness](EVIDENCE.md#flu-watch-illness) · [bcg-respiratory](EVIDENCE.md#bcg-respiratory) · [prime-covid](EVIDENCE.md#prime-covid) · [prime-admit](EVIDENCE.md#prime-admit)
 
 <a id="ev.respiratory-virus-detection"></a>
 ### Respiratory virus detection during symptoms
@@ -5872,6 +6191,23 @@ Change gene expression and cell state in cells that receive a type I interferon 
 Broader concept · [F04](ATLAS.md#f04)
 
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
+
+<a id="fn.innate-recall"></a>
+### Retain a change in innate responsiveness
+
+*Function · Atlas draft* · `fn.innate-recall`
+
+Show an altered response to a later, sometimes unrelated stimulus after an earlier immune exposure. Studies use cellular, transcriptional or functional measurements to investigate this phenomenon.
+
+**Distinguish** — Changes in circulating cell mixtures and concurrent adaptive responses can produce similar findings. Clinical benefit requires an outcome comparison.
+
+Also indexed under · trained immunity · innate immune memory
+
+Broader concept · [F10](ATLAS.md#f10)
+
+Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
+
+Evidence · [activate-immune](EVIDENCE.md#activate-immune) · [activate-first](EVIDENCE.md#activate-first) · [activate-return](EVIDENCE.md#activate-return) · [bcg-responses](EVIDENCE.md#bcg-responses) · [bcg-respiratory](EVIDENCE.md#bcg-respiratory)
 
 <a id="fn.retain-and-organize-cells-at-a-site"></a>
 ### Retain and organize cells at a site
@@ -6000,9 +6336,24 @@ An antibody targeting CD20 that reduces many B-cell populations. Studies have ex
 
 Also indexed under · RTX · anti-CD20
 
-Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses)
+Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
 
-Evidence · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [ra-capsule](EVIDENCE.md#ra-capsule) · [ra-new](EVIDENCE.md#ra-new) · [ra-air](EVIDENCE.md#ra-air) · [rheum-igg](EVIDENCE.md#rheum-igg) · [rheum-challenge](EVIDENCE.md#rheum-challenge)
+Evidence · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [ra-capsule](EVIDENCE.md#ra-capsule) · [ra-new](EVIDENCE.md#ra-new) · [ra-air](EVIDENCE.md#ra-air) · [rheum-igg](EVIDENCE.md#rheum-igg) · [rheum-challenge](EVIDENCE.md#rheum-challenge) · [trialnet-existing](EVIDENCE.md#trialnet-existing) · [trialnet-recall](EVIDENCE.md#trialnet-recall) · [trialnet-b-count](EVIDENCE.md#trialnet-b-count)
+
+<a id="pt.rtss"></a>
+### RTS,S malaria vaccination
+
+*Perturbation · Atlas draft* · `pt.rtss`
+
+A preventive immunization studied in children for its effects on malaria illness, antibody and T-cell responses.
+
+**Distinguish** — A trial of an initial series and a later booster must preserve the assigned comparison and time since vaccination.
+
+Also indexed under · RTS,S/AS01 · RTS,S/AS01E
+
+Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial)
+
+Evidence · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [rtss-clinical](EVIDENCE.md#rtss-clinical) · [rtss-severe](EVIDENCE.md#rtss-severe)
 
 <a id="site.saliva"></a>
 ### Saliva
@@ -6086,7 +6437,7 @@ Also indexed under · nosocomial infection · hospital-acquired infection
 
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
-Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [icu-output](EVIDENCE.md#icu-output) · [icu-secondary](EVIDENCE.md#icu-secondary) · [grid-acquisition](EVIDENCE.md#grid-acquisition)
+Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [icu-output](EVIDENCE.md#icu-output) · [icu-secondary](EVIDENCE.md#icu-secondary) · [grid-acquisition](EVIDENCE.md#grid-acquisition) · [measles-later](EVIDENCE.md#measles-later) · [measles-admission](EVIDENCE.md#measles-admission) · [measles-berlin](EVIDENCE.md#measles-berlin)
 
 <a id="fn.select-thymus"></a>
 ### Select developing T cells
@@ -6144,7 +6495,7 @@ A severe systemic illness caused by infection, or organisms in the blood with il
 
 Questions · [Splenic filtration](ATLAS.md#splenic-filter)
 
-Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [gm-expression](EVIDENCE.md#gm-expression) · [gm-ventilation](EVIDENCE.md#gm-ventilation) · [grid-acquisition](EVIDENCE.md#grid-acquisition) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive)
+Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [gm-expression](EVIDENCE.md#gm-expression) · [gm-ventilation](EVIDENCE.md#gm-ventilation) · [grid-acquisition](EVIDENCE.md#grid-acquisition) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [sickle-ipd](EVIDENCE.md#sickle-ipd)
 
 Prior inventory · P01-P5, P04-P8, P05-P1, P05-P13, P05-P16
 
@@ -6195,7 +6546,24 @@ A change between two visits that meets a specified antibody criterion, such as c
 
 Also indexed under · seroresponse
 
-Evidence · [sa-titers](EVIDENCE.md#sa-titers)
+Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
+
+Evidence · [sa-titers](EVIDENCE.md#sa-titers) · [flu-watch-serology](EVIDENCE.md#flu-watch-serology)
+
+<a id="read.sba"></a>
+### Serum bactericidal activity
+
+*Host measurement · Atlas draft* · `read.sba`
+
+The measured ability of serum antibodies with complement to support bacterial killing in a defined assay.
+
+**Distinguish** — Titers depend on assay conditions and complement source. A laboratory threshold is distinct from a count of disease events.
+
+Also indexed under · SBA · serum bactericidal antibody
+
+Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
+
+Evidence · [menc-child](EVIDENCE.md#menc-child) · [menc-adolescent](EVIDENCE.md#menc-adolescent) · [menc-recall](EVIDENCE.md#menc-recall)
 
 <a id="hm.serum-immunoglobulin-concentration"></a>
 ### Serum immunoglobulin concentration
@@ -6287,6 +6655,8 @@ Source wording · COSTOP: P. falciparum parasitaemia, no other obvious cause, an
 
 Broader concept · [Malaria](#ev.malaria)
 
+Evidence · [rtss-severe](EVIDENCE.md#rtss-severe)
+
 Prior inventory · C2-O1
 
 <a id="v2.presentation"></a>
@@ -6315,7 +6685,7 @@ Also indexed under · sickle cell anaemia · HbSS · SCA
 
 Questions · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
-Evidence · [baby-imaging](EVIDENCE.md#baby-imaging) · [baby-filtration](EVIDENCE.md#baby-filtration) · [baby-change](EVIDENCE.md#baby-change) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [props-early](EVIDENCE.md#props-early) · [props-later](EVIDENCE.md#props-later)
+Evidence · [baby-imaging](EVIDENCE.md#baby-imaging) · [baby-filtration](EVIDENCE.md#baby-filtration) · [baby-change](EVIDENCE.md#baby-change) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [props-early](EVIDENCE.md#props-early) · [props-later](EVIDENCE.md#props-later) · [sickle-ipd](EVIDENCE.md#sickle-ipd)
 
 <a id="hm.single-cell-rna-expression"></a>
 ### Single-cell RNA expression
@@ -6547,9 +6917,9 @@ Also indexed under · Allo-HCT · Allogeneic stem cell transplant
 
 Broader concept · [State after haematopoietic stem cell transplantation](#is.after-hsct)
 
-Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
+Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery) · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-Evidence · [nk-lysis](EVIDENCE.md#nk-lysis) · [nk-release](EVIDENCE.md#nk-release) · [nk-cytokine](EVIDENCE.md#nk-cytokine) · [graft-infection](EVIDENCE.md#graft-infection) · [scid-rebuild](EVIDENCE.md#scid-rebuild) · [scid-survival](EVIDENCE.md#scid-survival) · [scid-diversity](EVIDENCE.md#scid-diversity) · [skin-origin](EVIDENCE.md#skin-origin) · [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing)
+Evidence · [nk-lysis](EVIDENCE.md#nk-lysis) · [nk-release](EVIDENCE.md#nk-release) · [nk-cytokine](EVIDENCE.md#nk-cytokine) · [graft-infection](EVIDENCE.md#graft-infection) · [scid-rebuild](EVIDENCE.md#scid-rebuild) · [scid-survival](EVIDENCE.md#scid-survival) · [scid-diversity](EVIDENCE.md#scid-diversity) · [skin-origin](EVIDENCE.md#skin-origin) · [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [hct-recall-cells](EVIDENCE.md#hct-recall-cells) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus) · [hct-ipd](EVIDENCE.md#hct-ipd) · [sickle-ipd](EVIDENCE.md#sickle-ipd)
 
 Prior inventory · C1-O1, C1-O2, P04-P11
 
@@ -6609,9 +6979,9 @@ The amount of a mediator released by sampled cells in response to a defined sign
 
 Also indexed under · functional stimulation
 
-Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
-Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [icu-output](EVIDENCE.md#icu-output) · [resection-tnf](EVIDENCE.md#resection-tnf) · [resection-il6](EVIDENCE.md#resection-il6) · [urate-protein](EVIDENCE.md#urate-protein)
+Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [icu-output](EVIDENCE.md#icu-output) · [resection-tnf](EVIDENCE.md#resection-tnf) · [resection-il6](EVIDENCE.md#resection-il6) · [urate-protein](EVIDENCE.md#urate-protein) · [activate-immune](EVIDENCE.md#activate-immune) · [bcg-responses](EVIDENCE.md#bcg-responses)
 
 <a id="ev.subclinical-reactivation"></a>
 ### Subclinical reactivation (detection only)
@@ -6712,9 +7082,9 @@ A lymphocyte whose receptor recognizes a particular molecular signal. T-cell sub
 
 Also indexed under · T lymphocyte
 
-Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
+Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
-Evidence · [gut-activation](EVIDENCE.md#gut-activation) · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [trec-screen](EVIDENCE.md#trec-screen) · [exercise-lymphocytes](EVIDENCE.md#exercise-lymphocytes) · [langerhans-recall](EVIDENCE.md#langerhans-recall) · [melanoma-pair](EVIDENCE.md#melanoma-pair)
+Evidence · [gut-activation](EVIDENCE.md#gut-activation) · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [trec-screen](EVIDENCE.md#trec-screen) · [exercise-lymphocytes](EVIDENCE.md#exercise-lymphocytes) · [langerhans-recall](EVIDENCE.md#langerhans-recall) · [melanoma-pair](EVIDENCE.md#melanoma-pair) · [sps-course](EVIDENCE.md#sps-course) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [flu-watch-serology](EVIDENCE.md#flu-watch-serology) · [flu-watch-illness](EVIDENCE.md#flu-watch-illness)
 
 <a id="hm.t-cell-activation-marker"></a>
 ### T-cell activation marker expression
@@ -6891,9 +7261,9 @@ A memory T cell maintained at a tissue site with limited recirculation. Persiste
 
 Also indexed under · TRM · resident memory
 
-Questions · [Persistence in skin](ATLAS.md#resident-cells)
+Questions · [Persistence in skin](ATLAS.md#resident-cells) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
-Evidence · [skin-remains](EVIDENCE.md#skin-remains) · [skin-origin](EVIDENCE.md#skin-origin)
+Evidence · [skin-remains](EVIDENCE.md#skin-remains) · [skin-origin](EVIDENCE.md#skin-origin) · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal)
 
 <a id="state.traps"></a>
 ### TNF receptor-associated periodic syndrome
@@ -6909,6 +7279,21 @@ Also indexed under · TRAPS · TNFRSF1A
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
 Evidence · [traps-control](EVIDENCE.md#traps-control) · [traps-infections](EVIDENCE.md#traps-infections)
+
+<a id="site.tonsil"></a>
+### Tonsil
+
+*Tissue or compartment · Atlas draft* · `site.tonsil`
+
+Organized lymphoid tissue at the entrance to the upper aerodigestive tract. Removed tissue can be compared with blood from the same person.
+
+**Distinguish** — The reason for surgery can influence the composition of the tissue. A tonsil is distinct from the nearby nasal surface.
+
+Also indexed under · tonsillar tissue
+
+Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+
+Evidence · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal)
 
 <a id="pt.topical-corticosteroid"></a>
 ### Topical corticosteroid
@@ -6965,6 +7350,21 @@ An analysis set of all participants who received at least one dose of the assign
 Source wording · ZOE-HSCT: everyone vaccinated: received at least the first dose \[P04-P3\]
 
 Prior inventory · P04-P3, P04-P8, P04-H3
+
+<a id="pt.toxoid"></a>
+### Toxoid immunization
+
+*Perturbation · Atlas draft* · `pt.toxoid`
+
+Exposure to an inactivated toxin antigen in a vaccine, often used to assess recall in previously immunized people.
+
+**Distinguish** — A rise depends on prior priming and baseline titer. Thresholds and fold-change criteria vary across trials.
+
+Also indexed under · tetanus toxoid · diphtheria toxoid · Td immunization
+
+Questions · [Recall during B-cell recovery](ATLAS.md#recovered-recall) · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
+
+Evidence · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [abatacept-toxoid](EVIDENCE.md#abatacept-toxoid) · [abatacept-threshold](EVIDENCE.md#abatacept-threshold) · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [myeloma-cohort-response](EVIDENCE.md#myeloma-cohort-response) · [trialnet-existing](EVIDENCE.md#trialnet-existing) · [trialnet-recall](EVIDENCE.md#trialnet-recall) · [trialnet-b-count](EVIDENCE.md#trialnet-b-count) · [hct-recall-cells](EVIDENCE.md#hct-recall-cells) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum)
 
 <a id="pt.tralokinumab"></a>
 ### Tralokinumab (anti-IL-13)
@@ -7161,7 +7561,22 @@ Also indexed under · TNF · TNF-α · TNF-alpha
 
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
 
-Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [icu-output](EVIDENCE.md#icu-output) · [resection-tnf](EVIDENCE.md#resection-tnf) · [urate-protein](EVIDENCE.md#urate-protein) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal)
+Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [icu-output](EVIDENCE.md#icu-output) · [resection-tnf](EVIDENCE.md#resection-tnf) · [urate-protein](EVIDENCE.md#urate-protein) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [activate-immune](EVIDENCE.md#activate-immune)
+
+<a id="state.t1d"></a>
+### Type 1 diabetes
+
+*Immune state · Atlas draft* · `state.t1d`
+
+A form of diabetes in which loss of insulin-producing beta cells is often associated with islet autoimmunity.
+
+**Distinguish** — Islet autoantibodies, glucose intolerance, clinical diagnosis and residual insulin production describe different stages or outcomes.
+
+Also indexed under · T1D · autoimmune diabetes
+
+Questions · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
+
+Evidence · [trialnet-existing](EVIDENCE.md#trialnet-existing) · [trialnet-recall](EVIDENCE.md#trialnet-recall) · [trialnet-b-count](EVIDENCE.md#trialnet-b-count)
 
 <a id="is.ulcerative-colitis"></a>
 ### Ulcerative colitis
@@ -7325,9 +7740,9 @@ The herpesvirus that causes varicella on first infection, stays latent in nerve 
 
 Also indexed under · VZV · Varicella zoster virus
 
-Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
+Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Recall in older adults](ATLAS.md#zoster-age)
 
-Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [vz-diversity](EVIDENCE.md#vz-diversity) · [marrow-varicella](EVIDENCE.md#marrow-varicella)
+Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [vz-diversity](EVIDENCE.md#vz-diversity) · [marrow-varicella](EVIDENCE.md#marrow-varicella) · [sps-recall](EVIDENCE.md#sps-recall) · [sps-zoster](EVIDENCE.md#sps-zoster) · [sps-neuralgia](EVIDENCE.md#sps-neuralgia) · [sps-course](EVIDENCE.md#sps-course)
 
 Prior inventory · P04-P1, P04-P2, P04-P3, P04-P4, P04-P5, P04-P6, P04-P7, P04-P8, P04-P9, P04-P10, P04-P11, P04-C1, P04-C2, P04-C3, P04-H1, P04-H2, P04-H3, P04-H4, P04-H5, P04-H6, P04-H7, P04-H8, P04-H9, P04-H10, P04-H11
 
@@ -7463,5 +7878,7 @@ Pain during an episode of herpes zoster, scored for intensity or duration by the
 **Distinguish** — Postherpetic neuralgia
 
 Source wording · ZOE-HSCT: duration of severe "worst" pain: Zoster Brief Pain Inventory score 3 or greater \[P04-P4\]
+
+Evidence · [sps-course](EVIDENCE.md#sps-course)
 
 Prior inventory · P04-P4, P04-P5

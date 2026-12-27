@@ -68,6 +68,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Antibody persistence and immunological memory at age 4 years after meningococcal group C conjugate vaccination in children in the United kingdom.",
+    "author": "Borrow",
+    "year": "2002",
+    "journal": "J Infect Dis",
+    "doi": "10.1086/344324",
+    "pmc": "",
+    "id": "12402208",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12402208/",
+    "access": "Abstract"
+  },
+  {
     "title": "Immune complex processing in patients with systemic lupus erythematosus. In vivo imaging and clearance studies.",
     "author": "Davies",
     "year": "1992",
@@ -120,6 +131,17 @@
     "pmc": "PMC1797975",
     "id": "15919679",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15919679/",
+    "access": "Abstract"
+  },
+  {
+    "title": "A vaccine to prevent herpes zoster and postherpetic neuralgia in older adults.",
+    "author": "Oxman",
+    "year": "2005",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa051016",
+    "pmc": "",
+    "id": "15930418",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15930418/",
     "access": "Abstract"
   },
   {
@@ -203,6 +225,28 @@
     "access": "Abstract"
   },
   {
+    "title": "Serogroup C meningococcal glycoconjugate vaccine in adolescents: persistence of bactericidal antibodies and kinetics of the immune response to a booster vaccine more than 3 years after immunization.",
+    "author": "Snape",
+    "year": "2006",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1086/508776",
+    "pmc": "",
+    "id": "17083009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17083009/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Clinical and immunologic risk factors for meningococcal C conjugate vaccine failure in the United Kingdom.",
+    "author": "Auckland",
+    "year": "2006",
+    "journal": "J Infect Dis",
+    "doi": "10.1086/509619",
+    "pmc": "",
+    "id": "17109348",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17109348/",
+    "access": "Abstract"
+  },
+  {
     "title": "Monocytes from familial cold autoinflammatory syndrome patients are activated by mild hypothermia.",
     "author": "Rosengren",
     "year": "2007",
@@ -234,6 +278,17 @@
     "id": "17425783",
     "url": "https://pubmed.ncbi.nlm.nih.gov/17425783/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Varicella-zoster virus-specific immune responses in elderly recipients of a herpes zoster vaccine.",
+    "author": "Levin",
+    "year": "2008",
+    "journal": "J Infect Dis",
+    "doi": "10.1086/528696",
+    "pmc": "PMC4014857",
+    "id": "18419349",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18419349/",
+    "access": "Abstract"
   },
   {
     "title": "A controlled trial of interferon gamma to prevent infection in chronic granulomatous disease.",
@@ -292,6 +347,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Hepatitis B vaccination and risk of hepatitis B infection in HIV-infected individuals.",
+    "author": "Landrum",
+    "year": "2010",
+    "journal": "AIDS",
+    "doi": "10.1097/qad.0b013e32832cd99e",
+    "pmc": "PMC2831117",
+    "id": "19487908",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19487908/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Use of canakinumab in the cryopyrin-associated periodic syndrome.",
     "author": "Lachmann",
     "year": "2009",
@@ -311,6 +377,17 @@
     "pmc": "",
     "id": "19590022",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19590022/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Varicella-zoster virus-specific immune responses to herpes zoster in elderly participants in a trial of a clinically effective zoster vaccine.",
+    "author": "Weinberg",
+    "year": "2009",
+    "journal": "J Infect Dis",
+    "doi": "10.1086/605611",
+    "pmc": "PMC4014851",
+    "id": "19712037",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19712037/",
     "access": "Abstract"
   },
   {
@@ -502,6 +579,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Effect of rituximab on human in vivo antibody immune responses.",
+    "author": "Pescovitz",
+    "year": "2011",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2011.08.008",
+    "pmc": "PMC3659395",
+    "id": "21908031",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21908031/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Skin effector memory T cells do not recirculate and provide immune protection in alemtuzumab-treated CTCL patients.",
     "author": "Clark",
     "year": "2012",
@@ -510,6 +598,17 @@
     "pmc": "PMC3373186",
     "id": "22261031",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22261031/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Preexisting influenza-specific CD4+ T cells correlate with disease protection against influenza challenge in humans.",
+    "author": "Wilkinson",
+    "year": "2012",
+    "journal": "Nat Med",
+    "doi": "10.1038/nm.2612",
+    "pmc": "",
+    "id": "22286307",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22286307/",
     "access": "Abstract"
   },
   {
@@ -598,6 +697,17 @@
     "pmc": "PMC3695359",
     "id": "23610374",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23610374/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Comparative effectiveness of acellular versus whole-cell pertussis vaccines in teenagers.",
+    "author": "Klein",
+    "year": "2013",
+    "journal": "Pediatrics",
+    "doi": "10.1542/peds.2012-3836",
+    "pmc": "",
+    "id": "23690518",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23690518/",
     "access": "Abstract"
   },
   {
@@ -777,6 +887,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Natural T Cell-mediated Protection against Seasonal and Pandemic Influenza. Results of the Flu Watch Cohort Study.",
+    "author": "Hayward",
+    "year": "2015",
+    "journal": "Am J Respir Crit Care Med",
+    "doi": "10.1164/rccm.201411-1988oc",
+    "pmc": "PMC4476562",
+    "id": "25844934",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25844934/",
+    "access": "Abstract"
+  },
+  {
     "title": "Reduced Responsiveness of Blood Leukocytes to Lipopolysaccharide Does not Predict Nosocomial Infections in Critically Ill Patients.",
     "author": "van Vught",
     "year": "2015",
@@ -786,6 +907,19 @@
     "id": "25895151",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25895151/",
     "access": "Abstract"
+  },
+  {
+    "title": "Efficacy and safety of RTS,S/AS01 malaria vaccine with or without a booster dose in infants and children in Africa: final results of a phase 3, individually randomised, controlled trial.",
+    "author": "RTS,S",
+    "year": "2015",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(15)60721-8",
+    "pmc": "PMC5626001",
+    "id": "25913272",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25913272/",
+    "access": "Article and tables",
+    "notice": "The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/26169866/"
   },
   {
     "title": "An analysis of functional activity via the three complement pathways during hemodialysis sessions: a new insight into the association between the lectin pathway and C5 activation.",
@@ -1021,6 +1155,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "RTS,S/AS01E Malaria Vaccine Induces Memory and Polyfunctional T Cell Responses in a Pediatric African Phase III Trial.",
+    "author": "Moncunill",
+    "year": "2017",
+    "journal": "Front Immunol",
+    "doi": "10.3389/fimmu.2017.01008",
+    "pmc": "PMC5572329",
+    "id": "28878775",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28878775/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Intravenous immunoglobulin for the prevention of infection in chronic lymphocytic leukemia. A randomized, controlled clinical trial.",
     "author": "Cooperative",
     "year": "1988",
@@ -1165,6 +1310,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Impact and longevity of measles-associated immune suppression: a matched cohort study using data from the THIN general practice database in the UK.",
+    "author": "Gadroen",
+    "year": "2018",
+    "journal": "BMJ Open",
+    "doi": "10.1136/bmjopen-2017-021465",
+    "pmc": "PMC6231568",
+    "id": "30413497",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30413497/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Precise tracking of vaccine-responding T cell clones reveals convergent and personalized response in identical twins.",
     "author": "Pogorelyy",
     "year": "2018",
@@ -1301,6 +1457,28 @@
     "access": "Article and tables"
   },
   {
+    "title": "Incomplete genetic reconstitution of B cell pools contributes to prolonged immunosuppression after measles.",
+    "author": "Petrova",
+    "year": "2019",
+    "journal": "Sci Immunol",
+    "doi": "10.1126/sciimmunol.aay6125",
+    "pmc": "",
+    "id": "31672862",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31672862/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Measles virus infection diminishes preexisting antibodies that offer protection from other pathogens.",
+    "author": "Mina",
+    "year": "2019",
+    "journal": "Science",
+    "doi": "10.1126/science.aay6485",
+    "pmc": "PMC8590458",
+    "id": "31672891",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31672891/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Effect of Stopping Cotrimoxazole Preventive Therapy on Microbial Translocation and Inflammatory Markers Among Human Immunodeficiency Virus-Infected Ugandan Adults on Antiretroviral Therapy: The COSTOP Trial Immunology Substudy.",
     "author": "Kyosiimire-Lugemwa",
     "year": "2020",
@@ -1366,6 +1544,17 @@
     "id": "32380069",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32380069/",
     "access": "Abstract"
+  },
+  {
+    "title": "Measuring the cellular memory B cell response after vaccination in patients after allogeneic stem cell transplantation.",
+    "author": "Winkler",
+    "year": "2020",
+    "journal": "Ann Hematol",
+    "doi": "10.1007/s00277-020-04072-9",
+    "pmc": "PMC7340644",
+    "id": "32519092",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32519092/",
+    "access": "Article and tables"
   },
   {
     "title": "Long-term efficacy and safety of canakinumab in patients with colchicine-resistant familial Mediterranean fever: results from the randomised phase III CLUSTER trial.",
@@ -1475,6 +1664,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Activate: Randomized Clinical Trial of BCG Vaccination against Infection in the Elderly.",
+    "author": "Giamarellos-Bourboulis",
+    "year": "2020",
+    "journal": "Cell",
+    "doi": "10.1016/j.cell.2020.08.051",
+    "pmc": "PMC7462457",
+    "id": "32941801",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32941801/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Evaluating Responses to Gluten Challenge: A Randomized, Double-Blind, 2-Dose Gluten Challenge Trial.",
     "author": "Leonard",
     "year": "2021",
@@ -1534,6 +1734,17 @@
       "NCT00731692"
     ],
     "notice": "Includes the INFORMS trial. Participant totals differ between enrollment and the infection analysis. See the observation for scope."
+  },
+  {
+    "title": "Changes in vaccination strategies contribute to the development of invasive pneumococcal disease in allogeneic hematopoietic stem cell transplantation recipients: a retrospective study for promoting vaccination.",
+    "author": "Konishi",
+    "year": "2021",
+    "journal": "Int J Hematol",
+    "doi": "10.1007/s12185-021-03146-2",
+    "pmc": "",
+    "id": "33846960",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33846960/",
+    "access": "Abstract"
   },
   {
     "title": "Divergent clonal differentiation trajectories establish CD8 + memory T cell heterogeneity during acute viral infections in humans.",
@@ -1677,6 +1888,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Efficacy of BCG Vaccination Against Respiratory Tract Infections in Older Adults During the Coronavirus Disease 2019 Pandemic.",
+    "author": "Moorlag",
+    "year": "2022",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1093/cid/ciac182",
+    "pmc": "PMC8903481",
+    "id": "35247264",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35247264/",
+    "access": "Abstract"
+  },
+  {
     "title": "Clinical, Functional, and Mental Health Outcomes in Kidney Transplant Recipients 3 Months After a Diagnosis of COVID-19.",
     "author": "Duivenvoorden",
     "year": "2022",
@@ -1686,6 +1908,30 @@
     "id": "35320154",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35320154/",
     "access": "Abstract"
+  },
+  {
+    "title": "Protection and antibody levels 35 years after primary series with hepatitis B vaccine and response to a booster dose.",
+    "author": "Bruce",
+    "year": "2022",
+    "journal": "Hepatology",
+    "doi": "10.1002/hep.32474",
+    "pmc": "PMC9790192",
+    "id": "35320592",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35320592/",
+    "access": "Article and tables",
+    "notice": "A 2024 erratum is indexed at Hepatology 80, E90. Its text was unavailable for this reading. The year 35 subgroup values are from the posted article, pending a check against the correction.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/39436230/"
+  },
+  {
+    "title": "Plasmodium falciparum-Specific Memory B-Cell and Antibody Responses Are Associated With Immunity in Children Living in an Endemic Area of Kenya.",
+    "author": "Jahnmatz",
+    "year": "2022",
+    "journal": "Front Immunol",
+    "doi": "10.3389/fimmu.2022.799306",
+    "pmc": "PMC8959630",
+    "id": "35355994",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35355994/",
+    "access": "Article and tables"
   },
   {
     "title": "Middle-term outcomes in renal transplant recipients with COVID-19: a national, multicenter, controlled study.",
@@ -1730,6 +1976,19 @@
     "id": "35778692",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35778692/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Specifically Increased Rate of Infections in Children Post Measles in a High Resource Setting.",
+    "author": "Bühl",
+    "year": "2022",
+    "journal": "Front Pediatr",
+    "doi": "10.3389/fped.2022.896086",
+    "pmc": "PMC9261986",
+    "id": "35813375",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35813375/",
+    "access": "Article and tables",
+    "notice": "A corrigendum corrects reversed dates on the axis in Figure 1. The analysis here uses the corrected article and the results tables.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/36160808/"
   },
   {
     "title": "Celiac Disease and Serious Infections: A Nationwide Cohort Study From 2002 to 2017.",
@@ -1784,6 +2043,17 @@
     "pmc": "PMC10022844",
     "id": "36399695",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36399695/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Bacillus Calmette-Guérin vaccine for prevention of COVID-19 and other respiratory tract infections in older adults with comorbidities: a randomized controlled trial.",
+    "author": "Koekenbier",
+    "year": "2023",
+    "journal": "Clin Microbiol Infect",
+    "doi": "10.1016/j.cmi.2023.01.019",
+    "pmc": "PMC9892323",
+    "id": "36736662",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36736662/",
     "access": "Article and tables"
   },
   {
@@ -1924,6 +2194,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "IL-17 and IFN-γ-producing Respiratory Tissue-Resident Memory CD4 T Cells Persist for Decades in Adults Immunized as Children With Whole-Cell Pertussis Vaccines.",
+    "author": "McCarthy",
+    "year": "2024",
+    "journal": "J Infect Dis",
+    "doi": "10.1093/infdis/jiae034",
+    "pmc": "PMC11420794",
+    "id": "38290045",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38290045/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Hypogammaglobulinemia and Infection Risk in an Ocrelizumab-treated Multiple Sclerosis Cohort.",
     "author": "Nobile",
     "year": "2024",
@@ -2010,6 +2291,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "HepB-CpG vs HepB-Alum Vaccine in People With HIV and Prior Vaccine Nonresponse: The BEe-HIVe Randomized Clinical Trial.",
+    "author": "Marks",
+    "year": "2025",
+    "journal": "JAMA",
+    "doi": "10.1001/jama.2024.24490",
+    "pmc": "PMC11610526",
+    "id": "39616603",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39616603/",
+    "access": "Abstract"
+  },
+  {
     "title": "Respiratory viruses were frequently detected in young children with cystic fibrosis but had limited clinical significance.",
     "author": "Cömert",
     "year": "2025",
@@ -2046,6 +2338,19 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/40532705/",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13109016/",
     "access": "Prior full-text extraction"
+  },
+  {
+    "title": "HepB-CpG Vaccine in People With HIV and Prior Nonresponse to HBV Vaccine: The BEe-HIVe Trial End-of-Study Results.",
+    "author": "Marks",
+    "year": "2025",
+    "journal": "JAMA",
+    "doi": "10.1001/jama.2025.9894",
+    "pmc": "PMC12224048",
+    "id": "40601334",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40601334/",
+    "access": "Article results and figure legend",
+    "notice": "At week 72, group A in the registry uses 159, 161 and 153 available observations, compared with 173, 177 and 174 in the paper. The second percentage differs by 0.3 percentage points. The exact handling of visit windows and missing measurements remains unresolved.",
+    "notice_url": "https://clinicaltrials.gov/study/NCT04193189?tab=results"
   },
   {
     "title": "Eculizumab and ravulizumab clinical trial and real-world pharmacovigilance of meningococcal infections across indications.",
@@ -2110,6 +2415,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Long-term protection following a primary series of hepatitis B vaccine in Alaska Native children and adults.",
+    "author": "Steinberg",
+    "year": "2026",
+    "journal": "Hepatol Commun",
+    "doi": "10.1097/hc9.0000000000000978",
+    "pmc": "PMC13286331",
+    "id": "42319091",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42319091/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Innate immune responsiveness predicts enhanced cellular immunity and symptomatic disease after controlled human influenza infection.",
     "author": "Papargyris",
     "year": "2026",
@@ -2120,6 +2436,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/42387215/",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13375583/",
     "access": "Prior full-text extraction"
+  },
+  {
+    "title": "Invasive Pneumococcal Disease After Hematopoietic Cell Transplantation for Sickle Cell Disease.",
+    "author": "Hijano",
+    "year": "2026",
+    "journal": "Transpl Infect Dis",
+    "doi": "10.1111/tid.70271",
+    "pmc": "",
+    "id": "42411720",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42411720/",
+    "access": "Abstract"
   },
   {
     "title": "Long-Term Clinical Outcomes of Tisagenlecleucel in Pediatric and Young Adult Patients With Relapsed/Refractory ALL.",
@@ -2318,6 +2645,17 @@
     "journal": "ClinicalTrials.gov",
     "url": "https://clinicaltrials.gov/study/NCT03389893?tab=results",
     "access": "Registry results",
+    "doi": "",
+    "pmc": ""
+  },
+  {
+    "id": "NCT04193189",
+    "title": "B-Enhancement of HBV Vaccination in Persons Living With HIV, group A results",
+    "author": "BEe-HIVe",
+    "year": "",
+    "journal": "ClinicalTrials.gov",
+    "access": "Registry results",
+    "url": "https://clinicaltrials.gov/study/NCT04193189?tab=results",
     "doi": "",
     "pmc": ""
   }

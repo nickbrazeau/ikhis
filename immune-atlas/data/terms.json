@@ -2276,5 +2276,293 @@
       "SIgAD",
       "selective immunoglobulin A deficiency"
     ]
+  },
+  {
+    "id": "fn.persist",
+    "label": "Maintain immunity between exposures",
+    "definition": "Retain antigen-specific cells or circulating antibodies after the initial response contracts.",
+    "apart": "A concentration measured once cannot establish duration or the source of continued production.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F10"
+  },
+  {
+    "id": "fn.recall-b",
+    "label": "Recall an antibody response",
+    "definition": "Generate a subsequent antibody response after prior priming, often measured after repeat vaccination.",
+    "apart": "Recall takes time. Pre-existing activity at the moment of exposure is a separate property.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F10"
+  },
+  {
+    "id": "fn.recall-t",
+    "label": "Recall a T-cell response",
+    "definition": "Mobilize previously primed T cells on encountering a familiar antigen again.",
+    "apart": "Cells in blood may incompletely represent local tissue populations. Symptoms and infection require clinical assessment.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F10"
+  },
+  {
+    "id": "fn.memory-breadth",
+    "label": "Preserve the breadth of prior recognition",
+    "definition": "Retain detectable recognition of a range of previously encountered antigens across time.",
+    "apart": "The number of recognized test targets is assay-dependent and does not directly count protected diseases.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F10"
+  },
+  {
+    "id": "fn.tissue-memory",
+    "label": "Maintain local memory",
+    "definition": "Retain previously activated lymphocytes in tissues and support a response at the site of later exposure.",
+    "apart": "Finding a memory marker at one time does not track where the cell formed or how long it stayed.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F10"
+  },
+  {
+    "id": "read.avidity",
+    "label": "Antibody avidity index",
+    "definition": "A measure of the collective binding strength of a population of antibodies in a particular test.",
+    "apart": "Avidity differs from the concentration of antibodies and the affinity of a single binding site.",
+    "type": "host measurement",
+    "aliases": [
+      "avidity"
+    ]
+  },
+  {
+    "id": "read.sba",
+    "label": "Serum bactericidal activity",
+    "definition": "The measured ability of serum antibodies with complement to support bacterial killing in a defined assay.",
+    "apart": "Titers depend on assay conditions and complement source. A laboratory threshold is distinct from a count of disease events.",
+    "type": "host measurement",
+    "aliases": [
+      "SBA",
+      "serum bactericidal antibody"
+    ]
+  },
+  {
+    "id": "read.boost",
+    "label": "Anamnestic response",
+    "definition": "A renewed response following prior immune priming, defined by the study’s marker, timing and threshold.",
+    "apart": "Crossing a threshold after a booster does not show the response was present before exposure.",
+    "type": "host measurement",
+    "aliases": [
+      "booster response",
+      "recall response"
+    ]
+  },
+  {
+    "id": "read.hbs",
+    "label": "Antibody to hepatitis B surface antigen",
+    "definition": "A serum measurement often used to describe response to hepatitis B vaccination. Some studies apply a threshold of 10 mIU/mL.",
+    "apart": "A later value below a cutoff cannot by itself establish absence of immune memory or incident infection.",
+    "type": "host measurement",
+    "aliases": [
+      "anti-HBs",
+      "HBsAb"
+    ]
+  },
+  {
+    "id": "read.hbc",
+    "label": "Antibody to hepatitis B core antigen",
+    "definition": "A marker of exposure to hepatitis B virus. Studies may require a single positive result or persistent positivity.",
+    "apart": "An isolated positive result does not identify a symptomatic episode or establish chronic infection.",
+    "type": "host measurement",
+    "aliases": [
+      "anti-HBc",
+      "HBcAb"
+    ]
+  },
+  {
+    "id": "event.hbv",
+    "label": "Hepatitis B virus infection",
+    "definition": "Infection with hepatitis B virus, ascertained here by each study’s serologic or clinical criteria.",
+    "apart": "Keep antibody to surface antigen, core antibody conversion, acute hepatitis and chronic infection separate.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "HBV",
+      "hepatitis B"
+    ]
+  },
+  {
+    "id": "event.measles",
+    "label": "Measles",
+    "definition": "A viral illness studied here in relation to prior immune memory and subsequent health after recovery.",
+    "apart": "Having measles, showing a change in a blood marker and developing a later unrelated illness are separate events.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "rubeola"
+    ]
+  },
+  {
+    "id": "pt.menc",
+    "label": "Meningococcal serogroup C immunization",
+    "definition": "A vaccine exposure used in studies of antibody persistence and recall. Prior conjugate priming and later test immunization have different roles.",
+    "apart": "A response measured in convalescence does not represent the pre-illness level.",
+    "type": "perturbation",
+    "aliases": [
+      "MenC vaccine",
+      "MCC vaccine"
+    ]
+  },
+  {
+    "id": "pt.mmr",
+    "label": "Measles, mumps and rubella vaccination",
+    "definition": "Combined immunization studied here with paired childhood antibody samples.",
+    "apart": "A recently vaccinated child and a child recovering from natural measles have different exposure and sampling histories.",
+    "type": "perturbation",
+    "aliases": [
+      "MMR",
+      "MMR vaccine"
+    ]
+  },
+  {
+    "id": "read.breadth",
+    "label": "Breadth of antibody recognition",
+    "definition": "The range of distinct antigenic features recognized in a sample, as measured by a particular test panel.",
+    "apart": "New responses can offset the loss of earlier recognition in a total count. The panel does not capture every immune response.",
+    "type": "host measurement",
+    "aliases": [
+      "antibody repertoire",
+      "epitope breadth"
+    ]
+  },
+  {
+    "id": "cell.tcm",
+    "label": "Central memory T cell",
+    "definition": "A previously activated T cell with a memory phenotype and features consistent with circulation through lymphoid tissues.",
+    "apart": "Marker-defined populations do not guarantee a particular homing history or response capacity.",
+    "type": "cell or cell state",
+    "aliases": [
+      "TCM",
+      "central memory"
+    ]
+  },
+  {
+    "id": "cell.tem",
+    "label": "Effector memory T cell",
+    "definition": "A memory T-cell phenotype commonly distinguished from central memory by differences in homing markers and effector functions.",
+    "apart": "Effector memory and tissue residence are distinct classifications. A cell in blood cannot be assigned tissue residence by this label alone.",
+    "type": "cell or cell state",
+    "aliases": [
+      "TEM",
+      "effector memory"
+    ]
+  },
+  {
+    "id": "pt.rtss",
+    "label": "RTS,S malaria vaccination",
+    "definition": "A preventive immunization studied in children for its effects on malaria illness, antibody and T-cell responses.",
+    "apart": "A trial of an initial series and a later booster must preserve the assigned comparison and time since vaccination.",
+    "type": "perturbation",
+    "aliases": [
+      "RTS,S/AS01",
+      "RTS,S/AS01E"
+    ]
+  },
+  {
+    "id": "event.pertussis",
+    "label": "Pertussis",
+    "definition": "Respiratory disease associated with Bordetella pertussis. Clinical reports here use laboratory testing in a defined case population.",
+    "apart": "A response to a vaccine component is a laboratory measurement. Test-negative controls and community controls may have different care-seeking patterns.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "whooping cough",
+      "Bordetella pertussis"
+    ]
+  },
+  {
+    "id": "pt.pertussis",
+    "label": "Childhood pertussis vaccination",
+    "definition": "Immunization against pertussis with whole-cell or acellular formulations, studied in relation to later recall.",
+    "apart": "Calendar period, childhood priming and subsequent boosters all affect comparisons.",
+    "type": "perturbation",
+    "aliases": [
+      "DTaP",
+      "DTwP",
+      "pertussis priming"
+    ]
+  },
+  {
+    "id": "pt.bcg",
+    "label": "BCG vaccination",
+    "definition": "Bacillus Calmette–Guérin vaccination, examined here in trials of responses to unrelated stimuli and illnesses.",
+    "apart": "An effect in one age group or on one clinical endpoint cannot be assumed for another.",
+    "type": "perturbation",
+    "aliases": [
+      "BCG",
+      "Bacillus Calmette-Guérin"
+    ]
+  },
+  {
+    "id": "site.tonsil",
+    "label": "Tonsil",
+    "definition": "Organized lymphoid tissue at the entrance to the upper aerodigestive tract. Removed tissue can be compared with blood from the same person.",
+    "apart": "The reason for surgery can influence the composition of the tissue. A tonsil is distinct from the nearby nasal surface.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "tonsillar tissue"
+    ]
+  },
+  {
+    "id": "mol.il10",
+    "label": "Interleukin-10",
+    "definition": "A cytokine involved in limiting inflammatory responses and regulating cellular activity.",
+    "apart": "The amount released after stimulation does not indicate how much suppression occurred in an organ.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IL-10",
+      "IL10"
+    ]
+  },
+  {
+    "id": "mol.il17",
+    "label": "Interleukin-17A",
+    "definition": "A cytokine produced by several lymphocyte populations and involved in communication with barrier tissues.",
+    "apart": "A count of responding cells, a concentration of secreted protein and the effect of receptor signaling describe different levels.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IL-17A",
+      "IL17A",
+      "IL-17"
+    ]
+  },
+  {
+    "id": "fn.innate-recall",
+    "label": "Retain a change in innate responsiveness",
+    "definition": "Show an altered response to a later, sometimes unrelated stimulus after an earlier immune exposure. Studies use cellular, transcriptional or functional measurements to investigate this phenomenon.",
+    "apart": "Changes in circulating cell mixtures and concurrent adaptive responses can produce similar findings. Clinical benefit requires an outcome comparison.",
+    "type": "function",
+    "aliases": [
+      "trained immunity",
+      "innate immune memory"
+    ],
+    "parent": "F10"
+  },
+  {
+    "id": "state.t1d",
+    "label": "Type 1 diabetes",
+    "definition": "A form of diabetes in which loss of insulin-producing beta cells is often associated with islet autoimmunity.",
+    "apart": "Islet autoantibodies, glucose intolerance, clinical diagnosis and residual insulin production describe different stages or outcomes.",
+    "type": "immune state",
+    "aliases": [
+      "T1D",
+      "autoimmune diabetes"
+    ]
+  },
+  {
+    "id": "pt.toxoid",
+    "label": "Toxoid immunization",
+    "definition": "Exposure to an inactivated toxin antigen in a vaccine, often used to assess recall in previously immunized people.",
+    "apart": "A rise depends on prior priming and baseline titer. Thresholds and fold-change criteria vary across trials.",
+    "type": "perturbation",
+    "aliases": [
+      "tetanus toxoid",
+      "diphtheria toxoid",
+      "Td immunization"
+    ]
   }
 ]
