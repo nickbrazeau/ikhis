@@ -333,7 +333,8 @@
     "boundary": "The analyses do not establish a protective cutoff, distinguish every source of mucosal antibody or show that raising the measured concentration prevents illness. Prior infection is an important alternative explanation.",
     "related": [
       "airway-clearance",
-      "antibody-response"
+      "antibody-response",
+      "milk-antibodies"
     ]
   },
   {
@@ -1261,7 +1262,8 @@
     "boundary": "These studies cannot assign an infection or inflammatory illness to a measured failure of debris clearance. The clinical survey includes related and previously reported participants.",
     "related": [
       "clearing-debris",
-      "complex-clearance"
+      "complex-clearance",
+      "placental-influenza"
     ]
   },
   {
@@ -1639,7 +1641,8 @@
     "boundary": "The two reports of later efficacy extend the original trial. The pooled safety report adds another trial. No individual relationship between the early response and a later infection can be inferred from these margins.",
     "related": [
       "granule-release",
-      "class-ii-recovery"
+      "class-ii-recovery",
+      "antibody-after-cart"
     ]
   },
   {
@@ -1697,7 +1700,9 @@
     "related": [
       "antibody-response",
       "treatment-antibodies",
-      "infant-antibody"
+      "infant-antibody",
+      "myeloma-replacement",
+      "xla-followup"
     ]
   },
   {
@@ -1711,7 +1716,10 @@
       "cvid-tcells",
       "cvid-blasts",
       "cvid-diary",
-      "pad-swabs"
+      "pad-swabs",
+      "cvid-viral",
+      "cvid-bacteria",
+      "pad-bacteria"
     ],
     "terms": [
       "is.common-variable-immunodeficiency",
@@ -1720,14 +1728,16 @@
       "read.hai"
     ],
     "host": "After influenza vaccination, one of eight participants with common variable immunodeficiency (CVID) met the serum response criterion. Seven of eight had vaccine-responsive T-cell frequencies described as similar to controls.",
-    "clinical": "Separate diary data in CVID distinguished 170 respiratory flares from 76 antibiotic-treated flares. A household study in broader primary antibody deficiency compared viral detection on scheduled swabs.",
+    "clinical": "Of 170 symptom-defined exacerbations, 75 met the antibiotic-treatment definition. Another treated episode fell outside it. Symptom-triggered swabs and sputum cultures in the same program answer a different question from scheduled sampling in a separate household study.",
     "reading": "The assays show that different components can respond differently in one group. Clinical surveillance shows how much the observed burden depends on the definition and frequency of testing.",
     "boundary": "These are small vaccine samples and separate clinical cohorts. Group counts do not identify each person’s joint test results. Respiratory symptoms and repeated detection cannot establish influenza vaccine efficacy.",
     "related": [
       "replacement",
       "b-cell-selection",
       "b-cell-memory",
-      "airway-clearance"
+      "airway-clearance",
+      "selective-iga",
+      "xla-followup"
     ]
   },
   {
@@ -1754,7 +1764,8 @@
     "boundary": "The cohort comparison was imprecisely reported. The pooled treated group has no concurrent untreated comparator in this analysis. No individual vaccine response was linked to a later event here.",
     "related": [
       "replacement",
-      "antibody-response"
+      "antibody-response",
+      "rituximab-responses"
     ]
   },
   {
@@ -1779,7 +1790,287 @@
     "boundary": "The serum series and admission trial used different populations. The trial publication and registry counts differ. Selection into testing affects surveillance. Both admission estimates here rely on abstracts.",
     "related": [
       "replacement",
+      "antibody-response",
+      "placental-rsv"
+    ]
+  },
+  {
+    "id": "placental-rsv",
+    "family": "F09",
+    "name": "Antibody transfer before birth",
+    "question": "How do maternal response, transfer at birth and infant illness differ?",
+    "link": "Shared trial",
+    "observations": [
+      "matisse-maternal",
+      "matisse-transfer",
+      "matisse-primary-severe",
+      "matisse-primary",
+      "matisse-severe-90",
+      "matisse-severe-180"
+    ],
+    "terms": [
+      "fn.transfer",
+      "pt.maternal-rsv",
+      "event.rsv",
+      "site.placenta",
+      "read.ratio"
+    ],
+    "host": "Maternal neutralizing activity rose after vaccination. Newborn and maternal titers were correlated, while the newborn-to-maternal ratio varied with the interval to delivery.",
+    "clinical": "The severe illness endpoint met the prespecified interim criterion. The broader medically attended endpoint did not. Later estimates for severe disease extend the same trial.",
+    "reading": "A high correlation does not imply a ratio near one for every pair. The two primary clinical endpoints used related cases and the same observation window.",
+    "boundary": "The subgroup analyses do not establish an optimum time or a protective titer. Counts in the two reports and across the two windows overlap.",
+    "related": [
+      "infant-antibody",
+      "surface-antibodies"
+    ]
+  },
+  {
+    "id": "placental-influenza",
+    "family": "F09",
+    "name": "Influenza antibody in early life",
+    "question": "How do maternal immunization, antibody transfer and infant follow-up relate across settings?",
+    "link": "Shared trial",
+    "observations": [
+      "mali-titer",
+      "mali-flu",
+      "mali-syndrome",
+      "nepal-cord",
+      "nepal-flu",
+      "sa-titers",
+      "sa-infant",
+      "sa-mothers-hiv",
+      "pooled-flu-pair",
+      "sa-fc-activity",
+      "sa-fc-disease"
+    ],
+    "terms": [
+      "fn.transfer",
+      "pt.maternal-flu",
+      "read.hai",
+      "read.ratio",
+      "site.placenta",
+      "event.influenza"
+    ],
+    "host": "Serum inhibition titers in infants declined after birth in Mali. A pooled analysis including South Africa distinguished an increase in infant titer from efficiency of transfer. Nepal provided a separate timing comparison.",
+    "clinical": "Laboratory-confirmed illness and a broader symptom definition yielded different estimates in Mali. South African trials distinguished maternal from infant illness. The Nepal timing estimates were imprecise.",
+    "reading": "The contribution of passive antibody changes over infancy. Household exposure, time since birth and case ascertainment all affect comparisons.",
+    "boundary": "Pooled analyses reuse participants. Maternal antibody function was compared by illness status, an observational analysis. Timing definitions, comparators, seasons and surveillance differ among trials.",
+    "related": [
+      "placental-rsv",
+      "influenza-hiv",
+      "antibody-effector",
+      "milk-antibodies",
+      "coat-and-ingest"
+    ]
+  },
+  {
+    "id": "milk-antibodies",
+    "family": "F09",
+    "name": "Antibody in human milk",
+    "question": "Can milk IgA, antibody function and infant illness be separated in the same trial?",
+    "link": "Shared trial",
+    "observations": [
+      "dhaka-milk",
+      "dhaka-milk-activity",
+      "dhaka-infant",
+      "dhaka-feeding"
+    ],
+    "terms": [
+      "fn.transfer",
+      "fn.local-antibody",
+      "fn.neutralize",
+      "site.milk",
+      "mol.iga",
+      "pt.maternal-flu"
+    ],
+    "host": "At six months, specific milk IgA concentration still differed by maternal vaccination. A difference in neutralization was clearest at delivery.",
+    "clinical": "Vaccine assignment was associated with fewer laboratory-confirmed infant cases. A second analysis of the same trial related feeding history to febrile respiratory illness.",
+    "reading": "Following both mother and infant distinguishes an immune measurement in milk from illness in the child. Each contrast carries different causal information.",
+    "boundary": "Only a subset provided milk. The trial did not randomize feeding, isolate the placental route or show that milk IgA mediated the clinical difference.",
+    "related": [
+      "placental-influenza",
+      "surface-antibodies",
+      "placental-rsv"
+    ]
+  },
+  {
+    "id": "secretion-persistence",
+    "family": "F09",
+    "name": "Sustaining antibody production",
+    "question": "Does an early increase in marrow plasma cells persist?",
+    "link": "HOST only",
+    "observations": [
+      "marrow-influenza",
+      "marrow-clones",
+      "marrow-varicella"
+    ],
+    "terms": [
+      "fn.secrete",
+      "site.marrow",
+      "cell.plasma",
+      "read.clonotype"
+    ],
+    "host": "Influenza-specific cells rose in marrow, including relatives of the early circulating response. The group increase faded. A separate survey found specific plasma cells long after childhood varicella vaccination.",
+    "clinical": "Neither study linked each marrow sample to adjudicated subsequent illness.",
+    "reading": "A persistent population can coexist with short-lived additions. Following the same lineages helps distinguish a new contribution from the existing pool.",
+    "boundary": "Different antigens, histories and study designs preclude a ranking of vaccine durability. Detecting a lineage later does not measure the lifespan of an individual cell.",
+    "related": [
+      "tracking-clones",
+      "b-cell-memory",
+      "antibody-after-cart",
+      "zoster-recall"
+    ]
+  },
+  {
+    "id": "antibody-after-cart",
+    "family": "F09",
+    "name": "Antibody after cellular therapy",
+    "question": "Does loss of circulating B cells mean all antibody production has stopped?",
+    "link": "Shared cohort",
+    "observations": [
+      "cart-b-loss",
+      "cart-isotypes",
+      "cart-saliva",
+      "cart-infections-early",
+      "cart-infections-late",
+      "cart-residual"
+    ],
+    "terms": [
+      "pt.cd19-care",
+      "cell.b",
+      "cell.plasma",
+      "fn.secrete",
+      "mol.iga",
+      "mol.igm"
+    ],
+    "host": "B cells disappeared rapidly from blood in the pediatric cohort. Detectable IgA often persisted longer than IgM. A separate study directly observed plasma cells in marrow during B-cell aplasia.",
+    "clinical": "Early infections included catheter-associated events. Two participants required hospitalization for infections during later follow-up.",
+    "reading": "The time courses of circulating B cells, secreted antibody and clinical illness differ. Marrow cells offer a biological explanation for continued production of some pre-existing antibodies.",
+    "boundary": "A prior transplant, supportive care and unequal time at risk complicate attribution. The studies do not estimate the effect of an individual isotype on infection.",
+    "related": [
+      "target-remission",
+      "secretion-persistence",
+      "replacement"
+    ]
+  },
+  {
+    "id": "myeloma-replacement",
+    "family": "F09",
+    "name": "Replacement in myeloma",
+    "question": "What did a pretrial vaccine test add to a replacement trial in acquired antibody deficiency?",
+    "link": "Shared trial",
+    "observations": [
+      "myeloma-challenge",
+      "myeloma-serious",
+      "myeloma-invasive",
+      "myeloma-cohort-response",
+      "myeloma-cohort-stage"
+    ],
+    "terms": [
+      "is.multiple-myeloma",
+      "pt.immunoglobulin-replacement",
+      "fn.supplement",
+      "pt.diagnostic-vaccine-challenge"
+    ],
+    "host": "Specific IgG production was assessed in a subset before replacement.",
+    "clinical": "The trial recorded fewer serious infection episodes with immunoglobulin. A prospective cohort found substantially different rates during active and plateau phases of myeloma.",
+    "reading": "The randomized comparison addresses supplied antibody. The pretrial test addresses endogenous production and generates a separate question about variation in benefit.",
+    "boundary": "A subgroup observation without an interaction estimate cannot establish who benefits. The trial population had stable disease in an older treatment era. The cohort and trial may share participants.",
+    "related": [
+      "replacement",
       "antibody-response"
+    ]
+  },
+  {
+    "id": "rituximab-responses",
+    "family": "F09",
+    "name": "New and familiar antigens during B-cell therapy",
+    "question": "Do recall, new antibody responses and clinical events tell the same story during rituximab treatment?",
+    "link": "Shared cohort",
+    "observations": [
+      "ra-tetanus",
+      "ra-capsule",
+      "ra-new",
+      "ra-air",
+      "rheum-challenge",
+      "rheum-igg"
+    ],
+    "terms": [
+      "drug.rituximab",
+      "state.ra",
+      "mol.igg",
+      "cell.b",
+      "fn.recall-antigen"
+    ],
+    "host": "In a controlled study, the difference between treatment groups was small for a tetanus recall criterion and larger for a new protein. Eight people underwent vaccine testing in a separate rheumatology cohort.",
+    "clinical": "A French registry and a separate treatment cohort related serious infections to total IgG, including concentrations measured before rituximab.",
+    "reading": "New responses draw on available B cells. Existing antibody, recall and total IgG reflect additional compartments and prior exposure. The cohort measurements address distinct questions.",
+    "boundary": "The vaccine response criteria differ. Only a small selected subset of the mixed cohort had vaccine tests, and neither cohort tested the controlled study’s response markers against individual outcomes.",
+    "related": [
+      "treatment-antibodies",
+      "antibody-after-cart",
+      "b-cell-memory"
+    ]
+  },
+  {
+    "id": "selective-iga",
+    "family": "F09",
+    "name": "Variation within IgA deficiency",
+    "question": "Why can people with low serum IgA have different antibody responses and infection histories?",
+    "link": "Shared cohort",
+    "observations": [
+      "siga-response",
+      "siga-history",
+      "siga-igg2",
+      "siga-history-other",
+      "siga-nasal",
+      "siga-nasal-history",
+      "siga-registry"
+    ],
+    "terms": [
+      "state.siga",
+      "fn.local-antibody",
+      "mol.iga",
+      "mol.igg",
+      "mol.igm",
+      "site.airway"
+    ],
+    "host": "Responses to pneumococcal vaccination varied within low-IgA groups. Nasal tissue showed variation in other antibody-producing cells.",
+    "clinical": "One clinic study reported more past illness among vaccine nonresponders. Another found no association. Registry linkage showed more hospital-recorded infections overall in people with low IgA.",
+    "reading": "The studies address local tissue composition, antigen-specific function and group-level burden. Their disagreement cautions against treating any single test as a summary of prior illness.",
+    "boundary": "The surveys use retrospectively ascertained histories and selected groups. Differences in who was referred and how a response was defined could explain the discrepancy.",
+    "related": [
+      "surface-antibodies",
+      "antibody-response",
+      "replacement"
+    ]
+  },
+  {
+    "id": "xla-followup",
+    "family": "F09",
+    "name": "T cells and supplied antibodies",
+    "question": "How far does an influenza-specific cellular response explain health during antibody replacement?",
+    "link": "Separate studies",
+    "observations": [
+      "xla-response",
+      "xla-followup",
+      "xla-pneumonia",
+      "xla-periods"
+    ],
+    "terms": [
+      "is.x-linked-agammaglobulinaemia",
+      "cell.cd4",
+      "pt.immunoglobulin-replacement",
+      "mol.igg"
+    ],
+    "host": "Participants with X-linked agammaglobulinemia showed a cellular response to influenza vaccination while receiving replacement antibody.",
+    "clinical": "Separate cohorts counted infections over several years and measured serum IgG during periods without bacterial illness. A single group concentration did not capture every course.",
+    "reading": "The host response and the clinical observations concern different arms of immunity. Repeated clinical follow-up adds information that a single blood test lacks.",
+    "boundary": "The cohorts did not test whether a participant’s vaccine-induced T-cell response predicted their later influenza episodes. Changes in therapy responded to the evolving illness history.",
+    "related": [
+      "antibody-response",
+      "replacement",
+      "selective-iga"
     ]
   },
   {
@@ -1834,7 +2125,8 @@
     "related": [
       "b-cell-selection",
       "antibody-response",
-      "zoster-recall"
+      "zoster-recall",
+      "secretion-persistence"
     ]
   },
   {

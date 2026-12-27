@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-154 HOST · 112 PATHOGEN · 20 CONTEXT
+179 HOST · 141 PATHOGEN · 21 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -743,19 +743,19 @@ Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [
 Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Circulating plasmablast frequency](DICTIONARY.md#hm.circulating-plasmablasts)
 
 <a id="cvid-memory"></a>
-### cvid-memory · Influenza-specific memory B-cell responses in blood
+### cvid-memory · Influenza-specific IgG-secreting cells in a blood memory B-cell assay
 
-**The group response waned by week 16. The authors describe a return to zero baseline in CVID and a nonzero baseline in controls.** Descriptive finding. The abstract gives no interval.
+**One participant with CVID had a detectable response at baseline, four at week 8 and one at week 16. All tested controls had a detectable response at each visit.** Within the CVID group neither interval showed a statistically clear change in frequency.
 
 - Serial vaccine sampling · People with CVID and unaffected comparison participants · Blood memory B cells
 - Comparison — CVID vs unaffected participants over serial visits
-- Denominator — 11 with CVID and 9 controls enrolled. Visit-specific denominators unavailable.
-- Window — Baseline and weeks 8 and 16 per abstract methods
-- Limits — Peripheral blood sampling cannot exclude cells elsewhere. The abstract also uses week 12 for some serum findings. This record concerns the week 16 memory-cell result only.
+- Denominator — 11 patients and 9 controls enrolled. ELISpot included 8 per group at baseline and week 8, then 7 per group at week 16.
+- Window — Baseline and weeks 8 and 16
+- Limits — A zero group median can coexist with individual positive tests. The test measures a response after stimulation and does not count all memory cells in tissue.
 
 Zhan 2021 · *Impaired Memory B-Cell Response to Influenza Immunization in Patients With Common Variable Immunodeficiency (CVID).* · Pathog Immun
 
-[PMID 34988341](https://pubmed.ncbi.nlm.nih.gov/34988341/) · [DOI](https://doi.org/10.20411/pai.v6i2.405) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8714177/) · Abstract · Abstract, methods and late memory B-cell results
+[PMID 34988341](https://pubmed.ncbi.nlm.nih.gov/34988341/) · [DOI](https://doi.org/10.20411/pai.v6i2.405) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8714177/) · Article and tables · Figure 4B, caption and accompanying results
 
 Questions · [Persistence in blood](ATLAS.md#b-cell-memory)
 
@@ -935,19 +935,19 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Seasonal influ
 <a id="rsv-neutralization"></a>
 ### rsv-neutralization · Serum RSV neutralizing antibody relative to baseline
 
-**Reported levels exceeded 140, 50 and 7 times baseline at the respective visits.** Descriptive finding. The abstract gives no interval.
+**In MELODY the geometric mean fold rises were 149, 51 and 7. In phase 2b the values were 94, 53 and 8 at the respective visits.** 95% CIs in MELODY 131–170, 46–56 and 6–8. In phase 2b 81–109, 46–62 and 7–10.
 
 - Serum study in two infant trials · Preterm and term infants in a phase 2b study and MELODY · Serum
 - Comparison — Nirsevimab recipients compared with their pre-treatment levels
-- Denominator — 2,143 infants contributed serum across the studies. Visit-specific treated counts absent from abstract.
-- Window — Days 31, 151 and 361
-- Limits — This is combined serum activity after passive antibody administration. It cannot be interpreted as the amount made by the infant.
+- Denominator — Baseline sera from 1,402 MELODY infants and 741 phase 2b infants, including 929 and 498 assigned nirsevimab, respectively. Follow-up samples vary by visit.
+- Window — Days 31, 151 and 361 in MELODY. The phase 2b first visit was day 91.
+- Limits — These overall series include infants with intervening infections. The assay reads activity from both supplied antibody and any infant response. The first visits differ by two months.
 
 Wilkins 2023 · *Durability of neutralizing RSV antibodies following nirsevimab administration and elicitation of the natural immune response to RSV infection in infants.* · Nat Med
 
-[PMID 37095249](https://pubmed.ncbi.nlm.nih.gov/37095249/) · [DOI](https://doi.org/10.1038/s41591-023-02316-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10202809/) · Abstract · Abstract, results
+[PMID 37095249](https://pubmed.ncbi.nlm.nih.gov/37095249/) · [DOI](https://doi.org/10.1038/s41591-023-02316-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10202809/) · Article and tables · Results, comparison of antibody profiles by RSV status, and Extended Data Figure 1
 
-> [Correction](https://pubmed.ncbi.nlm.nih.gov/38649782/) · The correction changes a phase 2b group count in figure 6a. The neutralization series here comes from the abstract.
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/38649782/) · The correction addresses a phase 2b count in Figure 6a. The fold changes here come from the longitudinal serum results in the article.
 
 Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
 
@@ -2952,6 +2952,487 @@ Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
 Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Peripheral blood](DICTIONARY.md#site.blood) · [Recognize an altered cell](DICTIONARY.md#fn.recognize-cell)
 
+<a id="matisse-transfer"></a>
+### matisse-transfer · Ratio of newborn to maternal neutralizing titer for combined RSV subtypes
+
+**Ratios were 0.32 for births less than 14 days after vaccination and 0.67 for births 14–29 days afterward. Most other subgroup estimates approached or exceeded one.** Reported maternal–newborn correlations for the individual subtypes were 0.89–0.90 across trial arms. Correlation describes a different property from transfer.
+
+- Randomized placebo-controlled maternal immunization, final analysis · Pregnant participants and infants in the multinational MATISSE trial · Paired parent and newborn sera
+- Comparison — By time between maternal vaccination and birth in vaccine recipients
+- Denominator — Immunogenicity subsets of 7,420 randomized pregnant participants and 7,307 children. The paired sample sizes differ by subgroup.
+- Window — At delivery and birth
+- Limits — Time to delivery was not randomized. The subgroup comparison does not identify a clinical threshold or a scheduling rule.
+
+Simões 2025 · *Efficacy, Safety, and Immunogenicity of the MATISSE (Maternal Immunization Study for Safety and Efficacy) Maternal Respiratory Syncytial Virus Prefusion F Protein Vaccine Trial.* · Obstet Gynecol
+
+[PMID 39746212](https://pubmed.ncbi.nlm.nih.gov/39746212/) · [DOI](https://doi.org/10.1097/aog.0000000000005816) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11731064/) · Article and tables · Figure 4 and Results, transfer ratios
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+Terms · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Placenta](DICTIONARY.md#site.placenta) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Maternal–infant antibody transfer ratio](DICTIONARY.md#read.ratio)
+
+<a id="matisse-maternal"></a>
+### matisse-maternal · Maternal combined neutralizing titers relative to baseline
+
+**Geometric mean fold increases ranged from 7.7 to 16.5 across vaccinated subgroups.** Range across subgroups. No single pooled interval extracted.
+
+- Randomized placebo-controlled maternal immunization, final analysis · Pregnant participants and infants in the multinational MATISSE trial · Maternal serum
+- Comparison — Maternal post-vaccination relative to baseline among vaccine recipients
+- Denominator — Immunogenicity subsets of 7,420 randomized pregnant participants and 7,307 children. The paired sample sizes differ by subgroup.
+- Window — Before vaccination and at delivery
+- Limits — A large maternal response alone does not specify how much antibody reached the infant.
+
+Simões 2025 · *Efficacy, Safety, and Immunogenicity of the MATISSE (Maternal Immunization Study for Safety and Efficacy) Maternal Respiratory Syncytial Virus Prefusion F Protein Vaccine Trial.* · Obstet Gynecol
+
+[PMID 39746212](https://pubmed.ncbi.nlm.nih.gov/39746212/) · [DOI](https://doi.org/10.1097/aog.0000000000005816) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11731064/) · Article and tables · Figure 2 and subgroup results
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+Terms · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Placenta](DICTIONARY.md#site.placenta) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize)
+
+<a id="mali-titer"></a>
+### mali-titer · Infant hemagglutination-inhibition antibody to the studied influenza A antigen
+
+**Geometric mean titers fell by more than half by three months. At six months no clear between-group difference remained in the proportion with titers of at least 40.** Descriptive result. No interval was extracted.
+
+- Randomized maternal vaccination with active comparator · Pregnant participants and infants in Bamako, Mali · Infant serum
+- Comparison — Time after birth and maternal vaccine assignment
+- Denominator — 180 parent–infant pairs in the immune subset, selected in part by infant illness
+- Window — Birth to three and six months
+- Limits — Part of the laboratory subset was selected by illness. Infant exposure or infection can itself contribute to a later antibody measurement.
+
+Tapia 2016 · *Maternal immunisation with trivalent inactivated influenza vaccine for prevention of influenza in infants in Mali: a prospective, active-controlled, observer-blind, randomised phase 4 trial.* · Lancet Infect Dis
+
+[PMID 27261067](https://pubmed.ncbi.nlm.nih.gov/27261067/) · [DOI](https://doi.org/10.1016/s1473-3099(16)30054-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4985566/) · Article and tables · Figure 2 and accompanying results
+
+Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
+
+Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer)
+
+<a id="nepal-cord"></a>
+### nepal-cord · Cord-to-maternal titer ratio by gestational timing group
+
+**The investigators did not detect a clear difference in the transfer ratios between earlier and later groups.** Descriptive result. No interval was extracted.
+
+- Secondary analysis of a randomized vaccination trial by gestational timing · Pregnant participants in two cohorts in rural Sarlahi, Nepal, and their infants · Cord blood and maternal blood
+- Comparison — Earlier versus later maternal immunization within the trial
+- Denominator — 208 parent–infant convenience pairs in the immune sampling component
+- Window — Gestational weeks 17–25 versus 26–34, with samples around birth
+- Limits — Maternal samples and cord blood were obtained at different times. The two cohorts differed in how timing was allocated, and vaccine formulations changed.
+
+Katz 2018 · *Impact of Timing of Influenza Vaccination in Pregnancy on Transplacental Antibody Transfer, Influenza Incidence, and Birth Outcomes: A Randomized Trial in Rural Nepal.* · Clin Infect Dis
+
+[PMID 29452372](https://pubmed.ncbi.nlm.nih.gov/29452372/) · [DOI](https://doi.org/10.1093/cid/ciy090) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6051462/) · Article and tables · Table 2 and timing analysis
+
+Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
+
+Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Umbilical cord blood](DICTIONARY.md#site.cord) · [Placenta](DICTIONARY.md#site.placenta) · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Maternal–infant antibody transfer ratio](DICTIONARY.md#read.ratio)
+
+<a id="sa-titers"></a>
+### sa-titers · Maternal response and newborn antibody titer
+
+**The vaccinated group had higher maternal seroconversion and higher newborn inhibition titers.** No contrast interval reported in the abstract.
+
+- Randomized double-blind comparison · South African participants without HIV in a maternal influenza vaccination trial · Maternal and newborn serum
+- Comparison — Maternal influenza vaccination versus placebo
+- Denominator — 2,116 pregnant participants without HIV. Immune subgroup size unavailable in the abstract.
+- Window — One month after vaccination and at birth
+- Limits — The report includes a second trial for participants with HIV. The infant outcome comparison here relates to the group without HIV.
+
+Madhi 2014 · *Influenza vaccination of pregnant women and protection of their infants.* · N Engl J Med
+
+[PMID 25184864](https://pubmed.ncbi.nlm.nih.gov/25184864/) · [DOI](https://doi.org/10.1056/nejmoa1401480) · Abstract · Abstract, immunogenicity results
+
+Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
+
+Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Seroconversion](DICTIONARY.md#read.seroconversion) · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer)
+
+<a id="pooled-flu-pair"></a>
+### pooled-flu-pair · Antibody levels in infants and efficiency of transfer
+
+**For each vaccine component over half of infants in the vaccinated groups met the study titer criterion. No clear difference in transfer efficiency was detected between groups.** Descriptive result. No interval was extracted.
+
+- Pooled secondary immunogenicity analysis · Paired samples from South Africa and Mali · Paired maternal and infant sera
+- Comparison — Maternal influenza vaccine versus trial-specific comparators
+- Denominator — 367, 328 and 333 pairs for the three vaccine components, respectively
+- Window — Maternal vaccination to birth
+- Limits — A higher starting concentration can yield a higher infant value without a greater ratio. These are subsets of the two trials above and exclude the separate HIV trial.
+
+Amin 2020 · *Immunogenicity of influenza vaccines administered to pregnant women in randomized clinical trials in Mali and South Africa.* · Vaccine
+
+[PMID 32868130](https://pubmed.ncbi.nlm.nih.gov/32868130/) · [DOI](https://doi.org/10.1016/j.vaccine.2020.07.020) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7505225/) · Article and tables · Results, immunogenicity and placental transfer, Figure 3
+
+Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
+
+Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Maternal–infant antibody transfer ratio](DICTIONARY.md#read.ratio)
+
+<a id="dhaka-milk"></a>
+### dhaka-milk · Geometric mean influenza-specific milk IgA concentration
+
+**8.0 versus 2.3 EU/mL. Differences were also seen at birth and six weeks. At twelve months the comparison did not meet the multiplicity-adjusted criterion.** 95% CIs 4.2–15.0 and 1.6–3.5 at six months. Adjusted P = 0.04.
+
+- Laboratory substudy of randomized maternal vaccination · Mothers in the randomized Mother’s Gift trial in Bangladesh · Milk
+- Comparison — Maternal influenza vaccine versus pneumococcal vaccine
+- Denominator — 30 versus 27 milk samples from 57 of the 340 trial participants
+- Window — Six months postpartum
+- Limits — Total IgA was similar between groups. Milk availability selected a small subset and the units are assay-specific.
+
+Schlaudecker 2013 · *IgA and neutralizing antibodies to influenza a virus in human milk: a randomized trial of antenatal influenza immunization.* · PLoS One
+
+[PMID 23967126](https://pubmed.ncbi.nlm.nih.gov/23967126/) · [DOI](https://doi.org/10.1371/journal.pone.0070867) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3743877/) · Article and tables · Table 2 and Figure 2
+
+Questions · [Antibody in human milk](ATLAS.md#milk-antibodies)
+
+Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Human milk](DICTIONARY.md#site.milk) · [Influenza](DICTIONARY.md#event.influenza) · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind)
+
+<a id="dhaka-milk-activity"></a>
+### dhaka-milk-activity · Milk neutralization geometric mean titer
+
+**18.6 versus 15.9 at six months. A clearer difference was present at delivery.** 95% CIs 12.3–28.1 and 10.5–24.2 at six months. Unadjusted P = 0.55.
+
+- Laboratory substudy of randomized maternal vaccination · Mothers in the randomized Mother’s Gift trial in Bangladesh · Milk
+- Comparison — Maternal influenza vaccine versus pneumococcal vaccine
+- Denominator — 29 versus 27 milk specimens tested for activity
+- Window — Six months postpartum
+- Limits — A difference in binding does not require a detectable difference in this functional test. Precision is limited.
+
+Schlaudecker 2013 · *IgA and neutralizing antibodies to influenza a virus in human milk: a randomized trial of antenatal influenza immunization.* · PLoS One
+
+[PMID 23967126](https://pubmed.ncbi.nlm.nih.gov/23967126/) · [DOI](https://doi.org/10.1371/journal.pone.0070867) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3743877/) · Article and tables · Table 2, neutralization rows
+
+Questions · [Antibody in human milk](ATLAS.md#milk-antibodies)
+
+Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Human milk](DICTIONARY.md#site.milk) · [Influenza](DICTIONARY.md#event.influenza) · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization)
+
+<a id="sa-fc-activity"></a>
+### sa-fc-activity · Antibody-dependent uptake and complement deposition at one month
+
+**Both activities were lower in the group with confirmed illness than in those without illness.** No contrast interval reported in the abstract.
+
+- Immune correlate analysis within randomized vaccination cohorts · Pregnant participants with and without HIV from the South African maternal vaccination program · Maternal plasma
+- Comparison — Participants with confirmed influenza versus those without illness
+- Denominator — 138 vaccine recipients and 145 placebo recipients in the secondary analysis
+- Window — Baseline and one month after vaccination
+- Limits — Grouping by subsequent disease is observational even in a trial. The assays address two functions of the same antibody population.
+
+Motsoeneng 2024 · *Hemagglutinin Stalk-Specific Fc-Mediated Functions Are Associated With Protection Against Influenza Illness After Seasonal Influenza Vaccination.* · J Infect Dis
+
+[PMID 38743692](https://pubmed.ncbi.nlm.nih.gov/38743692/) · [DOI](https://doi.org/10.1093/infdis/jiae241) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12102481/) · Abstract · Abstract, functional measurements
+
+Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
+
+Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Antibody Fc region](DICTIONARY.md#mol.fc) · [Complement](DICTIONARY.md#mol.complement) · [Ingest material into a cell](DICTIONARY.md#fn.engulf) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake)
+
+<a id="marrow-influenza"></a>
+### marrow-influenza · Influenza-specific fraction of marrow IgG-secreting plasma cells
+
+**The fraction rose from 0.8% at baseline to 1.9% at day 28. In participants with late samples, the group fraction returned near baseline.** IQR 0.52–1.3% at baseline and 1.2–2.9% at day 28. Late visits averaged 325 days (range 220–457).
+
+- Prospective immunization study with serial marrow samples · Healthy adults receiving seasonal influenza vaccine between 2009 and 2018 · Bone marrow
+- Comparison — After immunization versus pre-vaccination
+- Denominator — 53 volunteers across 75 vaccination study visits or seasons. Some enrolled in more than one year.
+- Window — Baseline, day 28 and later marrow sampling
+- Limits — The late sample was a subset. Repeated seasons from the same person and a relative cell frequency require care when interpreting the change.
+
+Davis 2020 · *Influenza vaccine-induced human bone marrow plasma cells decline within a year after vaccination.* · Science
+
+[PMID 32792465](https://pubmed.ncbi.nlm.nih.gov/32792465/) · [DOI](https://doi.org/10.1126/science.aaz8432) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10155619/) · Article and tables · Figures 1B, 2A and 3A–B
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Bone marrow](DICTIONARY.md#site.marrow) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Antibody-secreting cell measurement](DICTIONARY.md#read.secreting)
+
+<a id="marrow-clones"></a>
+### marrow-clones · Fate of clonotypes expanded in the blood antibody-secreting population
+
+**14 of 15 selected clonotypes increased in marrow by day 28. Their representation then declined. At about one year, 11 of 14 remained numerically above baseline.** P = 0.0017 for the decline from day 28. The late comparison with baseline gave P = 0.068.
+
+- Prospective immunization study with serial marrow samples · Healthy adults receiving seasonal influenza vaccine between 2009 and 2018 · Blood and marrow
+- Comparison — Representation among marrow IgG sequences over time
+- Denominator — 15 influenza-specific clonotypes from four donors
+- Window — Day 7 blood response and marrow at baseline, day 28 and approximately one year
+- Limits — The clonotypes were selected for an early response. They are nested within four donors and do not constitute 15 independent participants.
+
+Davis 2020 · *Influenza vaccine-induced human bone marrow plasma cells decline within a year after vaccination.* · Science
+
+[PMID 32792465](https://pubmed.ncbi.nlm.nih.gov/32792465/) · [DOI](https://doi.org/10.1126/science.aaz8432) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10155619/) · Article and tables · Figure 4A and clonal results
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Bone marrow](DICTIONARY.md#site.marrow) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Antibody-secreting cell measurement](DICTIONARY.md#read.secreting) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="marrow-varicella"></a>
+### marrow-varicella · Varicella-zoster-specific plasma cells in marrow
+
+**Detected in all 15 donors. Cell abundance correlated positively with circulating antibody titers.** No contrast interval reported in the abstract.
+
+- Cross-sectional study following childhood vaccination · Young adults vaccinated against varicella in childhood · Marrow and blood
+- Comparison — Specific plasma cell detection and corresponding plasma antibody
+- Denominator — 15 healthy young adults
+- Window — Up to 20 years after childhood vaccination
+- Limits — A sample many years later does not date the individual cells or exclude immune boosting during intervening exposures.
+
+Eberhardt 2020 · *Persistence of Varicella-Zoster Virus-Specific Plasma Cells in Adult Human Bone Marrow following Childhood Vaccination.* · J Virol
+
+[PMID 32321817](https://pubmed.ncbi.nlm.nih.gov/32321817/) · [DOI](https://doi.org/10.1128/jvi.02127-19) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7307153/) · Abstract · Abstract and importance statement
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+Terms · [Childhood varicella vaccination](DICTIONARY.md#pt.varicella) · [Bone marrow](DICTIONARY.md#site.marrow) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [CD4 T cell](DICTIONARY.md#cell.cd4)
+
+<a id="cart-b-loss"></a>
+### cart-b-loss · Time to undetectable B cells
+
+**B cells became undetectable in all 31 evaluated participants at a median of 7 days.** The table lists 1–33 days around the median, while the abstract lists 3–8.
+
+- Prospective clinical cohort with immune follow-up · Children and young adults with acute lymphoblastic leukemia receiving CD19-directed cellular therapy · Blood
+- Comparison — After cell therapy relative to age norms and assay detection limits
+- Denominator — 31 evaluable participants from 34 treated. Three early deaths precluded follow-up.
+- Window — Median follow-up 7.1 months, range 0.5–42 months
+- Limits — Only participants with follow-up contributed. Blood counts do not enumerate tissue plasma cells.
+
+Deyà-Martínez 2021 · *Kinetics of humoral deficiency in CART19-treated children and young adults with acute lymphoblastic leukaemia.* · Bone Marrow Transplant
+
+[PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/32801317/) · [DOI](https://doi.org/10.1038/s41409-020-01027-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7870804/) · Article and tables · Table 1 and Figure 2a
+
+> Correction · The abstract describes no severe infections. Table 1 note g describes two later infections as severe and the results describe two admissions. The table and narrative also disagree about one early respiratory virus. Only the common clinical categories are used here.
+
+Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
+
+Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CD19-directed cellular therapy](DICTIONARY.md#pt.cd19-care) · [CAR T cell](DICTIONARY.md#cell.cart) · [B cell](DICTIONARY.md#cell.b) · [B-cell aplasia](DICTIONARY.md#read.aplasia) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="cart-isotypes"></a>
+### cart-isotypes · Loss of detectable IgM and IgA
+
+**IgM became undetectable in 22 of 31 (71%) and IgA in 4 of 31 (12.9%). Median times in the respective subsets were 71 and 185 days.** IQR 41–99 and 11–308 days, respectively.
+
+- Prospective clinical cohort with immune follow-up · Children and young adults with acute lymphoblastic leukemia receiving CD19-directed cellular therapy · Blood
+- Comparison — After cell therapy relative to age norms and assay detection limits
+- Denominator — 31 evaluable participants from 34 treated. Three early deaths precluded follow-up.
+- Window — Median follow-up 7.1 months, range 0.5–42 months
+- Limits — Both isotypes could be below age norms while still detectable. Treatment duration, prior transplantation and replacement immunoglobulin complicate interpretation.
+
+Deyà-Martínez 2021 · *Kinetics of humoral deficiency in CART19-treated children and young adults with acute lymphoblastic leukaemia.* · Bone Marrow Transplant
+
+[PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/32801317/) · [DOI](https://doi.org/10.1038/s41409-020-01027-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7870804/) · Article and tables · Table 1, immunoglobulin rows and Figure 2
+
+> Correction · The abstract describes no severe infections. Table 1 note g describes two later infections as severe and the results describe two admissions. The table and narrative also disagree about one early respiratory virus. Only the common clinical categories are used here.
+
+Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
+
+Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CD19-directed cellular therapy](DICTIONARY.md#pt.cd19-care) · [CAR T cell](DICTIONARY.md#cell.cart) · [B cell](DICTIONARY.md#cell.b) · [B-cell aplasia](DICTIONARY.md#read.aplasia) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete)
+
+<a id="cart-saliva"></a>
+### cart-saliva · Detectable IgA in saliva
+
+**Four of twelve participants had detectable salivary IgA.** Descriptive result. No interval was extracted.
+
+- Prospective clinical cohort with immune follow-up · Children and young adults with acute lymphoblastic leukemia receiving CD19-directed cellular therapy · Saliva
+- Comparison — Detection during treatment
+- Denominator — 12 with saliva available
+- Window — Saliva substudy during B-cell aplasia
+- Limits — The table reports detectability while the abstract describes three as reaching its protection criterion. Neither count is a measured clinical outcome.
+
+Deyà-Martínez 2021 · *Kinetics of humoral deficiency in CART19-treated children and young adults with acute lymphoblastic leukaemia.* · Bone Marrow Transplant
+
+[PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/32801317/) · [DOI](https://doi.org/10.1038/s41409-020-01027-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7870804/) · Article and tables · Table 1, salivary IgA
+
+> Correction · The abstract describes no severe infections. Table 1 note g describes two later infections as severe and the results describe two admissions. The table and narrative also disagree about one early respiratory virus. Only the common clinical categories are used here.
+
+Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
+
+Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CD19-directed cellular therapy](DICTIONARY.md#pt.cd19-care) · [CAR T cell](DICTIONARY.md#cell.cart) · [B cell](DICTIONARY.md#cell.b) · [B-cell aplasia](DICTIONARY.md#read.aplasia) · [Saliva](DICTIONARY.md#site.saliva) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody)
+
+<a id="cart-residual"></a>
+### cart-residual · Persistence of marrow plasma cells and pre-existing antibodies
+
+**Antibody-secreting plasma cells were present despite B-cell aplasia in eight patients. Several antigen-specific IgG and IgA measurements remained relatively stable for at least six and twelve months, respectively.** No contrast interval reported in the abstract.
+
+- Serial measurements after CD19-directed therapy · Children and adults with B-lineage malignancies receiving CTL019 · Marrow and serum
+- Comparison — After treatment during B-cell aplasia
+- Denominator — Eight patients with persistent marrow plasma cells reported. The abstract omits the full biopsy denominator.
+- Window — Serial visits following treatment, extending to at least 25 months for the marrow observation
+- Limits — The serum and biopsy analyses may have different denominators. Remaining antibody against familiar antigens cannot establish a new immune response.
+
+Bhoj 2016 · *Persistence of long-lived plasma cells and humoral immunity in individuals responding to CD19-directed CAR T-cell therapy.* · Blood
+
+[PMID 27166358](https://pubmed.ncbi.nlm.nih.gov/27166358/) · [DOI](https://doi.org/10.1182/blood-2016-01-694356) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4957161/) · Abstract · Abstract, serial serology and biopsy findings
+
+Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
+
+Terms · [CD19-directed cellular therapy](DICTIONARY.md#pt.cd19-care) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Bone marrow](DICTIONARY.md#site.marrow) · [B cell](DICTIONARY.md#cell.b) · [B-cell aplasia](DICTIONARY.md#read.aplasia) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin A](DICTIONARY.md#mol.iga)
+
+<a id="myeloma-challenge"></a>
+### myeloma-challenge · Pneumococcal antibody response and subsequent clinical subgroup
+
+**The authors used a rise below twofold to identify the subgroup reported to have the largest benefit from replacement.** No subgroup effect size or interaction test in the abstract.
+
+- Randomized double-blind multicenter replacement trial with pretrial immunization · Adults with stable plateau-phase multiple myeloma · Blood
+- Comparison — Immunization response before trial therapy
+- Denominator — 54 participants immunized before treatment out of 82 in the trial
+- Window — Before assignment to one year of replacement or placebo
+- Limits — This is a secondary analysis of the immunized subset. The report does not establish a treatment selection rule.
+
+Chapel 1994 · *Randomised trial of intravenous immunoglobulin as prophylaxis against infection in plateau-phase multiple myeloma. The UK Group for Immunoglobulin Replacement Therapy in Multiple Myeloma.* · Lancet
+
+[PMID 7909099](https://pubmed.ncbi.nlm.nih.gov/7909099/) · [DOI](https://doi.org/10.1016/s0140-6736(94)90180-5) · Abstract · Abstract, pretrial immunization results
+
+Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
+
+Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Diagnostic vaccine challenge](DICTIONARY.md#pt.diagnostic-vaccine-challenge)
+
+<a id="ra-tetanus"></a>
+### ra-tetanus · At least a fourfold rise in tetanus IgG
+
+**39.1% versus 42.3%.** No contrast interval reported in the abstract.
+
+- Controlled immunization study during treatment · People with active rheumatoid arthritis taking methotrexate · Serum
+- Comparison — Rituximab plus methotrexate versus methotrexate alone
+- Denominator — 103 participants enrolled. Per-test denominators unavailable in the abstract.
+- Window — Before and four weeks after each immunization
+- Limits — A similar group percentage does not establish equivalent responses. Prior immunization and baseline antibody affect fold change.
+
+Bingham 2010 · *Immunization responses in rheumatoid arthritis patients treated with rituximab: results from a controlled clinical trial.* · Arthritis Rheum
+
+[PMID 20039397](https://pubmed.ncbi.nlm.nih.gov/20039397/) · [DOI](https://doi.org/10.1002/art.25034) · Abstract · Abstract, primary endpoint
+
+Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses)
+
+Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [B cell](DICTIONARY.md#cell.b) · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen)
+
+<a id="ra-capsule"></a>
+### ra-capsule · At least a twofold rise to one or more pneumococcal serotypes
+
+**57% versus 82%.** No contrast interval reported in the abstract.
+
+- Controlled immunization study during treatment · People with active rheumatoid arthritis taking methotrexate · Serum
+- Comparison — Rituximab plus methotrexate versus methotrexate alone
+- Denominator — 103 participants enrolled. Per-test denominators unavailable in the abstract.
+- Window — Before and four weeks after each immunization
+- Limits — Response to at least one type does not measure the breadth of antibody coverage. A different threshold was used for tetanus.
+
+Bingham 2010 · *Immunization responses in rheumatoid arthritis patients treated with rituximab: results from a controlled clinical trial.* · Arthritis Rheum
+
+[PMID 20039397](https://pubmed.ncbi.nlm.nih.gov/20039397/) · [DOI](https://doi.org/10.1002/art.25034) · Abstract · Abstract, pneumococcal results
+
+Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses)
+
+Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [B cell](DICTIONARY.md#cell.b) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine)
+
+<a id="ra-new"></a>
+### ra-new · Detectable antibody to an unfamiliar protein antigen
+
+**47% versus 93% had detectable IgG against keyhole limpet hemocyanin.** No contrast interval reported in the abstract.
+
+- Controlled immunization study during treatment · People with active rheumatoid arthritis taking methotrexate · Serum
+- Comparison — Rituximab plus methotrexate versus methotrexate alone
+- Denominator — 103 participants enrolled. Per-test denominators unavailable in the abstract.
+- Window — Before and four weeks after each immunization
+- Limits — The criterion here was detection, rather than a specified fold increase. The antigen is a research probe.
+
+Bingham 2010 · *Immunization responses in rheumatoid arthritis patients treated with rituximab: results from a controlled clinical trial.* · Arthritis Rheum
+
+[PMID 20039397](https://pubmed.ncbi.nlm.nih.gov/20039397/) · [DOI](https://doi.org/10.1002/art.25034) · Abstract · Abstract, KLH response
+
+Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses)
+
+Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [B cell](DICTIONARY.md#cell.b) · [Vaccination with a new antigen](DICTIONARY.md#pt.new-antigen-vaccination)
+
+<a id="rheum-challenge"></a>
+### rheum-challenge · Post-vaccination response in the small tested subset
+
+**Five of eight had an impaired response in the study’s pneumococcal and Haemophilus assessment.** Descriptive result. No interval was extracted.
+
+- Retrospective longitudinal single-center cohort · Rituximab-treated patients with rheumatic diseases, including 507 with rheumatoid arthritis · Serum
+- Comparison — Post-vaccine response against study criteria
+- Denominator — Eight people who underwent immune testing
+- Window — After vaccination during clinical follow-up
+- Limits — The indication for testing selected this subset. The publication abstract does not link individual results to later serious events.
+
+Md Yusof 2019 · *Predicting Severe Infection and Effects of Hypogammaglobulinemia During Therapy With Rituximab in Rheumatic and Musculoskeletal Diseases.* · Arthritis Rheumatol
+
+[PMID 31131994](https://pubmed.ncbi.nlm.nih.gov/31131994/) · [DOI](https://doi.org/10.1002/art.40937) · Abstract · Abstract, vaccination challenge
+
+Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses)
+
+Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [Diagnostic vaccine challenge](DICTIONARY.md#pt.diagnostic-vaccine-challenge)
+
+<a id="siga-response"></a>
+### siga-response · Proportion meeting the study definition of inadequate antibody response
+
+**18.6% with selective IgA deficiency and 81.3% with ataxia-telangiectasia.** P &lt; 0.001 across groups.
+
+- Cross-sectional clinical comparison including a vaccine response test · Patients with selective IgA deficiency or ataxia-telangiectasia · Serum
+- Comparison — Response after pneumococcal polysaccharide vaccination in the two referral groups
+- Denominator — 43 with selective IgA deficiency and 32 with ataxia-telangiectasia
+- Window — Before and three weeks after vaccination
+- Limits — Both groups had clinical diagnoses. The percentages apply to referral samples and to this response definition.
+
+Khanmohammadi 2022 · *Evaluation of Specific Antibody Responses in Patients with Selective IgA Deficiency and Ataxia Telangiectasia.* · Endocr Metab Immune Disord Drug Targets
+
+[PMID 35135457](https://pubmed.ncbi.nlm.nih.gov/35135457/) · [DOI](https://doi.org/10.2174/1871530322666220208111837) · Abstract · Abstract, results
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+
+<a id="siga-igg2"></a>
+### siga-igg2 · Antibody response across twelve pneumococcal serotypes
+
+**Responses varied with IgG2. Ten patients with normal IgG2 also had a subnormal vaccine response.** P = 0.004 for the reported relation with IgG2.
+
+- Clinical history and immunization survey · Children and adults with low IgA referred to an immunology clinic · Serum
+- Comparison — Variation in vaccine response by IgG2 concentration
+- Denominator — 52 immunized among 127 clinic patients aged 2–67 years
+- Window — After immunization, interval unspecified in abstract
+- Limits — A subclass concentration does not describe the entire response to individual antigens.
+
+Edwards 2004 · *IgA deficiency: clinical correlates and responses to pneumococcal vaccine.* · Clin Immunol
+
+[PMID 15093556](https://pubmed.ncbi.nlm.nih.gov/15093556/) · [DOI](https://doi.org/10.1016/j.clim.2003.12.005) · Abstract · Abstract, results
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Pneumococcal vaccine](DICTIONARY.md#pt.pneumococcal-vaccine) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+
+<a id="xla-response"></a>
+### xla-response · Influenza-responsive CD4 T cells after immunization
+
+**Both groups showed an increase, with the largest frequencies at the later visits. The authors described similar fold changes at each follow-up.** Descriptive result. No interval was extracted.
+
+- Longitudinal influenza immunization study · Patients with X-linked agammaglobulinemia on immunoglobulin replacement and age-matched controls · Peripheral blood
+- Comparison — Change after immunization relative to each group’s baseline
+- Denominator — 12 patients and 23 controls enrolled
+- Window — Pre-vaccine, one week and months 1, 3 and 6
+- Limits — The small study was not an equivalence trial. A response in circulating cells cannot establish prevention of influenza.
+
+Liu 2012 · *Dendritic and T cell response to influenza is normal in the patients with X-linked agammaglobulinemia.* · J Clin Immunol
+
+[PMID 22289994](https://pubmed.ncbi.nlm.nih.gov/22289994/) · [DOI](https://doi.org/10.1007/s10875-011-9639-y) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3350625/) · Article and tables · Figure 4b–c and accompanying text
+
+Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
+
+Terms · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="myeloma-cohort-response"></a>
+### myeloma-cohort-response · Specific antibody response in the immunized subgroup
+
+**The authors reported poor responses to pneumococcal polysaccharide, diphtheria and tetanus immunization. Response to pneumococcal immunization varied with IgG2.** No contrast interval reported in the abstract.
+
+- Prospective infection monitoring with immunization substudy · People with myeloma, predominantly in plateau phase · Serum
+- Comparison — Post-vaccination antibody responses and differences in background immunity
+- Denominator — 41 immunized participants among 102 followed
+- Window — Immunization during clinical observation, interval unavailable in abstract
+- Limits — The abstract gives no response percentages or common threshold across antigens. The population may overlap with the UK trial.
+
+Hargreaves 1995 · *Immunological factors and risk of infection in plateau phase myeloma.* · J Clin Pathol
+
+[PMID 7730490](https://pubmed.ncbi.nlm.nih.gov/7730490/) · [DOI](https://doi.org/10.1136/jcp.48.3.260) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC502468/) · Abstract · Abstract, immunization substudy
+
+Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
+
+Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -3396,17 +3877,17 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegal
 <a id="cvid-diary"></a>
 ### cvid-diary · Respiratory exacerbations recorded in diaries
 
-**170 symptomatic episodes and 76 antibiotic-treated episodes were recorded.** Descriptive finding. The abstract gives no interval.
+**170 symptomatic exacerbations, including 75 treated with antibiotics. One further treated episode fell outside the symptom definition, giving 76 treated events.** Descriptive result. No interval was extracted.
 
 - Prospective symptom diaries · UK patients with CVID attending a primary immunodeficiency clinic · Respiratory symptoms
 - Comparison — Symptom-defined vs antibiotic-treated episodes within the cohort
-- Denominator — 69 participants contributing 6,210 diary days
-- Window — During diary follow-up. Individual duration varies or is unspecified.
+- Denominator — 69 of 134 invited participants returned diaries covering 6,210 days
+- Window — 90 winter days from December 2014 through February 2015
 - Limits — These are episode counts. Treatment decisions and symptoms define different endpoints. An exacerbation alone does not establish a particular infection. Previously indexed as P05-P3.
 
 Sperlich 2018 · *Respiratory Infections and Antibiotic Usage in Common Variable Immunodeficiency.* · J Allergy Clin Immunol Pract
 
-[PMID 28734862](https://pubmed.ncbi.nlm.nih.gov/28734862/) · [DOI](https://doi.org/10.1016/j.jaip.2017.05.024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185402/) · Abstract · Abstract, results
+[PMID 28734862](https://pubmed.ncbi.nlm.nih.gov/28734862/) · [DOI](https://doi.org/10.1016/j.jaip.2017.05.024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185402/) · Article and tables · Figure 1 and Results, symptomatic and treated exacerbations
 
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
@@ -3415,17 +3896,17 @@ Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-imm
 <a id="pad-swabs"></a>
 ### pad-swabs · Viral detection on scheduled nasal sampling
 
-**Reported odds ratio for viral detection 2.73.** 95% CI 2.09–3.57.
+**Viral detection in 266 of 870 (30.6%) versus 87 of 626 (13.9%) swabs. Odds ratio 2.73.** 95% CI 2.09–3.57.
 
 - Prospective household study · Adults with primary antibody deficiency and age-matched controls · Nasal swabs
 - Comparison — Primary antibody deficiency vs age-matched controls
-- Denominator — 44 patients and 42 controls, including 34 household pairs. 1,496 swabs.
+- Denominator — 44 patients and 42 controls enrolled. 41 patients provided 870 swabs and 38 controls provided 626 swabs.
 - Window — Fortnightly sampling over 12 months
-- Limits — People and households contributed multiple specimens. Detection may persist. The cohort included several forms of antibody deficiency.
+- Limits — The table uses a specimen-level comparison. Repeat measurements within people and shared households can make these more alike than independent samples. A positive swab need not imply illness.
 
 Ponsford 2021 · *Increased Respiratory Viral Detection and Symptom Burden Among Patients with Primary Antibody Deficiency: Results from the BIPAD Study.* · J Allergy Clin Immunol Pract
 
-[PMID 32841749](https://pubmed.ncbi.nlm.nih.gov/32841749/) · [DOI](https://doi.org/10.1016/j.jaip.2020.08.016) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7442926/) · Abstract · Abstract, viral detection comparison
+[PMID 32841749](https://pubmed.ncbi.nlm.nih.gov/32841749/) · [DOI](https://doi.org/10.1016/j.jaip.2020.08.016) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7442926/) · Article and tables · Table III, viral detection
 
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
 
@@ -3434,7 +3915,7 @@ Terms · [Inborn antibody deficiency](DICTIONARY.md#is.inborn-antibody-deficienc
 <a id="ms-serious"></a>
 ### ms-serious · Participants and episodes of serious infection excluding COVID-19
 
-**420 people (6.8%) experienced 583 serious infection episodes.** Descriptive finding. The abstract gives no interval.
+**420 people (6.8%) experienced 583 serious infections. Recurrent serious infections affected 98 people. Hospitalization was recorded for 545 episodes.** Descriptive result. No interval was extracted.
 
 - Pooled clinical trial follow-up · People with multiple sclerosis treated with ocrelizumab in 13 trials · Clinical follow-up
 - Comparison — Treated population without a concurrent untreated comparison in this analysis
@@ -3444,7 +3925,7 @@ Terms · [Inborn antibody deficiency](DICTIONARY.md#is.inborn-antibody-deficienc
 
 Derfuss 2024 · *Long-term analysis of infections and associated risk factors in patients with multiple sclerosis treated with ocrelizumab: pooled analysis of 13 interventional clinical trials.* · Ther Adv Neurol Disord
 
-[PMID 39399100](https://pubmed.ncbi.nlm.nih.gov/39399100/) · [DOI](https://doi.org/10.1177/17562864241277736) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11470513/) · Abstract · Abstract, results
+[PMID 39399100](https://pubmed.ncbi.nlm.nih.gov/39399100/) · [DOI](https://doi.org/10.1177/17562864241277736) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11470513/) · Article and tables · Results on serious infections, Figures 2 and 3
 
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
@@ -5102,6 +5583,563 @@ Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
 Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv)
 
+<a id="matisse-severe-90"></a>
+### matisse-severe-90 · Adjudicated severe medically attended RSV lower respiratory tract illness
+
+**Estimated vaccine efficacy 82.4% in the final analysis.** 95% CI 57.5–93.9%.
+
+- Randomized placebo-controlled maternal immunization, final analysis · Pregnant participants and infants in the multinational MATISSE trial · Infant lower respiratory tract
+- Comparison — Maternal vaccine versus placebo
+- Denominator — 3,585 and 3,563 infants in the final evaluable efficacy population
+- Window — Birth through 90 days
+- Limits — The 90-day observations are nested in the 180-day period. The final analysis uses different intervals from the prespecified primary analysis.
+
+Simões 2025 · *Efficacy, Safety, and Immunogenicity of the MATISSE (Maternal Immunization Study for Safety and Efficacy) Maternal Respiratory Syncytial Virus Prefusion F Protein Vaccine Trial.* · Obstet Gynecol
+
+[PMID 39746212](https://pubmed.ncbi.nlm.nih.gov/39746212/) · [DOI](https://doi.org/10.1097/aog.0000000000005816) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11731064/) · Article and tables · Figure 1A, final analysis and legend
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="matisse-severe-180"></a>
+### matisse-severe-180 · Adjudicated severe medically attended RSV lower respiratory tract illness
+
+**Estimated vaccine efficacy 70.0% in the final analysis.** 95% CI 50.6–82.5%.
+
+- Randomized placebo-controlled maternal immunization, final analysis · Pregnant participants and infants in the multinational MATISSE trial · Infant lower respiratory tract
+- Comparison — Maternal vaccine versus placebo
+- Denominator — 3,585 and 3,563 infants in the final evaluable efficacy population
+- Window — Birth through 180 days
+- Limits — The 90-day observations are nested in the 180-day period. The final analysis uses different intervals from the prespecified primary analysis.
+
+Simões 2025 · *Efficacy, Safety, and Immunogenicity of the MATISSE (Maternal Immunization Study for Safety and Efficacy) Maternal Respiratory Syncytial Virus Prefusion F Protein Vaccine Trial.* · Obstet Gynecol
+
+[PMID 39746212](https://pubmed.ncbi.nlm.nih.gov/39746212/) · [DOI](https://doi.org/10.1097/aog.0000000000005816) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11731064/) · Article and tables · Figure 1A, final analysis and legend
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="matisse-primary"></a>
+### matisse-primary · Medically attended RSV lower respiratory illness of any severity
+
+**24 versus 56 cases. Estimated efficacy 57.1%.** 99.5% CI 14.7–79.8%. The prespecified success criterion was not met for this endpoint.
+
+- Prespecified interim analysis of the same randomized trial · Infants born to participants in the MATISSE pregnancy trial · Infant lower respiratory tract
+- Comparison — Maternal vaccine versus placebo
+- Denominator — 3,495 versus 3,480 in the primary efficacy set as detailed in the final report, Figure 1. The interim report evaluated 7,128 infants overall.
+- Window — Birth through 90 days
+- Limits — The broader outcome includes severe cases. Using the later 95% interval to revise the original interim decision would change the test.
+
+Kampmann 2023 · *Bivalent Prefusion F Vaccine in Pregnancy to Prevent RSV Illness in Infants.* · N Engl J Med
+
+[PMID 37018474](https://pubmed.ncbi.nlm.nih.gov/37018474/) · [DOI](https://doi.org/10.1056/nejmoa2216480) · Abstract · Abstract, second primary endpoint. Denominator cross-checked against final report Figure 1.
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+Terms · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="matisse-primary-severe"></a>
+### matisse-primary-severe · Severe medically attended RSV lower respiratory tract illness
+
+**6 versus 33 cases. Estimated efficacy 81.8%.** 99.5% CI 40.6–96.3%. This endpoint met the prespecified criterion.
+
+- Prespecified interim analysis of the same randomized trial · Infants born to participants in the MATISSE pregnancy trial · Infant lower respiratory tract
+- Comparison — Maternal vaccine versus placebo
+- Denominator — 3,495 versus 3,480 in the primary efficacy set as detailed in the final report, Figure 1. The interim report evaluated 7,128 infants overall.
+- Window — Birth through 90 days
+- Limits — These cases form a subset of the broader interim endpoint. A later analysis provides additional follow-up from this trial.
+
+Kampmann 2023 · *Bivalent Prefusion F Vaccine in Pregnancy to Prevent RSV Illness in Infants.* · N Engl J Med
+
+[PMID 37018474](https://pubmed.ncbi.nlm.nih.gov/37018474/) · [DOI](https://doi.org/10.1056/nejmoa2216480) · Abstract · Abstract, first primary endpoint
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+Terms · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="mali-flu"></a>
+### mali-flu · First laboratory-confirmed influenza illness in the infant
+
+**52 versus 77 first episodes. Intention-to-treat vaccine efficacy 33.1%.** 95% CI 3.7–53.9%.
+
+- Randomized maternal vaccination with active comparator · Pregnant participants and infants in Bamako, Mali · Infant respiratory surveillance
+- Comparison — Maternal influenza vaccination versus meningococcal vaccination
+- Denominator — 2,064 versus 2,041 liveborn infants, with 1,797 and 1,793 completing follow-up
+- Window — Birth to six months
+- Limits — This estimate is for first episodes. Across the trial 131 of 5,279 influenza-like episodes were laboratory confirmed, including repeat episodes.
+
+Tapia 2016 · *Maternal immunisation with trivalent inactivated influenza vaccine for prevention of influenza in infants in Mali: a prospective, active-controlled, observer-blind, randomised phase 4 trial.* · Lancet Infect Dis
+
+[PMID 27261067](https://pubmed.ncbi.nlm.nih.gov/27261067/) · [DOI](https://doi.org/10.1016/s1473-3099(16)30054-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4985566/) · Article and tables · Table 2 and preceding results
+
+Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
+
+Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="mali-syndrome"></a>
+### mali-syndrome · Influenza-like illness irrespective of laboratory confirmation
+
+**Estimated efficacy 1%.** 95% CI −7.0 to 8.5%.
+
+- Randomized maternal vaccination with active comparator · Pregnant participants and infants in Bamako, Mali · Infant symptom surveillance
+- Comparison — Maternal influenza vaccination versus active comparator
+- Denominator — Infant intention-to-treat population from 4,105 live births
+- Window — Birth to six months
+- Limits — The syndrome includes many potential causes. Failure to see an effect here cannot rule out the pathogen-specific result.
+
+Tapia 2016 · *Maternal immunisation with trivalent inactivated influenza vaccine for prevention of influenza in infants in Mali: a prospective, active-controlled, observer-blind, randomised phase 4 trial.* · Lancet Infect Dis
+
+[PMID 27261067](https://pubmed.ncbi.nlm.nih.gov/27261067/) · [DOI](https://doi.org/10.1016/s1473-3099(16)30054-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4985566/) · Article and tables · Results following Table 2
+
+Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
+
+Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="nepal-flu"></a>
+### nepal-flu · Laboratory-confirmed infant influenza in each timing stratum
+
+**Incidence rate ratio 0.73 for earlier vaccination versus placebo and 0.63 for later vaccination versus placebo.** 95% CIs 0.51–1.05 and 0.37–1.08.
+
+- Secondary analysis of a randomized vaccination trial by gestational timing · Pregnant participants in two cohorts in rural Sarlahi, Nepal, and their infants · Infant respiratory follow-up
+- Comparison — Vaccine versus placebo within each gestational age stratum
+- Denominator — 3,693 enrolled women and 3,646 live births across both cohorts
+- Window — Birth through 180 days
+- Limits — Both comparisons use placebo within a stratum. The two ratios alone cannot establish a difference between timings.
+
+Katz 2018 · *Impact of Timing of Influenza Vaccination in Pregnancy on Transplacental Antibody Transfer, Influenza Incidence, and Birth Outcomes: A Randomized Trial in Rural Nepal.* · Clin Infect Dis
+
+[PMID 29452372](https://pubmed.ncbi.nlm.nih.gov/29452372/) · [DOI](https://doi.org/10.1093/cid/ciy090) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6051462/) · Article and tables · Table 1 and Results, combined cohorts
+
+Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
+
+Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="sa-infant"></a>
+### sa-infant · Laboratory-confirmed influenza in infants of mothers without HIV
+
+**1.9% versus 3.6%. Estimated efficacy 48.8%.** 95% CI 11.6–70.4%.
+
+- Randomized double-blind comparison · South African participants without HIV in a maternal influenza vaccination trial · Infant respiratory follow-up
+- Comparison — Maternal influenza vaccination versus placebo
+- Denominator — Infants of the 2,116 participating women without HIV. Infant analysis count unavailable in abstract.
+- Window — Birth to 24 weeks
+- Limits — The attack rates describe a particular population and exposure period. They cannot establish the relative contribution of placental transfer and reduced exposure at home.
+
+Madhi 2014 · *Influenza vaccination of pregnant women and protection of their infants.* · N Engl J Med
+
+[PMID 25184864](https://pubmed.ncbi.nlm.nih.gov/25184864/) · [DOI](https://doi.org/10.1056/nejmoa1401480) · Abstract · Abstract, infant attack rates
+
+Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
+
+Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="sa-mothers-hiv"></a>
+### sa-mothers-hiv · Laboratory-confirmed influenza during maternal follow-up
+
+**7.0% versus 17.0%. Estimated efficacy 57.7%.** 95% CI 0.2–82.1%.
+
+- Randomized double-blind comparison · Pregnant South African participants living with HIV · Maternal respiratory follow-up
+- Comparison — Maternal influenza vaccination versus placebo
+- Denominator — 194 pregnant participants with HIV
+- Window — Following vaccination through 24 weeks after delivery
+- Limits — The outcome occurred in the vaccinated adults. It cannot be used as an estimate for their infants.
+
+Madhi 2014 · *Influenza vaccination of pregnant women and protection of their infants.* · N Engl J Med
+
+[PMID 25184864](https://pubmed.ncbi.nlm.nih.gov/25184864/) · [DOI](https://doi.org/10.1056/nejmoa1401480) · Abstract · Abstract, maternal attack rates in the second trial
+
+Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
+
+Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Established HIV infection](DICTIONARY.md#state.hiv) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="cvid-viral"></a>
+### cvid-viral · Respiratory viral detection during illness
+
+**30 of 54 swabs (56%) contained one or more viruses. Rhinovirus was detected in 18.** Descriptive result. No interval was extracted.
+
+- Prospective clinical sampling alongside a diary study · People with common variable immunodeficiency and acute respiratory symptoms at a UK clinic · Nasopharynx
+- Comparison — Microbial detections during symptomatic episodes without a healthy comparison
+- Denominator — 54 swabs from 41 people
+- Window — Sampling at acute presentation, with repeat episodes allowed
+- Limits — The microbiological series has its own denominator. More than one virus could be detected, and some people contributed more than one episode.
+
+Sperlich 2018 · *Respiratory Infections and Antibiotic Usage in Common Variable Immunodeficiency.* · J Allergy Clin Immunol Pract
+
+[PMID 28734862](https://pubmed.ncbi.nlm.nih.gov/28734862/) · [DOI](https://doi.org/10.1016/j.jaip.2017.05.024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185402/) · Article and tables · Figure 5 and virology results
+
+Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
+
+Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Respiratory tract](DICTIONARY.md#site.airway) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Laboratory detection](DICTIONARY.md#read.detection) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Respiratory virus detection during symptoms](DICTIONARY.md#ev.respiratory-virus-detection)
+
+<a id="cvid-bacteria"></a>
+### cvid-bacteria · Bacterial growth classified as pathogenic in expectorated sputum
+
+**14 of 43 samples (33%) had a bacterial isolate meeting the study definition.** Descriptive result. No interval was extracted.
+
+- Prospective clinical sampling alongside a diary study · People with common variable immunodeficiency and acute respiratory symptoms at a UK clinic · Sputum
+- Comparison — Microbial detections during symptomatic episodes without a healthy comparison
+- Denominator — 43 samples from 34 people
+- Window — Sampling at acute presentation, with repeat episodes allowed
+- Limits — The ability to produce a sample selects participants. Colonization may explain a positive culture. This denominator differs from the swab series.
+
+Sperlich 2018 · *Respiratory Infections and Antibiotic Usage in Common Variable Immunodeficiency.* · J Allergy Clin Immunol Pract
+
+[PMID 28734862](https://pubmed.ncbi.nlm.nih.gov/28734862/) · [DOI](https://doi.org/10.1016/j.jaip.2017.05.024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185402/) · Article and tables · Figure 5 and bacteriology results
+
+Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
+
+Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Respiratory tract](DICTIONARY.md#site.airway) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Laboratory detection](DICTIONARY.md#read.detection)
+
+<a id="pad-bacteria"></a>
+### pad-bacteria · Scheduled samples positive for bacteria
+
+**279 of 870 (32.1%) versus 141 of 626 (22.5%). Odds ratio 1.62.** 95% CI 1.28–2.06.
+
+- Prospective comparative surveillance · Adults with primary antibody deficiency on replacement and controls, including household pairs · Nasal swabs
+- Comparison — Antibody deficiency versus controls
+- Denominator — 870 swabs from 41 patients and 626 from 38 controls
+- Window — Fortnightly for 52 weeks
+- Limits — 109 and 30 samples, respectively, were positive for both virus and bacteria. A specimen can count toward both endpoints. Repeated detections may represent carriage.
+
+Ponsford 2021 · *Increased Respiratory Viral Detection and Symptom Burden Among Patients with Primary Antibody Deficiency: Results from the BIPAD Study.* · J Allergy Clin Immunol Pract
+
+[PMID 32841749](https://pubmed.ncbi.nlm.nih.gov/32841749/) · [DOI](https://doi.org/10.1016/j.jaip.2020.08.016) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7442926/) · Article and tables · Table III, bacterial and dual detection
+
+Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
+
+Terms · [Inborn antibody deficiency](DICTIONARY.md#is.inborn-antibody-deficiency) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Respiratory tract](DICTIONARY.md#site.airway) · [Laboratory detection](DICTIONARY.md#read.detection) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+
+<a id="dhaka-infant"></a>
+### dhaka-infant · Laboratory-confirmed influenza in infants
+
+**6 versus 16 cases. Estimated vaccine effectiveness 63%.** 95% CI 5–85%.
+
+- Randomized maternal immunization trial with weekly surveillance · Infants of pregnant trial participants in Bangladesh · Infant respiratory follow-up
+- Comparison — Maternal influenza versus pneumococcal vaccination
+- Denominator — 340 participating women randomized. Infant analysis counts by arm unavailable in abstract.
+- Window — Birth through 24 weeks
+- Limits — The trial compared maternal vaccine assignments. It did not separately assign maternal antibody transfer, breastfeeding or infant exposure.
+
+Zaman 2008 · *Effectiveness of maternal influenza immunization in mothers and infants.* · N Engl J Med
+
+[PMID 18799552](https://pubmed.ncbi.nlm.nih.gov/18799552/) · [DOI](https://doi.org/10.1056/nejmoa0708630) · Abstract · Abstract, laboratory-confirmed illness
+
+> Correction · PubMed records a correction to the middle initial of an author in 2009 (N Engl J Med 360, p. 648).
+
+Questions · [Antibody in human milk](ATLAS.md#milk-antibodies)
+
+Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="dhaka-feeding"></a>
+### dhaka-feeding · Respiratory illness with fever
+
+**Adjusted odds ratio 0.59. The analysis did not detect an interaction with maternal vaccine assignment.** 95% CI 0.45–0.77.
+
+- Secondary observational analysis within randomized trial · Infants in the Bangladesh maternal vaccination cohort · Infant respiratory follow-up
+- Comparison — Exclusive versus non-exclusive breastfeeding
+- Denominator — 331 infants. Median 15 weeks of exclusive breastfeeding.
+- Window — Birth through 24 weeks
+- Limits — Feeding was observed and can vary with health and circumstances. This syndrome includes non-influenza illness. The association cannot be attributed to a single component of milk.
+
+Henkle 2013 · *The effect of exclusive breast-feeding on respiratory illness in young infants in a maternal immunization trial in Bangladesh.* · Pediatr Infect Dis J
+
+[PMID 23249922](https://pubmed.ncbi.nlm.nih.gov/23249922/) · [DOI](https://doi.org/10.1097/inf.0b013e318281e34f) · Abstract · Abstract, results
+
+Questions · [Antibody in human milk](ATLAS.md#milk-antibodies)
+
+Terms · [Human milk](DICTIONARY.md#site.milk) · [Respiratory tract](DICTIONARY.md#site.airway) · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Fever](DICTIONARY.md#ev.fever)
+
+<a id="sa-fc-disease"></a>
+### sa-fc-disease · Influenza in relation to post-vaccination complement deposition
+
+**23 influenza cases overall. For the A/H1N1 subset, the odds ratio at the study’s reported complement deposition cut point was 0.10.** P = 0.01. Subtype counts and interval unavailable in the abstract.
+
+- Immune correlate analysis within randomized vaccination cohorts · Pregnant participants with and without HIV from the South African maternal vaccination program · Maternal clinical follow-up
+- Comparison — Higher versus lower post-vaccination activity at the study cut point
+- Denominator — 138 vaccine recipients and 145 placebo recipients in the secondary analysis
+- Window — Surveillance through six months postpartum
+- Limits — The subtype result uses fewer cases. The score is assay-specific and its threshold has no demonstrated validity for a new population.
+
+Motsoeneng 2024 · *Hemagglutinin Stalk-Specific Fc-Mediated Functions Are Associated With Protection Against Influenza Illness After Seasonal Influenza Vaccination.* · J Infect Dis
+
+[PMID 38743692](https://pubmed.ncbi.nlm.nih.gov/38743692/) · [DOI](https://doi.org/10.1093/infdis/jiae241) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12102481/) · Abstract · Abstract, confirmed cases and subtype analysis
+
+Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
+
+Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Antibody Fc region](DICTIONARY.md#mol.fc) · [Complement](DICTIONARY.md#mol.complement) · [Ingest material into a cell](DICTIONARY.md#fn.engulf)
+
+<a id="cart-infections-early"></a>
+### cart-infections-early · Participants with an infection early after treatment
+
+**6 of 31 had infections. Four were related to a catheter and two were viral.** Descriptive result. No interval was extracted.
+
+- Prospective clinical cohort with immune follow-up · Children and young adults with acute lymphoblastic leukemia receiving CD19-directed cellular therapy · Clinical follow-up
+- Comparison — Observed events without an untreated comparison
+- Denominator — 31 evaluable participants from 34 treated. Three early deaths precluded follow-up.
+- Window — First 28 days after infusion
+- Limits — Table 1 and the text disagree about the respiratory virus. The early period also includes intensive medical care and other treatment effects.
+
+Deyà-Martínez 2021 · *Kinetics of humoral deficiency in CART19-treated children and young adults with acute lymphoblastic leukaemia.* · Bone Marrow Transplant
+
+[PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/32801317/) · [DOI](https://doi.org/10.1038/s41409-020-01027-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7870804/) · Article and tables · Table 1 note f and infection results
+
+> Correction · The abstract describes no severe infections. Table 1 note g describes two later infections as severe and the results describe two admissions. The table and narrative also disagree about one early respiratory virus. Only the common clinical categories are used here.
+
+Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
+
+Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CD19-directed cellular therapy](DICTIONARY.md#pt.cd19-care) · [CAR T cell](DICTIONARY.md#cell.cart) · [B cell](DICTIONARY.md#cell.b) · [B-cell aplasia](DICTIONARY.md#read.aplasia) · [Any infection](DICTIONARY.md#ev.infection-any)
+
+<a id="cart-infections-late"></a>
+### cart-infections-late · Participants with subsequent infection during ongoing response
+
+**7 of 31 had a later infection. Two required admission.** Descriptive result. No interval was extracted.
+
+- Prospective clinical cohort with immune follow-up · Children and young adults with acute lymphoblastic leukemia receiving CD19-directed cellular therapy · Clinical follow-up
+- Comparison — Observed events without an untreated comparison
+- Denominator — 31 evaluable participants from 34 treated. Three early deaths precluded follow-up.
+- Window — After day 28 during persistent cell activity without relapse
+- Limits — Risk time differs across patients. The later interval only includes time with functional treatment and no relapse. The same person could contribute to both intervals.
+
+Deyà-Martínez 2021 · *Kinetics of humoral deficiency in CART19-treated children and young adults with acute lymphoblastic leukaemia.* · Bone Marrow Transplant
+
+[PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/32801317/) · [DOI](https://doi.org/10.1038/s41409-020-01027-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7870804/) · Article and tables · Table 1 note g and infection results
+
+> Correction · The abstract describes no severe infections. Table 1 note g describes two later infections as severe and the results describe two admissions. The table and narrative also disagree about one early respiratory virus. Only the common clinical categories are used here.
+
+Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
+
+Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CD19-directed cellular therapy](DICTIONARY.md#pt.cd19-care) · [CAR T cell](DICTIONARY.md#cell.cart) · [B cell](DICTIONARY.md#cell.b) · [B-cell aplasia](DICTIONARY.md#read.aplasia) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Meningitis or encephalitis](DICTIONARY.md#og.meningitis-or-encephalitis)
+
+<a id="myeloma-serious"></a>
+### myeloma-serious · Serious infection episodes
+
+**19 episodes over 449 patient-months versus 38 over 470 patient-months.** P = 0.019.
+
+- Randomized double-blind multicenter replacement trial with pretrial immunization · Adults with stable plateau-phase multiple myeloma · Clinical follow-up
+- Comparison — Intravenous immunoglobulin versus albumin placebo
+- Denominator — 82 randomized participants contributing 919 patient-months
+- Window — One year
+- Limits — Episodes can recur. Only 60 of the 82 participants completed the year. Background myeloma care has changed since this trial.
+
+Chapel 1994 · *Randomised trial of intravenous immunoglobulin as prophylaxis against infection in plateau-phase multiple myeloma. The UK Group for Immunoglobulin Replacement Therapy in Multiple Myeloma.* · Lancet
+
+[PMID 7909099](https://pubmed.ncbi.nlm.nih.gov/7909099/) · [DOI](https://doi.org/10.1016/s0140-6736(94)90180-5) · Abstract · Abstract, serious infection results
+
+Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
+
+Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+
+<a id="myeloma-invasive"></a>
+### myeloma-invasive · Episodes of septicemia or pneumonia
+
+**No episodes with immunoglobulin versus 10 with placebo.** P = 0.002.
+
+- Randomized double-blind multicenter replacement trial with pretrial immunization · Adults with stable plateau-phase multiple myeloma · Clinical follow-up
+- Comparison — Intravenous immunoglobulin versus albumin placebo
+- Denominator — 82 randomized participants, allocation counts unavailable in abstract
+- Window — One year
+- Limits — These events can also contribute to the serious infection outcome. The abstract does not provide an organism-level breakdown.
+
+Chapel 1994 · *Randomised trial of intravenous immunoglobulin as prophylaxis against infection in plateau-phase multiple myeloma. The UK Group for Immunoglobulin Replacement Therapy in Multiple Myeloma.* · Lancet
+
+[PMID 7909099](https://pubmed.ncbi.nlm.nih.gov/7909099/) · [DOI](https://doi.org/10.1016/s0140-6736(94)90180-5) · Abstract · Abstract, septicemia and pneumonia results
+
+Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
+
+Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+
+<a id="ra-air"></a>
+### ra-air · Severe infections and their relation to pretreatment IgG
+
+**82 infections in 78 people, or 5.0 episodes per 100 patient-years. The adjusted odds ratio for lower baseline IgG was 4.9.** 95% CI 1.6–15.2 for the odds ratio.
+
+- Prospective registry with risk factor analysis · French registry participants with rheumatoid arthritis exposed to rituximab · Clinical follow-up
+- Comparison — Event frequency during therapy and variation by pretreatment IgG
+- Denominator — 1,303 with follow-up from three months onward, contributing 1,629 patient-years
+- Window — Mean 1.2 years, SD 0.8
+- Limits — The rate and the odds ratio have different denominators. Chronic illness and disease manifestations were also associated with the outcome. The registry lacks a randomized unexposed group.
+
+Gottenberg 2010 · *Risk factors for severe infections in patients with rheumatoid arthritis treated with rituximab in the autoimmunity and rituximab registry.* · Arthritis Rheum
+
+[PMID 20506353](https://pubmed.ncbi.nlm.nih.gov/20506353/) · [DOI](https://doi.org/10.1002/art.27555) · Abstract · Abstract, results
+
+Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses)
+
+Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+
+<a id="rheum-igg"></a>
+### rheum-igg · Serious infection events per 100 person-years
+
+**281 events in 176 people overall. Rates were 16.4 with low baseline IgG, 21.3 with later low IgG and 9.7 with normal IgG.** No contrast interval reported in the abstract.
+
+- Retrospective longitudinal single-center cohort · Rituximab-treated patients with rheumatic diseases, including 507 with rheumatoid arthritis · Clinical follow-up
+- Comparison — Baseline low IgG, later low IgG and normal IgG during treatment
+- Denominator — 700 patients, including 110 with low IgG before or during follow-up
+- Window — During treatment and subsequent clinical follow-up
+- Limits — Groups are defined partly by measurements made after treatment started. Prior infection, steroid use and underlying disease may contribute.
+
+Md Yusof 2019 · *Predicting Severe Infection and Effects of Hypogammaglobulinemia During Therapy With Rituximab in Rheumatic and Musculoskeletal Diseases.* · Arthritis Rheumatol
+
+[PMID 31131994](https://pubmed.ncbi.nlm.nih.gov/31131994/) · [DOI](https://doi.org/10.1002/art.40937) · Abstract · Abstract, serious infection rates
+
+Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses)
+
+Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+
+<a id="siga-history"></a>
+### siga-history · Recurrent infection and pneumonia in the selective IgA deficiency group
+
+**Both histories were more frequent in those classified as nonresponders.** P = 0.034 for recurrent infection and P = 0.003 for pneumonia. No counts by response stratum in abstract.
+
+- Cross-sectional clinical comparison including a vaccine response test · Patients with selective IgA deficiency or ataxia-telangiectasia · Clinical records
+- Comparison — Inadequate versus adequate antibody response
+- Denominator — 43 patients with selective IgA deficiency
+- Window — Clinical history reviewed in a cross-sectional study
+- Limits — The infections may have prompted testing. Cross-sectional association does not establish prospective discrimination.
+
+Khanmohammadi 2022 · *Evaluation of Specific Antibody Responses in Patients with Selective IgA Deficiency and Ataxia Telangiectasia.* · Endocr Metab Immune Disord Drug Targets
+
+[PMID 35135457](https://pubmed.ncbi.nlm.nih.gov/35135457/) · [DOI](https://doi.org/10.2174/1871530322666220208111837) · Abstract · Abstract, clinical histories
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+
+<a id="siga-history-other"></a>
+### siga-history-other · Recurrent infection history and vaccine response
+
+**Recurrent respiratory infections were reported in 50% of the full clinic series. The authors found no relationship between recurrent infections and vaccine responses in those tested.** No contrast interval reported in the abstract.
+
+- Clinical history and immunization survey · Children and adults with low IgA referred to an immunology clinic · Clinic records
+- Comparison — Clinical history in relation to antibody response
+- Denominator — 52 immunized among 127 clinic patients aged 2–67 years
+- Window — Prior clinical history at referral
+- Limits — Selection for testing, the historical outcome definition and the size of the tested subset matter for comparison with the other survey.
+
+Edwards 2004 · *IgA deficiency: clinical correlates and responses to pneumococcal vaccine.* · Clin Immunol
+
+[PMID 15093556](https://pubmed.ncbi.nlm.nih.gov/15093556/) · [DOI](https://doi.org/10.1016/j.clim.2003.12.005) · Abstract · Abstract, clinical correlates
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Pneumococcal vaccine](DICTIONARY.md#pt.pneumococcal-vaccine) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+
+<a id="siga-nasal-history"></a>
+### siga-nasal-history · Upper respiratory infection history by tissue pattern
+
+**The authors reported more infections with sparse local antibody-producing cells and fewer where IgG- and IgM-producing cells predominated.** No contrast interval reported in the abstract.
+
+- Blinded histological assessment and clinical history · Adults with selective IgA deficiency · Clinical history
+- Comparison — Histories grouped by the nasal cell pattern
+- Denominator — 15 biopsy specimens
+- Window — At biopsy and clinical examination
+- Limits — The abstract does not give subgroup counts or establish the order of illness and sampling.
+
+Brandtzaeg 1987 · *Immunohistochemical study of nasal mucosa in patients with selective IgA deficiency.* · Int Arch Allergy Appl Immunol
+
+[PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/3570518/) · [DOI](https://doi.org/10.1159/000234260) · Abstract · Abstract, clinical examination
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Respiratory tract](DICTIONARY.md#site.airway) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody) · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+
+<a id="siga-registry"></a>
+### siga-registry · At least one coded infection in hospital care
+
+**36.1% versus 18.8% had a recorded infection. Respiratory diagnoses occurred in 17.8% versus 6.3%.** No contrast interval reported in the abstract.
+
+- Nationwide linkage to inpatient and hospital outpatient records · Individuals identified by low serum IgA in six Swedish university hospitals and matched population controls · Hospital diagnoses
+- Comparison — Low IgA versus population controls
+- Denominator — 2,100 with low IgA and 18,653 matched controls
+- Window — Hospital infection records in 2001–2010
+- Limits — Care outside hospital is missing. People who were tested for IgA may differ in referral patterns. Neither mucosal histology nor vaccine responses were measured here.
+
+Ludvigsson 2016 · *Risk of Infections Among 2100 Individuals with IgA Deficiency: a Nationwide Cohort Study.* · J Clin Immunol
+
+[PMID 26739713](https://pubmed.ncbi.nlm.nih.gov/26739713/) · [DOI](https://doi.org/10.1007/s10875-015-0230-9) · Abstract · Abstract, unadjusted proportions
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Any infection](DICTIONARY.md#ev.infection-any) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="xla-followup"></a>
+### xla-followup · Participants with no reported infection during the study
+
+**21% with common variable immunodeficiency and 24% with X-linked agammaglobulinemia remained free of reported infections.** No contrast interval reported in the abstract.
+
+- Multicenter prospective cohort on antibody replacement · People with common variable immunodeficiency or X-linked agammaglobulinemia in specialist care · Clinical follow-up
+- Comparison — Diagnosis groups during follow-up
+- Denominator — 201 with CVID and 101 with X-linked agammaglobulinemia, contributing 1,365 patient-years
+- Window — Five years
+- Limits — The observation combines infection types and does not measure an effect of influenza vaccination. Disease history and replacement treatment differ across participants.
+
+Quinti 2011 · *Effectiveness of immunoglobulin replacement therapy on clinical outcome in patients with primary antibody deficiencies: results from a multicenter prospective cohort study.* · J Clin Immunol
+
+[PMID 21365217](https://pubmed.ncbi.nlm.nih.gov/21365217/) · [DOI](https://doi.org/10.1007/s10875-011-9511-0) · Abstract · Abstract, overall infection burden
+
+Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
+
+Terms · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Any infection](DICTIONARY.md#ev.infection-any)
+
+<a id="xla-pneumonia"></a>
+### xla-pneumonia · Pneumonia during replacement follow-up
+
+**Episodes decreased after replacement began. Levels of trough IgG generally did not distinguish those with pneumonia, except among people with persistently very low concentrations.** No contrast interval reported in the abstract.
+
+- Multicenter prospective cohort on antibody replacement · People with common variable immunodeficiency or X-linked agammaglobulinemia in specialist care · Clinical follow-up
+- Comparison — Before and after replacement and by trough antibody during care
+- Denominator — 201 with CVID and 101 with X-linked agammaglobulinemia, contributing 1,365 patient-years
+- Window — Five years
+- Limits — This accounts for the same cohort as the overall infection summary. Before-and-after comparisons are affected by changes in clinical care.
+
+Quinti 2011 · *Effectiveness of immunoglobulin replacement therapy on clinical outcome in patients with primary antibody deficiencies: results from a multicenter prospective cohort study.* · J Clin Immunol
+
+[PMID 21365217](https://pubmed.ncbi.nlm.nih.gov/21365217/) · [DOI](https://doi.org/10.1007/s10875-011-9511-0) · Abstract · Abstract, pneumonia incidence
+
+Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
+
+Terms · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+
+<a id="xla-periods"></a>
+### xla-periods · Trough IgG observed during periods without breakthrough bacterial infections
+
+**Reported values varied from 5 to 17 g/L in CVID and from 8 to 13 g/L in X-linked agammaglobulinemia.** Descriptive result. No interval was extracted.
+
+- Longitudinal single-center cohort with treatment adjusted according to clinical events · Patients with common variable immunodeficiency and a smaller comparison group with X-linked agammaglobulinemia · Serum and clinical follow-up
+- Comparison — Individual infection-free periods during replacement
+- Denominator — 90 people with CVID. Comparison group size unavailable in abstract.
+- Window — Observation program spanning 22 years
+- Limits — Treatment was explicitly changed in response to infections. These observed ranges do not establish clinical targets or isolate a protective threshold.
+
+Lucas 2010 · *Infection outcomes in patients with common variable immunodeficiency disorders: relationship to immunoglobulin therapy over 22 years.* · J Allergy Clin Immunol
+
+[PMID 20471071](https://pubmed.ncbi.nlm.nih.gov/20471071/) · [DOI](https://doi.org/10.1016/j.jaci.2010.02.040) · Abstract · Abstract, follow-up results
+
+Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
+
+Terms · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+
+<a id="myeloma-cohort-stage"></a>
+### myeloma-cohort-stage · Serious infection rates across periods of disease activity
+
+**1.90 versus 0.49 serious infections per patient-year, with an overall rate of 0.92.** No contrast interval reported in the abstract.
+
+- Prospective infection monitoring with immunization substudy · People with myeloma, predominantly in plateau phase · Clinical follow-up
+- Comparison — Active versus plateau-phase disease
+- Denominator — 102 prospectively observed participants
+- Window — Time observed in each disease phase
+- Limits — Periods of active disease differ in treatment intensity and other clinical features. An immunization subset cannot account for the entire rate difference.
+
+Hargreaves 1995 · *Immunological factors and risk of infection in plateau phase myeloma.* · J Clin Pathol
+
+[PMID 7730490](https://pubmed.ncbi.nlm.nih.gov/7730490/) · [DOI](https://doi.org/10.1136/jcp.48.3.260) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC502468/) · Abstract · Abstract, disease-stage analysis
+
+Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
+
+Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -5483,3 +6521,22 @@ Rogers 2011 · *Biomarkers of splenic function in infants with sickle cell anemi
 Questions · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
 Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Spleen](DICTIONARY.md#site.spleen) · [Splenic tracer uptake](DICTIONARY.md#read.spleen) · [Red cell inclusions and pits](DICTIONARY.md#read.inclusions) · [Filter circulating cells and particles](DICTIONARY.md#fn.filter)
+
+<a id="siga-nasal"></a>
+### siga-nasal · Local immunoglobulin-producing cell patterns
+
+**Samples differed in the abundance of IgM- and IgG-producing cells. A subset contained few antibody-producing cells overall.** Descriptive result. No interval was extracted.
+
+- Blinded histological assessment and clinical history · Adults with selective IgA deficiency · Nasal mucosa
+- Comparison — Antibody-producing cell populations in different biopsy samples
+- Denominator — 15 biopsy specimens
+- Window — At biopsy and clinical examination
+- Limits — This small descriptive series measures tissue composition. It cannot show whether one antibody class functionally replaces another.
+
+Brandtzaeg 1987 · *Immunohistochemical study of nasal mucosa in patients with selective IgA deficiency.* · Int Arch Allergy Appl Immunol
+
+[PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/3570518/) · [DOI](https://doi.org/10.1159/000234260) · Abstract · Abstract, results
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Respiratory tract](DICTIONARY.md#site.airway) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody)

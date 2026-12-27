@@ -328,5 +328,27 @@
       "69.6",
       "77.4"
     ]
+  },
+  "pad-swabs": {
+    "label": "Swabs positive for a virus · %",
+    "groups": [
+      "Antibody deficiency",
+      "Controls"
+    ],
+    "values": [
+      "30.6",
+      "13.9"
+    ]
+  },
+  "ra-new": {
+    "label": "Participants with detectable IgG · %",
+    "groups": [
+      "With rituximab",
+      "Methotrexate alone"
+    ],
+    "values": [
+      "47",
+      "93"
+    ]
   }
 }

@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-69 questions across 12 families · 286 observations · 179 source records · 496 terms
+78 questions across 12 families · 341 observations · 205 source records · 514 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 179 source records, 99 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 205 source records, 112 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -22,7 +22,7 @@ Of the 179 source records, 99 rely on abstracts alone. Shared study populations 
 | F06 · Selection | [Selection in a lymph node](#b-cell-selection) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) |
 | F07 · Extracellular clearance | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) |
 | F08 · Cellular control | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) |
-| F09 · Antibody function | [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) |
+| F09 · Antibody function | [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) |
 | F10 · Memory | [Recall after transplantation](#zoster-recall) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) |
 | F11 · Regulation | [Intestinal inflammation](#gut-regulation) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) |
 | F12 · Recovery | [Wound repair](#wound-repair) · [Recovery after illness](#clinical-recovery) |
@@ -309,7 +309,7 @@ Evidence · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#commu
 
 Dictionary · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody) · [Saliva](DICTIONARY.md#site.saliva) · [Respiratory tract](DICTIONARY.md#site.airway) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Laboratory detection](DICTIONARY.md#read.detection)
 
-Related questions · [Airway clearance](#airway-clearance) · [Responses in antibody deficiency](#antibody-response)
+Related questions · [Airway clearance](#airway-clearance) · [Responses in antibody deficiency](#antibody-response) · [Antibody in human milk](#milk-antibodies)
 
 
 <a id="f03"></a>
@@ -1004,7 +1004,7 @@ Evidence · [Infection histories with or without lupus](EVIDENCE.md#c1q-history)
 
 Dictionary · [Mark material for uptake](DICTIONARY.md#fn.coat) · [Ingest material into a cell](DICTIONARY.md#fn.engulf) · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Complement C3](DICTIONARY.md#mol.c3) · [Complement C1q](DICTIONARY.md#mol.c1q) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake)
 
-Related questions · [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance)
+Related questions · [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Influenza antibody in early life](#placental-influenza)
 
 <a id="complement-circulation"></a>
 ### Complement during dialysis
@@ -1289,7 +1289,7 @@ Evidence · [Participants with a reported infection in each interval](EVIDENCE.m
 
 Dictionary · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CAR T cell](DICTIONARY.md#cell.cart) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [Remove a cellular target](DICTIONARY.md#fn.kill-cell) · [Measurable residual disease](DICTIONARY.md#read.mrd) · [B-cell aplasia](DICTIONARY.md#read.aplasia)
 
-Related questions · [Delivery and target loss](#granule-release) · [Class II function after transplantation](#class-ii-recovery)
+Related questions · [Delivery and target loss](#granule-release) · [Class II function after transplantation](#class-ii-recovery) · [Antibody after cellular therapy](#antibody-after-cart)
 
 <a id="adoptive-recovery"></a>
 ### Cell transfer and clinical response
@@ -1339,7 +1339,7 @@ Evidence · [Mean immunodeficiency-related infections per patient](EVIDENCE.md#p
 
 Dictionary · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
 
-Related questions · [Responses in antibody deficiency](#antibody-response) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody)
+Related questions · [Responses in antibody deficiency](#antibody-response) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Replacement in myeloma](#myeloma-replacement) · [T cells and supplied antibodies](#xla-followup)
 
 <a id="antibody-response"></a>
 ### Responses in antibody deficiency
@@ -1350,9 +1350,9 @@ Related questions · [Responses in antibody deficiency](#antibody-response) · [
 
 Evidence · [Serum response to at least one influenza vaccine strain](EVIDENCE.md#cvid-serology) · [Frequency of vaccine-responsive T cells producing cytokines](EVIDENCE.md#cvid-tcells) · [Rise in circulating plasmablasts](EVIDENCE.md#cvid-blasts)
 
-**PATHOGEN** — Separate diary data in CVID distinguished 170 respiratory flares from 76 antibiotic-treated flares. A household study in broader primary antibody deficiency compared viral detection on scheduled swabs.
+**PATHOGEN** — Of 170 symptom-defined exacerbations, 75 met the antibiotic-treatment definition. Another treated episode fell outside it. Symptom-triggered swabs and sputum cultures in the same program answer a different question from scheduled sampling in a separate household study.
 
-Evidence · [Respiratory exacerbations recorded in diaries](EVIDENCE.md#cvid-diary) · [Viral detection on scheduled nasal sampling](EVIDENCE.md#pad-swabs)
+Evidence · [Respiratory exacerbations recorded in diaries](EVIDENCE.md#cvid-diary) · [Viral detection on scheduled nasal sampling](EVIDENCE.md#pad-swabs) · [Respiratory viral detection during illness](EVIDENCE.md#cvid-viral) · [Bacterial growth classified as pathogenic in expectorated sputum](EVIDENCE.md#cvid-bacteria) · [Scheduled samples positive for bacteria](EVIDENCE.md#pad-bacteria)
 
 **Separate studies** — The assays show that different components can respond differently in one group. Clinical surveillance shows how much the observed burden depends on the definition and frequency of testing.
 
@@ -1360,7 +1360,7 @@ Evidence · [Respiratory exacerbations recorded in diaries](EVIDENCE.md#cvid-dia
 
 Dictionary · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [T cell](DICTIONARY.md#cell.t) · [Hemagglutination inhibition](DICTIONARY.md#read.hai)
 
-Related questions · [Replacement antibodies](#replacement) · [Selection in a lymph node](#b-cell-selection) · [Persistence in blood](#b-cell-memory) · [Airway clearance](#airway-clearance)
+Related questions · [Replacement antibodies](#replacement) · [Selection in a lymph node](#b-cell-selection) · [Persistence in blood](#b-cell-memory) · [Airway clearance](#airway-clearance) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup)
 
 <a id="treatment-antibodies"></a>
 ### Antibody responses during therapy
@@ -1381,7 +1381,7 @@ Evidence · [Serious infection requiring emergency care or admission](EVIDENCE.m
 
 Dictionary · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [B cell](DICTIONARY.md#cell.b) · [Antibody](DICTIONARY.md#mol.antibody)
 
-Related questions · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response)
+Related questions · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [New and familiar antigens during B-cell therapy](#rituximab-responses)
 
 <a id="infant-antibody"></a>
 ### Passive antibody in infancy
@@ -1402,7 +1402,196 @@ Evidence · [Hospital admission for RSV-associated lower respiratory tract infec
 
 Dictionary · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization)
 
+Related questions · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody transfer before birth](#placental-rsv)
+
+<a id="placental-rsv"></a>
+### Antibody transfer before birth
+
+**How do maternal response, transfer at birth and infant illness differ?**
+
+**HOST** — Maternal neutralizing activity rose after vaccination. Newborn and maternal titers were correlated, while the newborn-to-maternal ratio varied with the interval to delivery.
+
+Evidence · [Maternal combined neutralizing titers relative to baseline](EVIDENCE.md#matisse-maternal) · [Ratio of newborn to maternal neutralizing titer for combined RSV subtypes](EVIDENCE.md#matisse-transfer)
+
+**PATHOGEN** — The severe illness endpoint met the prespecified interim criterion. The broader medically attended endpoint did not. Later estimates for severe disease extend the same trial.
+
+Evidence · [Severe medically attended RSV lower respiratory tract illness](EVIDENCE.md#matisse-primary-severe) · [Medically attended RSV lower respiratory illness of any severity](EVIDENCE.md#matisse-primary) · [Adjudicated severe medically attended RSV lower respiratory tract illness](EVIDENCE.md#matisse-severe-90) · [Adjudicated severe medically attended RSV lower respiratory tract illness](EVIDENCE.md#matisse-severe-180)
+
+**Shared trial** — A high correlation does not imply a ratio near one for every pair. The two primary clinical endpoints used related cases and the same observation window.
+
+**Limits** — The subgroup analyses do not establish an optimum time or a protective titer. Counts in the two reports and across the two windows overlap.
+
+Dictionary · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Placenta](DICTIONARY.md#site.placenta) · [Maternal–infant antibody transfer ratio](DICTIONARY.md#read.ratio)
+
+Related questions · [Passive antibody in infancy](#infant-antibody) · [Antibodies at a mucosal surface](#surface-antibodies)
+
+<a id="placental-influenza"></a>
+### Influenza antibody in early life
+
+**How do maternal immunization, antibody transfer and infant follow-up relate across settings?**
+
+**HOST** — Serum inhibition titers in infants declined after birth in Mali. A pooled analysis including South Africa distinguished an increase in infant titer from efficiency of transfer. Nepal provided a separate timing comparison.
+
+Evidence · [Infant hemagglutination-inhibition antibody to the studied influenza A antigen](EVIDENCE.md#mali-titer) · [Cord-to-maternal titer ratio by gestational timing group](EVIDENCE.md#nepal-cord) · [Maternal response and newborn antibody titer](EVIDENCE.md#sa-titers) · [Antibody levels in infants and efficiency of transfer](EVIDENCE.md#pooled-flu-pair) · [Antibody-dependent uptake and complement deposition at one month](EVIDENCE.md#sa-fc-activity)
+
+**PATHOGEN** — Laboratory-confirmed illness and a broader symptom definition yielded different estimates in Mali. South African trials distinguished maternal from infant illness. The Nepal timing estimates were imprecise.
+
+Evidence · [First laboratory-confirmed influenza illness in the infant](EVIDENCE.md#mali-flu) · [Influenza-like illness irrespective of laboratory confirmation](EVIDENCE.md#mali-syndrome) · [Laboratory-confirmed infant influenza in each timing stratum](EVIDENCE.md#nepal-flu) · [Laboratory-confirmed influenza in infants of mothers without HIV](EVIDENCE.md#sa-infant) · [Laboratory-confirmed influenza during maternal follow-up](EVIDENCE.md#sa-mothers-hiv) · [Influenza in relation to post-vaccination complement deposition](EVIDENCE.md#sa-fc-disease)
+
+**Shared trial** — The contribution of passive antibody changes over infancy. Household exposure, time since birth and case ascertainment all affect comparisons.
+
+**Limits** — Pooled analyses reuse participants. Maternal antibody function was compared by illness status, an observational analysis. Timing definitions, comparators, seasons and surveillance differ among trials.
+
+Dictionary · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Maternal–infant antibody transfer ratio](DICTIONARY.md#read.ratio) · [Placenta](DICTIONARY.md#site.placenta) · [Influenza](DICTIONARY.md#event.influenza)
+
+Related questions · [Antibody transfer before birth](#placental-rsv) · [Vaccination in adults living with HIV](#influenza-hiv) · [Antibodies and effector cells](#antibody-effector) · [Antibody in human milk](#milk-antibodies) · [Coating and engulfment](#coat-and-ingest)
+
+<a id="milk-antibodies"></a>
+### Antibody in human milk
+
+**Can milk IgA, antibody function and infant illness be separated in the same trial?**
+
+**HOST** — At six months, specific milk IgA concentration still differed by maternal vaccination. A difference in neutralization was clearest at delivery.
+
+Evidence · [Geometric mean influenza-specific milk IgA concentration](EVIDENCE.md#dhaka-milk) · [Milk neutralization geometric mean titer](EVIDENCE.md#dhaka-milk-activity)
+
+**PATHOGEN** — Vaccine assignment was associated with fewer laboratory-confirmed infant cases. A second analysis of the same trial related feeding history to febrile respiratory illness.
+
+Evidence · [Laboratory-confirmed influenza in infants](EVIDENCE.md#dhaka-infant) · [Respiratory illness with fever](EVIDENCE.md#dhaka-feeding)
+
+**Shared trial** — Following both mother and infant distinguishes an immune measurement in milk from illness in the child. Each contrast carries different causal information.
+
+**Limits** — Only a subset provided milk. The trial did not randomize feeding, isolate the placental route or show that milk IgA mediated the clinical difference.
+
+Dictionary · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody) · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize) · [Human milk](DICTIONARY.md#site.milk) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu)
+
+Related questions · [Influenza antibody in early life](#placental-influenza) · [Antibodies at a mucosal surface](#surface-antibodies) · [Antibody transfer before birth](#placental-rsv)
+
+<a id="secretion-persistence"></a>
+### Sustaining antibody production
+
+**Does an early increase in marrow plasma cells persist?**
+
+**HOST** — Influenza-specific cells rose in marrow, including relatives of the early circulating response. The group increase faded. A separate survey found specific plasma cells long after childhood varicella vaccination.
+
+Evidence · [Influenza-specific fraction of marrow IgG-secreting plasma cells](EVIDENCE.md#marrow-influenza) · [Fate of clonotypes expanded in the blood antibody-secreting population](EVIDENCE.md#marrow-clones) · [Varicella-zoster-specific plasma cells in marrow](EVIDENCE.md#marrow-varicella)
+
+**PATHOGEN** — Neither study linked each marrow sample to adjudicated subsequent illness.
+
+**HOST only** — A persistent population can coexist with short-lived additions. Following the same lineages helps distinguish a new contribution from the existing pool.
+
+**Limits** — Different antigens, histories and study designs preclude a ranking of vaccine durability. Detecting a lineage later does not measure the lifespan of an individual cell.
+
+Dictionary · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [Bone marrow](DICTIONARY.md#site.marrow) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Clonotype frequency](DICTIONARY.md#read.clonotype)
+
+Related questions · [Tracking T-cell clones](#tracking-clones) · [Persistence in blood](#b-cell-memory) · [Antibody after cellular therapy](#antibody-after-cart) · [Recall after transplantation](#zoster-recall)
+
+<a id="antibody-after-cart"></a>
+### Antibody after cellular therapy
+
+**Does loss of circulating B cells mean all antibody production has stopped?**
+
+**HOST** — B cells disappeared rapidly from blood in the pediatric cohort. Detectable IgA often persisted longer than IgM. A separate study directly observed plasma cells in marrow during B-cell aplasia.
+
+Evidence · [Time to undetectable B cells](EVIDENCE.md#cart-b-loss) · [Loss of detectable IgM and IgA](EVIDENCE.md#cart-isotypes) · [Detectable IgA in saliva](EVIDENCE.md#cart-saliva) · [Persistence of marrow plasma cells and pre-existing antibodies](EVIDENCE.md#cart-residual)
+
+**PATHOGEN** — Early infections included catheter-associated events. Two participants required hospitalization for infections during later follow-up.
+
+Evidence · [Participants with an infection early after treatment](EVIDENCE.md#cart-infections-early) · [Participants with subsequent infection during ongoing response](EVIDENCE.md#cart-infections-late)
+
+**Shared cohort** — The time courses of circulating B cells, secreted antibody and clinical illness differ. Marrow cells offer a biological explanation for continued production of some pre-existing antibodies.
+
+**Limits** — A prior transplant, supportive care and unequal time at risk complicate attribution. The studies do not estimate the effect of an individual isotype on infection.
+
+Dictionary · [CD19-directed cellular therapy](DICTIONARY.md#pt.cd19-care) · [B cell](DICTIONARY.md#cell.b) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Immunoglobulin M](DICTIONARY.md#mol.igm)
+
+Related questions · [Early remission and later follow-up](#target-remission) · [Sustaining antibody production](#secretion-persistence) · [Replacement antibodies](#replacement)
+
+<a id="myeloma-replacement"></a>
+### Replacement in myeloma
+
+**What did a pretrial vaccine test add to a replacement trial in acquired antibody deficiency?**
+
+**HOST** — Specific IgG production was assessed in a subset before replacement.
+
+Evidence · [Pneumococcal antibody response and subsequent clinical subgroup](EVIDENCE.md#myeloma-challenge) · [Specific antibody response in the immunized subgroup](EVIDENCE.md#myeloma-cohort-response)
+
+**PATHOGEN** — The trial recorded fewer serious infection episodes with immunoglobulin. A prospective cohort found substantially different rates during active and plateau phases of myeloma.
+
+Evidence · [Serious infection episodes](EVIDENCE.md#myeloma-serious) · [Episodes of septicemia or pneumonia](EVIDENCE.md#myeloma-invasive) · [Serious infection rates across periods of disease activity](EVIDENCE.md#myeloma-cohort-stage)
+
+**Shared trial** — The randomized comparison addresses supplied antibody. The pretrial test addresses endogenous production and generates a separate question about variation in benefit.
+
+**Limits** — A subgroup observation without an interaction estimate cannot establish who benefits. The trial population had stable disease in an older treatment era. The cohort and trial may share participants.
+
+Dictionary · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Diagnostic vaccine challenge](DICTIONARY.md#pt.diagnostic-vaccine-challenge)
+
 Related questions · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response)
+
+<a id="rituximab-responses"></a>
+### New and familiar antigens during B-cell therapy
+
+**Do recall, new antibody responses and clinical events tell the same story during rituximab treatment?**
+
+**HOST** — In a controlled study, the difference between treatment groups was small for a tetanus recall criterion and larger for a new protein. Eight people underwent vaccine testing in a separate rheumatology cohort.
+
+Evidence · [At least a fourfold rise in tetanus IgG](EVIDENCE.md#ra-tetanus) · [At least a twofold rise to one or more pneumococcal serotypes](EVIDENCE.md#ra-capsule) · [Detectable antibody to an unfamiliar protein antigen](EVIDENCE.md#ra-new) · [Post-vaccination response in the small tested subset](EVIDENCE.md#rheum-challenge)
+
+**PATHOGEN** — A French registry and a separate treatment cohort related serious infections to total IgG, including concentrations measured before rituximab.
+
+Evidence · [Severe infections and their relation to pretreatment IgG](EVIDENCE.md#ra-air) · [Serious infection events per 100 person-years](EVIDENCE.md#rheum-igg)
+
+**Shared cohort** — New responses draw on available B cells. Existing antibody, recall and total IgG reflect additional compartments and prior exposure. The cohort measurements address distinct questions.
+
+**Limits** — The vaccine response criteria differ. Only a small selected subset of the mixed cohort had vaccine tests, and neither cohort tested the controlled study’s response markers against individual outcomes.
+
+Dictionary · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [B cell](DICTIONARY.md#cell.b) · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen)
+
+Related questions · [Antibody responses during therapy](#treatment-antibodies) · [Antibody after cellular therapy](#antibody-after-cart) · [Persistence in blood](#b-cell-memory)
+
+<a id="selective-iga"></a>
+### Variation within IgA deficiency
+
+**Why can people with low serum IgA have different antibody responses and infection histories?**
+
+**HOST** — Responses to pneumococcal vaccination varied within low-IgA groups. Nasal tissue showed variation in other antibody-producing cells.
+
+Evidence · [Proportion meeting the study definition of inadequate antibody response](EVIDENCE.md#siga-response) · [Antibody response across twelve pneumococcal serotypes](EVIDENCE.md#siga-igg2)
+
+**PATHOGEN** — One clinic study reported more past illness among vaccine nonresponders. Another found no association. Registry linkage showed more hospital-recorded infections overall in people with low IgA.
+
+Evidence · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history) · [Recurrent infection history and vaccine response](EVIDENCE.md#siga-history-other) · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history) · [At least one coded infection in hospital care](EVIDENCE.md#siga-registry)
+
+Supporting context · [Local immunoglobulin-producing cell patterns](EVIDENCE.md#siga-nasal)
+
+**Shared cohort** — The studies address local tissue composition, antigen-specific function and group-level burden. Their disagreement cautions against treating any single test as a summary of prior illness.
+
+**Limits** — The surveys use retrospectively ascertained histories and selected groups. Differences in who was referred and how a response was defined could explain the discrepancy.
+
+Dictionary · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+Related questions · [Antibodies at a mucosal surface](#surface-antibodies) · [Responses in antibody deficiency](#antibody-response) · [Replacement antibodies](#replacement)
+
+<a id="xla-followup"></a>
+### T cells and supplied antibodies
+
+**How far does an influenza-specific cellular response explain health during antibody replacement?**
+
+**HOST** — Participants with X-linked agammaglobulinemia showed a cellular response to influenza vaccination while receiving replacement antibody.
+
+Evidence · [Influenza-responsive CD4 T cells after immunization](EVIDENCE.md#xla-response)
+
+**PATHOGEN** — Separate cohorts counted infections over several years and measured serum IgG during periods without bacterial illness. A single group concentration did not capture every course.
+
+Evidence · [Participants with no reported infection during the study](EVIDENCE.md#xla-followup) · [Pneumonia during replacement follow-up](EVIDENCE.md#xla-pneumonia) · [Trough IgG observed during periods without breakthrough bacterial infections](EVIDENCE.md#xla-periods)
+
+**Separate studies** — The host response and the clinical observations concern different arms of immunity. Repeated clinical follow-up adds information that a single blood test lacks.
+
+**Limits** — The cohorts did not test whether a participant’s vaccine-induced T-cell response predicted their later influenza episodes. Changes in therapy responded to the evolving illness history.
+
+Dictionary · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+
+Related questions · [Responses in antibody deficiency](#antibody-response) · [Replacement antibodies](#replacement) · [Variation within IgA deficiency](#selective-iga)
 
 
 <a id="f10"></a>
@@ -1440,7 +1629,7 @@ Related questions · [Cell response and later disease](#transplant-response) · 
 
 **HOST** — One study of common variable immunodeficiency (CVID) measured a plasmablast rise at one week. Another followed antigen-specific memory B cells to 16 weeks. A separate node study in volunteers measured ongoing selection in tissue.
 
-Evidence · [Rise in circulating plasmablasts](EVIDENCE.md#cvid-blasts) · [Influenza-specific memory B-cell responses in blood](EVIDENCE.md#cvid-memory) · [Persistence of antigen-specific germinal center B cells](EVIDENCE.md#node-persistence)
+Evidence · [Rise in circulating plasmablasts](EVIDENCE.md#cvid-blasts) · [Influenza-specific IgG-secreting cells in a blood memory B-cell assay](EVIDENCE.md#cvid-memory) · [Persistence of antigen-specific germinal center B cells](EVIDENCE.md#node-persistence)
 
 **PATHOGEN** — The CVID diary cohort counted symptomatic episodes. Its records do not link late memory-cell results to a later influenza diagnosis.
 
@@ -1452,7 +1641,7 @@ Evidence · [Respiratory exacerbations recorded in diaries](EVIDENCE.md#cvid-dia
 
 Dictionary · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Antibody-secreting cell ELISpot](DICTIONARY.md#read.elispot) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency)
 
-Related questions · [Selection in a lymph node](#b-cell-selection) · [Responses in antibody deficiency](#antibody-response) · [Recall after transplantation](#zoster-recall)
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Responses in antibody deficiency](#antibody-response) · [Recall after transplantation](#zoster-recall) · [Sustaining antibody production](#secretion-persistence)
 
 <a id="influenza-hiv"></a>
 ### Vaccination in adults living with HIV

@@ -79,6 +79,17 @@
     "access": "Abstract"
   },
   {
+    "title": "IgA deficiency: clinical correlates and responses to pneumococcal vaccine.",
+    "author": "Edwards",
+    "year": "2004",
+    "journal": "Clin Immunol",
+    "doi": "10.1016/j.clim.2003.12.005",
+    "pmc": "",
+    "id": "15093556",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15093556/",
+    "access": "Abstract"
+  },
+  {
     "title": "Cultured human Langerhans cells process and present intact protein antigens.",
     "author": "Cohen",
     "year": "1992",
@@ -247,6 +258,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Effectiveness of maternal influenza immunization in mothers and infants.",
+    "author": "Zaman",
+    "year": "2008",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa0708630",
+    "pmc": "",
+    "id": "18799552",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18799552/",
+    "access": "Abstract",
+    "notice": "PubMed records a correction to the middle initial of an author in 2009 (N Engl J Med 360, p. 648)."
+  },
+  {
     "title": "Autoimmune destruction of skin melanocytes by perilesional T cells from vitiligo patients.",
     "author": "van den Boorn",
     "year": "2009",
@@ -302,6 +325,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Immunization responses in rheumatoid arthritis patients treated with rituximab: results from a controlled clinical trial.",
+    "author": "Bingham",
+    "year": "2010",
+    "journal": "Arthritis Rheum",
+    "doi": "10.1002/art.25034",
+    "pmc": "",
+    "id": "20039397",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20039397/",
+    "access": "Abstract"
+  },
+  {
     "title": "In vivo labeling with 2H2O reveals a human neutrophil lifespan of 5.4 days.",
     "author": "Pillay",
     "year": "2010",
@@ -323,6 +357,28 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/20456363/",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2906693/",
     "access": "Prior full-text extraction"
+  },
+  {
+    "title": "Infection outcomes in patients with common variable immunodeficiency disorders: relationship to immunoglobulin therapy over 22 years.",
+    "author": "Lucas",
+    "year": "2010",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2010.02.040",
+    "pmc": "",
+    "id": "20471071",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20471071/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Risk factors for severe infections in patients with rheumatoid arthritis treated with rituximab in the autoimmunity and rituximab registry.",
+    "author": "Gottenberg",
+    "year": "2010",
+    "journal": "Arthritis Rheum",
+    "doi": "10.1002/art.27555",
+    "pmc": "",
+    "id": "20506353",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20506353/",
+    "access": "Abstract"
   },
   {
     "title": "Memory and effector CD8 T-cell responses after nanoparticle vaccination of melanoma patients.",
@@ -366,6 +422,17 @@
     "pmc": "PMC3062353",
     "id": "21217080",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21217080/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Effectiveness of immunoglobulin replacement therapy on clinical outcome in patients with primary antibody deficiencies: results from a multicenter prospective cohort study.",
+    "author": "Quinti",
+    "year": "2011",
+    "journal": "J Clin Immunol",
+    "doi": "10.1007/s10875-011-9511-0",
+    "pmc": "",
+    "id": "21365217",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21365217/",
     "access": "Abstract"
   },
   {
@@ -446,6 +513,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Dendritic and T cell response to influenza is normal in the patients with X-linked agammaglobulinemia.",
+    "author": "Liu",
+    "year": "2012",
+    "journal": "J Clin Immunol",
+    "doi": "10.1007/s10875-011-9639-y",
+    "pmc": "PMC3350625",
+    "id": "22289994",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22289994/",
+    "access": "Article and tables"
+  },
+  {
     "title": "A prospective evaluation of degranulation assays in the rapid diagnosis of familial hemophagocytic syndromes.",
     "author": "Bryceson",
     "year": "2012",
@@ -477,6 +555,17 @@
     "id": "22795876",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22795876/",
     "access": "Article and tables"
+  },
+  {
+    "title": "The effect of exclusive breast-feeding on respiratory illness in young infants in a maternal immunization trial in Bangladesh.",
+    "author": "Henkle",
+    "year": "2013",
+    "journal": "Pediatr Infect Dis J",
+    "doi": "10.1097/inf.0b013e318281e34f",
+    "pmc": "",
+    "id": "23249922",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23249922/",
+    "access": "Abstract"
   },
   {
     "title": "Complete but not partial thymectomy in early infancy reduces T-cell-mediated immune response: three-year tracing study after pediatric cardiac surgery.",
@@ -534,6 +623,17 @@
     "access": "Abstract"
   },
   {
+    "title": "IgA and neutralizing antibodies to influenza a virus in human milk: a randomized trial of antenatal influenza immunization.",
+    "author": "Schlaudecker",
+    "year": "2013",
+    "journal": "PLoS One",
+    "doi": "10.1371/journal.pone.0070867",
+    "pmc": "PMC3743877",
+    "id": "23967126",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23967126/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Splenectomy and the risk of sepsis: a population-based cohort study.",
     "author": "Edgren",
     "year": "2014",
@@ -586,6 +686,17 @@
     "pmc": "PMC4183906",
     "id": "25141276",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25141276/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Influenza vaccination of pregnant women and protection of their infants.",
+    "author": "Madhi",
+    "year": "2014",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1401480",
+    "pmc": "",
+    "id": "25184864",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25184864/",
     "access": "Abstract"
   },
   {
@@ -743,6 +854,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Risk of Infections Among 2100 Individuals with IgA Deficiency: a Nationwide Cohort Study.",
+    "author": "Ludvigsson",
+    "year": "2016",
+    "journal": "J Clin Immunol",
+    "doi": "10.1007/s10875-015-0230-9",
+    "pmc": "",
+    "id": "26739713",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26739713/",
+    "access": "Abstract"
+  },
+  {
     "title": "The safety of vedolizumab for ulcerative colitis and Crohn's disease.",
     "author": "Colombel",
     "year": "2017",
@@ -786,6 +908,28 @@
     "id": "27136946",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27136946/",
     "access": "Abstract"
+  },
+  {
+    "title": "Persistence of long-lived plasma cells and humoral immunity in individuals responding to CD19-directed CAR T-cell therapy.",
+    "author": "Bhoj",
+    "year": "2016",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2016-01-694356",
+    "pmc": "PMC4957161",
+    "id": "27166358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27166358/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Maternal immunisation with trivalent inactivated influenza vaccine for prevention of influenza in infants in Mali: a prospective, active-controlled, observer-blind, randomised phase 4 trial.",
+    "author": "Tapia",
+    "year": "2016",
+    "journal": "Lancet Infect Dis",
+    "doi": "10.1016/s1473-3099(16)30054-8",
+    "pmc": "PMC4985566",
+    "id": "27261067",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27261067/",
+    "access": "Article and tables"
   },
   {
     "title": "Long-term outcomes of 176 patients with X-linked hyper-IgM syndrome treated with or without hematopoietic cell transplantation.",
@@ -863,7 +1007,7 @@
     "pmc": "PMC7185402",
     "id": "28734862",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28734862/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Different Adjuvants Induce Common Innate Pathways That Are Associated with Enhanced Adaptive Responses against a Model Antigen in Humans.",
@@ -952,6 +1096,17 @@
     "id": "29435314",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29435314/",
     "access": "Abstract"
+  },
+  {
+    "title": "Impact of Timing of Influenza Vaccination in Pregnancy on Transplacental Antibody Transfer, Influenza Incidence, and Birth Outcomes: A Randomized Trial in Rural Nepal.",
+    "author": "Katz",
+    "year": "2018",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1093/cid/ciy090",
+    "pmc": "PMC6051462",
+    "id": "29452372",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29452372/",
+    "access": "Article and tables"
   },
   {
     "title": "and predictors of infection among patients prior to treatment of chronic lymphocytic leukemia: a Danish nationwide cohort study.",
@@ -1088,6 +1243,17 @@
     "access": "Prior full-text extraction"
   },
   {
+    "title": "Predicting Severe Infection and Effects of Hypogammaglobulinemia During Therapy With Rituximab in Rheumatic and Musculoskeletal Diseases.",
+    "author": "Md Yusof",
+    "year": "2019",
+    "journal": "Arthritis Rheumatol",
+    "doi": "10.1002/art.40937",
+    "pmc": "",
+    "id": "31131994",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31131994/",
+    "access": "Abstract"
+  },
+  {
     "title": "Clinical, genetic and immunological characteristics of 40 Chinese patients with CD40 ligand deficiency.",
     "author": "Du",
     "year": "2019",
@@ -1169,6 +1335,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Persistence of Varicella-Zoster Virus-Specific Plasma Cells in Adult Human Bone Marrow following Childhood Vaccination.",
+    "author": "Eberhardt",
+    "year": "2020",
+    "journal": "J Virol",
+    "doi": "10.1128/jvi.02127-19",
+    "pmc": "PMC7307153",
+    "id": "32321817",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32321817/",
+    "access": "Abstract"
+  },
+  {
     "title": "Preserved Cellular Immunity Upon Influenza Vaccination in Most Patients with Common Variable Immunodeficiency.",
     "author": "Friedmann",
     "year": "2020",
@@ -1225,6 +1402,29 @@
     "access": "Abstract"
   },
   {
+    "title": "Influenza vaccine-induced human bone marrow plasma cells decline within a year after vaccination.",
+    "author": "Davis",
+    "year": "2020",
+    "journal": "Science",
+    "doi": "10.1126/science.aaz8432",
+    "pmc": "PMC10155619",
+    "id": "32792465",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32792465/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Kinetics of humoral deficiency in CART19-treated children and young adults with acute lymphoblastic leukaemia.",
+    "author": "Deyà-Martínez",
+    "year": "2021",
+    "journal": "Bone Marrow Transplant",
+    "doi": "10.1038/s41409-020-01027-6",
+    "pmc": "PMC7870804",
+    "id": "32801317",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32801317/",
+    "access": "Article and tables",
+    "notice": "The abstract describes no severe infections. Table 1 note g describes two later infections as severe and the results describe two admissions. The table and narrative also disagree about one early respiratory virus. Only the common clinical categories are used here."
+  },
+  {
     "title": "Increased Respiratory Viral Detection and Symptom Burden Among Patients with Primary Antibody Deficiency: Results from the BIPAD Study.",
     "author": "Ponsford",
     "year": "2021",
@@ -1233,7 +1433,7 @@
     "pmc": "PMC7442926",
     "id": "32841749",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32841749/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Human germinal centres engage memory and naive B cells after influenza vaccination.",
@@ -1246,6 +1446,22 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/32866963/",
     "access": "Article and tables",
     "notice": "Seven of eight volunteers contributed usable lymph node aspirates. The 2021 sequence reanalysis and 2024 extended follow-up use the same 2018 cohort."
+  },
+  {
+    "title": "Immunogenicity of influenza vaccines administered to pregnant women in randomized clinical trials in Mali and South Africa.",
+    "author": "Amin",
+    "year": "2020",
+    "journal": "Vaccine",
+    "doi": "10.1016/j.vaccine.2020.07.020",
+    "pmc": "PMC7505225",
+    "id": "32868130",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32868130/",
+    "access": "Article and tables",
+    "kind": "Pooled analysis",
+    "includes": [
+      "NCT01306669",
+      "NCT01430689"
+    ]
   },
   {
     "title": "Dissecting Common and Unique Effects of Anti-α4β7 and Anti-Tumor Necrosis Factor Treatment in Ulcerative Colitis.",
@@ -1403,7 +1619,7 @@
     "pmc": "PMC8714177",
     "id": "34988341",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34988341/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Early expansion of CD38+ICOS+ GC Tfh in draining lymph nodes during influenza vaccination immune response.",
@@ -1425,6 +1641,17 @@
     "pmc": "",
     "id": "35089814",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35089814/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Evaluation of Specific Antibody Responses in Patients with Selective IgA Deficiency and Ataxia Telangiectasia.",
+    "author": "Khanmohammadi",
+    "year": "2022",
+    "journal": "Endocr Metab Immune Disord Drug Targets",
+    "doi": "10.2174/1871530322666220208111837",
+    "pmc": "",
+    "id": "35135457",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35135457/",
     "access": "Abstract"
   },
   {
@@ -1480,6 +1707,17 @@
     "pmc": "",
     "id": "35661156",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35661156/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Immunohistochemical study of nasal mucosa in patients with selective IgA deficiency.",
+    "author": "Brandtzaeg",
+    "year": "1987",
+    "journal": "Int Arch Allergy Appl Immunol",
+    "doi": "10.1159/000234260",
+    "pmc": "",
+    "id": "3570518",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3570518/",
     "access": "Abstract"
   },
   {
@@ -1571,6 +1809,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Bivalent Prefusion F Vaccine in Pregnancy to Prevent RSV Illness in Infants.",
+    "author": "Kampmann",
+    "year": "2023",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa2216480",
+    "pmc": "",
+    "id": "37018474",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37018474/",
+    "access": "Abstract"
+  },
+  {
     "title": "Durability of neutralizing RSV antibodies following nirsevimab administration and elicitation of the natural immune response to RSV infection in infants.",
     "author": "Wilkins",
     "year": "2023",
@@ -1579,8 +1828,8 @@
     "pmc": "PMC10202809",
     "id": "37095249",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37095249/",
-    "access": "Abstract",
-    "notice": "The correction changes a phase 2b group count in figure 6a. The neutralization series here comes from the abstract.",
+    "access": "Article and tables",
+    "notice": "The correction addresses a phase 2b count in Figure 6a. The fold changes here come from the longitudinal serum results in the article.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/38649782/"
   },
   {
@@ -1708,6 +1957,22 @@
     "access": "Article and tables"
   },
   {
+    "title": "Hemagglutinin Stalk-Specific Fc-Mediated Functions Are Associated With Protection Against Influenza Illness After Seasonal Influenza Vaccination.",
+    "author": "Motsoeneng",
+    "year": "2024",
+    "journal": "J Infect Dis",
+    "doi": "10.1093/infdis/jiae241",
+    "pmc": "PMC12102481",
+    "id": "38743692",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38743692/",
+    "access": "Abstract",
+    "kind": "Pooled analysis",
+    "includes": [
+      "NCT01306669",
+      "NCT01306682"
+    ]
+  },
+  {
     "title": "Maturation of germinal center B cells after influenza virus vaccination in humans.",
     "author": "McIntire",
     "year": "2024",
@@ -1742,7 +2007,7 @@
     "pmc": "PMC11470513",
     "id": "39399100",
     "url": "https://pubmed.ncbi.nlm.nih.gov/39399100/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Respiratory viruses were frequently detected in young children with cystic fibrosis but had limited clinical significance.",
@@ -1754,6 +2019,21 @@
     "id": "39739363",
     "url": "https://pubmed.ncbi.nlm.nih.gov/39739363/",
     "access": "Abstract"
+  },
+  {
+    "title": "Efficacy, Safety, and Immunogenicity of the MATISSE (Maternal Immunization Study for Safety and Efficacy) Maternal Respiratory Syncytial Virus Prefusion F Protein Vaccine Trial.",
+    "author": "Simões",
+    "year": "2025",
+    "journal": "Obstet Gynecol",
+    "doi": "10.1097/aog.0000000000005816",
+    "pmc": "PMC11731064",
+    "id": "39746212",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39746212/",
+    "access": "Article and tables",
+    "kind": "Final analysis",
+    "includes": [
+      "NCT04424316"
+    ]
   },
   {
     "title": "A conserved immune dysregulation signature is associated with infection severity, risk factors prior to infection, and treatment response.",
@@ -1917,6 +2197,28 @@
     "pmc": "",
     "id": "7475659",
     "url": "https://pubmed.ncbi.nlm.nih.gov/7475659/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Immunological factors and risk of infection in plateau phase myeloma.",
+    "author": "Hargreaves",
+    "year": "1995",
+    "journal": "J Clin Pathol",
+    "doi": "10.1136/jcp.48.3.260",
+    "pmc": "PMC502468",
+    "id": "7730490",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7730490/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Randomised trial of intravenous immunoglobulin as prophylaxis against infection in plateau-phase multiple myeloma. The UK Group for Immunoglobulin Replacement Therapy in Multiple Myeloma.",
+    "author": "Chapel",
+    "year": "1994",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(94)90180-5",
+    "pmc": "",
+    "id": "7909099",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7909099/",
     "access": "Abstract"
   },
   {

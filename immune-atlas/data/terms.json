@@ -2107,5 +2107,174 @@
       "adoptive T-cell therapy",
       "virus-specific T cells"
     ]
+  },
+  {
+    "id": "fn.secrete",
+    "label": "Produce and sustain antibody secretion",
+    "definition": "Maintain a supply of antibody through secretion by differentiated cells.",
+    "apart": "A measured serum concentration also depends on distribution, clearance and antibody supplied from outside the body.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F09"
+  },
+  {
+    "id": "fn.transfer",
+    "label": "Transfer antibodies between parent and infant",
+    "definition": "Provide an infant with antibodies made by the parent. Placental transfer of IgG and secretion into milk are distinct routes.",
+    "apart": "Antibody in a newborn cannot be assumed to reflect the newborn’s own production or a specific duration of protection.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F09"
+  },
+  {
+    "id": "fn.bind",
+    "label": "Recognize antigen by antibody binding",
+    "definition": "Bind a target through the variable region of an antibody.",
+    "apart": "Amount bound, strength of binding, inhibition of a biological activity and clinical protection are separate measurements.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F09"
+  },
+  {
+    "id": "fn.neutralize",
+    "label": "Inhibit activity through antibody binding",
+    "definition": "Reduce a specified biological activity of the target in a functional test.",
+    "apart": "An assay response need not predict clinical benefit at every body site or time.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F09"
+  },
+  {
+    "id": "fn.supplement",
+    "label": "Provide antibody from an external source",
+    "definition": "Supply specific or pooled antibodies to a person independently of their own antibody production.",
+    "apart": "Circulating antibody after administration does not demonstrate formation of memory in the recipient.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F09"
+  },
+  {
+    "id": "site.placenta",
+    "label": "Placenta",
+    "definition": "An organ at the maternal–fetal interface through which IgG can pass to the fetal circulation.",
+    "apart": "Maternal serum, cord blood, infant blood and breast milk require distinct sampling labels.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "site.cord",
+    "label": "Umbilical cord blood",
+    "definition": "Blood obtained from the fetal circulation at delivery. Studies compare it with maternal serum or later infant samples.",
+    "apart": "A concentration at birth cannot establish how long a response persists.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "site.marrow",
+    "label": "Bone marrow",
+    "definition": "A tissue supporting blood cell development and persistence of some antibody-secreting cells.",
+    "apart": "An aspirate samples a small part of the marrow and can include circulating blood.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "site.milk",
+    "label": "Human milk",
+    "definition": "A secretion that can supply antibodies and other immune factors to the infant’s gastrointestinal tract.",
+    "apart": "A milk measurement alone does not establish an infant serum response or protection at another site.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "read.ratio",
+    "label": "Maternal–infant antibody transfer ratio",
+    "definition": "An infant or cord measurement divided by the corresponding maternal value from a defined time. Check which assay and sampling times were used.",
+    "apart": "A similar ratio can accompany very different absolute levels. An antibody activity ratio and a mass ratio are different.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.seroconversion",
+    "label": "Seroconversion",
+    "definition": "A change between two visits that meets a specified antibody criterion, such as crossing a threshold or achieving a fold rise.",
+    "apart": "A response criterion in a laboratory is different from a validated clinical correlate. The term also varies across studies.",
+    "type": "host measurement",
+    "aliases": [
+      "seroresponse"
+    ]
+  },
+  {
+    "id": "read.secreting",
+    "label": "Antibody-secreting cell measurement",
+    "definition": "A count or frequency of cells releasing a specified antibody in a defined sample.",
+    "apart": "The number detected can change with sample yield. Measuring secretion after stimulating memory cells addresses a different question.",
+    "type": "host measurement",
+    "aliases": [
+      "ASC",
+      "antibody-secreting cells"
+    ]
+  },
+  {
+    "id": "pt.maternal-rsv",
+    "label": "Maternal RSV vaccination",
+    "definition": "Vaccination during pregnancy studied through the parent’s immune response and subsequent illness in the infant.",
+    "apart": "An antibody administered directly to an infant is a distinct intervention with a different time origin.",
+    "type": "perturbation",
+    "aliases": [
+      "RSVpreF",
+      "MATISSE"
+    ]
+  },
+  {
+    "id": "pt.maternal-flu",
+    "label": "Maternal influenza vaccination",
+    "definition": "Vaccination of a pregnant participant with immune and clinical follow-up that may include the infant.",
+    "apart": "Maternal and infant outcomes belong to different people. One birth cohort can contribute to multiple analyses.",
+    "type": "perturbation",
+    "aliases": [
+      "IIV3 in pregnancy"
+    ]
+  },
+  {
+    "id": "drug.rituximab",
+    "label": "Rituximab",
+    "definition": "An antibody targeting CD20 that reduces many B-cell populations. Studies have examined both existing and new antibody responses.",
+    "apart": "Pre-existing antibody, cells returning to the blood and a response to a new antigen need separate measurements.",
+    "type": "perturbation",
+    "aliases": [
+      "RTX",
+      "anti-CD20"
+    ]
+  },
+  {
+    "id": "pt.varicella",
+    "label": "Childhood varicella vaccination",
+    "definition": "Immunization to protect against primary varicella, which can leave long-lived responses to varicella-zoster virus.",
+    "apart": "Distinguish a later zoster vaccine and reactivation of a prior infection.",
+    "type": "perturbation",
+    "aliases": [
+      "varicella vaccine"
+    ]
+  },
+  {
+    "id": "pt.cd19-care",
+    "label": "CD19-directed cellular therapy",
+    "definition": "Treatment with engineered immune cells directed against CD19-bearing cells in a B-lineage malignancy.",
+    "apart": "Product, preceding treatment, supportive care, persistence of transferred cells and duration of follow-up can all vary.",
+    "type": "perturbation",
+    "aliases": [
+      "CD19 CAR T-cell therapy"
+    ]
+  },
+  {
+    "id": "state.siga",
+    "label": "Selective IgA deficiency",
+    "definition": "A clinical laboratory phenotype with markedly low IgA and preservation of other major immunoglobulin classes under the study’s criteria.",
+    "apart": "Serum IgA alone does not quantify local compensatory activity, symptoms or responses to particular antigens.",
+    "type": "immune state",
+    "aliases": [
+      "SIgAD",
+      "selective immunoglobulin A deficiency"
+    ]
   }
 ]
