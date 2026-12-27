@@ -626,6 +626,16 @@
           "aid-switched",
           "aid-sequence"
         ]
+      },
+      {
+        "heading": "What was different before the booster?",
+        "text": "In one study of health care workers the share of IgG-secreting cells recognizing a particular antigen rose after vaccination. People later reporting an infection already had a lower median share before vaccination. The groups also differed at day 14. Those comparisons do not show whether the same people had a smaller increase.",
+        "observations": [
+          "aiid-rbd",
+          "aiid-cell-groups",
+          "aiid-entry",
+          "aiid-late-rbd"
+        ]
       }
     ]
   },
@@ -735,6 +745,16 @@
           "pegasus-hgb",
           "pegasus-reticulocytes",
           "pegasus-ldh"
+        ]
+      },
+      {
+        "heading": "Age at onset changes the comparison",
+        "text": "Among newborns of at least 34 weeks’ gestation, cord IgG for serotype III was nearly identical in early cases and their matched controls. Later cases had lower concentrations than their controls. The pattern differed for serotype Ia. An early diagnosis can coincide with sampling. The small groups cannot establish a difference between the age windows.",
+        "observations": [
+          "gbs-a-early",
+          "gbs-a-late",
+          "gbs-b-early",
+          "gbs-b-late"
         ]
       }
     ]

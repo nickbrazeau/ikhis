@@ -216,7 +216,7 @@ The node study identifies a local response difference. A separate registry relat
 | PATHOGEN | [Documented SARS-CoV-2 infection after at least two vaccine doses](EVIDENCE.md#nkr-breakthrough) | NORWAY-KTR-COVID | [37362086](SOURCES.md#37362086) · Article and tables |
 | PATHOGEN | [COVID-19-related mortality after documented infection by antibody response criterion](EVIDENCE.md#nkr-mortality) | NORWAY-KTR-COVID | [37362086](SOURCES.md#37362086) · Article and tables |
 
-Related question · [How closely does a response in a lymph node track an antibody in blood or a later infection?](ATLAS.md#node-immunization)
+Related question · [Which vaccine response was followed to clinical events, and what did lymph node sampling add?](ATLAS.md#node-immunization)
 
 
 <a id="f07"></a>

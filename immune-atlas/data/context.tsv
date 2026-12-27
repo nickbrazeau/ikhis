@@ -2,7 +2,7 @@ observation	experiment	readout	site	endpoint	ascertainment	etiology	frame	compar
 P01-H2	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
 P01-H6	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
 P01-P1	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Established immune alteration	Randomized groups
-P01-P6	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Syndrome without specified cause	Earlier immune marker	Marker-defined groups
+P01-P6	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Syndrome without specified cause	Timing uncertain	Marker-defined groups
 P02-H2	Assigned treatment or comparison	Tissue structure	Intestine	-	-	-	-	-
 P02-P1	-	-	Intestine	New event	Clinical and laboratory criteria	Bacterial	Therapy or care strategy	Observational groups
 P02-P12	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
@@ -224,8 +224,8 @@ four-season-granzyme	-	-	Blood with paired assessment	Symptomatic illness	Clinic
 four-season-illness	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized groups
 four-season-titer	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
 gbs-activity	Functional test on a sample	Antibody activity	Maternal and infant blood	-	-	-	-	-
-gbs-matched-a	-	-	Maternal and infant blood	New event	Clinical and laboratory criteria	Bacterial	Earlier immune marker	Selected cases
-gbs-matched-b	-	-	Maternal and infant blood	New event	Clinical and laboratory criteria	Bacterial	Earlier immune marker	Selected cases
+gbs-matched-a	-	-	Maternal and infant blood	New event	Clinical and laboratory criteria	Bacterial	Timing uncertain	Selected cases
+gbs-matched-b	-	-	Maternal and infant blood	New event	Clinical and laboratory criteria	Bacterial	Timing uncertain	Selected cases
 gbs-persistence	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 gbs-six	Vaccine probe	Antibody amount or binding	Maternal and infant blood	-	-	-	-	-
 gbs-surveillance	-	-	Clinical follow-up	New event	Surveillance	Bacterial	Community or other follow-up	Descriptive follow-up
@@ -292,7 +292,7 @@ il2-selected	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
 infant-thymus-admission	-	-	Clinical follow-up	Health care use	Clinical assessment	Broad infection grouping	Established immune alteration	Observational groups
 infant-thymus-antibody	Vaccine probe	Multiple readouts	Blood or serum	-	-	-	-	-
 infant-thymus-count	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
-influenza-illness-time	-	-	Clinical follow-up	Course after diagnosis	Symptoms or diary	Viral	Earlier immune marker	Marker-defined groups
+influenza-illness-time	-	-	Clinical follow-up	Course after diagnosis	Symptoms or diary	Viral	Course in diagnosed cases	Marker-defined groups
 influenza-secretion	Controlled human infection	Cell abundance	Blood or serum	-	-	-	-	-
 influenza-surface	-	Antibody amount or binding	Blood with paired assessment	-	-	-	-	-
 informs-all	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
@@ -372,7 +372,7 @@ matisse-transfer	Vaccine probe	Antibody activity	Maternal and infant blood	-	-	-
 measles-admission	-	-	Clinical follow-up	Health care use	Records, registry or codes	No organism assigned	New event after illness	Observational groups
 measles-bcells	-	Clonal composition	Blood or serum	-	-	-	-	-
 measles-before	Functional test on a sample	Antibody activity	Blood or serum	-	-	-	-	-
-measles-berlin	-	-	Clinical follow-up	New event	Records, registry or codes	Broad infection grouping	New event after illness	Observational groups
+measles-berlin	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Community or other follow-up	Observational groups
 measles-breadth	-	Antibody amount or binding	Blood or serum	-	-	-	-	-
 measles-convalescent	-	Antibody activity	Blood or serum	-	-	-	-	-
 measles-donors	-	-	Blood with paired assessment	Symptomatic illness	Clinical assessment	Viral	Earlier immune marker	Marker-defined groups
@@ -1065,7 +1065,7 @@ fa-vaccine-follow	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	
 fa-titer-prior	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 fa-oral-titer	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 fa-oral-test	-	-	Oral or salivary	Detection or carriage	Laboratory detection	Viral	Established immune alteration	Observational groups
-fa-oral-new	-	-	Oral or salivary	New event	Laboratory detection	Viral	Established immune alteration	Observational groups
+fa-oral-new	-	-	Oral or salivary	Detection or carriage	Laboratory detection	Viral	Established immune alteration	Observational groups
 good-response	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 thymic-response	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 thymic-humoral	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
@@ -1313,7 +1313,7 @@ alpha-interim	Assigned treatment or comparison	Blood count or hemoglobin index	B
 alpha-blood	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
 alpha-c3	Assigned treatment or comparison	Cell state or expression	Blood or serum	-	-	-	-	-
 alpha-uti	-	-	Clinical follow-up	New event	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
-alpha-extension	-	-	Clinical follow-up	New event	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized start with extension
+alpha-extension	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized start with extension
 apply-observed	Assigned treatment or comparison	Response classification	Blood with paired assessment	-	-	-	-	-
 apply-estimate	Assigned treatment or comparison	Model or inferred quantity	Blood with paired assessment	-	-	-	-	-
 apply-airway	-	-	Clinical follow-up	New event	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
@@ -1638,3 +1638,17 @@ cmv-central-first	-	-	Clinical follow-up	Reactivation	Defined study endpoint	Vir
 tralo-hydration	Treatment in clinical care	Organ function	Skin	-	-	-	-	-
 liver-plasma-oxidant	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
 liver-plasma-ingestion	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+neonatal-panel	Response linked to later events	Multiple readouts	Blood or serum	-	-	-	-	-
+gbs-a-early	-	-	Maternal and infant blood	New event	Clinical and laboratory criteria	Bacterial	Timing uncertain	Selected cases
+gbs-a-late	-	-	Maternal and infant blood	New event	Clinical and laboratory criteria	Bacterial	Earlier immune marker	Selected cases
+gbs-b-early	-	-	Maternal and infant blood	New event	Clinical and laboratory criteria	Bacterial	Timing uncertain	Selected cases
+gbs-b-late	-	-	Maternal and infant blood	New event	Clinical and laboratory criteria	Bacterial	Earlier immune marker	Selected cases
+aiid-antibody	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+aiid-rbd	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+aiid-spike	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+aiid-reports	-	-	Blood with paired assessment	Detection or carriage	Participant report of test	Viral	Community or other follow-up	Descriptive follow-up
+aiid-titer-groups	-	-	Blood with paired assessment	Detection or carriage	Participant report of test	Viral	Earlier immune marker	Marker association
+aiid-cell-groups	-	-	Blood with paired assessment	Detection or carriage	Participant report of test	Viral	Earlier immune marker	Marker association
+aiid-entry	-	-	Blood with paired assessment	Detection or carriage	Participant report of test	Viral	Earlier immune marker	Marker-defined groups
+aiid-later	-	-	Blood with paired assessment	Detection or carriage	Participant report of test	Viral	Earlier immune marker	Marker-defined groups
+aiid-late-rbd	-	-	Blood with paired assessment	Detection or carriage	Participant report of test	Viral	Earlier immune marker	Marker-defined groups

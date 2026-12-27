@@ -294,7 +294,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 7 | 0 | 2 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 13 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 250 | 22 | 32 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 254 | 28 | 32 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 60 | 8 |
@@ -310,7 +310,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Thymic medulla](DICTIONARY.md#site.thymic-medulla) | 0 | 0 | 2 |
 | [Thymus](DICTIONARY.md#site.thymus) | 8 | 6 | 3 |
 | [Tonsil](DICTIONARY.md#site.tonsil) | 3 | 2 | 7 |
-| [Umbilical cord blood](DICTIONARY.md#site.cord) | 6 | 3 | 0 |
+| [Umbilical cord blood](DICTIONARY.md#site.cord) | 6 | 7 | 0 |
 | [Wound edge](DICTIONARY.md#site.edge) | 1 | 0 | 0 |
 
 <a id="cells"></a>
@@ -351,7 +351,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Marginal zone B cell](DICTIONARY.md#cell.mzb) | 1 | 0 | 1 |
 | [Mast cell](DICTIONARY.md#cell.mast) | 4 | 1 | 0 |
 | [Melanocyte](DICTIONARY.md#cell.melanocyte) | 1 | 0 | 0 |
-| [Memory B cell](DICTIONARY.md#cell.memory-b) | 19 | 2 | 7 |
+| [Memory B cell](DICTIONARY.md#cell.memory-b) | 21 | 6 | 7 |
 | [Memory T cell](DICTIONARY.md#cell.memory-t) | 0 | 0 | 2 |
 | [Monocyte](DICTIONARY.md#cell.monocyte) | 20 | 3 | 4 |
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 0 | 0 | 2 |

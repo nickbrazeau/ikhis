@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 125 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 126 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -32,7 +32,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Prevention and community follow-up
 
-[Booster vaccination during leukemia treatment](#improve) · [Childhood vaccination against varicella](#varicella) · [Clinical endpoints in prevention trials among older adults](#prevention-older) · [Early invasive disease and maternal antibody](#newborn-illness) · [Enteric illness and growth in early life](#growth) · [Exercise and reported respiratory illness](#physical-activity) · [Health care work and community screening](#work-outbreak) · [Household and community influenza surveillance](#influenza-exposure) · [Household contact and community screening](#tb-contact) · [Immune measurements at birth or in infancy](#newborn-response) · [Infant passive immunization](#infant-passive) · [Longer observation after vaccination](#vaccine-time) · [Malaria follow-up in community studies](#seasonal-malaria) · [Respiratory surveillance at different ages](#rsv-course) · [Scheduled surveys and clinical illness in Uganda](#uganda-surveys) · [Seasonal vaccination across age groups](#influenza-vaccine) · [Shingles vaccination in leukemia](#cll-zoster) · [Tuberculosis disease in adolescent vaccine trials](#bcg-revaccination) · [Two vaccine sites and one continuing cohort](#kilifi) · [Vaccination in pregnancy and early life](#maternal) · [Zoster prevention in later adulthood](#zoster-age)
+[Booster vaccination during leukemia treatment](#improve) · [Childhood vaccination against varicella](#varicella) · [Clinical endpoints in prevention trials among older adults](#prevention-older) · [Early invasive disease and maternal antibody](#newborn-illness) · [Enteric illness and growth in early life](#growth) · [Exercise and reported respiratory illness](#physical-activity) · [Health care work and community screening](#work-outbreak) · [Household and community influenza surveillance](#influenza-exposure) · [Household contact and community screening](#tb-contact) · [Immune measurements at birth or in infancy](#newborn-response) · [Infant passive immunization](#infant-passive) · [Longer observation after vaccination](#vaccine-time) · [Malaria follow-up in community studies](#seasonal-malaria) · [Respiratory surveillance at different ages](#rsv-course) · [Scheduled surveys and clinical illness in Uganda](#uganda-surveys) · [Seasonal vaccination across age groups](#influenza-vaccine) · [Shingles vaccination in leukemia](#cll-zoster) · [Tuberculosis disease in adolescent vaccine trials](#bcg-revaccination) · [Two vaccine sites and one continuing cohort](#kilifi) · [Vaccination in pregnancy and early life](#maternal) · [Working adults reporting tests after vaccination](#aiid) · [Zoster prevention in later adulthood](#zoster-age)
 
 ## Course during or after illness
 
@@ -1088,7 +1088,7 @@ Kidney recipients had ongoing immunosuppression. The reports include assigned or
 
 Dictionary · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Belatacept](DICTIONARY.md#drug.belatacept) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · [Mycophenolate mofetil](DICTIONARY.md#drug.mmf) · [Response to either of two vaccines](DICTIONARY.md#read.paired-vaccines)
 
-Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation) · [Vaccination in different immune states](ATLAS.md#node-immunization) · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies) · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
+Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation) · [Serum follow-up and separate lymph node studies](ATLAS.md#node-immunization) · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies) · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
 
 - PMID-32519434 · [CMV in blood during follow-up](EVIDENCE.md#bela-surveillance)
 - BELATACEPT-REVIEW · [Reported CMV infection across trial definitions](EVIDENCE.md#bela-pooled)
@@ -2007,9 +2007,13 @@ Dictionary · [Group B streptococcus](DICTIONARY.md#og.gbs) · [Invasive group B
 
 Questions · [Antibody function at birth](ATLAS.md#cord-function)
 
-- NCT02215226 · [Antibody at birth in infants with or without subsequent serotype Ia disease](EVIDENCE.md#gbs-matched-a)
-- NCT02215226 · [Antibody at birth in infants with or without subsequent serotype III disease](EVIDENCE.md#gbs-matched-b)
+- NCT02215226 · [Antibody at birth in infants with or without serotype Ia disease](EVIDENCE.md#gbs-matched-a)
+- NCT02215226 · [Antibody at birth in infants with or without serotype III disease](EVIDENCE.md#gbs-matched-b)
 - GBS-SURVEILLANCE-SA · [Prospectively observed and retrospectively recruited invasive disease](EVIDENCE.md#gbs-surveillance)
+- NCT02215226 · [Cord IgG and early-onset serotype Ia disease](EVIDENCE.md#gbs-a-early)
+- NCT02215226 · [Cord IgG and late-onset serotype Ia disease](EVIDENCE.md#gbs-a-late)
+- NCT02215226 · [Cord IgG and early-onset serotype III disease](EVIDENCE.md#gbs-b-early)
+- NCT02215226 · [Cord IgG and late-onset serotype III disease](EVIDENCE.md#gbs-b-late)
 
 <a id="growth"></a>
 ### Enteric illness and growth in early life
@@ -2078,7 +2082,7 @@ The studies enrolled household contacts, children or community participants. Som
 
 Dictionary · [Influenza](DICTIONARY.md#event.influenza)
 
-Questions · [From effector to memory state](ATLAS.md#effector-memory) · [Antibodies and effector cells](ATLAS.md#antibody-effector) · [Antibody timing during influenza](ATLAS.md#respiratory-secretion) · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
+Questions · [Blood-cell phenotype before illness and separate tracking of clones](ATLAS.md#effector-memory) · [Antibodies and effector cells](ATLAS.md#antibody-effector) · [Antibody timing during influenza](ATLAS.md#respiratory-secretion) · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
 - UK-PANDEMIC-T-CELLS · [Association of an earlier CD8 response with symptoms during subsequent influenza](EVIDENCE.md#pandemic-illness)
 - HK-HOUSEHOLDS · [Peak symptom severity among contacts with confirmed influenza](EVIDENCE.md#adcc-household-symptoms)
@@ -2340,6 +2344,26 @@ Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv) · [Influe
 - SA-MATERNAL-FC · [Influenza in relation to post-vaccination complement deposition](EVIDENCE.md#sa-fc-disease)
 - NCT00142389 · [Laboratory-confirmed influenza in infants](EVIDENCE.md#dhaka-infant)
 - NCT00142389 · [Respiratory illness with fever](EVIDENCE.md#dhaka-feeding)
+
+<a id="aiid"></a>
+### Working adults reporting tests after vaccination
+
+Health care workers in Ireland supplied blood at the third dose and two weeks later. Participants reported positive antigen or PCR tests.
+
+**Comparison** — The 132-person cohort had antibody measurements. The smaller cellular subset contributed both pre-dose and day-14 responses.
+
+**Limits** — A positive test depends on testing and reporting. The published counts disagree, and the two cellular time points share participants.
+
+Dictionary · [Participant-reported positive SARS-CoV-2 test](DICTIONARY.md#event.reported-test) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · [Memory B cell](DICTIONARY.md#cell.memory-b)
+
+Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+
+- AIID-HEALTH-WORKERS · [Self-reported positive PCR or antigen test](EVIDENCE.md#aiid-reports)
+- AIID-HEALTH-WORKERS · [Day-14 antibody concentration by later test report](EVIDENCE.md#aiid-titer-groups)
+- AIID-HEALTH-WORKERS · [Recalled B-cell response by subsequent reported infection](EVIDENCE.md#aiid-cell-groups)
+- AIID-HEALTH-WORKERS · [Time to a reported infection by baseline RBD-specific memory response](EVIDENCE.md#aiid-entry)
+- AIID-HEALTH-WORKERS · [Time to a reported infection by day-14 full-spike memory response](EVIDENCE.md#aiid-later)
+- AIID-HEALTH-WORKERS · [Time to a reported infection by day-14 RBD-specific memory response](EVIDENCE.md#aiid-late-rbd)
 
 <a id="zoster-age"></a>
 ### Zoster prevention in later adulthood

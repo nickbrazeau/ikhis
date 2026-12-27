@@ -773,7 +773,7 @@ N Engl J Med · [PMID 19064627](https://pubmed.ncbi.nlm.nih.gov/19064627/) · [D
 
 Clin Exp Allergy · [PMID 22092594](https://pubmed.ncbi.nlm.nih.gov/22092594/) · [DOI](https://doi.org/10.1111/j.1365-2222.2011.03857.x) · Abstract
 
-- Study · PMID-22092594 · [Stimulated IL-10 response by later dermatitis status](EVIDENCE.md#neonatal-stimulus) · [RSV lower respiratory illness with symptoms and a positive respiratory test](EVIDENCE.md#neonatal-rsv)
+- Study · PMID-22092594 · [Stimulated IL-10 response by later dermatitis status](EVIDENCE.md#neonatal-stimulus) · [RSV lower respiratory illness with symptoms and a positive respiratory test](EVIDENCE.md#neonatal-rsv) · [Cell counts and stimulated cytokine responses by later RSV illness](EVIDENCE.md#neonatal-panel)
 - Participant groups · Infants and toddlers (study description)
 - PubMed age headings · Infant
 
@@ -1175,6 +1175,22 @@ J Clin Oncol · [PMID 34310172](https://pubmed.ncbi.nlm.nih.gov/34310172/) · [D
 - Reported setting · Multi-country
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
 - Registered studies · [NCT02477696](#reg-nct02477696)
+
+<a id="39355249"></a>
+### Byrne 2024 · 39355249
+
+**Robust and persistent B-cell responses following SARS-CoV-2 vaccine determine protection from SARS-CoV-2 infection.**
+
+Front Immunol · [PMID 39355249](https://pubmed.ncbi.nlm.nih.gov/39355249/) · [DOI](https://doi.org/10.3389/fimmu.2024.1445653) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11442242/) · Article and tables
+
+> Catalog note · Results and Table 1 give 47 reports of infection among 132 participants. Figure 1 gives 45. The text and Figure 1 describe a 76-person B-cell analysis, in agreement with the initial risk sets in Figure 6. Table 1 instead labels its subgroups 32 and 46. These discrepancies remain unresolved.
+
+> Checked against · [Primary PDF, pages 4 and 9 for participant counts](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1445653/pdf)
+
+- Study · AIID-HEALTH-WORKERS · [Binding IgG against the receptor-binding domain (RBD)](EVIDENCE.md#aiid-antibody) · [Share of recalled IgG-secreting cells recognizing the receptor-binding domain (RBD)](EVIDENCE.md#aiid-rbd) · [Share of recalled IgG-secreting cells recognizing the full spike](EVIDENCE.md#aiid-spike) · [Self-reported positive PCR or antigen test](EVIDENCE.md#aiid-reports) · [Day-14 antibody concentration by later test report](EVIDENCE.md#aiid-titer-groups) · [Recalled B-cell response by subsequent reported infection](EVIDENCE.md#aiid-cell-groups) · [Time to a reported infection by baseline RBD-specific memory response](EVIDENCE.md#aiid-entry) · [Time to a reported infection by day-14 full-spike memory response](EVIDENCE.md#aiid-later) · [Time to a reported infection by day-14 RBD-specific memory response](EVIDENCE.md#aiid-late-rbd)
+- Participant groups · Adults (study description)
+- Reported setting · Ireland
+- PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="21319275"></a>
 ### Bélard 2011 · 21319275
@@ -5499,7 +5515,7 @@ Clin Infect Dis · [PMID 33341870](https://pubmed.ncbi.nlm.nih.gov/33341870/) ·
 
 > Catalog note · Table 2 supplies the matched subset sizes in infants born at 34 weeks or later. The report describes 38,233 mother–newborn pairs. The linked registration lists an enrollment of 35,274. Neither figure supplies the denominator of the matched comparison.
 
-- Study · NCT02215226 · [Antibody at birth in infants with or without subsequent serotype Ia disease](EVIDENCE.md#gbs-matched-a) · [Antibody at birth in infants with or without subsequent serotype III disease](EVIDENCE.md#gbs-matched-b)
+- Study · NCT02215226 · [Antibody at birth in infants with or without serotype Ia disease](EVIDENCE.md#gbs-matched-a) · [Antibody at birth in infants with or without serotype III disease](EVIDENCE.md#gbs-matched-b) · [Cord IgG and early-onset serotype Ia disease](EVIDENCE.md#gbs-a-early) · [Cord IgG and late-onset serotype Ia disease](EVIDENCE.md#gbs-a-late) · [Cord IgG and early-onset serotype III disease](EVIDENCE.md#gbs-b-early) · [Cord IgG and late-onset serotype III disease](EVIDENCE.md#gbs-b-late)
 - Participant groups · Pregnancy or postpartum, Infants and toddlers (study description)
 - Reported setting · South Africa
 - PubMed age headings · Infant · Infant, Newborn · Pregnancy

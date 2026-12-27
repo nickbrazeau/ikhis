@@ -212,6 +212,22 @@ class AtlasTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "11 IUIS"):
             build.validate_disorders(changed, self.obs, self.terms)
 
+    def test_clinical_timing_and_denominators(self):
+        frames = {k: r["context"].get("frame") for k, r in self.obs.items()}
+        for key in ("P01-P6", "gbs-matched-a", "gbs-matched-b", "gbs-a-early", "gbs-b-early"):
+            self.assertEqual(frames[key], "Timing uncertain")
+        self.assertEqual(frames["gbs-b-late"], "Earlier immune marker")
+        self.assertEqual(frames["influenza-illness-time"], "Course in diagnosed cases")
+        links = build.index(self.data["followup"])
+        self.assertEqual(links["first-month"]["measurement"], "neonatal-panel")
+        self.assertIn("response-spread", links["sepsis-early"]["questions"])
+        self.assertIn("response-spread", links["admission-blood"]["questions"])
+        self.assertIn("37 vs 39", self.obs["aiid-entry"]["denominator"])
+        self.assertIn("38 vs 38", self.obs["aiid-later"]["denominator"])
+        self.assertIn("47", self.sources["39355249"]["catalog_note"])
+        self.assertIn("45", self.sources["39355249"]["catalog_note"])
+        self.assertIn("Unadjusted", self.obs["aiid-late-rbd"]["estimate"])
+
     def test_clinical_topics_distinguish_the_role_of_each_finding(self):
         by_record, by_term = build.topic_index(self.data)
         self.assertEqual(set(by_record), {k for k, r in self.obs.items() if r["arm"] == "PATHOGEN"})
@@ -326,11 +342,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 84)
+        self.assertEqual(len(pairs), 87)
         self.assertEqual(tuple(self.data["edition"]["earlier"]), build.FOLLOWUP)
         self.assertEqual(build.index(pairs)["rzv-cll-time"]["timing"], "Illness before testing")
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
-        self.assertEqual(len(eligible), 47)
+        self.assertEqual(len(eligible), 50)
         questions = {k for x in eligible for k in x["questions"] if self.obs[x["measurement"]]["arm"] == "HOST"}
         self.assertEqual({self.entries[k]["family"] for k in questions}, set(build.index(self.data["families"])))
         for row in pairs:
@@ -498,11 +514,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (283, 1639, 814, 1106))
+                         (284, 1653, 815, 1108))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 792, "PATHOGEN": 733, "CONTEXT": 114})
+                         {"HOST": 796, "PATHOGEN": 743, "CONTEXT": 114})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 236)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 348)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 349)
         self.assertEqual(len(self.data["registrations"]), 254)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 322)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
@@ -705,7 +721,7 @@ class AtlasTests(unittest.TestCase):
         found = re.findall(r"\]\(EVIDENCE.md#([a-z0-9.-]+)\)", index)
         expected = [k.lower() for k, v in self.obs.items() if v["arm"] == "PATHOGEN"]
         self.assertCountEqual(found, expected)
-        self.assertEqual(len(self.data["clinical"]), 92)
+        self.assertEqual(len(self.data["clinical"]), 94)
         for route in self.data["clinical"]:
             ids = route["observations"]
             self.assertEqual(self.obs[ids[0]]["arm"], "PATHOGEN")

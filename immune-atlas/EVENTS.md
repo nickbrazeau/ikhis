@@ -24,7 +24,7 @@ Each clinical observation can appear in several topics. Counts describe records,
 
 ### Presentations by site
 
-[Bloodstream infection and vascular access](#bloodstream) · [Diarrhea and gastroenteritis](#gut) · [Infected ulcers, healing and recurrence](#wounds) · [Influenza-like illness](#flu-like) · [Lower respiratory illness in adults and infants](#lower-airway) · [Meningitis and encephalitis](#meningitis) · [Oral disease and mucosal injury](#mouth) · [Pneumonia](#pneumonia) · [Respiratory detection and duration](#respiratory-detection) · [Respiratory illness and exacerbations](#airway) · [Skin and soft tissue infection](#skin) · [Upper respiratory, ear and sinus illness](#ear-nose-throat) · [Urinary tract infection](#urinary)
+[Bloodstream infection and vascular access](#bloodstream) · [Diarrhea and gastroenteritis](#gut) · [Infected ulcers, healing and recurrence](#wounds) · [Influenza-like illness](#flu-like) · [Lower respiratory illness in adults and infants](#lower-airway) · [Meningitis and encephalitis](#meningitis) · [Oral infections and periodontal disease](#mouth) · [Pneumonia](#pneumonia) · [Respiratory detection and duration](#respiratory-detection) · [Respiratory illness and exacerbations](#airway) · [Skin and soft tissue infection](#skin) · [Upper respiratory, ear and sinus illness](#ear-nose-throat) · [Urinary tract infection](#urinary)
 
 ### Course of illness and recovery
 
@@ -545,7 +545,7 @@ Related · [Influenza-like illness](#flu-like) · [Respiratory detection and dur
   - Both arms · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
 - **UK-PANDEMIC-T-CELLS** · [Association of an earlier CD8 response with symptoms during subsequent influenza](EVIDENCE.md#pandemic-illness) · Defined study endpoint
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
-  - Both arms · [From effector to memory state](ATLAS.md#effector-memory)
+  - Both arms · [Blood-cell phenotype before illness and separate tracking of clones](ATLAS.md#effector-memory)
 - **NCT03699839** · [Hospital admissions among the influenza outcomes](EVIDENCE.md#sot-flu-admit) · Clinical assessment
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
@@ -587,7 +587,7 @@ Identify the anatomical site and method of detection. A positive oral specimen d
 
 Definitions · [Human papillomavirus](DICTIONARY.md#og.hpv) · [Oral HPV DNA detection](DICTIONARY.md#event.hpv-oral)
 
-Related · [Oral disease and mucosal injury](#mouth) · [Testing, identification and carriage](#testing)
+Related · [Oral infections and periodontal disease](#mouth) · [Testing, identification and carriage](#testing)
 
 ### Reported finding · 3
 
@@ -705,12 +705,30 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Resp
 
 A screening test, serologic evidence, a diagnosis in a record and a persistent symptom belong to different parts of the course. Check who was actually tested and whether symptoms were required.
 
-Definitions · [COVID-19](DICTIONARY.md#event.covid) · [COVID-19 clinical severity category](DICTIONARY.md#event.covid-grade) · [Positive SARS-CoV-2 test after vaccination](DICTIONARY.md#event.covid-pcr) · [Documented COVID-19 in clinical records](DICTIONARY.md#event.documented-covid) · [SARS-CoV-2 infection identified by serology](DICTIONARY.md#event.n-serology) · [Post-COVID-19 condition](DICTIONARY.md#event.long-covid)
+Definitions · [COVID-19](DICTIONARY.md#event.covid) · [COVID-19 clinical severity category](DICTIONARY.md#event.covid-grade) · [Positive SARS-CoV-2 test after vaccination](DICTIONARY.md#event.covid-pcr) · [Documented COVID-19 in clinical records](DICTIONARY.md#event.documented-covid) · [SARS-CoV-2 infection identified by serology](DICTIONARY.md#event.n-serology) · [Post-COVID-19 condition](DICTIONARY.md#event.long-covid) · [Participant-reported positive SARS-CoV-2 test](DICTIONARY.md#event.reported-test)
 
 Related · [Respiratory detection and duration](#respiratory-detection) · [Recovery and persistent effects](#recovery)
 
-### Reported finding · 20
+### Reported finding · 26
 
+- **AIID-HEALTH-WORKERS** · [Recalled B-cell response by subsequent reported infection](EVIDENCE.md#aiid-cell-groups) · Participant report of test
+  - Matched · [Participant-reported positive SARS-CoV-2 test](DICTIONARY.md#event.reported-test)
+  - Both arms · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+- **AIID-HEALTH-WORKERS** · [Time to a reported infection by baseline RBD-specific memory response](EVIDENCE.md#aiid-entry) · Participant report of test
+  - Matched · [Participant-reported positive SARS-CoV-2 test](DICTIONARY.md#event.reported-test)
+  - Both arms · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+- **AIID-HEALTH-WORKERS** · [Time to a reported infection by day-14 RBD-specific memory response](EVIDENCE.md#aiid-late-rbd) · Participant report of test
+  - Matched · [Participant-reported positive SARS-CoV-2 test](DICTIONARY.md#event.reported-test)
+  - Both arms · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+- **AIID-HEALTH-WORKERS** · [Time to a reported infection by day-14 full-spike memory response](EVIDENCE.md#aiid-later) · Participant report of test
+  - Matched · [Participant-reported positive SARS-CoV-2 test](DICTIONARY.md#event.reported-test)
+  - Both arms · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+- **AIID-HEALTH-WORKERS** · [Self-reported positive PCR or antigen test](EVIDENCE.md#aiid-reports) · Participant report of test
+  - Matched · [Participant-reported positive SARS-CoV-2 test](DICTIONARY.md#event.reported-test)
+  - Both arms · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+- **AIID-HEALTH-WORKERS** · [Day-14 antibody concentration by later test report](EVIDENCE.md#aiid-titer-groups) · Participant report of test
+  - Matched · [Participant-reported positive SARS-CoV-2 test](DICTIONARY.md#event.reported-test)
+  - Both arms · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
 - **CLARITY-IBD** · [Hospitalization for COVID-19 after a documented positive test](EVIDENCE.md#clarity-admissions) · Defined study endpoint
   - Matched · [COVID-19](DICTIONARY.md#event.covid)
   - Both arms · [Recognition of supplied fragments](ATLAS.md#peptide-readout)
@@ -749,7 +767,7 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Reco
   - Both arms · [A randomized comparison among treated patients](ATLAS.md#improve-booster)
 - **NORWAY-KTR-COVID** · [Documented SARS-CoV-2 infection after at least two vaccine doses](EVIDENCE.md#nkr-breakthrough) · Records, registry or codes
   - Matched · [COVID-19](DICTIONARY.md#event.covid)
-  - Both arms · [Vaccination in different immune states](ATLAS.md#node-immunization)
+  - Both arms · [Serum follow-up and separate lymph node studies](ATLAS.md#node-immunization)
 - **NCT04537663** · [COVID-19-related admissions](EVIDENCE.md#prime-admit) · Clinical and laboratory criteria
   - Matched · [COVID-19](DICTIONARY.md#event.covid)
   - Both arms · [Changing innate responsiveness](ATLAS.md#trained-responses)
@@ -797,7 +815,7 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Reco
   - Both arms · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 - **NORWAY-KTR-COVID** · [COVID-19-related mortality after documented infection by antibody response criterion](EVIDENCE.md#nkr-mortality) · Records, registry or codes
   - Matched · [COVID-19](DICTIONARY.md#event.covid)
-  - Both arms · [Vaccination in different immune states](ATLAS.md#node-immunization)
+  - Both arms · [Serum follow-up and separate lymph node studies](ATLAS.md#node-immunization)
 - **ISRCTN10980107** · [Participants reporting that they felt fully recovered](EVIDENCE.md#phosp-recovery) · Symptoms or diary
   - Matched · [COVID-19](DICTIONARY.md#event.covid) · [Post-COVID-19 condition](DICTIONARY.md#event.long-covid)
   - Both arms · [Life after hospital discharge](ATLAS.md#covid-rehabilitation)
@@ -991,12 +1009,24 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Meningi
   - Matched · [Group B streptococcus](DICTIONARY.md#og.gbs) · [Invasive group B streptococcal disease in infancy](DICTIONARY.md#event.gbs)
   - Both arms · [Antibody function at birth](ATLAS.md#cord-function)
 
-### Defines comparison groups · 2
+### Defines comparison groups · 6
 
-- **NCT02215226** · [Antibody at birth in infants with or without subsequent serotype Ia disease](EVIDENCE.md#gbs-matched-a) · Clinical and laboratory criteria
+- **NCT02215226** · [Cord IgG and early-onset serotype Ia disease](EVIDENCE.md#gbs-a-early) · Clinical and laboratory criteria
   - Matched · [Group B streptococcus](DICTIONARY.md#og.gbs) · [Invasive group B streptococcal disease in infancy](DICTIONARY.md#event.gbs)
   - Both arms · [Antibody function at birth](ATLAS.md#cord-function)
-- **NCT02215226** · [Antibody at birth in infants with or without subsequent serotype III disease](EVIDENCE.md#gbs-matched-b) · Clinical and laboratory criteria
+- **NCT02215226** · [Cord IgG and late-onset serotype Ia disease](EVIDENCE.md#gbs-a-late) · Clinical and laboratory criteria
+  - Matched · [Group B streptococcus](DICTIONARY.md#og.gbs) · [Invasive group B streptococcal disease in infancy](DICTIONARY.md#event.gbs)
+  - Both arms · [Antibody function at birth](ATLAS.md#cord-function)
+- **NCT02215226** · [Cord IgG and early-onset serotype III disease](EVIDENCE.md#gbs-b-early) · Clinical and laboratory criteria
+  - Matched · [Group B streptococcus](DICTIONARY.md#og.gbs) · [Invasive group B streptococcal disease in infancy](DICTIONARY.md#event.gbs)
+  - Both arms · [Antibody function at birth](ATLAS.md#cord-function)
+- **NCT02215226** · [Cord IgG and late-onset serotype III disease](EVIDENCE.md#gbs-b-late) · Clinical and laboratory criteria
+  - Matched · [Group B streptococcus](DICTIONARY.md#og.gbs) · [Invasive group B streptococcal disease in infancy](DICTIONARY.md#event.gbs)
+  - Both arms · [Antibody function at birth](ATLAS.md#cord-function)
+- **NCT02215226** · [Antibody at birth in infants with or without serotype Ia disease](EVIDENCE.md#gbs-matched-a) · Clinical and laboratory criteria
+  - Matched · [Group B streptococcus](DICTIONARY.md#og.gbs) · [Invasive group B streptococcal disease in infancy](DICTIONARY.md#event.gbs)
+  - Both arms · [Antibody function at birth](ATLAS.md#cord-function)
+- **NCT02215226** · [Antibody at birth in infants with or without serotype III disease](EVIDENCE.md#gbs-matched-b) · Clinical and laboratory criteria
   - Matched · [Group B streptococcus](DICTIONARY.md#og.gbs) · [Invasive group B streptococcal disease in infancy](DICTIONARY.md#event.gbs)
   - Both arms · [Antibody function at birth](ATLAS.md#cord-function)
 
@@ -1283,7 +1313,7 @@ A single oral episode, recurrent mucosal disease and a chronic mucocutaneous syn
 
 Definitions · [Candida](DICTIONARY.md#og.candida) · [Oral candidiasis](DICTIONARY.md#event.thrush) · [Mucosal Candida disease](DICTIONARY.md#event.mucosal-candida) · [Chronic mucocutaneous candidiasis](DICTIONARY.md#event.cmc)
 
-Related · [Oral disease and mucosal injury](#mouth) · [Skin and soft tissue infection](#skin) · [Invasive fungal disease](#invasive-fungi)
+Related · [Oral infections and periodontal disease](#mouth) · [Skin and soft tissue infection](#skin) · [Invasive fungal disease](#invasive-fungi)
 
 ### Reported finding · 7
 
@@ -1766,7 +1796,7 @@ Related · [Meningococcal disease](#meningococcus) · [Pneumococcal disease](#pn
   - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
 <a id="mouth"></a>
-## Oral disease and mucosal injury
+## Oral infections and periodontal disease
 
 Periodontal findings and oral mucosal injury can accompany a broader illness. Inspect the examination criteria. Mucositis by itself does not establish an infectious cause.
 
@@ -2153,7 +2183,7 @@ A history of recurrent illness, a symptom report in a trial and a hospital admis
 
 Definitions · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection) · [Admission attributed to a bacterial ear, nose or throat infection](DICTIONARY.md#event.ent-admission) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis) · [Otitis media](DICTIONARY.md#og.otitis-media) · [Sinusitis](DICTIONARY.md#og.sinusitis) · [Prior episodes of tonsillitis](DICTIONARY.md#event.tonsillitis-history)
 
-Related · [Respiratory illness and exacerbations](#airway) · [Oral disease and mucosal injury](#mouth) · [Reported infection histories](#history)
+Related · [Respiratory illness and exacerbations](#airway) · [Oral infections and periodontal disease](#mouth) · [Reported infection histories](#history)
 
 ### Reported finding · 27
 
@@ -2399,7 +2429,7 @@ Related · [Organ support, discharge and clinical stability](#support) · [Sepsi
   - Both arms · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 - **NORWAY-KTR-COVID** · [COVID-19-related mortality after documented infection by antibody response criterion](EVIDENCE.md#nkr-mortality) · Records, registry or codes
   - Matched · [Death from infection](DICTIONARY.md#ev.death-from-infection)
-  - Both arms · [Vaccination in different immune states](ATLAS.md#node-immunization)
+  - Both arms · [Serum follow-up and separate lymph node studies](ATLAS.md#node-immunization)
 - **OULU-SKIN** · [Deaths in the biopsy substudy](EVIDENCE.md#oulu-biopsy-followup) · Clinical assessment
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
   - Both arms · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
@@ -4249,8 +4279,26 @@ Definitions · [Laboratory detection](DICTIONARY.md#read.detection) · [Organism
 
 Related · [Respiratory detection and duration](#respiratory-detection) · [Suspected and clinically defined episodes](#case-definitions)
 
-### Reported finding · 47
+### Reported finding · 53
 
+- **AIID-HEALTH-WORKERS** · [Recalled B-cell response by subsequent reported infection](EVIDENCE.md#aiid-cell-groups) · Participant report of test
+  - Matched · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+  - Both arms · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+- **AIID-HEALTH-WORKERS** · [Time to a reported infection by baseline RBD-specific memory response](EVIDENCE.md#aiid-entry) · Participant report of test
+  - Matched · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+  - Both arms · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+- **AIID-HEALTH-WORKERS** · [Time to a reported infection by day-14 RBD-specific memory response](EVIDENCE.md#aiid-late-rbd) · Participant report of test
+  - Matched · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+  - Both arms · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+- **AIID-HEALTH-WORKERS** · [Time to a reported infection by day-14 full-spike memory response](EVIDENCE.md#aiid-later) · Participant report of test
+  - Matched · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+  - Both arms · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+- **AIID-HEALTH-WORKERS** · [Self-reported positive PCR or antigen test](EVIDENCE.md#aiid-reports) · Participant report of test
+  - Matched · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+  - Both arms · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+- **AIID-HEALTH-WORKERS** · [Day-14 antibody concentration by later test report](EVIDENCE.md#aiid-titer-groups) · Participant report of test
+  - Matched · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+  - Both arms · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
 - **PMID-39739363** · [Respiratory viral detection on routine sampling](EVIDENCE.md#airway-swabs) · Laboratory detection
   - Matched · [Laboratory detection](DICTIONARY.md#read.detection) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
   - Both arms · [Airway clearance](ATLAS.md#airway-clearance)
@@ -4325,7 +4373,7 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Susp
   - Both arms · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 - **NORWAY-KTR-COVID** · [Documented SARS-CoV-2 infection after at least two vaccine doses](EVIDENCE.md#nkr-breakthrough) · Records, registry or codes
   - Matched · [Laboratory detection](DICTIONARY.md#read.detection)
-  - Both arms · [Vaccination in different immune states](ATLAS.md#node-immunization)
+  - Both arms · [Serum follow-up and separate lymph node studies](ATLAS.md#node-immunization)
 - **PMID-32841749** · [Scheduled samples positive for bacteria](EVIDENCE.md#pad-bacteria) · Laboratory detection
   - Matched · [Laboratory detection](DICTIONARY.md#read.detection) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
   - Both arms · [Responses in antibody deficiency](ATLAS.md#antibody-response)

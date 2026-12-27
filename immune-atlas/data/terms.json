@@ -8257,5 +8257,26 @@
     "aliases": [
       "Human parvovirus"
     ]
+  },
+  {
+    "id": "read.recalled-secretion",
+    "label": "Antigen-specific share of recalled IgG secretion",
+    "definition": "Fraction of IgG-secreting cells in a memory response assay that release antibody recognizing the specified antigen. The result is a percentage of secreting cells in the assay.",
+    "apart": "A shift in the fraction can come from numerator or denominator. It does not by itself show expansion of a particular clone, the absolute number of cells in blood or a higher antibody concentration.",
+    "type": "host measurement",
+    "aliases": [
+      "Recalled IgG fraction",
+      "Memory B-cell ELISpot fraction"
+    ]
+  },
+  {
+    "id": "event.reported-test",
+    "label": "Participant-reported positive SARS-CoV-2 test",
+    "definition": "A participant reports a positive antigen or PCR test for SARS-CoV-2 during the observation interval. The result depends on testing, recall and reporting.",
+    "apart": "A study with scheduled swabs can find infections missed by participant reports. Symptoms are a separate attribute.",
+    "type": "clinical event",
+    "aliases": [
+      "Self-reported test-confirmed infection"
+    ]
   }
 ]

@@ -14,11 +14,11 @@ The denominator is this dated edition, a purposive selection of public human stu
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Renewal](ATLAS.md#f01) | 24 | 24 | 63 | 78 | 11 | 76 | 25 |
 | [Interfaces](ATLAS.md#f02) | 18 | 18 | 41 | 44 | 10 | 53 | 18 |
-| [Sensing](ATLAS.md#f03) | 14 | 14 | 46 | 29 | 6 | 40 | 10 |
+| [Sensing](ATLAS.md#f03) | 14 | 14 | 47 | 29 | 6 | 40 | 10 |
 | [Coordination](ATLAS.md#f04) | 17 | 17 | 64 | 37 | 16 | 62 | 21 |
 | [Presentation](ATLAS.md#f05) | 14 | 14 | 43 | 27 | 9 | 43 | 12 |
-| [Selection](ATLAS.md#f06) | 17 | 17 | 64 | 35 | 22 | 69 | 14 |
-| [Extracellular clearance](ATLAS.md#f07) | 22 | 22 | 65 | 44 | 7 | 64 | 21 |
+| [Selection](ATLAS.md#f06) | 18 | 18 | 67 | 41 | 22 | 70 | 14 |
+| [Extracellular clearance](ATLAS.md#f07) | 22 | 22 | 65 | 48 | 7 | 64 | 21 |
 | [Cellular control](ATLAS.md#f08) | 20 | 20 | 49 | 52 | 5 | 55 | 14 |
 | [Antibody function](ATLAS.md#f09) | 40 | 40 | 107 | 127 | 7 | 115 | 34 |
 | [Memory](ATLAS.md#f10) | 37 | 37 | 105 | 98 | 15 | 98 | 27 |
@@ -28,7 +28,7 @@ The denominator is this dated edition, a purposive selection of public human stu
 <a id="abstract-arms"></a>
 ## Questions relying on abstracts
 
-For 29 of 283 questions, at least one arm draws entirely on abstracts. This applies to both arms in 4. The count uses the access recorded for each observation. A result excerpt or a registry table can supply other evidence without providing a full article.
+For 29 of 284 questions, at least one arm draws entirely on abstracts. This applies to both arms in 4. The count uses the access recorded for each observation. A result excerpt or a registry table can supply other evidence without providing a full article.
 
 | Family | Question | Arm supported by abstracts alone |
 |---|---|---|
@@ -40,7 +40,7 @@ For 29 of 283 questions, at least one arm draws entirely on abstracts. This appl
 | F04 | [Local signals and cell arrival](ATLAS.md#local-signals) | PATHOGEN |
 | F05 | [Monocyte class II expression](ATLAS.md#monocyte-expression) | HOST |
 | F06 | [Selection in a lymph node](ATLAS.md#b-cell-selection) | PATHOGEN |
-| F06 | [From effector to memory state](ATLAS.md#effector-memory) | PATHOGEN |
+| F06 | [Blood-cell phenotype before illness and separate tracking of clones](ATLAS.md#effector-memory) | PATHOGEN |
 | F07 | [Coating and engulfment](ATLAS.md#coat-and-ingest) | PATHOGEN |
 | F07 | [Complement during dialysis](ATLAS.md#complement-circulation) | PATHOGEN |
 | F07 | [Splenic filtration](ATLAS.md#splenic-filter) | PATHOGEN |
@@ -87,14 +87,14 @@ Count each source once per family. A report can describe several participant gro
 | [Sensing](TISSUES.md#f03) | 40 | 0 | 0 | 6 | 10 | 27 | 8 | 6 | 18 |
 | [Coordination](TISSUES.md#f04) | 62 | 0 | 0 | 6 | 10 | 26 | 7 | 28 | 39 |
 | [Presentation](TISSUES.md#f05) | 43 | 0 | 0 | 4 | 3 | 21 | 8 | 18 | 20 |
-| [Selection](TISSUES.md#f06) | 69 | 1 | 0 | 10 | 18 | 45 | 13 | 11 | 26 |
+| [Selection](TISSUES.md#f06) | 70 | 1 | 0 | 10 | 18 | 46 | 13 | 11 | 26 |
 | [Extracellular clearance](TISSUES.md#f07) | 64 | 0 | 4 | 15 | 17 | 32 | 14 | 17 | 29 |
 | [Cellular control](TISSUES.md#f08) | 55 | 0 | 2 | 2 | 15 | 32 | 21 | 14 | 21 |
 | [Antibody function](TISSUES.md#f09) | 115 | 0 | 9 | 20 | 19 | 74 | 20 | 20 | 33 |
 | [Memory](TISSUES.md#f10) | 98 | 0 | 0 | 21 | 28 | 58 | 25 | 13 | 31 |
 | [Regulation](TISSUES.md#f11) | 122 | 1 | 0 | 12 | 37 | 70 | 21 | 35 | 47 |
 | [Recovery](TISSUES.md#f12) | 85 | 0 | 2 | 19 | 26 | 53 | 13 | 10 | 20 |
-| All distinct reports | 814 | 2 | 17 | 121 | 209 | 464 | 152 | 197 | 307 |
+| All distinct reports | 815 | 2 | 17 | 121 | 209 | 465 | 152 | 197 | 307 |
 
 Use [Sources](SOURCES.md) to check the population and location of a report. The [offline reader](index.html) can filter sources by family, participant group and location. Counts describe the scope of a report. An individual analysis may cover a smaller subset.
 
@@ -104,7 +104,7 @@ Each question has one main relationship. A question may also contain contextual 
 
 | Relationship | Questions | Scope |
 |---|---:|---|
-| Individual follow-up | 29 | At least one analysis relates a person’s earlier or updated measurement to that person’s outcome. Check whether follow-up includes everyone at risk or only people who became ill. |
+| Individual follow-up | 30 | At least one analysis relates a person’s earlier or updated measurement to that person’s outcome. Check whether follow-up includes everyone at risk or only people who became ill. |
 | Shared trial | 115 | At least one trial contributed both a measurement and clinical events. The groups and follow-up periods may differ. |
 | Separate studies | 47 | Different studies address related questions. No identity of individual participants is assumed. |
 | Related observations | 40 | A shared topic motivates a comparison. The settings or outcomes differ too much for a combined estimate. |
@@ -177,7 +177,7 @@ The main clinical or experimental setting.
 | Childhood immunization | 6 | 11 | 0 |
 | Children recovering from malaria | 5 | 5 | 0 |
 | Chronic neutropenia | 3 | 6 | 1 |
-| Community cohort | 12 | 35 | 4 |
+| Community cohort | 16 | 45 | 4 |
 | Community screening | 1 | 6 | 0 |
 | Course of infection | 0 | 1 | 0 |
 | Disease cohort | 78 | 65 | 12 |
@@ -219,9 +219,9 @@ The main probe or comparison for this response. Assignment to a clinical treatme
 | Physiology or tracer study | 26 | 0 | 0 |
 | Reconstitution or replacement | 35 | 0 | 0 |
 | Rehabilitation or supportive care | 9 | 0 | 0 |
-| Response linked to later events | 6 | 0 | 0 |
+| Response linked to later events | 7 | 0 | 0 |
 | Treatment in clinical care | 75 | 0 | 0 |
-| Vaccine probe | 227 | 0 | 0 |
+| Vaccine probe | 230 | 0 | 0 |
 
 ### Type of readout
 
@@ -230,12 +230,12 @@ The level of the result, from a count to a functional response or a model estima
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Antibody activity | 44 | 0 | 3 |
-| Antibody amount or binding | 84 | 0 | 7 |
+| Antibody amount or binding | 85 | 0 | 7 |
 | Blood count or hemoglobin index | 17 | 0 | 0 |
 | Blood sedimentation | 1 | 0 | 0 |
 | Cell abundance | 93 | 0 | 26 |
 | Cell state or expression | 31 | 0 | 20 |
-| Cellular activity | 101 | 0 | 0 |
+| Cellular activity | 103 | 0 | 0 |
 | Clinical association | 15 | 0 | 10 |
 | Clinical course | 13 | 0 | 7 |
 | Clinical decision or exposure | 2 | 0 | 6 |
@@ -245,7 +245,7 @@ The level of the result, from a count to a functional response or a model estima
 | Gene expression | 14 | 0 | 1 |
 | Model or inferred quantity | 18 | 0 | 3 |
 | Movement or uptake | 29 | 0 | 0 |
-| Multiple readouts | 52 | 0 | 1 |
+| Multiple readouts | 53 | 0 | 1 |
 | Organ function | 22 | 0 | 1 |
 | Organism or burden | 2 | 0 | 1 |
 | Response classification | 129 | 0 | 1 |
@@ -260,8 +260,8 @@ Where the measurement or clinical observation took place. The original compartme
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Airway | 20 | 47 | 7 |
-| Blood or serum | 477 | 27 | 39 |
-| Blood with paired assessment | 53 | 14 | 9 |
+| Blood or serum | 481 | 27 | 39 |
+| Blood with paired assessment | 53 | 20 | 9 |
 | Bone marrow | 13 | 0 | 1 |
 | Cerebrospinal fluid | 1 | 0 | 0 |
 | Clinical follow-up | 1 | 564 | 8 |
@@ -275,7 +275,7 @@ Where the measurement or clinical observation took place. The original compartme
 | Liver | 1 | 0 | 1 |
 | Lung | 10 | 19 | 1 |
 | Lymph node | 13 | 1 | 4 |
-| Maternal and infant blood | 6 | 2 | 0 |
+| Maternal and infant blood | 6 | 6 | 0 |
 | Multiple sites | 10 | 7 | 9 |
 | Oral or salivary | 12 | 10 | 0 |
 | Skin | 59 | 21 | 9 |
@@ -291,15 +291,15 @@ What counted as an event. A detected organism, a new illness and recovery after 
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Any infection | 0 | 86 | 0 |
-| Burden or frequency | 0 | 59 | 0 |
+| Burden or frequency | 0 | 60 | 0 |
 | Clinical history | 0 | 51 | 0 |
 | Composite or mixed endpoints | 0 | 42 | 0 |
 | Course after diagnosis | 0 | 12 | 0 |
 | Death or survival | 0 | 37 | 0 |
-| Detection or carriage | 0 | 69 | 0 |
-| Health care use | 0 | 44 | 0 |
+| Detection or carriage | 0 | 76 | 0 |
+| Health care use | 0 | 45 | 0 |
 | Indirect indicator | 0 | 9 | 0 |
-| New event | 0 | 104 | 0 |
+| New event | 0 | 105 | 0 |
 | Organ complication | 0 | 14 | 0 |
 | Persistence or clearance | 0 | 7 | 0 |
 | Reactivation | 0 | 21 | 0 |
@@ -316,10 +316,11 @@ The primary way the event was identified. Read the case definition for additiona
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Adjudicated outcome | 0 | 26 | 0 |
-| Clinical and laboratory criteria | 0 | 124 | 0 |
+| Clinical and laboratory criteria | 0 | 128 | 0 |
 | Clinical assessment | 0 | 58 | 0 |
 | Defined study endpoint | 0 | 105 | 0 |
 | Laboratory detection | 0 | 66 | 0 |
+| Participant report of test | 0 | 6 | 0 |
 | Pooled or reviewed reports | 0 | 23 | 0 |
 | Post-discharge assessment | 0 | 7 | 0 |
 | Recorded clinical history | 0 | 44 | 0 |
@@ -335,7 +336,7 @@ The scope of the recorded clinical event. A bacterial or viral detection need no
 
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
-| Bacterial | 0 | 52 | 0 |
+| Bacterial | 0 | 56 | 0 |
 | Broad infection grouping | 0 | 230 | 0 |
 | Fungal | 0 | 12 | 0 |
 | Infectious and noninfectious conditions | 0 | 10 | 0 |
@@ -345,7 +346,7 @@ The scope of the recorded clinical event. A bacterial or viral detection need no
 | Parasitic | 0 | 53 | 0 |
 | Several specified classes | 0 | 13 | 0 |
 | Syndrome without specified cause | 0 | 93 | 0 |
-| Viral | 0 | 202 | 0 |
+| Viral | 0 | 208 | 0 |
 
 ### Clinical setting in time
 
@@ -356,13 +357,14 @@ How the immune state, intervention or preceding illness relates to clinical obse
 | Assigned prevention or vaccine | 0 | 93 | 0 |
 | Care after immune reconstitution | 0 | 48 | 0 |
 | Clinical history or selected cases | 0 | 50 | 0 |
-| Community or other follow-up | 0 | 35 | 0 |
-| Course in diagnosed cases | 0 | 73 | 0 |
+| Community or other follow-up | 0 | 37 | 0 |
+| Course in diagnosed cases | 0 | 74 | 0 |
 | Disease cohort under follow-up | 0 | 25 | 0 |
-| Earlier immune marker | 0 | 59 | 0 |
+| Earlier immune marker | 0 | 62 | 0 |
 | Established immune alteration | 0 | 48 | 0 |
-| New event after illness | 0 | 15 | 0 |
+| New event after illness | 0 | 14 | 0 |
 | Therapy or care strategy | 0 | 287 | 0 |
+| Timing uncertain | 0 | 5 | 0 |
 
 ### Clinical comparison
 
@@ -372,16 +374,16 @@ The basis of comparison for this outcome. Randomization can assign a preventive 
 |---|---:|---:|---:|
 | As treated after randomization | 0 | 8 | 0 |
 | Crossover periods | 0 | 9 | 0 |
-| Descriptive follow-up | 0 | 114 | 0 |
-| Marker association | 0 | 19 | 0 |
-| Marker-defined groups | 0 | 58 | 0 |
+| Descriptive follow-up | 0 | 115 | 0 |
+| Marker association | 0 | 21 | 0 |
+| Marker-defined groups | 0 | 61 | 0 |
 | Observational groups | 0 | 134 | 0 |
 | One series or uncontrolled exposure | 0 | 39 | 0 |
 | Pooled or mixed designs | 0 | 37 | 0 |
 | Randomized groups | 0 | 197 | 0 |
 | Randomized regimens or strategies | 0 | 49 | 0 |
 | Randomized start with extension | 0 | 9 | 0 |
-| Selected cases | 0 | 43 | 0 |
+| Selected cases | 0 | 47 | 0 |
 | Within a randomized group | 0 | 2 | 0 |
 | Within-person change | 0 | 15 | 0 |
 
@@ -393,7 +395,7 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 
 | Description | Reports |
 |---|---:|
-| Adults | 464 |
+| Adults | 465 |
 | Children and adolescents | 209 |
 | Infants and toddlers | 121 |
 | Older adults | 152 |
@@ -433,6 +435,7 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Greece | 2 |
 | Hong Kong | 3 |
 | India | 1 |
+| Ireland | 1 |
 | Italy | 8 |
 | Japan | 5 |
 | Kenya | 6 |
@@ -478,14 +481,14 @@ A report can contain results read at different levels. The observation record sp
 
 | Material used | Source records | Observations |
 |---|---:|---:|
-| Abstract | 236 | 348 |
+| Abstract | 236 | 349 |
 | Abstract and prior indexed extraction | 1 | 1 |
 | Abstract and registry results | 1 | 4 |
 | Abstract and regulatory review | 3 | 6 |
 | Article and figures | 4 | 5 |
 | Article and table excerpts | 14 | 37 |
-| Article and tables | 390 | 909 |
-| Article result excerpt | 24 | 47 |
+| Article and tables | 391 | 918 |
+| Article result excerpt | 24 | 51 |
 | Article results | 4 | 5 |
 | Article results and abstract | 3 | 3 |
 | Article results and figure legend | 1 | 1 |
@@ -501,10 +504,10 @@ A definition may serve as a reference without a corresponding record. Counts of 
 | Term type | All terms | On a question or observation |
 |---|---:|---:|
 | Cell or cell state | 54 | 54 |
-| Clinical event | 159 | 156 |
+| Clinical event | 160 | 157 |
 | Design or analysis term | 110 | 100 |
 | Function | 75 | 75 |
-| Host measurement | 262 | 262 |
+| Host measurement | 263 | 263 |
 | Immune state | 105 | 103 |
 | Molecule or complex | 85 | 85 |
 | Organism or syndrome | 50 | 48 |

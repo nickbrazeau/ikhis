@@ -342,7 +342,7 @@
       "ureca-visits",
       "ureca-transcript",
       "neonatal-rsv",
-      "neonatal-stimulus"
+      "neonatal-panel"
     ]
   },
   {
@@ -1229,6 +1229,31 @@
       "stamp-survival",
       "xphactor-symptoms",
       "cortis-response"
+    ]
+  },
+  {
+    "id": "cord-window",
+    "name": "Illness on the day of delivery",
+    "entry": "cord-function",
+    "start": "Does a cord blood antibody level come before illness? The matched study included onset from the day of delivery through 90 days.",
+    "reading": "Separate early and later cases before comparing antibody at birth. The early definition includes day zero. The clinical report measured binding antibody. The separate cord serum experiment measured antibody-supported phagocyte activity.",
+    "observations": [
+      "gbs-b-early",
+      "gbs-b-late",
+      "gbs-activity"
+    ]
+  },
+  {
+    "id": "test-after-boost",
+    "name": "A positive test after a third vaccine dose",
+    "entry": "recalled-secretion",
+    "start": "The workers who reported a positive test had a lower median antigen-specific share in the cellular assay at day 14. Was this difference new?",
+    "reading": "Their median was already lower before the dose. Both group comparisons involve the same outcome. Neither compares individual changes with later illness, and a reported positive test can occur without symptoms.",
+    "observations": [
+      "aiid-reports",
+      "aiid-cell-groups",
+      "aiid-rbd",
+      "aiid-entry"
     ]
   }
 ]

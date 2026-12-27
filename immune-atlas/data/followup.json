@@ -45,7 +45,8 @@
     "id": "sepsis-early",
     "name": "Early blood response and secondary infection",
     "questions": [
-      "blood-responsiveness"
+      "blood-responsiveness",
+      "response-spread"
     ],
     "measurement": "sepsis-output",
     "clinical": "sepsis-secondary",
@@ -59,7 +60,8 @@
     "id": "admission-blood",
     "name": "First morning in intensive care",
     "questions": [
-      "blood-responsiveness"
+      "blood-responsiveness",
+      "response-spread"
     ],
     "measurement": "icu-output",
     "clinical": "icu-secondary",
@@ -145,12 +147,12 @@
     "questions": [
       "neonatal-response"
     ],
-    "measurement": "neonatal-stimulus",
+    "measurement": "neonatal-panel",
     "clinical": "neonatal-rsv",
     "association": "neonatal-rsv",
     "timing": "Earlier measurement",
     "sequence": "A cohort of 291 infants had neonatal blood measurements. Subsequent follow-up identified 41 infants with the study’s RSV lower respiratory illness endpoint.",
-    "finding": "The earlier cell and secretion measures showed no clear association with this respiratory outcome. A difference in IL-10 was reported for later dermatitis in the same study.",
+    "finding": "The one-month cell counts and stimulated cytokine panel showed no clear association with later symptomatic RSV illness. The IL-10 comparison with dermatitis used a different outcome.",
     "limit": "The abstract leaves the end of respiratory surveillance and contrast intervals unclear. The dermatitis finding should stay with that outcome."
   },
   {
@@ -1180,5 +1182,47 @@
     "sequence": "The same 160 people provided plasma at baseline and were followed for 90 days. Investigators compared uptake in donor cells by whether the contributor subsequently developed infection.",
     "finding": "The uptake comparisons were imprecise, especially in the subgroup with liver failure and a later infection. The adjusted hazard ratios in the clinical record refer to the separate oxidative readout.",
     "limit": "Both measurements use the same clinical outcome. Differences between the two sets of estimates cannot show that one assay is a better predictor without comparing them directly."
+  },
+  {
+    "id": "aiid-entry",
+    "name": "Before the booster and before the test report",
+    "questions": [
+      "recalled-secretion"
+    ],
+    "measurement": "aiid-rbd",
+    "clinical": "aiid-entry",
+    "association": "aiid-entry",
+    "timing": "Earlier measurement",
+    "sequence": "The entry blood sample preceded the subsequent positive tests. The initial risk sets for the RBD-specific comparison include 37 and 39 participants.",
+    "finding": "The above-median group had a lower adjusted hazard of reporting a positive test.",
+    "limit": "The model compares entry levels in a selected group. The same infections contribute to the day-14 comparison. The counts in Table 1 disagree with the figure."
+  },
+  {
+    "id": "aiid-later",
+    "name": "Response at day 14 and later reported tests",
+    "questions": [
+      "recalled-secretion"
+    ],
+    "measurement": "aiid-spike",
+    "clinical": "aiid-later",
+    "association": "aiid-later",
+    "timing": "Earlier measurement",
+    "sequence": "The analysis divided the cellular subgroup using a day-14 result. The time axis starts at vaccination. Both plotted risk sets contain 38 workers through day 30.",
+    "finding": "The above-median group had a lower adjusted hazard of reporting infection.",
+    "limit": "The response is a fraction. Neither a rise in the total number of cells nor an effect of that rise was established. Several markers were compared."
+  },
+  {
+    "id": "aiid-titer",
+    "name": "Day-14 circulating antibody and later test reports",
+    "questions": [
+      "recalled-secretion"
+    ],
+    "measurement": "aiid-antibody",
+    "clinical": "aiid-titer-groups",
+    "association": "aiid-titer-groups",
+    "timing": "Earlier measurement",
+    "sequence": "Day-14 antibody was compared by later reports of a positive test. Results and Table 1 give 47 workers with a report and 85 without one.",
+    "finding": "Circulating antibody rose after vaccination. There was no clear difference in the day-14 antibody by later test status.",
+    "limit": "The full study included more people than the cellular subset. Figure 1 gives a different infection count. A weak group contrast does not rule out an association."
   }
 ]

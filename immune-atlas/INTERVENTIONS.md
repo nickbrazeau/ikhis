@@ -1505,7 +1505,7 @@ Two thresholds classified very different numbers of kidney recipients as respond
   - Adults with a functioning kidney graft at the start of the pandemic in Norway · Acquisition according to response threshold
 - Population · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
 
-[All indexed observations](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · 13 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · 16 HOST · 9 PATHOGEN · 0 context
 
 <a id="tx-pt.influenza-vaccine"></a>
 ### Seasonal influenza vaccine

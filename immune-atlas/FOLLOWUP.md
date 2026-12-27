@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 84 comparisons trace who was measured and who contributed an event. In 47, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 87 comparisons trace who was measured and who contributed an event. In 50, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
-## Earlier measurement · 36
+## Earlier measurement · 39
 
 People had a measurement before the recorded outcome or before follow-up for it began. Some analyses use only those with a sample or a previous episode.
 
-[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly) · [A blood response before routine infection surveillance](#prism-detect) · [Disease present at testing and later diagnoses](#cortis-episodes) · [Blood response and disease after screening](#predict-blood) · [Skin classification and later tuberculosis](#predict-skin) · [Serum binding and later symptoms](#serum-screen) · [Mucosal IgA alongside serum IgG](#joint-screen) · [Uptake and subsequent infection in a plasma donor](#plasma-uptake)
+[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly) · [A blood response before routine infection surveillance](#prism-detect) · [Disease present at testing and later diagnoses](#cortis-episodes) · [Blood response and disease after screening](#predict-blood) · [Skin classification and later tuberculosis](#predict-skin) · [Serum binding and later symptoms](#serum-screen) · [Mucosal IgA alongside serum IgG](#joint-screen) · [Uptake and subsequent infection in a plasma donor](#plasma-uptake) · [Before the booster and before the test report](#aiid-entry) · [Response at day 14 and later reported tests](#aiid-later) · [Day-14 circulating antibody and later test reports](#aiid-titer)
 
 ## Updated measurement · 4
 
@@ -108,7 +108,7 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 - HOST · [TNF-α released by blood cells following a microbial signal](EVIDENCE.md#sepsis-output) · Association reported here
 - PATHOGEN · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary)
 
-Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread)
 
 <a id="admission-blood"></a>
 ### First morning in intensive care
@@ -124,7 +124,7 @@ Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness
 - HOST · [Stimulated production of TNF-α, IL-1β and IL-6](EVIDENCE.md#icu-output) · Association reported here
 - PATHOGEN · [Acquisition of an infection during intensive care](EVIDENCE.md#icu-secondary)
 
-Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread)
 
 <a id="resection"></a>
 ### One day after lung surgery
@@ -213,11 +213,11 @@ Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
 
 **Who and when** — A cohort of 291 infants had neonatal blood measurements. Subsequent follow-up identified 41 infants with the study’s RSV lower respiratory illness endpoint.
 
-**Finding** — The earlier cell and secretion measures showed no clear association with this respiratory outcome. A difference in IL-10 was reported for later dermatitis in the same study.
+**Finding** — The one-month cell counts and stimulated cytokine panel showed no clear association with later symptomatic RSV illness. The IL-10 comparison with dermatitis used a different outcome.
 
 **Limits** — The abstract leaves the end of respiratory surveillance and contrast intervals unclear. The dermatitis finding should stay with that outcome.
 
-- HOST · [Stimulated IL-10 response by later dermatitis status](EVIDENCE.md#neonatal-stimulus)
+- HOST · [Cell counts and stimulated cytokine responses by later RSV illness](EVIDENCE.md#neonatal-panel)
 - PATHOGEN · [RSV lower respiratory illness with symptoms and a positive respiratory test](EVIDENCE.md#neonatal-rsv) · Association reported here
 
 Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
@@ -284,7 +284,7 @@ Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Ce
 - HOST · [Phenotype of responding CD8 T cells in the pre-illness sample](EVIDENCE.md#pandemic-cells)
 - PATHOGEN · [Association of an earlier CD8 response with symptoms during subsequent influenza](EVIDENCE.md#pandemic-illness) · Association reported here
 
-Questions · [From effector to memory state](ATLAS.md#effector-memory)
+Questions · [Blood-cell phenotype before illness and separate tracking of clones](ATLAS.md#effector-memory)
 
 <a id="norway"></a>
 ### Vaccination and infection in kidney recipients
@@ -300,7 +300,7 @@ Questions · [From effector to memory state](ATLAS.md#effector-memory)
 - HOST · [Vaccinated recipients meeting the study definition of response before breakthrough infection](EVIDENCE.md#nkr-antibody)
 - PATHOGEN · [Documented SARS-CoV-2 infection after at least two vaccine doses](EVIDENCE.md#nkr-breakthrough) · Association reported here
 
-Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
+Questions · [Serum follow-up and separate lymph node studies](ATLAS.md#node-immunization)
 
 <a id="norway-course"></a>
 ### Antibody response and the course after diagnosis
@@ -316,7 +316,7 @@ Questions · [Vaccination in different immune states](ATLAS.md#node-immunization
 - HOST · [Vaccinated recipients meeting the study definition of response before breakthrough infection](EVIDENCE.md#nkr-antibody)
 - PATHOGEN · [COVID-19-related mortality after documented infection by antibody response criterion](EVIDENCE.md#nkr-mortality) · Association reported here
 
-Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
+Questions · [Serum follow-up and separate lymph node studies](ATLAS.md#node-immunization)
 
 <a id="plasma"></a>
 ### A donor-cell assay and the plasma contributor
@@ -1389,3 +1389,51 @@ Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 - PATHOGEN · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasma-followup)
 
 Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
+
+<a id="aiid-entry"></a>
+### Before the booster and before the test report
+
+**Earlier measurement** · AIID-HEALTH-WORKERS
+
+**Who and when** — The entry blood sample preceded the subsequent positive tests. The initial risk sets for the RBD-specific comparison include 37 and 39 participants.
+
+**Finding** — The above-median group had a lower adjusted hazard of reporting a positive test.
+
+**Limits** — The model compares entry levels in a selected group. The same infections contribute to the day-14 comparison. The counts in Table 1 disagree with the figure.
+
+- HOST · [Share of recalled IgG-secreting cells recognizing the receptor-binding domain (RBD)](EVIDENCE.md#aiid-rbd)
+- PATHOGEN · [Time to a reported infection by baseline RBD-specific memory response](EVIDENCE.md#aiid-entry) · Association reported here
+
+Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+
+<a id="aiid-later"></a>
+### Response at day 14 and later reported tests
+
+**Earlier measurement** · AIID-HEALTH-WORKERS
+
+**Who and when** — The analysis divided the cellular subgroup using a day-14 result. The time axis starts at vaccination. Both plotted risk sets contain 38 workers through day 30.
+
+**Finding** — The above-median group had a lower adjusted hazard of reporting infection.
+
+**Limits** — The response is a fraction. Neither a rise in the total number of cells nor an effect of that rise was established. Several markers were compared.
+
+- HOST · [Share of recalled IgG-secreting cells recognizing the full spike](EVIDENCE.md#aiid-spike)
+- PATHOGEN · [Time to a reported infection by day-14 full-spike memory response](EVIDENCE.md#aiid-later) · Association reported here
+
+Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+
+<a id="aiid-titer"></a>
+### Day-14 circulating antibody and later test reports
+
+**Earlier measurement** · AIID-HEALTH-WORKERS
+
+**Who and when** — Day-14 antibody was compared by later reports of a positive test. Results and Table 1 give 47 workers with a report and 85 without one.
+
+**Finding** — Circulating antibody rose after vaccination. There was no clear difference in the day-14 antibody by later test status.
+
+**Limits** — The full study included more people than the cellular subset. Figure 1 gives a different infection count. A weak group contrast does not rule out an association.
+
+- HOST · [Binding IgG against the receptor-binding domain (RBD)](EVIDENCE.md#aiid-antibody)
+- PATHOGEN · [Day-14 antibody concentration by later test report](EVIDENCE.md#aiid-titer-groups) · Association reported here
+
+Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)

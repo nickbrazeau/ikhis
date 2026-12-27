@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-792 HOST · 733 PATHOGEN · 114 CONTEXT
+796 HOST · 743 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -2344,7 +2344,7 @@ Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
 Article and tables · Results, contraction analysis referring to Figure S11
 
-Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones) · [From effector to memory state](ATLAS.md#effector-memory)
+Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones) · [Blood-cell phenotype before illness and separate tracking of clones](ATLAS.md#effector-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#tcr-contraction)
 
@@ -2554,7 +2554,7 @@ Article and tables · Results, memory analysis, Table 3 total column and Figure 
 
 > Source note · The abstract gives a 5–6% summary. Table 3 and the results paragraph assign the same three percentages to different memory subsets. The entry therefore uses only the unambiguous count in neither subset. It makes no allocation to the separate subsets.
 
-Questions · [From effector to memory state](ATLAS.md#effector-memory)
+Questions · [Blood-cell phenotype before illness and separate tracking of clones](ATLAS.md#effector-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#tcell-memory-share)
 
@@ -2574,7 +2574,7 @@ Questions · [From effector to memory state](ATLAS.md#effector-memory)
 
 Article and tables · Table 1, Figures 1C and 3C–D, longitudinal primary vaccination series
 
-Questions · [From effector to memory state](ATLAS.md#effector-memory)
+Questions · [Blood-cell phenotype before illness and separate tracking of clones](ATLAS.md#effector-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#tcell-state)
 
@@ -2594,7 +2594,7 @@ Questions · [From effector to memory state](ATLAS.md#effector-memory)
 
 Article and tables · Results, draining lymph node responses and Figure 2
 
-Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
+Questions · [Serum follow-up and separate lymph node studies](ATLAS.md#node-immunization)
 
 [Measurement index and dictionary terms](MEASURES.md#mrna-node)
 
@@ -2614,7 +2614,7 @@ Questions · [Vaccination in different immune states](ATLAS.md#node-immunization
 
 Article and tables · Figure 4C–D and sample counts in its legend
 
-Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
+Questions · [Serum follow-up and separate lymph node studies](ATLAS.md#node-immunization)
 
 [Measurement index and dictionary terms](MEASURES.md#graft-node)
 
@@ -2634,7 +2634,7 @@ Questions · [Vaccination in different immune states](ATLAS.md#node-immunization
 
 Article and figures · Figures 1 and 4, paired blood and draining node results, and abstract for the nine blood responses
 
-Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
+Questions · [Serum follow-up and separate lymph node studies](ATLAS.md#node-immunization)
 
 [Measurement index and dictionary terms](MEASURES.md#hiv-node-vaccines)
 
@@ -2658,7 +2658,7 @@ Article and tables · Results, vaccination program and Figure 2
 
 Follow-up · [Vaccination and infection in kidney recipients](FOLLOWUP.md#norway) · [Antibody response and the course after diagnosis](FOLLOWUP.md#norway-course)
 
-Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
+Questions · [Serum follow-up and separate lymph node studies](ATLAS.md#node-immunization)
 
 [Measurement index and dictionary terms](MEASURES.md#nkr-antibody)
 
@@ -7040,7 +7040,7 @@ Abstract · Abstract, cellular response and phenotype
 
 Follow-up · [Pre-existing cellular response and symptom burden](FOLLOWUP.md#pandemic)
 
-Questions · [From effector to memory state](ATLAS.md#effector-memory)
+Questions · [Blood-cell phenotype before illness and separate tracking of clones](ATLAS.md#effector-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#pandemic-cells)
 
@@ -7433,8 +7433,6 @@ Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
 [Belderbos 2012](SOURCES.md#22092594) · PMID-22092594 · [PMID 22092594](https://pubmed.ncbi.nlm.nih.gov/22092594/)
 
 Abstract · Abstract, Methods and Results
-
-Follow-up · [Blood at one month and later respiratory illness](FOLLOWUP.md#first-month)
 
 Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
 
@@ -16752,6 +16750,106 @@ Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
 
 [Measurement index and dictionary terms](MEASURES.md#liver-plasma-ingestion)
 
+<a id="neonatal-panel"></a>
+### neonatal-panel · Cell counts and stimulated cytokine responses by later RSV illness
+
+**No clear association was reported for the innate cell counts or for production of TNF-α, IL-12p70, IL-10 or IFN-α after stimulation.** No group contrasts or intervals for the RSV comparison in the abstract.
+
+- Prospective cohort with neonatal immune measurements · Infants in a healthy birth cohort · Whole blood
+- Index · Community cohort · Response linked to later events · Multiple readouts · Blood or serum
+- Comparison — Infants with vs without a later symptomatic RSV lower respiratory illness
+- Denominator — 291 infants in the cohort, including 41 who later met the respiratory definition. Per-assay sample counts were unavailable in the abstract.
+- Window — Blood measured at one month
+- Limits — This comparison uses respiratory follow-up. The separate IL-10 difference in the same infants concerned atopic dermatitis.
+
+[Belderbos 2012](SOURCES.md#22092594) · PMID-22092594 · [PMID 22092594](https://pubmed.ncbi.nlm.nih.gov/22092594/)
+
+Abstract · Abstract, Methods and Results, last respiratory comparison
+
+Follow-up · [Blood at one month and later respiratory illness](FOLLOWUP.md#first-month)
+
+Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
+
+[Measurement index and dictionary terms](MEASURES.md#neonatal-panel)
+
+<a id="aiid-antibody"></a>
+### aiid-antibody · Binding IgG against the receptor-binding domain (RBD)
+
+**Median anti-RBD antibody rose from 211 to 8,162 BAU/mL.** Interquartile ranges 103–414 and 4,581–11,914 BAU/mL. P &lt; .0001.
+
+- Prospective observational cohort with a nested study of circulating cells · Irish health care workers receiving a third COVID-19 vaccine dose in November 2021 · Blood
+- Index · Community cohort · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — After vaccination vs the same group before vaccination
+- Denominator — 132 health care workers with antibody measurements.
+- Window — Day 0 and day 14
+- Limits — A rise in circulating antibody after vaccination does not identify which participants reported infection.
+
+[Byrne 2024](SOURCES.md#39355249) · AIID-HEALTH-WORKERS · [PMID 39355249](https://pubmed.ncbi.nlm.nih.gov/39355249/)
+
+Article and tables · Results on circulating antibody and Figure 2A
+
+> Catalog note · Results and Table 1 give 47 reports of infection among 132 participants. Figure 1 gives 45. The text and Figure 1 describe a 76-person B-cell analysis, in agreement with the initial risk sets in Figure 6. Table 1 instead labels its subgroups 32 and 46. These discrepancies remain unresolved.
+
+> Checked against · [Primary PDF, pages 4 and 9 for participant counts](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1445653/pdf)
+
+Follow-up · [Day-14 circulating antibody and later test reports](FOLLOWUP.md#aiid-titer)
+
+Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+
+[Measurement index and dictionary terms](MEASURES.md#aiid-antibody)
+
+<a id="aiid-rbd"></a>
+### aiid-rbd · Share of recalled IgG-secreting cells recognizing the receptor-binding domain (RBD)
+
+**The median share rose from 0.95% to 7.86%.** Interquartile ranges 0.26–2.26% and 3.83–13.55%. No paired change interval extracted.
+
+- Prospective observational cohort with a nested study of circulating cells · Irish health care workers receiving a third COVID-19 vaccine dose in November 2021 · Blood
+- Index · Community cohort · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — After vaccination vs the same cellular substudy before vaccination
+- Denominator — 76 in the cellular study according to the text and Figures 1 and 6. The subgroup headings in Table 1 instead sum to 78.
+- Window — Day 0 and day 14
+- Limits — The denominator is all IgG-secreting cells in the memory assay. A percentage alone cannot determine the change in absolute numbers of antigen-specific cells.
+
+[Byrne 2024](SOURCES.md#39355249) · AIID-HEALTH-WORKERS · [PMID 39355249](https://pubmed.ncbi.nlm.nih.gov/39355249/)
+
+Article and tables · Results on B-cell responses and Figure 3A
+
+> Catalog note · Results and Table 1 give 47 reports of infection among 132 participants. Figure 1 gives 45. The text and Figure 1 describe a 76-person B-cell analysis, in agreement with the initial risk sets in Figure 6. Table 1 instead labels its subgroups 32 and 46. These discrepancies remain unresolved.
+
+> Checked against · [Primary PDF, pages 4 and 9 for participant counts](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1445653/pdf)
+
+Follow-up · [Before the booster and before the test report](FOLLOWUP.md#aiid-entry)
+
+Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+
+[Measurement index and dictionary terms](MEASURES.md#aiid-rbd)
+
+<a id="aiid-spike"></a>
+### aiid-spike · Share of recalled IgG-secreting cells recognizing the full spike
+
+**The median share rose from 2.5% to 33.62%.** Interquartile ranges 0.58–4.2% and 12.63–63.48%. No paired change interval extracted.
+
+- Prospective observational cohort with a nested study of circulating cells · Irish health care workers receiving a third COVID-19 vaccine dose in November 2021 · Blood
+- Index · Community cohort · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — After vaccination vs the same cellular substudy before vaccination
+- Denominator — 76 in the cellular study according to the text and Figures 1 and 6. The subgroup headings in Table 1 instead sum to 78.
+- Window — Day 0 and day 14
+- Limits — The denominator is all IgG-secreting cells in the memory assay. A percentage alone cannot determine the change in absolute numbers of antigen-specific cells.
+
+[Byrne 2024](SOURCES.md#39355249) · AIID-HEALTH-WORKERS · [PMID 39355249](https://pubmed.ncbi.nlm.nih.gov/39355249/)
+
+Article and tables · Results on B-cell responses and Figure 3A
+
+> Catalog note · Results and Table 1 give 47 reports of infection among 132 participants. Figure 1 gives 45. The text and Figure 1 describe a 76-person B-cell analysis, in agreement with the initial risk sets in Figure 6. Table 1 instead labels its subgroups 32 and 46. These discrepancies remain unresolved.
+
+> Checked against · [Primary PDF, pages 4 and 9 for participant counts](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1445653/pdf)
+
+Follow-up · [Response at day 14 and later reported tests](FOLLOWUP.md#aiid-later)
+
+Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+
+[Measurement index and dictionary terms](MEASURES.md#aiid-spike)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -16788,7 +16886,7 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 **5% vs 18%** 95% CIs 0–12% and 7–28%. No contrast interval.
 
 - Longitudinal registry · Severe congenital neutropenia receiving growth factor · Clinical follow-up
-- Index · Inborn disorder · Clinical follow-up · Death or survival · Records, registry or codes · Syndrome without specified cause · Earlier immune marker · Marker-defined groups
+- Index · Inborn disorder · Clinical follow-up · Death or survival · Records, registry or codes · Syndrome without specified cause · Timing uncertain · Marker-defined groups
 - Comparison — Higher count with lower dose vs lower count with higher dose
 - Denominator — 374 in registry, subgroup sizes unspecified
 - Window — Count over months 6–18, dose at month 6, cumulative incidence at 15 years
@@ -18862,7 +18960,7 @@ Clinical setting · [Maintenance treatment after kidney transplantation](SETTING
 
 Follow-up · [Vaccination and infection in kidney recipients](FOLLOWUP.md#norway)
 
-Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
+Questions · [Serum follow-up and separate lymph node studies](ATLAS.md#node-immunization)
 
 [Measurement index and dictionary terms](MEASURES.md#nkr-breakthrough)
 
@@ -18892,7 +18990,7 @@ Clinical setting · [Maintenance treatment after kidney transplantation](SETTING
 
 Follow-up · [Antibody response and the course after diagnosis](FOLLOWUP.md#norway-course)
 
-Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
+Questions · [Serum follow-up and separate lymph node studies](ATLAS.md#node-immunization)
 
 [Measurement index and dictionary terms](MEASURES.md#nkr-mortality)
 
@@ -20630,7 +20728,7 @@ Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 **Risk ratio 1.6 relative to the noninfectious comparison group and 1.3 relative to the other-infection group.** 95% CIs 1.4–2.0 and 1.1–1.6, respectively.
 
 - Matched follow-up with two clinical comparator groups · Children attending nine Berlin pediatric hospitals during the 2014–2015 measles outbreak · Emergency department diagnoses
-- Index · Acquired dysfunction · Clinical follow-up · New event · Records, registry or codes · Broad infection grouping · New event after illness · Observational groups
+- Index · Acquired dysfunction · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Community or other follow-up · Observational groups
 - Comparison — Measles versus prior noninfectious visits and versus prior visits for other infections
 - Denominator — 250 children with measles, 502 noninfectious and 498 other-infection controls. Repeat visits from 124, 285 and 311 children, respectively.
 - Window — Three years after the first visit
@@ -23330,7 +23428,7 @@ Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 **The event time ratio was 0.18 for higher relative to lower antibody.** 95% CI 0.05–0.61.
 
 - Household follow-up with symptom diaries and age- and sex-adjusted models · Household study participants aged 15 or older with PCR-confirmed influenza in Nicaragua · Baseline serum and diary follow-up
-- Index · Community cohort · Clinical follow-up · Course after diagnosis · Symptoms or diary · Viral · Earlier immune marker · Marker-defined groups
+- Index · Community cohort · Clinical follow-up · Course after diagnosis · Symptoms or diary · Viral · Course in diagnosed cases · Marker-defined groups
 - Comparison — Higher versus lower antibody to neuraminidase at enrollment, using the study cutoff of 80
 - Denominator — 52 PCR-positive infections in the age stratum in Table 1. The model-specific count is not separately identified in Figure 5.
 - Window — Symptom onset to resolution, 2013 and 2015 seasons
@@ -24036,21 +24134,21 @@ Clinical setting · [Household and community influenza surveillance](SETTINGS.md
 
 Follow-up · [Pre-existing cellular response and symptom burden](FOLLOWUP.md#pandemic)
 
-Questions · [From effector to memory state](ATLAS.md#effector-memory)
+Questions · [Blood-cell phenotype before illness and separate tracking of clones](ATLAS.md#effector-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#pandemic-illness)
 
 <a id="gbs-matched-a"></a>
-### gbs-matched-a · Antibody at birth in infants with or without subsequent serotype Ia disease
+### gbs-matched-a · Antibody at birth in infants with or without serotype Ia disease
 
 **Cord blood geometric mean IgG concentrations were 0.05 versus 0.50 µg/mL.** Group 95% CIs 0.02–0.20 and 0.23–1.10 µg/mL. P = .004.
 
 - Matched case-control study nested in a birth cohort · Infants born at or after 34 weeks of gestation in a South African birth cohort · Cord blood linked to infant follow-up
-- Index · Community cohort · Maternal and infant blood · New event · Clinical and laboratory criteria · Bacterial · Earlier immune marker · Selected cases
+- Index · Community cohort · Maternal and infant blood · New event · Clinical and laboratory criteria · Bacterial · Timing uncertain · Selected cases
 - Comparison — Infants with invasive disease versus healthy controls born to mothers with matching carriage
 - Denominator — 12 cases and 46 matched controls
 - Window — Measurement at birth and disease through 90 days of age
-- Limits — This is a comparison of naturally acquired antibody among selected cases and controls. It does not measure the effect of vaccinating a pregnant participant.
+- Limits — This is a comparison of naturally acquired antibody among selected cases and controls. It does not measure the effect of vaccinating a pregnant participant. Cases on the day of birth may already have been ill when cord blood was collected.
 
 [Madhi 2021](SOURCES.md#33341870) · NCT02215226 · [PMID 33341870](https://pubmed.ncbi.nlm.nih.gov/33341870/)
 
@@ -24067,16 +24165,16 @@ Questions · [Antibody function at birth](ATLAS.md#cord-function)
 [Measurement index and dictionary terms](MEASURES.md#gbs-matched-a)
 
 <a id="gbs-matched-b"></a>
-### gbs-matched-b · Antibody at birth in infants with or without subsequent serotype III disease
+### gbs-matched-b · Antibody at birth in infants with or without serotype III disease
 
 **Cord blood geometric mean IgG concentrations were 0.20 versus 0.38 µg/mL.** Group 95% CIs 0.11–0.38 and 0.27–0.53 µg/mL. P = .078.
 
 - Matched case-control study nested in a birth cohort · Infants born at or after 34 weeks of gestation in a South African birth cohort · Cord blood linked to infant follow-up
-- Index · Community cohort · Maternal and infant blood · New event · Clinical and laboratory criteria · Bacterial · Earlier immune marker · Selected cases
+- Index · Community cohort · Maternal and infant blood · New event · Clinical and laboratory criteria · Bacterial · Timing uncertain · Selected cases
 - Comparison — Infants with invasive disease versus healthy controls born to mothers with matching carriage
 - Denominator — 20 cases and 76 matched controls
 - Window — Measurement at birth and disease through 90 days of age
-- Limits — The interval for each group leaves considerable uncertainty. Comparing the two P values does not test a difference between serotypes.
+- Limits — The interval for each group leaves considerable uncertainty. Comparing the two P values does not test a difference between serotypes. Cases on the day of birth may already have been ill when cord blood was collected.
 
 [Madhi 2021](SOURCES.md#33341870) · NCT02215226 · [PMID 33341870](https://pubmed.ncbi.nlm.nih.gov/33341870/)
 
@@ -24808,7 +24906,7 @@ Abstract · Abstract, natural history period
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
-[Oral disease and mucosal injury](EVENTS.md#mouth) · Reported finding
+[Oral infections and periodontal disease](EVENTS.md#mouth) · Reported finding
 
 [Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
 
@@ -24900,7 +24998,7 @@ Article and tables · Results, periodontal assessment and Tables I–III
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
-[Oral disease and mucosal injury](EVENTS.md#mouth) · Reported finding
+[Oral infections and periodontal disease](EVENTS.md#mouth) · Reported finding
 
 [Earlier record · P01-P9](INVENTORY.md#p01-p9)
 
@@ -24926,7 +25024,7 @@ Abstract · Abstract, methods and periodontal outcomes
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
-[Oral disease and mucosal injury](EVENTS.md#mouth) · Reported finding
+[Oral infections and periodontal disease](EVENTS.md#mouth) · Reported finding
 
 [Earlier record · P01-P11](INVENTORY.md#p01-p11)
 
@@ -29000,7 +29098,7 @@ Questions · [A blood response and an oral test](ATLAS.md#fanconi-antibodies)
 **New detection occurred in 21 of 114 (18%) vs 3 of 35 (9%).** Fisher exact P = 0.20.
 
 - Observational cohort with uneven repeat sampling · People with Fanconi anemia, relatives and unrelated controls recruited through meetings or a specialty center · Oral rinse
-- Index · Inborn disorder · Oral or salivary · New event · Laboratory detection · Viral · Established immune alteration · Observational groups
+- Index · Inborn disorder · Oral or salivary · Detection or carriage · Laboratory detection · Viral · Established immune alteration · Observational groups
 - Comparison — Fanconi anemia vs siblings within those retested
 - Denominator — 114 initially negative participants with Fanconi anemia and 35 initially negative siblings with repeat tests
 - Window — After the initial negative test. Median time between repeat samples was 1.13 years across the study.
@@ -31642,7 +31740,7 @@ Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-c
 **10 of 84 participants (11.9%) had 12 urinary tract infection events.** Exposure ranged from 44 to 785 days. No concurrent placebo period for this total.
 
 - Double-blind randomized add-on comparison followed by active treatment · Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab · Trial safety records
-- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized start with extension
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized start with extension
 - Comparison — Cumulative experience during active treatment
 - Denominator — 84 exposed to danicopan, 57 from the start and 27 after placebo
 - Window — All periods on danicopan, median exposure 508 days
@@ -36206,6 +36304,296 @@ Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-cen
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-central-first)
 
+<a id="gbs-a-early"></a>
+### gbs-a-early · Cord IgG and early-onset serotype Ia disease
+
+**Geometric mean IgG was 0.04 vs 0.45 µg/mL.** Group 95% CIs 0.01–0.21 and 0.20–1.02 µg/mL. P = .012.
+
+- Matched case-control study nested in a birth cohort · Infants born at or after 34 weeks of gestation in a South African birth cohort · Cord blood linked to infant follow-up
+- Index · Community cohort · Maternal and infant blood · New event · Clinical and laboratory criteria · Bacterial · Timing uncertain · Selected cases
+- Comparison — Infants with invasive disease versus healthy controls born to mothers with matching carriage
+- Denominator — 8 cases and 32 matched controls, all born at 34 weeks of gestation or later
+- Window — Cord blood at birth. Disease at ages 0–6 days.
+- Limits — Onset can coincide with the birth sample. These infants contribute to the combined comparison. Separate P values do not test whether the association differs by age at onset.
+
+[Madhi 2021](SOURCES.md#33341870) · NCT02215226 · [PMID 33341870](https://pubmed.ncbi.nlm.nih.gov/33341870/)
+
+Article result excerpt · Table 2, serotype Ia, early-onset cases and controls at ≥34 weeks of gestation
+
+> Catalog note · Table 2 supplies the matched subset sizes in infants born at 34 weeks or later. The report describes 38,233 mother–newborn pairs. The linked registration lists an enrollment of 35,274. Neither figure supplies the denominator of the matched comparison.
+
+Clinical setting · [Early invasive disease and maternal antibody](SETTINGS.md#newborn-illness)
+
+[Group B streptococcal disease](EVENTS.md#group-b) · Defines comparison groups
+
+Questions · [Antibody function at birth](ATLAS.md#cord-function)
+
+[Measurement index and dictionary terms](MEASURES.md#gbs-a-early)
+
+<a id="gbs-a-late"></a>
+### gbs-a-late · Cord IgG and late-onset serotype Ia disease
+
+**Geometric mean IgG was 0.13 vs 0.64 µg/mL.** Group 95% CIs 0.01–1.62 and 0.09–4.56 µg/mL. P = .215.
+
+- Matched case-control study nested in a birth cohort · Infants born at or after 34 weeks of gestation in a South African birth cohort · Cord blood linked to infant follow-up
+- Index · Community cohort · Maternal and infant blood · New event · Clinical and laboratory criteria · Bacterial · Earlier immune marker · Selected cases
+- Comparison — Infants with invasive disease versus healthy controls born to mothers with matching carriage
+- Denominator — 4 cases and 14 matched controls, all born at 34 weeks of gestation or later
+- Window — Cord blood at birth. Disease at ages 7–90 days.
+- Limits — The sample predates the later case definition. Antibody levels can change before onset. These infants contribute to the combined comparison. Separate P values do not test whether the association differs by age at onset.
+
+[Madhi 2021](SOURCES.md#33341870) · NCT02215226 · [PMID 33341870](https://pubmed.ncbi.nlm.nih.gov/33341870/)
+
+Article result excerpt · Table 2, serotype Ia, late-onset cases and controls at ≥34 weeks of gestation
+
+> Catalog note · Table 2 supplies the matched subset sizes in infants born at 34 weeks or later. The report describes 38,233 mother–newborn pairs. The linked registration lists an enrollment of 35,274. Neither figure supplies the denominator of the matched comparison.
+
+Clinical setting · [Early invasive disease and maternal antibody](SETTINGS.md#newborn-illness)
+
+[Group B streptococcal disease](EVENTS.md#group-b) · Defines comparison groups
+
+Questions · [Antibody function at birth](ATLAS.md#cord-function)
+
+[Measurement index and dictionary terms](MEASURES.md#gbs-a-late)
+
+<a id="gbs-b-early"></a>
+### gbs-b-early · Cord IgG and early-onset serotype III disease
+
+**Geometric mean IgG was 0.39 vs 0.37 µg/mL.** Group 95% CIs 0.17–0.89 and 0.22–0.62 µg/mL. P = .916.
+
+- Matched case-control study nested in a birth cohort · Infants born at or after 34 weeks of gestation in a South African birth cohort · Cord blood linked to infant follow-up
+- Index · Community cohort · Maternal and infant blood · New event · Clinical and laboratory criteria · Bacterial · Timing uncertain · Selected cases
+- Comparison — Infants with invasive disease versus healthy controls born to mothers with matching carriage
+- Denominator — 9 cases and 34 matched controls, all born at 34 weeks of gestation or later
+- Window — Cord blood at birth. Disease at ages 0–6 days.
+- Limits — Onset can coincide with the birth sample. These infants contribute to the combined comparison. Separate P values do not test whether the association differs by age at onset.
+
+[Madhi 2021](SOURCES.md#33341870) · NCT02215226 · [PMID 33341870](https://pubmed.ncbi.nlm.nih.gov/33341870/)
+
+Article result excerpt · Table 2, serotype III, early-onset cases and controls at ≥34 weeks of gestation
+
+> Catalog note · Table 2 supplies the matched subset sizes in infants born at 34 weeks or later. The report describes 38,233 mother–newborn pairs. The linked registration lists an enrollment of 35,274. Neither figure supplies the denominator of the matched comparison.
+
+Clinical setting · [Early invasive disease and maternal antibody](SETTINGS.md#newborn-illness)
+
+[Group B streptococcal disease](EVENTS.md#group-b) · Defines comparison groups
+
+Questions · [Antibody function at birth](ATLAS.md#cord-function)
+
+[Measurement index and dictionary terms](MEASURES.md#gbs-b-early)
+
+<a id="gbs-b-late"></a>
+### gbs-b-late · Cord IgG and late-onset serotype III disease
+
+**Geometric mean IgG was 0.12 vs 0.39 µg/mL.** Group 95% CIs 0.05–0.30 and 0.25–0.60 µg/mL. P = .021.
+
+- Matched case-control study nested in a birth cohort · Infants born at or after 34 weeks of gestation in a South African birth cohort · Cord blood linked to infant follow-up
+- Index · Community cohort · Maternal and infant blood · New event · Clinical and laboratory criteria · Bacterial · Earlier immune marker · Selected cases
+- Comparison — Infants with invasive disease versus healthy controls born to mothers with matching carriage
+- Denominator — 11 cases and 42 matched controls, all born at 34 weeks of gestation or later
+- Window — Cord blood at birth. Disease at ages 7–90 days.
+- Limits — The sample predates the later case definition. Antibody levels can change before onset. These infants contribute to the combined comparison. Separate P values do not test whether the association differs by age at onset.
+
+[Madhi 2021](SOURCES.md#33341870) · NCT02215226 · [PMID 33341870](https://pubmed.ncbi.nlm.nih.gov/33341870/)
+
+Article result excerpt · Table 2, serotype III, late-onset cases and controls at ≥34 weeks of gestation
+
+> Catalog note · Table 2 supplies the matched subset sizes in infants born at 34 weeks or later. The report describes 38,233 mother–newborn pairs. The linked registration lists an enrollment of 35,274. Neither figure supplies the denominator of the matched comparison.
+
+Clinical setting · [Early invasive disease and maternal antibody](SETTINGS.md#newborn-illness)
+
+[Group B streptococcal disease](EVENTS.md#group-b) · Defines comparison groups
+
+Questions · [Antibody function at birth](ATLAS.md#cord-function)
+
+[Measurement index and dictionary terms](MEASURES.md#gbs-b-late)
+
+<a id="aiid-reports"></a>
+### aiid-reports · Self-reported positive PCR or antigen test
+
+**47 of 132 (36%) reported a positive test. Of the 47, 40 (85%) had symptoms.** Median time to a reported infection was 90 days, interquartile range 57–112.5.
+
+- Prospective observational cohort with a nested study of circulating cells · Irish health care workers receiving a third COVID-19 vaccine dose in November 2021 · Clinical follow-up with blood measurements
+- Index · Community cohort · Blood with paired assessment · Detection or carriage · Participant report of test · Viral · Community or other follow-up · Descriptive follow-up
+- Comparison — Participants reporting a positive test, with symptoms recorded separately
+- Denominator — 132 participants. Results and Table 1 give 47 with a reported infection and 85 without. Figure 1 lists 45 with infection.
+- Window — Median follow-up 16.5 weeks after dose three
+- Limits — This is a report of testing during follow-up. The cohort did not provide systematic ascertainment of every asymptomatic episode.
+
+[Byrne 2024](SOURCES.md#39355249) · AIID-HEALTH-WORKERS · [PMID 39355249](https://pubmed.ncbi.nlm.nih.gov/39355249/)
+
+Article and tables · Results on participants, Table 1 and Figure 1
+
+> Catalog note · Results and Table 1 give 47 reports of infection among 132 participants. Figure 1 gives 45. The text and Figure 1 describe a 76-person B-cell analysis, in agreement with the initial risk sets in Figure 6. Table 1 instead labels its subgroups 32 and 46. These discrepancies remain unresolved.
+
+> Checked against · [Primary PDF, pages 4 and 9 for participant counts](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1445653/pdf)
+
+Clinical setting · [Working adults reporting tests after vaccination](SETTINGS.md#aiid)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
+Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+
+[Measurement index and dictionary terms](MEASURES.md#aiid-reports)
+
+<a id="aiid-titer-groups"></a>
+### aiid-titer-groups · Day-14 antibody concentration by later test report
+
+**Median day-14 anti-RBD concentrations were 7,332 vs 8,310 BAU/mL.** Interquartile ranges 4,404–11,017 and 4,896–11,959 BAU/mL. P > .05.
+
+- Prospective observational cohort with a nested study of circulating cells · Irish health care workers receiving a third COVID-19 vaccine dose in November 2021 · Clinical follow-up with blood measurements
+- Index · Community cohort · Blood with paired assessment · Detection or carriage · Participant report of test · Viral · Earlier immune marker · Marker association
+- Comparison — Participants reporting a positive test vs the remainder
+- Denominator — 132 participants. Results and Table 1 give 47 with a reported infection and 85 without. Figure 1 lists 45 with infection.
+- Window — Median follow-up 16.5 weeks after dose three
+- Limits — No clear difference in this comparison. The cellular study drew on a smaller sample, so this comparison cannot rank the performance of the measurements.
+
+[Byrne 2024](SOURCES.md#39355249) · AIID-HEALTH-WORKERS · [PMID 39355249](https://pubmed.ncbi.nlm.nih.gov/39355249/)
+
+Article and tables · Results on circulating antibody and Figure 2B
+
+> Catalog note · Results and Table 1 give 47 reports of infection among 132 participants. Figure 1 gives 45. The text and Figure 1 describe a 76-person B-cell analysis, in agreement with the initial risk sets in Figure 6. Table 1 instead labels its subgroups 32 and 46. These discrepancies remain unresolved.
+
+> Checked against · [Primary PDF, pages 4 and 9 for participant counts](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1445653/pdf)
+
+Clinical setting · [Working adults reporting tests after vaccination](SETTINGS.md#aiid)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
+Follow-up · [Day-14 circulating antibody and later test reports](FOLLOWUP.md#aiid-titer)
+
+Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+
+[Measurement index and dictionary terms](MEASURES.md#aiid-titer-groups)
+
+<a id="aiid-cell-groups"></a>
+### aiid-cell-groups · Recalled B-cell response by subsequent reported infection
+
+**Median RBD-specific shares were 0.45% vs 1.46% before the dose and 4.94% vs 10.03% on day 14.** Interquartile ranges 0.24–1.36% vs 0.58–2.48% and 1.60–9.26% vs 4.45–16% respectively.
+
+- Prospective observational cohort with a nested study of circulating cells · Irish health care workers receiving a third COVID-19 vaccine dose in November 2021 · Clinical follow-up with blood measurements
+- Index · Community cohort · Blood with paired assessment · Detection or carriage · Participant report of test · Viral · Earlier immune marker · Marker association
+- Comparison — Participants reporting a positive test vs those without a report
+- Denominator — 76 in the cellular study according to the text and Figures 1 and 6. The subgroup headings in Table 1 instead sum to 78.
+- Window — Median follow-up 16.5 weeks after dose three
+- Limits — The groups already differed at entry. Comparing the two pairs of medians cannot identify a difference in individual changes. The cellular subset was selected with matching on age and gender.
+
+[Byrne 2024](SOURCES.md#39355249) · AIID-HEALTH-WORKERS · [PMID 39355249](https://pubmed.ncbi.nlm.nih.gov/39355249/)
+
+Article and tables · Results on B-cell responses and Figure 3B–C
+
+> Catalog note · Results and Table 1 give 47 reports of infection among 132 participants. Figure 1 gives 45. The text and Figure 1 describe a 76-person B-cell analysis, in agreement with the initial risk sets in Figure 6. Table 1 instead labels its subgroups 32 and 46. These discrepancies remain unresolved.
+
+> Checked against · [Primary PDF, pages 4 and 9 for participant counts](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1445653/pdf)
+
+Clinical setting · [Working adults reporting tests after vaccination](SETTINGS.md#aiid)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
+Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+
+[Measurement index and dictionary terms](MEASURES.md#aiid-cell-groups)
+
+<a id="aiid-entry"></a>
+### aiid-entry · Time to a reported infection by baseline RBD-specific memory response
+
+**Adjusted hazard ratio 0.36 for a reported infection.** 95% CI 0.16–0.80. P = .01.
+
+- Prospective observational cohort with a nested study of circulating cells · Irish health care workers receiving a third COVID-19 vaccine dose in November 2021 · Clinical follow-up with blood measurements
+- Index · Community cohort · Blood with paired assessment · Detection or carriage · Participant report of test · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — Above the cohort median (0.95%) vs the remainder before dose three
+- Denominator — 37 vs 39 in the initial risk sets of Figure 6B. 76 in the cellular study according to the text and Figures 1 and 6. The subgroup headings in Table 1 instead sum to 78.
+- Window — Median follow-up 16.5 weeks after dose three
+- Limits — Adjustment included age, sex and baseline circulating anti-RBD antibody. Exposure opportunity, prior infection and reporting could differ between groups. The cohort median is not a validated clinical cutoff.
+
+[Byrne 2024](SOURCES.md#39355249) · AIID-HEALTH-WORKERS · [PMID 39355249](https://pubmed.ncbi.nlm.nih.gov/39355249/)
+
+Article and tables · Results on immune markers and Figure 6B, risk sets at day 0
+
+> Catalog note · Results and Table 1 give 47 reports of infection among 132 participants. Figure 1 gives 45. The text and Figure 1 describe a 76-person B-cell analysis, in agreement with the initial risk sets in Figure 6. Table 1 instead labels its subgroups 32 and 46. These discrepancies remain unresolved.
+
+> Checked against · [Primary PDF, pages 4 and 9 for participant counts](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1445653/pdf)
+
+Clinical setting · [Working adults reporting tests after vaccination](SETTINGS.md#aiid)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
+Follow-up · [Before the booster and before the test report](FOLLOWUP.md#aiid-entry)
+
+Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+
+[Measurement index and dictionary terms](MEASURES.md#aiid-entry)
+
+<a id="aiid-later"></a>
+### aiid-later · Time to a reported infection by day-14 full-spike memory response
+
+**Adjusted hazard ratio 0.33 for a reported infection.** 95% CI 0.16–0.69. P = .01.
+
+- Prospective observational cohort with a nested study of circulating cells · Irish health care workers receiving a third COVID-19 vaccine dose in November 2021 · Clinical follow-up with blood measurements
+- Index · Community cohort · Blood with paired assessment · Detection or carriage · Participant report of test · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — Above the cohort median (33.62%) vs the remainder on day 14
+- Denominator — 38 vs 38 at the start of the curves in Figure 6A. 76 in the cellular study according to the text and Figures 1 and 6. The subgroup headings in Table 1 instead sum to 78.
+- Window — Median follow-up 16.5 weeks after dose three. The plot starts with vaccination and shows no event through day 30.
+- Limits — Adjustment included age, sex and day-14 antibody to the S1 subunit. This grouping uses a post-dose result. The baseline model used a different antigen in the same participants. The two estimates cannot measure the effect of a change.
+
+[Byrne 2024](SOURCES.md#39355249) · AIID-HEALTH-WORKERS · [PMID 39355249](https://pubmed.ncbi.nlm.nih.gov/39355249/)
+
+Article and tables · Results on immune markers and Figure 6A, risk sets at days 0–30
+
+> Catalog note · Results and Table 1 give 47 reports of infection among 132 participants. Figure 1 gives 45. The text and Figure 1 describe a 76-person B-cell analysis, in agreement with the initial risk sets in Figure 6. Table 1 instead labels its subgroups 32 and 46. These discrepancies remain unresolved.
+
+> Checked against · [Primary PDF, pages 4 and 9 for participant counts](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1445653/pdf)
+
+Clinical setting · [Working adults reporting tests after vaccination](SETTINGS.md#aiid)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
+Follow-up · [Response at day 14 and later reported tests](FOLLOWUP.md#aiid-later)
+
+Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+
+[Measurement index and dictionary terms](MEASURES.md#aiid-later)
+
+<a id="aiid-late-rbd"></a>
+### aiid-late-rbd · Time to a reported infection by day-14 RBD-specific memory response
+
+**Unadjusted hazard ratio 0.46 for a reported infection.** 95% CI 0.22–0.98. P = .04.
+
+- Prospective observational cohort with a nested study of circulating cells · Irish health care workers receiving a third COVID-19 vaccine dose in November 2021 · Clinical follow-up with blood measurements
+- Index · Community cohort · Blood with paired assessment · Detection or carriage · Participant report of test · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — Above the cohort median (7.86%) vs the remainder on day 14
+- Denominator — 76 in the cellular study according to the text and Figures 1 and 6. The subgroup headings in Table 1 instead sum to 78. Separate group sizes were not extracted for this analysis.
+- Window — Median follow-up 16.5 weeks after dose three
+- Limits — This estimate compares levels rather than change. It does not adjust for baseline response and cannot be compared directly to the adjusted baseline model. The outcomes overlap with those used for the other markers.
+
+[Byrne 2024](SOURCES.md#39355249) · AIID-HEALTH-WORKERS · [PMID 39355249](https://pubmed.ncbi.nlm.nih.gov/39355249/)
+
+Article and tables · Results on immune markers, univariate day-14 RBD-specific memory analysis
+
+> Catalog note · Results and Table 1 give 47 reports of infection among 132 participants. Figure 1 gives 45. The text and Figure 1 describe a 76-person B-cell analysis, in agreement with the initial risk sets in Figure 6. Table 1 instead labels its subgroups 32 and 46. These discrepancies remain unresolved.
+
+> Checked against · [Primary PDF, pages 4 and 9 for participant counts](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1445653/pdf)
+
+Clinical setting · [Working adults reporting tests after vaccination](SETTINGS.md#aiid)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
+Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
+
+[Measurement index and dictionary terms](MEASURES.md#aiid-late-rbd)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -37710,7 +38098,7 @@ Article results and figures · Figure 1a–b and Results on early memory
 
 > Catalog note · The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis.
 
-Questions · [From effector to memory state](ATLAS.md#effector-memory) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+Questions · [Blood-cell phenotype before illness and separate tracking of clones](ATLAS.md#effector-memory) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
 [Measurement index and dictionary terms](MEASURES.md#infant-memory-sites)
 
@@ -37754,7 +38142,7 @@ Article result excerpt · Results, cohort composition, Figure 1A and tissue comp
 
 > Catalog note · The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis.
 
-Questions · [From effector to memory state](ATLAS.md#effector-memory) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+Questions · [Blood-cell phenotype before illness and separate tracking of clones](ATLAS.md#effector-memory) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
 [Measurement index and dictionary terms](MEASURES.md#childhood-memory)
 
@@ -37776,7 +38164,7 @@ Article results and figures · Figure 1A–C, tissue distribution through childh
 
 > Catalog note · The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis.
 
-Questions · [From effector to memory state](ATLAS.md#effector-memory) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+Questions · [Blood-cell phenotype before illness and separate tracking of clones](ATLAS.md#effector-memory) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
 [Measurement index and dictionary terms](MEASURES.md#childhood-lineage)
 

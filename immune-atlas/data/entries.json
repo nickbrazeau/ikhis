@@ -1812,6 +1812,7 @@
       "ureca-colds",
       "ureca-visits",
       "neonatal-stimulus",
+      "neonatal-panel",
       "neonatal-rsv"
     ],
     "terms": [
@@ -1824,7 +1825,7 @@
     ],
     "host": "Circulating cytokines changed within a week of birth. A separate study found differences between cell types in the timing of surface responses. The two follow-up cohorts measured induced RNA at birth and whole-blood responses at one month, respectively.",
     "clinical": "An earlier RNA measurement correlated with the number of reported colds in one cohort. In another, 41 infants had symptomatic, laboratory-supported RSV illness. The investigators found no clear association with the blood measurements studied there.",
-    "reading": "The first association concerns the frequency of a broad syndrome. The second cohort asked about a particular respiratory illness. An association with dermatitis in the same cohort helps distinguish the outcomes.",
+    "reading": "The birth association concerned the number of reported colds. The one-month measurements showed no clear association with the narrower RSV definition. The IL-10 finding concerned later dermatitis, a different outcome in the second cohort.",
     "boundary": "The participants, ages, readouts and case definitions differ. Neither analysis estimates how changing an infant’s measurement would change clinical illness. Neither establishes an individual prediction rule.",
     "related": [
       "blood-responsiveness",
@@ -2141,7 +2142,9 @@
     "related": [
       "synovial-regulation",
       "circulating-lymphocytes",
-      "joint-targets"
+      "joint-targets",
+      "response-spread",
+      "signals-surgery"
     ]
   },
   {
@@ -2572,13 +2575,14 @@
       "pt.dc-immunotherapy"
     ],
     "host": "In healthy volunteers a new proliferative response became detectable over several visits. A separate recall assessment in six of the same participants measured a rise above an existing response. In people with melanoma, imaging and histology located surviving dendritic cells in lymph nodes.",
-    "clinical": "In a separate trial after melanoma surgery the investigators recorded wound infections around apheresis. That procedure took place in both groups. The clinical event was not a test of antigen-specific immunity.",
+    "clinical": "A separate melanoma trial recorded wound infections around apheresis, a procedure shared by both study groups. It did not test whether newly primed cells affected susceptibility.",
     "reading": "An initially undetectable response followed by recognition of an unfamiliar antigen supports priming in this small experiment. Finding cells near lymphocytes supplies anatomical context but cannot establish which responses began there.",
     "boundary": "The healthy cohort, cell-tracking study and postoperative trial used different populations and materials. A short control period leaves some late changes unobserved.",
     "related": [
       "melanoma-testing",
       "cellular-product",
-      "protein-processing"
+      "protein-processing",
+      "cmv-assay-pairs"
     ]
   },
   {
@@ -3386,8 +3390,8 @@
   {
     "id": "effector-memory",
     "family": "F06",
-    "name": "From effector to memory state",
-    "question": "How do cells detected again after vaccination differ from a cell state associated with later symptoms?",
+    "name": "Blood-cell phenotype before illness and separate tracking of clones",
+    "question": "How does a blood-cell phenotype associated with symptoms among later cases differ from tracking individual vaccine clones?",
     "link": "Individual follow-up",
     "observations": [
       "tcell-memory-share",
@@ -3422,8 +3426,8 @@
   {
     "id": "node-immunization",
     "family": "F06",
-    "name": "Vaccination in different immune states",
-    "question": "How closely does a response in a lymph node track an antibody in blood or a later infection?",
+    "name": "Serum follow-up and separate lymph node studies",
+    "question": "Which vaccine response was followed to clinical events, and what did lymph node sampling add?",
     "link": "Individual follow-up",
     "observations": [
       "mrna-node",
@@ -3443,12 +3447,48 @@
     ],
     "host": "After immunization, node responses persisted in many volunteers. A kidney transplant study had much lower measured responses and lower tissue yield. In a small HIV cohort serum and node detection also differed.",
     "clinical": "Norwegian recipients had individual serum measurements and registry follow-up. Response thresholds showed different associations with detection and with later death among those infected.",
-    "reading": "The individual link is between serum and events in Norway. The separate node studies show why serum and tissue evidence should be described independently.",
+    "reading": "Only serum antibody was linked to later events in the Norwegian registry. The lymph node studies involved different people. They show how responses can differ between tissues without establishing a clinical effect of the node response.",
     "boundary": "The tissue studies and registry do not share measurements of a particular individual. The registry estimates cannot show that a node response mediated a clinical outcome.",
     "related": [
       "b-cell-selection",
       "follicular-contact",
-      "treatment-antibodies"
+      "treatment-antibodies",
+      "recalled-secretion"
+    ]
+  },
+  {
+    "id": "recalled-secretion",
+    "family": "F06",
+    "name": "A changing fraction of responding B cells",
+    "question": "Did the groups who later reported infection already differ before the booster?",
+    "link": "Individual follow-up",
+    "observations": [
+      "aiid-rbd",
+      "aiid-spike",
+      "aiid-antibody",
+      "aiid-reports",
+      "aiid-titer-groups",
+      "aiid-cell-groups",
+      "aiid-entry",
+      "aiid-later",
+      "aiid-late-rbd"
+    ],
+    "terms": [
+      "fn.expand",
+      "cell.memory-b",
+      "read.recalled-secretion",
+      "mol.igg",
+      "pt.sars-cov-2-mrna-vaccine",
+      "event.reported-test"
+    ],
+    "host": "The share of recalled IgG secretion specific for two antigens rose in the blood substudy. The same people contributed to both time points. The denominator was the assay’s set of IgG-secreting cells.",
+    "clinical": "Infection was identified from reports of positive tests. The group reporting infection already had a lower median RBD-specific share before the booster. Day-14 circulating antibody showed no clear separation in the larger sample.",
+    "reading": "A difference between groups after vaccination can reflect a difference already present at entry. The study related levels to later infection. It did not demonstrate that a larger within-person increase explains the difference.",
+    "boundary": "The study used a selected cellular subset. Reported counts conflict between the text, table and figures. Neither the circulating antibody comparison nor the cellular association establishes the superiority of a test or a causal effect.",
+    "related": [
+      "node-immunization",
+      "b-cell-memory",
+      "surface-antibodies"
     ]
   },
   {
@@ -3926,14 +3966,15 @@
       "drug.pegcetacoplan"
     ],
     "host": "In three selected patients with normal LDH, labeled cells disappeared early and signal accumulated over the liver and spleen. In PEGASUS, treatment groups separated clearly on hemoglobin and reticulocyte count. The LDH difference was imprecise.",
-    "clinical": "The same trial recorded one participant in each arm with the selected respiratory event during the controlled period.",
+    "clinical": "The same trial recorded one participant in each arm with the selected respiratory event during the controlled period. The respiratory report supplies no test of whether red-cell clearance is associated with infection.",
     "reading": "A surface mark, the location of labeled material and a serum enzyme describe different parts of red cell loss. The trial quantifies a treatment contrast in patients with residual anemia.",
     "boundary": "Three tracer studies cannot establish how often this mechanism operates. The trial did not randomize C3 coating itself or estimate a link from red cell survival to infection.",
     "related": [
       "terminal-complement",
       "splenic-filter",
       "coat-and-ingest",
-      "add-on-complement"
+      "add-on-complement",
+      "after-engulfment"
     ]
   },
   {
@@ -4174,6 +4215,10 @@
       "gbs-six",
       "gbs-matched-a",
       "gbs-matched-b",
+      "gbs-a-early",
+      "gbs-a-late",
+      "gbs-b-early",
+      "gbs-b-late",
       "gbs-surveillance"
     ],
     "terms": [
@@ -4185,9 +4230,9 @@
       "event.gbs"
     ],
     "host": "A trivalent maternal vaccine trial measured antibody transfer, decline in infant concentrations and function in a separate serum assay. A second trial studied a different vaccine.",
-    "clinical": "A matched study compared natural antibody concentrations in infants with and without invasive disease. One further report included both a vaccine trial and a parallel study that counted clinical cases.",
-    "reading": "Placental transfer puts antibody into the infant’s circulation. The functional test asks whether serum can support activity by phagocytes. The clinical comparison asks who developed disease under observation.",
-    "boundary": "The functional assay, the observational association and the clinical case totals cannot establish the efficacy of either vaccine. The matched controls were selected according to maternal carriage.",
+    "clinical": "In the matched study, cord IgG for serotype III was similar among early cases and controls. Later cases had lower values. The comparison for serotype Ia showed a clearer separation among early cases. Another report counted cases in surveillance alongside a vaccine trial.",
+    "reading": "For disease at 7–90 days the birth measure came first. During days 0–6, disease could already be present at sampling. Small groups give wide intervals. The timing comparisons overlap the overall estimates and do not establish differences by age or serotype.",
+    "boundary": "The matched analysis measured naturally acquired binding antibody. The phagocyte assay used other samples. Neither analysis, nor the separate surveillance case count, establishes clinical efficacy of the vaccines.",
     "related": [
       "opsonic-vaccine",
       "placental-rsv",
@@ -4368,7 +4413,7 @@
     "id": "antibody-effector",
     "family": "F08",
     "name": "Antibodies and effector cells",
-    "question": "Does antibody-dependent cellular activity measured before exposure track later illness?",
+    "question": "Does antibody-dependent cellular activity at household enrollment track later symptoms among infected contacts?",
     "link": "Individual follow-up",
     "observations": [
       "adcc-older",
@@ -4387,7 +4432,7 @@
     "host": "Blood-based measurements varied with age and prior exposure. In older vaccine recipients baseline cellular activity did not predict the inhibition response.",
     "clinical": "In a household study the symptom association varied by subtype. A pediatric study did not find that pre-existing activity protected against clinical illness.",
     "reading": "Receptor engagement, effector activation, target killing and symptoms describe different parts of a possible response. Age and which outcome is studied matter.",
-    "boundary": "The household study contributes the direct link. It has small subtype groups, an ambiguous statistic and multiple comparisons. A universal protective threshold cannot be inferred.",
+    "boundary": "Recognition of a household case can come after exposure. The household comparisons are small, with an ambiguous published statistic and several tests. They do not establish a protective threshold.",
     "related": [
       "nk-recovery",
       "influenza-hiv",
@@ -6470,7 +6515,8 @@
       "zoster-recall",
       "secretion-persistence",
       "rsv-memory",
-      "node-output"
+      "node-output",
+      "recalled-secretion"
     ]
   },
   {

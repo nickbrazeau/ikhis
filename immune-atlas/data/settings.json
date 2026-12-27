@@ -2074,7 +2074,11 @@
     "observations": [
       "gbs-matched-a",
       "gbs-matched-b",
-      "gbs-surveillance"
+      "gbs-surveillance",
+      "gbs-a-early",
+      "gbs-a-late",
+      "gbs-b-early",
+      "gbs-b-late"
     ],
     "terms": [
       "og.gbs",
@@ -2419,6 +2423,27 @@
     "who": "Participants entered vaccination trials during pregnancy. Outcomes concern pregnant or postpartum participants, their infants or both. Some analyses distinguish maternal HIV status.",
     "comparison": "Identify who received the vaccine and who experienced the event. Distinguish infant illness at different ages from antibody transfer at delivery, later milk measurements and maternal illness.",
     "limit": "A mother and infant are related observations. Several reports come from the same trials. Transfer of a measured antibody need not account for all differences in illness."
+  },
+  {
+    "id": "aiid",
+    "name": "Working adults reporting tests after vaccination",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "aiid-reports",
+      "aiid-titer-groups",
+      "aiid-cell-groups",
+      "aiid-entry",
+      "aiid-later",
+      "aiid-late-rbd"
+    ],
+    "terms": [
+      "event.reported-test",
+      "pt.sars-cov-2-mrna-vaccine",
+      "cell.memory-b"
+    ],
+    "who": "Health care workers in Ireland supplied blood at the third dose and two weeks later. Participants reported positive antigen or PCR tests.",
+    "comparison": "The 132-person cohort had antibody measurements. The smaller cellular subset contributed both pre-dose and day-14 responses.",
+    "limit": "A positive test depends on testing and reporting. The published counts disagree, and the two cellular time points share participants."
   },
   {
     "id": "zoster-age",

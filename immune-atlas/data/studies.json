@@ -8006,6 +8006,25 @@
     "access": "Article and tables"
   },
   {
+    "title": "Robust and persistent B-cell responses following SARS-CoV-2 vaccine determine protection from SARS-CoV-2 infection.",
+    "author": "Byrne",
+    "year": "2024",
+    "journal": "Front Immunol",
+    "doi": "10.3389/fimmu.2024.1445653",
+    "pmc": "PMC11442242",
+    "id": "39355249",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39355249/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11442242/",
+    "catalog_note": "Results and Table 1 give 47 reports of infection among 132 participants. Figure 1 gives 45. The text and Figure 1 describe a 76-person B-cell analysis, in agreement with the initial risk sets in Figure 6. Table 1 instead labels its subgroups 32 and 46. These discrepancies remain unresolved.",
+    "checks": [
+      {
+        "label": "Primary PDF, pages 4 and 9 for participant counts",
+        "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1445653/pdf"
+      }
+    ]
+  },
+  {
     "title": "Long-term analysis of infections and associated risk factors in patients with multiple sclerosis treated with ocrelizumab: pooled analysis of 13 interventional clinical trials.",
     "author": "Derfuss",
     "year": "2024",

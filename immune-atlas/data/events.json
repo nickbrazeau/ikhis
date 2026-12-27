@@ -435,7 +435,8 @@
       "event.covid-pcr",
       "event.documented-covid",
       "event.n-serology",
-      "event.long-covid"
+      "event.long-covid",
+      "event.reported-test"
     ],
     "reading": "A screening test, serologic evidence, a diagnosis in a record and a persistent symptom belong to different parts of the course. Check who was actually tested and whether symptoms were required.",
     "related": [
@@ -444,6 +445,12 @@
     ],
     "uses": {
       "Reported finding": [
+        "aiid-cell-groups",
+        "aiid-entry",
+        "aiid-late-rbd",
+        "aiid-later",
+        "aiid-reports",
+        "aiid-titer-groups",
         "clarity-admissions",
         "clarity-test",
         "community-continuous",
@@ -596,6 +603,10 @@
         "gbs-surveillance"
       ],
       "Defines comparison groups": [
+        "gbs-a-early",
+        "gbs-a-late",
+        "gbs-b-early",
+        "gbs-b-late",
         "gbs-matched-a",
         "gbs-matched-b"
       ]
@@ -1142,7 +1153,7 @@
   },
   {
     "id": "mouth",
-    "name": "Oral disease and mucosal injury",
+    "name": "Oral infections and periodontal disease",
     "group": "Presentations by site",
     "terms": [
       "ev.oral-infection",
@@ -2445,6 +2456,12 @@
     ],
     "uses": {
       "Reported finding": [
+        "aiid-cell-groups",
+        "aiid-entry",
+        "aiid-late-rbd",
+        "aiid-later",
+        "aiid-reports",
+        "aiid-titer-groups",
         "airway-swabs",
         "asthma-households",
         "bmt-reactivation",

@@ -109,6 +109,7 @@
       "Clinical assessment",
       "Defined study endpoint",
       "Laboratory detection",
+      "Participant report of test",
       "Pooled or reviewed reports",
       "Post-discharge assessment",
       "Recorded clinical history",
@@ -149,7 +150,8 @@
       "Earlier immune marker",
       "Established immune alteration",
       "New event after illness",
-      "Therapy or care strategy"
+      "Therapy or care strategy",
+      "Timing uncertain"
     ]
   },
   "comparison": {
