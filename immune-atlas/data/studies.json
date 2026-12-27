@@ -160,6 +160,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Anakinra, a recombinant human interleukin-1 receptor antagonist (r-metHuIL-1ra), in patients with rheumatoid arthritis: A large, international, multicenter, placebo-controlled trial.",
+    "author": "Fleischmann",
+    "year": "2003",
+    "journal": "Arthritis Rheum",
+    "doi": "10.1002/art.10870",
+    "pmc": "",
+    "id": "12687534",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12687534/",
+    "access": "Abstract"
+  },
+  {
     "title": "Fungal load and candidiasis in Sjögren's syndrome.",
     "author": "Radfar",
     "year": "2003",
@@ -241,6 +252,18 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/14872179/",
     "access": "Abstract",
     "catalog_note": "This earlier randomized study used a different population from the European trial. The abstract describes enrollment approximately and omits the exact evaluable counts at each annual visit."
+  },
+  {
+    "title": "A multicentre, double blind, randomised, placebo controlled trial of anakinra (Kineret), a recombinant interleukin 1 receptor antagonist, in patients with rheumatoid arthritis treated with background methotrexate.",
+    "author": "Cohen",
+    "year": "2004",
+    "journal": "Ann Rheum Dis",
+    "doi": "10.1136/ard.2003.016014",
+    "pmc": "PMC1755108",
+    "id": "15082469",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15082469/",
+    "access": "Article and tables",
+    "reading": "https://ard.bmj.com/content/annrheumdis/63/9/1062.full.pdf"
   },
   {
     "title": "IL-2-induced CD4+ T-cell expansion in HIV-infected patients is associated with long-term decreases in T-cell proliferation.",
@@ -445,6 +468,19 @@
     "id": "16221232",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16221232/",
     "access": "Abstract"
+  },
+  {
+    "title": "Safety of extended treatment with anakinra in patients with rheumatoid arthritis.",
+    "author": "Fleischmann",
+    "year": "2006",
+    "journal": "Ann Rheum Dis",
+    "doi": "10.1136/ard.2005.048371",
+    "pmc": "PMC1798263",
+    "id": "16396977",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16396977/",
+    "access": "Article result excerpt",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1798263/",
+    "catalog_note": "Extends the blinded safety trial. Among people ever given anakinra, 230 were initially assigned placebo. The extended follow-up and blinded percentages are dependent."
   },
   {
     "title": "Effect of age on wound healing in healthy human beings.",
@@ -776,6 +812,18 @@
     "id": "19242513",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19242513/",
     "access": "Abstract"
+  },
+  {
+    "title": "Comparison of tocilizumab monotherapy versus methotrexate monotherapy in patients with moderate to severe rheumatoid arthritis: the AMBITION study.",
+    "author": "Jones",
+    "year": "2010",
+    "journal": "Ann Rheum Dis",
+    "doi": "10.1136/ard.2008.105197",
+    "pmc": "PMC3747519",
+    "id": "19297346",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19297346/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3747519/"
   },
   {
     "title": "Complement classical pathway components are all important in clearance of apoptotic and secondary necrotic cells.",
@@ -1194,6 +1242,17 @@
     "id": "21190454",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21190454/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Interleukin-6 receptor inhibition with tocilizumab and attainment of disease remission in rheumatoid arthritis: the role of acute-phase reactants.",
+    "author": "Smolen",
+    "year": "2011",
+    "journal": "Arthritis Rheum",
+    "doi": "10.1002/art.27740",
+    "pmc": "",
+    "id": "21204103",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21204103/",
+    "access": "Abstract"
   },
   {
     "title": "Biomarkers of splenic function in infants with sickle cell anemia: baseline data from the BABY HUG Trial.",
@@ -1906,6 +1965,19 @@
     "id": "24420929",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24420929/",
     "access": "Abstract"
+  },
+  {
+    "title": "Humoral immune response to vaccines in patients with rheumatoid arthritis treated with tocilizumab: results of a randomised controlled trial (VISARA).",
+    "author": "Bingham",
+    "year": "2015",
+    "journal": "Ann Rheum Dis",
+    "doi": "10.1136/annrheumdis-2013-204427",
+    "pmc": "PMC4392200",
+    "id": "24448345",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24448345/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4392200/",
+    "catalog_note": "VISARA used separate evaluable groups for its two vaccine outcomes. The registry includes adverse events after both groups had begun combination therapy."
   },
   {
     "title": "Poor CD4 recovery and risk of subsequent progression to AIDS or death despite viral suppression in a South African cohort.",
@@ -3546,6 +3618,17 @@
     "id": "30645203",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30645203/",
     "access": "Article results and figures"
+  },
+  {
+    "title": "Risk of serious infections in tocilizumab versus other biologic drugs in patients with rheumatoid arthritis: a multidatabase cohort study.",
+    "author": "Pawar",
+    "year": "2019",
+    "journal": "Ann Rheum Dis",
+    "doi": "10.1136/annrheumdis-2018-214367",
+    "pmc": "",
+    "id": "30679153",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30679153/",
+    "access": "Abstract"
   },
   {
     "title": "Newborn Screening for Severe Combined Immunodeficiency and T-cell Lymphopenia in California, 2010-2017.",
@@ -7304,6 +7387,18 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results"
+  },
+  {
+    "id": "NCT01163747",
+    "title": "VISARA trial results for vaccination during rheumatoid arthritis treatment",
+    "author": "VISARA",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT01163747?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results",
+    "catalog_note": "Both groups received combination treatment after week 8. The reported interval for adverse events extends through week 28."
   },
   {
     "id": "NCT01254630",

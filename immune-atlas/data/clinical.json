@@ -889,5 +889,18 @@
       "transform-biopsy",
       "transform-on"
     ]
+  },
+  {
+    "id": "ana-extensions",
+    "name": "Serious infection during arthritis treatment",
+    "entry": "anakinra-arthritis",
+    "start": "When did randomized follow-up end and how did the unit change?",
+    "reading": "The six-month comparison counts people with serious infection. The extension measures events per time exposed, reuses part of the placebo group and shows rates by corticosteroid use. The joint response is from a separate trial.",
+    "observations": [
+      "ana-safety",
+      "ana-rate",
+      "ana-background",
+      "ana-response"
+    ]
   }
 ]

@@ -715,5 +715,19 @@
     "sequence": "The study classified 71 tested recipients, then compared recorded causes among the 20 who died.",
     "finding": "Five deaths were attributed to infection, three of five deaths among nonresponders and two of fifteen among responders.",
     "limit": "A cause fraction restricted to deaths cannot estimate the risk of infection or death among all vaccinees."
+  },
+  {
+    "id": "visara-start",
+    "name": "Vaccination and a longer safety window in arthritis",
+    "questions": [
+      "visara"
+    ],
+    "measurement": "visara-ppv",
+    "clinical": "visara-sinus",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "Vaccination occurred in week 3. The trial measured antibodies in week 8. The registry lists sinusitis through week 28 without individual dates.",
+    "finding": "The two groups shared the combination regimen after week 8. No results link sinusitis to a specific vaccine response.",
+    "limit": "Some events could precede the antibody assessment. The initial group labels do not describe exposure throughout follow-up."
   }
 ]

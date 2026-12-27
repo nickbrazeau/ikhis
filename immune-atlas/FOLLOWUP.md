@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 51 comparisons trace who was measured and who contributed an event. In 35, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 52 comparisons trace who was measured and who contributed an event. In 35, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -34,11 +34,11 @@ The study related test results to outcomes in individuals, but the timing leaves
 
 [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window)
 
-## Group results only · 9
+## Group results only · 10
 
 The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event.
 
-[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window)
+[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start)
 
 <a id="themba"></a>
 ### CD4 count at viral suppression
@@ -855,3 +855,19 @@ Questions · [Who responded, who was treated and who died?](ATLAS.md#graft-respo
 - PATHOGEN · [Fraction of deaths attributed to infection by vaccine response](EVIDENCE.md#tac-infection-deaths) · Association reported here
 
 Questions · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
+
+<a id="visara-start"></a>
+### Vaccination and a longer safety window in arthritis
+
+**Group results only** · VISARA
+
+**Who and when** — Vaccination occurred in week 3. The trial measured antibodies in week 8. The registry lists sinusitis through week 28 without individual dates.
+
+**Finding** — The two groups shared the combination regimen after week 8. No results link sinusitis to a specific vaccine response.
+
+**Limits** — Some events could precede the antibody assessment. The initial group labels do not describe exposure throughout follow-up.
+
+- HOST · [Pneumococcal antibody response during short-term treatment](EVIDENCE.md#visara-ppv)
+- PATHOGEN · [Nonserious sinusitis over full VISARA follow-up](EVIDENCE.md#visara-sinus)
+
+Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara)

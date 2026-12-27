@@ -1210,15 +1210,28 @@
       "vroom-infections",
       "vroom-hospital",
       "ra-air",
-      "rheum-igg"
+      "rheum-igg",
+      "ana-infections",
+      "ana-severe",
+      "ana-safety",
+      "ana-rate",
+      "ana-background",
+      "ambition-infection",
+      "ambition-serious",
+      "pawar-serious",
+      "pawar-bacterial",
+      "visara-sinus"
     ],
     "terms": [
       "state.ra",
       "drug.abatacept",
       "drug.rituximab",
-      "pt.methotrexate"
+      "pt.methotrexate",
+      "drug.anakinra",
+      "drug.tocilizumab",
+      "pt.systemic-steroid"
     ],
-    "who": "The arthritis cohorts followed clinical treatment starts and repeated courses. The booster trial enrolled adults with a wider range of inflammatory conditions already taking methotrexate.",
+    "who": "Trials followed arthritis treatment, including changes during extension periods. Cohorts compared new treatment starts, repeated courses or outcomes across treatment histories.",
     "comparison": "Compare new treatment strategies, prior immunoglobulin values or a randomized change around vaccination only within the corresponding study. Check the type of infection surveillance.",
     "limit": "Disease severity, previous courses and concurrent treatments influence clinical comparisons. Serologic surveillance and admission records can classify different events."
   },

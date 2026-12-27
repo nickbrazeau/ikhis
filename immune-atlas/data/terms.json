@@ -6751,5 +6751,53 @@
     "aliases": [
       "Study drug discontinuation"
     ]
+  },
+  {
+    "id": "read.acr",
+    "label": "American College of Rheumatology response",
+    "definition": "A rheumatoid arthritis trial outcome based on percentage improvement in tender and swollen joint counts and several additional domains. The number in ACR20, ACR50 or ACR70 specifies the required degree of improvement.",
+    "apart": "Improvement relative to baseline can occur with continuing active disease. Remission asks how much activity remains.",
+    "type": "host measurement",
+    "aliases": [
+      "ACR20",
+      "ACR50",
+      "ACR70",
+      "ACR response"
+    ]
+  },
+  {
+    "id": "read.esr",
+    "label": "Erythrocyte sedimentation rate",
+    "definition": "The distance red cells settle in a tube of blood over a specified period, commonly an hour. It serves as an indirect inflammatory marker.",
+    "apart": "It depends in part on plasma proteins and blood characteristics. A change is distinct from changes in joint findings and reported pain.",
+    "type": "host measurement",
+    "aliases": [
+      "ESR",
+      "Sedimentation rate"
+    ]
+  },
+  {
+    "id": "read.ra-remission",
+    "label": "Remission by an arthritis activity index",
+    "definition": "A classification below a study-defined disease activity threshold. Indices differ in the joints examined and the weight given to blood inflammatory markers.",
+    "apart": "The Clinical Disease Activity Index uses clinical assessments. The erythrocyte sedimentation rate can influence DAS28, and C-reactive protein contributes to the Simplified Disease Activity Index.",
+    "type": "host measurement",
+    "aliases": [
+      "DAS28",
+      "CDAI",
+      "SDAI",
+      "Rheumatoid arthritis remission"
+    ]
+  },
+  {
+    "id": "read.pain",
+    "label": "Reported pain intensity",
+    "definition": "Patient report of the intensity of pain on a specified scale and over a specified time.",
+    "apart": "Joint counts describe an examiner’s findings. An average pain change can differ from the number of people with a meaningful improvement.",
+    "type": "host measurement",
+    "aliases": [
+      "Pain visual analogue scale",
+      "Pain VAS"
+    ]
   }
 ]

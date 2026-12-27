@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-577 HOST · 530 PATHOGEN · 112 CONTEXT
+587 HOST · 540 PATHOGEN · 112 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -12155,6 +12155,212 @@ Article and tables · Table 5, de novo DSA, on-treatment population
 Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa) · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
 
 [Measurement index and dictionary terms](MEASURES.md#transform-on)
+
+<a id="ana-joints"></a>
+### ana-joints · Swollen and tender joint counts during add-on therapy
+
+**Swollen counts fell by a mean of 6.8 versus 6.5 joints. Tender or painful counts fell by 12.0 versus 8.7.** Standard errors 0.6 in each arm for swelling and 0.9 for tenderness. The tenderness comparison had P &lt; 0.01.
+
+- Multicenter randomized double-blind comparison of add-on therapy · Adults with active rheumatoid arthritis despite methotrexate · Joints
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Clinical course · Joint
+- Comparison — Anakinra versus placebo on background methotrexate
+- Denominator — 501 patients in the analysis, 250 and 251 by group, from 506 randomized for this comparison
+- Window — From baseline to week 24
+- Limits — The examination covered up to 66 joints for swelling and 68 for tenderness. These components did not separate the groups equally.
+
+[Cohen 2004](SOURCES.md#15082469) · COHEN-ANAKINRA · [PMID 15082469](https://pubmed.ncbi.nlm.nih.gov/15082469/)
+
+Article and tables · Table 3, first two rows
+
+Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#ana-joints)
+
+<a id="ana-esr"></a>
+### ana-esr · Change in erythrocyte sedimentation rate on added anakinra
+
+**Mean changes were −16.2 and −6.0 mm in the first hour.** Standard errors 1.2 and 1.3. P &lt; 0.001.
+
+- Multicenter randomized double-blind comparison of add-on therapy · Adults with active rheumatoid arthritis despite methotrexate · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Blood sedimentation · Blood or serum
+- Comparison — Anakinra versus placebo on background methotrexate
+- Denominator — 501 patients in the analysis, 250 and 251 by group, from 506 randomized for this comparison
+- Window — From baseline to week 24
+- Limits — Sedimentation is a systemic measure. The same study describes less separation for the number of swollen joints.
+
+[Cohen 2004](SOURCES.md#15082469) · COHEN-ANAKINRA · [PMID 15082469](https://pubmed.ncbi.nlm.nih.gov/15082469/)
+
+Article and tables · Table 3, ESR and Figure 3B
+
+Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#ana-esr)
+
+<a id="ana-response"></a>
+### ana-response · ACR20 response during add-on treatment
+
+**38% versus 22% met the response criterion at the final assessment. The study reported a sustained response at four or more monthly assessments in 27% versus 12%.** P &lt; 0.001 for the final assessment. The two endpoints overlap.
+
+- Multicenter randomized double-blind comparison of add-on therapy · Adults with active rheumatoid arthritis despite methotrexate · Whole person
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
+- Comparison — Anakinra versus placebo on background methotrexate
+- Denominator — 501 patients in the analysis, 250 and 251 by group, from 506 randomized for this comparison
+- Window — Week 24
+- Limits — The composite includes joint findings and several other domains. It is possible to improve with residual disease.
+
+[Cohen 2004](SOURCES.md#15082469) · COHEN-ANAKINRA · [PMID 15082469](https://pubmed.ncbi.nlm.nih.gov/15082469/)
+
+Article and tables · Figure 1A and D, response at week 24 and sustained response
+
+Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#ana-response)
+
+<a id="ambition-response"></a>
+### ambition-response · ACR20 at the end of the monotherapy comparison
+
+**69.9% versus 52.5% met the clinical response definition. The reported weighted difference was 19 percentage points.** 95% CI 11 to 27 percentage points. P &lt; 0.001.
+
+- Randomized blinded trial, comparison of active monotherapies · Adults with active rheumatoid arthritis without previous treatment failure on methotrexate or a biologic · Whole person
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
+- Comparison — Tocilizumab alone versus methotrexate alone
+- Denominator — 570 recipients in the active comparison for efficacy, 286 and 284 by group. The study also had a short placebo comparison.
+- Window — Week 24
+- Limits — This is the intention-to-treat superiority analysis. The primary noninferiority analysis used the per-protocol population. The weighted difference need not equal simple subtraction.
+
+[Jones 2010](SOURCES.md#19297346) · AMBITION · [PMID 19297346](https://pubmed.ncbi.nlm.nih.gov/19297346/)
+
+Article and tables · Efficacy results, Figure 2A and Table 2 population
+
+Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#ambition-response)
+
+<a id="ambition-swollen"></a>
+### ambition-swollen · Change in swollen joint count under monotherapy
+
+**Adjusted mean changes were −11.7 versus −8.2 joints. The reported difference was −3.5.** 95% CI −5.2 to −1.7 joints.
+
+- Randomized blinded trial, comparison of active monotherapies · Adults with active rheumatoid arthritis without previous treatment failure on methotrexate or a biologic · Joints
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Clinical course · Joint
+- Comparison — Tocilizumab alone versus methotrexate alone
+- Denominator — 570 recipients in the active comparison for efficacy, 286 and 284 by group. The study also had a short placebo comparison.
+- Window — From baseline to week 24
+- Limits — A trained assessor examined the joints. This average change concerns a component of the response score, not the proportion reaching remission.
+
+[Jones 2010](SOURCES.md#19297346) · AMBITION · [PMID 19297346](https://pubmed.ncbi.nlm.nih.gov/19297346/)
+
+Article and tables · Table 2, swollen joint count and assessment methods
+
+Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#ambition-swollen)
+
+<a id="ambition-pain"></a>
+### ambition-pain · Pain reported during the monotherapy comparison
+
+**Adjusted mean changes were −31.9 versus −29.9 mm on the pain scale. The reported difference was −2.0 mm.** 95% CI −6.9 to 3.0 mm.
+
+- Randomized blinded trial, comparison of active monotherapies · Adults with active rheumatoid arthritis without previous treatment failure on methotrexate or a biologic · Whole person
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Symptoms or reactivity · Whole person
+- Comparison — Tocilizumab alone versus methotrexate alone
+- Denominator — 570 recipients in the active comparison for efficacy, 286 and 284 by group. The study also had a short placebo comparison.
+- Window — From baseline to week 24
+- Limits — The estimated contrast in pain includes little or no difference despite separation on some other components measured in the same trial.
+
+[Jones 2010](SOURCES.md#19297346) · AMBITION · [PMID 19297346](https://pubmed.ncbi.nlm.nih.gov/19297346/)
+
+Article and tables · Table 2, patient pain visual scale
+
+Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#ambition-pain)
+
+<a id="ambition-crp"></a>
+### ambition-crp · Change in C-reactive protein during monotherapy
+
+**Adjusted mean changes were −2.8 versus −1.9 mg/dL. The reported difference was −0.9 mg/dL.** 95% CI −1.5 to −0.3 mg/dL.
+
+- Randomized blinded trial, comparison of active monotherapies · Adults with active rheumatoid arthritis without previous treatment failure on methotrexate or a biologic · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Soluble marker · Blood or serum
+- Comparison — Tocilizumab alone versus methotrexate alone
+- Denominator — 570 recipients in the active comparison for efficacy, 286 and 284 by group. The study also had a short placebo comparison.
+- Window — From baseline to week 24
+- Limits — This systemic marker responds to IL-6 receptor blockade. The trial separately measured joint findings and pain.
+
+[Jones 2010](SOURCES.md#19297346) · AMBITION · [PMID 19297346](https://pubmed.ncbi.nlm.nih.gov/19297346/)
+
+Article and tables · Table 2, CRP row
+
+Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#ambition-crp)
+
+<a id="arthritis-indices"></a>
+### arthritis-indices · Clinical remission among those meeting a DAS28 remission criterion
+
+**Only 26% also met simplified index remission and about 21% also met clinical index remission.** The abstract reports conditional percentages without intervals.
+
+- Reanalysis of trial data comparing remission classifications · Rheumatoid arthritis patients with persistent activity despite disease-modifying therapy · Whole person
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
+- Comparison — Simplified versus clinical disease activity indices in a subset meeting the 28-joint criterion
+- Denominator — Tocilizumab recipients in DAS28 remission. The abstract gives no absolute number for this subgroup.
+- Window — Trial assessment of remission, precise visit unspecified in the abstract
+- Limits — The group in DAS28 remission alone had more swollen joints and lower sedimentation rates than those in the stricter categories. This reanalysis does not estimate remission in all treated patients.
+
+[Smolen 2011](SOURCES.md#21204103) · RA-RESPONSE-INDICES · [PMID 21204103](https://pubmed.ncbi.nlm.nih.gov/21204103/)
+
+Abstract · Abstract, comparisons conditional on DAS28 remission
+
+Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#arthritis-indices)
+
+<a id="visara-ppv"></a>
+### visara-ppv · Pneumococcal antibody response during short-term treatment
+
+**30/50 (60.0%) versus 17/24 (70.8%) met the response definition for at least six of twelve serotypes.** Group 95% intervals 46.4% to 73.6% and 52.6% to 89.0%.
+
+- Open randomized treatment start with pneumococcal and tetanus vaccination in week 3 · US adults with active rheumatoid arthritis and prior inadequate response or intolerance to TNF inhibition · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Adding tocilizumab to methotrexate versus continuing methotrexate through week 8
+- Denominator — 91 randomized. The primary response table includes 50 combination and 24 control participants.
+- Window — Week 8, five weeks after vaccination
+- Limits — The paper reports the contrast magnitude with an interval whose sign follows combination minus control. The displayed counts and group intervals avoid ambiguity. The comparison does not demonstrate equivalence.
+
+[Bingham 2015](SOURCES.md#24448345) · VISARA · [PMID 24448345](https://pubmed.ncbi.nlm.nih.gov/24448345/)
+
+Article and tables · Table 1, overall response among evaluable participants
+
+> Catalog note · VISARA used separate evaluable groups for its two vaccine outcomes. The registry includes adverse events after both groups had begun combination therapy.
+
+Follow-up · [Vaccination and a longer safety window in arthritis](FOLLOWUP.md#visara-start)
+
+Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara)
+
+[Measurement index and dictionary terms](MEASURES.md#visara-ppv)
+
+<a id="visara-tt"></a>
+### visara-tt · Tetanus antibody response during short-term treatment
+
+**21/50 (42.0%) versus 9/23 (39.1%) met the tetanus response definition.** Difference 2.9 percentage points, 95% CI −21.4 to 27.1.
+
+- Open randomized treatment start with pneumococcal and tetanus vaccination in week 3 · US adults with active rheumatoid arthritis and prior inadequate response or intolerance to TNF inhibition · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Adding tocilizumab to methotrexate versus continuing methotrexate through week 8
+- Denominator — 50 combination and 23 control participants with evaluable results
+- Window — Week 8, five weeks after vaccination
+- Limits — The study used a different response rule for those below the threshold at baseline. The interval includes substantial differences in either direction.
+
+[Bingham 2015](SOURCES.md#24448345) · VISARA · [PMID 24448345](https://pubmed.ncbi.nlm.nih.gov/24448345/)
+
+Article and tables · Table 1, tetanus response and corresponding text
+
+> Catalog note · VISARA used separate evaluable groups for its two vaccine outcomes. The registry includes adverse events after both groups had begun combination therapy.
+
+Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara)
+
+[Measurement index and dictionary terms](MEASURES.md#visara-tt)
 
 ## PATHOGEN
 
@@ -24489,6 +24695,234 @@ Clinical setting · [Kidney graft regimens and the definition of infection](SETT
 Questions · [Detection and injury in the graft](ATLAS.md#bk-organ)
 
 [Measurement index and dictionary terms](MEASURES.md#transform-bk-signs)
+
+<a id="ana-infections"></a>
+### ana-infections · Infections during added anakinra or placebo
+
+**33% versus 26% had a reported infection. Respiratory events accounted for 21% versus 16% of recipients.** The infection paragraph gives no interval for either difference.
+
+- Multicenter randomized double-blind comparison of add-on therapy · Adults with active rheumatoid arthritis despite methotrexate · Safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Anakinra versus placebo on background methotrexate
+- Denominator — 501 patients in the analysis, 250 and 251 by group, from 506 randomized for this comparison
+- Window — 24 weeks
+- Limits — Respiratory events are included in the broader category. Trial adverse event reporting may include illness without an organism identified.
+
+[Cohen 2004](SOURCES.md#15082469) · COHEN-ANAKINRA · [PMID 15082469](https://pubmed.ncbi.nlm.nih.gov/15082469/)
+
+Article and tables · Safety results after Table 4, infectious events
+
+Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#ana-infections)
+
+<a id="ana-severe"></a>
+### ana-severe · Serious infections during added anakinra or placebo
+
+**The reported proportion with a serious infection was 0.8% in each group.** Few events and no interval for the difference.
+
+- Multicenter randomized double-blind comparison of add-on therapy · Adults with active rheumatoid arthritis despite methotrexate · Safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Anakinra versus placebo on background methotrexate
+- Denominator — 501 patients in the analysis, 250 and 251 by group, from 506 randomized for this comparison
+- Window — 24 weeks
+- Limits — The equal rounded proportions do not establish equal risk. A separate, larger safety trial enrolled patients with a wider range of accompanying illnesses.
+
+[Cohen 2004](SOURCES.md#15082469) · COHEN-ANAKINRA · [PMID 15082469](https://pubmed.ncbi.nlm.nih.gov/15082469/)
+
+Article and tables · Safety results after Table 4, serious infections
+
+Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#ana-severe)
+
+<a id="ana-safety"></a>
+### ana-safety · Serious infection during the blinded safety comparison
+
+**2.1% versus 0.4% had a serious infectious episode. The authors attributed no deaths to infection.** The abstract gives percentages without a comparative interval. The smaller control arm had few events.
+
+- Randomized blinded safety trial with concomitant therapies permitted · Patients with rheumatoid arthritis, including substantial comorbidity and varied background treatment · Safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Anakinra versus placebo with usual background treatment
+- Denominator — 1,414 randomized. The treated analysis included 1,116 anakinra and 283 placebo recipients.
+- Window — Initial six-month blinded period
+- Limits — The report concerns treated patients. Its eligibility, drug combinations and allocation ratio differ from the methotrexate add-on study.
+
+[Fleischmann 2003](SOURCES.md#12687534) · ANAKINRA-RA-SAFETY · [PMID 12687534](https://pubmed.ncbi.nlm.nih.gov/12687534/)
+
+Abstract · Abstract, treated safety population and serious infectious episodes
+
+Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#ana-safety)
+
+<a id="ana-rate"></a>
+### ana-rate · Serious infection events per year of exposure
+
+**The authors report 5.37 versus 1.65 serious infections per 100 patient-years.** The abstract gives no interval for this unequal-duration comparison.
+
+- Blinded randomized start followed by open treatment in those continuing · Patients with rheumatoid arthritis in the blinded safety study and its extension · Safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized start with extension
+- Comparison — All anakinra exposure versus placebo experience confined to the initial blinded period
+- Denominator — 1,346 ever treated with anakinra, including 230 initially assigned placebo. Blinded placebo experience came from 283 people.
+- Window — Up to three years on anakinra versus six months on placebo
+- Limits — These are event rates. Participants can contribute to both treatment periods and follow-up depends on continuation. The comparison is no longer wholly randomized.
+
+[Fleischmann 2006](SOURCES.md#16396977) · ANAKINRA-RA-SAFETY · [PMID 16396977](https://pubmed.ncbi.nlm.nih.gov/16396977/)
+
+Article result excerpt · Abstract, cumulative serious infections, and safety table footnote on treatment exposure
+
+> Catalog note · Extends the blinded safety trial. Among people ever given anakinra, 230 were initially assigned placebo. The extended follow-up and blinded percentages are dependent.
+
+Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#ana-rate)
+
+<a id="ana-background"></a>
+### ana-background · Serious infection rates by baseline corticosteroid use
+
+**The reported rates were 7.13 and 2.87 serious infections per 100 patient-years.** The available results text gives no interval for this contrast.
+
+- Blinded randomized start followed by open treatment in those continuing · Patients with rheumatoid arthritis in the blinded safety study and its extension · Safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Corticosteroids at baseline versus none at baseline among those exposed to anakinra
+- Denominator — Participants ever given anakinra (1,346 total). The rates use exposure time within each baseline treatment group.
+- Window — Up to three years of treatment
+- Limits — Steroid use was not assigned. Disease severity, other medications and varying time on therapy can affect the difference.
+
+[Fleischmann 2006](SOURCES.md#16396977) · ANAKINRA-RA-SAFETY · [PMID 16396977](https://pubmed.ncbi.nlm.nih.gov/16396977/)
+
+Article result excerpt · Results accompanying Table 5, serious infections by baseline corticosteroid status
+
+> Catalog note · Extends the blinded safety trial. Among people ever given anakinra, 230 were initially assigned placebo. The extended follow-up and blinded percentages are dependent.
+
+Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#ana-background)
+
+<a id="ambition-infection"></a>
+### ambition-infection · Reported infections in the monotherapy comparison
+
+**99/288 (34.4%) versus 106/284 (37.3%) reported infection.** P = 0.462. No equivalence margin is supplied for this safety outcome.
+
+- Randomized blinded trial, comparison of active monotherapies · Adults with active rheumatoid arthritis without previous treatment failure on methotrexate or a biologic · Safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Tocilizumab alone versus methotrexate alone
+- Denominator — 572 recipients in the active safety comparison, 288 versus 284
+- Window — 24 weeks
+- Limits — The safety denominator differs slightly from the efficacy denominator. The grouped category can include unrelated syndromes.
+
+[Jones 2010](SOURCES.md#19297346) · AMBITION · [PMID 19297346](https://pubmed.ncbi.nlm.nih.gov/19297346/)
+
+Article and tables · Table 4, infections, total
+
+Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#ambition-infection)
+
+<a id="ambition-serious"></a>
+### ambition-serious · Serious infections during arthritis monotherapy
+
+**4/288 versus 2/284 patients had serious infections.** P = 0.422 with only six affected patients.
+
+- Randomized blinded trial, comparison of active monotherapies · Adults with active rheumatoid arthritis without previous treatment failure on methotrexate or a biologic · Safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Tocilizumab alone versus methotrexate alone
+- Denominator — 572 recipients in the active safety comparison, 288 versus 284
+- Window — 24 weeks
+- Limits — Such small counts allow a wide range of underlying rates. Compare the separate broader outcome in the same population.
+
+[Jones 2010](SOURCES.md#19297346) · AMBITION · [PMID 19297346](https://pubmed.ncbi.nlm.nih.gov/19297346/)
+
+Article and tables · Table 4 and infection safety text
+
+Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#ambition-serious)
+
+<a id="pawar-serious"></a>
+### pawar-serious · Hospitalization for serious infection during later-line arthritis therapy
+
+**Combined hazard ratio 1.05 for the composite of serious bacterial, viral and opportunistic infections.** 95% CI 0.95 to 1.16.
+
+- Observational new-user comparison with propensity matching within each database and pooled hazard ratios · Adults with rheumatoid arthritis in three US claims databases, previously treated with a biologic or tofacitinib · Hospital claims
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Records, registry or codes · Several specified classes · Therapy or care strategy · Observational groups
+- Comparison — Starting tocilizumab versus a TNF inhibitor after earlier therapy
+- Denominator — 16,074 matched tocilizumab initiators and 33,109 TNF inhibitor initiators
+- Window — US insurance data spanning 2010 to 2015 or 2011 to 2015 by database
+- Limits — The interval includes no difference. The study used an active comparator, but indication, disease activity and earlier therapy can still influence the choice.
+
+[Pawar 2019](SOURCES.md#30679153) · PAWAR-US-RA · [PMID 30679153](https://pubmed.ncbi.nlm.nih.gov/30679153/)
+
+Abstract · Abstract, pooled primary comparison
+
+Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#pawar-serious)
+
+<a id="pawar-bacterial"></a>
+### pawar-bacterial · Serious bacterial infection during later-line arthritis therapy
+
+**The reported hazard ratio for serious bacterial infection was 1.19.** 95% CI 1.07 to 1.33.
+
+- Observational new-user comparison with propensity matching within each database and pooled hazard ratios · Adults with rheumatoid arthritis in three US claims databases, previously treated with a biologic or tofacitinib · Hospital claims
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Records, registry or codes · Bacterial · Therapy or care strategy · Observational groups
+- Comparison — Starting tocilizumab versus a TNF inhibitor after earlier therapy
+- Denominator — 16,074 matched tocilizumab initiators and 33,109 TNF inhibitor initiators
+- Window — US insurance data spanning 2010 to 2015 or 2011 to 2015 by database
+- Limits — The bacterial subset is part of the broader infection question, with additional outcomes also examined. Claims alone cannot resolve the clinical cause of every event.
+
+[Pawar 2019](SOURCES.md#30679153) · PAWAR-US-RA · [PMID 30679153](https://pubmed.ncbi.nlm.nih.gov/30679153/)
+
+Abstract · Abstract, serious bacterial component
+
+Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#pawar-bacterial)
+
+<a id="visara-sinus"></a>
+### visara-sinus · Nonserious sinusitis over full VISARA follow-up
+
+**5/60 versus 1/31 had a report of nonserious sinusitis.** Six people in total. The table does not give a comparative interval.
+
+- Open randomized treatment start with pneumococcal and tetanus vaccination in week 3 · US adults with active rheumatoid arthritis and prior inadequate response or intolerance to TNF inhibition · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized start with extension
+- Comparison — Immediate versus delayed addition of tocilizumab
+- Denominator — All 91 randomized participants, 60 assigned early combination and 31 assigned initial methotrexate alone
+- Window — Day 1 through week 28, including the period after both groups had access to combined therapy
+- Limits — Initial assignment differed through week 8. The later window is shared treatment. Sinusitis is a clinical term here, with no organism assigned. The report does not link it to either vaccination response.
+
+[VISARA](SOURCES.md#nct01163747) · VISARA · [NCT01163747](https://clinicaltrials.gov/study/NCT01163747?tab=results)
+
+Registry results · Posted other adverse events, sinusitis row and treatment period descriptions
+
+> Catalog note · Both groups received combination treatment after week 8. The reported interval for adverse events extends through week 28.
+
+Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+Follow-up · [Vaccination and a longer safety window in arthritis](FOLLOWUP.md#visara-start)
+
+Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara)
+
+[Measurement index and dictionary terms](MEASURES.md#visara-sinus)
 
 ## CONTEXT
 

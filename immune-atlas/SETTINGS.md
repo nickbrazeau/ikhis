@@ -1161,15 +1161,15 @@ Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-conte
 <a id="rheumatoid"></a>
 ### Therapy for rheumatoid arthritis and related conditions
 
-The arthritis cohorts followed clinical treatment starts and repeated courses. The booster trial enrolled adults with a wider range of inflammatory conditions already taking methotrexate.
+Trials followed arthritis treatment, including changes during extension periods. Cohorts compared new treatment starts, repeated courses or outcomes across treatment histories.
 
 **Comparison** — Compare new treatment strategies, prior immunoglobulin values or a randomized change around vaccination only within the corresponding study. Check the type of infection surveillance.
 
 **Limits** — Disease severity, previous courses and concurrent treatments influence clinical comparisons. Serologic surveillance and admission records can classify different events.
 
-Dictionary · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Methotrexate treatment](DICTIONARY.md#pt.methotrexate)
+Dictionary · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Methotrexate treatment](DICTIONARY.md#pt.methotrexate) · [Anakinra](DICTIONARY.md#drug.anakinra) · [Tocilizumab](DICTIONARY.md#drug.tocilizumab) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid)
 
-Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation) · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
+Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation) · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall) · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis) · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara)
 
 - CHEN-MARKETSCAN · [First infection-related hospitalization during treatment](EVIDENCE.md#abatacept-admissions)
 - CHEN-MARKETSCAN · [Hospitalized infection by individual comparison drug](EVIDENCE.md#abatacept-comparators)
@@ -1177,6 +1177,16 @@ Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · 
 - VROOM · ISRCTN11442263 · [Hospitalization or death due to COVID-19](EVIDENCE.md#vroom-hospital)
 - AIR-RA · [Severe infections and their relation to pretreatment IgG](EVIDENCE.md#ra-air)
 - LEEDS-RTX · [Serious infection events per 100 person-years](EVIDENCE.md#rheum-igg)
+- COHEN-ANAKINRA · [Infections during added anakinra or placebo](EVIDENCE.md#ana-infections)
+- COHEN-ANAKINRA · [Serious infections during added anakinra or placebo](EVIDENCE.md#ana-severe)
+- ANAKINRA-RA-SAFETY · [Serious infection during the blinded safety comparison](EVIDENCE.md#ana-safety)
+- ANAKINRA-RA-SAFETY · [Serious infection events per year of exposure](EVIDENCE.md#ana-rate)
+- ANAKINRA-RA-SAFETY · [Serious infection rates by baseline corticosteroid use](EVIDENCE.md#ana-background)
+- AMBITION · [Reported infections in the monotherapy comparison](EVIDENCE.md#ambition-infection)
+- AMBITION · [Serious infections during arthritis monotherapy](EVIDENCE.md#ambition-serious)
+- PAWAR-US-RA · [Hospitalization for serious infection during later-line arthritis therapy](EVIDENCE.md#pawar-serious)
+- PAWAR-US-RA · [Serious bacterial infection during later-line arthritis therapy](EVIDENCE.md#pawar-bacterial)
+- VISARA · [Nonserious sinusitis over full VISARA follow-up](EVIDENCE.md#visara-sinus)
 
 <a id="topical"></a>
 ### Topical care in eczema and vitiligo

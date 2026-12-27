@@ -21,6 +21,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 |---|---|
 | ADRN-09 | [NCT03389893](#nct03389893) · [37315812](#37315812) |
 | ALASKA-HEPB | [35320592](#35320592) · [42319091](#42319091) |
+| ANAKINRA-RA-SAFETY | [12687534](#12687534) · [16396977](#16396977) |
 | APIPPRA | [38364839](#38364839) · [41576971](#41576971) |
 | BLANTYRE-MENINGITIS | [12133656](#12133656) · [14670782](#14670782) |
 | BLANTYRE-PTB | [32102951](#32102951) · [34937802](#34937802) |
@@ -88,6 +89,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | V212-001 | [32665955](#32665955) · [29856344](#29856344) |
 | V212-011 | [32665955](#32665955) · [NCT01254630](#nct01254630) |
 | VARSITY | [34144047](#34144047) · [NCT02497469](#nct02497469) · [31553834](#31553834) |
+| VISARA | [24448345](#24448345) · [NCT01163747](#nct01163747) |
 | VROOM · ISRCTN11442263 | [35772416](#35772416) · [38267107](#38267107) · [40327760](#40327760) |
 | Westall lung trial | [30247316](#30247316) · [37313314](#37313314) |
 | ZOE-50 | [29529222](#29529222) · [25916341](#25916341) |
@@ -662,6 +664,21 @@ Arthritis Rheum · [PMID 20039397](https://pubmed.ncbi.nlm.nih.gov/20039397/) ·
 - Study · PMID-20039397 · [At least a fourfold rise in tetanus IgG](EVIDENCE.md#ra-tetanus) · [At least a twofold rise to one or more pneumococcal serotypes](EVIDENCE.md#ra-capsule) · [Detectable antibody to an unfamiliar protein antigen](EVIDENCE.md#ra-new)
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Young Adult
 
+<a id="24448345"></a>
+### Bingham 2015 · 24448345
+
+**Humoral immune response to vaccines in patients with rheumatoid arthritis treated with tocilizumab: results of a randomised controlled trial (VISARA).**
+
+Ann Rheum Dis · [PMID 24448345](https://pubmed.ncbi.nlm.nih.gov/24448345/) · [DOI](https://doi.org/10.1136/annrheumdis-2013-204427) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4392200/) · Article and tables
+
+> Catalog note · VISARA used separate evaluable groups for its two vaccine outcomes. The registry includes adverse events after both groups had begun combination therapy.
+
+- Study · VISARA · [Pneumococcal antibody response during short-term treatment](EVIDENCE.md#visara-ppv) · [Tetanus antibody response during short-term treatment](EVIDENCE.md#visara-tt)
+- Participant groups · Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
+- Registered studies · [NCT01163747](#reg-nct01163747)
+
 <a id="23241739"></a>
 ### Blijlevens 2013 · 23241739
 
@@ -1197,6 +1214,17 @@ Viral Immunol · [PMID 25141276](https://pubmed.ncbi.nlm.nih.gov/25141276/) · [
 J Invest Dermatol · [PMID 1512470](https://pubmed.ncbi.nlm.nih.gov/1512470/) · [DOI](https://doi.org/10.1111/1523-1747.ep12616663) · Abstract
 
 - Study · PMID-1512470 · [T-cell proliferation in response to tetanus toxoid presented by epidermal cells](EVIDENCE.md#langerhans-recall)
+
+<a id="15082469"></a>
+### Cohen 2004 · 15082469
+
+**A multicentre, double blind, randomised, placebo controlled trial of anakinra (Kineret), a recombinant interleukin 1 receptor antagonist, in patients with rheumatoid arthritis treated with background methotrexate.**
+
+Ann Rheum Dis · [PMID 15082469](https://pubmed.ncbi.nlm.nih.gov/15082469/) · [DOI](https://doi.org/10.1136/ard.2003.016014) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1755108/) · [Reviewed copy](https://ard.bmj.com/content/annrheumdis/63/9/1062.full.pdf) · Article and tables
+
+- Study · COHEN-ANAKINRA · [Swollen and tender joint counts during add-on therapy](EVIDENCE.md#ana-joints) · [Change in erythrocyte sedimentation rate on added anakinra](EVIDENCE.md#ana-esr) · [ACR20 response during add-on treatment](EVIDENCE.md#ana-response) · [Infections during added anakinra or placebo](EVIDENCE.md#ana-infections) · [Serious infections during added anakinra or placebo](EVIDENCE.md#ana-severe)
+- Participant groups · Adults (study description)
+- PubMed age headings · Middle Aged
 
 <a id="26893500"></a>
 ### Colombel 2017 · 26893500
@@ -2292,6 +2320,28 @@ JCI Insight · [PMID 27588307](https://pubmed.ncbi.nlm.nih.gov/27588307/) · [DO
 - Study · APECED-AMERICAS · [History of chronic mucocutaneous candidiasis](EVIDENCE.md#apeced-cmc)
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Americas
+
+<a id="12687534"></a>
+### Fleischmann 2003 · 12687534
+
+**Anakinra, a recombinant human interleukin-1 receptor antagonist (r-metHuIL-1ra), in patients with rheumatoid arthritis: A large, international, multicenter, placebo-controlled trial.**
+
+Arthritis Rheum · [PMID 12687534](https://pubmed.ncbi.nlm.nih.gov/12687534/) · [DOI](https://doi.org/10.1002/art.10870) · Abstract
+
+- Study · ANAKINRA-RA-SAFETY · [Serious infection during the blinded safety comparison](EVIDENCE.md#ana-safety)
+- PubMed age headings · Middle Aged
+
+<a id="16396977"></a>
+### Fleischmann 2006 · 16396977
+
+**Safety of extended treatment with anakinra in patients with rheumatoid arthritis.**
+
+Ann Rheum Dis · [PMID 16396977](https://pubmed.ncbi.nlm.nih.gov/16396977/) · [DOI](https://doi.org/10.1136/ard.2005.048371) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1798263/) · Article result excerpt
+
+> Catalog note · Extends the blinded safety trial. Among people ever given anakinra, 230 were initially assigned placebo. The extended follow-up and blinded percentages are dependent.
+
+- Study · ANAKINRA-RA-SAFETY · [Serious infection events per year of exposure](EVIDENCE.md#ana-rate) · [Serious infection rates by baseline corticosteroid use](EVIDENCE.md#ana-background)
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
 
 <a id="39308983"></a>
 ### Fleischmann-Struzek 2024 · 39308983
@@ -3411,6 +3461,19 @@ Acta Pathol Microbiol Immunol Scand C · [PMID 7180463](https://pubmed.ncbi.nlm.
 - Study · PMID-7180463 · [Serum antibody rise to the tested pneumococcal types](EVIDENCE.md#pneumo-binding) · [Functional comparison using type 3](EVIDENCE.md#pneumo-functional)
 - Participant groups · Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Middle Aged
+
+<a id="19297346"></a>
+### Jones 2010 · 19297346
+
+**Comparison of tocilizumab monotherapy versus methotrexate monotherapy in patients with moderate to severe rheumatoid arthritis: the AMBITION study.**
+
+Ann Rheum Dis · [PMID 19297346](https://pubmed.ncbi.nlm.nih.gov/19297346/) · [DOI](https://doi.org/10.1136/ard.2008.105197) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3747519/) · Article and tables
+
+- Study · AMBITION · [ACR20 at the end of the monotherapy comparison](EVIDENCE.md#ambition-response) · [Change in swollen joint count under monotherapy](EVIDENCE.md#ambition-swollen) · [Pain reported during the monotherapy comparison](EVIDENCE.md#ambition-pain) · [Change in C-reactive protein during monotherapy](EVIDENCE.md#ambition-crp) · [Reported infections in the monotherapy comparison](EVIDENCE.md#ambition-infection) · [Serious infections during arthritis monotherapy](EVIDENCE.md#ambition-serious)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Aged · Middle Aged
+- Registered studies · [NCT00109408](#reg-nct00109408)
 
 <a id="25478189"></a>
 ### Jones 2014 · 25478189
@@ -5465,6 +5528,18 @@ J Exp Med · [PMID 28606987](https://pubmed.ncbi.nlm.nih.gov/28606987/) · [DOI]
 
 - Study · PMID-28606987 · [Order of monocyte return after a temporary fall](EVIDENCE.md#monocyte-return)
 
+<a id="30679153"></a>
+### Pawar 2019 · 30679153
+
+**Risk of serious infections in tocilizumab versus other biologic drugs in patients with rheumatoid arthritis: a multidatabase cohort study.**
+
+Ann Rheum Dis · [PMID 30679153](https://pubmed.ncbi.nlm.nih.gov/30679153/) · [DOI](https://doi.org/10.1136/annrheumdis-2018-214367) · Abstract
+
+- Study · PAWAR-US-RA · [Hospitalization for serious infection during later-line arthritis therapy](EVIDENCE.md#pawar-serious) · [Serious bacterial infection during later-line arthritis therapy](EVIDENCE.md#pawar-bacterial)
+- Participant groups · Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult · Aged · Middle Aged
+
 <a id="25477495"></a>
 ### Peffault de Latour 2015 · 25477495
 
@@ -6640,6 +6715,16 @@ J Clin Immunol · [PMID 33206257](https://pubmed.ncbi.nlm.nih.gov/33206257/) · 
 - Reported setting · Netherlands
 - PubMed age headings · Child · Middle Aged
 
+<a id="21204103"></a>
+### Smolen 2011 · 21204103
+
+**Interleukin-6 receptor inhibition with tocilizumab and attainment of disease remission in rheumatoid arthritis: the role of acute-phase reactants.**
+
+Arthritis Rheum · [PMID 21204103](https://pubmed.ncbi.nlm.nih.gov/21204103/) · [DOI](https://doi.org/10.1002/art.27740) · Abstract
+
+- Study · RA-RESPONSE-INDICES · [Clinical remission among those meeting a DAS28 remission criterion](EVIDENCE.md#arthritis-indices)
+- PubMed age headings · Adult · Aged · Middle Aged
+
 <a id="34597920"></a>
 ### Smolen 2021 · 34597920
 
@@ -7336,6 +7421,20 @@ Transplantation · [PMID 37046380](https://pubmed.ncbi.nlm.nih.gov/37046380/) ·
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult
 - Registered studies · [NCT02671318](#reg-nct02671318)
+
+<a id="nct01163747"></a>
+### VISARA · NCT01163747
+
+**VISARA trial results for vaccination during rheumatoid arthritis treatment**
+
+ClinicalTrials.gov · [NCT01163747](https://clinicaltrials.gov/study/NCT01163747?tab=results) · Registry results
+
+> Catalog note · Both groups received combination treatment after week 8. The reported interval for adverse events extends through week 28.
+
+- Study · VISARA · [Nonserious sinusitis over full VISARA follow-up](EVIDENCE.md#visara-sinus)
+- Participant groups · Adults (registry baseline)
+- Reported setting · United States
+- Registered studies · [NCT01163747](#reg-nct01163747)
 
 <a id="9927101"></a>
 ### Vivino 1999 · 9927101
@@ -8165,6 +8264,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [23075175](#23075175) · [24982459](#24982459) · [26409243](#26409243) · [27532508](#27532508) · [31345792](#31345792)
 
+<a id="reg-nct00109408"></a>
+### [NCT00109408](https://clinicaltrials.gov/study/NCT00109408) · A Study to Assess the Safety and Efficacy of Tocilizumab in Patients With Active Rheumatoid Arthritis
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [19297346](#19297346)
+
 <a id="reg-nct00120523"></a>
 ### [NCT00120523](https://clinicaltrials.gov/study/NCT00120523) · 5-Year Safety Study of Pimecrolimus Cream 1% in Infants 3 - 12 Months of Age With Mild to Moderate Atopic Dermatitis
 
@@ -8398,6 +8505,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 18 Months – 5 Years
 - Registry location summary · Uganda
 - Linked reports · [26843153](#26843153)
+
+<a id="reg-nct01163747"></a>
+### [NCT01163747](https://clinicaltrials.gov/study/NCT01163747) · A Study of the Effects of RoActemra/Actemra on Vaccination in Patients With Rheumatoid Arthritis on Background Methotrexate (VISARA)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 64 Years
+- Registry location summary · United States
+- Linked reports · [24448345](#24448345) · [NCT01163747](#nct01163747)
 
 <a id="reg-nct01165177"></a>
 ### [NCT01165177](https://clinicaltrials.gov/study/NCT01165177) · Study to Evaluate Efficacy, Safety and Immunogenicity of GSK Biologicals' Herpes Zoster (HZ) Vaccine GSK1437173A in Adults Aged 50 Years and Older

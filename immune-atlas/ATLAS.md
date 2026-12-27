@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-219 questions across 12 families · 1219 observations · 651 source records · 960 terms
+222 questions across 12 families · 1239 observations · 659 source records · 964 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 651 source records, 211 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 659 source records, 214 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -22,9 +22,9 @@ Of the 651 source records, 211 rely on abstracts alone. Shared study populations
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Antibody responses with an absent spleen](#splenic-origins) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
-| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Two vaccine probes during treatment](#tralo-vaccines) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibodies against the graft](#transplant-dsa) · [One trial, several CMV definitions](#transplant-reporting) · [Detection and injury in the graft](#bk-organ) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
+| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Two vaccine probes during treatment](#tralo-vaccines) · [Two vaccine probes during IL-6 receptor treatment](#visara) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibodies against the graft](#transplant-dsa) · [One trial, several CMV definitions](#transplant-reporting) · [Detection and injury in the graft](#bk-organ) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Vaccine responses after an organ transplant](#organ-flu) · [When does the booster comparison start?](#organ-booster) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [A cell count, a first response and recall](#transplant-probes) · [A treatment name across three transplant studies](#graft-regimen) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
-| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Measures of response in primary HLH](#hlh-activation) · [Control of acute graft-versus-host disease](#acute-gvhd) · [Whose assessment, and which visit?](#chronic-gvhd) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
+| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Measures of response in primary HLH](#hlh-activation) · [Control of acute graft-versus-host disease](#acute-gvhd) · [Whose assessment, and which visit?](#chronic-gvhd) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Different signs of improvement in arthritis](#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](#toci-arthritis) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
 ## How the observations connect
@@ -3618,6 +3618,33 @@ Related questions · [Antibody responses during therapy](#treatment-antibodies) 
 
 [Back to Antibody function](#f09) · [All questions](ATLAS.md)
 
+<a id="visara"></a>
+### Two vaccine probes during IL-6 receptor treatment
+
+**Can a study with a short comparison period relate vaccine response to sinusitis observed through week 28?**
+
+**HOST** — The pneumococcal and tetanus response estimates came from different subsets. Both comparisons were imprecise.
+
+Evidence · [Pneumococcal antibody response during short-term treatment](EVIDENCE.md#visara-ppv) · [Tetanus antibody response during short-term treatment](EVIDENCE.md#visara-tt)
+
+**PATHOGEN** — Six participants had a nonserious report of sinusitis over the full study period. The initial control group began combination treatment after the antibody assessment.
+
+Evidence · [Nonserious sinusitis over full VISARA follow-up](EVIDENCE.md#visara-sinus)
+
+Shared study labels · VISARA
+
+Follow-up · [Vaccination and a longer safety window in arthritis](FOLLOWUP.md#visara-start)
+
+**Shared trial** — The initial randomized comparison covers the antibody assessment. It cannot be extended unchanged to the entire period for reporting symptoms.
+
+**Limits** — Individual event dates, causes and paired immune measurements are missing. A syndrome after an immune probe does not constitute a documented vaccine failure.
+
+Dictionary · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Tocilizumab](DICTIONARY.md#drug.tocilizumab) · [Methotrexate treatment](DICTIONARY.md#pt.methotrexate) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Tetanus toxoid vaccination](DICTIONARY.md#pt.tetanus) · [Antibody response to a vaccine probe](DICTIONARY.md#read.vaccine-antibody) · [Sinusitis](DICTIONARY.md#og.sinusitis)
+
+Related questions · [Measuring a change during IL-6 receptor blockade](#toci-arthritis) · [Two vaccine probes during treatment](#tralo-vaccines) · [Vaccine responses after kidney transplantation](#graft-antibodies)
+
+[Back to Antibody function](#f09) · [All questions](ATLAS.md)
+
 <a id="thymic-antibody"></a>
 ### Antibody measurements in Good syndrome
 
@@ -5319,7 +5346,7 @@ Follow-up · [Treatment courses and patients](FOLLOWUP.md#vexas-uk)
 
 Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [VEXAS syndrome](DICTIONARY.md#state.vexas) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Response among people continuing treatment](DICTIONARY.md#read.on-treatment) · [Treatment episode](DICTIONARY.md#da.treatment-episode) · [Infectious event in safety reporting](DICTIONARY.md#event.safety-record)
 
-Related questions · [When the observation period begins](#inflammation-intervals) · [Control of inflammatory flares](#fever-control) · [Recovery after severe anemia](#anemia-recovery)
+Related questions · [When the observation period begins](#inflammation-intervals) · [Control of inflammatory flares](#fever-control) · [Recovery after severe anemia](#anemia-recovery) · [Different signs of improvement in arthritis](#anakinra-arthritis)
 
 [Back to Regulation](#f11) · [All questions](ATLAS.md)
 
@@ -5699,6 +5726,56 @@ Evidence · [First infection-related hospitalization during treatment](EVIDENCE.
 Dictionary · [Abatacept](DICTIONARY.md#drug.abatacept) · [Autoantibody](DICTIONARY.md#mol.autoantibody) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance) · [Rheumatoid arthritis](DICTIONARY.md#state.ra)
 
 Related questions · [Self-tolerance and residual insulin production](#islet-regulation) · [Costimulation and downstream response](#costimulation) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Antibody response and inflammatory disease](#methotrexate-response)
+
+[Back to Regulation](#f11) · [All questions](ATLAS.md)
+
+<a id="anakinra-arthritis"></a>
+### Different signs of improvement in arthritis
+
+**Do joint swelling, tenderness and blood inflammation show the same changes on added anakinra?**
+
+**HOST** — More patients met the composite response criterion on added anakinra. The groups separated more clearly in tender joint count and sedimentation rate than in swollen joint count.
+
+Evidence · [Swollen and tender joint counts during add-on therapy](EVIDENCE.md#ana-joints) · [Change in erythrocyte sedimentation rate on added anakinra](EVIDENCE.md#ana-esr) · [ACR20 response during add-on treatment](EVIDENCE.md#ana-response)
+
+**PATHOGEN** — Both arms of the add-on trial reported 0.8% serious infection. The larger safety trial reported 2.1% versus 0.4%. In extended follow-up the rate varied with baseline corticosteroid use.
+
+Evidence · [Infections during added anakinra or placebo](EVIDENCE.md#ana-infections) · [Serious infections during added anakinra or placebo](EVIDENCE.md#ana-severe) · [Serious infection during the blinded safety comparison](EVIDENCE.md#ana-safety) · [Serious infection events per year of exposure](EVIDENCE.md#ana-rate) · [Serious infection rates by baseline corticosteroid use](EVIDENCE.md#ana-background)
+
+Shared study labels · COHEN-ANAKINRA
+
+**Shared trial** — The trials used different background treatment rules and sample sizes. The long-term rates reuse patients from the larger safety trial.
+
+**Limits** — A short trial with few events gives little precision on serious infection. The longer analysis mixes exposure periods, and corticosteroid use can reflect underlying disease.
+
+Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Anakinra](DICTIONARY.md#drug.anakinra) · [Methotrexate treatment](DICTIONARY.md#pt.methotrexate) · [American College of Rheumatology response](DICTIONARY.md#read.acr) · [Active joint count](DICTIONARY.md#read.joint-count) · [Erythrocyte sedimentation rate](DICTIONARY.md#read.esr) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+
+Related questions · [Inflammation before clinical arthritis](#synovial-regulation) · [Measuring a change during IL-6 receptor blockade](#toci-arthritis) · [Inflammation and treatment changes in VEXAS](#vexas-course)
+
+[Back to Regulation](#f11) · [All questions](ATLAS.md)
+
+<a id="toci-arthritis"></a>
+### Measuring a change during IL-6 receptor blockade
+
+**Does improvement on an arthritis score extend to joint examination, pain and infection outcomes?**
+
+**HOST** — In AMBITION, tocilizumab recipients more often met ACR20. The difference in swollen joints was clearer than that in reported pain. A separate analysis showed how a remission label can depend on the weight given to blood markers.
+
+Evidence · [ACR20 at the end of the monotherapy comparison](EVIDENCE.md#ambition-response) · [Change in swollen joint count under monotherapy](EVIDENCE.md#ambition-swollen) · [Pain reported during the monotherapy comparison](EVIDENCE.md#ambition-pain) · [Change in C-reactive protein during monotherapy](EVIDENCE.md#ambition-crp) · [Clinical remission among those meeting a DAS28 remission criterion](EVIDENCE.md#arthritis-indices)
+
+**PATHOGEN** — Six serious infections occurred across the two active trial groups. A much larger US cohort compared different drugs in previously treated patients. The estimate for serious bacterial infection differed from the broader composite.
+
+Evidence · [Reported infections in the monotherapy comparison](EVIDENCE.md#ambition-infection) · [Serious infections during arthritis monotherapy](EVIDENCE.md#ambition-serious) · [Hospitalization for serious infection during later-line arthritis therapy](EVIDENCE.md#pawar-serious) · [Serious bacterial infection during later-line arthritis therapy](EVIDENCE.md#pawar-bacterial)
+
+Shared study labels · AMBITION
+
+**Shared trial** — Changing the disease index, comparator or event definition changes the question. A blood marker can fall without a parallel improvement in every symptom.
+
+**Limits** — The observational comparison is susceptible to differences in treatment selection. The analyses cannot establish which patients had infections after improvement in a specific trial score.
+
+Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Tocilizumab](DICTIONARY.md#drug.tocilizumab) · [Methotrexate treatment](DICTIONARY.md#pt.methotrexate) · [American College of Rheumatology response](DICTIONARY.md#read.acr) · [Remission by an arthritis activity index](DICTIONARY.md#read.ra-remission) · [Active joint count](DICTIONARY.md#read.joint-count) · [Reported pain intensity](DICTIONARY.md#read.pain) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+
+Related questions · [Different signs of improvement in arthritis](#anakinra-arthritis) · [Two vaccine probes during IL-6 receptor treatment](#visara) · [Inflammation before clinical arthritis](#synovial-regulation) · [Inflammation and treatment changes in VEXAS](#vexas-course)
 
 [Back to Regulation](#f11) · [All questions](ATLAS.md)
 

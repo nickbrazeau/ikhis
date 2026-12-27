@@ -1218,3 +1218,23 @@ transform-cmv-signs	-	-	Clinical follow-up	Symptomatic illness	Defined study end
 transform-cmv-syndrome	-	-	Clinical follow-up	Symptomatic illness	Defined study endpoint	Viral	Therapy or care strategy	Randomized regimens or strategies
 transform-bk-any	-	-	Clinical follow-up	Any infection	Defined study endpoint	Viral	Therapy or care strategy	Randomized regimens or strategies
 transform-bk-signs	-	-	Clinical follow-up	Organ complication	Clinical and laboratory criteria	Viral	Therapy or care strategy	Randomized regimens or strategies
+ana-joints	Assigned treatment or comparison	Clinical course	Joint	-	-	-	-	-
+ana-esr	Assigned treatment or comparison	Blood sedimentation	Blood or serum	-	-	-	-	-
+ana-response	Assigned treatment or comparison	Response classification	Whole person	-	-	-	-	-
+ana-infections	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+ana-severe	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+ana-safety	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+ana-rate	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized start with extension
+ana-background	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Observational groups
+ambition-response	Assigned treatment or comparison	Response classification	Whole person	-	-	-	-	-
+ambition-swollen	Assigned treatment or comparison	Clinical course	Joint	-	-	-	-	-
+ambition-pain	Assigned treatment or comparison	Symptoms or reactivity	Whole person	-	-	-	-	-
+ambition-crp	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+ambition-infection	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+ambition-serious	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+arthritis-indices	Assigned treatment or comparison	Response classification	Whole person	-	-	-	-	-
+pawar-serious	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Several specified classes	Therapy or care strategy	Observational groups
+pawar-bacterial	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Bacterial	Therapy or care strategy	Observational groups
+visara-ppv	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+visara-tt	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+visara-sinus	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized start with extension

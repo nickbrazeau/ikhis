@@ -3843,6 +3843,37 @@
     ]
   },
   {
+    "id": "visara",
+    "family": "F09",
+    "name": "Two vaccine probes during IL-6 receptor treatment",
+    "question": "Can a study with a short comparison period relate vaccine response to sinusitis observed through week 28?",
+    "link": "Shared trial",
+    "observations": [
+      "visara-ppv",
+      "visara-tt",
+      "visara-sinus"
+    ],
+    "terms": [
+      "fn.bind",
+      "state.ra",
+      "drug.tocilizumab",
+      "pt.methotrexate",
+      "pt.pneumococcal-polysaccharide-vaccine",
+      "pt.tetanus",
+      "read.vaccine-antibody",
+      "og.sinusitis"
+    ],
+    "host": "The pneumococcal and tetanus response estimates came from different subsets. Both comparisons were imprecise.",
+    "clinical": "Six participants had a nonserious report of sinusitis over the full study period. The initial control group began combination treatment after the antibody assessment.",
+    "reading": "The initial randomized comparison covers the antibody assessment. It cannot be extended unchanged to the entire period for reporting symptoms.",
+    "boundary": "Individual event dates, causes and paired immune measurements are missing. A syndrome after an immune probe does not constitute a documented vaccine failure.",
+    "related": [
+      "toci-arthritis",
+      "tralo-vaccines",
+      "graft-antibodies"
+    ]
+  },
+  {
     "id": "thymic-antibody",
     "family": "F09",
     "name": "Antibody measurements in Good syndrome",
@@ -5865,7 +5896,8 @@
     "related": [
       "inflammation-intervals",
       "fever-control",
-      "anemia-recovery"
+      "anemia-recovery",
+      "anakinra-arthritis"
     ]
   },
   {
@@ -6355,6 +6387,83 @@
       "costimulation",
       "rituximab-responses",
       "methotrexate-response"
+    ]
+  },
+  {
+    "id": "anakinra-arthritis",
+    "family": "F11",
+    "name": "Different signs of improvement in arthritis",
+    "question": "Do joint swelling, tenderness and blood inflammation show the same changes on added anakinra?",
+    "link": "Shared trial",
+    "observations": [
+      "ana-joints",
+      "ana-esr",
+      "ana-response",
+      "ana-infections",
+      "ana-severe",
+      "ana-safety",
+      "ana-rate",
+      "ana-background"
+    ],
+    "terms": [
+      "fn.limit-activation",
+      "state.ra",
+      "drug.anakinra",
+      "pt.methotrexate",
+      "read.acr",
+      "read.joint-count",
+      "read.esr",
+      "pt.systemic-steroid",
+      "ev.serious-infection-adverse-event"
+    ],
+    "host": "More patients met the composite response criterion on added anakinra. The groups separated more clearly in tender joint count and sedimentation rate than in swollen joint count.",
+    "clinical": "Both arms of the add-on trial reported 0.8% serious infection. The larger safety trial reported 2.1% versus 0.4%. In extended follow-up the rate varied with baseline corticosteroid use.",
+    "reading": "The trials used different background treatment rules and sample sizes. The long-term rates reuse patients from the larger safety trial.",
+    "boundary": "A short trial with few events gives little precision on serious infection. The longer analysis mixes exposure periods, and corticosteroid use can reflect underlying disease.",
+    "related": [
+      "synovial-regulation",
+      "toci-arthritis",
+      "vexas-course"
+    ]
+  },
+  {
+    "id": "toci-arthritis",
+    "family": "F11",
+    "name": "Measuring a change during IL-6 receptor blockade",
+    "question": "Does improvement on an arthritis score extend to joint examination, pain and infection outcomes?",
+    "link": "Shared trial",
+    "observations": [
+      "ambition-response",
+      "ambition-swollen",
+      "ambition-pain",
+      "ambition-crp",
+      "arthritis-indices",
+      "ambition-infection",
+      "ambition-serious",
+      "pawar-serious",
+      "pawar-bacterial"
+    ],
+    "terms": [
+      "fn.limit-activation",
+      "state.ra",
+      "drug.tocilizumab",
+      "pt.methotrexate",
+      "read.acr",
+      "read.ra-remission",
+      "read.joint-count",
+      "read.pain",
+      "mol.crp",
+      "ev.serious-infection-adverse-event"
+    ],
+    "host": "In AMBITION, tocilizumab recipients more often met ACR20. The difference in swollen joints was clearer than that in reported pain. A separate analysis showed how a remission label can depend on the weight given to blood markers.",
+    "clinical": "Six serious infections occurred across the two active trial groups. A much larger US cohort compared different drugs in previously treated patients. The estimate for serious bacterial infection differed from the broader composite.",
+    "reading": "Changing the disease index, comparator or event definition changes the question. A blood marker can fall without a parallel improvement in every symptom.",
+    "boundary": "The observational comparison is susceptible to differences in treatment selection. The analyses cannot establish which patients had infections after improvement in a specific trial score.",
+    "related": [
+      "anakinra-arthritis",
+      "visara",
+      "synovial-regulation",
+      "vexas-course"
     ]
   },
   {
