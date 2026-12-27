@@ -507,7 +507,7 @@
     "timing": "Uncertain order",
     "sequence": "A multi-study analysis included 487 participants. It compared circulating signals on day one and induced production on day three with infection during the postoperative course.",
     "finding": "Higher early circulating signals and lower day-three production were observed in the group with infection.",
-    "limit": "The abstract does not place each diagnosis relative to day three or give the number sampled at each visit. Infection could have influenced some measurements."
+    "limit": "Four studies compared 83 people with infection and 342 without on day one. Two studies compared 16 and 89 on day three. Only one contributed to both days. These groups cannot establish individual trajectories. The timing of infection relative to sampling is unclear."
   },
   {
     "id": "antigen-pairs",
@@ -548,9 +548,9 @@
     "clinical": "lung-mixed-cmv",
     "association": "lung-mixed-cmv",
     "timing": "Uncertain order",
-    "sequence": "38 recipients had scheduled tests during the year after lung transplantation. The report describes the day-90 test in relation to a total of 11 people meeting its disease definition.",
-    "finding": "The authors reported an association at day 90. Their definition also allowed a blood antigen result alone.",
-    "limit": "The abstract omits the direction, the number still event free at testing and the timing of individual events. This cannot support a conclusion about subsequent clinical disease."
+    "sequence": "38 of 45 recipients entered the study. Curves in seropositive recipients group people by the day-90 result and start the time axis at transplantation.",
+    "finding": "The reactive group had higher unadjusted disease-free survival. The endpoint included a blood antigen criterion. The association was less clear for detection of viral DNA alone.",
+    "limit": "The number still event free when the test was taken is unclear. The day-90 blood detection P value differs between the abstract and Figure 3. These curves cannot establish the test’s prospective performance."
   },
   {
     "id": "lung-both",
@@ -774,7 +774,7 @@
     "clinical": "carrier-history",
     "association": "carrier-history",
     "timing": "Uncertain order",
-    "sequence": "Of 162 assessed retrospectively, 93 had clinical data. The analysis grouped people by illness history.",
+    "sequence": "Tests were available for 162 relatives from 117 families. The clinical analysis used the 93 with recorded histories. A severe infection and an autoimmune manifestation could occur in the same person.",
     "finding": "The median fraction of responding cells differed between groups, but their observed ranges overlapped.",
     "limit": "The test could have followed the illness. The survey and transplant series describe other selected groups."
   },
@@ -816,7 +816,7 @@
     "clinical": "dara-virus",
     "association": "dara-month",
     "timing": "Uncertain order",
-    "sequence": "Among 53 receiving daratumumab, infections occurred at a median of 27 days. Cell counts were compared at one and two months.",
+    "sequence": "Among 53 receiving daratumumab, viral events occurred at a median of 27 days. The cell subset analysis covered 32, including nine with an event. The comparison used counts at one and two months.",
     "finding": "Patients with a recorded viral event had lower counts in several populations at month one.",
     "limit": "An event or its management could have changed the count. The comparison of treated and untreated regimens has additional differences in disease history."
   },
@@ -859,8 +859,8 @@
     "clinical": "kidney-episode",
     "association": "kidney-lysis",
     "timing": "During illness",
-    "sequence": "The prospective series describes activity before and during CMV in 15 people who became cases.",
-    "finding": "Nine cases had a peak during infection above the reference range of the controls.",
+    "sequence": "The series followed 15 recipients before and during CMV and used 15 control samples from four recipients without infection.",
+    "finding": "In nine cases, lysis exceeded the control range a median of three weeks after the first blood antigen signal.",
     "limit": "The peak comes from a laboratory test during illness. Earlier measurements provide context but did not define the case group. Neither the frequency of infection among all recipients nor time to clinical recovery was measured here."
   },
   {
@@ -945,7 +945,7 @@
     "timing": "Group results only",
     "sequence": "The primary binding assessment was at week three. The reported serious event occurred two months after randomization.",
     "finding": "The study reported group antibody concentrations and one COVID-19 death.",
-    "limit": "The event followed the scheduled visit. The article does not relate the individual result to the event. The second correction remains unresolved. The NIHR report confirms the single death."
+    "limit": "The event followed the scheduled visit. The main report and the NIHR report describe the death without linking it to an individual assay result. The August notice addresses the appendix and gives no itemized changes."
   },
   {
     "id": "care-count",
@@ -1496,5 +1496,47 @@
     "sequence": "The trial recorded events during the first year. The one-year analysis used the last available disease score for people who left early. Of 180 who started, 161 completed the year.",
     "finding": "The stricter remission threshold separated the groups more clearly than the primary low disease activity target. Each group had three reported serious infections.",
     "limit": "The report does not link a prior remission assessment to a later event in the same person. The number of infections need not equal the number of affected people."
+  },
+  {
+    "id": "kilifi-middle",
+    "name": "Two antibody draws during the same surveillance year",
+    "questions": [
+      "kilifi-titer"
+    ],
+    "measurement": "kilifi-middle-bind",
+    "clinical": "kilifi-middle-link",
+    "association": "kilifi-middle-link",
+    "timing": "Uncertain order",
+    "sequence": "Surveillance started two weeks after the series. Figure 4 groups children by antibody at one month or a later visit. Both curves begin at the start of follow-up.",
+    "finding": "The later grouping shows a clearer difference in observed illness. The numbers at risk differ and the article does not directly compare the two associations.",
+    "limit": "These are earlier draws in the series summarized by Figure 3. The 12- and 15-month group means are not predictors for earlier events. No new event clock is shown after the later draw."
+  },
+  {
+    "id": "alaska-visit",
+    "name": "Booster follow-up and core antibody at year 35",
+    "questions": [
+      "hepb-decades"
+    ],
+    "measurement": "alaska-35-boost",
+    "clinical": "alaska-35-core",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The year 35 visit provided core antibody status. A subset with low surface antibody later received a booster and returned for another measurement.",
+    "finding": "The study reports eight core-antibody positives among 320 attendees and a booster response for 28 of 38 tested members of group 1.",
+    "limit": "The second blood draw followed the assessment of core antibody. The counts cannot link an individual booster response to a later illness."
+  },
+  {
+    "id": "wan-groups",
+    "name": "Neutrophil recovery and illness after transplantation",
+    "questions": [
+      "post-graft-infection"
+    ],
+    "measurement": "wan-engraftment",
+    "clinical": "wan-fungal",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The three groups had 68, 69 and 69 participants. Recovery time and disease were both recorded in the first 100 days. The registry supplies group results for the same period.",
+    "finding": "The two groups with median recovery at 11 days differed numerically in the proportion with disease. The trial did not detect a three-group difference in disease incidence.",
+    "limit": "Neither the order of events in a person nor an association between their own recovery time and illness can be read from these summaries. The mortality endpoint covers longer follow-up."
   }
 ]

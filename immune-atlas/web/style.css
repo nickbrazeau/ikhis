@@ -133,6 +133,12 @@ summary > svg { color:var(--teal); }
 details[open] summary > svg { transform:rotate(45deg); }
 details[open] { background:#fffefa; }
 details[open] summary { padding-inline:16px; background:#eff2ed; }
+.review-panel summary { display:flex; justify-content:space-between; gap:16px; color:var(--teal); }
+.review-panel summary svg { flex:none; }
+.review-panel > p,.review-note { padding:12px 16px; margin:0; }
+.review-note { font-size:15px; border-top:1px solid var(--line); }
+.review-note p { margin:6px 0 0; }
+.review-note small { font-size:13px; }
 .summary-title,.row-link { font-weight:600; line-height:1.38; }
 small { display:block; line-height:1.45; margin-top:4px; }
 .cite { font-weight:550; line-height:1.4; }

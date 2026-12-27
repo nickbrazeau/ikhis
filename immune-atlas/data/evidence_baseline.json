@@ -1,0 +1,677 @@
+{
+  "edition": "0.2.0",
+  "commit": "527ec5e3a28338a1ba3d51426d575810016cf2a6",
+  "highlights": {
+    "marrow-egress": [
+      "felty-marrow",
+      "felty-history"
+    ],
+    "post-graft-infection": [
+      "cord-expanded-anc",
+      "park-switch"
+    ],
+    "skin-inheritance": [
+      "flg-return",
+      "ad-flg-history"
+    ],
+    "skin-comparators": [
+      "barrier-active",
+      "ad-bioday"
+    ],
+    "synovial-cellularity": [
+      "synovial-macrophages",
+      "yoo-ntm"
+    ],
+    "switch-selection": [
+      "switch-test",
+      "cd40-history"
+    ],
+    "carrier-function": [
+      "carrier-dhr",
+      "carrier-history"
+    ],
+    "infant-seasons": [
+      "rsv-neutralization",
+      "snds-second"
+    ],
+    "myeloma-replacement": [
+      "myeloma-challenge",
+      "myeloma-serious"
+    ],
+    "selective-iga": [
+      "siga-response",
+      "siga-history"
+    ],
+    "subclass-response": [
+      "subclass-early",
+      "subclass-clinical"
+    ],
+    "zoster-order": [
+      "bmt-proliferation",
+      "bmt-reactivation"
+    ],
+    "dialysis-persistence": [
+      "dialysis-passive",
+      "stevens-cases"
+    ],
+    "tb-retesting": [
+      "kim-change",
+      "kim-disease"
+    ]
+  },
+  "abstracts": {
+    "10214789": [
+      "tonsil-hypertrophy"
+    ],
+    "10498559": [
+      "clinic-cd4",
+      "clinic-symptoms",
+      "clinic-influenza"
+    ],
+    "10868622": [
+      "liver-tetramer",
+      "liver-tetramer-course"
+    ],
+    "11703350": [
+      "mhc-lineage",
+      "mhc-recognition"
+    ],
+    "11897281": [
+      "asthma-households",
+      "asthma-lower"
+    ],
+    "11953981": [
+      "complex-liver"
+    ],
+    "12133656": [
+      "meningitis-malawi"
+    ],
+    "12193745": [
+      "skin-eotaxin",
+      "skin-eotaxin-receptor"
+    ],
+    "12402208": [
+      "menc-child"
+    ],
+    "12687534": [
+      "ana-safety"
+    ],
+    "12905468": [
+      "synovial-macrophages",
+      "synovial-death"
+    ],
+    "12973284": [
+      "saliva-carriage"
+    ],
+    "1309369": [
+      "bmt-proliferation",
+      "bmt-reactivation"
+    ],
+    "1370226": [
+      "marrow-lung"
+    ],
+    "1465581": [
+      "spleen-hib-infant"
+    ],
+    "14872179": [
+      "varicella-earlier",
+      "varicella-clinical"
+    ],
+    "15093556": [
+      "siga-igg2",
+      "siga-history-other"
+    ],
+    "1512470": [
+      "langerhans-recall"
+    ],
+    "15181569": [
+      "kampala-quiet",
+      "kampala-illness"
+    ],
+    "15229957": [
+      "psa-vaccine"
+    ],
+    "15356552": [
+      "mast-receptor"
+    ],
+    "15642668": [
+      "french-sepsis"
+    ],
+    "15905732": [
+      "uptake-antibodies",
+      "uptake-illness"
+    ],
+    "15932386": [
+      "epidermal-stain"
+    ],
+    "15948899": [
+      "adult-thymus"
+    ],
+    "16323126": [
+      "kamya-total",
+      "kamya-cause"
+    ],
+    "16380621": [
+      "care-ifn-flu"
+    ],
+    "16384931": [
+      "icos-tissue"
+    ],
+    "1641768": [
+      "wound-age-skin"
+    ],
+    "16584360": [
+      "scn-dental"
+    ],
+    "16862044": [
+      "xla-earlier"
+    ],
+    "16998887": [
+      "rsv-serum-decay"
+    ],
+    "1704852": [
+      "P01-H6"
+    ],
+    "17513176": [
+      "c1q-classical"
+    ],
+    "18658112": [
+      "cold-nasal-time"
+    ],
+    "18975323": [
+      "synovial-early",
+      "synovial-blood"
+    ],
+    "19239337": [
+      "cmv-recovery",
+      "cmv-recovery-event"
+    ],
+    "19242513": [
+      "vitiligo-target"
+    ],
+    "19319128": [
+      "bowel-quiescent"
+    ],
+    "19330654": [
+      "ig-meta-earlier",
+      "ig-meta-earlier-serious",
+      "ig-meta-earlier-mortality"
+    ],
+    "19576745": [
+      "jun-ntm"
+    ],
+    "20039397": [
+      "ra-tetanus",
+      "ra-capsule",
+      "ra-new"
+    ],
+    "20099014": [
+      "lad2-lifetime"
+    ],
+    "20484539": [
+      "oulu-collagen"
+    ],
+    "20506353": [
+      "ra-air"
+    ],
+    "20675197": [
+      "cvid-trough"
+    ],
+    "20678148": [
+      "mast-dermatitis"
+    ],
+    "20805020": [
+      "aire-regulators"
+    ],
+    "20842051": [
+      "melanoma-recall"
+    ],
+    "20855800": [
+      "pal-sarcoma"
+    ],
+    "21204103": [
+      "arthritis-indices"
+    ],
+    "21281875": [
+      "grass-inhibition"
+    ],
+    "21296403": [
+      "bliss52-infection"
+    ],
+    "21319275": [
+      "tb-controls",
+      "tb-screens"
+    ],
+    "21410766": [
+      "flg-cohesion",
+      "flg-return"
+    ],
+    "21577178": [
+      "P06-P3"
+    ],
+    "21790526": [
+      "ad-flg-recurrence"
+    ],
+    "21859692": [
+      "caps-followup"
+    ],
+    "22172305": [
+      "pdmc-malawi"
+    ],
+    "22286307": [
+      "flu-challenge-memory"
+    ],
+    "22523429": [
+      "kp-rate-ntm",
+      "kp-rate-tb"
+    ],
+    "22978645": [
+      "ibd-new-test",
+      "ibd-reverse",
+      "ibd-tb"
+    ],
+    "23122650": [
+      "care2-events"
+    ],
+    "23122652": [
+      "care1-events"
+    ],
+    "23249922": [
+      "dhaka-feeding"
+    ],
+    "23253957": [
+      "sip-access"
+    ],
+    "23435462": [
+      "cmv-treatment-use",
+      "cmv-transfer-timing"
+    ],
+    "23603769": [
+      "injury-receptor",
+      "injury-timing"
+    ],
+    "23812238": [
+      "adcc-age"
+    ],
+    "23924838": [
+      "epidermal-recovery"
+    ],
+    "23950550": [
+      "fingolimod-return"
+    ],
+    "24374533": [
+      "asplenia-sepsis"
+    ],
+    "24412895": [
+      "opera-imaging",
+      "opera-synovitis"
+    ],
+    "24415790": [
+      "influenza-secretion"
+    ],
+    "24420929": [
+      "pcd-ever"
+    ],
+    "25060167": [
+      "liver-patient-uptake",
+      "liver-uptake-course"
+    ],
+    "25498324": [
+      "subclass-late"
+    ],
+    "25649144": [
+      "urate-history"
+    ],
+    "25730467": [
+      "rsv-challenge-illness"
+    ],
+    "25802354": [
+      "petite-coexposure"
+    ],
+    "25977264": [
+      "rsv-baseline-selection"
+    ],
+    "26032240": [
+      "oulu-stain",
+      "oulu-biopsy-followup"
+    ],
+    "26212007": [
+      "flu-age-pneumonia"
+    ],
+    "26387577": [
+      "tc-charts"
+    ],
+    "26392095": [
+      "wan-fungal",
+      "wan-mortality"
+    ],
+    "26517331": [
+      "subclass-early",
+      "subclass-clinical"
+    ],
+    "26605703": [
+      "mite-illness"
+    ],
+    "26692544": [
+      "uptake-without-serum"
+    ],
+    "26739713": [
+      "siga-registry",
+      "siga-respiratory"
+    ],
+    "26942345": [
+      "gbs-transfer",
+      "gbs-persistence"
+    ],
+    "27394404": [
+      "park-ifd",
+      "park-switch",
+      "park-survival"
+    ],
+    "27514616": [
+      "oulu-signals"
+    ],
+    "28362949": [
+      "sot-tran-response"
+    ],
+    "28411047": [
+      "cardiac-reversing"
+    ],
+    "28528201": [
+      "carrier-dhr",
+      "carrier-history"
+    ],
+    "28987493": [
+      "ad-meta-eight"
+    ],
+    "2901668": [
+      "P05-P7",
+      "cll-nonbacterial"
+    ],
+    "29106590": [
+      "adcc-older"
+    ],
+    "29346149": [
+      "ulcer-activity"
+    ],
+    "29432648": [
+      "saliva-tears"
+    ],
+    "29592917": [
+      "bsrbr-serious"
+    ],
+    "29631857": [
+      "mf-relative"
+    ],
+    "29757355": [
+      "lee-conversion",
+      "lee-course"
+    ],
+    "30029846": [
+      "asplenia-children"
+    ],
+    "30247316": [
+      "lung-strategy",
+      "lung-five-month"
+    ],
+    "30679153": [
+      "pawar-serious",
+      "pawar-bacterial"
+    ],
+    "30824640": [
+      "urate-monocytes"
+    ],
+    "3086721": [
+      "props-early",
+      "props-deaths"
+    ],
+    "31521666": [
+      "smooth-late"
+    ],
+    "31832822": [
+      "tc-hk-fever",
+      "tc-hk-admit"
+    ],
+    "31919575": [
+      "kim-change",
+      "kim-disease"
+    ],
+    "31932845": [
+      "mhc-immunity",
+      "mhc-survivors"
+    ],
+    "32144074": [
+      "dialysis-incident"
+    ],
+    "33276124": [
+      "switch-phenotype",
+      "switch-test"
+    ],
+    "33387667": [
+      "bowel-multinational"
+    ],
+    "3378123": [
+      "felty-smaller"
+    ],
+    "33891380": [
+      "psoriasis-clear",
+      "psoriasis-oral"
+    ],
+    "34340247": [
+      "french-episodes"
+    ],
+    "35089814": [
+      "skin-origin"
+    ],
+    "35135457": [
+      "siga-response",
+      "siga-history"
+    ],
+    "3513817": [
+      "nk-lysis"
+    ],
+    "35193873": [
+      "rheum-conversion",
+      "rheum-activity"
+    ],
+    "35661156": [
+      "bsi-class",
+      "bsi-duration"
+    ],
+    "3570518": [
+      "siga-nasal",
+      "siga-nasal-history"
+    ],
+    "3579444": [
+      "felty-quarters"
+    ],
+    "35973180": [
+      "celiac-register"
+    ],
+    "36322629": [
+      "adult-overlap"
+    ],
+    "36735513": [
+      "dara-month",
+      "dara-virus"
+    ],
+    "37046380": [
+      "srl-recurrence"
+    ],
+    "37837270": [
+      "ad-meta-mono"
+    ],
+    "37988247": [
+      "lung-assay-visits",
+      "lung-mixed-cmv"
+    ],
+    "38030318": [
+      "alpha-interim"
+    ],
+    "38251591": [
+      "bilag-infection",
+      "bilag-adjusted"
+    ],
+    "38279368": [
+      "base-infections"
+    ],
+    "38364841": [
+      "ariaa-mri"
+    ],
+    "38531691": [
+      "tralo-tewl",
+      "tralo-hydration"
+    ],
+    "38996837": [
+      "mhc-pneumonia"
+    ],
+    "3900232": [
+      "adhesion-directed"
+    ],
+    "39739363": [
+      "airway-swabs"
+    ],
+    "39998305": [
+      "snds-rsv",
+      "snds-care"
+    ],
+    "40246083": [
+      "barrier-active"
+    ],
+    "40415482": [
+      "ad-records"
+    ],
+    "41167523": [
+      "zoe-donor"
+    ],
+    "41718478": [
+      "periop-paired",
+      "periop-illness"
+    ],
+    "41747871": [
+      "mast-phase2"
+    ],
+    "42411720": [
+      "sickle-ipd"
+    ],
+    "42425271": [
+      "carrier-survey"
+    ],
+    "42573985": [
+      "snds-one-year",
+      "snds-second",
+      "snds-next-birth",
+      "snds-other"
+    ],
+    "42897030": [
+      "uc-detection"
+    ],
+    "42910897": [
+      "pcd-baseline",
+      "pcd-state"
+    ],
+    "43152433": [
+      "ig-meta-current",
+      "ig-meta-current-serious",
+      "ig-meta-current-mortality",
+      "ig-meta-transplant",
+      "ig-meta-transplant-mortality"
+    ],
+    "6139668": [
+      "dialysis-antibody",
+      "dialysis-desmyter",
+      "dialysis-hepatitis",
+      "desmyter-cases"
+    ],
+    "6235453": [
+      "dialysis-passive",
+      "dialysis-hbv",
+      "stevens-cases"
+    ],
+    "717062": [
+      "neutrophil-acute-turnover"
+    ],
+    "7180463": [
+      "pneumo-binding",
+      "pneumo-functional"
+    ],
+    "7435511": [
+      "felty-marrow",
+      "felty-history"
+    ],
+    "7475659": [
+      "wound-time"
+    ],
+    "7512614": [
+      "kidney-lysis",
+      "kidney-episode"
+    ],
+    "7516191": [
+      "marrow-anemia"
+    ],
+    "7770303": [
+      "meningitis-audio"
+    ],
+    "7909099": [
+      "myeloma-challenge",
+      "myeloma-serious",
+      "myeloma-invasive"
+    ],
+    "8068953": [
+      "lad2-skin",
+      "lad2-kinetics"
+    ],
+    "8102428": [
+      "meningitis-fluid",
+      "meningitis-late"
+    ],
+    "8391350": [
+      "hlh-concurrent"
+    ],
+    "8704192": [
+      "marrow-transit"
+    ],
+    "8872499": [
+      "cvid-per-infusion"
+    ],
+    "9300720": [
+      "skin-ccl5"
+    ],
+    "9423810": [
+      "marrow-gm",
+      "marrow-gm-skin"
+    ]
+  },
+  "corrections": {
+    "25913272": [
+      "rtss-clinical",
+      "rtss-severe"
+    ],
+    "31522849": [
+      "poised-early",
+      "poised-late",
+      "poised-basophils"
+    ],
+    "35320592": [
+      "alaska-35",
+      "alaska-35-boost"
+    ],
+    "40175001": [
+      "improve-binding",
+      "improve-function",
+      "improve-cells",
+      "improve-clinical"
+    ],
+    "7510813": [
+      "lenograstim-anc",
+      "lenograstim-illness",
+      "lenograstim-documented",
+      "lenograstim-febrile"
+    ]
+  },
+  "withheld": {
+    "varicella-global": "30765242",
+    "aid-29": "14962793",
+    "kilifi-interim": "21237715"
+  }
+}

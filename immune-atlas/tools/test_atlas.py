@@ -1,6 +1,7 @@
 """Run from any directory with python3 -I path/to/test_atlas.py."""
 
 import copy
+import hashlib
 import json
 import re
 import sys
@@ -120,7 +121,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_correction_scope_and_same_trial_verification(self):
         pending = {s["id"] for s in self.sources.values() if s.get("pending_correction")}
-        self.assertEqual(pending, {"25913272", "31522849", "35320592", "40175001", "7510813"})
+        self.assertEqual(pending, {"25913272", "31522849", "7510813"})
         for key in pending:
             self.assertIn(self.sources[key]["notice"][:35], self.markdown["SOURCES.md"])
         for key in ("29227470", "32870250", "33730455", "35120656"):
@@ -386,8 +387,8 @@ class AtlasTests(unittest.TestCase):
             if q["link"] == "Individual follow-up":
                 self.assertIn(r["relation"], build.FOLLOWUP)
                 self.assertTrue(r["trace"])
-        self.assertEqual(self.entries["improve-booster"]["focus"]["corrections"], ["40175001"])
-        self.assertIn("second correction", build.index(self.data["followup"])["improve"]["limit"])
+        self.assertEqual(self.entries["improve-booster"]["focus"]["corrections"], [])
+        self.assertIn("August notice addresses the appendix", build.index(self.data["followup"])["improve"]["limit"])
 
     def test_selected_pair_is_distinct_from_whole_question(self):
         for k, label in (("crohn-therapy", "Different study labels"), ("hlh-activation", "Same study"),
@@ -400,7 +401,7 @@ class AtlasTests(unittest.TestCase):
                 ("replacement", "host", "P05-P9", "own HOST"),
                 ("replacement", "clinical", "P01-P1", "own PATHOGEN"),
                 ("replacement", "reading", "", "missing reading"),
-                ("improve-booster", "corrections", [], "stale comparison corrections"),
+                ("allergy-withdrawal", "corrections", [], "stale comparison corrections"),
                 ("influenza-recall", "relation", "Same study", "stale comparison relation"),
                 ("rzv-cll", "trace", "improve", "stale comparison trace")):
             with self.subTest(k=k, field=key):
@@ -411,7 +412,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 106)
+        self.assertEqual(len(pairs), 109)
         self.assertEqual(build.index(pairs)["graft-early"]["timing"], "Uncertain order")
         self.assertIn("14,131 and 15,537", self.obs["graft-early-illness"]["denominator"])
         self.assertIn("2/76 vs 2/56", self.obs["lilac-infections"]["estimate"])
@@ -424,11 +425,13 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(icu["timing"], "Updated measurement")
         self.assertIn("two days before infection", icu["sequence"])
         self.assertEqual(self.obs[icu["measurement"]]["arm"], "CONTEXT")
-        self.assertIn("26 report group results only", self.data["edition"]["timing_summary"])
+        self.assertIn("28 report group results only", self.data["edition"]["timing_summary"])
         self.assertIn(self.data["edition"]["timing_summary"], self.markdown["FOLLOWUP.md"])
         self.assertEqual(build.index(pairs)["kidney-peaks"]["timing"], "During illness")
         self.assertEqual(build.index(pairs)["essen-detection"]["timing"], "Uncertain order")
-        self.assertIn("9/15", self.obs["kidney-lysis"]["estimate"])
+        self.assertIn("In nine cases", self.obs["kidney-lysis"]["estimate"])
+        self.assertIn("three weeks after", self.obs["kidney-lysis"]["estimate"])
+        self.assertIn("15 specimens from four recipients", self.obs["kidney-lysis"]["denominator"])
         questions = {k for x in eligible for k in x["questions"] if self.obs[x["measurement"]]["arm"] == "HOST"}
         self.assertEqual({self.entries[k]["family"] for k in questions}, set(build.index(self.data["families"])))
         for row in pairs:
@@ -498,8 +501,9 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("C1-O1", build.index(self.data["history"]))
         self.assertNotEqual(self.obs["P02-P1"]["outcome"], self.obs["uc-detection"]["outcome"])
         self.assertEqual(self.obs["P02-P1"]["source"], self.obs["uc-detection"]["source"])
-        self.assertEqual(self.obs["uc-detection"]["access"], "Abstract")
-        self.assertNotEqual(self.obs["P02-P1"]["access"], self.obs["uc-detection"]["access"])
+        self.assertEqual(self.obs["uc-detection"]["access"], "Article and tables")
+        self.assertIn("Fig 3A", self.obs["P02-P1"]["locator"])
+        self.assertIn("Figure 3B", self.obs["uc-detection"]["locator"])
 
     def test_inventory_review_accounts_for_every_record(self):
         review = build.index(self.data["history"])
@@ -595,15 +599,96 @@ class AtlasTests(unittest.TestCase):
                 build.validate_mappings(t)
         self.assertEqual(self.terms["cell.llpc"]["mappings"][0]["relation"], "Broader category")
 
+    def test_review_follows_original_records_and_comparisons(self):
+        path = build.ROOT / "data" / "evidence_baseline.json"
+        self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),
+                         "24a179df2591be1426966c077a8d8e7945f2fe8b37d6a29d535706161ade8cad")
+        prior = json.loads(path.read_bytes())
+        review = self.data["verification"]
+        self.assertEqual(len(prior["abstracts"]), 168)
+        self.assertEqual(len(review["records"]), 245)
+        self.assertEqual(len(review["pairs"]), 14)
+        self.assertEqual(sum(len(r["original"]) for r in review["pairs"]), 22)
+        self.assertEqual(Counter(review["records"].values()), review["counts"])
+        self.assertEqual({k for k, grade in review["records"].items() if grade == "abstract"},
+                         {k for k, o in self.obs.items() if o["access"] == "Abstract"})
+        text = self.markdown["VERIFICATION.md"]
+        for source, ids in prior["abstracts"].items():
+            for k in ids:
+                self.assertEqual(self.obs[k]["source"], source)
+                self.assertIn("(EVIDENCE.md#" + k.lower() + ")", text)
+                self.assertIn("(SOURCES.md#" + source.lower() + ")", text)
+        for row in review["pairs"]:
+            k = row["id"]
+            pair = self.entries[k]["focus"]
+            self.assertEqual([pair["host"], pair["clinical"]], prior["highlights"][k])
+            self.assertEqual(row["remaining"], [i for i in prior["highlights"][k]
+                                               if self.obs[i]["access"] == "Abstract"])
+            self.assertIn(build.md(row["note"]), text)
+        for f in review["families"]:
+            keys = {i for q in self.entries.values() if q["family"] == f["id"]
+                    for i in q["observations"] if i in review["records"]}
+            self.assertEqual(len(keys), f["total"])
+            for label in review["labels"]:
+                self.assertEqual(f[label], sum(review["records"][i] == label for i in keys))
+
+    def test_review_rejects_undocumented_changes(self):
+        for section, key, field, value, reason in (
+                ("observations", "park-switch", "source", "7510813", "reassigned baseline"),
+                ("observations", "park-switch", "locator", "Abstract", "location beyond"),
+                ("observations", "P05-P7", "corroboration", "", "missing corroboration"),
+                ("studies", "21237715", "pending_correction", True, "unresolved reinstatement"),
+                ("studies", "40175001", "notice", "", "missing notice"),
+                ("entries", "carrier-function", "focus", self.entries["replacement"]["focus"],
+                 "replaced baseline comparison")):
+            with self.subTest(section=section, key=key, field=field):
+                rows = [dict(r, **{field: value}) if r["id"] == key else r for r in self.data[section]]
+                with self.assertRaisesRegex(ValueError, reason):
+                    build.evidence_review(dict(self.data, **{section: rows}))
+        with self.assertRaisesRegex(ValueError, "Stale evidence review"):
+            build.validate(dict(self.data, verification={}))
+
+    def test_review_notices_and_mixed_source_access(self):
+        v = self.data["verification"]
+        statuses = {r["source"]: r["status"] for r in v["notices"]}
+        self.assertEqual(statuses, {"25913272": "Scope unresolved", "31522849": "Scope unresolved",
+                                    "7510813": "Scope unresolved", "40175001": "Scope checked",
+                                    "35320592": "Scope checked", "21237715": "Restored",
+                                    "14962793": "Withheld", "30765242": "Withheld"})
+        self.assertEqual(len([o for o in self.obs.values() if o["source"] == "21237715"]), 4)
+        self.assertEqual(self.obs["myeloma-challenge"]["source"], self.obs["myeloma-serious"]["source"])
+        self.assertEqual(v["records"]["myeloma-challenge"], "abstract")
+        self.assertEqual(v["records"]["myeloma-serious"], "additional")
+        self.assertEqual(v["records"]["uc-detection"], "article")
+        self.assertIn(self.obs["P05-P7"]["corroboration"], self.markdown["EVIDENCE.md"])
+
+    def test_trial_specific_populations_and_response_criteria(self):
+        self.assertEqual(self.sources["20039397"]["registrations"], ["NCT00282308"])
+        self.assertIn("64 with rituximab and 26", self.obs["ra-tetanus"]["denominator"])
+        self.assertIn("63 with rituximab and 28", self.obs["ra-capsule"]["denominator"])
+        self.assertIn("57.1%", self.obs["ra-capsule"]["estimate"])
+        self.assertIn("42.9%", self.obs["ra-capsule"]["estimate"])
+        self.assertIn("19.0%", self.obs["ra-breadth"]["estimate"])
+        self.assertIn("is unclear", self.obs["ra-new"]["denominator"])
+        self.assertEqual(self.sources["26392095"]["registrations"], ["NCT01232504"])
+        for key in ("wan-fungal", "wan-mortality"):
+            self.assertEqual(self.obs[key]["denominator"], self.obs["wan-engraftment"]["denominator"])
+        self.assertIn("23.19%", self.obs["wan-fungal"]["estimate"])
+        self.assertIn("600 days", self.obs["wan-mortality"]["window"])
+        self.assertEqual(build.index(self.data["followup"])["wan-groups"]["timing"], "Group results only")
+        self.assertIn("20 of 39", self.obs["clinic-influenza"]["qualification"])
+        self.assertIn("17 of 41,237", self.obs["snds-care"]["estimate"])
+        self.assertIn("Table 85", self.obs["myeloma-serious"]["locator"])
+
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 1779, 854, 1135))
+                         (286, 1798, 856, 1136))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 833, "PATHOGEN": 831, "CONTEXT": 115})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 164)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 245)
-        self.assertEqual(len(self.data["registrations"]), 256)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 326)
+                         {"HOST": 842, "PATHOGEN": 841, "CONTEXT": 115})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 107)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 160)
+        self.assertEqual(len(self.data["registrations"]), 258)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 329)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):
@@ -705,7 +790,7 @@ class AtlasTests(unittest.TestCase):
         ):
             with self.subTest(observation=oid):
                 self.assertIn(text, self.obs[oid][field])
-        self.assertEqual(self.obs["rsv-challenge-illness"]["access"], "Abstract")
+        self.assertEqual(self.obs["rsv-challenge-illness"]["access"], "Article table and abstract")
         self.assertNotEqual(self.obs["rsv-challenge-illness"]["access"],
                             self.obs["rsv-challenge-b"]["access"])
         self.assertEqual(self.obs["rsv-challenge-illness"]["source"],

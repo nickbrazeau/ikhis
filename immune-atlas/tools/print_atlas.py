@@ -464,7 +464,7 @@ class Book:
             ("dictionary", "Dictionary", f"{len(self.T)} terms with definitions, distinctions and selected external references"),
             ("sources", "Source register", f"{len(self.S)} reports, including posted trial results"),
             ("trials", "Trial registrations", f"{len(self.R)} registrations cross-referenced to reports"),
-            ("notes", "Scope and credits", "Withheld reports, review status, terminology and how to cite this edition"),
+            ("notes", "Scope and credits", "Evidence review, withheld reports, terminology and how to cite this edition"),
         )
         for key, title, detail in sections:
             page.line(key, title, SERIF, 13.15, after=0.6)
@@ -1252,6 +1252,8 @@ class Book:
         p.line("s." + s["id"], self.sources[s["id"]] + "   /   " + surname + "   ·   " + pub,
                BOLD, 8.55, GREEN, after=3)
         p.pair("Locator", o["locator"], color=SUB, size=8.75, link=s["url"])
+        if o.get("corroboration"):
+            p.pair("Later check", o["corroboration"], color=SUB, size=8.75, link="s." + s["id"])
         if k in self.profile_obs:
             profile = self.profile_obs[k]
             p.line("setting." + profile, "Setting   /   " + self.profiles[profile]["name"],
@@ -1521,6 +1523,72 @@ class Book:
             p.para(text, SANS, 9.85, SUB, after=10)
         self.store(p)
 
+    def verification(self):
+        review = self.data["verification"]
+        n, rows, counts = len(review["records"]), review["pairs"], review["counts"]
+        p = Page("Scope and credits", "Evidence review")
+        p.mark("verification", "Evidence review", 1)
+        p.heading("Evidence review", "What changed since v" + review["edition"] + "?",
+                  f"Of the original {n} abstract-only observations, we checked {counts['article']} in "
+                  f"articles or author manuscripts. Another {counts['additional']} have additional "
+                  f"supporting material. Abstracts alone support the other {counts['abstract']}.")
+        p.gap(9)
+        xs = (260, 335, 425, WIDTH)
+        p.at(0, p.h, "Family", BOLD, 8.6, SUB)
+        for pos, label in zip(xs, ("Baseline", "Article", "Additional", "Abstract")):
+            p.at(pos - width(label, BOLD, 8.6), p.h, label, BOLD, 8.6, SUB)
+        p.gap(15)
+        for row in [*review["families"], dict(total=n, **counts)]:
+            k = row.get("id")
+            p.rule(pad=4)
+            p.at(0, p.h, self.F[k]["name"] if k else "All distinct results", BOLD, 9.4,
+                 GREEN if k else INK, "f." + k if k else None)
+            for pos, label in zip(xs, ("total", "article", "additional", "abstract")):
+                val, face = str(row[label]), SANS if k else BOLD
+                p.at(pos - width(val, face, 9.4), p.h, val, face, 9.4)
+            p.gap(14)
+        p.rule(pad=8)
+        p.para("Each family counts an observation once. One result can inform several families. "
+               "Additional material can include excerpts, individual tables, registry results, "
+               "author theses, meeting reports and secondary assessments. Some estimates and intervals "
+               "in this group appear only in the abstract. A group size alone cannot "
+               "confirm an effect. These columns describe access to evidence. Use the individual "
+               "observations to judge precision and relevance.", SANS, 9.9, SUB, after=13)
+        p.para("Reports under correction review", SERIF, 14.8, after=5)
+        status = Counter(r["status"] for r in review["notices"])
+        p.para(f"Among the earlier reports carrying a warning, the scope of the correction was checked "
+               f"for {status['Scope checked']} and remains uncertain for {status['Scope unresolved']}. "
+               f"Of the reports previously withheld, {status['Restored']} returned to the atlas and "
+               f"{status['Withheld']} remain withheld.", SANS, 10, after=7)
+        p.tokens([("PMID " + row["source"] + "   /   " + row["status"],
+                   "s." + row["source"] if row["records"] else "withheld",
+                   ORANGE if row["status"] in ("Scope unresolved", "Withheld") else GREEN)
+                  for row in review["notices"]])
+        self.store(p)
+
+        def heading(page):
+            page.mark("revisited", "Original highlighted results", 1)
+            remaining = sum(len(row["remaining"]) for row in rows)
+            pairs = sum(bool(row["remaining"]) for row in rows)
+            page.heading("Evidence review", "Original highlighted results",
+                         f"Of {sum(len(row['original']) for row in rows)} results formerly read only "
+                         f"in an abstract, {remaining} still depend on one. These affect {pairs} of "
+                         f"the original {len(rows)} pairs. Links below lead to the same observations "
+                         "as in the earlier edition.")
+        panels = []
+        for row in rows:
+            k = row["id"]
+            item = Panel()
+            item.rule()
+            item.line("q." + k, self.question_codes[k] + "   /   " + self.Q[k]["name"],
+                      BOLD, 10.5, GREEN, after=4)
+            item.para(row["note"], SANS, 9.8, after=5)
+            item.tokens([(self.obs_codes[i] + "   /   " + self.O[i]["arm"] + "   ·   " +
+                          review["labels"][review["records"][i]], "o." + i,
+                          ORANGE if i in row["remaining"] else GREEN) for i in row["original"]])
+            panels.append((k, item))
+        self.pack("Scope and credits", panels, heading, lambda a, b: "Original highlighted results")
+
     def notes(self):
         p = Page("Scope and credits", "Review decisions")
         p.mark("notes", "Scope and credits", 0)
@@ -1541,13 +1609,25 @@ class Book:
         p.para("How much of each report was read?", SERIF, 15.6, after=6)
         p.para("These counts describe reading depth. Check the source line for each result. "
                "Two results from one paper can rely on different material.", SANS, 10.35, after=8)
-        for label, count in Counter(s["access"] for s in self.S.values()).most_common():
-            p.pair(f"{count:,}", label, col=49, size=9.9, after=3.6)
+        levels = Counter(s["access"] for s in self.S.values()).most_common()
+        length = (len(levels) + 1) // 2
+        top = p.h
+        for side, part in enumerate((levels[:length], levels[length:])):
+            col = Panel(WIDTH / 2 - 8)
+            for label, count in part:
+                col.pair(f"{count:,}", label, col=31, size=9.55, after=3.6)
+            p.put(col, x=(WIDTH / 2 + 8) * side, y=top)
         p.rule(pad=9)
         p.para("Withheld reports contribute no observations. Notes in the source register identify "
                "other corrections, ambiguities and overlapping analyses. Consult the source and "
                "any subsequent notice before reuse.", SANS, 10.1, SUB)
+        p.gap(10)
+        p.line("verification", "Evidence review   /   Changes since v" + self.data["verification"]["edition"],
+               BOLD, 10.1, GREEN)
+        p.line("revisited", "The original highlighted comparisons and their remaining uncertainties",
+               BOLD, 10.1, GREEN)
         self.store(p)
+        self.verification()
 
         def heading(page):
             page.mark("withheld", "Withheld reports", 1)

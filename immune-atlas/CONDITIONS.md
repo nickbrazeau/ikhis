@@ -1,8 +1,8 @@
 # IKHIS · Inborn immune disorders and acquired phenocopies
 
-**Research draft · 2026-12-27 · v0.2.0**
+**Research draft · 2026-12-27 · v0.3.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -222,7 +222,7 @@ Failure to restrain inflammation, altered killing by immune cells and antibodies
 - PATHOGEN · [Mucocutaneous candidiasis among participants without detected IL-22 autoantibodies in the clinical comparison](EVIDENCE.md#apeced-exceptions) · APECED-MULTICENTER
 - Population · [IPEX and APECED](SETTINGS.md#tolerance-disorders)
 
-[All indexed observations](DICTIONARY.md#state.apeced) · 1 HOST · 2 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#state.apeced) · 1 HOST · 3 PATHOGEN · 1 context
 
 <a id="iuis-05"></a>
 ## 5 · Phagocyte number and function

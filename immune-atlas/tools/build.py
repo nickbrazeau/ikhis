@@ -666,6 +666,78 @@ def validate_synthesis(data, entries, obs, families):
             require(max(labels.values()) >= 2, f"{k} missing shared study")
 
 
+REVIEW_LABELS = dict(article="Article or author manuscript",
+                     additional="Additional material", abstract="Abstract only")
+ARTICLE_ACCESS = {"Article and tables", "Article results and figures", "Article results",
+                  "Author manuscript"}
+
+
+def evidence_review(data):
+    """Revisit the same estimates and highlighted pairs, even as new evidence is added."""
+    baseline = curated("evidence_baseline")
+    notes = curated("evidence_notes")
+    entries = index(data["entries"])
+    obs = index(data["observations"])
+    sources = index(data["studies"])
+    withheld = {r["source"]: r for r in data["review"]}
+    records = {}
+    for source, ids in baseline["abstracts"].items():
+        for key in ids:
+            require(key not in records and key in obs and obs[key]["source"] == source,
+                    f"{key} missing or reassigned baseline result")
+            row = obs[key]
+            if row["access"] == "Abstract":
+                records[key] = "abstract"
+                continue
+            src = sources[source]
+            require(src.get("reading") or src.get("checks"), f"{key} missing corroborating reference")
+            require(row.get("corroboration") or not re.fullmatch(
+                r"abstract([, ]+results)?[.]?", row["locator"].strip(), re.I),
+                f"{key} needs a location beyond the abstract")
+            if row.get("prior") == key:
+                nonempty(row, ("corroboration",))
+            records[key] = "article" if row["access"] in ARTICLE_ACCESS else "additional"
+
+    require(notes.keys() == baseline["highlights"].keys(), "Incomplete highlighted pair review")
+    pairs = []
+    for key, ids in baseline["highlights"].items():
+        pair = entries[key]["focus"]
+        require(ids == [pair["host"], pair["clinical"]], f"{key} replaced baseline comparison")
+        initial = [k for k in ids if k in records]
+        require(initial and notes[key].strip(), f"{key} missing original limitation or review")
+        pairs.append(dict(id=key, original=initial, remaining=[k for k in initial
+                          if records[k] == "abstract"], note=notes[key]))
+    families = []
+    for family in data["families"]:
+        ids = {k for q in entries.values() if q["family"] == family["id"]
+               for k in q["observations"] if k in records}
+        counts = Counter(records[k] for k in ids)
+        families.append(dict(id=family["id"], total=len(ids),
+                             **{key: counts[key] for key in REVIEW_LABELS}))
+
+    notices = []
+    for source, ids in baseline["corrections"].items():
+        require(source in sources and all(k in obs and obs[k]["source"] == source for k in ids),
+                f"{source} changed observations under correction review")
+        nonempty(sources[source], ("notice_url", "notice"))
+        status = "Scope unresolved" if sources[source].get("pending_correction") else "Scope checked"
+        notices.append(dict(source=source, status=status, records=ids))
+    for key, source in baseline["withheld"].items():
+        require((source in sources) != (source in withheld), f"{key} missing correction disposition")
+        if source in sources:
+            nonempty(sources[source], ("notice_url", "notice"))
+            require(not sources[source].get("pending_correction"), f"{key} unresolved reinstatement")
+        elif key != withheld[source]["id"]:
+            raise ValueError(f"{key} changed withheld record")
+        notices.append(dict(source=source, status="Restored" if source in sources else "Withheld",
+                            records=[k for k, row in obs.items() if row["source"] == source]))
+
+    counts = Counter(records.values())
+    return dict(edition=baseline["edition"], commit=baseline["commit"], records=records,
+                labels=REVIEW_LABELS.copy(), pairs=pairs, families=families, notices=notices,
+                counts={key: counts[key] for key in REVIEW_LABELS})
+
+
 def collection():
     inventory = index(table("pilot-v2/results/inventory.csv"), "obs_id")
     evidence = index(table("pilot-v2/results/evidence.csv"), "obs_id")
@@ -709,8 +781,13 @@ def collection():
                             amendment=row["amendment"], limit=row["amendment_limit"]))
     studies = curated("studies")
     sources = index(studies)
+    baseline = {k for ids in curated("evidence_baseline")["abstracts"].values() for k in ids}
     for o in observations:
-        o.setdefault("access", sources[o["source"]]["access"])
+        access = sources[o["source"]]["access"]
+        # A reviewed source can still contain an estimate found only in its abstract.
+        if o["id"] in baseline and access != "Abstract":
+            require("access" in o, f"{o['id']} requires an explicit observation access label")
+        o.setdefault("access", access)
     fields = curated("context_fields")
     regs = enrich(observations, studies, fields)
     chapters = curated("chapters")
@@ -723,7 +800,7 @@ def collection():
     for chapter in chapters:
         for section in chapter["sections"]:
             reading_notes(section, lookup, sources, by_arm=False)
-    return dict(vocabularies=vocabulary_credit(), synthesis=curated("synthesis"),
+    data = dict(vocabularies=vocabulary_credit(), synthesis=curated("synthesis"),
                 chapters=chapters, clinical=curated("clinical"), context_fields=fields,
                 registrations=regs, review=curated("review"), followup=followup,
                 topics=curated("events"), settings=curated("settings"), disorders=curated("disorders"),
@@ -732,6 +809,8 @@ def collection():
                 families=families(), entries=entries,
                 observations=observations, studies=studies,
                 terms=dictionary(), history=history, pilot=earlier_pilot(), plots=curated("plots"))
+    data["verification"] = evidence_review(data)
+    return data
 
 
 def nonempty(row, fields):
@@ -907,6 +986,7 @@ def validate(data):
         require({"HOST", "PATHOGEN"} <= covered, f"{k} chapter must cite both arms")
         observed_terms = {t for i in panel["observations"] for t in obs[i]["terms"]}
         require(set(info["terms"]) <= observed_terms, f"{k} tissue terms need a cited observation")
+    require(data["verification"] == evidence_review(data), "Stale evidence review")
     return data
 
 
@@ -946,7 +1026,8 @@ def start(data, title):
             "[Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · "
             "[Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · "
             "[Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · "
-            "[Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · "
+            "[Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · "
+            "[Earlier records](INVENTORY.md) · "
             "[Six-question pilot](PILOT.md) · [Offline edition](index.html)", "",
             "Selected human studies. Independent clinical review is pending. "
             "This edition is for research and education.", ""]
@@ -1223,6 +1304,78 @@ def population_table(data, questions, obs, studies):
     return out
 
 
+def verification_md(data, questions, obs, studies):
+    v = data["verification"]
+    records, pairs, labels = v["records"], v["pairs"], v["labels"]
+    counts = v["counts"]
+    out = start(data, "IKHIS · Evidence review")
+    out += [f"The [v{v['edition']} baseline](data/evidence_baseline.json) fixes the original "
+            f"observations, highlighted comparisons and correction notices at commit `{v['commit']}`. "
+            "New results cannot replace an earlier estimate in these counts.", "",
+            f"Of {len(records)} observations previously supported by abstracts alone, "
+            f"{counts['article']} were checked in an article or author manuscript and "
+            f"{counts['additional']} have additional material. "
+            f"Abstracts alone support the other {counts['abstract']}.", "",
+            "Additional material includes individual tables, excerpts, registry results, author theses, "
+            "meeting reports and regulatory or secondary assessments. The linked record identifies what "
+            "each source supports. Some exact estimates or intervals in this group appear only in the "
+            "abstract. A denominator or baseline table alone cannot confirm an effect. "
+            "These categories describe access. Study design, precision, potential bias and clinical "
+            "relevance still require judgment.", "",
+            "[Highlighted pairs](#highlights) · [Corrections](#notices) · " +
+            " · ".join(link("", k, label) for k, label in labels.items()), "",
+            "## Original observations by family", "",
+            "Within each family an observation counts once. An observation can inform several families.", "",
+            "| Family | Baseline | Article or manuscript | Additional material | Abstract only |",
+            "|---|---:|---:|---:|---:|"]
+    families = index(data["families"])
+    for row in v["families"]:
+        key = row["id"]
+        out += ["| " + link("ATLAS.md", key, families[key]["name"]) +
+                f" | {row['total']} | {row['article']} | {row['additional']} | {row['abstract']} |"]
+    out += [f"| **All distinct** | {len(records)} | {counts['article']} | {counts['additional']} "
+            f"| {counts['abstract']} |", "", anchor("highlights"), "## Highlighted comparisons", "",
+            f"The same {len(pairs)} pairs had {sum(len(r['original']) for r in pairs)} "
+            f"abstract-only results. {sum(len(r['remaining']) for r in pairs)} results in "
+            f"{sum(bool(r['remaining']) for r in pairs)} pairs still depend on an abstract. "
+            "A change in source access cannot establish a link between people in different studies.", "",
+            "| Original question | Results that relied on abstracts and their current support | Interpretation |",
+            "|---|---|---|"]
+    for row in pairs:
+        key = row["id"]
+        results = " · ".join(link("EVIDENCE.md", k, obs[k]["arm"]) + " — " + labels[records[k]]
+                             for k in row["original"])
+        out += ["| " + link("ATLAS.md", key, questions[key]["name"]) +
+                f" | {results} | {md(row['note'])} |"]
+    out += ["", anchor("notices"), "## Correction notices", "",
+            "The first group had a warning in the earlier edition. The second group was withheld. "
+            "A report returns to the atlas only when the scope of the correction has been checked. "
+            "The source entry gives the relevant notice and supporting references.", "",
+            "| Report | Current status | Review |", "|---|---|---|"]
+    withheld = {r["source"]: r for r in data["review"]}
+    for row in v["notices"]:
+        key = row["source"]
+        if key in withheld:
+            label = link("SOURCES.md", "withheld", "PMID " + key)
+            note = withheld[key]["reason"]
+        else:
+            label = link("SOURCES.md", key, "PMID " + key)
+            note = studies[key]["notice"]
+        out += [f"| {label} | {row['status']} | {md(note)} |"]
+    for grade, label in labels.items():
+        out += ["", anchor(grade), f"## {label} · {counts[grade]}", "",
+                "| Observation | Arm | Outcome | Source | Material supporting this result |",
+                "|---|---|---|---|---|"]
+        for key in sorted(k for k, status in records.items() if status == grade):
+            row = obs[key]
+            src = studies[row["source"]]
+            out += ["| " + link("EVIDENCE.md", key, key) +
+                    f" | {row['arm']} | {md(row['outcome'])} | " +
+                    link("SOURCES.md", src["id"], (src["author"] + " " + src["year"]).strip()) +
+                    " | " + md(row["access"]) + " |"]
+    return out
+
+
 def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries):
     out = start(data, "IKHIS · Coverage and open questions")
     out += ["## Reading these counts", "",
@@ -1231,7 +1384,9 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
             "its own distinct observations and reports. Shared records can appear in several "
             "families. Counts of reports, registrations and study labels cannot measure the "
             "number of independent populations.", "",
-            "| Family | Questions | Both arms | HOST | PATHOGEN | Context | Reports | Abstract only |",
+            "The last column counts individual results supported only by an abstract. "
+            "See the [evidence review](VERIFICATION.md) for the original set and subsequent checks.", "",
+            "| Family | Questions | Both arms | HOST | PATHOGEN | Context | Reports | Abstract-only observations |",
             "|---|---:|---:|---:|---:|---:|---:|---:|"]
     for f in data["families"]:
         qs = [q for q in questions.values() if q["family"] == f["id"]]
@@ -1241,7 +1396,7 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
         both = sum(q["link"] not in ("HOST only", "Clinical only") for q in qs)
         out += ["| " + link("ATLAS.md", f["id"], f["name"]) + " | " +
                 " | ".join(map(str, (len(qs), both, *(counts[a] for a in ARMS), len(srcs),
-                                     sum(studies[s]["access"] == "Abstract" for s in srcs)))) + " |"]
+                                     sum(obs[i]["access"] == "Abstract" for i in ids)))) + " |"]
     out += ["", anchor("clinical-scope"), "## What was observed clinically?", "",
             "These lists flag questions for which all clinical observations share a limitation. "
             "A mixed collection can still include adverse events or outcomes after diagnosis. "
@@ -1834,6 +1989,8 @@ def markdown(data):
                        link("SOURCES.md", src["id"], f"{src['author']} {src['year']}".strip()) +
                        " · " + md(o["study"]) + " · " + article_address(src, compact=True), "",
                        f"{md(o['access'])} · {md(o['locator'])}", ""]
+            if o.get("corroboration"):
+                ledger += ["**Subsequent check** · " + md(o["corroboration"]), ""]
             ledger += source_notice(src)
             if k in by_record:
                 key = by_record[k]
@@ -1922,6 +2079,7 @@ def markdown(data):
         "EVENTS.md": topics_md(data, questions, obs, terms, obs_entries),
         "SETTINGS.md": settings_md(data, questions, obs, terms, obs_entries),
         "CLINICAL.md": clinical_md(data, questions, obs, terms, obs_entries, term_obs),
+        "VERIFICATION.md": verification_md(data, questions, obs, studies),
         "COVERAGE.md": coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries),
     }
     return {name: "\n".join(lines).rstrip() + "\n" for name, lines in ledgers.items()}
@@ -1962,7 +2120,8 @@ def main():
             json.dump(data, file, indent=2, ensure_ascii=False)
             file.write("\n")
     print("IKHIS", data["edition"]["version"], "·",
-          ", ".join(f"{len(v)} {k}" for k, v in data.items() if k != "edition"))
+          ", ".join(f"{len(v)} {k}" for k, v in data.items() if isinstance(v, list)),
+          "·", len(data["verification"]["records"]), "original observations reviewed")
 
 
 if __name__ == "__main__":

@@ -1,8 +1,8 @@
 # IKHIS · Clinical settings
 
-**Research draft · 2026-12-27 · v0.2.0**
+**Research draft · 2026-12-27 · v0.3.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -277,6 +277,7 @@ Questions · [Counting regulatory cells and testing function](ATLAS.md#regulator
 - IPEX-INTERNATIONAL · [Clinical course following transplantation](EVIDENCE.md#ipex-transplant)
 - APECED-MULTICENTER · [Mucocutaneous candidiasis among participants without detected IL-22 autoantibodies in the clinical comparison](EVIDENCE.md#apeced-exceptions)
 - APECED-AMERICAS · [History of chronic mucocutaneous candidiasis](EVIDENCE.md#apeced-cmc)
+- PMID-20805020 · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-clinical)
 
 <a id="subclasses"></a>
 ### IgG subclass and specific antibody deficiencies
@@ -565,6 +566,7 @@ Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and con
 - MGB-RPDR-CLL-NHL · [Odds of a coded infection and of severe infection](EVIDENCE.md#cll-before-after)
 - VICTORIA-CLL-IGRT · [Infection-related hospital stays over multiple days](EVIDENCE.md#cll-periods)
 - CLL-IVIG-1988 · [Nonbacterial infections during immunoglobulin replacement](EVIDENCE.md#cll-nonbacterial)
+- CLL-IVIG-1988 · [Participants free of any infection during follow-up](EVIDENCE.md#cll-event-free)
 
 <a id="post-measles"></a>
 ### Clinical history after measles
@@ -764,6 +766,8 @@ Questions · [Complement during dialysis](ATLAS.md#complement-circulation) · [A
 - DIALYSIS-DESMYTER · [History of antibody response among patients with infection](EVIDENCE.md#desmyter-cases)
 - HILLEL-YAFFE-DIALYSIS · [New core antibody detection](EVIDENCE.md#hillel-new)
 - HILLEL-YAFFE-DIALYSIS · [New surface antigen among people with prior core antibody](EVIDENCE.md#hillel-antigen)
+- PMID-6235453 · [Stevens 1984 · hepatitis B infections by assigned group](EVIDENCE.md#stevens-review-infection)
+- DIALYSIS-DESMYTER · [Desmyter 1983 · hepatitis B infections by assigned group](EVIDENCE.md#desmyter-review-infection)
 
 <a id="arthritis-neutropenia"></a>
 ### Low neutrophil counts in rheumatoid arthritis
@@ -986,6 +990,7 @@ Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Ce
 - NCT03123627 · [CMV disease in kidney transplant recipients](EVIDENCE.md#cmv-kidney-monitor)
 - NCT03123627 · [Documented CMV replication](EVIDENCE.md#cmv-kidney-replication)
 - Westall lung trial · [CMV infection in the transplanted lung](EVIDENCE.md#lung-strategy)
+- Westall lung trial · [CMV detected in blood during the randomized strategy comparison](EVIDENCE.md#lung-blood-group)
 - Westall lung trial · [Blood detection by cellular test result in recipients stopping prophylaxis at five months](EVIDENCE.md#lung-five-month)
 - Westall lung trial · [Detection in blood and in bronchoalveolar lavage](EVIDENCE.md#lung-paired-sites)
 - Westall lung trial · [Higher-level CMV detection by specimen in dual-positive recipients](EVIDENCE.md#lung-dual-test)
@@ -1335,6 +1340,7 @@ Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subset
 - BLISS-76 · [At least one infection classified as serious](EVIDENCE.md#bliss-serious)
 - BLISS-76 · [At least one grade 3 or 4 infection](EVIDENCE.md#bliss-severe)
 - BASE-BEL · [Serious infections during treatment](EVIDENCE.md#base-infections)
+- BASE-BEL · [Opportunistic and other infections of interest, serious or nonserious](EVIDENCE.md#base-selected)
 
 <a id="bowel-therapy"></a>
 ### Biologic treatment and inflammatory bowel disease
@@ -2269,6 +2275,7 @@ Dictionary · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Me
 
 Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades) · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
+- ALASKA-HEPB · [Positive hepatitis B core antibody at the year 35 assessment](EVIDENCE.md#alaska-35-core)
 - ALASKA-HEPB · [At least one new positive core antibody result in the vaccinated cohort](EVIDENCE.md#alaska-core)
 - ALASKA-HEPB · [Acute symptomatic or chronic hepatitis among core antibody converters](EVIDENCE.md#alaska-disease)
 - MEN-C-ENGLAND-WALES · [Cases meeting the study definition of vaccine failure](EVIDENCE.md#menc-breakthrough)
@@ -2414,6 +2421,9 @@ Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-t
 - NCT00380393 · [Time to first malaria episode at two sites](EVIDENCE.md#kilifi-early-clinical)
 - NCT00380393 · [First episode from initial vaccination](EVIDENCE.md#kilifi-early-all)
 - NCT00380393 · [Post-series titer and clinical malaria in vaccine recipients](EVIDENCE.md#kilifi-early-link)
+- NCT00380393 · [First qualifying clinical malaria episode in the two-site follow-up](EVIDENCE.md#kilifi-middle-first)
+- NCT00380393 · [First clinical malaria episode during longer Kenyan follow-up](EVIDENCE.md#kilifi-middle-site)
+- NCT00380393 · [Earlier and later antibody levels in relation to the same year of observed illness](EVIDENCE.md#kilifi-middle-link)
 - NCT00872963 · [Modeled antibody level and clinical malaria](EVIDENCE.md#kilifi-four-link)
 - NCT00872963 · [Time to first clinical malaria in the extension](EVIDENCE.md#kilifi-four-first)
 - NCT00872963 · [Efficacy against all clinical episodes over four years](EVIDENCE.md#kilifi-four-repeat)

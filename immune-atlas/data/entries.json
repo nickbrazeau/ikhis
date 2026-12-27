@@ -545,7 +545,8 @@
       "adult-fever",
       "adult-thymus",
       "adult-thymus-markers",
-      "adult-overlap"
+      "adult-overlap",
+      "adult-thymus-cells"
     ],
     "terms": [
       "fn.thymic-output",
@@ -753,7 +754,8 @@
       "park-switch",
       "park-survival",
       "wan-fungal",
-      "wan-mortality"
+      "wan-mortality",
+      "wan-engraftment"
     ],
     "terms": [
       "fn.maintain-neutrophil-supply",
@@ -762,7 +764,7 @@
       "da.case-definition-version",
       "pt.antifungal-prophylaxis"
     ],
-    "host": "A graft trial measured recovery of the donor neutrophil population and recorded infections in the same randomized groups.",
+    "host": "The cord graft trial followed neutrophil recovery and illness in the same randomized groups. In a separate growth-factor trial, two groups shared a median recovery time of 11 days. The study reported clinical outcomes by assignment.",
     "clinical": "The cord trial combined specified bacterial infections and invasive fungal disease. A separate antifungal trial counted proven or probable cases in its primary endpoint. A growth-factor trial distinguished early occurrence from later deaths attributed to fungal disease.",
     "reading": "A treatment change before engraftment can occur without a confirmed case. Among patients receiving preventive care, a study can count fewer deaths without detecting fewer incident cases.",
     "boundary": "Keep case certainty, time at risk and treatment strategy visible. The reports do not establish an isolated effect of neutrophil count on fungal disease or a common definition across trials.",
@@ -1120,7 +1122,7 @@
       "is.filaggrin-null-variant-carriage",
       "site.epidermis"
     ],
-    "host": "Treatment changed FLG expression in biopsies. A separate skin challenge compared carriers and noncarriers of filaggrin variants. Investigators distinguished initial integrity by genotype but detected no difference in the rate of recovery.",
+    "host": "Treatment changed FLG expression in biopsies. A separate study found differences in the initial response to skin disturbance at some assessments. The three groups had different starting levels of water loss, but the investigators detected no difference in the rate of recovery.",
     "clinical": "One genetic study compared people with eczema who differed in their history of eczema herpeticum. Another counted repeated skin infections that led to antibiotic treatment.",
     "reading": "Inherited variation, expression during a flare, initial disruption and subsequent recovery are distinct measurements. A genotype can be associated with one of these while a difference in another remains unresolved.",
     "boundary": "Clinical histories were assessed retrospectively and eczema severity differed. The reported odds ratios describe different outcomes. They cannot be combined into a single probability.",
@@ -1138,6 +1140,8 @@
     "link": "Separate studies",
     "observations": [
       "barrier-active",
+      "barrier-start",
+      "barrier-itch",
       "barrier-granada",
       "bali-china",
       "ad-bioday",
@@ -1150,7 +1154,7 @@
       "design.hazard-ratio",
       "site.skin"
     ],
-    "host": "A small randomized trial reported a difference in water loss on unaffected skin between two active therapies. In a separate clinical series several groups improved from their own baselines.",
+    "host": "In the randomized comparison, 16 people per group completed testing on unaffected skin. The abstract reports a difference in water loss. The supplement gives starting levels and shows little correlation with itch relief within one group. The separate clinical series describes changes from baseline.",
     "clinical": "The Dutch registry counted recurrent events during treatment episodes. An electronic-record study compared patients starting treatment in matched pairs. They used different definitions of infection.",
     "reading": "The barrier result concerns a measurement at a skin site. The registry follows a person across treatment episodes. The studies do not estimate the same effect.",
     "boundary": "Within-group changes do not compare treatments. Registry and record-based comparisons can reflect differences in why a therapy was selected and how events were recorded.",
@@ -2199,7 +2203,7 @@
       "pt.anti-tnf-therapy",
       "ev.ntm-infection-or-disease"
     ],
-    "host": "One randomized study detected fewer lining macrophages after treatment. Early biopsies gave little evidence of increased cell death. Another study found different changes in blood RNA, protein and local staining.",
+    "host": "The early trial reports a drop in lining macrophages in the treated group. The meeting abstract gives a median change of −49 cells/mm² vs +10 on placebo. Neither summary supplies a direct test of that difference. A later visit followed treatment of both groups.",
     "clinical": "A separate series described two kinds of mycobacterial disease at screening and on therapy. No joint-cell measurement was linked to these events.",
     "reading": "The tissue data narrow the explanation of a falling count. They leave cell movement, residence and sampling unresolved. An infection history in another population cannot distinguish these explanations.",
     "boundary": "Small tissue subsets, brief observation and different drugs matter. Changes in blood lymphocytes cannot account for a local macrophage count, and a local response is not a measure of systemic defense.",
@@ -4884,6 +4888,7 @@
     "link": "Shared trial",
     "observations": [
       "lung-strategy",
+      "lung-blood-group",
       "lung-five-month",
       "lung-assay-agreement",
       "lung-paired-sites",
@@ -4901,7 +4906,7 @@
       "ev.cmv-blood"
     ],
     "host": "In a 32-person substudy, two blood assays agreed in 23 people and differed in nine. The samples did not always come from the same visit.",
-    "clinical": "Among 14 with two positive immune tests, one had higher-level detection in blood and eight in lung lavage. The parent trial compared care strategies. A separate cohort accepted a blood antigen criterion in its disease definition.",
+    "clinical": "Among 14 people with two positive immune tests, one met the higher threshold in blood and eight in lung lavage. In the parent trial the strategy comparison differed by sample type. A separate cohort accepted a blood antigen criterion in its disease definition.",
     "reading": "The 118-person trial studied what happened when the test informed care. Restricting analysis to people who stopped treatment at one time changes the comparison.",
     "boundary": "The substudy is part of the trial. Neither a positive cellular test nor detection in a respiratory sample gives a diagnosis of invasive organ disease. Event order in the separate cohort is uncertain.",
     "related": [
@@ -5020,7 +5025,8 @@
       "P05-P9",
       "P05-P7",
       "P05-P6",
-      "cll-nonbacterial"
+      "cll-nonbacterial",
+      "cll-event-free"
     ],
     "terms": [
       "fn.produce-and-deploy-antibodies",
@@ -5053,7 +5059,8 @@
       "cll-periods",
       "P05-P7",
       "P05-P6",
-      "cll-nonbacterial"
+      "cll-nonbacterial",
+      "cll-event-free"
     ],
     "terms": [
       "fn.supplement",
@@ -5062,7 +5069,7 @@
       "design.regression-mean"
     ],
     "host": "Of 259 recipients in one health system, 96 had IgG measured on both sides of treatment initiation. Median IgG rose. The paired clinical comparison included 196 people.",
-    "clinical": "The US study recorded fewer infections after therapy began. An Australian cohort counted more multi-day infection admissions during treatment than during breaks. The randomized trial had a different comparator again.",
+    "clinical": "The US study recorded fewer infections after therapy began. An Australian cohort counted more multi-day infection admissions during treatment than during breaks. The randomized trial counted fewer bacterial episodes, with 13/41 versus 11/40 remaining free of any infection.",
     "reading": "Illness may prompt starting or continuing therapy. A person who stops may already be doing well. These two observational comparisons select different periods in the course of the disease.",
     "boundary": "The estimates use different eligibility rules, outcomes and effect measures. They cannot establish opposite biological effects, or show that a change in IgG caused a change in infection frequency.",
     "related": [
@@ -5397,7 +5404,8 @@
       "bliss52-infection",
       "base-infections",
       "bilag-infection",
-      "bilag-adjusted"
+      "bilag-adjusted",
+      "base-selected"
     ],
     "terms": [
       "fn.produce-and-deploy-antibodies",
@@ -6148,7 +6156,7 @@
     "id": "myeloma-replacement",
     "family": "F09",
     "name": "Replacement in myeloma",
-    "question": "What did a pretrial vaccine test add to a replacement trial in acquired antibody deficiency?",
+    "question": "What did a pretreatment vaccine test add to a replacement trial in acquired antibody deficiency?",
     "link": "Shared trial",
     "observations": [
       "myeloma-challenge",
@@ -6163,7 +6171,7 @@
       "fn.supplement",
       "pt.diagnostic-vaccine-challenge"
     ],
-    "host": "A subset underwent specific IgG testing before the replacement trial. A second report measured responses to three vaccine antigens in a group selected for clinical stability.",
+    "host": "A subset underwent specific IgG testing before receiving replacement or placebo. A second report measured responses to three vaccine antigens in a group selected for clinical stability.",
     "clinical": "The trial recorded fewer serious infection episodes with immunoglobulin. A prospective cohort found substantially different rates during active and plateau phases of myeloma.",
     "reading": "The randomized comparison addresses supplied antibody. The pretrial test addresses endogenous production and generates a separate question about variation in benefit.",
     "boundary": "The trial supplies no interaction estimate establishing who benefits. In the cohort, infection monitoring stopped at immunization, so its vaccine test cannot predict later events in those records. The two populations may overlap.",
@@ -6219,7 +6227,8 @@
       "ra-new",
       "ra-air",
       "rheum-challenge",
-      "rheum-igg"
+      "rheum-igg",
+      "ra-breadth"
     ],
     "terms": [
       "drug.rituximab",
@@ -6229,7 +6238,7 @@
       "fn.recall-antigen",
       "fn.produce-and-deploy-antibodies"
     ],
-    "host": "In a controlled study, the difference between treatment groups was small for a tetanus recall criterion and larger for a new protein. In a separate rheumatology cohort, 29 people had antibody testing and eight returned for retesting after vaccination.",
+    "host": "In the controlled study, the groups were similar on the tetanus recall criterion. For pneumococcal antibodies, 57.1% versus 82.1% met the one-type criterion and 19.0% versus 60.7% met the six-type criterion. The new protein test also showed a difference. In a separate rheumatology cohort, 29 people had antibody testing and eight returned after vaccination.",
     "clinical": "A French registry and a separate treatment cohort related serious infections to total IgG, including concentrations measured before rituximab.",
     "reading": "New responses draw on available B cells. Existing antibody, recall and total IgG reflect additional compartments and prior exposure. The cohort measurements address distinct questions.",
     "boundary": "The vaccine response criteria differ. Only a small selected subset of the mixed cohort had vaccine tests, and neither cohort tested the controlled study’s response markers against individual outcomes.",
@@ -6336,7 +6345,7 @@
       "pt.immunoglobulin-replacement",
       "mol.igg"
     ],
-    "host": "An initially adequate response did not guarantee persistence at one year. In a different pediatric series, some children who improved clinically did not meet the serologic criterion.",
+    "host": "Seven of 19 children who met an age-specific response criterion at day 45 fell below it by one year. The eighth child below it at one year was already below it at day 45. In a separate series, clinical improvement and the serologic criterion did not always coincide.",
     "clinical": "The pediatric comparison lacked an untreated group. A randomized crossover study in a broader population found no clear difference in overall or severe infections between the two treatment periods.",
     "reading": "The pediatric series documents disagreement within patients. The crossover study addresses clinical strategies and a different range of antibody disorders. The two results address distinct clinical questions.",
     "boundary": "Antibody panels, age, prior conjugate vaccination and clinical definitions differ. A level maintained during replacement cannot be interpreted as an endogenous vaccine response.",
@@ -6697,7 +6706,7 @@
       "read.hai-double"
     ],
     "host": "The Canadian trial compared active schedules and counted titer rises. A separate cohort described antibody responses by baseline antibody and CD4 count. The military clinic trial reported CD4 results but gave no titer result in its abstract.",
-    "clinical": "Canada reported six confirmed cases across schedules. In the cohort, illness was less frequent among vaccine recipients, with confirmation unclear. In the clinic trial, respiratory complaints occurred in both groups while the ten confirmed cases were in the saline arm.",
+    "clinical": "Canada reported six confirmed cases across active schedules. In the cohort, illness was less frequent among vaccine recipients. A review describes confirmation by serology or viral isolation. In the clinic trial, the ten confirmed symptomatic cases were in the saline group. Only 20 of 39 participants reporting symptoms presented for culture.",
     "reading": "The Canadian study compares schedules. The observational study compares choices. Random assignment to saline in the clinic trial gives a concurrent unvaccinated comparator.",
     "boundary": "No comparison here identifies an individual titer that predicts protection. Sampling after illness and differences in prior immunity and HIV care complicate comparisons between studies.",
     "related": [
@@ -6892,6 +6901,7 @@
     "observations": [
       "alaska-35",
       "alaska-35-boost",
+      "alaska-35-core",
       "alaska-41",
       "alaska-41-boost",
       "alaska-core",
@@ -6906,7 +6916,7 @@
       "event.hbv"
     ],
     "host": "A substantial fraction no longer met the serum criterion many years after vaccination. Most of the selected participants tested after a booster reached it again.",
-    "clinical": "Core antibody conversion was observed in some participants. Review of those cases distinguished laboratory evidence of infection from symptomatic and chronic hepatitis.",
+    "clinical": "Eight of 320 attendees had detectable core antibody at year 35. The longer report found 16 people ever positive among 1,351 original responders. The counts overlap. The authors reviewed clinical outcomes separately.",
     "reading": "The clinical series supplies context for waning antibody. The estimate including recall uses a model based in part on the small group tested after boosting.",
     "boundary": "The year 35 paper selected attendees by earlier visit history. The later report reused this cohort with a different denominator. Loss to follow-up, changing exposure and prior boosting constrain interpretation.",
     "related": [
@@ -7053,6 +7063,10 @@
       "kilifi-early-clinical",
       "kilifi-early-all",
       "kilifi-early-link",
+      "kilifi-middle-bind",
+      "kilifi-middle-first",
+      "kilifi-middle-site",
+      "kilifi-middle-link",
       "kilifi-four-bind",
       "kilifi-four-link"
     ],
@@ -7063,10 +7077,10 @@
       "read.anti-csp",
       "design.first-event"
     ],
-    "host": "The malaria vaccine produced a much larger antibody response than the control at the two trial sites. Binding fell over time. In the Kenyan extension the groups still differed at 38 months.",
-    "clinical": "Children assigned to the malaria vaccine had fewer first episodes early on. Among recipients, the early titer comparison was imprecise. A later analysis modeled changing titers and described a nonlinear association.",
-    "reading": "One analysis compares randomized vaccines. Another compares people who responded differently to the same vaccine. The third estimates antibody levels between blood draws. They answer distinct questions.",
-    "boundary": "Surveillance started before the early titer measurement. Interpolation adds assumptions to the longer analysis. Neither result establishes a threshold of protection or an antibody-mediated effect.",
+    "host": "The assigned vaccine groups differed early in binding antibody. The two-site trial still had 781 antibody measurements at one year. Later measurements were available only from the Kenyan site.",
+    "clinical": "First episodes were less frequent in the vaccine group at both sites combined. In the same trial, the association with measured antibody was imprecise at the early draw and stronger at a later draw. The Kenyan extension also analyzed modeled levels between visits.",
+    "reading": "Assignment to a vaccine, measured differences among recipients and estimated levels between draws answer three different questions. The repeated reports follow overlapping groups of children.",
+    "boundary": "Surveillance began before both antibody draws. The later draw had fewer children and a variable date. The analyses cannot establish a protective cutoff or show that antibody mediated the clinical effect.",
     "related": [
       "kilifi-years",
       "malaria-memory-trial",
@@ -7528,7 +7542,11 @@
       "hillel-new",
       "hillel-antigen",
       "hillel-response",
-      "hillel-core"
+      "hillel-core",
+      "stevens-review-response",
+      "stevens-review-infection",
+      "desmyter-review-response",
+      "desmyter-review-infection"
     ],
     "terms": [
       "fn.persist",
@@ -7540,7 +7558,7 @@
     ],
     "host": "In one trial, allowing for antibody transferred by transfusion changed the responder fraction from 63% to 50%. In a later cohort, 209 of 239 who fell below the study threshold crossed it again after documented vaccination.",
     "clinical": "The US trial described four cases after apparent response. A separate trial reported no evidence of vaccine-derived antibody among cases. In Israel, eight of 386 initially core-negative adults developed core antibody. The subgroup already positive for core antibody had no new surface antigen detected.",
-    "reading": "First ask where the antibody came from. Then compare two cutoffs on the same samples and a single cutoff in two analysis sets. At month 36 one vaccine group changes from 72.9% to 80.4% when eligibility narrows.",
+    "reading": "The review shows why the antibody endpoint can change with the response definition and the denominator. It reuses the two trials. Its assigned-group counts cannot identify the later risk for the individuals who responded.",
     "boundary": "Only case descriptions connect earlier antibody responses to subsequent events in the US report. Different background incidence, tests and vaccine histories preclude a single protective threshold.",
     "related": [
       "adjuvant-response",
@@ -8353,7 +8371,8 @@
       "apeced-activity",
       "apeced-exceptions",
       "apeced-cmc",
-      "thymus-epithelium"
+      "thymus-epithelium",
+      "aire-clinical"
     ],
     "terms": [
       "fn.self-tolerance",
@@ -8363,7 +8382,7 @@
       "event.cmc"
     ],
     "host": "Circulating regulatory cell populations differed in APECED. Serum testing separately showed biological activity of some antibodies against the person’s own cytokines.",
-    "clinical": "Mucocutaneous disease was common in a clinical cohort. The functional study also recorded affected individuals without a particular autoantibody finding.",
+    "clinical": "All 12 adults in the regulatory-cell study had a history of chronic mucocutaneous candidiasis. The separate functional study recorded affected people without a particular autoantibody finding.",
     "reading": "The observations link altered self-recognition with a clinical history while documenting exceptions. A serum marker alone does not capture the complete phenotype.",
     "boundary": "Age at sampling, referral and the timing of prior disease obscure direction. The clinical subgroup and functional assay denominators differ. Genetic and treatment-associated findings should be kept distinct.",
     "related": [
@@ -8884,7 +8903,8 @@
       "wound-cover",
       "wound-age-mouth",
       "wound-age-skin",
-      "human-wound-map"
+      "human-wound-map",
+      "wound-transcript"
     ],
     "terms": [
       "read.repair",
@@ -8892,7 +8912,7 @@
       "site.mouth",
       "fn.close"
     ],
-    "host": "In paired human wounds, oral epithelium covered the surface before deeper tissue had healed. Gene expression also changed on different schedules in mouth and skin. Separate studies examined age, caregiving stress and early cellular changes.",
+    "host": "In paired human wounds, oral epithelium covered the surface before deeper tissue had healed. Gene expression also changed on different schedules in mouth and skin. In another study, caregivers had a smaller blood transcript response before wounding and slower healing afterward.",
     "clinical": "Children with leukocyte adhesion deficiency had reports of poorly healing ulcers with skin infection. This records a clinical presentation without standardized time to closure.",
     "reading": "The time of surface closure, loss of a detectable expression difference and restoration of deeper tissue are different milestones. An age contrast within one site helps interpret the limits of a comparison across sites.",
     "boundary": "The studies differ in tissue, age, wound type and selection. They cannot determine whether a molecular change or a cell count caused the observed difference in healing time.",

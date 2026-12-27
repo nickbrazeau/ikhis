@@ -1,12 +1,12 @@
 # IKHIS · From measurement to follow-up
 
-**Research draft · 2026-12-27 · v0.2.0**
+**Research draft · 2026-12-27 · v0.3.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Of 106 comparisons, 43 use an earlier measurement, 7 focus on people who later became cases and 5 update measurements during follow-up. An updated measurement can fall on the day of the event. Another 26 report group results only. The rest involve illness before or during testing, or unclear timing. One study can contribute several comparisons.
+Of 109 comparisons, 43 use an earlier measurement, 7 focus on people who later became cases and 5 update measurements during follow-up. An updated measurement can fall on the day of the event. Another 28 report group results only. The rest involve illness before or during testing, or unclear timing. One study can contribute several comparisons.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -40,17 +40,17 @@ Participants were selected because of a clinical episode. The comparison concern
 
 [Lysis before and during CMV in kidney recipients](#kidney-peaks) · [A hearing test on the second sampling day](#luanda-ear)
 
-## Uncertain order · 21
+## Uncertain order · 22
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Blood counts during the infection follow-up period](#graft-early) · [Illness among exposed household contacts](#household) · [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order) · [Citrulline around the onset of fever](#gut-fever) · [Antibody at day 14 and test reports during follow-up](#aiid-titer) · [Order of the cellular signal and blood DNA detection](#essen-detection) · [Which antibody was absent among cases?](#desmyter-cases)
+[Blood counts during the infection follow-up period](#graft-early) · [Illness among exposed household contacts](#household) · [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order) · [Citrulline around the onset of fever](#gut-fever) · [Antibody at day 14 and test reports during follow-up](#aiid-titer) · [Order of the cellular signal and blood DNA detection](#essen-detection) · [Which antibody was absent among cases?](#desmyter-cases) · [Two antibody draws during the same surveillance year](#kilifi-middle)
 
-## Group results only · 26
+## Group results only · 28
 
 The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event.
 
-[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection) · [Immune recovery and recurrent malaria during pediatric HIV care](#promote-groups) · [Vaccine response and six confirmed cases](#bcg-testing) · [A six-month count inside the illness window](#postsurgical-thymus) · [A precise serum difference and few subtype cases](#older-h1) · [Serological response and clinical outcomes in dialysis](#dialysis-desmyter) · [Survival and ability to report recovery](#sepsis-rehab) · [Monocyte recovery and secondary infections](#gm-illness) · [Earlier infections and later periodontal assessments](#scn-oral) · [Surface antigen testing after low baseline antibody](#hillel-retest) · [End-of-treatment serum and events across the trial](#matic-window) · [Remission at one year and infections during the year](#opera-window)
+[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection) · [Immune recovery and recurrent malaria during pediatric HIV care](#promote-groups) · [Vaccine response and six confirmed cases](#bcg-testing) · [A six-month count inside the illness window](#postsurgical-thymus) · [A precise serum difference and few subtype cases](#older-h1) · [Serological response and clinical outcomes in dialysis](#dialysis-desmyter) · [Survival and ability to report recovery](#sepsis-rehab) · [Monocyte recovery and secondary infections](#gm-illness) · [Earlier infections and later periodontal assessments](#scn-oral) · [Surface antigen testing after low baseline antibody](#hillel-retest) · [End-of-treatment serum and events across the trial](#matic-window) · [Remission at one year and infections during the year](#opera-window) · [Booster follow-up and core antibody at year 35](#alaska-visit) · [Neutrophil recovery and illness after transplantation](#wan-groups)
 
 <a id="themba"></a>
 ### CD4 count at viral suppression
@@ -621,7 +621,7 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
 **Finding** — Higher early circulating signals and lower day-three production were observed in the group with infection.
 
-**Limits** — The abstract does not place each diagnosis relative to day three or give the number sampled at each visit. Infection could have influenced some measurements.
+**Limits** — Four studies compared 83 people with infection and 342 without on day one. Two studies compared 16 and 89 on day three. Only one contributed to both days. These groups cannot establish individual trajectories. The timing of infection relative to sampling is unclear.
 
 - HOST · [Plasma cytokines alongside induced cytokine production](EVIDENCE.md#periop-paired)
 - PATHOGEN · [Postoperative infection in relation to circulating and induced signals](EVIDENCE.md#periop-illness) · Association reported here
@@ -665,11 +665,11 @@ Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 
 **Uncertain order** · Campos lung cohort
 
-**Who and when** — 38 recipients had scheduled tests during the year after lung transplantation. The report describes the day-90 test in relation to a total of 11 people meeting its disease definition.
+**Who and when** — 38 of 45 recipients entered the study. Curves in seropositive recipients group people by the day-90 result and start the time axis at transplantation.
 
-**Finding** — The authors reported an association at day 90. Their definition also allowed a blood antigen result alone.
+**Finding** — The reactive group had higher unadjusted disease-free survival. The endpoint included a blood antigen criterion. The association was less clear for detection of viral DNA alone.
 
-**Limits** — The abstract omits the direction, the number still event free at testing and the timing of individual events. This cannot support a conclusion about subsequent clinical disease.
+**Limits** — The number still event free when the test was taken is unclear. The day-90 blood detection P value differs between the abstract and Figure 3. These curves cannot establish the test’s prospective performance.
 
 - HOST · [Proportion with a reactive cellular response](EVIDENCE.md#lung-assay-visits)
 - PATHOGEN · [Reported CMV disease under a biopsy or blood antigen criterion](EVIDENCE.md#lung-mixed-cmv) · Association reported here
@@ -921,7 +921,7 @@ Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara
 
 **Uncertain order** · CARRIER-CGD
 
-**Who and when** — Of 162 assessed retrospectively, 93 had clinical data. The analysis grouped people by illness history.
+**Who and when** — Tests were available for 162 relatives from 117 families. The clinical analysis used the 93 with recorded histories. A severe infection and an autoimmune manifestation could occur in the same person.
 
 **Finding** — The median fraction of responding cells differed between groups, but their observed ranges overlapped.
 
@@ -969,13 +969,13 @@ Questions · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
 
 **Uncertain order** · DARA-CMV-EBV
 
-**Who and when** — Among 53 receiving daratumumab, infections occurred at a median of 27 days. Cell counts were compared at one and two months.
+**Who and when** — Among 53 receiving daratumumab, viral events occurred at a median of 27 days. The cell subset analysis covered 32, including nine with an event. The comparison used counts at one and two months.
 
 **Finding** — Patients with a recorded viral event had lower counts in several populations at month one.
 
 **Limits** — An event or its management could have changed the count. The comparison of treated and untreated regimens has additional differences in disease history.
 
-- HOST · [Counts of natural killer cells, T cells and CD8 T cells](EVIDENCE.md#dara-month) · Association reported here
+- HOST · [Blood counts of natural killer, T, CD8 T and B cells](EVIDENCE.md#dara-month) · Association reported here
 - PATHOGEN · [CMV and EBV infection as reported in the study](EVIDENCE.md#dara-virus)
 
 Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
@@ -1017,9 +1017,9 @@ Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-ord
 
 **During illness** · KIDNEY-NK-CMV
 
-**Who and when** — The prospective series describes activity before and during CMV in 15 people who became cases.
+**Who and when** — The series followed 15 recipients before and during CMV and used 15 control samples from four recipients without infection.
 
-**Finding** — Nine cases had a peak during infection above the reference range of the controls.
+**Finding** — In nine cases, lysis exceeded the control range a median of three weeks after the first blood antigen signal.
 
 **Limits** — The peak comes from a laboratory test during illness. Earlier measurements provide context but did not define the case group. Neither the frequency of infection among all recipients nor time to clinical recovery was measured here.
 
@@ -1117,7 +1117,7 @@ Questions · [Two measures of recall in leukemia](ATLAS.md#rzv-cll)
 
 **Finding** — The study reported group antibody concentrations and one COVID-19 death.
 
-**Limits** — The event followed the scheduled visit. The article does not relate the individual result to the event. The second correction remains unresolved. The NIHR report confirms the single death.
+**Limits** — The event followed the scheduled visit. The main report and the NIHR report describe the death without linking it to an individual assay result. The August notice addresses the appendix and gives no itemized changes.
 
 - HOST · [Antibody binding to the spike receptor-binding domain](EVIDENCE.md#improve-binding)
 - PATHOGEN · [Reported COVID-19 death](EVIDENCE.md#improve-clinical)
@@ -1747,3 +1747,51 @@ Questions · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
 - PATHOGEN · [Serious infections reported during treatment for early rheumatoid arthritis](EVIDENCE.md#opera-serious)
 
 Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+<a id="kilifi-middle"></a>
+### Two antibody draws during the same surveillance year
+
+**Uncertain order** · NCT00380393
+
+**Who and when** — Surveillance started two weeks after the series. Figure 4 groups children by antibody at one month or a later visit. Both curves begin at the start of follow-up.
+
+**Finding** — The later grouping shows a clearer difference in observed illness. The numbers at risk differ and the article does not directly compare the two associations.
+
+**Limits** — These are earlier draws in the series summarized by Figure 3. The 12- and 15-month group means are not predictors for earlier events. No new event clock is shown after the later draw.
+
+- HOST · [Antibody measurements through one year and the extension](EVIDENCE.md#kilifi-middle-bind)
+- PATHOGEN · [Earlier and later antibody levels in relation to the same year of observed illness](EVIDENCE.md#kilifi-middle-link) · Association reported here
+
+Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer)
+
+<a id="alaska-visit"></a>
+### Booster follow-up and core antibody at year 35
+
+**Group results only** · ALASKA-HEPB
+
+**Who and when** — The year 35 visit provided core antibody status. A subset with low surface antibody later received a booster and returned for another measurement.
+
+**Finding** — The study reports eight core-antibody positives among 320 attendees and a booster response for 28 of 38 tested members of group 1.
+
+**Limits** — The second blood draw followed the assessment of core antibody. The counts cannot link an individual booster response to a later illness.
+
+- HOST · [Return to the surface antibody criterion following a booster](EVIDENCE.md#alaska-35-boost)
+- PATHOGEN · [Positive hepatitis B core antibody at the year 35 assessment](EVIDENCE.md#alaska-35-core)
+
+Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
+
+<a id="wan-groups"></a>
+### Neutrophil recovery and illness after transplantation
+
+**Group results only** · PMID-26392095
+
+**Who and when** — The three groups had 68, 69 and 69 participants. Recovery time and disease were both recorded in the first 100 days. The registry supplies group results for the same period.
+
+**Finding** — The two groups with median recovery at 11 days differed numerically in the proportion with disease. The trial did not detect a three-group difference in disease incidence.
+
+**Limits** — Neither the order of events in a person nor an association between their own recovery time and illness can be read from these summaries. The mortality endpoint covers longer follow-up.
+
+- HOST · [Time to neutrophil recovery to 0.5 × 10⁹/L](EVIDENCE.md#wan-engraftment)
+- PATHOGEN · [Cumulative incidence of proven or probable disease](EVIDENCE.md#wan-fungal)
+
+Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)

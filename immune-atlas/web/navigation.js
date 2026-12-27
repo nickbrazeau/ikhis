@@ -57,14 +57,15 @@ function csvValue(value) {
 function csvRows(rows) {
   const fields = ["id","arm","study","source","design","role","setting","population","compartment",
     ...Object.keys(data.context_fields),"contrast","outcome","denominator","window","estimate","uncertainty",
-    "qualification","locator","terms","questions","families","access","url","prior","title","author","year",
+    "qualification","locator","corroboration","recheck","terms","questions","families","access","url","prior","title","author","year",
     "journal","doi","pmc","reading","notice","notice_url","pending_correction","checks","catalog_note","population_groups","population_basis",
     "study_setting","age_headings","registrations","includes","profile","profile_name","profile_group","clinical_topics","topic_roles","edition","date"];
   const body = rows.map(o=>{
     const s = S.get(o.source);
     const qs = relatedTo(o);
     const p = profileByObs.get(o.id);
-    const row = {...s,...o,...o.context,profile:p?.id,profile_name:p?.name,profile_group:p?.group,
+    const row = {...s,...o,...o.context,recheck:data.verification.labels[data.verification.records[o.id]],
+      profile:p?.id,profile_name:p?.name,profile_group:p?.group,
       clinical_topics:(topicReasons.get(o.id)||[]).map(r=>r.t.id).join(" "),
       topic_roles:(topicReasons.get(o.id)||[]).map(r=>r.t.id+"="+r.use).join("|"),
       terms:o.terms.join(" "),questions:qs.map(q=>q.id).join(" "),

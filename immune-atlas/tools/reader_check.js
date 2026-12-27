@@ -124,11 +124,15 @@ function checkPages() {
   { // features
     for(const p of ["functions","clinical","coverage","host","pathogen","context","sources","registries","vocabulary","dictionary","inventory","questions","search"])jump(p);
     jump("coverage");
+    const reviewed=all("a[href*='?recheck=']").map(link=>[link.getAttribute("href").slice(1),link.textContent]);
+    check(all(".review-panel").length===3 && reviewed.length>0,"evidence review");
+    check(all(".review-panel a[href^='#q/']").length===data.verification.pairs.length,"original pairs");
+    check(all(".review-panel a[href^='#o/']").length===data.verification.pairs.flatMap(r=>r.original).length,"original results");
     const populationLinks = all(".population tbody a").map(link=>[link.getAttribute("href").slice(1),link.textContent]);
     check(all(".population tbody tr").length===families.length+1,"population rows");
-    for(const [href,expected] of populationLinks){
+    for(const [href,expected] of [...populationLinks,...reviewed]){
       jump(href,false);
-      check($("#result-list [role=status]").innerText.split(" ")[0]===expected,"wrong family filter "+href);
+      check($("#result-list [role=status]").innerText.split(" ")[0]===expected,"wrong coverage filter "+href);
     }
     const searches=[
       "pathogen?q=CVID","pathogen?q=shingles","pathogen?event=og.clostridioides-difficile","pathogen?event=og.cytomegalovirus",
@@ -238,6 +242,7 @@ function checkPages() {
     const extract=csvRows(observations);
     check(extract.split("\r\n").length===observations.length+1 && !extract.includes("[object Object]"),"CSV");
     check(extract.includes("NCT04038047") && extract.includes("CVID") && extract.includes("study_setting"),"CSV incomplete");
+    check(extract.includes("corroboration") && extract.includes("recheck") && extract.includes("DailyMed"),"review CSV");
     check(extract.includes("topic_roles") && extract.includes("tb=Part of a broader result"),"topic CSV");
     check(csvValue("=A1").charCodeAt(1)===39, "formula escaping");
     jump("family/F12");
@@ -289,6 +294,8 @@ async function checkExports() {
       row.topic_roles===outcomes.map(r=>r.topic+"="+r.role).join("|"),"topic and role "+i);
     expect(row.questions===relatedTo(o).map(q=>q.id).join(" "),'question '+i);
     expect(row.locator===o.locator && row.access===o.access,"access "+i);
+    expect(row.corroboration===(o.corroboration||""),"supplementary evidence "+i);
+    expect(row.recheck===(records.verification.labels[records.verification.records[o.id]]||""),"review "+i);
     expect(row.terms===o.terms.join(" "),"terms "+i);
     const src = S.get(o.source);
     expect(row.reading===(src.reading||"") && row.pending_correction===(src.pending_correction?"true":""), "correction "+i);
@@ -300,7 +307,7 @@ async function checkExports() {
  const subset=filtered.trim().split(/\r?\n/).slice(1).map(fromLine);
  const target=rows.filter(o=>o.arm==='PATHOGEN' && o.frame==="Course in diagnosed cases");
  expect(JSON.stringify(subset)===JSON.stringify(target) && subset.length>40, "incomplete filtered export");
- expect(headers.length===56,"export fields");
+ expect(headers.length===58,"export fields");
  route("#functions");
  return rows.length+" observations, "+headers.length+" fields, "+subset.length+" filtered rows";
 }

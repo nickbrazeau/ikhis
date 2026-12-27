@@ -2,13 +2,15 @@
 
 **An atlas and dictionary of human immune functions.** Start with a measured response or a clinical infection. Follow the evidence in either direction and see how much of the explanation holds up.
 
-## Human immune atlas · 0.2.0 · 27 December 2026
+## Human immune atlas · 0.3.0 · 27 December 2026
 
 **[Read the atlas](immune-atlas/ATLAS.md)** · **[Download the print edition](output/pdf/IKHIS-human-immune-atlas.pdf)** · [Offline reader](immune-atlas/index.html) · [Dictionary](immune-atlas/DICTIONARY.md) · [Scope and rebuild](immune-atlas/README.md)
 
 The [12 function families](research/BLUEPRINT.md#the-first-function-map) cover **286 questions**. Each puts a measured human response beside a clinical observation. The [worked comparisons](immune-atlas/SYNTHESIS.md) examine one question per family. The [follow-up guide](immune-atlas/FOLLOWUP.md) shows when a study actually linked a measurement and an outcome in the same people.
 
-The [coverage report](immune-atlas/COVERAGE.md) accounts for 1,779 distinct observations, 854 source records and 1,135 dictionary terms. A report can contribute to several questions. The same participants can appear in multiple reports.
+The [coverage report](immune-atlas/COVERAGE.md) accounts for 1,798 distinct observations, 856 source records and 1,136 dictionary terms. A report can contribute to several questions. The same participants can appear in multiple reports.
+
+The [evidence review](immune-atlas/VERIFICATION.md) follows the 245 observations that relied on abstracts in the preceding edition. We checked 46 in articles or author manuscripts. Additional material supports 39 more, sometimes only part of a result. The remaining 160 still rely on abstracts. The review tracks the same 14 highlighted pairs and explains which uncertainties persist.
 
 Download [index.html](immune-atlas/index.html) and open it locally to search, compare observations, inspect the source behind a number or export a selected set. The file includes its data and works without a server. The PDF has a linked contents page. Use its bookmarks to move between family chapters, clinical readings, evidence and sources.
 

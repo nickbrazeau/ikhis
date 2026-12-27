@@ -173,12 +173,15 @@ function observation(o, standalone=false) {
     ["Comparison",o.contrast],["Denominator",o.denominator],["Time window",o.window],
     ["Uncertainty",o.uncertainty],["Limits",o.qualification],["Location",o.locator]
   ];
+  if(o.corroboration) fields.push(["Subsequent check",o.corroboration]);
+  const grade=data.verification.records[o.id];
   return `<div class="observation ${o.arm}">
     <div class="finding"><b>${esc(o.estimate)}</b>${standalone ? plot(o) : ""}</div>
     <dl>${join(fields, ([label,value])=>`<dt>${label}</dt><dd>${esc(value)}</dd>`)}</dl>
     ${studyInfo(o)}
     ${sourceNote(src,o.access)}
     <div class="identifiers"><a href="#o/${o.id}">Record · ${o.id}</a>
+    ${grade ? `<a href="#coverage">Review of v${data.verification.edition} · ${esc(data.verification.labels[grade])}</a>` : ""}
     ${o.prior ? `<a href="#archive/${o.prior}">Prior record · ${o.prior}</a>` : ""}
     ${priorPilot ? `<a href="#pilot/${priorPilot.id}">Pilot comparison · ${priorPilot.id}</a>` : ""}
     ${profile ? `<a href="#settings/${profile.id}">Clinical setting · ${esc(profile.name)}</a>` : ""}
@@ -462,6 +465,51 @@ function populationTable() {
     <tbody>${join([...families,null],row)}</tbody></table></div>`;
 }
 
+function evidenceReview() {
+  const v=data.verification;
+  const keys=Object.keys(v.labels), arms=["HOST","PATHOGEN","CONTEXT"];
+  const records=Object.entries(v.records);
+  const limited=v.pairs.filter(r=>r.remaining.length);
+  const total=v.pairs.flatMap(r=>r.original).length, remaining=limited.flatMap(r=>r.remaining).length;
+  const tableHead=(labels)=>`<thead><tr>${join(labels,s=>`<th scope="col">${esc(s)}</th>`)}</tr></thead>`;
+  const detail=(name,content)=>`<details class="review-panel">
+    <summary><span class="summary-title">${esc(name)}</span>${icon("plus")}</summary>${content}</details>`;
+  const counts=keys.map(key=>arms.map(arm=>records.filter(([k,s])=>s===key && O.get(k).arm===arm).length));
+  const totals=arms.map((_,j)=>counts.reduce((n,r)=>n+r[j],0));
+  return `<h2>What changed since v${v.edition}?</h2>
+    <p>We revisited the same ${records.length} observations that previously relied on abstracts alone.
+    We checked ${v.counts.article} observations in articles or author manuscripts. Another ${v.counts.additional}
+    have additional supporting material. Abstracts alone support the other ${v.counts.abstract}.</p>
+    <p>Additional material includes excerpts, tables, registry results, theses, meeting reports and assessments.
+    Some exact estimates or intervals in this group appear only in the abstract.
+    A group size alone cannot confirm an effect. These counts describe access to evidence.
+    Open a count to inspect the individual results.</p>
+    <div class="table-wrap"><table>
+      ${tableHead(["Source access","HOST","Clinical","Context","Total"])}
+      <tbody>${join(keys,(key,i)=>`<tr><th scope="row">${esc(v.labels[key])}</th>
+        ${join(counts[i],(n,j)=>`<td>${n?`<a href="#${arms[j].toLowerCase()}?recheck=${key}">${n}</a>`:"0"}</td>`)}
+        <td>${v.counts[key]}</td></tr>`)}
+        <tr><th scope="row">All distinct</th>${join(totals,n=>`<td>${n}</td>`)}<td>${records.length}</td></tr>
+      </tbody></table></div>
+    ${detail("Original evidence by family",`<p>Each family counts an observation once. Some observations inform several families.</p>
+      <div class="table-wrap"><table>
+      ${tableHead(["Family","Article or manuscript","Additional material","Abstract only","Baseline"])}
+      <tbody>${join([...v.families,{...v.counts,total:records.length}],r=>`<tr>
+        <th scope="row">${r.id?`<a href="#family/${r.id}">${esc(F.get(r.id).name)}</a>`:"All distinct"}</th>
+        ${join(keys,key=>`<td>${r[key]}</td>`)}<td>${r.total}</td></tr>`)}</tbody></table></div>`)}
+    ${detail(`${limited.length} of ${v.pairs.length} original pairs still include an abstract-only result`,`
+      <p>The same highlighted pairs originally had ${total} abstract-only results. ${remaining} of those estimates still depend on an abstract.</p>
+      ${join(v.pairs,r=>`<div class="review-note"><a href="#q/${r.id}"><b>${esc(Q.get(r.id).name)}</b></a>
+        <small>${r.original.map(k=>`<a href="#o/${k}">${O.get(k).arm} · ${esc(v.labels[v.records[k]])}</a>`).join(" · ")}</small>
+        <p>${esc(r.note)}</p></div>`)}`)}
+    ${detail("Correction checks and withheld reports",join(v.notices,r=>{
+      const src=S.get(r.source), held=data.review.find(a=>a.source===r.source);
+      const target=src?`#source/${r.source}`:held.notice_url;
+      return `<div class="review-note"><b>${esc(r.status)}</b> · <a href="${esc(target)}"${src?"":' target="_blank" rel="noopener noreferrer"'}>PMID ${r.source}</a>
+        <p>${esc(src?src.notice:held.reason)}</p></div>`;
+    }))}`;
+}
+
 function coverage() {
   const includesAbstract = entries.filter(q=>members(q).some(o=>o.access==="Abstract")).length;
   const wholeArm = entries.filter(q=>q.abstract_arms.length).length;
@@ -510,6 +558,7 @@ function coverage() {
       at least one arm relies entirely on abstracts.` :
       "Every question includes evidence beyond the abstract in each arm. A highlighted result can still rely on an abstract alone."}
       Check the individual observation to see whether we used a figure, table, result excerpt, article or registry record.</p>
+    ${evidenceReview()}
     <h2>Who contributed to each family?</h2>
     <p>Select a count to see the reports. A report counts once per family and may include several groups.
       A subgroup analysis may include fewer people. Missing means this edition has no description for that field.

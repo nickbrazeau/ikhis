@@ -1,8 +1,8 @@
 # IKHIS · Twelve worked comparisons
 
-**Research draft · 2026-12-27 · v0.2.0**
+**Research draft · 2026-12-27 · v0.3.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -135,11 +135,11 @@ The readings can move in different directions. A difference before bypass also l
 
 **PATHOGEN** — Sixteen of 92 children met the clinical definition by discharge. Their median age was 0.87 months versus 13.5 months in the other children. Median stays were 33 versus 7 days. The paper describes 69 day-one tests but its outcome groups account for 66.
 
-**Different questions** — A pooled surgical abstract reports higher day-one plasma IL-6 and TNF and lower day-three induced TNF among cases. It compares outcome groups at different times. The pediatric serum comparison instead groups children by their response in the assay.
+**Different questions** — A pooled analysis of surgical cohorts reports higher day-one plasma IL-6 and TNF and lower day-three induced TNF among cases. It compares outcome groups at different times. The pediatric serum comparison instead groups children by their response in the assay.
 
 **Other explanations** — Younger children may differ in baseline responses and surgical complexity. Longer stays increase opportunities for testing. An infection that began before day three could also change the later response.
 
-**What survives removal** — Excluding the abstract leaves a preoperative difference and a day-one assay comparison. The serum result alone cannot establish which children later became ill.
+**What survives removal** — Excluding the pooled analysis leaves a preoperative difference and a day-one assay comparison. The serum result alone cannot establish which children later became ill.
 
 **What would change the reading** — Paired measurements from the same visits, with complete denominators and dated events after sampling, could distinguish a preexisting difference from a postoperative change.
 
@@ -151,8 +151,8 @@ The readings can move in different directions. A difference before bypass also l
 | PATHOGEN | [A positive culture with at least five days of antibiotic treatment](EVIDENCE.md#mott-illness) | MOTT-CPB | [21996297](SOURCES.md#21996297) · Article and tables |
 | CONTEXT | [Serum IL-10 in groups defined by the stimulated TNF result](EVIDENCE.md#mott-serum) | MOTT-CPB | [21996297](SOURCES.md#21996297) · Article and tables |
 | PATHOGEN | [First-day response classification by infection status](EVIDENCE.md#mott-day) | MOTT-CPB | [21996297](SOURCES.md#21996297) · Article and tables |
-| HOST | [Plasma cytokines alongside induced cytokine production](EVIDENCE.md#periop-paired) | SURGICAL-POOL-JACOBS | [41718478](SOURCES.md#41718478) · Abstract |
-| PATHOGEN | [Postoperative infection in relation to circulating and induced signals](EVIDENCE.md#periop-illness) | SURGICAL-POOL-JACOBS | [41718478](SOURCES.md#41718478) · Abstract |
+| HOST | [Plasma cytokines alongside induced cytokine production](EVIDENCE.md#periop-paired) | SURGICAL-POOL-JACOBS | [41718478](SOURCES.md#41718478) · Article results and figures |
+| PATHOGEN | [Postoperative infection in relation to circulating and induced signals](EVIDENCE.md#periop-illness) | SURGICAL-POOL-JACOBS | [41718478](SOURCES.md#41718478) · Article results and figures |
 
 Related question · [Can a high circulating signal coexist with low production in a blood test?](ATLAS.md#signals-surgery)
 

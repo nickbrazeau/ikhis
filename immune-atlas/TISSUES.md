@@ -1,8 +1,8 @@
 # IKHIS · Cells and tissues
 
-**Research draft · 2026-12-27 · v0.2.0**
+**Research draft · 2026-12-27 · v0.3.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -278,7 +278,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Decidua](DICTIONARY.md#site.decidua) | 1 | 0 | 3 |
 | [Dermis](DICTIONARY.md#site.dermis) | 1 | 0 | 1 |
 | [Draining lymph node](DICTIONARY.md#site.node) | 16 | 0 | 4 |
-| [Epidermis](DICTIONARY.md#site.epidermis) | 14 | 0 | 1 |
+| [Epidermis](DICTIONARY.md#site.epidermis) | 16 | 0 | 1 |
 | [Femoral head marrow](DICTIONARY.md#site.femur) | 0 | 0 | 1 |
 | [Germinal center](DICTIONARY.md#site.gc) | 17 | 1 | 11 |
 | [Human milk](DICTIONARY.md#site.milk) | 2 | 1 | 0 |
@@ -294,12 +294,12 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 7 | 0 | 3 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 13 | 13 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 260 | 32 | 32 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 263 | 33 | 32 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 68 | 9 |
 | [Saliva](DICTIONARY.md#site.saliva) | 6 | 1 | 0 |
-| [Skin](DICTIONARY.md#site.skin) | 72 | 27 | 10 |
+| [Skin](DICTIONARY.md#site.skin) | 74 | 27 | 10 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 1 | 1 | 1 |
 | [Spleen](DICTIONARY.md#site.spleen) | 10 | 11 | 7 |
 | [Splenic marginal zone](DICTIONARY.md#site.splenic-marginal) | 1 | 0 | 1 |
@@ -308,7 +308,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Tendon sheath](DICTIONARY.md#site.tendon-sheath) | 1 | 0 | 0 |
 | [Thymic cortex](DICTIONARY.md#site.thymic-cortex) | 0 | 0 | 2 |
 | [Thymic medulla](DICTIONARY.md#site.thymic-medulla) | 0 | 0 | 2 |
-| [Thymus](DICTIONARY.md#site.thymus) | 8 | 6 | 3 |
+| [Thymus](DICTIONARY.md#site.thymus) | 9 | 6 | 3 |
 | [Tonsil](DICTIONARY.md#site.tonsil) | 3 | 2 | 7 |
 | [Umbilical cord blood](DICTIONARY.md#site.cord) | 6 | 7 | 0 |
 | [Wound edge](DICTIONARY.md#site.edge) | 1 | 0 | 0 |
@@ -321,11 +321,11 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar macrophage](DICTIONARY.md#cell.alveolar) | 2 | 2 | 2 |
-| [B cell](DICTIONARY.md#cell.b) | 49 | 2 | 11 |
+| [B cell](DICTIONARY.md#cell.b) | 51 | 2 | 11 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR natural killer cell](DICTIONARY.md#cell.carnk) | 8 | 3 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 7 | 0 |
-| [CD4 T cell](DICTIONARY.md#cell.cd4) | 65 | 11 | 8 |
+| [CD4 T cell](DICTIONARY.md#cell.cd4) | 66 | 11 | 8 |
 | [CD8 T cell](DICTIONARY.md#cell.cd8) | 21 | 4 | 5 |
 | [Central memory T cell](DICTIONARY.md#cell.tcm) | 2 | 1 | 0 |
 | [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 4 | 0 | 0 |
@@ -357,9 +357,9 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 0 | 0 | 2 |
 | [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) | 1 | 1 | 1 |
 | [Naive B cell](DICTIONARY.md#cell.naive-b) | 4 | 0 | 0 |
-| [Naive T cell](DICTIONARY.md#cell.naive) | 11 | 0 | 2 |
+| [Naive T cell](DICTIONARY.md#cell.naive) | 12 | 0 | 2 |
 | [Natural killer cell](DICTIONARY.md#cell.nk) | 29 | 6 | 3 |
-| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 63 | 14 | 6 |
+| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 64 | 14 | 6 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 3 | 0 | 0 |
 | [Plasma cell](DICTIONARY.md#cell.plasma) | 8 | 0 | 4 |

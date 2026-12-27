@@ -98,9 +98,9 @@
     "answer": "The readings can move in different directions. A difference before bypass also limits how much of the later contrast can be assigned to surgery.",
     "host": "Children who subsequently met the infection definition had lower induced TNF before bypass and on day one. In the day-one assay comparison, mean serum IL-10 was 14.3 versus 6.0 pg/mL in low versus other TNF responders. Those groups were defined by the assay.",
     "clinical": "Sixteen of 92 children met the clinical definition by discharge. Their median age was 0.87 months versus 13.5 months in the other children. Median stays were 33 versus 7 days. The paper describes 69 day-one tests but its outcome groups account for 66.",
-    "comparison": "A pooled surgical abstract reports higher day-one plasma IL-6 and TNF and lower day-three induced TNF among cases. It compares outcome groups at different times. The pediatric serum comparison instead groups children by their response in the assay.",
+    "comparison": "A pooled analysis of surgical cohorts reports higher day-one plasma IL-6 and TNF and lower day-three induced TNF among cases. It compares outcome groups at different times. The pediatric serum comparison instead groups children by their response in the assay.",
     "bias": "Younger children may differ in baseline responses and surgical complexity. Longer stays increase opportunities for testing. An infection that began before day three could also change the later response.",
-    "without": "Excluding the abstract leaves a preoperative difference and a day-one assay comparison. The serum result alone cannot establish which children later became ill.",
+    "without": "Excluding the pooled analysis leaves a preoperative difference and a day-one assay comparison. The serum result alone cannot establish which children later became ill.",
     "change": "Paired measurements from the same visits, with complete denominators and dated events after sampling, could distinguish a preexisting difference from a postoperative change."
   },
   {

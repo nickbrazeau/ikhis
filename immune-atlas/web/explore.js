@@ -16,7 +16,7 @@ const addSearch = (record,fields) => searchText.set(record,fold(fields.join(" ")
 for (const o of observations) {
   const pilotLink=pilotByObs.get(o.id);
   addSearch(o,[o.id,profileByObs.get(o.id)?.name,pilotLink?.id,pilotLink?.pmid,o.study,o.setting,o.design,o.role,o.outcome,o.population,o.compartment,
-    o.contrast,o.estimate,o.window,o.qualification,o.denominator,o.uncertainty,o.locator,termIndex(o.terms),...Object.values(o.context),address(S.get(o.source)),
+    o.contrast,o.estimate,o.window,o.qualification,o.denominator,o.uncertainty,o.locator,o.corroboration,termIndex(o.terms),...Object.values(o.context),address(S.get(o.source)),
     ...relatedTo(o).map(q=>q.name)]);
 }
 for (const q of entries) addSearch(q,[q.name,q.question,q.id,q.family,F.get(q.family).name,
@@ -131,12 +131,14 @@ function browse(path) {
       ["topicRole","Role of the topic",options(unique(eventTopics.flatMap(t=>Object.keys(t.uses))))],
       ["profile","Clinical settings",[...profiles].sort((a,b)=>a.name.localeCompare(b.name,"en")).map(p=>[p.id,p.name])]]:[]),
     ["setting","All populations",options(setFor(rows,"setting"))],...context,...sourceFilters,
-    ["role","All outcomes",options(setFor(rows,"role"))],["access","Reading level",options(setFor(rows,"access"))]]];
+    ["role","All outcomes",options(setFor(rows,"role"))],["access","Reading level",options(setFor(rows,"access"))],
+    ["recheck","Review of v"+data.verification.edition,Object.entries(data.verification.labels)]]];
 }
 
 function matches(row,field,val,params) {
   if (["site","event","state"].includes(field)) return row.terms.includes(val);
   if (field.endsWith("Filter")) return row.context[field.slice(0,-6)]===val;
+  if (field==="recheck") return data.verification.records[row.id]===val;
   if (field==="pairRelation") return row.focus.relation===val;
   if (field==="pairAccess") return ({abstract:row.focus.abstract_arms.length>0,both:row.focus.abstract_arms.length===2,
     beyond:!row.focus.abstract_arms.length,pending:row.focus.corrections.length>0})[val];

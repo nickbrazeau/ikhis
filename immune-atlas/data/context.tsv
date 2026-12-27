@@ -1778,3 +1778,22 @@ matic-nose	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome wit
 matic-upper	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
 matic-brazil	Assigned treatment or comparison	Antibody amount or binding	Blood or serum	-	-	-	-	-
 mite-diary	-	-	Clinical follow-up	Burden or frequency	Symptoms or diary	Syndrome without specified cause	Therapy or care strategy	Observational groups
+kilifi-middle-bind	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+kilifi-middle-first	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Randomized groups
+kilifi-middle-site	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Randomized groups
+kilifi-middle-link	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Marker association
+alaska-35-core	-	-	Blood or serum	Detection or carriage	Laboratory detection	Viral	Community or other follow-up	Descriptive follow-up
+barrier-start	Assigned treatment or comparison	Organ function	Skin	-	-	-	-	-
+barrier-itch	Assigned treatment or comparison	Organ function	Skin	-	-	-	-	-
+lung-blood-group	-	-	Blood or serum	Detection or carriage	Laboratory detection	Viral	Therapy or care strategy	Randomized regimens or strategies
+cll-event-free	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Assigned prevention or vaccine	Randomized groups
+adult-thymus-cells	Reconstitution or replacement	Cell abundance	Blood with paired assessment	-	-	-	-	-
+wound-transcript	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+base-selected	-	-	Clinical follow-up	Composite or mixed endpoints	Trial adverse event	Broad infection grouping	Therapy or care strategy	As treated after randomization
+aire-clinical	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Fungal	Clinical history or selected cases	Descriptive follow-up
+stevens-review-response	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+stevens-review-infection	-	-	Clinical follow-up	New event	Surveillance	Viral	Assigned prevention or vaccine	Randomized groups
+desmyter-review-response	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+desmyter-review-infection	-	-	Clinical follow-up	New event	Surveillance	Viral	Assigned prevention or vaccine	Randomized groups
+ra-breadth	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+wan-engraftment	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-

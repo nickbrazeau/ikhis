@@ -337,7 +337,9 @@
       "pt.immunoglobulin-replacement",
       "ev.bacterial-infection",
       "mol.igg"
-    ]
+    ],
+    "access": "Abstract and regulatory table",
+    "corroboration": "DailyMed, Gammagard S/D, Table 7 and reference 4, confirms the 23 and 42 episodes and P = 0.01 in 41 versus 40 participants. The Cochrane table for Cooperative CLL 1988 records three exclusions among 84 randomized. The pilot wording above is preserved."
   },
   {
     "id": "P05-P6",

@@ -1,8 +1,8 @@
 # IKHIS · Treatments, vaccines and other interventions
 
-**Research draft · 2026-12-27 · v0.2.0**
+**Research draft · 2026-12-27 · v0.3.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -96,7 +96,7 @@ BLISS-76 followed B-cell subsets and serious infection events in the same trial.
 - Population · [Belimumab trials in lupus](SETTINGS.md#baff-trials)
 - IDSA · Supplementary Table 2, row 90 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.belimumab) · 9 HOST · 7 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.belimumab) · 9 HOST · 8 PATHOGEN · 0 context
 
 <a id="tx-drug.bimekizumab"></a>
 ### Bimekizumab
@@ -138,7 +138,7 @@ The eczema score combines several signs. Individual safety labels in the trial a
 - Population · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 - IDSA · Supplementary Table 2, row 21 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#pt.dupilumab) · 18 HOST · 23 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.dupilumab) · 19 HOST · 23 PATHOGEN · 0 context
 
 <a id="tx-drug.emapalumab"></a>
 ### Emapalumab
@@ -536,7 +536,7 @@ The vaccine comparison added rituximab to methotrexate. The registry compared pa
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 - IDSA · Supplementary Table 2, row 119 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.rituximab) · 12 HOST · 5 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.rituximab) · 13 HOST · 5 PATHOGEN · 0 context
 
 <a id="tx-pt.vedolizumab"></a>
 ### Vedolizumab (anti-α4β7 integrin)
@@ -567,7 +567,7 @@ A small randomized study measured water loss on apparently unaffected skin. The 
 - Population · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 - IDSA · Supplementary Table 2, row 209 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.abrocitinib) · 1 HOST · 1 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.abrocitinib) · 3 HOST · 1 PATHOGEN · 0 context
 
 <a id="tx-drug.acalabrutinib"></a>
 ### Acalabrutinib
@@ -688,7 +688,7 @@ The water-loss study compared abrocitinib with dupilumab. The registry estimated
   - Dutch registry participants aged 12 or older receiving systemic eczema treatment · Each therapy compared with dupilumab
 - Population · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
-[All indexed observations](DICTIONARY.md#pt.jak-inhibitor) · 9 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.jak-inhibitor) · 11 HOST · 4 PATHOGEN · 0 context
 
 <a id="tx-drug.lenalidomide"></a>
 ### Lenalidomide
@@ -714,7 +714,7 @@ The trial assigned an interruption around vaccination. A rise in binding antibod
   - Adults taking methotrexate for inflammatory diseases in UK rheumatology and dermatology clinics. · Assigned temporary interruption versus continuation of methotrexate
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
-[All indexed observations](DICTIONARY.md#pt.methotrexate) · 36 HOST · 11 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.methotrexate) · 37 HOST · 11 PATHOGEN · 0 context
 
 <a id="tx-drug.mmf"></a>
 ### Mycophenolate mofetil
@@ -988,7 +988,7 @@ The filgrastim trial compared early treatment with observation. The two group me
   - Severe chronic neutropenia, filgrastim trial · Immediate treatment vs observation
 - Population · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
-[All indexed observations](DICTIONARY.md#pt.g-csf) · 16 HOST · 24 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.g-csf) · 17 HOST · 24 PATHOGEN · 1 context
 
 <a id="tx-drug.gmcsf"></a>
 ### Granulocyte-macrophage colony-stimulating factor
@@ -1001,7 +1001,7 @@ The trial measured monocyte HLA-DR. A later chart review of the same participant
   - Adults with severe sepsis or septic shock and repeatedly low monocyte HLA-DR · GM-CSF versus placebo
 - Population · [New infections during intensive care](SETTINGS.md#secondary)
 
-[All indexed observations](DICTIONARY.md#drug.gmcsf) · 6 HOST · 6 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.gmcsf) · 7 HOST · 6 PATHOGEN · 0 context
 
 <a id="tx-pt.immunoglobulin-replacement"></a>
 ### Immunoglobulin (IgG) replacement
@@ -1014,7 +1014,7 @@ The same participants crossed between two replacement amounts. A measured trough
   - Primary hypogammaglobulinemia on immunoglobulin replacement · Standard vs higher replacement period, difference standard minus higher
 - Population · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
-[All indexed observations](DICTIONARY.md#pt.immunoglobulin-replacement) · 9 HOST · 28 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.immunoglobulin-replacement) · 9 HOST · 29 PATHOGEN · 1 context
 
 <a id="tx-drug.iptacopan"></a>
 ### Iptacopan
@@ -1362,7 +1362,7 @@ Routine prophylaxis was the comparator in a liver transplant trial. The timing a
   - Adult CMV-seronegative liver recipients with a seropositive donor at six US centers · Preemptive strategy versus routine prophylaxis
 - Population · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
-[All indexed observations](DICTIONARY.md#pt.antiviral-prophylaxis) · 6 HOST · 13 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.antiviral-prophylaxis) · 6 HOST · 14 PATHOGEN · 1 context
 
 <a id="tx-pt.cotrimoxazole-prophylaxis"></a>
 ### Co-trimoxazole prophylaxis
@@ -1388,7 +1388,7 @@ Some participants reached the planned end of prophylaxis without a positive test
   - Kidney or liver recipients at six Swiss centers with different prior CMV immune histories · CMV immune monitoring strategy versus fixed-duration antiviral prophylaxis
 - Population · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
-[All indexed observations](DICTIONARY.md#pt.monitoring) · 1 HOST · 5 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.monitoring) · 1 HOST · 6 PATHOGEN · 1 context
 
 <a id="tx-drug.penicillin"></a>
 ### Penicillin prophylaxis
@@ -1635,7 +1635,7 @@ The probe classified responders in two diagnostic groups. The highlighted clinic
   - Patients with selective IgA deficiency or ataxia-telangiectasia · Inadequate versus adequate antibody response
 - Population · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
-[All indexed observations](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · 24 HOST · 5 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · 25 HOST · 5 PATHOGEN · 0 context
 
 <a id="tx-pt.pneumococcal-vaccine"></a>
 ### Pneumococcal vaccine
@@ -1699,7 +1699,7 @@ The HIV cohort followed vaccine responders and nonresponders for new infection. 
   - US military HIV cohort participants without evidence of hepatitis B at initial assessment · Initial anti-HBs at or above 10 IU/L versus below that criterion
 - Population · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
-[All indexed observations](DICTIONARY.md#pt.hepatitis-b-vaccine) · 21 HOST · 11 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.hepatitis-b-vaccine) · 23 HOST · 14 PATHOGEN · 0 context
 
 <a id="tx-pt.hpv-vaccine"></a>
 ### Human papillomavirus vaccination
@@ -1760,7 +1760,7 @@ A rabies vaccine tested recall in relatives with CD19 deficiency. It served as t
   - Children enrolled at 5–17 months in Kilifi, Kenya and Korogwe, Tanzania · RTS,S vs rabies vaccine control
 - Population · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
 
-[All indexed observations](DICTIONARY.md#pt.rabies-vaccine) · 7 HOST · 9 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.rabies-vaccine) · 8 HOST · 11 PATHOGEN · 0 context
 
 <a id="tx-pt.recombinant-zoster-vaccine"></a>
 ### Recombinant zoster vaccine (adjuvanted gE subunit)
@@ -1786,7 +1786,7 @@ Cellular measurements came from a subset. The trial counted recurrent episodes i
   - Children aged 5–17 months at enrollment in the African phase 3 trial · Primary series with booster and primary series without booster, each versus the control group
 - Population · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
 
-[All indexed observations](DICTIONARY.md#pt.rtss) · 7 HOST · 13 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.rtss) · 8 HOST · 16 PATHOGEN · 0 context
 
 <a id="tx-pt.tick-borne-encephalitis-vaccine"></a>
 ### Tick-borne encephalitis vaccine

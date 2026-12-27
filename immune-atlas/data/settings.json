@@ -230,7 +230,8 @@
       "ipex-infections",
       "ipex-transplant",
       "apeced-exceptions",
-      "apeced-cmc"
+      "apeced-cmc",
+      "aire-clinical"
     ],
     "terms": [
       "state.ipex",
@@ -525,7 +526,8 @@
       "P05-P6",
       "cll-before-after",
       "cll-periods",
-      "cll-nonbacterial"
+      "cll-nonbacterial",
+      "cll-event-free"
     ],
     "terms": [
       "is.chronic-lymphocytic-leukaemia",
@@ -733,7 +735,9 @@
       "stevens-cases",
       "desmyter-cases",
       "hillel-new",
-      "hillel-antigen"
+      "hillel-antigen",
+      "stevens-review-infection",
+      "desmyter-review-infection"
     ],
     "terms": [
       "state.dialysis",
@@ -972,6 +976,7 @@
       "cmv-kidney-monitor",
       "cmv-kidney-replication",
       "lung-strategy",
+      "lung-blood-group",
       "lung-five-month",
       "lung-paired-sites",
       "lung-dual-test",
@@ -1361,7 +1366,8 @@
       "bliss52-infection",
       "bliss-serious",
       "bliss-severe",
-      "base-infections"
+      "base-infections",
+      "base-selected"
     ],
     "terms": [
       "drug.belimumab",
@@ -2339,6 +2345,7 @@
     "name": "Longer observation after vaccination",
     "group": "Prevention and community follow-up",
     "observations": [
+      "alaska-35-core",
       "alaska-core",
       "alaska-disease",
       "menc-breakthrough",
@@ -2486,6 +2493,9 @@
       "kilifi-early-clinical",
       "kilifi-early-all",
       "kilifi-early-link",
+      "kilifi-middle-first",
+      "kilifi-middle-site",
+      "kilifi-middle-link",
       "kilifi-four-link",
       "kilifi-four-first",
       "kilifi-four-repeat",

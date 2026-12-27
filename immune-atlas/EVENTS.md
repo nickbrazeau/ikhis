@@ -1,8 +1,8 @@
 # IKHIS · Infections and clinical outcomes
 
-**Research draft · 2026-12-27 · v0.2.0**
+**Research draft · 2026-12-27 · v0.3.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -103,7 +103,7 @@ Definitions · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detec
 
 Related · [Reactivation and subclinical events](#reactivation) · [Repeat clinical episodes](#repeat)
 
-### Reported finding · 47
+### Reported finding · 48
 
 - **NCT02156479** · [Patients with CMV disease rather than reactivation alone](EVIDENCE.md#allo-disease) · Clinical and laboratory criteria
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv)
@@ -180,6 +180,9 @@ Related · [Reactivation and subclinical events](#reactivation) · [Repeat clini
 - **LIVER-CMV-POLY** · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event) · Defined study endpoint
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV infection as reported by a study](DICTIONARY.md#event.cmv-reported)
   - Both arms · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
+- **Westall lung trial** · [CMV detected in blood during the randomized strategy comparison](EVIDENCE.md#lung-blood-group) · Laboratory detection
+  - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood)
+  - Both arms · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 - **Westall lung trial** · [Higher-level CMV detection by specimen in dual-positive recipients](EVIDENCE.md#lung-dual-test) · Laboratory detection
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Cytomegalovirus detection in lung lavage](DICTIONARY.md#event.cmv-lavage)
   - Both arms · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
@@ -193,7 +196,7 @@ Related · [Reactivation and subclinical events](#reactivation) · [Repeat clini
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Cytomegalovirus detection in lung lavage](DICTIONARY.md#event.cmv-lavage)
   - Both arms · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 - **Westall lung trial** · [CMV infection in the transplanted lung](EVIDENCE.md#lung-strategy) · Defined study endpoint
-  - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV infection as reported by a study](DICTIONARY.md#event.cmv-reported)
+  - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV infection as reported by a study](DICTIONARY.md#event.cmv-reported) · [Cytomegalovirus detection in lung lavage](DICTIONARY.md#event.cmv-lavage)
   - Both arms · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 - **HASKOGLU-MHCII** · [CMV in blood after transplantation, by prior infection history](EVIDENCE.md#mhc-post-cmv) · Laboratory detection
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv)
@@ -354,18 +357,24 @@ Related · [Herpes simplex and eczema herpeticum](#simplex) · [Varicella and he
 
 New serologic evidence, clinical hepatitis and persistent infection can occur at different times. Check baseline status and how the study handled repeat testing.
 
-Definitions · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new) · [Clinical hepatitis B or chronic infection](DICTIONARY.md#event.hbv-illness) · [Persistent hepatitis B surface antigen](DICTIONARY.md#event.hbv-persistence)
+Definitions · [Hepatitis B core antibody detected at a visit](DICTIONARY.md#event.core-antibody) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [Clinical hepatitis B or chronic infection](DICTIONARY.md#event.hbv-illness) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new) · [Persistent hepatitis B surface antigen](DICTIONARY.md#event.hbv-persistence)
 
 Related · [Testing, identification and carriage](#testing) · [Illness after vaccination](#vaccine)
 
-### Reported finding · 11
+### Reported finding · 14
 
+- **ALASKA-HEPB** · [Positive hepatitis B core antibody at the year 35 assessment](EVIDENCE.md#alaska-35-core) · Laboratory detection
+  - Matched · [Hepatitis B core antibody detected at a visit](DICTIONARY.md#event.core-antibody) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv)
+  - Both arms · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 - **ALASKA-HEPB** · [At least one new positive core antibody result in the vaccinated cohort](EVIDENCE.md#alaska-core) · Laboratory detection
   - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new)
   - Both arms · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 - **ALASKA-HEPB** · [Acute symptomatic or chronic hepatitis among core antibody converters](EVIDENCE.md#alaska-disease) · Clinical assessment
   - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [Clinical hepatitis B or chronic infection](DICTIONARY.md#event.hbv-illness)
   - Both arms · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
+- **DIALYSIS-DESMYTER** · [Desmyter 1983 · hepatitis B infections by assigned group](EVIDENCE.md#desmyter-review-infection) · Surveillance
+  - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new)
+  - Both arms · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 - **DIALYSIS-DESMYTER** · [All recorded hepatitis B infections](EVIDENCE.md#dialysis-desmyter) · Defined study endpoint
   - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new)
   - Both arms · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
@@ -393,6 +402,9 @@ Related · [Testing, identification and carriage](#testing) · [Illness after va
 - **US-NHS-HBV** · [Hepatitis B incidence by recorded vaccination status in the wider cohort](EVIDENCE.md#mil-hbv-overall) · Laboratory detection
   - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new)
   - Both arms · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
+- **PMID-6235453** · [Stevens 1984 · hepatitis B infections by assigned group](EVIDENCE.md#stevens-review-infection) · Surveillance
+  - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new)
+  - Both arms · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
 ### Defines comparison groups · 2
 
@@ -1384,8 +1396,11 @@ Definitions · [Candida](DICTIONARY.md#og.candida) · [Oral candidiasis](DICTION
 
 Related · [Oral infections and periodontal disease](#mouth) · [Skin and soft tissue infection](#skin) · [Invasive fungal disease](#invasive-fungi)
 
-### Reported finding · 7
+### Reported finding · 8
 
+- **PMID-20805020** · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-clinical) · Recorded clinical history
+  - Matched · [Candida](DICTIONARY.md#og.candida) · [Mucosal Candida disease](DICTIONARY.md#event.mucosal-candida) · [Chronic mucocutaneous candidiasis](DICTIONARY.md#event.cmc)
+  - Both arms · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 - **APECED-AMERICAS** · [History of chronic mucocutaneous candidiasis](EVIDENCE.md#apeced-cmc) · Recorded clinical history
   - Matched · [Candida](DICTIONARY.md#og.candida) · [Oral candidiasis](DICTIONARY.md#event.thrush) · [Mucosal Candida disease](DICTIONARY.md#event.mucosal-candida) · [Chronic mucocutaneous candidiasis](DICTIONARY.md#event.cmc)
   - Both arms · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
@@ -1459,7 +1474,7 @@ Definitions · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · 
 
 Related · [Repeat clinical episodes](#repeat) · [Fever and febrile neutropenia](#fever) · [Testing, identification and carriage](#testing)
 
-### Reported finding · 44
+### Reported finding · 47
 
 - **COSTOP** · [Rate of clinical malaria including repeat episodes](EVIDENCE.md#costop-episodes) · Clinical and laboratory criteria
   - Matched · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
@@ -1527,6 +1542,15 @@ Related · [Repeat clinical episodes](#repeat) · [Fever and febrile neutropenia
 - **NCT00872963** · [Parasites detected without symptoms](EVIDENCE.md#kilifi-four-screen) · Surveillance
   - Matched · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Asymptomatic parasitaemia](DICTIONARY.md#ev.asymptomatic-parasitaemia)
   - Both arms · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
+- **NCT00380393** · [First qualifying clinical malaria episode in the two-site follow-up](EVIDENCE.md#kilifi-middle-first) · Clinical and laboratory criteria
+  - Matched · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
+  - Both arms · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer)
+- **NCT00380393** · [Earlier and later antibody levels in relation to the same year of observed illness](EVIDENCE.md#kilifi-middle-link) · Clinical and laboratory criteria
+  - Matched · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
+  - Both arms · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer)
+- **NCT00380393** · [First clinical malaria episode during longer Kenyan follow-up](EVIDENCE.md#kilifi-middle-site) · Clinical and laboratory criteria
+  - Matched · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
+  - Both arms · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer)
 - **NCT00872963** · [Repeated episodes during extended follow-up](EVIDENCE.md#kilifi-seven-all) · Clinical and laboratory criteria
   - Matched · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
   - Both arms · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
@@ -3202,7 +3226,7 @@ Definitions · [Any infection](DICTIONARY.md#ev.infection-any) · [Infection-rel
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Severity scales and lower-grade events](#clinical-score) · [Coded encounters and hospital records](#coding)
 
-### Reported finding · 89
+### Reported finding · 91
 
 - **DALE1993-SCN-RCT** · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · Defined study endpoint
   - Matched · [Infection-related event](DICTIONARY.md#ev.infection-related-event)
@@ -3225,6 +3249,9 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **Adult seven-trial pool** · [Events outside the coded skin and soft-tissue category](EVIDENCE.md#ad-pool-other) · Pooled or reviewed reports
   - Matched · [Non-skin infections (by exclusion)](DICTIONARY.md#ev.non-skin-infections-by-exclusion)
   - Both arms · [Counting skin infection](ATLAS.md#skin-outcomes)
+- **BASE-BEL** · [Opportunistic and other infections of interest, serious or nonserious](EVIDENCE.md#base-selected) · Trial adverse event
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
 - **BMT-CTN-0201** · [Repeat events divided by time at risk](EVIDENCE.md#bmt0201-density) · Defined study endpoint
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Two sources of blood-forming cells](ATLAS.md#graft-source)
@@ -3276,6 +3303,9 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **MGB-RPDR-CLL-NHL** · [Odds of a coded infection and of severe infection](EVIDENCE.md#cll-before-after) · Records, registry or codes
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Starting and continuing replacement](ATLAS.md#cll-cycles)
+- **CLL-IVIG-1988** · [Participants free of any infection during follow-up](EVIDENCE.md#cll-event-free) · Defined study endpoint
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [Replacement antibodies](ATLAS.md#replacement) · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 - **CLL-IVIG-1988** · [Nonbacterial infections during immunoglobulin replacement](EVIDENCE.md#cll-nonbacterial) · Defined study endpoint
   - Matched · [Non-bacterial infection](DICTIONARY.md#ev.non-bacterial-infection)
   - Both arms · [Replacement antibodies](ATLAS.md#replacement) · [Starting and continuing replacement](ATLAS.md#cll-cycles)
@@ -4111,8 +4141,11 @@ Related · [HIV suppression and AIDS-defining conditions](#hiv) · [Pneumocystis
   - Matched · [Opportunistic disease](DICTIONARY.md#event.oi)
   - Both arms · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
-### Part of a broader result · 4
+### Part of a broader result · 5
 
+- **BASE-BEL** · [Opportunistic and other infections of interest, serious or nonserious](EVIDENCE.md#base-selected) · Trial adverse event
+  - Matched · [Opportunistic infection](DICTIONARY.md#event.opportunistic-infection)
+  - Both arms · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
 - **ESPRIT** · [Opportunistic disease or death in ESPRIT](EVIDENCE.md#esprit-events) · Defined study endpoint
   - Matched · [Opportunistic disease](DICTIONARY.md#event.oi)
   - Both arms · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Recovery by six months](ATLAS.md#cd4-landmark)
@@ -4135,7 +4168,7 @@ Definitions · [Infection history](DICTIONARY.md#ev.reported-history) · [Infect
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Repeat clinical episodes](#repeat)
 
-### Reported finding · 37
+### Reported finding · 38
 
 - **AID-SIBLINGS** · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
@@ -4248,6 +4281,9 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Re
 - **USIDNET-XLA** · [Ever having a recorded infection and reported sites](EVIDENCE.md#xla-usid) · Records, registry or codes
   - Matched · [Infection ever reported to a registry](DICTIONARY.md#ev.registry-reported-infection-history)
   - Both arms · [Clinical history and later care](ATLAS.md#antibody-histories)
+- **PMID-20805020** · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-clinical) · Recorded clinical history
+  - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
+  - Both arms · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 
 ### Course during or after illness · 1
 

@@ -157,7 +157,7 @@
     "id": "post-graft-infection",
     "host": "cord-expanded-anc",
     "clinical": "park-switch",
-    "reading": "The first trial timed recovery of donor neutrophils. A prevention trial recorded therapy switches without giving each reason. A switch need not represent confirmed disease.",
+    "reading": "The first trial timed recovery of donor neutrophils. In the prevention trial, 21 people needed a change in treatment before engraftment and 19 had a proven or probable infection by day 100. These windows differ, and the investigators did not say how many people appear in both counts.",
     "change": "The fraction of switches accompanied by a confirmed episode under a common case definition would clarify what the clinical endpoint captures."
   },
   {
@@ -241,7 +241,7 @@
     "id": "skin-comparators",
     "host": "barrier-active",
     "clinical": "ad-bioday",
-    "reading": "Randomization concerns a small skin measurement study. In the registry, one person may contribute several courses, and a difficult previous course may influence the next choice.",
+    "reading": "The randomized study obtained nonlesional measurements from 16 people per group. Its reported difference has no identified visit or effect size in the abstract. The registry follows treatment courses, and one person can contribute several.",
     "change": "Similar results in first treatment courses with comparable pretreatment severity and surveillance would make treatment selection less persuasive."
   },
   {
@@ -871,7 +871,7 @@
     "id": "carrier-function",
     "host": "carrier-dhr",
     "clinical": "carrier-history",
-    "reading": "The functional test covered 162 people but only 93 had clinical data. More symptomatic carriers may have been more likely to have a detailed history recorded.",
+    "reading": "The laboratory distribution covers 162 people from 117 families. Only 93 had clinical information. Six of the 14 with a severe infection also had autoimmune manifestations. Neither the absence of a chart entry nor a single test value establishes a period free from infection.",
     "change": "Consistent differences in events recorded after testing across an unselected carrier cohort would reduce referral and timing concerns."
   },
   {
@@ -1270,7 +1270,7 @@
     "id": "myeloma-replacement",
     "host": "myeloma-challenge",
     "clinical": "myeloma-serious",
-    "reading": "The trial compared serious episodes over time in 82 participants. Only 54 had the pretrial vaccine test. A larger reported benefit in one subgroup may reflect chance or higher baseline illness.",
+    "reading": "The review lists 83 participants and one exclusion. The clinical report covers 82 treated, of whom 54 had the pretreatment vaccine test. A larger reported benefit in one subgroup may reflect chance or higher baseline illness.",
     "change": "A direct estimate of how the randomized treatment contrast differed by prior response, with uncertainty, would address effect modification."
   },
   {

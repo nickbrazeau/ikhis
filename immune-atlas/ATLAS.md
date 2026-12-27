@@ -1,16 +1,16 @@
 # IKHIS · Human immune atlas
 
-**Research draft · 2026-12-27 · v0.2.0**
+**Research draft · 2026-12-27 · v0.3.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 1779 observations · 854 source records · 1135 terms
+286 questions across 12 families · 1798 observations · 856 source records · 1136 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 854 source records, 164 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 856 source records, 107 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -704,7 +704,7 @@ Related questions · [New T cells in infancy](#infant-reconstitution) · [Thymic
 
 **HOST** — After transplantation for multiple sclerosis, frequencies returned before absolute cell counts. Another series detected persistence of some pre-treatment receptors. Adult imaging studies associated thymic enlargement with age and new cell markers.
 
-Evidence · [Time for two T-cell phenotypes to return to baseline](EVIDENCE.md#adult-rte) · [Enlargement of previously involuted thymic tissue](EVIDENCE.md#adult-thymus) · [Thymic enlargement and reconstitution of CD4 populations](EVIDENCE.md#adult-thymus-markers) · [Overlap of effector memory CD4 receptor repertoires with the earlier sample](EVIDENCE.md#adult-overlap)
+Evidence · [Time for two T-cell phenotypes to return to baseline](EVIDENCE.md#adult-rte) · [Enlargement of previously involuted thymic tissue](EVIDENCE.md#adult-thymus) · [Thymic enlargement and reconstitution of CD4 populations](EVIDENCE.md#adult-thymus-markers) · [Overlap of effector memory CD4 receptor repertoires with the earlier sample](EVIDENCE.md#adult-overlap) · [Circulating CD4 cells expressing CD45RA after chemotherapy](EVIDENCE.md#adult-thymus-cells)
 
 **PATHOGEN** — In the small series with paired counts and proportions, febrile neutropenia was common during treatment. The investigators also documented specific viral events.
 
@@ -914,9 +914,9 @@ Related questions · [Recovery after cord blood transplantation](#cord-blood) ·
 
 **Do post-transplant infection endpoints describe the same event across trials?**
 
-**HOST** — A graft trial measured recovery of the donor neutrophil population and recorded infections in the same randomized groups.
+**HOST** — The cord graft trial followed neutrophil recovery and illness in the same randomized groups. In a separate growth-factor trial, two groups shared a median recovery time of 11 days. The study reported clinical outcomes by assignment.
 
-Evidence · [Time to neutrophil engraftment with donor cells](EVIDENCE.md#cord-expanded-anc)
+Evidence · [Time to neutrophil engraftment with donor cells](EVIDENCE.md#cord-expanded-anc) · [Time to neutrophil recovery to 0.5 × 10⁹/L](EVIDENCE.md#wan-engraftment)
 
 **PATHOGEN** — The cord trial combined specified bacterial infections and invasive fungal disease. A separate antifungal trial counted proven or probable cases in its primary endpoint. A growth-factor trial distinguished early occurrence from later deaths attributed to fungal disease.
 
@@ -925,13 +925,15 @@ Evidence · [Cumulative incidence of the first qualifying infection](EVIDENCE.md
 **Two results in detail** · Different study labels
 
 - **HOST** · [Time to neutrophil engraftment with donor cells](EVIDENCE.md#cord-expanded-anc) · [Gamida Cell](SOURCES.md#nct02730299) · Registry results
-- **PATHOGEN** · [Participants who needed to change antifungal agents before engraftment](EVIDENCE.md#park-switch) · [Park 2016](SOURCES.md#27394404) · Abstract
+- **PATHOGEN** · [Participants who needed to change antifungal agents before engraftment](EVIDENCE.md#park-switch) · [Park 2016](SOURCES.md#27394404) · Article excerpt and conference table
 
-The first trial timed recovery of donor neutrophils. A prevention trial recorded therapy switches without giving each reason. A switch need not represent confirmed disease.
+The first trial timed recovery of donor neutrophils. In the prevention trial, 21 people needed a change in treatment before engraftment and 19 had a proven or probable infection by day 100. These windows differ, and the investigators did not say how many people appear in both counts.
 
 **What would change this reading?** The fraction of switches accompanied by a confirmed episode under a common case definition would clarify what the clinical endpoint captures.
 
-Shared study labels · NCT02730299
+Shared study labels · NCT02730299 · PMID-26392095
+
+Follow-up · [Neutrophil recovery and illness after transplantation](FOLLOWUP.md#wan-groups)
 
 **Shared trial** — A treatment change before engraftment can occur without a confirmed case. Among patients receiving preventive care, a study can count fewer deaths without detecting fewer incident cases.
 
@@ -1370,7 +1372,7 @@ Related questions · [Carriage and clinical disease](#skin-carriage) · [Skin pe
 
 **Does a change in filaggrin expression answer the same question as inherited variation?**
 
-**HOST** — Treatment changed FLG expression in biopsies. A separate skin challenge compared carriers and noncarriers of filaggrin variants. Investigators distinguished initial integrity by genotype but detected no difference in the rate of recovery.
+**HOST** — Treatment changed FLG expression in biopsies. A separate study found differences in the initial response to skin disturbance at some assessments. The three groups had different starting levels of water loss, but the investigators detected no difference in the rate of recovery.
 
 Evidence · [Average improvement on a composite lesional gene expression scale](EVIDENCE.md#explore-rna) · [Lesional transepidermal water loss](EVIDENCE.md#p03-h1) · [Integrity of the outer epidermal layer after mechanical disturbance](EVIDENCE.md#flg-cohesion) · [Rate of barrier recovery after disturbance](EVIDENCE.md#flg-return)
 
@@ -1380,7 +1382,7 @@ Evidence · [History of eczema herpeticum and filaggrin variation](EVIDENCE.md#a
 
 **Two results in detail** · Different study labels
 
-- **HOST** · [Rate of barrier recovery after disturbance](EVIDENCE.md#flg-return) · [Angelova-Fischer 2011](SOURCES.md#21410766) · Abstract
+- **HOST** · [Rate of barrier recovery after disturbance](EVIDENCE.md#flg-return) · [Angelova-Fischer 2011](SOURCES.md#21410766) · Article abstract and dissertation tables
 - **PATHOGEN** · [History of eczema herpeticum and filaggrin variation](EVIDENCE.md#ad-flg-history) · [Gao 2009](SOURCES.md#19733298) · Article and tables
 
 The first report follows barrier recovery after disruption. The other concerns inherited variants and a prior clinical history. More severe eczema could affect both study entry and diagnosis.
@@ -1402,9 +1404,9 @@ Related questions · [Skin gene expression and clinical recovery](#skin-transcri
 
 **How do skin measurements in randomized groups compare with observations in routine care?**
 
-**HOST** — A small randomized trial reported a difference in water loss on unaffected skin between two active therapies. In a separate clinical series several groups improved from their own baselines.
+**HOST** — In the randomized comparison, 16 people per group completed testing on unaffected skin. The abstract reports a difference in water loss. The supplement gives starting levels and shows little correlation with itch relief within one group. The separate clinical series describes changes from baseline.
 
-Evidence · [Water loss on nonlesional skin during two treatments](EVIDENCE.md#barrier-active) · [Mean basal water loss over an eczematous lesion](EVIDENCE.md#barrier-granada) · [Median basal water loss in lesional skin](EVIDENCE.md#bali-china)
+Evidence · [Water loss on nonlesional skin during two treatments](EVIDENCE.md#barrier-active) · [Water loss at an apparently unaffected skin site before treatment](EVIDENCE.md#barrier-start) · [Change in peak itch score and reduction in water loss on nonlesional skin](EVIDENCE.md#barrier-itch) · [Mean basal water loss over an eczematous lesion](EVIDENCE.md#barrier-granada) · [Median basal water loss in lesional skin](EVIDENCE.md#bali-china)
 
 **PATHOGEN** — The Dutch registry counted recurrent events during treatment episodes. An electronic-record study compared patients starting treatment in matched pairs. They used different definitions of infection.
 
@@ -1415,7 +1417,7 @@ Evidence · [Recurrent skin infections including herpetic events](EVIDENCE.md#ad
 - **HOST** · [Water loss on nonlesional skin during two treatments](EVIDENCE.md#barrier-active) · [Chang 2025](SOURCES.md#40246083) · Abstract
 - **PATHOGEN** · [Recurrent skin infections including herpetic events](EVIDENCE.md#ad-bioday) · [van der Gang 2025](SOURCES.md#40176741) · Article results and figures
 
-Randomization concerns a small skin measurement study. In the registry, one person may contribute several courses, and a difficult previous course may influence the next choice.
+The randomized study obtained nonlesional measurements from 16 people per group. Its reported difference has no identified visit or effect size in the abstract. The registry follows treatment courses, and one person can contribute several.
 
 **What would change this reading?** Similar results in first treatment courses with comparable pretreatment severity and surveillance would make treatment selection less persuasive.
 
@@ -2636,7 +2638,7 @@ Related questions · [Responses after tissue injury](#surgery-response) · [Vari
 
 **Does a lower tissue count show how inflammation subsided, or what happened elsewhere?**
 
-**HOST** — One randomized study detected fewer lining macrophages after treatment. Early biopsies gave little evidence of increased cell death. Another study found different changes in blood RNA, protein and local staining.
+**HOST** — The early trial reports a drop in lining macrophages in the treated group. The meeting abstract gives a median change of −49 cells/mm² vs +10 on placebo. Neither summary supplies a direct test of that difference. A later visit followed treatment of both groups.
 
 Evidence · [Macrophages in the lining of an inflamed joint](EVIDENCE.md#synovial-macrophages) · [Evidence of programmed cell death in joint tissue](EVIDENCE.md#synovial-death) · [Early tissue evidence of apoptosis](EVIDENCE.md#synovial-early) · [Circulating lymphocyte counts after therapy](EVIDENCE.md#synovial-blood) · [Change in circulating and transcript measures of interleukin-1β](EVIDENCE.md#d2e7-systemic) · [Microscopic inflammation and cytokine staining in the knee](EVIDENCE.md#d2e7-local)
 
@@ -2823,7 +2825,7 @@ Supporting context · [CD8 T-cell and dendritic-cell fractions by region](EVIDEN
 **Two results in detail** · Different study labels
 
 - **HOST** · [Frequency of CD1c-positive CD14-negative dendritic cells](EVIDENCE.md#gut-dendritic) · [Boden 2024](SOURCES.md#37837660) · Article and tables
-- **PATHOGEN** · [Incident clinical C. difficile infection](EVIDENCE.md#p02-p1) · [Huang 2026](SOURCES.md#42897030) · Abstract and prior indexed extraction
+- **PATHOGEN** · [Incident clinical C. difficile infection](EVIDENCE.md#p02-p1) · [Huang 2026](SOURCES.md#42897030) · Article and tables
 
 A lower tissue fraction may reflect changes in other cells that form its denominator. The clinical comparison concerns a specific diagnosed illness in a separate treated population.
 
@@ -3061,7 +3063,7 @@ Evidence · [Incident clinical C. difficile infection](EVIDENCE.md#p02-p1)
 **Two results in detail** · Different study labels
 
 - **HOST** · [More than fourfold rise in serum IgG, IgM or IgA to cholera toxin after oral vaccination](EVIDENCE.md#gut-oral) · [Wyant 2015](SOURCES.md#24763133) · Article and tables
-- **PATHOGEN** · [Incident clinical C. difficile infection](EVIDENCE.md#p02-p1) · [Huang 2026](SOURCES.md#42897030) · Abstract and prior indexed extraction
+- **PATHOGEN** · [Incident clinical C. difficile infection](EVIDENCE.md#p02-p1) · [Huang 2026](SOURCES.md#42897030) · Article and tables
 
 Healthy volunteers contributed serum responses to an oral vaccine. The clinical cohort compared treatments for bowel disease and recorded a different infection. Both the comparison group and antigen changed.
 
@@ -4950,10 +4952,10 @@ Evidence · [Illness history in relation to the proportion of responsive cells](
 
 **Two results in detail** · [Uncertain order](FOLLOWUP.md#carrier-history)
 
-- **HOST** · [Percentage of neutrophils with a detectable oxidative response](EVIDENCE.md#carrier-dhr) · [Marciano 2018](SOURCES.md#28528201) · Abstract
-- **PATHOGEN** · [Illness history in relation to the proportion of responsive cells](EVIDENCE.md#carrier-history) · [Marciano 2018](SOURCES.md#28528201) · Abstract
+- **HOST** · [Percentage of neutrophils with a detectable oxidative response](EVIDENCE.md#carrier-dhr) · [Marciano 2018](SOURCES.md#28528201) · Article results and figures
+- **PATHOGEN** · [Illness history in relation to the proportion of responsive cells](EVIDENCE.md#carrier-history) · [Marciano 2018](SOURCES.md#28528201) · Article results and figures
 
-The functional test covered 162 people but only 93 had clinical data. More symptomatic carriers may have been more likely to have a detailed history recorded.
+The laboratory distribution covers 162 people from 117 families. Only 93 had clinical information. Six of the 14 with a severe infection also had autoimmune manifestations. Neither the absence of a chart entry nor a single test value establishes a period free from infection.
 
 **What would change this reading?** Consistent differences in events recorded after testing across an unselected carrier cohort would reduce referral and timing concerns.
 
@@ -5370,7 +5372,7 @@ Related questions · [Natural killer cell recovery](#nk-recovery) · [Vaccinatio
 
 **HOST** — Counts fell during treatment but most mixed-cell preparations still showed some target lysis. The assay combines the number and function of several populations.
 
-Evidence · [Total and activated natural killer cells](EVIDENCE.md#dara-nk) · [Antibody-dependent lysis of a Daudi cell target by patient mononuclear cells](EVIDENCE.md#dara-lysis) · [Counts of natural killer cells, T cells and CD8 T cells](EVIDENCE.md#dara-month)
+Evidence · [Total and activated natural killer cells](EVIDENCE.md#dara-nk) · [Antibody-dependent lysis of a Daudi cell target by patient mononuclear cells](EVIDENCE.md#dara-lysis) · [Blood counts of natural killer, T, CD8 T and B cells](EVIDENCE.md#dara-month)
 
 **PATHOGEN** — Pooled trial data did not show clear separation of reported infections by NK count measures. In a different series the one-month count was lower among patients with viral events. A separate cohort found that the rate of serious episodes declined over time, without a measurement of natural killer cells in that comparison.
 
@@ -5732,9 +5734,9 @@ Related questions · [Cell response and later disease](#transplant-response) · 
 
 Evidence · [Joint classification by two cellular tests](EVIDENCE.md#lung-assay-agreement) · [Proportion with a reactive cellular response](EVIDENCE.md#lung-assay-visits)
 
-**PATHOGEN** — Among 14 with two positive immune tests, one had higher-level detection in blood and eight in lung lavage. The parent trial compared care strategies. A separate cohort accepted a blood antigen criterion in its disease definition.
+**PATHOGEN** — Among 14 people with two positive immune tests, one met the higher threshold in blood and eight in lung lavage. In the parent trial the strategy comparison differed by sample type. A separate cohort accepted a blood antigen criterion in its disease definition.
 
-Evidence · [CMV infection in the transplanted lung](EVIDENCE.md#lung-strategy) · [Blood detection by cellular test result in recipients stopping prophylaxis at five months](EVIDENCE.md#lung-five-month) · [Detection in blood and in bronchoalveolar lavage](EVIDENCE.md#lung-paired-sites) · [Higher-level CMV detection by specimen in dual-positive recipients](EVIDENCE.md#lung-dual-test) · [Reported CMV disease under a biopsy or blood antigen criterion](EVIDENCE.md#lung-mixed-cmv)
+Evidence · [CMV infection in the transplanted lung](EVIDENCE.md#lung-strategy) · [CMV detected in blood during the randomized strategy comparison](EVIDENCE.md#lung-blood-group) · [Blood detection by cellular test result in recipients stopping prophylaxis at five months](EVIDENCE.md#lung-five-month) · [Detection in blood and in bronchoalveolar lavage](EVIDENCE.md#lung-paired-sites) · [Higher-level CMV detection by specimen in dual-positive recipients](EVIDENCE.md#lung-dual-test) · [Reported CMV disease under a biopsy or blood antigen criterion](EVIDENCE.md#lung-mixed-cmv)
 
 **Two results in detail** · [Uncertain order](FOLLOWUP.md#lung-both)
 
@@ -5956,7 +5958,7 @@ Evidence · [Mean trough IgG](EVIDENCE.md#p05-h1)
 
 **PATHOGEN** — The trial reported 1.1 fewer infections per patient in the higher period. A separate leukemia trial counted bacterial episodes. A registry used the first blood culture order, even when no organism grew.
 
-Evidence · [Mean immunodeficiency-related infections per patient](EVIDENCE.md#p05-p9) · [Bacterial infection episodes in chronic lymphocytic leukemia](EVIDENCE.md#p05-p7) · [First pretreatment blood culture](EVIDENCE.md#p05-p6) · [Nonbacterial infections during immunoglobulin replacement](EVIDENCE.md#cll-nonbacterial)
+Evidence · [Mean immunodeficiency-related infections per patient](EVIDENCE.md#p05-p9) · [Bacterial infection episodes in chronic lymphocytic leukemia](EVIDENCE.md#p05-p7) · [First pretreatment blood culture](EVIDENCE.md#p05-p6) · [Nonbacterial infections during immunoglobulin replacement](EVIDENCE.md#cll-nonbacterial) · [Participants free of any infection during follow-up](EVIDENCE.md#cll-event-free)
 
 **Two results in detail** · Same study
 
@@ -5988,9 +5990,9 @@ Related questions · [Responses in antibody deficiency](#antibody-response) · [
 
 Evidence · [Measured IgG around treatment initiation](EVIDENCE.md#cll-serum)
 
-**PATHOGEN** — The US study recorded fewer infections after therapy began. An Australian cohort counted more multi-day infection admissions during treatment than during breaks. The randomized trial had a different comparator again.
+**PATHOGEN** — The US study recorded fewer infections after therapy began. An Australian cohort counted more multi-day infection admissions during treatment than during breaks. The randomized trial counted fewer bacterial episodes, with 13/41 versus 11/40 remaining free of any infection.
 
-Evidence · [Odds of a coded infection and of severe infection](EVIDENCE.md#cll-before-after) · [Infection-related hospital stays over multiple days](EVIDENCE.md#cll-periods) · [Bacterial infection episodes in chronic lymphocytic leukemia](EVIDENCE.md#p05-p7) · [First pretreatment blood culture](EVIDENCE.md#p05-p6) · [Nonbacterial infections during immunoglobulin replacement](EVIDENCE.md#cll-nonbacterial)
+Evidence · [Odds of a coded infection and of severe infection](EVIDENCE.md#cll-before-after) · [Infection-related hospital stays over multiple days](EVIDENCE.md#cll-periods) · [Bacterial infection episodes in chronic lymphocytic leukemia](EVIDENCE.md#p05-p7) · [First pretreatment blood culture](EVIDENCE.md#p05-p6) · [Nonbacterial infections during immunoglobulin replacement](EVIDENCE.md#cll-nonbacterial) · [Participants free of any infection during follow-up](EVIDENCE.md#cll-event-free)
 
 **Two results in detail** · Different study labels
 
@@ -6330,7 +6332,7 @@ Evidence · [Change in total IgG](EVIDENCE.md#bliss-igg)
 
 **PATHOGEN** — BASE estimated a −0.35 percentage point difference in serious infection, with an interval spanning zero. The UK registry counted 118 episodes in 76 people. Its treatment estimates were much less precise.
 
-Evidence · [At least one infection classified as serious](EVIDENCE.md#bliss-serious) · [At least one grade 3 or 4 infection](EVIDENCE.md#bliss-severe) · [Serious infections in a separate 52-week trial](EVIDENCE.md#bliss52-infection) · [Serious infections during treatment](EVIDENCE.md#base-infections) · [Serious infection episodes and people affected](EVIDENCE.md#bilag-infection) · [Relative hazards of serious infection in clinical care](EVIDENCE.md#bilag-adjusted)
+Evidence · [At least one infection classified as serious](EVIDENCE.md#bliss-serious) · [At least one grade 3 or 4 infection](EVIDENCE.md#bliss-severe) · [Serious infections in a separate 52-week trial](EVIDENCE.md#bliss52-infection) · [Serious infections during treatment](EVIDENCE.md#base-infections) · [Serious infection episodes and people affected](EVIDENCE.md#bilag-infection) · [Relative hazards of serious infection in clinical care](EVIDENCE.md#bilag-adjusted) · [Opportunistic and other infections of interest, serious or nonserious](EVIDENCE.md#base-selected)
 
 **Two results in detail** · Overlapping studies
 
@@ -7084,9 +7086,9 @@ Related questions · [Early remission and later follow-up](#target-remission) ·
 <a id="myeloma-replacement"></a>
 ### Replacement in myeloma
 
-**What did a pretrial vaccine test add to a replacement trial in acquired antibody deficiency?**
+**What did a pretreatment vaccine test add to a replacement trial in acquired antibody deficiency?**
 
-**HOST** — A subset underwent specific IgG testing before the replacement trial. A second report measured responses to three vaccine antigens in a group selected for clinical stability.
+**HOST** — A subset underwent specific IgG testing before receiving replacement or placebo. A second report measured responses to three vaccine antigens in a group selected for clinical stability.
 
 Evidence · [Pneumococcal antibody response and subsequent clinical subgroup](EVIDENCE.md#myeloma-challenge) · [Specific antibody response in the immunized subgroup](EVIDENCE.md#myeloma-cohort-response)
 
@@ -7097,9 +7099,9 @@ Evidence · [Serious infection episodes](EVIDENCE.md#myeloma-serious) · [Episod
 **Two results in detail** · Same study
 
 - **HOST** · [Pneumococcal antibody response and subsequent clinical subgroup](EVIDENCE.md#myeloma-challenge) · [Chapel 1994](SOURCES.md#7909099) · Abstract
-- **PATHOGEN** · [Serious infection episodes](EVIDENCE.md#myeloma-serious) · [Chapel 1994](SOURCES.md#7909099) · Abstract
+- **PATHOGEN** · [Serious infection episodes](EVIDENCE.md#myeloma-serious) · [Chapel 1994](SOURCES.md#7909099) · Abstract and secondary assessment tables
 
-The trial compared serious episodes over time in 82 participants. Only 54 had the pretrial vaccine test. A larger reported benefit in one subgroup may reflect chance or higher baseline illness.
+The review lists 83 participants and one exclusion. The clinical report covers 82 treated, of whom 54 had the pretreatment vaccine test. A larger reported benefit in one subgroup may reflect chance or higher baseline illness.
 
 **What would change this reading?** A direct estimate of how the randomized treatment contrast differed by prior response, with uncertainty, would address effect modification.
 
@@ -7154,9 +7156,9 @@ Related questions · [Replacement in myeloma](#myeloma-replacement) · [Cell num
 
 **Do recall, new antibody responses and clinical events tell the same story during rituximab treatment?**
 
-**HOST** — In a controlled study, the difference between treatment groups was small for a tetanus recall criterion and larger for a new protein. In a separate rheumatology cohort, 29 people had antibody testing and eight returned for retesting after vaccination.
+**HOST** — In the controlled study, the groups were similar on the tetanus recall criterion. For pneumococcal antibodies, 57.1% versus 82.1% met the one-type criterion and 19.0% versus 60.7% met the six-type criterion. The new protein test also showed a difference. In a separate rheumatology cohort, 29 people had antibody testing and eight returned after vaccination.
 
-Evidence · [At least a fourfold rise in tetanus IgG](EVIDENCE.md#ra-tetanus) · [At least a twofold rise to one or more pneumococcal serotypes](EVIDENCE.md#ra-capsule) · [Detectable antibody to an unfamiliar protein antigen](EVIDENCE.md#ra-new) · [Post-vaccination response in the small tested subset](EVIDENCE.md#rheum-challenge)
+Evidence · [At least a fourfold rise in tetanus IgG](EVIDENCE.md#ra-tetanus) · [At least a twofold rise to one or more pneumococcal serotypes](EVIDENCE.md#ra-capsule) · [Detectable antibody to an unfamiliar protein antigen](EVIDENCE.md#ra-new) · [Post-vaccination response in the small tested subset](EVIDENCE.md#rheum-challenge) · [Positive responses to at least six of 12 measured pneumococcal serotypes](EVIDENCE.md#ra-breadth)
 
 **PATHOGEN** — A French registry and a separate treatment cohort related serious infections to total IgG, including concentrations measured before rituximab.
 
@@ -7256,7 +7258,7 @@ Related questions · [Responses in antibody deficiency](#antibody-response) · [
 
 **Can a child have an inadequate antibody response by a laboratory criterion and still improve clinically?**
 
-**HOST** — An initially adequate response did not guarantee persistence at one year. In a different pediatric series, some children who improved clinically did not meet the serologic criterion.
+**HOST** — Seven of 19 children who met an age-specific response criterion at day 45 fell below it by one year. The eighth child below it at one year was already below it at day 45. In a separate series, clinical improvement and the serologic criterion did not always coincide.
 
 Evidence · [Serologic response in children classified as clinically improved](EVIDENCE.md#subclass-early) · [Children meeting age-specific definitions at two time points](EVIDENCE.md#subclass-late) · [Mean trough IgG while receiving replacement](EVIDENCE.md#subclass-igg)
 
@@ -7348,8 +7350,6 @@ Tissue guide · [Lung, jejunum and lymphoid tissue](TISSUES.md#f10)
 Thirty-five years after hepatitis B vaccination in Alaska, 53 of 112 participants met a surface antibody threshold. Among 38 below the threshold who were tested after boosting, 28 reached it. Later follow-up distinguished evidence of infection from clinical hepatitis. The selected booster sample cannot establish the response of everyone originally vaccinated.
 
 Read the comparisons · [Surface antibody still at least 10 mIU/mL](EVIDENCE.md#alaska-35) · [Return to the surface antibody criterion following a booster](EVIDENCE.md#alaska-35-boost) · [At least one new positive core antibody result in the vaccinated cohort](EVIDENCE.md#alaska-core) · [Acute symptomatic or chronic hepatitis among core antibody converters](EVIDENCE.md#alaska-disease)
-
-> The scope of a published correction remains unverified for PMID 35320592.
 
 **Recall can be visible after illness**
 
@@ -7629,7 +7629,7 @@ Both groups were already receiving treatment. The trial compares a temporary int
 
 **What would change this reading?** A comparison including people assessed before treatment began would address the separate question of previous exposure.
 
-> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began. The scope of a published correction remains unverified for PMID 40175001.
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · IMPROVE
 
@@ -7726,7 +7726,7 @@ Related questions · [Early inflammatory signals](#early-signals) · [Responses 
 
 Evidence · [Doubling of hemagglutination inhibition titer from baseline](EVIDENCE.md#canada-hai) · [Antibody response according to baseline antibody and CD4 count](EVIDENCE.md#uptake-antibodies) · [CD4 cell count around vaccination](EVIDENCE.md#clinic-cd4)
 
-**PATHOGEN** — Canada reported six confirmed cases across schedules. In the cohort, illness was less frequent among vaccine recipients, with confirmation unclear. In the clinic trial, respiratory complaints occurred in both groups while the ten confirmed cases were in the saline arm.
+**PATHOGEN** — Canada reported six confirmed cases across active schedules. In the cohort, illness was less frequent among vaccine recipients. A review describes confirmation by serology or viral isolation. In the clinic trial, the ten confirmed symptomatic cases were in the saline group. Only 20 of 39 participants reporting symptoms presented for culture.
 
 Evidence · [Influenza-like symptoms and laboratory confirmation](EVIDENCE.md#canada-influenza) · [Influenza illness by receipt of vaccine](EVIDENCE.md#uptake-illness) · [Participants with respiratory symptoms](EVIDENCE.md#clinic-symptoms) · [Symptomatic influenza confirmed by the laboratory](EVIDENCE.md#clinic-influenza)
 
@@ -7928,9 +7928,9 @@ Related questions · [Antibody breadth during maintenance treatment](#maintenanc
 
 Evidence · [Surface antibody still at least 10 mIU/mL](EVIDENCE.md#alaska-35) · [Return to the surface antibody criterion following a booster](EVIDENCE.md#alaska-35-boost) · [Proportion estimated to retain antibody, with a separate estimate incorporating recall](EVIDENCE.md#alaska-41) · [Surface antibody at least 10 mIU/mL following boosting](EVIDENCE.md#alaska-41-boost)
 
-**PATHOGEN** — Core antibody conversion was observed in some participants. Review of those cases distinguished laboratory evidence of infection from symptomatic and chronic hepatitis.
+**PATHOGEN** — Eight of 320 attendees had detectable core antibody at year 35. The longer report found 16 people ever positive among 1,351 original responders. The counts overlap. The authors reviewed clinical outcomes separately.
 
-Evidence · [At least one new positive core antibody result in the vaccinated cohort](EVIDENCE.md#alaska-core) · [Acute symptomatic or chronic hepatitis among core antibody converters](EVIDENCE.md#alaska-disease)
+Evidence · [Positive hepatitis B core antibody at the year 35 assessment](EVIDENCE.md#alaska-35-core) · [At least one new positive core antibody result in the vaccinated cohort](EVIDENCE.md#alaska-core) · [Acute symptomatic or chronic hepatitis among core antibody converters](EVIDENCE.md#alaska-disease)
 
 **Two results in detail** · Same study
 
@@ -7941,9 +7941,9 @@ The 91% estimate combines modeled persistence and recall. Only 180 people attend
 
 **What would change this reading?** Tracking subsequent serologic and symptomatic outcomes in those with measured recall would distinguish direct follow-up from projection.
 
-> The scope of a published correction remains unverified for PMID 35320592.
-
 Shared study labels · ALASKA-HEPB
+
+Follow-up · [Booster follow-up and core antibody at year 35](FOLLOWUP.md#alaska-visit)
 
 **Shared cohort** — The clinical series supplies context for waning antibody. The estimate including recall uses a model based in part on the small group tested after boosting.
 
@@ -8102,13 +8102,13 @@ Related questions · [Immune breadth before a malaria season](#malaria-memory-co
 
 **Is the difference between vaccines also visible between people with higher and lower antibody levels?**
 
-**HOST** — The malaria vaccine produced a much larger antibody response than the control at the two trial sites. Binding fell over time. In the Kenyan extension the groups still differed at 38 months.
+**HOST** — The assigned vaccine groups differed early in binding antibody. The two-site trial still had 781 antibody measurements at one year. Later measurements were available only from the Kenyan site.
 
-Evidence · [Antibody levels after the primary series](EVIDENCE.md#kilifi-early) · [Later circulating antibody titer](EVIDENCE.md#kilifi-four-bind)
+Evidence · [Antibody levels after the primary series](EVIDENCE.md#kilifi-early) · [Antibody measurements through one year and the extension](EVIDENCE.md#kilifi-middle-bind) · [Later circulating antibody titer](EVIDENCE.md#kilifi-four-bind)
 
-**PATHOGEN** — Children assigned to the malaria vaccine had fewer first episodes early on. Among recipients, the early titer comparison was imprecise. A later analysis modeled changing titers and described a nonlinear association.
+**PATHOGEN** — First episodes were less frequent in the vaccine group at both sites combined. In the same trial, the association with measured antibody was imprecise at the early draw and stronger at a later draw. The Kenyan extension also analyzed modeled levels between visits.
 
-Evidence · [Time to first malaria episode at two sites](EVIDENCE.md#kilifi-early-clinical) · [First episode from initial vaccination](EVIDENCE.md#kilifi-early-all) · [Post-series titer and clinical malaria in vaccine recipients](EVIDENCE.md#kilifi-early-link) · [Modeled antibody level and clinical malaria](EVIDENCE.md#kilifi-four-link)
+Evidence · [Time to first malaria episode at two sites](EVIDENCE.md#kilifi-early-clinical) · [First episode from initial vaccination](EVIDENCE.md#kilifi-early-all) · [Post-series titer and clinical malaria in vaccine recipients](EVIDENCE.md#kilifi-early-link) · [First qualifying clinical malaria episode in the two-site follow-up](EVIDENCE.md#kilifi-middle-first) · [First clinical malaria episode during longer Kenyan follow-up](EVIDENCE.md#kilifi-middle-site) · [Earlier and later antibody levels in relation to the same year of observed illness](EVIDENCE.md#kilifi-middle-link) · [Modeled antibody level and clinical malaria](EVIDENCE.md#kilifi-four-link)
 
 **Two results in detail** · [Uncertain order](FOLLOWUP.md#kilifi-early)
 
@@ -8121,11 +8121,11 @@ Large differences in antibody between assigned groups coexist with an imprecise 
 
 Shared study labels · NCT00380393 · NCT00872963
 
-Follow-up · [Early antibody level in a two-site trial](FOLLOWUP.md#kilifi-early) · [Intermittent blood samples in the Kenyan extension](FOLLOWUP.md#kilifi-model)
+Follow-up · [Early antibody level in a two-site trial](FOLLOWUP.md#kilifi-early) · [Intermittent blood samples in the Kenyan extension](FOLLOWUP.md#kilifi-model) · [Two antibody draws during the same surveillance year](FOLLOWUP.md#kilifi-middle)
 
-**Shared trial** — One analysis compares randomized vaccines. Another compares people who responded differently to the same vaccine. The third estimates antibody levels between blood draws. They answer distinct questions.
+**Shared trial** — Assignment to a vaccine, measured differences among recipients and estimated levels between draws answer three different questions. The repeated reports follow overlapping groups of children.
 
-**Limits** — Surveillance started before the early titer measurement. Interpolation adds assumptions to the longer analysis. Neither result establishes a threshold of protection or an antibody-mediated effect.
+**Limits** — Surveillance began before both antibody draws. The later draw had fewer children and a variable date. The analyses cannot establish a protective cutoff or show that antibody mediated the clinical effect.
 
 Dictionary · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [RTS,S malaria vaccination](DICTIONARY.md#pt.rtss) · [Rabies vaccination as an immune probe](DICTIONARY.md#pt.rabies-vaccine) · [Antibodies to malaria circumsporozoite protein](DICTIONARY.md#read.anti-csp) · [Time to first event](DICTIONARY.md#design.first-event)
 
@@ -8596,11 +8596,11 @@ Related questions · [New T cells in infancy](#infant-reconstitution) · [Recall
 
 **HOST** — In one trial, allowing for antibody transferred by transfusion changed the responder fraction from 63% to 50%. In a later cohort, 209 of 239 who fell below the study threshold crossed it again after documented vaccination.
 
-Evidence · [Measured antibody positivity versus inferred vaccine response](EVIDENCE.md#dialysis-passive) · [Patients developing hepatitis B surface antibody](EVIDENCE.md#dialysis-antibody) · [Anti-HBs of at least 10 mIU/mL in the total-cohort analysis](EVIDENCE.md#dialysis-as04) · [Anti-HBs of at least 10 mIU/mL in the per-protocol extension](EVIDENCE.md#dialysis-as04-atp) · [Anti-HBs of at least 100 mIU/mL in the total-cohort analysis](EVIDENCE.md#dialysis-as04-high) · [Proportions above two anti-HBs cutoffs in the long-term analysis](EVIDENCE.md#dialysis-as02) · [Anti-HBs at least 10 mIU/mL](EVIDENCE.md#dialysis-attrition) · [Surface antibody after a recorded decline and vaccination](EVIDENCE.md#hillel-response) · [Regaining surface antibody with earlier core antibody present](EVIDENCE.md#hillel-core)
+Evidence · [Measured antibody positivity versus inferred vaccine response](EVIDENCE.md#dialysis-passive) · [Patients developing hepatitis B surface antibody](EVIDENCE.md#dialysis-antibody) · [Anti-HBs of at least 10 mIU/mL in the total-cohort analysis](EVIDENCE.md#dialysis-as04) · [Anti-HBs of at least 10 mIU/mL in the per-protocol extension](EVIDENCE.md#dialysis-as04-atp) · [Anti-HBs of at least 100 mIU/mL in the total-cohort analysis](EVIDENCE.md#dialysis-as04-high) · [Proportions above two anti-HBs cutoffs in the long-term analysis](EVIDENCE.md#dialysis-as02) · [Anti-HBs at least 10 mIU/mL](EVIDENCE.md#dialysis-attrition) · [Surface antibody after a recorded decline and vaccination](EVIDENCE.md#hillel-response) · [Regaining surface antibody with earlier core antibody present](EVIDENCE.md#hillel-core) · [Stevens 1984 · surface antibody seroconversion by assigned group](EVIDENCE.md#stevens-review-response) · [Desmyter 1983 · surface antibody seroconversion by assigned group](EVIDENCE.md#desmyter-review-response)
 
 **PATHOGEN** — The US trial described four cases after apparent response. A separate trial reported no evidence of vaccine-derived antibody among cases. In Israel, eight of 386 initially core-negative adults developed core antibody. The subgroup already positive for core antibody had no new surface antigen detected.
 
-Evidence · [Hepatitis B infection during follow-up](EVIDENCE.md#dialysis-hbv) · [All recorded hepatitis B infections](EVIDENCE.md#dialysis-desmyter) · [Hepatitis with detectable hepatitis B surface antigen](EVIDENCE.md#dialysis-hepatitis) · [Reported new hepatitis B infections](EVIDENCE.md#dialysis-incident) · [History of antibody response among patients with infection](EVIDENCE.md#stevens-cases) · [History of antibody response among patients with infection](EVIDENCE.md#desmyter-cases) · [New core antibody detection](EVIDENCE.md#hillel-new) · [New surface antigen among people with prior core antibody](EVIDENCE.md#hillel-antigen)
+Evidence · [Hepatitis B infection during follow-up](EVIDENCE.md#dialysis-hbv) · [All recorded hepatitis B infections](EVIDENCE.md#dialysis-desmyter) · [Hepatitis with detectable hepatitis B surface antigen](EVIDENCE.md#dialysis-hepatitis) · [Reported new hepatitis B infections](EVIDENCE.md#dialysis-incident) · [History of antibody response among patients with infection](EVIDENCE.md#stevens-cases) · [History of antibody response among patients with infection](EVIDENCE.md#desmyter-cases) · [New core antibody detection](EVIDENCE.md#hillel-new) · [New surface antigen among people with prior core antibody](EVIDENCE.md#hillel-antigen) · [Stevens 1984 · hepatitis B infections by assigned group](EVIDENCE.md#stevens-review-infection) · [Desmyter 1983 · hepatitis B infections by assigned group](EVIDENCE.md#desmyter-review-infection)
 
 **Two results in detail** · [Among later cases](FOLLOWUP.md#stevens-cases)
 
@@ -8615,7 +8615,7 @@ Shared study labels · DIALYSIS-DESMYTER · HILLEL-YAFFE-DIALYSIS · PMID-321440
 
 Follow-up · [Serological response and clinical outcomes in dialysis](FOLLOWUP.md#dialysis-desmyter) · [Hepatitis after an apparent vaccine response](FOLLOWUP.md#stevens-cases) · [Which antibody was absent among cases?](FOLLOWUP.md#desmyter-cases) · [Surface antigen testing after low baseline antibody](FOLLOWUP.md#hillel-retest)
 
-**Individual follow-up** — First ask where the antibody came from. Then compare two cutoffs on the same samples and a single cutoff in two analysis sets. At month 36 one vaccine group changes from 72.9% to 80.4% when eligibility narrows.
+**Individual follow-up** — The review shows why the antibody endpoint can change with the response definition and the denominator. It reuses the two trials. Its assigned-group counts cannot identify the later risk for the individuals who responded.
 
 **Limits** — Only case descriptions connect earlier antibody responses to subsequent events in the US report. Different background incidence, tests and vaccine histories preclude a single protective threshold.
 
@@ -9548,9 +9548,9 @@ Related questions · [Counting regulatory cells and testing function](#regulator
 
 Evidence · [Serum with detectable IL-22 neutralizing activity](EVIDENCE.md#apeced-activity)
 
-**PATHOGEN** — Mucocutaneous disease was common in a clinical cohort. The functional study also recorded affected individuals without a particular autoantibody finding.
+**PATHOGEN** — All 12 adults in the regulatory-cell study had a history of chronic mucocutaneous candidiasis. The separate functional study recorded affected people without a particular autoantibody finding.
 
-Evidence · [Mucocutaneous candidiasis among participants without detected IL-22 autoantibodies in the clinical comparison](EVIDENCE.md#apeced-exceptions) · [History of chronic mucocutaneous candidiasis](EVIDENCE.md#apeced-cmc)
+Evidence · [Mucocutaneous candidiasis among participants without detected IL-22 autoantibodies in the clinical comparison](EVIDENCE.md#apeced-exceptions) · [History of chronic mucocutaneous candidiasis](EVIDENCE.md#apeced-cmc) · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-clinical)
 
 Supporting context · [Recent thymic emigrants and activated regulatory cells](EVIDENCE.md#aire-regulators) · [Distribution of epithelial states in cortex and medulla](EVIDENCE.md#thymus-epithelium)
 
@@ -10152,9 +10152,9 @@ Start here · [Recovery after illness](#clinical-recovery) · Across families ·
 
 **How do tissue state and time to wound closure relate?**
 
-**HOST** — In paired human wounds, oral epithelium covered the surface before deeper tissue had healed. Gene expression also changed on different schedules in mouth and skin. Separate studies examined age, caregiving stress and early cellular changes.
+**HOST** — In paired human wounds, oral epithelium covered the surface before deeper tissue had healed. Gene expression also changed on different schedules in mouth and skin. In another study, caregivers had a smaller blood transcript response before wounding and slower healing afterward.
 
-Evidence · [Expression of wound-related genes across tissues](EVIDENCE.md#wound-program) · [Time to the study-defined skin healing endpoint](EVIDENCE.md#wound-time) · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Histological coverage of the oral wound surface](EVIDENCE.md#wound-cover) · [Change in oral wound area by age and sex](EVIDENCE.md#wound-age-mouth) · [Time to epithelialization and connective tissue markers](EVIDENCE.md#wound-age-skin) · [Cellular states at the wound margin over time](EVIDENCE.md#human-wound-map)
+Evidence · [Expression of wound-related genes across tissues](EVIDENCE.md#wound-program) · [Time to the study-defined skin healing endpoint](EVIDENCE.md#wound-time) · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Histological coverage of the oral wound surface](EVIDENCE.md#wound-cover) · [Change in oral wound area by age and sex](EVIDENCE.md#wound-age-mouth) · [Time to epithelialization and connective tissue markers](EVIDENCE.md#wound-age-skin) · [Cellular states at the wound margin over time](EVIDENCE.md#human-wound-map) · [Stimulated leukocyte interleukin-1β transcript response](EVIDENCE.md#wound-transcript)
 
 **PATHOGEN** — Children with leukocyte adhesion deficiency had reports of poorly healing ulcers with skin infection. This records a clinical presentation without standardized time to closure.
 

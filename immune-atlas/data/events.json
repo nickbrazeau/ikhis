@@ -97,6 +97,7 @@
         "gvhd-chronic",
         "hanno-event",
         "liver-poly-event",
+        "lung-blood-group",
         "lung-dual-test",
         "lung-five-month",
         "lung-mixed-cmv",
@@ -195,9 +196,10 @@
     "name": "Hepatitis B",
     "group": "Viral infections and follow-up",
     "terms": [
+      "event.core-antibody",
       "event.hbv",
-      "event.hbv-new",
       "event.hbv-illness",
+      "event.hbv-new",
       "event.hbv-persistence"
     ],
     "reading": "New serologic evidence, clinical hepatitis and persistent infection can occur at different times. Check baseline status and how the study handled repeat testing.",
@@ -207,8 +209,10 @@
     ],
     "uses": {
       "Reported finding": [
+        "alaska-35-core",
         "alaska-core",
         "alaska-disease",
+        "desmyter-review-infection",
         "dialysis-desmyter",
         "dialysis-hbv",
         "dialysis-hepatitis",
@@ -217,7 +221,8 @@
         "hillel-new",
         "mil-hbv-chronic",
         "mil-hbv-events",
-        "mil-hbv-overall"
+        "mil-hbv-overall",
+        "stevens-review-infection"
       ],
       "Defines comparison groups": [
         "desmyter-cases",
@@ -845,6 +850,7 @@
     ],
     "uses": {
       "Reported finding": [
+        "aire-clinical",
         "apeced-cmc",
         "apeced-exceptions",
         "psoriasis-cohort",
@@ -946,6 +952,9 @@
         "kilifi-four-link",
         "kilifi-four-repeat",
         "kilifi-four-screen",
+        "kilifi-middle-first",
+        "kilifi-middle-link",
+        "kilifi-middle-site",
         "kilifi-seven-all",
         "kilifi-seven-first",
         "kilifi-years",
@@ -1946,6 +1955,7 @@
         "activate-first",
         "activate-return",
         "ad-pool-other",
+        "base-selected",
         "bmt0201-density",
         "bmt0201-episodes",
         "bmt0201-first",
@@ -1963,6 +1973,7 @@
         "cibmtr-tisa-events",
         "cibmtr-tisa-time",
         "cll-before-after",
+        "cll-event-free",
         "cll-nonbacterial",
         "cord-expanded-events",
         "cord-expanded-risk",
@@ -2323,6 +2334,7 @@
         "silcaat-illness"
       ],
       "Part of a broader result": [
+        "base-selected",
         "esprit-events",
         "fmf-extension-infection",
         "italy-ibr-events",
@@ -2381,7 +2393,8 @@
         "whim-course",
         "xhigm-pneumocystis",
         "xla-earlier",
-        "xla-usid"
+        "xla-usid",
+        "aire-clinical"
       ],
       "Course during or after illness": [
         "whim-organ"

@@ -8563,5 +8563,15 @@
     "aliases": [
       "CSF protein change"
     ]
+  },
+  {
+    "id": "event.core-antibody",
+    "label": "Hepatitis B core antibody detected at a visit",
+    "type": "clinical event",
+    "definition": "A positive core antibody result at the specified assessment, regardless of whether any earlier test was positive.",
+    "apart": "A first recorded positive result may follow years without testing. Detection alone cannot date the infection, demonstrate ongoing viral replication or establish clinical hepatitis.",
+    "aliases": [
+      "Anti-HBc positivity at a visit"
+    ]
   }
 ]

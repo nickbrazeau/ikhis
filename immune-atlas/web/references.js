@@ -56,6 +56,7 @@ function comparison(keys) {
     ["Denominator",o=>o.denominator],["Observation period",o=>o.window],["Measured in",o=>o.compartment],
     ["Design",o=>o.design],["Result",o=>o.estimate],["Uncertainty",o=>o.uncertainty],["Limits",o=>o.qualification],
     ["Study label",o=>o.study],["Source location",o=>o.locator]];
+  if(rows.some(o=>o.corroboration)) fields.push(["Subsequent check",o=>o.corroboration||"—"]);
   return `<div class="page comparison"><div class="between"><a class="return" href="#questions">${icon("left")} All questions</a>
     <button data-clear-pair>Clear comparison</button></div>
     ${sectionHead("Two observations","Read the comparisons together",relation)}
