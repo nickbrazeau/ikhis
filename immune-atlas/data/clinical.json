@@ -927,5 +927,17 @@
       "waypoint-identify",
       "waypoint-anosmia"
     ]
+  },
+  {
+    "id": "cell-collection",
+    "name": "Infection during cell therapy or around cell collection",
+    "entry": "cellular-product",
+    "start": "Was infection counted by assigned therapy or by the type of vascular access a person needed?",
+    "reading": "The catheter comparison cuts across treatment groups. The immune analysis includes fewer people, and the activation measurement comes from the cellular product.",
+    "observations": [
+      "sip-access",
+      "sip-line",
+      "sip-proliferation"
+    ]
   }
 ]

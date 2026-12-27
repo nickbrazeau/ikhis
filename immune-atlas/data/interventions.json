@@ -625,6 +625,15 @@
     "clinical_role": "Treated series"
   },
   {
+    "id": "pt.dc-immunotherapy",
+    "group": "Cell therapies, grafts and surgery",
+    "note": "The assigned groups yielded different numbers of testable skin samples. The procedure-related safety window began before some participants received the allocated therapy.",
+    "host": "mind-function",
+    "host_role": "Direct comparison",
+    "clinical": "mind-safety",
+    "clinical_role": "Direct comparison"
+  },
+  {
     "id": "pt.marne-cel",
     "group": "Cell therapies, grafts and surgery",
     "note": "The study compared admission rates with each child’s earlier records. The children aged between periods and clinical follow-up changed after treatment.",
@@ -640,6 +649,15 @@
     "host": "cord-expanded-anc",
     "host_role": "Direct comparison",
     "clinical": "cord-expanded-events",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.sipuleucel",
+    "group": "Cell therapies, grafts and surgery",
+    "note": "Blood testing required consent and a usable specimen. A different analysis compared infections by the need for central venous access, which could vary within each assigned group.",
+    "host": "sip-proliferation",
+    "host_role": "Direct comparison",
+    "clinical": "sip-line",
     "clinical_role": "Direct comparison"
   },
   {

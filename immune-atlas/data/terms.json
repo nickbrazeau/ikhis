@@ -7028,5 +7028,136 @@
     "aliases": [
       "Nasal gene module"
     ]
+  },
+  {
+    "id": "drug.sipuleucel",
+    "label": "Sipuleucel-T",
+    "definition": "An autologous cellular immunotherapy studied in prostate cancer. The product contains several cell populations, including antigen-presenting cells.",
+    "apart": "Product measurements, responses in circulating cells and tumor findings came from different analyses.",
+    "type": "perturbation",
+    "aliases": [
+      "Provenge"
+    ]
+  },
+  {
+    "id": "pt.dc-immunotherapy",
+    "label": "Dendritic cell immunotherapy",
+    "definition": "Use of a patient’s own dendritic cells as an antigen-presenting treatment in a clinical study.",
+    "apart": "Healthy-volunteer experiments and cancer trials have used different antigens and cell preparations. A positive immune assay does not establish clinical benefit.",
+    "type": "perturbation",
+    "aliases": [
+      "Dendritic cell vaccination",
+      "DC vaccine"
+    ]
+  },
+  {
+    "id": "state.melanoma",
+    "label": "Melanoma",
+    "definition": "A malignancy of the melanocyte lineage. Studies in this atlas include resected disease and advanced disease.",
+    "apart": "Immune responses after surgery and responses during therapy for metastatic disease have different clinical contexts.",
+    "type": "immune state",
+    "aliases": []
+  },
+  {
+    "id": "state.prostate",
+    "label": "Prostate cancer",
+    "definition": "A malignancy of the prostate. The cellular therapy studies include localized disease before surgery and metastatic disease during systemic treatment.",
+    "apart": "The setting and treatment history can change both tissue availability and the profile of complications.",
+    "type": "immune state",
+    "aliases": []
+  },
+  {
+    "id": "cell.apc",
+    "label": "Professional antigen-presenting cell",
+    "definition": "A cell specialized in displaying antigen for lymphocyte recognition and providing additional signals. Several cell lineages can serve in this role.",
+    "apart": "A surface marker or an activation index in a mixed specimen does not identify the displayed antigen or establish a particular lymphocyte response.",
+    "type": "cell or cell state",
+    "aliases": [
+      "APC"
+    ]
+  },
+  {
+    "id": "site.prostate",
+    "label": "Prostate gland",
+    "definition": "A gland surrounding the proximal urethra. Biopsies and resection specimens allow local measurements in different tissue regions.",
+    "apart": "Tissue at a tumor boundary, in the tumor center and in benign areas can have different cell densities.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Prostate"
+    ]
+  },
+  {
+    "id": "mol.icam1",
+    "label": "Intercellular adhesion molecule 1",
+    "definition": "A cell surface adhesion molecule also measured as an activation marker in some antigen-presenting cell studies.",
+    "apart": "A change in its measured abundance does not establish the number or specificity of responding T cells.",
+    "type": "molecule or complex",
+    "aliases": [
+      "ICAM-1",
+      "ICAM1",
+      "CD54"
+    ]
+  },
+  {
+    "id": "read.apc-activation",
+    "label": "Antigen-presenting cell activation index",
+    "definition": "A study-specific comparison of a measured activation marker in the same cell preparation at two stages.",
+    "apart": "A ratio within a cell product, an assay of lymphocyte recognition and a response in a recipient are different measurements.",
+    "type": "host measurement",
+    "aliases": [
+      "CD54 upregulation"
+    ]
+  },
+  {
+    "id": "read.repertoire-entropy",
+    "label": "Receptor repertoire diversity",
+    "definition": "A summary of the number of different receptor sequences and the distribution of their frequencies. The Shannon index gives more weight to common sequences than a simple count of distinct sequences does.",
+    "apart": "Diversity in one sample and the sequences shared across samples can change in different directions. Sampling depth affects both.",
+    "type": "host measurement",
+    "aliases": [
+      "Shannon diversity",
+      "Shannon entropy"
+    ]
+  },
+  {
+    "id": "read.recurrence-free",
+    "label": "Recurrence-free survival in cancer follow-up",
+    "definition": "The probability of remaining free of a study-defined recurrence event through a specified visit. A protocol may also count death.",
+    "apart": "This outcome is separate from overall survival and from recurrence of an infection.",
+    "type": "host measurement",
+    "aliases": [
+      "RFS"
+    ]
+  },
+  {
+    "id": "ev.access-infection",
+    "label": "Infection potentially related to vascular access",
+    "definition": "An infection attributed to a procedure or catheter by a study definition or a clinical report.",
+    "apart": "An adverse-event term, a temporal association around a procedure and a confirmed catheter-related bloodstream infection require different evidence.",
+    "type": "clinical event",
+    "aliases": [
+      "Catheter infection",
+      "Apheresis-related infection"
+    ]
+  },
+  {
+    "id": "design.assay-available",
+    "label": "Availability of a functional assay",
+    "definition": "Whether an enrolled participant provided a specimen with sufficient material for a particular analysis.",
+    "apart": "Failure to provide material differs from a completed assay with no detectable response. Differential availability can bias a comparison between treatment groups.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Evaluable specimens"
+    ]
+  },
+  {
+    "id": "read.evaluable",
+    "label": "Samples available for functional testing",
+    "definition": "The number of participants or specimens yielding enough material for a named analysis.",
+    "apart": "The fraction yielding an interpretable result can differ across study groups even when participants were randomly assigned.",
+    "type": "host measurement",
+    "aliases": [
+      "Assay yield"
+    ]
   }
 ]

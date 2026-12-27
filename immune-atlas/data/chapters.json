@@ -499,6 +499,16 @@
           "allo-later-cells",
           "allo-repeat"
         ]
+      },
+      {
+        "heading": "The people who supplied the assay",
+        "text": "A small human study separated a first response from recall. In a larger trial, antigen recognition was frequent among the treated patients who could be tested. Different numbers in each group reached that step. Comparing only successful specimens changes the population.",
+        "observations": [
+          "dc-new",
+          "dc-recall",
+          "mind-available",
+          "mind-function"
+        ]
       }
     ]
   },
@@ -598,6 +608,14 @@
           "node-cvid-plasma",
           "cvid-memory",
           "node-two-years"
+        ]
+      },
+      {
+        "heading": "A tissue reference changes the question",
+        "text": "The same blood sample can become less diverse and more similar to a later tissue sample. One measurement asks how evenly sequences are represented. The other asks whether sequences appear in both places. Neither alone reveals antigen specificity.",
+        "observations": [
+          "neo-clones",
+          "neo-overlap"
         ]
       }
     ]

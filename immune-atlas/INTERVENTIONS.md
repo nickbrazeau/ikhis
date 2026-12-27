@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 132 interventions. 108 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 134 interventions. 110 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -32,7 +32,7 @@ The atlas has named entries matching **30 of 234 agents** in [IDSA 2026, Part 1,
 - **Drugs acting within cells** — [Abrocitinib](#tx-drug.abrocitinib) · [Azacitidine](#tx-drug.azacitidine) · [Baricitinib](#tx-drug.baricitinib) · [Ciclosporin](#tx-drug.ciclosporin) · [Conventional systemic immunosuppressant](#tx-pt.conventional-systemic-immunosuppressant) · [Everolimus](#tx-drug.everolimus) · [Hydroxyurea](#tx-drug.hydroxyurea) · [Janus kinase inhibitor](#tx-pt.jak-inhibitor) · [Methotrexate treatment](#tx-pt.methotrexate) · [Mycophenolate mofetil](#tx-drug.mmf) · [Mycophenolic acid](#tx-drug.mpa) · [Oral ruxolitinib](#tx-drug.ruxolitinib) · [Sirolimus](#tx-drug.sirolimus) · [Tacrolimus](#tx-drug.tacrolimus) · [Tofacitinib](#tx-drug.tofacitinib) · [Upadacitinib](#tx-drug.upadacitinib)
 - **Steroids and skin treatments** — [Dexamethasone](#tx-drug.dexamethasone) · [Methylprednisolone](#tx-drug.methylprednisolone) · [Prednisone](#tx-drug.prednisone) · [Systemic glucocorticoid therapy](#tx-pt.systemic-steroid) · [Topical corticosteroid](#tx-pt.topical-corticosteroid) · [Topical pimecrolimus](#tx-pt.pimecrolimus) · [Topical ruxolitinib](#tx-drug.rux-cream)
 - **Replacement, antibodies and tissue support** — [C1 inhibitor replacement](#tx-pt.c1inh) · [CFTR modulation](#tx-pt.cftr) · [Eculizumab](#tx-drug.eculizumab) · [Granulocyte colony-stimulating factor (G-CSF)](#tx-pt.g-csf) · [Granulocyte-macrophage colony-stimulating factor](#tx-drug.gmcsf) · [Immunoglobulin (IgG) replacement](#tx-pt.immunoglobulin-replacement) · [Nirsevimab](#tx-drug.nirsevimab) · [Omalizumab](#tx-drug.omalizumab) · [Palifermin](#tx-drug.palifermin) · [Pegfilgrastim](#tx-drug.pegfilgrastim)
-- **Cell therapies, grafts and surgery** — [Autologous hematopoietic cell transplantation](#tx-pt.autograft) · [Cardiac surgery with cardiopulmonary bypass](#tx-pt.cardiac-bypass) · [CD19-directed cellular therapy](#tx-pt.cd19-care) · [Marnetegragene autotemcel](#tx-pt.marne-cel) · [Omidubicel](#tx-pt.expanded-cord) · [Source of donor blood-forming cells](#tx-pt.graft-source) · [Thymectomy](#tx-pt.thymectomy) · [Thymus tissue implantation](#tx-pt.thymus-graft) · [Tisagenlecleucel](#tx-drug.tisa) · [Transfer of antigen-specific T cells](#tx-pt.transfer-tcells) · [Umbilical cord blood transplantation](#tx-pt.cord-graft)
+- **Cell therapies, grafts and surgery** — [Autologous hematopoietic cell transplantation](#tx-pt.autograft) · [Cardiac surgery with cardiopulmonary bypass](#tx-pt.cardiac-bypass) · [CD19-directed cellular therapy](#tx-pt.cd19-care) · [Dendritic cell immunotherapy](#tx-pt.dc-immunotherapy) · [Marnetegragene autotemcel](#tx-pt.marne-cel) · [Omidubicel](#tx-pt.expanded-cord) · [Sipuleucel-T](#tx-drug.sipuleucel) · [Source of donor blood-forming cells](#tx-pt.graft-source) · [Thymectomy](#tx-pt.thymectomy) · [Thymus tissue implantation](#tx-pt.thymus-graft) · [Tisagenlecleucel](#tx-drug.tisa) · [Transfer of antigen-specific T cells](#tx-pt.transfer-tcells) · [Umbilical cord blood transplantation](#tx-pt.cord-graft)
 - **Infection prevention and monitoring** — [Antifungal prophylaxis](#tx-pt.antifungal-prophylaxis) · [Antimicrobial chemoprophylaxis](#tx-pt.antimicrobial-chemoprophylaxis) · [Antiviral prophylaxis](#tx-pt.antiviral-prophylaxis) · [Co-trimoxazole prophylaxis](#tx-pt.cotrimoxazole-prophylaxis) · [Immune monitoring strategy](#tx-pt.monitoring) · [Penicillin prophylaxis](#tx-drug.penicillin) · [Preemptive antiviral strategy](#tx-pt.preemptive)
 - **Influenza, COVID-19 and maternal vaccines** — [COVID-19 vaccination](#tx-pt.covid-vaccine) · [High-dose influenza vaccine](#tx-pt.enhanced-flu) · [Maternal influenza vaccination](#tx-pt.maternal-flu) · [Maternal RSV vaccination](#tx-pt.maternal-rsv) · [Maternal vaccination against group B streptococcus](#tx-pt.maternal-gbs) · [MF59-adjuvanted influenza vaccination](#tx-pt.mf59) · [SARS-CoV-2 mRNA vaccine](#tx-pt.sars-cov-2-mrna-vaccine) · [Seasonal influenza vaccine](#tx-pt.influenza-vaccine)
 - **Vaccines against bacterial disease** — [BCG vaccination](#tx-pt.bcg) · [Childhood pertussis vaccination](#tx-pt.pertussis) · [Haemophilus influenzae type b conjugate vaccine](#tx-pt.hib) · [Meningococcal serogroup C immunization](#tx-pt.menc) · [Meningococcal vaccination](#tx-pt.meningococcal) · [Oral cholera vaccine](#tx-pt.oral-cholera-vaccine) · [Pneumococcal conjugate vaccine](#tx-pt.pneumococcal-conjugate-vaccine) · [Pneumococcal polysaccharide vaccine](#tx-pt.pneumococcal-polysaccharide-vaccine) · [Pneumococcal vaccine](#tx-pt.pneumococcal-vaccine) · [Tetanus toxoid vaccination](#tx-pt.tetanus) · [Toxoid immunization](#tx-pt.toxoid)
@@ -947,6 +947,19 @@ The marrow study examined plasma cell persistence. A separate series included ca
 
 [All indexed observations](DICTIONARY.md#pt.cd19-care) · 4 HOST · 2 PATHOGEN · 0 context
 
+<a id="tx-pt.dc-immunotherapy"></a>
+### Dendritic cell immunotherapy
+
+The assigned groups yielded different numbers of testable skin samples. The procedure-related safety window began before some participants received the allocated therapy.
+
+- **HOST** · Direct comparison · [Detectable tumor antigen-specific T-cell activity in tested skin samples](EVIDENCE.md#mind-function) · NCT02993315
+  - Adults with resected stage IIIB or IIIC melanoma in MIND-DC · Dendritic cell therapy versus placebo after surgery
+- **PATHOGEN** · Direct comparison · [Wound infection within the apheresis reporting window](EVIDENCE.md#mind-safety) · NCT02993315
+  - Adults with resected stage IIIB or IIIC melanoma in MIND-DC · Dendritic cell therapy versus placebo after surgery
+- Population · [Cellular immunotherapy for melanoma and prostate cancer](SETTINGS.md#cell-product)
+
+[All indexed observations](DICTIONARY.md#pt.dc-immunotherapy) · 7 HOST · 1 PATHOGEN · 0 context
+
 <a id="tx-pt.marne-cel"></a>
 ### Marnetegragene autotemcel
 
@@ -972,6 +985,19 @@ The same trial compared graft products. The event endpoint used the first infect
 - Population · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
 [All indexed observations](DICTIONARY.md#pt.expanded-cord) · 1 HOST · 3 PATHOGEN · 0 context
+
+<a id="tx-drug.sipuleucel"></a>
+### Sipuleucel-T
+
+Blood testing required consent and a usable specimen. A different analysis compared infections by the need for central venous access, which could vary within each assigned group.
+
+- **HOST** · Direct comparison · [Detectable proliferation in response to one or both study antigens](EVIDENCE.md#sip-proliferation) · NCT00065442
+  - Adults with metastatic castration-resistant prostate cancer in IMPACT · Sipuleucel-T versus the trial control product
+- **PATHOGEN** · Direct comparison · [Serious events recorded under catheter-related terms](EVIDENCE.md#sip-line) · NCT00065442
+  - Adults with metastatic castration-resistant prostate cancer in IMPACT · Sipuleucel-T versus the trial control product
+- Population · [Cellular immunotherapy for melanoma and prostate cancer](SETTINGS.md#cell-product)
+
+[All indexed observations](DICTIONARY.md#drug.sipuleucel) · 10 HOST · 4 PATHOGEN · 0 context
 
 <a id="tx-pt.graft-source"></a>
 ### Source of donor blood-forming cells
@@ -1382,7 +1408,7 @@ The study measured an early increase in circulating antibody-secreting cells aft
   - Recipients more than 180 days after allogeneic hematopoietic stem cell transplantation · Change after the first revaccination versus baseline
 - **PATHOGEN** · No directly indexed observation in this edition.
 
-[All indexed observations](DICTIONARY.md#pt.toxoid) · 14 HOST · 0 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.toxoid) · 15 HOST · 0 PATHOGEN · 0 context
 
 
 ## Other vaccines
@@ -1600,7 +1626,7 @@ Investigators used an unfamiliar antigen to distinguish a new response from reca
   - People with active rheumatoid arthritis taking methotrexate · Rituximab plus methotrexate versus methotrexate alone
 - **PATHOGEN** · No directly indexed observation in this edition.
 
-[All indexed observations](DICTIONARY.md#pt.new-antigen-vaccination) · 3 HOST · 0 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.new-antigen-vaccination) · 4 HOST · 0 PATHOGEN · 0 context
 
 
 ## Allergen exposure and nutrition

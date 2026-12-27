@@ -11,6 +11,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Rapid generation of broad T-cell immunity in humans after a single injection of mature dendritic cells.",
+    "author": "Dhodapkar",
+    "year": "1999",
+    "journal": "J Clin Invest",
+    "doi": "10.1172/jci6909",
+    "pmc": "PMC408478",
+    "id": "10411546",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10411546/",
+    "access": "Article results and figures",
+    "reading": "https://www.jci.org/articles/view/6909"
+  },
+  {
     "title": "Efficacy of influenza vaccination in HIV-infected persons. A randomized, double-blind, placebo-controlled trial.",
     "author": "Tasker",
     "year": "1999",
@@ -848,6 +860,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Limited amounts of dendritic cells migrate into the T-cell area of lymph nodes but have high immune activating potential in melanoma patients.",
+    "author": "Verdijk",
+    "year": "2009",
+    "journal": "Clin Cancer Res",
+    "doi": "10.1158/1078-0432.ccr-08-2729",
+    "pmc": "",
+    "id": "19318472",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19318472/",
+    "access": "Abstract"
+  },
+  {
     "title": "The vexed relationship between Clostridium difficile and inflammatory bowel disease: an assessment of carriage in an outpatient setting among patients in remission.",
     "author": "Clayton",
     "year": "2009",
@@ -1674,6 +1697,19 @@
     "access": "Article and tables"
   },
   {
+    "title": "Sipuleucel-T immune parameters correlate with survival: an analysis of the randomized phase 3 clinical trials in men with castration-resistant prostate cancer.",
+    "author": "Sheikh",
+    "year": "2013",
+    "journal": "Cancer Immunol Immunother",
+    "doi": "10.1007/s00262-012-1317-2",
+    "pmc": "PMC3541926",
+    "id": "22865266",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22865266/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3541926/",
+    "catalog_note": "The cell-product analysis pooled three trials. The subset with serial blood assays came from IMPACT. The registration link identifies that trial only."
+  },
+  {
     "title": "The natural history of respiratory syncytial virus in a birth cohort: the influence of age and previous infection on reinfection and disease.",
     "author": "Ohuma",
     "year": "2012",
@@ -1716,6 +1752,17 @@
     "pmc": "",
     "id": "23249922",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23249922/",
+    "access": "Abstract"
+  },
+  {
+    "title": "An analysis of leukapheresis and central venous catheter use in the randomized, placebo controlled, phase 3 IMPACT trial of Sipuleucel-T for metastatic castrate resistant prostate cancer.",
+    "author": "Flanigan",
+    "year": "2013",
+    "journal": "J Urol",
+    "doi": "10.1016/j.juro.2012.09.029",
+    "pmc": "",
+    "id": "23253957",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23253957/",
     "access": "Abstract"
   },
   {
@@ -2126,6 +2173,20 @@
     "id": "25237196",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25237196/",
     "access": "Abstract"
+  },
+  {
+    "title": "Activated lymphocyte recruitment into the tumor microenvironment following preoperative sipuleucel-T for localized prostate cancer.",
+    "author": "Fong",
+    "year": "2014",
+    "journal": "J Natl Cancer Inst",
+    "doi": "10.1093/jnci/dju268",
+    "pmc": "PMC4241888",
+    "id": "25255802",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25255802/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4241888/",
+    "notice": "The correction negated a statement in the Discussion about concurrent blood and tissue results. The Results section reports no significant association for the preoperative levels. Table 3 separately analyzes change from baseline. Tissue density here retains the article’s factor of 10⁻³ per µm², absent from the unit field in the registry.",
+    "notice_url": "https://doi.org/10.1093/jnci/dju372"
   },
   {
     "title": "One-unit versus two-unit cord-blood transplantation for hematologic cancers.",
@@ -2718,6 +2779,19 @@
     "id": "27166358",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27166358/",
     "access": "Article result excerpt"
+  },
+  {
+    "title": "Clonotypic Diversification of Intratumoral T Cells Following Sipuleucel-T Treatment in Prostate Cancer Subjects.",
+    "author": "Sheikh",
+    "year": "2016",
+    "journal": "Cancer Res",
+    "doi": "10.1158/0008-5472.can-15-3173",
+    "pmc": "PMC12224595",
+    "id": "27216195",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27216195/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12224595/",
+    "catalog_note": "Secondary analysis of selected samples in the NeoACT trial. The paper does not give a clear participant count for each sequence comparison in its results text. Enrollment in the parent study is not used as that denominator."
   },
   {
     "title": "Maternal immunisation with trivalent inactivated influenza vaccine for prevention of influenza in infants in Mali: a prospective, active-controlled, observer-blind, randomised phase 4 trial.",
@@ -6227,6 +6301,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Adjuvant dendritic cell therapy in stage IIIB/C melanoma: the MIND-DC randomized phase III trial.",
+    "author": "Bol",
+    "year": "2024",
+    "journal": "Nat Commun",
+    "doi": "10.1038/s41467-024-45358-0",
+    "pmc": "PMC10891118",
+    "id": "38395969",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38395969/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10891118/"
+  },
+  {
     "title": "Real-world treatment patterns and outcomes in patients with primary hemophagocytic lymphohistiocytosis treated with emapalumab.",
     "author": "Chandrakasan",
     "year": "2024",
@@ -7455,6 +7541,18 @@
     "catalog_note": "The public study code and enrollment link this report with NCT01761435 and PMID 28362949. Group labels have been checked against the article. This is one trial."
   },
   {
+    "id": "NCT00065442",
+    "title": "Events during trial follow-up in metastatic prostate cancer",
+    "author": "IMPACT",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT00065442?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results",
+    "catalog_note": "The event table starts from 506 people. The primary enrollment figure is 512. The separate venous access analysis uses a different comparison."
+  },
+  {
     "id": "NCT00120523",
     "title": "PETITE · Five years of follow-up for infantile atopic dermatitis",
     "author": "MEDA Pharma GmbH & Co. KG",
@@ -7499,6 +7597,19 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results"
+  },
+  {
+    "id": "NCT00715104",
+    "title": "Blood measurements and reported events in the preoperative study",
+    "author": "NeoACT",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT00715104?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results",
+    "notice": "The registry’s descriptions of time since treatment differ between outcomes. The blood records use visits relative to surgery. The tissue result is taken from the journal article, which specifies the density multiplier.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/25255802/"
   },
   {
     "id": "NCT00920218",

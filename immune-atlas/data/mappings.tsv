@@ -1,5 +1,6 @@
 term	relation	identifier	label	basis	checked	note	paired
 cell.alveolar	Concept	CL:0000583	alveolar macrophage	2026-12-22	2026-12-27	-	-
+cell.apc	Concept	CL:0000145	professional antigen presenting cell	2026-12-22	2026-12-27	-	-
 cell.b	Concept	CL:0000236	B cell	2026-12-22	2026-12-27	-	-
 cell.basophil	Concept	CL:0000767	basophil	2026-12-22	2026-12-27	-	-
 cell.cart	Broader category	CL:0000084	T cell	2026-12-22	2026-12-27	The ontology class includes T cells without an engineered receptor.	-
@@ -88,6 +89,7 @@ drug.rituximab	Ingredient	RxNorm:121191	rituximab	07-Dec-2026	2026-12-27	Ingredi
 drug.rux-cream	Ingredient	RxNorm:1193326	ruxolitinib	07-Dec-2026	2026-12-27	The intervention specifies a topical product. The code identifies its active ingredient.	-
 drug.ruxolitinib	Ingredient	RxNorm:1193326	ruxolitinib	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.secukinumab	Ingredient	RxNorm:1599788	secukinumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.sipuleucel	Ingredient	RxNorm:997261	sipuleucel-T	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.sirolimus	Ingredient	RxNorm:35302	sirolimus	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.tacrolimus	Ingredient	RxNorm:42316	tacrolimus	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.tezepelumab	Ingredient	RxNorm:2587789	tezepelumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
@@ -230,6 +232,8 @@ mol.hladq	Broader category	GO:0042613	MHC class II protein complex	2026-07-26	20
 mol.hladr	Broader category	GO:0042613	MHC class II protein complex	2026-07-26	2026-12-27	The reference covers class II complexes beyond the indicated HLA type.	-
 mol.hmgb1	Encoding gene	HGNC:4983	HMGB1	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P09429
 mol.hmgb1	Human protein	UniProtKB:P09429	High mobility group protein B1	Reviewed human record	2026-12-27	-	HGNC:4983
+mol.icam1	Encoding gene	HGNC:5344	ICAM1	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P05362
+mol.icam1	Human protein	UniProtKB:P05362	Intercellular adhesion molecule 1	Reviewed human record	2026-12-27	-	HGNC:5344
 mol.icos	Encoding gene	HGNC:5351	ICOS	UniProtKB cross-reference	2026-12-27	-	UniProtKB:Q9Y6W8
 mol.icos	Human protein	UniProtKB:Q9Y6W8	Inducible T-cell costimulator	Reviewed human record	2026-12-27	-	HGNC:5351
 mol.ifna	Example gene	HGNC:5417	IFNA1	UniProtKB cross-reference	2026-12-27	Encodes the linked example P0DY56.	UniProtKB:P0DY56
@@ -328,6 +332,7 @@ site.mouth	Concept	UBERON:0003729	mouth mucosa	2026-11-05	2026-12-27	-	-
 site.nasal	Concept	UBERON:0001826	nasal cavity mucosa	2026-11-05	2026-12-27	-	-
 site.node	Broader category	UBERON:0000029	lymph node	2026-11-05	2026-12-27	The reference does not specify the tissue drained by this node.	-
 site.placenta	Concept	UBERON:0001987	placenta	2026-11-05	2026-12-27	-	-
+site.prostate	Concept	UBERON:0002367	prostate gland	2026-11-05	2026-12-27	-	-
 site.red-pulp	Concept	UBERON:0001250	red pulp of spleen	2026-11-05	2026-12-27	-	-
 site.saliva	Concept	UBERON:0001836	saliva	2026-11-05	2026-12-27	-	-
 site.skin	Concept	UBERON:0002097	skin of body	2026-11-05	2026-12-27	-	-
@@ -368,11 +373,13 @@ state.hlh	Concept	MONDO:0015541	hereditary hemophagocytic lymphohistiocytosis	20
 state.ipex	Concept	MONDO:0010580	immune dysregulation-polyendocrinopathy-enteropathy-X-linked syndrome	2026-12-01	2026-12-27	-	-
 state.lad	Concept	MONDO:0007293	leukocyte adhesion deficiency 1	2026-12-01	2026-12-27	-	-
 state.lad2	Concept	MONDO:0009953	leukocyte adhesion deficiency type II	2026-12-01	2026-12-27	-	-
+state.melanoma	Concept	MONDO:0005105	melanoma	2026-12-01	2026-12-27	-	-
 state.mhc-def	Concept	MONDO:0008855	MHC class II deficiency	2026-12-01	2026-12-27	-	-
 state.mkd	Concept	MONDO:0017708	mevalonate kinase deficiency	2026-12-01	2026-12-27	-	-
 state.ms	Concept	MONDO:0005301	multiple sclerosis	2026-12-01	2026-12-27	-	-
 state.pcd	Concept	MONDO:0016575	primary ciliary dyskinesia	2026-12-01	2026-12-27	-	-
 state.pnh	Concept	MONDO:0100244	paroxysmal nocturnal hemoglobinuria	2026-12-01	2026-12-27	-	-
+state.prostate	Concept	MONDO:0008315	prostate cancer	2026-12-01	2026-12-27	-	-
 state.psa	Concept	MONDO:0011849	psoriatic arthritis	2026-12-01	2026-12-27	-	-
 state.psoriasis	Broader category	MONDO:0005083	psoriasis	2026-12-01	2026-12-27	The studies here specify plaque psoriasis.	-
 state.ra	Concept	MONDO:0008383	rheumatoid arthritis	2026-12-01	2026-12-27	-	-

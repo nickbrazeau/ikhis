@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-615 HOST · 549 PATHOGEN · 112 CONTEXT
+632 HOST · 554 PATHOGEN · 112 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -12970,6 +12970,366 @@ Questions · [Regaining the sense of smell](ATLAS.md#nasal-course)
 
 [Measurement index and dictionary terms](MEASURES.md#waypoint-anosmia)
 
+<a id="dc-new"></a>
+### dc-new · Proliferation of CD4 T cells responding to an unfamiliar protein
+
+**8/9 showed a response by day 30 and 9/9 by day 60. No priming was detected in the antigen-only group at the two control visits.** The report gives P &lt; .001 for the primary response. Groups were small and late follow-up was limited.
+
+- Controlled human antigen study · Healthy adult volunteers in a small dendritic cell study · Blood
+- Index · Healthy volunteers · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — Appearance of a response to keyhole limpet hemocyanin relative to earlier measurements and controls
+- Denominator — 9 participants receiving dendritic cells with the test antigen and 4 antigen-only controls
+- Window — Through day 60, with control assessments at days 7 and 30
+- Limits — An antigen-specific response appearing after exposure supports priming in this setting. Undetected recognition at baseline is possible. The controls lack the same duration of follow-up.
+
+[Dhodapkar 1999](SOURCES.md#10411546) · JCI-DC-1999 · [PMID 10411546](https://pubmed.ncbi.nlm.nih.gov/10411546/)
+
+Article results and figures · Results, CD4 responses and Figure 2.
+
+Questions · [First response or recall?](ATLAS.md#new-antigen)
+
+[Measurement index and dictionary terms](MEASURES.md#dc-new)
+
+<a id="dc-recall"></a>
+### dc-recall · Increase in tetanus-specific T-cell proliferation
+
+**5/6 showed an increase with the recall antigen. The other three showed no boost.** The paper reports P = .001 for increased tetanus responses. No interval for the subgroup comparison.
+
+- Controlled human antigen study · Healthy adult volunteers in a small dendritic cell study · Blood
+- Index · Healthy volunteers · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — Response to a previously encountered antigen across the two subsets
+- Denominator — 6 of the 9 participants had tetanus toxoid included. Three did not.
+- Window — Approximately one month after the intervention
+- Limits — The participants contributed to the new-antigen comparison too. The denominators and starting immunity differ by antigen.
+
+[Dhodapkar 1999](SOURCES.md#10411546) · JCI-DC-1999 · [PMID 10411546](https://pubmed.ncbi.nlm.nih.gov/10411546/)
+
+Article results and figures · Results, CD4 responses and Figure 3.
+
+Questions · [First response or recall?](ATLAS.md#new-antigen)
+
+[Measurement index and dictionary terms](MEASURES.md#dc-recall)
+
+<a id="dc-localization"></a>
+### dc-localization · Localization of surviving labeled dendritic cells in lymph node T-cell regions
+
+**The study reported 87% of surviving dendritic cells in T-cell regions. Many tracked cells did not remain viable.** Reported as 87 ± 10%. The abstract does not identify the dispersion convention.
+
+- Clinical cell tracking study · People with metastatic melanoma scheduled for lymph node removal · Regional lymph nodes
+- Index · Immunomodulatory therapy · Physiology or tracer study · Movement or uptake · Lymph node
+- Comparison — Cell location among surviving cells versus the broader population tracked
+- Denominator — 25 participants. The localization percentage uses surviving cells as its denominator.
+- Window — Regional lymph node assessment after treatment
+- Limits — The fraction of surviving cells is different from the fraction of all administered cells reaching a lymph node. Cell position alone does not show which lymphocytes recognized antigen.
+
+[Verdijk 2009](SOURCES.md#19318472) · VERDIJK-MELANOMA · [PMID 19318472](https://pubmed.ncbi.nlm.nih.gov/19318472/)
+
+Abstract · Abstract, patient series and localization results.
+
+Questions · [First response or recall?](ATLAS.md#new-antigen)
+
+[Measurement index and dictionary terms](MEASURES.md#dc-localization)
+
+<a id="mind-available"></a>
+### mind-available · Participants with enough material for functional assessment after a skin test
+
+**73 vs 26 had a functional analysis. In 6/81 vs 16/43, the specimens yielded insufficient cell growth.** Counts are reported at multiple selection steps. Insufficient growth does not explain every missing functional analysis.
+
+- Randomized placebo-controlled trial · Adults with resected stage IIIB or IIIC melanoma in MIND-DC · Skin-test biopsy
+- Index · Immunomodulatory therapy · Cell or tissue assay · Response classification · Skin
+- Comparison — Dendritic cell therapy versus placebo after surgery
+- Denominator — 99 vs 49 randomized. Skin tests performed in 81 vs 43.
+- Window — After the first treatment cycle
+- Limits — Missing specimens and low cell yield are distinct from an observed negative response. The groups differed in the proportion without a usable test.
+
+[Bol 2024](SOURCES.md#38395969) · NCT02993315 · [PMID 38395969](https://pubmed.ncbi.nlm.nih.gov/38395969/)
+
+Article and tables · Results, induction of T-cell responses and Figure 3.
+
+Questions · [Who had a measurable T-cell response?](ATLAS.md#melanoma-testing)
+
+[Measurement index and dictionary terms](MEASURES.md#mind-available)
+
+<a id="mind-function"></a>
+### mind-function · Detectable tumor antigen-specific T-cell activity in tested skin samples
+
+**49/73 (67.1%) versus 1/26 (3.8%) showed a functional response.** Reported P = .0000001 for the comparison among those tested.
+
+- Randomized placebo-controlled trial · Adults with resected stage IIIB or IIIC melanoma in MIND-DC · Skin-test biopsy
+- Index · Immunomodulatory therapy · Cell or tissue assay · Cellular activity · Skin
+- Comparison — Dendritic cell therapy versus placebo after surgery
+- Denominator — 73 vs 26 with functional results, from trial groups of 99 vs 49
+- Window — After the first treatment cycle
+- Limits — The response required measurable antigen-specific interferon production. Selection into analysis differed by study group. These percentages apply to participants with a result.
+
+[Bol 2024](SOURCES.md#38395969) · NCT02993315 · [PMID 38395969](https://pubmed.ncbi.nlm.nih.gov/38395969/)
+
+Article and tables · Results, Figure 3 and accompanying text.
+
+Questions · [Who had a measurable T-cell response?](ATLAS.md#melanoma-testing)
+
+[Measurement index and dictionary terms](MEASURES.md#mind-function)
+
+<a id="mind-blood"></a>
+### mind-blood · Circulating T cells with antigen-specific binding in an HLA-selected subgroup
+
+**7/56 (12.5%) vs 8/31 (25.8%) had detectable cells at baseline. Cells became detectable in five additional treated patients and three additional controls.** Baseline P = .20. The numbers newly positive are reported as counts.
+
+- Randomized placebo-controlled trial · Adults with resected stage IIIB or IIIC melanoma in MIND-DC · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell abundance · Blood or serum
+- Comparison — Dendritic cell therapy versus placebo after surgery
+- Denominator — 56 vs 31 tested before treatment in the HLA-defined subset
+- Window — Baseline and after the first treatment cycle
+- Limits — The set of evaluable antigens varied by HLA type. Detecting binding in blood differs from measuring a functional response in cells from skin.
+
+[Bol 2024](SOURCES.md#38395969) · NCT02993315 · [PMID 38395969](https://pubmed.ncbi.nlm.nih.gov/38395969/)
+
+Article and tables · Results, antigen-specific cells, paragraph referring to Supplementary Figure 2.
+
+Questions · [Who had a measurable T-cell response?](ATLAS.md#melanoma-testing)
+
+[Measurement index and dictionary terms](MEASURES.md#mind-blood)
+
+<a id="mind-recurrence"></a>
+### mind-recurrence · Participants alive without melanoma recurrence two years after randomization
+
+**Recurrence-free survival was 36.8% vs 46.9%.** Group 90% CIs 29.6–45.7% and 36.6–60.3%. P = .31 for the two-year endpoint.
+
+- Randomized placebo-controlled trial · Adults with resected stage IIIB or IIIC melanoma in MIND-DC · Whole person
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Clinical course · Whole person
+- Comparison — Dendritic cell therapy versus placebo after surgery
+- Denominator — 99 vs 49 randomized participants
+- Window — Two years. Median follow-up 56.3 months at analysis.
+- Limits — The trial did not establish an improvement in the primary endpoint. A treatment contrast in the selected immune assay cannot serve as a surrogate for recurrence.
+
+[Bol 2024](SOURCES.md#38395969) · NCT02993315 · [PMID 38395969](https://pubmed.ncbi.nlm.nih.gov/38395969/)
+
+Article and tables · Results, clinical outcome and Figure 2A.
+
+Questions · [Who had a measurable T-cell response?](ATLAS.md#melanoma-testing)
+
+[Measurement index and dictionary terms](MEASURES.md#mind-recurrence)
+
+<a id="sip-activation"></a>
+### sip-activation · CD54 activation index in antigen-presenting cells in successive products
+
+**Median CD54 increases within products were 6.2-fold, 10.6-fold and 10.5-fold, respectively.** Interquartile ranges 4.7–7.7, 7.8–13.7 and 7.9–13.7. Both later products differed from the first at P &lt; .001.
+
+- Pooled product analysis in randomized trials · Adults with metastatic castration-resistant prostate cancer in three trials · Autologous blood cell products
+- Index · Immunomodulatory therapy · Cell or tissue assay · Cell state or expression · Human cells or tissue
+- Comparison — Second and third products versus first, pooled over the trials
+- Denominator — 737 randomized in three studies, 476 given active treatment and 243 controls. This series describes the active products.
+- Window — Study weeks 0, 2 and 4
+- Limits — The index is a relative surface measurement within the preparation. It is neither a count of activated cells in tissue nor direct evidence that any recipient recognized the antigen.
+
+[Sheikh 2013](SOURCES.md#22865266) · D9901-D9902A-IMPACT · [PMID 22865266](https://pubmed.ncbi.nlm.nih.gov/22865266/)
+
+Article and tables · Results, antigen-presenting cells and Figure 1. Denominator from Table 1 and participant disposition.
+
+> Catalog note · The cell-product analysis pooled three trials. The subset with serial blood assays came from IMPACT. The registration link identifies that trial only.
+
+Questions · [From a cell product to a response in blood](ATLAS.md#cellular-product)
+
+[Measurement index and dictionary terms](MEASURES.md#sip-activation)
+
+<a id="sip-any"></a>
+### sip-any · Positive result in any antibody or cell assay to at least one study antigen
+
+**123/156 (78.8%) vs 10/76 (13.2%) had at least one positive result.** Descriptive counts across assays and visits. The full study randomized 512 participants.
+
+- Randomized controlled trial with a consenting immune substudy · Adults with metastatic castration-resistant prostate cancer in IMPACT · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Multiple readouts · Blood or serum
+- Comparison — Sipuleucel-T versus the trial control product
+- Denominator — 160 vs 77 entered the substudy. The combined analysis included 156 vs 76.
+- Window — After the first treatment, with blood assessments at weeks 6, 14 and 26
+- Limits — A response could reflect recognition of the fusion immunogen or the prostate antigen. A composite across tests and time points cannot recover agreement between individual assays.
+
+[Sheikh 2013](SOURCES.md#22865266) · NCT00065442 · [PMID 22865266](https://pubmed.ncbi.nlm.nih.gov/22865266/)
+
+Article and tables · Results, long-term peripheral immune responses and Figure 4.
+
+> Catalog note · The cell-product analysis pooled three trials. The subset with serial blood assays came from IMPACT. The registration link identifies that trial only.
+
+Questions · [From a cell product to a response in blood](ATLAS.md#cellular-product)
+
+[Measurement index and dictionary terms](MEASURES.md#sip-any)
+
+<a id="sip-proliferation"></a>
+### sip-proliferation · Detectable proliferation in response to one or both study antigens
+
+**61/102 (60%) vs 3/51 (6%) met the proliferation definition.** Counts are for evaluable participants in a subset of the trial.
+
+- Randomized controlled trial with a consenting immune substudy · Adults with metastatic castration-resistant prostate cancer in IMPACT · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cellular activity · Blood or serum
+- Comparison — Sipuleucel-T versus the trial control product
+- Denominator — 102 vs 51 with proliferation results
+- Window — After the first treatment, with blood assessments at weeks 6, 14 and 26
+- Limits — The fraction is specific to proliferation. Percentages reported for the composite outcome also include antibody and interferon responses.
+
+[Sheikh 2013](SOURCES.md#22865266) · NCT00065442 · [PMID 22865266](https://pubmed.ncbi.nlm.nih.gov/22865266/)
+
+Article and tables · Results, long-term cellular responses, Figure 4 and accompanying text.
+
+> Catalog note · The cell-product analysis pooled three trials. The subset with serial blood assays came from IMPACT. The registration link identifies that trial only.
+
+Questions · [From a cell product to a response in blood](ATLAS.md#cellular-product)
+
+[Measurement index and dictionary terms](MEASURES.md#sip-proliferation)
+
+<a id="sip-spots"></a>
+### sip-spots · Interferon gamma response to at least one study antigen
+
+**49/102 (48%) vs 7/52 (13%) met the ELISPOT criterion.** Participant counts, without a paired comparison against proliferation.
+
+- Randomized controlled trial with a consenting immune substudy · Adults with metastatic castration-resistant prostate cancer in IMPACT · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cellular activity · Blood or serum
+- Comparison — Sipuleucel-T versus the trial control product
+- Denominator — 102 vs 52 with interferon release results
+- Window — After the first treatment, with blood assessments at weeks 6, 14 and 26
+- Limits — Even when two measurements have the same denominator, their positive groups may contain different people.
+
+[Sheikh 2013](SOURCES.md#22865266) · NCT00065442 · [PMID 22865266](https://pubmed.ncbi.nlm.nih.gov/22865266/)
+
+Article and tables · Results, long-term cellular responses, Figure 4 and accompanying text.
+
+> Catalog note · The cell-product analysis pooled three trials. The subset with serial blood assays came from IMPACT. The registration link identifies that trial only.
+
+Questions · [From a cell product to a response in blood](ATLAS.md#cellular-product)
+
+[Measurement index and dictionary terms](MEASURES.md#sip-spots)
+
+<a id="neo-tissue"></a>
+### neo-tissue · CD3-positive cell density at the tumor boundary after treatment
+
+**Mean densities 6.39 vs 2.33 in units of 10⁻³ cells/µm².** 95% CIs 5.20–7.58 and 1.66–2.99 in the same units. P &lt; .001.
+
+- Open-label preoperative series · Adults with localized prostate cancer in the preoperative NeoACT study · Prostate biopsy and surgical tissue
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell abundance · Human cells or tissue
+- Comparison — Tumor interface in the surgical specimen versus the earlier biopsy
+- Denominator — 37 evaluable after surgery among 42 enrolled
+- Window — Pretreatment biopsy to surgery after systemic treatment
+- Limits — The later sample comes from a defined tumor boundary. A biopsy samples a different area. The article’s explicit multiplier is missing from the registry unit label.
+
+[Fong 2014](SOURCES.md#25255802) · NCT00715104 · [PMID 25255802](https://pubmed.ncbi.nlm.nih.gov/25255802/)
+
+Article and tables · Results, responses in prostate tissues and Figure 2C. Compare NCT00715104 outcome 1.
+
+> [Source notice](https://doi.org/10.1093/jnci/dju372) · The correction negated a statement in the Discussion about concurrent blood and tissue results. The Results section reports no significant association for the preoperative levels. Table 3 separately analyzes change from baseline. Tissue density here retains the article’s factor of 10⁻³ per µm², absent from the unit field in the registry.
+
+Questions · [A changing repertoire in blood and tissue](ATLAS.md#prostate-clones)
+
+[Measurement index and dictionary terms](MEASURES.md#neo-tissue)
+
+<a id="neo-concurrent"></a>
+### neo-concurrent · Blood response just before surgery in relation to T cells in the tissue
+
+**The authors found no significant correlation for the blood response levels across tested compartments.** All reported P values exceeded .07. Coefficients for these comparisons were not shown.
+
+- Open-label preoperative series · Adults with localized prostate cancer in the preoperative NeoACT study · Blood and prostate tissue
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Clinical association · Multiple sites
+- Comparison — Preoperative blood proliferation or ELISPOT versus infiltration by T-cell subset and tissue region
+- Denominator — 37 evaluable for the study. Paired counts for each correlation were not reported in the Results.
+- Window — Preoperative assessment and resection
+- Limits — The journal correction reverses the wording in an earlier Discussion sentence. The Results agree with the correction. A lack of significance does not establish absence of association.
+
+[Fong 2014](SOURCES.md#25255802) · NCT00715104 · [PMID 25255802](https://pubmed.ncbi.nlm.nih.gov/25255802/)
+
+Article and tables · Results, systemic and tissue responses before Table 3. Discussion correction, doi:10.1093/jnci/dju372.
+
+> [Source notice](https://doi.org/10.1093/jnci/dju372) · The correction negated a statement in the Discussion about concurrent blood and tissue results. The Results section reports no significant association for the preoperative levels. Table 3 separately analyzes change from baseline. Tissue density here retains the article’s factor of 10⁻³ per µm², absent from the unit field in the registry.
+
+Questions · [A changing repertoire in blood and tissue](ATLAS.md#prostate-clones)
+
+[Measurement index and dictionary terms](MEASURES.md#neo-concurrent)
+
+<a id="neo-change"></a>
+### neo-change · Change in blood reactivity to prostatic acid phosphatase in relation to tissue CD3 cells
+
+**Spearman correlations with CD3 density were 0.48 in benign tissue, 0.33 at the interface and 0.49 in the tumor center.** Nominal P = .01, .09 and .01, respectively. Table 3 includes many related comparisons.
+
+- Open-label preoperative series · Adults with localized prostate cancer in the preoperative NeoACT study · Blood and prostate tissue
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Clinical association · Multiple sites
+- Comparison — Change from baseline in the blood ELISPOT response versus tissue density by location
+- Denominator — 37 evaluable in the parent analysis. Exact counts for the individual pairs are unspecified.
+- Window — Baseline to preoperative blood sampling, with tissue taken at surgery
+- Limits — The change score and the value just before surgery address different questions. Correlation across patients cannot identify the specificity of cells seen in the tissue.
+
+[Fong 2014](SOURCES.md#25255802) · NCT00715104 · [PMID 25255802](https://pubmed.ncbi.nlm.nih.gov/25255802/)
+
+Article and tables · Table 3, PAP ELISPOT change column, first three rows.
+
+> [Source notice](https://doi.org/10.1093/jnci/dju372) · The correction negated a statement in the Discussion about concurrent blood and tissue results. The Results section reports no significant association for the preoperative levels. Table 3 separately analyzes change from baseline. Tissue density here retains the article’s factor of 10⁻³ per µm², absent from the unit field in the registry.
+
+Questions · [A changing repertoire in blood and tissue](ATLAS.md#prostate-clones)
+
+[Measurement index and dictionary terms](MEASURES.md#neo-change)
+
+<a id="neo-visits"></a>
+### neo-visits · Mean interferon gamma spot counts in response to the fusion antigen
+
+**Mean counts were 4.9, 56.6, 26.5 and 52.3 per 300,000 blood mononuclear cells.** Standard errors were 2.4, 14.9, 9.1 and 17.6. P &lt; .001 for the visit term in the model.
+
+- Open-label preoperative series · Adults with localized prostate cancer in the preoperative NeoACT study · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cellular activity · Blood or serum
+- Comparison — Available samples at four visits in the treated series
+- Denominator — 33, 28, 23 and 29 participants with measurements, respectively
+- Window — Baseline, before surgery, six and twelve weeks after surgery
+- Limits — The number tested changed over time. A visit effect in the group does not establish how accurately individual values represent tissue changes.
+
+[NeoACT](SOURCES.md#nct00715104) · NCT00715104 · [NCT00715104](https://clinicaltrials.gov/study/NCT00715104?tab=results)
+
+Registry results · Posted outcome 4, PA2024-specific response, visit counts and analysis.
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/25255802/) · The registry’s descriptions of time since treatment differ between outcomes. The blood records use visits relative to surgery. The tissue result is taken from the journal article, which specifies the density multiplier.
+
+Questions · [A changing repertoire in blood and tissue](ATLAS.md#prostate-clones)
+
+[Measurement index and dictionary terms](MEASURES.md#neo-visits)
+
+<a id="neo-clones"></a>
+### neo-clones · Diversity of circulating T-cell receptor sequences over time
+
+**Shannon diversity fell in blood in the treated series. The authors reported no significant temporal change in healthy donors.** P &lt; .001 for the treated series. No between-group change interval extracted.
+
+- Open-label preoperative series · Adults with localized prostate cancer in the preoperative NeoACT study · Peripheral blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Clonal composition · Blood or serum
+- Comparison — Serial samples during treatment and observations over the same interval in healthy donors
+- Denominator — Selected samples from NeoACT and healthy donors. The result text does not state the exact number per group.
+- Window — Baseline, week 2 and week 4
+- Limits — The groups differed before treatment and the sample sources differed. Lower diversity can reflect a few lineages becoming more frequent, without a reduction in total T-cell number.
+
+[Sheikh 2016](SOURCES.md#27216195) · NCT00715104 · [PMID 27216195](https://pubmed.ncbi.nlm.nih.gov/27216195/)
+
+Article results and figures · Results on blood repertoire diversity and Figure 2B.
+
+> Catalog note · Secondary analysis of selected samples in the NeoACT trial. The paper does not give a clear participant count for each sequence comparison in its results text. Enrollment in the parent study is not used as that denominator.
+
+Questions · [A changing repertoire in blood and tissue](ATLAS.md#prostate-clones)
+
+[Measurement index and dictionary terms](MEASURES.md#neo-clones)
+
+<a id="neo-overlap"></a>
+### neo-overlap · Overlap of receptor sequences in blood at three visits with the same later tissue specimen
+
+**Overlap increased by week 2 relative to baseline. The investigators found no significant further increase at week 4.** P = .01 from baseline to week 2 and .65 between weeks 2 and 4.
+
+- Open-label preoperative series · Adults with localized prostate cancer in the preoperative NeoACT study · Blood and prostate tissue
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Clonal composition · Multiple sites
+- Comparison — Within-person overlap index using resected tissue as a common reference
+- Denominator — Selected participants with available tissue and blood. Exact sample numbers by visit are not clear in the text.
+- Window — Blood at baseline and weeks 2 and 4 relative to tissue from surgery
+- Limits — The tissue was sampled at surgery. The comparison cannot tell whether cells moved into tissue, left tissue or expanded in both compartments.
+
+[Sheikh 2016](SOURCES.md#27216195) · NCT00715104 · [PMID 27216195](https://pubmed.ncbi.nlm.nih.gov/27216195/)
+
+Article results and figures · Results on similarity between compartments and Figure 5A.
+
+> Catalog note · Secondary analysis of selected samples in the NeoACT trial. The paper does not give a clear participant count for each sequence comparison in its results text. Enrollment in the parent study is not used as that denominator.
+
+Questions · [A changing repertoire in blood and tissue](ATLAS.md#prostate-clones)
+
+[Measurement index and dictionary terms](MEASURES.md#neo-overlap)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -25747,6 +26107,122 @@ Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SE
 Questions · [Regaining the sense of smell](ATLAS.md#nasal-course)
 
 [Measurement index and dictionary terms](MEASURES.md#waypoint-respiratory)
+
+<a id="mind-safety"></a>
+### mind-safety · Wound infection within the apheresis reporting window
+
+**The table lists one grade 1–2 and one grade 3 wound infection entry in the treatment group. Controls had one grade 1–2 entry and no grade 3 entry.** No interval for this sparse comparison. Patient counts across grades may overlap.
+
+- Randomized placebo-controlled trial · Adults with resected stage IIIB or IIIC melanoma in MIND-DC · Procedure safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Dendritic cell therapy versus placebo after surgery
+- Denominator — 98 vs 49 who started apheresis, including failed procedures
+- Window — Within a week of apheresis
+- Limits — The study used a time window for attribution. The procedure occurred in both groups. This is distinct from a later skin infection listed under treatment.
+
+[Bol 2024](SOURCES.md#38395969) · NCT02993315 · [PMID 38395969](https://pubmed.ncbi.nlm.nih.gov/38395969/)
+
+Article and tables · Table 2, apheresis-related events and timing footnote.
+
+Clinical setting · [Cellular immunotherapy for melanoma and prostate cancer](SETTINGS.md#cell-product)
+
+Questions · [First response or recall?](ATLAS.md#new-antigen) · [Who had a measurable T-cell response?](ATLAS.md#melanoma-testing)
+
+[Measurement index and dictionary terms](MEASURES.md#mind-safety)
+
+<a id="sip-access"></a>
+### sip-access · Infections judged potentially related to central venous access
+
+**11.9% vs 1.3% had a potentially related infection.** P &lt; .0001. No effect interval in the abstract.
+
+- Observational comparison within a randomized trial · Adults with metastatic castration-resistant prostate cancer in IMPACT · Clinical safety review
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Spontaneous or safety reports · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — People with versus without a central venous catheter, across trial groups
+- Denominator — 506 of 512 participants underwent blood cell collection. Of the 506, 23.3% had a central catheter.
+- Window — During the study safety review. The abstract does not specify the exact infection window.
+- Limits — The comparison used an observed feature of care. The trial assigned a product, while the need for a catheter could depend on clinical circumstances.
+
+[Flanigan 2013](SOURCES.md#23253957) · NCT00065442 · [PMID 23253957](https://pubmed.ncbi.nlm.nih.gov/23253957/)
+
+Abstract · Abstract, methods and catheter-associated event comparison.
+
+Clinical setting · [Cellular immunotherapy for melanoma and prostate cancer](SETTINGS.md#cell-product)
+
+Questions · [From a cell product to a response in blood](ATLAS.md#cellular-product)
+
+[Measurement index and dictionary terms](MEASURES.md#sip-access)
+
+<a id="sip-infections"></a>
+### sip-infections · Participants with a nonserious urinary tract infection
+
+**22/338 versus 12/168 participants had a report.** No interval posted. Nonserious events were tabulated with a 5% threshold.
+
+- Randomized controlled trial · Adults with metastatic castration-resistant prostate cancer in IMPACT · Trial follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Sipuleucel-T versus the trial control product
+- Denominator — 338 vs 168 in the safety set of 506
+- Window — Randomization through the overall survival analysis
+- Limits — This is a comparison by assigned product, separate from the analysis by venous access. Serious events are tabulated elsewhere.
+
+[IMPACT](SOURCES.md#nct00065442) · NCT00065442 · [NCT00065442](https://clinicaltrials.gov/study/NCT00065442?tab=results)
+
+Registry results · Other adverse events, urinary tract infection, active column reported first.
+
+> Catalog note · The event table starts from 506 people. The primary enrollment figure is 512. The separate venous access analysis uses a different comparison.
+
+Clinical setting · [Cellular immunotherapy for melanoma and prostate cancer](SETTINGS.md#cell-product)
+
+Questions · [From a cell product to a response in blood](ATLAS.md#cellular-product)
+
+[Measurement index and dictionary terms](MEASURES.md#sip-infections)
+
+<a id="sip-line"></a>
+### sip-line · Serious events recorded under catheter-related terms
+
+**Catheter bacteremia and catheter sepsis each affected two vs zero participants. The term catheter-related infection affected zero vs one.** Very few people per term. No interval for a combined comparison.
+
+- Randomized controlled trial · Adults with metastatic castration-resistant prostate cancer in IMPACT · Trial follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Sipuleucel-T versus the trial control product
+- Denominator — 338 vs 168 in the safety set of 506
+- Window — Randomization through the overall survival analysis
+- Limits — Individuals can appear under several terms. These counts cannot be summed or divided by the number of catheter recipients. The comparison uses everyone in each safety group.
+
+[IMPACT](SOURCES.md#nct00065442) · NCT00065442 · [NCT00065442](https://clinicaltrials.gov/study/NCT00065442?tab=results)
+
+Registry results · Serious adverse events, infections and infestations, three catheter terms.
+
+> Catalog note · The event table starts from 506 people. The primary enrollment figure is 512. The separate venous access analysis uses a different comparison.
+
+Clinical setting · [Cellular immunotherapy for melanoma and prostate cancer](SETTINGS.md#cell-product)
+
+Questions · [From a cell product to a response in blood](ATLAS.md#cellular-product)
+
+[Measurement index and dictionary terms](MEASURES.md#sip-line)
+
+<a id="neo-respiratory"></a>
+### neo-respiratory · Participants with upper respiratory tract infection listed as nonserious
+
+**3/18, 3/16 and 0/8 participants had a report.** Descriptive cells from a small table. No interval posted.
+
+- Open-label preoperative series · Adults with localized prostate cancer in the preoperative NeoACT study · Safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Registry groups with booster, without booster and outside booster randomization
+- Denominator — The registry groups contain 18, 16 and 8 enrolled participants, respectively.
+- Window — The registry does not specify the observation window for this safety table.
+- Limits — The table has no untreated group. The article and registry safety populations differ. The registry counts cannot be linked to individual changes in receptor diversity.
+
+[NeoACT](SOURCES.md#nct00715104) · NCT00715104 · [NCT00715104](https://clinicaltrials.gov/study/NCT00715104?tab=results)
+
+Registry results · Other adverse events, upper respiratory tract infection and group descriptions.
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/25255802/) · The registry’s descriptions of time since treatment differ between outcomes. The blood records use visits relative to surgery. The tissue result is taken from the journal article, which specifies the density multiplier.
+
+Clinical setting · [Cellular immunotherapy for melanoma and prostate cancer](SETTINGS.md#cell-product)
+
+Questions · [A changing repertoire in blood and tissue](ATLAS.md#prostate-clones)
+
+[Measurement index and dictionary terms](MEASURES.md#neo-respiratory)
 
 ## CONTEXT
 

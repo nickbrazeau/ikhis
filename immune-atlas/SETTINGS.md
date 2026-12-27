@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 91 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 92 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -20,7 +20,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Transplantation and cell therapy
 
-[Blood-forming cell transplantation](#hematopoietic) · [CD19-directed cellular therapy](#cart) · [CMV follow-up after donor cell transplantation](#hct-cmv) · [CMV prevention after kidney, liver or lung transplantation](#organ-cmv) · [Early preventive care after transplantation](#hct-prevent) · [Kidney graft regimens and the definition of infection](#transform) · [Kidney recipients after COVID-19 diagnosis](#kidney-course) · [Maintenance therapy and CMV after kidney transplantation](#organ-regimen) · [Maintenance treatment after kidney transplantation](#kidney-care) · [Mucosal injury during intensive treatment](#conditioning) · [Solid organ transplantation and respiratory illness](#organ) · [Treatment of graft-versus-host disease](#gvhd) · [Vaccination during recovery from transplantation](#hct-vaccination)
+[Blood-forming cell transplantation](#hematopoietic) · [CD19-directed cellular therapy](#cart) · [CMV follow-up after donor cell transplantation](#hct-cmv) · [CMV prevention after kidney, liver or lung transplantation](#organ-cmv) · [Cellular immunotherapy for melanoma and prostate cancer](#cell-product) · [Early preventive care after transplantation](#hct-prevent) · [Kidney graft regimens and the definition of infection](#transform) · [Kidney recipients after COVID-19 diagnosis](#kidney-course) · [Maintenance therapy and CMV after kidney transplantation](#organ-regimen) · [Maintenance treatment after kidney transplantation](#kidney-care) · [Mucosal injury during intensive treatment](#conditioning) · [Solid organ transplantation and respiratory illness](#organ) · [Treatment of graft-versus-host disease](#gvhd) · [Vaccination during recovery from transplantation](#hct-vaccination)
 
 ## Immune-directed treatment
 
@@ -713,6 +713,25 @@ Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Ce
 - Westall lung trial · [Higher-level CMV detection by specimen in dual-positive recipients](EVIDENCE.md#lung-dual-test)
 - Campos lung cohort · [Reported CMV disease under a biopsy or blood antigen criterion](EVIDENCE.md#lung-mixed-cmv)
 - NCT01552369 · [CMV disease within one year](EVIDENCE.md#capsil-disease)
+
+<a id="cell-product"></a>
+### Cellular immunotherapy for melanoma and prostate cancer
+
+Studies included adults after melanoma resection, men with metastatic prostate cancer and men assessed around prostate surgery.
+
+**Comparison** — Compare the assigned cellular products within the trial that tested them. A separate analysis compared people by actual use of a central catheter, across treatment groups.
+
+**Limits** — Clinical indication, the need for collection procedures and access to paired tissue vary. Some participants contributed safety data without an evaluable immune assay.
+
+Dictionary · [Prostate cancer](DICTIONARY.md#state.prostate) · [Melanoma](DICTIONARY.md#state.melanoma) · [Dendritic cell immunotherapy](DICTIONARY.md#pt.dc-immunotherapy) · [Sipuleucel-T](DICTIONARY.md#drug.sipuleucel)
+
+Questions · [First response or recall?](ATLAS.md#new-antigen) · [Who had a measurable T-cell response?](ATLAS.md#melanoma-testing) · [From a cell product to a response in blood](ATLAS.md#cellular-product) · [A changing repertoire in blood and tissue](ATLAS.md#prostate-clones)
+
+- NCT02993315 · [Wound infection within the apheresis reporting window](EVIDENCE.md#mind-safety)
+- NCT00065442 · [Infections judged potentially related to central venous access](EVIDENCE.md#sip-access)
+- NCT00065442 · [Serious events recorded under catheter-related terms](EVIDENCE.md#sip-line)
+- NCT00065442 · [Participants with a nonserious urinary tract infection](EVIDENCE.md#sip-infections)
+- NCT00715104 · [Participants with upper respiratory tract infection listed as nonserious](EVIDENCE.md#neo-respiratory)
 
 <a id="hct-prevent"></a>
 ### Early preventive care after transplantation

@@ -39,12 +39,14 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NASHVILLE-2010-IIV | [27919633](#27919633) · [27473306](#27473306) |
 | NCT00006400 | [21606305](#21606305) · [21217080](#21217080) · [21571150](#21571150) |
 | NCT00027274 | [25963299](#25963299) · [24295807](#24295807) |
+| NCT00065442 | [22865266](#22865266) · [23253957](#23253957) · [NCT00065442](#nct00065442) |
 | NCT00120523 | [25802354](#25802354) · [NCT00120523](#nct00120523) |
 | NCT00142389 | [23967126](#23967126) · [18799552](#18799552) · [23249922](#23249922) |
 | NCT00226499 | [NCT00226499](#nct00226499) · [33736915](#33736915) · [34435933](#34435933) |
 | NCT00267046 | [20855800](#20855800) · [NCT00267046](#nct00267046) |
 | NCT00329784 | [25705822](#25705822) · [33592205](#33592205) · [29097103](#29097103) · [NCT00329784](#nct00329784) |
 | NCT00505375 | [21719096](#21719096) · [23962535](#23962535) |
+| NCT00715104 | [25255802](#25255802) · [NCT00715104](#nct00715104) · [27216195](#27216195) |
 | NCT00744263 | [29017280](#29017280) · [25785969](#25785969) |
 | NCT00866619 | [28878775](#28878775) · [25913272](#25913272) |
 | NCT00920218 | [25237196](#25237196) · [NCT00920218](#nct00920218) |
@@ -782,6 +784,18 @@ Open Forum Infect Dis · [PMID 32665955](https://pubmed.ncbi.nlm.nih.gov/3266595
 - Study · V212-011 · [Zoster hazard per log unit of the cellular response](EVIDENCE.md#v212-cancer-marker)
 - Participant groups · Adults (study description)
 - Registered studies · [NCT01229267](#reg-nct01229267) · [NCT01254630](#reg-nct01254630) · [EUDRACT-2010-020150-34](#reg-eudract-2010-020150-34) · [EUDRACT-2010-023156-89](#reg-eudract-2010-023156-89)
+
+<a id="38395969"></a>
+### Bol 2024 · 38395969
+
+**Adjuvant dendritic cell therapy in stage IIIB/C melanoma: the MIND-DC randomized phase III trial.**
+
+Nat Commun · [PMID 38395969](https://pubmed.ncbi.nlm.nih.gov/38395969/) · [DOI](https://doi.org/10.1038/s41467-024-45358-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10891118/) · Article and tables
+
+- Study · NCT02993315 · [Participants with enough material for functional assessment after a skin test](EVIDENCE.md#mind-available) · [Detectable tumor antigen-specific T-cell activity in tested skin samples](EVIDENCE.md#mind-function) · [Circulating T cells with antigen-specific binding in an HLA-selected subgroup](EVIDENCE.md#mind-blood) · [Participants alive without melanoma recurrence two years after randomization](EVIDENCE.md#mind-recurrence) · [Wound infection within the apheresis reporting window](EVIDENCE.md#mind-safety)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Netherlands
+- Registered studies · [NCT02993315](#reg-nct02993315)
 
 <a id="25785969"></a>
 ### Bonten 2015 · 25785969
@@ -1887,6 +1901,17 @@ Bone Marrow Transplant · [PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/328013
 - Reported setting · Spain
 - PubMed age headings · Child · Young Adult
 
+<a id="10411546"></a>
+### Dhodapkar 1999 · 10411546
+
+**Rapid generation of broad T-cell immunity in humans after a single injection of mature dendritic cells.**
+
+J Clin Invest · [PMID 10411546](https://pubmed.ncbi.nlm.nih.gov/10411546/) · [DOI](https://doi.org/10.1172/jci6909) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC408478/) · [Reviewed copy](https://www.jci.org/articles/view/6909) · Article results and figures
+
+- Study · JCI-DC-1999 · [Proliferation of CD4 T cells responding to an unfamiliar protein](EVIDENCE.md#dc-new) · [Increase in tetanus-specific T-cell proliferation](EVIDENCE.md#dc-recall)
+- Participant groups · Adults (study description)
+- PubMed age headings · Adolescent · Adult · Aged · Middle Aged
+
 <a id="25119609"></a>
 ### DiazGranados 2014 · 25119609
 
@@ -2410,6 +2435,17 @@ JCI Insight · [PMID 27588307](https://pubmed.ncbi.nlm.nih.gov/27588307/) · [DO
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Americas
 
+<a id="23253957"></a>
+### Flanigan 2013 · 23253957
+
+**An analysis of leukapheresis and central venous catheter use in the randomized, placebo controlled, phase 3 IMPACT trial of Sipuleucel-T for metastatic castrate resistant prostate cancer.**
+
+J Urol · [PMID 23253957](https://pubmed.ncbi.nlm.nih.gov/23253957/) · [DOI](https://doi.org/10.1016/j.juro.2012.09.029) · Abstract
+
+- Study · NCT00065442 · [Infections judged potentially related to central venous access](EVIDENCE.md#sip-access)
+- PubMed age headings · Aged
+- Registered studies · [NCT00065442](#reg-nct00065442)
+
 <a id="12687534"></a>
 ### Fleischmann 2003 · 12687534
 
@@ -2464,6 +2500,21 @@ Blood · [PMID 21757615](https://pubmed.ncbi.nlm.nih.gov/21757615/) · [DOI](htt
 
 - Study · PMID-21757615 · [Release of cytotoxic granules after transplantation](EVIDENCE.md#nk-release) · [Target-induced interferon-γ production](EVIDENCE.md#nk-cytokine)
 - PubMed age headings · Adult
+
+<a id="25255802"></a>
+### Fong 2014 · 25255802
+
+**Activated lymphocyte recruitment into the tumor microenvironment following preoperative sipuleucel-T for localized prostate cancer.**
+
+J Natl Cancer Inst · [PMID 25255802](https://pubmed.ncbi.nlm.nih.gov/25255802/) · [DOI](https://doi.org/10.1093/jnci/dju268) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4241888/) · Article and tables
+
+> [Source notice](https://doi.org/10.1093/jnci/dju372) · The correction negated a statement in the Discussion about concurrent blood and tissue results. The Results section reports no significant association for the preoperative levels. Table 3 separately analyzes change from baseline. Tissue density here retains the article’s factor of 10⁻³ per µm², absent from the unit field in the registry.
+
+- Study · NCT00715104 · [CD3-positive cell density at the tumor boundary after treatment](EVIDENCE.md#neo-tissue) · [Blood response just before surgery in relation to T cells in the tissue](EVIDENCE.md#neo-concurrent) · [Change in blood reactivity to prostatic acid phosphatase in relation to tissue CD3 cells](EVIDENCE.md#neo-change)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
+- PubMed age headings · Aged · Middle Aged
+- Registered studies · [NCT00715104](#reg-nct00715104)
 
 <a id="31511330"></a>
 ### Fox 2019 · 31511330
@@ -3370,6 +3421,20 @@ Sci Transl Med · [PMID 30045979](https://pubmed.ncbi.nlm.nih.gov/30045979/) · 
 - Study · NCT01078467 · [Expression of wound-related genes across tissues](EVIDENCE.md#wound-program) · [Histological coverage of the oral wound surface](EVIDENCE.md#wound-cover)
 - Participant groups · Adults (study description)
 - Registered studies · [NCT01078467](#reg-nct01078467)
+
+<a id="nct00065442"></a>
+### IMPACT · NCT00065442
+
+**Events during trial follow-up in metastatic prostate cancer**
+
+ClinicalTrials.gov · [NCT00065442](https://clinicaltrials.gov/study/NCT00065442?tab=results) · Registry results
+
+> Catalog note · The event table starts from 506 people. The primary enrollment figure is 512. The separate venous access analysis uses a different comparison.
+
+- Study · NCT00065442 · [Participants with a nonserious urinary tract infection](EVIDENCE.md#sip-infections) · [Serious events recorded under catheter-related terms](EVIDENCE.md#sip-line)
+- Participant groups · Adults, Older adults (registry baseline)
+- Reported setting · Multi-country
+- Registered studies · [NCT00065442](#reg-nct00065442)
 
 <a id="26019815"></a>
 ### Inoshita 2012 · 26019815
@@ -5387,6 +5452,20 @@ Diabet Med · [PMID 29083500](https://pubmed.ncbi.nlm.nih.gov/29083500/) · [DOI
 - Reported setting · United Kingdom
 - PubMed age headings · Aged · Middle Aged
 
+<a id="nct00715104"></a>
+### NeoACT · NCT00715104
+
+**Blood measurements and reported events in the preoperative study**
+
+ClinicalTrials.gov · [NCT00715104](https://clinicaltrials.gov/study/NCT00715104?tab=results) · Registry results
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/25255802/) · The registry’s descriptions of time since treatment differ between outcomes. The blood records use visits relative to surgery. The tissue result is taken from the journal article, which specifies the density multiplier.
+
+- Study · NCT00715104 · [Mean interferon gamma spot counts in response to the fusion antigen](EVIDENCE.md#neo-visits) · [Participants with upper respiratory tract infection listed as nonserious](EVIDENCE.md#neo-respiratory)
+- Participant groups · Adults, Older adults (registry baseline)
+- Reported setting · United States
+- Registered studies · [NCT00715104](#reg-nct00715104)
+
 <a id="20442853"></a>
 ### Nguyen 2010 · 20442853
 
@@ -6707,6 +6786,36 @@ Eur J Clin Invest · [PMID 15948899](https://pubmed.ncbi.nlm.nih.gov/15948899/) 
 - Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged
 
+<a id="22865266"></a>
+### Sheikh 2013 · 22865266
+
+**Sipuleucel-T immune parameters correlate with survival: an analysis of the randomized phase 3 clinical trials in men with castration-resistant prostate cancer.**
+
+Cancer Immunol Immunother · [PMID 22865266](https://pubmed.ncbi.nlm.nih.gov/22865266/) · [DOI](https://doi.org/10.1007/s00262-012-1317-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3541926/) · Article and tables
+
+> Catalog note · The cell-product analysis pooled three trials. The subset with serial blood assays came from IMPACT. The registration link identifies that trial only.
+
+- Study · D9901-D9902A-IMPACT · [CD54 activation index in antigen-presenting cells in successive products](EVIDENCE.md#sip-activation)
+- Study · NCT00065442 · [Positive result in any antibody or cell assay to at least one study antigen](EVIDENCE.md#sip-any) · [Detectable proliferation in response to one or both study antigens](EVIDENCE.md#sip-proliferation) · [Interferon gamma response to at least one study antigen](EVIDENCE.md#sip-spots)
+- Participant groups · Adults, Older adults (study description)
+- PubMed age headings · Aged · Aged, 80 and over · Middle Aged
+- Registered studies · [NCT00065442](#reg-nct00065442)
+
+<a id="27216195"></a>
+### Sheikh 2016 · 27216195
+
+**Clonotypic Diversification of Intratumoral T Cells Following Sipuleucel-T Treatment in Prostate Cancer Subjects.**
+
+Cancer Res · [PMID 27216195](https://pubmed.ncbi.nlm.nih.gov/27216195/) · [DOI](https://doi.org/10.1158/0008-5472.can-15-3173) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12224595/) · Article results and figures
+
+> Catalog note · Secondary analysis of selected samples in the NeoACT trial. The paper does not give a clear participant count for each sequence comparison in its results text. Enrollment in the parent study is not used as that denominator.
+
+- Study · NCT00715104 · [Diversity of circulating T-cell receptor sequences over time](EVIDENCE.md#neo-clones) · [Overlap of receptor sequences in blood at three visits with the same later tissue specimen](EVIDENCE.md#neo-overlap)
+- Participant groups · Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult
+- Registered studies · [NCT00715104](#reg-nct00715104)
+
 <a id="26261239"></a>
 ### Sicre de Fontbrune 2015 · 26261239
 
@@ -7523,6 +7632,15 @@ J Crohns Colitis · [PMID 32926095](https://pubmed.ncbi.nlm.nih.gov/32926095/) �
 - Study · PMID-32926095 · [Share of mucosal CD4 and CD8 T cells expressing α4β7](EVIDENCE.md#gut-integrin-t) · [Share of mucosal plasma cells expressing α4β7](EVIDENCE.md#gut-integrin-plasma)
 - Reported setting · Spain
 - PubMed age headings · Adult · Middle Aged
+
+<a id="19318472"></a>
+### Verdijk 2009 · 19318472
+
+**Limited amounts of dendritic cells migrate into the T-cell area of lymph nodes but have high immune activating potential in melanoma patients.**
+
+Clin Cancer Res · [PMID 19318472](https://pubmed.ncbi.nlm.nih.gov/19318472/) · [DOI](https://doi.org/10.1158/1078-0432.ccr-08-2729) · Abstract
+
+- Study · VERDIJK-MELANOMA · [Localization of surviving labeled dendritic cells in lymph node T-cell regions](EVIDENCE.md#dc-localization)
 
 <a id="33430191"></a>
 ### Verschoor 2021 · 33430191
@@ -8474,6 +8592,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · United States
 - Linked reports · [24295807](#24295807) · [25963299](#25963299)
 
+<a id="reg-nct00065442"></a>
+### [NCT00065442](https://clinicaltrials.gov/study/NCT00065442) · Provenge® (Sipuleucel-T) Active Cellular Immunotherapy Treatment of Metastatic Prostate Cancer After Failing Hormone Therapy
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [22865266](#22865266) · [23253957](#23253957) · [NCT00065442](#nct00065442)
+
 <a id="reg-nct00075816"></a>
 ### [NCT00075816](https://clinicaltrials.gov/study/NCT00075816) · Peripheral Blood Stem Cell Transplant vs Bone Marrow Transplant in Individuals With Hematologic Cancers (BMT CTN 0201)
 
@@ -8598,6 +8724,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Registry location summary · United States
 - Linked reports · [23610374](#23610374)
+
+<a id="reg-nct00715104"></a>
+### [NCT00715104](https://clinicaltrials.gov/study/NCT00715104) · Sipuleucel-T as Neoadjuvant Treatment in Prostate Cancer
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · United States
+- Linked reports · [25255802](#25255802) · [27216195](#27216195) · [NCT00715104](#nct00715104)
 
 <a id="reg-nct00731692"></a>
 ### [NCT00731692](https://clinicaltrials.gov/study/NCT00731692) · This Was an Open-label, Single-arm Extension Study (CFTY720D2306E1) to a Double-blind, Randomized Multicenter, Placebo-controlled, Parallel-group Core Study (CFTY720D2306) in PPMS.
@@ -9345,6 +9479,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 16 Years
 - Registry location summary · Multi-country
 - Linked reports · [38036487](#38036487)
+
+<a id="reg-nct02993315"></a>
+### [NCT02993315](https://clinicaltrials.gov/study/NCT02993315) · Melanoma Patients Immunized with Natural DenDritic Cells
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Netherlands
+- Linked reports · [38395969](#38395969)
 
 <a id="reg-nct03025542"></a>
 ### [NCT03025542](https://clinicaltrials.gov/study/NCT03025542) · A Study to Evaluate the Pharmacokinetics (PK), Pharmacodynamics (PD), and Safety of Bimekizumab in Patients With Chronic Plaque Psoriasis

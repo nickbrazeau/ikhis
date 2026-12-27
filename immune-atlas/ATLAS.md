@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-229 questions across 12 families · 1276 observations · 674 source records · 987 terms
+233 questions across 12 families · 1298 observations · 683 source records · 1000 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 674 source records, 215 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 683 source records, 217 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -18,8 +18,8 @@ Of the 674 source records, 215 rely on abstracts alone. Shared study populations
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Water loss, skin RNA and treated infections](#skin-il13) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Bronchial inflammation and epithelial integrity](#airway-cells) · [Airway signals, asthma attacks and respiratory illness](#airway-attacks) · [Airflow early and late in an allergic response](#allergen-time) · [Peak symptoms and the full response](#nasal-time) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Adhesion markers after treatment](#adhesion-restoration) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
-| [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Test agreement and later illness](#cmv-assay-pairs) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
-| [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
+| [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [First response or recall?](#new-antigen) · [Who had a measurable T-cell response?](#melanoma-testing) · [From a cell product to a response in blood](#cellular-product) · [Test agreement and later illness](#cmv-assay-pairs) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
+| [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [A changing repertoire in blood and tissue](#prostate-clones) · [Class switching and selection](#switch-selection) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Antibody responses with an absent spleen](#splenic-origins) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Two vaccine probes during treatment](#tralo-vaccines) · [Two vaccine probes during IL-6 receptor treatment](#visara) · [Starting treatment and interrupting treatment](#jak-timing) · [Which definition makes someone a responder?](#jak-responses) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibodies against the graft](#transplant-dsa) · [One trial, several CMV definitions](#transplant-reporting) · [Detection and injury in the graft](#bk-organ) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
@@ -2036,6 +2036,12 @@ Two assay formats gave different classifications in ten of 39 paired measurement
 
 Read the comparisons · [Agreement of overall protein and peptide response classifications](EVIDENCE.md#cmv-format) · [Episodes requiring treatment and clinical CMV disease in the assay substudy](EVIDENCE.md#cmv-format-course) · [Cellular response in those with and without later recurrence](EVIDENCE.md#allo-later-cells) · [Recurrent CMV reactivation after an initial treated episode](EVIDENCE.md#allo-repeat)
 
+**The people who supplied the assay**
+
+A small human study separated a first response from recall. In a larger trial, antigen recognition was frequent among the treated patients who could be tested. Different numbers in each group reached that step. Comparing only successful specimens changes the population.
+
+Read the comparisons · [Proliferation of CD4 T cells responding to an unfamiliar protein](EVIDENCE.md#dc-new) · [Increase in tetanus-specific T-cell proliferation](EVIDENCE.md#dc-recall) · [Participants with enough material for functional assessment after a skin test](EVIDENCE.md#mind-available) · [Detectable tumor antigen-specific T-cell activity in tested skin samples](EVIDENCE.md#mind-function)
+
 **Open question** — In which human studies can the same presentation event be traced through recognition to a later clinical outcome?
 
 Start here · [Antigen display and recognition](#antigen-display) · Across families · [Organization of a follicle](#follicular-contact)
@@ -2136,7 +2142,80 @@ Shared study labels · NCT02156479
 
 Dictionary · [Process captured material for presentation](DICTIONARY.md#fn.process) · [Present external material through class I](DICTIONARY.md#fn.cross-present) · [Langerhans cell](DICTIONARY.md#cell.langerhans) · [Dendritic cell](DICTIONARY.md#cell.dc) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Class I histocompatibility molecule](DICTIONARY.md#mol.mhci)
 
-Related questions · [Antigen display and recognition](#antigen-display) · [Selection in a lymph node](#b-cell-selection) · [Recognition of supplied fragments](#peptide-readout) · [Test agreement and later illness](#cmv-assay-pairs)
+Related questions · [Antigen display and recognition](#antigen-display) · [Selection in a lymph node](#b-cell-selection) · [Recognition of supplied fragments](#peptide-readout) · [Test agreement and later illness](#cmv-assay-pairs) · [First response or recall?](#new-antigen)
+
+[Back to Presentation](#f05) · [All questions](ATLAS.md)
+
+<a id="new-antigen"></a>
+### First response or recall?
+
+**How do investigators distinguish recognition of an unfamiliar antigen from recall of a previous one?**
+
+**HOST** — In healthy volunteers a new proliferative response became detectable over several visits. A separate recall assessment in six of the same participants measured a rise above an existing response. In people with melanoma, imaging and histology located surviving dendritic cells in lymph nodes.
+
+Evidence · [Proliferation of CD4 T cells responding to an unfamiliar protein](EVIDENCE.md#dc-new) · [Increase in tetanus-specific T-cell proliferation](EVIDENCE.md#dc-recall) · [Localization of surviving labeled dendritic cells in lymph node T-cell regions](EVIDENCE.md#dc-localization)
+
+**PATHOGEN** — In a separate trial after melanoma surgery the investigators recorded wound infections around apheresis. That procedure took place in both groups. The clinical event was not a test of antigen-specific immunity.
+
+Evidence · [Wound infection within the apheresis reporting window](EVIDENCE.md#mind-safety)
+
+**Related observations** — An initially undetectable response followed by recognition of an unfamiliar antigen supports priming in this small experiment. Finding cells near lymphocytes supplies anatomical context but cannot establish which responses began there.
+
+**Limits** — The healthy cohort, cell-tracking study and postoperative trial used different populations and materials. A short control period leaves some late changes unobserved.
+
+Dictionary · [Initiate an antigen-specific lymphocyte response](DICTIONARY.md#fn.prime) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Dendritic cell](DICTIONARY.md#cell.dc) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Lymphocyte proliferative response](DICTIONARY.md#read.lymph-prolif) · [Dendritic cell immunotherapy](DICTIONARY.md#pt.dc-immunotherapy)
+
+Related questions · [Who had a measurable T-cell response?](#melanoma-testing) · [From a cell product to a response in blood](#cellular-product) · [From protein to T-cell recognition](#protein-processing)
+
+[Back to Presentation](#f05) · [All questions](ATLAS.md)
+
+<a id="melanoma-testing"></a>
+### Who had a measurable T-cell response?
+
+**How does selection into a skin assay change the comparison after melanoma surgery?**
+
+**HOST** — Among people with an interpretable skin assay, functional responses were more common after dendritic cell treatment. More control samples yielded too few cells to test. Some blood samples already showed antigen-specific binding before treatment.
+
+Evidence · [Participants with enough material for functional assessment after a skin test](EVIDENCE.md#mind-available) · [Detectable tumor antigen-specific T-cell activity in tested skin samples](EVIDENCE.md#mind-function) · [Circulating T cells with antigen-specific binding in an HLA-selected subgroup](EVIDENCE.md#mind-blood) · [Participants alive without melanoma recurrence two years after randomization](EVIDENCE.md#mind-recurrence)
+
+**PATHOGEN** — The safety group started with people who underwent apheresis. Some had wound infections reported in that window. The larger randomized analysis did not show an improvement in two-year recurrence-free survival.
+
+Evidence · [Wound infection within the apheresis reporting window](EVIDENCE.md#mind-safety)
+
+Shared study labels · NCT02993315
+
+**Shared trial** — An assay can document recognition even when the clinical endpoint remains uncertain. Treating missing samples as negative would mix specimen yield with lymphocyte function.
+
+**Limits** — The skin test, safety population and recurrence analysis use different denominators. The tissue sample also cannot date the first appearance of reactive T cells.
+
+Dictionary · [Initiate an antigen-specific lymphocyte response](DICTIONARY.md#fn.prime) · [Dendritic cell](DICTIONARY.md#cell.dc) · [T cell](DICTIONARY.md#cell.t) · [Melanoma](DICTIONARY.md#state.melanoma) · [Antigen recognition by T cells](DICTIONARY.md#read.recognition) · [Availability of a functional assay](DICTIONARY.md#design.assay-available) · [Dendritic cell immunotherapy](DICTIONARY.md#pt.dc-immunotherapy)
+
+Related questions · [First response or recall?](#new-antigen) · [From a cell product to a response in blood](#cellular-product) · [Cell contact in the epidermis](#skin-presentation)
+
+[Back to Presentation](#f05) · [All questions](ATLAS.md)
+
+<a id="cellular-product"></a>
+### From a cell product to a response in blood
+
+**Can activation in a cell product tell us how often recipients recognize the study antigens?**
+
+**HOST** — The pooled product study measured changes in a surface marker. In the IMPACT subset, the proportion with any response was larger than the proportions responding in either of two individual cell tests. Each assay required an available specimen.
+
+Evidence · [CD54 activation index in antigen-presenting cells in successive products](EVIDENCE.md#sip-activation) · [Positive result in any antibody or cell assay to at least one study antigen](EVIDENCE.md#sip-any) · [Detectable proliferation in response to one or both study antigens](EVIDENCE.md#sip-proliferation) · [Interferon gamma response to at least one study antigen](EVIDENCE.md#sip-spots)
+
+**PATHOGEN** — IMPACT compared urinary and catheter events by trial group. A second report compared people with and without a catheter and found more potentially associated infections among catheter recipients.
+
+Evidence · [Infections judged potentially related to central venous access](EVIDENCE.md#sip-access) · [Serious events recorded under catheter-related terms](EVIDENCE.md#sip-line) · [Participants with a nonserious urinary tract infection](EVIDENCE.md#sip-infections)
+
+Shared study labels · NCT00065442
+
+**Shared trial** — A change within a prepared product and recognition in a recipient are different biological measurements. A safety comparison by assigned product and an observational comparison by catheter use also answer different questions.
+
+**Limits** — The product summary pooled three studies. Blood testing was optional in one of them. The clinical records do not establish an effect of measured activation on infection.
+
+Dictionary · [Initiate an antigen-specific lymphocyte response](DICTIONARY.md#fn.prime) · [Professional antigen-presenting cell](DICTIONARY.md#cell.apc) · [Intercellular adhesion molecule 1](DICTIONARY.md#mol.icam1) · [Prostate cancer](DICTIONARY.md#state.prostate) · [Sipuleucel-T](DICTIONARY.md#drug.sipuleucel) · [Antigen-presenting cell activation index](DICTIONARY.md#read.apc-activation)
+
+Related questions · [First response or recall?](#new-antigen) · [Who had a measurable T-cell response?](#melanoma-testing) · [A changing repertoire in blood and tissue](#prostate-clones)
 
 [Back to Presentation](#f05) · [All questions](ATLAS.md)
 
@@ -2313,7 +2392,7 @@ Shared study labels · NCT00120523
 
 Dictionary · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Langerhans cell](DICTIONARY.md#cell.langerhans) · [Epidermis](DICTIONARY.md#site.epidermis) · [CD86](DICTIONARY.md#mol.cd86) · [Topical pimecrolimus](DICTIONARY.md#pt.pimecrolimus) · [Eczema infected](DICTIONARY.md#event.eczema-infected)
 
-Related questions · [Antigen display and recognition](#antigen-display) · [Costimulation and downstream response](#costimulation) · [Persistence in skin](#resident-cells) · [Skin permeability](#skin-barrier)
+Related questions · [Antigen display and recognition](#antigen-display) · [Costimulation and downstream response](#costimulation) · [Persistence in skin](#resident-cells) · [Skin permeability](#skin-barrier) · [Who had a measurable T-cell response?](#melanoma-testing)
 
 [Back to Presentation](#f05) · [All questions](ATLAS.md)
 
@@ -2378,6 +2457,12 @@ Read the comparisons · [Total number of previous tonsillitis episodes](EVIDENCE
 Each of ten patients with antibody deficiency and enlarged nodes had some normal-looking centers. Eight biopsies had few class-switched plasma cells. Separate blood studies show why the timing of a response matters, but they do not track the cells leaving those particular nodes.
 
 Read the comparisons · [Variation among germinal centers in one lymph node](EVIDENCE.md#node-cvid-structure) · [Class-switched plasma cells in the same biopsies](EVIDENCE.md#node-cvid-plasma) · [Influenza-specific IgG-secreting cells in a blood memory B-cell assay](EVIDENCE.md#cvid-memory) · [Germinal center helper T cells as a share of lymph node CD4 cells](EVIDENCE.md#node-two-years)
+
+**A tissue reference changes the question**
+
+The same blood sample can become less diverse and more similar to a later tissue sample. One measurement asks how evenly sequences are represented. The other asks whether sequences appear in both places. Neither alone reveals antigen specificity.
+
+Read the comparisons · [Diversity of circulating T-cell receptor sequences over time](EVIDENCE.md#neo-clones) · [Overlap of receptor sequences in blood at three visits with the same later tissue specimen](EVIDENCE.md#neo-overlap)
 
 **Open question** — Which changes observed in a sampled lineage also hold across participants, and which persist long enough to matter during follow-up?
 
@@ -2479,7 +2564,32 @@ Supporting context · [Similarity of circulating T-cell receptor repertoires acr
 
 Dictionary · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Expand a responding population](DICTIONARY.md#fn.expand) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct)
 
-Related questions · [Selection in a lymph node](#b-cell-selection) · [Recall after transplantation](#zoster-recall) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Cell response and later disease](#transplant-response)
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Recall after transplantation](#zoster-recall) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Cell response and later disease](#transplant-response) · [A changing repertoire in blood and tissue](#prostate-clones)
+
+[Back to Selection](#f06) · [All questions](ATLAS.md)
+
+<a id="prostate-clones"></a>
+### A changing repertoire in blood and tissue
+
+**Can diversity in blood decline while the sequences shared with a tumor increase?**
+
+**HOST** — In selected preoperative samples, receptor diversity in blood decreased while overlap with later surgical tissue increased. The corrected article reports no clear correlation for a concurrent blood test. Some changes from baseline correlated with tissue counts.
+
+Evidence · [CD3-positive cell density at the tumor boundary after treatment](EVIDENCE.md#neo-tissue) · [Blood response just before surgery in relation to T cells in the tissue](EVIDENCE.md#neo-concurrent) · [Change in blood reactivity to prostatic acid phosphatase in relation to tissue CD3 cells](EVIDENCE.md#neo-change) · [Mean interferon gamma spot counts in response to the fusion antigen](EVIDENCE.md#neo-visits) · [Diversity of circulating T-cell receptor sequences over time](EVIDENCE.md#neo-clones) · [Overlap of receptor sequences in blood at three visits with the same later tissue specimen](EVIDENCE.md#neo-overlap)
+
+**PATHOGEN** — The registry reported respiratory events by later booster group. The event window is unspecified and the clinical table does not identify which participants contributed to the sequencing study.
+
+Evidence · [Participants with upper respiratory tract infection listed as nonserious](EVIDENCE.md#neo-respiratory)
+
+Shared study labels · NCT00715104
+
+**Shared trial** — Diversity concerns the frequencies in one sample. Overlap concerns two samples. A few expanding lineages shared with a tissue can increase overlap even as a blood repertoire becomes less evenly distributed.
+
+**Limits** — The study used available samples and one surgical time point. Neither the direction of movement nor the specificity of all shared sequences can be inferred. The change-score correlations were among multiple comparisons.
+
+Dictionary · [Select responding clones](DICTIONARY.md#fn.select-clones) · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Prostate cancer](DICTIONARY.md#state.prostate) · [Prostate gland](DICTIONARY.md#site.prostate) · [Peripheral blood](DICTIONARY.md#site.blood) · [Receptor repertoire diversity](DICTIONARY.md#read.repertoire-entropy) · [Clonal overlap](DICTIONARY.md#read.clone) · [Sipuleucel-T](DICTIONARY.md#drug.sipuleucel)
+
+Related questions · [Tracking T-cell clones](#tracking-clones) · [From a cell product to a response in blood](#cellular-product) · [Who had a measurable T-cell response?](#melanoma-testing)
 
 [Back to Selection](#f06) · [All questions](ATLAS.md)
 

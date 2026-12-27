@@ -704,6 +704,27 @@
     "limit": "The test can alter subsequent care. A test performed after an early event cannot explain its occurrence. Neither baseline history nor follow-up windows are interchangeable across graft types."
   },
   {
+    "id": "cell-product",
+    "name": "Cellular immunotherapy for melanoma and prostate cancer",
+    "group": "Transplantation and cell therapy",
+    "observations": [
+      "mind-safety",
+      "sip-access",
+      "sip-line",
+      "sip-infections",
+      "neo-respiratory"
+    ],
+    "terms": [
+      "state.prostate",
+      "state.melanoma",
+      "pt.dc-immunotherapy",
+      "drug.sipuleucel"
+    ],
+    "who": "Studies included adults after melanoma resection, men with metastatic prostate cancer and men assessed around prostate surgery.",
+    "comparison": "Compare the assigned cellular products within the trial that tested them. A separate analysis compared people by actual use of a central catheter, across treatment groups.",
+    "limit": "Clinical indication, the need for collection procedures and access to paired tissue vary. Some participants contributed safety data without an evaluable immune assay."
+  },
+  {
     "id": "hct-prevent",
     "name": "Early preventive care after transplantation",
     "group": "Transplantation and cell therapy",

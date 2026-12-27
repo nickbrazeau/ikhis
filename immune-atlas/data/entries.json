@@ -2260,7 +2260,103 @@
       "antigen-display",
       "b-cell-selection",
       "peptide-readout",
-      "cmv-assay-pairs"
+      "cmv-assay-pairs",
+      "new-antigen"
+    ]
+  },
+  {
+    "id": "new-antigen",
+    "family": "F05",
+    "name": "First response or recall?",
+    "question": "How do investigators distinguish recognition of an unfamiliar antigen from recall of a previous one?",
+    "link": "Related observations",
+    "observations": [
+      "dc-new",
+      "dc-recall",
+      "dc-localization",
+      "mind-safety"
+    ],
+    "terms": [
+      "fn.prime",
+      "fn.recall-t",
+      "cell.dc",
+      "cell.cd4",
+      "read.lymph-prolif",
+      "pt.dc-immunotherapy"
+    ],
+    "host": "In healthy volunteers a new proliferative response became detectable over several visits. A separate recall assessment in six of the same participants measured a rise above an existing response. In people with melanoma, imaging and histology located surviving dendritic cells in lymph nodes.",
+    "clinical": "In a separate trial after melanoma surgery the investigators recorded wound infections around apheresis. That procedure took place in both groups. The clinical event was not a test of antigen-specific immunity.",
+    "reading": "An initially undetectable response followed by recognition of an unfamiliar antigen supports priming in this small experiment. Finding cells near lymphocytes supplies anatomical context but cannot establish which responses began there.",
+    "boundary": "The healthy cohort, cell-tracking study and postoperative trial used different populations and materials. A short control period leaves some late changes unobserved.",
+    "related": [
+      "melanoma-testing",
+      "cellular-product",
+      "protein-processing"
+    ]
+  },
+  {
+    "id": "melanoma-testing",
+    "family": "F05",
+    "name": "Who had a measurable T-cell response?",
+    "question": "How does selection into a skin assay change the comparison after melanoma surgery?",
+    "link": "Shared trial",
+    "observations": [
+      "mind-available",
+      "mind-function",
+      "mind-blood",
+      "mind-recurrence",
+      "mind-safety"
+    ],
+    "terms": [
+      "fn.prime",
+      "cell.dc",
+      "cell.t",
+      "state.melanoma",
+      "read.recognition",
+      "design.assay-available",
+      "pt.dc-immunotherapy"
+    ],
+    "host": "Among people with an interpretable skin assay, functional responses were more common after dendritic cell treatment. More control samples yielded too few cells to test. Some blood samples already showed antigen-specific binding before treatment.",
+    "clinical": "The safety group started with people who underwent apheresis. Some had wound infections reported in that window. The larger randomized analysis did not show an improvement in two-year recurrence-free survival.",
+    "reading": "An assay can document recognition even when the clinical endpoint remains uncertain. Treating missing samples as negative would mix specimen yield with lymphocyte function.",
+    "boundary": "The skin test, safety population and recurrence analysis use different denominators. The tissue sample also cannot date the first appearance of reactive T cells.",
+    "related": [
+      "new-antigen",
+      "cellular-product",
+      "skin-presentation"
+    ]
+  },
+  {
+    "id": "cellular-product",
+    "family": "F05",
+    "name": "From a cell product to a response in blood",
+    "question": "Can activation in a cell product tell us how often recipients recognize the study antigens?",
+    "link": "Shared trial",
+    "observations": [
+      "sip-activation",
+      "sip-any",
+      "sip-proliferation",
+      "sip-spots",
+      "sip-access",
+      "sip-line",
+      "sip-infections"
+    ],
+    "terms": [
+      "fn.prime",
+      "cell.apc",
+      "mol.icam1",
+      "state.prostate",
+      "drug.sipuleucel",
+      "read.apc-activation"
+    ],
+    "host": "The pooled product study measured changes in a surface marker. In the IMPACT subset, the proportion with any response was larger than the proportions responding in either of two individual cell tests. Each assay required an available specimen.",
+    "clinical": "IMPACT compared urinary and catheter events by trial group. A second report compared people with and without a catheter and found more potentially associated infections among catheter recipients.",
+    "reading": "A change within a prepared product and recognition in a recipient are different biological measurements. A safety comparison by assigned product and an observational comparison by catheter use also answer different questions.",
+    "boundary": "The product summary pooled three studies. Blood testing was optional in one of them. The clinical records do not establish an effect of measured activation on infection.",
+    "related": [
+      "new-antigen",
+      "melanoma-testing",
+      "prostate-clones"
     ]
   },
   {
@@ -2496,7 +2592,8 @@
       "antigen-display",
       "costimulation",
       "resident-cells",
-      "skin-barrier"
+      "skin-barrier",
+      "melanoma-testing"
     ]
   },
   {
@@ -2651,7 +2748,43 @@
       "thymic-selection",
       "effector-memory",
       "adult-renewal",
-      "transplant-response"
+      "transplant-response",
+      "prostate-clones"
+    ]
+  },
+  {
+    "id": "prostate-clones",
+    "family": "F06",
+    "name": "A changing repertoire in blood and tissue",
+    "question": "Can diversity in blood decline while the sequences shared with a tumor increase?",
+    "link": "Shared trial",
+    "observations": [
+      "neo-tissue",
+      "neo-concurrent",
+      "neo-change",
+      "neo-visits",
+      "neo-clones",
+      "neo-overlap",
+      "neo-respiratory"
+    ],
+    "terms": [
+      "fn.select-clones",
+      "mol.tcr",
+      "state.prostate",
+      "site.prostate",
+      "site.blood",
+      "read.repertoire-entropy",
+      "read.clone",
+      "drug.sipuleucel"
+    ],
+    "host": "In selected preoperative samples, receptor diversity in blood decreased while overlap with later surgical tissue increased. The corrected article reports no clear correlation for a concurrent blood test. Some changes from baseline correlated with tissue counts.",
+    "clinical": "The registry reported respiratory events by later booster group. The event window is unspecified and the clinical table does not identify which participants contributed to the sequencing study.",
+    "reading": "Diversity concerns the frequencies in one sample. Overlap concerns two samples. A few expanding lineages shared with a tissue can increase overlap even as a blood repertoire becomes less evenly distributed.",
+    "boundary": "The study used available samples and one surgical time point. Neither the direction of movement nor the specificity of all shared sequences can be inferred. The change-score correlations were among multiple comparisons.",
+    "related": [
+      "tracking-clones",
+      "cellular-product",
+      "melanoma-testing"
     ]
   },
   {

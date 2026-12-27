@@ -1275,3 +1275,25 @@ waypoint-diary	Assigned treatment or comparison	Symptoms or reactivity	Airway	-	
 waypoint-identify	Assigned treatment or comparison	Organ function	Airway	-	-	-	-	-
 waypoint-anosmia	Assigned treatment or comparison	Response classification	Airway	-	-	-	-	-
 waypoint-respiratory	-	-	Clinical follow-up	New event	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+dc-new	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+dc-recall	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+dc-localization	Physiology or tracer study	Movement or uptake	Lymph node	-	-	-	-	-
+mind-available	Cell or tissue assay	Response classification	Skin	-	-	-	-	-
+mind-function	Cell or tissue assay	Cellular activity	Skin	-	-	-	-	-
+mind-blood	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+mind-recurrence	Assigned treatment or comparison	Clinical course	Whole person	-	-	-	-	-
+mind-safety	-	-	Clinical follow-up	New event	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+sip-activation	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+sip-any	Assigned treatment or comparison	Multiple readouts	Blood or serum	-	-	-	-	-
+sip-proliferation	Assigned treatment or comparison	Cellular activity	Blood or serum	-	-	-	-	-
+sip-spots	Assigned treatment or comparison	Cellular activity	Blood or serum	-	-	-	-	-
+sip-access	-	-	Clinical follow-up	New event	Spontaneous or safety reports	Broad infection grouping	Therapy or care strategy	Observational groups
+sip-infections	-	-	Clinical follow-up	New event	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+sip-line	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+neo-tissue	Assigned treatment or comparison	Cell abundance	Human cells or tissue	-	-	-	-	-
+neo-concurrent	Assigned treatment or comparison	Clinical association	Multiple sites	-	-	-	-	-
+neo-change	Assigned treatment or comparison	Clinical association	Multiple sites	-	-	-	-	-
+neo-visits	Assigned treatment or comparison	Cellular activity	Blood or serum	-	-	-	-	-
+neo-clones	Assigned treatment or comparison	Clonal composition	Blood or serum	-	-	-	-	-
+neo-overlap	Assigned treatment or comparison	Clonal composition	Multiple sites	-	-	-	-	-
+neo-respiratory	-	-	Clinical follow-up	New event	Trial adverse event	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
