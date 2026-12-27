@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-237 questions across 12 families · 1324 observations · 695 source records · 1014 terms
+241 questions across 12 families · 1344 observations · 705 source records · 1023 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 695 source records, 221 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 705 source records, 223 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -20,7 +20,7 @@ Of the 695 source records, 221 rely on abstracts alone. Shared study populations
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Adhesion markers after treatment](#adhesion-restoration) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [First response or recall?](#new-antigen) · [Who had a measurable T-cell response?](#melanoma-testing) · [From a cell product to a response in blood](#cellular-product) · [Test agreement and later illness](#cmv-assay-pairs) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [A changing repertoire in blood and tissue](#prostate-clones) · [Class switching and selection](#switch-selection) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
-| [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Antibody responses with an absent spleen](#splenic-origins) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Red cell survival beyond a serum marker](#red-survival) · [Complement on red cells during add-on treatment](#add-on-complement) · [Observed and estimated responses in PNH](#pnh-response) · [Complement consumption and recovery](#cad-pathway) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
+| [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Dying cells in the alveolar space](#alveolar-uptake) · [Macrophage measurements across compartments](#airway-uptake) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Antibody responses with an absent spleen](#splenic-origins) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Red cell survival beyond a serum marker](#red-survival) · [Complement on red cells during add-on treatment](#add-on-complement) · [Observed and estimated responses in PNH](#pnh-response) · [Complement consumption and recovery](#cad-pathway) · [Activity after ingestion](#after-engulfment) · [Mixed neutrophil populations and clinical history](#carrier-function) · [Functional recovery after cell therapy](#oxidative-recovery) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Two vaccine probes during treatment](#tralo-vaccines) · [Two vaccine probes during IL-6 receptor treatment](#visara) · [Starting treatment and interrupting treatment](#jak-timing) · [Which definition makes someone a responder?](#jak-responses) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibodies against the graft](#transplant-dsa) · [One trial, several CMV definitions](#transplant-reporting) · [Detection and injury in the graft](#bk-organ) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Vaccine responses after an organ transplant](#organ-flu) · [When does the booster comparison start?](#organ-booster) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [A cell count, a first response and recall](#transplant-probes) · [A treatment name across three transplant studies](#graft-regimen) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
@@ -1976,7 +1976,7 @@ Evidence · [Respiratory samples with rhinovirus detection](EVIDENCE.md#copd-exa
 
 Dictionary · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue) · [Respiratory tract](DICTIONARY.md#site.airway) · [Chronic obstructive pulmonary disease](DICTIONARY.md#state.copd) · [Allergic asthma](DICTIONARY.md#state.asthma) · [Eosinophil](DICTIONARY.md#cell.eosinophil) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Rhinovirus](DICTIONARY.md#og.rhinovirus)
 
-Related questions · [Recruitment into tissue](#cell-recruitment) · [Local signals and cell arrival](#local-signals) · [Airway clearance](#airway-clearance) · [Antibodies at a mucosal surface](#surface-antibodies)
+Related questions · [Recruitment into tissue](#cell-recruitment) · [Local signals and cell arrival](#local-signals) · [Airway clearance](#airway-clearance) · [Antibodies at a mucosal surface](#surface-antibodies) · [Macrophage measurements across compartments](#airway-uptake)
 
 [Back to Coordination](#f04) · [All questions](ATLAS.md)
 
@@ -2925,6 +2925,60 @@ Related questions · [Removal of dying cells](#clearing-debris) · [Immune compl
 
 [Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
 
+<a id="alveolar-uptake"></a>
+### Dying cells in the alveolar space
+
+**When dying cells accumulate in lung fluid, is their removal impaired?**
+
+**HOST** — In ventilated patients with sepsis, the ARDS group had lower macrophage uptake and a higher fraction of apoptotic neutrophils. Only 14 people contributed to the comparison of both measures within individuals.
+
+Evidence · [Macrophages taking up material from dying neutrophils](EVIDENCE.md#am-uptake) · [Association between cortisone reduction and uptake of dying cells](EVIDENCE.md#am-local)
+
+**PATHOGEN** — The 22 with sufficient cells for an uptake assay were followed for survival and freedom from ventilation. Both were less favorable in the lower uptake group.
+
+Evidence · [Freedom from mechanical ventilation](EVIDENCE.md#am-ventilation) · [All-cause survival](EVIDENCE.md#am-survival)
+
+Supporting context · [Apoptotic fraction of airspace neutrophils](EVIDENCE.md#am-apoptosis)
+
+Shared study labels · AM-ARDS
+
+Follow-up · [Alveolar uptake and survival during sepsis](FOLLOWUP.md#am-ards)
+
+**Individual follow-up** — An uptake assay supports a deficit in removal as one possible contribution. Increased formation of dying cells could contribute at the same time.
+
+**Limits** — This post-diagnosis measurement cannot explain the onset of sepsis. A cut point derived in the same small cohort, exclusions and illness severity limit prognostic interpretation.
+
+Dictionary · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Acute respiratory distress syndrome](DICTIONARY.md#state.ards) · [Alveolar macrophage](DICTIONARY.md#cell.alveolar) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Fraction of cells with signs of apoptosis](DICTIONARY.md#read.apoptotic) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake) · [11β-hydroxysteroid dehydrogenase type 1](DICTIONARY.md#mol.hsd1) · [Alveolar space](DICTIONARY.md#site.alveoli)
+
+Related questions · [Resolving sterile inflammation](#skin-resolution) · [Removal of dying cells](#clearing-debris) · [Independence after sepsis](#sepsis-recovery)
+
+[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+
+<a id="airway-uptake"></a>
+### Macrophage measurements across compartments
+
+**Do staining in sputum and uptake by blood-derived cells tell the same story about chronic airway disease?**
+
+**HOST** — A nested study found a correlation between uptake of dying eosinophils by blood-derived macrophages and a staining measure in sputum. A London study used different uptake tests and found no clear within-person change across visits.
+
+Evidence · [Blood-derived macrophages taking up apoptotic eosinophils](EVIDENCE.md#copd-efferocytosis) · [Relation of uptake to prior macrophage staining in sputum](EVIDENCE.md#copd-color) · [Change in uptake across clinical visits](EVIDENCE.md#copd-uptake-time)
+
+**PATHOGEN** — The sputum groups differed in reported culture positivity. In London, molecular detection during stable disease did not clearly distinguish the functional measurements.
+
+Evidence · [Bacterial colonization by sputum culture](EVIDENCE.md#copd-sputum) · [Airway bacterial detection and blood-derived cell uptake](EVIDENCE.md#copd-uptake-detection)
+
+Shared study labels · COPD-EOS · LONDON-MDM
+
+**Shared cohort** — Stained material can accumulate because more is available or because uptake changes. A direct assay can help separate these questions but it uses different cells and samples.
+
+**Limits** — Only 17 of 103 participants in the staining study supplied the later macrophage measurements. Bacterial detection, exacerbations and a change in clearance during an episode are different endpoints.
+
+Dictionary · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Ingest material into a cell](DICTIONARY.md#fn.engulf) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake) · [Macrophage staining in sputum](DICTIONARY.md#read.sputum-color) · [Particle uptake by phagocytes](DICTIONARY.md#read.particle-uptake) · [Chronic obstructive pulmonary disease](DICTIONARY.md#state.copd) · [Eosinophil](DICTIONARY.md#cell.eosinophil) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+Related questions · [Dying cells in the alveolar space](#alveolar-uptake) · [Inflammation in the bronchial wall](#airway-inflammation) · [Coating and engulfment](#coat-and-ingest)
+
+[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+
 <a id="c1q-function"></a>
 ### Complement recovery after transplantation
 
@@ -3242,7 +3296,61 @@ Follow-up · [Laboratory activity and clinical benefit](FOLLOWUP.md#cgd-groups)
 
 Dictionary · [Process material after engulfment](DICTIONARY.md#fn.after-uptake) · [Phagocyte](DICTIONARY.md#cell.phagocyte) · [Oxidative burst](DICTIONARY.md#read.burst) · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Phagocyte NADPH oxidase](DICTIONARY.md#mol.oxidase)
 
-Related questions · [Coating and engulfment](#coat-and-ingest) · [Circulating neutrophils](#neutrophil-supply) · [Patient cells and donor cells](#cirrhosis-uptake)
+Related questions · [Coating and engulfment](#coat-and-ingest) · [Circulating neutrophils](#neutrophil-supply) · [Patient cells and donor cells](#cirrhosis-uptake) · [Mixed neutrophil populations and clinical history](#carrier-function) · [Functional recovery after cell therapy](#oxidative-recovery)
+
+[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+
+<a id="carrier-function"></a>
+### Mixed neutrophil populations and clinical history
+
+**What does a percentage of responding neutrophils mean when one person has two cell populations?**
+
+**HOST** — A retrospective series found a broad distribution of responsive cells. Clinical categories differed in their medians, with overlapping ranges. A separate transplant series documented recovery of oxidative activity.
+
+Evidence · [Percentage of neutrophils with a detectable oxidative response](EVIDENCE.md#carrier-dhr) · [Neutrophil oxidative response after donor engraftment](EVIDENCE.md#carrier-restored)
+
+**PATHOGEN** — Survey respondents reported both inflammatory symptoms and infections. In seven selected recipients, restoration of the laboratory response preceded two transplant-related deaths.
+
+Evidence · [Illness history in relation to the proportion of responsive cells](EVIDENCE.md#carrier-history) · [Infections and inflammatory manifestations reported in a carrier registry](EVIDENCE.md#carrier-survey) · [Infection histories and deaths after transplant](EVIDENCE.md#carrier-hct)
+
+Shared study labels · CARRIER-CGD · CARRIER-HCT
+
+Follow-up · [Oxidative activity and earlier illness in carriers](FOLLOWUP.md#carrier-history)
+
+**Related observations** — The test estimates a mixture of responding and nonresponding cells. It adds information to carrier status. Longer-term history depends on selection, time in care and treatment complications.
+
+**Limits** — Clinical histories were incomplete and their order relative to testing is unclear. Neither an individual threshold nor a treatment comparison follows from these series.
+
+Dictionary · [Process material after engulfment](DICTIONARY.md#fn.after-uptake) · [Fraction of DHR-positive neutrophils](DICTIONARY.md#read.dhr-positive) · [X-chromosome inactivation and cellular mosaicism](DICTIONARY.md#design.x-inactivation) · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Neutrophil](DICTIONARY.md#cell.neutrophil)
+
+Related questions · [Activity after ingestion](#after-engulfment) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor)
+
+[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+
+<a id="oxidative-recovery"></a>
+### Functional recovery after cell therapy
+
+**Can donor origin, an oxidative response and fewer recorded infections establish the same kind of recovery?**
+
+**HOST** — Donor contribution varied by blood lineage after allogeneic transplantation. In a separate autologous series the functional measurement was the fraction of responding neutrophils.
+
+Evidence · [At least 95% donor-derived cells in a named compartment](EVIDENCE.md#p47-chimerism) · [Persistence of oxidase-positive neutrophils](EVIDENCE.md#xcgd-activity)
+
+**PATHOGEN** — The consortium reported fewer CGD-related infections after transplantation in its p47phox cohort. The initial autologous report separated two early deaths from the infection history of seven survivors.
+
+Evidence · [Frequency of infections classified as CGD-related](EVIDENCE.md#p47-infections) · [Frequency of total and CGD-related infections](EVIDENCE.md#pidtc-cgd) · [Deaths and new CGD-related infections among survivors](EVIDENCE.md#xcgd-course)
+
+Shared study labels · PIDTC-CGD-P47 · XCGD-AUTO
+
+Follow-up · [Myeloid chimerism and infection density in CGD](FOLLOWUP.md#p47-burden)
+
+**Related observations** — A test can stand in for a missing lineage measurement. When that happens, agreement between lineage recovery and function is partly built into the definitions.
+
+**Limits** — Twenty-five of 30 in the subtype study appeared in the earlier consortium report. Survival, sample availability, prior illness and changes in preventive care rule out a simple comparison across procedures.
+
+Dictionary · [Process material after engulfment](DICTIONARY.md#fn.after-uptake) · [Donor chimerism](DICTIONARY.md#read.chimerism) · [Fraction of DHR-positive neutrophils](DICTIONARY.md#read.dhr-positive) · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Autologous cell therapy for X-linked CGD](DICTIONARY.md#pt.cgd-autologous) · [Infection density](DICTIONARY.md#design.infection-density)
+
+Related questions · [Mixed neutrophil populations and clinical history](#carrier-function) · [Activity after ingestion](#after-engulfment) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor) · [Timing of neutrophil recovery](#engraftment-time)
 
 [Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
 
@@ -6527,7 +6635,7 @@ Shared study labels · OULU-SKIN
 
 Dictionary · [Resolve inflammation](DICTIONARY.md#fn.resolve-inflammation) · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Change in inflammatory cell burden](DICTIONARY.md#read.clearance-time) · [Phagocyte](DICTIONARY.md#cell.phagocyte) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Skin](DICTIONARY.md#site.skin)
 
-Related questions · [Wound repair](#wound-repair) · [Removal of dying cells](#clearing-debris) · [Recruitment into tissue](#cell-recruitment) · [A wound, a limb and a person](#infected-wound) · [Barrier recovery during sepsis](#epidermal-restoration)
+Related questions · [Wound repair](#wound-repair) · [Removal of dying cells](#clearing-debris) · [Recruitment into tissue](#cell-recruitment) · [A wound, a limb and a person](#infected-wound) · [Barrier recovery during sepsis](#epidermal-restoration) · [Dying cells in the alveolar space](#alveolar-uptake)
 
 [Back to Recovery](#f12) · [All questions](ATLAS.md)
 

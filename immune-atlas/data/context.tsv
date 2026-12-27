@@ -1323,3 +1323,23 @@ cadenza-return	Treatment in clinical care	Multiple readouts	Blood or serum	-	-	-
 cadenza-later	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized start with extension
 cardinal-hgb	Assigned treatment or comparison	Response classification	Blood with paired assessment	-	-	-	-	-
 cardinal-events	-	-	Clinical follow-up	New event	Trial adverse event	Bacterial	Therapy or care strategy	One series or uncontrolled exposure
+carrier-dhr	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+carrier-history	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Clinical history or selected cases	Marker association
+carrier-survey	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Clinical history or selected cases	Descriptive follow-up
+carrier-restored	Reconstitution or replacement	Cellular activity	Blood or serum	-	-	-	-	-
+carrier-hct	-	-	Clinical follow-up	Clinical history	Records, registry or codes	Broad infection grouping	Care after immune reconstitution	One series or uncontrolled exposure
+xcgd-activity	Reconstitution or replacement	Cellular activity	Blood or serum	-	-	-	-	-
+xcgd-course	-	-	Clinical follow-up	New event	Clinical assessment	Broad infection grouping	Care after immune reconstitution	One series or uncontrolled exposure
+pidtc-cgd	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Care after immune reconstitution	Observational groups
+p47-chimerism	Reconstitution or replacement	Cell state or expression	Blood or serum	-	-	-	-	-
+p47-infections	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Several specified classes	Care after immune reconstitution	Descriptive follow-up
+am-uptake	Cell or tissue assay	Movement or uptake	Lung	-	-	-	-	-
+am-apoptosis	-	Cell state or expression	Lung	-	-	-	-	-
+am-survival	-	-	Clinical follow-up	Death or survival	Defined study endpoint	No organism assigned	Course in diagnosed cases	Marker-defined groups
+am-ventilation	-	-	Clinical follow-up	Course after diagnosis	Defined study endpoint	No organism assigned	Course in diagnosed cases	Marker-defined groups
+am-local	Functional test on a sample	Cellular activity	Lung	-	-	-	-	-
+copd-efferocytosis	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+copd-color	Cell or tissue assay	Multiple readouts	Blood with paired assessment	-	-	-	-	-
+copd-sputum	-	-	Airway	Detection or carriage	Laboratory detection	Bacterial	Disease cohort under follow-up	Observational groups
+copd-uptake-time	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+copd-uptake-detection	-	-	Airway	Detection or carriage	Laboratory detection	Bacterial	Disease cohort under follow-up	Observational groups

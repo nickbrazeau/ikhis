@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-650 HOST · 562 PATHOGEN · 112 CONTEXT
+659 HOST · 572 PATHOGEN · 113 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -13690,6 +13690,196 @@ Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
 
 [Measurement index and dictionary terms](MEASURES.md#cardinal-hgb)
 
+<a id="carrier-dhr"></a>
+### carrier-dhr · Percentage of neutrophils with a detectable oxidative response
+
+**Mean 46% and median 47% DHR-positive cells.** SD 24 percentage points.
+
+- Laboratory series linked retrospectively to available clinical information · Female carriers of X-linked chronic granulomatous disease (CGD) in a retrospective series · Blood neutrophils
+- Index · Inborn disorder · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Distribution among participants with clinical information
+- Denominator — 162 assessed retrospectively, with clinical data available for 93
+- Window — Available test results at review
+- Limits — The authors used this as a proxy for the distribution of X inactivation. It is not the amount of activity in a single cell.
+
+[Marciano 2018](SOURCES.md#28528201) · CARRIER-CGD · [PMID 28528201](https://pubmed.ncbi.nlm.nih.gov/28528201/)
+
+Abstract · Abstract, methods and first results
+
+Follow-up · [Oxidative activity and earlier illness in carriers](FOLLOWUP.md#carrier-history)
+
+Questions · [Mixed neutrophil populations and clinical history](ATLAS.md#carrier-function)
+
+[Measurement index and dictionary terms](MEASURES.md#carrier-dhr)
+
+<a id="carrier-restored"></a>
+### carrier-restored · Neutrophil oxidative response after donor engraftment
+
+**Oxidative activity recovered in the five survivors and in both recipients who subsequently died.** Small selected series with no uniform landmark for all seven.
+
+- International retrospective case series · Seven symptomatic female carriers of X-linked CGD who received an allogeneic transplant at four centers · Blood neutrophils
+- Index · Inborn disorder · Reconstitution or replacement · Cellular activity · Blood or serum
+- Comparison — After transplant versus the pretransplant defect
+- Denominator — 7 recipients, ages 1 to 56 years at transplant
+- Window — Post-transplant assessments with variable follow-up
+- Limits — The percentage immediately after engraftment and function years later are different measurements. Two patients had been described previously.
+
+[Tsilifis 2023](SOURCES.md#37620741) · CARRIER-HCT · [PMID 37620741](https://pubmed.ncbi.nlm.nih.gov/37620741/)
+
+Article and tables · Tables 1 and 2 and discussion of transplant-related mortality
+
+Questions · [Mixed neutrophil populations and clinical history](ATLAS.md#carrier-function)
+
+[Measurement index and dictionary terms](MEASURES.md#carrier-restored)
+
+<a id="xcgd-activity"></a>
+### xcgd-activity · Persistence of oxidase-positive neutrophils
+
+**Six of seven survivors had sustained correction with 16% to 46% oxidase-positive neutrophils.** Range in the six with persistent activity. Two deaths preceded this assessment.
+
+- Initial combined report of two single-group autologous cell therapy studies · Nine patients with severe X-linked CGD treated in two early studies in the UK and United States · Blood neutrophils
+- Index · Inborn disorder · Reconstitution or replacement · Cellular activity · Blood or serum
+- Comparison — Follow-up after autologous cell therapy
+- Denominator — 9 initially treated, 7 surviving to assessment
+- Window — One year
+- Limits — This percentage refers to responsive neutrophils originating from the patient’s own cells. It differs from the proportion of transplanted cells derived from another person.
+
+[Kohn 2020](SOURCES.md#31988463) · XCGD-AUTO · [PMID 31988463](https://pubmed.ncbi.nlm.nih.gov/31988463/)
+
+Article and tables · Abstract, functional follow-up, Figure 2 and results on recovery of oxidase activity
+
+Questions · [Functional recovery after cell therapy](ATLAS.md#oxidative-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#xcgd-activity)
+
+<a id="p47-chimerism"></a>
+### p47-chimerism · At least 95% donor-derived cells in a named compartment
+
+**At one year, complete chimerism was reported in 55.5% for whole blood and 93.8% for myeloid cells. At two years the values were 64.3% and 87.5%.** The counts meeting the criterion were 10 and 15 at one year, 9 and 7 at two years. The available samples differ.
+
+- Subtype analysis with prospective and retrospective follow-up · Thirty recipients with p47phox-deficient CGD in the North American PIDTC consortium, including 25 in an earlier report · Blood, whole sample and myeloid lineage
+- Index · Inborn disorder · Reconstitution or replacement · Cell state or expression · Blood or serum
+- Comparison — Whole blood versus myeloid cells at each assessment
+- Denominator — 30 originally transplanted. Survivors without a second transplant and with available tests.
+- Window — One year and two years after transplantation
+- Limits — When lineage testing was unavailable, a normal oxidative response was used as a proxy for myeloid origin. This partly ties the two measures together.
+
+[Grunebaum 2024](SOURCES.md#38290608) · PIDTC-CGD-P47 · [PMID 38290608](https://pubmed.ncbi.nlm.nih.gov/38290608/)
+
+Author manuscript · Methods, post-transplant assessments, and Figure 3, whole blood and myeloid chimerism
+
+Follow-up · [Myeloid chimerism and infection density in CGD](FOLLOWUP.md#p47-burden)
+
+Questions · [Functional recovery after cell therapy](ATLAS.md#oxidative-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#p47-chimerism)
+
+<a id="am-uptake"></a>
+### am-uptake · Macrophages taking up material from dying neutrophils
+
+**Mean uptake index 7.6% with ARDS versus 22.7% without.** P = 0.003. No interval for the difference in the text.
+
+- Prospective observational cohort and functional assay in a subset · Ventilated adults with sepsis in Birmingham, grouped by acute respiratory distress syndrome (ARDS) at enrollment · Alveolar macrophages recovered by lavage
+- Index · Acquired dysfunction · Cell or tissue assay · Movement or uptake · Lung
+- Comparison — Sepsis with versus without ARDS at enrollment
+- Denominator — 38 enrolled, 31 with lavage, 22 with sufficient macrophages, 11 per group
+- Window — Lavage within 48 hours of starting invasive ventilation
+- Limits — The assay used neutrophils from a different donor. Four initial controls developed ARDS during the admission. The group means concern the assay subset.
+
+[Mahida 2021](SOURCES.md#34112730) · AM-ARDS · [PMID 34112730](https://pubmed.ncbi.nlm.nih.gov/34112730/)
+
+Article results and figures · Sample flow in results and Figure 1A
+
+Follow-up · [Alveolar uptake and survival during sepsis](FOLLOWUP.md#am-ards)
+
+Questions · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#am-uptake)
+
+<a id="am-local"></a>
+### am-local · Association between cortisone reduction and uptake of dying cells
+
+**The two activities varied together, reported correlation 0.804.** P = 0.008 in a small subset.
+
+- Reanalysis of early clinical samples with overlapping participants · Ventilated adults with sepsis in a later analysis of lung macrophages from the Birmingham work · Recovered alveolar macrophages
+- Index · Acquired dysfunction · Functional test on a sample · Cellular activity · Lung
+- Comparison — Enzyme activity and uptake index across people with sepsis, with and without ARDS
+- Denominator — 10 participants with both measurements
+- Window — Samples from the first 48 hours of mechanical ventilation
+- Limits — The paper combines cohorts for other comparisons. The AM-ARDS material overlaps the earlier uptake report. This cellular correlation is not independent validation of survival.
+
+[Mahida 2023](SOURCES.md#37180160) · AM-ARDS · [PMID 37180160](https://pubmed.ncbi.nlm.nih.gov/37180160/)
+
+Article and tables · Methods, AM-ARDS study and Figure 2B
+
+Questions · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#am-local)
+
+<a id="copd-efferocytosis"></a>
+### copd-efferocytosis · Blood-derived macrophages taking up apoptotic eosinophils
+
+**Median percentage with uptake 86% versus 93%.** IQR 75–92% versus 88–96%. P = 0.028.
+
+- Observational cohort with nested laboratory assessment · Adults with COPD selected for serial stable sputum specimens, with a later blood-donor substudy and healthy controls · Macrophages derived from blood monocytes
+- Index · Acquired dysfunction · Cell or tissue assay · Movement or uptake · Blood or serum
+- Comparison — COPD versus healthy control donors
+- Denominator — 17 of 103 eligible COPD participants plus 8 healthy controls
+- Window — Substudy after the clinical observations
+- Limits — Controls were younger. Of the original 103, 19 had died and 8 were too unwell to take part. Other eosinophil donors do not increase the macrophage donor count.
+
+[Eltboli 2014](SOURCES.md#25007795) · COPD-EOS · [PMID 25007795](https://pubmed.ncbi.nlm.nih.gov/25007795/)
+
+Article and tables · Methods, efferocytosis substudy, Table 3 and Figure 3B
+
+> Source note · The abstract gives P = 0.01 for the four-group culture comparison. Table 1 and the results text give P = 0.04. The atlas keeps the published counts and flags the discrepancy.
+
+Questions · [Macrophage measurements across compartments](ATLAS.md#airway-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#copd-efferocytosis)
+
+<a id="copd-color"></a>
+### copd-color · Relation of uptake to prior macrophage staining in sputum
+
+**Greater uptake was associated with a larger stained area, Spearman correlation 0.54.** P = 0.027.
+
+- Observational cohort with nested laboratory assessment · Adults with COPD selected for serial stable sputum specimens, with a later blood-donor substudy and healthy controls · Blood-derived cells and sputum macrophages
+- Index · Acquired dysfunction · Cell or tissue assay · Multiple readouts · Blood with paired assessment
+- Comparison — Direct uptake versus area of red staining in airway samples
+- Denominator — 17 participants with COPD in the nested study
+- Window — Stable sputum visits and subsequent blood substudy
+- Limits — Staining can depend on how many eosinophils were present. A correlation does not establish interchangeability of the measurements.
+
+[Eltboli 2014](SOURCES.md#25007795) · COPD-EOS · [PMID 25007795](https://pubmed.ncbi.nlm.nih.gov/25007795/)
+
+Article and tables · Results, relationship to sputum macrophage red hue and Figure 3
+
+> Source note · The abstract gives P = 0.01 for the four-group culture comparison. Table 1 and the results text give P = 0.04. The atlas keeps the published counts and flags the discrepancy.
+
+Questions · [Macrophage measurements across compartments](ATLAS.md#airway-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#copd-color)
+
+<a id="copd-uptake-time"></a>
+### copd-uptake-time · Change in uptake across clinical visits
+
+**Neither of the two uptake readouts showed a statistically clear difference by visit in the reported comparisons.** P > 0.05 as reported. No equivalence margin.
+
+- Cohort study of functional assays, sputum detection and changes during exacerbations · Participants in the London COPD cohort with macrophage function assessed during clinical follow-up · Macrophages derived from blood monocytes
+- Index · Acquired dysfunction · Cell or tissue assay · Movement or uptake · Blood or serum
+- Comparison — Stable disease, presentation with an exacerbation and early recovery
+- Denominator — 39 with stable and exacerbation visits, 20 with additional follow-up
+- Window — Stable visit, presentation and two weeks after presentation
+- Limits — Patients received systemic treatment between visits. The two-visit legend lists an unpaired test for paired specimens. The smaller three-visit analysis used a repeated-measures test.
+
+[Singh 2021](SOURCES.md#33879129) · LONDON-MDM · [PMID 33879129](https://pubmed.ncbi.nlm.nih.gov/33879129/)
+
+Article and tables · Results on exacerbation and Figure 4A–D
+
+Questions · [Macrophage measurements across compartments](ATLAS.md#airway-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#copd-uptake-time)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -26760,6 +26950,234 @@ Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
 
 [Measurement index and dictionary terms](MEASURES.md#cardinal-events)
 
+<a id="carrier-history"></a>
+### carrier-history · Illness history in relation to the proportion of responsive cells
+
+**Median DHR-positive fractions were 8% with a CGD-type infection history and 39% with inflammatory or autoimmune manifestations alone.** The reported ranges overlap, 0.06% to 48% and 7.4% to 74%.
+
+- Laboratory series linked retrospectively to available clinical information · Female carriers of X-linked chronic granulomatous disease (CGD) in a retrospective series · Clinical histories and blood tests
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Clinical history or selected cases · Marker association
+- Comparison — Functional test by clinical presentation
+- Denominator — 93 with clinical data, including 14 described with CGD-type infection and 31 with inflammatory or autoimmune manifestations alone
+- Window — Retrospective history, order of test and illness unresolved
+- Limits — Six people had both types of manifestation. The abstract does not establish disjoint infection strata or an infection-free observation period for each participant.
+
+[Marciano 2018](SOURCES.md#28528201) · CARRIER-CGD · [PMID 28528201](https://pubmed.ncbi.nlm.nih.gov/28528201/)
+
+Abstract · Abstract, clinical categories and distribution by history
+
+Clinical setting · [X-linked CGD carrier status and clinical history](SETTINGS.md#cgd-carrier)
+
+Follow-up · [Oxidative activity and earlier illness in carriers](FOLLOWUP.md#carrier-history)
+
+Questions · [Mixed neutrophil populations and clinical history](ATLAS.md#carrier-function)
+
+[Measurement index and dictionary terms](MEASURES.md#carrier-history)
+
+<a id="carrier-survey"></a>
+### carrier-survey · Infections and inflammatory manifestations reported in a carrier registry
+
+**43 of 54 reported infections, inflammatory or autoimmune manifestations, or both. The report gives 53% for infections and 62% for inflammatory or autoimmune conditions.** Categories can overlap. No population interval for the survey percentages.
+
+- Standardized survey with record review when available · US registry participants reporting X-linked CGD carrier status · Survey and available medical records
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Clinical history or selected cases · Descriptive follow-up
+- Comparison — Clinical categories among respondents
+- Denominator — 54 completed surveys across an age range of one month to 78 years
+- Window — Surveys completed February 2024 to February 2026
+- Limits — Voluntary registry participation and uneven availability of medical records limit generalization. The two percentages should not be used to reconstruct exact counts.
+
+[Stewart-Bates 2026](SOURCES.md#42425271) · US-CGD-CARRIERS · [PMID 42425271](https://pubmed.ncbi.nlm.nih.gov/42425271/)
+
+Abstract · Abstract, survey methods and clinical results
+
+Clinical setting · [X-linked CGD carrier status and clinical history](SETTINGS.md#cgd-carrier)
+
+Questions · [Mixed neutrophil populations and clinical history](ATLAS.md#carrier-function)
+
+[Measurement index and dictionary terms](MEASURES.md#carrier-survey)
+
+<a id="carrier-hct"></a>
+### carrier-hct · Infection histories and deaths after transplant
+
+**The five survivors had no post-transplant infections listed in Table 2. Two recipients died of transplant-related complications, one with disseminated adenovirus infection.** Only five survivors contributed longer histories.
+
+- International retrospective case series · Seven symptomatic female carriers of X-linked CGD who received an allogeneic transplant at four centers · Post-transplant records
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Records, registry or codes · Broad infection grouping · Care after immune reconstitution · One series or uncontrolled exposure
+- Comparison — Infections among survivors and outcomes in all recipients
+- Denominator — 7 recipients including 5 survivors with a median 3 years of follow-up
+- Window — From transplant through available follow-up
+- Limits — Restricted ascertainment in this retrospective report. Functional recovery had occurred before both deaths.
+
+[Tsilifis 2023](SOURCES.md#37620741) · CARRIER-HCT · [PMID 37620741](https://pubmed.ncbi.nlm.nih.gov/37620741/)
+
+Article and tables · Table 2, outcomes and discussion of mortality
+
+Clinical setting · [X-linked CGD carrier status and clinical history](SETTINGS.md#cgd-carrier)
+
+Questions · [Mixed neutrophil populations and clinical history](ATLAS.md#carrier-function)
+
+[Measurement index and dictionary terms](MEASURES.md#carrier-hct)
+
+<a id="xcgd-course"></a>
+### xcgd-course · Deaths and new CGD-related infections among survivors
+
+**Two participants died within three months. None of the seven survivors had a new CGD-related infection during the reported follow-up.** The report cites 2,036 patient-days. Follow-up differed among participants.
+
+- Initial combined report of two single-group autologous cell therapy studies · Nine patients with severe X-linked CGD treated in two early studies in the UK and United States · Clinical follow-up
+- Index · Inborn disorder · Clinical follow-up · New event · Clinical assessment · Broad infection grouping · Care after immune reconstitution · One series or uncontrolled exposure
+- Comparison — Clinical course in a single treated series
+- Denominator — 9 treated in the initial analysis, 7 survivors
+- Window — Early deaths within three months, subsequent follow-up as reported
+- Limits — The description concerns the initial nine, excluding later patients mentioned in discussion. Survivors received additional care, including changes to prophylaxis.
+
+[Kohn 2020](SOURCES.md#31988463) · XCGD-AUTO · [PMID 31988463](https://pubmed.ncbi.nlm.nih.gov/31988463/)
+
+Article and tables · Clinical outcomes, paragraph reporting patient-days, and discussion of early deaths
+
+Clinical setting · [Cell therapy for chronic granulomatous disease](SETTINGS.md#cgd-recovery)
+
+Questions · [Functional recovery after cell therapy](ATLAS.md#oxidative-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#xcgd-course)
+
+<a id="pidtc-cgd"></a>
+### pidtc-cgd · Frequency of total and CGD-related infections
+
+**Transplant recipients began with higher infection density. Survivors at three to five years had lower infection density than conventionally treated participants across the reported categories.** Reported P &lt; 0.001 for the late comparisons. No rate difference reconstructed.
+
+- Observational comparison with retrospective and prospective transplant data · Patients in a multicenter CGD consortium, treated conventionally or with allogeneic transplantation · Clinical histories and follow-up records
+- Index · Inborn disorder · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Care after immune reconstitution · Observational groups
+- Comparison — Transplant recipients at baseline and surviving recipients later, compared with conventional care
+- Denominator — 391 enrolled, 151 conventionally treated and 240 transplanted. Late data are restricted to surviving recipients.
+- Window — Before transplant and at three to five years
+- Limits — Time periods, underlying disease and survival differ across groups. The later p47phox report shares 25 recipients with this cohort.
+
+[Leiding 2023](SOURCES.md#37562003) · PIDTC-CGD · [PMID 37562003](https://pubmed.ncbi.nlm.nih.gov/37562003/)
+
+Article result excerpt · Abstract and article results for disease burden, Figures 1 and 2 and supplemental Table 10 reference
+
+Clinical setting · [Cell therapy for chronic granulomatous disease](SETTINGS.md#cgd-recovery)
+
+Questions · [Functional recovery after cell therapy](ATLAS.md#oxidative-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#pidtc-cgd)
+
+<a id="p47-infections"></a>
+### p47-infections · Frequency of infections classified as CGD-related
+
+**CGD-related infections fell from 0.38 to 0.06 per person-year.** P = 0.038. The rate denominator is person-time.
+
+- Subtype analysis with prospective and retrospective follow-up · Thirty recipients with p47phox-deficient CGD in the North American PIDTC consortium, including 25 in an earlier report · Transplant and clinical records
+- Index · Inborn disorder · Clinical follow-up · Burden or frequency · Records, registry or codes · Several specified classes · Care after immune reconstitution · Descriptive follow-up
+- Comparison — Before versus after transplantation
+- Denominator — 30 enrolled, available time at risk at each assessment
+- Window — Year before transplant and two-year assessment
+- Limits — The investigators defined which infections were CGD-related. Preventive treatment changed as well. This does not link each event to an individual chimerism value.
+
+[Grunebaum 2024](SOURCES.md#38290608) · PIDTC-CGD-P47 · [PMID 38290608](https://pubmed.ncbi.nlm.nih.gov/38290608/)
+
+Author manuscript · Methods, disease burden, and Figure 1A, pretransplant and two-year comparison
+
+Clinical setting · [Cell therapy for chronic granulomatous disease](SETTINGS.md#cgd-recovery)
+
+Follow-up · [Myeloid chimerism and infection density in CGD](FOLLOWUP.md#p47-burden)
+
+Questions · [Functional recovery after cell therapy](ATLAS.md#oxidative-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#p47-infections)
+
+<a id="am-survival"></a>
+### am-survival · All-cause survival
+
+**The lower uptake group had lower 30-day survival.** Log-rank P = 0.013. No absolute difference or interval extracted.
+
+- Prospective observational cohort and functional assay in a subset · Ventilated adults with sepsis in Birmingham, grouped by acute respiratory distress syndrome (ARDS) at enrollment · Intensive care follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Death or survival · Defined study endpoint · No organism assigned · Course in diagnosed cases · Marker-defined groups
+- Comparison — Lower versus higher uptake using a cut point chosen from this cohort
+- Denominator — 22 with an uptake measurement, 11 per group
+- Window — 30 days from enrollment
+- Limits — No independent validation or adjustment for initial severity in this curve comparison. The comparison includes sepsis with and without initial ARDS.
+
+[Mahida 2021](SOURCES.md#34112730) · AM-ARDS · [PMID 34112730](https://pubmed.ncbi.nlm.nih.gov/34112730/)
+
+Article results and figures · Figure 1H and cut point in Figure 1G legend
+
+Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
+
+Follow-up · [Alveolar uptake and survival during sepsis](FOLLOWUP.md#am-ards)
+
+Questions · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#am-survival)
+
+<a id="am-ventilation"></a>
+### am-ventilation · Freedom from mechanical ventilation
+
+**The lower uptake group had less freedom from mechanical ventilation.** Log-rank P = 0.015. No absolute difference or interval extracted.
+
+- Prospective observational cohort and functional assay in a subset · Ventilated adults with sepsis in Birmingham, grouped by acute respiratory distress syndrome (ARDS) at enrollment · Intensive care follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Course after diagnosis · Defined study endpoint · No organism assigned · Course in diagnosed cases · Marker-defined groups
+- Comparison — Lower versus higher uptake using a cut point chosen from this cohort
+- Denominator — 22 with an uptake measurement, 11 per group
+- Window — 30 days from enrollment
+- Limits — This comparison does not give mean ventilator-free days. Death can affect who becomes free of support. The comparison includes sepsis with and without initial ARDS.
+
+[Mahida 2021](SOURCES.md#34112730) · AM-ARDS · [PMID 34112730](https://pubmed.ncbi.nlm.nih.gov/34112730/)
+
+Article results and figures · Figure 1G and cut point in Figure 1G legend
+
+Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
+
+Questions · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#am-ventilation)
+
+<a id="copd-sputum"></a>
+### copd-sputum · Bacterial colonization by sputum culture
+
+**Positive cultures in 1, 1, 8 and 12 participants, reported as 10%, 6%, 44% and 21%, respectively.** Table 1 and text give P = 0.04 across groups. The abstract gives P = 0.01.
+
+- Observational cohort with nested laboratory assessment · Adults with COPD selected for serial stable sputum specimens, with a later blood-donor substudy and healthy controls · Sputum at clinical assessment
+- Index · Acquired dysfunction · Airway · Detection or carriage · Laboratory detection · Bacterial · Disease cohort under follow-up · Observational groups
+- Comparison — High versus low sputum eosinophils, each then grouped by low versus high red staining
+- Denominator — 103 of 196 had the required samples. Groups A–D enrolled 10, 16, 19 and 58. Culture availability may differ.
+- Window — Stable disease assessments
+- Limits — Published percentages do not all reconstruct from the group sizes. The groups used sputum measures, not the later direct uptake test, and a culture does not diagnose an exacerbation.
+
+[Eltboli 2014](SOURCES.md#25007795) · COPD-EOS · [PMID 25007795](https://pubmed.ncbi.nlm.nih.gov/25007795/)
+
+Article and tables · Table 1, bacterial colonisation row, group definitions, and abstract
+
+> Source note · The abstract gives P = 0.01 for the four-group culture comparison. Table 1 and the results text give P = 0.04. The atlas keeps the published counts and flags the discrepancy.
+
+Clinical setting · [Chronic airway disease and respiratory episodes](SETTINGS.md#airway-history)
+
+Questions · [Macrophage measurements across compartments](ATLAS.md#airway-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#copd-sputum)
+
+<a id="copd-uptake-detection"></a>
+### copd-uptake-detection · Airway bacterial detection and blood-derived cell uptake
+
+**37 of 77 had a positive molecular test and 40 did not. Uptake did not differ clearly by detection status.** No interval for the group contrast reported with the text.
+
+- Cohort study of functional assays, sputum detection and changes during exacerbations · Participants in the London COPD cohort with macrophage function assessed during clinical follow-up · Sputum and paired blood-based assessment
+- Index · Acquired dysfunction · Airway · Detection or carriage · Laboratory detection · Bacterial · Disease cohort under follow-up · Observational groups
+- Comparison — Detection versus no detection using the study panel
+- Denominator — 77 with stable-state sputum, from 92 in the cohort
+- Window — Stable visits
+- Limits — The study called this colonization. The comparison concerns stable disease, and no new symptomatic infection was required.
+
+[Singh 2021](SOURCES.md#33879129) · LONDON-MDM · [PMID 33879129](https://pubmed.ncbi.nlm.nih.gov/33879129/)
+
+Article and tables · Results, lower airway bacterial colonisation, Figure 3C–D
+
+Clinical setting · [Chronic airway disease and respiratory episodes](SETTINGS.md#airway-history)
+
+Questions · [Macrophage measurements across compartments](ATLAS.md#airway-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#copd-uptake-detection)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -29063,3 +29481,23 @@ Article and tables · Table 6, discontinuation row, month 24 column
 Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa)
 
 [Measurement index and dictionary terms](MEASURES.md#transform-stop)
+
+<a id="am-apoptosis"></a>
+### am-apoptosis · Apoptotic fraction of airspace neutrophils
+
+**Mean apoptotic fractions were 41.3% versus 14.1%. The correlation with macrophage uptake across the paired subset was −0.525.** P = 0.0001 for the group comparison. Spearman P = 0.057 for the correlation.
+
+- Prospective observational cohort and functional assay in a subset · Ventilated adults with sepsis in Birmingham, grouped by acute respiratory distress syndrome (ARDS) at enrollment · Neutrophils in recovered lung fluid
+- Index · Acquired dysfunction · Cell state or expression · Lung
+- Comparison — Sepsis with versus without ARDS at enrollment
+- Denominator — 21 with apoptosis measurements, 12 with ARDS and 9 without. Only 14 contributed both measures.
+- Window — At lung sampling early in ventilation
+- Limits — Apoptosis measurement began after enrollment started. The group difference and the association within the paired subset address separate questions.
+
+[Mahida 2021](SOURCES.md#34112730) · AM-ARDS · [PMID 34112730](https://pubmed.ncbi.nlm.nih.gov/34112730/)
+
+Article results and figures · Results and Figure 1B–C
+
+Questions · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#am-apoptosis)

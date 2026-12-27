@@ -965,5 +965,30 @@
       "cadenza-c4",
       "cadenza-hgb"
     ]
+  },
+  {
+    "id": "cgd-rate",
+    "name": "Fewer recorded infections after transplant in CGD",
+    "entry": "oxidative-recovery",
+    "start": "Start with the rate per person-year, then check the lineage used to describe recovery.",
+    "reading": "The measured cell population changes the fraction showing full donor contribution. The consortium reports share recipients.",
+    "observations": [
+      "p47-infections",
+      "p47-chimerism",
+      "pidtc-cgd"
+    ]
+  },
+  {
+    "id": "ventilator-course",
+    "name": "Survival and ventilator support in sepsis",
+    "entry": "alveolar-uptake",
+    "start": "Start with the clinical curves among people who could provide usable alveolar macrophages.",
+    "reading": "Check how the two groups were defined and which participants also had measurements of dying neutrophils. The assays and clinical comparisons use different subsets.",
+    "observations": [
+      "am-survival",
+      "am-ventilation",
+      "am-uptake",
+      "am-apoptosis"
+    ]
   }
 ]

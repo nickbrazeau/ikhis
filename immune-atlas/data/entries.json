@@ -2131,7 +2131,8 @@
       "cell-recruitment",
       "local-signals",
       "airway-clearance",
-      "surface-antibodies"
+      "surface-antibodies",
+      "airway-uptake"
     ]
   },
   {
@@ -3119,6 +3120,72 @@
     ]
   },
   {
+    "id": "alveolar-uptake",
+    "family": "F07",
+    "name": "Dying cells in the alveolar space",
+    "question": "When dying cells accumulate in lung fluid, is their removal impaired?",
+    "link": "Individual follow-up",
+    "observations": [
+      "am-uptake",
+      "am-apoptosis",
+      "am-local",
+      "am-ventilation",
+      "am-survival"
+    ],
+    "terms": [
+      "fn.efferocytosis",
+      "state.ards",
+      "cell.alveolar",
+      "cell.neutrophil",
+      "read.apoptotic",
+      "read.uptake",
+      "mol.hsd1",
+      "site.alveoli"
+    ],
+    "host": "In ventilated patients with sepsis, the ARDS group had lower macrophage uptake and a higher fraction of apoptotic neutrophils. Only 14 people contributed to the comparison of both measures within individuals.",
+    "clinical": "The 22 with sufficient cells for an uptake assay were followed for survival and freedom from ventilation. Both were less favorable in the lower uptake group.",
+    "reading": "An uptake assay supports a deficit in removal as one possible contribution. Increased formation of dying cells could contribute at the same time.",
+    "boundary": "This post-diagnosis measurement cannot explain the onset of sepsis. A cut point derived in the same small cohort, exclusions and illness severity limit prognostic interpretation.",
+    "related": [
+      "skin-resolution",
+      "clearing-debris",
+      "sepsis-recovery"
+    ]
+  },
+  {
+    "id": "airway-uptake",
+    "family": "F07",
+    "name": "Macrophage measurements across compartments",
+    "question": "Do staining in sputum and uptake by blood-derived cells tell the same story about chronic airway disease?",
+    "link": "Shared cohort",
+    "observations": [
+      "copd-efferocytosis",
+      "copd-color",
+      "copd-sputum",
+      "copd-uptake-time",
+      "copd-uptake-detection"
+    ],
+    "terms": [
+      "fn.efferocytosis",
+      "fn.engulf",
+      "read.uptake",
+      "read.sputum-color",
+      "read.particle-uptake",
+      "state.copd",
+      "cell.eosinophil",
+      "site.airway"
+    ],
+    "host": "A nested study found a correlation between uptake of dying eosinophils by blood-derived macrophages and a staining measure in sputum. A London study used different uptake tests and found no clear within-person change across visits.",
+    "clinical": "The sputum groups differed in reported culture positivity. In London, molecular detection during stable disease did not clearly distinguish the functional measurements.",
+    "reading": "Stained material can accumulate because more is available or because uptake changes. A direct assay can help separate these questions but it uses different cells and samples.",
+    "boundary": "Only 17 of 103 participants in the staining study supplied the later macrophage measurements. Bacterial detection, exacerbations and a change in clearance during an episode are different endpoints.",
+    "related": [
+      "alveolar-uptake",
+      "airway-inflammation",
+      "coat-and-ingest"
+    ]
+  },
+  {
     "id": "c1q-function",
     "family": "F07",
     "name": "Complement recovery after transplantation",
@@ -3524,7 +3591,70 @@
     "related": [
       "coat-and-ingest",
       "neutrophil-supply",
-      "cirrhosis-uptake"
+      "cirrhosis-uptake",
+      "carrier-function",
+      "oxidative-recovery"
+    ]
+  },
+  {
+    "id": "carrier-function",
+    "family": "F07",
+    "name": "Mixed neutrophil populations and clinical history",
+    "question": "What does a percentage of responding neutrophils mean when one person has two cell populations?",
+    "link": "Related observations",
+    "observations": [
+      "carrier-dhr",
+      "carrier-history",
+      "carrier-survey",
+      "carrier-restored",
+      "carrier-hct"
+    ],
+    "terms": [
+      "fn.after-uptake",
+      "read.dhr-positive",
+      "design.x-inactivation",
+      "state.cgd",
+      "cell.neutrophil"
+    ],
+    "host": "A retrospective series found a broad distribution of responsive cells. Clinical categories differed in their medians, with overlapping ranges. A separate transplant series documented recovery of oxidative activity.",
+    "clinical": "Survey respondents reported both inflammatory symptoms and infections. In seven selected recipients, restoration of the laboratory response preceded two transplant-related deaths.",
+    "reading": "The test estimates a mixture of responding and nonresponding cells. It adds information to carrier status. Longer-term history depends on selection, time in care and treatment complications.",
+    "boundary": "Clinical histories were incomplete and their order relative to testing is unclear. Neither an individual threshold nor a treatment comparison follows from these series.",
+    "related": [
+      "after-engulfment",
+      "was-donor"
+    ]
+  },
+  {
+    "id": "oxidative-recovery",
+    "family": "F07",
+    "name": "Functional recovery after cell therapy",
+    "question": "Can donor origin, an oxidative response and fewer recorded infections establish the same kind of recovery?",
+    "link": "Related observations",
+    "observations": [
+      "p47-chimerism",
+      "p47-infections",
+      "pidtc-cgd",
+      "xcgd-activity",
+      "xcgd-course"
+    ],
+    "terms": [
+      "fn.after-uptake",
+      "read.chimerism",
+      "read.dhr-positive",
+      "state.cgd",
+      "pt.cgd-autologous",
+      "design.infection-density"
+    ],
+    "host": "Donor contribution varied by blood lineage after allogeneic transplantation. In a separate autologous series the functional measurement was the fraction of responding neutrophils.",
+    "clinical": "The consortium reported fewer CGD-related infections after transplantation in its p47phox cohort. The initial autologous report separated two early deaths from the infection history of seven survivors.",
+    "reading": "A test can stand in for a missing lineage measurement. When that happens, agreement between lineage recovery and function is partly built into the definitions.",
+    "boundary": "Twenty-five of 30 in the subtype study appeared in the earlier consortium report. Survival, sample availability, prior illness and changes in preventive care rule out a simple comparison across procedures.",
+    "related": [
+      "carrier-function",
+      "after-engulfment",
+      "was-donor",
+      "engraftment-time"
     ]
   },
   {
@@ -7365,7 +7495,8 @@
       "clearing-debris",
       "cell-recruitment",
       "infected-wound",
-      "epidermal-restoration"
+      "epidermal-restoration",
+      "alveolar-uptake"
     ]
   },
   {

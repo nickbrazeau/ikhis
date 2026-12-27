@@ -243,6 +243,8 @@ mol.hladq	Broader category	GO:0042613	MHC class II protein complex	2026-07-26	20
 mol.hladr	Broader category	GO:0042613	MHC class II protein complex	2026-07-26	2026-12-27	The reference covers class II complexes beyond the indicated HLA type.	-
 mol.hmgb1	Encoding gene	HGNC:4983	HMGB1	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P09429
 mol.hmgb1	Human protein	UniProtKB:P09429	High mobility group protein B1	Reviewed human record	2026-12-27	-	HGNC:4983
+mol.hsd1	Encoding gene	HGNC:5208	HSD11B1	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P28845
+mol.hsd1	Human protein	UniProtKB:P28845	11-beta-hydroxysteroid dehydrogenase 1	Reviewed human record	2026-12-27	-	HGNC:5208
 mol.icam1	Encoding gene	HGNC:5344	ICAM1	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P05362
 mol.icam1	Human protein	UniProtKB:P05362	Intercellular adhesion molecule 1	Reviewed human record	2026-12-27	-	HGNC:5344
 mol.icos	Encoding gene	HGNC:5351	ICOS	UniProtKB cross-reference	2026-12-27	-	UniProtKB:Q9Y6W8
@@ -356,6 +358,7 @@ site.tonsil	Concept	UBERON:0002372	tonsil	2026-11-05	2026-12-27	-	-
 state.22q	Concept	MONDO:0018923	22q11.2 deletion syndrome	2026-12-01	2026-12-27	Refers to the deletion syndrome in the named cohorts, not all causes of athymia.	-
 state.airway-asthma	Concept	MONDO:0004979	asthma	2026-12-01	2026-12-27	-	-
 state.apeced	Concept	MONDO:0009411	autoimmune polyendocrine syndrome type 1	2026-12-01	2026-12-27	-	-
+state.ards	Concept	MONDO:0006502	acute respiratory distress syndrome	2026-12-01	2026-12-27	-	-
 state.asthma	Concept	MONDO:0004784	allergic asthma	2026-12-01	2026-12-27	-	-
 state.ball	Concept	MONDO:0004947	B-cell acute lymphoblastic leukemia	2026-12-01	2026-12-27	-	-
 state.c1q	Concept	MONDO:0013343	C1Q deficiency	2026-12-01	2026-12-27	-	-

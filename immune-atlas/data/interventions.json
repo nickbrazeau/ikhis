@@ -648,6 +648,15 @@
     "clinical_role": "Direct comparison"
   },
   {
+    "id": "pt.cgd-autologous",
+    "group": "Cell therapies, grafts and surgery",
+    "note": "In the initial combined report, functional measurements at one year describe survivors. Early deaths remain in the clinical history.",
+    "host": "xcgd-activity",
+    "host_role": "Treated series",
+    "clinical": "xcgd-course",
+    "clinical_role": "Treated series"
+  },
+  {
     "id": "pt.autograft",
     "group": "Cell therapies, grafts and surgery",
     "note": "A small multiple sclerosis series recorded early fever during neutropenia and later cell recovery. A later blood count cannot explain an earlier episode.",

@@ -393,6 +393,23 @@
     "limit": "Infection history can reflect prior health and duration of observation. The death endpoint includes causes unrelated to infection. A normal platelet count cannot establish immune function."
   },
   {
+    "id": "cgd-carrier",
+    "name": "X-linked CGD carrier status and clinical history",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "carrier-history",
+      "carrier-survey",
+      "carrier-hct"
+    ],
+    "terms": [
+      "state.cgd",
+      "design.x-inactivation"
+    ],
+    "who": "A laboratory series, a US registry and a small transplant report selected participants in different ways.",
+    "comparison": "The series compares a blood measurement across histories. The survey asks about manifestations. Transplant follow-up concerns severely affected patients.",
+    "limit": "The carrier label alone does not determine either the mix of neutrophil responses or who is represented in these reports."
+  },
+  {
     "id": "cll",
     "name": "Chronic lymphocytic leukemia",
     "group": "Acquired immune changes",
@@ -702,6 +719,24 @@
     "who": "Recipients entered different programs according to organ, donor and recipient history and preventive care. Some measurements could influence treatment.",
     "comparison": "Read an assigned strategy separately from an association with the test itself. Check whether the endpoint is a laboratory signal, initiation of treatment or disease requiring clinical evidence.",
     "limit": "The test can alter subsequent care. A test performed after an early event cannot explain its occurrence. Neither baseline history nor follow-up windows are interchangeable across graft types."
+  },
+  {
+    "id": "cgd-recovery",
+    "name": "Cell therapy for chronic granulomatous disease",
+    "group": "Transplantation and cell therapy",
+    "observations": [
+      "pidtc-cgd",
+      "p47-infections",
+      "xcgd-course"
+    ],
+    "terms": [
+      "state.cgd",
+      "pt.cgd-autologous",
+      "is.after-allogeneic-hsct"
+    ],
+    "who": "The consortium studied transplantation from a donor. The two early autologous studies involved patients with X-linked CGD.",
+    "comparison": "Keep histories among survivors separate from the original enrollment groups and from rates per person-year. The subtype analysis extends an earlier series.",
+    "limit": "Indications and timing differ. The records cannot compare procedures head to head or identify an individual level of function associated with recovery."
   },
   {
     "id": "cell-product",
@@ -1418,7 +1453,9 @@
       "prose-illness",
       "copd-exacerbation",
       "asthma-households",
-      "asthma-lower"
+      "asthma-lower",
+      "copd-sputum",
+      "copd-uptake-detection"
     ],
     "terms": [
       "state.copd",
@@ -1983,7 +2020,9 @@
       "sepsis-adl",
       "sepsis-states",
       "sepsis-symptoms",
-      "aster-support"
+      "aster-support",
+      "am-ventilation",
+      "am-survival"
     ],
     "terms": [
       "og.sepsis",

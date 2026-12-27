@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 139 interventions. 115 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 140 interventions. 116 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -32,7 +32,7 @@ The atlas has named entries matching **35 of 234 agents** in [IDSA 2026, Part 1,
 - **Drugs acting within cells** — [Abrocitinib](#tx-drug.abrocitinib) · [Azacitidine](#tx-drug.azacitidine) · [Baricitinib](#tx-drug.baricitinib) · [Ciclosporin](#tx-drug.ciclosporin) · [Conventional systemic immunosuppressant](#tx-pt.conventional-systemic-immunosuppressant) · [Everolimus](#tx-drug.everolimus) · [Hydroxyurea](#tx-drug.hydroxyurea) · [Janus kinase inhibitor](#tx-pt.jak-inhibitor) · [Methotrexate treatment](#tx-pt.methotrexate) · [Mycophenolate mofetil](#tx-drug.mmf) · [Mycophenolic acid](#tx-drug.mpa) · [Oral ruxolitinib](#tx-drug.ruxolitinib) · [Sirolimus](#tx-drug.sirolimus) · [Tacrolimus](#tx-drug.tacrolimus) · [Tofacitinib](#tx-drug.tofacitinib) · [Upadacitinib](#tx-drug.upadacitinib)
 - **Steroids and skin treatments** — [Dexamethasone](#tx-drug.dexamethasone) · [Methylprednisolone](#tx-drug.methylprednisolone) · [Prednisone](#tx-drug.prednisone) · [Systemic glucocorticoid therapy](#tx-pt.systemic-steroid) · [Topical corticosteroid](#tx-pt.topical-corticosteroid) · [Topical pimecrolimus](#tx-pt.pimecrolimus) · [Topical ruxolitinib](#tx-drug.rux-cream)
 - **Replacement, antibodies and tissue support** — [C1 inhibitor replacement](#tx-pt.c1inh) · [CFTR modulation](#tx-pt.cftr) · [Danicopan](#tx-drug.danicopan) · [Eculizumab](#tx-drug.eculizumab) · [Granulocyte colony-stimulating factor (G-CSF)](#tx-pt.g-csf) · [Granulocyte-macrophage colony-stimulating factor](#tx-drug.gmcsf) · [Immunoglobulin (IgG) replacement](#tx-pt.immunoglobulin-replacement) · [Iptacopan](#tx-drug.iptacopan) · [Nirsevimab](#tx-drug.nirsevimab) · [Omalizumab](#tx-drug.omalizumab) · [Palifermin](#tx-drug.palifermin) · [Pegcetacoplan](#tx-drug.pegcetacoplan) · [Pegfilgrastim](#tx-drug.pegfilgrastim) · [Ravulizumab](#tx-drug.ravulizumab) · [Sutimlimab](#tx-drug.sutimlimab)
-- **Cell therapies, grafts and surgery** — [Autologous hematopoietic cell transplantation](#tx-pt.autograft) · [Cardiac surgery with cardiopulmonary bypass](#tx-pt.cardiac-bypass) · [CD19-directed cellular therapy](#tx-pt.cd19-care) · [Dendritic cell immunotherapy](#tx-pt.dc-immunotherapy) · [Marnetegragene autotemcel](#tx-pt.marne-cel) · [Omidubicel](#tx-pt.expanded-cord) · [Sipuleucel-T](#tx-drug.sipuleucel) · [Source of donor blood-forming cells](#tx-pt.graft-source) · [Thymectomy](#tx-pt.thymectomy) · [Thymus tissue implantation](#tx-pt.thymus-graft) · [Tisagenlecleucel](#tx-drug.tisa) · [Transfer of antigen-specific T cells](#tx-pt.transfer-tcells) · [Umbilical cord blood transplantation](#tx-pt.cord-graft)
+- **Cell therapies, grafts and surgery** — [Autologous cell therapy for X-linked CGD](#tx-pt.cgd-autologous) · [Autologous hematopoietic cell transplantation](#tx-pt.autograft) · [Cardiac surgery with cardiopulmonary bypass](#tx-pt.cardiac-bypass) · [CD19-directed cellular therapy](#tx-pt.cd19-care) · [Dendritic cell immunotherapy](#tx-pt.dc-immunotherapy) · [Marnetegragene autotemcel](#tx-pt.marne-cel) · [Omidubicel](#tx-pt.expanded-cord) · [Sipuleucel-T](#tx-drug.sipuleucel) · [Source of donor blood-forming cells](#tx-pt.graft-source) · [Thymectomy](#tx-pt.thymectomy) · [Thymus tissue implantation](#tx-pt.thymus-graft) · [Tisagenlecleucel](#tx-drug.tisa) · [Transfer of antigen-specific T cells](#tx-pt.transfer-tcells) · [Umbilical cord blood transplantation](#tx-pt.cord-graft)
 - **Infection prevention and monitoring** — [Antifungal prophylaxis](#tx-pt.antifungal-prophylaxis) · [Antimicrobial chemoprophylaxis](#tx-pt.antimicrobial-chemoprophylaxis) · [Antiviral prophylaxis](#tx-pt.antiviral-prophylaxis) · [Co-trimoxazole prophylaxis](#tx-pt.cotrimoxazole-prophylaxis) · [Immune monitoring strategy](#tx-pt.monitoring) · [Penicillin prophylaxis](#tx-drug.penicillin) · [Preemptive antiviral strategy](#tx-pt.preemptive)
 - **Influenza, COVID-19 and maternal vaccines** — [COVID-19 vaccination](#tx-pt.covid-vaccine) · [High-dose influenza vaccine](#tx-pt.enhanced-flu) · [Maternal influenza vaccination](#tx-pt.maternal-flu) · [Maternal RSV vaccination](#tx-pt.maternal-rsv) · [Maternal vaccination against group B streptococcus](#tx-pt.maternal-gbs) · [MF59-adjuvanted influenza vaccination](#tx-pt.mf59) · [SARS-CoV-2 mRNA vaccine](#tx-pt.sars-cov-2-mrna-vaccine) · [Seasonal influenza vaccine](#tx-pt.influenza-vaccine)
 - **Vaccines against bacterial disease** — [BCG vaccination](#tx-pt.bcg) · [Childhood pertussis vaccination](#tx-pt.pertussis) · [Haemophilus influenzae type b conjugate vaccine](#tx-pt.hib) · [Meningococcal serogroup C immunization](#tx-pt.menc) · [Meningococcal vaccination](#tx-pt.meningococcal) · [Oral cholera vaccine](#tx-pt.oral-cholera-vaccine) · [Pneumococcal conjugate vaccine](#tx-pt.pneumococcal-conjugate-vaccine) · [Pneumococcal polysaccharide vaccine](#tx-pt.pneumococcal-polysaccharide-vaccine) · [Pneumococcal vaccine](#tx-pt.pneumococcal-vaccine) · [Tetanus toxoid vaccination](#tx-pt.tetanus) · [Toxoid immunization](#tx-pt.toxoid)
@@ -977,6 +977,19 @@ Classical pathway activity fell while the amount of C4 in serum rose. The infect
 
 
 ## Cell therapies, grafts and surgery
+
+<a id="tx-pt.cgd-autologous"></a>
+### Autologous cell therapy for X-linked CGD
+
+In the initial combined report, functional measurements at one year describe survivors. Early deaths remain in the clinical history.
+
+- **HOST** · Treated series · [Persistence of oxidase-positive neutrophils](EVIDENCE.md#xcgd-activity) · XCGD-AUTO
+  - Nine patients with severe X-linked CGD treated in two early studies in the UK and United States · Follow-up after autologous cell therapy
+- **PATHOGEN** · Treated series · [Deaths and new CGD-related infections among survivors](EVIDENCE.md#xcgd-course) · XCGD-AUTO
+  - Nine patients with severe X-linked CGD treated in two early studies in the UK and United States · Clinical course in a single treated series
+- Population · [Cell therapy for chronic granulomatous disease](SETTINGS.md#cgd-recovery)
+
+[All indexed observations](DICTIONARY.md#pt.cgd-autologous) · 1 HOST · 1 PATHOGEN · 0 context
 
 <a id="tx-pt.autograft"></a>
 ### Autologous hematopoietic cell transplantation

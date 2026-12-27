@@ -260,7 +260,7 @@ The number of circulating cells gives a different answer from a test of movement
 - PATHOGEN · [People with infection requiring hospitalization and parenteral antibiotics](EVIDENCE.md#cgd-serious) · CGD-IFNG
 - Population · [Chronic granulomatous disease](SETTINGS.md#phagocytes)
 
-[All indexed observations](DICTIONARY.md#state.cgd) · 2 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#state.cgd) · 6 HOST · 9 PATHOGEN · 0 context
 
 <a id="iuis-06"></a>
 ## 6 · Intrinsic and innate immunity

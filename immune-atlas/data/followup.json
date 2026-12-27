@@ -729,5 +729,47 @@
     "sequence": "Vaccination occurred in week 3. The trial measured antibodies in week 8. The registry lists sinusitis through week 28 without individual dates.",
     "finding": "The two groups shared the combination regimen after week 8. No results link sinusitis to a specific vaccine response.",
     "limit": "Some events could precede the antibody assessment. The initial group labels do not describe exposure throughout follow-up."
+  },
+  {
+    "id": "carrier-history",
+    "name": "Oxidative activity and earlier illness in carriers",
+    "questions": [
+      "carrier-function"
+    ],
+    "measurement": "carrier-dhr",
+    "clinical": "carrier-history",
+    "association": "carrier-history",
+    "timing": "Uncertain order",
+    "sequence": "Of 162 assessed retrospectively, 93 had clinical data. The analysis grouped people by illness history.",
+    "finding": "The median fraction of responding cells differed between groups, but their observed ranges overlapped.",
+    "limit": "The test could have followed the illness. The survey and transplant series describe other selected groups."
+  },
+  {
+    "id": "p47-burden",
+    "name": "Myeloid chimerism and infection density in CGD",
+    "questions": [
+      "oxidative-recovery"
+    ],
+    "measurement": "p47-chimerism",
+    "clinical": "p47-infections",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "Later assessments summarize chimerism among tested survivors and infection frequency over person-time.",
+    "finding": "A high fraction met the donor chimerism criterion among those tested. CGD-related infection frequency fell during follow-up.",
+    "limit": "Some chimerism values used a functional proxy. The summary does not relate each recipient’s earlier result to later infection."
+  },
+  {
+    "id": "am-ards",
+    "name": "Alveolar uptake and survival during sepsis",
+    "questions": [
+      "alveolar-uptake"
+    ],
+    "measurement": "am-uptake",
+    "clinical": "am-survival",
+    "association": "am-survival",
+    "timing": "Earlier measurement",
+    "sequence": "There were 38 patients at entry, 31 with lung specimens and 22 with sufficient macrophages. The investigators grouped these 22 by an early sample and followed survival through day 30 from enrollment.",
+    "finding": "Lower uptake was associated with lower survival in this analysis of the sampled patients.",
+    "limit": "The sample came after illness onset, within 48 hours of ventilation. The division between groups came from this cohort. The assay does not independently predict outcome in new patients on this evidence."
   }
 ]

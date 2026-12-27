@@ -922,5 +922,16 @@
       "72.7",
       "15.0"
     ]
+  },
+  "am-uptake": {
+    "label": "Mean macrophage uptake index (%)",
+    "groups": [
+      "With ARDS",
+      "Without ARDS"
+    ],
+    "values": [
+      "7.6",
+      "22.7"
+    ]
   }
 }

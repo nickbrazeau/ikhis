@@ -22,6 +22,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | ADRN-09 | [NCT03389893](#nct03389893) · [37315812](#37315812) |
 | ALASKA-HEPB | [35320592](#35320592) · [42319091](#42319091) |
 | ALPHA-PNH | [38030318](#38030318) · [NCT04469465](#nct04469465) · [39700502](#39700502) |
+| AM-ARDS | [34112730](#34112730) · [37180160](#37180160) |
 | ANAKINRA-RA-SAFETY | [12687534](#12687534) · [16396977](#16396977) |
 | APIPPRA | [38364839](#38364839) · [41576971](#41576971) |
 | APPLY-PNH | [38477987](#38477987) · [NCT04558918](#nct04558918) |
@@ -2252,6 +2253,20 @@ N Engl J Med · [PMID 16421364](https://pubmed.ncbi.nlm.nih.gov/16421364/) · [D
 - PubMed age headings · Adolescent · Adult · Child
 - Registered studies · [NCT00271310](#reg-nct00271310)
 
+<a id="25007795"></a>
+### Eltboli 2014 · 25007795
+
+**COPD exacerbation severity and frequency is associated with impaired macrophage efferocytosis of eosinophils.**
+
+BMC Pulm Med · [PMID 25007795](https://pubmed.ncbi.nlm.nih.gov/25007795/) · [DOI](https://doi.org/10.1186/1471-2466-14-112) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4115214/) · Article and tables
+
+> Source note · The abstract gives P = 0.01 for the four-group culture comparison. Table 1 and the results text give P = 0.04. The atlas keeps the published counts and flags the discrepancy.
+
+- Study · COPD-EOS · [Blood-derived macrophages taking up apoptotic eosinophils](EVIDENCE.md#copd-efferocytosis) · [Relation of uptake to prior macrophage staining in sputum](EVIDENCE.md#copd-color) · [Bacterial colonization by sputum culture](EVIDENCE.md#copd-sputum)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United Kingdom
+- PubMed age headings · Aged · Middle Aged
+
 <a id="29435314"></a>
 ### Emilsson 2018 · 29435314
 
@@ -2897,6 +2912,19 @@ PLoS One · [PMID 28665985](https://pubmed.ncbi.nlm.nih.gov/28665985/) · [DOI](
 - Participant groups · Adults (study description)
 - Reported setting · Multi-country
 - PubMed age headings · Adult · Aged · Middle Aged
+
+<a id="38290608"></a>
+### Grunebaum 2024 · 38290608
+
+**Allogeneic hematopoietic cell transplantation is effective for p47phox chronic granulomatous disease: A Primary Immune Deficiency Treatment Consortium study.**
+
+J Allergy Clin Immunol · [PMID 38290608](https://pubmed.ncbi.nlm.nih.gov/38290608/) · [DOI](https://doi.org/10.1016/j.jaci.2024.01.013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11070290/) · Author manuscript
+
+- Study · PIDTC-CGD-P47 · [At least 95% donor-derived cells in a named compartment](EVIDENCE.md#p47-chimerism) · [Frequency of infections classified as CGD-related](EVIDENCE.md#p47-infections)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Young Adult
+- Registered studies · [NCT02082353](#reg-nct02082353)
 
 <a id="42525896"></a>
 ### Grupp 2026 · 42525896
@@ -3967,6 +3995,19 @@ Clin Microbiol Infect · [PMID 36736662](https://pubmed.ncbi.nlm.nih.gov/3673666
 - PubMed age headings · Aged
 - Registered studies · [NCT04537663](#reg-nct04537663)
 
+<a id="31988463"></a>
+### Kohn 2020 · 31988463
+
+**Lentiviral gene therapy for X-linked chronic granulomatous disease.**
+
+Nat Med · [PMID 31988463](https://pubmed.ncbi.nlm.nih.gov/31988463/) · [DOI](https://doi.org/10.1038/s41591-019-0735-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7115833/) · Article and tables
+
+- Study · XCGD-AUTO · [Persistence of oxidase-positive neutrophils](EVIDENCE.md#xcgd-activity) · [Deaths and new CGD-related infections among survivors](EVIDENCE.md#xcgd-course)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adolescent · Child · Child, Preschool · Young Adult
+- Registered studies · [NCT02234934](#reg-nct02234934) · [NCT01855685](#reg-nct01855685)
+
 <a id="28836934"></a>
 ### Kojima 2018 · 28836934
 
@@ -4359,6 +4400,17 @@ Blood · [PMID 23610374](https://pubmed.ncbi.nlm.nih.gov/23610374/) · [DOI](htt
 - PubMed age headings · Adolescent · Adult
 - Registered studies · [NCT00711035](#reg-nct00711035)
 
+<a id="37562003"></a>
+### Leiding 2023 · 37562003
+
+**Genotype, oxidase status, and preceding infection or autoinflammation do not affect allogeneic HCT outcomes for CGD.**
+
+Blood · [PMID 37562003](https://pubmed.ncbi.nlm.nih.gov/37562003/) · [DOI](https://doi.org/10.1182/blood.2022019586) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10862239/) · Article result excerpt
+
+- Study · PIDTC-CGD · [Frequency of total and CGD-related infections](EVIDENCE.md#pidtc-cgd)
+- Reported setting · Multi-country
+- Registered studies · [NCT02082353](#reg-nct02082353)
+
 <a id="33130104"></a>
 ### Leonard 2021 · 33130104
 
@@ -4738,6 +4790,28 @@ Pediatr Pulmonol · [PMID 24420929](https://pubmed.ncbi.nlm.nih.gov/24420929/) �
 - Reported setting · Denmark, Italy and the United Kingdom
 - PubMed age headings · Adolescent · Child · Child, Preschool
 
+<a id="34112730"></a>
+### Mahida 2021 · 34112730
+
+**Acute respiratory distress syndrome is associated with impaired alveolar macrophage efferocytosis.**
+
+Eur Respir J · [PMID 34112730](https://pubmed.ncbi.nlm.nih.gov/34112730/) · [DOI](https://doi.org/10.1183/13993003.00829-2021) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8754102/) · Article results and figures
+
+- Study · AM-ARDS · [Macrophages taking up material from dying neutrophils](EVIDENCE.md#am-uptake) · [Apoptotic fraction of airspace neutrophils](EVIDENCE.md#am-apoptosis) · [All-cause survival](EVIDENCE.md#am-survival) · [Freedom from mechanical ventilation](EVIDENCE.md#am-ventilation)
+- Participant groups · Adults (study description)
+- Reported setting · United Kingdom
+
+<a id="37180160"></a>
+### Mahida 2023 · 37180160
+
+**Impaired alveolar macrophage 11β-hydroxysteroid dehydrogenase type 1 reductase activity contributes to increased pulmonary inflammation and mortality in sepsis-related ARDS.**
+
+Front Immunol · [PMID 37180160](https://pubmed.ncbi.nlm.nih.gov/37180160/) · [DOI](https://doi.org/10.3389/fimmu.2023.1159831) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10172463/) · Article and tables
+
+- Study · AM-ARDS · [Association between cortisone reduction and uptake of dying cells](EVIDENCE.md#am-local)
+- Participant groups · Adults (study description)
+- Reported setting · United Kingdom
+
 <a id="20846672"></a>
 ### Mahlaoui 2011 · 20846672
 
@@ -4819,6 +4893,16 @@ Clin Infect Dis · [PMID 25537876](https://pubmed.ncbi.nlm.nih.gov/25537876/) ·
 - Study · CGD-MARCIANO · [Reported clinical sites of infection](EVIDENCE.md#cgd-sites)
 - Participant groups · Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Middle Aged · Young Adult
+
+<a id="28528201"></a>
+### Marciano 2018 · 28528201
+
+**X-linked carriers of chronic granulomatous disease: Illness, lyonization, and stability.**
+
+J Allergy Clin Immunol · [PMID 28528201](https://pubmed.ncbi.nlm.nih.gov/28528201/) · [DOI](https://doi.org/10.1016/j.jaci.2017.04.035) · Abstract
+
+- Study · CARRIER-CGD · [Percentage of neutrophils with a detectable oxidative response](EVIDENCE.md#carrier-dhr) · [Illness history in relation to the proportion of responsive cells](EVIDENCE.md#carrier-history)
+- PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Middle Aged · Child · Child, Preschool · Infant · Young Adult
 
 <a id="34362576"></a>
 ### Markert 2022 · 34362576
@@ -7073,6 +7157,18 @@ JAMA · [PMID 32286644](https://pubmed.ncbi.nlm.nih.gov/32286644/) · [DOI](http
 - PubMed age headings · Adult · Aged · Middle Aged
 - Registered studies · [NCT01552369](#reg-nct01552369)
 
+<a id="33879129"></a>
+### Singh 2021 · 33879129
+
+**Defective monocyte-derived macrophage phagocytosis is associated with exacerbation frequency in COPD.**
+
+Respir Res · [PMID 33879129](https://pubmed.ncbi.nlm.nih.gov/33879129/) · [DOI](https://doi.org/10.1186/s12931-021-01718-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8059282/) · Article and tables
+
+- Study · LONDON-MDM · [Change in uptake across clinical visits](EVIDENCE.md#copd-uptake-time) · [Airway bacterial detection and blood-derived cell uptake](EVIDENCE.md#copd-uptake-detection)
+- Participant groups · Older adults (study description)
+- Reported setting · United Kingdom
+- PubMed age headings · Aged
+
 <a id="33640480"></a>
 ### Singh 2022 · 33640480
 
@@ -7292,6 +7388,18 @@ N Engl J Med · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/) · [DOI
 - Study · PMID-6235453 · [Measured antibody positivity versus inferred vaccine response](EVIDENCE.md#dialysis-passive) · [Hepatitis B infection during follow-up](EVIDENCE.md#dialysis-hbv)
 - Reported setting · United States
 - PubMed age headings · Adult · Middle Aged
+
+<a id="42425271"></a>
+### Stewart-Bates 2026 · 42425271
+
+**A national registry for female carriers of chronic granulomatous disease.**
+
+Ann Allergy Asthma Immunol · [PMID 42425271](https://pubmed.ncbi.nlm.nih.gov/42425271/) · [DOI](https://doi.org/10.1016/j.anai.2026.06.039) · Abstract
+
+- Study · US-CGD-CARRIERS · [Infections and inflammatory manifestations reported in a carrier registry](EVIDENCE.md#carrier-survey)
+- Participant groups · Infants and toddlers, Adults, Older adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Child · Child, Preschool · Infant · Young Adult
 
 <a id="11369627"></a>
 ### Storek 2001 · 11369627
@@ -7550,6 +7658,17 @@ EU Clinical Trials Register · [EUDRACT-2011-003243-21](https://www.clinicaltria
 - Participant groups · Adults (registry baseline)
 - Reported setting · Spain
 - Registered studies · [NCT01761435](#reg-nct01761435) · [EUDRACT-2011-003243-21](#reg-eudract-2011-003243-21)
+
+<a id="37620741"></a>
+### Tsilifis 2023 · 37620741
+
+**Allogeneic HSCT for Symptomatic Female X-linked Chronic Granulomatous Disease Carriers.**
+
+J Clin Immunol · [PMID 37620741](https://pubmed.ncbi.nlm.nih.gov/37620741/) · [DOI](https://doi.org/10.1007/s10875-023-01570-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10661721/) · Article and tables
+
+- Study · CARRIER-HCT · [Neutrophil oxidative response after donor engraftment](EVIDENCE.md#carrier-restored) · [Infection histories and deaths after transplant](EVIDENCE.md#carrier-hct)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · Multi-country
 
 <a id="32866963"></a>
 ### Turner 2020 · 32866963
@@ -9258,6 +9377,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [32374962](#32374962) · [34935183](#34935183) · [NCT01818492](#nct01818492)
 
+<a id="reg-nct01855685"></a>
+### [NCT01855685](https://clinicaltrials.gov/study/NCT01855685) · Gene Therapy for X-linked Chronic Granulomatous Disease (X-CGD)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 6 Months
+- Registry location summary · United Kingdom
+- Linked reports · [31988463](#31988463)
+
 <a id="reg-nct01859988"></a>
 ### [NCT01859988](https://clinicaltrials.gov/study/NCT01859988) · Study of Dupilumab Administered to Adult Patients With Moderate-to-Severe Atopic Dermatitis
 
@@ -9360,6 +9487,13 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [32374962](#32374962) · [34935183](#34935183)
 
+<a id="reg-nct02082353"></a>
+### [NCT02082353](https://clinicaltrials.gov/study/NCT02082353) · Patients Treated for Chronic Granulomatous Disease (CGD) Since 1995
+
+- Register · ClinicalTrials.gov
+- Registry location summary · Multi-country
+- Linked reports · [37562003](#37562003) · [38290608](#38290608)
+
 <a id="reg-nct02092467"></a>
 ### [NCT02092467](https://clinicaltrials.gov/study/NCT02092467) · Safety Study Of Tofacitinib Versus Tumor Necrosis Factor (TNF) Inhibitor In Subjects With Rheumatoid Arthritis
 
@@ -9423,6 +9557,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 3 Years – 21 Years
 - Registry location summary · United States
 - Linked reports · [34353848](#34353848)
+
+<a id="reg-nct02234934"></a>
+### [NCT02234934](https://clinicaltrials.gov/study/NCT02234934) · Study of Gene Therapy Using a Lentiviral Vector to Treat X-linked Chronic Granulomatous Disease
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 23 Months
+- Registry location summary · United States
+- Linked reports · [31988463](#31988463)
 
 <a id="reg-nct02237196"></a>
 ### [NCT02237196](https://clinicaltrials.gov/study/NCT02237196) · Anti-TSLP (AMG 157) Plus Antigen-Specific Immunotherapy for Induction of Tolerance in Individuals With Cat Allergy

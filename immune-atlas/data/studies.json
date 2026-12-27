@@ -2132,6 +2132,19 @@
     "access": "Abstract"
   },
   {
+    "title": "COPD exacerbation severity and frequency is associated with impaired macrophage efferocytosis of eosinophils.",
+    "author": "Eltboli",
+    "year": "2014",
+    "journal": "BMC Pulm Med",
+    "doi": "10.1186/1471-2466-14-112",
+    "pmc": "PMC4115214",
+    "id": "25007795",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25007795/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4115214/",
+    "notice": "The abstract gives P = 0.01 for the four-group culture comparison. Table 1 and the results text give P = 0.04. The atlas keeps the published counts and flags the discrepancy."
+  },
+  {
     "title": "The severity of circulating neutrophil dysfunction in patients with cirrhosis is associated with 90-day and 1-year mortality.",
     "author": "Taylor",
     "year": "2014",
@@ -3074,6 +3087,17 @@
     "id": "28491889",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28491889/",
     "access": "Article and tables"
+  },
+  {
+    "title": "X-linked carriers of chronic granulomatous disease: Illness, lyonization, and stability.",
+    "author": "Marciano",
+    "year": "2018",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2017.04.035",
+    "pmc": "",
+    "id": "28528201",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28528201/",
+    "access": "Abstract"
   },
   {
     "title": "Impaired immune function in children and adults with Fanconi anemia.",
@@ -4203,6 +4227,18 @@
     "access": "Article results and figures"
   },
   {
+    "title": "Lentiviral gene therapy for X-linked chronic granulomatous disease.",
+    "author": "Kohn",
+    "year": "2020",
+    "journal": "Nat Med",
+    "doi": "10.1038/s41591-019-0735-5",
+    "pmc": "PMC7115833",
+    "id": "31988463",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31988463/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7115833/"
+  },
+  {
     "title": "HSCT may lower leukemia risk in ELANE neutropenia: a before-after study from the French Severe Congenital Neutropenia Registry.",
     "author": "Rotulo",
     "year": "2020",
@@ -4825,6 +4861,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Defective monocyte-derived macrophage phagocytosis is associated with exacerbation frequency in COPD.",
+    "author": "Singh",
+    "year": "2021",
+    "journal": "Respir Res",
+    "doi": "10.1186/s12931-021-01718-8",
+    "pmc": "PMC8059282",
+    "id": "33879129",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33879129/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8059282/"
+  },
+  {
     "title": "Bimekizumab versus Secukinumab in Plaque Psoriasis.",
     "author": "Reich",
     "year": "2021",
@@ -4881,6 +4929,18 @@
     "id": "34105315",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34105315/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Acute respiratory distress syndrome is associated with impaired alveolar macrophage efferocytosis.",
+    "author": "Mahida",
+    "year": "2021",
+    "journal": "Eur Respir J",
+    "doi": "10.1183/13993003.00829-2021",
+    "pmc": "PMC8754102",
+    "id": "34112730",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34112730/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754102/"
   },
   {
     "title": "Histologic Outcomes With Vedolizumab Versus Adalimumab in Ulcerative Colitis: Results From An Efficacy and Safety Study of Vedolizumab Intravenous Compared to Adalimumab Subcutaneous in Participants With Ulcerative Colitis (VARSITY).",
@@ -5966,6 +6026,18 @@
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/38649782/"
   },
   {
+    "title": "Impaired alveolar macrophage 11β-hydroxysteroid dehydrogenase type 1 reductase activity contributes to increased pulmonary inflammation and mortality in sepsis-related ARDS.",
+    "author": "Mahida",
+    "year": "2023",
+    "journal": "Front Immunol",
+    "doi": "10.3389/fimmu.2023.1159831",
+    "pmc": "PMC10172463",
+    "id": "37180160",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37180160/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10172463/"
+  },
+  {
     "title": "A Registry Study of 240 Patients with X-Linked Agammaglobulinemia Living in the USA.",
     "author": "Hernandez-Trujillo",
     "year": "2023",
@@ -6075,6 +6147,18 @@
     "access": "Article results and figures"
   },
   {
+    "title": "Genotype, oxidase status, and preceding infection or autoinflammation do not affect allogeneic HCT outcomes for CGD.",
+    "author": "Leiding",
+    "year": "2023",
+    "journal": "Blood",
+    "doi": "10.1182/blood.2022019586",
+    "pmc": "PMC10862239",
+    "id": "37562003",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37562003/",
+    "access": "Article result excerpt",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10862239/"
+  },
+  {
     "title": "Immunogenicity of High-Dose Versus MF59-Adjuvanted Versus Standard Influenza Vaccine in Solid Organ Transplant Recipients: The Swiss/Spanish Trial in Solid Organ Transplantation on Prevention of Influenza (STOP-FLU Trial).",
     "author": "Mombelli",
     "year": "2024",
@@ -6086,6 +6170,18 @@
     "access": "Article and tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10810716/",
     "notice": "Use Table 4 to distinguish diagnoses by scheduled testing, symptoms and admissions. Three people were identified by both surveillance and usual care. The text referring to nine routine cases does not give a clean total for both routes together."
+  },
+  {
+    "title": "Allogeneic HSCT for Symptomatic Female X-linked Chronic Granulomatous Disease Carriers.",
+    "author": "Tsilifis",
+    "year": "2023",
+    "journal": "J Clin Immunol",
+    "doi": "10.1007/s10875-023-01570-z",
+    "pmc": "PMC10661721",
+    "id": "37620741",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37620741/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10661721/"
   },
   {
     "title": "Temporal patterns of cytokine and injury biomarkers in hospitalized COVID-19 patients treated with methylprednisolone.",
@@ -6296,6 +6392,18 @@
     "id": "38290045",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38290045/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Allogeneic hematopoietic cell transplantation is effective for p47phox chronic granulomatous disease: A Primary Immune Deficiency Treatment Consortium study.",
+    "author": "Grunebaum",
+    "year": "2024",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2024.01.013",
+    "pmc": "PMC11070290",
+    "id": "38290608",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38290608/",
+    "access": "Author manuscript",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11070290/"
   },
   {
     "title": "An atlas of cells in the human tonsil.",
@@ -7267,6 +7375,17 @@
     "pmc": "",
     "id": "42411720",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42411720/",
+    "access": "Abstract"
+  },
+  {
+    "title": "A national registry for female carriers of chronic granulomatous disease.",
+    "author": "Stewart-Bates",
+    "year": "2026",
+    "journal": "Ann Allergy Asthma Immunol",
+    "doi": "10.1016/j.anai.2026.06.039",
+    "pmc": "",
+    "id": "42425271",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42425271/",
     "access": "Abstract"
   },
   {

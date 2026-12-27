@@ -7290,5 +7290,101 @@
     "aliases": [
       "total C4"
     ]
+  },
+  {
+    "id": "read.dhr-positive",
+    "label": "Fraction of DHR-positive neutrophils",
+    "definition": "The proportion of neutrophils with a detectable oxidative response in a dihydrorhodamine test. In a mixed population this proportion describes how many cells respond.",
+    "apart": "The fraction of positive cells, intensity per cell and response of the sample as a whole can give different answers.",
+    "type": "host measurement",
+    "aliases": [
+      "DHR-positive fraction",
+      "dihydrorhodamine test",
+      "%DHR+"
+    ]
+  },
+  {
+    "id": "design.x-inactivation",
+    "label": "X-chromosome inactivation and cellular mosaicism",
+    "definition": "Cells within one person can differ in which copy of the X chromosome is active. The proportions can depart from an even split and may differ by tissue.",
+    "apart": "A functional blood test is an indirect measure of the cellular mix. A carrier designation does not describe the individual clinical history.",
+    "type": "design or analysis term",
+    "aliases": [
+      "lyonization",
+      "XCI",
+      "lyonisation"
+    ]
+  },
+  {
+    "id": "pt.cgd-autologous",
+    "label": "Autologous cell therapy for X-linked CGD",
+    "definition": "A clinical treatment using a person’s own genetically corrected blood-forming cells, studied in severe X-linked chronic granulomatous disease.",
+    "apart": "Clinical follow-up includes the effects of the full transplant procedure. There is no donor-cell percentage to compare with allogeneic transplantation.",
+    "type": "perturbation",
+    "aliases": [
+      "X-CGD gene therapy"
+    ]
+  },
+  {
+    "id": "state.ards",
+    "label": "Acute respiratory distress syndrome",
+    "definition": "An acute syndrome of impaired oxygenation with bilateral lung abnormalities, defined by clinical and imaging criteria.",
+    "apart": "It can accompany sepsis and other conditions. A diagnosis at sampling can change later in the admission.",
+    "type": "immune state",
+    "aliases": [
+      "ARDS"
+    ]
+  },
+  {
+    "id": "read.apoptotic",
+    "label": "Fraction of cells with signs of apoptosis",
+    "definition": "Proportion of a defined cell population with changes characteristic of programmed cell death at the time of collection.",
+    "apart": "A large fraction can reflect more cells entering this state, slower removal or both.",
+    "type": "host measurement",
+    "aliases": [
+      "apoptotic fraction",
+      "neutrophil apoptosis"
+    ]
+  },
+  {
+    "id": "read.hsd1",
+    "label": "Local cortisone reduction",
+    "definition": "Activity of 11β-HSD1 in a preparation of cells, measured through conversion of cortisone to cortisol.",
+    "apart": "Concentrations measured in blood or lung fluid have other sources and do not isolate the activity of one cell population.",
+    "type": "host measurement",
+    "aliases": [
+      "HSD-1 reductase activity"
+    ]
+  },
+  {
+    "id": "mol.hsd1",
+    "label": "11β-hydroxysteroid dehydrogenase type 1",
+    "definition": "A protein that can regenerate active cortisol from cortisone in cells.",
+    "apart": "A measurement of enzymatic activity differs from the amount of enzyme or its transcript.",
+    "type": "molecule or complex",
+    "aliases": [
+      "11β-HSD1",
+      "HSD11B1"
+    ]
+  },
+  {
+    "id": "event.ventilation-free",
+    "label": "Freedom from mechanical ventilation",
+    "definition": "A clinical outcome based on coming off mechanical breathing support during follow-up.",
+    "apart": "A time-to-event comparison is different from counting days alive and breathing without support. Check how deaths and repeat ventilation were handled.",
+    "type": "clinical event",
+    "aliases": [
+      "ventilator liberation"
+    ]
+  },
+  {
+    "id": "read.sputum-color",
+    "label": "Macrophage staining in sputum",
+    "definition": "An image measure of the proportion of macrophage cytoplasm with a particular staining pattern associated with eosinophil material.",
+    "apart": "The signal can depend on both the availability of material in the airway and the cell’s capacity for uptake.",
+    "type": "host measurement",
+    "aliases": [
+      "sputum macrophage red hue"
+    ]
   }
 ]

@@ -270,7 +270,7 @@ Each count includes observations directly tagged with the term. A record may hav
 
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
-| [Alveolar space](DICTIONARY.md#site.alveoli) | 0 | 0 | 1 |
+| [Alveolar space](DICTIONARY.md#site.alveoli) | 2 | 2 | 2 |
 | [Bone marrow](DICTIONARY.md#site.marrow) | 8 | 0 | 4 |
 | [Bronchial mucosa](DICTIONARY.md#site.bronchial) | 6 | 0 | 0 |
 | [Cerebrospinal fluid](DICTIONARY.md#site.csf) | 1 | 0 | 0 |
@@ -297,7 +297,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Peripheral blood](DICTIONARY.md#site.blood) | 177 | 19 | 32 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
-| [Respiratory tract](DICTIONARY.md#site.airway) | 18 | 53 | 8 |
+| [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 55 | 8 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
 | [Skin](DICTIONARY.md#site.skin) | 70 | 24 | 10 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 1 | 1 | 1 |
@@ -318,7 +318,7 @@ Each count includes observations directly tagged with the term. A record may hav
 
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
-| [Alveolar macrophage](DICTIONARY.md#cell.alveolar) | 0 | 0 | 1 |
+| [Alveolar macrophage](DICTIONARY.md#cell.alveolar) | 2 | 2 | 2 |
 | [B cell](DICTIONARY.md#cell.b) | 32 | 2 | 11 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
@@ -330,7 +330,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Decidual natural killer cell](DICTIONARY.md#cell.dnk) | 1 | 0 | 3 |
 | [Dendritic cell](DICTIONARY.md#cell.dc) | 14 | 1 | 3 |
 | [Effector memory T cell](DICTIONARY.md#cell.tem) | 3 | 0 | 1 |
-| [Eosinophil](DICTIONARY.md#cell.eosinophil) | 7 | 0 | 0 |
+| [Eosinophil](DICTIONARY.md#cell.eosinophil) | 9 | 1 | 0 |
 | [Epithelial cell](DICTIONARY.md#cell.epithelium) | 8 | 0 | 3 |
 | [Fibroblast](DICTIONARY.md#cell.fibroblast) | 1 | 0 | 0 |
 | [Follicular dendritic cell](DICTIONARY.md#cell.fdc) | 0 | 0 | 1 |
@@ -344,18 +344,18 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Kupffer cell](DICTIONARY.md#cell.kupffer) | 0 | 0 | 2 |
 | [Langerhans cell](DICTIONARY.md#cell.langerhans) | 3 | 0 | 2 |
 | [Long-lived plasma cell](DICTIONARY.md#cell.llpc) | 1 | 0 | 0 |
-| [Macrophage](DICTIONARY.md#cell.macrophage) | 10 | 0 | 2 |
+| [Macrophage](DICTIONARY.md#cell.macrophage) | 13 | 2 | 2 |
 | [Marginal zone B cell](DICTIONARY.md#cell.mzb) | 1 | 0 | 1 |
 | [Mast cell](DICTIONARY.md#cell.mast) | 4 | 1 | 0 |
 | [Melanocyte](DICTIONARY.md#cell.melanocyte) | 1 | 0 | 0 |
 | [Memory B cell](DICTIONARY.md#cell.memory-b) | 9 | 2 | 7 |
 | [Memory T cell](DICTIONARY.md#cell.memory-t) | 0 | 0 | 2 |
-| [Monocyte](DICTIONARY.md#cell.monocyte) | 15 | 1 | 4 |
+| [Monocyte](DICTIONARY.md#cell.monocyte) | 18 | 3 | 4 |
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 0 | 0 | 2 |
 | [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) | 1 | 1 | 1 |
 | [Naive T cell](DICTIONARY.md#cell.naive) | 11 | 0 | 2 |
 | [Natural killer cell](DICTIONARY.md#cell.nk) | 11 | 0 | 3 |
-| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 43 | 11 | 5 |
+| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 47 | 12 | 6 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 3 | 0 | 0 |
 | [Plasma cell](DICTIONARY.md#cell.plasma) | 7 | 0 | 4 |

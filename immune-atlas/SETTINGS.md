@@ -6,13 +6,13 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 94 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 96 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
 ## Primary immune disorders and related conditions
 
-[22q11.2 deletion and earlier illness](#deletion-22q) · [CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Congenital absence of the spleen](#congenital-asplenia) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial and primary hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim) · [Wiskott–Aldrich syndrome before and after transplant](#wiskott)
+[22q11.2 deletion and earlier illness](#deletion-22q) · [CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Congenital absence of the spleen](#congenital-asplenia) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial and primary hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim) · [Wiskott–Aldrich syndrome before and after transplant](#wiskott) · [X-linked CGD carrier status and clinical history](#cgd-carrier)
 
 ## Acquired immune changes
 
@@ -20,7 +20,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Transplantation and cell therapy
 
-[Blood-forming cell transplantation](#hematopoietic) · [CD19-directed cellular therapy](#cart) · [CMV follow-up after donor cell transplantation](#hct-cmv) · [CMV prevention after kidney, liver or lung transplantation](#organ-cmv) · [Cellular immunotherapy for melanoma and prostate cancer](#cell-product) · [Early preventive care after transplantation](#hct-prevent) · [Kidney graft regimens and the definition of infection](#transform) · [Kidney recipients after COVID-19 diagnosis](#kidney-course) · [Maintenance therapy and CMV after kidney transplantation](#organ-regimen) · [Maintenance treatment after kidney transplantation](#kidney-care) · [Mucosal injury during intensive treatment](#conditioning) · [Solid organ transplantation and respiratory illness](#organ) · [Treatment of graft-versus-host disease](#gvhd) · [Vaccination during recovery from transplantation](#hct-vaccination)
+[Blood-forming cell transplantation](#hematopoietic) · [CD19-directed cellular therapy](#cart) · [CMV follow-up after donor cell transplantation](#hct-cmv) · [CMV prevention after kidney, liver or lung transplantation](#organ-cmv) · [Cell therapy for chronic granulomatous disease](#cgd-recovery) · [Cellular immunotherapy for melanoma and prostate cancer](#cell-product) · [Early preventive care after transplantation](#hct-prevent) · [Kidney graft regimens and the definition of infection](#transform) · [Kidney recipients after COVID-19 diagnosis](#kidney-course) · [Maintenance therapy and CMV after kidney transplantation](#organ-regimen) · [Maintenance treatment after kidney transplantation](#kidney-care) · [Mucosal injury during intensive treatment](#conditioning) · [Solid organ transplantation and respiratory illness](#organ) · [Treatment of graft-versus-host disease](#gvhd) · [Vaccination during recovery from transplantation](#hct-vaccination)
 
 ## Immune-directed treatment
 
@@ -422,6 +422,23 @@ Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#w
 - NCT02064933 · [History of severe infection before a graft](EVIDENCE.md#was-infections)
 - NCT02064933 · [All-cause mortality after transplantation by earlier severe infection](EVIDENCE.md#was-mortality)
 
+<a id="cgd-carrier"></a>
+### X-linked CGD carrier status and clinical history
+
+A laboratory series, a US registry and a small transplant report selected participants in different ways.
+
+**Comparison** — The series compares a blood measurement across histories. The survey asks about manifestations. Transplant follow-up concerns severely affected patients.
+
+**Limits** — The carrier label alone does not determine either the mix of neutrophil responses or who is represented in these reports.
+
+Dictionary · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [X-chromosome inactivation and cellular mosaicism](DICTIONARY.md#design.x-inactivation)
+
+Questions · [Mixed neutrophil populations and clinical history](ATLAS.md#carrier-function)
+
+- CARRIER-CGD · [Illness history in relation to the proportion of responsive cells](EVIDENCE.md#carrier-history)
+- US-CGD-CARRIERS · [Infections and inflammatory manifestations reported in a carrier registry](EVIDENCE.md#carrier-survey)
+- CARRIER-HCT · [Infection histories and deaths after transplant](EVIDENCE.md#carrier-hct)
+
 ## Acquired immune changes · Study populations
 
 <a id="cll"></a>
@@ -713,6 +730,23 @@ Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Ce
 - Westall lung trial · [Higher-level CMV detection by specimen in dual-positive recipients](EVIDENCE.md#lung-dual-test)
 - Campos lung cohort · [Reported CMV disease under a biopsy or blood antigen criterion](EVIDENCE.md#lung-mixed-cmv)
 - NCT01552369 · [CMV disease within one year](EVIDENCE.md#capsil-disease)
+
+<a id="cgd-recovery"></a>
+### Cell therapy for chronic granulomatous disease
+
+The consortium studied transplantation from a donor. The two early autologous studies involved patients with X-linked CGD.
+
+**Comparison** — Keep histories among survivors separate from the original enrollment groups and from rates per person-year. The subtype analysis extends an earlier series.
+
+**Limits** — Indications and timing differ. The records cannot compare procedures head to head or identify an individual level of function associated with recovery.
+
+Dictionary · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Autologous cell therapy for X-linked CGD](DICTIONARY.md#pt.cgd-autologous) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct)
+
+Questions · [Functional recovery after cell therapy](ATLAS.md#oxidative-recovery)
+
+- PIDTC-CGD · [Frequency of total and CGD-related infections](EVIDENCE.md#pidtc-cgd)
+- PIDTC-CGD-P47 · [Frequency of infections classified as CGD-related](EVIDENCE.md#p47-infections)
+- XCGD-AUTO · [Deaths and new CGD-related infections among survivors](EVIDENCE.md#xcgd-course)
 
 <a id="cell-product"></a>
 ### Cellular immunotherapy for melanoma and prostate cancer
@@ -1366,12 +1400,14 @@ The reports describe people with chronic obstructive pulmonary disease, atopic a
 
 Dictionary · [Chronic obstructive pulmonary disease](DICTIONARY.md#state.copd) · [Allergic asthma](DICTIONARY.md#state.asthma) · [Omalizumab](DICTIONARY.md#drug.omalizumab)
 
-Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing) · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
+Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing) · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation) · [Macrophage measurements across compartments](ATLAS.md#airway-uptake)
 
 - NCT01430403 · [Rhinovirus-associated illnesses in respiratory surveillance](EVIDENCE.md#prose-illness)
 - PMID-24627537 · [Respiratory samples with rhinovirus detection](EVIDENCE.md#copd-exacerbation)
 - PMID-11897281 · [Detection across nasal samples and adjusted infection odds](EVIDENCE.md#asthma-households)
 - PMID-11897281 · [Lower respiratory involvement at the first detected rhinovirus infection](EVIDENCE.md#asthma-lower)
+- COPD-EOS · [Bacterial colonization by sputum culture](EVIDENCE.md#copd-sputum)
+- LONDON-MDM · [Airway bacterial detection and blood-derived cell uptake](EVIDENCE.md#copd-uptake-detection)
 
 <a id="mucosal-history"></a>
 ### Chronic intestinal disease and tissue findings
@@ -1918,7 +1954,7 @@ Some studies began during organ support or shock. Others studied people who surv
 
 Dictionary · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Critical illness](DICTIONARY.md#state.icu) · [Acetaminophen](DICTIONARY.md#drug.acetaminophen)
 
-Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion) · [Resolving sterile inflammation](ATLAS.md#skin-resolution) · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare) · [Organ injury during acute illness](ATLAS.md#kidney-injury)
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion) · [Resolving sterile inflammation](ATLAS.md#skin-resolution) · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare) · [Organ injury during acute illness](ATLAS.md#kidney-injury) · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
 
 - OULU-SKIN · [Skin fluid IL-10 in people who survived and those who died](EVIDENCE.md#oulu-local-course)
 - OULU-SKIN · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course)
@@ -1929,3 +1965,5 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrie
 - DRKS00010050 · [Estimated probabilities of dependence, independence or death](EVIDENCE.md#sepsis-states)
 - DRKS00010050 · [New physical, cognitive and psychological impairments reported after sepsis](EVIDENCE.md#sepsis-symptoms)
 - NCT04291508 · [Days alive without mechanical ventilation, vasopressors or kidney replacement](EVIDENCE.md#aster-support)
+- AM-ARDS · [Freedom from mechanical ventilation](EVIDENCE.md#am-ventilation)
+- AM-ARDS · [All-cause survival](EVIDENCE.md#am-survival)

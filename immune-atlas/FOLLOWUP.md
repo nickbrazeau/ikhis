@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 52 comparisons trace who was measured and who contributed an event. In 35, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 55 comparisons trace who was measured and who contributed an event. In 36, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
-## Earlier measurement · 27
+## Earlier measurement · 28
 
 People had a measurement before the recorded outcome or before follow-up for it began. Some analyses use only those with a sample or a previous episode.
 
-[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later)
+[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards)
 
 ## Updated measurement · 3
 
@@ -28,17 +28,17 @@ The measurement preceded the event. The analysis concerns a subset such as peopl
 
 [Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness among exposed household contacts](#household) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal)
 
-## Uncertain order · 7
+## Uncertain order · 8
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window)
+[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history)
 
-## Group results only · 10
+## Group results only · 11
 
 The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event.
 
-[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start)
+[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden)
 
 <a id="themba"></a>
 ### CD4 count at viral suppression
@@ -871,3 +871,51 @@ Questions · [Who responded, who was treated and who died?](ATLAS.md#graft-respo
 - PATHOGEN · [Nonserious sinusitis over full VISARA follow-up](EVIDENCE.md#visara-sinus)
 
 Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara)
+
+<a id="carrier-history"></a>
+### Oxidative activity and earlier illness in carriers
+
+**Uncertain order** · CARRIER-CGD
+
+**Who and when** — Of 162 assessed retrospectively, 93 had clinical data. The analysis grouped people by illness history.
+
+**Finding** — The median fraction of responding cells differed between groups, but their observed ranges overlapped.
+
+**Limits** — The test could have followed the illness. The survey and transplant series describe other selected groups.
+
+- HOST · [Percentage of neutrophils with a detectable oxidative response](EVIDENCE.md#carrier-dhr)
+- PATHOGEN · [Illness history in relation to the proportion of responsive cells](EVIDENCE.md#carrier-history) · Association reported here
+
+Questions · [Mixed neutrophil populations and clinical history](ATLAS.md#carrier-function)
+
+<a id="p47-burden"></a>
+### Myeloid chimerism and infection density in CGD
+
+**Group results only** · PIDTC-CGD-P47
+
+**Who and when** — Later assessments summarize chimerism among tested survivors and infection frequency over person-time.
+
+**Finding** — A high fraction met the donor chimerism criterion among those tested. CGD-related infection frequency fell during follow-up.
+
+**Limits** — Some chimerism values used a functional proxy. The summary does not relate each recipient’s earlier result to later infection.
+
+- HOST · [At least 95% donor-derived cells in a named compartment](EVIDENCE.md#p47-chimerism)
+- PATHOGEN · [Frequency of infections classified as CGD-related](EVIDENCE.md#p47-infections)
+
+Questions · [Functional recovery after cell therapy](ATLAS.md#oxidative-recovery)
+
+<a id="am-ards"></a>
+### Alveolar uptake and survival during sepsis
+
+**Earlier measurement** · AM-ARDS
+
+**Who and when** — There were 38 patients at entry, 31 with lung specimens and 22 with sufficient macrophages. The investigators grouped these 22 by an early sample and followed survival through day 30 from enrollment.
+
+**Finding** — Lower uptake was associated with lower survival in this analysis of the sampled patients.
+
+**Limits** — The sample came after illness onset, within 48 hours of ventilation. The division between groups came from this cohort. The assay does not independently predict outcome in new patients on this evidence.
+
+- HOST · [Macrophages taking up material from dying neutrophils](EVIDENCE.md#am-uptake)
+- PATHOGEN · [All-cause survival](EVIDENCE.md#am-survival) · Association reported here
+
+Questions · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
