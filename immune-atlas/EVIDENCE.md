@@ -1,12 +1,12 @@
 # IKHIS · Observation ledger
 
-**Research draft · 2026-12-26 · v0.1.0**
+**Research draft · 2026-12-27 · v0.2.0**
 
 [Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Dictionary](DICTIONARY.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-51 HOST · 35 PATHOGEN · 5 CONTEXT
+91 HOST · 68 PATHOGEN · 11 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -226,17 +226,17 @@ Terms · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTI
 <a id="monocyte-return"></a>
 ### monocyte-return · Order of monocyte return after a temporary fall
 
-**Classical monocytes returned first. Later subsets reappeared in the order proposed for normal maturation.** Descriptive finding. The abstract gives no interval.
+**Classical monocytes started to reappear by four hours. Intermediate and nonclassical cells returned later.** Figure 2C displays group means and standard errors. Three people contributed the post-challenge series.
 
 - Human inflammatory challenge · Healthy volunteers in the human challenge component · Peripheral blood
 - Comparison — Counts over time compared with pre-challenge blood
-- Denominator — The abstract does not specify the sample size.
-- Window — Acute fall and subsequent return. Exact sampling times absent from abstract.
+- Denominator — Three volunteers in the serial count comparison. A separate steady-state tracer comparison used four volunteers.
+- Window — Acute response with serial counts beginning within hours.
 - Limits — Movement and maturation both affect counts. The separate animal lineage experiment is outside this record.
 
 Patel 2017 · *The fate and lifespan of human monocyte subsets in steady state and systemic inflammation.* · J Exp Med
 
-[PMID 28606987](https://pubmed.ncbi.nlm.nih.gov/28606987/) · [DOI](https://doi.org/10.1084/jem.20170355) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5502436/) · Abstract · Abstract, experimental human findings
+[PMID 28606987](https://pubmed.ncbi.nlm.nih.gov/28606987/) · [DOI](https://doi.org/10.1084/jem.20170355) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5502436/) · Article and tables · Figure 2B–D and human results on sequential repopulation.
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover)
 
@@ -987,6 +987,766 @@ Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
 
 Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Ex vivo stimulation with interferon beta](DICTIONARY.md#pt.ex-vivo-interferon-beta) · [Single-cell RNA expression](DICTIONARY.md#hm.single-cell-rna-expression) · [Cell type-specific response in mixed culture](DICTIONARY.md#hm.cell-type-specific-response) · [Peripheral blood](DICTIONARY.md#site.blood)
 
+<a id="silcaat-cd4"></a>
+### silcaat-cd4 · Average CD4 count difference in SILCAAT
+
+**An average of 53 more CD4 cells/µL with added interleukin-2.** 95% CI 40–66 cells/µL.
+
+- Randomized trial · Adults living with HIV in SILCAAT, median baseline CD4 count 202 cells/µL · Peripheral blood
+- Comparison — Interleukin-2 plus antiretroviral therapy vs antiretroviral therapy alone
+- Denominator — 849 vs 846 participants assigned
+- Window — Median follow-up 7.6 years
+- Limits — The mean difference across follow-up is distinct from a change at a single visit.
+
+INSIGHT-ESPRIT 2009 · *Interleukin-2 therapy in patients with HIV infection.* · N Engl J Med
+
+[PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/) · [DOI](https://doi.org/10.1056/nejmoa0903175) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2869083/) · Article and tables · Results, CD4 cell count and Figure 1, SILCAAT
+
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration)
+
+Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 as a treatment](DICTIONARY.md#drug.il2) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Absolute CD4 T-cell count](DICTIONARY.md#read.cd4) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="esprit-cd4"></a>
+### esprit-cd4 · Average CD4 count difference in ESPRIT
+
+**An average of 159 more CD4 cells/µL with added interleukin-2.** 95% CI 145–174 cells/µL.
+
+- Randomized trial · Adults living with HIV in ESPRIT, median baseline CD4 count 457 cells/µL · Peripheral blood
+- Comparison — Interleukin-2 plus antiretroviral therapy vs antiretroviral therapy alone
+- Denominator — 2,071 vs 2,040 participants assigned
+- Window — Median follow-up 7.0 years
+- Limits — The mean difference across follow-up is distinct from a change at a single visit.
+
+INSIGHT-ESPRIT 2009 · *Interleukin-2 therapy in patients with HIV infection.* · N Engl J Med
+
+[PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/) · [DOI](https://doi.org/10.1056/nejmoa0903175) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2869083/) · Article and tables · Results, CD4 cell count and Figure 1, ESPRIT
+
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration)
+
+Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 as a treatment](DICTIONARY.md#drug.il2) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Absolute CD4 T-cell count](DICTIONARY.md#read.cd4) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="whim-count"></a>
+### whim-count · Daily time above the neutrophil threshold
+
+**Adjusted mean 15.0 vs 2.8 hours above the study threshold. Reported contrast 12.3 hours.** 95% CI 7.2–17.4 hours. P &lt; .001.
+
+- Randomized placebo-controlled trial · Adolescents and adults with WHIM syndrome · Peripheral blood
+- Comparison — Mavorixafor vs placebo
+- Denominator — 14 vs 17 assigned
+- Window — Repeated 24-hour assessments over 52 weeks
+- Limits — The threshold was 500 neutrophils/µL. Duration above it cannot isolate the rate of new cell production.
+
+Badolato 2024 · *A phase 3 randomized trial of mavorixafor, a CXCR4 antagonist, for WHIM syndrome.* · Blood
+
+[PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/) · [DOI](https://doi.org/10.1182/blood.2023022658) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11251404/) · Article and tables · Table 2, overall TATANC, and methods
+
+Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
+
+Terms · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Mavorixafor (CXCR4 antagonist)](DICTIONARY.md#pt.mavorixafor) · [Time above a cell-count threshold](DICTIONARY.md#read.time-threshold) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Blood absolute neutrophil count](DICTIONARY.md#hm.absolute-neutrophil-count)
+
+<a id="whim-lymph"></a>
+### whim-lymph · Daily time above the lymphocyte threshold
+
+**Adjusted mean 15.8 vs 4.6 hours. Reported contrast 11.3 hours.** 95% CI 7.5–15.0 hours. P &lt; .001.
+
+- Randomized placebo-controlled trial · Adolescents and adults with WHIM syndrome · Peripheral blood
+- Comparison — Mavorixafor vs placebo
+- Denominator — 14 vs 17 assigned
+- Window — Repeated 24-hour assessments over 52 weeks
+- Limits — This measure uses a different threshold, 1,000 lymphocytes/µL. Both cell types changed with the same treatment.
+
+Badolato 2024 · *A phase 3 randomized trial of mavorixafor, a CXCR4 antagonist, for WHIM syndrome.* · Blood
+
+[PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/) · [DOI](https://doi.org/10.1182/blood.2023022658) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11251404/) · Article and tables · Table 2, overall TATALC
+
+Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
+
+Terms · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Mavorixafor (CXCR4 antagonist)](DICTIONARY.md#pt.mavorixafor) · [Time above a cell-count threshold](DICTIONARY.md#read.time-threshold)
+
+<a id="tc-grade4"></a>
+### tc-grade4 · At least one grade 4 neutropenia episode
+
+**7/173 (4.0%) vs 173/173 (100%) met the count criterion.** P &lt; .001. No interval transcribed.
+
+- Randomized placebo-controlled trial · Women receiving docetaxel and cyclophosphamide for breast cancer in Japan · Peripheral blood
+- Comparison — Pegfilgrastim vs placebo
+- Denominator — 173 vs 173 analyzed from 177 vs 174 assigned
+- Window — All observed chemotherapy cycles
+- Limits — People are counted once across cycles. This laboratory endpoint also enters the clinical definition of febrile neutropenia.
+
+Kosaka 2015 · *Phase III placebo-controlled, double-blind, randomized trial of pegfilgrastim to reduce the risk of febrile neutropenia in breast cancer patients receiving docetaxel/cyclophosphamide chemotherapy.* · Support Care Cancer
+
+[PMID 25576433](https://pubmed.ncbi.nlm.nih.gov/25576433/) · [DOI](https://doi.org/10.1007/s00520-014-2597-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4381099/) · Article and tables · Efficacy results immediately before Table 2 and Figure 2
+
+Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery)
+
+Terms · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemotherapy) · [Pegfilgrastim](DICTIONARY.md#drug.pegfilgrastim) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Blood absolute neutrophil count](DICTIONARY.md#hm.absolute-neutrophil-count)
+
+<a id="scid-rebuild"></a>
+### scid-rebuild · CD4 recovery following transplantation
+
+**Median CD4 counts were higher after preparative chemotherapy.** No contrast interval reported in the abstract.
+
+- Prospective clinical cohort · Children with severe combined immunodeficiency receiving allogeneic transplantation · Peripheral blood
+- Comparison — Preparative chemotherapy vs no preparative chemotherapy
+- Denominator — 100 children, 68 with typical SCID. Subgroup counts absent from abstract.
+- Window — One year after transplants performed in 2010–2014
+- Limits — Treatment selection was observational. The report describes other recovery measures that did not show the same pattern.
+
+Heimall 2017 · *Immune reconstitution and survival of 100 SCID patients post-hematopoietic cell transplant: a PIDTC natural history study.* · Blood
+
+[PMID 29021228](https://pubmed.ncbi.nlm.nih.gov/29021228/) · [DOI](https://doi.org/10.1182/blood-2017-05-781849) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5746165/) · Abstract · Abstract, results
+
+Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
+
+Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Absolute CD4 T-cell count](DICTIONARY.md#read.cd4)
+
+<a id="gut-citrulline"></a>
+### gut-citrulline · Citrulline trajectory during intensive treatment
+
+**Mean citrulline reached a low point around day 12 and had only partly recovered at discharge.** Descriptive result. No interval was extracted.
+
+- Longitudinal treatment cohort · People receiving conditioning for an autologous blood stem cell transplant · Plasma
+- Comparison — During conditioning vs preconditioning baseline
+- Denominator — 29 transplant recipients
+- Window — Serial sampling from before treatment through discharge
+- Limits — The abstract’s concentration units require verification. The direction and timing are retained without transcribing a potentially misleading scale.
+
+Herbers 2008 · *Bacteraemia coincides with low citrulline concentrations after high-dose melphalan in autologous HSCT recipients.* · Bone Marrow Transplant
+
+[PMID 18587437](https://pubmed.ncbi.nlm.nih.gov/18587437/) · [DOI](https://doi.org/10.1038/bmt.2008.170) · Abstract · Abstract, serial measurements
+
+Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
+
+Terms · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Plasma citrulline](DICTIONARY.md#read.citrulline) · [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte)
+
+<a id="cilia-function"></a>
+### cilia-function · Pulmonary clearance findings during a diagnostic tracer test
+
+**57/239 tests suggested ciliary dysfunction, 25 were inconclusive and 157 were classified as normal or inconsistent with primary disease.** Descriptive result. No interval was extracted.
+
+- Clinical physiology test · People aged 4 to 75 referred for evaluation of ciliary dysfunction · Lung
+- Comparison — Distribution of transport test results in a referred population
+- Denominator — 239 referred patients
+- Window — Diagnostic assessment
+- Limits — The first category includes primary or secondary dysfunction. A diagnostic referral series does not estimate disease prevalence.
+
+Munkholm 2015 · *Clinical value of measurement of pulmonary radioaerosol mucociliary clearance in the work up of primary ciliary dyskinesia.* · EJNMMI Res
+
+[PMID 26179226](https://pubmed.ncbi.nlm.nih.gov/26179226/) · [DOI](https://doi.org/10.1186/s13550-015-0118-y) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4503709/) · Article and tables · Table 1, all age groups
+
+Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
+
+Terms · [Motile airway cilia](DICTIONARY.md#site.cilia) · [Mucus clearance](DICTIONARY.md#read.mucus) · [Respiratory tract](DICTIONARY.md#site.airway) · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd)
+
+<a id="dermatitis-burden"></a>
+### dermatitis-burden · Surface Staphylococcus aureus abundance
+
+**The geometric mean ratio for the surface measurement was 0.033.** 95% CI 0.008–0.131. P &lt; .001.
+
+- Randomized treatment · People with moderate or severe atopic dermatitis · Lesional skin
+- Comparison — Dupilumab vs placebo
+- Denominator — 45 vs 26 in the outcome population
+- Window — Day 28 in the blinded period
+- Limits — The surface assay is distinct from a clinical skin infection diagnosis. Other time points and laboratory methods use different estimates.
+
+ADRN-09  · *Atopic dermatitis, skin barrier outcomes and adverse events* · ClinicalTrials.gov
+
+[NCT03389893](https://clinicaltrials.gov/study/NCT03389893?tab=results) · Registry results · Primary outcome at day 28, ClinicalTrials.gov results and earlier P03-H4 extraction.
+
+Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
+
+Terms · [Skin](DICTIONARY.md#site.skin) · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Staphylococcus aureus abundance on skin](DICTIONARY.md#hm.s-aureus-abundance) · [Staphylococcus aureus](DICTIONARY.md#og.staphylococcus-aureus)
+
+<a id="saliva-iga"></a>
+### saliva-iga · Salivary IgA binding the whole spike protein
+
+**Reported concentrations were 1.423 ng/mL at baseline and 2.938 ng/mL at week four.** Visit-specific 95% CIs 1.235–1.611 and 1.840–4.035. No paired contrast interval extracted.
+
+- Serial vaccine study · Healthcare workers in Nagasaki following mRNA vaccination · Saliva
+- Comparison — After vaccination vs each participant’s baseline
+- Denominator — 57 participants
+- Window — Before vaccination and at weeks 1, 2 and 4, March–April 2021
+- Limits — The IgA result depended on the antigen used. The same pattern was not seen with the S1 component alone.
+
+Ota 2024 · *Rapid increase in salivary IgA and broad recognition of spike protein following SARS-CoV-2 vaccination.* · Virus Res
+
+[PMID 38056502](https://pubmed.ncbi.nlm.nih.gov/38056502/) · [DOI](https://doi.org/10.1016/j.virusres.2023.199294) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10749273/) · Article and tables · Figure 1A–C and accompanying text
+
+Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
+
+Terms · [Saliva](DICTIONARY.md#site.saliva) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine)
+
+<a id="community-iga"></a>
+### community-iga · Mucosal antibody after vaccination
+
+**210/338 had detectable antigen-specific IgA. IgA levels were higher in those previously infected.** P &lt; .001 for the prior infection comparison.
+
+- Prospective surveillance after vaccination · Healthcare workers after three vaccine doses in the Swedish COMMUNITY cohort · Mucosal samples
+- Comparison — At enrollment, with comparison by prior infection history
+- Denominator — 338 participants
+- Window — January–February 2022, baseline and four weeks of screening
+- Limits — No unvaccinated group. Post-vaccine measurements reflect several previous exposures. The assay cannot isolate the contribution of the most recent dose.
+
+Havervall 2022 · *Anti-Spike Mucosal IgA Protection against SARS-CoV-2 Omicron Infection.* · N Engl J Med
+
+[PMID 36103621](https://pubmed.ncbi.nlm.nih.gov/36103621/) · [DOI](https://doi.org/10.1056/nejmc2209651) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9511632/) · Article and tables · Figure 1B and text on baseline detection
+
+Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
+
+Terms · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [COVID-19](DICTIONARY.md#event.covid) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="sepsis-output"></a>
+### sepsis-output · TNF-α released by blood cells following a microbial signal
+
+**Median 171 versus 266 pg/mL** IQR 76–400 versus 73–523 pg/mL. P = 0.42.
+
+- Prospective observational cohort with serial blood sampling · Adults with severe sepsis in intensive care · Whole blood
+- Comparison — Patients without versus with a later secondary infection
+- Denominator — 53 without and 19 with secondary infection had early output measurements
+- Window — Days 1–2 after diagnosis
+- Limits — The wide distributions overlap. Later measurements are available for fewer people and can follow the start of an infection.
+
+Drewry 2016 · *Comparison of monocyte human leukocyte antigen-DR expression and stimulated tumor necrosis factor alpha production as outcome predictors in severe sepsis: a prospective observational study.* · Crit Care
+
+[PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/) · [DOI](https://doi.org/10.1186/s13054-016-1505-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5072304/) · Article and tables · Table 3, TNF-α, sample A
+
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+
+Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Peripheral blood](DICTIONARY.md#site.blood) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial)
+
+<a id="icu-output"></a>
+### icu-output · Stimulated production of TNF-α, IL-1β and IL-6
+
+**Lower output in patients than in controls. No clear separation within the patient group by later infection.** No contrast interval reported in the abstract.
+
+- Prospective cohort with an ex vivo test · Consecutive intensive care patients with evidence of systemic inflammation and matched healthy controls · Whole blood
+- Comparison — Critical illness versus healthy controls, then within intensive care by subsequent infection
+- Denominator — 73 critically ill people. Control count unavailable in the abstract.
+- Window — First morning after admission
+- Limits — Between-population differences do not establish discrimination between people with the same acute illness.
+
+van Vught 2015 · *Reduced Responsiveness of Blood Leukocytes to Lipopolysaccharide Does not Predict Nosocomial Infections in Critically Ill Patients.* · Shock
+
+[PMID 25895151](https://pubmed.ncbi.nlm.nih.gov/25895151/) · [DOI](https://doi.org/10.1097/shk.0000000000000391) · Abstract · Abstract, cohort and response comparison
+
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+
+Terms · [Critical illness](DICTIONARY.md#state.icu) · [Peripheral blood](DICTIONARY.md#site.blood) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Interleukin-6](DICTIONARY.md#mol.il6)
+
+<a id="resection-tnf"></a>
+### resection-tnf · Stimulated monocyte TNF release normalized to protein content
+
+**Median 39.2 versus 48.1 pg/mL per μg** IQR 25.8–49.6 versus 34.8–82.4. Overall time trend P = 0.028.
+
+- Prospective perioperative study with prespecified pneumonia criteria · Adults undergoing elective lung resection · Blood monocytes
+- Comparison — Before surgery versus 48 hours after surgery
+- Denominator — 40 before surgery, 38 at 48 hours
+- Window — Preoperative visit to 48 hours after resection
+- Limits — The reported trend spans four samples. Surgery combines tissue injury, anesthesia, medication and changes in circulating cells.
+
+Jones 2014 · *Serial characterisation of monocyte and neutrophil function after lung resection.* · BMJ Open Respir Res
+
+[PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/) · [DOI](https://doi.org/10.1136/bmjresp-2014-000045) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4212786/) · Article and tables · Table 2, TNF row and footnote
+
+Questions · [Responses after tissue injury](ATLAS.md#surgery-response)
+
+Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury) · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output)
+
+<a id="resection-uptake"></a>
+### resection-uptake · Share of tested neutrophils ingesting at least two particles
+
+**Median 84% at baseline and 79% at 48 hours** IQR 73–91% versus 63–87%. Four-visit trend P = 0.047.
+
+- Prospective perioperative study with prespecified pneumonia criteria · Adults undergoing elective lung resection · Blood neutrophils
+- Comparison — Before surgery versus 48 hours after surgery
+- Denominator — 40-person cohort. Visit-specific assay counts unclear.
+- Window — Preoperative visit to 48 hours after resection
+- Limits — The authors did not find evidence that uptake distinguished pneumonia groups. Ingestion leaves the fate of material inside cells unresolved.
+
+Jones 2014 · *Serial characterisation of monocyte and neutrophil function after lung resection.* · BMJ Open Respir Res
+
+[PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/) · [DOI](https://doi.org/10.1136/bmjresp-2014-000045) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4212786/) · Article and tables · Results, phagocytosis and pneumonia associations
+
+Questions · [Responses after tissue injury](ATLAS.md#surgery-response)
+
+Terms · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTIONARY.md#site.blood) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake)
+
+<a id="resection-il6"></a>
+### resection-il6 · Stimulated monocyte IL-6 release normalized to protein by later pneumonia status
+
+**Median 525 versus 298 pg/mL per μg** IQR 347–823 versus 115–532. P = 0.040.
+
+- Prospective perioperative study with prespecified pneumonia criteria · Adults undergoing elective lung resection · Blood monocytes
+- Comparison — Subsequent pneumonia versus no pneumonia
+- Denominator — 14 meeting and 26 not meeting the clinical definition in a 40-person cohort
+- Window — 24 hours after resection
+- Limits — An exploratory comparison among many markers. Lung changes might already have been underway at sampling.
+
+Jones 2014 · *Serial characterisation of monocyte and neutrophil function after lung resection.* · BMJ Open Respir Res
+
+[PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/) · [DOI](https://doi.org/10.1136/bmjresp-2014-000045) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4212786/) · Article and tables · Table 4A, monocyte IL-6 at 24 hours
+
+Questions · [Responses after tissue injury](ATLAS.md#surgery-response)
+
+Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Interleukin-6](DICTIONARY.md#mol.il6) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+
+<a id="urate-protein"></a>
+### urate-protein · Release of inflammatory proteins according to the physical state of urate
+
+**The crystal comparison showed higher TNF-α and IL-8. Soluble urate showed no clear difference in the panel.** 95% CI for crystal minus control, 5 to 724 fg/mL for TNF-α and 1,008 to 2,092 fg/mL for IL-8. Adjusted P = 0.047 and 0.0002.
+
+- Paired study of responses to soluble and crystalline urate · Healthy human blood donors · Whole blood
+- Comparison — Crystalline urate or dissolved urate versus vehicle
+- Denominator — 8 paired samples for protein release
+- Window — Early response over hours
+- Limits — IL-1β varied widely. This short whole-blood comparison does not test the effect of prolonged exposure on a later response.
+
+Brovold 2019 · *Crystallized but not soluble uric acid elicits pro-inflammatory response in short-term whole blood cultures from healthy men.* · Sci Rep
+
+[PMID 31324844](https://pubmed.ncbi.nlm.nih.gov/31324844/) · [DOI](https://doi.org/10.1038/s41598-019-46935-w) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6642259/) · Article and tables · Figure 4A–E and accompanying results
+
+Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
+
+Terms · [Urate](DICTIONARY.md#mol.urate) · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury) · [Peripheral blood](DICTIONARY.md#site.blood) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output)
+
+<a id="urate-history"></a>
+### urate-history · Cytokine output on subsequent stimulation
+
+**The authors reported greater proinflammatory output and lower IL-1 receptor antagonist production following exposure.** No contrast interval reported in the abstract.
+
+- Ex vivo comparison of responses after prior urate exposure · People with gout and healthy volunteers · Blood mononuclear cells
+- Comparison — Prior soluble urate exposure versus control in healthy donor cells
+- Denominator — Sample count unavailable in abstract
+- Window — A later response after prior exposure
+- Limits — The study asks about a later response in separated cells. Differences in the physical state of urate across studies remain possible.
+
+Crișan 2016 · *Soluble uric acid primes TLR-induced proinflammatory cytokine production by human primary cells via inhibition of IL-1Ra.* · Ann Rheum Dis
+
+[PMID 25649144](https://pubmed.ncbi.nlm.nih.gov/25649144/) · [DOI](https://doi.org/10.1136/annrheumdis-2014-206564) · Abstract · Abstract, ex vivo comparison
+
+Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
+
+Terms · [Urate](DICTIONARY.md#mol.urate) · [Gout](DICTIONARY.md#state.gout) · [Peripheral blood](DICTIONARY.md#site.blood) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury) · [Adjust a response on repeated exposure](DICTIONARY.md#fn.distinguish-repeated)
+
+<a id="urate-monocytes"></a>
+### urate-monocytes · IL-1β release and inflammasome measurements
+
+**The authors observed IL-1β release with precipitated urate. They saw no clear difference in monocyte IL-1β output by gout status.** No contrast interval reported in the abstract.
+
+- Experimental study with a patient comparison · People with gout and healthy comparators · Blood monocytes
+- Comparison — Gout versus control. A separate experiment compared urate forms.
+- Denominator — 15 people with gout and 16 healthy individuals in the patient comparison
+- Window — At sampling and following ex vivo exposure
+- Limits — The patient denominator does not specify how many donors contributed to each experimental contrast. The study also found no priming effect of prolonged soluble exposure.
+
+Alberts 2019 · *Precipitation of Soluble Uric Acid Is Necessary for In Vitro Activation of the NLRP3 Inflammasome in Primary Human Monocytes.* · J Rheumatol
+
+[PMID 30824640](https://pubmed.ncbi.nlm.nih.gov/30824640/) · [DOI](https://doi.org/10.3899/jrheum.180855) · Abstract · Abstract, patient and experimental results
+
+Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
+
+Terms · [Urate](DICTIONARY.md#mol.urate) · [Gout](DICTIONARY.md#state.gout) · [Inflammasome](DICTIONARY.md#mol.inflammasome) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury)
+
+<a id="gout-recurrence"></a>
+### gout-recurrence · Participants reporting at least one new gout flare
+
+**15–27% across the six canakinumab arms versus 44% with colchicine** Reported odds ratios ranged from 0.22 to 0.47 across arms. This was a secondary endpoint.
+
+- Double-blind randomized trial · Adults with gout starting allopurinol at 75 centers in 16 countries · Clinical joint symptoms
+- Comparison — Six canakinumab groups versus colchicine
+- Denominator — 432 randomized across seven groups
+- Window — First 16 weeks
+- Limits — The range describes different groups. The trial studied inflammatory flares during treatment initiation and did not measure a change in crystal sensing.
+
+Schlesinger 2011 · *Canakinumab reduces the risk of acute gouty arthritis flares during initiation of allopurinol treatment: results of a double-blind, randomised study.* · Ann Rheum Dis
+
+[PMID 21540198](https://pubmed.ncbi.nlm.nih.gov/21540198/) · [DOI](https://doi.org/10.1136/ard.2010.144063) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3103669/) · Article and tables · Table 2 and Results, secondary clinical outcomes
+
+Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
+
+Terms · [Gout](DICTIONARY.md#state.gout) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b)
+
+<a id="fmf-control"></a>
+### fmf-control · Resolution of the initial flare without a new flare during the randomized period
+
+**61.29% versus 6.25%** Registry Fisher exact P &lt; 0.0001.
+
+- Randomized double-blind treatment during a flare · Participants with genetically confirmed colchicine-resistant familial Mediterranean fever · Systemic symptoms and circulating protein
+- Comparison — Canakinumab versus placebo
+- Denominator — 31 assigned to canakinumab and 32 to placebo
+- Window — Randomized period to week 16
+- Limits — The response combines physician assessment and C-reactive protein with freedom from further flares. Escalation analyses answer a different question.
+
+CLUSTER  · *Recurrent fever syndromes, randomized flare outcomes by diagnosis* · ClinicalTrials.gov
+
+[NCT02059291](https://clinicaltrials.gov/study/NCT02059291?tab=results) · Registry results · Primary outcome, Epoch 2, FMF pair of groups
+
+Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+
+Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Familial Mediterranean fever](DICTIONARY.md#state.fmf) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Fever](DICTIONARY.md#ev.fever)
+
+<a id="mkd-control"></a>
+### mkd-control · Resolution of the initial flare without a new flare during the randomized period
+
+**35.14% versus 5.71%** Registry Fisher exact P = 0.0020.
+
+- Randomized double-blind treatment during a flare · Participants with genetically confirmed mevalonate kinase deficiency · Systemic symptoms and circulating protein
+- Comparison — Canakinumab versus placebo
+- Denominator — 37 assigned to canakinumab and 35 to placebo
+- Window — Randomized period to week 16
+- Limits — The response combines physician assessment and C-reactive protein with freedom from further flares. Escalation analyses answer a different question.
+
+CLUSTER  · *Recurrent fever syndromes, randomized flare outcomes by diagnosis* · ClinicalTrials.gov
+
+[NCT02059291](https://clinicaltrials.gov/study/NCT02059291?tab=results) · Registry results · Primary outcome, Epoch 2, MKD pair of groups
+
+Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+
+Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Mevalonate kinase deficiency](DICTIONARY.md#state.mkd) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Fever](DICTIONARY.md#ev.fever)
+
+<a id="traps-control"></a>
+### traps-control · Resolution of the initial flare without a new flare during the randomized period
+
+**45.45% versus 8.33%** Registry Fisher exact P = 0.0050.
+
+- Randomized double-blind treatment during a flare · Participants with genetically confirmed TNF receptor-associated periodic syndrome · Systemic symptoms and circulating protein
+- Comparison — Canakinumab versus placebo
+- Denominator — 22 assigned to canakinumab and 24 to placebo
+- Window — Randomized period to week 16
+- Limits — The response combines physician assessment and C-reactive protein with freedom from further flares. Escalation analyses answer a different question.
+
+CLUSTER  · *Recurrent fever syndromes, randomized flare outcomes by diagnosis* · ClinicalTrials.gov
+
+[NCT02059291](https://clinicaltrials.gov/study/NCT02059291?tab=results) · Registry results · Primary outcome, Epoch 2, TRAPS pair of groups
+
+Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+
+Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [TNF receptor-associated periodic syndrome](DICTIONARY.md#state.traps) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Fever](DICTIONARY.md#ev.fever)
+
+<a id="fmf-extension"></a>
+### fmf-extension · Flare counts during longer observation
+
+**35/60 (58.3%) had no flare and 23/60 (38.3%) had one flare.** Descriptive result. No interval was extracted.
+
+- Open-label extension · Participants with colchicine-resistant familial Mediterranean fever continuing in CLUSTER · Clinical symptoms and blood markers
+- Comparison — Within the continuing cohort
+- Denominator — 60 entered the extension, 57 completed it
+- Window — 72-week extension following week 40
+- Limits — Treatment changed over time. Absence of flares in this period is a different endpoint from the randomized definition.
+
+Ozen 2020 · *Long-term efficacy and safety of canakinumab in patients with colchicine-resistant familial Mediterranean fever: results from the randomised phase III CLUSTER trial.* · Ann Rheum Dis
+
+[PMID 32571870](https://pubmed.ncbi.nlm.nih.gov/32571870/) · [DOI](https://doi.org/10.1136/annrheumdis-2020-217419) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7509527/) · Article and tables · Results, efficacy in Epoch 4
+
+Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+
+Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Familial Mediterranean fever](DICTIONARY.md#state.fmf) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Fever](DICTIONARY.md#ev.fever)
+
+<a id="adjuvant-signal"></a>
+### adjuvant-signal · Serum IL-6 and TNF-α fold changes
+
+**Across groups, IL-6 rose 1.6- to 4-fold and TNF-α rose 1.7- to 2-fold.** The ranges span formulations. They are not confidence intervals.
+
+- Randomized phase II formulation trial with a nested response study · Healthy adults aged 18–45 without prior hepatitis B immunity · Serum
+- Comparison — Five adjuvant formulations with the same hepatitis B surface antigen
+- Denominator — 291 in the per-protocol innate cohort across five groups, drawn from 713 vaccinated participants
+- Window — One day after first vaccination relative to baseline
+- Limits — These transient systemic changes cannot identify which cells or receptors initiated the response.
+
+Burny 2017 · *Different Adjuvants Induce Common Innate Pathways That Are Associated with Enhanced Adaptive Responses against a Model Antigen in Humans.* · Front Immunol
+
+[PMID 28855902](https://pubmed.ncbi.nlm.nih.gov/28855902/) · [DOI](https://doi.org/10.3389/fimmu.2017.00943) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5557780/) · Article and tables · Table 1, Figure 3 and cytokine response text citing Figure S1B
+
+Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [Early inflammatory signals](ATLAS.md#early-signals)
+
+Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Peripheral blood](DICTIONARY.md#site.blood) · [Adjuvant response](DICTIONARY.md#read.adjuvant) · [Interleukin-6](DICTIONARY.md#mol.il6) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf)
+
+<a id="adjuvant-repeat"></a>
+### adjuvant-repeat · Association of early inflammatory measurements with later antigen-specific responses
+
+**A component of the response after dose two was associated with both antibody and CD4 responses. The association was no longer apparent after including adaptive responses to dose one.** P &lt; 0.001 for the second component before that adjustment. Earlier adaptive responses remained associated at P ≤ 0.04.
+
+- Randomized phase II formulation trial with a nested response study · Healthy adults aged 18–45 without prior hepatitis B immunity · Blood T cells and serum proteins
+- Comparison — Models with and without responses to the first dose
+- Denominator — 256 with complete data for the clinical laboratory and serum models
+- Window — Day 14 CD4 response, day 30 antibody, early signals after dose two and day 44 responses
+- Limits — The analysis used multiple correlated markers. Adjustment for an intermediate response changes the question and cannot establish how an adjuvant works.
+
+Burny 2017 · *Different Adjuvants Induce Common Innate Pathways That Are Associated with Enhanced Adaptive Responses against a Model Antigen in Humans.* · Front Immunol
+
+[PMID 28855902](https://pubmed.ncbi.nlm.nih.gov/28855902/) · [DOI](https://doi.org/10.3389/fimmu.2017.00943) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5557780/) · Article and tables · Figure 4B and following paragraph on Table S2
+
+Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
+
+Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Peripheral blood](DICTIONARY.md#site.blood) · [Adjuvant response](DICTIONARY.md#read.adjuvant) · [Adjust a response on repeated exposure](DICTIONARY.md#fn.distinguish-repeated) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Antibody](DICTIONARY.md#mol.antibody) · [C-reactive protein](DICTIONARY.md#mol.crp)
+
+<a id="lad2-skin"></a>
+### lad2-skin · Neutrophil recruitment into a skin test site
+
+**Less than 6% of the reference response** No contrast interval reported in the abstract.
+
+- Single-patient functional and kinetic study · One person with type II leukocyte adhesion deficiency · Skin
+- Comparison — Patient relative to study reference values
+- Denominator — One patient and published comparison values
+- Window — Skin recruitment assessment
+- Limits — This single-patient demonstration concerns type II. It cannot quantify migration in the type I clinical series.
+
+Price 1994 · *In vivo neutrophil and lymphocyte function studies in a patient with leukocyte adhesion deficiency type II.* · Blood
+
+[PMID 8068953](https://pubmed.ncbi.nlm.nih.gov/8068953/) · [DOI](https://doi.org/10.1182/blood.v84.5.1635.1635) · Abstract · Abstract, skin measurements
+
+Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue](ATLAS.md#cell-recruitment)
+
+Terms · [Leukocyte adhesion deficiency type II](DICTIONARY.md#state.lad2) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Skin](DICTIONARY.md#site.skin) · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue)
+
+<a id="lad2-kinetics"></a>
+### lad2-kinetics · Disappearance and estimated replacement of circulating neutrophils
+
+**Estimated half-life 3.2 hours against a 7-hour reference. Estimated turnover was about eight times the reference.** No contrast interval reported in the abstract.
+
+- Single-patient functional and kinetic study · One person with type II leukocyte adhesion deficiency · Circulating labeled neutrophils
+- Comparison — Patient relative to study reference values
+- Denominator — One patient and published comparison values
+- Window — Blood kinetic follow-up
+- Limits — Disappearance of labeled cells is a kinetic observation. Compensation, distribution and survival may each contribute to the result.
+
+Price 1994 · *In vivo neutrophil and lymphocyte function studies in a patient with leukocyte adhesion deficiency type II.* · Blood
+
+[PMID 8068953](https://pubmed.ncbi.nlm.nih.gov/8068953/) · [DOI](https://doi.org/10.1182/blood.v84.5.1635.1635) · Abstract · Abstract, kinetic study
+
+Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue](ATLAS.md#cell-recruitment)
+
+Terms · [Leukocyte adhesion deficiency type II](DICTIONARY.md#state.lad2) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cell turnover](DICTIONARY.md#read.turnover)
+
+<a id="skin-eotaxin"></a>
+### skin-eotaxin · Cells appearing in skin after local chemokine exposure
+
+**Eosinophils accumulated in both groups. Early neutrophil infiltration was also reported.** No contrast interval reported in the abstract.
+
+- Controlled local challenge with serial skin biopsies · Volunteers with and without atopy · Skin
+- Comparison — Two eotaxins with allergen and diluent controls
+- Denominator — Participant count unavailable in abstract
+- Window — Early and later skin response through 24 hours
+- Limits — The mixed infiltrate can include indirectly recruited cells. The study did not measure infection.
+
+Menzies-Gow 2002 · *Eotaxin (CCL11) and eotaxin-2 (CCL24) induce recruitment of eosinophils, basophils, neutrophils, and macrophages as well as features of early- and late-phase allergic reactions following cutaneous injection in human atopic and nonatopic volunteers.* · J Immunol
+
+[PMID 12193745](https://pubmed.ncbi.nlm.nih.gov/12193745/) · [DOI](https://doi.org/10.4049/jimmunol.169.5.2712) · Abstract · Abstract, biopsies
+
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
+
+Terms · [Chemokine](DICTIONARY.md#mol.chemokine) · [Skin](DICTIONARY.md#site.skin) · [Eosinophil](DICTIONARY.md#cell.eosinophil) · [Recruit cells in response to a local signal](DICTIONARY.md#fn.respond-chemokine) · [Neutrophil](DICTIONARY.md#cell.neutrophil)
+
+<a id="skin-eotaxin-receptor"></a>
+### skin-eotaxin-receptor · Neutrophil responsiveness in a separate cell test
+
+**Despite detectable surface CCR3 in blood, the investigators could not demonstrate a functional neutrophil response to eotaxin in vitro.** No contrast interval reported in the abstract.
+
+- Controlled local challenge with serial skin biopsies · Volunteers with and without atopy · Blood neutrophils
+- Comparison — Surface detection and functional response to the same signal
+- Denominator — Participant count unavailable in abstract
+- Window — Cell assessment separate from the biopsy series
+- Limits — The cell test lacks much of the tissue environment. A negative readout cannot rule out all direct effects in tissue.
+
+Menzies-Gow 2002 · *Eotaxin (CCL11) and eotaxin-2 (CCL24) induce recruitment of eosinophils, basophils, neutrophils, and macrophages as well as features of early- and late-phase allergic reactions following cutaneous injection in human atopic and nonatopic volunteers.* · J Immunol
+
+[PMID 12193745](https://pubmed.ncbi.nlm.nih.gov/12193745/) · [DOI](https://doi.org/10.4049/jimmunol.169.5.2712) · Abstract · Abstract, functional comparison
+
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
+
+Terms · [Chemokine](DICTIONARY.md#mol.chemokine) · [Skin](DICTIONARY.md#site.skin) · [Eosinophil](DICTIONARY.md#cell.eosinophil) · [Recruit cells in response to a local signal](DICTIONARY.md#fn.respond-chemokine) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="skin-ccl5"></a>
+### skin-ccl5 · Time course of eosinophil accumulation
+
+**At 24 hours, 110 versus 113 eosinophils per mm². Recruitment was evident by 30 minutes in the allergic group and absent at the first two visits in the nonallergic group.** Reported spreads ±24 versus ±38. The abstract does not specify the spread statistic.
+
+- Local challenge with biopsies at three times · Allergic and nonallergic participants · Skin
+- Comparison — Nonallergic versus allergic participants after a local CCL5 signal
+- Denominator — Group sizes unavailable in abstract
+- Window — 30 minutes, 6 hours and 24 hours
+- Limits — Similar late measurements obscure differences in onset. The response to one chemokine cannot be assigned to all such signals.
+
+Beck 1997 · *Cutaneous injection of RANTES causes eosinophil recruitment: comparison of nonallergic and allergic human subjects.* · J Immunol
+
+[PMID 9300720](https://pubmed.ncbi.nlm.nih.gov/9300720/) · [DOI](https://doi.org/10.4049/jimmunol.159.6.2962) · Abstract · Abstract, timing and peak counts
+
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
+
+Terms · [Skin](DICTIONARY.md#site.skin) · [Chemokine](DICTIONARY.md#mol.chemokine) · [Eosinophil](DICTIONARY.md#cell.eosinophil) · [Recruit cells in response to a local signal](DICTIONARY.md#fn.respond-chemokine)
+
+<a id="informs-count"></a>
+### informs-count · Absolute lymphocyte count
+
+**Mean count fell about 70% within two weeks and remained around 0.5 × 10⁹/L during treatment.** SD during treatment 0.3 × 10⁹/L.
+
+- INFORMS randomized trial, secondary safety analysis of continuous dose and placebo groups · People with primary progressive multiple sclerosis at 148 centers in 18 countries · Peripheral blood
+- Comparison — Fingolimod relative to pretreatment count
+- Denominator — 336 received the study dose throughout the analysis, 487 received placebo
+- Window — First two weeks and during treatment
+- Limits — This is a blood count under monitoring and treatment interruption rules. The study did not count the total lymphocyte pool.
+
+Fox 2019 · *Lymphocyte counts and infection rates: Long-term fingolimod treatment in primary progressive MS.* · Neurol Neuroimmunol Neuroinflamm
+
+[PMID 31511330](https://pubmed.ncbi.nlm.nih.gov/31511330/) · [DOI](https://doi.org/10.1212/nxi.0000000000000614) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6745722/) · Article and tables · Figure 1A and accompanying text
+
+Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
+
+Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="fingolimod-return"></a>
+### fingolimod-return · Circulating lymphocyte recovery
+
+**Mean count exceeded the lower limit of normal in six to eight weeks and reached 80% of baseline by three months.** No contrast interval reported in the abstract.
+
+- Pooled post-treatment follow-up · People with multiple sclerosis followed after fingolimod discontinuation · Blood
+- Comparison — After discontinuation relative to pretreatment baseline
+- Denominator — 538 in the follow-up group. Counts at each visit unspecified.
+- Window — Six to eight weeks and three months after discontinuation
+- Limits — The follow-up group came from a different analysis. Crossing the reference limit and returning to personal baseline are distinct.
+
+Francis 2014 · *Temporal profile of lymphocyte counts and relationship with infections with fingolimod therapy.* · Mult Scler
+
+[PMID 23950550](https://pubmed.ncbi.nlm.nih.gov/23950550/) · [DOI](https://doi.org/10.1177/1352458513500551) · Abstract · Abstract, group C and recovery
+
+Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
+
+Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="exercise-lymphocytes"></a>
+### exercise-lymphocytes · Immediate changes in circulating cell counts
+
+**Mean increases of 19% in CD3 T cells, 24% in CD8 T cells and 63% in natural killer cells** SD 16%, 23% and 82%, respectively. Time-by-condition interactions P &lt; 0.05.
+
+- Randomized crossover comparison of acute exercise with seated rest · People with spinal cord injury · Circulating leukocyte subsets
+- Comparison — Change across the exercise visit with a time-matched control visit
+- Denominator — 8 participants completed both conditions
+- Window — Before, immediately after exercise and 90 minutes into recovery
+- Limits — Percent changes are within the exercise visit. Variation was large and no tissue sampling located the cells before exercise.
+
+Jackson 2022 · *Impact of an Acute Bout of Submaximal Aerobic Exercise on Circulating Leukocytes in Individuals with Spinal Cord Injury.* · Int J Exerc Sci
+
+[PMID 36158229](https://pubmed.ncbi.nlm.nih.gov/36158229/) · [DOI](https://doi.org/10.70252/ypev5212) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9458291/) · Abstract · Abstract, crossover results
+
+Questions · [Rapid shifts in blood cells](ATLAS.md#short-redistribution)
+
+Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [T cell](DICTIONARY.md#cell.t) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Natural killer cell](DICTIONARY.md#cell.nk)
+
+<a id="exercise-monocytes"></a>
+### exercise-monocytes · Change in the CD16-positive CD14-dim monocyte subset during recovery
+
+**Mean decrease of 27% from the end of exercise to the recovery visit** SD 38%.
+
+- Randomized crossover comparison of acute exercise with seated rest · People with spinal cord injury · Circulating leukocyte subsets
+- Comparison — Recovery compared with the immediate post-exercise value
+- Denominator — 8 participants completed both conditions
+- Window — End of exercise to 90 minutes later
+- Limits — The comparison starts at the end of exercise. A fall from that time point need not mean a value below baseline.
+
+Jackson 2022 · *Impact of an Acute Bout of Submaximal Aerobic Exercise on Circulating Leukocytes in Individuals with Spinal Cord Injury.* · Int J Exerc Sci
+
+[PMID 36158229](https://pubmed.ncbi.nlm.nih.gov/36158229/) · [DOI](https://doi.org/10.70252/ypev5212) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9458291/) · Abstract · Abstract, recovery period
+
+Questions · [Rapid shifts in blood cells](ATLAS.md#short-redistribution)
+
+Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Monocyte](DICTIONARY.md#cell.monocyte)
+
+<a id="skin-remains"></a>
+### skin-remains · Remaining skin lymphocytes when circulating T cells were undetectable
+
+**Viable memory T cells remained in sampled skin, including both CD4 and CD8 cells, despite loss of detectable circulating T cells.** Descriptive result. No interval was extracted.
+
+- Treated case series with paired tissue assessments · Patients with refractory leukemic cutaneous T-cell lymphoma · Blood and skin biopsies
+- Comparison — Before and after alemtuzumab in the two compartments
+- Denominator — 18 people in the treatment series. The tissue analyses used subsets.
+- Window — After treatment, response-dependent treatment length
+- Limits — Some skin cells expressed markers of regulatory T cells. Phenotype and survival in the sampled sites establish neither long-term behavior nor protection.
+
+Clark 2012 · *Skin effector memory T cells do not recirculate and provide immune protection in alemtuzumab-treated CTCL patients.* · Sci Transl Med
+
+[PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/) · [DOI](https://doi.org/10.1126/scitranslmed.3003008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/) · Abstract · Figure 2A–C and results on remaining skin T cells
+
+Questions · [Persistence in skin](ATLAS.md#resident-cells)
+
+Terms · [Cutaneous T-cell lymphoma](DICTIONARY.md#state.ctcl) · [Alemtuzumab](DICTIONARY.md#drug.alemtuzumab) · [Skin](DICTIONARY.md#site.skin) · [Peripheral blood](DICTIONARY.md#site.blood) · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Retain and organize cells at a site](DICTIONARY.md#fn.retain-and-organize-cells-at-a-site)
+
+<a id="skin-origin"></a>
+### skin-origin · Persistence of T cells of recipient origin
+
+**A subset of recipients retained host T cells in skin despite complete donor T-cell chimerism in blood. Persistence varied substantially among recipients.** No contrast interval reported in the abstract.
+
+- Comparison of donor and host cell origin following transplantation · Recipients of allogeneic hematopoietic stem cell transplantation after intensive conditioning · Skin, blood and bone marrow
+- Comparison — Recipient and donor origin in skin relative to blood
+- Denominator — 26 transplant recipients in the patient analysis
+- Window — Long-term follow-up after transplantation
+- Limits — The abstract supplies no fraction with persistence. Some cells showed potential to exit tissue. Origin is a different criterion from a marker profile.
+
+de Almeida 2022 · *Human skin-resident host T cells can persist long term after allogeneic stem cell transplantation and maintain recirculation potential.* · Sci Immunol
+
+[PMID 35089814](https://pubmed.ncbi.nlm.nih.gov/35089814/) · [DOI](https://doi.org/10.1126/sciimmunol.abe2634) · Abstract · Abstract, chimerism and persistence
+
+Questions · [Persistence in skin](ATLAS.md#resident-cells)
+
+Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) · [Skin](DICTIONARY.md#site.skin) · [Peripheral blood](DICTIONARY.md#site.blood) · [Retain and organize cells at a site](DICTIONARY.md#fn.retain-and-organize-cells-at-a-site)
+
+<a id="gut-integrin-t"></a>
+### gut-integrin-t · Share of mucosal CD4 and CD8 T cells expressing α4β7
+
+**The proportion decreased in both T-cell compartments at weeks 14 and 46 during vedolizumab. Anti-TNF treatment did not clearly change the corresponding CD8 proportion.** Figure 4 gives multiplicity-adjusted comparisons. No absolute magnitude transcribed.
+
+- Longitudinal treatment cohort with intestinal biopsies · People with ulcerative colitis receiving vedolizumab or anti-TNF treatment · Colon
+- Comparison — During treatment versus baseline by treatment group
+- Denominator — 47 patients in the biopsy cell-analysis group and 10 controls. Longitudinal subsets vary.
+- Window — Baseline and weeks 14 and 46
+- Limits — A percentage within a cell population can change because the numerator or the denominator changed. It cannot locate cells that left the tissue.
+
+Veny 2021 · *Dissecting Common and Unique Effects of Anti-α4β7 and Anti-Tumor Necrosis Factor Treatment in Ulcerative Colitis.* · J Crohns Colitis
+
+[PMID 32926095](https://pubmed.ncbi.nlm.nih.gov/32926095/) · [DOI](https://doi.org/10.1093/ecco-jcc/jjaa178) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7944518/) · Article and tables · Figure 4A–B and preceding results
+
+Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking)
+
+Terms · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Integrin](DICTIONARY.md#mol.integrin) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [CD8 T cell](DICTIONARY.md#cell.cd8)
+
+<a id="gut-integrin-plasma"></a>
+### gut-integrin-plasma · Share of mucosal plasma cells expressing α4β7
+
+**No clear change in the proportion during either treatment despite evidence of receptor occupancy.** Descriptive result. No interval was extracted.
+
+- Longitudinal treatment cohort with intestinal biopsies · People with ulcerative colitis receiving vedolizumab or anti-TNF treatment · Colon
+- Comparison — During treatment versus baseline by treatment group
+- Denominator — 47 patients in the biopsy cell-analysis group and 10 controls. Longitudinal subsets vary.
+- Window — Baseline and weeks 14 and 46
+- Limits — Receptor occupancy and the number of cells entering the tissue are different quantities. Absence of a detectable change does not establish equivalence.
+
+Veny 2021 · *Dissecting Common and Unique Effects of Anti-α4β7 and Anti-Tumor Necrosis Factor Treatment in Ulcerative Colitis.* · J Crohns Colitis
+
+[PMID 32926095](https://pubmed.ncbi.nlm.nih.gov/32926095/) · [DOI](https://doi.org/10.1093/ecco-jcc/jjaa178) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7944518/) · Article and tables · Figures 1 and 4 and accompanying results
+
+Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking)
+
+Terms · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Integrin](DICTIONARY.md#mol.integrin) · [Plasma cell](DICTIONARY.md#cell.plasma)
+
+<a id="gut-dendritic"></a>
+### gut-dendritic · Frequency of CD1c-positive CD14-negative dendritic cells
+
+**Lower frequency among recipients overall. The difference was evident in the comparison of responders with controls.** P = 2 × 10⁻⁶ overall, 8 × 10⁻⁷ in responders and 0.26 in nonresponders.
+
+- Cross-sectional comparison matched on biopsy location, inflammation and patient features · People with inflammatory bowel disease in a clinical biorepository · Colon
+- Comparison — Receiving vedolizumab versus matched controls at biopsy
+- Denominator — 65 vedolizumab recipients and 65 matched comparators. Recipients included 45 classified as responding and 20 as nonresponding.
+- Window — One biopsy period per case-control comparison
+- Limits — Response classification depended on clinical course. Different P values across subgroups do not establish an interaction or explain the mechanism.
+
+Boden 2024 · *Vedolizumab Efficacy Is Associated With Decreased Intracolonic Dendritic Cells, Not Memory T Cells.* · Inflamm Bowel Dis
+
+[PMID 37837660](https://pubmed.ncbi.nlm.nih.gov/37837660/) · [DOI](https://doi.org/10.1093/ibd/izad224) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11063563/) · Article and tables · Figure 3A and cohort 1 response definitions
+
+Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking)
+
+Terms · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Inflammatory bowel disease](DICTIONARY.md#is.inflammatory-bowel-disease) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Dendritic cell](DICTIONARY.md#cell.dc) · [Integrin](DICTIONARY.md#mol.integrin)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -1042,7 +1802,7 @@ Huang 2026 · *Comparative risk of incident Clostridioides difficile infection w
 
 [PMID 42897030](https://pubmed.ncbi.nlm.nih.gov/42897030/) · [DOI](https://doi.org/10.1016/j.dld.2026.10.007) · [Reviewed copy](https://www.dldjournalonline.com/article/S1590-8658%2826%2900988-6/fulltext) · Prior indexed extraction · Methods §§2.1, 2.4 and 2.6, Table 2 and Fig 3A
 
-Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Intestinal inflammation](ATLAS.md#gut-regulation)
+Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Intestinal inflammation](ATLAS.md#gut-regulation)
 
 Terms · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Clostridioides difficile infection](DICTIONARY.md#ev.c-difficile-infection) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [People with an event per person-time](DICTIONARY.md#da.incidence-rate-people) · [Active-comparator contrast](DICTIONARY.md#da.active-comparator-contrast) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
 
@@ -1099,7 +1859,7 @@ Eichenfield 2019 · *Infections in Dupilumab Clinical Trials in Atopic Dermatiti
 
 [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/) · [DOI](https://doi.org/10.1007/s40257-019-00445-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6533236/) · Prior full-text extraction · Table 1, adjudicated row, note d
 
-Questions · [Skin permeability](ATLAS.md#skin-barrier)
+Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
 Terms · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Adjudicated skin infection](DICTIONARY.md#ev.skin-infection-adjudicated) · [People with an event per person-time](DICTIONARY.md#da.incidence-rate-people) · [Exposure-adjusted risk ratio](DICTIONARY.md#da.exposure-adjusted-risk-ratio) · [Skin](DICTIONARY.md#site.skin)
 
@@ -1118,7 +1878,7 @@ ADRN-09  · *Atopic dermatitis, skin barrier outcomes and adverse events* · Cli
 
 [NCT03389893](https://clinicaltrials.gov/study/NCT03389893?tab=results) · Registry results · Other adverse events, furuncle, EG000 then EG001
 
-Questions · [Skin permeability](ATLAS.md#skin-barrier)
+Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
 Terms · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event) · [Skin infection](DICTIONARY.md#ev.skin-infection) · [Furuncle](DICTIONARY.md#og.furuncle) · [Adverse-event listing threshold](DICTIONARY.md#da.adverse-event-listing-threshold) · [Open-label extension](DICTIONARY.md#da.open-label-extension) · [Skin](DICTIONARY.md#site.skin)
 
@@ -1315,19 +2075,19 @@ Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
 Terms · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Randomized withdrawal](DICTIONARY.md#read.withdrawal)
 
 <a id="lad-skin"></a>
-### lad-skin · Skin and soft tissue infections with poor ulcer healing
+### lad-skin · Reported skin infections within a broader category of skin and soft tissue disease
 
-**Skin and soft tissue infection with poorly healing ulcers was among the common presentations.** Descriptive finding. The abstract gives no interval.
+**Skin and soft tissue disease was reported among the common presentations (85.3%). The category includes infections, ulcers, rashes and other lesions.** An infection-only numerator cannot be recovered from that grouped percentage.
 
 - Pediatric case series · Egyptian children with leukocyte adhesion deficiency type I · Skin and soft tissue
 - Comparison — Documented presentations in a referred cohort without controls
-- Denominator — 34 children. Symptom-specific numerator unavailable in abstract.
+- Denominator — 34 referred children
 - Window — History at presentation and clinical follow-up
-- Limits — Referral patterns, severity and care history shape the case mix. The report gives no standardized healing time or comparative incidence.
+- Limits — The history includes skin infection and poor healing. Treating every lesion in the category as an infection would overcount events.
 
 Saad 2024 · *Analysis of Clinical, Immunological and Molecular Features of Leukocyte Adhesion Deficiency Type I in Egyptian Children.* · J Clin Immunol
 
-[PMID 38578558](https://pubmed.ncbi.nlm.nih.gov/38578558/) · [DOI](https://doi.org/10.1007/s10875-024-01693-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10997710/) · Abstract · Abstract, results
+[PMID 38578558](https://pubmed.ncbi.nlm.nih.gov/38578558/) · [DOI](https://doi.org/10.1007/s10875-024-01693-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10997710/) · Article and tables · Results preceding Table 1 and its clinical categories
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Wound repair](ATLAS.md#wound-repair)
 
@@ -1355,17 +2115,17 @@ Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [MHC class II
 <a id="lupus-admission"></a>
 ### lupus-admission · Hospitalization for infection during follow-up
 
-**The authors reported infection hospitalization in 22% vs 6%.** No interval for the contrast in the abstract.
+**511/2,378 (21.5%) versus 716/11,774 (6.1%) had an admission for infection.** The unadjusted difference in rates was 30.1 per 1,000 person-years (95% CI 26.7–33.8). The proportions have a different denominator.
 
 - National register cohort · Newly diagnosed lupus in Sweden and general population comparators · Hospital records
 - Comparison — Incident lupus vs general population comparators
-- Denominator — The abstract does not specify the sample size.
-- Window — Diagnoses from 2006 to 2013, follow-up through 2016
+- Denominator — 2,378 people with newly recorded lupus and 11,774 population comparators
+- Window — Median follow-up 6.2 versus 6.5 years, through 2016
 - Limits — These are proportions during variable follow-up. Treatment, disease activity and healthcare contact can all differ between groups. No macrophage assay was linked.
 
 Simard 2021 · *Infection hospitalisation in systemic lupus in Sweden.* · Lupus Sci Med
 
-[PMID 34526357](https://pubmed.ncbi.nlm.nih.gov/34526357/) · [DOI](https://doi.org/10.1136/lupus-2021-000510) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8444249/) · Abstract · Abstract, results
+[PMID 34526357](https://pubmed.ncbi.nlm.nih.gov/34526357/) · [DOI](https://doi.org/10.1136/lupus-2021-000510) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8444249/) · Article and tables · Table 2, overall serious infection and rate difference
 
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Removal of dying cells](ATLAS.md#clearing-debris) · [Immune complex handling](ATLAS.md#complex-clearance)
 
@@ -1374,17 +2134,17 @@ Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythema
 <a id="lupus-recurrence"></a>
 ### lupus-recurrence · Recurrent serious infection
 
-**Reported hazard ratio for recurrent serious infection 2.22.** 95% CI 1.93–2.56.
+**937 versus 936 total infection admissions. The fully adjusted recurrent-event hazard ratio was 2.22.** 95% CI 1.93–2.56.
 
 - National register cohort · Newly diagnosed lupus in Sweden and general population comparators · Hospital records
 - Comparison — Incident lupus vs general population comparators in a recurrent-event model
-- Denominator — The abstract does not specify the sample size.
-- Window — Diagnoses from 2006 to 2013, follow-up through 2016
-- Limits — A recurrent-event hazard ratio and the fraction ever hospitalized answer different questions. Both estimates come from the same register cohort.
+- Denominator — 2,378 people with newly recorded lupus and 11,774 population comparators
+- Window — Median follow-up 6.2 versus 6.5 years, through 2016
+- Limits — A gap of at least 31 days between admissions defined a new event. A single individual can contribute many events. The same cohort contributed the first-event estimate.
 
 Simard 2021 · *Infection hospitalisation in systemic lupus in Sweden.* · Lupus Sci Med
 
-[PMID 34526357](https://pubmed.ncbi.nlm.nih.gov/34526357/) · [DOI](https://doi.org/10.1136/lupus-2021-000510) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8444249/) · Abstract · Abstract, methods and recurrent infections
+[PMID 34526357](https://pubmed.ncbi.nlm.nih.gov/34526357/) · [DOI](https://doi.org/10.1136/lupus-2021-000510) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8444249/) · Article and tables · Methods, outcomes, and Results, recurrent infections
 
 Questions · [Immune complex handling](ATLAS.md#complex-clearance)
 
@@ -1658,6 +2418,635 @@ Questions · [Intestinal inflammation](ATLAS.md#gut-regulation)
 
 Terms · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [C. difficile test positivity](DICTIONARY.md#ev.c-difficile-test-positivity) · [Laboratory detection](DICTIONARY.md#read.detection) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
 
+<a id="silcaat-events"></a>
+### silcaat-events · Opportunistic disease or death in SILCAAT
+
+**110 vs 119 participants reached the endpoint. Hazard ratio 0.91.** 95% CI 0.70–1.18. P = .47.
+
+- Randomized trial · Adults living with HIV in SILCAAT, median baseline CD4 count 202 cells/µL · Clinical follow-up
+- Comparison — Interleukin-2 plus antiretroviral therapy vs antiretroviral therapy alone
+- Denominator — 849 vs 846 participants assigned
+- Window — Median follow-up 7.6 years
+- Limits — Deaths from any cause enter the primary endpoint. The interval permits differences in either direction.
+
+INSIGHT-ESPRIT 2009 · *Interleukin-2 therapy in patients with HIV infection.* · N Engl J Med
+
+[PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/) · [DOI](https://doi.org/10.1056/nejmoa0903175) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2869083/) · Article and tables · Table 2, primary endpoint, SILCAAT
+
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration)
+
+Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 as a treatment](DICTIONARY.md#drug.il2) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Opportunistic disease](DICTIONARY.md#event.oi) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+
+<a id="silcaat-illness"></a>
+### silcaat-illness · Opportunistic disease alone in SILCAAT
+
+**49 vs 66 participants had a qualifying illness. Hazard ratio 0.73.** 95% CI 0.51–1.06.
+
+- Randomized trial · Adults living with HIV in SILCAAT, median baseline CD4 count 202 cells/µL · Clinical follow-up
+- Comparison — Interleukin-2 plus antiretroviral therapy vs antiretroviral therapy alone
+- Denominator — 849 vs 846 participants assigned
+- Window — Median follow-up 7.6 years
+- Limits — These illnesses already contribute to the composite. They do not form another independent trial.
+
+INSIGHT-ESPRIT 2009 · *Interleukin-2 therapy in patients with HIV infection.* · N Engl J Med
+
+[PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/) · [DOI](https://doi.org/10.1056/nejmoa0903175) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2869083/) · Article and tables · Table 2 and results for opportunistic disease, SILCAAT
+
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration)
+
+Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 as a treatment](DICTIONARY.md#drug.il2) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Opportunistic disease](DICTIONARY.md#event.oi)
+
+<a id="esprit-events"></a>
+### esprit-events · Opportunistic disease or death in ESPRIT
+
+**159 vs 165 participants reached the endpoint. Hazard ratio 0.94.** 95% CI 0.75–1.16. P = .55.
+
+- Randomized trial · Adults living with HIV in ESPRIT, median baseline CD4 count 457 cells/µL · Clinical follow-up
+- Comparison — Interleukin-2 plus antiretroviral therapy vs antiretroviral therapy alone
+- Denominator — 2,071 vs 2,040 participants assigned
+- Window — Median follow-up 7.0 years
+- Limits — Deaths from any cause enter the primary endpoint. The interval permits differences in either direction.
+
+INSIGHT-ESPRIT 2009 · *Interleukin-2 therapy in patients with HIV infection.* · N Engl J Med
+
+[PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/) · [DOI](https://doi.org/10.1056/nejmoa0903175) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2869083/) · Article and tables · Table 2, primary endpoint, ESPRIT
+
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration)
+
+Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 as a treatment](DICTIONARY.md#drug.il2) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Opportunistic disease](DICTIONARY.md#event.oi) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+
+<a id="esprit-illness"></a>
+### esprit-illness · Opportunistic disease alone in ESPRIT
+
+**68 vs 63 participants had a qualifying illness. Hazard ratio 1.05.** 95% CI 0.75–1.48.
+
+- Randomized trial · Adults living with HIV in ESPRIT, median baseline CD4 count 457 cells/µL · Clinical follow-up
+- Comparison — Interleukin-2 plus antiretroviral therapy vs antiretroviral therapy alone
+- Denominator — 2,071 vs 2,040 participants assigned
+- Window — Median follow-up 7.0 years
+- Limits — These illnesses already contribute to the composite. They do not form another independent trial.
+
+INSIGHT-ESPRIT 2009 · *Interleukin-2 therapy in patients with HIV infection.* · N Engl J Med
+
+[PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/) · [DOI](https://doi.org/10.1056/nejmoa0903175) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2869083/) · Article and tables · Table 2 and results for opportunistic disease, ESPRIT
+
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration)
+
+Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 as a treatment](DICTIONARY.md#drug.il2) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Opportunistic disease](DICTIONARY.md#event.oi)
+
+<a id="whim-episodes"></a>
+### whim-episodes · Annualized infection rate
+
+**Adjusted means 1.7 vs 4.2 events per year. Rate ratio 0.4.** 95% CI 0.2–0.8. Nominal P = .007.
+
+- Randomized placebo-controlled trial · Adolescents and adults with WHIM syndrome · Clinical follow-up
+- Comparison — Mavorixafor vs placebo
+- Denominator — 14 vs 17 assigned
+- Window — 52-week randomized period
+- Limits — Testing of an earlier endpoint in the prespecified sequence was inconclusive. The nominal P value does not control the full set of comparisons.
+
+Badolato 2024 · *A phase 3 randomized trial of mavorixafor, a CXCR4 antagonist, for WHIM syndrome.* · Blood
+
+[PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/) · [DOI](https://doi.org/10.1182/blood.2023022658) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11251404/) · Article and tables · Table 2, annualized infection rate and notes
+
+Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
+
+Terms · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Mavorixafor (CXCR4 antagonist)](DICTIONARY.md#pt.mavorixafor) · [Any infection](DICTIONARY.md#ev.infection-any)
+
+<a id="whim-score"></a>
+### whim-score · Total infection score
+
+**Adjusted means 7.4 vs 12.3. Reported difference −4.9.** 95% CI −12.6 to 2.9. Nominal P = .21.
+
+- Randomized placebo-controlled trial · Adolescents and adults with WHIM syndrome · Clinical follow-up
+- Comparison — Mavorixafor vs placebo
+- Denominator — 14 vs 17 assigned
+- Window — 52-week randomized period
+- Limits — The score weights events differently from an episode count. It includes events from the same participants.
+
+Badolato 2024 · *A phase 3 randomized trial of mavorixafor, a CXCR4 antagonist, for WHIM syndrome.* · Blood
+
+[PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/) · [DOI](https://doi.org/10.1182/blood.2023022658) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11251404/) · Article and tables · Table 2, total infection score
+
+Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
+
+Terms · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Mavorixafor (CXCR4 antagonist)](DICTIONARY.md#pt.mavorixafor) · [Any infection](DICTIONARY.md#ev.infection-any)
+
+<a id="tc-febrile"></a>
+### tc-febrile · At least one episode of fever with neutropenia
+
+**2/173 (1.2%) vs 119/173 (68.8%) met the study definition.** P &lt; .001. No published contrast interval transcribed.
+
+- Randomized placebo-controlled trial · Women receiving docetaxel and cyclophosphamide for breast cancer in Japan · Blood counts and temperature
+- Comparison — Pegfilgrastim vs placebo
+- Denominator — 173 vs 173 analyzed from 177 vs 174 assigned
+- Window — All observed chemotherapy cycles
+- Limits — The study required a low count with fever the same or next day. No microbiological confirmation was required. The analysis excluded five assigned patients.
+
+Kosaka 2015 · *Phase III placebo-controlled, double-blind, randomized trial of pegfilgrastim to reduce the risk of febrile neutropenia in breast cancer patients receiving docetaxel/cyclophosphamide chemotherapy.* · Support Care Cancer
+
+[PMID 25576433](https://pubmed.ncbi.nlm.nih.gov/25576433/) · [DOI](https://doi.org/10.1007/s00520-014-2597-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4381099/) · Article and tables · Methods, case definition, and Table 2, full analysis set
+
+Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery)
+
+Terms · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemotherapy) · [Pegfilgrastim](DICTIONARY.md#drug.pegfilgrastim) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [Febrile neutropenia](DICTIONARY.md#event.fn) · [Fever](DICTIONARY.md#ev.fever)
+
+<a id="tc-admit"></a>
+### tc-admit · Admission associated with febrile neutropenia
+
+**0/173 vs 12/173 (6.9%) required hospitalization for the syndrome.** P &lt; .001. A zero count does not imply zero underlying risk.
+
+- Randomized placebo-controlled trial · Women receiving docetaxel and cyclophosphamide for breast cancer in Japan · Hospital records
+- Comparison — Pegfilgrastim vs placebo
+- Denominator — 173 vs 173 analyzed from 177 vs 174 assigned
+- Window — All observed chemotherapy cycles
+- Limits — Admission depends on local practice and illness severity. These people were included in the previous endpoint.
+
+Kosaka 2015 · *Phase III placebo-controlled, double-blind, randomized trial of pegfilgrastim to reduce the risk of febrile neutropenia in breast cancer patients receiving docetaxel/cyclophosphamide chemotherapy.* · Support Care Cancer
+
+[PMID 25576433](https://pubmed.ncbi.nlm.nih.gov/25576433/) · [DOI](https://doi.org/10.1007/s00520-014-2597-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4381099/) · Article and tables · Table 2, hospitalizations
+
+Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery)
+
+Terms · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemotherapy) · [Pegfilgrastim](DICTIONARY.md#drug.pegfilgrastim) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [Febrile neutropenia](DICTIONARY.md#event.fn)
+
+<a id="scid-survival"></a>
+### scid-survival · Survival according to infection status at transplantation
+
+**Two-year survival was 95% vs 81%.** P = .009. No contrast interval in the abstract.
+
+- Prospective clinical cohort · Children with severe combined immunodeficiency receiving allogeneic transplantation · Clinical follow-up
+- Comparison — Free of infection vs active infection at transplantation
+- Denominator — 100 children, 68 with typical SCID. Subgroup counts absent from abstract.
+- Window — Two years from transplantation
+- Limits — Infection was present before the subsequent immune recovery measurement. Clinical selection and underlying illness can influence both.
+
+Heimall 2017 · *Immune reconstitution and survival of 100 SCID patients post-hematopoietic cell transplant: a PIDTC natural history study.* · Blood
+
+[PMID 29021228](https://pubmed.ncbi.nlm.nih.gov/29021228/) · [DOI](https://doi.org/10.1182/blood-2017-05-781849) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5746165/) · Abstract · Abstract, survival comparison
+
+Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
+
+Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct)
+
+<a id="gut-bloodstream"></a>
+### gut-bloodstream · Bacteremia during fever after conditioning
+
+**Ten of the 20 febrile participants had bacteremia. Mean citrulline was lower in the group with bacteremia.** No contrast interval reported in the abstract.
+
+- Longitudinal treatment cohort · People receiving conditioning for an autologous blood stem cell transplant · Clinical records, blood culture and plasma
+- Comparison — Febrile participants with vs without bacteremia
+- Denominator — 20 with fever among 29 participants
+- Window — During the treatment admission, near fever onset
+- Limits — The marker was compared around fever. The blood result does not establish that the infection originated in the intestine or that injury preceded the event.
+
+Herbers 2008 · *Bacteraemia coincides with low citrulline concentrations after high-dose melphalan in autologous HSCT recipients.* · Bone Marrow Transplant
+
+[PMID 18587437](https://pubmed.ncbi.nlm.nih.gov/18587437/) · [DOI](https://doi.org/10.1038/bmt.2008.170) · Abstract · Abstract, fever and bacteremia comparison
+
+Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
+
+Terms · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Plasma citrulline](DICTIONARY.md#read.citrulline) · [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Fever](DICTIONARY.md#ev.fever)
+
+<a id="bsi-class"></a>
+### bsi-class · Laboratory-confirmed bloodstream infection by episode
+
+**268/626 episodes (42.8%) had laboratory-confirmed infection. The mucosal injury category accounted for 179/626 (28.6%).** Descriptive result. No interval was extracted.
+
+- Retrospective cohort · People receiving intensive hematology treatment or transplant conditioning · Blood and clinical records
+- Comparison — Episodes classified by treatment regimen
+- Denominator — 626 central venous catheter episodes
+- Window — During treatment-associated catheter episodes
+- Limits — Catheter episodes can recur in one person. The infection classifications may overlap. Their names are surveillance categories and do not prove anatomical origin.
+
+de Mooij 2022 · *Grading bloodstream infection risk using citrulline as a biomarker of intestinal mucositis in patients receiving intensive therapy.* · Bone Marrow Transplant
+
+[PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/35661156/) · [DOI](https://doi.org/10.1038/s41409-022-01719-1) · Abstract · Abstract, results
+
+Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
+
+Terms · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Plasma citrulline](DICTIONARY.md#read.citrulline) · [Haematological malignancy](DICTIONARY.md#is.haematological-malignancy)
+
+<a id="cilia-exacerbations"></a>
+### cilia-exacerbations · Respiratory exacerbations in confirmed ciliary disease
+
+**Mean 0.75 vs 1.62 exacerbations per participant. Rate ratio 0.45.** 95% CI 0.26–0.78. P = .004.
+
+- Randomized preventive therapy follow-up · People aged 7–50 with confirmed primary ciliary dyskinesia at six European centers · Respiratory symptoms
+- Comparison — Azithromycin vs placebo
+- Denominator — 49 vs 41 assigned
+- Window — Six months
+- Limits — Recruitment stopped short of the target. A change in exacerbation frequency does not demonstrate restoration of ciliary movement.
+
+Kobbernagel 2020 · *Efficacy and safety of azithromycin maintenance therapy in primary ciliary dyskinesia (BESTCILIA): a multicentre, double-blind, randomised, placebo-controlled phase 3 trial.* · Lancet Respir Med
+
+[PMID 32380069](https://pubmed.ncbi.nlm.nih.gov/32380069/) · [DOI](https://doi.org/10.1016/s2213-2600(20)30058-8) · Abstract · Abstract, findings
+
+Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
+
+Terms · [Motile airway cilia](DICTIONARY.md#site.cilia) · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="child-all-infections"></a>
+### child-all-infections · Children with treatment-emergent infections of any type
+
+**35 vs 40 children had at least one infection. Exposure-adjusted rate ratio 0.75.** 95% CI 0.48–1.19. P = .223.
+
+- Randomized treatment follow-up · Children aged six months to five years with moderate or severe atopic dermatitis · Clinical assessment
+- Comparison — Dupilumab vs placebo, both with topical corticosteroid therapy
+- Denominator — 83 vs 79 children
+- Window — 16 weeks
+- Limits — The adjusted rate uses time to the first qualifying event. A crude fraction and a rate have different denominators.
+
+Paller 2024 · *Infections in Children Aged 6 Months to 5 Years Treated with Dupilumab in a Placebo-Controlled Clinical Trial of Moderate-to-Severe Atopic Dermatitis.* · Paediatr Drugs
+
+[PMID 38267692](https://pubmed.ncbi.nlm.nih.gov/38267692/) · [DOI](https://doi.org/10.1007/s40272-023-00611-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10890978/) · Article and tables · Table 1, total infections, treatment order reversed for consistency
+
+Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
+
+Terms · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Topical corticosteroid](DICTIONARY.md#pt.topical-corticosteroid) · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Any infection](DICTIONARY.md#ev.infection-any)
+
+<a id="child-skin-infections"></a>
+### child-skin-infections · Children with a non-herpetic skin infection
+
+**10 vs 19 children had at least one event. Exposure-adjusted rate ratio 0.46.** 95% CI 0.21–0.99. P = .047.
+
+- Randomized treatment follow-up · Children aged six months to five years with moderate or severe atopic dermatitis · Skin and clinical assessment
+- Comparison — Dupilumab vs placebo, both with topical corticosteroid therapy
+- Denominator — 83 vs 79 children
+- Window — 16 weeks
+- Limits — This is one of several infection categories and is contained within total infections. It does not distinguish organisms on the skin at baseline.
+
+Paller 2024 · *Infections in Children Aged 6 Months to 5 Years Treated with Dupilumab in a Placebo-Controlled Clinical Trial of Moderate-to-Severe Atopic Dermatitis.* · Paediatr Drugs
+
+[PMID 38267692](https://pubmed.ncbi.nlm.nih.gov/38267692/) · [DOI](https://doi.org/10.1007/s40272-023-00611-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10890978/) · Article and tables · Table 1, adjudicated skin infections excluding herpes infections
+
+Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
+
+Terms · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Topical corticosteroid](DICTIONARY.md#pt.topical-corticosteroid) · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Adjudicated skin infection](DICTIONARY.md#ev.skin-infection-adjudicated) · [Skin](DICTIONARY.md#site.skin)
+
+<a id="community-followup"></a>
+### community-followup · Subsequent PCR detection by baseline mucosal IgA
+
+**Reported relative risk 0.35.** 97.5% CI 0.11–0.91.
+
+- Prospective surveillance after vaccination · Healthcare workers after three vaccine doses in the Swedish COMMUNITY cohort · Mucosal samples
+- Comparison — Upper quarter of baseline mucosal IgA vs the remainder
+- Denominator — 338 participants
+- Window — Four weeks after the enrollment sample
+- Limits — The threshold was a cohort percentile. Prior infection, exposure and sampling can affect the association. This is a test outcome, distinct from symptomatic disease.
+
+Havervall 2022 · *Anti-Spike Mucosal IgA Protection against SARS-CoV-2 Omicron Infection.* · N Engl J Med
+
+[PMID 36103621](https://pubmed.ncbi.nlm.nih.gov/36103621/) · [DOI](https://doi.org/10.1056/nejmc2209651) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9511632/) · Article and tables · Figure 1C and accompanying text
+
+Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
+
+Terms · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [COVID-19](DICTIONARY.md#event.covid) · [Respiratory tract](DICTIONARY.md#site.airway) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Laboratory detection](DICTIONARY.md#read.detection)
+
+<a id="community-serum"></a>
+### community-serum · PCR detection by baseline serum IgG
+
+**60 of the 347 became positive. Adjusted relative risk 0.35.** 95% CI 0.14–0.71.
+
+- Prospective surveillance after vaccination · Healthcare workers after three vaccine doses in the same Swedish screening program · Serum and respiratory testing
+- Comparison — Upper quarter of baseline serum IgG vs lower levels
+- Denominator — 347 negative at entry from 368 enrolled. Upper quarter 87, remaining group 260.
+- Window — Four weeks of screening, early 2022
+- Limits — This serum analysis and the mucosal report share the screening program and use different denominators. The same point estimate does not make them independent confirmations.
+
+Marking 2023 · *Correlates of protection and viral load trajectories in omicron breakthrough infections in triple vaccinated healthcare workers.* · Nat Commun
+
+[PMID 36949041](https://pubmed.ncbi.nlm.nih.gov/36949041/) · [DOI](https://doi.org/10.1038/s41467-023-36984-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10031702/) · Article and tables · Figure 1, flow of participants and Figure 3D, serum IgG comparison
+
+Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
+
+Terms · [COVID-19](DICTIONARY.md#event.covid) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="sepsis-secondary"></a>
+### sepsis-secondary · Physician-diagnosed infection requiring a new antibiotic course lasting at least five days
+
+**22 of 83 (26.5%) developed a secondary infection. The lung was the recorded site for 9.** Median time to onset 9.4 days, IQR 5.5–19.0.
+
+- Prospective observational cohort with serial blood sampling · Adults with severe sepsis in intensive care · Multiple clinical sites
+- Comparison — People meeting the definition within the cohort
+- Denominator — 83 patients under observation
+- Window — Days 3–30 after sepsis diagnosis
+- Limits — Treatment and documentation contribute to the definition. Clinical follow-up includes people missing one of the early tests.
+
+Drewry 2016 · *Comparison of monocyte human leukocyte antigen-DR expression and stimulated tumor necrosis factor alpha production as outcome predictors in severe sepsis: a prospective observational study.* · Crit Care
+
+[PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/) · [DOI](https://doi.org/10.1186/s13054-016-1505-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5072304/) · Article and tables · Methods, secondary outcome, and Results before Table 3
+
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+
+Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="icu-secondary"></a>
+### icu-secondary · Acquisition of an infection during intensive care
+
+**10 of 73 patients developed an ICU-acquired infection.** No contrast interval reported in the abstract.
+
+- Prospective cohort with an ex vivo test · Consecutive intensive care patients with evidence of systemic inflammation and matched healthy controls · Any clinical site
+- Comparison — Occurrence within the patient group
+- Denominator — 73 critically ill people
+- Window — During intensive care after admission
+- Limits — The abstract supplies no event-specific follow-up length or effect interval for the early test.
+
+van Vught 2015 · *Reduced Responsiveness of Blood Leukocytes to Lipopolysaccharide Does not Predict Nosocomial Infections in Critically Ill Patients.* · Shock
+
+[PMID 25895151](https://pubmed.ncbi.nlm.nih.gov/25895151/) · [DOI](https://doi.org/10.1097/shk.0000000000000391) · Abstract · Abstract, acquisition during intensive care
+
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+
+Terms · [Critical illness](DICTIONARY.md#state.icu) · [Peripheral blood](DICTIONARY.md#site.blood) · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
+
+<a id="resection-pneumonia"></a>
+### resection-pneumonia · New radiographic infiltrates together with at least two ancillary clinical, laboratory or culture findings
+
+**14 of 40 (35%) met the study definition.** Descriptive result. No interval was extracted.
+
+- Prospective perioperative study with prespecified pneumonia criteria · Adults undergoing elective lung resection · Lung
+- Comparison — Cases within the surgical cohort
+- Denominator — 40 operated patients
+- Window — Chest imaging at 72 hours
+- Limits — A positive culture was optional. Postoperative changes could also produce some of the findings.
+
+Jones 2014 · *Serial characterisation of monocyte and neutrophil function after lung resection.* · BMJ Open Respir Res
+
+[PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/) · [DOI](https://doi.org/10.1136/bmjresp-2014-000045) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4212786/) · Article and tables · Methods, definition of postoperative pneumonia, and Results preceding Table 4
+
+Questions · [Responses after tissue injury](ATLAS.md#surgery-response)
+
+Terms · [Pneumonia](DICTIONARY.md#og.pneumonia)
+
+<a id="gout-infection"></a>
+### gout-infection · Participants with at least one infectious adverse event
+
+**58/323 (18.0%) versus 13/108 (12.0%). Upper respiratory tract infections occurred in 12/323 and 4/108 (both 3.7%).** Descriptive result. No interval was extracted.
+
+- Double-blind randomized trial · Adults with gout starting allopurinol at 75 centers in 16 countries · Multiple sites
+- Comparison — All canakinumab groups combined versus colchicine
+- Denominator — 431 treated participants in the safety set
+- Window — 24 weeks
+- Limits — The broad event category pools doses and diagnoses. Small counts and an active comparator limit safety inference.
+
+Schlesinger 2011 · *Canakinumab reduces the risk of acute gouty arthritis flares during initiation of allopurinol treatment: results of a double-blind, randomised study.* · Ann Rheum Dis
+
+[PMID 21540198](https://pubmed.ncbi.nlm.nih.gov/21540198/) · [DOI](https://doi.org/10.1136/ard.2010.144063) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3103669/) · Article and tables · Safety results and Table 3
+
+Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
+
+Terms · [Gout](DICTIONARY.md#state.gout) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+
+<a id="fmf-infections"></a>
+### fmf-infections · Infections and serious infections during active treatment
+
+**173.3 infections and 6.6 serious infections per 100 patient-years** No contrast interval reported in the abstract.
+
+- Safety follow-up in a randomized trial with subsequent treatment changes · Participants with genetically confirmed colchicine-resistant familial Mediterranean fever · Multiple clinical sites
+- Comparison — Events during canakinumab exposure
+- Denominator — Per 100 patient-years of treated observation in this diagnostic group. Person-time unavailable in the abstract.
+- Window — Published follow-up including treatment after initial assignment
+- Limits — Recurrent events are possible. These are exposure rates without a matching placebo rate in this report. They do not estimate a treatment effect.
+
+De Benedetti 2018 · *Canakinumab for the Treatment of Autoinflammatory Recurrent Fever Syndromes.* · N Engl J Med
+
+[PMID 29768139](https://pubmed.ncbi.nlm.nih.gov/29768139/) · [DOI](https://doi.org/10.1056/nejmoa1706314) · Abstract · Abstract, adverse events by diagnosis
+
+Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+
+Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Familial Mediterranean fever](DICTIONARY.md#state.fmf)
+
+<a id="mkd-infections"></a>
+### mkd-infections · Infections and serious infections during active treatment
+
+**313.5 infections and 13.7 serious infections per 100 patient-years** No contrast interval reported in the abstract.
+
+- Safety follow-up in a randomized trial with subsequent treatment changes · Participants with genetically confirmed mevalonate kinase deficiency · Multiple clinical sites
+- Comparison — Events during canakinumab exposure
+- Denominator — Per 100 patient-years of treated observation in this diagnostic group. Person-time unavailable in the abstract.
+- Window — Published follow-up including treatment after initial assignment
+- Limits — Recurrent events are possible. These are exposure rates without a matching placebo rate in this report. They do not estimate a treatment effect.
+
+De Benedetti 2018 · *Canakinumab for the Treatment of Autoinflammatory Recurrent Fever Syndromes.* · N Engl J Med
+
+[PMID 29768139](https://pubmed.ncbi.nlm.nih.gov/29768139/) · [DOI](https://doi.org/10.1056/nejmoa1706314) · Abstract · Abstract, adverse events by diagnosis
+
+Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+
+Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Mevalonate kinase deficiency](DICTIONARY.md#state.mkd)
+
+<a id="traps-infections"></a>
+### traps-infections · Infections and serious infections during active treatment
+
+**148.0 infections and 0.0 serious infections per 100 patient-years** No contrast interval reported in the abstract.
+
+- Safety follow-up in a randomized trial with subsequent treatment changes · Participants with genetically confirmed TNF receptor-associated periodic syndrome · Multiple clinical sites
+- Comparison — Events during canakinumab exposure
+- Denominator — Per 100 patient-years of treated observation in this diagnostic group. Person-time unavailable in the abstract.
+- Window — Published follow-up including treatment after initial assignment
+- Limits — Recurrent events are possible. These are exposure rates without a matching placebo rate in this report. They do not estimate a treatment effect. The observed zero for serious infections has no reported precision bound.
+
+De Benedetti 2018 · *Canakinumab for the Treatment of Autoinflammatory Recurrent Fever Syndromes.* · N Engl J Med
+
+[PMID 29768139](https://pubmed.ncbi.nlm.nih.gov/29768139/) · [DOI](https://doi.org/10.1056/nejmoa1706314) · Abstract · Abstract, adverse events by diagnosis
+
+Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+
+Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [TNF receptor-associated periodic syndrome](DICTIONARY.md#state.traps)
+
+<a id="fmf-extension-infection"></a>
+### fmf-extension-infection · Investigator-reported serious infection events
+
+**6 serious infections across 79.4 patient-years. Investigators reported no opportunistic infections.** Descriptive result. No interval was extracted.
+
+- Open-label extension · Participants with colchicine-resistant familial Mediterranean fever continuing in CLUSTER · Multiple clinical sites
+- Comparison — Within the continuing cohort
+- Denominator — 60 participants and 28,994 patient-days of exposure
+- Window — 72-week extension following week 40
+- Limits — The count refers to events. The same trial contributed the initial safety analysis, and there was no concurrent placebo comparison here.
+
+Ozen 2020 · *Long-term efficacy and safety of canakinumab in patients with colchicine-resistant familial Mediterranean fever: results from the randomised phase III CLUSTER trial.* · Ann Rheum Dis
+
+[PMID 32571870](https://pubmed.ncbi.nlm.nih.gov/32571870/) · [DOI](https://doi.org/10.1136/annrheumdis-2020-217419) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7509527/) · Article and tables · Table 2 and safety narrative
+
+Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+
+Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Familial Mediterranean fever](DICTIONARY.md#state.fmf) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Opportunistic disease](DICTIONARY.md#event.oi)
+
+<a id="lad-pneumonia"></a>
+### lad-pneumonia · Recurrent or unresolved pneumonia
+
+**41% of the children had a history of recurrent or unresolved pneumonia.** Descriptive result. No interval was extracted.
+
+- Pediatric referral series · Egyptian children with type I leukocyte adhesion deficiency · Lung
+- Comparison — Frequency of a syndrome within the referred cohort
+- Denominator — 34 children
+- Window — Clinical history among those assessed in 2009–2023
+- Limits — The combined category cannot separate new episodes from continuing illness or specify an organism.
+
+Saad 2024 · *Analysis of Clinical, Immunological and Molecular Features of Leukocyte Adhesion Deficiency Type I in Egyptian Children.* · J Clin Immunol
+
+[PMID 38578558](https://pubmed.ncbi.nlm.nih.gov/38578558/) · [DOI](https://doi.org/10.1007/s10875-024-01693-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10997710/) · Article and tables · Clinical findings preceding Table 1
+
+Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
+
+Terms · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+
+<a id="lad-india-skin"></a>
+### lad-india-skin · Patients recorded with skin infections
+
+**55/106 (52%), 4/11 (36%) and 7/10 (70%) across groups** Descriptive result. No interval was extracted.
+
+- Retrospective multicenter clinical series · People with type I leukocyte adhesion deficiency referred to centers in India · Skin
+- Comparison — Groups ordered by increasing neutrophil CD18 expression
+- Denominator — 106, 11 and 10 patients across the three type I groups. Five patients with type III are excluded here.
+- Window — Records from 1990–2020
+- Limits — The higher-expression group is small. Age at referral and time available to develop skin disease differed. A proportion among referrals cannot estimate population incidence.
+
+Kambli 2020 · *Clinical and Genetic Spectrum of a Large Cohort of Patients With Leukocyte Adhesion Deficiency Type 1 and 3: A Multicentric Study From India.* · Front Immunol
+
+[PMID 33391282](https://pubmed.ncbi.nlm.nih.gov/33391282/) · [DOI](https://doi.org/10.3389/fimmu.2020.612703) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7772426/) · Article and tables · Methods, classification, and Table 1, skin infections
+
+Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
+
+Terms · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Integrin](DICTIONARY.md#mol.integrin) · [Skin](DICTIONARY.md#site.skin) · [Skin infection](DICTIONARY.md#ev.skin-infection)
+
+<a id="lad-india-chest"></a>
+### lad-india-chest · Lower respiratory tract infection
+
+**43/106 (41%), 5/11 (45%) and 3/10 (30%) across groups** Descriptive result. No interval was extracted.
+
+- Retrospective multicenter clinical series · People with type I leukocyte adhesion deficiency referred to centers in India · Lower respiratory tract
+- Comparison — Groups ordered by increasing neutrophil CD18 expression
+- Denominator — 106, 11 and 10 patients across the three type I groups. Five patients with type III are excluded here.
+- Window — Records from 1990–2020
+- Limits — This category is broader than recurrent or unresolved pneumonia. The same person can appear under more than one clinical site.
+
+Kambli 2020 · *Clinical and Genetic Spectrum of a Large Cohort of Patients With Leukocyte Adhesion Deficiency Type 1 and 3: A Multicentric Study From India.* · Front Immunol
+
+[PMID 33391282](https://pubmed.ncbi.nlm.nih.gov/33391282/) · [DOI](https://doi.org/10.3389/fimmu.2020.612703) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7772426/) · Article and tables · Table 1, LRTI
+
+Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
+
+Terms · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Integrin](DICTIONARY.md#mol.integrin) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="lupus-adjustment"></a>
+### lupus-adjustment · First admission for serious infection
+
+**Crude hazard ratio 4.08, declining to 2.13 after demographics, illness and care history, then 1.88 after prior medication use was included.** 95% CIs 3.65–4.58, 1.85–2.46 and 1.58–2.23 respectively.
+
+- National register cohort · Newly diagnosed lupus in Sweden and general population comparators · Hospital admissions
+- Comparison — Incident lupus versus population comparators with sequential covariate adjustment
+- Denominator — 2,378 people with lupus and 11,774 comparators
+- Window — Median follow-up 6.2 versus 6.5 years
+- Limits — Adjustment for earlier treatment and prior illness changes the question. The attenuation cannot establish the fraction of risk attributable to medication.
+
+Simard 2021 · *Infection hospitalisation in systemic lupus in Sweden.* · Lupus Sci Med
+
+[PMID 34526357](https://pubmed.ncbi.nlm.nih.gov/34526357/) · [DOI](https://doi.org/10.1136/lupus-2021-000510) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8444249/) · Article and tables · Table 2, crude and models 2 and 3
+
+Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
+
+Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+
+<a id="informs-all"></a>
+### informs-all · All reported infection events
+
+**53.6 versus 51.9 events per 100 patient-years** Descriptive rates in the continuous dose comparison. No equivalence margin specified.
+
+- INFORMS randomized trial, secondary safety analysis of continuous dose and placebo groups · People with primary progressive multiple sclerosis at 148 centers in 18 countries · All reported sites
+- Comparison — Fingolimod versus placebo
+- Denominator — 908.1 and 1,423.5 patient-years in 336 and 487 participants
+- Window — Median follow-up 3.1 versus 3.2 years
+- Limits — Sustained very low counts led to interruptions. Exposure and ascertainment can differ over follow-up.
+
+Fox 2019 · *Lymphocyte counts and infection rates: Long-term fingolimod treatment in primary progressive MS.* · Neurol Neuroimmunol Neuroinflamm
+
+[PMID 31511330](https://pubmed.ncbi.nlm.nih.gov/31511330/) · [DOI](https://doi.org/10.1212/nxi.0000000000000614) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6745722/) · Article and tables · Figure 3 and accompanying results
+
+Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
+
+Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate)
+
+<a id="informs-respiratory"></a>
+### informs-respiratory · Respiratory infections during follow-up
+
+**16.4 versus 18.1 events per 100 patient-years** Descriptive result. No interval was extracted.
+
+- INFORMS randomized trial, secondary safety analysis of continuous dose and placebo groups · People with primary progressive multiple sclerosis at 148 centers in 18 countries · Respiratory tract
+- Comparison — Fingolimod versus placebo
+- Denominator — 908.1 and 1,423.5 patient-years
+- Window — Median follow-up 3.1 versus 3.2 years
+- Limits — This subset of the all-infection endpoint may include multiple events in one person. Rates do not represent the percentage affected.
+
+Fox 2019 · *Lymphocyte counts and infection rates: Long-term fingolimod treatment in primary progressive MS.* · Neurol Neuroimmunol Neuroinflamm
+
+[PMID 31511330](https://pubmed.ncbi.nlm.nih.gov/31511330/) · [DOI](https://doi.org/10.1212/nxi.0000000000000614) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6745722/) · Article and tables · Figure 3 and accompanying results
+
+Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
+
+Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="informs-steroids"></a>
+### informs-steroids · Odds of reported infection by systemic corticosteroid use
+
+**Odds ratio 1.76** 95% CI 1.22–2.53. P = 0.0024.
+
+- INFORMS randomized trial, secondary safety analysis of continuous dose and placebo groups · People with primary progressive multiple sclerosis at 148 centers in 18 countries · All reported sites
+- Comparison — With versus without systemic corticosteroids, adjusting for assigned treatment
+- Denominator — 823 in the two primary comparison groups. Complete model size unspecified here.
+- Window — During trial follow-up
+- Limits — Steroid use was not randomized. Indication, timing and other treatment differences may account for the association.
+
+Fox 2019 · *Lymphocyte counts and infection rates: Long-term fingolimod treatment in primary progressive MS.* · Neurol Neuroimmunol Neuroinflamm
+
+[PMID 31511330](https://pubmed.ncbi.nlm.nih.gov/31511330/) · [DOI](https://doi.org/10.1212/nxi.0000000000000614) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6745722/) · Article and tables · Results, logistic regression after Figure 3
+
+Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
+
+Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate)
+
+<a id="fingolimod-synthesis"></a>
+### fingolimod-synthesis · Relative risk of infection across randomized trials
+
+**Pooled risk ratio 1.16 for any infection and 1.49 for serious infection.** 95% CI 1.07–1.27 and 1.06–2.10. I² 81% and 0%, respectively.
+
+- Published meta-analysis with trials overlapping the primary sources · People with multiple sclerosis across 12 randomized trials · All reported sites
+- Comparison — Fingolimod versus placebo or active comparators
+- Denominator — 12 trials. The results section lists 8,308 for this outcome and 8,448 enrolled overall.
+- Window — Trial-specific follow-up
+- Limits — The paper includes INFORMS and other trials, different exposure groups and active comparators. Infection totals differ between the enrollment description and outcome section. Do not add these counts to the trial.
+
+Zhao 2021 · *Incidence and Risk of Infection Associated With Fingolimod in Patients With Multiple Sclerosis: A Systematic Review and Meta-Analysis of 8,448 Patients From 12 Randomized Controlled Trials.* · Front Immunol
+
+[PMID 33763062](https://pubmed.ncbi.nlm.nih.gov/33763062/) · [DOI](https://doi.org/10.3389/fimmu.2021.611711) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7982402/) · Article and tables · Table 1 and Figure 2, overall and serious infections
+
+> Correction · Includes the INFORMS trial. Participant totals differ between enrollment and the infection analysis. See the observation for scope.
+
+Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
+
+Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod)
+
+<a id="skin-series-infection"></a>
+### skin-series-infection · Serious infectious complications during observation
+
+**One probable pneumonia death was described two months after starting therapy. Investigators reported no evidence of CMV reactivation.** Descriptive result. No interval was extracted.
+
+- Treated case series with paired tissue assessments · Patients with refractory leukemic cutaneous T-cell lymphoma · Respiratory disease and clinical surveillance
+- Comparison — Events described in the treated group
+- Denominator — 18 patients in the treatment series
+- Window — Treatment and subsequent observation, without a common surveillance duration
+- Limits — This patient had substantial prior lung disease. Participants received prophylaxis, and observation was neither randomized nor designed to measure protection by residual skin cells.
+
+Clark 2012 · *Skin effector memory T cells do not recirculate and provide immune protection in alemtuzumab-treated CTCL patients.* · Sci Transl Med
+
+[PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/) · [DOI](https://doi.org/10.1126/scitranslmed.3003008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/) · Abstract · Clinical response and infections surrounding Table I
+
+Questions · [Persistence in skin](ATLAS.md#resident-cells)
+
+Terms · [Cutaneous T-cell lymphoma](DICTIONARY.md#state.ctcl) · [Alemtuzumab](DICTIONARY.md#drug.alemtuzumab) · [Skin](DICTIONARY.md#site.skin) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -1701,17 +3090,17 @@ Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [Respiratory tract](DICTIO
 <a id="lad-count"></a>
 ### lad-count · Persistent neutrophilia
 
-**The authors reported persistent neutrophilia and leukocytosis in all 34 children.** Descriptive finding. The abstract gives no interval.
+**All 34 children had leukocytosis and neutrophilia.** Descriptive result. No interval was extracted.
 
 - Pediatric case series · Egyptian children with leukocyte adhesion deficiency type I · Peripheral blood
 - Comparison — Clinical laboratory history of a referred cohort
 - Denominator — 34 children
-- Window — Clinical history. No common observation window in abstract.
+- Window — Patients assessed between 2009 and 2023
 - Limits — A high circulating count cannot determine the number or activity of cells at an affected tissue site.
 
 Saad 2024 · *Analysis of Clinical, Immunological and Molecular Features of Leukocyte Adhesion Deficiency Type I in Egyptian Children.* · J Clin Immunol
 
-[PMID 38578558](https://pubmed.ncbi.nlm.nih.gov/38578558/) · [DOI](https://doi.org/10.1007/s10875-024-01693-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10997710/) · Abstract · Abstract, results
+[PMID 38578558](https://pubmed.ncbi.nlm.nih.gov/38578558/) · [DOI](https://doi.org/10.1007/s10875-024-01693-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10997710/) · Article and tables · Methods, patients, and Results, blood counts
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
@@ -1754,3 +3143,117 @@ Høydahl 2019 · *Plasma Cells Are the Most Abundant Gluten Peptide MHC-expressi
 Questions · [Antigen display and recognition](ATLAS.md#antigen-display)
 
 Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [MHC class II](DICTIONARY.md#mol.mhcii) · [Plasma cell](DICTIONARY.md#cell.plasma) · [B cell](DICTIONARY.md#cell.b) · [Functional antigen presentation](DICTIONARY.md#read.presentation)
+
+<a id="trec-screen"></a>
+### trec-screen · Identification of severe combined immunodeficiency at birth
+
+**The program identified 50 cases, about one per 65,000 births.** 95% CI one per 51,000 to one per 90,000 births.
+
+- Population screening · Newborns in the California screening program · Newborn blood spots
+- Comparison — Screening with clinical and cellular assessment of abnormal results
+- Denominator — 3,252,156 newborns
+- Window — First 6.5 years of the program beginning in 2010
+- Limits — Two later-onset cases had normal newborn screens. Screening yield differs from sensitivity for all causes of impaired immunity.
+
+Amatuni 2019 · *Newborn Screening for Severe Combined Immunodeficiency and T-cell Lymphopenia in California, 2010-2017.* · Pediatrics
+
+[PMID 30683812](https://pubmed.ncbi.nlm.nih.gov/30683812/) · [DOI](https://doi.org/10.1542/peds.2018-2300) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6361357/) · Abstract · Abstract, results
+
+Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
+
+Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [T cell](DICTIONARY.md#cell.t)
+
+<a id="scid-diversity"></a>
+### scid-diversity · Receptor repertoire breadth and survival without repeat transplant
+
+**A restricted T-cell receptor repertoire at day 100 was associated with subsequent repeat transplantation or death.** No contrast interval reported in the abstract.
+
+- Prospective clinical cohort · Children with severe combined immunodeficiency receiving allogeneic transplantation · Peripheral blood
+- Comparison — Restricted vs broader repertoire within the eligible graft subgroup
+- Denominator — 100 children, 68 with typical SCID. Subgroup counts absent from abstract.
+- Window — Day 100 measurement and subsequent follow-up
+- Limits — The landmark analysis is restricted to evaluable recipients of T-cell-replete grafts. The composite is different from later infection.
+
+Heimall 2017 · *Immune reconstitution and survival of 100 SCID patients post-hematopoietic cell transplant: a PIDTC natural history study.* · Blood
+
+[PMID 29021228](https://pubmed.ncbi.nlm.nih.gov/29021228/) · [DOI](https://doi.org/10.1182/blood-2017-05-781849) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5746165/) · Abstract · Abstract, day 100 landmark analysis
+
+Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
+
+Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire)
+
+<a id="bsi-duration"></a>
+### bsi-duration · Regimen-level correlation with bloodstream infection
+
+**The reported correlations were 0.96 for duration of low citrulline and 0.42 for duration of neutropenia.** No contrast interval reported in the abstract.
+
+- Retrospective cohort · People receiving intensive hematology treatment or transplant conditioning · Blood and clinical records
+- Comparison — Episodes classified by treatment regimen
+- Denominator — 626 central venous catheter episodes
+- Window — During treatment-associated catheter episodes
+- Limits — A relationship across regimens need not hold within a regimen or for an individual. The number of points in the correlation is unclear in the abstract.
+
+de Mooij 2022 · *Grading bloodstream infection risk using citrulline as a biomarker of intestinal mucositis in patients receiving intensive therapy.* · Bone Marrow Transplant
+
+[PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/35661156/) · [DOI](https://doi.org/10.1038/s41409-022-01719-1) · Abstract · Abstract, comparison across regimens
+
+Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
+
+Terms · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Plasma citrulline](DICTIONARY.md#read.citrulline) · [Haematological malignancy](DICTIONARY.md#is.haematological-malignancy) · [Neutrophil](DICTIONARY.md#cell.neutrophil)
+
+<a id="dermatitis-carriage"></a>
+### dermatitis-carriage · Presence of S. aureus on skin at enrollment
+
+**All participants in the report had detectable S. aureus on the skin surface.** Descriptive result. No interval was extracted.
+
+- Randomized treatment follow-up · People with moderate to severe atopic dermatitis in ADRN-09 · Skin surface
+- Comparison — Clinical and surface assessments before treatment
+- Denominator — 71 in the report
+- Window — Baseline, before randomized treatment
+- Limits — This selected baseline sample and the registered day-28 result come from the same study. Detection alone does not assign a clinical diagnosis.
+
+Simpson 2023 · *Rapid reduction in Staphylococcus aureus in atopic dermatitis subjects following dupilumab treatment.* · J Allergy Clin Immunol
+
+[PMID 37315812](https://pubmed.ncbi.nlm.nih.gov/37315812/) · [DOI](https://doi.org/10.1016/j.jaci.2023.05.026) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10716365/) · Abstract · Abstract, baseline colonization
+
+Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
+
+Terms · [Skin](DICTIONARY.md#site.skin) · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Colonization or carriage](DICTIONARY.md#ev.colonization-or-carriage) · [Staphylococcus aureus](DICTIONARY.md#og.staphylococcus-aureus)
+
+<a id="sepsis-dr"></a>
+### sepsis-dr · Monocyte HLA-DR abundance at the first sample
+
+**Median 6,761 versus 11,133 antibodies bound per cell** IQR 4,054–12,326 versus 4,054–16,897. P = 0.38.
+
+- Prospective observational cohort with serial blood sampling · Adults with severe sepsis in intensive care · Circulating monocytes
+- Comparison — Patients without versus with a later secondary infection
+- Denominator — 53 without and 20 with secondary infection had early HLA-DR measurements
+- Window — Days 1–2 after diagnosis
+- Limits — A cell-surface count is a proxy for the presentation machinery. It says nothing about which antigen is being displayed.
+
+Drewry 2016 · *Comparison of monocyte human leukocyte antigen-DR expression and stimulated tumor necrosis factor alpha production as outcome predictors in severe sepsis: a prospective observational study.* · Crit Care
+
+[PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/) · [DOI](https://doi.org/10.1186/s13054-016-1505-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5072304/) · Article and tables · Table 3, HLA-DR, sample A
+
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+
+Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Peripheral blood](DICTIONARY.md#site.blood) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Monocyte](DICTIONARY.md#cell.monocyte)
+
+<a id="sepsis-dr-change"></a>
+### sepsis-dr-change · Change in monocyte HLA-DR from the first to the second visit
+
+**Median change +918 versus −934 antibodies bound per cell** IQR −1,242 to 4,132 versus −6,505 to 353. P = 0.054.
+
+- Prospective observational cohort with serial blood sampling · Adults with severe sepsis in intensive care · Circulating monocytes
+- Comparison — Patients without versus with a later secondary infection
+- Denominator — 53 and 20 at the first sample, 39 and 20 at the second. Paired counts unspecified.
+- Window — Days 1–2 to days 3–4 after diagnosis
+- Limits — The second visit overlaps the event window. These groups can also differ in who remained available for sampling.
+
+Drewry 2016 · *Comparison of monocyte human leukocyte antigen-DR expression and stimulated tumor necrosis factor alpha production as outcome predictors in severe sepsis: a prospective observational study.* · Crit Care
+
+[PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/) · [DOI](https://doi.org/10.1186/s13054-016-1505-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5072304/) · Article and tables · Table 3, HLA-DR change A to B
+
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+
+Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Peripheral blood](DICTIONARY.md#site.blood) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Monocyte](DICTIONARY.md#cell.monocyte)

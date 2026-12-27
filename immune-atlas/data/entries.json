@@ -34,7 +34,9 @@
     "observations": [
       "turnover-mean",
       "turnover-half",
-      "monocyte-return"
+      "monocyte-return",
+      "lad2-kinetics",
+      "lad2-skin"
     ],
     "terms": [
       "read.turnover",
@@ -49,6 +51,119 @@
     "related": [
       "neutrophil-supply",
       "cell-recruitment"
+    ]
+  },
+  {
+    "id": "cd4-restoration",
+    "family": "F01",
+    "name": "CD4 recovery and clinical benefit",
+    "question": "Does increasing the number of CD4 cells necessarily improve clinical outcomes?",
+    "link": "Shared trial",
+    "observations": [
+      "silcaat-cd4",
+      "silcaat-events",
+      "silcaat-illness",
+      "esprit-cd4",
+      "esprit-events",
+      "esprit-illness"
+    ],
+    "terms": [
+      "fn.rebuild-lymphocytes",
+      "cell.cd4",
+      "read.cd4",
+      "state.hiv",
+      "drug.il2",
+      "event.oi"
+    ],
+    "host": "Two randomized trials increased circulating CD4 counts with interleukin-2 alongside antiretroviral therapy. The average differences were 53 cells/µL in SILCAAT and 159 cells/µL in ESPRIT.",
+    "clinical": "Neither trial established a reduction in the primary outcome of opportunistic disease or death. The hazard ratios were 0.91 and 0.94. The separate illness results were also imprecise.",
+    "reading": "A count can describe prognosis and still fail to predict the clinical effect of an intervention that raises it. These two trial populations appear together in one publication.",
+    "boundary": "The treatment could change cell composition, function or other clinical processes alongside the count. The study does not settle whether CD4 recovery by a different route has the same consequences.",
+    "related": [
+      "neutrophil-supply",
+      "infant-reconstitution",
+      "influenza-hiv"
+    ]
+  },
+  {
+    "id": "marrow-release",
+    "family": "F01",
+    "name": "Marrow release and circulating supply",
+    "question": "Does spending more time above a blood-count threshold translate into less illness?",
+    "link": "Shared trial",
+    "observations": [
+      "whim-count",
+      "whim-lymph",
+      "whim-episodes",
+      "whim-score"
+    ],
+    "terms": [
+      "fn.release-marrow",
+      "read.time-threshold",
+      "is.whim-syndrome",
+      "pt.mavorixafor"
+    ],
+    "host": "In WHIM syndrome, treatment increased the time that both neutrophil and lymphocyte counts exceeded study thresholds. These are repeated measures of circulating availability.",
+    "clinical": "The same trial reported fewer annualized infection episodes. Its total infection score had an interval spanning no difference.",
+    "reading": "Cell availability can change through movement out of marrow. Comparing a rate with a severity-weighted score also shows how the definition of illness changes the answer.",
+    "boundary": "Both cell counts changed, so the trial cannot assign any clinical effect to either one alone. The secondary infection comparisons were nominal after an earlier test failed in the prespecified sequence.",
+    "related": [
+      "neutrophil-supply",
+      "cell-recruitment"
+    ]
+  },
+  {
+    "id": "chemotherapy-recovery",
+    "family": "F01",
+    "name": "Supply during chemotherapy",
+    "question": "How much of a clinical endpoint is already defined by the blood count?",
+    "link": "Shared trial",
+    "observations": [
+      "tc-grade4",
+      "tc-febrile",
+      "tc-admit"
+    ],
+    "terms": [
+      "fn.maintain-neutrophil-supply",
+      "is.solid-tumour-on-chemotherapy",
+      "event.fn",
+      "drug.pegfilgrastim"
+    ],
+    "host": "In a breast cancer trial, seven people receiving pegfilgrastim and all 173 receiving placebo developed severe neutropenia at least once.",
+    "clinical": "The trial also recorded fewer people with fever during neutropenia and fewer related hospital admissions. It did not require identification of an organism.",
+    "reading": "The clinical definition includes the laboratory measurement. Preventing a low count can therefore change the number who meet the syndrome definition even if the frequency of fever alone is unknown.",
+    "boundary": "The comparison applies to one regimen, case definition and analysis population. The three outcomes share patients. They cannot be counted as three replications.",
+    "related": [
+      "neutrophil-supply",
+      "cd4-restoration"
+    ]
+  },
+  {
+    "id": "infant-reconstitution",
+    "family": "F01",
+    "name": "New T cells in infancy",
+    "question": "How do newborn screening, graft recovery and survival differ?",
+    "link": "Shared cohort",
+    "observations": [
+      "trec-screen",
+      "scid-rebuild",
+      "scid-survival",
+      "scid-diversity"
+    ],
+    "terms": [
+      "fn.maintain-repertoire",
+      "fn.rebuild-lymphocytes",
+      "read.trec",
+      "state.scid",
+      "read.repertoire"
+    ],
+    "host": "A California screening program identified 50 infants with severe combined immunodeficiency. In a separate transplant cohort, investigators measured both how many T cells returned and how broad a receptor repertoire they carried.",
+    "clinical": "Children without active infection at transplantation had better two-year survival than children undergoing transplantation with an infection. This comparison begins before the recovery measurements.",
+    "reading": "Screening detects a production signal at birth. Count and receptor breadth describe different aspects of reconstitution. The clinical comparison illustrates how illness before treatment can shape the later population.",
+    "boundary": "A later count cannot explain who was infected at transplant. The two cohorts may overlap, and treatment assignment in the recovery analysis was observational. The shared evidence here comes from one transplant cohort.",
+    "related": [
+      "cd4-restoration",
+      "transplant-response"
     ]
   },
   {
@@ -73,7 +188,8 @@
     "boundary": "Exact dates of the boils are unavailable and follow-up included open treatment. Improvement in the underlying dermatitis could affect both measurements. The pooled result cannot identify water loss as the explanation.",
     "related": [
       "wound-repair",
-      "cell-recruitment"
+      "cell-recruitment",
+      "skin-carriage"
     ]
   },
   {
@@ -100,7 +216,121 @@
     "boundary": "The designs differ in age, comparison and time. A positive sample can occur without symptoms. A flare may have several causes. Cystic fibrosis is included here for its inherited barrier physiology.",
     "related": [
       "antibody-response",
-      "clinical-recovery"
+      "clinical-recovery",
+      "ciliary-transport",
+      "surface-antibodies"
+    ]
+  },
+  {
+    "id": "gut-injury",
+    "family": "F02",
+    "name": "Intestinal injury during treatment",
+    "question": "Does a marker of intestinal injury explain bloodstream infections after treatment?",
+    "link": "Shared cohort",
+    "observations": [
+      "gut-citrulline",
+      "gut-bloodstream",
+      "bsi-class",
+      "bsi-duration"
+    ],
+    "terms": [
+      "fn.maintain-intestinal-barrier",
+      "read.citrulline",
+      "site.enterocyte",
+      "event.bsi"
+    ],
+    "host": "After intensive conditioning, plasma citrulline fell and then partly recovered. The marker reflects one aspect of small intestinal epithelial function.",
+    "clinical": "In the same small cohort, ten of 20 people with fever had bacteremia. A larger study counted events by catheter episode and separately classified infections associated with mucosal injury.",
+    "reading": "Both reports connect an epithelial marker with clinical illness. One compares people around the time of fever. The other also compares average patterns across treatment regimens.",
+    "boundary": "These studies cannot distinguish barrier injury from other consequences of treatment, prove the route of infection or establish a prospective threshold. Patients and investigators may overlap across reports.",
+    "related": [
+      "gut-regulation",
+      "chemotherapy-recovery"
+    ]
+  },
+  {
+    "id": "ciliary-transport",
+    "family": "F02",
+    "name": "Ciliary transport",
+    "question": "How do abnormal transport and recurrent respiratory symptoms relate?",
+    "link": "Separate studies",
+    "observations": [
+      "cilia-function",
+      "cilia-exacerbations"
+    ],
+    "terms": [
+      "fn.clear-surfaces",
+      "state.pcd",
+      "site.cilia",
+      "read.mucus",
+      "event.exacerbation"
+    ],
+    "host": "A tracer test classified transport in 239 people referred for suspected ciliary disease. A quarter had a result suggesting dysfunction, and about a tenth had an inconclusive result.",
+    "clinical": "A separate trial in confirmed primary ciliary dyskinesia measured the frequency of respiratory exacerbations. The treatment groups had different rates over six months.",
+    "reading": "The first study evaluates a physical function in a diagnostic population. The trial shows that illness frequency can change even when the underlying inherited disorder remains.",
+    "boundary": "A referral does not establish a diagnosis. The trial did not establish that transport improved or that the frequency of flares measured the number of new infections.",
+    "related": [
+      "airway-clearance",
+      "antibody-response"
+    ]
+  },
+  {
+    "id": "skin-carriage",
+    "family": "F02",
+    "name": "Carriage and clinical disease",
+    "question": "Does a skin swab count as a skin infection?",
+    "link": "Shared trial",
+    "observations": [
+      "dermatitis-burden",
+      "dermatitis-carriage",
+      "P03-P8",
+      "child-skin-infections",
+      "child-all-infections",
+      "P03-P3"
+    ],
+    "terms": [
+      "fn.maintain-skin-barrier",
+      "site.skin",
+      "og.staphylococcus-aureus",
+      "ev.colonization-or-carriage",
+      "ev.skin-infection-adjudicated"
+    ],
+    "host": "The surface organism was detected in all participants in one dermatitis report. The study measured a change in abundance at day 28. That result measures the skin surface.",
+    "clinical": "The same trial listed boils as adverse events. In a separate preschool trial, 10 vs 19 children had adjudicated non-herpetic skin infections. The estimate for all infections was less conclusive.",
+    "reading": "Colonization, a change in quantity, a coded boil and a clinically assessed skin infection have distinct meanings. An analysis of all infections can obscure a specific clinical pattern.",
+    "boundary": "Individual swab values were not paired here with later diagnoses. Disease control and concomitant skin care could influence both endpoints. Different ages and follow-up periods limit direct comparisons.",
+    "related": [
+      "skin-barrier",
+      "cell-recruitment"
+    ]
+  },
+  {
+    "id": "surface-antibodies",
+    "family": "F02",
+    "name": "Antibodies at a mucosal surface",
+    "question": "What can a local antibody tell us about later detection?",
+    "link": "Individual follow-up",
+    "observations": [
+      "saliva-iga",
+      "community-iga",
+      "community-followup",
+      "community-serum"
+    ],
+    "terms": [
+      "fn.local-antibody",
+      "site.saliva",
+      "site.airway",
+      "mol.iga",
+      "mol.igg",
+      "read.detection"
+    ],
+    "host": "Salivary IgA changed after vaccination in Japan. A separate Swedish cohort measured mucosal antibodies at enrollment after three doses and before repeated screening.",
+    "clinical": "In Sweden, the upper quarter of mucosal IgA had a lower subsequent rate of PCR detection. A serum IgG analysis from the same program had the same point estimate but a different interval.",
+    "reading": "The Swedish measurements precede the outcome in the same individuals. The Japanese series helps interpret sampling time. A binding measurement can depend on both the chosen antigen and prior exposure.",
+    "boundary": "The analyses do not establish a protective cutoff, distinguish every source of mucosal antibody or show that raising the measured concentration prevents illness. Prior infection is an important alternative explanation.",
+    "related": [
+      "airway-clearance",
+      "antibody-response"
     ]
   },
   {
@@ -132,6 +362,154 @@
     ]
   },
   {
+    "id": "blood-responsiveness",
+    "family": "F03",
+    "name": "Blood responses in critical illness",
+    "question": "Can an early test of blood cell responsiveness distinguish patients who develop a second infection?",
+    "link": "Individual follow-up",
+    "observations": [
+      "sepsis-output",
+      "sepsis-dr",
+      "sepsis-dr-change",
+      "sepsis-secondary",
+      "icu-output",
+      "icu-secondary"
+    ],
+    "terms": [
+      "fn.sense-microbial",
+      "read.challenge-output",
+      "state.icu",
+      "event.secondary",
+      "mol.hladr"
+    ],
+    "host": "Blood from critically ill patients released less cytokine than blood from healthy controls. Within two sick cohorts, early output showed little separation by subsequent infection.",
+    "clinical": "One cohort required a new antibiotic course. The other reported infections acquired during intensive care. Each linked early samples to follow-up.",
+    "reading": "A comparison with healthy controls and a comparison among people in intensive care ask different questions. The second bears directly on discrimination.",
+    "boundary": "Few events, uneven sampling and overlapping follow-up limit interpretation of serial changes. Neither study establishes equivalence or a diagnostic threshold.",
+    "related": [
+      "early-signals",
+      "antigen-display"
+    ]
+  },
+  {
+    "id": "surgery-response",
+    "family": "F03",
+    "name": "Responses after tissue injury",
+    "question": "Do circulating cells change in parallel after lung surgery?",
+    "link": "Individual follow-up",
+    "observations": [
+      "resection-tnf",
+      "resection-uptake",
+      "resection-il6",
+      "resection-pneumonia"
+    ],
+    "terms": [
+      "fn.sense-injury",
+      "fn.sense-microbial",
+      "read.uptake",
+      "og.pneumonia"
+    ],
+    "host": "Over two days stimulated monocyte TNF output rose while neutrophil particle uptake fell slightly. The assays sample different cells and activities.",
+    "clinical": "The study compared early responses with pneumonia criteria at 72 hours. Stimulated IL-6 was higher in the group that met the definition.",
+    "reading": "A single label such as immune suppression obscures the different directions of change even in the same surgical cohort.",
+    "boundary": "The comparisons cannot separate tissue damage from other effects of surgery or incipient illness. The clinical definition also captures some noninfectious inflammation.",
+    "related": [
+      "blood-responsiveness",
+      "clearing-debris",
+      "wound-repair"
+    ]
+  },
+  {
+    "id": "urate-form",
+    "family": "F03",
+    "name": "Urate and sterile inflammation",
+    "question": "Does the response to urate depend on its physical form and on the history of the cells?",
+    "link": "Shared trial",
+    "observations": [
+      "urate-protein",
+      "urate-history",
+      "urate-monocytes",
+      "gout-recurrence",
+      "gout-infection"
+    ],
+    "terms": [
+      "fn.sense-injury",
+      "mol.urate",
+      "state.gout",
+      "mol.inflammasome",
+      "mol.il1b"
+    ],
+    "host": "Whole blood responded to crystals. Studies of prior exposure to soluble urate disagree about a later response. A trial of downstream IL-1β blockade recorded fewer people with a flare than the active comparator.",
+    "clinical": "The gout trial also recorded infectious adverse events over a longer interval. Participants in the cell experiments were separate.",
+    "reading": "The cell studies distinguish the immediate stimulus from a change in responsiveness. The clinical study tests inflammation downstream of recognition.",
+    "boundary": "Neither the flare comparison nor infection reporting settles the discordance over soluble urate. Cell preparation, exposure history and which protein was measured differ.",
+    "related": [
+      "cold-sensing",
+      "fever-control"
+    ]
+  },
+  {
+    "id": "periodic-fevers",
+    "family": "F03",
+    "name": "Inherited inflammatory flares",
+    "question": "How does control of recurrent fever differ from the occurrence of infection during treatment?",
+    "link": "Shared trial",
+    "observations": [
+      "fmf-control",
+      "fmf-infections",
+      "mkd-control",
+      "mkd-infections",
+      "traps-control",
+      "traps-infections",
+      "fmf-extension",
+      "fmf-extension-infection"
+    ],
+    "terms": [
+      "state.fmf",
+      "state.mkd",
+      "state.traps",
+      "drug.canakinumab",
+      "mol.il1b",
+      "mol.crp"
+    ],
+    "host": "Three genetically defined groups had higher complete-response proportions with IL-1β blockade than with placebo. The endpoint combined clinical control, a protein measurement and time without another flare.",
+    "clinical": "The publication reported infections per treated patient-year. The familial Mediterranean fever extension adds later observation of many of the same people.",
+    "reading": "An inherited tendency to recurrent inflammation can be studied separately from infection episodes. A downstream response to treatment does not identify the initiating signal.",
+    "boundary": "The registry and publication describe one trial. Their P values differ slightly. Randomized efficacy, safety during exposure and a selected extension cannot be substituted for one another.",
+    "related": [
+      "cold-sensing",
+      "urate-form",
+      "fever-control"
+    ]
+  },
+  {
+    "id": "adjuvant-response",
+    "family": "F03",
+    "name": "Early signals after vaccination",
+    "question": "What does the response to a first immunization add to interpretation of a second?",
+    "link": "HOST only",
+    "observations": [
+      "adjuvant-signal",
+      "adjuvant-repeat"
+    ],
+    "terms": [
+      "fn.distinguish-repeated",
+      "read.adjuvant",
+      "pt.hepatitis-b-vaccine",
+      "mol.tnf",
+      "mol.il6"
+    ],
+    "host": "Transient inflammatory signals appeared after vaccination across formulations. A model of the second response changed when the first adaptive response was included.",
+    "clinical": "This comparison followed immune measurements. It did not establish a relation to incident hepatitis B.",
+    "reading": "A strong early signal and a strong final response in the same person may both reflect the response already established at the first visit.",
+    "boundary": "Serum sampling gives a systemic view. The trial cannot isolate one sensor, and changes in model associations do not identify a causal pathway.",
+    "related": [
+      "early-signals",
+      "gut-vaccines",
+      "b-cell-selection"
+    ]
+  },
+  {
     "id": "early-signals",
     "family": "F04",
     "name": "Early inflammatory signals",
@@ -141,7 +519,8 @@
       "P06-H2",
       "P06-P1",
       "P06-P3",
-      "P06-C2"
+      "P06-C2",
+      "adjuvant-signal"
     ],
     "terms": [
       "v2.early-response",
@@ -155,7 +534,8 @@
     "related": [
       "cold-sensing",
       "transplant-response",
-      "clinical-recovery"
+      "clinical-recovery",
+      "adjuvant-response"
     ]
   },
   {
@@ -169,7 +549,12 @@
       "skin-monocytes",
       "P01-H6",
       "lad-count",
-      "lad-skin"
+      "lad-skin",
+      "lad-pneumonia",
+      "lad-india-skin",
+      "lad-india-chest",
+      "lad2-skin",
+      "lad2-kinetics"
     ],
     "terms": [
       "fn.recruit-cells-into-tissue",
@@ -177,13 +562,16 @@
       "site.skin",
       "state.lad"
     ],
-    "host": "Paired skin samples in healthy adults had fewer neutrophils at 72 hours than at 24 hours. The combined monocyte and macrophage count was relatively stable. A separate cell assay measured directed movement.",
-    "clinical": "In a pediatric series of leukocyte adhesion deficiency, high blood neutrophil counts coexisted with frequent reports of skin infection and poor ulcer healing.",
+    "host": "In healthy adults, neutrophils decreased between two skin samples. A patient with type II adhesion deficiency had very low recruitment into skin despite rapid estimated turnover in blood.",
+    "clinical": "Egyptian and Indian referral series describe skin and respiratory disease in type I adhesion deficiency. The Indian table separates skin infections from other features. The Egyptian skin category mixes infection with other lesions.",
     "reading": "Blood abundance, movement in an assay and the number of cells present in a tissue are three separate observations. Each answers a different part of the recruitment question.",
-    "boundary": "The children did not undergo the volunteer skin study. Falling tissue counts can reflect less arrival, more loss or both. The clinical series gives no standardized wound denominator.",
+    "boundary": "The paired turnover and migration measurements are from one person with type II disease. Neither series of people with type I disease establishes the same relation or a standardized incidence.",
     "related": [
       "neutrophil-supply",
-      "wound-repair"
+      "wound-repair",
+      "cell-turnover",
+      "local-signals",
+      "resident-cells"
     ]
   },
   {
@@ -195,7 +583,8 @@
     "observations": [
       "interferon-shared",
       "interferon-restricted",
-      "lupus-admission"
+      "lupus-admission",
+      "lupus-adjustment"
     ],
     "terms": [
       "fn.respond-to-type-i-interferon",
@@ -210,6 +599,146 @@
     "related": [
       "early-signals",
       "clearing-debris"
+    ]
+  },
+  {
+    "id": "local-signals",
+    "family": "F04",
+    "name": "Local signals and cell arrival",
+    "question": "Does finding a cell in inflamed skin show that it directly sensed the initiating signal?",
+    "link": "HOST only",
+    "observations": [
+      "skin-eotaxin",
+      "skin-eotaxin-receptor",
+      "skin-ccl5"
+    ],
+    "terms": [
+      "fn.respond-chemokine",
+      "mol.chemokine",
+      "cell.eosinophil",
+      "cell.neutrophil",
+      "site.skin"
+    ],
+    "host": "Eotaxin exposure was followed by multiple cell types in skin. Neutrophil receptor detection and a cell response test gave different answers. A CCL5 study found different early kinetics despite similar late numbers.",
+    "clinical": "Neither human challenge measured subsequent infection. These experiments address recruitment at an exposed skin site.",
+    "reading": "The intact tissue and the isolated response give different information about direct and indirect recruitment. Sampling time also changes the apparent contrast.",
+    "boundary": "The studies used different signals. Responses in allergic skin cannot define whole-body traffic or a clinical infection risk.",
+    "related": [
+      "cell-recruitment",
+      "skin-barrier"
+    ]
+  },
+  {
+    "id": "circulating-lymphocytes",
+    "family": "F04",
+    "name": "Lymphocytes in circulation",
+    "question": "What does a large decline in blood lymphocytes mean during treatment that changes circulation?",
+    "link": "Shared trial",
+    "observations": [
+      "informs-count",
+      "informs-all",
+      "informs-respiratory",
+      "informs-steroids",
+      "fingolimod-return",
+      "fingolimod-synthesis"
+    ],
+    "terms": [
+      "fn.circulate",
+      "drug.fingolimod",
+      "state.ms",
+      "site.blood"
+    ],
+    "host": "Mean circulating counts fell quickly during treatment in INFORMS. Separate follow-up after withdrawal documented substantial recovery.",
+    "clinical": "In the progressive-disease trial, the two groups had similar crude rates. A synthesis including that trial estimated higher risk across a wider set of comparisons.",
+    "reading": "Blood abundance, person-time rates in one trial and pooled risks across multiple trials answer different questions. The pooled result makes the scope of the single trial especially important.",
+    "boundary": "Treatment interruption, co-therapy, differing comparators and marked variation across trials limit generalization. The pooled paper contributes no independent confirmation of INFORMS.",
+    "related": [
+      "cell-turnover",
+      "treatment-antibodies",
+      "cell-recruitment"
+    ]
+  },
+  {
+    "id": "short-redistribution",
+    "family": "F04",
+    "name": "Rapid shifts in blood cells",
+    "question": "How quickly can an ordinary physiological change alter the cells found in blood?",
+    "link": "HOST only",
+    "observations": [
+      "exercise-lymphocytes",
+      "exercise-monocytes"
+    ],
+    "terms": [
+      "fn.circulate",
+      "site.blood",
+      "cell.nk",
+      "cell.monocyte"
+    ],
+    "host": "Several lymphocyte counts rose over a single exercise visit. A monocyte subset then decreased during recovery. The time origins of these estimates differ.",
+    "clinical": "No clinical infection follow-up was reported for this comparison.",
+    "reading": "Recent activity can change the apparent composition of a blood sample on a much shorter timescale than replenishment studies usually address.",
+    "boundary": "Eight participants with spinal cord injury cannot define a universal time course. The destination and origin of the cells were not tracked.",
+    "related": [
+      "circulating-lymphocytes",
+      "cell-turnover"
+    ]
+  },
+  {
+    "id": "resident-cells",
+    "family": "F04",
+    "name": "Persistence in skin",
+    "question": "Do blood cells describe the T cells that remain in skin after systemic treatment?",
+    "link": "Shared cohort",
+    "observations": [
+      "skin-remains",
+      "skin-series-infection",
+      "skin-origin"
+    ],
+    "terms": [
+      "cell.trm",
+      "site.skin",
+      "site.blood",
+      "drug.alemtuzumab",
+      "state.hct",
+      "fn.retain-and-organize-cells-at-a-site"
+    ],
+    "host": "Skin biopsies showed persisting T cells after marked changes in blood. In a different setting, donor and recipient identity allowed investigators to trace cell origin after transplant.",
+    "clinical": "The lymphoma series described one probable pneumonia death and reported no CMV reactivation. It lacked an untreated comparison of skin outcomes.",
+    "reading": "The paired compartments establish a discrepancy that blood alone would miss. Transplant chimerism gives additional evidence of persistence.",
+    "boundary": "The clinical history cannot quantify protection by resident cells. Prophylaxis, the underlying malignancy and earlier treatment all matter.",
+    "related": [
+      "cell-recruitment",
+      "circulating-lymphocytes",
+      "skin-barrier"
+    ]
+  },
+  {
+    "id": "gut-trafficking",
+    "family": "F04",
+    "name": "Immune cells in the colon",
+    "question": "When cell adhesion is altered, which tissue measurements change together?",
+    "link": "Separate studies",
+    "observations": [
+      "gut-integrin-t",
+      "gut-integrin-plasma",
+      "gut-dendritic",
+      "P02-P1"
+    ],
+    "terms": [
+      "fn.circulate",
+      "mol.integrin",
+      "site.intestine",
+      "cell.dc",
+      "pt.vedolizumab"
+    ],
+    "host": "The proportion of integrin-positive cells shifted among mucosal T cells and showed little change among plasma cells. A matched biopsy study found a difference in dendritic cell frequency.",
+    "clinical": "A separate ulcerative colitis cohort compared symptomatic C. difficile infection during two treatments. The adjusted estimate had substantial uncertainty.",
+    "reading": "The studies distinguish a drug binding its target, the composition of a tissue and a clinical event. Changes in one cell population need not extend to its neighbors.",
+    "boundary": "Different cohorts contributed the tissue and clinical outcomes. Selection by response and use of percentages preclude a direct estimate of cell traffic.",
+    "related": [
+      "gut-vaccines",
+      "antigen-display",
+      "gut-regulation"
     ]
   },
   {
@@ -265,7 +794,8 @@
     "related": [
       "antigen-display",
       "gut-regulation",
-      "treatment-antibodies"
+      "treatment-antibodies",
+      "gut-trafficking"
     ]
   },
   {
@@ -623,7 +1153,8 @@
     "related": [
       "antigen-display",
       "gut-vaccines",
-      "inflammation-followup"
+      "inflammation-followup",
+      "gut-injury"
     ]
   },
   {
@@ -648,7 +1179,9 @@
     "boundary": "Relapse could end follow-up in the randomized period. Infection confirmation and group-specific person-time are unclear, and prior participants may reappear in the longer study.",
     "related": [
       "cold-sensing",
-      "early-signals"
+      "early-signals",
+      "periodic-fevers",
+      "urate-form"
     ]
   },
   {

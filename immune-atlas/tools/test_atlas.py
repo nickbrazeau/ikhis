@@ -132,6 +132,14 @@ class AtlasTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "lacks a shared study"):
             build.validate(data)
 
+    def test_shared_cohort_requires_both_arms_in_one_study(self):
+        data = copy.deepcopy(self.data)
+        entry = build.index(data["entries"])["resident-cells"]
+        self.assertEqual(entry["link"], "Shared cohort")
+        build.index(data["observations"])["skin-series-infection"]["study"] = "a separate series"
+        with self.assertRaisesRegex(ValueError, "lacks a shared study"):
+            build.validate(data)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

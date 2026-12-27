@@ -1,72 +1,255 @@
 {
   "P01-H2": {
     "label": "Median count · ×10⁹/L",
-    "groups": ["Filgrastim", "Observation"],
-    "values": ["6.10", "0.21"]
+    "groups": [
+      "Filgrastim",
+      "Observation"
+    ],
+    "values": [
+      "6.10",
+      "0.21"
+    ]
   },
   "P01-P1": {
     "label": "Median events per month",
-    "groups": ["Filgrastim", "Observation"],
-    "values": ["0.20", "0.50"]
+    "groups": [
+      "Filgrastim",
+      "Observation"
+    ],
+    "values": [
+      "0.20",
+      "0.50"
+    ]
   },
   "P02-H2": {
     "label": "Histologic remission at week 52 · %",
-    "groups": ["Vedolizumab", "Adalimumab"],
-    "values": ["29.2", "8.3"]
+    "groups": [
+      "Vedolizumab",
+      "Adalimumab"
+    ],
+    "values": [
+      "29.2",
+      "8.3"
+    ]
   },
   "P03-H1": {
     "label": "Water loss at day 42 · g/m²/h",
-    "groups": ["Dupilumab", "Placebo"],
-    "values": ["25.34", "33.33"]
+    "groups": [
+      "Dupilumab",
+      "Placebo"
+    ],
+    "values": [
+      "25.34",
+      "33.33"
+    ]
   },
   "P03-P3": {
     "label": "Affected people per 100 patient-years",
-    "groups": ["Dupilumab", "Placebo"],
-    "values": ["14.527", "26.563"]
+    "groups": [
+      "Dupilumab",
+      "Placebo"
+    ],
+    "values": [
+      "14.527",
+      "26.563"
+    ]
   },
   "P04-H1": {
     "label": "Month 2 antibody concentration · mIU/mL",
-    "groups": ["Vaccine", "Placebo"],
-    "values": ["12,753.2", "443.8"]
+    "groups": [
+      "Vaccine",
+      "Placebo"
+    ],
+    "values": [
+      "12,753.2",
+      "443.8"
+    ]
   },
   "P05-H1": {
     "label": "Mean trough IgG at month 9 · g/L",
-    "groups": ["Standard", "Higher"],
-    "values": ["6.6", "9.4"]
+    "groups": [
+      "Standard",
+      "Higher"
+    ],
+    "values": [
+      "6.6",
+      "9.4"
+    ]
   },
   "airway-transport": {
     "label": "One-hour clearance by pretreatment · %",
-    "groups": ["Placebo", "Amiloride"],
-    "values": ["14.0", "7.0"]
+    "groups": [
+      "Placebo",
+      "Amiloride"
+    ],
+    "values": [
+      "14.0",
+      "7.0"
+    ]
   },
   "lupus-admission": {
-    "label": "Hospitalized for infection during follow-up · %",
-    "groups": ["Lupus", "Comparators"],
-    "values": ["22", "6"]
+    "label": "Admitted for infection · %",
+    "groups": [
+      "Lupus",
+      "Comparators"
+    ],
+    "values": [
+      "21.5",
+      "6.1"
+    ]
   },
   "ms-toxoid": {
     "label": "Tetanus vaccine response at week 8 · %",
-    "groups": ["Ocrelizumab", "Comparison"],
-    "values": ["23.9", "54.5"]
+    "groups": [
+      "Ocrelizumab",
+      "Comparison"
+    ],
+    "values": [
+      "23.9",
+      "54.5"
+    ]
   },
   "wound-time": {
     "label": "Mean time to study-defined healing · days",
-    "groups": ["Caregivers", "Controls"],
-    "values": ["48.7", "39.3"]
+    "groups": [
+      "Caregivers",
+      "Controls"
+    ],
+    "values": [
+      "48.7",
+      "39.3"
+    ]
   },
   "recovery-symptoms": {
     "label": "Persistent respiratory symptoms · %",
-    "groups": ["After COVID-19", "Controls"],
-    "values": ["8.2", "1.0"]
+    "groups": [
+      "After COVID-19",
+      "Controls"
+    ],
+    "values": [
+      "8.2",
+      "1.0"
+    ]
   },
   "gut-oral": {
     "label": "Oral vaccine response at day 74 · %",
-    "groups": ["Vedolizumab", "Placebo"],
-    "values": ["82.5", "96.8"]
+    "groups": [
+      "Vedolizumab",
+      "Placebo"
+    ],
+    "values": [
+      "82.5",
+      "96.8"
+    ]
   },
   "gut-injected": {
     "label": "Injected vaccine response at day 74 · %",
-    "groups": ["Vedolizumab", "Placebo"],
-    "values": ["88.5", "90.3"]
+    "groups": [
+      "Vedolizumab",
+      "Placebo"
+    ],
+    "values": [
+      "88.5",
+      "90.3"
+    ]
+  },
+  "whim-count": {
+    "label": "Hours above the neutrophil threshold",
+    "groups": [
+      "Mavorixafor",
+      "Placebo"
+    ],
+    "values": [
+      "15.0",
+      "2.8"
+    ]
+  },
+  "whim-episodes": {
+    "label": "Annualized infection episodes",
+    "groups": [
+      "Mavorixafor",
+      "Placebo"
+    ],
+    "values": [
+      "1.7",
+      "4.2"
+    ]
+  },
+  "tc-grade4": {
+    "label": "Grade 4 neutropenia · %",
+    "groups": [
+      "Pegfilgrastim",
+      "Placebo"
+    ],
+    "values": [
+      "4.0",
+      "100"
+    ]
+  },
+  "tc-febrile": {
+    "label": "Febrile neutropenia · %",
+    "groups": [
+      "Pegfilgrastim",
+      "Placebo"
+    ],
+    "values": [
+      "1.2",
+      "68.8"
+    ]
+  },
+  "resection-uptake": {
+    "label": "Median cells ingesting particles · %",
+    "groups": [
+      "Before",
+      "48 hours"
+    ],
+    "values": [
+      "84",
+      "79"
+    ]
+  },
+  "fmf-control": {
+    "label": "Complete response · %",
+    "groups": [
+      "Canakinumab",
+      "Placebo"
+    ],
+    "values": [
+      "61.29",
+      "6.25"
+    ]
+  },
+  "mkd-control": {
+    "label": "Complete response · %",
+    "groups": [
+      "Canakinumab",
+      "Placebo"
+    ],
+    "values": [
+      "35.14",
+      "5.71"
+    ]
+  },
+  "traps-control": {
+    "label": "Complete response · %",
+    "groups": [
+      "Canakinumab",
+      "Placebo"
+    ],
+    "values": [
+      "45.45",
+      "8.33"
+    ]
+  },
+  "informs-all": {
+    "label": "Events per 100 patient-years",
+    "groups": [
+      "Fingolimod",
+      "Placebo"
+    ],
+    "values": [
+      "53.6",
+      "51.9"
+    ]
   }
 }

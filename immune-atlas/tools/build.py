@@ -204,7 +204,7 @@ def validate(data):
         require(bool(studies["HOST"]) == (kind != "Clinical only") and
                 bool(studies["PATHOGEN"]) == (kind != "HOST only"), f"{k} wrong arms")
         overlap = studies["HOST"] & studies["PATHOGEN"]
-        if kind in ("Shared trial", "Individual follow-up"):
+        if kind in ("Shared trial", "Shared cohort", "Individual follow-up"):
             require(overlap, f"{k} lacks a shared study")
         if kind == "Separate studies":
             require(not overlap, f"{k} has overlapping studies")

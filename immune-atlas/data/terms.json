@@ -697,5 +697,512 @@
       "RSV monoclonal antibody",
       "Passive RSV immunization"
     ]
+  },
+  {
+    "id": "fn.rebuild-lymphocytes",
+    "label": "Rebuild a lymphocyte population",
+    "definition": "Recover circulating lymphocytes after loss or treatment. New production, expansion, survival and movement all contribute.",
+    "apart": "Recovery in numbers does not specify the diversity or activity of the cells.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F01"
+  },
+  {
+    "id": "fn.maintain-repertoire",
+    "label": "Maintain a diverse repertoire",
+    "definition": "Sustain lymphocytes that collectively recognize a broad range of antigens.",
+    "apart": "The number of cells and the diversity of their receptors can change independently.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F01"
+  },
+  {
+    "id": "fn.release-marrow",
+    "label": "Release cells from marrow",
+    "definition": "Move mature cells from the marrow into the circulation. Retention and release can change without producing new cells.",
+    "apart": "A single blood count cannot identify the rate of production or release.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F01"
+  },
+  {
+    "id": "state.scid",
+    "label": "Severe combined immunodeficiency",
+    "definition": "A group of inborn disorders with profound defects of T-cell development or function and variable impairment of other immune cells.",
+    "apart": "A low T-cell screening result can also occur in other conditions.",
+    "type": "immune state",
+    "aliases": [
+      "SCID"
+    ]
+  },
+  {
+    "id": "state.hct",
+    "label": "After hematopoietic cell transplantation",
+    "definition": "The period of recovery after an infusion of blood-forming cells. The graft source, conditioning, time and baseline disease all matter.",
+    "apart": "Early marrow recovery and later recovery of antigen-specific immunity use different measures.",
+    "type": "immune state",
+    "aliases": [
+      "HCT recovery"
+    ]
+  },
+  {
+    "id": "read.trec",
+    "label": "T-cell receptor excision circles",
+    "definition": "DNA circles formed during receptor rearrangement. Their abundance in neonatal blood is used to screen for markedly reduced production of new T cells.",
+    "apart": "Cell division can dilute the circles. A normal result cannot rule out every defect of T-cell function.",
+    "type": "host measurement",
+    "aliases": [
+      "TREC",
+      "TRECs"
+    ]
+  },
+  {
+    "id": "read.cd4",
+    "label": "Absolute CD4 T-cell count",
+    "definition": "Number of CD4-positive T cells in a specified volume of blood.",
+    "apart": "The count does not report antigen recognition, cell function or population diversity.",
+    "type": "host measurement",
+    "aliases": [
+      "CD4 count"
+    ]
+  },
+  {
+    "id": "read.time-threshold",
+    "label": "Time above a cell-count threshold",
+    "definition": "Estimated duration for which a cell count exceeds the study cutoff during a defined observation period.",
+    "apart": "Time above threshold is different from a mean count and from a clinical event rate.",
+    "type": "host measurement",
+    "aliases": [
+      "TATANC"
+    ]
+  },
+  {
+    "id": "read.repertoire",
+    "label": "Receptor repertoire breadth",
+    "definition": "How many distinct lymphocyte receptor sequences or receptor families are represented in a sample.",
+    "apart": "Sequencing depth, family definitions and cell number affect observed breadth. Breadth alone cannot establish effective recognition.",
+    "type": "host measurement",
+    "aliases": [
+      "TCR diversity",
+      "Vβ repertoire"
+    ]
+  },
+  {
+    "id": "drug.il2",
+    "label": "Interleukin-2 as a treatment",
+    "definition": "An externally supplied cytokine studied here for its effect on circulating lymphocytes in adults taking antiretroviral therapy.",
+    "apart": "A pharmacologic increase in circulating CD4 cells is different from the association between natural count recovery and prognosis.",
+    "type": "perturbation",
+    "aliases": [
+      "IL-2",
+      "Interleukin 2"
+    ]
+  },
+  {
+    "id": "drug.pegfilgrastim",
+    "label": "Pegfilgrastim",
+    "definition": "A long-acting form of granulocyte colony-stimulating factor studied during myelosuppressive chemotherapy.",
+    "apart": "An effect on a laboratory-defined low count differs from an effect on clinically documented infection.",
+    "type": "perturbation",
+    "aliases": [
+      "Pegylated G-CSF"
+    ]
+  },
+  {
+    "id": "event.fn",
+    "label": "Febrile neutropenia",
+    "definition": "Fever accompanied by a low neutrophil count under a specified timing and threshold rule.",
+    "apart": "A microbiologically documented infection requires additional evidence. Studies can use different temperature sites and cutoffs.",
+    "type": "clinical event",
+    "aliases": [
+      "FN"
+    ]
+  },
+  {
+    "id": "event.oi",
+    "label": "Opportunistic disease",
+    "definition": "A prespecified clinical condition considered an opportunistic event in the study population.",
+    "apart": "A composite of opportunistic disease and death also includes deaths from unrelated causes.",
+    "type": "clinical event",
+    "aliases": [
+      "Opportunistic illness"
+    ]
+  },
+  {
+    "id": "fn.clear-surfaces",
+    "label": "Move material along a surface",
+    "definition": "Use coordinated transport of mucus to move trapped material along an epithelial surface.",
+    "apart": "Transport, airflow and the frequency of symptomatic exacerbations measure different properties.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F02"
+  },
+  {
+    "id": "fn.local-antibody",
+    "label": "Provide antibody at a mucosal surface",
+    "definition": "Maintain antibodies at the interface between the external environment and epithelium. Local production and transfer from blood can both contribute.",
+    "apart": "A concentration measured in secretions cannot by itself specify the source or functional activity of those antibodies.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F02"
+  },
+  {
+    "id": "site.cilia",
+    "label": "Motile airway cilia",
+    "definition": "Structures on the surface of airway cells that move in a coordinated way to transport mucus.",
+    "apart": "Transport also depends on the properties of airway secretions and cough.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "site.saliva",
+    "label": "Saliva",
+    "definition": "A mixture of glandular secretions and other material in the mouth. It can contain antibodies produced locally and molecules entering from blood.",
+    "apart": "Salivary measurements cannot be substituted for measurements from the nose or lower airway.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "site.enterocyte",
+    "label": "Small intestinal absorptive epithelium",
+    "definition": "The lining of the small bowel includes absorptive cells called enterocytes. Injury can alter both nutrient handling and barrier function.",
+    "apart": "An indirect marker of enterocyte mass does not measure passage of a particular organism.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Enterocyte"
+    ]
+  },
+  {
+    "id": "state.pcd",
+    "label": "Primary ciliary dyskinesia",
+    "definition": "An inherited disorder of motile cilia. It is included here as a disorder of physical surface defense.",
+    "apart": "Impaired transport on one occasion can also follow acquired airway injury.",
+    "type": "immune state",
+    "aliases": [
+      "PCD"
+    ]
+  },
+  {
+    "id": "read.citrulline",
+    "label": "Plasma citrulline",
+    "definition": "A circulating amino acid used in some treatment cohorts as an indirect measure of functioning small intestinal epithelium.",
+    "apart": "Concentration is affected by factors beyond epithelial injury. It does not identify the source of a bloodstream infection.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "event.bsi",
+    "label": "Bloodstream infection",
+    "definition": "An episode meeting the study rules for microbiological and clinical evidence of infection in the blood.",
+    "apart": "A culture order, a positive culture, an episode classified as mucosal injury related and a catheter infection have different definitions.",
+    "type": "clinical event",
+    "aliases": [
+      "Bacteremia",
+      "Bacteraemia",
+      "BSI"
+    ]
+  },
+  {
+    "id": "event.mucositis",
+    "label": "Oral mucositis",
+    "definition": "Injury and inflammation of the lining of the mouth, often graded by examination and the ability to eat.",
+    "apart": "Local tissue injury is different from candidiasis or a bloodstream infection.",
+    "type": "clinical event",
+    "aliases": [
+      "Oral mucosal injury"
+    ]
+  },
+  {
+    "id": "drug.palifermin",
+    "label": "Palifermin",
+    "definition": "A form of keratinocyte growth factor studied for protection of oral epithelium during intensive cancer treatment.",
+    "apart": "Oral injury, symptom burden and infection are separate endpoints.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "fn.sense-injury",
+    "label": "Respond to a sterile tissue signal",
+    "definition": "Recognize a change such as material released from injured cells or a change in its physical form.",
+    "apart": "Downstream inflammation can have more than one trigger. A soluble molecule and a crystal can produce different responses.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F03"
+  },
+  {
+    "id": "fn.sense-microbial",
+    "label": "Respond to a microbial signal",
+    "definition": "Detect material of microbial origin and generate a measurable response.",
+    "apart": "A downstream response in sampled blood also depends on cell composition, other signals and previous exposure.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F03"
+  },
+  {
+    "id": "fn.distinguish-repeated",
+    "label": "Adjust a response on repeated exposure",
+    "definition": "Change an early cellular or soluble response according to exposure history.",
+    "apart": "An earlier exposure may also have changed adaptive immunity, medication use and the mixture of cells sampled.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F03"
+  },
+  {
+    "id": "mol.tnf",
+    "label": "Tumor necrosis factor",
+    "definition": "A cytokine made by several cell types during inflammation. A blood concentration and the amount produced by sampled cells answer different questions.",
+    "apart": "Production, receptor engagement and effects on tissue require separate observations.",
+    "type": "molecule or complex",
+    "aliases": [
+      "TNF",
+      "TNF-α",
+      "TNF-alpha"
+    ]
+  },
+  {
+    "id": "mol.inflammasome",
+    "label": "Inflammasome",
+    "definition": "An intracellular protein assembly involved in inflammatory signaling and the maturation of cytokines such as IL-1β.",
+    "apart": "Detection of a component or a change in an inflammatory protein alone does not demonstrate assembly.",
+    "type": "molecule or complex",
+    "aliases": [
+      "NLRP3 inflammasome"
+    ]
+  },
+  {
+    "id": "mol.urate",
+    "label": "Urate",
+    "definition": "A product of human purine metabolism present in body fluids. Monosodium urate crystals can form in tissues.",
+    "apart": "Dissolved urate, crystals and a symptomatic gout flare represent different levels of observation.",
+    "type": "molecule or complex",
+    "aliases": [
+      "uric acid",
+      "MSU"
+    ]
+  },
+  {
+    "id": "mol.hladr",
+    "label": "HLA-DR",
+    "definition": "A member of the human class II antigen-presenting molecules. Expression on monocytes can be measured on each cell.",
+    "apart": "Counting HLA-DR molecules does not identify the bound peptides or establish a response by T cells.",
+    "type": "molecule or complex",
+    "aliases": [
+      "mHLA-DR",
+      "HLA DR"
+    ]
+  },
+  {
+    "id": "mol.crp",
+    "label": "C-reactive protein",
+    "definition": "A circulating acute-phase protein that can rise in response to injury as well as infection.",
+    "apart": "A high value does not establish microbial cause. In some trials the value contributes to the definition of response.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CRP"
+    ]
+  },
+  {
+    "id": "state.fmf",
+    "label": "Familial Mediterranean fever",
+    "definition": "An inherited autoinflammatory disorder with recurrent inflammatory episodes, often involving fever and serosal surfaces.",
+    "apart": "Treatment-resistant trial populations may differ from the broader disorder.",
+    "type": "immune state",
+    "aliases": [
+      "FMF",
+      "crFMF"
+    ]
+  },
+  {
+    "id": "state.mkd",
+    "label": "Mevalonate kinase deficiency",
+    "definition": "An inborn disorder in which recurrent inflammatory episodes can occur. Periodic fever trials select a particular clinical spectrum.",
+    "apart": "Do not pool results with those of other inherited fevers solely because they have similar symptoms.",
+    "type": "immune state",
+    "aliases": [
+      "MKD",
+      "HIDS"
+    ]
+  },
+  {
+    "id": "state.traps",
+    "label": "TNF receptor-associated periodic syndrome",
+    "definition": "An inherited autoinflammatory disorder involving TNF receptor 1 and recurring inflammatory attacks.",
+    "apart": "The affected receptor, a measured cytokine and the target of treatment can differ.",
+    "type": "immune state",
+    "aliases": [
+      "TRAPS",
+      "TNFRSF1A"
+    ]
+  },
+  {
+    "id": "state.gout",
+    "label": "Gout",
+    "definition": "A clinical disease associated with deposits of monosodium urate crystals and episodes of joint inflammation.",
+    "apart": "An elevated urate level on its own does not establish a symptomatic attack.",
+    "type": "immune state",
+    "aliases": []
+  },
+  {
+    "id": "state.icu",
+    "label": "Critical illness",
+    "definition": "An acute clinical state that may combine tissue injury, organ dysfunction, drug exposure and altered immunity.",
+    "apart": "Intensive care admission alone does not diagnose a specific immune defect.",
+    "type": "immune state",
+    "aliases": [
+      "ICU",
+      "intensive care"
+    ]
+  },
+  {
+    "id": "read.challenge-output",
+    "label": "Stimulated cytokine output",
+    "definition": "The amount of a mediator released by sampled cells in response to a defined signal.",
+    "apart": "Output can change because of cell numbers, prior state, sample type and assay timing. It does not uniquely identify the sensor.",
+    "type": "host measurement",
+    "aliases": [
+      "functional stimulation"
+    ]
+  },
+  {
+    "id": "read.adjuvant",
+    "label": "Adjuvant response",
+    "definition": "A change measured after immunization with a component intended to modify the response to an antigen.",
+    "apart": "A comparison between formulations cannot assign an effect to a single molecular constituent.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "event.secondary",
+    "label": "Secondary infection during acute care",
+    "definition": "An infection recorded after an initial illness or admission according to the study’s timing and diagnostic criteria.",
+    "apart": "A treatment-based definition also reflects clinical practice. Survival and time at risk can differ.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "nosocomial infection",
+      "hospital-acquired infection"
+    ]
+  },
+  {
+    "id": "fn.circulate",
+    "label": "Move cells between blood and tissues",
+    "definition": "Change the distribution of immune cells among blood, lymphoid organs and other sites.",
+    "apart": "A changing blood count cannot identify a destination or distinguish redistribution from cell loss.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F04"
+  },
+  {
+    "id": "fn.respond-chemokine",
+    "label": "Recruit cells in response to a local signal",
+    "definition": "Alter the number or position of nearby cells following release of a signaling molecule.",
+    "apart": "Tissue counts reflect the balance of entry, survival, multiplication and departure. Direct attraction requires additional evidence.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F04"
+  },
+  {
+    "id": "fn.organize-contact",
+    "label": "Bring potential partners together in tissue",
+    "definition": "Maintain a local arrangement in which antigen-bearing cells, B cells and helper T cells can interact.",
+    "apart": "Aspirates can establish that cells were present in one node. Proximity in a section and confirmed signaling require other measurements.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F04"
+  },
+  {
+    "id": "cell.eosinophil",
+    "label": "Eosinophil",
+    "definition": "A granule-containing leukocyte found in the circulation and tissues that can accumulate in allergic inflammation.",
+    "apart": "A high tissue count does not identify the signal that recruited the cells.",
+    "type": "cell or cell state",
+    "aliases": []
+  },
+  {
+    "id": "cell.cd8",
+    "label": "CD8 T cell",
+    "definition": "A T cell expressing the CD8 co-receptor. Many recognize peptides displayed by class I HLA molecules.",
+    "apart": "Expression of CD8 is distinct from antigen specificity and the performance of a cytotoxic function.",
+    "type": "cell or cell state",
+    "aliases": [
+      "CD8+ T lymphocyte"
+    ]
+  },
+  {
+    "id": "cell.trm",
+    "label": "Tissue-resident memory T cell",
+    "definition": "A memory T cell maintained at a tissue site with limited recirculation. Persistence can be investigated through the origin of cells after transplantation.",
+    "apart": "A surface phenotype alone does not demonstrate long-term residence or exclude later movement.",
+    "type": "cell or cell state",
+    "aliases": [
+      "TRM",
+      "resident memory"
+    ]
+  },
+  {
+    "id": "mol.chemokine",
+    "label": "Chemokine",
+    "definition": "A signaling protein that can direct cell movement. Different cells can respond to the same local signal.",
+    "apart": "Finding the receptor on a cell does not establish that the cell moved in response.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CCL5",
+      "RANTES",
+      "CCL11",
+      "eotaxin",
+      "CCL24",
+      "eotaxin-2"
+    ]
+  },
+  {
+    "id": "mol.integrin",
+    "label": "Integrin",
+    "definition": "A cell-surface receptor assembled from two subunits that can participate in adhesion and communication with surrounding tissue.",
+    "apart": "Subunit expression, occupation by a drug and migration through a blood vessel require different measurements.",
+    "type": "molecule or complex",
+    "aliases": [
+      "α4β7",
+      "CD18",
+      "ITGB2"
+    ]
+  },
+  {
+    "id": "drug.fingolimod",
+    "label": "Fingolimod",
+    "definition": "A sphingosine-1-phosphate receptor modulator that changes lymphocyte circulation. Trials in multiple sclerosis have monitored blood counts and clinical events.",
+    "apart": "A fall in circulating lymphocytes can occur with redistribution. Data from one clinical form of multiple sclerosis have limited generalizability.",
+    "type": "perturbation",
+    "aliases": [
+      "FTY720"
+    ]
+  },
+  {
+    "id": "drug.alemtuzumab",
+    "label": "Alemtuzumab",
+    "definition": "An antibody targeting CD52 that can deplete circulating lymphocytes. Studies have also sampled cells remaining in tissues.",
+    "apart": "Effects differ by disease, concomitant treatment and compartment. Findings in lymphoma do not automatically transfer to other uses.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "state.lad2",
+    "label": "Leukocyte adhesion deficiency type II",
+    "definition": "An inherited disorder affecting fucosylated ligands involved in leukocyte interactions with vessel walls.",
+    "apart": "It differs from type I adhesion deficiency, which affects β2 integrins.",
+    "type": "immune state",
+    "aliases": [
+      "LAD-II",
+      "LAD2"
+    ]
+  },
+  {
+    "id": "state.ctcl",
+    "label": "Cutaneous T-cell lymphoma",
+    "definition": "A group of malignancies involving T cells in the skin. Some clinical forms also involve circulating malignant cells.",
+    "apart": "Abundance of a malignant clone and the persistence of other resident cells are separate findings.",
+    "type": "immune state",
+    "aliases": [
+      "CTCL",
+      "L-CTCL"
+    ]
   }
 ]
