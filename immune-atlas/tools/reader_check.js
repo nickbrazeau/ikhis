@@ -47,6 +47,13 @@ function checkPages() {
     for(const q of entries) {
       jump("q/"+q.id);
       check(all(".evidence details").length===q.observations.length,"evidence "+q.id);
+      if(q.link==="Individual follow-up"){
+        const pairs=followup.filter(r=>r.questions.includes(q.id) && edition.earlier.includes(r.timing));
+        const direct=all(".connection a[href^='#compare/']");
+        check(pairs.length && direct.length===pairs.length && pairs.every(r=>
+          direct.some(a=>a.getAttribute("href")==="#compare/"+r.measurement+","+r.clinical && a.textContent.includes(r.timing))),
+        "individual comparison and timing "+q.id);
+      }
       for(const b of all("[data-jump]")){
         b.click();
         check(document.getElementById(b.dataset.jump).open,"jump "+q.id);
@@ -120,6 +127,11 @@ function checkPages() {
     check($("a[href='#settings/tonsil-history']"),"observation to clinical setting");
     jump("followup");
     check(all("a[href^='#followup/']").length===followup.length,"follow-up index");
+    for(const r of followup){
+      jump("compare/"+r.clinical+","+r.measurement);
+      check($("a[href='#followup/"+r.id+"']") && main.innerText.includes(r.limit),"follow-up link from comparison "+r.id);
+    }
+    selected.splice(0);
     jump("followup/kidney-cmv");
     check(all(".trace-step").length===2 && $("a[href='#o/cmv-disease']") &&
        $("a[href='#compare/cmv-reactivity,cmv-disease']"),"follow-up comparison");

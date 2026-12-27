@@ -29,7 +29,7 @@ Of the 814 source records, 253 rely on abstracts alone. Shared study populations
 
 ## How the observations connect
 
-- **Individual follow-up** — A test in a person precedes that person’s clinical follow-up. Selection and confounding can still affect the association.
+- **Individual follow-up** — At least one analysis relates a person’s earlier or updated measurement to that person’s outcome. Check whether follow-up includes everyone at risk or only people who became ill.
 - **Shared trial** — At least one trial contributed both a measurement and clinical events. The groups and follow-up periods may differ.
 - **Separate studies** — Different studies address related questions. No identity of individual participants is assumed.
 - **Related observations** — A shared topic motivates a comparison. The settings or outcomes differ too much for a combined estimate.

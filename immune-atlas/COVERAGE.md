@@ -67,7 +67,7 @@ Each question has one main relationship. A question may also contain contextual 
 
 | Relationship | Questions | Scope |
 |---|---:|---|
-| Individual follow-up | 29 | A test in a person precedes that person’s clinical follow-up. Selection and confounding can still affect the association. |
+| Individual follow-up | 29 | At least one analysis relates a person’s earlier or updated measurement to that person’s outcome. Check whether follow-up includes everyone at risk or only people who became ill. |
 | Shared trial | 115 | At least one trial contributed both a measurement and clinical events. The groups and follow-up periods may differ. |
 | Separate studies | 47 | Different studies address related questions. No identity of individual participants is assumed. |
 | Related observations | 40 | A shared topic motivates a comparison. The settings or outcomes differ too much for a combined estimate. |

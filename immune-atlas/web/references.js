@@ -22,6 +22,7 @@ function comparison(keys) {
   const rows=getObs(keys);
   const [a,b]=rows, left=S.get(a.source), right=S.get(b.source);
   const direct=a.study===b.study;
+  const traces=followup.filter(r=>keys.includes(r.measurement) && keys.includes(r.clinical));
   const overlap=[a.study,...(left.includes||[])].some(id=>[b.study,...(right.includes||[])].includes(id));
   const reg=left.registrations.filter(k=>right.registrations.includes(k));
   const relation=direct?"Both observations share a study label. Check which participants contributed to each result.":
@@ -36,6 +37,8 @@ function comparison(keys) {
   return `<div class="page comparison"><div class="between"><a class="return" href="#questions">${icon("left")} All questions</a>
     <button data-clear-pair>Clear comparison</button></div>
     ${sectionHead("Two observations","Read the comparisons together",relation)}
+    ${join(traces,r=>`<section class="guide"><b><a href="#followup/${r.id}">${esc(r.name)} ${icon("arrow")}</a> · ${esc(r.timing)}</b>
+      <p>${esc(r.sequence)}</p><p>${esc(r.finding)}</p><p class="limit">${esc(r.limit)}</p></section>`)}
     <div class="pair">
       ${join(rows,o=>`<div class="arm ${o.arm}">${role(o.arm)}
         <h2><a href="#o/${o.id}">${esc(o.outcome)} ${icon("right")}</a></h2>
@@ -53,13 +56,18 @@ function linkage(q) {
   const clinical=rows.filter(o=>o.arm==="PATHOGEN"), host=rows.filter(o=>o.arm==="HOST");
   const matches=host.flatMap(h=>clinical.filter(p=>p.study===h.study).map(p=>[h,p]));
   const reused=host.flatMap(h=>clinical.filter(p=>p.study!==h.study && S.get(p.source).includes?.includes(h.study)).map(p=>[h,p]));
+  const traces=followupByQuestion.get(q.id)||[];
+  const paired=traces.filter(r=>edition.earlier.includes(r.timing));
+  const choices=paired.length?paired:traces;
   const pair=matches[0]||reused[0]||(clinical.length&&host.length?[host[0],clinical[0]]:null);
+  const other=pair && !choices.some(r=>r.measurement===pair[0].id && r.clinical===pair[1].id);
   const common=unique(matches.map(([h])=>h.study)), pooled=unique(reused.map(([h])=>h.study));
   const routes=caseByQuestion.get(q.id)||[];
   return `<div class="connection"><p class="fine">${esc(edition.links[q.link])}</p>
     ${common.length?`<p class="fine"><b>Both arms</b> · ${esc(common.join(" · "))}</p>`:""}
     ${pooled.length?`<p class="fine"><b>Overlapping report</b> · ${esc(pooled.join(" · "))}</p>`:""}
-    ${pair?`<a class="anchor" href="${pairUrl(pair.map(o=>o.id))}">Compare two records ${icon("arrow")}</a>`:""}
+    ${join(choices,r=>`<a class="anchor time-pair" href="${pairUrl([r.measurement,r.clinical])}">Compare · ${esc(r.name)} · ${esc(r.timing)} ${icon("arrow")}</a>`)}
+    ${other && q.link!=="Individual follow-up"?`<a class="anchor" href="${pairUrl(pair.map(o=>o.id))}">${choices.length?"Compare two other records":"Compare two records"} ${icon("arrow")}</a>`:""}
     ${join(routes,r=>`<a class="anchor" href="#case/${r.id}">Clinical example ${icon("arrow")}</a>`)}
   </div>`;
 }
