@@ -8,6 +8,7 @@ const S = byId(studies), H = byId(inventory);
 const {chapters,clinical,registrations,pilot,followup}=data;
 const profiles=data.settings, Profiles=byId(profiles);
 const disorders=data.disorders, Disorders=byId(disorders);
+const interventions=data.interventions, Interventions=byId(interventions);
 const disorderByTerm=new Map(disorders.flatMap(g=>g.topics.map(r=>[r.term,g])));
 const profilesByTerm=grouped(profiles,p=>p.terms);
 const profileByObs=new Map(profiles.flatMap(p=>p.observations.map(id=>[id,p])));
@@ -194,6 +195,48 @@ function studyRow(s) {
     <strong>${esc(s.title)}<small>${esc(s.access)} · ${s.id}${hasNotice(s) ? " · Source note" : ""}</small></strong>${icon("arrow")}</a>`;
 }
 
+function interventionGuide(item) {
+  if (!item) return "";
+  const a=O.get(item.host), b=O.get(item.clinical);
+  const profile=profileByObs.get(item.clinical);
+  const example=(o,label,key)=>o ?
+    rowLink("o/"+o.id,label+" · "+item[key+"_role"],o.outcome+" · "+o.contrast) :
+    `<p class="fine">${label} · No directly indexed observation in this edition.</p>`;
+  return `<section class="reading condition intervention">
+    <div class="eyebrow">${esc(item.group)}</div>
+    <h2>What was compared?</h2><p>${esc(item.note)}</p>
+    ${example(a,"HOST","host")}${example(b,"PATHOGEN","clinical")}
+    ${a && b ? `<p class="fine">${a.study===b.study?"Same study identifier. Check timing and the groups included in each analysis.":"Different study identifiers. Check differences in population and treatment."}</p>` : ""}
+    <div class="tokens">
+    ${a && b?`<a class="chip" href="#compare/${a.id},${b.id}">Compare records</a>`:""}
+    ${profile?`<a class="chip" href="#settings/${profile.id}">Clinical population</a>`:""}
+    ${a?`<a class="chip" href="#host?state=${item.id}">All HOST results</a>`:""}
+    ${b?`<a class="chip" href="#pathogen?state=${item.id}">All PATHOGEN results</a>`:""}
+    <a class="chip" href="#interventions">All interventions</a></div>
+    ${item.reference_row?`<p class="fine">Ingredient listed in ${ext(edition.agents.url,"IDSA Table 2 · row "+item.reference_row+" (XLSX)")}.
+      The name match carries no risk classification. Consult ${ext(edition.guidance,"current guidance")} for clinical assessments.</p>`:""}
+  </section>`;
+}
+
+const interventionLink = r => rowLink("term/"+r.id,T.get(r.id).label,
+  r.group+" · "+(r.host?"HOST · "+r.host_role:"No HOST entry")+" · "+
+  (r.clinical?"PATHOGEN · "+r.clinical_role:"No PATHOGEN entry"));
+
+function interventionScope() {
+  const n=unique(interventions.map(r=>r.reference_row).filter(Boolean)).length;
+  return `<details class="advanced">
+    <summary>${icon("plus")} Study roles and coverage · ${n} of ${edition.agents.count} IDSA names</summary>
+    <p>Role labels describe the highlighted results. One study can contribute to several terms.
+      An empty arm means there is no directly indexed result here.</p>
+    <dl class="term-info">${join(Object.entries(edition.agents.roles),([label,note])=>
+      `<dt>${esc(label)}</dt><dd>${esc(note)}</dd>`)}</dl>
+    <p>${ext(edition.agents.url,"IDSA 2026, Part 1 · Table 2 (XLSX)")} supplies a list of ${edition.agents.count}
+      agent names. This edition matches ${n} by name across routes and leaves ${edition.agents.count-n} unmatched.
+      A single ingredient cannot stand for a combination product. Many interventions lie outside this list.</p>
+    <p>The list supplies names only. Consult ${ext(edition.guidance,"IDSA guidance")} for individual assessments.</p>
+  </details>`;
+}
+
 function termPage(t) {
   const obs = observations.filter(o=>o.terms.includes(t.id));
   const qs = entries.filter(q=>q.terms.includes(t.id) || obs.some(o=>q.observations.includes(o.id)));
@@ -212,6 +255,7 @@ function termPage(t) {
       ${children.length?`<dt>Narrower terms</dt><dd>${chips(children.map(c=>c.id))}</dd>`:""}
       <dt>Record</dt><dd>${t.id} · ${esc(t.origin)}</dd>
     </dl>
+    ${interventionGuide(Interventions.get(t.id))}
     ${mappingList(t)}
     ${disorderByTerm.has(t.id)?`<h2>Immune disorders · IUIS 2026</h2>${disorderLink(disorderByTerm.get(t.id))}`:""}
     ${profilesByTerm.has(t.id)?`<h2>Clinical settings</h2>${join(profilesByTerm.get(t.id),profileLink)}`:""}
@@ -412,6 +456,7 @@ function coverage() {
     ${populationTable()}
     <h2>What links the observations?</h2>
     <p>A shared drug, disease or paper does not by itself establish a mechanism. The labels describe the main comparison in a question. Additional studies can have other designs.</p>
+    ${rowLink("interventions","Treatments and probes · "+interventions.length+" interventions","Check which exposure changed and which participants shared it.")}
     ${rowLink("settings","Clinical settings · "+profiles.length+" profiles","Start with a diagnosis or a treatment and check who was included.")}
     ${rowLink("disorders","Immune disorders · "+disorderByTerm.size+" topics","Explore the 11 tables of the 2026 IUIS classification through selected studies.")}
     ${rowLink("followup","From measurement to follow-up · "+followup.length+" comparisons","Check which results came first and which participants contributed to the comparison.")}

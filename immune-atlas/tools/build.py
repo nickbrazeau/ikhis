@@ -384,6 +384,47 @@ def validate_disorders(data, obs, terms):
             placed.add(t)
 
 
+def agent_name(term):
+    """Compare the ingredient, while retaining route-specific entries in the atlas."""
+    label = term["label"].split(" (", 1)[0].casefold()
+    return re.sub(r"^(oral |topical )", "", label)
+
+
+def agent_matches(data):
+    return {r["reference_row"] for r in data["interventions"] if "reference_row" in r}
+
+
+def validate_interventions(data, obs, terms):
+    """An intervention can be a shared exposure or a probe, even in a randomized trial."""
+    items = index(data["interventions"])
+    indexed = defaultdict(set)
+    for o in obs.values():
+        for k in o["terms"]:
+            if terms[k]["type"] == "perturbation":
+                indexed[k].add(o["arm"])
+    require(set(indexed) == set(items), "Missing or unindexed intervention")
+    ref = data["edition"]["agents"]
+    require(ref["count"] == 234 and re.fullmatch("[a-f0-9]{64}", ref["sha256"])
+            and ref["url"].startswith("https://www.idsociety.org/"), "Invalid IDSA source")
+    names, rows = {}, {}
+    for k, item in items.items():
+        nonempty(item, ("group", "note"))
+        require("host" in item or "clinical" in item, f"No study result for {k}")
+        for key, arm in (("host", "HOST"), ("clinical", "PATHOGEN")):
+            role = key + "_role"
+            require((key in item) == (role in item) == (arm in indexed[k]),
+                    f"{k} inconsistent {arm} intervention coverage")
+            if key in item:
+                o = obs.get(item[key], {})
+                require(o.get("arm") == arm and k in o["terms"], f"{k} invalid {arm} selection")
+                require(item[role] in ref["roles"], f"{k} invalid role for {arm}")
+        if "reference_row" in item:
+            row, name = item["reference_row"], agent_name(terms[k])
+            require(type(row) is int and 4 <= row <= 357, f"{k} invalid IDSA location")
+            require(names.setdefault(row, name) == name and rows.setdefault(name, row) == row,
+                    f"{k} inconsistent agent names")
+
+
 def earlier_pilot():
     """Keep the six historical questions in their own identifier namespace."""
     claims = index(table("pilot-v3/protocol/claims.tsv"))
@@ -476,6 +517,7 @@ def collection():
                 chapters=curated("chapters"), clinical=curated("clinical"), context_fields=fields,
                 registrations=regs, review=curated("review"), followup=curated("followup"),
                 settings=curated("settings"), disorders=curated("disorders"),
+                interventions=curated("interventions"),
                 edition=curated("edition"), families=families(), entries=curated("entries"),
                 observations=observations, studies=studies,
                 terms=dictionary(), history=history, pilot=earlier_pilot(), plots=curated("plots"))
@@ -603,6 +645,7 @@ def validate(data):
     validate_followup(data, entries, obs)
     validate_settings(data, obs, terms)
     validate_disorders(data, obs, terms)
+    validate_interventions(data, obs, terms)
     for route in index(data["clinical"]).values():
         nonempty(route, ("name", "entry", "start", "reading"))
         require(route["entry"] in entries, f"{route['id']} unknown clinical question")
@@ -672,7 +715,8 @@ def start(data, title):
             f"**{info['status']} · {info['date']} · v{info['version']}**", "",
             "[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
             "[Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · "
-            "[Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · "
+            "[Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · "
+            "[Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · "
             "[Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · "
             "[Six-question pilot](PILOT.md) · [Offline edition](index.html)", "",
             "Selected human studies. Independent clinical review is pending. "
@@ -956,6 +1000,20 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
         out += ["| " + link("ATLAS.md", f["id"], f["name"]) + " | " +
                 " | ".join(map(str, (len(qs), both, *(counts[a] for a in ARMS), len(srcs),
                                      sum(studies[s]["access"] == "Abstract" for s in srcs)))) + " |"]
+    ref = data["edition"]["agents"]
+    rows = data["interventions"]
+    n = len(agent_matches(data))
+    out += ["", "## Treatments, probes and other interventions", "",
+            f"Of {len(rows)} [indexed interventions](INTERVENTIONS.md), "
+            f"{sum('host' in r and 'clinical' in r for r in rows)} have both arms, "
+            f"{sum('clinical' not in r for r in rows)} have HOST only and "
+            f"{sum('host' not in r for r in rows)} have PATHOGEN only. "
+            f"Ingredient names match {n} of {ref['count']} entries in the IDSA reference table. "
+            "These counts measure name coverage. A group comparison can involve several drugs at once.", "",
+            "| Role in selected result | HOST | PATHOGEN |", "|---|---:|---:|"]
+    for name in ref["roles"]:
+        counts = [str(sum(r.get(arm + "_role") == name for r in rows)) for arm in ("host", "clinical")]
+        out.append("| " + md(name) + " | " + " | ".join(counts) + " |")
     out += [""] + population_table(data, questions, obs, studies)
     out += ["## What connects the two arms", "",
             "Each question has one main relationship. A question may also contain contextual "
@@ -1090,6 +1148,61 @@ def shared_labels(q, obs, studies):
                for study in studies[obs[i]["source"]].get("includes", [])}
     shared = direct["HOST"] & direct["PATHOGEN"]
     return sorted(shared), sorted((members & direct["HOST"]) - shared)
+
+
+def interventions_md(data, obs, terms, term_obs):
+    out = start(data, "IKHIS · Treatments, vaccines and other interventions")
+    items = data["interventions"]
+    both = sum("host" in r and "clinical" in r for r in items)
+    ref = data["edition"]["agents"]
+    n = len(agent_matches(data))
+    out += [f"Start with one of {len(items)} interventions. {both} have results from both arms. "
+            "Each entry explains one selected observation per available arm. Follow the dictionary link "
+            "for every indexed result. A missing arm describes the contents of this edition.", "",
+            "## What changed in the study?", ""]
+    out.extend(f"- **{md(k)}** — {md(v)}" for k, v in ref["roles"].items())
+    out += ["", "These labels describe the highlighted results only. Two results can come from different "
+            "people, indications and study designs. The same observation can inform several entries.", "",
+            "## Coverage against a clinical reference", "",
+            f"The atlas has named entries matching **{n} of {ref['count']} agents** in "
+            f"[{md(ref['source'])}]({ref['url']}) (XLSX, checked {ref['accessed']}). "
+            f"The other {ref['count'] - n} names have no separate matched entry. "
+            "A name match counts once across routes. A single ingredient cannot stand for a combination "
+            "product or an entire drug class. Many probes, procedures and treatments here lie outside this list.", "",
+            f"[IDSA guidance]({data['edition']['guidance']}) includes agent-specific assessments. "
+            "The row links below identify names in the classification table. They carry no risk grade, "
+            "recommendation or assertion about a particular route or indication.", "",
+            "## Find an intervention", ""]
+    groups = defaultdict(list)
+    for r in items:
+        groups[r["group"]].append(r)
+    for g, members in groups.items():
+        names = [link("", "tx-" + r["id"], terms[r["id"]]["label"]) for r in members]
+        out += [f"- **{md(g)}** — " + " · ".join(names)]
+    profiles = index(data["settings"])
+    placements, _ = setting_index(data)
+    for g, members in groups.items():
+        out += ["", f"## {md(g)}", ""]
+        for r in members:
+            k = r["id"]
+            counts = Counter(obs[j]["arm"] for j in term_obs[k])
+            out += [anchor("tx-" + k), "### " + md(terms[k]["label"]), "", md(r["note"]), ""]
+            for key, arm in (("host", "HOST"), ("clinical", "PATHOGEN")):
+                if key not in r:
+                    out.append(f"- **{arm}** · No directly indexed observation in this edition.")
+                    continue
+                o = obs[r[key]]
+                out.append(f"- **{arm}** · {md(r[key + '_role'])} · " +
+                           link("EVIDENCE.md", o["id"], o["outcome"]) + " · " + md(o["study"]))
+                out.append(f"  - {md(o['population'])} · {md(o['contrast'])}")
+            if "clinical" in r:
+                p = placements[r["clinical"]]
+                out.append("- Population · " + link("SETTINGS.md", p, profiles[p]["name"]))
+            if "reference_row" in r:
+                out.append(f"- IDSA · Supplementary Table 2, row {r['reference_row']} (ingredient name)")
+            out += ["", link("DICTIONARY.md", k, "All indexed observations") +
+                    f" · {counts['HOST']} HOST · {counts['PATHOGEN']} PATHOGEN · {counts['CONTEXT']} context", ""]
+    return out
 
 
 def disorders_md(data, obs, terms, term_obs):
@@ -1265,6 +1378,7 @@ def markdown(data):
     access = Counter(r["access"] for r in studies.values())
     profiles = index(data["settings"])
     by_record, by_term = setting_index(data)
+    interventions = index(data["interventions"])
     disorders_by_term = disorder_terms(data)
     followups = index(data["followup"])
     trace_questions, trace_evidence = followup_index(data)
@@ -1397,6 +1511,8 @@ def markdown(data):
                     text += " · paired with " + md(r["paired"])
                 book += [text + (" · " + md(r["note"]) if r["note"] else "")]
             book.append("")
+        if k in interventions:
+            book += ["Study comparisons · " + link("INTERVENTIONS.md", "tx-" + k, interventions[k]["group"]), ""]
         if k in disorders_by_term:
             group = disorders_by_term[k]
             book += ["IUIS 2026 · " + link("CONDITIONS.md", "dx-" + k, group["name"]), ""]
@@ -1417,6 +1533,7 @@ def markdown(data):
         "PILOT.md": pilot_md(data, questions, obs, obs_entries),
         "FOLLOWUP.md": followup_md(data, questions, obs),
         "CONDITIONS.md": disorders_md(data, obs, terms, term_obs),
+        "INTERVENTIONS.md": interventions_md(data, obs, terms, term_obs),
         "SETTINGS.md": settings_md(data, questions, obs, terms, obs_entries),
         "CLINICAL.md": clinical_md(data, questions, obs, terms, obs_entries, term_obs),
         "COVERAGE.md": coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries),

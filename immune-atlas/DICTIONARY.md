@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -52,6 +52,8 @@ Also indexed under · CTLA4-Ig
 
 - Ingredient · [RxNorm:614391](https://rxnav.nlm.nih.gov/REST/rxcui/614391/properties.json) · abatacept (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Cell activation, numbers and movement](INTERVENTIONS.md#tx-drug.abatacept)
+
 Clinical settings · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials) · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
 Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
@@ -68,6 +70,8 @@ A Janus kinase inhibitor studied in people with atopic dermatitis.
 **Distinguish** — Barrier measurements on apparently unaffected skin differ from events recorded as infections in routine care.
 
 - Ingredient · [RxNorm:2591476](https://rxnav.nlm.nih.gov/REST/rxcui/2591476/properties.json) · abrocitinib (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Drugs acting within cells](INTERVENTIONS.md#tx-drug.abrocitinib)
 
 Evidence · [barrier-active](EVIDENCE.md#barrier-active) · [ad-bioday](EVIDENCE.md#ad-bioday)
 
@@ -109,6 +113,8 @@ A medicine used for fever and pain, studied here during established illness.
 Also indexed under · Paracetamol
 
 - Ingredient · [RxNorm:161](https://rxnav.nlm.nih.gov/REST/rxcui/161/properties.json) · acetaminophen (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Supportive care, activity and environment](INTERVENTIONS.md#tx-drug.acetaminophen)
 
 Clinical settings · [Kidney outcomes during malaria illness](SETTINGS.md#malaria-renal) · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
 
@@ -268,6 +274,8 @@ Also indexed under · Anti-TNF antibody adalimumab
 
 - Ingredient · [RxNorm:327361](https://rxnav.nlm.nih.gov/REST/rxcui/327361/properties.json) · adalimumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Signals between cells](INTERVENTIONS.md#tx-drug.adalimumab)
+
 Clinical settings · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
 Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy)
@@ -295,6 +303,8 @@ An extra immunization after an initial vaccine exposure. Its interpretation depe
 **Distinguish** — A change measured from before the first dose includes the initial response. Starting after that dose asks how much additional change occurred.
 
 Also indexed under · Booster vaccination · Booster dose
+
+Study comparisons · [Diagnostic and experimental probes](INTERVENTIONS.md#tx-pt.booster)
 
 Clinical settings · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
@@ -491,6 +501,8 @@ An antibody targeting CD52 that can deplete circulating lymphocytes. Studies hav
 
 - Ingredient · [RxNorm:117055](https://rxnav.nlm.nih.gov/REST/rxcui/117055/properties.json) · alemtuzumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Cell activation, numbers and movement](INTERVENTIONS.md#tx-drug.alemtuzumab)
+
 Clinical settings · [Immune intervention during cancer care](SETTINGS.md#malignancy)
 
 Questions · [Persistence in skin](ATLAS.md#resident-cells)
@@ -611,6 +623,8 @@ A therapeutic form of the interleukin-1 receptor antagonist.
 
 - Ingredient · [RxNorm:72435](https://rxnav.nlm.nih.gov/REST/rxcui/72435/properties.json) · anakinra (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Signals between cells](INTERVENTIONS.md#tx-drug.anakinra)
+
 Clinical settings · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas) · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
 Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis)
@@ -657,6 +671,8 @@ A drug that blocks tumour necrosis factor, such as adalimumab or infliximab.
 Also indexed under · TNF inhibitors
 
 Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
+
+Study comparisons · [Signals between cells](INTERVENTIONS.md#tx-pt.anti-tnf-therapy)
 
 Clinical settings · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy) · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint) · [Testing before immunomodulatory therapy](SETTINGS.md#screening)
 
@@ -885,6 +901,8 @@ An antifungal drug given to people without fungal disease in order to prevent it
 
 Broader concept · [Antimicrobial chemoprophylaxis](#pt.antimicrobial-chemoprophylaxis)
 
+Study comparisons · [Infection prevention and monitoring](INTERVENTIONS.md#tx-pt.antifungal-prophylaxis)
+
 Clinical settings · [Early preventive care after transplantation](SETTINGS.md#hct-prevent)
 
 Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
@@ -975,6 +993,8 @@ Also indexed under · Chemoprophylaxis (WHO)
 
 Source wording · WHO malaria terminology: "Administration of a medicine, at predefined intervals, to prevent either the development of an infection or progression of an infection to manifest disease" \[page 10\]
 
+Study comparisons · [Infection prevention and monitoring](INTERVENTIONS.md#tx-pt.antimicrobial-chemoprophylaxis)
+
 Clinical settings · [Children returning home after severe illness](SETTINGS.md#postdischarge)
 
 Evidence · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [pdmc-status](EVIDENCE.md#pdmc-status) · [pdmc-events](EVIDENCE.md#pdmc-events) · [pdmc-periods](EVIDENCE.md#pdmc-periods) · [pdmc-malawi](EVIDENCE.md#pdmc-malawi) · [subclass-igg](EVIDENCE.md#subclass-igg) · [subclass-crossover](EVIDENCE.md#subclass-crossover) · [subclass-severe](EVIDENCE.md#subclass-severe)
@@ -991,6 +1011,8 @@ An antiviral drug given to people without active disease to prevent reactivation
 **Distinguish** — antiviral treatment of an episode
 
 Broader concept · [Antimicrobial chemoprophylaxis](#pt.antimicrobial-chemoprophylaxis)
+
+Study comparisons · [Infection prevention and monitoring](INTERVENTIONS.md#tx-pt.antiviral-prophylaxis)
 
 Clinical settings · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
@@ -1053,6 +1075,8 @@ Prior inventory · [P04-P8](INVENTORY.md#p04-p8)
 A non-steroidal anti-inflammatory drug that inhibits cyclooxygenase enzymes and so lowers the synthesis of prostaglandins and thromboxane.
 
 - Ingredient · [RxNorm:1191](https://rxnav.nlm.nih.gov/REST/rxcui/1191/properties.json) · aspirin (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Supportive care, activity and environment](INTERVENTIONS.md#tx-pt.aspirin)
 
 Evidence · [skin-time-course](EVIDENCE.md#skin-time-course) · [skin-volume](EVIDENCE.md#skin-volume)
 
@@ -1202,6 +1226,8 @@ Return of a person’s own blood-forming cells after intensive treatment. Used i
 
 Also indexed under · autologous stem cell transplant · aHSCT · ASCT
 
+Study comparisons · [Cell therapies, grafts and surgery](INTERVENTIONS.md#tx-pt.autograft)
+
 Clinical settings · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
 Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
@@ -1229,6 +1255,8 @@ A nucleoside analog used in some myeloid disorders. In VEXAS reports, blood coun
 **Distinguish** — Receipt of this treatment can reflect a coexisting marrow disorder. People starting different therapies may differ before the first measurement.
 
 - Ingredient · [RxNorm:1251](https://rxnav.nlm.nih.gov/REST/rxcui/1251/properties.json) · azacitidine (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Drugs acting within cells](INTERVENTIONS.md#tx-drug.azacitidine)
 
 Clinical settings · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas)
 
@@ -1324,6 +1352,8 @@ A Janus kinase inhibitor represented here in rheumatoid arthritis and atopic der
 
 - Ingredient · [RxNorm:2047232](https://rxnav.nlm.nih.gov/REST/rxcui/2047232/properties.json) · baricitinib (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Drugs acting within cells](INTERVENTIONS.md#tx-drug.baricitinib)
+
 Questions · [Which definition makes someone a responder?](ATLAS.md#jak-responses)
 
 Evidence · [ad-bioday](EVIDENCE.md#ad-bioday) · [beyond-pcv](EVIDENCE.md#beyond-pcv) · [beyond-tt](EVIDENCE.md#beyond-tt) · [beyond-opa](EVIDENCE.md#beyond-opa)
@@ -1336,6 +1366,8 @@ Evidence · [ad-bioday](EVIDENCE.md#ad-bioday) · [beyond-pcv](EVIDENCE.md#beyon
 An antibody studied in chronic urticaria that targets KIT, a receptor involved in mast cell maintenance.
 
 **Distinguish** — Clinical symptoms, a measured skin response and serum tryptase reflect different features of mast cell biology.
+
+Study comparisons · [Cell activation, numbers and movement](INTERVENTIONS.md#tx-drug.barzolvolimab)
 
 Clinical settings · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
 
@@ -1403,6 +1435,8 @@ Bacillus Calmette–Guérin vaccination, examined here in trials of responses to
 
 Also indexed under · BCG · Bacillus Calmette-Guérin
 
+Study comparisons · [Vaccines against bacterial disease](INTERVENTIONS.md#tx-pt.bcg)
+
 Clinical settings · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
@@ -1435,6 +1469,8 @@ A CTLA4-based fusion protein that competes for costimulatory ligands. It is stud
 **Distinguish** — Transplant regimens include several agents. A between-regimen comparison does not isolate every downstream consequence of this interaction.
 
 - Ingredient · [RxNorm:1112973](https://rxnav.nlm.nih.gov/REST/rxcui/1112973/properties.json) · belatacept (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Cell activation, numbers and movement](INTERVENTIONS.md#tx-drug.belatacept)
 
 Clinical settings · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
 
@@ -1486,6 +1522,8 @@ A monoclonal antibody that inhibits signaling by IL-17A and IL-17F and has been 
 Also indexed under · BKZ
 
 - Ingredient · [RxNorm:2668041](https://rxnav.nlm.nih.gov/REST/rxcui/2668041/properties.json) · bimekizumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Signals between cells](INTERVENTIONS.md#tx-drug.bimekizumab)
 
 Clinical settings · [Systemic therapy for psoriasis](SETTINGS.md#psoriasis)
 
@@ -2011,6 +2049,8 @@ An intervention supplying functional C1 inhibitor in hereditary angioedema studi
 
 **Distinguish** — Trials differ in product, observation period, population and outcome. A swelling episode and a reported infection are separate events.
 
+Study comparisons · [Replacement, antibodies and tissue support](INTERVENTIONS.md#tx-pt.c1inh)
+
 Clinical settings · [Hereditary angioedema with C1 inhibitor deficiency](SETTINGS.md#angioedema)
 
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
@@ -2029,6 +2069,8 @@ A monoclonal antibody directed against interleukin-1β. The studies here disting
 Also indexed under · IL-1β antibody
 
 - Ingredient · [RxNorm:853491](https://rxnav.nlm.nih.gov/REST/rxcui/853491/properties.json) · canakinumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Signals between cells](INTERVENTIONS.md#tx-drug.canakinumab)
 
 Clinical settings · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever) · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
 
@@ -2078,6 +2120,8 @@ A care setting in which blood circulation is supported outside the body during c
 **Distinguish** — Concurrent changes can reflect the operation, the underlying condition, medications and time in intensive care.
 
 Also indexed under · Cardiopulmonary bypass · CPB
+
+Study comparisons · [Cell therapies, grafts and surgery](INTERVENTIONS.md#tx-pt.cardiac-bypass)
 
 Clinical settings · [Cardiac, lung and other surgery](SETTINGS.md#operation)
 
@@ -2169,6 +2213,8 @@ Treatment with engineered immune cells directed against CD19-bearing cells in a 
 **Distinguish** — Product, preceding treatment, supportive care, persistence of transferred cells and duration of follow-up can all vary.
 
 Also indexed under · CD19 CAR T-cell therapy
+
+Study comparisons · [Cell therapies, grafts and surgery](INTERVENTIONS.md#tx-pt.cd19-care)
 
 Clinical settings · [CD19-directed cellular therapy](SETTINGS.md#cart)
 
@@ -2560,6 +2606,8 @@ Treatment aimed at improving the activity of CFTR in people with responsive form
 
 Also indexed under · CFTR modulators · ivacaftor · elexacaftor · tezacaftor · ETI
 
+Study comparisons · [Replacement, antibodies and tissue support](INTERVENTIONS.md#tx-pt.cftr)
+
 Clinical settings · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
@@ -2654,6 +2702,8 @@ An intervention combining nutrition counseling and nutrient supplementation in a
 
 **Distinguish** — Diet, caregiver behavior and other exposures can all change. A combined intervention does not isolate one nutrient.
 
+Study comparisons · [Allergen exposure and nutrition](INTERVENTIONS.md#tx-pt.nutrition)
+
 Clinical settings · [Enteric illness and growth in early life](SETTINGS.md#growth)
 
 Evidence · [wash-early](EVIDENCE.md#wash-early) · [wash-late](EVIDENCE.md#wash-late) · [wash-symptoms](EVIDENCE.md#wash-symptoms) · [wash-growth](EVIDENCE.md#wash-growth)
@@ -2668,6 +2718,8 @@ Immunization against pertussis with whole-cell or acellular formulations, studie
 **Distinguish** — Calendar period, childhood priming and subsequent boosters all affect comparisons.
 
 Also indexed under · DTaP · DTwP · pertussis priming
+
+Study comparisons · [Vaccines against bacterial disease](INTERVENTIONS.md#tx-pt.pertussis)
 
 Clinical settings · [Longer observation after vaccination](SETTINGS.md#vaccine-time)
 
@@ -2685,6 +2737,8 @@ Immunization to protect against primary varicella, which can leave long-lived re
 **Distinguish** — Distinguish a later zoster vaccine and reactivation of a prior infection.
 
 Also indexed under · varicella vaccine
+
+Study comparisons · [Other vaccines](INTERVENTIONS.md#tx-pt.varicella)
 
 Clinical settings · [Childhood vaccination against varicella](SETTINGS.md#varicella)
 
@@ -2803,6 +2857,8 @@ A calcineurin inhibitor used in studies of maintenance therapy after organ trans
 Also indexed under · Cyclosporine · Cyclosporin A
 
 - Ingredient · [RxNorm:3008](https://rxnav.nlm.nih.gov/REST/rxcui/3008/properties.json) · cyclosporine (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Drugs acting within cells](INTERVENTIONS.md#tx-drug.ciclosporin)
 
 Questions · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine) · [A cell count, a first response and recall](ATLAS.md#transplant-probes)
 
@@ -3199,6 +3255,8 @@ The antimicrobial co-trimoxazole taken continuously to prevent infections, as in
 
 Broader concept · [Antimicrobial chemoprophylaxis](#pt.antimicrobial-chemoprophylaxis)
 
+Study comparisons · [Infection prevention and monitoring](INTERVENTIONS.md#tx-pt.cotrimoxazole-prophylaxis)
+
 Clinical settings · [Continuing prevention during antiretroviral therapy](SETTINGS.md#hiv-prevention)
 
 Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
@@ -3521,6 +3579,8 @@ A broadly acting immunosuppressive drug taken by mouth or injection, such as cic
 
 **Distinguish** — Targeted immunomodulatory drug
 
+Study comparisons · [Drugs acting within cells](INTERVENTIONS.md#tx-pt.conventional-systemic-immunosuppressant)
+
 Evidence · [barrier-granada](EVIDENCE.md#barrier-granada) · [ad-records](EVIDENCE.md#ad-records)
 
 Prior inventory · [P03-H11](INVENTORY.md#p03-h11), [P03-P12](INVENTORY.md#p03-p12)
@@ -3614,6 +3674,8 @@ Immunization against COVID-19. Some comparisons include more than one vaccine pl
 **Distinguish** — A vaccine response, the subsequent detection of SARS-CoV-2 and hospitalization for COVID-19 each require a different denominator.
 
 Also indexed under · SARS-CoV-2 vaccination
+
+Study comparisons · [Influenza, COVID-19 and maternal vaccines](INTERVENTIONS.md#tx-pt.covid-vaccine)
 
 Clinical settings · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
@@ -4116,6 +4178,8 @@ A glucocorticoid studied as an anti-inflammatory intervention in acute illness.
 
 - Ingredient · [RxNorm:3264](https://rxnav.nlm.nih.gov/REST/rxcui/3264/properties.json) · dexamethasone (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Steroids and skin treatments](INTERVENTIONS.md#tx-drug.dexamethasone)
+
 Clinical settings · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course) · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
 
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
@@ -4147,6 +4211,8 @@ Evidence · [ulcer-neutrophils](EVIDENCE.md#ulcer-neutrophils) · [ulcer-elastas
 A vaccine given to a person under assessment for antibody deficiency in order to measure whether they can make specific antibody.
 
 **Distinguish** — vaccination given for protection; controlled human challenge with an organism
+
+Study comparisons · [Diagnostic and experimental probes](INTERVENTIONS.md#tx-pt.diagnostic-vaccine-challenge)
 
 Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
@@ -4384,6 +4450,8 @@ Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator
 
 - Ingredient · [RxNorm:1876376](https://rxnav.nlm.nih.gov/REST/rxcui/1876376/properties.json) · dupilumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Signals between cells](INTERVENTIONS.md#tx-pt.dupilumab)
+
 Clinical settings · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
 Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
@@ -4444,6 +4512,8 @@ A randomized comparison of infant dietary exposure histories in LEAP. The preven
 
 Also indexed under · LEAP
 
+Study comparisons · [Allergen exposure and nutrition](INTERVENTIONS.md#tx-pt.peanut-early)
+
 Clinical settings · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
@@ -4460,6 +4530,8 @@ An antibody targeting C5, used in clinical studies of complement-mediated diseas
 **Distinguish** — An effect on hemolysis and clinical infection surveillance require separate evidence.
 
 - Ingredient · [RxNorm:591781](https://rxnav.nlm.nih.gov/REST/rxcui/591781/properties.json) · eculizumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Replacement, antibodies and tissue support](INTERVENTIONS.md#tx-drug.eculizumab)
 
 Clinical settings · [Terminal complement inhibition in clinical care](SETTINGS.md#complement-treatment)
 
@@ -4563,6 +4635,8 @@ An antibody that binds interferon gamma, studied in people with severe dysregula
 Also indexed under · Anti-interferon gamma antibody · NI-0501
 
 - Ingredient · [RxNorm:2104604](https://rxnav.nlm.nih.gov/REST/rxcui/2104604/properties.json) · emapalumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Signals between cells](INTERVENTIONS.md#tx-drug.emapalumab)
 
 Clinical settings · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
@@ -4799,6 +4873,8 @@ A TNF inhibitor studied in inflammatory arthritis.
 
 - Ingredient · [RxNorm:214555](https://rxnav.nlm.nih.gov/REST/rxcui/214555/properties.json) · etanercept (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Signals between cells](INTERVENTIONS.md#tx-drug.etanercept)
+
 Clinical settings · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
 Questions · [Which definition makes someone a responder?](ATLAS.md#jak-responses)
@@ -4852,6 +4928,8 @@ Also indexed under · Everolimus maintenance therapy
 
 - Ingredient · [RxNorm:141704](https://rxnav.nlm.nih.gov/REST/rxcui/141704/properties.json) · everolimus (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Drugs acting within cells](INTERVENTIONS.md#tx-drug.everolimus)
+
 Clinical settings · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
 
 Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa) · [One trial, several CMV definitions](ATLAS.md#transplant-reporting) · [Detection and injury in the graft](ATLAS.md#bk-organ) · [A cell count, a first response and recall](ATLAS.md#transplant-probes)
@@ -4882,6 +4960,8 @@ Also indexed under · Stimulus (bacterium, fungus or ligand)
 
 Source wording · HFGP-200FG: "stimulus": a preparation added to cells in an assay \[H2-O1\]
 
+Study comparisons · [Diagnostic and experimental probes](INTERVENTIONS.md#tx-pt.ex-vivo-microbial-stimulation)
+
 Evidence · [hfgp-spread](EVIDENCE.md#hfgp-spread) · [hfgp-groups](EVIDENCE.md#hfgp-groups)
 
 Prior inventory · [H2-O1](INVENTORY.md#h2-o1), [H2-O2](INVENTORY.md#h2-o2), [H2-O3](INVENTORY.md#h2-o3), [H2-O4](INVENTORY.md#h2-o4), [P01-H6](INVENTORY.md#p01-h6)
@@ -4894,6 +4974,8 @@ Prior inventory · [H2-O1](INVENTORY.md#h2-o1), [H2-O2](INVENTORY.md#h2-o2), [H2
 Recombinant interferon beta, a type I interferon, added to human cells in culture to provoke a response.
 
 **Distinguish** — Ex vivo stimulation with a microbial preparation; interferon produced by the cells themselves
+
+Study comparisons · [Diagnostic and experimental probes](INTERVENTIONS.md#tx-pt.ex-vivo-interferon-beta)
 
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
 
@@ -4911,6 +4993,8 @@ A defined period of physical activity or a training program observed in a human 
 **Distinguish** — A blood draw around a single exercise session, an assignment to a training program and habitual activity describe different exposures.
 
 Also indexed under · Exercise training
+
+Study comparisons · [Supportive care, activity and environment](INTERVENTIONS.md#tx-pt.exercise)
 
 Clinical settings · [Exercise and reported respiratory illness](SETTINGS.md#physical-activity)
 
@@ -5232,6 +5316,8 @@ Also indexed under · FTY720
 
 - Ingredient · [RxNorm:1012892](https://rxnav.nlm.nih.gov/REST/rxcui/1012892/properties.json) · fingolimod (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Cell activation, numbers and movement](INTERVENTIONS.md#tx-drug.fingolimod)
+
 Clinical settings · [Maintenance treatment for multiple sclerosis](SETTINGS.md#ms-treatment)
 
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
@@ -5373,6 +5459,8 @@ A clinical intervention reported in selected cases of leukocyte adhesion deficie
 **Distinguish** — A change in circulating counts or cell surface markers in one person does not establish a consistent clinical effect across patients.
 
 Also indexed under · L-fucose
+
+Study comparisons · [Allergen exposure and nutrition](INTERVENTIONS.md#tx-pt.fucose)
 
 Clinical settings · [Type II leukocyte adhesion deficiency](SETTINGS.md#adhesion-type-ii)
 
@@ -5667,6 +5755,8 @@ A growth factor given as a drug to raise the production of neutrophils in the bo
 
 Also indexed under · GCSF · Filgrastim
 
+Study comparisons · [Replacement, antibodies and tissue support](INTERVENTIONS.md#tx-pt.g-csf)
+
 Clinical settings · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia) · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic) · [Early preventive care after transplantation](SETTINGS.md#hct-prevent) · [Supportive care during chemotherapy for breast cancer](SETTINGS.md#chemotherapy)
 
 Questions · [Counting fever during neutropenia](ATLAS.md#fever-comparators) · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
@@ -5685,6 +5775,8 @@ A signaling protein used as a treatment in trials of immune dysfunction. Some st
 **Distinguish** — Granulocyte colony-stimulating factor is a different protein. A change in a marker does not establish an effect on illness.
 
 Also indexed under · GM-CSF · CSF2
+
+Study comparisons · [Replacement, antibodies and tissue support](INTERVENTIONS.md#tx-drug.gmcsf)
 
 Clinical settings · [Early preventive care after transplantation](SETTINGS.md#hct-prevent) · [New infections during intensive care](SETTINGS.md#secondary)
 
@@ -5717,6 +5809,8 @@ An intervention for grass pollen allergy studied with natural seasonal exposure 
 **Distinguish** — Route, duration of treatment and time after stopping therapy all matter for interpretation.
 
 Also indexed under · grass pollen SCIT · grass pollen SLIT
+
+Study comparisons · [Allergen exposure and nutrition](INTERVENTIONS.md#tx-pt.grass)
 
 Clinical settings · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
@@ -5802,6 +5896,8 @@ An immunization that presents the type b capsular polysaccharide joined to a car
 **Distinguish** — An antibody measurement against the capsule does not observe invasive illness. Products and prior vaccine histories can differ.
 
 Also indexed under · Hib conjugate vaccine · HibCV
+
+Study comparisons · [Vaccines against bacterial disease](INTERVENTIONS.md#tx-pt.hib)
 
 Questions · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins)
 
@@ -5923,6 +6019,8 @@ Evidence · [pnh-stable](EVIDENCE.md#pnh-stable) · [iron-hgb](EVIDENCE.md#iron-
 A vaccine against hepatitis B virus given by injection, so that the antigen is met away from the gut. It can serve as a test of the antibody response to a non-mucosal antigen.
 
 **Distinguish** — Oral cholera vaccine
+
+Study comparisons · [Other vaccines](INTERVENTIONS.md#tx-pt.hepatitis-b-vaccine)
 
 Clinical settings · [Kidney failure and dialysis](SETTINGS.md#renal-replacement) · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine) · [Longer observation after vaccination](SETTINGS.md#vaccine-time)
 
@@ -6086,6 +6184,8 @@ A seasonal influenza vaccine formulation with more antigen than the standard com
 
 Also indexed under · High-dose influenza vaccination · HD influenza vaccine
 
+Study comparisons · [Influenza, COVID-19 and maternal vaccines](INTERVENTIONS.md#tx-pt.enhanced-flu)
+
 Clinical settings · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
 Questions · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
@@ -6216,6 +6316,8 @@ An intervention intended to reduce reactivity to a dust mite allergen in people 
 
 Also indexed under · Mite immunotherapy · HDM immunotherapy
 
+Study comparisons · [Allergen exposure and nutrition](INTERVENTIONS.md#tx-pt.mite-allergen)
+
 Clinical settings · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
 Evidence · [mite-illness](EVIDENCE.md#mite-illness)
@@ -6261,6 +6363,8 @@ A vaccine exposure directed at selected human papillomavirus types. The formulat
 
 Also indexed under · HPV vaccination
 
+Study comparisons · [Other vaccines](INTERVENTIONS.md#tx-pt.hpv-vaccine)
+
 Questions · [A blood response and an oral test](ATLAS.md#fanconi-antibodies)
 
 Evidence · [fa-vaccine-follow](EVIDENCE.md#fa-vaccine-follow) · [fa-titer-prior](EVIDENCE.md#fa-titer-prior) · [fa-oral-titer](EVIDENCE.md#fa-oral-titer)
@@ -6296,6 +6400,8 @@ A treatment studied in sickle cell anemia for hematologic, organ and clinical ou
 Also indexed under · hydroxycarbamide
 
 - Ingredient · [RxNorm:5552](https://rxnav.nlm.nih.gov/REST/rxcui/5552/properties.json) · hydroxyurea (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Drugs acting within cells](INTERVENTIONS.md#tx-drug.hydroxyurea)
 
 Clinical settings · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
@@ -6390,6 +6496,8 @@ Cancer treatment that interferes with inhibitory signaling, including regimens d
 
 Also indexed under · ICI · checkpoint blockade
 
+Study comparisons · [Cell activation, numbers and movement](INTERVENTIONS.md#tx-pt.checkpoint)
+
 Clinical settings · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
 
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis) · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-courses)
@@ -6419,6 +6527,8 @@ Evidence · [complex-blood](EVIDENCE.md#complex-blood) · [complex-spleen](EVIDE
 Use of a measured immune response as part of a prespecified decision in a clinical study.
 
 **Distinguish** — A marker can be associated with later events yet fail to improve outcomes when used to make decisions.
+
+Study comparisons · [Infection prevention and monitoring](INTERVENTIONS.md#tx-pt.monitoring)
 
 Clinical settings · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
@@ -6464,6 +6574,8 @@ Regular infusion of IgG pooled from donors, into a vein or under the skin, to su
 **Distinguish** — Own antibody production
 
 Also indexed under · IVIG · Immunoglobulin replacement therapy
+
+Study comparisons · [Replacement, antibodies and tissue support](INTERVENTIONS.md#tx-pt.immunoglobulin-replacement)
 
 Clinical settings · [IgG subclass and specific antibody deficiencies](SETTINGS.md#subclasses) · [Primary antibody deficiencies and replacement](SETTINGS.md#pad) · [Chronic lymphocytic leukemia](SETTINGS.md#cll) · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
@@ -6599,6 +6711,8 @@ Evidence · [subclass-clinical](EVIDENCE.md#subclass-clinical)
 A whole-virus varicella-zoster vaccine that cannot replicate, intended for people for whom a live vaccine is unsuitable.
 
 **Distinguish** — Recombinant zoster vaccine (adjuvanted gE subunit); Live attenuated zoster vaccine
+
+Study comparisons · [Other vaccines](INTERVENTIONS.md#tx-pt.inactivated-vzv-vaccine)
 
 Clinical settings · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination) · [Immune intervention during cancer care](SETTINGS.md#malignancy)
 
@@ -6993,6 +7107,8 @@ Broader concept · [Anti-TNF therapy](#pt.anti-tnf-therapy)
 
 - Ingredient · [RxNorm:191831](https://rxnav.nlm.nih.gov/REST/rxcui/191831/properties.json) · infliximab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Signals between cells](INTERVENTIONS.md#tx-drug.infliximab)
+
 Clinical settings · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
 Questions · [Recognition of supplied fragments](ATLAS.md#peptide-readout)
@@ -7250,6 +7366,8 @@ A drug that neutralizes interferon gamma.
 
 Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
 
+Study comparisons · [Signals between cells](INTERVENTIONS.md#tx-pt.interferon-gamma-blockade)
+
 Clinical settings · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
 Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
@@ -7302,6 +7420,8 @@ Administration of interferon gamma as a treatment in human studies.
 **Distinguish** — Measuring endogenous interferon gamma release is a different use of this protein.
 
 Also indexed under · IFN gamma therapy
+
+Study comparisons · [Signals between cells](INTERVENTIONS.md#tx-drug.ifng)
 
 Clinical settings · [Chronic granulomatous disease](SETTINGS.md#phagocytes)
 
@@ -7442,6 +7562,8 @@ An externally supplied cytokine studied here for its effect on circulating lymph
 **Distinguish** — A pharmacologic increase in circulating CD4 cells is different from the association between natural count recovery and prognosis.
 
 Also indexed under · IL-2 · Interleukin 2
+
+Study comparisons · [Signals between cells](INTERVENTIONS.md#tx-drug.il2)
 
 Clinical settings · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
 
@@ -7645,6 +7767,8 @@ An antibody targeting CTLA-4 used in cancer immunotherapy.
 
 - Ingredient · [RxNorm:1094833](https://rxnav.nlm.nih.gov/REST/rxcui/1094833/properties.json) · ipilimumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Cell activation, numbers and movement](INTERVENTIONS.md#tx-drug.ipilimumab)
+
 Clinical settings · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
 
 Questions · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-courses)
@@ -7660,6 +7784,8 @@ An intervention that supplies additional iron, studied in relation to red cell r
 
 **Distinguish** — A change in an iron-related protein does not guarantee a change in hemoglobin or symptoms.
 
+Study comparisons · [Allergen exposure and nutrition](INTERVENTIONS.md#tx-pt.iron)
+
 Evidence · [iron-markers](EVIDENCE.md#iron-markers) · [iron-hgb](EVIDENCE.md#iron-hgb)
 
 <a id="pt.jak-inhibitor"></a>
@@ -7672,6 +7798,8 @@ A small-molecule drug that inhibits one or more Janus kinases and so blocks sign
 **Distinguish** — Dupilumab (anti-IL-4 receptor α)
 
 Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
+
+Study comparisons · [Drugs acting within cells](INTERVENTIONS.md#tx-pt.jak-inhibitor)
 
 Clinical settings · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic) · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
@@ -8021,6 +8149,8 @@ An antibody targeting BDCA2 studied in systemic and cutaneous lupus.
 
 Also indexed under · BIIB059
 
+Study comparisons · [Cell activation, numbers and movement](INTERVENTIONS.md#tx-drug.litifilimab)
+
 Clinical settings · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
 
 Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
@@ -8035,6 +8165,8 @@ Evidence · [lilac-skin](EVIDENCE.md#lilac-skin) · [lilac-rna](EVIDENCE.md#lila
 A vaccine containing live, weakened varicella-zoster virus.
 
 **Distinguish** — Recombinant zoster vaccine (adjuvanted gE subunit); Inactivated varicella-zoster virus vaccine
+
+Study comparisons · [Other vaccines](INTERVENTIONS.md#tx-pt.live-zoster-vaccine)
 
 Clinical settings · [Zoster prevention in later adulthood](SETTINGS.md#zoster-age)
 
@@ -8476,6 +8608,8 @@ Also indexed under · Marne-cel · Kresladi · RP-L201
 
 - Ingredient · [RxNorm:2740382](https://rxnav.nlm.nih.gov/REST/rxcui/2740382/properties.json) · marnetegragene autotemcel (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Cell therapies, grafts and surgery](INTERVENTIONS.md#tx-pt.marne-cel)
+
 Clinical settings · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
 
 Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
@@ -8521,6 +8655,8 @@ Vaccination of a pregnant participant with immune and clinical follow-up that ma
 
 Also indexed under · IIV3 in pregnancy
 
+Study comparisons · [Influenza, COVID-19 and maternal vaccines](INTERVENTIONS.md#tx-pt.maternal-flu)
+
 Clinical settings · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
 
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza) · [Antibody in human milk](ATLAS.md#milk-antibodies)
@@ -8538,6 +8674,8 @@ Vaccination during pregnancy studied through the parent’s immune response and 
 
 Also indexed under · RSVpreF · MATISSE
 
+Study comparisons · [Influenza, COVID-19 and maternal vaccines](INTERVENTIONS.md#tx-pt.maternal-rsv)
+
 Clinical settings · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
 
 Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
@@ -8554,6 +8692,8 @@ An investigational immunization during pregnancy evaluated for maternal antibody
 **Distinguish** — Trials of different formulations and surveillance of naturally acquired antibodies use different populations and answer different questions.
 
 Also indexed under · Maternal GBS vaccine · GBS6
+
+Study comparisons · [Influenza, COVID-19 and maternal vaccines](INTERVENTIONS.md#tx-pt.maternal-gbs)
 
 Questions · [Antibody function at birth](ATLAS.md#cord-function)
 
@@ -8582,6 +8722,8 @@ An oral drug that blocks the chemokine receptor CXCR4 and so releases neutrophil
 **Distinguish** — Granulocyte colony-stimulating factor (G-CSF)
 
 - Ingredient · [RxNorm:2684021](https://rxnav.nlm.nih.gov/REST/rxcui/2684021/properties.json) · mavorixafor (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Cell activation, numbers and movement](INTERVENTIONS.md#tx-pt.mavorixafor)
 
 Clinical settings · [WHIM syndrome](SETTINGS.md#whim)
 
@@ -8635,6 +8777,8 @@ Combined immunization studied here with paired childhood antibody samples.
 **Distinguish** — A recently vaccinated child and a child recovering from natural measles have different exposure and sampling histories.
 
 Also indexed under · MMR · MMR vaccine
+
+Study comparisons · [Other vaccines](INTERVENTIONS.md#tx-pt.mmr)
 
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
@@ -8763,6 +8907,8 @@ A vaccine exposure used in studies of antibody persistence and recall. Prior con
 
 Also indexed under · MenC vaccine · MCC vaccine
 
+Study comparisons · [Vaccines against bacterial disease](INTERVENTIONS.md#tx-pt.menc)
+
 Clinical settings · [Longer observation after vaccination](SETTINGS.md#vaccine-time)
 
 Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
@@ -8779,6 +8925,8 @@ An immune probe using meningococcal antigens. The study defines which antibody r
 **Distinguish** — A binding antibody response to vaccination and a clinical diagnosis concern distinct outcomes. Vaccine formulations can differ.
 
 Also indexed under · Meningococcal vaccine
+
+Study comparisons · [Vaccines against bacterial disease](INTERVENTIONS.md#tx-pt.meningococcal)
 
 Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
 
@@ -8812,6 +8960,8 @@ Also indexed under · MTX
 
 - Ingredient · [RxNorm:6851](https://rxnav.nlm.nih.gov/REST/rxcui/6851/properties.json) · methotrexate (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Drugs acting within cells](INTERVENTIONS.md#tx-pt.methotrexate)
+
 Clinical settings · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
 Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara) · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing) · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response) · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
@@ -8828,6 +8978,8 @@ A glucocorticoid studied for its effects on inflammation during illness.
 **Distinguish** — Different steroids, clinical indications and enrolled populations limit comparisons across trials.
 
 - Ingredient · [RxNorm:6902](https://rxnav.nlm.nih.gov/REST/rxcui/6902/properties.json) · methylprednisolone (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Steroids and skin treatments](INTERVENTIONS.md#tx-drug.methylprednisolone)
 
 Clinical settings · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
@@ -8864,6 +9016,8 @@ Immunization with an influenza vaccine containing an oil-in-water adjuvant inten
 **Distinguish** — Comparisons with another active vaccine estimate relative efficacy. They do not measure efficacy against no vaccination.
 
 Also indexed under · MF59 · Adjuvanted influenza vaccine
+
+Study comparisons · [Influenza, COVID-19 and maternal vaccines](INTERVENTIONS.md#tx-pt.mf59)
 
 Clinical settings · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ) · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
 
@@ -9178,6 +9332,8 @@ Also indexed under · MMF
 
 - Ingredient · [RxNorm:68149](https://rxnav.nlm.nih.gov/REST/rxcui/68149/properties.json) · mycophenolate mofetil (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Drugs acting within cells](INTERVENTIONS.md#tx-drug.mmf)
+
 Clinical settings · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
 
 Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies) · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
@@ -9196,6 +9352,8 @@ An inhibitor of purine synthesis used in maintenance therapy. Some trials studie
 Also indexed under · Mycophenolate sodium · MPA
 
 - Ingredient · [RxNorm:7145](https://rxnav.nlm.nih.gov/REST/rxcui/7145/properties.json) · mycophenolic acid (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Drugs acting within cells](INTERVENTIONS.md#tx-drug.mpa)
 
 Clinical settings · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform) · [Maintenance therapy and CMV after kidney transplantation](SETTINGS.md#organ-regimen)
 
@@ -9482,6 +9640,8 @@ Also indexed under · RSV monoclonal antibody · Passive RSV immunization
 
 - Ingredient · [RxNorm:2642401](https://rxnav.nlm.nih.gov/REST/rxcui/2642401/properties.json) · nirsevimab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Replacement, antibodies and tissue support](INTERVENTIONS.md#tx-drug.nirsevimab)
+
 Clinical settings · [Infant passive immunization](SETTINGS.md#infant-passive)
 
 Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy and the next season](ATLAS.md#infant-seasons)
@@ -9500,6 +9660,8 @@ A monoclonal antibody directed at the inhibitory receptor PD-1. The melanoma stu
 Also indexed under · Anti-PD-1 nivolumab
 
 - Ingredient · [RxNorm:1597876](https://rxnav.nlm.nih.gov/REST/rxcui/1597876/properties.json) · nivolumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Cell activation, numbers and movement](INTERVENTIONS.md#tx-drug.nivolumab)
 
 Clinical settings · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
 
@@ -9538,6 +9700,8 @@ A chemical applied to a small area of skin to raise a blister, giving a local in
 Also indexed under · Non-infectious challenge
 
 Source wording · JENNER2014-UCL-CANTHARIDIN-BLISTER: topical cantharidin, a chemical that raises a blister; "not driven by a defined antigen" \[H3-O2\]
+
+Study comparisons · [Diagnostic and experimental probes](INTERVENTIONS.md#tx-pt.cantharidin-blister-challenge)
 
 Evidence · [skin-time-course](EVIDENCE.md#skin-time-course) · [skin-volume](EVIDENCE.md#skin-volume) · [skin-age-clearance](EVIDENCE.md#skin-age-clearance) · [skin-age-uptake](EVIDENCE.md#skin-age-uptake) · [skin-phenotype](EVIDENCE.md#skin-phenotype) · [skin-composition](EVIDENCE.md#skin-composition) · [skin-difference](EVIDENCE.md#skin-difference)
 
@@ -9642,6 +9806,8 @@ Also indexed under · Anti-CD20 therapy
 
 - Ingredient · [RxNorm:1876366](https://rxnav.nlm.nih.gov/REST/rxcui/1876366/properties.json) · ocrelizumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Cell activation, numbers and movement](INTERVENTIONS.md#tx-drug.ocrelizumab)
+
 Clinical settings · [Maintenance treatment for multiple sclerosis](SETTINGS.md#ms-treatment)
 
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
@@ -9687,6 +9853,8 @@ A monoclonal antibody directed against free IgE. Studies examine effects on free
 
 - Ingredient · [RxNorm:302379](https://rxnav.nlm.nih.gov/REST/rxcui/302379/properties.json) · omalizumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Replacement, antibodies and tissue support](INTERVENTIONS.md#tx-drug.omalizumab)
+
 Clinical settings · [Chronic airway disease and respiratory episodes](SETTINGS.md#airway-history)
 
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
@@ -9703,6 +9871,8 @@ A cord blood graft containing an expanded progenitor cell component alongside ot
 **Distinguish** — The comparison between grafts changes more than the number of circulating neutrophils. It cannot isolate the effect of an individual cell type.
 
 Also indexed under · NiCord · Omisirge
+
+Study comparisons · [Cell therapies, grafts and surgery](INTERVENTIONS.md#tx-pt.expanded-cord)
 
 Clinical settings · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
@@ -9797,6 +9967,8 @@ Evidence · [apeced-cmc](EVIDENCE.md#apeced-cmc) · [psoriasis-oral](EVIDENCE.md
 A vaccine against cholera taken by mouth, so that the antigen is met at the gut mucosa. It can serve as a test of the antibody response to a mucosal antigen.
 
 **Distinguish** — Hepatitis B vaccine
+
+Study comparisons · [Vaccines against bacterial disease](INTERVENTIONS.md#tx-pt.oral-cholera-vaccine)
 
 Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines)
 
@@ -9912,6 +10084,8 @@ An oral inhibitor of Janus kinases 1 and 2. The transplant trials studied system
 Also indexed under · Systemic ruxolitinib · Ruxolitinib tablets
 
 - Ingredient · [RxNorm:1193326](https://rxnav.nlm.nih.gov/REST/rxcui/1193326/properties.json) · ruxolitinib (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Drugs acting within cells](INTERVENTIONS.md#tx-drug.ruxolitinib)
 
 Clinical settings · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 
@@ -10055,6 +10229,8 @@ A form of keratinocyte growth factor studied for protection of oral epithelium d
 
 - Ingredient · [RxNorm:196319](https://rxnav.nlm.nih.gov/REST/rxcui/196319/properties.json) · palifermin (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Replacement, antibodies and tissue support](INTERVENTIONS.md#tx-drug.palifermin)
+
 Clinical settings · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
 
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
@@ -10154,6 +10330,8 @@ An intervention studied in people already diagnosed with peanut allergy to asses
 
 Also indexed under · peanut OIT
 
+Study comparisons · [Allergen exposure and nutrition](INTERVENTIONS.md#tx-pt.peanut-oit)
+
 Clinical settings · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
@@ -10173,6 +10351,8 @@ Also indexed under · Pegylated G-CSF
 
 - Ingredient · [RxNorm:338036](https://rxnav.nlm.nih.gov/REST/rxcui/338036/properties.json) · pegfilgrastim (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Replacement, antibodies and tissue support](INTERVENTIONS.md#tx-drug.pegfilgrastim)
+
 Clinical settings · [Supportive care during chemotherapy for breast cancer](SETTINGS.md#chemotherapy)
 
 Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery)
@@ -10189,6 +10369,8 @@ A preventive antibacterial intervention evaluated in children with sickle cell a
 **Distinguish** — The timing of starting prevention and the decision to continue it after earlier preventive care are different study questions.
 
 Also indexed under · penicillin V
+
+Study comparisons · [Infection prevention and monitoring](INTERVENTIONS.md#tx-drug.penicillin)
 
 Clinical settings · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
@@ -10473,6 +10655,8 @@ A muscarinic receptor agonist used in studies of gland secretion.
 
 - Ingredient · [RxNorm:8328](https://rxnav.nlm.nih.gov/REST/rxcui/8328/properties.json) · pilocarpine (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Diagnostic and experimental probes](INTERVENTIONS.md#tx-drug.pilocarpine)
+
 Evidence · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-tears](EVIDENCE.md#saliva-tears)
 
 <a id="site.placenta"></a>
@@ -10661,6 +10845,8 @@ A pneumococcal vaccine in which capsular polysaccharides are linked to a carrier
 
 Broader concept · [Pneumococcal vaccine](#pt.pneumococcal-vaccine)
 
+Study comparisons · [Vaccines against bacterial disease](INTERVENTIONS.md#tx-pt.pneumococcal-conjugate-vaccine)
+
 Clinical settings · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
 Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) · [Which definition makes someone a responder?](ATLAS.md#jak-responses) · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
@@ -10695,6 +10881,8 @@ A pneumococcal vaccine of plain capsular polysaccharides, antigens to which anti
 
 Broader concept · [Pneumococcal vaccine](#pt.pneumococcal-vaccine)
 
+Study comparisons · [Vaccines against bacterial disease](INTERVENTIONS.md#tx-pt.pneumococcal-polysaccharide-vaccine)
+
 Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara) · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine)
 
 Evidence · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide) · [props-later](EVIDENCE.md#props-later) · [myeloma-challenge](EVIDENCE.md#myeloma-challenge) · [ra-capsule](EVIDENCE.md#ra-capsule) · [siga-response](EVIDENCE.md#siga-response) · [siga-history](EVIDENCE.md#siga-history) · [myeloma-cohort-response](EVIDENCE.md#myeloma-cohort-response) · [subclass-late](EVIDENCE.md#subclass-late) · [subclass-early](EVIDENCE.md#subclass-early) · [subclass-clinical](EVIDENCE.md#subclass-clinical) · [nz-response](EVIDENCE.md#nz-response) · [deletion-response](EVIDENCE.md#deletion-response) · [srl-pneumo](EVIDENCE.md#srl-pneumo) · [tac-pneumo](EVIDENCE.md#tac-pneumo) · [tac-two](EVIDENCE.md#tac-two) · [visara-ppv](EVIDENCE.md#visara-ppv) · [psa-vaccine](EVIDENCE.md#psa-vaccine) · [tofa-start-ppv](EVIDENCE.md#tofa-start-ppv) · [tofa-continue-ppv](EVIDENCE.md#tofa-continue-ppv)
@@ -10707,6 +10895,8 @@ Prior inventory · [P05-H5](INVENTORY.md#p05-h5)
 *Perturbation · First dictionary* · `pt.pneumococcal-vaccine`
 
 A vaccine against capsular types of Streptococcus pneumoniae, of either the conjugate or the plain polysaccharide kind.
+
+Study comparisons · [Vaccines against bacterial disease](INTERVENTIONS.md#tx-pt.pneumococcal-vaccine)
 
 Clinical settings · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
@@ -10894,6 +11084,8 @@ A systemic glucocorticoid studied in inflammatory conditions and acute respirato
 
 - Ingredient · [RxNorm:8640](https://rxnav.nlm.nih.gov/REST/rxcui/8640/properties.json) · prednisone (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Steroids and skin treatments](INTERVENTIONS.md#tx-drug.prednisone)
+
 Clinical settings · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
 Evidence · [step-proteins](EVIDENCE.md#step-proteins) · [step-cells](EVIDENCE.md#step-cells) · [step-stable](EVIDENCE.md#step-stable) · [step-relapse](EVIDENCE.md#step-relapse) · [step-later](EVIDENCE.md#step-later) · [step-mortality](EVIDENCE.md#step-mortality)
@@ -10906,6 +11098,8 @@ Evidence · [step-proteins](EVIDENCE.md#step-proteins) · [step-cells](EVIDENCE.
 A trial policy in which surveillance for evidence of infection informs the decision to start treatment.
 
 **Distinguish** — It differs from routine prophylaxis and from treatment begun after symptoms. The effects of a policy include testing and follow-up as well as drug exposure.
+
+Study comparisons · [Infection prevention and monitoring](INTERVENTIONS.md#tx-pt.preemptive)
 
 Clinical settings · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
@@ -11325,6 +11519,8 @@ A vaccination used here to examine a primary and a secondary response to an anti
 
 Also indexed under · Rabies vaccine
 
+Study comparisons · [Other vaccines](INTERVENTIONS.md#tx-pt.rabies-vaccine)
+
 Questions · [Memory B cells and antibody maturation](ATLAS.md#cd19-selection)
 
 Evidence · [cd19-recall](EVIDENCE.md#cd19-recall) · [cd19-avidity](EVIDENCE.md#cd19-avidity)
@@ -11514,6 +11710,8 @@ Evidence · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [subclass-late](EVIDENCE.md#
 A non-live vaccine containing glycoprotein E of varicella-zoster virus with an adjuvant, given to raise immunity to the virus.
 
 **Distinguish** — Inactivated varicella-zoster virus vaccine; Live attenuated zoster vaccine
+
+Study comparisons · [Other vaccines](INTERVENTIONS.md#tx-pt.recombinant-zoster-vaccine)
 
 Clinical settings · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination) · [Zoster prevention in later adulthood](SETTINGS.md#zoster-age)
 
@@ -11800,6 +11998,8 @@ A structured intervention intended to improve physical function, symptoms or par
 **Distinguish** — The intervention may have several components. Changes in walking or well-being do not isolate an immune mechanism.
 
 Also indexed under · pulmonary rehabilitation · physical rehabilitation
+
+Study comparisons · [Supportive care, activity and environment](INTERVENTIONS.md#tx-pt.rehab)
 
 Questions · [Life after hospital discharge](ATLAS.md#covid-rehabilitation) · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 
@@ -12484,6 +12684,8 @@ Also indexed under · RTX · anti-CD20
 
 - Ingredient · [RxNorm:121191](https://rxnav.nlm.nih.gov/REST/rxcui/121191/properties.json) · rituximab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Cell activation, numbers and movement](INTERVENTIONS.md#tx-drug.rituximab)
+
 Clinical settings · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid) · [Sjögren disease and oral findings](SETTINGS.md#dry-mouth)
 
 Questions · [Symptoms and gland function](ATLAS.md#gland-response) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
@@ -12500,6 +12702,8 @@ A preventive immunization studied in children for its effects on malaria illness
 **Distinguish** — A trial of an initial series and a later booster must preserve the assigned comparison and time since vaccination.
 
 Also indexed under · RTS,S/AS01 · RTS,S/AS01E
+
+Study comparisons · [Other vaccines](INTERVENTIONS.md#tx-pt.rtss)
 
 Clinical settings · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
 
@@ -12576,6 +12780,8 @@ Evidence · [vroom-infections](EVIDENCE.md#vroom-infections)
 
 A vaccine that delivers messenger RNA coding for the spike protein of SARS-CoV-2.
 
+Study comparisons · [Influenza, COVID-19 and maternal vaccines](INTERVENTIONS.md#tx-pt.sars-cov-2-mrna-vaccine)
+
 Clinical settings · [Good syndrome and thymic epithelial tumors](SETTINGS.md#thymic-tumors) · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
 
 Questions · [The order of vaccination, testing and illness](ATLAS.md#thymic-booster)
@@ -12612,6 +12818,8 @@ A vaccine against the influenza strains expected to circulate in a season.
 
 Also indexed under · Flu vaccine
 
+Study comparisons · [Influenza, COVID-19 and maternal vaccines](INTERVENTIONS.md#tx-pt.influenza-vaccine)
+
 Clinical settings · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine) · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ) · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
 
 Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution) · [Expansion and activation in later life](ATLAS.md#older-influenza) · [From enzyme activity to later illness](ATLAS.md#cellular-readouts) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Influenza schedules and illness](ATLAS.md#influenza-comparators) · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu) · [When does the booster comparison start?](ATLAS.md#organ-booster) · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine)
@@ -12647,6 +12855,8 @@ An antibody against IL-17A evaluated here as an active comparator in plaque psor
 **Distinguish** — The comparator has biological activity. Event rates cannot be interpreted as those of untreated disease.
 
 - Ingredient · [RxNorm:1599788](https://rxnav.nlm.nih.gov/REST/rxcui/1599788/properties.json) · secukinumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Signals between cells](INTERVENTIONS.md#tx-drug.secukinumab)
 
 Clinical settings · [Systemic therapy for psoriasis](SETTINGS.md#psoriasis)
 
@@ -13090,6 +13300,8 @@ Also indexed under · rapamycin
 
 - Ingredient · [RxNorm:35302](https://rxnav.nlm.nih.gov/REST/rxcui/35302/properties.json) · sirolimus (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Drugs acting within cells](INTERVENTIONS.md#tx-drug.sirolimus)
+
 Clinical settings · [Maintenance therapy and CMV after kidney transplantation](SETTINGS.md#organ-regimen)
 
 Questions · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine) · [A treatment name across three transplant studies](ATLAS.md#graft-regimen)
@@ -13287,6 +13499,8 @@ Donated blood-forming cells can come from bone marrow, circulating blood or cord
 **Distinguish** — Differences in graft composition, subsequent care and cell recovery cannot be separated by the source comparison alone.
 
 Also indexed under · Graft source · Donor stem cell source
+
+Study comparisons · [Cell therapies, grafts and surgery](INTERVENTIONS.md#tx-pt.graft-source)
 
 Clinical settings · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
@@ -13602,6 +13816,8 @@ Planned support after hospitalization, which can include primary care coordinati
 
 **Distinguish** — Programs may combine several interventions. The effect of offering a program differs from the effect of each component.
 
+Study comparisons · [Supportive care, activity and environment](INTERVENTIONS.md#tx-pt.case-management)
+
 Questions · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
 
 Evidence · [smooth-primary](EVIDENCE.md#smooth-primary) · [smooth-late](EVIDENCE.md#smooth-late)
@@ -13866,6 +14082,8 @@ Treatment with a glucocorticoid acting throughout the body. These drugs can chan
 
 Also indexed under · systemic corticosteroids · prednisolone · glucocorticoids
 
+Study comparisons · [Steroids and skin treatments](INTERVENTIONS.md#tx-pt.systemic-steroid)
+
 Clinical settings · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint) · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid) · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
 Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis) · [Interpreting immune tests during therapy](ATLAS.md#screening-context) · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis) · [Inflammation, survival and lung function](ATLAS.md#acute-survival) · [Early stability and later illness](ATLAS.md#pneumonia-course)
@@ -13996,6 +14214,8 @@ A calcineurin inhibitor used in studies of transplant immunosuppression.
 
 - Ingredient · [RxNorm:42316](https://rxnav.nlm.nih.gov/REST/rxcui/42316/properties.json) · tacrolimus (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Drugs acting within cells](INTERVENTIONS.md#tx-drug.tacrolimus)
+
 Clinical settings · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
 
 Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation) · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies) · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes) · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine) · [A treatment name across three transplant studies](ATLAS.md#graft-regimen)
@@ -14097,6 +14317,8 @@ A vaccine probe used to measure antibody or cellular responses to tetanus toxoid
 
 Also indexed under · Tetanus vaccination · Tetanus booster
 
+Study comparisons · [Vaccines against bacterial disease](INTERVENTIONS.md#tx-pt.tetanus)
+
 Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara) · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies) · [A cell count, a first response and recall](ATLAS.md#transplant-probes)
 
 Evidence · [tac-tetanus](EVIDENCE.md#tac-tetanus) · [tac-two](EVIDENCE.md#tac-two) · [amc-tt](EVIDENCE.md#amc-tt) · [amc-tt-cells](EVIDENCE.md#amc-tt-cells) · [visara-tt](EVIDENCE.md#visara-tt) · [beyond-tt](EVIDENCE.md#beyond-tt)
@@ -14122,6 +14344,8 @@ Evidence · [leap-uri](EVIDENCE.md#leap-uri) · [leap-lri](EVIDENCE.md#leap-lri)
 Removal of part or all of the thymus, sometimes during surgery for congenital heart disease.
 
 **Distinguish** — A surgical comparison can also reflect anatomy, disease severity and other care. Partial removal differs from complete removal.
+
+Study comparisons · [Cell therapies, grafts and surgery](INTERVENTIONS.md#tx-pt.thymectomy)
 
 Clinical settings · [Thymus removal during cardiac surgery](SETTINGS.md#thymus-surgery)
 
@@ -14237,6 +14461,8 @@ A restorative intervention studied in children born without functioning thymic t
 
 Also indexed under · thymus transplantation
 
+Study comparisons · [Cell therapies, grafts and surgery](INTERVENTIONS.md#tx-pt.thymus-graft)
+
 Clinical settings · [Severe combined immunodeficiency and congenital athymia](SETTINGS.md#tcell-development)
 
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
@@ -14249,6 +14475,8 @@ Evidence · [thymus-new](EVIDENCE.md#thymus-new) · [thymus-illness](EVIDENCE.md
 *Perturbation · First dictionary* · `pt.tick-borne-encephalitis-vaccine`
 
 A vaccine against tick-borne encephalitis virus.
+
+Study comparisons · [Other vaccines](INTERVENTIONS.md#tx-pt.tick-borne-encephalitis-vaccine)
 
 Evidence · [vienna-new](EVIDENCE.md#vienna-new)
 
@@ -14319,6 +14547,8 @@ Also indexed under · CTL019 · tisagenlecleucel
 
 - Ingredient · [RxNorm:1986438](https://rxnav.nlm.nih.gov/REST/rxcui/1986438/properties.json) · tisagenlecleucel (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Cell therapies, grafts and surgery](INTERVENTIONS.md#tx-drug.tisa)
+
 Clinical settings · [CD19-directed cellular therapy](SETTINGS.md#cart)
 
 Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
@@ -14387,6 +14617,8 @@ An antibody therapy that blocks signaling through the interleukin-6 receptor.
 
 - Ingredient · [RxNorm:612865](https://rxnav.nlm.nih.gov/REST/rxcui/612865/properties.json) · tocilizumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Signals between cells](INTERVENTIONS.md#tx-drug.tocilizumab)
+
 Clinical settings · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas) · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
 Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara) · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
@@ -14403,6 +14635,8 @@ A Janus kinase inhibitor studied in rheumatoid arthritis.
 **Distinguish** — Starting treatment, comparing ongoing regimens and temporarily interrupting treatment answer different questions.
 
 - Ingredient · [RxNorm:1357536](https://rxnav.nlm.nih.gov/REST/rxcui/1357536/properties.json) · tofacitinib (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Drugs acting within cells](INTERVENTIONS.md#tx-drug.tofacitinib)
 
 Clinical settings · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
@@ -14456,6 +14690,8 @@ A corticosteroid applied to the skin to reduce local inflammation.
 
 **Distinguish** — systemic corticosteroid
 
+Study comparisons · [Steroids and skin treatments](INTERVENTIONS.md#tx-pt.topical-corticosteroid)
+
 Clinical settings · [Topical care in eczema and vitiligo](SETTINGS.md#topical)
 
 Evidence · [child-all-infections](EVIDENCE.md#child-all-infections) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [epidermal-trial](EVIDENCE.md#epidermal-trial) · [petite-coexposure](EVIDENCE.md#petite-coexposure) · [petite-tetanus](EVIDENCE.md#petite-tetanus) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [peds-easi](EVIDENCE.md#peds-easi) · [barrier-granada](EVIDENCE.md#barrier-granada)
@@ -14475,6 +14711,8 @@ Also indexed under · Pimecrolimus
 
 - Ingredient · [RxNorm:321952](https://rxnav.nlm.nih.gov/REST/rxcui/321952/properties.json) · pimecrolimus (07-Dec-2026, checked 2026-12-27) · The intervention specifies a topical product. The code identifies its active ingredient.
 
+Study comparisons · [Steroids and skin treatments](INTERVENTIONS.md#tx-pt.pimecrolimus)
+
 Clinical settings · [Topical care in eczema and vitiligo](SETTINGS.md#topical)
 
 Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
@@ -14493,6 +14731,8 @@ A topical Janus kinase inhibitor studied in patients with vitiligo and other ski
 Also indexed under · ruxolitinib cream
 
 - Ingredient · [RxNorm:1193326](https://rxnav.nlm.nih.gov/REST/rxcui/1193326/properties.json) · ruxolitinib (07-Dec-2026, checked 2026-12-27) · The intervention specifies a topical product. The code identifies its active ingredient.
+
+Study comparisons · [Steroids and skin treatments](INTERVENTIONS.md#tx-drug.rux-cream)
 
 Clinical settings · [Topical care in eczema and vitiligo](SETTINGS.md#topical)
 
@@ -14556,6 +14796,8 @@ Exposure to an inactivated toxin antigen in a vaccine, often used to assess reca
 
 Also indexed under · tetanus toxoid · diphtheria toxoid · Td immunization
 
+Study comparisons · [Vaccines against bacterial disease](INTERVENTIONS.md#tx-pt.toxoid)
+
 Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines) · [Recall during B-cell recovery](ATLAS.md#recovered-recall) · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
 Evidence · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [abatacept-toxoid](EVIDENCE.md#abatacept-toxoid) · [abatacept-threshold](EVIDENCE.md#abatacept-threshold) · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [myeloma-cohort-response](EVIDENCE.md#myeloma-cohort-response) · [trialnet-existing](EVIDENCE.md#trialnet-existing) · [trialnet-recall](EVIDENCE.md#trialnet-recall) · [trialnet-b-count](EVIDENCE.md#trialnet-b-count) · [hct-recall-cells](EVIDENCE.md#hct-recall-cells) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [newdiabetes-tetanus](EVIDENCE.md#newdiabetes-tetanus) · [tralo-tetanus](EVIDENCE.md#tralo-tetanus) · [tralo-trial-summary](EVIDENCE.md#tralo-trial-summary) · [beyond-tt](EVIDENCE.md#beyond-tt)
@@ -14572,6 +14814,8 @@ An antibody that neutralizes interleukin 13.
 Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
 
 - Ingredient · [RxNorm:2589225](https://rxnav.nlm.nih.gov/REST/rxcui/2589225/properties.json) · tralokinumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Signals between cells](INTERVENTIONS.md#tx-pt.tralokinumab)
 
 Clinical settings · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
@@ -14627,6 +14871,8 @@ Administration of T cells selected for a defined clinical indication in a transp
 **Distinguish** — A rise in detectable cells, less need for other treatment and resolution of organ disease are distinct outcomes.
 
 Also indexed under · adoptive T-cell therapy · virus-specific T cells
+
+Study comparisons · [Cell therapies, grafts and surgery](INTERVENTIONS.md#tx-pt.transfer-tcells)
 
 Clinical settings · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
@@ -14955,6 +15201,8 @@ A donor blood-forming cell transplant using cells collected from umbilical cord 
 
 Also indexed under · Cord blood transplant · UCBT
 
+Study comparisons · [Cell therapies, grafts and surgery](INTERVENTIONS.md#tx-pt.cord-graft)
+
 Clinical settings · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
 Questions · [Recovery after cord blood transplantation](ATLAS.md#cord-blood)
@@ -15003,6 +15251,8 @@ A Janus kinase inhibitor represented in arthritis vaccine studies and clinical d
 **Distinguish** — A response during ongoing therapy cannot identify what would have happened without it.
 
 - Ingredient · [RxNorm:2196092](https://rxnav.nlm.nih.gov/REST/rxcui/2196092/properties.json) · upadacitinib (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Drugs acting within cells](INTERVENTIONS.md#tx-drug.upadacitinib)
 
 Questions · [Which definition makes someone a responder?](ATLAS.md#jak-responses)
 
@@ -15086,6 +15336,8 @@ Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator
 
 - Ingredient · [RxNorm:847083](https://rxnav.nlm.nih.gov/REST/rxcui/847083/properties.json) · ustekinumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Study comparisons · [Signals between cells](INTERVENTIONS.md#tx-pt.ustekinumab)
+
 Clinical settings · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
 Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy) · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
@@ -15106,6 +15358,8 @@ A vaccine whose antigen the person has not met before, so that antibody measured
 Also indexed under · New antigen
 
 Source wording · ROME-NAPLES-PAD-MRNA-VACCINE: Spike in an mRNA vaccine \[P05-H2\] \| VIENNA-HYPOGAMMA: tick-borne encephalitis virus vaccine, with the infused lots checked for low specific antibody \[P05-H8\]
+
+Study comparisons · [Diagnostic and experimental probes](INTERVENTIONS.md#tx-pt.new-antigen-vaccination)
 
 Questions · [A cell count, a first response and recall](ATLAS.md#transplant-probes)
 
@@ -15191,6 +15445,8 @@ Also indexed under · VDZ
 Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
 
 - Ingredient · [RxNorm:1538097](https://rxnav.nlm.nih.gov/REST/rxcui/1538097/properties.json) · vedolizumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Cell activation, numbers and movement](INTERVENTIONS.md#tx-pt.vedolizumab)
 
 Clinical settings · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
@@ -15306,6 +15562,8 @@ A household or community program that changes water access or treatment, sanitat
 **Distinguish** — Assignment to a program, adoption of practices and actual changes in exposure are distinct.
 
 Also indexed under · WASH · WSH
+
+Study comparisons · [Supportive care, activity and environment](INTERVENTIONS.md#tx-pt.wash)
 
 Clinical settings · [Enteric illness and growth in early life](SETTINGS.md#growth)
 
@@ -15488,6 +15746,8 @@ A vaccine used in longitudinal studies to track T-cell responses over time.
 
 Also indexed under · YF vaccination
 
+Study comparisons · [Other vaccines](INTERVENTIONS.md#tx-pt.yellow-fever-vaccine)
+
 Questions · [From effector to memory state](ATLAS.md#effector-memory)
 
 Evidence · [tcr-expansion](EVIDENCE.md#tcr-expansion) · [tcr-specificity](EVIDENCE.md#tcr-specificity) · [tcr-contraction](EVIDENCE.md#tcr-contraction) · [tcell-memory-share](EVIDENCE.md#tcell-memory-share) · [tcell-state](EVIDENCE.md#tcell-state)
@@ -15500,6 +15760,8 @@ Evidence · [tcr-expansion](EVIDENCE.md#tcr-expansion) · [tcr-specificity](EVID
 Provision of additional zinc in a clinical or nutritional comparison.
 
 **Distinguish** — A treatment assignment does not establish a deficiency at baseline. Uptake, tissue recovery and reported symptoms are separate outcomes.
+
+Study comparisons · [Allergen exposure and nutrition](INTERVENTIONS.md#tx-pt.zinc)
 
 Clinical settings · [Children returning home after severe illness](SETTINGS.md#postdischarge)
 

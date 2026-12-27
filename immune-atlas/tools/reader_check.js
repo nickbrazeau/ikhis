@@ -74,6 +74,17 @@ function checkPages() {
       const count=Number($("#result-list [role=status]").innerText.split(" ")[0]);
       check(count>0,"no results "+s);
     }
+    jump("interventions");
+    check($("#result-list [role=status]").innerText.startsWith(interventions.length+" "),"intervention count");
+    jump("interventions?scope=idsa&q=ruxolitinib");
+    check(all("#result-list a[href^='#term/']").length===2,"routes for one ingredient");
+    jump("interventions?clinicalRole=Shared+background&q=tacrolimus");
+    check($("a[href='#term/drug.tacrolimus']"),"shared treatment");
+    jump("interventions?scope=host&hostRole=Measurement+probe");
+    check($("a[href='#term/pt.oral-cholera-vaccine']"),"single-arm probe");
+    jump("term/pt.vedolizumab");
+    check($(".intervention a[href='#compare/gut-dendritic,bowel-tested']") &&
+      $(".intervention a[href='#pathogen?state=pt.vedolizumab']"),"treatment guide connections");
     jump("disorders");
     check(all("a[href^='#disorders/']").length===11,"disorders index");
     jump("disorders/iuis-05");
@@ -144,7 +155,7 @@ function checkPages() {
     const [prefix,key] = hash.slice(1).split("?")[0].split("/");
     if(key&&prefix==="compare")check(key.split(",").every(k=>O.has(k)),"bad pair "+hash);
     else if(key)check(({q:Q,o:O,term:T,archive:H,pilot:Pilot,settings:Profiles,disorders:Disorders,followup:Followup,source:S,family:F,tissues:F,case:Cases,registry:R})[prefix]?.has(key),"bad target "+hash);
-    else check(["functions","host","context","pathogen","dictionary","clinical","registries","inventory","questions","coverage","sources","search","vocabulary","tissues","pilot","settings","disorders","followup"].includes(prefix),"unknown index "+hash);
+    else check(["functions","host","context","pathogen","dictionary","clinical","registries","inventory","questions","coverage","sources","search","vocabulary","tissues","pilot","settings","disorders","interventions","followup"].includes(prefix),"unknown index "+hash);
   }
   jump("functions");
   check(errors.length===0,errors.slice(0,9).join(", "));

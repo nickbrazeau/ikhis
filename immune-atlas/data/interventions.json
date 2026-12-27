@@ -1,0 +1,1164 @@
+[
+  {
+    "id": "drug.adalimumab",
+    "group": "Signals between cells",
+    "note": "In ulcerative colitis, the trial measured biopsy remission and recorded one serious incident coded as C. difficile infection across both groups. That count has little precision.",
+    "reference_row": 60,
+    "host": "P02-H2",
+    "host_role": "Direct comparison",
+    "clinical": "P02-P3",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.anakinra",
+    "group": "Signals between cells",
+    "note": "Participants continued methotrexate. The contrast concerns adding anakinra, with joint counts for activity and separate reports of infection.",
+    "reference_row": 13,
+    "host": "ana-joints",
+    "host_role": "Direct comparison",
+    "clinical": "ana-infections",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.anti-tnf-therapy",
+    "group": "Signals between cells",
+    "note": "The registry compares periods around the first course. Disease activity and care can change across the same boundary.",
+    "host": "swibreg-crp",
+    "host_role": "Treated series",
+    "clinical": "swibreg-first",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "drug.bimekizumab",
+    "group": "Signals between cells",
+    "note": "In this active comparison, improvement in psoriasis and reports of oral candidiasis concern different tissues and follow-up windows.",
+    "reference_row": 44,
+    "host": "psoriasis-clear",
+    "host_role": "Direct comparison",
+    "clinical": "psoriasis-oral",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.canakinumab",
+    "group": "Signals between cells",
+    "note": "The trial randomized initial responders to continue or withdraw therapy. The safety report counts suspected infections in this selected group.",
+    "reference_row": 15,
+    "host": "caps-activity",
+    "host_role": "Direct comparison",
+    "clinical": "caps-suspected",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.dupilumab",
+    "group": "Signals between cells",
+    "note": "The eczema score combines several signs. Individual safety labels in the trial are sparse and can refer to the same participant.",
+    "reference_row": 21,
+    "host": "explore-easi",
+    "host_role": "Direct comparison",
+    "clinical": "explore-terms",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.emapalumab",
+    "group": "Signals between cells",
+    "note": "The response analysis focused on previously treated children. The safety cohort is wider and includes other treatment exposures.",
+    "reference_row": 11,
+    "host": "ema-previous",
+    "host_role": "Treated series",
+    "clinical": "ema-safety",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "drug.etanercept",
+    "group": "Signals between cells",
+    "note": "Psoriatic arthritis trial participants received etanercept or placebo. A separate claims study compared hospital admissions after etanercept or abatacept initiation in rheumatoid arthritis.",
+    "reference_row": 62,
+    "host": "psa-vaccine",
+    "host_role": "Direct comparison",
+    "clinical": "abatacept-comparators",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.infliximab",
+    "group": "Signals between cells",
+    "note": "The cohort compared existing treatments. Blood testing and subsequent PCR testing have different requirements for inclusion.",
+    "reference_row": 64,
+    "host": "clarity-serology",
+    "host_role": "Direct comparison",
+    "clinical": "clarity-test",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.interferon-gamma-blockade",
+    "group": "Signals between cells",
+    "note": "A chart review used two definitions of ferritin normalization. A separate pediatric study recorded severe infections during treatment. Both concern emapalumab.",
+    "host": "real-hlh-ferritin",
+    "host_role": "Treated series",
+    "clinical": "ema-safety",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "drug.ifng",
+    "group": "Signals between cells",
+    "note": "Serious infections differed despite no detectable change in the reported phagocyte measure. The clinical contrast leaves the biological explanation open.",
+    "host": "cgd-function",
+    "host_role": "Direct comparison",
+    "clinical": "cgd-serious",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.il2",
+    "group": "Signals between cells",
+    "note": "The added treatment raised average CD4 counts. The trial found no clear improvement in the composite of opportunistic disease or death.",
+    "host": "esprit-cd4",
+    "host_role": "Direct comparison",
+    "clinical": "esprit-events",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.secukinumab",
+    "group": "Signals between cells",
+    "note": "Secukinumab was the active comparator. Each result applies to the trial’s two agents and the stated time window.",
+    "reference_row": 47,
+    "host": "psoriasis-clear",
+    "host_role": "Direct comparison",
+    "clinical": "psoriasis-oral",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.tocilizumab",
+    "group": "Signals between cells",
+    "note": "The vaccine visit preceded a change in treatment. Over full follow-up both groups could receive tocilizumab, so sinusitis reports compare start times.",
+    "reference_row": 33,
+    "host": "visara-ppv",
+    "host_role": "Direct comparison",
+    "clinical": "visara-sinus",
+    "clinical_role": "Regimen comparison"
+  },
+  {
+    "id": "pt.tralokinumab",
+    "group": "Signals between cells",
+    "note": "A vaccine trial measured a serum response. A pooled safety analysis counted skin infections requiring systemic treatment under a separate definition.",
+    "reference_row": 39,
+    "host": "tralo-tetanus",
+    "host_role": "Direct comparison",
+    "clinical": "tralo-skin",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.ustekinumab",
+    "group": "Signals between cells",
+    "note": "This active comparison in Crohn’s disease recorded few serious infections. Remission and serious infection had separate definitions.",
+    "reference_row": 37,
+    "host": "seavue-remission",
+    "host_role": "Direct comparison",
+    "clinical": "seavue-serious",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.abatacept",
+    "group": "Cell activation, numbers and movement",
+    "note": "In recent-onset type 1 diabetes, the trial measured residual insulin secretion and separately counted participants with an infection.",
+    "reference_row": 135,
+    "host": "newdiabetes-cpeptide",
+    "host_role": "Direct comparison",
+    "clinical": "newdiabetes-infection",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.alemtuzumab",
+    "group": "Cell activation, numbers and movement",
+    "note": "Memory cells remained in sampled skin after blood depletion. A small lymphoma series cannot establish what those cells contributed to clinical outcomes.",
+    "reference_row": 131,
+    "host": "skin-remains",
+    "host_role": "Treated series",
+    "clinical": "skin-series-infection",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "drug.barzolvolimab",
+    "group": "Cell activation, numbers and movement",
+    "note": "The trial measured tryptase and urticaria symptoms. The broad safety category combined several diagnoses in a small placebo group.",
+    "host": "mast-spontaneous",
+    "host_role": "Direct comparison",
+    "clinical": "mast-events",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.belatacept",
+    "group": "Cell activation, numbers and movement",
+    "note": "The cell study and surveillance cohort compare maintenance regimens after kidney transplantation. The surveillance cohort also selected recipients by baseline CMV status.",
+    "reference_row": 136,
+    "host": "bela-donor",
+    "host_role": "Regimen comparison",
+    "clinical": "bela-surveillance",
+    "clinical_role": "Regimen comparison"
+  },
+  {
+    "id": "drug.fingolimod",
+    "group": "Cell activation, numbers and movement",
+    "note": "The count fell early during treatment. Infection rates count repeated events over time. The trial does not link the size of each participant’s fall to later events.",
+    "reference_row": 336,
+    "host": "informs-count",
+    "host_role": "Treated series",
+    "clinical": "informs-all",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.checkpoint",
+    "group": "Cell activation, numbers and movement",
+    "note": "A preoperative study measured activation during ipilimumab treatment. A separate clinical series started with diarrhea and testing among treated patients.",
+    "host": "ipi-icos",
+    "host_role": "Treated series",
+    "clinical": "checkpoint-cdi",
+    "clinical_role": "Shared background"
+  },
+  {
+    "id": "drug.ipilimumab",
+    "group": "Cell activation, numbers and movement",
+    "note": "The blood and tissue study used ipilimumab in bladder cancer. Both melanoma treatment groups received it and only one group received nivolumab as well.",
+    "reference_row": 144,
+    "host": "ipi-icos",
+    "host_role": "Treated series",
+    "clinical": "ipi-urinary",
+    "clinical_role": "Shared background"
+  },
+  {
+    "id": "drug.litifilimab",
+    "group": "Cell activation, numbers and movement",
+    "note": "The lupus study compared blood measures against placebo. The highlighted adverse events describe recipients of active treatment.",
+    "host": "lilac-rna",
+    "host_role": "Direct comparison",
+    "clinical": "lilac-infections",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "pt.mavorixafor",
+    "group": "Cell activation, numbers and movement",
+    "note": "The WHIM trial measured hours above a blood count threshold and episodes over a year. Each contrast concerns assignment to treatment.",
+    "host": "whim-count",
+    "host_role": "Direct comparison",
+    "clinical": "whim-episodes",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.nivolumab",
+    "group": "Cell activation, numbers and movement",
+    "note": "The trial grouped participants by subsequent cancer benefit. The record review compared combination courses with the remaining courses and could include the same patient repeatedly.",
+    "reference_row": 149,
+    "host": "ipi-cd4",
+    "host_role": "Response groups",
+    "clinical": "ipi-combo-records",
+    "clinical_role": "Regimen comparison"
+  },
+  {
+    "id": "drug.ocrelizumab",
+    "group": "Cell activation, numbers and movement",
+    "note": "A selected vaccine trial and a pooled safety follow-up included different populations with multiple sclerosis. Follow-up distinguishes affected people from recurrent episodes.",
+    "reference_row": 117,
+    "host": "ms-toxoid",
+    "host_role": "Direct comparison",
+    "clinical": "ms-serious",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "drug.rituximab",
+    "group": "Cell activation, numbers and movement",
+    "note": "The vaccine comparison added rituximab to methotrexate. The registry compared patients by IgG before treatment. The endpoints measure different aspects of antibody biology.",
+    "reference_row": 119,
+    "host": "ra-tetanus",
+    "host_role": "Direct comparison",
+    "clinical": "ra-air",
+    "clinical_role": "Response groups"
+  },
+  {
+    "id": "pt.vedolizumab",
+    "group": "Cell activation, numbers and movement",
+    "note": "The biopsy study compared cell frequencies at one time. A separate clinical study required stool testing. Treatment selection and selection for testing both matter.",
+    "reference_row": 320,
+    "host": "gut-dendritic",
+    "host_role": "Direct comparison",
+    "clinical": "bowel-tested",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.abrocitinib",
+    "group": "Drugs acting within cells",
+    "note": "A small randomized study measured water loss on apparently unaffected skin. The registry followed skin infections during treatment episodes selected in clinical care.",
+    "reference_row": 209,
+    "host": "barrier-active",
+    "host_role": "Direct comparison",
+    "clinical": "ad-bioday",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.azacitidine",
+    "group": "Drugs acting within cells",
+    "note": "Follow-up hemoglobin was available for a subset. The clinical report counts treatment courses, and the same person could receive other therapies for VEXAS.",
+    "host": "vexas-hematology",
+    "host_role": "Treated series",
+    "clinical": "vexas-azacitidine",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "drug.baricitinib",
+    "group": "Drugs acting within cells",
+    "note": "The vaccine analysis involved continuing arthritis trial participants, most taking methotrexate. A separate registry followed people treated for atopic dermatitis.",
+    "reference_row": 210,
+    "host": "beyond-pcv",
+    "host_role": "Treated series",
+    "clinical": "ad-bioday",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.ciclosporin",
+    "group": "Drugs acting within cells",
+    "note": "Clinicians selected treatments for the skin study. In the larger record study, ciclosporin was one of two separate active comparators for dupilumab.",
+    "host": "barrier-granada",
+    "host_role": "Treated series",
+    "clinical": "ad-records",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.conventional-systemic-immunosuppressant",
+    "group": "Drugs acting within cells",
+    "note": "The skin study included ciclosporin. The record study compared dupilumab with each conventional drug separately. Combining the matched groups could count people twice.",
+    "host": "barrier-granada",
+    "host_role": "Treated series",
+    "clinical": "ad-records",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.everolimus",
+    "group": "Drugs acting within cells",
+    "note": "The regimens also differed in calcineurin inhibitor exposure. Donor antibody testing covered a subset of those followed for adverse events.",
+    "reference_row": 236,
+    "host": "transform-dsa",
+    "host_role": "Regimen comparison",
+    "clinical": "transform-all",
+    "clinical_role": "Regimen comparison"
+  },
+  {
+    "id": "drug.hydroxyurea",
+    "group": "Drugs acting within cells",
+    "note": "The infant trial measured splenic uptake using paired scans. Few sepsis or bacteremia episodes occurred during observation.",
+    "host": "baby-change",
+    "host_role": "Direct comparison",
+    "clinical": "baby-sepsis",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.jak-inhibitor",
+    "group": "Drugs acting within cells",
+    "note": "The water-loss study compared abrocitinib with dupilumab. The registry estimated recurrent skin events for individual drugs. The comparison varies by agent.",
+    "host": "barrier-active",
+    "host_role": "Direct comparison",
+    "clinical": "ad-bioday",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.methotrexate",
+    "group": "Drugs acting within cells",
+    "note": "The trial assigned an interruption around vaccination. A rise in binding antibody and a later sign of infection used different antigens and analysis sets.",
+    "host": "vroom-interim",
+    "host_role": "Direct comparison",
+    "clinical": "vroom-infections",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.mmf",
+    "group": "Drugs acting within cells",
+    "note": "The trial randomized withdrawal on a tacrolimus background. The composite combines antibiotic use with evidence of CMV replication.",
+    "host": "tac-pneumo",
+    "host_role": "Direct comparison",
+    "clinical": "tac-composite",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.mpa",
+    "group": "Drugs acting within cells",
+    "note": "Mycophenolic acid formed part of the comparison regimen. Multiple components changed together and fewer recipients had antibody measurements than safety follow-up.",
+    "host": "transform-dsa",
+    "host_role": "Regimen comparison",
+    "clinical": "transform-all",
+    "clinical_role": "Regimen comparison"
+  },
+  {
+    "id": "drug.ruxolitinib",
+    "group": "Drugs acting within cells",
+    "note": "The acute graft-versus-host disease trial compared one treatment with a choice of alternatives. Response and CMV reports have different analysis sets.",
+    "reference_row": 213,
+    "host": "reach2-day",
+    "host_role": "Direct comparison",
+    "clinical": "reach2-cmv",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.sirolimus",
+    "group": "Drugs acting within cells",
+    "note": "One transplant study examined vaccine responses across maintenance regimens. A separate trial changed therapy after a first CMV episode and counted recurrence.",
+    "reference_row": 234,
+    "host": "srl-flu-change",
+    "host_role": "Regimen comparison",
+    "clinical": "srl-recurrence",
+    "clinical_role": "Regimen comparison"
+  },
+  {
+    "id": "drug.tacrolimus",
+    "group": "Drugs acting within cells",
+    "note": "Both groups received tacrolimus. The randomized decision involved mycophenolate withdrawal, so these results cannot isolate the effect of tacrolimus.",
+    "host": "tac-pneumo",
+    "host_role": "Shared background",
+    "clinical": "tac-composite",
+    "clinical_role": "Shared background"
+  },
+  {
+    "id": "drug.tofacitinib",
+    "group": "Drugs acting within cells",
+    "note": "The starting trial used placebo. The separate safety trial enrolled participants aged 50 or older with additional cardiovascular risk and compared active drugs.",
+    "reference_row": 214,
+    "host": "tofa-start-ppv",
+    "host_role": "Direct comparison",
+    "clinical": "oral-surveillance-serious",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.upadacitinib",
+    "group": "Drugs acting within cells",
+    "note": "The extension study classified ongoing use at the vaccine visit in rheumatoid arthritis. The clinical comparison was with dupilumab for a different indication.",
+    "reference_row": 215,
+    "host": "balance-pcv",
+    "host_role": "Direct comparison",
+    "clinical": "ad-bioday",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.dexamethasone",
+    "group": "Steroids and skin treatments",
+    "note": "In children treated for bacterial meningitis, the study measured an early fluid change and later neurological or hearing outcomes. The timing separates response from recovery.",
+    "host": "meningitis-fluid",
+    "host_role": "Direct comparison",
+    "clinical": "meningitis-late",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.methylprednisolone",
+    "group": "Steroids and skin treatments",
+    "note": "The biomarker analysis used a subset of hospitalized patients. Its day-seven findings cannot substitute for 28-day survival in the larger trial.",
+    "host": "metcovid-signals",
+    "host_role": "Direct comparison",
+    "clinical": "metcovid-survival",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.prednisone",
+    "group": "Steroids and skin treatments",
+    "note": "The pneumonia trial measured blood proteins and time to sustained stability of vital signs. The two proteins responded differently.",
+    "host": "step-proteins",
+    "host_role": "Direct comparison",
+    "clinical": "step-stable",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.systemic-steroid",
+    "group": "Steroids and skin treatments",
+    "note": "One study compared the interpretability of blood tests during steroid use. The other counted admissions after new steroid exposure in cancer care. Indications differ.",
+    "host": "tb-controls",
+    "host_role": "Direct comparison",
+    "clinical": "checkpoint-admissions",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.topical-corticosteroid",
+    "group": "Steroids and skin treatments",
+    "note": "Two pediatric trials included topical steroids in both groups. Their randomized contrasts concern added dupilumab in different age bands.",
+    "host": "peds-easi",
+    "host_role": "Shared background",
+    "clinical": "child-all-infections",
+    "clinical_role": "Shared background"
+  },
+  {
+    "id": "pt.pimecrolimus",
+    "group": "Steroids and skin treatments",
+    "note": "The five-year strategy allowed rescue steroids. The antibody result uses children with measurements. The safety result counts children with a recorded event.",
+    "host": "petite-tetanus",
+    "host_role": "Regimen comparison",
+    "clinical": "petite-eczema",
+    "clinical_role": "Regimen comparison"
+  },
+  {
+    "id": "drug.rux-cream",
+    "group": "Steroids and skin treatments",
+    "note": "One vitiligo trial measured facial repigmentation. The pooled safety report includes additional follow-up and unequal time on active cream and vehicle.",
+    "reference_row": 213,
+    "host": "vitiligo-v1",
+    "host_role": "Direct comparison",
+    "clinical": "vitiligo-nose",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.c1inh",
+    "group": "Replacement, antibodies and tissue support",
+    "note": "Separate studies in hereditary angioedema assessed replacement activity and reported respiratory events. In the crossover study a participant could contribute to both periods.",
+    "host": "hae-protein",
+    "host_role": "Direct comparison",
+    "clinical": "hae-respiratory",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.cftr",
+    "group": "Replacement, antibodies and tissue support",
+    "note": "Both series compared people before and after triple therapy. Improved clearance and a change in the material available for culture can affect interpretation of respiratory samples.",
+    "host": "cftr-transport",
+    "host_role": "Treated series",
+    "clinical": "iowa-detection",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "drug.eculizumab",
+    "group": "Replacement, antibodies and tissue support",
+    "note": "A trial assessed transfusion-free hemoglobin stability. Global safety reports span several indications and use different methods to count cases and exposure.",
+    "reference_row": 75,
+    "host": "pnh-stable",
+    "host_role": "Direct comparison",
+    "clinical": "c5-global",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "pt.g-csf",
+    "group": "Replacement, antibodies and tissue support",
+    "note": "The filgrastim trial compared early treatment with observation. The two group medians do not establish how much of the change in illness a particular count explains.",
+    "host": "P01-H2",
+    "host_role": "Direct comparison",
+    "clinical": "P01-P1",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.gmcsf",
+    "group": "Replacement, antibodies and tissue support",
+    "note": "One small sepsis trial measured recovery of monocyte HLA-DR. A separate trial counted new ICU infections. Each selected participants by an immune measurement.",
+    "host": "gm-expression",
+    "host_role": "Direct comparison",
+    "clinical": "grid-acquisition",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.immunoglobulin-replacement",
+    "group": "Replacement, antibodies and tissue support",
+    "note": "The same participants crossed between two replacement amounts. A measured trough includes infused antibody and does not isolate production by the recipient.",
+    "host": "P05-H1",
+    "host_role": "Direct comparison",
+    "clinical": "P05-P9",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.nirsevimab",
+    "group": "Replacement, antibodies and tissue support",
+    "note": "Infant serum measurements include passively acquired antibody. A separate randomized comparison counted admissions during the first RSV season.",
+    "host": "rsv-neutralization",
+    "host_role": "Treated series",
+    "clinical": "rsv-admissions",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.omalizumab",
+    "group": "Replacement, antibodies and tissue support",
+    "note": "The asthma trial sampled cells at two sites and followed respiratory illness more broadly. Event totals depend on the numbers followed in each group.",
+    "reference_row": 29,
+    "host": "prose-surface",
+    "host_role": "Direct comparison",
+    "clinical": "prose-illness",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.palifermin",
+    "group": "Replacement, antibodies and tissue support",
+    "note": "Mucosal injury and febrile events came from different cancer treatment settings. Their conditioning regimens and assessment windows differ.",
+    "host": "pal-severe",
+    "host_role": "Direct comparison",
+    "clinical": "pal-fever",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.pegfilgrastim",
+    "group": "Replacement, antibodies and tissue support",
+    "note": "The same chemotherapy trial counted low neutrophils alone and fever with neutropenia. The fever definition does not require an identified organism.",
+    "host": "tc-grade4",
+    "host_role": "Direct comparison",
+    "clinical": "tc-febrile",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.autograft",
+    "group": "Cell therapies, grafts and surgery",
+    "note": "A small multiple sclerosis series recorded early fever during neutropenia and later cell recovery. A later blood count cannot explain an earlier episode.",
+    "host": "adult-rte",
+    "host_role": "Treated series",
+    "clinical": "adult-fever",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "pt.cardiac-bypass",
+    "group": "Cell therapies, grafts and surgery",
+    "note": "All children underwent bypass. The article grouped children by postoperative outcome. Age and preoperative responses already differed.",
+    "host": "mott-output",
+    "host_role": "Shared background",
+    "clinical": "mott-illness",
+    "clinical_role": "Shared background"
+  },
+  {
+    "id": "pt.cd19-care",
+    "group": "Cell therapies, grafts and surgery",
+    "note": "The marrow study examined plasma cell persistence. A separate series included catheter-related infections among early events after cell therapy.",
+    "host": "cart-residual",
+    "host_role": "Treated series",
+    "clinical": "cart-infections-early",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "pt.marne-cel",
+    "group": "Cell therapies, grafts and surgery",
+    "note": "The study compared admission rates with each child’s earlier records. The children aged between periods and clinical follow-up changed after treatment.",
+    "host": "lad-cd18",
+    "host_role": "Treated series",
+    "clinical": "lad-admissions",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "pt.expanded-cord",
+    "group": "Cell therapies, grafts and surgery",
+    "note": "The same trial compared graft products. The event endpoint used the first infection meeting specified severity criteria, separate from the time to engraftment.",
+    "host": "cord-expanded-anc",
+    "host_role": "Direct comparison",
+    "clinical": "cord-expanded-events",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.graft-source",
+    "group": "Cell therapies, grafts and surgery",
+    "note": "The donor-source trial recorded both people and total episodes. Repeated infections make the episode count larger than the number of recipients.",
+    "host": "bmt0201-count",
+    "host_role": "Direct comparison",
+    "clinical": "bmt0201-episodes",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.thymectomy",
+    "group": "Cell therapies, grafts and surgery",
+    "note": "Removal varied during cardiac surgery. Anatomy and the complexity of surgery could affect both the amount of tissue removed and later admissions.",
+    "host": "infant-thymus-count",
+    "host_role": "Direct comparison",
+    "clinical": "infant-thymus-admission",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.thymus-graft",
+    "group": "Cell therapies, grafts and surgery",
+    "note": "Children who survived contributed later measurements and illness histories. Time since implantation also tracks changes in care and exposure.",
+    "host": "thymus-new",
+    "host_role": "Treated series",
+    "clinical": "thymus-illness",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "drug.tisa",
+    "group": "Cell therapies, grafts and surgery",
+    "note": "The ELIANA report shows how remission depends on the enrolled or infused denominator. A pooled safety analysis includes some of the same children plus a second trial.",
+    "host": "eliana-response",
+    "host_role": "Treated series",
+    "clinical": "eliana-early",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "pt.transfer-tcells",
+    "group": "Cell therapies, grafts and surgery",
+    "note": "The cellular result describes a subset of clinical responders. That selection prevents using the subset to estimate how well the measurement predicts response.",
+    "host": "transfer-frequency",
+    "host_role": "Response groups",
+    "clinical": "transfer-response",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "pt.cord-graft",
+    "group": "Cell therapies, grafts and surgery",
+    "note": "The trial compared two units with one. The report gives overall infection counts for both groups combined and a separate statement about the between-group comparison.",
+    "host": "cord-neutrophils",
+    "host_role": "Direct comparison",
+    "clinical": "cord-infection",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.antifungal-prophylaxis",
+    "group": "Infection prevention and monitoring",
+    "note": "Both groups received active prophylaxis. The trial compares two strategies after transplantation and distinguishes a clinical definition from a positive test alone.",
+    "clinical": "park-ifd",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.antimicrobial-chemoprophylaxis",
+    "group": "Infection prevention and monitoring",
+    "note": "The pediatric trial measured hemoglobin and malaria status after discharge. A final visit cannot recover every intervening illness or admission.",
+    "host": "pdmc-hgb",
+    "host_role": "Direct comparison",
+    "clinical": "pdmc-status",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.antiviral-prophylaxis",
+    "group": "Infection prevention and monitoring",
+    "note": "Routine prophylaxis was the comparator in a liver transplant trial. The timing and monitoring of treatment differed between strategies.",
+    "host": "capsil-cells",
+    "host_role": "Regimen comparison",
+    "clinical": "capsil-disease",
+    "clinical_role": "Regimen comparison"
+  },
+  {
+    "id": "pt.cotrimoxazole-prophylaxis",
+    "group": "Infection prevention and monitoring",
+    "note": "The blood analysis lists continuation first. The malaria estimate compares discontinuation with continuation. Check the reference group before comparing directions.",
+    "host": "costop-primary",
+    "host_role": "Direct comparison",
+    "clinical": "costop-malaria",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.monitoring",
+    "group": "Infection prevention and monitoring",
+    "note": "Some participants reached the planned end of prophylaxis without a positive test. The clinical endpoint included treatment of asymptomatic detection.",
+    "host": "cmv-action",
+    "host_role": "Treated series",
+    "clinical": "cmv-meaningful",
+    "clinical_role": "Regimen comparison"
+  },
+  {
+    "id": "drug.penicillin",
+    "group": "Infection prevention and monitoring",
+    "note": "The pediatric trial counted documented bloodstream disease in young children with sickle cell anemia. A later trial tested continuation in older children with prior prophylaxis.",
+    "clinical": "props-early",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.preemptive",
+    "group": "Infection prevention and monitoring",
+    "note": "The liver transplant trial used monitoring to determine treatment. A cell measurement during follow-up may come after a clinical event in the same person.",
+    "host": "capsil-cells",
+    "host_role": "Regimen comparison",
+    "clinical": "capsil-disease",
+    "clinical_role": "Regimen comparison"
+  },
+  {
+    "id": "pt.covid-vaccine",
+    "group": "Influenza, COVID-19 and maternal vaccines",
+    "note": "The hemodialysis study compared two vaccine products for antibody response but compared vaccinated with unvaccinated people for the clinical analysis. Screening was weekly.",
+    "host": "imperial-response",
+    "host_role": "Direct comparison",
+    "clinical": "imperial-illness",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.enhanced-flu",
+    "group": "Influenza, COVID-19 and maternal vaccines",
+    "note": "Transplant recipients received the same initial vaccine. The trial tested a second vaccination. Only some illness reports had laboratory confirmation.",
+    "host": "sot-boost-primary",
+    "host_role": "Direct comparison",
+    "clinical": "sot-boost-illness",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.maternal-flu",
+    "group": "Influenza, COVID-19 and maternal vaccines",
+    "note": "In Bangladesh, researchers tested milk from a subset of mothers and counted confirmed illness in infants. Maternal assignment cannot isolate protection through milk.",
+    "host": "dhaka-milk",
+    "host_role": "Direct comparison",
+    "clinical": "dhaka-infant",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.maternal-rsv",
+    "group": "Influenza, COVID-19 and maternal vaccines",
+    "note": "The transfer analysis separated vaccinated families by time to delivery. The severe illness endpoint compares maternal vaccine assignment with placebo.",
+    "host": "matisse-transfer",
+    "host_role": "Response groups",
+    "clinical": "matisse-severe-90",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.maternal-gbs",
+    "group": "Influenza, COVID-19 and maternal vaccines",
+    "note": "The trial measured antibody transfer across formulations and serotypes. A separate study of naturally acquired antibody addresses a different exposure.",
+    "host": "gbs-six",
+    "host_role": "Direct comparison"
+  },
+  {
+    "id": "pt.mf59",
+    "group": "Influenza, COVID-19 and maternal vaccines",
+    "note": "The pediatric trial measured antibody to one component and counted illness due to any influenza strain. The larger antibody response did not establish better protection overall.",
+    "host": "mf-first",
+    "host_role": "Direct comparison",
+    "clinical": "mf-cases",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.sars-cov-2-mrna-vaccine",
+    "group": "Influenza, COVID-19 and maternal vaccines",
+    "note": "Two thresholds classified very different numbers of kidney recipients as responders. Comparing subsequent infections across those groups does not measure the effect of vaccination.",
+    "host": "nkr-antibody",
+    "host_role": "Measurement probe",
+    "clinical": "nkr-breakthrough",
+    "clinical_role": "Response groups"
+  },
+  {
+    "id": "pt.influenza-vaccine",
+    "group": "Influenza, COVID-19 and maternal vaccines",
+    "note": "The trial in adults with HIV distinguished responses to individual vaccine components from confirmed influenza illness. The clinical estimate has substantial uncertainty.",
+    "host": "hiv-hai",
+    "host_role": "Direct comparison",
+    "clinical": "hiv-flu",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.bcg",
+    "group": "Vaccines against bacterial disease",
+    "note": "The trial in older adults tested responses to unrelated antigens and counted respiratory illnesses meeting a clinical definition. It did not test prevention of tuberculosis.",
+    "host": "bcg-responses",
+    "host_role": "Direct comparison",
+    "clinical": "bcg-respiratory",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.pertussis",
+    "group": "Vaccines against bacterial disease",
+    "note": "Prior childhood vaccination defined groups in both studies. The tissue study examined adults undergoing surgery. The clinical study assessed illness in adolescents.",
+    "host": "pertussis-tonsil",
+    "host_role": "Direct comparison",
+    "clinical": "pertussis-clinical",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.hib",
+    "group": "Vaccines against bacterial disease",
+    "note": "Two antibody measurements in one infant with congenital asplenia document a response during the vaccine series. The report provides no subsequent illness estimate for that infant.",
+    "host": "spleen-hib-infant",
+    "host_role": "Measurement probe"
+  },
+  {
+    "id": "pt.menc",
+    "group": "Vaccines against bacterial disease",
+    "note": "A study of recall measured children after priming. The surveillance series began with confirmed disease. It cannot provide the attack rate among all vaccinated children.",
+    "host": "menc-child",
+    "host_role": "Measurement probe",
+    "clinical": "menc-breakthrough",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "pt.meningococcal",
+    "group": "Vaccines against bacterial disease",
+    "note": "The vaccine was a probe during randomized tralokinumab treatment. The investigators counted serum IgG responses to specified meningococcal antigens.",
+    "host": "tralo-mening",
+    "host_role": "Measurement probe"
+  },
+  {
+    "id": "pt.oral-cholera-vaccine",
+    "group": "Vaccines against bacterial disease",
+    "note": "The trial compared vedolizumab with placebo. Serum response to an oral probe can differ from antibody at the mucosal surface.",
+    "host": "gut-oral",
+    "host_role": "Measurement probe"
+  },
+  {
+    "id": "pt.pneumococcal-conjugate-vaccine",
+    "group": "Vaccines against bacterial disease",
+    "note": "The trial tested sera in a substudy and counted first episodes of vaccine-type pneumonia in the larger group. The clinical definition depends on attribution to vaccine types.",
+    "host": "capita-opsonic",
+    "host_role": "Direct comparison",
+    "clinical": "capita-pneumonia",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.pneumococcal-polysaccharide-vaccine",
+    "group": "Vaccines against bacterial disease",
+    "note": "The probe classified responders in two diagnostic groups. The highlighted clinical history concerns the selective IgA deficiency group and may precede testing.",
+    "host": "siga-response",
+    "host_role": "Measurement probe",
+    "clinical": "siga-history",
+    "clinical_role": "Response groups"
+  },
+  {
+    "id": "pt.pneumococcal-vaccine",
+    "group": "Vaccines against bacterial disease",
+    "note": "In patients referred for low IgA, the study related vaccine responses to IgG2 and clinical history. Referral and incomplete testing limit interpretation.",
+    "host": "siga-igg2",
+    "host_role": "Measurement probe",
+    "clinical": "siga-history-other",
+    "clinical_role": "Response groups"
+  },
+  {
+    "id": "pt.tetanus",
+    "group": "Vaccines against bacterial disease",
+    "note": "Participants received the same vaccine probe. The treatment comparison concerned the timing of tocilizumab on a methotrexate background.",
+    "host": "visara-tt",
+    "host_role": "Measurement probe"
+  },
+  {
+    "id": "pt.toxoid",
+    "group": "Vaccines against bacterial disease",
+    "note": "The study measured an early increase in circulating antibody-secreting cells after transplant revaccination. This is a cellular response to recall.",
+    "host": "hct-recall-cells",
+    "host_role": "Measurement probe"
+  },
+  {
+    "id": "pt.varicella",
+    "group": "Other vaccines",
+    "note": "Long-term detection of serum antibody coexisted with differences in illness between vaccine schedules. Available samples and time at risk have different denominators.",
+    "host": "varicella-earlier",
+    "host_role": "Direct comparison",
+    "clinical": "varicella-clinical",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.hepatitis-b-vaccine",
+    "group": "Other vaccines",
+    "note": "The HIV cohort followed vaccine responders and nonresponders for new infection. Response groups may also differ in health status and exposure.",
+    "host": "mil-hbv-response",
+    "host_role": "Measurement probe",
+    "clinical": "mil-hbv-events",
+    "clinical_role": "Response groups"
+  },
+  {
+    "id": "pt.hpv-vaccine",
+    "group": "Other vaccines",
+    "note": "Among vaccinated people with Fanconi anemia the contrast concerns prior transplantation. An antibody concentration alone cannot establish the subsequent frequency of disease.",
+    "host": "fa-oral-titer",
+    "host_role": "Measurement probe"
+  },
+  {
+    "id": "pt.inactivated-vzv-vaccine",
+    "group": "Other vaccines",
+    "note": "Randomization estimates the vaccine contrast. The time-updated antibody analysis asks a separate question about differences between people.",
+    "host": "P04-H6",
+    "host_role": "Response groups",
+    "clinical": "v212-zoster",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.live-zoster-vaccine",
+    "group": "Other vaccines",
+    "note": "Immune measurements came from two sites. The efficacy comparison used a much larger group of older adults and counted confirmed episodes.",
+    "host": "sps-recall",
+    "host_role": "Direct comparison",
+    "clinical": "sps-zoster",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.mmr",
+    "group": "Other vaccines",
+    "note": "The investigators measured breadth of antibody recognition across childhood visits. Age and intervening exposures changed during the same period.",
+    "host": "mmr-breadth",
+    "host_role": "Treated series"
+  },
+  {
+    "id": "pt.rabies-vaccine",
+    "group": "Other vaccines",
+    "note": "Four relatives from two families with CD19 deficiency contributed responses to a repeat antigen probe. The study used an external control range.",
+    "host": "cd19-recall",
+    "host_role": "Measurement probe"
+  },
+  {
+    "id": "pt.recombinant-zoster-vaccine",
+    "group": "Other vaccines",
+    "note": "The transplant trial measured serum antibody and counted first confirmed cases. It did not establish how much each participant’s antibody explained.",
+    "host": "P04-H1",
+    "host_role": "Direct comparison",
+    "clinical": "P04-P1",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.rtss",
+    "group": "Other vaccines",
+    "note": "Cellular measurements came from a subset. The trial counted recurrent episodes in several groups, so total episodes can exceed the number of children.",
+    "host": "rtss-tcells",
+    "host_role": "Direct comparison",
+    "clinical": "rtss-clinical",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.tick-borne-encephalitis-vaccine",
+    "group": "Other vaccines",
+    "note": "The investigators included unvaccinated recipients of replacement to help separate a new response from antibody already present in the preparation.",
+    "host": "vienna-new",
+    "host_role": "Direct comparison"
+  },
+  {
+    "id": "pt.yellow-fever-vaccine",
+    "group": "Other vaccines",
+    "note": "Failure to detect an early clonotype in a later blood sample can reflect sampling depth or tissue distribution. It cannot prove that the clone disappeared.",
+    "host": "tcell-memory-share",
+    "host_role": "Treated series"
+  },
+  {
+    "id": "pt.booster",
+    "group": "Diagnostic and experimental probes",
+    "note": "Two transplant trials tested an additional influenza vaccination using different schedules and comparators. The choice of analysis population also affected how the first result was read.",
+    "host": "sot-tran-response",
+    "host_role": "Direct comparison",
+    "clinical": "sot-boost-illness",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.diagnostic-vaccine-challenge",
+    "group": "Diagnostic and experimental probes",
+    "note": "A diagnostic immunization tested the response and antibody classes on renewed exposure. Clinical histories are indexed separately under the underlying disorders.",
+    "host": "switch-test",
+    "host_role": "Measurement probe"
+  },
+  {
+    "id": "pt.ex-vivo-microbial-stimulation",
+    "group": "Diagnostic and experimental probes",
+    "note": "The study measured how much responses varied across donors. A laboratory stimulus in a blood sample does not establish that the donor had the corresponding illness.",
+    "host": "hfgp-spread",
+    "host_role": "Direct comparison"
+  },
+  {
+    "id": "pt.ex-vivo-interferon-beta",
+    "group": "Diagnostic and experimental probes",
+    "note": "The study compared paired samples from eight participants with lupus. A transcriptional pattern shared by several cell types still represents eight donors.",
+    "host": "interferon-shared",
+    "host_role": "Direct comparison"
+  },
+  {
+    "id": "pt.cantharidin-blister-challenge",
+    "group": "Diagnostic and experimental probes",
+    "note": "Investigators used a sterile local challenge to relate earlier phagocyte counts to later changes at the same site. Age strata provide separate estimates.",
+    "host": "skin-age-clearance",
+    "host_role": "Measurement probe"
+  },
+  {
+    "id": "drug.pilocarpine",
+    "group": "Diagnostic and experimental probes",
+    "note": "The Sjögren trial measured both salivary output and perceived dryness. Each can change without providing a count of oral infections.",
+    "host": "saliva-flow",
+    "host_role": "Direct comparison"
+  },
+  {
+    "id": "pt.new-antigen-vaccination",
+    "group": "Diagnostic and experimental probes",
+    "note": "Investigators used an unfamiliar antigen to distinguish a new response from recall in arthritis treatment groups. The endpoint was detectable IgG.",
+    "host": "ra-new",
+    "host_role": "Measurement probe"
+  },
+  {
+    "id": "pt.nutrition",
+    "group": "Allergen exposure and nutrition",
+    "note": "Nutrition was offered alone and with a household intervention. A stool measurement and reported diarrhea have different sampling windows.",
+    "host": "wash-early",
+    "host_role": "Regimen comparison",
+    "clinical": "wash-symptoms",
+    "clinical_role": "Regimen comparison"
+  },
+  {
+    "id": "pt.peanut-early",
+    "group": "Allergen exposure and nutrition",
+    "note": "The prevention trial grouped infants by the initial skin test. The safety results count both children and events within each stratum.",
+    "host": "leap-serum",
+    "host_role": "Direct comparison",
+    "clinical": "leap-uri",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.fucose",
+    "group": "Allergen exposure and nutrition",
+    "note": "One child contributed both the cell counts and the clinical history. An interval without further recorded events gives no comparative incidence estimate.",
+    "host": "lad2-blood",
+    "host_role": "Treated series",
+    "clinical": "lad2-course",
+    "clinical_role": "Treated series"
+  },
+  {
+    "id": "pt.grass",
+    "group": "Allergen exposure and nutrition",
+    "note": "The trial evaluated allergic responses directly. Nasopharyngitis was a separate safety label that could include symptoms shared with allergy.",
+    "host": "gap-markers",
+    "host_role": "Direct comparison",
+    "clinical": "gap-nose",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.mite-allergen",
+    "group": "Allergen exposure and nutrition",
+    "note": "Care differed between the two small pediatric groups. Upper respiratory symptoms can overlap with the allergy under treatment.",
+    "clinical": "mite-illness",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.iron",
+    "group": "Allergen exposure and nutrition",
+    "note": "The pediatric study compared timing of iron during recovery. Ferritin and hepcidin reflect inflammation as well as iron handling.",
+    "host": "iron-markers",
+    "host_role": "Direct comparison"
+  },
+  {
+    "id": "pt.peanut-oit",
+    "group": "Allergen exposure and nutrition",
+    "note": "The food challenge measured tolerance of a specified amount during treatment. The respiratory safety table also included adults, reported separately.",
+    "host": "palisade-challenge",
+    "host_role": "Direct comparison",
+    "clinical": "palisade-uri",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.zinc",
+    "group": "Allergen exposure and nutrition",
+    "note": "Two Dhaka reports measured intestinal permeability and later diarrhea. Participant overlap is uncertain. A change in one urine probe did not translate directly into the ratio.",
+    "host": "zinc-probes",
+    "host_role": "Direct comparison",
+    "clinical": "zinc-recurrence",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.acetaminophen",
+    "group": "Supportive care, activity and environment",
+    "note": "The malaria trial measured average change in creatinine and newly developing injury. It reported the latter against the full assigned groups and analyzed persistent injury separately.",
+    "host": "knowlesi-creatinine",
+    "host_role": "Direct comparison",
+    "clinical": "knowlesi-aki",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.aspirin",
+    "group": "Supportive care, activity and environment",
+    "note": "A sterile skin study recorded both cell accumulation and fluid volume. The local response offers no direct comparison of clinical illness.",
+    "host": "skin-volume",
+    "host_role": "Direct comparison"
+  },
+  {
+    "id": "pt.exercise",
+    "group": "Supportive care, activity and environment",
+    "note": "The trial measured vaccine responses alongside symptom surveillance. Illness days combine the number and duration of episodes, including illnesses of uncertain cause.",
+    "host": "mepari-vaccine",
+    "host_role": "Direct comparison",
+    "clinical": "mepari-illness",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "pt.rehab",
+    "group": "Supportive care, activity and environment",
+    "note": "Adults with post-tuberculosis lung disease completed a walking test. Capacity during follow-up describes recovery after treatment of the original illness.",
+    "host": "uganda-walk",
+    "host_role": "Direct comparison"
+  },
+  {
+    "id": "pt.case-management",
+    "group": "Supportive care, activity and environment",
+    "note": "The post-sepsis comparison tested a care package. The mental health score summarizes one dimension of recovery and does not isolate the effect of a single component.",
+    "host": "smooth-primary",
+    "host_role": "Regimen comparison"
+  },
+  {
+    "id": "pt.wash",
+    "group": "Supportive care, activity and environment",
+    "note": "The household intervention combined water, sanitation and hygiene. Some groups also received nutrition support. The design cannot attribute a combined effect to a single component.",
+    "host": "wash-early",
+    "host_role": "Regimen comparison",
+    "clinical": "wash-symptoms",
+    "clinical_role": "Regimen comparison"
+  }
+]

@@ -73,7 +73,8 @@ function home() {
     <section class="begin"><div><h2>Start with a clinical observation</h2>
       ${join([clinical[0],clinical[1],clinical.at(-2)],caseLink)}
       <a class="anchor" href="#clinical">All ${clinical.length} clinical examples ${icon("arrow")}</a>
-      <p><a href="#settings">Browse ${profiles.length} profiles by condition, treatment or setting ${icon("arrow")}</a></p>
+      <p><a href="#settings">Browse ${profiles.length} clinical settings ${icon("arrow")}</a></p>
+      <p><a href="#interventions">Start with a treatment or vaccine ${icon("arrow")}</a></p>
       <p><a href="#disorders">Find immune disorders by IUIS group ${icon("arrow")}</a></p></div>
       <aside><h2>How to read an entry</h2>
         <p>Each question keeps the experimental response, clinical observation and interpretation separate. Check who was measured, when and against what comparison.</p>

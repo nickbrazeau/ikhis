@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -24,6 +24,19 @@ The denominator is this dated edition, a purposive selection of public human stu
 | [Memory](ATLAS.md#f10) | 30 | 30 | 80 | 70 | 15 | 85 | 29 |
 | [Regulation](ATLAS.md#f11) | 30 | 30 | 94 | 90 | 12 | 105 | 29 |
 | [Recovery](ATLAS.md#f12) | 21 | 21 | 59 | 66 | 12 | 75 | 21 |
+
+## Treatments, probes and other interventions
+
+Of 131 [indexed interventions](INTERVENTIONS.md), 107 have both arms, 21 have HOST only and 3 have PATHOGEN only. Ingredient names match 30 of 234 entries in the IDSA reference table. These counts measure name coverage. A group comparison can involve several drugs at once.
+
+| Role in selected result | HOST | PATHOGEN |
+|---|---:|---:|
+| Direct comparison | 74 | 71 |
+| Regimen comparison | 10 | 12 |
+| Treated series | 22 | 17 |
+| Shared background | 3 | 5 |
+| Response groups | 4 | 5 |
+| Measurement probe | 15 | 0 |
 
 <a id="family-populations"></a>
 ## Who contributed to each family

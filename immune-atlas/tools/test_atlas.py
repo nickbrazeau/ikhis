@@ -64,6 +64,41 @@ class AtlasTests(unittest.TestCase):
         self.assertNotIn("og.cytomegalovirus", self.obs["P02-P3"]["terms"])
         self.assertNotIn("ev.respiratory-virus-detection", self.obs["pad-swabs"]["terms"])
 
+    def test_interventions_cover_exactly_the_terms_with_results(self):
+        items = build.index(self.data["interventions"])
+        indexed = {k for o in self.obs.values() for k in o["terms"]
+                   if self.terms[k]["type"] == "perturbation"}
+        self.assertEqual(set(items), indexed)
+        for k, r in items.items():
+            self.assertIn("(INTERVENTIONS.md#tx-" + k + ")", self.markdown["DICTIONARY.md"])
+            for field, arm in (("host", "HOST"), ("clinical", "PATHOGEN")):
+                self.assertEqual(field in r, any(o["arm"] == arm and k in o["terms"]
+                                                 for o in self.obs.values()))
+        self.assertEqual(items["drug.tacrolimus"]["clinical_role"], "Shared background")
+        self.assertEqual(items["pt.oral-cholera-vaccine"]["host_role"], "Measurement probe")
+        self.assertNotIn("clinical", items["pt.oral-cholera-vaccine"])
+
+    def test_agent_reference_counts_one_ingredient_across_routes(self):
+        items = build.index(self.data["interventions"])
+        matched = [r for r in items.values() if "reference_row" in r]
+        self.assertEqual(len(build.agent_matches(self.data)), len(matched) - 1)
+        self.assertEqual(items["drug.rux-cream"]["reference_row"], items["drug.ruxolitinib"]["reference_row"])
+        self.assertNotEqual(items["drug.rux-cream"]["host"], items["drug.ruxolitinib"]["host"])
+        self.assertNotIn("reference_row", items["pt.anti-tnf-therapy"])
+
+    def test_missing_arms_spurious_exposures_and_ambiguous_ingredients_fail(self):
+        for field, bad in (("clinical", "gut-injected"), ("host", "beyond-tt"),
+                           ("clinical_role", "none"), ("reference_row", 213), ("host", None)):
+            data = dict(self.data, interventions=copy.deepcopy(self.data["interventions"]))
+            r = build.index(data["interventions"])["pt.vedolizumab"]
+            if bad is None:
+                del r[field]
+                del r["host_role"]
+            else:
+                r[field] = bad
+            with self.assertRaises(ValueError):
+                build.validate_interventions(data, self.obs, self.terms)
+
     def test_disorder_guide_spans_the_2026_tables(self):
         groups = build.disorder_terms(self.data)
         self.assertEqual(len(groups), 32)

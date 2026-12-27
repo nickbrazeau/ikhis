@@ -305,6 +305,7 @@ class Book:
         self.oq, self.to, self.tq, _ = build.linked(data)
         self.profiles = idx(data["settings"])
         self.disorders = idx(data["disorders"])
+        self.interventions = idx(data["interventions"])
         self.disorder_terms = build.disorder_terms(data)
         self.profile_obs, self.profile_terms = build.setting_index(data)
         self.followups = idx(data["followup"])
@@ -340,7 +341,8 @@ class Book:
         expected = {prefix + k for prefix, rows in (
             ("q.", self.Q), ("o.", self.O), ("t.", self.T),
             ("s.", self.S), ("r.", self.R), ("f.", self.F), ("case.", idx(self.data["clinical"])),
-            ("seq.", self.followups), ("setting.", self.profiles), ("dx.", self.disorders)) for k in rows}
+            ("seq.", self.followups), ("setting.", self.profiles), ("dx.", self.disorders),
+            ("tx.", self.interventions)) for k in rows}
         if expected - self.pointers.keys():
             raise ValueError(f"Missing destinations {expected - self.pointers.keys()}")
 
@@ -451,6 +453,7 @@ class Book:
             ("clinical", "Clinical readings", f"{len(self.data['clinical'])} ways to start from an event and work back to an experiment"),
             ("settings", "Clinical settings", f"{len(self.profiles)} profiles of study populations and their comparators"),
             ("disorders", "Immune disorders", f"{len(self.disorder_terms)} selected conditions across 11 IUIS tables"),
+            ("interventions", "Treatments and probes", f"{len(self.interventions)} interventions and the comparisons they support"),
             ("followup", "Measurement and follow-up", f"{len(self.followups)} comparisons tracing timing, participants and outcome definitions"),
             ("questions", "Questions", f"{len(self.Q)} entries with a reading of each arm and its limits"),
             ("evidence", "Evidence", f"{counts['HOST']} HOST · {counts['PATHOGEN']} PATHOGEN · {counts['CONTEXT']} supporting observations"),
@@ -460,9 +463,9 @@ class Book:
             ("notes", "Scope and credits", "Withheld reports, review status, terminology and how to cite this edition"),
         )
         for key, title, detail in sections:
-            page.line(key, title, SERIF, 14, after=1.5)
+            page.line(key, title, SERIF, 13.6, after=1.15)
             page.para(detail, SANS, 9.5, SUB)
-            page.rule(pad=2.72)
+            page.rule(pad=1.85)
         page.gap(12)
         page.para("This is a research draft for education and review. It summarizes selected public "
                   "human studies. Clinical and methods review remain pending. It offers no treatment "
@@ -790,6 +793,71 @@ class Book:
             panels.append(b)
         for start, end in self.divide([r.h for r in panels], BODY, BODY, 10):
             page = Page(section, f"Populations   /   {start+1:02}–{end:02}")
+            page.distribute(panels[start:end], minimum=10, maximum=48, edge=True)
+            self.store(page)
+
+    def treatment_guide(self):
+        section = "Part II   /   Treatments and probes"
+        scope = self.info["agents"]
+        count = len(build.agent_matches(self.data))
+        by_group = {}
+        for k, item in self.interventions.items():
+            by_group.setdefault(item["group"], []).append(k)
+        n = sum("host" in r and "clinical" in r for r in self.interventions.values())
+        p = Page(section, "What was compared?")
+        p.mark("interventions", "Treatments and probes", 1)
+        p.heading("Part II   /   Start with an intervention", "Treatments and probes",
+                  f"Of {len(self.interventions)} interventions, {n} have observations from both arms. "
+                  "Each reading highlights one result per available arm. Follow the intervention name "
+                  "to its dictionary entry, or either outcome to the full study comparison.")
+        for role, note in scope["roles"].items():
+            p.para(role + "   /   " + note, SANS, 9.9, SUB, after=4)
+        p.gap(8)
+        p.para(f"{count} of {scope['count']} agent names match the IDSA reference list. "
+               "Routes count once per ingredient. A name match supplies no risk grade or clinical "
+               "recommendation. This guide includes treatments outside the IDSA list.", SANS, 10.1, after=6)
+        p.para("IDSA 2026   /   Supplementary Table 2 (XLSX)", BOLD, 9.65, GREEN, link=scope["url"])
+        p.para("IDSA guidance   /   Agent-specific assessments", BOLD, 9.65, GREEN, link=self.info["guidance"])
+        p.gap(9)
+        groups = []
+        for i, (name, keys) in enumerate(by_group.items(), 1):
+            b = Panel()
+            b.rule(pad=2.4)
+            b.line(f"txgroup.{i}", f"{i:02}   {name}   ·   {len(keys)}", SERIF, 11.7, after=2)
+            groups.append(b)
+        p.distribute(groups, maximum=11)
+        self.store(p)
+        panels = []
+        for i, (name, keys) in enumerate(by_group.items(), 1):
+            for k in keys:
+                r = self.interventions[k]
+                b = Panel()
+                if k == keys[0]:
+                    b.mark(f"txgroup.{i}", name, 2)
+                b.mark("tx." + k)
+                b.rule(pad=4)
+                b.tag(f"{i:02}   /   {name}")
+                b.line("t." + k, self.T[k]["label"], SERIF, 14.1, after=5)
+                b.para(r["note"], SANS, 10.1, after=7)
+                for key, arm in (("host", "HOST"), ("clinical", "PATHOGEN")):
+                    if key not in r:
+                        b.para(f"{arm}   /   No directly indexed result in this edition.", SANS, 9.25, SUB, after=5)
+                        continue
+                    oid = r[key]
+                    row = self.O[oid]
+                    b.line("o." + oid, f"{arm}   {self.obs_codes[oid]}   /   {row['outcome']}",
+                           BOLD, 9.2, ARM_COLOR[arm], after=2)
+                    b.para(r[key + "_role"] + "   /   " + row["contrast"], SANS, 9.2, SUB, after=6)
+                if "clinical" in r:
+                    profile = self.profile_obs[r["clinical"]]
+                    b.line("setting." + profile, "Population   /   " + self.profiles[profile]["name"],
+                           SANS, 9.1, GREEN, after=3)
+                if "reference_row" in r:
+                    b.para(f"Ingredient name   /   IDSA Table 2, row {r['reference_row']}",
+                           SANS, 8.6, SUB, link=scope["url"])
+                panels.append(b)
+        for start, end in self.divide([p.h for p in panels], BODY, BODY, 10):
+            page = Page(section, f"Interventions   /   {start+1:03}–{end:03}")
             page.distribute(panels[start:end], minimum=10, maximum=48, edge=True)
             self.store(page)
 
@@ -1129,6 +1197,8 @@ class Book:
             if len(obs) > 8 or len(qs) > 4:
                 tokens.append((f"Selection from {len(qs)} questions and {len(obs)} records", None, SUB))
             p.tokens(tokens, 7.9, after=0)
+        if k in self.interventions:
+            p.line("tx." + k, "Comparison   /   " + self.interventions[k]["group"], SANS, 8.5, GREEN, after=2)
         if k in self.disorder_terms:
             group = self.disorder_terms[k]
             p.line("dx." + group["id"], f"IUIS 2026   /   {group['name']}", SANS, 8.5, GREEN, after=2)
@@ -1388,6 +1458,7 @@ class Book:
         self.clinical()
         self.settings()
         self.conditions()
+        self.treatment_guide()
         self.followup()
         self.questions()
         self.evidence()

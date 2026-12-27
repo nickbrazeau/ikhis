@@ -5,7 +5,7 @@ function route(fragment=location.hash) {
   const q = path==="q" && Q.get(key);
   const obs = path==="o" && O.get(key);
   const active = q ? "functions" : obs ? obs.arm.toLowerCase() :
-    ({family:"functions",tissues:"functions",term:"dictionary",vocabulary:"dictionary",source:"sources",registry:"sources",
+    ({family:"functions",tissues:"functions",term:"dictionary",interventions:"dictionary",vocabulary:"dictionary",source:"sources",registry:"sources",
       registries:"sources",questions:"functions",archive:"coverage",followup:"coverage",pilot:"coverage",inventory:"coverage",context:"coverage",
       case:"pathogen",clinical:"pathogen",settings:"pathogen",disorders:"pathogen"})[path]||path;
   document.querySelector("#nav").innerHTML = join(routes,([id,name])=>
@@ -34,7 +34,7 @@ function route(fragment=location.hash) {
       ${sectionHead(obs.role+" · "+obs.id,obs.outcome)}${observation(obs,true)}</div>`;
   } else if (path==="source" && S.has(key)) main.innerHTML=sourcePage(S.get(key));
   else if (path==="registry" && R.has(key)) main.innerHTML=regPage(R.get(key));
-  else if (["disorders","settings","questions","host","pathogen","dictionary","sources","registries","context","inventory","search"].includes(path)) {
+  else if (["interventions","disorders","settings","questions","host","pathogen","dictionary","sources","registries","context","inventory","search"].includes(path)) {
     renderListing(path,params);
   } else {
     main.innerHTML = '<div class="page"><h1>Record unavailable</h1><a href="#functions">Return to the atlas</a></div>';

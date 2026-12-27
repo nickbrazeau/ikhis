@@ -29,6 +29,14 @@ for (const r of registrations) addSearch(r,[r.id,r.name,r.register,r.sites,r.eli
 for (const p of profiles) addSearch(p,[p.name,p.group,p.who,p.comparison,p.limit,termIndex(p.terms)]);
 for (const g of disorders) addSearch(g,[g.id,"IUIS 2026 IEI inborn errors phenocopies",g.table,g.name,g.reading,
   termIndex(g.topics.map(t=>t.term)),...g.topics.flatMap(t=>[t.relation,t.note])]);
+for (const r of interventions) {
+  const fields = [r.id,r.group,r.note,r.host_role,r.clinical_role,termIndex([r.id]),
+    r.reference_row?"IDSA "+r.reference_row:"",
+    ...[r.host,r.clinical].filter(Boolean).flatMap(k=>[O.get(k).study,O.get(k).contrast,O.get(k).population])];
+  addSearch(r,fields);
+  const t=T.get(r.id);
+  addSearch(t,[searchText.get(t),r.group,r.note]);
+}
 for (const c of clinical) addSearch(c,[c.name,c.start,c.reading]);
 for (const f of families) {
   const ch=C.get(f.id);
@@ -53,6 +61,13 @@ const allRecords = [...families,...entries,...clinical,...profiles,...disorders,
 function browse(path) {
   const arm = path.toUpperCase();
   const shared = {
+    interventions:["Study comparisons","Treatments and probes",
+      "Find a drug, procedure or vaccine. "+interventions.filter(r=>r.host && r.clinical).length+" of "+interventions.length+
+      " entries have observations in both arms. Open a term to see which exposure changed in each example.",
+      interventions,[["group","All intervention groups",options(unique(interventions.map(r=>r.group)))],
+        ["clinicalRole","Role in clinical study",[...options(setFor(interventions,"clinical_role").filter(Boolean)),["none","No clinical result"]]],
+        ["scope","All entries",[["both","Both arms"],["host","HOST only"],["clinical","PATHOGEN only"],["idsa","IDSA name match"]]],
+        ["hostRole","Role in HOST study",[...options(setFor(interventions,"host_role").filter(Boolean)),["none","No HOST result"]]]]],
     disorders:["IUIS · 2026","Immune disorders",
       "Start with a diagnosis. These "+disorderByTerm.size+" topics span 11 tables, including acquired phenocopies. Each topic links to one host measurement and one clinical observation. The studies cover selected conditions and cannot establish a diagnosis.",
       disorders,[]],
@@ -105,6 +120,9 @@ function browse(path) {
 function matches(row,field,val) {
   if (["site","event","state"].includes(field)) return row.terms.includes(val);
   if (field.endsWith("Filter")) return row.context[field.slice(0,-6)]===val;
+  if (field==="scope") return ({both:!!(row.host && row.clinical),host:!row.clinical,clinical:!row.host,idsa:!!row.reference_row})[val];
+  if (field==="clinicalRole") return (row.clinical_role || "none")===val;
+  if (field==="hostRole") return (row.host_role || "none")===val;
   if (field==="profile") return profileByObs.get(row.id)?.id===val;
   if (field==="family" && Profiles.get(row.id)===row) return row.observations.some(k=>relatedTo(O.get(k)).some(q=>q.family===val));
   if (field==="family" && row.arm) return relatedTo(row).some(q=>q.family===val);
@@ -124,7 +142,7 @@ function matches(row,field,val) {
 function listingLinks(path) {
   const links = {
     questions:["functions","Browse by family"],pathogen:["settings","Browse clinical settings"],
-    settings:["clinical","Clinical examples"],disorders:["settings","Clinical settings"],
+    interventions:["dictionary","All dictionary terms"],settings:["clinical","Clinical examples"],disorders:["settings","Clinical settings"],
     host:["questions","Read the questions"],dictionary:["vocabulary","About terminology links"],
     sources:["registries","Trial registrations"],registries:["sources","All cited reports"],
     context:["coverage","Coverage and limits"],inventory:["coverage","Coverage and limits"]
@@ -143,7 +161,7 @@ function renderListing(path,params) {
     return `<label><span>${esc(name)}</span><select name="${key}" aria-label="${esc(name)}" title="${esc(info||name)}">
       ${choice("",name,"")}${join(items,([id,value])=>choice(id,value,active))}</select></label>`;
   }
-  const caption = path==="sources" ? "Participants, locations, registrations and indexing" : "More filters";
+  const caption = path==="interventions"?"HOST study role":path==="sources" ? "Participants, locations, registrations and indexing" : "More filters";
   const toolbar = `<div class="tools">
     <div class="searchbar"><input id="filter" type="search" name="q" autocomplete="off" maxlength="150" value="${esc(text)}" aria-label="${label}" placeholder="${label}…">
       <button class="clear" data-reset>Clear</button></div>
@@ -151,11 +169,13 @@ function renderListing(path,params) {
     ${extra.length?`<details class="advanced" ${extra.some(([k])=>params.get(k))?"open":""}>
       <summary>${icon("plus")} ${caption} <span class="fine" data-active></span></summary>
       <div class="select-grid">${join(extra,field)}</div>
-      <p class="fine">Participant groups refer to the report or registry baseline. Eligibility and PubMed headings are separate. Blank metadata means the detail was unavailable or was not extracted.</p></details>`:""}
+      <p class="fine">${path==="interventions"?"Each role describes one highlighted result. Other studies of the same exposure can differ.":"Participant groups refer to the report or registry baseline. Eligibility and PubMed headings are separate. Blank metadata means the detail was unavailable or was not extracted."}</p></details>`:""}
     </div>`;
   main.innerHTML = `<div class="page listing">
     ${listingLinks(path)}${sectionHead(kicker,title,description)}${toolbar}
     ${path==="pathogen"?guidance():""}
+    ${path==="interventions"?interventionScope():""}
+    ${["pathogen","host","settings","dictionary"].includes(path)?rowLink("interventions","Treatments and probes","Compare interventions, background exposures and vaccine tests."):""}
     ${path==="settings"?rowLink("disorders","Immune disorders · IUIS 2026","Read selected evidence for inborn conditions and acquired phenocopies."):""}
     ${path==="disorders"?`<p class="notice">A named condition can have different study definitions. A clinical group can include several diagnoses. An overlapping population fits the classification only in part. In the ${disorderReference()}, chromosomal anomalies occupy table 10 and phenocopies table 11.</p>`:""}
     <div id="result-list"></div></div>`;
@@ -163,6 +183,7 @@ function renderListing(path,params) {
   const results = main.querySelector("#result-list");
   const controls = [...tools.querySelectorAll("input,select")];
   const drawn = {
+    interventions: items=>join(items,interventionLink),
     settings: items=>join(items,profileLink),disorders: items=>join(items,disorderLink),
     dictionary: items=>join(items,termRow), questions: items=>join(items,questionLink),
     sources: items=>join(items,studyRow), inventory: items=>join(items,historyRow), registries:items=>join(items,regRow)

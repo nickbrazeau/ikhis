@@ -59,5 +59,20 @@
     "Uncertain order": "The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.",
     "Group results only": "The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event."
   },
-  "terminology": "Mondo labels and identifiers are credited to the Mondo Disease Ontology project (CC BY 4.0). RxNorm data come from the US National Library of Medicine, part of the National Institutes of Health, Department of Health and Human Services. NLM bears no responsibility for IKHIS and does not endorse or recommend it or any other product."
+  "terminology": "Mondo labels and identifiers are credited to the Mondo Disease Ontology project (CC BY 4.0). RxNorm data come from the US National Library of Medicine, part of the National Institutes of Health, Department of Health and Human Services. NLM bears no responsibility for IKHIS and does not endorse or recommend it or any other product.",
+  "agents": {
+    "source": "IDSA 2026, Part 1, Supplementary Table 2",
+    "url": "https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/supplementary-table-2.xlsx",
+    "accessed": "2026-12-27",
+    "sha256": "b0de2f03844c1084b63f13644a9e065357fb48891465d9e0f30f3ad309112b46",
+    "count": 234,
+    "roles": {
+      "Direct comparison": "The treatment, formulation or timing differs between groups. Check whether assignment was randomized or observational.",
+      "Regimen comparison": "The comparison changes a package of care, accompanying drugs or a treatment strategy.",
+      "Treated series": "The record follows one exposure, compares periods or describes the people treated without a separate concurrent control.",
+      "Shared background": "Participants share this exposure. The main contrast concerns something else.",
+      "Response groups": "The comparison uses an immune measurement, later outcome or timing within the exposed population.",
+      "Measurement probe": "The intervention elicits a response used to measure a different contrast, such as disease status or another treatment."
+    }
+  }
 }
