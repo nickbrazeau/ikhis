@@ -2564,5 +2564,439 @@
       "diphtheria toxoid",
       "Td immunization"
     ]
+  },
+  {
+    "id": "fn.self-tolerance",
+    "label": "Limit responses against self",
+    "definition": "Constrain activation against the body’s own tissues through selection, suppression and other regulatory processes.",
+    "apart": "Failure of self-tolerance can be organ-specific. A positive autoantibody, cell-mediated injury and clinical organ failure are distinct.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F11"
+  },
+  {
+    "id": "fn.regulatory",
+    "label": "Restrain other immune cells",
+    "definition": "Limit the activity of responding immune cells through regulatory populations and signals.",
+    "apart": "Cell frequency or expression of a regulatory marker alone cannot demonstrate suppressive function.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F11"
+  },
+  {
+    "id": "fn.allergen",
+    "label": "Limit reactions to a harmless exposure",
+    "definition": "Maintain or acquire clinical nonreactivity to an environmental or food antigen even when recognition is measurable.",
+    "apart": "A positive sensitization test differs from illness on exposure. Reactions may reappear when ongoing treatment stops.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F11"
+  },
+  {
+    "id": "fn.limit-injury",
+    "label": "Restrain inflammatory damage",
+    "definition": "Reduce tissue injury associated with an immune response while preserving other components of function.",
+    "apart": "A decrease in inflammatory activity does not establish recovery of organ function or control of infection.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F11"
+  },
+  {
+    "id": "fn.checkpoint",
+    "label": "Modulate activation through inhibitory receptors",
+    "definition": "Adjust the magnitude and duration of a lymphocyte response through inhibitory receptor signals.",
+    "apart": "Receptor expression, interrupted signaling, clinical immune toxicity and infection during treatment for that toxicity require different observations.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F11"
+  },
+  {
+    "id": "cell.treg",
+    "label": "Regulatory T cell",
+    "definition": "A T-cell population that can restrain immune responses and help maintain self-tolerance. Many studies identify subsets through FOXP3 and additional features.",
+    "apart": "An immunophenotype is a proxy for cell identity. Frequency, lineage stability and suppressive activity require different measurements.",
+    "type": "cell or cell state",
+    "aliases": [
+      "Treg",
+      "regulatory T lymphocyte"
+    ]
+  },
+  {
+    "id": "cell.basophil",
+    "label": "Basophil",
+    "definition": "A circulating granulocyte that can respond to allergen-bound IgE and release inflammatory mediators.",
+    "apart": "Basophil activation in blood and clinical reactivity at an exposed surface may differ.",
+    "type": "cell or cell state",
+    "aliases": []
+  },
+  {
+    "id": "cell.mast",
+    "label": "Mast cell",
+    "definition": "A tissue-resident immune cell containing granules that can release mediators during allergic reactions and other tissue responses.",
+    "apart": "An immediate skin reaction also depends on vascular and local tissue properties. It is not a direct cell count.",
+    "type": "cell or cell state",
+    "aliases": []
+  },
+  {
+    "id": "mol.ige",
+    "label": "Immunoglobulin E",
+    "definition": "An antibody class involved in recognition of allergens and in signaling through receptors on mast cells and basophils.",
+    "apart": "Detectable allergen-specific IgE establishes sensitization under the test definition. Clinical allergy requires additional evidence.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IgE"
+    ]
+  },
+  {
+    "id": "mol.igg4",
+    "label": "Immunoglobulin G4",
+    "definition": "A subclass of IgG measured during repeated antigen exposure and allergen immunotherapy.",
+    "apart": "A high concentration alone does not demonstrate that antibodies inhibit a response or that clinical tolerance has developed.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IgG4"
+    ]
+  },
+  {
+    "id": "mol.foxp3",
+    "label": "FOXP3",
+    "definition": "A transcription factor important for the development and function of regulatory T cells.",
+    "apart": "Genetic diagnosis, detectable protein and the ability of a cell population to suppress a response are separate observations.",
+    "type": "molecule or complex",
+    "aliases": [
+      "forkhead box P3"
+    ]
+  },
+  {
+    "id": "read.allergy-test",
+    "label": "Skin test reactivity",
+    "definition": "A measured local response to a small amount of allergen during diagnostic testing.",
+    "apart": "A positive response can occur in someone who tolerates exposure by another route.",
+    "type": "host measurement",
+    "aliases": [
+      "skin prick test",
+      "SPT"
+    ]
+  },
+  {
+    "id": "read.ofc",
+    "label": "Oral food challenge outcome",
+    "definition": "A supervised study assessment of symptoms during oral exposure to a food. Each trial defines the amount and symptoms required for a positive result.",
+    "apart": "Passing one challenge does not establish indefinite tolerance or an absence of symptoms in daily life.",
+    "type": "host measurement",
+    "aliases": [
+      "OFC",
+      "DBPCFC"
+    ]
+  },
+  {
+    "id": "read.desens",
+    "label": "Desensitization",
+    "definition": "An increased threshold for reaction to an allergen while receiving treatment, measured using a defined outcome.",
+    "apart": "Clinical nonreactivity after withdrawal asks a separate question. The off-treatment interval and testing schedule matter.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.inhibit",
+    "label": "Suppressive function",
+    "definition": "The measured reduction in activation of a responding cell population in the presence of a candidate regulatory population.",
+    "apart": "The result can reflect both the regulatory cell and the responsiveness of the cell being regulated.",
+    "type": "host measurement",
+    "aliases": [
+      "suppression assay"
+    ]
+  },
+  {
+    "id": "read.nasal",
+    "label": "Nasal symptom score",
+    "definition": "A study-defined summary of nasal symptoms following exposure or during daily activities.",
+    "apart": "A response after a controlled nasal assessment is distinct from seasonal symptom burden, medication use or airflow.",
+    "type": "host measurement",
+    "aliases": [
+      "TNSS"
+    ]
+  },
+  {
+    "id": "state.food-allergy",
+    "label": "Peanut allergy",
+    "definition": "Clinical reactivity to peanut established by study criteria such as a supervised food challenge or an adjudicated history.",
+    "apart": "Sensitization or a family history alone does not meet the same definition.",
+    "type": "immune state",
+    "aliases": [
+      "peanut hypersensitivity"
+    ]
+  },
+  {
+    "id": "state.rhinitis",
+    "label": "Allergic rhinitis",
+    "definition": "Symptoms of nasal inflammation associated with exposure to allergens such as grass pollen.",
+    "apart": "A positive allergy test, a provoked symptom score and naturally occurring symptoms are separate endpoints.",
+    "type": "immune state",
+    "aliases": [
+      "hay fever"
+    ]
+  },
+  {
+    "id": "state.ipex",
+    "label": "IPEX syndrome",
+    "definition": "An inherited disorder of immune regulation associated with FOXP3 variants and a range of autoimmune and inflammatory manifestations.",
+    "apart": "Similar clinical syndromes can have other causes. The number of FOXP3-positive cells does not establish functional competence.",
+    "type": "immune state",
+    "aliases": [
+      "immune dysregulation, polyendocrinopathy, enteropathy, X-linked"
+    ]
+  },
+  {
+    "id": "pt.peanut-early",
+    "label": "Early peanut exposure in a prevention trial",
+    "definition": "A randomized comparison of infant dietary exposure histories in LEAP. The prevention trial enrolled a selected high-risk population.",
+    "apart": "Treatment of established peanut allergy is a different question and uses different trial criteria.",
+    "type": "perturbation",
+    "aliases": [
+      "LEAP"
+    ]
+  },
+  {
+    "id": "pt.peanut-oit",
+    "label": "Peanut oral immunotherapy",
+    "definition": "An intervention studied in people already diagnosed with peanut allergy to assess change in the threshold for clinical reactions.",
+    "apart": "The threshold during treatment and a later challenge after withdrawal are distinct endpoints.",
+    "type": "perturbation",
+    "aliases": [
+      "peanut OIT"
+    ]
+  },
+  {
+    "id": "pt.grass",
+    "label": "Grass pollen immunotherapy",
+    "definition": "An intervention for grass pollen allergy studied with natural seasonal exposure and controlled allergen challenges.",
+    "apart": "Route, duration of treatment and time after stopping therapy all matter for interpretation.",
+    "type": "perturbation",
+    "aliases": [
+      "grass pollen SCIT",
+      "grass pollen SLIT"
+    ]
+  },
+  {
+    "id": "mol.aire",
+    "label": "Autoimmune regulator",
+    "definition": "AIRE helps thymic epithelial cells express proteins usually associated with other organs. This contributes to the selection of developing T cells.",
+    "apart": "Detecting a genetic change and documenting the immune process responsible for one manifestation of disease are distinct tasks.",
+    "type": "molecule or complex",
+    "aliases": [
+      "AIRE"
+    ]
+  },
+  {
+    "id": "mol.il22",
+    "label": "Interleukin-22",
+    "definition": "A cytokine produced by several lymphocyte populations that can act on epithelial tissues.",
+    "apart": "Circulating antibody binding to IL-22, inhibition in a functional test and the response of an intact epithelium are different observations.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IL-22",
+      "IL22"
+    ]
+  },
+  {
+    "id": "mol.autoantibody",
+    "label": "Autoantibody",
+    "definition": "An antibody recognizing a component of the person’s own body. Some can modify biological activity, while others are mainly useful as markers.",
+    "apart": "Presence alone does not demonstrate functional inhibition, the timing of disease or tissue injury.",
+    "type": "molecule or complex",
+    "aliases": [
+      "autoantibodies"
+    ]
+  },
+  {
+    "id": "state.apeced",
+    "label": "APECED",
+    "definition": "A disorder of immune tolerance also called autoimmune polyendocrine syndrome type 1. Endocrine and other manifestations can accumulate over many years.",
+    "apart": "A clinical syndrome, an AIRE genotype and an autoantibody finding answer different questions.",
+    "type": "immune state",
+    "aliases": [
+      "APS-1",
+      "APS-I",
+      "autoimmune polyendocrinopathy-candidiasis-ectodermal dystrophy"
+    ]
+  },
+  {
+    "id": "state.psoriasis",
+    "label": "Plaque psoriasis",
+    "definition": "An inflammatory skin disease with characteristic thickened plaques. Studies can follow lesional tissue and body surface signs over time.",
+    "apart": "Skin clearance does not establish the absence of inflammation elsewhere or the effect on an unrelated clinical event.",
+    "type": "immune state",
+    "aliases": [
+      "psoriasis vulgaris"
+    ]
+  },
+  {
+    "id": "event.cmc",
+    "label": "Chronic mucocutaneous candidiasis",
+    "definition": "Recurrent or persistent Candida disease of mucosal surfaces, skin or nails.",
+    "apart": "A single episode of oral thrush and invasive candidiasis are different endpoints. A positive culture may reflect colonization.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "CMC"
+    ]
+  },
+  {
+    "id": "event.thrush",
+    "label": "Oral candidiasis",
+    "definition": "Clinically recognized Candida disease of the mouth, with case definitions ranging from adverse-event reports to examined lesions.",
+    "apart": "A report of thrush does not establish invasive disease. Oral colonization alone does not establish thrush.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "oropharyngeal candidiasis",
+      "oral thrush"
+    ]
+  },
+  {
+    "id": "drug.sirolimus",
+    "label": "Sirolimus",
+    "definition": "An immunomodulatory agent studied here in inherited immune dysregulation, including changes in regulatory T-cell function during therapy.",
+    "apart": "Biological activity in an uncontrolled series does not establish comparative clinical benefit.",
+    "type": "perturbation",
+    "aliases": [
+      "rapamycin"
+    ]
+  },
+  {
+    "id": "drug.bimekizumab",
+    "label": "Bimekizumab",
+    "definition": "A monoclonal antibody that inhibits signaling by IL-17A and IL-17F and has been studied in plaque psoriasis.",
+    "apart": "A head-to-head treatment comparison estimates a difference between the complete regimens and does not isolate the contribution of one cytokine.",
+    "type": "perturbation",
+    "aliases": [
+      "BKZ"
+    ]
+  },
+  {
+    "id": "drug.secukinumab",
+    "label": "Secukinumab",
+    "definition": "An antibody against IL-17A evaluated here as an active comparator in plaque psoriasis trials.",
+    "apart": "The comparator has biological activity. Event rates cannot be interpreted as those of untreated disease.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "read.pasi",
+    "label": "Psoriasis Area and Severity Index",
+    "definition": "A score combining the area involved and the severity of skin findings. PASI 100 denotes complete improvement from the baseline score.",
+    "apart": "A percentage of participants meeting this criterion is distinct from percentage improvement in a score or in a set of RNA measurements.",
+    "type": "host measurement",
+    "aliases": [
+      "PASI",
+      "PASI 100"
+    ]
+  },
+  {
+    "id": "read.cpeptide",
+    "label": "Stimulated C-peptide",
+    "definition": "A peptide released when the body makes insulin. Its response during a metabolic test provides evidence of residual beta-cell secretion.",
+    "apart": "Preserved secretion is an organ outcome and does not in itself demonstrate restoration of self-tolerance.",
+    "type": "host measurement",
+    "aliases": [
+      "C peptide"
+    ]
+  },
+  {
+    "id": "read.igra",
+    "label": "Interferon-gamma release assay",
+    "definition": "A blood test measuring a cellular response to selected tuberculosis antigens. An indeterminate result can reflect a problem with the control response.",
+    "apart": "The test alone does not distinguish active disease from infection without disease. Indeterminate and negative results have different meanings.",
+    "type": "host measurement",
+    "aliases": [
+      "IGRA",
+      "QuantiFERON"
+    ]
+  },
+  {
+    "id": "read.tst",
+    "label": "Tuberculin skin test",
+    "definition": "An in vivo assessment of delayed cutaneous reactivity to tuberculin, interpreted using a defined threshold and clinical context.",
+    "apart": "A skin response, a blood assay and an adjudicated episode of tuberculosis are different endpoints.",
+    "type": "host measurement",
+    "aliases": [
+      "TST",
+      "Mantoux test"
+    ]
+  },
+  {
+    "id": "pt.systemic-steroid",
+    "label": "Systemic glucocorticoid therapy",
+    "definition": "Treatment with a glucocorticoid acting throughout the body. These drugs can change symptoms, immune measurements and infection ascertainment.",
+    "apart": "The reason for prescribing treatment, duration and other therapies can confound comparisons. Distinguish local steroid use.",
+    "type": "perturbation",
+    "aliases": [
+      "systemic corticosteroids",
+      "prednisolone",
+      "glucocorticoids"
+    ]
+  },
+  {
+    "id": "mol.ctla4",
+    "label": "CTLA-4",
+    "definition": "An inhibitory receptor expressed by activated T cells and regulatory T cells that interacts with costimulatory ligands.",
+    "apart": "Antibodies directed at the receptor and soluble CTLA-4 fusion proteins have different effects on cell interactions.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CD152",
+      "CTLA4"
+    ]
+  },
+  {
+    "id": "mol.pd1",
+    "label": "PD-1",
+    "definition": "A receptor whose interaction with ligands including PD-L1 can restrain immune cell activity.",
+    "apart": "Detection of the receptor alone does not prove that signaling is active or establish a particular T-cell functional state.",
+    "type": "molecule or complex",
+    "aliases": [
+      "PDCD1",
+      "CD279"
+    ]
+  },
+  {
+    "id": "mol.icos",
+    "label": "Inducible T-cell costimulator",
+    "definition": "A receptor on T cells that participates in costimulation, including during interactions with B cells.",
+    "apart": "Increased expression can accompany activation in several T-cell populations and does not identify a unique lineage.",
+    "type": "molecule or complex",
+    "aliases": [
+      "ICOS",
+      "CD278"
+    ]
+  },
+  {
+    "id": "pt.checkpoint",
+    "label": "Immune checkpoint inhibitor therapy",
+    "definition": "Cancer treatment that interferes with inhibitory signaling, including regimens directed at CTLA-4, PD-1 or PD-L1.",
+    "apart": "Toxicity of the initial regimen and infection during treatment of an inflammatory adverse event have different causal histories.",
+    "type": "perturbation",
+    "aliases": [
+      "ICI",
+      "checkpoint blockade"
+    ]
+  },
+  {
+    "id": "drug.ipilimumab",
+    "label": "Ipilimumab",
+    "definition": "An antibody targeting CTLA-4 used in cancer immunotherapy.",
+    "apart": "Monotherapy, combined checkpoint therapy and treatment of subsequent toxicity require separate records.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "state.ircolitis",
+    "label": "Immune-related enterocolitis",
+    "definition": "Inflammation of the bowel attributed to immune checkpoint therapy based on clinical, endoscopic or histological assessment.",
+    "apart": "Diarrhea has many causes. A positive stool test and immune-related inflammation can coexist.",
+    "type": "immune state",
+    "aliases": [
+      "immune-mediated colitis",
+      "ICI colitis",
+      "irEC"
+    ]
   }
 ]

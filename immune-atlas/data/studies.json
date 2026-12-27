@@ -145,6 +145,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Effectiveness of recommendations to prevent reactivation of latent tuberculosis infection in patients treated with tumor necrosis factor antagonists.",
+    "author": "Carmona",
+    "year": "2005",
+    "journal": "Arthritis Rheum",
+    "doi": "10.1002/art.21043",
+    "pmc": "",
+    "id": "15934089",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15934089/",
+    "access": "Abstract"
+  },
+  {
     "title": "Identification of identical TCRs in primary melanoma lesions and tumor free corresponding sentinel lymph nodes.",
     "author": "Straten",
     "year": "2006",
@@ -175,6 +186,17 @@
     "pmc": "",
     "id": "16421365",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16421365/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Defective regulatory and effector T cell functions in patients with FOXP3 mutations.",
+    "author": "Bacchetta",
+    "year": "2006",
+    "journal": "J Clin Invest",
+    "doi": "10.1172/jci25112",
+    "pmc": "PMC1472239",
+    "id": "16741580",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16741580/",
     "access": "Abstract"
   },
   {
@@ -413,6 +435,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Chronic mucocutaneous candidiasis in APECED or thymoma patients correlates with autoimmunity to Th17-associated cytokines.",
+    "author": "Kisand",
+    "year": "2010",
+    "journal": "J Exp Med",
+    "doi": "10.1084/jem.20091669",
+    "pmc": "PMC2822605",
+    "id": "20123959",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20123959/",
+    "access": "Article and tables"
+  },
+  {
     "title": "In vivo labeling with 2H2O reveals a human neutrophil lifespan of 5.4 days.",
     "author": "Pillay",
     "year": "2010",
@@ -436,6 +469,17 @@
     "access": "Prior full-text extraction"
   },
   {
+    "title": "Preoperative CTLA-4 blockade: tolerability and immune monitoring in the setting of a presurgical clinical trial.",
+    "author": "Carthon",
+    "year": "2010",
+    "journal": "Clin Cancer Res",
+    "doi": "10.1158/1078-0432.ccr-10-0569",
+    "pmc": "PMC2919850",
+    "id": "20460488",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20460488/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Infection outcomes in patients with common variable immunodeficiency disorders: relationship to immunoglobulin therapy over 22 years.",
     "author": "Lucas",
     "year": "2010",
@@ -455,6 +499,17 @@
     "pmc": "",
     "id": "20506353",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20506353/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Regulatory T cell defect in APECED patients is associated with loss of naive FOXP3(+) precursors and impaired activated population.",
+    "author": "Laakso",
+    "year": "2010",
+    "journal": "J Autoimmun",
+    "doi": "10.1016/j.jaut.2010.07.008",
+    "pmc": "",
+    "id": "20805020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20805020/",
     "access": "Abstract"
   },
   {
@@ -499,6 +554,28 @@
     "pmc": "PMC3062353",
     "id": "21217080",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21217080/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Long-term tolerance after allergen immunotherapy is accompanied by selective persistence of blocking antibodies.",
+    "author": "James",
+    "year": "2011",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2010.12.1080",
+    "pmc": "",
+    "id": "21281875",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21281875/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Prednisolone treatment affects the performance of the QuantiFERON gold in-tube test and the tuberculin skin test in patients with autoimmune disorders screened for latent tuberculosis infection.",
+    "author": "Bélard",
+    "year": "2011",
+    "journal": "Inflamm Bowel Dis",
+    "doi": "10.1002/ibd.21605",
+    "pmc": "",
+    "id": "21319275",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21319275/",
     "access": "Abstract"
   },
   {
@@ -557,6 +634,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Co-stimulation modulation with abatacept in patients with recent-onset type 1 diabetes: a randomised, double-blind, placebo-controlled trial.",
+    "author": "Orban",
+    "year": "2011",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(11)60886-6",
+    "pmc": "PMC3462593",
+    "id": "21719096",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21719096/",
+    "access": "Article and tables"
+  },
+  {
     "title": "NK cell education after allogeneic transplantation: dissociation between recovery of cytokine-producing and cytotoxic functions.",
     "author": "Foley",
     "year": "2011",
@@ -599,6 +687,17 @@
     "id": "22261031",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22261031/",
     "access": "Abstract"
+  },
+  {
+    "title": "Demethylation analysis of the FOXP3 locus shows quantitative defects of regulatory T cells in IPEX-like syndrome.",
+    "author": "Barzaghi",
+    "year": "2012",
+    "journal": "J Autoimmun",
+    "doi": "10.1016/j.jaut.2011.12.009",
+    "pmc": "PMC3314976",
+    "id": "22264504",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22264504/",
+    "access": "Article and tables"
   },
   {
     "title": "Preexisting influenza-specific CD4+ T cells correlate with disease protection against influenza challenge in humans.",
@@ -731,6 +830,17 @@
     "id": "23950550",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23950550/",
     "access": "Abstract"
+  },
+  {
+    "title": "Effect of abatacept on immunogenicity of vaccines in individuals with type 1 diabetes.",
+    "author": "Weinberg",
+    "year": "2013",
+    "journal": "Vaccine",
+    "doi": "10.1016/j.vaccine.2013.07.086",
+    "pmc": "PMC3803163",
+    "id": "23962535",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23962535/",
+    "access": "Article and tables"
   },
   {
     "title": "IgA and neutralizing antibodies to influenza a virus in human milk: a randomized trial of antenatal influenza immunization.",
@@ -876,6 +986,19 @@
     "access": "Abstract"
   },
   {
+    "title": "Randomized trial of peanut consumption in infants at risk for peanut allergy.",
+    "author": "Du Toit",
+    "year": "2015",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1414850",
+    "pmc": "PMC4416404",
+    "id": "25705822",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25705822/",
+    "access": "Article and tables",
+    "notice": "An indexed 2016 correction has no text in PubMed. The primary stratum counts agree with outcome 1 in the trial registry. The scope of the correction remains unverified.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/27464222/"
+  },
+  {
     "title": "Polysaccharide conjugate vaccine against pneumococcal pneumonia in adults.",
     "author": "Bonten",
     "year": "2015",
@@ -1011,6 +1134,21 @@
     "access": "Prior full-text extraction"
   },
   {
+    "title": "Effect of Avoidance on Peanut Allergy after Early Peanut Consumption.",
+    "author": "Du Toit",
+    "year": "2016",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1514209",
+    "pmc": "PMC12333932",
+    "id": "26942922",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26942922/",
+    "access": "Article and tables",
+    "kind": "Follow-up",
+    "includes": [
+      "NCT00329784"
+    ]
+  },
+  {
     "title": "Diversification of the antigen-specific T cell receptor repertoire after varicella zoster vaccination.",
     "author": "Qi",
     "year": "2016",
@@ -1066,6 +1204,28 @@
     "access": "Article and tables"
   },
   {
+    "title": "The Spectrum of Serious Infections Among Patients Receiving Immune Checkpoint Blockade for the Treatment of Melanoma.",
+    "author": "Del Castillo",
+    "year": "2016",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1093/cid/ciw539",
+    "pmc": "PMC5106605",
+    "id": "27501841",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27501841/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Redefined clinical features and diagnostic criteria in autoimmune polyendocrinopathy-candidiasis-ectodermal dystrophy.",
+    "author": "Ferre",
+    "year": "2016",
+    "journal": "JCI Insight",
+    "doi": "10.1172/jci.insight.88782",
+    "pmc": "PMC5004733",
+    "id": "27588307",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27588307/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Long-term outcomes of 176 patients with X-linked hyper-IgM syndrome treated with or without hematopoietic cell transplantation.",
     "author": "de la Morena",
     "year": "2017",
@@ -1086,6 +1246,17 @@
     "pmc": "PMC5072304",
     "id": "27760554",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27760554/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Effect of 2 Years of Treatment With Sublingual Grass Pollen Immunotherapy on Nasal Response to Allergen Challenge at 3 Years Among Patients With Moderate to Severe Seasonal Allergic Rhinitis: The GRASS Randomized Clinical Trial.",
+    "author": "Scadding",
+    "year": "2017",
+    "journal": "JAMA",
+    "doi": "10.1001/jama.2016.21040",
+    "pmc": "PMC5479315",
+    "id": "28196255",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28196255/",
     "access": "Article and tables"
   },
   {
@@ -1199,6 +1370,22 @@
     "access": "Abstract"
   },
   {
+    "title": "Allergen specificity of early peanut consumption and effect on development of allergic disease in the Learning Early About Peanut Allergy study cohort.",
+    "author": "du Toit",
+    "year": "2018",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2017.09.034",
+    "pmc": "PMC5889963",
+    "id": "29097103",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29097103/",
+    "access": "Article and tables",
+    "kind": "Follow-up",
+    "includes": [
+      "NCT00329784",
+      "NCT01366846"
+    ]
+  },
+  {
     "title": "Antibody-Dependent Cellular Cytotoxicity Responses to Seasonal Influenza Vaccination in Older Adults.",
     "author": "Vanderven",
     "year": "2017",
@@ -1219,6 +1406,17 @@
     "id": "29227470",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29227470/",
     "access": "Prior full-text extraction"
+  },
+  {
+    "title": "Long-term follow-up of IPEX syndrome patients after different therapeutic strategies: An international multicenter retrospective study.",
+    "author": "Barzaghi",
+    "year": "2018",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2017.10.041",
+    "pmc": "PMC6050203",
+    "id": "29241729",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29241729/",
+    "access": "Article and tables"
   },
   {
     "title": "Tisagenlecleucel in Children and Young Adults with B-Cell Lymphoblastic Leukemia.",
@@ -1321,6 +1519,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "AR101 Oral Immunotherapy for Peanut Allergy.",
+    "author": "PALISADE",
+    "year": "2018",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1812856",
+    "pmc": "",
+    "id": "30449234",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30449234/",
+    "access": "Abstract"
+  },
+  {
     "title": "Precise tracking of vaccine-responding T cell clones reveals convergent and personalized response in identical twins.",
     "author": "Pogorelyy",
     "year": "2018",
@@ -1330,6 +1539,17 @@
     "id": "30459272",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30459272/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Clinical characterization of colitis arising from anti-PD-1 based therapy.",
+    "author": "Wang",
+    "year": "2019",
+    "journal": "Oncoimmunology",
+    "doi": "10.1080/2162402x.2018.1524695",
+    "pmc": "PMC6287774",
+    "id": "30546965",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30546965/",
+    "access": "Abstract"
   },
   {
     "title": "Risk of Hospitalized Infection and Initiation of Abatacept Versus Tumor Necrosis Factor Inhibitors Among Patients With Rheumatoid Arthritis: A Propensity Score-Matched Cohort Study.",
@@ -1457,6 +1677,19 @@
     "access": "Article and tables"
   },
   {
+    "title": "Sustained outcomes in oral immunotherapy for peanut allergy (POISED study): a large, randomised, double-blind, placebo-controlled, phase 2 study.",
+    "author": "Chinthrajah",
+    "year": "2019",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(19)31793-3",
+    "pmc": "PMC6903389",
+    "id": "31522849",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31522849/",
+    "access": "Article and tables",
+    "notice": "An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/32771105/"
+  },
+  {
     "title": "Incomplete genetic reconstitution of B cell pools contributes to prolonged immunosuppression after measles.",
     "author": "Petrova",
     "year": "2019",
@@ -1502,6 +1735,17 @@
     "notice": "The text accompanying Figure 4 gives a negative quantity labeled R². The atlas reports the stated direction and P value without reinterpreting that statistic."
   },
   {
+    "title": "Treatment with rapamycin can restore regulatory T-cell function in IPEX patients.",
+    "author": "Passerini",
+    "year": "2020",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2019.11.043",
+    "pmc": "",
+    "id": "31874182",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31874182/",
+    "access": "Abstract"
+  },
+  {
     "title": "Improved transplant survival and long-term disease outcome in children with MHC class II deficiency.",
     "author": "Lum",
     "year": "2020",
@@ -1510,6 +1754,17 @@
     "pmc": "",
     "id": "31932845",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31932845/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Comparison of single and dual latent tuberculosis screening strategies before biologic and targeted therapy in patients with rheumatic diseases: a retrospective cohort study.",
+    "author": "Tang",
+    "year": "2020",
+    "journal": "Hong Kong Med J",
+    "doi": "10.12809/hkmj198165",
+    "pmc": "",
+    "id": "32245912",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32245912/",
     "access": "Abstract"
   },
   {
@@ -1720,6 +1975,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Evolution of epitope-specific IgE and IgG<sub>4</sub> antibodies in children enrolled in the LEAP trial.",
+    "author": "Suarez-Farinas",
+    "year": "2021",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2021.01.030",
+    "pmc": "PMC8480440",
+    "id": "33592205",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33592205/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Incidence and Risk of Infection Associated With Fingolimod in Patients With Multiple Sclerosis: A Systematic Review and Meta-Analysis of 8,448 Patients From 12 Randomized Controlled Trials.",
     "author": "Zhao",
     "year": "2021",
@@ -1747,6 +2013,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Bimekizumab versus Secukinumab in Plaque Psoriasis.",
+    "author": "Reich",
+    "year": "2021",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa2102383",
+    "pmc": "",
+    "id": "33891380",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33891380/",
+    "access": "Abstract"
+  },
+  {
     "title": "Divergent clonal differentiation trajectories establish CD8 + memory T cell heterogeneity during acute viral infections in humans.",
     "author": "Mold",
     "year": "2021",
@@ -1756,6 +2033,17 @@
     "id": "34038736",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34038736/",
     "access": "Abstract"
+  },
+  {
+    "title": "High-dose corticosteroid use and risk of hospitalization for infection in patients treated with immune checkpoint inhibitors--A nationwide register-based cohort study.",
+    "author": "Sørup",
+    "year": "2021",
+    "journal": "Cancer Med",
+    "doi": "10.1002/cam4.4040",
+    "pmc": "PMC8290247",
+    "id": "34105315",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34105315/",
+    "access": "Article and tables"
   },
   {
     "title": "Histologic Outcomes With Vedolizumab Versus Adalimumab in Ulcerative Colitis: Results From An Efficacy and Safety Study of Vedolizumab Intravenous Compared to Adalimumab Subcutaneous in Participants With Ulcerative Colitis (VARSITY).",
@@ -1768,6 +2056,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/34144047/",
     "reading": "https://www.gastrojournal.org/article/S0016508521031267/pdf#page=15",
     "access": "Prior indexed extraction"
+  },
+  {
+    "title": "Interferon-Gamma-Producing CD8<sup>+</sup> Tissue Resident Memory T Cells Are a Targetable Hallmark of Immune Checkpoint Inhibitor-Colitis.",
+    "author": "Sasson",
+    "year": "2021",
+    "journal": "Gastroenterology",
+    "doi": "10.1053/j.gastro.2021.06.025",
+    "pmc": "PMC8527886",
+    "id": "34147519",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34147519/",
+    "access": "Article and tables"
   },
   {
     "title": "SARS-CoV-2 mRNA vaccines induce persistent human germinal centre responses.",
@@ -1807,6 +2106,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Bimekizumab for the treatment of moderate-to-severe plaque psoriasis: efficacy, safety, pharmacokinetics, pharmacodynamics and transcriptomics from a phase IIa, randomized, double-blind multicentre study.",
+    "author": "Oliver",
+    "year": "2022",
+    "journal": "Br J Dermatol",
+    "doi": "10.1111/bjd.20827",
+    "pmc": "PMC9303624",
+    "id": "34687214",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34687214/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Human B cell lineages associated with germinal centers following influenza vaccination are measurably evolving.",
     "author": "Hoehn",
     "year": "2021",
@@ -1820,6 +2130,17 @@
     "includes": [
       "QIV-2018-NODE"
     ]
+  },
+  {
+    "title": "Risk of candidiasis associated with interleukin-17 inhibitors: A real-world observational study of multiple independent sources.",
+    "author": "Davidson",
+    "year": "2022",
+    "journal": "Lancet Reg Health Eur",
+    "doi": "10.1016/j.lanepe.2021.100266",
+    "pmc": "PMC8671639",
+    "id": "34950923",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34950923/",
+    "access": "Article and tables"
   },
   {
     "title": "Impaired Memory B-Cell Response to Influenza Immunization in Patients With Common Variable Immunodeficiency (CVID).",
@@ -2024,6 +2345,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Distinct pretreatment innate immune landscape and posttreatment T cell responses underlie immunotherapy-induced colitis.",
+    "author": "Nahar",
+    "year": "2022",
+    "journal": "JCI Insight",
+    "doi": "10.1172/jci.insight.157839",
+    "pmc": "PMC9675442",
+    "id": "36173679",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36173679/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Two Phase 3, Randomized, Controlled Trials of Ruxolitinib Cream for Vitiligo.",
     "author": "Rosmarin",
     "year": "2022",
@@ -2066,6 +2398,18 @@
     "id": "36779802",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36779802/",
     "access": "Abstract"
+  },
+  {
+    "title": "Abatacept for Delay of Type 1 Diabetes Progression in Stage 1 Relatives at Risk: A Randomized, Double-Masked, Controlled Trial.",
+    "author": "Russell",
+    "year": "2023",
+    "journal": "Diabetes Care",
+    "doi": "10.2337/dc22-2200",
+    "pmc": "PMC10154649",
+    "id": "36920087",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36920087/",
+    "access": "Article and tables",
+    "notice": "The methods describe complete samples for 46 and 48 participants. The limitations section gives 42 and 47 for the mechanistic substudy. The clinical endpoint used the randomized groups."
   },
   {
     "title": "Correlates of protection and viral load trajectories in omicron breakthrough infections in triple vaccinated healthcare workers.",
@@ -2148,6 +2492,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Bimekizumab safety in patients with moderate-to-severe plaque psoriasis: pooled data from up to 3 years of treatment in randomized phase III trials.",
+    "author": "Gordon",
+    "year": "2024",
+    "journal": "Br J Dermatol",
+    "doi": "10.1093/bjd/ljad429",
+    "pmc": "",
+    "id": "37950894",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37950894/",
+    "access": "Abstract"
+  },
+  {
     "title": "Treatment for First Cytomegalovirus Infection Post-Hematopoietic Cell Transplant in the AURORA Trial: A Multicenter, Double-Blind, Randomized, Phase 3 Trial Comparing Maribavir With Valganciclovir.",
     "author": "Papanicolaou",
     "year": "2024",
@@ -2216,6 +2571,28 @@
     "access": "Abstract"
   },
   {
+    "title": "Abatacept in individuals at high risk of rheumatoid arthritis (APIPPRA): a randomised, double-blind, multicentre, parallel, placebo-controlled, phase 2b clinical trial.",
+    "author": "Cope",
+    "year": "2024",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(23)02649-1",
+    "pmc": "",
+    "id": "38364839",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38364839/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Abatacept inhibits inflammation and onset of rheumatoid arthritis in individuals at high risk (ARIAA): a randomised, international, multicentre, double-blind, placebo-controlled trial.",
+    "author": "Rech",
+    "year": "2024",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(23)02650-8",
+    "pmc": "",
+    "id": "38364841",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38364841/",
+    "access": "Abstract"
+  },
+  {
     "title": "Analysis of Clinical, Immunological and Molecular Features of Leukocyte Adhesion Deficiency Type I in Egyptian Children.",
     "author": "Saad",
     "year": "2024",
@@ -2251,6 +2628,22 @@
     "includes": [
       "NCT01306669",
       "NCT01306682"
+    ]
+  },
+  {
+    "title": "Follow-up to Adolescence after Early Peanut Introduction for Allergy Prevention.",
+    "author": "Du Toit",
+    "year": "2024",
+    "journal": "NEJM Evid",
+    "doi": "10.1056/evidoa2300311",
+    "pmc": "PMC12875682",
+    "id": "38804779",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38804779/",
+    "access": "Article and tables",
+    "kind": "Follow-up",
+    "includes": [
+      "NCT00329784",
+      "NCT01366846"
     ]
   },
   {
@@ -2328,6 +2721,17 @@
     ]
   },
   {
+    "title": "Management and Outcomes of Clostridioides difficile Infection in Patients on Immune Checkpoint Inhibitors.",
+    "author": "Magahis",
+    "year": "2025",
+    "journal": "J Natl Compr Canc Netw",
+    "doi": "10.6004/jnccn.2024.7355",
+    "pmc": "PMC12476593",
+    "id": "40341188",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40341188/",
+    "access": "Article and tables"
+  },
+  {
     "title": "A conserved immune dysregulation signature is associated with infection severity, risk factors prior to infection, and treatment response.",
     "author": "Ganesan",
     "year": "2025",
@@ -2402,6 +2806,21 @@
     "access": "Abstract",
     "notice": "A correction addresses shading and an axis label in figure 2B. The estimate here comes from the abstract.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/41770556/"
+  },
+  {
+    "title": "Long-term outcomes of abatacept in individuals at risk of developing rheumatoid arthritis (ALTO): a randomised, double-blind, placebo-controlled trial.",
+    "author": "Cope",
+    "year": "2026",
+    "journal": "Lancet Rheumatol",
+    "doi": "10.1016/s2665-9913(25)00371-6",
+    "pmc": "",
+    "id": "41576971",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41576971/",
+    "access": "Abstract",
+    "kind": "Follow-up",
+    "includes": [
+      "APIPPRA"
+    ]
   },
   {
     "title": "Clinical, immunological, treatment characteristics, and outcomes in 22 patients with major histocompatibility complex class II deficiency.",

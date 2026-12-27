@@ -990,7 +990,9 @@
     "boundary": "A single exposure in volunteers does not reproduce chronic treatment. The clinical comparison lacks baseline vaccine measurements and an untreated disease cohort.",
     "related": [
       "gut-vaccines",
-      "treatment-antibodies"
+      "treatment-antibodies",
+      "islet-regulation",
+      "synovial-regulation"
     ]
   },
   {
@@ -1120,7 +1122,9 @@
     "boundary": "Removal was not randomized. Severity, bypass, co-interventions and the small number of events in the partial-removal group limit causal interpretation.",
     "related": [
       "infant-reconstitution",
-      "tracking-clones"
+      "tracking-clones",
+      "central-tolerance",
+      "regulatory-function"
     ]
   },
   {
@@ -2554,7 +2558,9 @@
       "antigen-display",
       "gut-vaccines",
       "inflammation-followup",
-      "gut-injury"
+      "gut-injury",
+      "regulatory-function",
+      "checkpoint-colitis"
     ]
   },
   {
@@ -2608,6 +2614,315 @@
     "related": [
       "gut-regulation",
       "influenza-hiv"
+    ]
+  },
+  {
+    "id": "food-tolerance",
+    "family": "F11",
+    "name": "Specificity of oral tolerance",
+    "question": "Does an early change in allergic reactivity persist, and how broadly does it apply?",
+    "link": "HOST only",
+    "observations": [
+      "leap-serum",
+      "leap-negative",
+      "leap-positive",
+      "leap-specificity",
+      "leap-avoidance",
+      "leap-teen",
+      "leap-other"
+    ],
+    "terms": [
+      "fn.allergen",
+      "pt.peanut-early",
+      "state.food-allergy",
+      "read.ofc",
+      "mol.ige",
+      "mol.igg4"
+    ],
+    "host": "An infant prevention trial measured antibody profiles and clinical reactivity. Lower peanut allergy prevalence in the original consumption group persisted during a year of planned avoidance and into adolescence.",
+    "clinical": "These follow-ups measure allergy in the original trial population. Infection outcomes are outside this comparison. The same program found no clear reduction in asthma or overall allergic disease burden.",
+    "reading": "The repeated measurements support an antigen-specific interpretation. Recognition of an allergen and symptoms on exposure were measured separately.",
+    "boundary": "Follow-up depended on returning participants and later dietary choices. The evidence addresses prevention in a selected population. It does not test treatment of established allergy.",
+    "related": [
+      "allergy-withdrawal",
+      "grass-pollen",
+      "skin-barrier"
+    ]
+  },
+  {
+    "id": "allergy-withdrawal",
+    "family": "F11",
+    "name": "Desensitization after treatment",
+    "question": "Does tolerance of an allergen on treatment persist when treatment stops?",
+    "link": "HOST only",
+    "observations": [
+      "palisade-challenge",
+      "palisade-events",
+      "poised-early",
+      "poised-late",
+      "poised-basophils"
+    ],
+    "terms": [
+      "fn.allergen",
+      "state.food-allergy",
+      "pt.peanut-oit",
+      "read.desens",
+      "read.ofc",
+      "cell.basophil"
+    ],
+    "host": "More participants passed a supervised food challenge during treatment than on placebo. In the withdrawal trial, the fraction passing declined over time. Baseline basophil responses were only modestly informative.",
+    "clinical": "The clinical observations are responses to treatment and a planned food challenge. Neither trial supplies a comparison of naturally acquired infection here.",
+    "reading": "Treatment-related desensitization and sustained nonreactivity after stopping require measurements at different times. Adverse events during therapy also belong in the comparison.",
+    "boundary": "The trials used different challenge thresholds, populations and schedules. These were medically supervised trials and do not establish safety of exposure outside study care.",
+    "related": [
+      "food-tolerance",
+      "grass-pollen"
+    ]
+  },
+  {
+    "id": "grass-pollen",
+    "family": "F11",
+    "name": "Allergic responses across tissues",
+    "question": "What can an antibody or skin response tell us about nasal symptoms after stopping immunotherapy?",
+    "link": "HOST only",
+    "observations": [
+      "grass-nose",
+      "grass-other",
+      "grass-inhibition"
+    ],
+    "terms": [
+      "fn.allergen",
+      "state.rhinitis",
+      "pt.grass",
+      "read.nasal",
+      "mol.igg4"
+    ],
+    "host": "A year off treatment, serum IgG4 and skin responses still differed from placebo. The primary nasal symptom comparison was inconclusive. A much smaller withdrawal study measured antibody blocking activity separately.",
+    "clinical": "The challenge symptoms and seasonal symptoms describe allergic disease. No infection endpoint is included.",
+    "reading": "A functional assay can follow a different course from antibody quantity. A skin change does not guarantee a detectable change in nasal symptoms.",
+    "boundary": "Provoked symptoms, seasonal burden and in vitro inhibition have different scales. The small study cannot resolve the larger trial’s uncertainty.",
+    "related": [
+      "allergy-withdrawal",
+      "food-tolerance"
+    ]
+  },
+  {
+    "id": "regulatory-function",
+    "family": "F11",
+    "name": "Counting regulatory cells and testing function",
+    "question": "Can regulatory T cells be present yet fail to restrain other cells?",
+    "link": "Separate studies",
+    "observations": [
+      "ipex-suppression",
+      "ipex-like-marker",
+      "ipex-treatment",
+      "ipex-enteropathy",
+      "ipex-infections",
+      "ipex-transplant"
+    ],
+    "terms": [
+      "cell.treg",
+      "fn.regulatory",
+      "mol.foxp3",
+      "read.inhibit",
+      "state.ipex"
+    ],
+    "host": "In IPEX, the result of suppression tests depended partly on the responding cells. In a small treated series, improved suppression tracked tissue improvement better than the number of regulatory cells alone.",
+    "clinical": "An international survey recorded gastrointestinal improvement, persistent autoimmunity and infections during care. Early transplant mortality included infection-related deaths.",
+    "reading": "A marker can help identify cells without measuring what they accomplish. Separate observations are needed for autoimmune control and infection.",
+    "boundary": "The IPEX-like group has a different diagnostic basis. The international cohort may include people described in smaller reports. Individual suppression measurements were not linked to its infection outcomes.",
+    "related": [
+      "thymic-selection",
+      "gut-regulation",
+      "central-tolerance"
+    ]
+  },
+  {
+    "id": "central-tolerance",
+    "family": "F11",
+    "name": "Self-tolerance and mucosal disease",
+    "question": "What can a functional autoantibody test explain in a disorder of immune tolerance?",
+    "link": "Shared cohort",
+    "observations": [
+      "aire-regulators",
+      "apeced-activity",
+      "apeced-exceptions",
+      "apeced-cmc"
+    ],
+    "terms": [
+      "fn.self-tolerance",
+      "mol.aire",
+      "mol.autoantibody",
+      "state.apeced",
+      "event.cmc"
+    ],
+    "host": "Circulating regulatory cell populations differed in APECED. Serum testing separately showed biological activity of some antibodies against the person’s own cytokines.",
+    "clinical": "Mucocutaneous disease was common in a clinical cohort. The functional study also recorded affected individuals without a particular autoantibody finding.",
+    "reading": "The observations link altered self-recognition with a clinical history while documenting exceptions. A serum marker alone does not capture the complete phenotype.",
+    "boundary": "Age at sampling, referral and the timing of prior disease obscure direction. The clinical subgroup and functional assay denominators differ. Genetic and treatment-associated findings should be kept distinct.",
+    "related": [
+      "regulatory-function",
+      "thymic-selection",
+      "psoriasis-balance"
+    ]
+  },
+  {
+    "id": "psoriasis-balance",
+    "family": "F11",
+    "name": "Skin improvement and mucosal outcomes",
+    "question": "How do changes in an inflamed plaque compare with clinical events at another surface?",
+    "link": "Shared trial",
+    "observations": [
+      "psoriasis-skin",
+      "psoriasis-clear",
+      "psoriasis-oral",
+      "psoriasis-long",
+      "psoriasis-serious",
+      "psoriasis-cohort"
+    ],
+    "terms": [
+      "state.psoriasis",
+      "drug.bimekizumab",
+      "drug.secukinumab",
+      "mol.il17",
+      "event.thrush",
+      "fn.limit-injury"
+    ],
+    "host": "A biopsy study tracked lesion-associated RNA changes after treatment. A separate randomized trial compared complete clinical skin responses at week 16.",
+    "clinical": "The head-to-head trial also recorded oral candidiasis. Longer-term safety data distinguished oral events from all serious infections. A clinic cohort counted treatment episodes.",
+    "reading": "A single trial can capture improvement at one site and an adverse outcome at another. The measurements use different times and cannot be subtracted to estimate a patient’s net clinical benefit.",
+    "boundary": "Regimens, endpoints and denominators differ. Population-level contrasts cannot establish whether participants whose skin improved most were those with oral symptoms. Consult agent-specific guidance for clinical assessment.",
+    "related": [
+      "central-tolerance",
+      "skin-barrier",
+      "gut-regulation"
+    ]
+  },
+  {
+    "id": "islet-regulation",
+    "family": "F11",
+    "name": "Self-tolerance and residual insulin production",
+    "question": "How does the interpretation of an immune intervention change with the stage of autoimmunity?",
+    "link": "Shared trial",
+    "observations": [
+      "stage1-regulators",
+      "stage1-progression",
+      "newdiabetes-cpeptide",
+      "newdiabetes-influenza",
+      "newdiabetes-tetanus",
+      "newdiabetes-infection"
+    ],
+    "terms": [
+      "fn.self-tolerance",
+      "state.t1d",
+      "drug.abatacept",
+      "cell.treg",
+      "cell.tfh",
+      "read.cpeptide"
+    ],
+    "host": "Before clinical diabetes, blood cell phenotypes changed but progression remained uncertain. After diagnosis a different trial found greater residual insulin secretion and measured responses to unrelated vaccines.",
+    "clinical": "The trial after diagnosis also recorded infections in both groups. The broad safety counts were similar, with little precision for specific illnesses.",
+    "reading": "Cell phenotype, progression, organ function and recall respond on different scales. The trial after diagnosis connects these at the trial level, without showing that a cell change explained a clinical result.",
+    "boundary": "The trials began at different stages and used different endpoints. Neither supplies direct evidence that immune tolerance was permanently restored.",
+    "related": [
+      "costimulation",
+      "recovered-recall",
+      "synovial-regulation"
+    ]
+  },
+  {
+    "id": "synovial-regulation",
+    "family": "F11",
+    "name": "Inflammation before clinical arthritis",
+    "question": "Can the effect of immune modulation be distinguished from permanent prevention of disease?",
+    "link": "Separate studies",
+    "observations": [
+      "ariaa-mri",
+      "apippra-primary",
+      "apippra-alto",
+      "abatacept-admissions",
+      "abatacept-comparators"
+    ],
+    "terms": [
+      "drug.abatacept",
+      "mol.autoantibody",
+      "fn.self-tolerance",
+      "state.ra"
+    ],
+    "host": "Short-term imaging changes and longer-term differences in arthritis-free time came from two distinct trials. An extension followed participants from one of them.",
+    "clinical": "Comparative infection admissions were studied separately in people already receiving care for rheumatoid arthritis. The estimated differences depended on the active comparator.",
+    "reading": "The trials distinguish a change in tissue inflammation from a delay in clinical onset. The clinical registry asks a different question in established disease.",
+    "boundary": "The long-term trial definition added treatment initiation. Established disease, prior therapies and comparator choice prevent direct transfer of admission rates to people without clinical arthritis.",
+    "related": [
+      "islet-regulation",
+      "costimulation",
+      "rituximab-responses"
+    ]
+  },
+  {
+    "id": "screening-context",
+    "family": "F11",
+    "name": "Interpreting immune tests during therapy",
+    "question": "How does background treatment affect the interpretation of a tuberculosis screening result?",
+    "link": "Shared cohort",
+    "observations": [
+      "tb-controls",
+      "tb-screens",
+      "tb-pair",
+      "tb-incident",
+      "tb-era"
+    ],
+    "terms": [
+      "read.igra",
+      "read.tst",
+      "pt.systemic-steroid",
+      "pt.anti-tnf-therapy",
+      "ev.tb-infection",
+      "ev.tb-disease"
+    ],
+    "host": "A pretreatment study distinguished indeterminate blood tests from negative results. In another cohort, paired blood and skin testing showed incomplete agreement.",
+    "clinical": "The paired-test cohort also measured later tuberculosis. A crude difference weakened when follow-up was considered. The Spanish registry observed a change across prevention eras.",
+    "reading": "A screening test measures immune reactivity in a treatment context. It can also change subsequent care, which in turn affects how many cases will be observed.",
+    "boundary": "Neither screening strategy was randomly assigned. The data cannot isolate the effect of testing from prevention, disease severity or co-therapy. Historical comparisons do not set current screening practice.",
+    "related": [
+      "interferon-response",
+      "synovial-regulation",
+      "gut-regulation"
+    ]
+  },
+  {
+    "id": "checkpoint-colitis",
+    "family": "F11",
+    "name": "Inflammation and infection during cancer care",
+    "question": "When diarrhea develops during checkpoint therapy, how much does a positive infection test explain?",
+    "link": "Separate studies",
+    "observations": [
+      "ipi-icos",
+      "checkpoint-sites",
+      "checkpoint-cd8",
+      "colitis-care",
+      "checkpoint-cdi",
+      "checkpoint-overlap",
+      "checkpoint-recurrence",
+      "melanoma-infection",
+      "checkpoint-admissions"
+    ],
+    "terms": [
+      "fn.checkpoint",
+      "pt.checkpoint",
+      "state.ircolitis",
+      "site.intestine",
+      "og.clostridioides-difficile",
+      "pt.systemic-steroid"
+    ],
+    "host": "A preoperative study measured T-cell activation after treatment. Colon studies then located activated cells in inflamed tissue among symptomatic patients. The sites and participants differed.",
+    "clinical": "Among patients presenting with diarrhea, some with a positive stool test also had evidence of immune enterocolitis. Additional observational studies associated infection admissions with treatment for inflammatory complications.",
+    "reading": "A stool result and evidence of inflammatory injury can coexist. The sequence of cancer therapy, toxicity, additional treatment and subsequent infection is essential to interpretation.",
+    "boundary": "The symptomatic sample cannot estimate incidence among all checkpoint recipients. Severity and treatment indication can explain part of the infection association. No study here measured the whole sequence in the same people.",
+    "related": [
+      "gut-regulation",
+      "resident-cells",
+      "islet-regulation"
     ]
   },
   {

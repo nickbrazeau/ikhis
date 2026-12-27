@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-90 questions across 12 families · 398 observations · 235 source records · 541 terms
+100 questions across 12 families · 452 observations · 271 source records · 584 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 235 source records, 126 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 271 source records, 141 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -24,7 +24,7 @@ Of the 235 source records, 126 rely on abstracts alone. Shared study populations
 | F08 · Cellular control | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) |
 | F09 · Antibody function | [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) |
 | F10 · Memory | [Recall after transplantation](#zoster-recall) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) |
-| F11 · Regulation | [Intestinal inflammation](#gut-regulation) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) |
+| F11 · Regulation | [Intestinal inflammation](#gut-regulation) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Counting regulatory cells and testing function](#regulatory-function) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) |
 | F12 · Recovery | [Wound repair](#wound-repair) · [Recovery after illness](#clinical-recovery) |
 
 ## How the observations connect
@@ -803,7 +803,7 @@ Evidence · [First infection-related hospitalization during treatment](EVIDENCE.
 
 Dictionary · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [CD28](DICTIONARY.md#mol.cd28) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rheumatoid arthritis](DICTIONARY.md#state.ra)
 
-Related questions · [Responses to oral and injected antigens](#gut-vaccines) · [Antibody responses during therapy](#treatment-antibodies)
+Related questions · [Responses to oral and injected antigens](#gut-vaccines) · [Antibody responses during therapy](#treatment-antibodies) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation)
 
 
 <a id="f06"></a>
@@ -893,7 +893,7 @@ Evidence · [Admissions associated with infectious diseases](EVIDENCE.md#infant-
 
 Dictionary · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Naive T cell](DICTIONARY.md#cell.naive) · [CD4 T cell](DICTIONARY.md#cell.cd4)
 
-Related questions · [New T cells in infancy](#infant-reconstitution) · [Tracking T-cell clones](#tracking-clones)
+Related questions · [New T cells in infancy](#infant-reconstitution) · [Tracking T-cell clones](#tracking-clones) · [Self-tolerance and mucosal disease](#central-tolerance) · [Counting regulatory cells and testing function](#regulatory-function)
 
 <a id="effector-memory"></a>
 ### From effector to memory state
@@ -1951,7 +1951,7 @@ Evidence · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3) · 
 
 Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intestinal-inflammation) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab)
 
-Related questions · [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Inflammation during preventive care](#inflammation-followup) · [Intestinal injury during treatment](#gut-injury)
+Related questions · [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Inflammation during preventive care](#inflammation-followup) · [Intestinal injury during treatment](#gut-injury) · [Counting regulatory cells and testing function](#regulatory-function) · [Inflammation and infection during cancer care](#checkpoint-colitis)
 
 <a id="fever-control"></a>
 ### Control of inflammatory flares
@@ -1994,6 +1994,216 @@ Evidence · [Clinical malaria episodes with fever and microscopy evidence](EVIDE
 Dictionary · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Co-trimoxazole prophylaxis](DICTIONARY.md#pt.cotrimoxazole-prophylaxis) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria) · [Interleukin-6](DICTIONARY.md#mol.il6)
 
 Related questions · [Intestinal inflammation](#gut-regulation) · [Vaccination in adults living with HIV](#influenza-hiv)
+
+<a id="food-tolerance"></a>
+### Specificity of oral tolerance
+
+**Does an early change in allergic reactivity persist, and how broadly does it apply?**
+
+**HOST** — An infant prevention trial measured antibody profiles and clinical reactivity. Lower peanut allergy prevalence in the original consumption group persisted during a year of planned avoidance and into adolescence.
+
+Evidence · [Peanut-specific IgG4 over time](EVIDENCE.md#leap-serum) · [Peanut allergy at age five, initially skin-test negative](EVIDENCE.md#leap-negative) · [Peanut allergy at age five, initially skin-test positive within trial eligibility](EVIDENCE.md#leap-positive) · [Change in IgG4 recognition of selected peanut epitopes](EVIDENCE.md#leap-specificity) · [Peanut allergy after the avoidance year](EVIDENCE.md#leap-avoidance) · [Peanut allergy at the adolescent assessment](EVIDENCE.md#leap-teen) · [Asthma diagnosis and broader allergic disease burden](EVIDENCE.md#leap-other)
+
+**PATHOGEN** — These follow-ups measure allergy in the original trial population. Infection outcomes are outside this comparison. The same program found no clear reduction in asthma or overall allergic disease burden.
+
+**HOST only** — The repeated measurements support an antigen-specific interpretation. Recognition of an allergen and symptoms on exposure were measured separately.
+
+**Limits** — Follow-up depended on returning participants and later dietary choices. The evidence addresses prevention in a selected population. It does not test treatment of established allergy.
+
+Dictionary · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Oral food challenge outcome](DICTIONARY.md#read.ofc) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [Immunoglobulin G4](DICTIONARY.md#mol.igg4)
+
+Related questions · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Skin permeability](#skin-barrier)
+
+<a id="allergy-withdrawal"></a>
+### Desensitization after treatment
+
+**Does tolerance of an allergen on treatment persist when treatment stops?**
+
+**HOST** — More participants passed a supervised food challenge during treatment than on placebo. In the withdrawal trial, the fraction passing declined over time. Baseline basophil responses were only modestly informative.
+
+Evidence · [Participants tolerating the prespecified challenge threshold without dose-limiting symptoms](EVIDENCE.md#palisade-challenge) · [Participants whose maximum adverse event severity was severe during treatment](EVIDENCE.md#palisade-events) · [Success at the study challenge threshold on treatment and after withdrawal](EVIDENCE.md#poised-early) · [Success at study threshold a year after changing the maintenance plan](EVIDENCE.md#poised-late) · [Baseline basophil activation and subsequent challenge response in the withdrawal group](EVIDENCE.md#poised-basophils)
+
+**PATHOGEN** — The clinical observations are responses to treatment and a planned food challenge. Neither trial supplies a comparison of naturally acquired infection here.
+
+**HOST only** — Treatment-related desensitization and sustained nonreactivity after stopping require measurements at different times. Adverse events during therapy also belong in the comparison.
+
+**Limits** — The trials used different challenge thresholds, populations and schedules. These were medically supervised trials and do not establish safety of exposure outside study care.
+
+Dictionary · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Desensitization](DICTIONARY.md#read.desens) · [Oral food challenge outcome](DICTIONARY.md#read.ofc) · [Basophil](DICTIONARY.md#cell.basophil)
+
+Related questions · [Specificity of oral tolerance](#food-tolerance) · [Allergic responses across tissues](#grass-pollen)
+
+<a id="grass-pollen"></a>
+### Allergic responses across tissues
+
+**What can an antibody or skin response tell us about nasal symptoms after stopping immunotherapy?**
+
+**HOST** — A year off treatment, serum IgG4 and skin responses still differed from placebo. The primary nasal symptom comparison was inconclusive. A much smaller withdrawal study measured antibody blocking activity separately.
+
+Evidence · [Time-averaged nasal symptom score at year three](EVIDENCE.md#grass-nose) · [Allergen-specific IgG4 and allergen-induced skin reaction at year three](EVIDENCE.md#grass-other) · [Inhibition of allergen–IgE binding after withdrawal](EVIDENCE.md#grass-inhibition)
+
+**PATHOGEN** — The challenge symptoms and seasonal symptoms describe allergic disease. No infection endpoint is included.
+
+**HOST only** — A functional assay can follow a different course from antibody quantity. A skin change does not guarantee a detectable change in nasal symptoms.
+
+**Limits** — Provoked symptoms, seasonal burden and in vitro inhibition have different scales. The small study cannot resolve the larger trial’s uncertainty.
+
+Dictionary · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Grass pollen immunotherapy](DICTIONARY.md#pt.grass) · [Nasal symptom score](DICTIONARY.md#read.nasal) · [Immunoglobulin G4](DICTIONARY.md#mol.igg4)
+
+Related questions · [Desensitization after treatment](#allergy-withdrawal) · [Specificity of oral tolerance](#food-tolerance)
+
+<a id="regulatory-function"></a>
+### Counting regulatory cells and testing function
+
+**Can regulatory T cells be present yet fail to restrain other cells?**
+
+**HOST** — In IPEX, the result of suppression tests depended partly on the responding cells. In a small treated series, improved suppression tracked tissue improvement better than the number of regulatory cells alone.
+
+Evidence · [Regulation of effector T-cell proliferation](EVIDENCE.md#ipex-suppression) · [Change in suppressive function during therapy](EVIDENCE.md#ipex-treatment)
+
+**PATHOGEN** — An international survey recorded gastrointestinal improvement, persistent autoimmunity and infections during care. Early transplant mortality included infection-related deaths.
+
+Evidence · [Recorded infection frequency during immunosuppression](EVIDENCE.md#ipex-infections) · [Clinical course following transplantation](EVIDENCE.md#ipex-transplant)
+
+Supporting context · [Estimate of the regulatory cell compartment](EVIDENCE.md#ipex-like-marker) · [Persistence of severe diarrhea and control of autoimmunity](EVIDENCE.md#ipex-enteropathy)
+
+**Separate studies** — A marker can help identify cells without measuring what they accomplish. Separate observations are needed for autoimmune control and infection.
+
+**Limits** — The IPEX-like group has a different diagnostic basis. The international cohort may include people described in smaller reports. Individual suppression measurements were not linked to its infection outcomes.
+
+Dictionary · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [FOXP3](DICTIONARY.md#mol.foxp3) · [Suppressive function](DICTIONARY.md#read.inhibit) · [IPEX syndrome](DICTIONARY.md#state.ipex)
+
+Related questions · [Thymic output after early surgery](#thymic-selection) · [Intestinal inflammation](#gut-regulation) · [Self-tolerance and mucosal disease](#central-tolerance)
+
+<a id="central-tolerance"></a>
+### Self-tolerance and mucosal disease
+
+**What can a functional autoantibody test explain in a disorder of immune tolerance?**
+
+**HOST** — Circulating regulatory cell populations differed in APECED. Serum testing separately showed biological activity of some antibodies against the person’s own cytokines.
+
+Evidence · [Serum with detectable IL-22 neutralizing activity](EVIDENCE.md#apeced-activity)
+
+**PATHOGEN** — Mucocutaneous disease was common in a clinical cohort. The functional study also recorded affected individuals without a particular autoantibody finding.
+
+Evidence · [Mucocutaneous candidiasis among participants without detected IL-22 autoantibodies in the clinical comparison](EVIDENCE.md#apeced-exceptions) · [History of chronic mucocutaneous candidiasis](EVIDENCE.md#apeced-cmc)
+
+Supporting context · [Recent thymic emigrants and activated regulatory cells](EVIDENCE.md#aire-regulators)
+
+**Shared cohort** — The observations link altered self-recognition with a clinical history while documenting exceptions. A serum marker alone does not capture the complete phenotype.
+
+**Limits** — Age at sampling, referral and the timing of prior disease obscure direction. The clinical subgroup and functional assay denominators differ. Genetic and treatment-associated findings should be kept distinct.
+
+Dictionary · [Limit responses against self](DICTIONARY.md#fn.self-tolerance) · [Autoimmune regulator](DICTIONARY.md#mol.aire) · [Autoantibody](DICTIONARY.md#mol.autoantibody) · [APECED](DICTIONARY.md#state.apeced) · [Chronic mucocutaneous candidiasis](DICTIONARY.md#event.cmc)
+
+Related questions · [Counting regulatory cells and testing function](#regulatory-function) · [Thymic output after early surgery](#thymic-selection) · [Skin improvement and mucosal outcomes](#psoriasis-balance)
+
+<a id="psoriasis-balance"></a>
+### Skin improvement and mucosal outcomes
+
+**How do changes in an inflamed plaque compare with clinical events at another surface?**
+
+**HOST** — A biopsy study tracked lesion-associated RNA changes after treatment. A separate randomized trial compared complete clinical skin responses at week 16.
+
+Evidence · [Movement of the lesion RNA profile toward nonlesional levels](EVIDENCE.md#psoriasis-skin) · [Complete improvement in the psoriasis severity score](EVIDENCE.md#psoriasis-clear)
+
+**PATHOGEN** — The head-to-head trial also recorded oral candidiasis. Longer-term safety data distinguished oral events from all serious infections. A clinic cohort counted treatment episodes.
+
+Evidence · [People reported to have oral candidiasis](EVIDENCE.md#psoriasis-oral) · [Exposure-adjusted oral candidiasis reports](EVIDENCE.md#psoriasis-long) · [Reported exposure-adjusted serious infection incidence across sites](EVIDENCE.md#psoriasis-serious) · [Oropharyngeal candidiasis by treatment episode](EVIDENCE.md#psoriasis-cohort)
+
+**Shared trial** — A single trial can capture improvement at one site and an adverse outcome at another. The measurements use different times and cannot be subtracted to estimate a patient’s net clinical benefit.
+
+**Limits** — Regimens, endpoints and denominators differ. Population-level contrasts cannot establish whether participants whose skin improved most were those with oral symptoms. Consult agent-specific guidance for clinical assessment.
+
+Dictionary · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICTIONARY.md#drug.bimekizumab) · [Secukinumab](DICTIONARY.md#drug.secukinumab) · [Interleukin-17A](DICTIONARY.md#mol.il17) · [Oral candidiasis](DICTIONARY.md#event.thrush) · [Restrain inflammatory damage](DICTIONARY.md#fn.limit-injury)
+
+Related questions · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin permeability](#skin-barrier) · [Intestinal inflammation](#gut-regulation)
+
+<a id="islet-regulation"></a>
+### Self-tolerance and residual insulin production
+
+**How does the interpretation of an immune intervention change with the stage of autoimmunity?**
+
+**HOST** — Before clinical diabetes, blood cell phenotypes changed but progression remained uncertain. After diagnosis a different trial found greater residual insulin secretion and measured responses to unrelated vaccines.
+
+Evidence · [Activated follicular helper, naive and regulatory CD4 T cells](EVIDENCE.md#stage1-regulators) · [Progression to abnormal glucose tolerance or a type 1 diabetes diagnosis](EVIDENCE.md#stage1-progression) · [Adjusted stimulated C-peptide over the two-hour test](EVIDENCE.md#newdiabetes-cpeptide) · [Antibody response to seasonal influenza immunization](EVIDENCE.md#newdiabetes-influenza) · [Tetanus antibody after a booster](EVIDENCE.md#newdiabetes-tetanus)
+
+**PATHOGEN** — The trial after diagnosis also recorded infections in both groups. The broad safety counts were similar, with little precision for specific illnesses.
+
+Evidence · [Participants with an infection during the trial](EVIDENCE.md#newdiabetes-infection)
+
+**Shared trial** — Cell phenotype, progression, organ function and recall respond on different scales. The trial after diagnosis connects these at the trial level, without showing that a cell change explained a clinical result.
+
+**Limits** — The trials began at different stages and used different endpoints. Neither supplies direct evidence that immune tolerance was permanently restored.
+
+Dictionary · [Limit responses against self](DICTIONARY.md#fn.self-tolerance) · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Stimulated C-peptide](DICTIONARY.md#read.cpeptide)
+
+Related questions · [Costimulation and downstream response](#costimulation) · [Recall during B-cell recovery](#recovered-recall) · [Inflammation before clinical arthritis](#synovial-regulation)
+
+<a id="synovial-regulation"></a>
+### Inflammation before clinical arthritis
+
+**Can the effect of immune modulation be distinguished from permanent prevention of disease?**
+
+**HOST** — Short-term imaging changes and longer-term differences in arthritis-free time came from two distinct trials. An extension followed participants from one of them.
+
+Evidence · [Improvement in MRI findings before clinical arthritis](EVIDENCE.md#ariaa-mri) · [Clinical synovitis in at least three joints or rheumatoid arthritis by study criteria](EVIDENCE.md#apippra-primary) · [Difference in restricted mean arthritis-free survival at four years](EVIDENCE.md#apippra-alto)
+
+**PATHOGEN** — Comparative infection admissions were studied separately in people already receiving care for rheumatoid arthritis. The estimated differences depended on the active comparator.
+
+Evidence · [First infection-related hospitalization during treatment](EVIDENCE.md#abatacept-admissions) · [Hospitalized infection by individual comparison drug](EVIDENCE.md#abatacept-comparators)
+
+**Separate studies** — The trials distinguish a change in tissue inflammation from a delay in clinical onset. The clinical registry asks a different question in established disease.
+
+**Limits** — The long-term trial definition added treatment initiation. Established disease, prior therapies and comparator choice prevent direct transfer of admission rates to people without clinical arthritis.
+
+Dictionary · [Abatacept](DICTIONARY.md#drug.abatacept) · [Autoantibody](DICTIONARY.md#mol.autoantibody) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance) · [Rheumatoid arthritis](DICTIONARY.md#state.ra)
+
+Related questions · [Self-tolerance and residual insulin production](#islet-regulation) · [Costimulation and downstream response](#costimulation) · [New and familiar antigens during B-cell therapy](#rituximab-responses)
+
+<a id="screening-context"></a>
+### Interpreting immune tests during therapy
+
+**How does background treatment affect the interpretation of a tuberculosis screening result?**
+
+**HOST** — A pretreatment study distinguished indeterminate blood tests from negative results. In another cohort, paired blood and skin testing showed incomplete agreement.
+
+Evidence · [Indeterminate interferon-gamma blood tests](EVIDENCE.md#tb-controls) · [Positive blood and skin tests in the screening population](EVIDENCE.md#tb-screens) · [Agreement of blood and skin screening tests](EVIDENCE.md#tb-pair)
+
+**PATHOGEN** — The paired-test cohort also measured later tuberculosis. A crude difference weakened when follow-up was considered. The Spanish registry observed a change across prevention eras.
+
+Evidence · [Tuberculosis diagnosed during rheumatology follow-up](EVIDENCE.md#tb-incident) · [Active tuberculosis rate across prevention eras](EVIDENCE.md#tb-era)
+
+**Shared cohort** — A screening test measures immune reactivity in a treatment context. It can also change subsequent care, which in turn affects how many cases will be observed.
+
+**Limits** — Neither screening strategy was randomly assigned. The data cannot isolate the effect of testing from prevention, disease severity or co-therapy. Historical comparisons do not set current screening practice.
+
+Dictionary · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Tuberculin skin test](DICTIONARY.md#read.tst) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Tuberculosis infection without disease](DICTIONARY.md#ev.tb-infection) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease)
+
+Related questions · [Cell-specific signal reception](#interferon-response) · [Inflammation before clinical arthritis](#synovial-regulation) · [Intestinal inflammation](#gut-regulation)
+
+<a id="checkpoint-colitis"></a>
+### Inflammation and infection during cancer care
+
+**When diarrhea develops during checkpoint therapy, how much does a positive infection test explain?**
+
+**HOST** — A preoperative study measured T-cell activation after treatment. Colon studies then located activated cells in inflamed tissue among symptomatic patients. The sites and participants differed.
+
+Evidence · [CD4 cells with high ICOS expression](EVIDENCE.md#ipi-icos)
+
+**PATHOGEN** — Among patients presenting with diarrhea, some with a positive stool test also had evidence of immune enterocolitis. Additional observational studies associated infection admissions with treatment for inflammatory complications.
+
+Evidence · [Positive C. difficile nucleic acid test at presentation with diarrhea](EVIDENCE.md#checkpoint-cdi) · [Clinical management for suspected or confirmed concurrent immune enterocolitis among those testing positive](EVIDENCE.md#checkpoint-overlap) · [Reported recurrent C. difficile infection](EVIDENCE.md#checkpoint-recurrence) · [People with serious infections during checkpoint therapy](EVIDENCE.md#melanoma-infection) · [Hospitalizations for infection](EVIDENCE.md#checkpoint-admissions)
+
+Supporting context · [T-cell accumulation across paired colonic regions](EVIDENCE.md#checkpoint-sites) · [Median activated fraction within the CD8 and CD103 double-positive population](EVIDENCE.md#checkpoint-cd8) · [Colitis requiring systemic steroid therapy](EVIDENCE.md#colitis-care)
+
+**Separate studies** — A stool result and evidence of inflammatory injury can coexist. The sequence of cancer therapy, toxicity, additional treatment and subsequent infection is essential to interpretation.
+
+**Limits** — The symptomatic sample cannot estimate incidence among all checkpoint recipients. Severity and treatment indication can explain part of the infection association. No study here measured the whole sequence in the same people.
+
+Dictionary · [Modulate activation through inhibitory receptors](DICTIONARY.md#fn.checkpoint) · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Immune-related enterocolitis](DICTIONARY.md#state.ircolitis) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid)
+
+Related questions · [Intestinal inflammation](#gut-regulation) · [Persistence in skin](#resident-cells) · [Self-tolerance and residual insulin production](#islet-regulation)
 
 
 <a id="f12"></a>

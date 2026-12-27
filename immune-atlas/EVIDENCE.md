@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-205 HOST · 166 PATHOGEN · 27 CONTEXT
+237 HOST · 182 PATHOGEN · 33 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -3933,6 +3933,630 @@ Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-reca
 
 Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
 
+<a id="leap-serum"></a>
+### leap-serum · Peanut-specific IgG4 over time
+
+**IgG4 increased in both study groups, with a larger increase in the consumption group. The IgG4 to IgE ratio rose during the first 30 months in this group.** P &lt; 0.001 for the difference in IgG4 changes.
+
+- Randomized early exposure versus avoidance, stratified by initial skin test · Infants with severe eczema, egg allergy or both enrolled in the UK LEAP trial · Serum
+- Comparison — Early peanut consumption versus avoidance
+- Denominator — 640 randomized infants, with sera available at different visits
+- Window — Infancy to 60 months of age
+- Limits — The ratio combines two changing quantities. The group-level antibody pattern cannot identify whether a particular child was clinically tolerant.
+
+Du Toit 2015 · *Randomized trial of peanut consumption in infants at risk for peanut allergy.* · N Engl J Med
+
+[PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/) · [DOI](https://doi.org/10.1056/nejmoa1414850) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4416404/) · Article and tables · Figure 3B, longitudinal immunoglobulin results
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/27464222/) · An indexed 2016 correction has no text in PubMed. The primary stratum counts agree with outcome 1 in the trial registry. The scope of the correction remains unverified.
+
+Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+
+Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Immunoglobulin G4](DICTIONARY.md#mol.igg4) · [Immunoglobulin E](DICTIONARY.md#mol.ige)
+
+<a id="leap-negative"></a>
+### leap-negative · Peanut allergy at age five, initially skin-test negative
+
+**5 of 267 (1.9%) versus 36 of 263 (13.7%). Absolute difference 11.8 percentage points in favor of the consumption group.** 95% CI 3.4–20.3 percentage points.
+
+- Randomized early exposure versus avoidance, stratified by initial skin test · Infants with severe eczema, egg allergy or both enrolled in the UK LEAP trial · Clinical allergy assessment
+- Comparison — Early peanut consumption versus avoidance
+- Denominator — 530 evaluated of 542 in the initially negative stratum
+- Window — Age 60 months
+- Limits — The protocol used supervised food challenges for most participants and an algorithm for others. The analysis concerns infants meeting trial eligibility criteria.
+
+Du Toit 2015 · *Randomized trial of peanut consumption in infants at risk for peanut allergy.* · N Engl J Med
+
+[PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/) · [DOI](https://doi.org/10.1056/nejmoa1414850) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4416404/) · Article and tables · Figure 2 and Results, negative stratum. Counts checked against NCT00329784 outcome 1.
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/27464222/) · An indexed 2016 correction has no text in PubMed. The primary stratum counts agree with outcome 1 in the trial registry. The scope of the correction remains unverified.
+
+Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+
+Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Skin test reactivity](DICTIONARY.md#read.allergy-test) · [Oral food challenge outcome](DICTIONARY.md#read.ofc)
+
+<a id="leap-positive"></a>
+### leap-positive · Peanut allergy at age five, initially skin-test positive within trial eligibility
+
+**5 of 47 (10.6%) versus 18 of 51 (35.3%). Absolute difference 24.7 percentage points in favor of the consumption group.** 95% CI 4.9–43.3 percentage points.
+
+- Randomized early exposure versus avoidance, stratified by initial skin test · Infants with severe eczema, egg allergy or both enrolled in the UK LEAP trial · Clinical allergy assessment
+- Comparison — Early peanut consumption versus avoidance
+- Denominator — 98 evaluated in the initially positive stratum
+- Window — Age 60 months
+- Limits — This smaller subgroup included limited initial skin reactivity. The trial excluded infants with stronger baseline reactivity. The two strata do not constitute a formal test for interaction.
+
+Du Toit 2015 · *Randomized trial of peanut consumption in infants at risk for peanut allergy.* · N Engl J Med
+
+[PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/) · [DOI](https://doi.org/10.1056/nejmoa1414850) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4416404/) · Article and tables · Figure 2 and Results, positive stratum. Counts checked against NCT00329784 outcome 1.
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/27464222/) · An indexed 2016 correction has no text in PubMed. The primary stratum counts agree with outcome 1 in the trial registry. The scope of the correction remains unverified.
+
+Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+
+Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Skin test reactivity](DICTIONARY.md#read.allergy-test) · [Oral food challenge outcome](DICTIONARY.md#read.ofc)
+
+<a id="leap-specificity"></a>
+### leap-specificity · Change in IgG4 recognition of selected peanut epitopes
+
+**Recognition expanded earlier with consumption, especially in initially sensitized children. The groups had similar levels on this panel by age five.** Descriptive result. No interval was extracted.
+
+- Laboratory analysis of a per-protocol subset of the prevention trial · LEAP participants with samples for epitope-level analysis · Serum
+- Comparison — Early peanut consumption versus avoidance
+- Denominator — 341 children, 169 from the consumption group and 172 from the avoidance group
+- Window — Four time points through age five
+- Limits — A selected epitope panel and total peanut-specific IgG4 measure different properties. This analysis reuses a subset with adherence and sample requirements.
+
+Suarez-Farinas 2021 · *Evolution of epitope-specific IgE and IgG&lt;sub>4&lt;/sub> antibodies in children enrolled in the LEAP trial.* · J Allergy Clin Immunol
+
+[PMID 33592205](https://pubmed.ncbi.nlm.nih.gov/33592205/) · [DOI](https://doi.org/10.1016/j.jaci.2021.01.030) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8480440/) · Article and tables · Figure 1, Figure E5 and accompanying analysis of selected epitopes
+
+Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+
+Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Immunoglobulin G4](DICTIONARY.md#mol.igg4) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth)
+
+<a id="leap-avoidance"></a>
+### leap-avoidance · Peanut allergy after the avoidance year
+
+**13 of 270 (4.8%) versus 52 of 280 (18.6%).** P &lt; 0.001.
+
+- Follow-up of earlier randomized groups during a common avoidance period · Children returning from LEAP for LEAP-On · Clinical allergy assessment
+- Comparison — Original consumption versus original avoidance assignment
+- Denominator — 550 participants with known outcome, 515 assessed by challenge
+- Window — Age 72 months after a year of planned avoidance
+- Limits — The two groups differed in adherence to avoidance. This is follow-up of the original trial with a new protocol, not a second independent randomization.
+
+Du Toit 2016 · *Effect of Avoidance on Peanut Allergy after Early Peanut Consumption.* · N Engl J Med
+
+[PMID 26942922](https://pubmed.ncbi.nlm.nih.gov/26942922/) · [DOI](https://doi.org/10.1056/nejmoa1514209) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12333932/) · Article and tables · Figure 1 and outcome ascertainment. Counts checked against NCT01366846 outcome 2.
+
+Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+
+Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Oral food challenge outcome](DICTIONARY.md#read.ofc) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen)
+
+<a id="leap-teen"></a>
+### leap-teen · Peanut allergy at the adolescent assessment
+
+**11 of 251 (4.4%) versus 38 of 246 (15.4%).** P &lt; 0.001.
+
+- Follow-up according to the original randomized exposure · Original LEAP participants returning for LEAP-Trio during adolescence · Clinical allergy assessment
+- Comparison — Original consumption versus original avoidance assignment
+- Denominator — 497 of the original 640 with determinate outcomes, 400 assessed by challenge
+- Window — Target visit at age 144 months
+- Limits — Diet after the trial was chosen by families. Some participants were lost and 97 classifications came from other evidence. The additional family members in the registry are excluded.
+
+Du Toit 2024 · *Follow-up to Adolescence after Early Peanut Introduction for Allergy Prevention.* · NEJM Evid
+
+[PMID 38804779](https://pubmed.ncbi.nlm.nih.gov/38804779/) · [DOI](https://doi.org/10.1056/evidoa2300311) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12875682/) · Article and tables · Figure 1 and outcome ascertainment. Proportions checked against NCT03546413 outcome 1.
+
+Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+
+Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Oral food challenge outcome](DICTIONARY.md#read.ofc) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen)
+
+<a id="leap-other"></a>
+### leap-other · Asthma diagnosis and broader allergic disease burden
+
+**No clear difference in asthma diagnosis at the three visits or in combined allergic disease burden at months 60 and 72.** Descriptive result. No interval was extracted.
+
+- Secondary analysis by original trial assignment · LEAP and LEAP-On participants evaluated for other allergic disease · Clinical follow-up
+- Comparison — Original consumption versus avoidance groups
+- Denominator — Original trial of 640 children with visit-specific follow-up
+- Window — Assessments at 30, 60 and 72 months
+- Limits — A secondary comparison with multiple outcomes. These data do not establish equivalence. The outcome definitions differ from the peanut challenge.
+
+du Toit 2018 · *Allergen specificity of early peanut consumption and effect on development of allergic disease in the Learning Early About Peanut Allergy study cohort.* · J Allergy Clin Immunol
+
+[PMID 29097103](https://pubmed.ncbi.nlm.nih.gov/29097103/) · [DOI](https://doi.org/10.1016/j.jaci.2017.09.034) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5889963/) · Article and tables · Figures 1 and 7 and Table E1
+
+Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+
+Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen)
+
+<a id="palisade-challenge"></a>
+### palisade-challenge · Participants tolerating the prespecified challenge threshold without dose-limiting symptoms
+
+**250 of 372 (67.2%) versus 5 of 124 (4.0%). Difference 63.2 percentage points.** 95% CI 53.0–73.3 percentage points.
+
+- Randomized placebo-controlled oral immunotherapy trial · Children and adolescents aged 4–17 years with established peanut allergy in PALISADE · Supervised food challenge
+- Comparison — Active treatment versus placebo
+- Denominator — 496 participants aged 4–17 among 551 participants who received a study intervention
+- Window — Trial exit after the treatment period
+- Limits — The primary result applies to the pediatric age range during treatment. Efficacy was not demonstrated in the older participants. The endpoint cannot establish durable tolerance after stopping.
+
+PALISADE 2018 · *AR101 Oral Immunotherapy for Peanut Allergy.* · N Engl J Med
+
+[PMID 30449234](https://pubmed.ncbi.nlm.nih.gov/30449234/) · [DOI](https://doi.org/10.1056/nejmoa1812856) · Abstract · Abstract, primary efficacy endpoint
+
+Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
+
+Terms · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Desensitization](DICTIONARY.md#read.desens) · [Oral food challenge outcome](DICTIONARY.md#read.ofc)
+
+<a id="palisade-events"></a>
+### palisade-events · Participants whose maximum adverse event severity was severe during treatment
+
+**4.3% versus 0.8%.** No contrast interval reported in the abstract.
+
+- Randomized placebo-controlled oral immunotherapy trial · Children and adolescents aged 4–17 years with established peanut allergy in PALISADE · Trial safety follow-up
+- Comparison — Active treatment versus placebo
+- Denominator — 496 participants aged 4–17 among 551 participants who received a study intervention
+- Window — During treatment
+- Limits — Severity grading differs from classification as a serious adverse event. Treatment-period adverse events differ from symptoms during the exit challenge.
+
+PALISADE 2018 · *AR101 Oral Immunotherapy for Peanut Allergy.* · N Engl J Med
+
+[PMID 30449234](https://pubmed.ncbi.nlm.nih.gov/30449234/) · [DOI](https://doi.org/10.1056/nejmoa1812856) · Abstract · Abstract, intervention-period adverse events
+
+Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
+
+Terms · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Desensitization](DICTIONARY.md#read.desens) · [Oral food challenge outcome](DICTIONARY.md#read.ofc)
+
+<a id="poised-early"></a>
+### poised-early · Success at the study challenge threshold on treatment and after withdrawal
+
+**51 of 60 (85%) versus 1 of 25 (4%) passed at week 104. At week 117, 21 of 60 (35%) versus 1 of 25 (4%) met the primary criterion.** Week 117 odds ratio 12.7, 95% CI 1.8–554.8.
+
+- Randomized double-blind trial including withdrawal and continued treatment groups · Participants aged 7–55 years with challenge-confirmed peanut allergy in POISED · Supervised food challenge
+- Comparison — Immunotherapy followed by discontinuation versus placebo
+- Denominator — 60 in the withdrawal group and 25 assigned placebo, within a trial of 120
+- Window — At the end of initial treatment and 13 weeks after stopping
+- Limits — The primary endpoint required success at both assessments. A single placebo success yields a very wide interval. The threshold differs from PALISADE.
+
+Chinthrajah 2019 · *Sustained outcomes in oral immunotherapy for peanut allergy (POISED study): a large, randomised, double-blind, placebo-controlled, phase 2 study.* · Lancet
+
+[PMID 31522849](https://pubmed.ncbi.nlm.nih.gov/31522849/) · [DOI](https://doi.org/10.1016/s0140-6736(19)31793-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6903389/) · Article and tables · Table 2, weeks 104 and 117. Week 117 counts checked against NCT02103270 outcome 1.
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/32771105/) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
+
+Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
+
+Terms · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Oral food challenge outcome](DICTIONARY.md#read.ofc) · [Desensitization](DICTIONARY.md#read.desens)
+
+<a id="poised-late"></a>
+### poised-late · Success at study threshold a year after changing the maintenance plan
+
+**13% after stopping versus 37% with continued lower exposure.** P = 0.010.
+
+- Randomized double-blind trial including withdrawal and continued treatment groups · Participants aged 7–55 years with challenge-confirmed peanut allergy in POISED · Supervised food challenge
+- Comparison — Stopping versus continued lower exposure after initial therapy
+- Denominator — 60 assigned withdrawal and 35 assigned continued lower exposure
+- Window — Week 156, a year after treatment changed
+- Limits — The comparator here changes to a second active-treatment group. Participants had periodic study challenges. One year of follow-up cannot establish lifelong tolerance.
+
+Chinthrajah 2019 · *Sustained outcomes in oral immunotherapy for peanut allergy (POISED study): a large, randomised, double-blind, placebo-controlled, phase 2 study.* · Lancet
+
+[PMID 31522849](https://pubmed.ncbi.nlm.nih.gov/31522849/) · [DOI](https://doi.org/10.1016/s0140-6736(19)31793-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6903389/) · Article and tables · Figure 2 and Table 2, week 156
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/32771105/) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
+
+Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
+
+Terms · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Oral food challenge outcome](DICTIONARY.md#read.ofc) · [Desensitization](DICTIONARY.md#read.desens)
+
+<a id="poised-basophils"></a>
+### poised-basophils · Baseline basophil activation and subsequent challenge response in the withdrawal group
+
+**Activation was lower among those passing at week 117. Discrimination was modest with area under the ROC curve 0.68.** 95% CI 0.52–0.83.
+
+- Randomized double-blind trial including withdrawal and continued treatment groups · Participants aged 7–55 years with challenge-confirmed peanut allergy in POISED · Blood linked to supervised challenge
+- Comparison — Those passing versus failing at week 117
+- Denominator — Per-protocol subset of the 60 assigned to withdrawal
+- Window — Pretreatment testing to week 117
+- Limits — The analysis included participants who reached the assessment. It has no external validation in this comparison.
+
+Chinthrajah 2019 · *Sustained outcomes in oral immunotherapy for peanut allergy (POISED study): a large, randomised, double-blind, placebo-controlled, phase 2 study.* · Lancet
+
+[PMID 31522849](https://pubmed.ncbi.nlm.nih.gov/31522849/) · [DOI](https://doi.org/10.1016/s0140-6736(19)31793-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6903389/) · Article and tables · Figure 4 and accompanying biomarker analysis
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/32771105/) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
+
+Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
+
+Terms · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Oral food challenge outcome](DICTIONARY.md#read.ofc) · [Desensitization](DICTIONARY.md#read.desens) · [Basophil](DICTIONARY.md#cell.basophil)
+
+<a id="grass-nose"></a>
+### grass-nose · Time-averaged nasal symptom score at year three
+
+**4.73 versus 4.81. Adjusted difference −0.18.** 95% CI −1.25 to 0.90, P = 0.75.
+
+- Three-arm randomized double-blind study of grass immunotherapy · Adults with moderate to severe seasonal allergic rhinitis in the GRASS trial · Nasal response after controlled allergen exposure
+- Comparison — Sublingual immunotherapy versus placebo
+- Denominator — 106 participants randomized, 92 completing the three-year assessment
+- Window — Year 3 after two years of treatment and one year off treatment
+- Limits — The score improved during treatment in year two. A nonsignificant year-three comparison does not establish equivalence or address longer courses.
+
+Scadding 2017 · *Effect of 2 Years of Treatment With Sublingual Grass Pollen Immunotherapy on Nasal Response to Allergen Challenge at 3 Years Among Patients With Moderate to Severe Seasonal Allergic Rhinitis: The GRASS Randomized Clinical Trial.* · JAMA
+
+[PMID 28196255](https://pubmed.ncbi.nlm.nih.gov/28196255/) · [DOI](https://doi.org/10.1001/jama.2016.21040) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5479315/) · Article and tables · Table 2 and Figure 2
+
+Questions · [Allergic responses across tissues](ATLAS.md#grass-pollen)
+
+Terms · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Grass pollen immunotherapy](DICTIONARY.md#pt.grass) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Respiratory tract](DICTIONARY.md#site.airway) · [Nasal symptom score](DICTIONARY.md#read.nasal)
+
+<a id="grass-other"></a>
+### grass-other · Allergen-specific IgG4 and allergen-induced skin reaction at year three
+
+**Both active routes showed higher specific IgG4 and smaller early and late skin responses than placebo.** Descriptive result. No interval was extracted.
+
+- Three-arm randomized double-blind study of grass immunotherapy · Adults with moderate to severe seasonal allergic rhinitis in the GRASS trial · Serum and skin
+- Comparison — Sublingual and subcutaneous immunotherapy each versus placebo
+- Denominator — 106 participants randomized, 92 completing the three-year assessment
+- Window — Year 3 after two years of treatment and one year off treatment
+- Limits — These secondary outcomes and the prespecified nasal endpoint involve different tissues. The same participants contribute multiple readouts.
+
+Scadding 2017 · *Effect of 2 Years of Treatment With Sublingual Grass Pollen Immunotherapy on Nasal Response to Allergen Challenge at 3 Years Among Patients With Moderate to Severe Seasonal Allergic Rhinitis: The GRASS Randomized Clinical Trial.* · JAMA
+
+[PMID 28196255](https://pubmed.ncbi.nlm.nih.gov/28196255/) · [DOI](https://doi.org/10.1001/jama.2016.21040) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5479315/) · Article and tables · Figure 4 and supplementary Tables 4 and 5
+
+Questions · [Allergic responses across tissues](ATLAS.md#grass-pollen)
+
+Terms · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Grass pollen immunotherapy](DICTIONARY.md#pt.grass) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Respiratory tract](DICTIONARY.md#site.airway) · [Immunoglobulin G4](DICTIONARY.md#mol.igg4) · [Skin test reactivity](DICTIONARY.md#read.allergy-test) · [Skin](DICTIONARY.md#site.skin)
+
+<a id="grass-inhibition"></a>
+### grass-inhibition · Inhibition of allergen–IgE binding after withdrawal
+
+**During discontinuation IgG1 and IgG4 approached pretreatment concentrations, but inhibitory activity and reported clinical improvement persisted.** No contrast interval reported in the abstract.
+
+- Randomized double-blind discontinuation study · People with moderate to severe grass pollen rhinitis who had completed two years of immunotherapy · Serum and seasonal follow-up
+- Comparison — Continued treatment versus discontinuation
+- Denominator — 13 participants, 7 continuing active treatment and 6 receiving placebo injections
+- Window — Baseline and years 2 and 4
+- Limits — Only six participants discontinued. This selected group and a natural pollen season differ from a standardized nasal challenge in GRASS.
+
+James 2011 · *Long-term tolerance after allergen immunotherapy is accompanied by selective persistence of blocking antibodies.* · J Allergy Clin Immunol
+
+[PMID 21281875](https://pubmed.ncbi.nlm.nih.gov/21281875/) · [DOI](https://doi.org/10.1016/j.jaci.2010.12.1080) · Abstract · Abstract, immunologic and seasonal outcomes
+
+Questions · [Allergic responses across tissues](ATLAS.md#grass-pollen)
+
+Terms · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Grass pollen immunotherapy](DICTIONARY.md#pt.grass) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Immunoglobulin G4](DICTIONARY.md#mol.igg4) · [Immunoglobulin E](DICTIONARY.md#mol.ige)
+
+<a id="ipex-suppression"></a>
+### ipex-suppression · Regulation of effector T-cell proliferation
+
+**Cells from some participants retained suppressive activity with donor responder cells. Suppression of their own responder cells was abnormal across the patient groups.** No contrast interval reported in the abstract.
+
+- Functional comparison of patient and donor cells · People with genetically characterized IPEX syndrome and healthy donors · Blood-derived T cells
+- Comparison — Regulatory cell activity with donor or patient responder cells
+- Denominator — Group sizes unavailable in the abstract
+- Window — At immune assessment
+- Limits — Both interacting populations can influence a suppression test. The abstract describes heterogeneous findings despite comparable counts of marker-positive cells.
+
+Bacchetta 2006 · *Defective regulatory and effector T cell functions in patients with FOXP3 mutations.* · J Clin Invest
+
+[PMID 16741580](https://pubmed.ncbi.nlm.nih.gov/16741580/) · [DOI](https://doi.org/10.1172/jci25112) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1472239/) · Abstract · Abstract, paired cell comparisons
+
+Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
+
+Terms · [IPEX syndrome](DICTIONARY.md#state.ipex) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Suppressive function](DICTIONARY.md#read.inhibit) · [FOXP3](DICTIONARY.md#mol.foxp3) · [Restrain other immune cells](DICTIONARY.md#fn.regulatory)
+
+<a id="ipex-treatment"></a>
+### ipex-treatment · Change in suppressive function during therapy
+
+**Partial recovery of measured suppression accompanied clinical and histological improvement without corresponding dependence on FOXP3 expression or cell frequency.** No contrast interval reported in the abstract.
+
+- Small longitudinal treatment series with functional immune assessment · Patients with IPEX treated with sirolimus · Blood and clinical histology
+- Comparison — Regulatory cell function during treatment in relation to clinical and tissue response
+- Denominator — Six patients with differing FOXP3 variants
+- Window — During follow-up on treatment, interval unavailable in abstract
+- Limits — There was no randomized treatment control. Multiple cell types and other care may have contributed to the clinical course.
+
+Passerini 2020 · *Treatment with rapamycin can restore regulatory T-cell function in IPEX patients.* · J Allergy Clin Immunol
+
+[PMID 31874182](https://pubmed.ncbi.nlm.nih.gov/31874182/) · [DOI](https://doi.org/10.1016/j.jaci.2019.11.043) · Abstract · Abstract, clinical and histological associations
+
+Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
+
+Terms · [IPEX syndrome](DICTIONARY.md#state.ipex) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Suppressive function](DICTIONARY.md#read.inhibit) · [Sirolimus](DICTIONARY.md#drug.sirolimus) · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [FOXP3](DICTIONARY.md#mol.foxp3)
+
+<a id="apeced-activity"></a>
+### apeced-activity · Serum with detectable IL-22 neutralizing activity
+
+**136 of 150 participants (91%) had detectable activity. The study distinguished binding from functional testing.** Descriptive result. No interval was extracted.
+
+- Clinical survey including functional serum antibody testing · Multicenter APECED population in a study of immune function and clinical history · Serum
+- Comparison — Functional antibody activity in affected people and comparison sera
+- Denominator — 150 participants tested in the IL-22 functional analysis from a larger survey of 162
+- Window — At serum collection with clinical histories spanning multiple ages
+- Limits — The assay is a property of serum at sampling. Its result cannot establish what occurred in a mucosal tissue at the onset of illness.
+
+Kisand 2010 · *Chronic mucocutaneous candidiasis in APECED or thymoma patients correlates with autoimmunity to Th17-associated cytokines.* · J Exp Med
+
+[PMID 20123959](https://pubmed.ncbi.nlm.nih.gov/20123959/) · [DOI](https://doi.org/10.1084/jem.20091669) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2822605/) · Article and tables · Figure 2F and serum autoantibody results
+
+Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+
+Terms · [APECED](DICTIONARY.md#state.apeced) · [Autoantibody](DICTIONARY.md#mol.autoantibody) · [Interleukin-22](DICTIONARY.md#mol.il22) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization)
+
+<a id="psoriasis-skin"></a>
+### psoriasis-skin · Movement of the lesion RNA profile toward nonlesional levels
+
+**The authors reported 97% median improvement for initially elevated probes and 84% normalization for initially reduced probes.** Descriptive result. No interval was extracted.
+
+- Phase 2a treatment study with paired skin sampling · Adults with plaque psoriasis studied at eight sites in four countries · Lesional and nonlesional skin
+- Comparison — Lesional expression after bimekizumab versus the pretreatment difference from nonlesional skin
+- Denominator — 49 enrolled in the trial. Analysis units were 1,082 initially elevated and 1,201 initially reduced probe sets.
+- Window — Baseline to week eight, before the randomized treatment schedules diverged
+- Limits — Percent improvement is across expression features, not people with cleared skin. Whole skin includes keratinocytes and infiltrating leukocytes. Both future groups had active therapy at this point.
+
+Oliver 2022 · *Bimekizumab for the treatment of moderate-to-severe plaque psoriasis: efficacy, safety, pharmacokinetics, pharmacodynamics and transcriptomics from a phase IIa, randomized, double-blind multicentre study.* · Br J Dermatol
+
+[PMID 34687214](https://pubmed.ncbi.nlm.nih.gov/34687214/) · [DOI](https://doi.org/10.1111/bjd.20827) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9303624/) · Article and tables · Figure 5 and results on lesional expression
+
+Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
+
+Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICTIONARY.md#drug.bimekizumab) · [Skin](DICTIONARY.md#site.skin) · [Restrain inflammatory damage](DICTIONARY.md#fn.limit-injury)
+
+<a id="psoriasis-clear"></a>
+### psoriasis-clear · Complete improvement in the psoriasis severity score
+
+**230 of 373 (61.7%) versus 181 of 370 (48.9%). Adjusted difference 12.7 percentage points.** 95% CI 5.8–19.6 percentage points.
+
+- Randomized active-comparator trial · Adults with moderate to severe plaque psoriasis in BE RADIANT · Skin examination
+- Comparison — Bimekizumab versus secukinumab
+- Denominator — 373 versus 370 randomized participants
+- Window — Week 16
+- Limits — This is a clinical skin endpoint. The expression study involved a different population. Both groups received active treatment.
+
+Reich 2021 · *Bimekizumab versus Secukinumab in Plaque Psoriasis.* · N Engl J Med
+
+[PMID 33891380](https://pubmed.ncbi.nlm.nih.gov/33891380/) · [DOI](https://doi.org/10.1056/nejmoa2102383) · Abstract · Abstract, PASI 100 and registry NCT03536884 primary outcome
+
+Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
+
+Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICTIONARY.md#drug.bimekizumab) · [Secukinumab](DICTIONARY.md#drug.secukinumab) · [Interleukin-17A](DICTIONARY.md#mol.il17) · [Psoriasis Area and Severity Index](DICTIONARY.md#read.pasi) · [Skin](DICTIONARY.md#site.skin)
+
+<a id="stage1-regulators"></a>
+### stage1-regulators · Activated follicular helper, naive and regulatory CD4 T cells
+
+**Activated follicular helper and regulatory cell frequencies declined during treatment. The naive fraction increased. Frequencies returned toward baseline a year after stopping.** P = 0.0067 for the reported regulatory cell change from baseline.
+
+- Randomized placebo-controlled abatacept trial before dysglycemia · Children and adults at stage 1 of type 1 diabetes with islet autoantibodies · Peripheral blood
+- Comparison — Abatacept versus placebo
+- Denominator — Immune subset with complete sampling. Methods report 46 versus 48. Discussion reports 42 versus 47.
+- Window — During one year of therapy and one year after withdrawal
+- Limits — The paper gives different subset counts in the methods and discussion. Fractions do not establish cell loss or the net effect on regulation within pancreatic tissue.
+
+Russell 2023 · *Abatacept for Delay of Type 1 Diabetes Progression in Stage 1 Relatives at Risk: A Randomized, Double-Masked, Controlled Trial.* · Diabetes Care
+
+[PMID 36920087](https://pubmed.ncbi.nlm.nih.gov/36920087/) · [DOI](https://doi.org/10.2337/dc22-2200) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10154649/) · Article and tables · Figure 3, immune analyses and limitations
+
+> Correction · The methods describe complete samples for 46 and 48 participants. The limitations section gives 42 and 47 for the mechanistic substudy. The clinical endpoint used the randomized groups.
+
+Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
+
+Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Naive T cell](DICTIONARY.md#cell.naive) · [Inducible T-cell costimulator](DICTIONARY.md#mol.icos)
+
+<a id="stage1-progression"></a>
+### stage1-progression · Progression to abnormal glucose tolerance or a type 1 diabetes diagnosis
+
+**35 of 101 versus 46 of 111 met the composite endpoint. Hazard ratio 0.702.** 95% CI 0.452–1.09, P = 0.11.
+
+- Randomized placebo-controlled abatacept trial before dysglycemia · Children and adults at stage 1 of type 1 diabetes with islet autoantibodies · Metabolic follow-up
+- Comparison — Abatacept versus placebo
+- Denominator — 101 versus 111 randomized participants
+- Window — Median follow-up 36.9 months for glucose tolerance and 47.6 months for clinical diabetes
+- Limits — The primary endpoint did not show a clear difference. Most events were abnormal glucose tolerance rather than a clinical diabetes diagnosis.
+
+Russell 2023 · *Abatacept for Delay of Type 1 Diabetes Progression in Stage 1 Relatives at Risk: A Randomized, Double-Masked, Controlled Trial.* · Diabetes Care
+
+[PMID 36920087](https://pubmed.ncbi.nlm.nih.gov/36920087/) · [DOI](https://doi.org/10.2337/dc22-2200) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10154649/) · Article and tables · Figure 2A and primary endpoint results
+
+> Correction · The methods describe complete samples for 46 and 48 participants. The limitations section gives 42 and 47 for the mechanistic substudy. The clinical endpoint used the randomized groups.
+
+Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
+
+Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance)
+
+<a id="newdiabetes-cpeptide"></a>
+### newdiabetes-cpeptide · Adjusted stimulated C-peptide over the two-hour test
+
+**0.378 versus 0.238 nmol/L. Adjusted mean 59% higher with abatacept.** 95% CI for the relative increase 6.1–112%.
+
+- Randomized double-blind treatment trial after clinical diagnosis · People aged 6–45 with recently diagnosed type 1 diabetes · Serum during a mixed-meal test
+- Comparison — Abatacept versus placebo
+- Denominator — 73 versus 30 contributed to the two-year estimate from 112 randomized participants
+- Window — Two years after treatment assignment
+- Limits — This is residual secretion after diagnosis. It does not demonstrate prevention of diabetes or recovery to normal beta-cell function.
+
+Orban 2011 · *Co-stimulation modulation with abatacept in patients with recent-onset type 1 diabetes: a randomised, double-blind, placebo-controlled trial.* · Lancet
+
+[PMID 21719096](https://pubmed.ncbi.nlm.nih.gov/21719096/) · [DOI](https://doi.org/10.1016/s0140-6736(11)60886-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3462593/) · Article and tables · Primary analysis at two years and abstract denominators
+
+Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
+
+Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Stimulated C-peptide](DICTIONARY.md#read.cpeptide)
+
+<a id="newdiabetes-influenza"></a>
+### newdiabetes-influenza · Antibody response to seasonal influenza immunization
+
+**Both groups increased titers. The first-year adjusted responses to two influenza A components were lower with abatacept, with no clear difference in proportions meeting the titer criterion.** P = 0.02 for each first-year influenza A titer comparison.
+
+- Immunization substudy with repeated serology · People with recent-onset type 1 diabetes in the same randomized trial · Serum
+- Comparison — Abatacept versus placebo during treatment
+- Denominator — 105 of the 112 trial participants contributed immune data. Numbers varied by vaccine and season.
+- Window — Before and four weeks after vaccination
+- Limits — The magnitude and the threshold analyses estimate different quantities. These tests did not establish the incidence of clinical influenza.
+
+Weinberg 2013 · *Effect of abatacept on immunogenicity of vaccines in individuals with type 1 diabetes.* · Vaccine
+
+[PMID 23962535](https://pubmed.ncbi.nlm.nih.gov/23962535/) · [DOI](https://doi.org/10.1016/j.vaccine.2013.07.086) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3803163/) · Article and tables · Tables 2–3 and corresponding results
+
+Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
+
+Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Hemagglutination inhibition](DICTIONARY.md#read.hai)
+
+<a id="newdiabetes-tetanus"></a>
+### newdiabetes-tetanus · Tetanus antibody after a booster
+
+**All tested participants in both groups met the post-vaccination antibody criterion. Most already met it at baseline.** P = 0.06 for the comparison of antibody increases.
+
+- Immunization substudy with repeated serology · People with recent-onset type 1 diabetes in the same randomized trial · Serum
+- Comparison — Abatacept versus placebo during treatment
+- Denominator — 105 of the 112 trial participants contributed immune data. Numbers varied by vaccine and season.
+- Window — Before and four weeks after a booster at the end of two years
+- Limits — High starting values leave little room for improvement in the percentage above the cutoff. The test was given later than seasonal influenza immunization.
+
+Weinberg 2013 · *Effect of abatacept on immunogenicity of vaccines in individuals with type 1 diabetes.* · Vaccine
+
+[PMID 23962535](https://pubmed.ncbi.nlm.nih.gov/23962535/) · [DOI](https://doi.org/10.1016/j.vaccine.2013.07.086) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3803163/) · Article and tables · Table 4 and tetanus results
+
+Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
+
+Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Toxoid immunization](DICTIONARY.md#pt.toxoid)
+
+<a id="ariaa-mri"></a>
+### ariaa-mri · Improvement in MRI findings before clinical arthritis
+
+**28 of 49 (57%) versus 15 of 49 (31%). Absolute difference 26.5 percentage points.** 95% CI 5.9–45.6 percentage points.
+
+- Randomized placebo-controlled trial · Adults with joint pain, autoantibodies and subclinical joint inflammation on MRI · Magnetic resonance imaging of joints
+- Comparison — Abatacept versus placebo
+- Denominator — 49 versus 49 in the modified intention-to-treat analysis, from 100 randomized
+- Window — Six months
+- Limits — The trial selected people with subclinical imaging changes. Reduced inflammation on imaging differs from clinical disease prevention.
+
+Rech 2024 · *Abatacept inhibits inflammation and onset of rheumatoid arthritis in individuals at high risk (ARIAA): a randomised, international, multicentre, double-blind, placebo-controlled trial.* · Lancet
+
+[PMID 38364841](https://pubmed.ncbi.nlm.nih.gov/38364841/) · [DOI](https://doi.org/10.1016/s0140-6736(23)02650-8) · Abstract · Abstract, six-month primary outcome
+
+Questions · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
+
+Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Autoantibody](DICTIONARY.md#mol.autoantibody) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance)
+
+<a id="apippra-primary"></a>
+### apippra-primary · Clinical synovitis in at least three joints or rheumatoid arthritis by study criteria
+
+**7 of 110 versus 30 of 103 met the primary endpoint during treatment. The difference in restricted mean time free of arthritis at 24 months was 99 days.** 95% CI 38–161 days at 24 months.
+
+- Randomized double-blind multicenter trial · Adults with inflammatory joint pain and rheumatoid autoantibodies without prior clinical synovitis · Joint examination and disease assessment
+- Comparison — Abatacept versus placebo
+- Denominator — 110 versus 103 randomized participants
+- Window — Treatment for twelve months with follow-up to two years
+- Limits — The primary event combined two related criteria. A difference in time free of arthritis does not establish permanent prevention.
+
+Cope 2024 · *Abatacept in individuals at high risk of rheumatoid arthritis (APIPPRA): a randomised, double-blind, multicentre, parallel, placebo-controlled, phase 2b clinical trial.* · Lancet
+
+[PMID 38364839](https://pubmed.ncbi.nlm.nih.gov/38364839/) · [DOI](https://doi.org/10.1016/s0140-6736(23)02649-1) · Abstract · Abstract, primary endpoint and restricted mean analysis
+
+Questions · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
+
+Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Autoantibody](DICTIONARY.md#mol.autoantibody) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance)
+
+<a id="apippra-alto"></a>
+### apippra-alto · Difference in restricted mean arthritis-free survival at four years
+
+**4.9 additional months estimated for the prior abatacept group.** 95% CI 0.1–9.6 months.
+
+- Masked long-term follow-up of a randomized trial · People originally randomized in APIPPRA who entered the ALTO extension · Clinical joint assessments and treatment records
+- Comparison — Prior abatacept versus prior placebo
+- Denominator — 143 of 213 joined the extension, 71 versus 72 from the original assignments
+- Window — Median 55 months from initial assignment, with an estimate at four years
+- Limits — The extension also counted initiation of a disease-modifying drug as an endpoint. Only a subset re-enrolled. The two estimates should not be added.
+
+Cope 2026 · *Long-term outcomes of abatacept in individuals at risk of developing rheumatoid arthritis (ALTO): a randomised, double-blind, placebo-controlled trial.* · Lancet Rheumatol
+
+[PMID 41576971](https://pubmed.ncbi.nlm.nih.gov/41576971/) · [DOI](https://doi.org/10.1016/s2665-9913(25)00371-6) · Abstract · Abstract, long-term outcome and endpoint definitions
+
+Questions · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
+
+Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Autoantibody](DICTIONARY.md#mol.autoantibody) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance)
+
+<a id="tb-controls"></a>
+### tb-controls · Indeterminate interferon-gamma blood tests
+
+**12 of 248 tests were indeterminate overall. Prednisolone use was associated with an adjusted odds ratio of 16.1 for an indeterminate result.** 95% CI 4.1–63.2.
+
+- Prospective multicenter assessment of clinical screening tests · Patients with inflammatory bowel disease or rheumatic disease evaluated before anti-TNF treatment · Blood and skin
+- Comparison — Screening among patients with or without concurrent systemic prednisolone
+- Denominator — 248 blood tests and 238 skin tests
+- Window — Baseline assessment before biological treatment
+- Limits — Few indeterminate tests produced a wide interval. Treatment was not randomized and could track disease activity. The outcome is an uninterpretable test.
+
+Bélard 2011 · *Prednisolone treatment affects the performance of the QuantiFERON gold in-tube test and the tuberculin skin test in patients with autoimmune disorders screened for latent tuberculosis infection.* · Inflamm Bowel Dis
+
+[PMID 21319275](https://pubmed.ncbi.nlm.nih.gov/21319275/) · [DOI](https://doi.org/10.1002/ibd.21605) · Abstract · Abstract, control and indeterminate results
+
+Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
+
+Terms · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Tuberculin skin test](DICTIONARY.md#read.tst) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="tb-screens"></a>
+### tb-screens · Positive blood and skin tests in the screening population
+
+**7 of 248 blood tests and 54 of 238 skin tests were positive.** Descriptive result. No interval was extracted.
+
+- Prospective multicenter assessment of clinical screening tests · Patients with inflammatory bowel disease or rheumatic disease evaluated before anti-TNF treatment · Blood and skin
+- Comparison — Two tests with different analysis sets
+- Denominator — 248 blood tests and 238 skin tests
+- Window — Baseline assessment before biological treatment
+- Limits — The marginal totals do not give the paired discordance table, test sensitivity or prevalence of active disease.
+
+Bélard 2011 · *Prednisolone treatment affects the performance of the QuantiFERON gold in-tube test and the tuberculin skin test in patients with autoimmune disorders screened for latent tuberculosis infection.* · Inflamm Bowel Dis
+
+[PMID 21319275](https://pubmed.ncbi.nlm.nih.gov/21319275/) · [DOI](https://doi.org/10.1002/ibd.21605) · Abstract · Abstract, test yields
+
+Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
+
+Terms · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Tuberculin skin test](DICTIONARY.md#read.tst) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Skin](DICTIONARY.md#site.skin) · [Tuberculosis infection without disease](DICTIONARY.md#ev.tb-infection)
+
+<a id="tb-pair"></a>
+### tb-pair · Agreement of blood and skin screening tests
+
+**74.4% agreement, Cohen’s kappa 0.413. Agreement was lower in those receiving prednisolone.** No contrast interval reported in the abstract.
+
+- Observational clinical cohort grouped by screening approach · Rheumatology patients beginning biological or targeted synthetic disease-modifying therapy · Blood and skin
+- Comparison — Paired blood and skin tests within the dual-testing group
+- Denominator — 217 patients, 121 tested by one method and 96 by two
+- Window — Before targeted therapy
+- Limits — Neither test is a reference standard for subsequent disease. Agreement also depends on the prevalence of positive tests.
+
+Tang 2020 · *Comparison of single and dual latent tuberculosis screening strategies before biologic and targeted therapy in patients with rheumatic diseases: a retrospective cohort study.* · Hong Kong Med J
+
+[PMID 32245912](https://pubmed.ncbi.nlm.nih.gov/32245912/) · [DOI](https://doi.org/10.12809/hkmj198165) · Abstract · Abstract, paired result
+
+Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
+
+Terms · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Tuberculin skin test](DICTIONARY.md#read.tst) · [Tuberculosis infection without disease](DICTIONARY.md#ev.tb-infection) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid)
+
+<a id="ipi-icos"></a>
+### ipi-icos · CD4 cells with high ICOS expression
+
+**The investigators observed increases in circulating and tumor-associated ICOS-high CD4 cells after therapy.** Descriptive result. No interval was extracted.
+
+- Small clinical study with blood and surgical tissue monitoring · Adults with localized bladder cancer receiving preoperative ipilimumab · Blood and tumor tissue
+- Comparison — After therapy versus baseline or comparison tissue
+- Denominator — 12 participants across two treatment cohorts. Surgical sample availability varied.
+- Window — Preoperative treatment and surgery
+- Limits — The two small cohorts differed in exposure. The separate retrospective melanoma analysis in the paper is excluded here. This study did not examine the gut immune response.
+
+Carthon 2010 · *Preoperative CTLA-4 blockade: tolerability and immune monitoring in the setting of a presurgical clinical trial.* · Clin Cancer Res
+
+[PMID 20460488](https://pubmed.ncbi.nlm.nih.gov/20460488/) · [DOI](https://doi.org/10.1158/1078-0432.ccr-10-0569) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2919850/) · Article and tables · Figures 1–3, presurgical population
+
+Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
+
+Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Ipilimumab](DICTIONARY.md#drug.ipilimumab) · [CTLA-4](DICTIONARY.md#mol.ctla4) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Inducible T-cell costimulator](DICTIONARY.md#mol.icos) · [Modulate activation through inhibitory receptors](DICTIONARY.md#fn.checkpoint)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -5362,7 +5986,7 @@ Chen 2020 · *Risk of Hospitalized Infection and Initiation of Abatacept Versus 
 
 [PMID 30570833](https://pubmed.ncbi.nlm.nih.gov/30570833/) · [DOI](https://doi.org/10.1002/acr.23824) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6586544/) · Article and tables · Table 3, primary as-treated analysis
 
-Questions · [Costimulation and downstream response](ATLAS.md#costimulation)
+Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
 
 Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
 
@@ -5381,7 +6005,7 @@ Chen 2020 · *Risk of Hospitalized Infection and Initiation of Abatacept Versus 
 
 [PMID 30570833](https://pubmed.ncbi.nlm.nih.gov/30570833/) · [DOI](https://doi.org/10.1002/acr.23824) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6586544/) · Article and tables · Table 4, matched sensitivity comparisons
 
-Questions · [Costimulation and downstream response](ATLAS.md#costimulation)
+Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
 
 Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
 
@@ -7121,6 +7745,310 @@ Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-reca
 
 Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Meningitis or encephalitis](DICTIONARY.md#og.meningitis-or-encephalitis) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
 
+<a id="ipex-infections"></a>
+### ipex-infections · Recorded infection frequency during immunosuppression
+
+**The reported direction was upward, but the comparison was inconclusive.** P = 0.627. The text does not provide a corresponding interval.
+
+- Multicenter retrospective review of disease course during care · Patients with genetically confirmed IPEX from 38 institutions · Clinical follow-up
+- Comparison — Before versus during immunosuppression
+- Denominator — 34 managed with immunosuppression without transplantation out of 96 reported patients
+- Window — Median follow-up four years, range one month to 25 years
+- Limits — Follow-up and treatment varied widely. Hospitalizations also included disease complications, so the combined hospitalization count cannot serve as an infection rate.
+
+Barzaghi 2018 · *Long-term follow-up of IPEX syndrome patients after different therapeutic strategies: An international multicenter retrospective study.* · J Allergy Clin Immunol
+
+[PMID 29241729](https://pubmed.ncbi.nlm.nih.gov/29241729/) · [DOI](https://doi.org/10.1016/j.jaci.2017.10.041) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6050203/) · Article and tables · Figure 3C and results among nontransplanted patients
+
+Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
+
+Terms · [IPEX syndrome](DICTIONARY.md#state.ipex) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [Any infection](DICTIONARY.md#ev.infection-any)
+
+<a id="ipex-transplant"></a>
+### ipex-transplant · Clinical course following transplantation
+
+**The authors describe infections accounting for most early post-transplant deaths. Estimated overall survival was 73.2% at 15 years.** Descriptive result. No interval was extracted.
+
+- Multicenter retrospective review of disease course during care · Patients with genetically confirmed IPEX from 38 institutions · Post-transplant clinical follow-up
+- Comparison — Post-transplant follow-up within the selected group
+- Denominator — 58 transplanted patients among the same 96 reported individuals
+- Window — Early cause-of-death review and survival estimated to year 15
+- Limits — Overall survival includes all causes of death. Disease severity before transplant and selection for transplantation preclude an unadjusted treatment comparison.
+
+Barzaghi 2018 · *Long-term follow-up of IPEX syndrome patients after different therapeutic strategies: An international multicenter retrospective study.* · J Allergy Clin Immunol
+
+[PMID 29241729](https://pubmed.ncbi.nlm.nih.gov/29241729/) · [DOI](https://doi.org/10.1016/j.jaci.2017.10.041) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6050203/) · Article and tables · Figure 4 and survival analysis
+
+Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
+
+Terms · [IPEX syndrome](DICTIONARY.md#state.ipex) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+
+<a id="apeced-exceptions"></a>
+### apeced-exceptions · Mucocutaneous candidiasis among participants without detected IL-22 autoantibodies in the clinical comparison
+
+**Eight of 15 still had a history of candidiasis. In at least three, symptoms had ceased after early childhood.** Descriptive result. No interval was extracted.
+
+- Clinical survey including functional serum antibody testing · Multicenter APECED population in a study of immune function and clinical history · Clinical records
+- Comparison — Clinical histories within the reported antibody-negative subset
+- Denominator — 15 people classified as lacking these autoantibodies in the clinical comparison
+- Window — History available at sampling
+- Limits — The paper gives a subgroup of 15 in the clinical comparison. This cannot be reconstructed simply by subtracting the 136 positive functional tests from 150. Sampling may have followed the last episode by years.
+
+Kisand 2010 · *Chronic mucocutaneous candidiasis in APECED or thymoma patients correlates with autoimmunity to Th17-associated cytokines.* · J Exp Med
+
+[PMID 20123959](https://pubmed.ncbi.nlm.nih.gov/20123959/) · [DOI](https://doi.org/10.1084/jem.20091669) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2822605/) · Article and tables · Figure 3A and text on exceptions to the association
+
+Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+
+Terms · [APECED](DICTIONARY.md#state.apeced) · [Autoantibody](DICTIONARY.md#mol.autoantibody) · [Interleukin-22](DICTIONARY.md#mol.il22) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance) · [Chronic mucocutaneous candidiasis](DICTIONARY.md#event.cmc) · [Candida](DICTIONARY.md#og.candida)
+
+<a id="apeced-cmc"></a>
+### apeced-cmc · History of chronic mucocutaneous candidiasis
+
+**30 of 35 participants (86%) had chronic mucocutaneous candidiasis. All 30 had experienced oral thrush.** Descriptive result. No interval was extracted.
+
+- Prospective clinical evaluation incorporating lifetime history · Consecutive participants from the Americas evaluated for APECED · Clinical examination and history
+- Comparison — Frequency and sites of clinical manifestations in the cohort
+- Denominator — 35 participants, 33 from the United States
+- Window — Clinical history up to evaluation
+- Limits — Clinical referral and ascertainment affect the proportion. Multiple sites can be affected in the same person. This gives neither an annual incidence nor a comparison with a matched population.
+
+Ferre 2016 · *Redefined clinical features and diagnostic criteria in autoimmune polyendocrinopathy-candidiasis-ectodermal dystrophy.* · JCI Insight
+
+[PMID 27588307](https://pubmed.ncbi.nlm.nih.gov/27588307/) · [DOI](https://doi.org/10.1172/jci.insight.88782) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5004733/) · Article and tables · Figure 1, Table 1 and nonendocrine manifestations
+
+Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+
+Terms · [APECED](DICTIONARY.md#state.apeced) · [Autoimmune regulator](DICTIONARY.md#mol.aire) · [Chronic mucocutaneous candidiasis](DICTIONARY.md#event.cmc) · [Candida](DICTIONARY.md#og.candida) · [Oral candidiasis](DICTIONARY.md#event.thrush) · [Oral mucosa](DICTIONARY.md#site.mouth)
+
+<a id="psoriasis-oral"></a>
+### psoriasis-oral · People reported to have oral candidiasis
+
+**72 (19.3%) versus 11 (3.0%).** No contrast interval reported in the abstract.
+
+- Randomized active-comparator trial · Adults with moderate to severe plaque psoriasis in BE RADIANT · Oral clinical follow-up
+- Comparison — Bimekizumab versus secukinumab
+- Denominator — 373 versus 370 randomized participants
+- Window — Reported during the trial through week 48
+- Limits — The safety report spans a longer interval than the primary skin endpoint. Bimekizumab recipients underwent a second assignment at week 16. The abstract does not describe confirmation of each episode.
+
+Reich 2021 · *Bimekizumab versus Secukinumab in Plaque Psoriasis.* · N Engl J Med
+
+[PMID 33891380](https://pubmed.ncbi.nlm.nih.gov/33891380/) · [DOI](https://doi.org/10.1056/nejmoa2102383) · Abstract · Abstract, oral candidiasis safety comparison
+
+Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
+
+Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICTIONARY.md#drug.bimekizumab) · [Secukinumab](DICTIONARY.md#drug.secukinumab) · [Interleukin-17A](DICTIONARY.md#mol.il17) · [Oral candidiasis](DICTIONARY.md#event.thrush) · [Candida](DICTIONARY.md#og.candida) · [Oral mucosa](DICTIONARY.md#site.mouth)
+
+<a id="psoriasis-long"></a>
+### psoriasis-long · Exposure-adjusted oral candidiasis reports
+
+**10.1 per 100 patient-years. The authors classified 99.3% of events as mild or moderate and none as serious.** No contrast interval reported in the abstract.
+
+- Pooled phase 3 safety follow-up · Trial participants exposed to bimekizumab in BE VIVID, BE READY and BE SURE plus the BE BRIGHT extension · Clinical adverse events
+- Comparison — Exposure-adjusted incidence without a concurrent untreated reference
+- Denominator — 1,495 exposed participants over 3,876.4 patient-years
+- Window — Up to three years
+- Limits — A rate using exposure time differs from the proportion affected in a fixed trial. Continuation into an extension can select participants whose treatment was tolerable.
+
+Gordon 2024 · *Bimekizumab safety in patients with moderate-to-severe plaque psoriasis: pooled data from up to 3 years of treatment in randomized phase III trials.* · Br J Dermatol
+
+[PMID 37950894](https://pubmed.ncbi.nlm.nih.gov/37950894/) · [DOI](https://doi.org/10.1093/bjd/ljad429) · Abstract · Abstract, pooled safety outcomes
+
+Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
+
+Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICTIONARY.md#drug.bimekizumab) · [Oral candidiasis](DICTIONARY.md#event.thrush) · [Candida](DICTIONARY.md#og.candida) · [Oral mucosa](DICTIONARY.md#site.mouth)
+
+<a id="psoriasis-serious"></a>
+### psoriasis-serious · Reported exposure-adjusted serious infection incidence across sites
+
+**1.2 per 100 patient-years.** No contrast interval reported in the abstract.
+
+- Pooled phase 3 safety follow-up · Trial participants exposed to bimekizumab in BE VIVID, BE READY and BE SURE plus the BE BRIGHT extension · Clinical adverse events
+- Comparison — Exposure-adjusted incidence without a concurrent untreated reference
+- Denominator — 1,495 exposed participants over 3,876.4 patient-years
+- Window — Up to three years
+- Limits — This is a broad safety classification. The pooled analysis gives no concurrent treatment comparison for this rate.
+
+Gordon 2024 · *Bimekizumab safety in patients with moderate-to-severe plaque psoriasis: pooled data from up to 3 years of treatment in randomized phase III trials.* · Br J Dermatol
+
+[PMID 37950894](https://pubmed.ncbi.nlm.nih.gov/37950894/) · [DOI](https://doi.org/10.1093/bjd/ljad429) · Abstract · Abstract, events of special interest
+
+Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
+
+Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICTIONARY.md#drug.bimekizumab) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+
+<a id="psoriasis-cohort"></a>
+### psoriasis-cohort · Oropharyngeal candidiasis by treatment episode
+
+**8 of 66 (12%) versus 5 of 340 (1.5%). Reported risk ratio 8.** 95% CI 3–24.
+
+- Observational cohort component of a study with several data sources · Psoriasis clinic participants exposed to several biological therapies · Oropharyngeal clinical history
+- Comparison — IL-17 inhibitor versus TNF inhibitor treatment episodes
+- Denominator — 300 people contributing 548 treatment episodes in all. The selected comparison used 66 and 340 episodes.
+- Window — Recorded treatment histories
+- Limits — A person may contribute more than once. Clinical history, prescribing data and spontaneous reports use different definitions. Only the clinic cohort is counted here.
+
+Davidson 2022 · *Risk of candidiasis associated with interleukin-17 inhibitors: A real-world observational study of multiple independent sources.* · Lancet Reg Health Eur
+
+[PMID 34950923](https://pubmed.ncbi.nlm.nih.gov/34950923/) · [DOI](https://doi.org/10.1016/j.lanepe.2021.100266) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8671639/) · Article and tables · Table 4, oropharyngeal candidiasis
+
+Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
+
+Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Candida](DICTIONARY.md#og.candida) · [Oral candidiasis](DICTIONARY.md#event.thrush) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Interleukin-17A](DICTIONARY.md#mol.il17) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy)
+
+<a id="newdiabetes-infection"></a>
+### newdiabetes-infection · Participants with an infection during the trial
+
+**32 of 77 (42%) versus 15 of 35 (43%).** No between-group interval provided in the abstract.
+
+- Randomized double-blind treatment trial after clinical diagnosis · People aged 6–45 with recently diagnosed type 1 diabetes · Adverse event surveillance
+- Comparison — Abatacept versus placebo
+- Denominator — 77 versus 35 randomized participants
+- Window — Two-year treatment period
+- Limits — A similar proportion in this small trial cannot rule out differences in serious or uncommon infections. No individual link with the vaccine substudy was established.
+
+Orban 2011 · *Co-stimulation modulation with abatacept in patients with recent-onset type 1 diabetes: a randomised, double-blind, placebo-controlled trial.* · Lancet
+
+[PMID 21719096](https://pubmed.ncbi.nlm.nih.gov/21719096/) · [DOI](https://doi.org/10.1016/s0140-6736(11)60886-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3462593/) · Article and tables · Abstract, safety outcomes and article safety discussion
+
+Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
+
+Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+
+<a id="tb-incident"></a>
+### tb-incident · Tuberculosis diagnosed during rheumatology follow-up
+
+**9 of 121 (7.4%) after one test versus 1 of 96 (1.0%) after two tests.** Crude P = 0.045. The log-rank comparison allowing for follow-up time was not significant.
+
+- Observational clinical cohort grouped by screening approach · Rheumatology patients beginning biological or targeted synthetic disease-modifying therapy · Clinical follow-up
+- Comparison — Single versus dual screening strategies
+- Denominator — 217 patients, 121 tested by one method and 96 by two
+- Window — At least six months of follow-up
+- Limits — Testing was associated with preventive treatment. Clinical selection, time under observation and choice of subsequent therapy limit attribution to testing.
+
+Tang 2020 · *Comparison of single and dual latent tuberculosis screening strategies before biologic and targeted therapy in patients with rheumatic diseases: a retrospective cohort study.* · Hong Kong Med J
+
+[PMID 32245912](https://pubmed.ncbi.nlm.nih.gov/32245912/) · [DOI](https://doi.org/10.12809/hkmj198165) · Abstract · Abstract, incident tuberculosis and time-to-event comparison
+
+Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
+
+Terms · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Tuberculin skin test](DICTIONARY.md#read.tst) · [Tuberculosis infection without disease](DICTIONARY.md#ev.tb-infection) · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease)
+
+<a id="tb-era"></a>
+### tb-era · Active tuberculosis rate across prevention eras
+
+**2 cases after versus 32 before implementation. Reported incidence rate ratio 0.22.** 95% CI 0.03–0.88.
+
+- Registry comparison across periods of preventive care · Spanish registry participants with rheumatic disease receiving TNF antagonists · Clinical surveillance
+- Comparison — After versus before adoption of screening and prevention recommendations
+- Denominator — 34 cases overall. Population time by era is unavailable in the abstract.
+- Window — Calendar periods around the national policy change
+- Limits — This is a calendar-period comparison of a prevention program. Exposure, case detection, preventive therapy and prescribing can change together. Case counts alone do not reproduce a person-time rate ratio.
+
+Carmona 2005 · *Effectiveness of recommendations to prevent reactivation of latent tuberculosis infection in patients treated with tumor necrosis factor antagonists.* · Arthritis Rheum
+
+[PMID 15934089](https://pubmed.ncbi.nlm.nih.gov/15934089/) · [DOI](https://doi.org/10.1002/art.21043) · Abstract · Abstract, results
+
+Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
+
+Terms · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease)
+
+<a id="checkpoint-cdi"></a>
+### checkpoint-cdi · Positive C. difficile nucleic acid test at presentation with diarrhea
+
+**111 of 605 (18.3%) tested positive.** Descriptive result. No interval was extracted.
+
+- Retrospective diagnostic cohort · Checkpoint-treated patients with new diarrhea who underwent stool testing at a US cancer center · Stool testing and clinical assessment
+- Comparison — Diagnostic results among symptomatic tested patients
+- Denominator — 605 of 854 screened patients included
+- Window — July 2015 through July 2021
+- Limits — This is a selected group with diarrhea, without an all-treated denominator. Nucleic acid detection can reflect carriage and does not exclude concurrent immune inflammation.
+
+Magahis 2025 · *Management and Outcomes of Clostridioides difficile Infection in Patients on Immune Checkpoint Inhibitors.* · J Natl Compr Canc Netw
+
+[PMID 40341188](https://pubmed.ncbi.nlm.nih.gov/40341188/) · [DOI](https://doi.org/10.6004/jnccn.2024.7355) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12476593/) · Article and tables · Figure 1 and Table 1
+
+Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
+
+Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [Laboratory detection](DICTIONARY.md#read.detection)
+
+<a id="checkpoint-overlap"></a>
+### checkpoint-overlap · Clinical management for suspected or confirmed concurrent immune enterocolitis among those testing positive
+
+**27 of 111 received additional immunosuppression. Ten had histologic confirmation and 17 had a clinical diagnosis of concurrent immune enterocolitis.** Descriptive result. No interval was extracted.
+
+- Retrospective diagnostic cohort · Checkpoint-treated patients with new diarrhea who underwent stool testing at a US cancer center · Stool testing and clinical assessment
+- Comparison — Management and diagnostic certainty after a positive stool test
+- Denominator — 111 positive patients in the same cohort
+- Window — Care during the diarrheal episode
+- Limits — The overlap is clinically assessed and may reflect disease severity and treatment decisions. It cannot identify the relative contribution of each process.
+
+Magahis 2025 · *Management and Outcomes of Clostridioides difficile Infection in Patients on Immune Checkpoint Inhibitors.* · J Natl Compr Canc Netw
+
+[PMID 40341188](https://pubmed.ncbi.nlm.nih.gov/40341188/) · [DOI](https://doi.org/10.6004/jnccn.2024.7355) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12476593/) · Article and tables · Table 3 and concurrent enterocolitis analysis
+
+Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
+
+Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [Immune-related enterocolitis](DICTIONARY.md#state.ircolitis)
+
+<a id="checkpoint-recurrence"></a>
+### checkpoint-recurrence · Reported recurrent C. difficile infection
+
+**22 of 111 (19.8%) were classified as recurrent. Median time to recurrence was 46 days.** IQR 31–87 days among recurrences.
+
+- Retrospective diagnostic cohort · Checkpoint-treated patients with new diarrhea who underwent stool testing at a US cancer center · Stool testing and clinical assessment
+- Comparison — Subsequent course among positive patients
+- Denominator — 111 positive patients in the same cohort
+- Window — Follow-up after the index episode, planned assessment for at least six months
+- Limits — Repeat evaluation depends on symptoms, follow-up and testing. These are outcomes of the same positive patients.
+
+Magahis 2025 · *Management and Outcomes of Clostridioides difficile Infection in Patients on Immune Checkpoint Inhibitors.* · J Natl Compr Canc Netw
+
+[PMID 40341188](https://pubmed.ncbi.nlm.nih.gov/40341188/) · [DOI](https://doi.org/10.6004/jnccn.2024.7355) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12476593/) · Article and tables · Results, recurrence analysis
+
+Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
+
+Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile)
+
+<a id="melanoma-infection"></a>
+### melanoma-infection · People with serious infections during checkpoint therapy
+
+**54 of 740 (7.3%) had serious infection. The report highlighted concomitant corticosteroids or infliximab.** No contrast interval reported in the abstract.
+
+- Retrospective medical record review · Patients with melanoma receiving checkpoint therapy · Clinical records
+- Comparison — Serious infection frequency and associated exposures
+- Denominator — 740 treated patients
+- Window — During clinical follow-up, interval unavailable in abstract
+- Limits — Patients with more severe treatment toxicity are more likely to receive additional therapy. The summary cannot separate the effect of toxicity from its management.
+
+Del Castillo 2016 · *The Spectrum of Serious Infections Among Patients Receiving Immune Checkpoint Blockade for the Treatment of Melanoma.* · Clin Infect Dis
+
+[PMID 27501841](https://pubmed.ncbi.nlm.nih.gov/27501841/) · [DOI](https://doi.org/10.1093/cid/ciw539) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5106605/) · Abstract · Abstract, serious infection results
+
+Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
+
+Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+
+<a id="checkpoint-admissions"></a>
+### checkpoint-admissions · Hospitalizations for infection
+
+**317 participants had at least one admission. The adjusted hazard ratio was 2.96.** 95% CI 2.41–3.65.
+
+- Nationwide longitudinal registry with time-varying treatment status · Danish patients with renal, urothelial or lung cancer during PD-1 or PD-L1 inhibitor therapy · Hospital diagnoses
+- Comparison — Time after first high-dose corticosteroid dispensing versus unexposed time
+- Denominator — 981 participants, 522 with a high-dose corticosteroid prescription during follow-up
+- Window — Up to one year after starting checkpoint therapy
+- Limits — The clinical indication for steroids, cancer severity and concurrent treatment may confound this association. Filled prescriptions do not guarantee ingestion.
+
+Sørup 2021 · *High-dose corticosteroid use and risk of hospitalization for infection in patients treated with immune checkpoint inhibitors--A nationwide register-based cohort study.* · Cancer Med
+
+[PMID 34105315](https://pubmed.ncbi.nlm.nih.gov/34105315/) · [DOI](https://doi.org/10.1002/cam4.4040) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8290247/) · Article and tables · Table 2 and associated results
+
+Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
+
+Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [PD-1](DICTIONARY.md#mol.pd1) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -7635,3 +8563,117 @@ Weinberg 2009 · *Varicella-zoster virus-specific immune responses to herpes zos
 Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
 Terms · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster) · [T cell](DICTIONARY.md#cell.t) · [Antibody](DICTIONARY.md#mol.antibody) · [Zoster-associated pain](DICTIONARY.md#ev.zoster-associated-pain)
+
+<a id="ipex-like-marker"></a>
+### ipex-like-marker · Estimate of the regulatory cell compartment
+
+**The lineage-associated DNA measurement showed a smaller regulatory compartment. Protein-positive CD4 percentages in the paired subset varied from 0.3% to 18%, with a median of 3%.** Healthy controls had a median of 5.7% FOXP3-positive CD4 cells, range 2–8%.
+
+- Cross-sectional comparison of two ways to enumerate regulatory T cells · Patients with IPEX-like clinical disease without the defining FOXP3 finding · Blood
+- Comparison — Lineage-associated DNA marker compared with protein expression
+- Denominator — 28 IPEX-like cases, 13 with paired flow cytometry, and 25 healthy controls in the cytometry comparison
+- Window — Cross-sectional assessment
+- Limits — These were clinically similar disorders. They must not be counted as additional genetically confirmed IPEX cases. Neither method directly measures suppression.
+
+Barzaghi 2012 · *Demethylation analysis of the FOXP3 locus shows quantitative defects of regulatory T cells in IPEX-like syndrome.* · J Autoimmun
+
+[PMID 22264504](https://pubmed.ncbi.nlm.nih.gov/22264504/) · [DOI](https://doi.org/10.1016/j.jaut.2011.12.009) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3314976/) · Article and tables · Figures 1–2 and Table 2
+
+Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
+
+Terms · [Regulatory T cell](DICTIONARY.md#cell.treg) · [FOXP3](DICTIONARY.md#mol.foxp3) · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="ipex-enteropathy"></a>
+### ipex-enteropathy · Persistence of severe diarrhea and control of autoimmunity
+
+**26 of 34 had intractable diarrhea initially and 7 of 34 had persistent diarrhea. Complete control of autoimmunity was reported in 10 of 34.** P &lt; 0.001 for the change in diarrhea prevalence.
+
+- Multicenter retrospective review of disease course during care · Patients with genetically confirmed IPEX from 38 institutions · Gastrointestinal and general clinical follow-up
+- Comparison — Before versus during immunosuppression
+- Denominator — 34 managed with immunosuppression without transplantation out of 96 reported patients
+- Window — Median follow-up four years, range one month to 25 years
+- Limits — Clinical improvement in one organ could coexist with other manifestations. Different therapies were pooled and clinical care was not assigned randomly.
+
+Barzaghi 2018 · *Long-term follow-up of IPEX syndrome patients after different therapeutic strategies: An international multicenter retrospective study.* · J Allergy Clin Immunol
+
+[PMID 29241729](https://pubmed.ncbi.nlm.nih.gov/29241729/) · [DOI](https://doi.org/10.1016/j.jaci.2017.10.041) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6050203/) · Article and tables · Figure 3C and results among nontransplanted patients
+
+Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
+
+Terms · [IPEX syndrome](DICTIONARY.md#state.ipex) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
+
+<a id="aire-regulators"></a>
+### aire-regulators · Recent thymic emigrants and activated regulatory cells
+
+**The investigators found a smaller naive regulatory cell reservoir and lower FOXP3 expression in activated regulatory cells.** No contrast interval reported in the abstract.
+
+- Comparative analysis of regulatory T-cell subsets · Patients with APECED and unaffected controls · Peripheral blood
+- Comparison — Regulatory T-cell populations in APECED versus healthy controls
+- Denominator — Group sizes unavailable in abstract
+- Window — At immune assessment
+- Limits — These findings concern cells circulating after thymic selection. They do not directly observe deletion of individual autoreactive cells in the thymus.
+
+Laakso 2010 · *Regulatory T cell defect in APECED patients is associated with loss of naive FOXP3(+) precursors and impaired activated population.* · J Autoimmun
+
+[PMID 20805020](https://pubmed.ncbi.nlm.nih.gov/20805020/) · [DOI](https://doi.org/10.1016/j.jaut.2010.07.008) · Abstract · Abstract, regulatory cell subsets
+
+Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+
+Terms · [APECED](DICTIONARY.md#state.apeced) · [Autoimmune regulator](DICTIONARY.md#mol.aire) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [FOXP3](DICTIONARY.md#mol.foxp3) · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus)
+
+<a id="checkpoint-sites"></a>
+### checkpoint-sites · T-cell accumulation across paired colonic regions
+
+**T cells accumulated preferentially in the visibly inflamed region when biopsies from each participant were compared.** Descriptive result. No interval was extracted.
+
+- Paired tissue analysis in a clinical toxicity cohort · Participants with melanoma and histologically confirmed moderate or severe colitis during combination checkpoint therapy · Colon biopsies
+- Comparison — Inflamed and macroscopically unaffected areas from the same colon
+- Denominator — Seven people with paired samples among 26 with colonic tissue. Twelve of the 26 also contributed to the blood study.
+- Window — At endoscopy for colitis
+- Limits — Choice of biopsy site matters. Microscopic changes may persist in tissue that appears unaffected. The samples were obtained after symptoms began.
+
+Nahar 2022 · *Distinct pretreatment innate immune landscape and posttreatment T cell responses underlie immunotherapy-induced colitis.* · JCI Insight
+
+[PMID 36173679](https://pubmed.ncbi.nlm.nih.gov/36173679/) · [DOI](https://doi.org/10.1172/jci.insight.157839) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9675442/) · Article and tables · Figures 4–5 and Methods, paired mucosal biopsies
+
+Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
+
+Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Ipilimumab](DICTIONARY.md#drug.ipilimumab) · [Immune-related enterocolitis](DICTIONARY.md#state.ircolitis) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [T cell](DICTIONARY.md#cell.t) · [Modulate activation through inhibitory receptors](DICTIONARY.md#fn.checkpoint) · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) · [CD8 T cell](DICTIONARY.md#cell.cd8)
+
+<a id="checkpoint-cd8"></a>
+### checkpoint-cd8 · Median activated fraction within the CD8 and CD103 double-positive population
+
+**65% with checkpoint colitis, 3% in treated controls and 13% with ulcerative colitis.** P &lt; 0.0001 versus treated controls and P &lt; 0.01 versus ulcerative colitis.
+
+- Comparative clinical mucosal phenotyping · Participants receiving dual checkpoint treatment with or without colitis and patients with ulcerative colitis · Colonic biopsies
+- Comparison — Colitis during combination treatment versus treated controls and active ulcerative colitis
+- Denominator — 12 with dual-therapy colitis, 8 dual-therapy controls without colitis and 7 with active ulcerative colitis in this comparison
+- Window — During assessment of mucosal inflammation
+- Limits — The fraction concerns a gated cell population, not all tissue cells. The comparison cannot establish whether activation preceded the colitis.
+
+Sasson 2021 · *Interferon-Gamma-Producing CD8&lt;sup>+&lt;/sup> Tissue Resident Memory T Cells Are a Targetable Hallmark of Immune Checkpoint Inhibitor-Colitis.* · Gastroenterology
+
+[PMID 34147519](https://pubmed.ncbi.nlm.nih.gov/34147519/) · [DOI](https://doi.org/10.1053/j.gastro.2021.06.025) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8527886/) · Article and tables · Figure 2A, panel vi
+
+Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
+
+Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Immune-related enterocolitis](DICTIONARY.md#state.ircolitis) · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm)
+
+<a id="colitis-care"></a>
+### colitis-care · Colitis requiring systemic steroid therapy
+
+**30 of 937 (3.2%) versus 79 of 324 (24.4%) had clinically relevant colitis by this definition.** No contrast interval reported in the abstract.
+
+- Retrospective clinical toxicity cohort · People treated for advanced melanoma at eight academic centers · Gastrointestinal clinical history
+- Comparison — Anti-PD-1 alone versus addition of ipilimumab
+- Denominator — 937 treated with anti-PD-1 alone and 324 with combination therapy
+- Window — During treatment and follow-up
+- Limits — Treatment assignment was observational. Defining colitis by the treatment given can miss milder illness and couples the outcome to prescribing practice.
+
+Wang 2019 · *Clinical characterization of colitis arising from anti-PD-1 based therapy.* · Oncoimmunology
+
+[PMID 30546965](https://pubmed.ncbi.nlm.nih.gov/30546965/) · [DOI](https://doi.org/10.1080/2162402x.2018.1524695) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6287774/) · Abstract · Abstract, incidence and case definition
+
+Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
+
+Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Ipilimumab](DICTIONARY.md#drug.ipilimumab) · [PD-1](DICTIONARY.md#mol.pd1) · [Immune-related enterocolitis](DICTIONARY.md#state.ircolitis) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
