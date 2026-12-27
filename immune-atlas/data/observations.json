@@ -14335,8 +14335,8 @@
     "population": "US liver recipients initially seronegative for CMV who received an organ from a seropositive donor",
     "design": "CAPSIL randomized trial, longitudinal immune substudy",
     "compartment": "Blood",
-    "denominator": "Day 100 immune substudy of 152, with available measurements varying by marker",
-    "contrast": "Within the sampled recipients by measured response, irrespective of assignment",
+    "denominator": "152 supplied samples on day 100. Three earlier cases were excluded from the later disease analyses. There were 18 subsequent cases, with assay availability varying by marker.",
+    "contrast": "Higher versus lower measured response irrespective of assignment, adjusted for neutralizing antibody titer and acute cellular rejection",
     "window": "Day 100 to 12 months",
     "terms": [
       "state.liver-graft",
@@ -14357,7 +14357,7 @@
     "estimate": "A higher versus lower polyfunctional CD4 response at the study-derived cutoff was associated with an adjusted hazard ratio of 0.18.",
     "uncertainty": "95% CI 0.04 to 0.82.",
     "qualification": "Investigators selected the cutoff using the outcome data. The prognostic contrast is observational, imprecise and in need of independent validation.",
-    "locator": "Table 2, multivariable analysis of late disease"
+    "locator": "Results on participant selection and Table 2, multivariable analysis of late disease"
   },
   {
     "source": "32286644",
@@ -26672,7 +26672,7 @@
     "population": "Later follow-up of a nationwide US Renal Care cohort during the winter of 2021–2022",
     "design": "Analysis using a fixed December measurement window before outcome surveillance",
     "compartment": "Electronic health record",
-    "denominator": "3,576 people in the overall analysis with 340 recorded infections. The antibody analysis required a December sample, with 1,773 below the study division.",
+    "denominator": "3,504 people had the December sample. Of these, 1,773 had an index below 23. The full analysis had 3,576 participants.",
     "contrast": "December binding index below 23 versus at least 23 across vaccination groups",
     "window": "Blood collected December 1–24, 2021. Diagnoses from December 25, 2021 to January 31, 2022.",
     "terms": [
@@ -26686,10 +26686,10 @@
     "arm": "PATHOGEN",
     "role": "Later clinical period",
     "outcome": "Recorded infection after the December observation window",
-    "estimate": "The adjusted relative risk for the lower index group was 2.3.",
-    "uncertainty": "95% CI 1.9–2.9. The model accounted for age, sex, region and documented prior infection.",
-    "qualification": "The December sample subgroup differs from the full cohort. This analysis includes unvaccinated people and uses a new calendar period in the same sampling program.",
-    "locator": "Study population, Figure 1, results on December sampling and Table 2, RBD IgG index row"
+    "estimate": "339 of the 3,504 had a recorded infection. The adjusted relative risk for the lower index group was 2.3.",
+    "uncertainty": "95% CI 1.9–2.9. Median interval from antibody result to diagnosis 37 days, IQR 31–46.",
+    "qualification": "Age, sex, region and prior documented infection entered the model. The full analysis counted 340 diagnoses and printed a percentage inconsistent with 3,576 participants. The marker subset includes unvaccinated people. This is a later period in the same sampling program.",
+    "locator": "Results on December sampling, text before Table 2, Table 2 and description of Supplemental Table 2"
   },
   {
     "source": "36462570",
@@ -40913,7 +40913,7 @@
     "compartment": "Illness assessment with positive blood smear",
     "denominator": "Only smear-positive visits among 265 tested children. Table S4 gives no separate number of visits.",
     "contrast": "One log₁₀ unit higher frequency of the indicated cells as a percentage of all CD4 T cells",
-    "window": "Quarterly assessments for one year after the blood draw",
+    "window": "Quarterly visits for one year after the blood draw. The fever window extends from 21 days before through seven days after the routine visit.",
     "terms": [
       "cell.cd4",
       "mol.il10",
@@ -40927,11 +40927,11 @@
     "id": "prism-symptoms",
     "arm": "PATHOGEN",
     "role": "Symptoms among infected children",
-    "outcome": "Clinical illness at smear-positive visits",
+    "outcome": "Clinical malaria around smear-positive visits",
     "estimate": "For symptoms given a positive smear, the adjusted odds ratios were 0.66 for cells producing IL-10 alone and 1.64 for cells producing TNF alone.",
     "uncertainty": "95% CIs 0.43–0.99 and 1.08–2.49. Nominal P = .05 and .02 among multiple cell comparisons.",
     "qualification": "The models accounted for age and baseline infection. They selected positive visits and did not hold parasite density constant. Neither contrast isolates an effect of a cytokine.",
-    "locator": "Figure 5B and Supplementary Table 4, multivariable log frequency rows"
+    "locator": "Table 1 footnote c and Methods for timing, Figure 5B and Supplementary Table 4 for adjusted log frequency estimates"
   },
   {
     "source": "27628178",
@@ -43197,5 +43197,29 @@
     "uncertainty": "97.5% CI 0.22–1.49 for BA.1 IgA.",
     "qualification": "This interval permits both a lower and a higher risk. The antigen comparison uses the same cohort and does not directly test a difference between the two IgA estimates.",
     "locator": "Results following Figure 1C, additional mucosal antibody comparisons"
+  },
+  {
+    "source": "39099206",
+    "study": "NCT01552369",
+    "setting": "Acquired dysfunction",
+    "population": "US liver recipients initially seronegative for CMV who received an organ from a seropositive donor",
+    "design": "CAPSIL randomized trial, longitudinal immune substudy",
+    "compartment": "Clinical follow-up",
+    "denominator": "152 of 205 recipients had day-100 samples. Three had earlier disease and were excluded from the subsequent association analyses.",
+    "contrast": "Timing of CMV disease in the substudy, both trial groups combined",
+    "window": "Through 12 months from transplantation",
+    "terms": [
+      "state.liver-graft",
+      "og.cytomegalovirus",
+      "event.cmv"
+    ],
+    "id": "capsil-late",
+    "arm": "PATHOGEN",
+    "role": "Clinical disease",
+    "outcome": "Adjudicated CMV disease after day 100",
+    "estimate": "The substudy counted 21 recipients with CMV disease, 3 before day 100 and 18 with delayed disease. Median time to delayed disease was 147 days after transplantation.",
+    "uncertainty": "Interquartile range 142–173 days for delayed events.",
+    "qualification": "The 18 later cases belong to the immune substudy. The number represented in each fitted model can differ. The 29 cases in the full randomized comparison include earlier events and additional participants.",
+    "locator": "Results, first paragraph on the immune substudy population and adjudicated cases"
   }
 ]

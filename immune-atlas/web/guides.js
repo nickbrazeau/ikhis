@@ -79,6 +79,7 @@ function home() {
       <aside><h2>How to read an entry</h2>
         <p>Each question keeps the experimental response, clinical observation and interpretation separate. Check who was measured, when and against what comparison.</p>
         <p>In ${entries.filter(q=>q.link==="Individual follow-up").length} questions, individual follow-up is the main comparison. <a href="#followup">Trace measurement and follow-up</a> to see who contributed to each result and where the sequence remains unclear.</p>
+        <p><a href="#synthesis">Read twelve worked comparisons ${icon("arrow")}</a></p>
         <a class="anchor" href="#coverage">Coverage, limitations and downloads ${icon("arrow")}</a></aside>
     </section></div>`;
 }
@@ -95,7 +96,7 @@ function familyNavigation(family, current) {
 function sourcesInline(ids) {
   return `<div class="inline-cites">${join(getObs(ids),o=>
     `<a href="#o/${o.id}" class="${o.arm}" title="${esc(o.outcome)}">
-      ${icon(o.arm)} <span>${esc(o.outcome)}<small>${esc(studyTitle(o.source))} · ${esc(o.access)}</small></span>${icon("right")}</a>`)}</div>`;
+      ${icon(o.arm)} <span>${esc(o.outcome)}<small>${esc(studyTitle(o.source))} · ${esc(o.access)}${S.get(o.source).pending_correction?" · Correction scope unresolved":""}</small></span>${icon("right")}</a>`)}</div>`;
 }
 function familyPage(f) {
   const chapter = C.get(f.id), qs = chapterRows(f), rows = unique(qs.flatMap(members));
@@ -115,9 +116,10 @@ function familyPage(f) {
       </div>
       ${join(chapter.sections,(s,i)=>`<section class="passage">
         <div><div class="eyebrow">${f.id.slice(1)}.0${i+1}</div>
-          <h2>${esc(s.heading)}</h2><p>${esc(s.text)}</p>
+          <h2>${esc(s.heading)}</h2><p>${esc(s.text)}</p>${sourceLimit(s)}
           ${s.anatomy?`<a class="anchor" href="#tissues/${f.id}">Tissue guide · ${esc(s.anatomy.place)} ${icon("arrow")}</a>`:""}</div>
         <div><h3>Evidence</h3>${sourcesInline(s.observations)}</div></section>`)}
+      ${workedLink(Synthesis.get(f.id))}
       <div class="open"><div class="eyebrow">Open question</div><p>${esc(chapter.open)}</p></div>
       <section id="family-questions" tabindex="-1"><h2>Questions in ${esc(f.name.toLowerCase())}</h2>
         <p>${esc(f.capability)}. Distinguish ${esc(f.distinction.toLowerCase())}.</p>
@@ -204,4 +206,32 @@ function tissuePage(key) {
       ${rowLink("q/"+q.id,q.question,q.name+" · "+q.link)}
       ${familyLink(p.family)}${rowLink("tissues/"+next.family.id,next.anatomy.place,"Next tissue reading · "+next.family.name)}
     </section></div>`;
+}
+
+const workedLink = r => rowLink("synthesis/"+r.id,r.title,"Worked comparison · "+F.get(r.id).name);
+function synthesisPage(r) {
+  if(!r) return `<div class="page narrow">
+    <a class="return" href="#functions">${icon("left")} Function families</a>
+    ${sectionHead("Reading both arms","Twelve worked comparisons","What does each result tell us? Each family follows one claim through the people measured, the clinical outcomes and the strongest alternative explanations.")}
+    <div class="guide"><b>Different questions</b> The studies differ in a way that matters to the conclusion, such as the timing or the group followed.
+      <p><b>Dependent</b> The comparisons use some of the same participants or observations. These retrospective readings describe the selected contrasts. Formal pairwise assessment under the triangulation protocol remains open.</p></div>
+    ${join(synthesis,s=>rowLink("synthesis/"+s.id,s.question,s.id+" · "+F.get(s.id).name+" · "+s.judgment))}
+  </div>`;
+  const f=F.get(r.id), next=synthesis[(synthesis.indexOf(r)+1)%synthesis.length];
+  return `<div class="page narrow worked">
+    <a class="return" href="#synthesis">${icon("left")} Twelve worked comparisons</a>
+    ${sectionHead(r.id+" · "+f.name,r.title,r.question)}
+    <section class="open"><div class="eyebrow">What the evidence supports</div><p>${esc(r.answer)}</p></section>
+    <div class="pair">${join([["HOST",r.host],["PATHOGEN",r.clinical]],([arm,value])=>
+      `<section class="arm ${arm}">${role(arm)}<p>${esc(value)}</p></section>`)}</div>
+    <h2>${esc(r.judgment)}</h2><p>${esc(r.comparison)}</p>
+    <h2>Other explanations</h2><p>${esc(r.bias)}</p>
+    <h2>What survives removal?</h2><p>${esc(r.without)}</p>
+    <h2>What would change the reading?</h2><p>${esc(r.change)}</p>
+    <h2>Timing and follow-up</h2>
+    ${join(r.followup.map(k=>Followup.get(k)),v=>rowLink("followup/"+v.id,v.name,v.timing))}
+    <h2>Check the observations</h2>${sourcesInline(r.observations)}
+    <h2>Read in context</h2>${questionLink(Q.get(r.entry))}${familyLink(f)}
+    ${rowLink("synthesis/"+next.id,next.title,"Next comparison · "+F.get(next.id).name)}
+  </div>`;
 }

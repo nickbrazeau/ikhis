@@ -2,11 +2,11 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-789 HOST · 723 PATHOGEN · 114 CONTEXT
+789 HOST · 724 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -6079,14 +6079,14 @@ Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver
 
 - CAPSIL randomized trial, longitudinal immune substudy · US liver recipients initially seronegative for CMV who received an organ from a seropositive donor · Blood
 - Index · Acquired dysfunction · Response linked to later events · Clinical association · Blood or serum
-- Comparison — Within the sampled recipients by measured response, irrespective of assignment
-- Denominator — Day 100 immune substudy of 152, with available measurements varying by marker
+- Comparison — Higher versus lower measured response irrespective of assignment, adjusted for neutralizing antibody titer and acute cellular rejection
+- Denominator — 152 supplied samples on day 100. Three earlier cases were excluded from the later disease analyses. There were 18 subsequent cases, with assay availability varying by marker.
 - Window — Day 100 to 12 months
 - Limits — Investigators selected the cutoff using the outcome data. The prognostic contrast is observational, imprecise and in need of independent validation.
 
 [Zamora 2024](SOURCES.md#39099206) · NCT01552369 · [PMID 39099206](https://pubmed.ncbi.nlm.nih.gov/39099206/)
 
-Article and tables · Table 2, multivariable analysis of late disease
+Article and tables · Results on participant selection and Table 2, multivariable analysis of late disease
 
 Follow-up · [Day 100 after liver transplantation](FOLLOWUP.md#liver-day100)
 
@@ -15972,7 +15972,7 @@ Article and tables · Methods, study participants, and Results, Figure 1A–B
 
 > Catalog note · Individual associations use the published supplement, Table 1.DOCX, tables 3 and 4. The log scale applies to frequency among CD4 cells. Percentages within responding cells are a separate analysis. Nagongera households can recur across area reports.
 
-Follow-up · [A blood response before routine infection surveillance](FOLLOWUP.md#prism-detect) · [Symptoms among children with a later positive smear](FOLLOWUP.md#prism-condition)
+Follow-up · [A blood response before routine infection surveillance](FOLLOWUP.md#prism-detect) · [Clinical malaria around a later positive smear](FOLLOWUP.md#prism-condition)
 
 Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism-response) · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
 
@@ -21826,8 +21826,6 @@ Article result excerpt · Results, primary outcome and trial abstract
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
-Follow-up · [Day 100 after liver transplantation](FOLLOWUP.md#liver-day100)
-
 Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
 [Measurement index and dictionary terms](MEASURES.md#capsil-disease)
@@ -26755,18 +26753,18 @@ Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup) �
 <a id="renal-care-december"></a>
 ### renal-care-december · Recorded infection after the December observation window
 
-**The adjusted relative risk for the lower index group was 2.3.** 95% CI 1.9–2.9. The model accounted for age, sex, region and documented prior infection.
+**339 of the 3,504 had a recorded infection. The adjusted relative risk for the lower index group was 2.3.** 95% CI 1.9–2.9. Median interval from antibody result to diagnosis 37 days, IQR 31–46.
 
 - Analysis using a fixed December measurement window before outcome surveillance · Later follow-up of a nationwide US Renal Care cohort during the winter of 2021–2022 · Electronic health record
 - Index · Acquired dysfunction · Clinical follow-up · New event · Records, registry or codes · Viral · Earlier immune marker · Marker-defined groups
 - Comparison — December binding index below 23 versus at least 23 across vaccination groups
-- Denominator — 3,576 people in the overall analysis with 340 recorded infections. The antibody analysis required a December sample, with 1,773 below the study division.
+- Denominator — 3,504 people had the December sample. Of these, 1,773 had an index below 23. The full analysis had 3,576 participants.
 - Window — Blood collected December 1–24, 2021. Diagnoses from December 25, 2021 to January 31, 2022.
-- Limits — The December sample subgroup differs from the full cohort. This analysis includes unvaccinated people and uses a new calendar period in the same sampling program.
+- Limits — Age, sex, region and prior documented infection entered the model. The full analysis counted 340 diagnoses and printed a percentage inconsistent with 3,576 participants. The marker subset includes unvaccinated people. This is a later period in the same sampling program.
 
 [Montez-Rath 2022](SOURCES.md#35973733) · US-RENAL-CARE · [PMID 35973733](https://pubmed.ncbi.nlm.nih.gov/35973733/)
 
-Article and tables · Study population, Figure 1, results on December sampling and Table 2, RBD IgG index row
+Article and tables · Results on December sampling, text before Table 2, Table 2 and description of Supplemental Table 2
 
 > Source note · Later observation period in the US Renal Care sampling program. The text reports 340 cases and 7%, which does not match the 3,576-person analysis denominator. The count and model contrasts are retained separately.
 
@@ -32163,7 +32161,7 @@ Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism
 [Measurement index and dictionary terms](MEASURES.md#prism-any)
 
 <a id="prism-symptoms"></a>
-### prism-symptoms · Clinical illness at smear-positive visits
+### prism-symptoms · Clinical malaria around smear-positive visits
 
 **For symptoms given a positive smear, the adjusted odds ratios were 0.66 for cells producing IL-10 alone and 1.64 for cells producing TNF alone.** 95% CIs 0.43–0.99 and 1.08–2.49. Nominal P = .05 and .02 among multiple cell comparisons.
 
@@ -32171,18 +32169,18 @@ Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism
 - Index · Community cohort · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Parasitic · Earlier immune marker · Marker association
 - Comparison — One log₁₀ unit higher frequency of the indicated cells as a percentage of all CD4 T cells
 - Denominator — Only smear-positive visits among 265 tested children. Table S4 gives no separate number of visits.
-- Window — Quarterly assessments for one year after the blood draw
+- Window — Quarterly visits for one year after the blood draw. The fever window extends from 21 days before through seven days after the routine visit.
 - Limits — The models accounted for age and baseline infection. They selected positive visits and did not hold parasite density constant. Neither contrast isolates an effect of a cytokine.
 
 [Boyle 2017](SOURCES.md#29097996) · PRISM-NAGONGERA-2013 · [PMID 29097996](https://pubmed.ncbi.nlm.nih.gov/29097996/)
 
-Article and tables · Figure 5B and Supplementary Table 4, multivariable log frequency rows
+Article and tables · Table 1 footnote c and Methods for timing, Figure 5B and Supplementary Table 4 for adjusted log frequency estimates
 
 > Catalog note · Individual associations use the published supplement, Table 1.DOCX, tables 3 and 4. The log scale applies to frequency among CD4 cells. Percentages within responding cells are a separate analysis. Nagongera households can recur across area reports.
 
 Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
 
-Follow-up · [Symptoms among children with a later positive smear](FOLLOWUP.md#prism-condition)
+Follow-up · [Clinical malaria around a later positive smear](FOLLOWUP.md#prism-condition)
 
 Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism-response) · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
 
@@ -33525,6 +33523,30 @@ Clinical setting · [Health care work and community screening](SETTINGS.md#work-
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
 [Measurement index and dictionary terms](MEASURES.md#community-variant)
+
+<a id="capsil-late"></a>
+### capsil-late · Adjudicated CMV disease after day 100
+
+**The substudy counted 21 recipients with CMV disease, 3 before day 100 and 18 with delayed disease. Median time to delayed disease was 147 days after transplantation.** Interquartile range 142–173 days for delayed events.
+
+- CAPSIL randomized trial, longitudinal immune substudy · US liver recipients initially seronegative for CMV who received an organ from a seropositive donor · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Adjudicated outcome · Viral · Earlier immune marker · Descriptive follow-up
+- Comparison — Timing of CMV disease in the substudy, both trial groups combined
+- Denominator — 152 of 205 recipients had day-100 samples. Three had earlier disease and were excluded from the subsequent association analyses.
+- Window — Through 12 months from transplantation
+- Limits — The 18 later cases belong to the immune substudy. The number represented in each fitted model can differ. The 29 cases in the full randomized comparison include earlier events and additional participants.
+
+[Zamora 2024](SOURCES.md#39099206) · NCT01552369 · [PMID 39099206](https://pubmed.ncbi.nlm.nih.gov/39099206/)
+
+Article and tables · Results, first paragraph on the immune substudy population and adjudicated cases
+
+Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
+
+Follow-up · [Day 100 after liver transplantation](FOLLOWUP.md#liver-day100)
+
+Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
+
+[Measurement index and dictionary terms](MEASURES.md#capsil-late)
 
 ## CONTEXT
 

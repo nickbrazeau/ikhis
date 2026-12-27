@@ -20,7 +20,7 @@ for (const o of observations) {
     ...relatedTo(o).map(q=>q.name)]);
 }
 for (const q of entries) addSearch(q,[q.name,q.question,q.id,q.family,F.get(q.family).name,
-  termIndex(q.terms),q.host,q.clinical,q.reading,q.boundary]);
+  termIndex(q.terms),q.host,q.clinical,q.reading,q.boundary,q.source_limit,...Object.values(workedQuestion.get(q.id)||{})]);
 for (const t of terms) addSearch(t,[...termWords(t),t.id,t.type,t.definition,t.wording,t.apart,
   ...t.mappings.flatMap(m=>[m.identifier,m.label])]);
 for (const s of studies) addSearch(s,[address(s),s.notice,s.catalog_note,...(s.checks||[]).map(c=>c.label),...observationsBySource.get(s.id).map(o=>o.study)]);
@@ -76,8 +76,10 @@ function browse(path) {
       profiles,[["group","All clinical groups",options(unique(profiles.map(p=>p.group)))],
         ["family","All families",familyOptions]]],
     questions: ["Function index","All questions","Choose a family or a relationship between the two arms.",
-      entries,[["family","All families",familyOptions],["link","All relationships",options(setFor(entries,"link"))]]],
-    dictionary: ["Definitions and distinctions","Dictionary","Find a term, its source wording and the observations that use it. A definition can precede a study.",
+      entries,[["family","All families",familyOptions],["link","All relationships",options(setFor(entries,"link"))],
+        ["support","Reading level",[["any","Any arm based on abstracts alone"],["both","Both arms based on abstracts alone"],
+          ["HOST","HOST based on abstracts alone"],["PATHOGEN","Clinical arm based on abstracts alone"]]]]],
+    dictionary: ["Definitions and distinctions","Dictionary","Find an atlas definition, related observations and selected source wording. A definition can precede a study.",
       terms,[["type","All term types",options(setFor(terms,"type"))],
         ["current","Evidence links",[["yes","With an observation"],["no","Without a direct observation"]]],
         ["vocabulary","External references",data.vocabularies.map(v=>[v.id,v.name])]]],
@@ -120,6 +122,8 @@ function browse(path) {
 function matches(row,field,val) {
   if (["site","event","state"].includes(field)) return row.terms.includes(val);
   if (field.endsWith("Filter")) return row.context[field.slice(0,-6)]===val;
+  if (field==="support") return val==="any"?row.abstract_arms.length>0:
+    val==="both"?row.abstract_arms.length===2:row.abstract_arms.includes(val);
   if (field==="scope") return ({both:!!(row.host && row.clinical),host:!row.clinical,clinical:!row.host,idsa:!!row.reference_row})[val];
   if (field==="clinicalRole") return (row.clinical_role || "none")===val;
   if (field==="hostRole") return (row.host_role || "none")===val;

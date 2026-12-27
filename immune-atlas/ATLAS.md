@@ -2,11 +2,11 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-283 questions across 12 families · 1626 observations · 814 source records · 1099 terms
+283 questions across 12 families · 1627 observations · 814 source records · 1099 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
@@ -48,6 +48,8 @@ Keep distinct — cell production, survival, movement and measured abundance.
 ### When does a higher count mean recovery?
 
 A blood sample is a snapshot. New cells enter the circulation, existing cells divide, and cells leave for tissues or die. Each process can change the count. The studies below distinguish the size of that change from its clinical meaning.
+
+Worked comparison · [A useful count can fail as a treatment target](SYNTHESIS.md#f01)
 
 **Where blood cells develop**
 
@@ -190,6 +192,8 @@ Evidence · [Periodontal disease with a normal reported blood count](EVIDENCE.md
 
 Supporting context · [Plasma concentration of the neutrophil granule protein hCAP-18](EVIDENCE.md#scn-plasma)
 
+> HOST relies on abstracts alone for this question.
+
 **Separate studies** — A blood test describes one time point. The examination can show tissue damage accumulated over years. The two case series can both be accurate.
 
 **Limits** — The plasma comparison did not follow the people in the dental series to determine who developed disease. Family membership and possible overlap between the reports limit generalization.
@@ -262,6 +266,8 @@ Evidence · [CD4 measurements at treatment start and viral suppression](EVIDENCE
 **PATHOGEN** — The cohorts related each person’s six-month measurement to later AIDS-defining events. In the trials, the increase in counts came without a clear reduction in opportunistic disease or death.
 
 Evidence · [New AIDS-defining condition after initial viral suppression](EVIDENCE.md#themba-condition) · [Later AIDS events in relation to the six-month gain](EVIDENCE.md#artcc-aids) · [Later AIDS events in relation to the count reached](EVIDENCE.md#artcc-current) · [Opportunistic disease or death in SILCAAT](EVIDENCE.md#silcaat-events) · [Opportunistic disease or death in ESPRIT](EVIDENCE.md#esprit-events)
+
+Worked comparison · [A useful count can fail as a treatment target](SYNTHESIS.md#f01)
 
 Shared study labels · ART-CC-1998 · ESPRIT · SILCAAT · THEMBA-LETHU-2004
 
@@ -368,6 +374,8 @@ Evidence · [Size and transit of the postmitotic pool](EVIDENCE.md#marrow-pool) 
 **PATHOGEN** — In Felty syndrome, low counts coexisted with rapid release and disappearance. A history of illness also varied with the number of cells reaching a skin site, although the report gives only a qualitative comparison.
 
 Evidence · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history)
+
+> Both arms rely on abstracts alone for this question.
 
 Shared study labels · JOYCE1980-FELTY
 
@@ -650,6 +658,8 @@ Evidence · [Time to neutrophil engraftment with donor cells](EVIDENCE.md#cord-e
 
 Evidence · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk) · [Participants with a qualifying bacterial or fungal infection](EVIDENCE.md#cord-expanded-events) · [Days alive outside the hospital](EVIDENCE.md#cord-expanded-days) · [Days with neutropenic fever](EVIDENCE.md#marrow-fever) · [Days on intravenous antibiotics outside prophylaxis](EVIDENCE.md#marrow-antibiotics) · [Duration of clinically or microbiologically documented infections](EVIDENCE.md#lenograstim-illness) · [Duration of microbiologically documented infections](EVIDENCE.md#lenograstim-documented) · [Duration of febrile neutropenia](EVIDENCE.md#lenograstim-febrile)
 
+> The scope of a published correction remains unverified for PMID 7510813.
+
 Shared study labels · NCT02730299 · PMID-19639030 · PMID-7510813
 
 **Shared trial** — Count recovery, febrile illness and a documented infection measure different stages of recovery. Even within a trial, the clinical analysis may include a different set of participants.
@@ -752,6 +762,8 @@ Keep distinct — physical integrity, local secretions, colonization and disease
 ### What changes at a body surface?
 
 An epithelial surface separates tissues from the outside world. Water movement, secretions, mechanical transport and local antibodies contribute different information. A symptom, a change in microbial abundance and an adjudicated illness can each tell a different story about that surface.
+
+Worked comparison · [What the mucosal sample adds](SYNTHESIS.md#f02)
 
 **What a surface sample contains**
 
@@ -893,6 +905,8 @@ Evidence · [Respiratory viral detection on routine sampling](EVIDENCE.md#airway
 
 Supporting context · [Proportion free of pulmonary exacerbation](EVIDENCE.md#airway-flare) · [Cellular composition of airway samples](EVIDENCE.md#airway-cell-map)
 
+> PATHOGEN relies on abstracts alone for this question.
+
 **Separate studies** — The transport assay measures movement along an airway surface. Repeated swabs reveal detection, while flare criteria capture a change in clinical condition.
 
 **Limits** — The designs differ in age, comparison and time. A positive sample can occur without symptoms. A flare may have several causes. Cystic fibrosis is included here for its inherited barrier physiology.
@@ -917,6 +931,8 @@ Evidence · [Citrulline trajectory during intensive treatment](EVIDENCE.md#gut-c
 Evidence · [Bacteremia during fever after conditioning](EVIDENCE.md#gut-bloodstream) · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class)
 
 Supporting context · [Regimen-level correlation with bloodstream infection](EVIDENCE.md#bsi-duration)
+
+> Both arms rely on abstracts alone for this question.
 
 Shared study labels · HERBERS-2008
 
@@ -1066,6 +1082,8 @@ Evidence · [Water loss across target lesions during treatment](EVIDENCE.md#tral
 
 Evidence · [Skin infections requiring systemic treatment](EVIDENCE.md#tralo-skin) · [Reports of eczema herpeticum](EVIDENCE.md#tralo-eczema) · [Recurrent skin infections including herpetic events](EVIDENCE.md#ad-bioday)
 
+> HOST relies on abstracts alone for this question.
+
 Study overlap · NCT03131648
 
 **Overlapping trials** — The comparators differ. A placebo comparison can favor treatment while an active comparison favors another drug. The registry also uses a different definition and time scale.
@@ -1136,6 +1154,8 @@ Evidence · [Salivary IgA binding the whole spike protein](EVIDENCE.md#saliva-ig
 **PATHOGEN** — The two Swedish reports found fewer positive tests in the upper quarter of mucosal IgA against the original antigen or serum IgG. Uncertainty was greater for mucosal IgA against BA.1. Higher serum IgG also preceded fewer symptomatic infections.
 
 Evidence · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#community-followup) · [PCR detection by baseline serum IgG](EVIDENCE.md#community-serum) · [Detection by binding to the BA.1 antigen](EVIDENCE.md#community-variant) · [Subsequent positive test per doubling of IgG](EVIDENCE.md#community-continuous) · [Symptomatic infection per doubling of serum IgG](EVIDENCE.md#community-symptoms) · [Adding a mucosal measure to the serum analysis](EVIDENCE.md#community-joint)
+
+Worked comparison · [What the mucosal sample adds](SYNTHESIS.md#f02)
 
 Shared study labels · COMMUNITY-2022
 
@@ -1241,6 +1261,8 @@ Evidence · [At least one subsequent episode of diarrhea](EVIDENCE.md#zinc-recur
 
 Supporting context · [Secretory and absorptive cells across intestinal regions](EVIDENCE.md#bowel-epithelium) · [CD8 T-cell and dendritic-cell fractions by region](EVIDENCE.md#bowel-immune)
 
+> HOST relies on abstracts alone for this question.
+
 **Related observations** — A single permeability measure does not establish that the barrier has recovered. A later symptom history adds a clinical outcome, with different opportunities for misclassification.
 
 **Limits** — Both reports describe 190 children with persistent diarrhea in Bangladesh. Overlap is possible. The reports do not link an individual change in permeability to that child’s later illness. Follow-up was incomplete.
@@ -1263,6 +1285,8 @@ Keep distinct — presence of a sensor, evidence of recognition and the downstre
 
 A change can be registered at a tissue surface, relayed through a receptor and expressed as secretion or altered cell behavior. The signal detected in blood may differ from the one at the site of the response. These studies separate those steps.
 
+Worked comparison · [Healthy controls and the clinical comparison](SYNTHESIS.md#f03)
+
 **A changing baseline in the first week**
 
 In The Gambia, 608 infants supplied an initial blood sample and one later sample. Circulating proteins changed in different directions over the first week. A Belgian series compared surface responses in three cell populations. Agreement with the adult measurement at three months depended on which cell was counted.
@@ -1282,6 +1306,8 @@ Read the comparisons · [Onset of symptoms after cold exposure](EVIDENCE.md#cold
 After an intervention affecting IgE, receptor staining and immediate skin reactivity fell while the count of cells marked by tryptase showed no clear fall. A separate withdrawal study showed that skin responsiveness could return. The comparison concerns a reversible cellular response.
 
 Read the comparisons · [High-affinity IgE receptor staining, tryptase-positive cells and wheal response](EVIDENCE.md#mast-receptor) · [Free IgE and immediate skin test reactivity](EVIDENCE.md#mast-return)
+
+> This comparison draws on abstracts alone.
 
 **Different responses in one patient group**
 
@@ -1354,6 +1380,8 @@ Evidence · [TNF-α released by blood cells following a microbial signal](EVIDEN
 Evidence · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary) · [Acquisition of an infection during intensive care](EVIDENCE.md#icu-secondary)
 
 Supporting context · [Monocyte HLA-DR abundance at the first sample](EVIDENCE.md#sepsis-dr) · [Change in monocyte HLA-DR from the first to the second visit](EVIDENCE.md#sepsis-dr-change)
+
+Worked comparison · [Healthy controls and the clinical comparison](SYNTHESIS.md#f03)
 
 Shared study labels · DREWRY-SEPSIS · VAN-VUGHT-ICU
 
@@ -1693,6 +1721,8 @@ Keep distinct — rna, secreted protein, recipient activity and movement between
 
 Immune cells can move between sites while a signal changes what cells already there are doing. A count locates cells at one time. Paired samples, measures of cell origin and measurements of the signal itself help distinguish movement from a change of state.
 
+Worked comparison · [Two meanings of a cytokine measurement](SYNTHESIS.md#f04)
+
 **Where a cell sits and where it goes**
 
 In human skin, the location of dendritic cells relative to blood vessels varied with depth. The picture changed again when researchers examined lymphatic channels after tissue removal. In tonsils, expression patterns distinguished helper T cells assigned to different parts of a follicle. An inferred sequence of cell states is one way to interpret a tissue map.
@@ -1943,6 +1973,8 @@ Evidence · [A positive culture with at least five days of antibiotic treatment]
 
 Supporting context · [Serum IL-10 in groups defined by the stimulated TNF result](EVIDENCE.md#mott-serum)
 
+Worked comparison · [Two meanings of a cytokine measurement](SYNTHESIS.md#f04)
+
 Shared study labels · MOTT-CPB · SURGICAL-POOL-JACOBS
 
 Follow-up · [Blood sampled before bypass](FOLLOWUP.md#bypass) · [Signals measured after surgery](FOLLOWUP.md#paired-pool)
@@ -1970,6 +2002,8 @@ Evidence · [Macrophages in the lining of an inflamed joint](EVIDENCE.md#synovia
 
 Evidence · [Nontuberculous mycobacterial disease at entry and during treatment](EVIDENCE.md#yoo-ntm) · [Tuberculosis at entry and during treatment](EVIDENCE.md#yoo-tb)
 
+> Both arms rely on abstracts alone for this question.
+
 **Related observations** — The tissue data narrow the explanation of a falling count. They leave cell movement, residence and sampling unresolved. An infection history in another population cannot distinguish these explanations.
 
 **Limits** — Small tissue subsets, brief observation and different drugs matter. Changes in blood lymphocytes cannot account for a local macrophage count, and a local response is not a measure of systemic defense.
@@ -1994,6 +2028,8 @@ Evidence · [Cells appearing in skin after local chemokine exposure](EVIDENCE.md
 Evidence · [Skin fluid IL-10 in people who survived and those who died](EVIDENCE.md#oulu-local-course)
 
 Supporting context · [Position of dendritic cells and T cells by depth](EVIDENCE.md#dermal-depth) · [IL-10 and IL-6 in skin fluid and serum](EVIDENCE.md#oulu-signals)
+
+> PATHOGEN relies on abstracts alone for this question.
 
 **Related observations** — The intact tissue and the isolated response give different information about direct and indirect recruitment. Sampling time also changes the apparent contrast.
 
@@ -2193,6 +2229,8 @@ Keep distinct — abundance of machinery, displayed material and functional reco
 ### What did an antigen-presenting cell actually show?
 
 Cells can express presentation molecules, carry particular fragments of antigen and elicit a response in another cell. Each step needs its own evidence. Serum antibodies provide a later readout that also depends on events downstream of presentation.
+
+Worked comparison · [Thirty-nine comparisons came from fifteen people](SYNTHESIS.md#f05)
 
 **What happens at a cell contact?**
 
@@ -2434,6 +2472,8 @@ Evidence · [Agreement of overall protein and peptide response classifications](
 
 Evidence · [Episodes requiring treatment and clinical CMV disease in the assay substudy](EVIDENCE.md#cmv-format-course) · [Patients with reactivation requiring treatment after transplantation](EVIDENCE.md#allo-first) · [Recurrent CMV reactivation after an initial treated episode](EVIDENCE.md#allo-repeat) · [Patients with CMV disease rather than reactivation alone](EVIDENCE.md#allo-disease) · [Investigator-reported CMV disease after the week 28 assay](EVIDENCE.md#cmv-disease)
 
+Worked comparison · [Thirty-nine comparisons came from fifteen people](SYNTHESIS.md#f05)
+
 Shared study labels · NCT02156479 · NCT03443869
 
 Follow-up · [Response after a first treated episode](FOLLOWUP.md#allo-recurrence) · [Week-28 cellular response and disease](FOLLOWUP.md#kidney-cmv) · [Paired assays in transplant recipients](FOLLOWUP.md#antigen-pairs)
@@ -2489,6 +2529,8 @@ Evidence · [Participants with normalization of monocyte HLA-DR](EVIDENCE.md#gm-
 Evidence · [People with at least one ICU-acquired infection](EVIDENCE.md#grid-acquisition) · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary)
 
 Supporting context · [Monocyte HLA-DR abundance at the first sample](EVIDENCE.md#sepsis-dr) · [Change in monocyte HLA-DR from the first to the second visit](EVIDENCE.md#sepsis-dr-change)
+
+> HOST relies on abstracts alone for this question.
 
 **Separate studies** — An intervention can change the chosen laboratory marker. The clinical effect needs its own estimate, even when enrollment uses a related marker.
 
@@ -2610,6 +2652,8 @@ Keep distinct — relative frequency, absolute expansion, lineage and specificit
 
 A response can grow through expansion of a few lineages or participation by many. A receptor sequence helps trace related cells across samples. Its frequency, the number of participating cells and the function of a later descendant answer different questions.
 
+Worked comparison · [A lymph node, a serum sample and two outcomes](SYNTHESIS.md#f06)
+
 **Selection takes place in a particular region**
 
 The developing thymus contains distinct supporting cells in the cortex and medulla. Immature CD4 and CD8 lineage cells differed in how early their profiles appeared in the medulla. In spleen, investigators could identify a marginal zone B-cell population in infancy, even though class-switched cells remained sparse.
@@ -2635,6 +2679,8 @@ Read the comparisons · [Receptor sequences increasing in frequency after vaccin
 In one pediatric cardiac surgery cohort, complete thymic removal was followed by sustained reductions in circulating CD4 and CD8 counts and more infection-related admissions. B-cell counts followed a different pattern. The comparison cannot show which individual T-cell lineages would otherwise have survived selection.
 
 Read the comparisons · [Changes in circulating T cells and B cells](EVIDENCE.md#infant-thymus-count) · [Vaccine antibody titers and broad T-cell proliferation](EVIDENCE.md#infant-thymus-antibody) · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission)
+
+> This comparison draws on abstracts alone.
 
 **A threshold changes who counts as a responder**
 
@@ -2690,6 +2736,8 @@ Evidence · [CD38 signal on germinal center follicular helper T cells](EVIDENCE.
 Evidence · [Evidence of viral infection in sampled lymph nodes](EVIDENCE.md#node-cvid-detection)
 
 Supporting context · [Germinal center cells in a reference series](EVIDENCE.md#node-superficial) · [Variation among germinal centers in one lymph node](EVIDENCE.md#node-cvid-structure)
+
+> PATHOGEN relies on abstracts alone for this question.
 
 **Related observations** — Blood captured part of a node response. Neither sequence overlap nor a blood count can describe the whole tissue.
 
@@ -3051,6 +3099,8 @@ Evidence · [Association of an earlier CD8 response with symptoms during subsequ
 
 Supporting context · [Memory T-cell fractions across early-life tissues](EVIDENCE.md#infant-memory-sites) · [Anatomic distribution of T-cell memory in childhood](EVIDENCE.md#childhood-memory) · [Gamma delta T-cell frequency by childhood age and site](EVIDENCE.md#childhood-lineage)
 
+> PATHOGEN relies on abstracts alone for this question.
+
 Shared study labels · UK-PANDEMIC-T-CELLS
 
 Follow-up · [Pre-existing cellular response and symptom burden](FOLLOWUP.md#pandemic)
@@ -3077,6 +3127,8 @@ Evidence · [Spike-binding germinal center B cells](EVIDENCE.md#mrna-node) · [V
 **PATHOGEN** — Norwegian recipients had individual serum measurements and registry follow-up. Response thresholds showed different associations with detection and with later death among those infected.
 
 Evidence · [Documented SARS-CoV-2 infection after at least two vaccine doses](EVIDENCE.md#nkr-breakthrough) · [COVID-19-related mortality after documented infection by antibody response criterion](EVIDENCE.md#nkr-mortality)
+
+Worked comparison · [A lymph node, a serum sample and two outcomes](SYNTHESIS.md#f06)
 
 Shared study labels · NORWAY-KTR-COVID
 
@@ -3131,6 +3183,8 @@ Keep distinct — binding, deposition, uptake and completed clearance.
 
 Circulating proteins can coat particles or dying cells. Other cells can then take them up. Removal from blood, retention by an organ and the fate of material after uptake are separate steps. Paired measurements reveal where an apparent explanation is incomplete.
 
+Worked comparison · [Dying cells and their removal](SYNTHESIS.md#f07)
+
 **Whose receptor is being measured?**
 
 Macrophages from four tissues had more CD16 staining than macrophages derived from circulating monocytes. In liver sections, another IgG receptor was also visible on cells outside the Kupffer cell population. A study following labeled complexes through blood and organs asks a different question about where the material goes.
@@ -3174,6 +3228,8 @@ Read the comparisons · [Antibody-supported phagocyte activity in maternal and c
 In one study people with cirrhosis contributed neutrophils. In another they contributed plasma, and the cells came from healthy donors. Clinical follow-up in the second series concerned the plasma contributor. The readout linked to infection was oxidative activity, which differs from the amount of material ingested.
 
 Read the comparisons · [Neutrophil uptake in participants with cirrhosis](EVIDENCE.md#liver-patient-uptake) · [Uptake and oxidative activity measured in donor neutrophils](EVIDENCE.md#liver-plasma-assay) · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasma-followup)
+
+> This comparison draws on abstracts alone.
 
 **What did the spleen contribute?**
 
@@ -3254,6 +3310,8 @@ Evidence · [Infection histories with or without lupus](EVIDENCE.md#c1q-history)
 
 Supporting context · [Macrophage IgG receptor profile by organ](EVIDENCE.md#macrophage-sites)
 
+> PATHOGEN relies on abstracts alone for this question.
+
 **Separate studies** — A marker attached to a dying cell, its ingestion and the clinical presentation of a person with complement deficiency describe three distinct levels.
 
 **Limits** — These studies cannot assign an infection or inflammatory illness to a measured failure of debris clearance. The clinical survey includes related and previously reported participants.
@@ -3278,6 +3336,8 @@ Evidence · [Macrophages taking up material from dying neutrophils](EVIDENCE.md#
 Evidence · [Freedom from mechanical ventilation](EVIDENCE.md#am-ventilation) · [All-cause survival](EVIDENCE.md#am-survival)
 
 Supporting context · [Apoptotic fraction of airspace neutrophils](EVIDENCE.md#am-apoptosis)
+
+Worked comparison · [Dying cells and their removal](SYNTHESIS.md#f07)
 
 Shared study labels · AM-ARDS
 
@@ -3356,6 +3416,8 @@ Evidence · [Terminal complex in plasma](EVIDENCE.md#dialysis-complex) · [Funct
 
 Evidence · [Admissions attributable to infection](EVIDENCE.md#home-dialysis)
 
+> PATHOGEN relies on abstracts alone for this question.
+
 **Related observations** — The plasma measurement records activation during a session. It cannot substitute for functional testing or follow-up of infection.
 
 **Limits** — The clinical series used another setting and a much longer observation window. Neither record connects the measured activation to an admission.
@@ -3379,6 +3441,8 @@ Evidence · [Splenic retention of red cells with altered deformability](EVIDENCE
 
 Evidence · [Standardized incidence of hospitalization for sepsis](EVIDENCE.md#asplenia-sepsis) · [Hospital admission with sepsis after childhood splenectomy](EVIDENCE.md#asplenia-children)
 
+> PATHOGEN relies on abstracts alone for this question.
+
 **Separate studies** — Removing an organ affects several capabilities together. Filtration in an isolated organ is direct evidence for one capability.
 
 **Limits** — The clinical studies cannot attribute the admissions to mechanical filtration. Underlying disease, age, prophylaxis and follow-up vary.
@@ -3401,6 +3465,8 @@ Evidence · [Antibody concentration against Haemophilus influenzae type b (Hib)]
 **PATHOGEN** — A French clinical survey identified 18 invasive bacterial episodes among 15 of 20 people with definite or probable isolated congenital asplenia. Half the participants were relatives identified through the index cases.
 
 Evidence · [Invasive bacterial infections among patients and relatives](EVIDENCE.md#spleen-ica-history)
+
+> PATHOGEN relies on abstracts alone for this question.
 
 **Related observations** — A person without a spleen can produce measurable binding antibody. A blood measurement alone cannot establish how well the spleen would have filtered particles or how long an antibody response will persist.
 
@@ -3454,6 +3520,8 @@ Evidence · [Children with documented pneumococcal septicemia](EVIDENCE.md#props
 
 Supporting context · [Association of red cell inclusions with splenic uptake](EVIDENCE.md#baby-filtration)
 
+> PATHOGEN relies on abstracts alone for this question.
+
 **Related observations** — The starting population for a continuation study has already experienced preventive care. A low event count there does not undo evidence from the earlier population.
 
 **Limits** — The clinical trials did not select children using the same individual imaging criterion. These historical comparisons cannot specify a current care plan.
@@ -3476,6 +3544,8 @@ Evidence · [Serum antibody rise to the tested pneumococcal types](EVIDENCE.md#p
 **PATHOGEN** — The large trial reported fewer vaccine-type pneumonias and invasive cases. The interval for all-cause pneumonia included little or no difference.
 
 Evidence · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia) · [First vaccine-type invasive pneumococcal disease](EVIDENCE.md#capita-invasive) · [Community-acquired pneumonia from any cause](EVIDENCE.md#capita-all)
+
+> Both arms rely on abstracts alone for this question.
 
 Shared study labels · NCT00744263
 
@@ -3501,6 +3571,8 @@ Evidence · [Functional hemolytic activity during treatment](EVIDENCE.md#pnh-act
 **PATHOGEN** — US case review describes meningococcal disease during therapy. A global safety database supplied estimated exposure time across clinical indications.
 
 Evidence · [Documented meningococcal disease during treatment](EVIDENCE.md#c5-us-history) · [Reports of meningococcal infection during cumulative exposure](EVIDENCE.md#c5-global)
+
+> HOST relies on abstracts alone for this question.
 
 **Separate studies** — The randomized comparison establishes an effect on a specified red cell outcome. Safety reports characterize observed disease, with a different denominator and different underlying illnesses.
 
@@ -3757,6 +3829,8 @@ Keep distinct — expression of effector molecules, measured activity and tissue
 
 A cell may recognize a target, release stored material, secrete a signal or alter a target cell’s fate. Different tests capture different steps. In a recovering immune system those steps can return on different schedules.
 
+Worked comparison · [Day 100 divides the clinical question](SYNTHESIS.md#f08)
+
 **A tissue population changes the comparison**
 
 One study matched blood and tissue within a pregnancy and found different combinations of markers. Another compared gestational groups and used blood from other, nonpregnant donors. In the latter report, nearly all NK cells contained the measured proteins, yet the proportion releasing granules differed by group.
@@ -3882,6 +3956,8 @@ Evidence · [Central memory phenotype among CMV-specific CD8 cells](EVIDENCE.md#
 
 Evidence · [Refractory and recurrent CMV reactivation as defined in the study](EVIDENCE.md#cmv-central-event) · [Infection during T-cell recovery](EVIDENCE.md#cmv-recovery-event)
 
+> Both arms rely on abstracts alone for this question.
+
 Shared study labels · CMV-CENTRAL · CMV-RECONSTITUTION
 
 Follow-up · [Day 30 central memory phenotype and repeated events](FOLLOWUP.md#cmv-central)
@@ -3937,6 +4013,8 @@ Evidence · [Granule release in different familial forms](EVIDENCE.md#hlh-releas
 Evidence · [Clinical or laboratory signs of infection at presentation](EVIDENCE.md#hlh-concurrent) · [Identified infection at onset and significant illness during therapy](EVIDENCE.md#hlh-timing) · [Fatal invasive infection among deaths](EVIDENCE.md#hlh-fatal)
 
 Supporting context · [Protein profiles of blood and decidual innate lymphoid cells](EVIDENCE.md#decidua-pairs) · [Natural killer cells as a share of local leukocytes](EVIDENCE.md#decidua-share) · [Detection of stored cytotoxic proteins in NK cells](EVIDENCE.md#decidua-granules)
+
+> PATHOGEN relies on abstracts alone for this question.
 
 **Separate studies** — Storage, delivery and the final response of another cell are separable steps. The clinical series clarify why the timing of an infection matters.
 
@@ -4271,7 +4349,9 @@ Evidence · [Numbers of multifunctional CMV-responsive CD4 and CD8 cells](EVIDEN
 
 **PATHOGEN** — The main trial found fewer cases of CMV disease with a preemptive strategy during the whole first year. Among sampled participants, a day 100 marker was associated with subsequent disease.
 
-Evidence · [CMV disease within one year](EVIDENCE.md#capsil-disease)
+Evidence · [CMV disease within one year](EVIDENCE.md#capsil-disease) · [Adjudicated CMV disease after day 100](EVIDENCE.md#capsil-late)
+
+Worked comparison · [Day 100 divides the clinical question](SYNTHESIS.md#f08)
 
 Shared study labels · NCT01552369
 
@@ -4299,6 +4379,8 @@ Evidence · [Detection of CMV-specific CD4 cells with multiple functions](EVIDEN
 **PATHOGEN** — A pretransplant test was associated with later events. In two other recipients, a detectable CD8 response appeared during recovery on treatment.
 
 Evidence · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event) · [Order of symptoms, treatment, test conversion and CD8 detection](EVIDENCE.md#liver-tetramer-course)
+
+> Both arms rely on abstracts alone for this question.
 
 Shared study labels · LIVER-CMV-POLY · LIVER-TETRAMER
 
@@ -4352,6 +4434,8 @@ Keep distinct — endogenous production, passive replacement, binding and measur
 ### Who made the antibody, and what can it do?
 
 An antibody can persist after the cells that first responded have disappeared from blood. It can also come from replacement treatment or a parent. The origin, amount, binding and measured activity of that antibody each affect how a clinical observation can be interpreted.
+
+Worked comparison · [An earlier level and a rate of decline](SYNTHESIS.md#f09)
 
 **Where antibody comes from**
 
@@ -4529,6 +4613,8 @@ Evidence · [Serum response to at least one influenza vaccine strain](EVIDENCE.m
 Evidence · [Viral detection on scheduled nasal sampling](EVIDENCE.md#pad-swabs) · [Respiratory viral detection during illness](EVIDENCE.md#cvid-viral) · [Bacterial growth classified as pathogenic in expectorated sputum](EVIDENCE.md#cvid-bacteria) · [Scheduled samples positive for bacteria](EVIDENCE.md#pad-bacteria)
 
 Supporting context · [Respiratory exacerbations recorded in diaries](EVIDENCE.md#cvid-diary)
+
+> HOST relies on abstracts alone for this question.
 
 **Separate studies** — The assays show that different components can respond differently in one group. Clinical surveillance shows how much the observed burden depends on the definition and frequency of testing.
 
@@ -5028,6 +5114,8 @@ Evidence · [Binding antibody index after vaccination](EVIDENCE.md#renal-care-bi
 
 Evidence · [Recorded COVID-19 in relation to the last antibody result before diagnosis](EVIDENCE.md#renal-care-matched) · [Recorded infection after the December observation window](EVIDENCE.md#renal-care-december) · [COVID-19 diagnoses by prior antibody category](EVIDENCE.md#dci-diagnoses) · [Hospitalization or death following a diagnosis](EVIDENCE.md#dci-severe)
 
+Worked comparison · [An earlier level and a rate of decline](SYNTHESIS.md#f09)
+
 Shared study labels · DIALYSIS-CLINIC-INC · US-RENAL-CARE
 
 Follow-up · [Blood samples before a recorded infection during dialysis care](FOLLOWUP.md#renal-care) · [A fixed December sampling window](FOLLOWUP.md#december) · [Tests in dialysis care and documented illness](FOLLOWUP.md#dci)
@@ -5332,6 +5420,8 @@ Evidence · [Recurrent infection and pneumonia in the selective IgA deficiency g
 
 Supporting context · [Local immunoglobulin-producing cell patterns](EVIDENCE.md#siga-nasal)
 
+> Both arms rely on abstracts alone for this question.
+
 Shared study labels · PMID-15093556 · PMID-35135457
 
 **Shared cohort** — The studies address local tissue composition, antigen-specific function and group-level burden. Their disagreement cautions against treating any single test as a summary of prior illness.
@@ -5356,6 +5446,8 @@ Evidence · [Influenza-responsive CD4 T cells after immunization](EVIDENCE.md#xl
 **PATHOGEN** — Separate cohorts counted infections over several years and measured serum IgG during periods without bacterial illness. A single group concentration did not capture every course.
 
 Evidence · [Participants with no reported infection during the study](EVIDENCE.md#xla-followup) · [Pneumonia during replacement follow-up](EVIDENCE.md#xla-pneumonia) · [Trough IgG observed during periods without breakthrough bacterial infections](EVIDENCE.md#xla-periods)
+
+> PATHOGEN relies on abstracts alone for this question.
 
 **Separate studies** — The host response and the clinical observations concern different arms of immunity. Repeated clinical follow-up adds information that a single blood test lacks.
 
@@ -5429,6 +5521,8 @@ Keep distinct — a response at one visit, persistence, recall and clinical prot
 
 Memory can appear as persisting antibody, a population of cells or a response that returns on re-exposure. The three need not be visible at the same visit. Clinical follow-up adds a fourth question about the outcome when an encounter occurs.
 
+Worked comparison · [Two ways to measure immune memory](SYNTHESIS.md#f10)
+
 **Memory appears at different ages in different sites**
 
 In early life, memory T cells were more prominent at some mucosal sites than in blood. In a broader pediatric series, features of tissue residence became more apparent later in childhood. A study separating cells by receptor lineage also showed that the age pattern in blood could differ from the pattern in bowel.
@@ -5443,11 +5537,15 @@ Thirty-five years after hepatitis B vaccination in Alaska, 53 of 112 participant
 
 Read the comparisons · [Surface antibody still at least 10 mIU/mL](EVIDENCE.md#alaska-35) · [Return to the surface antibody criterion following a booster](EVIDENCE.md#alaska-35-boost) · [At least one new positive core antibody result in the vaccinated cohort](EVIDENCE.md#alaska-core) · [Acute symptomatic or chronic hepatitis among core antibody converters](EVIDENCE.md#alaska-disease)
 
+> The scope of a published correction remains unverified for PMID 35320592.
+
 **Recall can be visible after illness**
 
 In a meningococcal disease series, vaccinated people developed illness despite evidence consistent with earlier priming. Responses during convalescence describe what happened after symptoms began. Those measurements cannot reconstruct how much functional antibody was present at the moment of exposure.
 
 Read the comparisons · [Cases meeting the study definition of vaccine failure](EVIDENCE.md#menc-breakthrough) · [Avidity in acute samples and bactericidal activity during convalescence](EVIDENCE.md#menc-recall) · [Antibody activity, avidity and recall at age four](EVIDENCE.md#menc-child) · [Serum bactericidal antibody before and after immunization](EVIDENCE.md#menc-adolescent)
+
+> This comparison draws on abstracts alone.
 
 **Breadth and total amount can diverge**
 
@@ -5658,6 +5756,8 @@ Evidence · [Antibody binding to the spike receptor-binding domain](EVIDENCE.md#
 
 Evidence · [Reported COVID-19 death](EVIDENCE.md#improve-clinical)
 
+> The scope of a published correction remains unverified for PMID 40175001.
+
 Shared study labels · IMPROVE
 
 Follow-up · [Booster responses in established therapy](FOLLOWUP.md#improve)
@@ -5709,6 +5809,8 @@ Evidence · [Seroconversion by hemagglutination inhibition](EVIDENCE.md#hiv-hai)
 **PATHOGEN** — The parent trial measured confirmed influenza at illness visits. Estimated efficacy was 75.5%, with a wide 95% confidence interval from 9.2% to 95.6%.
 
 Evidence · [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu)
+
+> Both arms rely on abstracts alone for this question.
 
 Shared study labels · NCT00757900
 
@@ -5885,6 +5987,8 @@ Evidence · [Surface antibody still at least 10 mIU/mL](EVIDENCE.md#alaska-35) �
 
 Evidence · [At least one new positive core antibody result in the vaccinated cohort](EVIDENCE.md#alaska-core) · [Acute symptomatic or chronic hepatitis among core antibody converters](EVIDENCE.md#alaska-disease)
 
+> The scope of a published correction remains unverified for PMID 35320592.
+
 Shared study labels · ALASKA-HEPB
 
 **Shared cohort** — The clinical series supplies context for waning antibody. The estimate including recall uses a model based in part on the small group tested after boosting.
@@ -5911,6 +6015,8 @@ Evidence · [Antibody activity, avidity and recall at age four](EVIDENCE.md#menc
 Evidence · [Cases meeting the study definition of vaccine failure](EVIDENCE.md#menc-breakthrough)
 
 Supporting context · [Avidity in acute samples and bactericidal activity during convalescence](EVIDENCE.md#menc-recall)
+
+> Both arms rely on abstracts alone for this question.
 
 **Separate studies** — Pre-existing antibody activity and the capacity to recall a response reflect different points in time. Illness and evidence of priming can coexist.
 
@@ -5986,6 +6092,8 @@ Evidence · [Antigen-responsive CD4 memory subsets](EVIDENCE.md#rtss-tcells)
 **PATHOGEN** — The larger trial followed recurrent clinical malaria and the proportion of children with severe disease. The two endpoints used different counting units.
 
 Evidence · [Recurrent clinical malaria meeting the primary fever and parasitemia definition or severe disease criteria](EVIDENCE.md#rtss-clinical) · [Children with at least one episode meeting the primary severe malaria definition](EVIDENCE.md#rtss-severe)
+
+> The scope of a published correction remains unverified for PMID 25913272.
 
 Shared study labels · NCT00866619
 
@@ -6068,6 +6176,8 @@ Evidence · [First subsequent clinical malaria episode by baseline memory B-cell
 
 Supporting context · [Breadth of circulating antibody by age](EVIDENCE.md#junju-serum)
 
+Worked comparison · [Two ways to measure immune memory](SYNTHESIS.md#f10)
+
 Shared study labels · JUNJU-2016
 
 Follow-up · [Breadth of memory B-cell recognition](FOLLOWUP.md#junju-cells) · [Circulating antibody in the same children](FOLLOWUP.md#junju-serum)
@@ -6148,6 +6258,8 @@ Evidence · [Resident-phenotype CD4 responses to pertussis antigens](EVIDENCE.md
 Evidence · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-clinical)
 
 Supporting context · [Memory T-cell fractions across early-life tissues](EVIDENCE.md#infant-memory-sites) · [Anatomic distribution of T-cell memory in childhood](EVIDENCE.md#childhood-memory) · [Gamma delta T-cell frequency by childhood age and site](EVIDENCE.md#childhood-lineage)
+
+> PATHOGEN relies on abstracts alone for this question.
 
 **Separate studies** — The comparison suggests why local sampling could be informative. The clinical data do not establish a specific protective tissue response.
 
@@ -6353,6 +6465,8 @@ Evidence · [Early increase in circulating tetanus-specific antibody-secreting c
 
 Evidence · [Patients with invasive pneumococcal disease](EVIDENCE.md#hct-ipd) · [Invasive pneumococcal disease after transplant](EVIDENCE.md#sickle-ipd)
 
+> PATHOGEN relies on abstracts alone for this question.
+
 **Separate studies** — The clinical timeline identifies a period missed by studies beginning with later revaccination. Response among survivors who were tested cannot account for cases that preceded vaccination.
 
 **Limits** — The clinical cohorts supply neither a vaccine effectiveness estimate nor an individual comparison with measured titers. The transplant indications and follow-up windows differ.
@@ -6375,6 +6489,8 @@ Evidence · [Measured antibody positivity versus inferred vaccine response](EVID
 **PATHOGEN** — The historical trial found fewer infections than expected in both groups. No new events were reported in a later cohort, although only nine people provided the final antibody assessment.
 
 Evidence · [Hepatitis B infection during follow-up](EVIDENCE.md#dialysis-hbv) · [Reported new hepatitis B infections](EVIDENCE.md#dialysis-incident)
+
+> Both arms rely on abstracts alone for this question.
 
 Shared study labels · PMID-32144074 · PMID-6235453
 
@@ -6430,6 +6546,8 @@ Evidence · [Donors meeting the clinical case definition during follow-up](EVIDE
 
 Supporting context · [Fourfold antibody rise in donors with repeat measurements](EVIDENCE.md#measles-pairs) · [Neutralizing activity during convalescence](EVIDENCE.md#measles-convalescent)
 
+> HOST relies on abstracts alone for this question.
+
 Shared study labels · MEASLES-DONORS
 
 Follow-up · [Archived samples before a measles outbreak](FOLLOWUP.md#donors)
@@ -6456,6 +6574,8 @@ Keep distinct — control of inflammation, immune tolerance to an antigen and co
 
 The body can limit responses to an antigen, dampen inflammation in a tissue or restrain the activity of other cells. These effects can coexist with infection. Distinguishing them depends on the challenge, the time since treatment and the definition of an event.
 
+Worked comparison · [Detection and symptoms have different denominators](SYNTHESIS.md#f11)
+
 **Counting regulatory cells and testing their effect**
 
 A marker-defined regulatory population represented a larger share of CD4 cells in infant tissues than in adult tissues. In a smaller functional comparison, the cytokine response of pediatric lymph node cells changed when the cell mixture changed. The frequency measurement and functional result used different sample sets.
@@ -6475,6 +6595,8 @@ Read the comparisons · [Change in IgG4 recognition of selected peanut epitopes]
 In a withdrawal trial for a periodic fever syndrome, continued therapy limited inflammatory relapses among initial responders. Suspected infections were recorded separately. A count that combines all febrile episodes would erase the distinction between control of the syndrome and illness recorded during follow-up.
 
 Read the comparisons · [Recurrence of inflammatory disease activity](EVIDENCE.md#caps-activity) · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected) · [Infection adverse events](EVIDENCE.md#caps-followup)
+
+> This comparison draws on abstracts alone.
 
 **A test and a clinical case give different estimates**
 
@@ -6609,6 +6731,8 @@ Evidence · [At least 50% improvement in SES-CD from baseline](EVIDENCE.md#stard
 **PATHOGEN** — Investigators recorded nasopharyngitis in 29 people in each STARDUST strategy group. The totals do not say who also met the endoscopic criteria.
 
 Evidence · [Participants with treatment-emergent nasopharyngitis](EVIDENCE.md#stardust-respiratory)
+
+> PATHOGEN relies on abstracts alone for this question.
 
 Shared study labels · NCT03107793
 
@@ -6764,6 +6888,8 @@ Evidence · [Acute graft-versus-host disease response at day 28](EVIDENCE.md#rea
 
 Evidence · [Cytomegalovirus infection during acute graft treatment](EVIDENCE.md#reach2-cmv)
 
+> Both arms rely on abstracts alone for this question.
+
 Shared study labels · REACH2
 
 **Shared trial** — By day 28, the trial reports both control of inflammation and an infection outcome. Only the response figures here extend to day 56.
@@ -6860,13 +6986,15 @@ Related questions · [Intestinal inflammation](#gut-regulation) · [Vaccination 
 
 Evidence · [Cytokine combinations among responding CD4 T cells](EVIDENCE.md#prism-cd4) · [Cells producing both IL-10 and interferon gamma](EVIDENCE.md#prism-age) · [Recent parasite density and an IL-10 response](EVIDENCE.md#prism-prior)
 
-**PATHOGEN** — Over the next year there was little separation on detection by the measured single-cytokine frequencies. Among smear-positive visits, two cell subsets had associations with symptoms in opposite directions.
+**PATHOGEN** — The single-cytokine frequencies showed little separation on detection over the next year. For clinical malaria around smear-positive visits, associations went in opposite directions for the two subsets. The fever window included the visit and extended from 21 days before to seven days after it.
 
-Evidence · [Asymptomatic infection during the immune assessment](EVIDENCE.md#prism-positive) · [Later parasite detection with or without symptoms](EVIDENCE.md#prism-any) · [Clinical illness at smear-positive visits](EVIDENCE.md#prism-symptoms)
+Evidence · [Asymptomatic infection during the immune assessment](EVIDENCE.md#prism-positive) · [Later parasite detection with or without symptoms](EVIDENCE.md#prism-any) · [Clinical malaria around smear-positive visits](EVIDENCE.md#prism-symptoms)
+
+Worked comparison · [Detection and symptoms have different denominators](SYNTHESIS.md#f11)
 
 Shared study labels · PRISM-NAGONGERA-2013
 
-Follow-up · [A blood response before routine infection surveillance](FOLLOWUP.md#prism-detect) · [Symptoms among children with a later positive smear](FOLLOWUP.md#prism-condition)
+Follow-up · [A blood response before routine infection surveillance](FOLLOWUP.md#prism-detect) · [Clinical malaria around a later positive smear](FOLLOWUP.md#prism-condition)
 
 **Individual follow-up** — A response that tracks illness among positive visits need not track how often parasites were detected. Measurements can also reflect preceding infection.
 
@@ -6915,6 +7043,8 @@ Evidence · [Participants tolerating the prespecified challenge threshold withou
 **PATHOGEN** — During the PALISADE treatment trial, the registry recorded nonserious upper respiratory illnesses and gastroenteritis by age. The separate withdrawal study assessed the duration of clinical nonreactivity.
 
 Evidence · [Upper respiratory tract infection as a nonserious adverse event](EVIDENCE.md#palisade-uri) · [Gastroenteritis as a nonserious adverse event](EVIDENCE.md#palisade-ge)
+
+> The scope of a published correction remains unverified for PMID 31522849.
 
 Shared study labels · NCT02635776
 
@@ -7195,6 +7325,8 @@ Evidence · [Low disease activity by DAS28-CRP below 3.2](EVIDENCE.md#opera-low)
 
 Evidence · [First principal diagnosis code for nontuberculous mycobacterial infection](EVIDENCE.md#nhis-index-ntm) · [First recorded nontuberculous mycobacterial infection using the A31 code family](EVIDENCE.md#nhis-same-date) · [Pulmonary nontuberculous mycobacterial disease by repeated diagnoses](EVIDENCE.md#nhis-arthritis) · [Pulmonary disease claims in two arthritis groups against a common reference](EVIDENCE.md#nhis-serology)
 
+> HOST relies on abstracts alone for this question.
+
 **Separate studies** — A treatment effect on joint inflammation and a disease association during treatment are separate findings. Both the outcome threshold and the point at which follow-up begins matter.
 
 **Limits** — The two treatment estimates have overlapping intervals. Calendar time, prior therapy, lung disease and clinical observation may differ. The Korean analyses may include some of the same people. There is no basis for a pooled drug effect.
@@ -7417,6 +7549,8 @@ Keep distinct — falling inflammatory markers, reduced infection burden and fun
 
 An inflammatory signal can fall before a tissue heals. Organ function can improve while a person still has symptoms or needs help with everyday activities. Follow-up that begins among survivors captures a different population from follow-up beginning at diagnosis.
 
+Worked comparison · [Skin blood flow depends on the site and task](SYNTHESIS.md#f12)
+
 **A surface can close while deeper tissue heals**
 
 In five volunteers, wound-margin samples captured changing populations and signals alongside migrating epithelial cells. An oral and skin comparison recorded nearly complete coverage of oral wounds by day three even though deeper tissue was still healing. The observation of a new surface needs a time, a site and a definition of recovery.
@@ -7545,6 +7679,8 @@ Evidence · [Change in skin perfusion after a vasodilator test by later survival
 **PATHOGEN** — The investigators observed eight deaths by day 14 among 37 participants. The site comparison by survival used only the 26 people with shock. The Oulu wound study had a separate 30-day outcome.
 
 Evidence · [Deaths by day 14 after admission](EVIDENCE.md#perfused-course) · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course)
+
+Worked comparison · [Skin blood flow depends on the site and task](SYNTHESIS.md#f12)
 
 Shared study labels · OULU-SKIN · PMID-28641580
 
@@ -7677,6 +7813,8 @@ Evidence · [WHO grade 3 or 4 oral mucositis](EVIDENCE.md#pal-severe) · [Days w
 
 Evidence · [Infections and fever during neutropenia](EVIDENCE.md#pal-fever) · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class)
 
+> PATHOGEN relies on abstracts alone for this question.
+
 Shared study labels · PMID-23241739
 
 **Shared trial** — The day count for everyone incorporates injury that never occurred. Time among observed cases answers a different question and selects groups after treatment.
@@ -7800,6 +7938,8 @@ Evidence · [Change in circulating IL-10](EVIDENCE.md#sepsis-exercise) · [Physi
 
 Evidence · [Prevalence of moderate or severe cognitive impairment among survivors](EVIDENCE.md#sepsis-cognitive) · [Estimated new limitations in daily activities beyond the earlier trajectory](EVIDENCE.md#sepsis-adl) · [Estimated probabilities of dependence, independence or death](EVIDENCE.md#sepsis-states) · [New physical, cognitive and psychological impairments reported after sepsis](EVIDENCE.md#sepsis-symptoms)
 
+> HOST relies on abstracts alone for this question.
+
 **Separate studies** — A benefit relative to a control group need not mean return to a person’s pre-illness level. Baseline, assessment method and survival determine which changes can be observed.
 
 **Limits** — The cohorts include different ages and care systems. The studies cannot identify one inflammatory marker as the reason for long-term disability.
@@ -7845,6 +7985,8 @@ Evidence · [Change in cerebrospinal fluid glucose](EVIDENCE.md#meningitis-fluid
 **PATHOGEN** — The Swiss estimate for combined later impairments was imprecise. A US trial measured hearing early and later. The Malawi trial and its serology analysis illustrate how loss through death changes the group available for testing.
 
 Evidence · [At least one neurological or hearing consequence](EVIDENCE.md#meningitis-late) · [Bilateral hearing impairment and persistence at follow-up](EVIDENCE.md#meningitis-audio) · [Overall mortality and neurologic or other sequelae at final assessment](EVIDENCE.md#meningitis-malawi) · [Mortality in tested groups and hearing loss among survivors](EVIDENCE.md#meningitis-survivors)
+
+> HOST relies on abstracts alone for this question.
 
 Shared study labels · SWISS-MENINGITIS
 
@@ -8046,6 +8188,8 @@ Evidence · [Antigen-responsive CD4 memory subsets](EVIDENCE.md#rtss-tcells)
 
 Evidence · [Recurrent clinical malaria meeting the primary fever and parasitemia definition or severe disease criteria](EVIDENCE.md#rtss-clinical) · [Relative blood parasite density at positive visits](EVIDENCE.md#uganda-density) · [Measured temperature conditional on concurrent parasite density](EVIDENCE.md#uganda-temperature) · [Fever given detected infection](EVIDENCE.md#uganda-illness) · [Time to first blood-stage detection by PCR or microscopy](EVIDENCE.md#mali-detection) · [Time to clinical malaria under active follow-up and self-referral](EVIDENCE.md#mali-illness)
 
+> The scope of a published correction remains unverified for PMID 25913272.
+
 Shared study labels · NCT00866619
 
 **Related observations** — The Ugandan analyses separate two associations that can each lower the number of febrile episodes. Looking only at a clinical case count would conceal the difference.
@@ -8069,11 +8213,11 @@ Evidence · [Cytokine combinations among responding CD4 T cells](EVIDENCE.md#pri
 
 **PATHOGEN** — More sensitive testing increased detection at routine visits. Fever sometimes accompanied a molecular-only result. In a different study children had to be asymptomatic at entry, and later illness was the outcome.
 
-Evidence · [Asymptomatic infection during the immune assessment](EVIDENCE.md#prism-positive) · [Later parasite detection with or without symptoms](EVIDENCE.md#prism-any) · [Clinical illness at smear-positive visits](EVIDENCE.md#prism-symptoms) · [How ascertainment changed measured prevalence in children](EVIDENCE.md#surveys-children) · [How ascertainment changed measured prevalence in adults](EVIDENCE.md#surveys-adults) · [Detection below the microscopy threshold](EVIDENCE.md#surveys-tororo) · [Fever with a negative smear in children](EVIDENCE.md#surveys-fever) · [Fever by detection category in adults](EVIDENCE.md#surveys-adult-fever) · [Positive tests in asymptomatic children](EVIDENCE.md#kampala-quiet) · [Subsequent symptomatic malaria by initial test pattern](EVIDENCE.md#kampala-illness)
+Evidence · [Asymptomatic infection during the immune assessment](EVIDENCE.md#prism-positive) · [Later parasite detection with or without symptoms](EVIDENCE.md#prism-any) · [Clinical malaria around smear-positive visits](EVIDENCE.md#prism-symptoms) · [How ascertainment changed measured prevalence in children](EVIDENCE.md#surveys-children) · [How ascertainment changed measured prevalence in adults](EVIDENCE.md#surveys-adults) · [Detection below the microscopy threshold](EVIDENCE.md#surveys-tororo) · [Fever with a negative smear in children](EVIDENCE.md#surveys-fever) · [Fever by detection category in adults](EVIDENCE.md#surveys-adult-fever) · [Positive tests in asymptomatic children](EVIDENCE.md#kampala-quiet) · [Subsequent symptomatic malaria by initial test pattern](EVIDENCE.md#kampala-illness)
 
 Shared study labels · PRISM-NAGONGERA-2013
 
-Follow-up · [A blood response before routine infection surveillance](FOLLOWUP.md#prism-detect) · [Symptoms among children with a later positive smear](FOLLOWUP.md#prism-condition)
+Follow-up · [A blood response before routine infection surveillance](FOLLOWUP.md#prism-detect) · [Clinical malaria around a later positive smear](FOLLOWUP.md#prism-condition)
 
 **Shared cohort** — One label describes the detection method and the other describes the person. The same visit can fit either, both or neither. The cellular study supplies one example of both.
 
@@ -8099,6 +8243,8 @@ Evidence · [Extracellular trap readout in blood neutrophils](EVIDENCE.md#ulcer-
 Evidence · [Local neutrophil elastase, infection and subsequent wound course](EVIDENCE.md#ulcer-elastase) · [Index ulcer recorded as healed](EVIDENCE.md#ulcer-healing) · [Cumulative incidence of healing with competing events](EVIDENCE.md#ulcer-competing) · [Reappearance of the index ulcer after healing](EVIDENCE.md#ulcer-recurrence) · [Amputation on the index foot](EVIDENCE.md#ulcer-amputation) · [Death from any cause after enrollment](EVIDENCE.md#ulcer-death)
 
 Supporting context · [Baseline serum markers in people subsequently experiencing delayed healing](EVIDENCE.md#ulcer-before) · [Elevated combined protease activity](EVIDENCE.md#ulcer-activity)
+
+> HOST relies on abstracts alone for this question.
 
 Shared study labels · DFU-HUMAN
 

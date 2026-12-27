@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -19,11 +19,56 @@ The denominator is this dated edition, a purposive selection of public human stu
 | [Presentation](ATLAS.md#f05) | 14 | 14 | 43 | 27 | 9 | 43 | 12 |
 | [Selection](ATLAS.md#f06) | 17 | 17 | 64 | 35 | 22 | 69 | 15 |
 | [Extracellular clearance](ATLAS.md#f07) | 22 | 22 | 63 | 42 | 7 | 64 | 26 |
-| [Cellular control](ATLAS.md#f08) | 20 | 20 | 49 | 50 | 5 | 55 | 15 |
+| [Cellular control](ATLAS.md#f08) | 20 | 20 | 49 | 51 | 5 | 55 | 15 |
 | [Antibody function](ATLAS.md#f09) | 40 | 40 | 107 | 126 | 7 | 115 | 35 |
 | [Memory](ATLAS.md#f10) | 37 | 37 | 105 | 98 | 15 | 98 | 29 |
 | [Regulation](ATLAS.md#f11) | 35 | 35 | 108 | 118 | 12 | 122 | 36 |
 | [Recovery](ATLAS.md#f12) | 25 | 25 | 72 | 85 | 12 | 85 | 22 |
+
+<a id="abstract-arms"></a>
+## Questions relying on abstracts
+
+For 37 of 283 questions, at least one arm draws entirely on abstracts. This applies to both arms in 11. The count uses the access recorded for each observation. A result excerpt or a registry table can supply other evidence without providing a full article.
+
+| Family | Question | Arm supported by abstracts alone |
+|---|---|---|
+| F01 | [Neutrophils and the mouth](ATLAS.md#neutrophil-oral) | HOST |
+| F01 | [From marrow to blood and skin](ATLAS.md#marrow-egress) | HOST and PATHOGEN |
+| F02 | [Airway clearance](ATLAS.md#airway-clearance) | PATHOGEN |
+| F02 | [Intestinal injury during treatment](ATLAS.md#gut-injury) | HOST and PATHOGEN |
+| F02 | [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13) | HOST |
+| F02 | [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes) | HOST |
+| F04 | [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity) | HOST and PATHOGEN |
+| F04 | [Local signals and cell arrival](ATLAS.md#local-signals) | PATHOGEN |
+| F05 | [Monocyte class II expression](ATLAS.md#monocyte-expression) | HOST |
+| F06 | [Selection in a lymph node](ATLAS.md#b-cell-selection) | PATHOGEN |
+| F06 | [From effector to memory state](ATLAS.md#effector-memory) | PATHOGEN |
+| F07 | [Coating and engulfment](ATLAS.md#coat-and-ingest) | PATHOGEN |
+| F07 | [Complement during dialysis](ATLAS.md#complement-circulation) | PATHOGEN |
+| F07 | [Splenic filtration](ATLAS.md#splenic-filter) | PATHOGEN |
+| F07 | [Antibody responses with an absent spleen](ATLAS.md#splenic-origins) | PATHOGEN |
+| F07 | [Prevention at different ages](ATLAS.md#spleen-prevention) | PATHOGEN |
+| F07 | [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) | HOST and PATHOGEN |
+| F07 | [Terminal complement and red cell injury](ATLAS.md#terminal-complement) | HOST |
+| F08 | [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory) | HOST and PATHOGEN |
+| F08 | [Delivery and target loss](ATLAS.md#granule-release) | PATHOGEN |
+| F08 | [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction) | HOST and PATHOGEN |
+| F09 | [Responses in antibody deficiency](ATLAS.md#antibody-response) | HOST |
+| F09 | [Variation within IgA deficiency](ATLAS.md#selective-iga) | HOST and PATHOGEN |
+| F09 | [T cells and supplied antibodies](ATLAS.md#xla-followup) | PATHOGEN |
+| F10 | [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) | HOST and PATHOGEN |
+| F10 | [Recall and breakthrough illness](ATLAS.md#meningococcal-recall) | HOST and PATHOGEN |
+| F10 | [Memory at respiratory surfaces](ATLAS.md#pertussis-recall) | PATHOGEN |
+| F10 | [Revaccination after transplantation](ATLAS.md#post-transplant-recall) | PATHOGEN |
+| F10 | [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence) | HOST and PATHOGEN |
+| F10 | [Antibody before and after illness](ATLAS.md#measles-paired) | HOST |
+| F11 | [What counts as mucosal healing?](ATLAS.md#crohn-monitoring) | PATHOGEN |
+| F11 | [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd) | HOST and PATHOGEN |
+| F11 | [Which arthritis comparison is being made?](ATLAS.md#joint-targets) | HOST |
+| F12 | [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery) | PATHOGEN |
+| F12 | [Independence after sepsis](ATLAS.md#sepsis-recovery) | HOST |
+| F12 | [Hearing after meningitis](ATLAS.md#meningitis-hearing) | HOST |
+| F12 | [A wound, a limb and a person](ATLAS.md#infected-wound) | HOST |
 
 ## Treatments, probes and other interventions
 
@@ -132,7 +177,7 @@ The main clinical or experimental setting.
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Acquired antibody deficiency | 1 | 11 | 1 |
-| Acquired dysfunction | 98 | 136 | 23 |
+| Acquired dysfunction | 98 | 137 | 23 |
 | Acquired immune change | 3 | 10 | 0 |
 | Adolescent vaccination | 8 | 2 | 0 |
 | Atopic dermatitis | 2 | 0 | 0 |
@@ -227,7 +272,7 @@ Where the measurement or clinical observation took place. The original compartme
 | Blood with paired assessment | 53 | 14 | 9 |
 | Bone marrow | 13 | 0 | 1 |
 | Cerebrospinal fluid | 1 | 0 | 0 |
-| Clinical follow-up | 1 | 555 | 8 |
+| Clinical follow-up | 1 | 556 | 8 |
 | Decidua | 1 | 0 | 2 |
 | Fecal sample | 1 | 3 | 0 |
 | Human cells or tissue | 12 | 0 | 0 |
@@ -270,7 +315,7 @@ What counted as an event. A detected organism, a new illness and recovery after 
 | Recurrence or reinfection | 0 | 16 | 0 |
 | Response to treatment | 0 | 4 | 0 |
 | Serious or severe illness | 0 | 67 | 0 |
-| Symptomatic illness | 0 | 70 | 0 |
+| Symptomatic illness | 0 | 71 | 0 |
 
 ### Event ascertainment
 
@@ -278,7 +323,7 @@ The primary way the event was identified. Read the case definition for additiona
 
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
-| Adjudicated outcome | 0 | 25 | 0 |
+| Adjudicated outcome | 0 | 26 | 0 |
 | Clinical and laboratory criteria | 0 | 121 | 0 |
 | Clinical assessment | 0 | 59 | 0 |
 | Defined study endpoint | 0 | 103 | 0 |
@@ -308,7 +353,7 @@ The scope of the recorded clinical event. A bacterial or viral detection need no
 | Parasitic | 0 | 53 | 0 |
 | Several specified classes | 0 | 13 | 0 |
 | Syndrome without specified cause | 0 | 91 | 0 |
-| Viral | 0 | 198 | 0 |
+| Viral | 0 | 199 | 0 |
 
 ### Clinical setting in time
 
@@ -322,7 +367,7 @@ How the immune state, intervention or preceding illness relates to clinical obse
 | Community or other follow-up | 0 | 35 | 0 |
 | Course in diagnosed cases | 0 | 73 | 0 |
 | Disease cohort under follow-up | 0 | 25 | 0 |
-| Earlier immune marker | 0 | 58 | 0 |
+| Earlier immune marker | 0 | 59 | 0 |
 | Established immune alteration | 0 | 47 | 0 |
 | New event after illness | 0 | 15 | 0 |
 | Therapy or care strategy | 0 | 282 | 0 |
@@ -335,7 +380,7 @@ The basis of comparison for this outcome. Randomization can assign a preventive 
 |---|---:|---:|---:|
 | As treated after randomization | 0 | 8 | 0 |
 | Crossover periods | 0 | 9 | 0 |
-| Descriptive follow-up | 0 | 111 | 0 |
+| Descriptive follow-up | 0 | 112 | 0 |
 | Marker association | 0 | 19 | 0 |
 | Marker-defined groups | 0 | 58 | 0 |
 | Observational groups | 0 | 134 | 0 |
@@ -447,7 +492,7 @@ A report can contain results read at different levels. The observation record sp
 | Abstract and regulatory review | 3 | 6 |
 | Article and figures | 4 | 5 |
 | Article and table excerpts | 2 | 7 |
-| Article and tables | 387 | 903 |
+| Article and tables | 387 | 904 |
 | Article result excerpt | 23 | 45 |
 | Article results | 4 | 5 |
 | Article results and abstract | 3 | 3 |

@@ -36,6 +36,20 @@ function checkPages() {
   }
   { // reader
     for (const [prefix,list] of [["case",clinical],["family",families],["tissues",families]]) for(const item of list)jump(prefix+"/"+item.id);
+    jump("synthesis");
+    check(all("a[href^='#synthesis/']").length===families.length,"worked comparison index");
+    for(const r of synthesis){
+      jump("synthesis/"+r.id);
+      check(main.innerText.includes(r.answer) && main.innerText.includes(r.change) &&
+        r.observations.every(id=>$("a[href='#o/"+id+"']")) &&
+        r.followup.every(id=>$("a[href='#followup/"+id+"']")),"incomplete comparison "+r.id);
+      jump("family/"+r.id);
+      check($("a[href='#synthesis/"+r.id+"']") &&
+        all(".source-limit").length===C.get(r.id).sections.filter(s=>s.source_limit).length,"chapter notes "+r.id);
+    }
+    jump("questions?support=both");
+    check(main.innerText.includes(entries.filter(r=>r.abstract_arms.length===2).length+" of "+entries.length+" records"),
+      "abstract arm filter");
     jump("tissues");
     check(all(".cases a").length===12 && all("#all-sites .chip").length===terms.filter(t=>t.type==="tissue or compartment").length &&
       all("#all-cells .chip").length===terms.filter(t=>t.type==="cell or cell state").length,"tissue directory");
@@ -47,6 +61,8 @@ function checkPages() {
     for(const q of entries) {
       jump("q/"+q.id);
       check(all(".evidence details").length===q.observations.length,"evidence "+q.id);
+      if(q.source_limit) check(main.innerText.includes(q.source_limit),"source limits "+q.id);
+      if(workedQuestion.has(q.id)) check($("a[href='#synthesis/"+q.family+"']"),"worked link "+q.id);
       if(q.link==="Individual follow-up"){
         const pairs=followup.filter(r=>r.questions.includes(q.id) && edition.earlier.includes(r.timing));
         const direct=all(".connection a[href^='#compare/']");
@@ -179,8 +195,8 @@ function checkPages() {
   for(const hash of links){
     const [prefix,key] = hash.slice(1).split("?")[0].split("/");
     if(key&&prefix==="compare")check(key.split(",").every(k=>O.has(k)),"bad pair "+hash);
-    else if(key)check(({q:Q,o:O,term:T,archive:H,pilot:Pilot,settings:Profiles,disorders:Disorders,followup:Followup,source:S,family:F,tissues:F,case:Cases,registry:R})[prefix]?.has(key),"bad target "+hash);
-    else check(["functions","host","context","pathogen","dictionary","clinical","registries","inventory","questions","coverage","sources","search","vocabulary","tissues","pilot","settings","disorders","interventions","followup"].includes(prefix),"unknown index "+hash);
+    else if(key)check(({q:Q,o:O,term:T,archive:H,pilot:Pilot,settings:Profiles,disorders:Disorders,followup:Followup,source:S,family:F,tissues:F,case:Cases,registry:R,synthesis:Synthesis})[prefix]?.has(key),"bad target "+hash);
+    else check(["functions","host","context","pathogen","dictionary","clinical","registries","inventory","questions","coverage","sources","search","vocabulary","tissues","pilot","settings","disorders","interventions","followup","synthesis"].includes(prefix),"unknown index "+hash);
   }
   jump("functions");
   check(errors.length===0,errors.slice(0,9).join(", "));

@@ -1,0 +1,297 @@
+[
+  {
+    "id": "F01",
+    "entry": "cd4-landmark",
+    "title": "A useful count can fail as a treatment target",
+    "observations": [
+      "themba-count",
+      "themba-condition",
+      "esprit-cd4",
+      "esprit-events",
+      "silcaat-cd4",
+      "silcaat-events"
+    ],
+    "followup": [
+      "themba"
+    ],
+    "judgment": "Different questions",
+    "question": "Does a low CD4 count after viral suppression imply that a treatment which raises the count will avert clinical events?",
+    "answer": "The six-month count helped distinguish later outcomes in one cohort. Two randomized trials saw clear increases in CD4 counts with interleukin-2, without a clear reduction in their clinical endpoint.",
+    "host": "Among 4,129 people retained on treatment with viral suppression, the median count rose from 80 to 201 on the reported scale. ESPRIT and SILCAAT instead compared assigned treatment groups over years. Mean differences favored added interleukin-2 by 159 and 53 cells/µL.",
+    "clinical": "Below 200 versus at least 200 at month six, the adjusted hazard ratio for a new AIDS-defining condition was 1.61 (95% CI 1.21–2.15). Of 212 diagnoses, 144 were tuberculosis. The outcome also included cancers.",
+    "comparison": "ESPRIT and SILCAAT both asked about treatment effects on opportunistic disease or death. Hazard ratios were 0.94 (0.75–1.16) and 0.91 (0.70–1.18). Random assignment addresses the treatment, whereas the cohort comparison addresses prognosis among survivors.",
+    "bias": "Prior illness may lower counts and raise later risk. Exclusion of early losses and 555 subsequent losses could alter the association in either direction. Interleukin-2 can change more than the cell count.",
+    "without": "Removing either trial leaves the same qualitative result with less precision. Removing the cohort loses the six-month prognosis comparison. Counts alone cannot establish clinical benefit.",
+    "change": "Across independent therapies, evidence that changes in the count reliably anticipate effects on a common clinical endpoint would strengthen the case for a surrogate."
+  },
+  {
+    "id": "F02",
+    "entry": "surface-antibodies",
+    "title": "What the mucosal sample adds",
+    "observations": [
+      "community-iga",
+      "community-followup",
+      "community-serum",
+      "community-igg",
+      "community-variant",
+      "community-continuous",
+      "community-symptoms",
+      "community-joint"
+    ],
+    "followup": [
+      "airway",
+      "serum-screen",
+      "joint-screen"
+    ],
+    "judgment": "Dependent",
+    "question": "Does mucosal IgA add information about later detection after accounting for serum IgG and previous infection?",
+    "answer": "One joint analysis directly tested this in the Swedish screening data. Including mucosal IgA improved fit. Portability and a causal role for IgA remain open.",
+    "host": "At entry, 210 of 338 vaccinated workers had detectable mucosal IgA against the original spike antigen. Prior infection tracked with higher IgA. The parallel serum analysis began with 347 negative participants.",
+    "clinical": "Over four weeks, the upper quarter of mucosal IgA had a relative risk of detection of 0.35 (97.5% CI 0.11–0.91) versus the rest. For binding to BA.1, the estimate was 0.63 (0.22–1.49). The intervals alone cannot establish a difference between antigens.",
+    "comparison": "Both reports draw on the same screening program. Adding IgA lowered the Akaike information criterion from 425 to 420. The relative risk for prior infection moved from 0.52 to 0.71. The authors reported little change for serum IgG.",
+    "bias": "Unrecorded prior exposure could both raise local IgA and reduce later detection through other immune responses. A weak history measure could therefore exaggerate what appears unique to IgA.",
+    "without": "Without the joint analysis, the separate associations cannot answer the question. The model paragraph leaves its complete-case count unclear. A second paper from this program supplies no independent validation.",
+    "change": "An independent cohort showing better predictions after adding IgA to the same prespecified serum and history model would establish greater portability. Causal mediation would remain a separate question."
+  },
+  {
+    "id": "F03",
+    "entry": "blood-responsiveness",
+    "title": "Healthy controls and the clinical comparison",
+    "observations": [
+      "icu-output",
+      "icu-secondary",
+      "sepsis-output",
+      "sepsis-secondary"
+    ],
+    "followup": [
+      "admission-blood",
+      "sepsis-early"
+    ],
+    "judgment": "Different questions",
+    "question": "If immune cells respond less in critical illness than in health, does the early assay distinguish patients who will develop a new infection after admission?",
+    "answer": "The health comparison was clear. Neither clinical series established that a single early TNF measurement distinguished later cases. Small event counts leave substantial uncertainty.",
+    "host": "On the first morning in intensive care, 73 adults had lower induced TNF, IL-1β and IL-6 responses than 18 matched healthy people. Within intensive care, the distributions overlapped across later outcome groups.",
+    "clinical": "Ten of 73 developed an infection after 48 hours. In a separate sepsis series, 22 of 83 met a secondary infection definition on days 3–30. Early TNF was available in 72. Medians were 171 pg/mL without later infection and 266 with it (P = .42).",
+    "comparison": "The control group identifies a change accompanying illness. The clinical comparison asks whether that change separates people already ill. The sepsis series narrows the population and uses a different observation window.",
+    "bias": "In the first study, median stays were 22 days for cases and 3 for others. Early discharge limits opportunities to detect infection. Illness itself can prolong admission, so adjusting for final length of stay could introduce another error.",
+    "without": "Without the healthy group, both studies still bear on prognosis. Removing either series leaves few events and no reliable estimate of how similar the outcome groups could be.",
+    "change": "Consistent separation of later cases at a common starting time, with discharge and death accounted for, would make early TNF more convincing as a prognostic marker."
+  },
+  {
+    "id": "F04",
+    "entry": "signals-surgery",
+    "title": "Two meanings of a cytokine measurement",
+    "observations": [
+      "mott-output",
+      "mott-illness",
+      "mott-serum",
+      "mott-day",
+      "periop-paired",
+      "periop-illness"
+    ],
+    "followup": [
+      "bypass",
+      "paired-pool"
+    ],
+    "judgment": "Different questions",
+    "question": "Do circulating cytokines and the capacity of blood cells to release cytokines give the same account of postoperative infection?",
+    "answer": "The readings can move in different directions. A difference before bypass also limits how much of the later contrast can be assigned to surgery.",
+    "host": "Children who subsequently met the infection definition had lower induced TNF before bypass and on day one. In the day-one assay comparison, mean serum IL-10 was 14.3 versus 6.0 pg/mL in low versus other TNF responders. Those groups were defined by the assay.",
+    "clinical": "Sixteen of 92 children met the clinical definition by discharge. Their median age was 0.87 months versus 13.5 months in the other children. Median stays were 33 versus 7 days. The paper describes 69 day-one tests but its outcome groups account for 66.",
+    "comparison": "A pooled surgical abstract reports higher day-one plasma IL-6 and TNF and lower day-three induced TNF among cases. It compares outcome groups at different times. The pediatric serum comparison instead groups children by their response in the assay.",
+    "bias": "Younger children may differ in baseline responses and surgical complexity. Longer stays increase opportunities for testing. An infection that began before day three could also change the later response.",
+    "without": "Excluding the abstract leaves a preoperative difference and a day-one assay comparison. The serum result alone cannot establish which children later became ill.",
+    "change": "Paired measurements from the same visits, with complete denominators and dated events after sampling, could distinguish a preexisting difference from a postoperative change."
+  },
+  {
+    "id": "F05",
+    "entry": "cmv-assay-pairs",
+    "title": "Thirty-nine comparisons came from fifteen people",
+    "observations": [
+      "cmv-format",
+      "cmv-format-course",
+      "allo-later-cells",
+      "allo-repeat"
+    ],
+    "followup": [
+      "antigen-pairs",
+      "allo-recurrence"
+    ],
+    "judgment": "Different questions",
+    "question": "Can two CMV-specific cellular assays be used interchangeably to anticipate recurrence after transplantation?",
+    "answer": "The paired tests agreed in about three quarters of samples. The reports do not establish whether their disagreements would change an assessment of later clinical risk.",
+    "host": "After ten incomplete pairs were excluded, protein and peptide classifications agreed in 29 of 39 pairs. Sixteen were positive by both formats and 13 negative by both. Each of 15 people contributed one to five paired assessments.",
+    "clinical": "Ten of the 15 had a reactivation requiring treatment. One had CMV disease. These outcomes can overlap. The reports do not locate every discordant result relative to the person’s episode.",
+    "comparison": "The parent study counted 40 recurrences among 101 people with an initial episode. Among 76 with a post-treatment sample, responses were higher in those without later recurrence. This is a prognostic comparison from the same study, without a head-to-head test of the two formats.",
+    "bias": "Repeated sampling gives more weight to people with more visits. Excluding incomplete pairs can inflate agreement if hard-to-classify specimens are preferentially lost. Treatment and time since transplantation can change responses between visits.",
+    "without": "Removing the small substudy leaves no paired format comparison. Removing the parent report leaves agreement and clinical histories, without the post-treatment association.",
+    "change": "Clinical interchangeability would require person-level comparison of the formats at a common visit before recurrence, with attention to outcomes after discordant results and uncertainty around a prespecified acceptable difference."
+  },
+  {
+    "id": "F06",
+    "entry": "node-immunization",
+    "title": "A lymph node, a serum sample and two outcomes",
+    "observations": [
+      "graft-node",
+      "nkr-antibody",
+      "nkr-breakthrough",
+      "nkr-mortality"
+    ],
+    "followup": [
+      "norway",
+      "norway-course"
+    ],
+    "judgment": "Different questions",
+    "question": "Does a reduced response in sampled lymph nodes explain which kidney transplant recipients acquire SARS-CoV-2 or die of COVID-19?",
+    "answer": "The node study identifies a local response difference. A separate registry relates changing serum responses to outcomes. No analysis here follows the sampled nodes through both clinical stages.",
+    "host": "Of 13 recipients enrolled, 10 were included. The node comparisons used three and seven recipients at the two visits and 13 healthy comparators. Investigators detected no vaccine-specific germinal center B-cell response in the sampled recipient nodes.",
+    "clinical": "In Norway, 3,068 of 3,312 vaccinated recipients supplied samples. Among 3,260 who received at least two doses, investigators counted 1,005 breakthrough infections. Detection did not clearly differ across modeled antibody thresholds.",
+    "comparison": "Among infected recipients, the day-40 COVID-19 death hazard ratio was 1.71 (95% CI 1.14–2.56) comparing models using 5 versus 5,000 BAU/mL as the response criterion. Earlier contrasts were unclear. The definitions overlap and change over time.",
+    "bias": "Lower cell recovery could make local responses harder to detect. Testing policy can change observed infection rates. Restricting mortality analysis to detected cases can select different mixes of frailty and exposure at each response level.",
+    "without": "Without the registry there is no patient outcome comparison here. Without the node study, serum follow-up alone says little about the site of cell selection.",
+    "change": "Linked node and serum observations in the same recipients, followed through a defined testing period and subsequent illness, would directly address the missing connection."
+  },
+  {
+    "id": "F07",
+    "entry": "alveolar-uptake",
+    "title": "Dying cells and their removal",
+    "observations": [
+      "am-uptake",
+      "am-apoptosis",
+      "am-survival"
+    ],
+    "followup": [
+      "am-ards"
+    ],
+    "judgment": "Different questions",
+    "question": "In sepsis, does a large fraction of dying neutrophils in the lung establish that impaired removal accounts for poorer survival?",
+    "answer": "Lung macrophages showed lower uptake in patients with acute respiratory distress syndrome (ARDS). Neither a high fraction of dying cells nor the survival comparison identifies the cause of accumulation.",
+    "host": "Of 38 patients, 31 provided lung samples and 22 had sufficient macrophages for an uptake test. Early in ventilation, mean uptake of material from dying neutrophils was 7.6% with ARDS versus 22.7% without (11 per group).",
+    "clinical": "In the 22 with an assay, the lower uptake group had lower 30-day survival (log-rank P = .013). The grouping came from these data. Everyone already had sepsis, so the outcome concerns the course of illness.",
+    "comparison": "The fraction of apoptotic neutrophils averaged 41.3% versus 14.1% in a partly different set of 21. Only 14 had both measures. Their rank correlation was −0.525 (P = .057). A single fraction reflects both new cell death and removal.",
+    "bias": "Severe injury could increase cell death, depress measured uptake and raise mortality. This would strengthen an apparent link even if impaired removal explained little of the survival difference. Cell yield also determined who entered the analysis.",
+    "without": "All three readings come from one cohort. Restricting attention to paired measures reduces the sample to 14. Removing the cohort loses every direct comparison here.",
+    "change": "Independent observations distinguishing new cell death from clearance over time, with survival compared at similar initial severity, could separate the two explanations."
+  },
+  {
+    "id": "F08",
+    "entry": "liver-cmv",
+    "title": "Day 100 divides the clinical question",
+    "observations": [
+      "capsil-cells",
+      "capsil-marker",
+      "capsil-disease",
+      "capsil-late"
+    ],
+    "followup": [
+      "liver-day100"
+    ],
+    "judgment": "Different questions",
+    "question": "Does a stronger day-100 T-cell response explain the difference in first-year CMV disease between two prevention strategies after liver transplantation?",
+    "answer": "The randomized comparison supports a difference in disease over a year. The later immune comparison concerns selected recipients and cannot explain events that already occurred.",
+    "host": "At day 100, 152 of 205 randomized recipients supplied samples. The preemptive group had higher counts of multifunctional CMV-responsive CD4 and CD8 cells. The CD8 difference persisted at six and twelve months. Later CD4 differences were less clear.",
+    "clinical": "Nine of 100 participants in the preemptive group and 20 of 105 in the routine prophylaxis group developed CMV disease during the year. The reported difference favoring the preemptive group was 10 percentage points (95% CI 0.5–19.6).",
+    "comparison": "The substudy excluded three earlier cases and counted 18 later cases. For disease after day 100, the adjusted hazard ratio was 0.18 (0.04–0.82) for a higher versus lower CD4 response. Randomization applied to the strategies alone.",
+    "bias": "The cutoff was selected using outcomes, which can magnify an association. Earlier antigen exposure, early illness and availability for sampling can affect both the day-100 response and later risk.",
+    "without": "Without the substudy the randomized result stands. Without the parent comparison the substudy still describes immune differences by assignment and an association with later illness. The reports share participants.",
+    "change": "A prespecified cutoff tested independently for later disease would address prognosis. Explaining the strategy effect also requires accounting separately for early events and causes of both the marker and later disease."
+  },
+  {
+    "id": "F09",
+    "entry": "dialysis-followup",
+    "title": "An earlier level and a rate of decline",
+    "observations": [
+      "renal-care-binding",
+      "renal-care-matched",
+      "renal-care-december",
+      "renal-care-later"
+    ],
+    "followup": [
+      "renal-care",
+      "december"
+    ],
+    "judgment": "Different questions",
+    "question": "Among people receiving dialysis, does a faster individual decline in binding antibody explain later recorded infection?",
+    "answer": "Lower measured levels preceded more diagnoses. The studies describe declining group responses over time, but neither clinical comparison isolates a person’s rate of decline.",
+    "host": "Of 4,791 people under surveillance, 2,563 were vaccinated by September 2021. Among responders, the estimated median binding index fell from 91.9 at days 14–30 to 8.4 at months 5–6. The estimated undetectable fraction rose from 6.6% to 20.2%.",
+    "clinical": "For 56 cases, the last sample preceded diagnosis by a median of 21 days. Relative to an index of at least 23, rate ratios were 11.6 (95% CI 3.4–39.5) below 10 and 6.0 (1.5–23.6) from 10 to below 23. Controls were sampled at each case date.",
+    "comparison": "In a later period in the same network, 339 of 3,504 people with a December sample had a recorded infection. Below versus at least 23, the adjusted risk ratio was 2.3 (1.9–2.9). Calendar time, groups and risk measures differ. This analysis included unvaccinated people.",
+    "bias": "A weak initial response can yield a low later level even with little decline. Exposure, prior illness and access to testing can also differ between response groups. Missing diagnoses could dilute or amplify the contrast.",
+    "without": "Each period alone links a low level to diagnoses. Neither provides independent evidence for a decline effect. Removing group averages leaves the pre-event associations intact.",
+    "change": "A comparison of individual trajectories among people with similar starting levels and observation times could show whether change adds information beyond a single measurement."
+  },
+  {
+    "id": "F10",
+    "entry": "malaria-memory-cohort",
+    "title": "Two ways to measure immune memory",
+    "observations": [
+      "junju-mbc",
+      "junju-mbc-event",
+      "junju-serum",
+      "junju-ab-event"
+    ],
+    "followup": [
+      "junju-cells",
+      "junju-serum"
+    ],
+    "judgment": "Dependent",
+    "question": "Does broad recognition by memory B cells carry the same prognostic information as breadth of circulating antibodies before a malaria season?",
+    "answer": "Both point estimates favored broader recognition. After adjustment for baseline infection the memory cell interval included no association. No head-to-head analysis tested equal prognostic information.",
+    "host": "In Junju, 96 children were selected from 316 surveyed. Of 90 with memory cell results, 55 had no detectable response to the panel and 12 recognized at least three antigens. Some antigens were evaluable in only 62 children.",
+    "clinical": "For the first later clinical episode, recognition of at least three antigens versus none gave a memory cell hazard ratio of 0.24 (95% CI 0.07–0.84) after age adjustment. Adding asymptomatic parasitemia changed it to 0.34 (0.09–1.27).",
+    "comparison": "For circulating antibody breadth, the corresponding estimate adjusted for both factors was 0.24 (0.07–0.84). The model denominator was unclear. The analyses use the same surveillance and different positivity criteria. They do not test the difference between estimates.",
+    "bias": "Recent exposure can raise both markers and predict future exposure. Baseline parasitemia could also reflect existing immunity. Adjustment can change what the comparison represents, and sparse categories increase uncertainty.",
+    "without": "Removing the shared cohort leaves no comparison here. Without the baseline infection adjustment, the memory cell result looks more precise and the sensitivity of the conclusion is hidden.",
+    "change": "An independent comparison using identical children and follow-up for both measures, with joint estimates and explicit handling of incomplete panels, could test whether either adds information."
+  },
+  {
+    "id": "F11",
+    "entry": "prism-response",
+    "title": "Detection and symptoms have different denominators",
+    "observations": [
+      "prism-prior",
+      "prism-cd4",
+      "prism-any",
+      "prism-symptoms"
+    ],
+    "followup": [
+      "prism-detect",
+      "prism-condition"
+    ],
+    "judgment": "Different questions",
+    "question": "Does a cell pattern linked to less clinical malaria around a smear-positive visit also predict less frequent parasite detection?",
+    "answer": "An association with illness appeared among smear-positive visits. Neither marker clearly distinguished visits with and without detection across all routine assessments.",
+    "host": "In Uganda, 265 children had a CD4 response assessment. Among 213 with a recent infection, earlier parasite density correlated with the later frequency of all IL-10-positive CD4 cells (rank correlation 0.35). The marker could carry information about earlier exposure.",
+    "clinical": "Over the next year, adjusted odds ratios for detecting parasites were 0.91 (95% CI 0.66–1.25) for IL-10-only cells and 0.90 (0.66–1.22) for TNF-only cells, per tenfold higher frequency among all CD4 cells.",
+    "comparison": "Among smear-positive visits, the odds ratios for clinical malaria were 0.66 (0.43–0.99) and 1.64 (1.08–2.49), respectively. Fever could occur from 21 days before to seven days after a visit. Only the detection model included molecular-only positives.",
+    "bias": "Restricting visits by positivity can link prior exposure and immune history even if they were otherwise unrelated. Parasite density was not held constant. Multiple cell comparisons make isolated marginal associations fragile.",
+    "without": "Without the positive-visit analysis there is no symptom contrast. Without the earlier exposure record, an association shaped by previous infection could be mistaken for an intrinsic response difference.",
+    "change": "Repetition with prespecified cell groups and estimates for both detection and symptoms at comparable parasite burdens would help separate exposure history from severity."
+  },
+  {
+    "id": "F12",
+    "entry": "sepsis-perfusion",
+    "title": "Skin blood flow depends on the site and task",
+    "observations": [
+      "perfused-knee",
+      "perfused-arm",
+      "perfused-course",
+      "oulu-flow",
+      "oulu-barrier",
+      "oulu-course"
+    ],
+    "followup": [
+      "perfusion",
+      "oulu-groups"
+    ],
+    "judgment": "Different questions",
+    "question": "Does an early response of skin blood vessels during shock also measure how well the skin barrier will recover?",
+    "answer": "One local flow response tracked survival in a small group with shock. In a separate healing study, higher wound blood flow coexisted with slower barrier recovery.",
+    "host": "In 26 people with shock, the median integrated knee response was 3,256 in nonsurvivors and 7,704 in survivors. The forearm comparison in the same patients was inconclusive. Neither comparison directly tested a difference between sites.",
+    "clinical": "Eight of 37 participants died by day 14. All eight were in the shock subgroup. Both sites therefore share the same eight deaths. The integrated flow measurement describes a physiological response over time, with no estimate of predictive accuracy.",
+    "comparison": "In Oulu, 35 patients and 15 healthy controls entered a wound study. Mean day-four flow was 110 versus 47 instrument units. Water loss fell by 56 versus 124 g/m² per hour. The smaller fall indicated slower barrier recovery. Mortality was reported separately.",
+    "bias": "Initial severity could depress vascular responsiveness and increase mortality. In the healing study, both early discharge and death could remove people from later assessments. Resting wound flow and a response to a stimulus need not move together.",
+    "without": "Without the wound study, the shock comparison provides no measure of barrier repair. Without the shock cohort, the healing measurements do not link local responses to individual survival.",
+    "change": "Linked observations of vascular response and barrier restoration in the same people and sites, with severity and missed visits accounted for, could test the proposed connection."
+  }
+]

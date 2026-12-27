@@ -274,12 +274,12 @@
       "liver-cmv"
     ],
     "measurement": "capsil-marker",
-    "clinical": "capsil-disease",
+    "clinical": "capsil-late",
     "association": "capsil-marker",
     "timing": "Earlier measurement",
-    "sequence": "152 of the 205 randomized recipients provided samples on day 100. Investigators related the measured response to disease after that day through month 12. Availability varied by marker.",
+    "sequence": "152 of the 205 randomized recipients supplied day-100 samples. The substudy excluded three earlier cases for the association analysis. Eighteen developed later disease through month 12. Assay availability varied.",
     "finding": "The higher measured CD4 response category was associated with fewer later disease events. The trial’s comparison of prevention strategies covered all 205 participants and started earlier.",
-    "limit": "The investigators chose the marker cutoff in the outcome data. The counts in the parent trial do not supply the event denominator for this later comparison."
+    "limit": "The cutoff came from the outcome data. The randomized comparison counted 29 cases across the full year in all 205 participants. It answers a separate question."
   },
   {
     "id": "hartford",
@@ -319,8 +319,8 @@
     "clinical": "renal-care-december",
     "association": "renal-care-december",
     "timing": "Earlier measurement",
-    "sequence": "The study included 3,576 dialysis patients overall. The antibody analysis required a December 1–24 sample. New diagnoses counted from December 25 through January 31.",
-    "finding": "A lower December index was associated with more recorded diagnoses. The study recorded 340 diagnoses in the full analysis, which did not require a December sample.",
+    "sequence": "3,504 of 3,576 patients had an antibody result from December 1–24, 2021. Diagnoses from December 25 through January 31 counted toward the outcome.",
+    "finding": "339 of 3,504 had a recorded infection, a median of 37 days after the antibody sample. Those below the index threshold had more diagnoses. The full study counted 340 in 3,576.",
     "limit": "A peak after vaccination and a test during the December window answer different questions. This dialysis network also appears in the earlier analysis. Do not assume independent populations."
   },
   {
@@ -999,7 +999,7 @@
   },
   {
     "id": "prism-condition",
-    "name": "Symptoms among children with a later positive smear",
+    "name": "Clinical malaria around a later positive smear",
     "questions": [
       "prism-response",
       "malaria-detection"
@@ -1008,7 +1008,7 @@
     "clinical": "prism-symptoms",
     "association": "prism-symptoms",
     "timing": "Among later cases",
-    "sequence": "The assay came first. The symptom model then included only visits with a positive smear in the next year.",
+    "sequence": "The outcome model used only smear-positive assessments in the year following the assay. Fever could occur at the routine visit, up to 21 days earlier or up to seven days afterward.",
     "finding": "The clinical associations went in different directions for two measured response patterns.",
     "limit": "The denominator here excludes negative visits and molecular-only detections. This comparison cannot determine whether a response prevented infection."
   },

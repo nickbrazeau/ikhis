@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -26,7 +26,7 @@ The analysis changes a person’s measurement or response status as new results 
 
 The measurement preceded the event. The analysis concerns a subset such as people later infected or people who died. It cannot supply the event rate among everyone enrolled.
 
-[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness among exposed household contacts](#household) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Lysis before and during CMV in kidney recipients](#kidney-peaks) · [Symptoms among children with a later positive smear](#prism-condition)
+[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness among exposed household contacts](#household) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Lysis before and during CMV in kidney recipients](#kidney-peaks) · [Clinical malaria around a later positive smear](#prism-condition)
 
 ## Illness before testing · 1
 
@@ -355,14 +355,14 @@ Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 
 **Earlier measurement** · NCT01552369
 
-**Who and when** — 152 of the 205 randomized recipients provided samples on day 100. Investigators related the measured response to disease after that day through month 12. Availability varied by marker.
+**Who and when** — 152 of the 205 randomized recipients supplied day-100 samples. The substudy excluded three earlier cases for the association analysis. Eighteen developed later disease through month 12. Assay availability varied.
 
 **Finding** — The higher measured CD4 response category was associated with fewer later disease events. The trial’s comparison of prevention strategies covered all 205 participants and started earlier.
 
-**Limits** — The investigators chose the marker cutoff in the outcome data. The counts in the parent trial do not supply the event denominator for this later comparison.
+**Limits** — The cutoff came from the outcome data. The randomized comparison counted 29 cases across the full year in all 205 participants. It answers a separate question.
 
 - HOST · [Association of the day 100 CD4 response with later CMV disease](EVIDENCE.md#capsil-marker) · Association reported here
-- PATHOGEN · [CMV disease within one year](EVIDENCE.md#capsil-disease)
+- PATHOGEN · [Adjudicated CMV disease after day 100](EVIDENCE.md#capsil-late)
 
 Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
@@ -403,9 +403,9 @@ Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
 
 **Earlier measurement** · US-RENAL-CARE
 
-**Who and when** — The study included 3,576 dialysis patients overall. The antibody analysis required a December 1–24 sample. New diagnoses counted from December 25 through January 31.
+**Who and when** — 3,504 of 3,576 patients had an antibody result from December 1–24, 2021. Diagnoses from December 25 through January 31 counted toward the outcome.
 
-**Finding** — A lower December index was associated with more recorded diagnoses. The study recorded 340 diagnoses in the full analysis, which did not require a December sample.
+**Finding** — 339 of 3,504 had a recorded infection, a median of 37 days after the antibody sample. Those below the index threshold had more diagnoses. The full study counted 340 in 3,576.
 
 **Limits** — A peak after vaccination and a test during the December window answer different questions. This dialysis network also appears in the earlier analysis. Do not assume independent populations.
 
@@ -1183,18 +1183,18 @@ Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promo
 Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism-response) · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
 
 <a id="prism-condition"></a>
-### Symptoms among children with a later positive smear
+### Clinical malaria around a later positive smear
 
 **Among later cases** · PRISM-NAGONGERA-2013
 
-**Who and when** — The assay came first. The symptom model then included only visits with a positive smear in the next year.
+**Who and when** — The outcome model used only smear-positive assessments in the year following the assay. Fever could occur at the routine visit, up to 21 days earlier or up to seven days afterward.
 
 **Finding** — The clinical associations went in different directions for two measured response patterns.
 
 **Limits** — The denominator here excludes negative visits and molecular-only detections. This comparison cannot determine whether a response prevented infection.
 
 - HOST · [Cytokine combinations among responding CD4 T cells](EVIDENCE.md#prism-cd4)
-- PATHOGEN · [Clinical illness at smear-positive visits](EVIDENCE.md#prism-symptoms) · Association reported here
+- PATHOGEN · [Clinical malaria around smear-positive visits](EVIDENCE.md#prism-symptoms) · Association reported here
 
 Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism-response) · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
 

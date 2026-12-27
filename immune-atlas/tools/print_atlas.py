@@ -309,6 +309,7 @@ class Book:
         self.disorder_terms = build.disorder_terms(data)
         self.profile_obs, self.profile_terms = build.setting_index(data)
         self.followups = idx(data["followup"])
+        self.synthesis = idx(data["synthesis"])
         self.traces, _ = build.followup_index(data)
         self.so, _, self.rs = build.source_index(data, self.O, self.S)
         self.family_questions = {k: [q for q in self.Q if self.Q[q]["family"] == k] for k in self.F}
@@ -449,7 +450,7 @@ class Book:
         sections = (
             ("use", "How to read the atlas", "A worked example with linked measurements"),
             ("linkage", "What connects two studies?", "Participants, comparison groups and follow-up"),
-            ("families", "The twelve families", "A guide to anatomy, physiology and the questions in each chapter"),
+            ("families", "The twelve families", "Anatomy, physiology and a worked comparison in each chapter"),
             ("clinical", "Clinical readings", f"{len(self.data['clinical'])} ways to start from an event and work back to an experiment"),
             ("settings", "Clinical settings", f"{len(self.profiles)} profiles of study populations and their comparators"),
             ("disorders", "Immune disorders", f"{len(self.disorder_terms)} selected conditions across 11 IUIS tables"),
@@ -588,7 +589,7 @@ class Book:
         p.para("Color is a reading aid. H denotes an imposed change or defined test. P denotes a clinical "
                "observation with naturally encountered illness or follow-up. C identifies context such as "
                "a tissue map. Evidence references beginning with E point to individual observations. "
-               "A paper can contribute more than one observation.", SANS, 10, SUB)
+               "Worked comparisons explain the limits of selected contrasts. Formal pairwise review remains open.", SANS, 10, SUB)
         self.store(p)
 
     def chapter(self, k):
@@ -605,6 +606,8 @@ class Book:
         b.para(section["heading"], SERIF, 15, after=5)
         b.para(section["text"], SANS, 10.25, after=6)
         b.para(info["limit"], SANS, 9.7, SUB, after=9)
+        if section["source_limit"]:
+            b.para(section["source_limit"], BOLD, 8.9, ORANGE, after=6)
         b.tokens(self.citation_tokens(section["observations"]), 8.2, after=0)
         p.shade(b, PALE, 15)
         p.gap(16)
@@ -627,6 +630,8 @@ class Book:
         b.rule(pad=9)
         b.tag("Open question", ORANGE)
         b.para(ch["open"], SERIF, 12.5, after=11)
+        b.line("worked." + k, "Worked comparison   /   " + self.synthesis[k]["title"],
+               BOLD, 9.1, GREEN)
         b.line("q." + ch["across"], "Across families   /   " + self.Q[ch["across"]]["name"],
                BOLD, 9.1, GREEN)
         space = BODY - p.h - b.h - 4
@@ -688,6 +693,8 @@ class Book:
                 row.gap(pad + 1)
                 row.para(item["heading"], HEAVY, size + 1.6, after=pad + 1)
                 row.para(item["text"], SANS, size, leading=leading, after=after)
+                if item["source_limit"]:
+                    row.para(item["source_limit"], BOLD, 8.7, ORANGE, after=4)
                 row.tokens(self.citation_tokens(item["observations"], long=True), 7.7)
                 parts.append(row)
             if p.h + sum(x.h for x in parts) + (len(parts) - 1) * 2 <= BODY:
@@ -696,6 +703,44 @@ class Book:
             page = p if start == 0 else Page(p.section, label + "   /   Evidence continued")
             page.distribute(parts[start:end], minimum=2)
             self.store(page)
+
+    def worked_comparison(self, k):
+        r = self.synthesis[k]
+        label = k + "   /   " + self.F[k]["name"]
+        for size in (10.75, 10.5, 10.25, 10, 9.75):
+            p = Page("Part I   /   Worked comparison", label)
+            p.mark("worked." + k, r["title"], 2)
+            p.heading(k + "   /   Worked comparison", r["title"], size=22.5)
+            p.para(r["question"], SERIF, 12.3, leading=16.4, after=10)
+            b = Panel(WIDTH - 22)
+            b.para(r["answer"], BOLD, size, GREEN)
+            p.shade(b, PALE, 11)
+            p.gap(10)
+            parts = []
+            for key, title, color in (("host", "HOST   /   Measurement", GREEN),
+                                      ("clinical", "PATHOGEN   /   Clinical outcome", ORANGE),
+                                      ("comparison", r["judgment"], INK),
+                                      ("bias", "Other explanations", SLATE),
+                                      ("without", "What survives removal?", SLATE),
+                                      ("change", "What would change the reading?", SLATE)):
+                block = Panel()
+                block.tag(title, color, after=3)
+                block.para(r[key], SANS, size, leading=1.33 * size)
+                parts.append(block)
+            notes = Panel()
+            notes.rule(pad=3)
+            notes.gap(4)
+            notes.tokens(self.citation_tokens(r["observations"], long=True), 7.85, after=5)
+            for i in r["followup"]:
+                notes.line("seq." + i, "Follow-up   /   " + self.followups[i]["name"], SANS, 9, after=2)
+            key = r["entry"]
+            notes.line("q." + key, self.question_codes[key] + "   /   " + self.Q[key]["name"],
+                       BOLD, 9.2, GREEN, after=1)
+            parts.append(notes)
+            if p.h + sum(row.h for row in parts) + (len(parts) - 1) * 6 <= BODY:
+                break
+        p.distribute(parts, minimum=6)
+        self.store(p)
 
     def observation_line(self, p, k, size=9.25):
         o = self.O[k]
@@ -1011,6 +1056,13 @@ class Book:
                 b = Panel(WIDTH - 20)
                 b.para(q["link"], BOLD, size * .94, GREEN, after=3)
                 b.para(self.info["links"][q["link"]], SANS, size * .91)
+                if q["source_limit"]:
+                    b.gap(4)
+                    b.para(q["source_limit"], BOLD, size * .89, ORANGE)
+                if k == self.synthesis[f]["entry"]:
+                    b.gap(5)
+                    b.line("worked." + f, "Worked comparison   /   " + self.synthesis[f]["title"],
+                           BOLD, 9, GREEN, after=1)
                 direct, related = build.shared_labels(q, self.O, self.S)
                 for label, keys in (("Study present in both arms", direct), ("Included study", related)):
                     if keys:
@@ -1498,6 +1550,7 @@ class Book:
         self.start()
         for k in self.F:
             self.chapter(k)
+            self.worked_comparison(k)
         self.clinical()
         self.settings()
         self.conditions()

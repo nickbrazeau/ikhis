@@ -13,6 +13,9 @@ const disorderByTerm=new Map(disorders.flatMap(g=>g.topics.map(r=>[r.term,g])));
 const profilesByTerm=grouped(profiles,p=>p.terms);
 const profileByObs=new Map(profiles.flatMap(p=>p.observations.map(id=>[id,p])));
 const Followup=byId(followup);
+const synthesis=data.synthesis, Synthesis=byId(synthesis);
+const workedQuestion=new Map(synthesis.map(r=>[r.entry,r]));
+const sourceLimit=r=>r.source_limit?`<aside class="notice source-limit">${esc(r.source_limit)}</aside>`:"";
 const followupByQuestion=grouped(followup,r=>r.questions);
 const followupByObs=grouped(followup,r=>[r.measurement,r.clinical]);
 const Pilot=byId(pilot), pilotByObs=new Map(pilot.map(r=>[r.observation,r]));
@@ -120,8 +123,9 @@ function reader(q) {
       <section class="reading">
         <div class="read-head">${icon("join")}<h2>Reading the two arms</h2><span class="tag">${esc(q.link)}</span></div>
         <p>${esc(q.reading)}</p><p class="limit"><b>Limits</b> ${esc(q.boundary)}</p>
-        ${linkage(q)}
+        ${sourceLimit(q)}${linkage(q)}
       </section>
+      ${workedQuestion.has(q.id)?workedLink(workedQuestion.get(q.id)):""}
       ${followupByQuestion.has(q.id)?`<div class="section-bar"><h2>Who was followed?</h2><a href="#followup">All comparisons ${icon("arrow")}</a></div>
         ${join(followupByQuestion.get(q.id),r=>rowLink("followup/"+r.id,r.name,r.timing))}`:""}
       <div class="section-bar"><h2>Evidence</h2><button data-expand>Expand all</button></div>
@@ -450,6 +454,10 @@ function coverage() {
           <td><div class="mix" aria-hidden="true">${join(a,n=>`<i style="flex:${n}"></i>`)}</div></td></tr>`;
       })}</tbody></table></div>
     <div class="legend">${join(["HOST","PATHOGEN","CONTEXT"],role)}</div>
+    <h2>How much depends on abstracts?</h2>
+    <p>In <a href="#questions?support=any">${entries.filter(q=>q.abstract_arms.length).length} questions</a>,
+      one or both arms draw only on abstracts. In <a href="#questions?support=both">${entries.filter(q=>q.abstract_arms.length===2).length} of these</a>,
+      this applies to both arms. Open a record to check whether we used an abstract, a result excerpt, an article or registry results.</p>
     <h2>Who contributed to each family?</h2>
     <p>Select a count to see the reports. A report counts once per family and may include several groups.
       A subgroup analysis may include fewer people. Missing means this edition has no description for that field.

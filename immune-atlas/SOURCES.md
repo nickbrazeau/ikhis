@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -1043,7 +1043,7 @@ Front Immunol · [PMID 29097996](https://pubmed.ncbi.nlm.nih.gov/29097996/) · [
 
 > Catalog note · Individual associations use the published supplement, Table 1.DOCX, tables 3 and 4. The log scale applies to frequency among CD4 cells. Percentages within responding cells are a separate analysis. Nagongera households can recur across area reports.
 
-- Study · PRISM-NAGONGERA-2013 · [Cytokine combinations among responding CD4 T cells](EVIDENCE.md#prism-cd4) · [Cells producing both IL-10 and interferon gamma](EVIDENCE.md#prism-age) · [Recent parasite density and an IL-10 response](EVIDENCE.md#prism-prior) · [Asymptomatic infection during the immune assessment](EVIDENCE.md#prism-positive) · [Later parasite detection with or without symptoms](EVIDENCE.md#prism-any) · [Clinical illness at smear-positive visits](EVIDENCE.md#prism-symptoms)
+- Study · PRISM-NAGONGERA-2013 · [Cytokine combinations among responding CD4 T cells](EVIDENCE.md#prism-cd4) · [Cells producing both IL-10 and interferon gamma](EVIDENCE.md#prism-age) · [Recent parasite density and an IL-10 response](EVIDENCE.md#prism-prior) · [Asymptomatic infection during the immune assessment](EVIDENCE.md#prism-positive) · [Later parasite detection with or without symptoms](EVIDENCE.md#prism-any) · [Clinical malaria around smear-positive visits](EVIDENCE.md#prism-symptoms)
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · Uganda
 
@@ -9858,7 +9858,7 @@ Clin Exp Immunol · [PMID 30216434](https://pubmed.ncbi.nlm.nih.gov/30216434/) �
 
 JCI Insight · [PMID 39099206](https://pubmed.ncbi.nlm.nih.gov/39099206/) · [DOI](https://doi.org/10.1172/jci.insight.180115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11457861/) · Article and tables
 
-- Study · NCT01552369 · [Numbers of multifunctional CMV-responsive CD4 and CD8 cells](EVIDENCE.md#capsil-cells) · [Association of the day 100 CD4 response with later CMV disease](EVIDENCE.md#capsil-marker)
+- Study · NCT01552369 · [Numbers of multifunctional CMV-responsive CD4 and CD8 cells](EVIDENCE.md#capsil-cells) · [Association of the day 100 CD4 response with later CMV disease](EVIDENCE.md#capsil-marker) · [Adjudicated CMV disease after day 100](EVIDENCE.md#capsil-late)
 - Participant groups · Adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adult · Aged · Middle Aged

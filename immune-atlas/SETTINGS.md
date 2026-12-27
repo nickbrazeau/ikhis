@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -950,6 +950,7 @@ Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Ce
 - KIDNEY-NK-CMV · [Participants in whom lysis during CMV rose above the control range](EVIDENCE.md#kidney-episode)
 - LIVER-CMV-POLY · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event)
 - LIVER-TETRAMER · [Order of symptoms, treatment, test conversion and CD8 detection](EVIDENCE.md#liver-tetramer-course)
+- NCT01552369 · [Adjudicated CMV disease after day 100](EVIDENCE.md#capsil-late)
 
 <a id="cgd-recovery"></a>
 ### Cell therapy for chronic granulomatous disease
@@ -2204,7 +2205,7 @@ Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memor
 
 Household cohorts included repeated visits by children and adult caregivers. A nested study in Nagongera linked one immune assessment to the following year. Another Kampala cohort enrolled only children without symptoms.
 
-**Comparison** — A scheduled test, fever at that visit and later clinical malaria have different denominators. One analysis included only smear-positive visits.
+**Comparison** — Scheduled detection, clinical malaria around a positive test and later illness have different denominators. One analysis used only smear-positive visits and included fever from 21 days before through seven days after the visit.
 
 **Limits** — The Nagongera series may reuse households and visits across publications. Age, recent illness and testing methods change which infections enter the comparison.
 
@@ -2214,7 +2215,7 @@ Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism
 
 - PRISM-NAGONGERA-2013 · [Asymptomatic infection during the immune assessment](EVIDENCE.md#prism-positive)
 - PRISM-NAGONGERA-2013 · [Later parasite detection with or without symptoms](EVIDENCE.md#prism-any)
-- PRISM-NAGONGERA-2013 · [Clinical illness at smear-positive visits](EVIDENCE.md#prism-symptoms)
+- PRISM-NAGONGERA-2013 · [Clinical malaria around smear-positive visits](EVIDENCE.md#prism-symptoms)
 - REK2016-THREE-SITES · [How ascertainment changed measured prevalence in children](EVIDENCE.md#surveys-children)
 - REK2016-THREE-SITES · [How ascertainment changed measured prevalence in adults](EVIDENCE.md#surveys-adults)
 - KATRAK2018-NAGONGERA · [Detection below the microscopy threshold](EVIDENCE.md#surveys-tororo)

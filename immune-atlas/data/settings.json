@@ -933,7 +933,8 @@
       "capsil-disease",
       "kidney-episode",
       "liver-poly-event",
-      "liver-tetramer-course"
+      "liver-tetramer-course",
+      "capsil-late"
     ],
     "terms": [
       "state.kidney",
@@ -2295,7 +2296,7 @@
       "ev.asymptomatic-parasitaemia"
     ],
     "who": "Household cohorts included repeated visits by children and adult caregivers. A nested study in Nagongera linked one immune assessment to the following year. Another Kampala cohort enrolled only children without symptoms.",
-    "comparison": "A scheduled test, fever at that visit and later clinical malaria have different denominators. One analysis included only smear-positive visits.",
+    "comparison": "Scheduled detection, clinical malaria around a positive test and later illness have different denominators. One analysis used only smear-positive visits and included fever from 21 days before through seven days after the visit.",
     "limit": "The Nagongera series may reuse households and visits across publications. Age, recent illness and testing methods change which infections enter the comparison."
   },
   {

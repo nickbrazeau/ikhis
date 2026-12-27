@@ -466,6 +466,51 @@ def validate_pilot(rows, obs, sources):
             require(source["id"] == item["pmid"], f"{item['id']} wrong pilot source")
 
 
+def reading_notes(items, obs, studies, by_arm):
+    """Summarize the support attached to this reading, including reused observations."""
+    rows = [obs[i] for i in items["observations"]]
+    notes = []
+    if by_arm:
+        limited = [arm for arm in ("HOST", "PATHOGEN")
+                   if {o["access"] for o in rows if o["arm"] == arm} == {"Abstract"}]
+        items["abstract_arms"] = limited
+        if limited:
+            subject = "Both arms rely" if len(limited) == 2 else limited[0] + " relies"
+            notes.append(subject + " on abstracts alone for this question.")
+    elif rows and all(o["access"] == "Abstract" for o in rows):
+        notes.append("This comparison draws on abstracts alone.")
+    pending = sorted({o["source"] for o in rows if studies[o["source"]].get("pending_correction")})
+    if pending:
+        notes.append("The scope of a published correction remains unverified for "
+                     + ", ".join("PMID " + k for k in pending) + ".")
+    items["source_limit"] = " ".join(notes)
+
+
+def validate_synthesis(data, entries, obs, families):
+    readings, traces = index(data["synthesis"]), index(data["followup"])
+    require(list(readings) == list(families), "One worked comparison per family in chapter order")
+    for k, row in readings.items():
+        nonempty(row, ("title", "entry", "question", "answer", "host", "clinical", "comparison",
+                       "judgment", "bias", "without", "change"))
+        require(row["entry"] in entries and entries[row["entry"]]["family"] == k,
+                f"{k} worked comparison belongs to another family")
+        require(row["judgment"] in ("Different questions", "Dependent", "Insufficient evidence",
+                                    "Shared bias", "Inconclusive", "Unresolved", "Replication only"),
+                f"{k} invalid comparison limit")
+        references(row, "observations", entries[row["entry"]]["observations"])
+        references(row, "followup", traces)
+        require({"HOST", "PATHOGEN"} <= {obs[i]["arm"] for i in row["observations"]},
+                f"{k} worked comparison needs both arms")
+        for trace in row["followup"]:
+            pair = traces[trace]
+            require(row["entry"] in pair["questions"] and
+                    {pair["measurement"], pair["clinical"]} <= set(row["observations"]),
+                    f"{k} mismatched follow-up {trace}")
+        if row["judgment"] == "Dependent":
+            labels = Counter(obs[i]["study"] for i in row["observations"])
+            require(max(labels.values()) >= 2, f"{k} missing shared study")
+
+
 def collection():
     inventory = index(table("pilot-v2/results/inventory.csv"), "obs_id")
     evidence = index(table("pilot-v2/results/evidence.csv"), "obs_id")
@@ -513,13 +558,21 @@ def collection():
         o.setdefault("access", sources[o["source"]]["access"])
     fields = curated("context_fields")
     regs = enrich(observations, studies, fields)
-    return dict(vocabularies=vocabulary_credit(),
-                chapters=curated("chapters"), clinical=curated("clinical"), context_fields=fields,
+    chapters = curated("chapters")
+    entries = curated("entries")
+    lookup = index(observations)
+    for q in entries:
+        reading_notes(q, lookup, sources, by_arm=True)
+    for chapter in chapters:
+        for section in chapter["sections"]:
+            reading_notes(section, lookup, sources, by_arm=False)
+    return dict(vocabularies=vocabulary_credit(), synthesis=curated("synthesis"),
+                chapters=chapters, clinical=curated("clinical"), context_fields=fields,
                 registrations=regs, review=curated("review"), followup=curated("followup"),
                 settings=curated("settings"), disorders=curated("disorders"),
                 interventions=curated("interventions"),
                 edition=dict(curated("edition"), earlier=list(FOLLOWUP)),
-                families=families(), entries=curated("entries"),
+                families=families(), entries=entries,
                 observations=observations, studies=studies,
                 terms=dictionary(), history=history, pilot=earlier_pilot(), plots=curated("plots"))
 
@@ -658,6 +711,7 @@ def validate(data):
     validate_context(data, entries, obs, sources, terms)
     validate_pilot(data["pilot"], obs, sources)
     validate_followup(data, entries, obs)
+    validate_synthesis(data, entries, obs, fam)
     validate_settings(data, obs, terms)
     validate_disorders(data, obs, terms)
     validate_interventions(data, obs, terms)
@@ -728,7 +782,7 @@ def start(data, title):
     info = data["edition"]
     return [f"# {title}", "",
             f"**{info['status']} · {info['date']} · v{info['version']}**", "",
-            "[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
+            "[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
             "[Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · "
             "[Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · "
             "[Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · "
@@ -1027,6 +1081,16 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
         out += ["| " + link("ATLAS.md", f["id"], f["name"]) + " | " +
                 " | ".join(map(str, (len(qs), both, *(counts[a] for a in ARMS), len(srcs),
                                      sum(studies[s]["access"] == "Abstract" for s in srcs)))) + " |"]
+    abstract = [q for q in questions.values() if q["abstract_arms"]]
+    out += ["", anchor("abstract-arms"), "## Questions relying on abstracts", "",
+            f"For {len(abstract)} of {len(questions)} questions, at least one arm draws entirely on abstracts. "
+            f"This applies to both arms in {sum(len(q['abstract_arms']) == 2 for q in abstract)}. "
+            "The count uses the access recorded for each observation. A result excerpt or a registry "
+            "table can supply other evidence without providing a full article.", "",
+            "| Family | Question | Arm supported by abstracts alone |", "|---|---|---|"]
+    for q in abstract:
+        out += ["| " + q["family"] + " | " + link("ATLAS.md", q["id"], q["name"]) +
+                " | " + " and ".join(q["abstract_arms"]) + " |"]
     ref = data["edition"]["agents"]
     rows = data["interventions"]
     n = len(agent_matches(data))
@@ -1296,6 +1360,41 @@ def settings_md(data, questions, obs, terms, obs_entries):
     return out
 
 
+def synthesis_md(data, questions, obs, studies):
+    families = index(data["families"])
+    pairs = index(data["followup"])
+    out = start(data, "IKHIS · Twelve worked comparisons")
+    out += ["One comparison per family examines how far a particular inference can travel. "
+            "The labels explain why the component results cannot count as independent tests of a claim. "
+            "These retrospective readings cover selected contrasts. Formal pairwise assessment "
+            "under the [triangulation protocol](../research/triangulation/README.md) remains open.", "",
+            "**Different questions** means the groups, timing, measurements or events differ in a way "
+            "that matters to the conclusion. **Dependent** means the comparisons reuse participants "
+            "or observations. Either limitation prevents treating the results as independent tests "
+            "of the same claim.", "", "| Family | Question | Limit |", "|---|---|---|"]
+    for r in data["synthesis"]:
+        k = r["id"]
+        out += ["| " + link("ATLAS.md", k, families[k]["name"]) + " | " +
+                link("", k, r["question"]) + " | " + r["judgment"] + " |"]
+    for r in data["synthesis"]:
+        k = r["id"]
+        out += ["", anchor(k), f"## {k} · {md(r['title'])}", "", "**" + md(r["question"]) + "**", "",
+                md(r["answer"]), ""]
+        for label, key in (("HOST", "host"), ("PATHOGEN", "clinical"), (r["judgment"], "comparison"),
+                           ("Other explanations", "bias"), ("What survives removal", "without"),
+                           ("What would change the reading", "change")):
+            out += [f"**{label}** — " + md(r[key]), ""]
+        out += ["**Follow-up** · " + joinlinks("FOLLOWUP.md", r["followup"], pairs, "name"), "",
+                "| Arm | Observation | Study | Source |", "|---|---|---|---|"]
+        for i in r["observations"]:
+            o = obs[i]
+            out += ["| " + o["arm"] + " | " + link("EVIDENCE.md", i, o["outcome"]) + " | " +
+                    md(o["study"]) + " | " + link("SOURCES.md", o["source"], o["source"]) +
+                    " · " + md(o["access"]) + " |"]
+        out += ["", "Related question · " + link("ATLAS.md", r["entry"], questions[r["entry"]]["question"]), ""]
+    return out
+
+
 def followup_md(data, questions, obs):
     out = start(data, "IKHIS · From measurement to follow-up")
     rows = data["followup"]
@@ -1398,6 +1497,7 @@ def inventory_md(data, questions, obs):
 
 def markdown(data):
     chapters = index(data["chapters"])
+    syntheses = index(data["synthesis"])
     questions, obs, studies, terms = (index(data[key]) for key in
                                      ("entries", "observations", "studies", "terms"))
     obs_entries, term_obs, term_entries, history = linked(data)
@@ -1431,11 +1531,15 @@ def markdown(data):
         atlas += ["", anchor(f["id"]), f"## {f['id']} · {f['name']}", "",
                   f"**{f['capability']}**", "", f"Keep distinct — {f['distinction'].lower()}.", ""]
         ch = chapters[f["id"]]
-        atlas += ["### " + md(ch["title"]), "", md(ch["lead"]), ""]
+        worked = syntheses[f["id"]]
+        worked_link = "Worked comparison · " + link("SYNTHESIS.md", f["id"], worked["title"])
+        atlas += ["### " + md(ch["title"]), "", md(ch["lead"]), "", worked_link, ""]
         for section in ch["sections"]:
             atlas += ["**" + md(section["heading"]) + "**", "", md(section["text"]), "",
                       "Read the comparisons · " +
                       joinlinks("EVIDENCE.md", section["observations"], obs, "outcome"), ""]
+            if section["source_limit"]:
+                atlas += ["> " + md(section["source_limit"]), ""]
             if "anatomy" in section:
                 atlas += ["Tissue guide · " + link("TISSUES.md", ch["id"], section["anatomy"]["place"]), ""]
         atlas += ["**Open question** — " + md(ch["open"]), "",
@@ -1452,6 +1556,10 @@ def markdown(data):
                 if matches:
                     prefix = "Supporting context" if not field else "Evidence"
                     atlas += [prefix + " · " + joinlinks("EVIDENCE.md", matches, obs, "outcome"), ""]
+            if q["source_limit"]:
+                atlas += ["> " + md(q["source_limit"]), ""]
+            if worked["entry"] == k:
+                atlas += [worked_link, ""]
             common, reused = shared_labels(q, obs, studies)
             if common:
                 atlas += ["Shared study labels · " + md(" · ".join(common)), ""]
@@ -1559,6 +1667,7 @@ def markdown(data):
         "INVENTORY.md": inventory_md(data, questions, obs),
         "PILOT.md": pilot_md(data, questions, obs, obs_entries),
         "FOLLOWUP.md": followup_md(data, questions, obs),
+        "SYNTHESIS.md": synthesis_md(data, questions, obs, studies),
         "CONDITIONS.md": disorders_md(data, obs, terms, term_obs),
         "INTERVENTIONS.md": interventions_md(data, obs, terms, term_obs),
         "SETTINGS.md": settings_md(data, questions, obs, terms, obs_entries),

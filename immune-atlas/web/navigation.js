@@ -5,7 +5,7 @@ function route(fragment=location.hash) {
   const q = path==="q" && Q.get(key);
   const obs = path==="o" && O.get(key);
   const active = q ? "functions" : obs ? obs.arm.toLowerCase() :
-    ({family:"functions",tissues:"functions",term:"dictionary",interventions:"dictionary",vocabulary:"dictionary",source:"sources",registry:"sources",
+    ({family:"functions",synthesis:"functions",tissues:"functions",term:"dictionary",interventions:"dictionary",vocabulary:"dictionary",source:"sources",registry:"sources",
       registries:"sources",questions:"functions",archive:"coverage",followup:"coverage",pilot:"coverage",inventory:"coverage",context:"coverage",
       case:"pathogen",clinical:"pathogen",settings:"pathogen",disorders:"pathogen"})[path]||path;
   document.querySelector("#nav").innerHTML = join(routes,([id,name])=>
@@ -14,6 +14,7 @@ function route(fragment=location.hash) {
   if (q) main.innerHTML = reader(q);
   else if (path==="functions") main.innerHTML=home();
   else if (path==="family" && F.has(key)) main.innerHTML=familyPage(F.get(key));
+  else if (path==="synthesis" && (!key || Synthesis.has(key))) main.innerHTML=synthesisPage(Synthesis.get(key));
   else if (path==="tissues" && (!key || F.has(key))) main.innerHTML=tissuePage(key);
   else if (path==="disorders" && Disorders.has(key)) main.innerHTML=disorderPage(Disorders.get(key));
   else if (path==="settings" && Profiles.has(key)) main.innerHTML=settingPage(Profiles.get(key));

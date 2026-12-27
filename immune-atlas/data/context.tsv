@@ -1625,3 +1625,4 @@ community-continuous	-	-	Blood with paired assessment	Detection or carriage	Labo
 community-symptoms	-	-	Blood with paired assessment	Symptomatic illness	Clinical and laboratory criteria	Viral	Earlier immune marker	Marker-defined groups
 community-joint	-	-	Blood with paired assessment	Detection or carriage	Laboratory detection	Viral	Earlier immune marker	Marker-defined groups
 community-variant	-	-	Airway	Detection or carriage	Laboratory detection	Viral	Earlier immune marker	Marker-defined groups
+capsil-late	-	-	Clinical follow-up	Symptomatic illness	Adjudicated outcome	Viral	Earlier immune marker	Descriptive follow-up

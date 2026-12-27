@@ -4767,7 +4767,8 @@
     "observations": [
       "capsil-cells",
       "capsil-marker",
-      "capsil-disease"
+      "capsil-disease",
+      "capsil-late"
     ],
     "terms": [
       "state.liver-graft",
@@ -7884,7 +7885,7 @@
       "design.positive-only"
     ],
     "host": "An assay of blood cells distinguished combinations of three cytokines. The balance changed with age, and the response at sampling related to parasite density in earlier infections.",
-    "clinical": "Over the next year there was little separation on detection by the measured single-cytokine frequencies. Among smear-positive visits, two cell subsets had associations with symptoms in opposite directions.",
+    "clinical": "The single-cytokine frequencies showed little separation on detection over the next year. For clinical malaria around smear-positive visits, associations went in opposite directions for the two subsets. The fever window included the visit and extended from 21 days before to seven days after it.",
     "reading": "A response that tracks illness among positive visits need not track how often parasites were detected. Measurements can also reflect preceding infection.",
     "boundary": "The symptom analysis selected positive smears and did not compare a fixed parasite density. The associations are exploratory, with multiple cell subsets, limited adjustment and no assignment of cytokine responses.",
     "related": [

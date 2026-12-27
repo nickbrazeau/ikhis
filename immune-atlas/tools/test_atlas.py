@@ -244,6 +244,36 @@ class AtlasTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, error):
                     build.validate_settings(changed, self.obs, self.terms)
 
+    def test_worked_comparison_per_family(self):
+        readings = self.data["synthesis"]
+        self.assertEqual([r["id"] for r in readings], [f["id"] for f in self.data["families"]])
+        self.assertEqual(len({r["question"] for r in readings}), 12)
+        for r in readings:
+            q = self.entries[r["entry"]]
+            self.assertEqual(r["id"], q["family"])
+            self.assertTrue(set(r["observations"]) <= set(q["observations"]))
+            self.assertIn(build.md(r["change"]), self.markdown["SYNTHESIS.md"])
+        bad = copy.deepcopy(self.data)
+        bad["synthesis"][0]["followup"] = ["prism-detect"]
+        with self.assertRaisesRegex(ValueError, "mismatched follow-up"):
+            build.validate_synthesis(bad, self.entries, self.obs, build.index(bad["families"]))
+
+    def test_access_notes_at_the_point_of_interpretation(self):
+        for q in self.entries.values():
+            results = [self.obs[k] for k in q["observations"]]
+            for arm in ("HOST", "PATHOGEN"):
+                values = [o["access"] for o in results if o["arm"] == arm]
+                self.assertEqual(arm in q["abstract_arms"], bool(values) and all(x == "Abstract" for x in values))
+            if q["abstract_arms"]:
+                self.assertIn("abstracts alone", q["source_limit"])
+        for section in (s for ch in self.data["chapters"] for s in ch["sections"]):
+            results = [self.obs[k] for k in section["observations"]]
+            self.assertEqual(all(o["access"] == "Abstract" for o in results),
+                             "abstracts alone" in section["source_limit"])
+            for o in results:
+                if self.sources[o["source"]].get("pending_correction"):
+                    self.assertIn(o["source"], section["source_limit"])
+
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
         self.assertEqual(len(pairs), 81)
@@ -418,9 +448,9 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (283, 1626, 814, 1099))
+                         (283, 1627, 814, 1099))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 789, "PATHOGEN": 723, "CONTEXT": 114})
+                         {"HOST": 789, "PATHOGEN": 724, "CONTEXT": 114})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 253)
         self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 376)
         self.assertEqual(len(self.data["registrations"]), 254)
