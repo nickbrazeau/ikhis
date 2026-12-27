@@ -66,10 +66,12 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT04343729 | [37662953](#37662953) · [32785710](#32785710) · [34917633](#34917633) |
 | NCT04424316 | [39746212](#39746212) · [37018474](#37018474) |
 | NCT04718870 | [41611123](#41611123) · [NCT04718870](#nct04718870) |
+| OULU-SKIN | [19552820](#19552820) · [26032240](#26032240) · [27514616](#27514616) · [20484539](#20484539) |
 | QIV-2018-NODE | [32866963](#32866963) · [38935072](#38935072) · [34787567](#34787567) |
 | SCNIR | [20456363](#20456363) · [35476051](#35476051) · [27841775](#27841775) · [29211670](#29211670) |
 | SHINGLES-PREVENTION | [18419349](#18419349) · [15930418](#15930418) · [19712037](#19712037) |
 | SWEDEN-SCN | [26119962](#26119962) · [21796505](#21796505) · [16584360](#16584360) |
+| TRAUMA-UTRECHT | [23603769](#23603769) · [28665985](#28665985) |
 | V212-001 | [32665955](#32665955) · [29856344](#29856344) |
 | V212-011 | [32665955](#32665955) · [NCT01254630](#nct01254630) |
 | VARSITY | [34144047](#34144047) · [NCT02497469](#nct02497469) · [31553834](#31553834) |
@@ -592,6 +594,18 @@ J Infect Dis · [PMID 12402208](https://pubmed.ncbi.nlm.nih.gov/12402208/) · [D
 - Participant groups · Children and adolescents (study description)
 - Reported setting · United Kingdom
 - PubMed age headings · Child · Child, Preschool
+
+<a id="28641580"></a>
+### Bourcier 2017 · 28641580
+
+**Marked regional endothelial dysfunction in mottled skin area in patients with severe infections.**
+
+Crit Care · [PMID 28641580](https://pubmed.ncbi.nlm.nih.gov/28641580/) · [DOI](https://doi.org/10.1186/s13054-017-1742-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5481873/) · Article and tables
+
+- Study · PMID-28641580 · [Change in skin perfusion after a vasodilator test by later survival](EVIDENCE.md#perfused-knee) · [Forearm response to the same physiological test](EVIDENCE.md#perfused-arm) · [Deaths by day 14 after admission](EVIDENCE.md#perfused-course)
+- Participant groups · Adults (study description)
+- Reported setting · France
+- PubMed age headings · Aged · Middle Aged
 
 <a id="28296257"></a>
 ### Bowman 2017 · 28296257
@@ -1504,6 +1518,18 @@ Obstet Gynecol · [PMID 26942345](https://pubmed.ncbi.nlm.nih.gov/26942345/) · 
 - PubMed age headings · Adult · Infant, Newborn · Pregnancy · Young Adult
 - Registered studies · [NCT01446289](#reg-nct01446289)
 
+<a id="33488604"></a>
+### Dong 2020 · 33488604
+
+**The Trajectory of Alterations in Immune-Cell Counts in Severe-Trauma Patients Is Related to the Later Occurrence of Sepsis and Mortality: Retrospective Study of 917 Cases.**
+
+Front Immunol · [PMID 33488604](https://pubmed.ncbi.nlm.nih.gov/33488604/) · [DOI](https://doi.org/10.3389/fimmu.2020.603353) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7820769/) · Article and tables
+
+- Study · WUHAN-TRAUMA · [Circulating leukocyte counts after injury](EVIDENCE.md#injury-counts) · [Sepsis after surviving the early period of severe trauma](EVIDENCE.md#injury-late)
+- Participant groups · Adults (study description)
+- Reported setting · China
+- PubMed age headings · Adult · Middle Aged
+
 <a id="27760554"></a>
 ### Drewry 2016 · 27760554
 
@@ -2110,6 +2136,21 @@ Sci Immunol · [PMID 38848342](https://pubmed.ncbi.nlm.nih.gov/38848342/) · [DO
 - Reported setting · United States
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Child · Child, Preschool · Infant · Infant, Newborn · Young Adult
 
+<a id="28665985"></a>
+### Groeneveld 2017 · 28665985
+
+**Early decreased neutrophil responsiveness is related to late onset sepsis in multitrauma patients: An international cohort study.**
+
+PLoS One · [PMID 28665985](https://pubmed.ncbi.nlm.nih.gov/28665985/) · [DOI](https://doi.org/10.1371/journal.pone.0180145) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5493351/) · Article results and figures
+
+> Source note · The Dutch group matches Hietbrink et al. in size and event count. The atlas treats it as potentially overlapping. The South African cohort has its own observations.
+
+- Study · TRAUMA-UTRECHT · [Neutrophil measurements at admission in Utrecht](EVIDENCE.md#trauma-response-a) · [Septic shock after injury in Utrecht](EVIDENCE.md#trauma-shock-a)
+- Study · TRAUMA-CAPE · [Neutrophil measurements at admission in Cape Town](EVIDENCE.md#trauma-response-b) · [Septic shock after injury in Cape Town](EVIDENCE.md#trauma-shock-b)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Aged · Middle Aged
+
 <a id="42525896"></a>
 ### Grupp 2026 · 42525896
 
@@ -2155,6 +2196,19 @@ J Allergy Clin Immunol · [PMID 30194992](https://pubmed.ncbi.nlm.nih.gov/301949
 - Reported setting · Multi-country
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT01979016](#reg-nct01979016)
+
+<a id="20484539"></a>
+### Gäddnäs 2010 · 20484539
+
+**Skin collagen synthesis is depressed in patients with severe sepsis.**
+
+Anesth Analg · [PMID 20484539](https://pubmed.ncbi.nlm.nih.gov/20484539/) · [DOI](https://doi.org/10.1213/ane.0b013e3181e1db48) · Abstract
+
+> Source note · The investigators, group sizes and sampling windows resemble the Oulu wound series. The atlas groups the reports conservatively. Participant-level overlap for the collagen analysis remains uncertain.
+
+- Study · OULU-SKIN · [Type I and III procollagen fragments in skin fluid](EVIDENCE.md#oulu-collagen)
+- Participant groups · Adults, Older adults (study description)
+- PubMed age headings · Aged · Middle Aged
 
 <a id="33736915"></a>
 ### Habib 2021 · 33736915
@@ -2422,6 +2476,16 @@ Nature · [PMID 37468586](https://pubmed.ncbi.nlm.nih.gov/37468586/) · [DOI](ht
 
 - Study · PMID-37468586 · [Secretory and absorptive cells across intestinal regions](EVIDENCE.md#bowel-epithelium) · [CD8 T-cell and dendritic-cell fractions by region](EVIDENCE.md#bowel-immune)
 - Participant groups · Adults, Older adults (study description)
+
+<a id="23603769"></a>
+### Hietbrink 2013 · 23603769
+
+**Kinetics of the innate immune response after trauma: implications for the development of late onset sepsis.**
+
+Shock · [PMID 23603769](https://pubmed.ncbi.nlm.nih.gov/23603769/) · [DOI](https://doi.org/10.1097/shk.0b013e318295a40a) · Abstract
+
+- Study · TRAUMA-UTRECHT · [Neutrophil receptor response at presentation and subsequent clinical course](EVIDENCE.md#injury-receptor) · [Septic shock during intensive care after major injury](EVIDENCE.md#injury-timing)
+- PubMed age headings · Adult · Aged · Middle Aged · Young Adult
 
 <a id="42411720"></a>
 ### Hijano 2026 · 42411720
@@ -3007,6 +3071,57 @@ Support Care Cancer · [PMID 25576433](https://pubmed.ncbi.nlm.nih.gov/25576433/
 - Reported setting · Japan
 - PubMed age headings · Adult · Aged · Middle Aged
 
+<a id="19552820"></a>
+### Koskela 2009 · 19552820
+
+**Epidermal wound healing in severe sepsis and septic shock in humans.**
+
+Crit Care · [PMID 19552820](https://pubmed.ncbi.nlm.nih.gov/19552820/) · [DOI](https://doi.org/10.1186/cc7932) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2717472/) · Article and tables
+
+> [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Koskela’s 2016 doctoral thesis, Table 4, identifies this as study I. The wound analysis included 35 of 44 patients in the Oulu cohort. Studies II and IV sampled overlapping groups.
+
+- Study · OULU-SKIN · [Change in water loss across a healing skin site](EVIDENCE.md#oulu-barrier) · [Water loss at an intact site](EVIDENCE.md#oulu-intact) · [Blood flow at a healing site](EVIDENCE.md#oulu-flow) · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Finland
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
+
+<a id="26032240"></a>
+### Koskela 2015 · 26032240
+
+**Dermal expression of laminin-332 and type IV collagen in humans with severe sepsis.**
+
+Acta Anaesthesiol Scand · [PMID 26032240](https://pubmed.ncbi.nlm.nih.gov/26032240/) · [DOI](https://doi.org/10.1111/aas.12539) · Abstract
+
+> [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study II in Koskela’s thesis, Table 4. The abstract names laminin-223 in Methods and laminin-332 in its title and Results. The thesis identifies laminin-332. Only a subset had interpretable staining at each visit.
+
+- Study · OULU-SKIN · [Weak or absent staining at the dermal–epidermal junction](EVIDENCE.md#oulu-stain) · [Deaths in the biopsy substudy](EVIDENCE.md#oulu-biopsy-followup)
+- Reported setting · Finland
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
+
+<a id="27514616"></a>
+### Koskela 2017 · 27514616
+
+**Blister fluid and serum cytokine levels in severe sepsis in humans reflect skin dysfunction.**
+
+Acta Anaesthesiol Scand · [PMID 27514616](https://pubmed.ncbi.nlm.nih.gov/27514616/) · [DOI](https://doi.org/10.1111/aas.12771) · Abstract
+
+> [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study IV in Koskela’s thesis. The journal abstract and thesis Table 4 give 15 controls. The thesis recruitment narrative gives ten. Exact paired assay denominators remain unclear.
+
+- Study · OULU-SKIN · [IL-10 and IL-6 in skin fluid and serum](EVIDENCE.md#oulu-signals) · [Skin fluid IL-10 in people who survived and those who died](EVIDENCE.md#oulu-local-course)
+- Reported setting · Finland
+- PubMed age headings · Aged · Middle Aged
+
+<a id="23924838"></a>
+### Kottner 2013 · 23924838
+
+**Characterisation of epidermal regeneration in vivo: a 60-day follow-up study.**
+
+J Wound Care · [PMID 23924838](https://pubmed.ncbi.nlm.nih.gov/23924838/) · [DOI](https://doi.org/10.12968/jowc.2013.22.8.395) · Abstract
+
+- Study · PMID-23924838 · [Time course of epithelial cover, water loss and tissue mechanics](EVIDENCE.md#epidermal-recovery)
+- Participant groups · Adults (study description)
+- PubMed age headings · Adult
+
 <a id="40415482"></a>
 ### Kridin 2025 · 40415482
 
@@ -3180,6 +3295,15 @@ iScience · [PMID 35028536](https://pubmed.ncbi.nlm.nih.gov/35028536/) · [DOI](
 - Study · PMID-35028536 · [CD38 signal on germinal center follicular helper T cells](EVIDENCE.md#node-tfh) · [Follicular helper cells recovered in needle biopsies](EVIDENCE.md#node-yield) · [Germinal center B-cell yield in the two nodes](EVIDENCE.md#node-b-yield)
 - Participant groups · Adults (study description)
 - Reported setting · Australia
+
+<a id="36696043"></a>
+### Layios 2023 · 36696043
+
+**Prospective flow cytometry analysis of leucocyte subsets in critically ill patients who develop sepsis: a pilot study.**
+
+Infection · [PMID 36696043](https://pubmed.ncbi.nlm.nih.gov/36696043/) · [DOI](https://doi.org/10.1007/s15010-023-01983-3) · Abstract
+
+- Study · PMID-36696043 · [Monocyte number at presentation by later illness](EVIDENCE.md#critical-monocytes) · [Secondary sepsis or septic shock during intensive care](EVIDENCE.md#critical-sepsis)
 
 <a id="39351379"></a>
 ### Leavy 2024 · 39351379

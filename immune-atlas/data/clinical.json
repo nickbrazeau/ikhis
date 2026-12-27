@@ -497,5 +497,35 @@
       "leap-negative",
       "leap-positive"
     ]
+  },
+  {
+    "id": "repair-sepsis",
+    "name": "Skin changes during severe illness",
+    "entry": "epidermal-restoration",
+    "start": "Do later measurements describe everyone who entered the study?",
+    "reading": "The wound, biopsy and fluid series have different sample sizes. Begin with the 35 patients in the wound analysis. Check where the later visit required both survival and continued hospital care, then compare the healthy volunteer study.",
+    "observations": [
+      "oulu-course",
+      "oulu-barrier",
+      "oulu-intact",
+      "oulu-stain",
+      "oulu-biopsy-followup",
+      "epidermal-recovery"
+    ]
+  },
+  {
+    "id": "injury-to-shock",
+    "name": "Secondary illness after major injury",
+    "entry": "trauma-response",
+    "start": "Do the numbers refer to shock following trauma, all sepsis among survivors or a broader endpoint?",
+    "reading": "Compare the centers with early cell testing first. Then inspect who entered the week-one analysis and which deaths it excludes. A measurement of how many cells are present answers a different question from a test of their response.",
+    "observations": [
+      "trauma-shock-a",
+      "trauma-shock-b",
+      "trauma-response-b",
+      "injury-late",
+      "injury-counts",
+      "critical-sepsis"
+    ]
   }
 ]

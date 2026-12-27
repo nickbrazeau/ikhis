@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-443 HOST · 393 PATHOGEN · 82 CONTEXT
+451 HOST · 402 PATHOGEN · 88 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -9202,6 +9202,174 @@ Questions · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
 
 [Measurement index and dictionary terms](MEASURES.md#grass-pediatric)
 
+<a id="oulu-barrier"></a>
+### oulu-barrier · Change in water loss across a healing skin site
+
+**Water loss fell by a mean of 56 vs 124 g/m² per hour. The smaller decline in sepsis indicated slower barrier recovery.** SD 91 vs 31. P = .004.
+
+- Prospective study of epidermal recovery during severe illness · Adults with severe sepsis at Oulu University Hospital and healthy controls · Healing epidermis
+- Index · Acquired dysfunction · Noninfectious challenge · Organ function · Skin
+- Comparison — Severe sepsis vs healthy comparison group
+- Denominator — 35 of 44 patients entered this study, with 15 healthy controls. The exact number with paired early measurements is unclear.
+- Window — First four days of healing for the early wound
+- Limits — These are reported mean changes. The differences between the visit means in Table 3 do not exactly reproduce them. The comparison for the later wound was less conclusive (P = .091).
+
+[Koskela 2009](SOURCES.md#19552820) · OULU-SKIN · [PMID 19552820](https://pubmed.ncbi.nlm.nih.gov/19552820/)
+
+Article and tables · Results on restoration of the epidermal barrier, Figure 1 and Table 3
+
+> [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Koskela’s 2016 doctoral thesis, Table 4, identifies this as study I. The wound analysis included 35 of 44 patients in the Oulu cohort. Studies II and IV sampled overlapping groups.
+
+Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
+
+[Measurement index and dictionary terms](MEASURES.md#oulu-barrier)
+
+<a id="oulu-flow"></a>
+### oulu-flow · Blood flow at a healing site
+
+**Mean blood flow was 110 vs 47 instrument units.** SD 67 vs 24. P = .001.
+
+- Prospective study of epidermal recovery during severe illness · Adults with severe sepsis at Oulu University Hospital and healthy controls · Skin microcirculation
+- Index · Acquired dysfunction · Noninfectious challenge · Movement or uptake · Skin
+- Comparison — Severe sepsis vs healthy comparison group
+- Denominator — 35 patients and 15 controls in the wound study. Observation counts on day four are not specified.
+- Window — Fourth day of healing at the early wound
+- Limits — A larger perfusion signal coexisted with slower recovery of the permeability barrier. The investigators measured local blood flow, without directly counting inflammatory cells.
+
+[Koskela 2009](SOURCES.md#19552820) · OULU-SKIN · [PMID 19552820](https://pubmed.ncbi.nlm.nih.gov/19552820/)
+
+Article and tables · Results on skin blood flow, Table 4, early wound at day four
+
+> [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Koskela’s 2016 doctoral thesis, Table 4, identifies this as study I. The wound analysis included 35 of 44 patients in the Oulu cohort. Studies II and IV sampled overlapping groups.
+
+Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
+
+[Measurement index and dictionary terms](MEASURES.md#oulu-flow)
+
+<a id="epidermal-recovery"></a>
+### epidermal-recovery · Time course of epithelial cover, water loss and tissue mechanics
+
+**Epidermal coverage was nearly complete at eight days. Barrier recovery took about three weeks. Mechanical properties were still below baseline at day 60.** Approximate times without intervals in the abstract.
+
+- Prospective study after a standardized skin injury · 32 healthy volunteers, mean age 28.6 years · Forearm skin
+- Index · Healthy volunteers · Noninfectious challenge · Multiple readouts · Skin
+- Comparison — Recovery relative to baseline across several readouts
+- Denominator — 32 participants, late visit counts unavailable in the abstract
+- Window — 60 days
+- Limits — The assessments have different units. A visually covered area may remain abnormal on a permeability or deformation test. The study did not follow infection.
+
+[Kottner 2013](SOURCES.md#23924838) · PMID-23924838 · [PMID 23924838](https://pubmed.ncbi.nlm.nih.gov/23924838/)
+
+Abstract · Abstract, Results
+
+Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
+
+[Measurement index and dictionary terms](MEASURES.md#epidermal-recovery)
+
+<a id="perfused-knee"></a>
+### perfused-knee · Change in skin perfusion after a vasodilator test by later survival
+
+**Median integrated flow responses were 3,256 vs 7,704. Peak values were 6 vs 16 perfusion units.** IQRs 2,600–4,426 vs 4,539–15,011 for integrated response. P &lt; .01 for the reported contrast.
+
+- Prospective physiological study during intensive care · Consecutive adults in a French intensive care unit with sepsis or septic shock · Skin around the knee
+- Index · Acquired dysfunction · Physiology or tracer study · Movement or uptake · Skin
+- Comparison — Nonsurvivors vs survivors in the shock subgroup
+- Denominator — 26 participants in shock. Eight died by day 14 and 18 survived. Eleven additional participants had sepsis without shock.
+- Window — Early assessment after admission, survival through day 14
+- Limits — This area under a curve integrates blood flow over time. It does not measure predictive accuracy. Illness severity differed by later outcome.
+
+[Bourcier 2017](SOURCES.md#28641580) · PMID-28641580 · [PMID 28641580](https://pubmed.ncbi.nlm.nih.gov/28641580/)
+
+Article and tables · Results on endothelial function and outcome, Figures 4b–c and 5
+
+Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
+
+[Measurement index and dictionary terms](MEASURES.md#perfused-knee)
+
+<a id="perfused-arm"></a>
+### perfused-arm · Forearm response to the same physiological test
+
+**The investigators found no statistically significant difference in the forearm response between the survival groups.** No effect interval in the Results text.
+
+- Prospective physiological study during intensive care · Consecutive adults in a French intensive care unit with sepsis or septic shock · Forearm skin
+- Index · Acquired dysfunction · Physiology or tracer study · Movement or uptake · Skin
+- Comparison — Nonsurvivors vs survivors in the shock subgroup
+- Denominator — The same 26 patients with shock, eight nonsurvivors and 18 survivors
+- Window — Early assessment after admission, survival through day 14
+- Limits — The comparison between participants with and without shock is a different analysis. Evidence of a difference at one site and an inconclusive result at another do not prove a site interaction.
+
+[Bourcier 2017](SOURCES.md#28641580) · PMID-28641580 · [PMID 28641580](https://pubmed.ncbi.nlm.nih.gov/28641580/)
+
+Article and tables · Results on clinical outcome, Figure 4d–f
+
+Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
+
+[Measurement index and dictionary terms](MEASURES.md#perfused-arm)
+
+<a id="injury-receptor"></a>
+### injury-receptor · Neutrophil receptor response at presentation and subsequent clinical course
+
+**The stimulated FcγRII response was lower at presentation in participants who subsequently developed shock.** P = .009 in the abstract. No difference interval reported.
+
+- Prospective clinical series with repeated blood testing · People admitted to intensive care after severe injury in the Dutch study · Circulating neutrophils
+- Index · Acquired dysfunction · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Patients who developed shock vs those who did not
+- Denominator — 36 patients, ten with subsequent septic shock
+- Window — At presentation, with ten days of clinical follow-up
+- Limits — A comparison defined by later outcome does not quantify discrimination or clinical usefulness. This report may share participants with the later Utrecht series.
+
+[Hietbrink 2013](SOURCES.md#23603769) · TRAUMA-UTRECHT · [PMID 23603769](https://pubmed.ncbi.nlm.nih.gov/23603769/)
+
+Abstract · Abstract, Methods and Results
+
+Questions · [Cell responses after injury](ATLAS.md#trauma-response)
+
+[Measurement index and dictionary terms](MEASURES.md#injury-receptor)
+
+<a id="trauma-response-a"></a>
+### trauma-response-a · Neutrophil measurements at admission in Utrecht
+
+**Lower induced FcγRII activation was observed among patients who developed shock. The authors found no corresponding group difference in CD11b expression.** P &lt; .001 in Figure 2A. The abstract gives P = .001. No group difference interval extracted.
+
+- Prospective cohort at one of two trauma centers · Adults admitted after severe trauma in Utrecht, Netherlands · Circulating neutrophils
+- Index · Acquired dysfunction · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Those with vs without subsequent septic shock
+- Denominator — 36 patients in the analysis, 10 with the later outcome
+- Window — Initial sampling after injury, followed by inpatient ascertainment
+- Limits — Marker abundance and a functional response differ. Shared definitions, intensive care selection and injury severity limit transport to other populations.
+
+[Groeneveld 2017](SOURCES.md#28665985) · TRAUMA-UTRECHT · [PMID 28665985](https://pubmed.ncbi.nlm.nih.gov/28665985/)
+
+Article results and figures · Results, Figures 1A and 2A, clinical definitions in Methods
+
+> Source note · The Dutch group matches Hietbrink et al. in size and event count. The atlas treats it as potentially overlapping. The South African cohort has its own observations.
+
+Questions · [Cell responses after injury](ATLAS.md#trauma-response)
+
+[Measurement index and dictionary terms](MEASURES.md#trauma-response-a)
+
+<a id="trauma-response-b"></a>
+### trauma-response-b · Neutrophil measurements at admission in Cape Town
+
+**Lower induced FcγRII activation was observed among patients who developed shock. The authors found no corresponding group difference in CD11b expression.** P = .001 in Figure 2B. No group difference interval extracted.
+
+- Prospective cohort at one of two trauma centers · Adults admitted after severe trauma in Cape Town, South Africa · Circulating neutrophils
+- Index · Acquired dysfunction · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Those with vs without subsequent septic shock
+- Denominator — 73 patients in the analysis, 11 with the later outcome
+- Window — Initial sampling after injury, followed by inpatient ascertainment
+- Limits — Marker abundance and a functional response differ. Shared definitions, intensive care selection and injury severity limit transport to other populations.
+
+[Groeneveld 2017](SOURCES.md#28665985) · TRAUMA-CAPE · [PMID 28665985](https://pubmed.ncbi.nlm.nih.gov/28665985/)
+
+Article results and figures · Results, Figures 1B and 2B, clinical definitions in Methods
+
+> Source note · The Dutch group matches Hietbrink et al. in size and event count. The atlas treats it as potentially overlapping. The South African cohort has its own observations.
+
+Questions · [Cell responses after injury](ATLAS.md#trauma-response)
+
+[Measurement index and dictionary terms](MEASURES.md#trauma-response-b)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -17398,6 +17566,196 @@ Questions · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
 
 [Measurement index and dictionary terms](MEASURES.md#mite-illness)
 
+<a id="oulu-course"></a>
+### oulu-course · Survival and availability for repeat measurements
+
+**27 people remained alive and in hospital for the later assessment. Seven died in intensive care, nine during hospitalization and ten within 30 days.** 30-day mortality 10 of 35 (29%). No interval reported.
+
+- Prospective study of epidermal recovery during severe illness · Adults with severe sepsis at Oulu University Hospital and healthy controls · Intensive care and follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Death or survival · Clinical assessment · Broad infection grouping · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Patients eligible for the initial vs later wound assessment
+- Denominator — 35 patients in the physiological study, of 44 with consent. Controls did not enter this mortality denominator.
+- Window — Day four and outcomes through 30 days
+- Limits — The mortality windows overlap. Discharge or death could prevent later measurement. The study did not compare survival by an individual’s early barrier change.
+
+[Koskela 2009](SOURCES.md#19552820) · OULU-SKIN · [PMID 19552820](https://pubmed.ncbi.nlm.nih.gov/19552820/)
+
+Article and tables · Results, study participants and Table 2
+
+> [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Koskela’s 2016 doctoral thesis, Table 4, identifies this as study I. The wound analysis included 35 of 44 patients in the Oulu cohort. Studies II and IV sampled overlapping groups.
+
+Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
+
+[Measurement index and dictionary terms](MEASURES.md#oulu-course)
+
+<a id="oulu-biopsy-followup"></a>
+### oulu-biopsy-followup · Deaths in the biopsy substudy
+
+**Four of 20 died in intensive care and five of 20 by day 30.** Counts without confidence intervals in the abstract.
+
+- Observational tissue substudy · Participants in an Oulu substudy of biopsy findings in severe sepsis · Clinical records
+- Index · Acquired dysfunction · Clinical follow-up · Death or survival · Clinical assessment · Broad infection grouping · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Patients in the biopsy analysis, excluding controls
+- Denominator — 20 patients included in this substudy
+- Window — Intensive care and 30-day follow-up
+- Limits — The biopsy and physiological study samples overlap. These deaths cannot be added to those in the wound analysis. Death alone does not account for every missing follow-up biopsy.
+
+[Koskela 2015](SOURCES.md#26032240) · OULU-SKIN · [PMID 26032240](https://pubmed.ncbi.nlm.nih.gov/26032240/)
+
+Abstract · Abstract, opening of Results
+
+> [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study II in Koskela’s thesis, Table 4. The abstract names laminin-223 in Methods and laminin-332 in its title and Results. The thesis identifies laminin-332. Only a subset had interpretable staining at each visit.
+
+Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#oulu-biopsy-followup)
+
+<a id="oulu-local-course"></a>
+### oulu-local-course · Skin fluid IL-10 in people who survived and those who died
+
+**The reported local IL-10 values were 43.3 vs 181.9 pg/mL.** P = .024. No effect interval provided. Several mediators were compared.
+
+- Prospective study of tissue and blood markers during illness · Participants with severe sepsis in the Oulu skin-fluid study, with healthy controls · Early blister fluid and subsequent clinical follow-up
+- Index · Acquired dysfunction · Skin · Death or survival · Clinical assessment · Broad infection grouping · Course in diagnosed cases · Observational groups
+- Comparison — Survivors vs nonsurvivors among people with sepsis
+- Denominator — 44 patients in the substudy. The abstract does not give the number in each survival group.
+- Window — Early samples after organ failure. Outcome horizon unspecified in the abstract.
+- Limits — Disease severity could affect both the measurement and outcome. This analysis conditions on illness and groups people by outcome. It cannot establish the source of the cytokine or a clinical cutoff.
+
+[Koskela 2017](SOURCES.md#27514616) · OULU-SKIN · [PMID 27514616](https://pubmed.ncbi.nlm.nih.gov/27514616/)
+
+Abstract · Abstract, comparison by survival
+
+> [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study IV in Koskela’s thesis. The journal abstract and thesis Table 4 give 15 controls. The thesis recruitment narrative gives ten. Exact paired assay denominators remain unclear.
+
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#oulu-local-course)
+
+<a id="perfused-course"></a>
+### perfused-course · Deaths by day 14 after admission
+
+**Eight of 37 patients died (22%). All eight were in the shock subgroup.** Counts by outcome, without a mortality interval.
+
+- Prospective physiological study during intensive care · Consecutive adults in a French intensive care unit with sepsis or septic shock · Intensive care and follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Death or survival · Clinical assessment · Broad infection grouping · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Clinical follow-up of the cohort after early testing
+- Denominator — 37 participants, 26 with shock and 11 with sepsis without shock
+- Window — 14 days
+- Limits — The physiological comparison by survival involved the shock subgroup. The overall denominator is larger. Only eight deaths contribute across both site comparisons.
+
+[Bourcier 2017](SOURCES.md#28641580) · PMID-28641580 · [PMID 28641580](https://pubmed.ncbi.nlm.nih.gov/28641580/)
+
+Article and tables · Results, baseline characteristics, Table 1 and Figure 4
+
+Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
+
+[Measurement index and dictionary terms](MEASURES.md#perfused-course)
+
+<a id="injury-timing"></a>
+### injury-timing · Septic shock during intensive care after major injury
+
+**Ten patients developed septic shock, all between days eight and ten.** Counts and observed timing only.
+
+- Prospective clinical series with repeated blood testing · People admitted to intensive care after severe injury in the Dutch study · Intensive care
+- Index · Acquired dysfunction · Clinical follow-up · New event · Clinical assessment · Broad infection grouping · New event after illness · Descriptive follow-up
+- Comparison — Follow-up from injury to later complications
+- Denominator — 36 people in the prospective series
+- Window — First ten days in intensive care
+- Limits — This was a selected severe injury population. The time of formal diagnosis may follow the onset of infection. The later Dutch analysis cannot be assumed independent.
+
+[Hietbrink 2013](SOURCES.md#23603769) · TRAUMA-UTRECHT · [PMID 23603769](https://pubmed.ncbi.nlm.nih.gov/23603769/)
+
+Abstract · Abstract, Results on onset of shock
+
+Questions · [Cell responses after injury](ATLAS.md#trauma-response)
+
+[Measurement index and dictionary terms](MEASURES.md#injury-timing)
+
+<a id="trauma-shock-a"></a>
+### trauma-shock-a · Septic shock after injury in Utrecht
+
+**10 of 36 developed septic shock.** Counts without an incidence interval.
+
+- Prospective cohort at one of two trauma centers · Adults admitted after severe trauma in Utrecht, Netherlands · Inpatient clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · New event · Clinical assessment · Broad infection grouping · New event after illness · Descriptive follow-up
+- Comparison — Follow-up in a single trauma center
+- Denominator — 40 met inclusion criteria, 36 analyzed
+- Window — Daily assessment during hospitalization
+- Limits — The study reclassified the endpoint when consensus criteria changed. A recorded episode of shock is distinct from an uncomplicated infection.
+
+[Groeneveld 2017](SOURCES.md#28665985) · TRAUMA-UTRECHT · [PMID 28665985](https://pubmed.ncbi.nlm.nih.gov/28665985/)
+
+Article results and figures · Results, cohort description for Utrecht and Methods on complication definitions
+
+> Source note · The Dutch group matches Hietbrink et al. in size and event count. The atlas treats it as potentially overlapping. The South African cohort has its own observations.
+
+Questions · [Cell responses after injury](ATLAS.md#trauma-response)
+
+[Measurement index and dictionary terms](MEASURES.md#trauma-shock-a)
+
+<a id="trauma-shock-b"></a>
+### trauma-shock-b · Septic shock after injury in Cape Town
+
+**11 of 73 developed septic shock.** Counts without an incidence interval.
+
+- Prospective cohort at one of two trauma centers · Adults admitted after severe trauma in Cape Town, South Africa · Inpatient clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · New event · Clinical assessment · Broad infection grouping · New event after illness · Descriptive follow-up
+- Comparison — Follow-up in a single trauma center
+- Denominator — 76 met inclusion criteria, 73 analyzed
+- Window — Daily assessment during hospitalization
+- Limits — The study reclassified the endpoint when consensus criteria changed. A recorded episode of shock is distinct from an uncomplicated infection.
+
+[Groeneveld 2017](SOURCES.md#28665985) · TRAUMA-CAPE · [PMID 28665985](https://pubmed.ncbi.nlm.nih.gov/28665985/)
+
+Article results and figures · Results, cohort description for Cape Town and Methods on complication definitions
+
+> Source note · The Dutch group matches Hietbrink et al. in size and event count. The atlas treats it as potentially overlapping. The South African cohort has its own observations.
+
+Questions · [Cell responses after injury](ATLAS.md#trauma-response)
+
+[Measurement index and dictionary terms](MEASURES.md#trauma-shock-b)
+
+<a id="injury-late"></a>
+### injury-late · Sepsis after surviving the early period of severe trauma
+
+**115 of 917 participants developed sepsis (12.5%). The report separately records 65 deaths (7.1%).** Observed event counts and percentages. The overlap between outcomes is not specified here.
+
+- Retrospective cohort of early survivors · Adults with severe trauma in a hospital in Wuhan who survived the first seven days · Hospital clinical records
+- Index · Acquired dysfunction · Clinical follow-up · New event · Records, registry or codes · Broad infection grouping · New event after illness · Descriptive follow-up
+- Comparison — Surveillance among people alive at the first-week landmark
+- Denominator — 917 participants in Table 1, excluding patients who died within seven days
+- Window — Study describes later outcomes between day seven and day 60
+- Limits — These are conditional proportions among early survivors. A day-seven blood result need not precede every relevant clinical change. Death and sepsis are not mutually exclusive.
+
+[Dong 2020](SOURCES.md#33488604) · WUHAN-TRAUMA · [PMID 33488604](https://pubmed.ncbi.nlm.nih.gov/33488604/)
+
+Article and tables · Study Cohort, Table 1 and Results on sepsis and mortality
+
+Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Cell responses after injury](ATLAS.md#trauma-response)
+
+[Measurement index and dictionary terms](MEASURES.md#injury-late)
+
+<a id="critical-sepsis"></a>
+### critical-sepsis · Secondary sepsis or septic shock during intensive care
+
+**19 of 99 developed secondary sepsis or septic shock (19.2%).** No event interval in the abstract.
+
+- Prospective clinical cohort with serial blood measurements · Patients needing organ support after cardiac surgery, trauma, prolonged ventilation or stroke · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Clinical assessment · Broad infection grouping · New event after illness · Descriptive follow-up
+- Comparison — Clinical surveillance after admission for organ support
+- Denominator — 99 patients in the analysis
+- Window — During intensive care. Exact observation time absent from the abstract.
+- Limits — This endpoint combines sepsis with shock in a mixed population. The separate trauma series counted shock alone. Patients could differ in time observed and severity of illness.
+
+[Layios 2023](SOURCES.md#36696043) · PMID-36696043 · [PMID 36696043](https://pubmed.ncbi.nlm.nih.gov/36696043/)
+
+Abstract · Abstract, Results on secondary sepsis
+
+Questions · [Cell responses after injury](ATLAS.md#trauma-response)
+
+[Measurement index and dictionary terms](MEASURES.md#critical-sepsis)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -19077,3 +19435,131 @@ Article results and figures · Abstract, Results on pre-existing risk factors an
 Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing)
 
 [Measurement index and dictionary terms](MEASURES.md#som-source-collection)
+
+<a id="oulu-intact"></a>
+### oulu-intact · Water loss at an intact site
+
+**Initial means were 14 vs 10 g/m² per hour. The authors found no statistically significant group differences in intact-skin water loss at measured visits.** Day-zero SD 17 vs 7. No difference interval reported.
+
+- Prospective study of epidermal recovery during severe illness · Adults with severe sepsis at Oulu University Hospital and healthy controls · Intact abdominal skin
+- Index · Acquired dysfunction · Organ function · Skin
+- Comparison — Severe sepsis vs healthy comparison group
+- Denominator — Study population of 35 patients and 15 controls, measurement-specific counts unavailable
+- Window — Baseline and during the same hospital study
+- Limits — This was a separate site measurement. An inconclusive comparison on intact skin cannot establish normal repair after injury.
+
+[Koskela 2009](SOURCES.md#19552820) · OULU-SKIN · [PMID 19552820](https://pubmed.ncbi.nlm.nih.gov/19552820/)
+
+Article and tables · Results, text following Table 3
+
+> [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Koskela’s 2016 doctoral thesis, Table 4, identifies this as study I. The wound analysis included 35 of 44 patients in the Oulu cohort. Studies II and IV sampled overlapping groups.
+
+Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#oulu-intact)
+
+<a id="oulu-stain"></a>
+### oulu-stain · Weak or absent staining at the dermal–epidermal junction
+
+**Laminin-332 staining was weak or absent in 7 of 17 and type IV collagen in 11 of 15 patients initially, vs zero of four controls for each. At three months the counts were one and four among seven assessed.** Descriptive fractions without intervals.
+
+- Observational tissue substudy · Participants in an Oulu substudy of biopsy findings in severe sepsis · Intact skin biopsies
+- Index · Acquired dysfunction · Tissue structure · Skin
+- Comparison — Patients with sepsis vs controls, with serial assessment in survivors
+- Denominator — 20 patients and four controls enrolled. Day-one denominators were 17 and 15 patients for the two markers.
+- Window — Day one, day eight and three months
+- Limits — The denominator contracted across visits. Changes in these fractions cannot establish improvement within the same individuals. The abstract also differs internally on the laminin name.
+
+[Koskela 2015](SOURCES.md#26032240) · OULU-SKIN · [PMID 26032240](https://pubmed.ncbi.nlm.nih.gov/26032240/)
+
+Abstract · Abstract, Results on tissue staining
+
+> [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study II in Koskela’s thesis, Table 4. The abstract names laminin-223 in Methods and laminin-332 in its title and Results. The thesis identifies laminin-332. Only a subset had interpretable staining at each visit.
+
+Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#oulu-stain)
+
+<a id="oulu-signals"></a>
+### oulu-signals · IL-10 and IL-6 in skin fluid and serum
+
+**IL-10 values were 65.9 vs 4.3 pg/mL in local fluid and 25.7 vs 4.5 in serum. IL-6 values were 41.9 vs 0.03 locally and 45.5 vs 2.1 in serum.** IL-10 P &lt; .001 locally and P = .004 in serum. IL-6 P &lt; .001 at both sites.
+
+- Prospective study of tissue and blood markers during illness · Participants with severe sepsis in the Oulu skin-fluid study, with healthy controls · Skin fluid and serum
+- Index · Acquired dysfunction · Soluble marker · Blood with paired assessment
+- Comparison — Severe sepsis vs healthy comparison group
+- Denominator — 44 patients and 15 controls in the journal abstract. Denominators by marker unavailable.
+- Window — Within 48 hours of first organ failure
+- Limits — The comparison is between groups at each site. It does not measure transport between sites or identify a source cell. Concentrations need not have the same interpretation in both fluids.
+
+[Koskela 2017](SOURCES.md#27514616) · OULU-SKIN · [PMID 27514616](https://pubmed.ncbi.nlm.nih.gov/27514616/)
+
+Abstract · Abstract, Methods and Results, comparisons with controls
+
+> [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study IV in Koskela’s thesis. The journal abstract and thesis Table 4 give 15 controls. The thesis recruitment narrative gives ten. Exact paired assay denominators remain unclear.
+
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#oulu-signals)
+
+<a id="oulu-collagen"></a>
+### oulu-collagen · Type I and III procollagen fragments in skin fluid
+
+**Patient medians were 40.8 µg/L for PIIINP and 69.9 µg/L for PINP initially, both below controls. The authors describe higher values at three months and levels near controls by six months in survivors.** Initial IQRs 22.2–77.1 and 32.4–112.7 µg/L. P = .028 and P &lt; .001 against controls.
+
+- Observational study of local protein levels · Patients with severe sepsis and healthy adults in a prospective study of skin collagen turnover · Skin blister fluid
+- Index · Acquired dysfunction · Soluble marker · Skin
+- Comparison — Severe sepsis vs healthy adults, then follow-up after illness
+- Denominator — 44 patients and 15 healthy controls enrolled. Late visits included survivors.
+- Window — First 48 hours, day five, three and six months
+- Limits — Numbers returning at late visits are unavailable in the abstract. These local measurements cannot establish mechanical strength. The analysis may overlap the Oulu physiological study.
+
+[Gäddnäs 2010](SOURCES.md#20484539) · OULU-SKIN · [PMID 20484539](https://pubmed.ncbi.nlm.nih.gov/20484539/)
+
+Abstract · Abstract, measurements of procollagen and follow-up
+
+> Source note · The investigators, group sizes and sampling windows resemble the Oulu wound series. The atlas groups the reports conservatively. Participant-level overlap for the collagen analysis remains uncertain.
+
+Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#oulu-collagen)
+
+<a id="injury-counts"></a>
+### injury-counts · Circulating leukocyte counts after injury
+
+**Neutrophil counts fell initially in both groups. The report describes a rebound by day seven among those with later sepsis. Lymphocyte counts showed a different time course.** Descriptive reading of Results and Figure 2. No common estimate for the trajectories.
+
+- Retrospective cohort of early survivors · Adults with severe trauma in a hospital in Wuhan who survived the first seven days · Peripheral blood
+- Index · Acquired dysfunction · Cell abundance · Blood or serum
+- Comparison — Patients with vs without later sepsis
+- Denominator — 917 early survivors grouped by subsequent sepsis status
+- Window — Blood counts on days one, three and seven
+- Limits — A circulating count reflects production, movement and loss. The study did not label cells or directly measure their lifespan. Underlying injury severity differed between groups.
+
+[Dong 2020](SOURCES.md#33488604) · WUHAN-TRAUMA · [PMID 33488604](https://pubmed.ncbi.nlm.nih.gov/33488604/)
+
+Article and tables · Results on early changes in cell counts and Figure 2
+
+Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Cell responses after injury](ATLAS.md#trauma-response)
+
+[Measurement index and dictionary terms](MEASURES.md#injury-counts)
+
+<a id="critical-monocytes"></a>
+### critical-monocytes · Monocyte number at presentation by later illness
+
+**The abstract reports monocyte counts of 1,030 vs 550 per µL at admission.** P = .013. No difference interval in the abstract.
+
+- Prospective clinical cohort with serial blood measurements · Patients needing organ support after cardiac surgery, trauma, prolonged ventilation or stroke · Blood
+- Index · Acquired dysfunction · Cell abundance · Blood or serum
+- Comparison — Secondary sepsis or shock vs neither reported outcome
+- Denominator — 99 patients in the final analysis, 19 with later illness
+- Window — Admission blood count, clinical follow-up in intensive care
+- Limits — The cohort combined several reasons for admission. A count and a cellular activation assay are distinct measurements. A difference between outcome groups does not validate a prediction rule.
+
+[Layios 2023](SOURCES.md#36696043) · PMID-36696043 · [PMID 36696043](https://pubmed.ncbi.nlm.nih.gov/36696043/)
+
+Abstract · Abstract, admission monocyte measurements
+
+Questions · [Cell responses after injury](ATLAS.md#trauma-response)
+
+[Measurement index and dictionary terms](MEASURES.md#critical-monocytes)

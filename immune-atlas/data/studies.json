@@ -728,6 +728,20 @@
     "access": "Abstract"
   },
   {
+    "title": "Epidermal wound healing in severe sepsis and septic shock in humans.",
+    "author": "Koskela",
+    "year": "2009",
+    "journal": "Crit Care",
+    "doi": "10.1186/cc7932",
+    "pmc": "PMC2717472",
+    "id": "19552820",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19552820/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2717472/",
+    "notice": "Koskela’s 2016 doctoral thesis, Table 4, identifies this as study I. The wound analysis included 35 of 44 patients in the Oulu cohort. Studies II and IV sampled overlapping groups.",
+    "notice_url": "https://oulurepo.oulu.fi/handle/10024/35660"
+  },
+  {
     "title": "Granulocyte-macrophage colony-stimulating factor to reverse sepsis-associated immunosuppression: a double-blind, randomized, placebo-controlled multicenter trial.",
     "author": "Meisel",
     "year": "2009",
@@ -882,6 +896,18 @@
     "id": "20471071",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20471071/",
     "access": "Abstract"
+  },
+  {
+    "title": "Skin collagen synthesis is depressed in patients with severe sepsis.",
+    "author": "Gäddnäs",
+    "year": "2010",
+    "journal": "Anesth Analg",
+    "doi": "10.1213/ane.0b013e3181e1db48",
+    "pmc": "",
+    "id": "20484539",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20484539/",
+    "access": "Abstract",
+    "notice": "The investigators, group sizes and sampling windows resemble the Oulu wound series. The atlas groups the reports conservatively. Participant-level overlap for the collagen analysis remains uncertain."
   },
   {
     "title": "In vivo expansion of naive and activated CD4+CD25+FOXP3+ regulatory T cell populations in interleukin-2-treated HIV patients.",
@@ -1417,6 +1443,17 @@
     "reading": "https://onlinelibrary.wiley.com/doi/full/10.1111/1469-0691.12193"
   },
   {
+    "title": "Kinetics of the innate immune response after trauma: implications for the development of late onset sepsis.",
+    "author": "Hietbrink",
+    "year": "2013",
+    "journal": "Shock",
+    "doi": "10.1097/shk.0b013e318295a40a",
+    "pmc": "",
+    "id": "23603769",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23603769/",
+    "access": "Abstract"
+  },
+  {
     "title": "Multicenter study of banked third-party virus-specific T cells to treat severe viral infections after hematopoietic stem cell transplantation.",
     "author": "Leen",
     "year": "2013",
@@ -1459,6 +1496,17 @@
     "pmc": "",
     "id": "23812238",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23812238/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Characterisation of epidermal regeneration in vivo: a 60-day follow-up study.",
+    "author": "Kottner",
+    "year": "2013",
+    "journal": "J Wound Care",
+    "doi": "10.12968/jowc.2013.22.8.395",
+    "pmc": "",
+    "id": "23924838",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23924838/",
     "access": "Abstract"
   },
   {
@@ -1916,6 +1964,19 @@
     "access": "Article and tables"
   },
   {
+    "title": "Dermal expression of laminin-332 and type IV collagen in humans with severe sepsis.",
+    "author": "Koskela",
+    "year": "2015",
+    "journal": "Acta Anaesthesiol Scand",
+    "doi": "10.1111/aas.12539",
+    "pmc": "",
+    "id": "26032240",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26032240/",
+    "access": "Abstract",
+    "notice": "Study II in Koskela’s thesis, Table 4. The abstract names laminin-223 in Methods and laminin-332 in its title and Results. The thesis identifies laminin-332. Only a subset had interpretable staining at each visit.",
+    "notice_url": "https://oulurepo.oulu.fi/handle/10024/35660"
+  },
+  {
     "title": "Marked variability in clinical presentation and outcome of patients with C1q immunodeficiency.",
     "author": "van Schaarenburg",
     "year": "2015",
@@ -2247,6 +2308,19 @@
     "access": "Article and tables"
   },
   {
+    "title": "Blister fluid and serum cytokine levels in severe sepsis in humans reflect skin dysfunction.",
+    "author": "Koskela",
+    "year": "2017",
+    "journal": "Acta Anaesthesiol Scand",
+    "doi": "10.1111/aas.12771",
+    "pmc": "",
+    "id": "27514616",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27514616/",
+    "access": "Abstract",
+    "notice": "Study IV in Koskela’s thesis. The journal abstract and thesis Table 4 give 15 controls. The thesis recruitment narrative gives ten. Exact paired assay denominators remain unclear.",
+    "notice_url": "https://oulurepo.oulu.fi/handle/10024/35660"
+  },
+  {
     "title": "Redefined clinical features and diagnostic criteria in autoimmune polyendocrinopathy-candidiasis-ectodermal dystrophy.",
     "author": "Ferre",
     "year": "2016",
@@ -2440,6 +2514,31 @@
     "id": "28620390",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28620390/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Marked regional endothelial dysfunction in mottled skin area in patients with severe infections.",
+    "author": "Bourcier",
+    "year": "2017",
+    "journal": "Crit Care",
+    "doi": "10.1186/s13054-017-1742-x",
+    "pmc": "PMC5481873",
+    "id": "28641580",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28641580/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5481873/"
+  },
+  {
+    "title": "Early decreased neutrophil responsiveness is related to late onset sepsis in multitrauma patients: An international cohort study.",
+    "author": "Groeneveld",
+    "year": "2017",
+    "journal": "PLoS One",
+    "doi": "10.1371/journal.pone.0180145",
+    "pmc": "PMC5493351",
+    "id": "28665985",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28665985/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493351/",
+    "notice": "The Dutch group matches Hietbrink et al. in size and event count. The atlas treats it as potentially overlapping. The South African cohort has its own observations."
   },
   {
     "title": "Results from the 5-year SQ grass sublingual immunotherapy tablet asthma prevention (GAP) trial in children with grass pollen allergy.",
@@ -3724,6 +3823,18 @@
     "catalog_note": "Of the 30 cases in four seasons, this article excluded three A/H1N1 cases and one A/H3N2 case with incomplete laboratory data. Its 26 cases and the granzyme article’s 27 cases come from overlapping observations."
   },
   {
+    "title": "The Trajectory of Alterations in Immune-Cell Counts in Severe-Trauma Patients Is Related to the Later Occurrence of Sepsis and Mortality: Retrospective Study of 917 Cases.",
+    "author": "Dong",
+    "year": "2020",
+    "journal": "Front Immunol",
+    "doi": "10.3389/fimmu.2020.603353",
+    "pmc": "PMC7820769",
+    "id": "33488604",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33488604/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7820769/"
+  },
+  {
     "title": "Systematic memory B cell archiving and random display shape the human splenic marginal zone throughout life.",
     "author": "Kibler",
     "year": "2021",
@@ -4528,6 +4639,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/36523681/",
     "access": "Article and tables",
     "notice": "The final creatinine mean differs by 0.01 mg/dL between the results text and Table 4. The table value and its accompanying standard deviation are used."
+  },
+  {
+    "title": "Prospective flow cytometry analysis of leucocyte subsets in critically ill patients who develop sepsis: a pilot study.",
+    "author": "Layios",
+    "year": "2023",
+    "journal": "Infection",
+    "doi": "10.1007/s15010-023-01983-3",
+    "pmc": "",
+    "id": "36696043",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36696043/",
+    "access": "Abstract"
   },
   {
     "title": "Bacillus Calmette-Guérin vaccine for prevention of COVID-19 and other respiratory tract infections in older adults with comorbidities: a randomized controlled trial.",

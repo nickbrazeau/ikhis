@@ -5689,5 +5689,70 @@
       "Mite immunotherapy",
       "HDM immunotherapy"
     ]
+  },
+  {
+    "id": "read.tewl-wound",
+    "label": "Water loss during epidermal repair",
+    "definition": "Change in water passing through a healing skin surface over a defined area and time. A decline can reflect restoration of the permeability barrier.",
+    "apart": "A visibly closed wound can still lose excess water. Compare the same measurement site, interval and analysis population.",
+    "type": "host measurement",
+    "aliases": [
+      "Wound TEWL",
+      "Transepidermal water loss after injury"
+    ]
+  },
+  {
+    "id": "read.perfusion",
+    "label": "Local skin perfusion",
+    "definition": "Blood flow in a defined area of skin, measured at rest or during a standardized physiological assessment.",
+    "apart": "A baseline reading, a local peak and total response over time summarize different quantities. A measurement on one limb need not represent another site or an internal organ.",
+    "type": "host measurement",
+    "aliases": [
+      "Skin microcirculation",
+      "Cutaneous blood flow"
+    ]
+  },
+  {
+    "id": "read.matrix",
+    "label": "Basement membrane staining",
+    "definition": "Relative presence or distribution of a structural protein at the junction between epidermis and dermis in a biopsy.",
+    "apart": "A weak stain could reflect amount, distribution or tissue preservation. It does not measure water permeability.",
+    "type": "host measurement",
+    "aliases": [
+      "Dermal matrix staining"
+    ]
+  },
+  {
+    "id": "read.procollagen",
+    "label": "Collagen formation marker",
+    "definition": "A fragment released during processing of a collagen precursor, measured as an indirect index of matrix production.",
+    "apart": "Local concentration depends on production and removal. It does not measure tensile strength, collagen architecture or wound closure.",
+    "type": "host measurement",
+    "aliases": [
+      "PINP",
+      "PIIINP",
+      "Procollagen propeptide"
+    ]
+  },
+  {
+    "id": "event.shock",
+    "label": "Septic shock during clinical follow-up",
+    "definition": "A severe clinical syndrome attributed to infection with circulatory dysfunction, classified using the study’s own criteria.",
+    "apart": "Case definitions have changed over time. Separate shock present at enrollment from shock developing later and from subsequent mortality.",
+    "type": "clinical event",
+    "aliases": [
+      "Septic shock"
+    ]
+  },
+  {
+    "id": "read.fc-response",
+    "label": "Activation of a neutrophil Fc receptor",
+    "definition": "An assay readout of the activated state of a receptor that recognizes antibodies on neutrophils.",
+    "apart": "It is distinct from counting neutrophils, measuring movement between blood and tissue, or observing that a cell has ingested material.",
+    "type": "host measurement",
+    "aliases": [
+      "Activated FcγRII",
+      "CD32 response"
+    ]
   }
 ]

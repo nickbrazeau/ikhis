@@ -917,3 +917,26 @@ gap-nose	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome witho
 gap-uri	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
 grass-pediatric	Assigned treatment or comparison	Symptoms or reactivity	Whole person	-	-	-	-	-
 mite-illness	-	-	Clinical follow-up	Burden or frequency	Recorded clinical history	Syndrome without specified cause	Therapy or care strategy	Observational groups
+oulu-barrier	Noninfectious challenge	Organ function	Skin	-	-	-	-	-
+oulu-intact	-	Organ function	Skin	-	-	-	-	-
+oulu-flow	Noninfectious challenge	Movement or uptake	Skin	-	-	-	-	-
+oulu-course	-	-	Clinical follow-up	Death or survival	Clinical assessment	Broad infection grouping	Course in diagnosed cases	Descriptive follow-up
+oulu-stain	-	Tissue structure	Skin	-	-	-	-	-
+oulu-biopsy-followup	-	-	Clinical follow-up	Death or survival	Clinical assessment	Broad infection grouping	Course in diagnosed cases	Descriptive follow-up
+oulu-signals	-	Soluble marker	Blood with paired assessment	-	-	-	-	-
+oulu-local-course	-	-	Skin	Death or survival	Clinical assessment	Broad infection grouping	Course in diagnosed cases	Observational groups
+oulu-collagen	-	Soluble marker	Skin	-	-	-	-	-
+epidermal-recovery	Noninfectious challenge	Multiple readouts	Skin	-	-	-	-	-
+perfused-knee	Physiology or tracer study	Movement or uptake	Skin	-	-	-	-	-
+perfused-arm	Physiology or tracer study	Movement or uptake	Skin	-	-	-	-	-
+perfused-course	-	-	Clinical follow-up	Death or survival	Clinical assessment	Broad infection grouping	Course in diagnosed cases	Descriptive follow-up
+injury-receptor	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+injury-timing	-	-	Clinical follow-up	New event	Clinical assessment	Broad infection grouping	New event after illness	Descriptive follow-up
+trauma-response-a	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+trauma-shock-a	-	-	Clinical follow-up	New event	Clinical assessment	Broad infection grouping	New event after illness	Descriptive follow-up
+trauma-response-b	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+trauma-shock-b	-	-	Clinical follow-up	New event	Clinical assessment	Broad infection grouping	New event after illness	Descriptive follow-up
+injury-counts	-	Cell abundance	Blood or serum	-	-	-	-	-
+injury-late	-	-	Clinical follow-up	New event	Records, registry or codes	Broad infection grouping	New event after illness	Descriptive follow-up
+critical-monocytes	-	Cell abundance	Blood or serum	-	-	-	-	-
+critical-sepsis	-	-	Clinical follow-up	Composite or mixed endpoints	Clinical assessment	Broad infection grouping	New event after illness	Descriptive follow-up

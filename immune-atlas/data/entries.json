@@ -96,7 +96,7 @@
     "family": "F01",
     "name": "Cell turnover",
     "question": "How long do cells stay in the circulation?",
-    "link": "HOST only",
+    "link": "Related observations",
     "observations": [
       "turnover-mean",
       "turnover-half",
@@ -104,7 +104,9 @@
       "monocyte-return",
       "lad2-kinetics",
       "lad2-skin",
-      "neutrophil-acute-turnover"
+      "neutrophil-acute-turnover",
+      "injury-counts",
+      "injury-late"
     ],
     "terms": [
       "read.turnover",
@@ -114,12 +116,13 @@
       "fn.renew-cells"
     ],
     "host": "One model put median expected neutrophil lifespan across five volunteers at 5.41 days and median half-life at 3.75 days. A later model gave a half-life of about 19 hours. A separate eight-person series compared acute illness with convalescence. Another experiment tracked returning monocytes.",
-    "clinical": "The infection series started after illness began. None of these comparisons tests whether a prior measure of residence time predicts a subsequent clinical event.",
-    "reading": "An isotope label provides a time signal. Estimating a lifespan requires assumptions about the size of the precursor pool and the delay before cells enter blood.",
+    "clinical": "After severe injury, counts were available on three days in a cohort followed for sepsis. Its 917 patients had survived the first week. The study did not measure cell lifespan. The tracer series during bacterial infection began after illness onset.",
+    "reading": "A changing count can reflect entry, redistribution or loss. Tracer data help distinguish them but require assumptions about the size of the precursor pool and the delay before cells enter blood. These studies leave the relation between residence time and later illness open.",
     "boundary": "Mean lifespan and half-life are different quantities. Part of the later work reanalyzed earlier data. The monocyte study concerns another cell lineage and a response to perturbation.",
     "related": [
       "neutrophil-supply",
-      "cell-recruitment"
+      "cell-recruitment",
+      "trauma-response"
     ]
   },
   {
@@ -1007,7 +1010,8 @@
       "antigen-display",
       "monocyte-expression",
       "trained-responses",
-      "response-spread"
+      "response-spread",
+      "trauma-response"
     ]
   },
   {
@@ -1035,7 +1039,45 @@
     "related": [
       "blood-responsiveness",
       "clearing-debris",
-      "wound-repair"
+      "wound-repair",
+      "trauma-response"
+    ]
+  },
+  {
+    "id": "trauma-response",
+    "family": "F03",
+    "name": "Cell responses after injury",
+    "question": "How does a functional response after injury compare with a circulating count or a surface marker?",
+    "link": "Individual follow-up",
+    "observations": [
+      "injury-receptor",
+      "injury-timing",
+      "trauma-response-a",
+      "trauma-shock-a",
+      "trauma-response-b",
+      "trauma-shock-b",
+      "injury-counts",
+      "injury-late",
+      "critical-monocytes",
+      "critical-sepsis"
+    ],
+    "terms": [
+      "fn.sense-injury",
+      "read.fc-response",
+      "cell.neutrophil",
+      "hm.absolute-neutrophil-count",
+      "event.shock",
+      "og.sepsis"
+    ],
+    "host": "Two trauma centers measured neutrophil activation in blood drawn near admission. Those who later developed shock had lower induced receptor responses at each center. Another surface marker, CD11b, did not show the same contrast.",
+    "clinical": "Shock was recorded in 10 of 36 Dutch and 11 of 73 South African participants. In a separate Chinese study, 115 of 917 early survivors later met criteria for sepsis. Deaths in the first seven days were excluded there.",
+    "reading": "Early testing and later surveillance were linked within individuals at the two trauma centers. The other studies concern circulating cell counts, different populations and broader outcomes. A cell count cannot substitute for an activity measurement.",
+    "boundary": "The Dutch reports may include the same people. Initial injury severity, evolving illness and time under observation can affect the associations. These studies do not show that changing a receptor response would prevent infection.",
+    "related": [
+      "surgery-response",
+      "blood-responsiveness",
+      "cell-turnover",
+      "sepsis-perfusion"
     ]
   },
   {
@@ -1418,14 +1460,16 @@
     "family": "F04",
     "name": "Local signals and cell arrival",
     "question": "Does finding a cell in inflamed skin show that it directly sensed the initiating signal?",
-    "link": "HOST only",
+    "link": "Related observations",
     "observations": [
       "skin-eotaxin",
       "skin-eotaxin-receptor",
       "skin-ccl5",
       "dermal-depth",
       "dermal-lymphatic",
-      "skin-late-proteins"
+      "skin-late-proteins",
+      "oulu-signals",
+      "oulu-local-course"
     ],
     "terms": [
       "fn.respond-chemokine",
@@ -1435,13 +1479,14 @@
       "site.skin"
     ],
     "host": "Eotaxin exposure was followed by multiple cell types in skin. Neutrophil receptor detection and a cell response test gave different answers. A CCL5 study found different early kinetics despite similar late numbers.",
-    "clinical": "Neither human challenge measured subsequent infection. These experiments address recruitment at an exposed skin site.",
+    "clinical": "During severe sepsis, investigators measured soluble signals in serum and fluid from skin and compared local values by subsequent survival. Those measurements do not identify which cells arrived or sensed a signal.",
     "reading": "The intact tissue and the isolated response give different information about direct and indirect recruitment. Sampling time also changes the apparent contrast.",
-    "boundary": "The studies used different signals. Responses in allergic skin cannot define whole-body traffic or a clinical infection risk.",
+    "boundary": "The exposures and populations differ across these studies. A protein concentration does not identify a responding cell, and cell arrival is not a test of protection from infection.",
     "related": [
       "cell-recruitment",
       "skin-barrier",
-      "airway-inflammation"
+      "airway-inflammation",
+      "epidermal-restoration"
     ]
   },
   {
@@ -4900,7 +4945,77 @@
       "clinical-recovery",
       "skin-resolution",
       "oral-recovery",
-      "infected-wound"
+      "infected-wound",
+      "epidermal-restoration"
+    ]
+  },
+  {
+    "id": "epidermal-restoration",
+    "family": "F12",
+    "name": "Barrier recovery during sepsis",
+    "question": "Does a closed wound have a normal barrier, and what changes during severe infection?",
+    "link": "Shared cohort",
+    "observations": [
+      "epidermal-recovery",
+      "oulu-barrier",
+      "oulu-intact",
+      "oulu-flow",
+      "oulu-course",
+      "oulu-stain",
+      "oulu-biopsy-followup",
+      "oulu-collagen",
+      "oulu-signals",
+      "oulu-local-course"
+    ],
+    "terms": [
+      "fn.close",
+      "fn.maintain-skin-barrier",
+      "read.tewl-wound",
+      "read.matrix",
+      "site.skin",
+      "og.sepsis"
+    ],
+    "host": "In healthy volunteers, epithelial coverage preceded recovery of water retention. In Oulu, the decline in water loss during early healing was smaller with sepsis than in healthy controls. The comparison on intact skin was inconclusive.",
+    "clinical": "Of 35 people in the wound study, 27 remained alive and hospitalized for a later assessment. Serial biopsy results came from a smaller overlapping sample. The local fluid study also compared early inflammatory markers by subsequent survival.",
+    "reading": "Visual closure, permeability, tissue proteins and local blood flow describe different features of repair. Several Oulu papers report on the same underlying cohort. Their findings cannot be counted as independent replications.",
+    "boundary": "Only survivors could contribute to late biopsies. The data do not establish how much an individual’s barrier recovery affects survival, whether illness caused all group differences or how surgical incisions would heal.",
+    "related": [
+      "wound-repair",
+      "skin-resolution",
+      "sepsis-perfusion",
+      "sepsis-recovery",
+      "local-signals"
+    ]
+  },
+  {
+    "id": "sepsis-perfusion",
+    "family": "F12",
+    "name": "Skin circulation and clinical course",
+    "question": "Does a regional blood flow response measured during illness track subsequent survival?",
+    "link": "Individual follow-up",
+    "observations": [
+      "perfused-knee",
+      "perfused-arm",
+      "perfused-course",
+      "oulu-flow",
+      "oulu-barrier",
+      "oulu-course"
+    ],
+    "terms": [
+      "fn.limit-damage",
+      "read.perfusion",
+      "site.skin",
+      "event.shock",
+      "og.sepsis"
+    ],
+    "host": "A French study measured perfusion at two sites during sepsis. Among patients with shock, response around the knee differed by later survival. The forearm measurement did not show a clear separation.",
+    "clinical": "The investigators observed eight deaths by day 14 among 37 participants. The site comparison by survival used only the 26 people with shock. The Oulu wound study had a separate 30-day outcome.",
+    "reading": "The French study links early physiology and later outcome within people. In Finland the higher local blood flow was measured in a healing wound. A resting value, a response to a stimulus and a change with healing are different quantities.",
+    "boundary": "Underlying severity can influence both circulation and survival. The small study did not establish a clinical threshold or prove that changing regional perfusion would improve outcomes.",
+    "related": [
+      "epidermal-restoration",
+      "disease-tolerance",
+      "sepsis-aftercare"
     ]
   },
   {
@@ -4985,7 +5100,7 @@
     "family": "F12",
     "name": "Resolving sterile inflammation",
     "question": "When neutrophil counts fall, how can we tell whether the tissue is clearing dying cells?",
-    "link": "HOST only",
+    "link": "Shared cohort",
     "observations": [
       "skin-neutrophils",
       "skin-time-course",
@@ -4994,7 +5109,10 @@
       "skin-late-proteins",
       "skin-volume",
       "skin-age-clearance",
-      "skin-age-uptake"
+      "skin-age-uptake",
+      "epidermal-recovery",
+      "oulu-barrier",
+      "oulu-course"
     ],
     "terms": [
       "fn.resolve-inflammation",
@@ -5005,14 +5123,15 @@
       "site.skin"
     ],
     "host": "Serial cell counts revealed variation in the timing of inflammation. The age comparison measured phagocyte contact with dying cells and ingestion conditional on contact, two steps that average cell counts cannot separate.",
-    "clinical": "These sterile challenges did not follow infections. The related question on infected wounds gives a clinical comparison in a different population without a paired clearance assay.",
+    "clinical": "A study in severe sepsis measured recovery of the skin barrier and recorded the hospital course. It did not test clearance of dying cells as a mediator. In the volunteer studies the inflammatory response was sterile.",
     "reading": "In one study, total cells rose even as the neutrophil percentage fell. More cells expressed both CD14 and CD163 later in the response. Neither a percentage nor a surface marker establishes faster removal of dying cells.",
-    "boundary": "Several observations come from small volunteer samples, with different assay denominators. The age comparison was observational. Results do not establish how long a person will take to heal.",
+    "boundary": "The paired skin and clinical outcomes in sepsis concern water loss and follow-up. The direct test of engulfment came from separate volunteers. The age comparison was observational.",
     "related": [
       "wound-repair",
       "clearing-debris",
       "cell-recruitment",
-      "infected-wound"
+      "infected-wound",
+      "epidermal-restoration"
     ]
   },
   {
@@ -5206,7 +5325,8 @@
     "related": [
       "sepsis-aftercare",
       "pneumonia-course",
-      "covid-rehabilitation"
+      "covid-rehabilitation",
+      "epidermal-restoration"
     ]
   },
   {
@@ -5429,7 +5549,8 @@
       "malaria-memory-trial",
       "malaria-memory-cohort",
       "kidney-injury",
-      "food-tolerance"
+      "food-tolerance",
+      "sepsis-perfusion"
     ]
   },
   {

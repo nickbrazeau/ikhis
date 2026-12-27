@@ -256,6 +256,16 @@
           "mf-cases",
           "mf-relative"
         ]
+      },
+      {
+        "heading": "Function at admission and later illness",
+        "text": "Two trauma cohorts linked an early measurement to subsequent septic shock. A functional response and a surface marker differed in how they related to that outcome. Neither comparison isolates the causal role of the cells.",
+        "observations": [
+          "trauma-response-a",
+          "trauma-response-b",
+          "trauma-shock-a",
+          "trauma-shock-b"
+        ]
       }
     ]
   },
@@ -1021,6 +1031,16 @@
           "ulcer-amputation",
           "ulcer-competing",
           "ulcer-recurrence"
+        ]
+      },
+      {
+        "heading": "Which tissue property recovered?",
+        "text": "Healthy skin approached visual closure in days, regained its water barrier over weeks and still showed mechanical changes at two months. During severe sepsis even a change in wound permeability and the blood flow measured at that wound could point in different directions.",
+        "observations": [
+          "epidermal-recovery",
+          "oulu-barrier",
+          "oulu-flow",
+          "oulu-course"
         ]
       }
     ]

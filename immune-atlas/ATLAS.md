@@ -6,17 +6,17 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-169 questions across 12 families · 918 observations · 531 source records · 860 terms
+172 questions across 12 families · 941 observations · 541 source records · 866 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 531 source records, 168 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 541 source records, 174 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
 | [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
-| [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
+| [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
@@ -25,7 +25,7 @@ Of the 531 source records, 168 rely on abstracts alone. Shared study populations
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
-| [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
+| [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
 ## How the observations connect
 
@@ -189,15 +189,19 @@ Related questions · [Neutropenia over time](#neutropenia-course) · [Saliva and
 
 Evidence · [Estimated mean time in circulation for each volunteer](EVIDENCE.md#turnover-mean) · [Blood neutrophil half-life](EVIDENCE.md#turnover-half) · [Estimated transit after the last division](EVIDENCE.md#marrow-transit) · [Order of monocyte return after a temporary fall](EVIDENCE.md#monocyte-return) · [Disappearance and estimated replacement of circulating neutrophils](EVIDENCE.md#lad2-kinetics) · [Neutrophil recruitment into a skin test site](EVIDENCE.md#lad2-skin) · [Tracer-based estimate of turnover during illness](EVIDENCE.md#neutrophil-acute-turnover)
 
-**PATHOGEN** — The infection series started after illness began. None of these comparisons tests whether a prior measure of residence time predicts a subsequent clinical event.
+**PATHOGEN** — After severe injury, counts were available on three days in a cohort followed for sepsis. Its 917 patients had survived the first week. The study did not measure cell lifespan. The tracer series during bacterial infection began after illness onset.
 
-**HOST only** — An isotope label provides a time signal. Estimating a lifespan requires assumptions about the size of the precursor pool and the delay before cells enter blood.
+Evidence · [Sepsis after surviving the early period of severe trauma](EVIDENCE.md#injury-late)
+
+Supporting context · [Circulating leukocyte counts after injury](EVIDENCE.md#injury-counts)
+
+**Related observations** — A changing count can reflect entry, redistribution or loss. Tracer data help distinguish them but require assumptions about the size of the precursor pool and the delay before cells enter blood. These studies leave the relation between residence time and later illness open.
 
 **Limits** — Mean lifespan and half-life are different quantities. Part of the later work reanalyzed earlier data. The monocyte study concerns another cell lineage and a response to perturbation.
 
 Dictionary · [Cell turnover](DICTIONARY.md#read.turnover) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Peripheral blood](DICTIONARY.md#site.blood) · [Renew a circulating cell population](DICTIONARY.md#fn.renew-cells)
 
-Related questions · [Circulating neutrophils](#neutrophil-supply) · [Recruitment into tissue](#cell-recruitment)
+Related questions · [Circulating neutrophils](#neutrophil-supply) · [Recruitment into tissue](#cell-recruitment) · [Cell responses after injury](#trauma-response)
 
 [Back to Renewal](#f01) · [All questions](ATLAS.md)
 
@@ -965,6 +969,12 @@ In the pediatric influenza trial, the adjuvanted group had higher antibody titer
 
 Read the comparisons · [A/H1N1 hemagglutination inhibition after the first immunization](EVIDENCE.md#mf-first) · [A/H1N1 hemagglutination inhibition after the second immunization](EVIDENCE.md#mf-second) · [First episode of PCR-confirmed influenza from any strain](EVIDENCE.md#mf-cases) · [Relative efficacy against confirmed influenza in the youngest subgroup](EVIDENCE.md#mf-relative)
 
+**Function at admission and later illness**
+
+Two trauma cohorts linked an early measurement to subsequent septic shock. A functional response and a surface marker differed in how they related to that outcome. Neither comparison isolates the causal role of the cells.
+
+Read the comparisons · [Neutrophil measurements at admission in Utrecht](EVIDENCE.md#trauma-response-a) · [Neutrophil measurements at admission in Cape Town](EVIDENCE.md#trauma-response-b) · [Septic shock after injury in Utrecht](EVIDENCE.md#trauma-shock-a) · [Septic shock after injury in Cape Town](EVIDENCE.md#trauma-shock-b)
+
 **Open question** — Which samples add information about a later clinical event beyond what illness severity and earlier responses already tell us?
 
 Start here · [Blood responses in critical illness](#blood-responsiveness) · Across families · [Local signals and cell arrival](#local-signals)
@@ -1015,7 +1025,7 @@ Shared study labels · DREWRY-SEPSIS · VAN-VUGHT-ICU
 
 Dictionary · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Critical illness](DICTIONARY.md#state.icu) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [HLA-DR](DICTIONARY.md#mol.hladr)
 
-Related questions · [Early inflammatory signals](#early-signals) · [Antigen display and recognition](#antigen-display) · [Monocyte class II expression](#monocyte-expression) · [Changing innate responsiveness](#trained-responses) · [Variation across people](#response-spread)
+Related questions · [Early inflammatory signals](#early-signals) · [Antigen display and recognition](#antigen-display) · [Monocyte class II expression](#monocyte-expression) · [Changing innate responsiveness](#trained-responses) · [Variation across people](#response-spread) · [Cell responses after injury](#trauma-response)
 
 [Back to Sensing](#f03) · [All questions](ATLAS.md)
 
@@ -1040,7 +1050,34 @@ Shared study labels · JONES-RESECTION
 
 Dictionary · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury) · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake) · [Pneumonia](DICTIONARY.md#og.pneumonia)
 
-Related questions · [Blood responses in critical illness](#blood-responsiveness) · [Removal of dying cells](#clearing-debris) · [Wound repair](#wound-repair)
+Related questions · [Blood responses in critical illness](#blood-responsiveness) · [Removal of dying cells](#clearing-debris) · [Wound repair](#wound-repair) · [Cell responses after injury](#trauma-response)
+
+[Back to Sensing](#f03) · [All questions](ATLAS.md)
+
+<a id="trauma-response"></a>
+### Cell responses after injury
+
+**How does a functional response after injury compare with a circulating count or a surface marker?**
+
+**HOST** — Two trauma centers measured neutrophil activation in blood drawn near admission. Those who later developed shock had lower induced receptor responses at each center. Another surface marker, CD11b, did not show the same contrast.
+
+Evidence · [Neutrophil receptor response at presentation and subsequent clinical course](EVIDENCE.md#injury-receptor) · [Neutrophil measurements at admission in Utrecht](EVIDENCE.md#trauma-response-a) · [Neutrophil measurements at admission in Cape Town](EVIDENCE.md#trauma-response-b)
+
+**PATHOGEN** — Shock was recorded in 10 of 36 Dutch and 11 of 73 South African participants. In a separate Chinese study, 115 of 917 early survivors later met criteria for sepsis. Deaths in the first seven days were excluded there.
+
+Evidence · [Septic shock during intensive care after major injury](EVIDENCE.md#injury-timing) · [Septic shock after injury in Utrecht](EVIDENCE.md#trauma-shock-a) · [Septic shock after injury in Cape Town](EVIDENCE.md#trauma-shock-b) · [Sepsis after surviving the early period of severe trauma](EVIDENCE.md#injury-late) · [Secondary sepsis or septic shock during intensive care](EVIDENCE.md#critical-sepsis)
+
+Supporting context · [Circulating leukocyte counts after injury](EVIDENCE.md#injury-counts) · [Monocyte number at presentation by later illness](EVIDENCE.md#critical-monocytes)
+
+Shared study labels · TRAUMA-CAPE · TRAUMA-UTRECHT
+
+**Individual follow-up** — Early testing and later surveillance were linked within individuals at the two trauma centers. The other studies concern circulating cell counts, different populations and broader outcomes. A cell count cannot substitute for an activity measurement.
+
+**Limits** — The Dutch reports may include the same people. Initial injury severity, evolving illness and time under observation can affect the associations. These studies do not show that changing a receptor response would prevent infection.
+
+Dictionary · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury) · [Activation of a neutrophil Fc receptor](DICTIONARY.md#read.fc-response) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Blood absolute neutrophil count](DICTIONARY.md#hm.absolute-neutrophil-count) · [Septic shock during clinical follow-up](DICTIONARY.md#event.shock) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+
+Related questions · [Responses after tissue injury](#surgery-response) · [Blood responses in critical illness](#blood-responsiveness) · [Cell turnover](#cell-turnover) · [Skin circulation and clinical course](#sepsis-perfusion)
 
 [Back to Sensing](#f03) · [All questions](ATLAS.md)
 
@@ -1390,17 +1427,19 @@ Related questions · [Cell-specific signal reception](#interferon-response) · [
 
 Evidence · [Cells appearing in skin after local chemokine exposure](EVIDENCE.md#skin-eotaxin) · [Neutrophil responsiveness in a separate cell test](EVIDENCE.md#skin-eotaxin-receptor) · [Time course of eosinophil accumulation](EVIDENCE.md#skin-ccl5) · [Dendritic cells inside lymphatic channels in a tissue assay](EVIDENCE.md#dermal-lymphatic) · [Time course of soluble mediators in skin fluid](EVIDENCE.md#skin-late-proteins)
 
-**PATHOGEN** — Neither human challenge measured subsequent infection. These experiments address recruitment at an exposed skin site.
+**PATHOGEN** — During severe sepsis, investigators measured soluble signals in serum and fluid from skin and compared local values by subsequent survival. Those measurements do not identify which cells arrived or sensed a signal.
 
-Supporting context · [Position of dendritic cells and T cells by depth](EVIDENCE.md#dermal-depth)
+Evidence · [Skin fluid IL-10 in people who survived and those who died](EVIDENCE.md#oulu-local-course)
 
-**HOST only** — The intact tissue and the isolated response give different information about direct and indirect recruitment. Sampling time also changes the apparent contrast.
+Supporting context · [Position of dendritic cells and T cells by depth](EVIDENCE.md#dermal-depth) · [IL-10 and IL-6 in skin fluid and serum](EVIDENCE.md#oulu-signals)
 
-**Limits** — The studies used different signals. Responses in allergic skin cannot define whole-body traffic or a clinical infection risk.
+**Related observations** — The intact tissue and the isolated response give different information about direct and indirect recruitment. Sampling time also changes the apparent contrast.
+
+**Limits** — The exposures and populations differ across these studies. A protein concentration does not identify a responding cell, and cell arrival is not a test of protection from infection.
 
 Dictionary · [Recruit cells in response to a local signal](DICTIONARY.md#fn.respond-chemokine) · [Chemokine](DICTIONARY.md#mol.chemokine) · [Eosinophil](DICTIONARY.md#cell.eosinophil) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Skin](DICTIONARY.md#site.skin)
 
-Related questions · [Recruitment into tissue](#cell-recruitment) · [Skin permeability](#skin-barrier) · [Inflammation in the bronchial wall](#airway-inflammation)
+Related questions · [Recruitment into tissue](#cell-recruitment) · [Skin permeability](#skin-barrier) · [Inflammation in the bronchial wall](#airway-inflammation) · [Barrier recovery during sepsis](#epidermal-restoration)
 
 [Back to Coordination](#f04) · [All questions](ATLAS.md)
 
@@ -4512,6 +4551,12 @@ Of 299 people with an infected diabetic foot ulcer, 136 had recorded healing and
 
 Read the comparisons · [Index ulcer recorded as healed](EVIDENCE.md#ulcer-healing) · [Amputation on the index foot](EVIDENCE.md#ulcer-amputation) · [Cumulative incidence of healing with competing events](EVIDENCE.md#ulcer-competing) · [Reappearance of the index ulcer after healing](EVIDENCE.md#ulcer-recurrence)
 
+**Which tissue property recovered?**
+
+Healthy skin approached visual closure in days, regained its water barrier over weeks and still showed mechanical changes at two months. During severe sepsis even a change in wound permeability and the blood flow measured at that wound could point in different directions.
+
+Read the comparisons · [Time course of epithelial cover, water loss and tissue mechanics](EVIDENCE.md#epidermal-recovery) · [Change in water loss across a healing skin site](EVIDENCE.md#oulu-barrier) · [Blood flow at a healing site](EVIDENCE.md#oulu-flow) · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course)
+
 **Open question** — How often does early improvement translate into sustained return to a person’s own function when early deaths, missed visits and recurrent illness are counted?
 
 Start here · [Recovery after illness](#clinical-recovery) · Across families · [Intestinal inflammation](#gut-regulation)
@@ -4535,7 +4580,59 @@ Evidence · [Reported skin infections within a broader category of skin and soft
 
 Dictionary · [Wound repair](DICTIONARY.md#read.repair) · [Skin](DICTIONARY.md#site.skin) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Restore epithelial coverage](DICTIONARY.md#fn.close)
 
-Related questions · [Recruitment into tissue](#cell-recruitment) · [Skin permeability](#skin-barrier) · [Recovery after illness](#clinical-recovery) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [A wound, a limb and a person](#infected-wound)
+Related questions · [Recruitment into tissue](#cell-recruitment) · [Skin permeability](#skin-barrier) · [Recovery after illness](#clinical-recovery) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [A wound, a limb and a person](#infected-wound) · [Barrier recovery during sepsis](#epidermal-restoration)
+
+[Back to Recovery](#f12) · [All questions](ATLAS.md)
+
+<a id="epidermal-restoration"></a>
+### Barrier recovery during sepsis
+
+**Does a closed wound have a normal barrier, and what changes during severe infection?**
+
+**HOST** — In healthy volunteers, epithelial coverage preceded recovery of water retention. In Oulu, the decline in water loss during early healing was smaller with sepsis than in healthy controls. The comparison on intact skin was inconclusive.
+
+Evidence · [Time course of epithelial cover, water loss and tissue mechanics](EVIDENCE.md#epidermal-recovery) · [Change in water loss across a healing skin site](EVIDENCE.md#oulu-barrier) · [Blood flow at a healing site](EVIDENCE.md#oulu-flow)
+
+**PATHOGEN** — Of 35 people in the wound study, 27 remained alive and hospitalized for a later assessment. Serial biopsy results came from a smaller overlapping sample. The local fluid study also compared early inflammatory markers by subsequent survival.
+
+Evidence · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course) · [Deaths in the biopsy substudy](EVIDENCE.md#oulu-biopsy-followup) · [Skin fluid IL-10 in people who survived and those who died](EVIDENCE.md#oulu-local-course)
+
+Supporting context · [Water loss at an intact site](EVIDENCE.md#oulu-intact) · [Weak or absent staining at the dermal–epidermal junction](EVIDENCE.md#oulu-stain) · [Type I and III procollagen fragments in skin fluid](EVIDENCE.md#oulu-collagen) · [IL-10 and IL-6 in skin fluid and serum](EVIDENCE.md#oulu-signals)
+
+Shared study labels · OULU-SKIN
+
+**Shared cohort** — Visual closure, permeability, tissue proteins and local blood flow describe different features of repair. Several Oulu papers report on the same underlying cohort. Their findings cannot be counted as independent replications.
+
+**Limits** — Only survivors could contribute to late biopsies. The data do not establish how much an individual’s barrier recovery affects survival, whether illness caused all group differences or how surgical incisions would heal.
+
+Dictionary · [Restore epithelial coverage](DICTIONARY.md#fn.close) · [Maintain the skin barrier](DICTIONARY.md#fn.maintain-skin-barrier) · [Water loss during epidermal repair](DICTIONARY.md#read.tewl-wound) · [Basement membrane staining](DICTIONARY.md#read.matrix) · [Skin](DICTIONARY.md#site.skin) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+
+Related questions · [Wound repair](#wound-repair) · [Resolving sterile inflammation](#skin-resolution) · [Skin circulation and clinical course](#sepsis-perfusion) · [Independence after sepsis](#sepsis-recovery) · [Local signals and cell arrival](#local-signals)
+
+[Back to Recovery](#f12) · [All questions](ATLAS.md)
+
+<a id="sepsis-perfusion"></a>
+### Skin circulation and clinical course
+
+**Does a regional blood flow response measured during illness track subsequent survival?**
+
+**HOST** — A French study measured perfusion at two sites during sepsis. Among patients with shock, response around the knee differed by later survival. The forearm measurement did not show a clear separation.
+
+Evidence · [Change in skin perfusion after a vasodilator test by later survival](EVIDENCE.md#perfused-knee) · [Forearm response to the same physiological test](EVIDENCE.md#perfused-arm) · [Blood flow at a healing site](EVIDENCE.md#oulu-flow) · [Change in water loss across a healing skin site](EVIDENCE.md#oulu-barrier)
+
+**PATHOGEN** — The investigators observed eight deaths by day 14 among 37 participants. The site comparison by survival used only the 26 people with shock. The Oulu wound study had a separate 30-day outcome.
+
+Evidence · [Deaths by day 14 after admission](EVIDENCE.md#perfused-course) · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course)
+
+Shared study labels · OULU-SKIN · PMID-28641580
+
+**Individual follow-up** — The French study links early physiology and later outcome within people. In Finland the higher local blood flow was measured in a healing wound. A resting value, a response to a stimulus and a change with healing are different quantities.
+
+**Limits** — Underlying severity can influence both circulation and survival. The small study did not establish a clinical threshold or prove that changing regional perfusion would improve outcomes.
+
+Dictionary · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Local skin perfusion](DICTIONARY.md#read.perfusion) · [Skin](DICTIONARY.md#site.skin) · [Septic shock during clinical follow-up](DICTIONARY.md#event.shock) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+
+Related questions · [Barrier recovery during sepsis](#epidermal-restoration) · [Illness at a given infection burden](#disease-tolerance) · [Specific symptoms and global health](#sepsis-aftercare)
 
 [Back to Recovery](#f12) · [All questions](ATLAS.md)
 
@@ -4598,17 +4695,21 @@ Related questions · [Recovery after illness](#clinical-recovery) · [Early infl
 
 **HOST** — Serial cell counts revealed variation in the timing of inflammation. The age comparison measured phagocyte contact with dying cells and ingestion conditional on contact, two steps that average cell counts cannot separate.
 
-Evidence · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Timing of inflammatory cell accumulation](EVIDENCE.md#skin-time-course) · [Total local leukocytes and fractions by cell type](EVIDENCE.md#skin-composition) · [Cells expressing CD14 and CD163 together in the skin infiltrate](EVIDENCE.md#skin-phenotype) · [Time course of soluble mediators in skin fluid](EVIDENCE.md#skin-late-proteins) · [Local leukocyte accumulation and fluid volume](EVIDENCE.md#skin-volume) · [Association of phagocyte abundance with the subsequent fall in neutrophils](EVIDENCE.md#skin-age-clearance) · [Phagocytes associated with dying neutrophils and the fraction completing uptake](EVIDENCE.md#skin-age-uptake)
+Evidence · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Timing of inflammatory cell accumulation](EVIDENCE.md#skin-time-course) · [Total local leukocytes and fractions by cell type](EVIDENCE.md#skin-composition) · [Cells expressing CD14 and CD163 together in the skin infiltrate](EVIDENCE.md#skin-phenotype) · [Time course of soluble mediators in skin fluid](EVIDENCE.md#skin-late-proteins) · [Local leukocyte accumulation and fluid volume](EVIDENCE.md#skin-volume) · [Association of phagocyte abundance with the subsequent fall in neutrophils](EVIDENCE.md#skin-age-clearance) · [Phagocytes associated with dying neutrophils and the fraction completing uptake](EVIDENCE.md#skin-age-uptake) · [Time course of epithelial cover, water loss and tissue mechanics](EVIDENCE.md#epidermal-recovery) · [Change in water loss across a healing skin site](EVIDENCE.md#oulu-barrier)
 
-**PATHOGEN** — These sterile challenges did not follow infections. The related question on infected wounds gives a clinical comparison in a different population without a paired clearance assay.
+**PATHOGEN** — A study in severe sepsis measured recovery of the skin barrier and recorded the hospital course. It did not test clearance of dying cells as a mediator. In the volunteer studies the inflammatory response was sterile.
 
-**HOST only** — In one study, total cells rose even as the neutrophil percentage fell. More cells expressed both CD14 and CD163 later in the response. Neither a percentage nor a surface marker establishes faster removal of dying cells.
+Evidence · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course)
 
-**Limits** — Several observations come from small volunteer samples, with different assay denominators. The age comparison was observational. Results do not establish how long a person will take to heal.
+Shared study labels · OULU-SKIN
+
+**Shared cohort** — In one study, total cells rose even as the neutrophil percentage fell. More cells expressed both CD14 and CD163 later in the response. Neither a percentage nor a surface marker establishes faster removal of dying cells.
+
+**Limits** — The paired skin and clinical outcomes in sepsis concern water loss and follow-up. The direct test of engulfment came from separate volunteers. The age comparison was observational.
 
 Dictionary · [Resolve inflammation](DICTIONARY.md#fn.resolve-inflammation) · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Change in inflammatory cell burden](DICTIONARY.md#read.clearance-time) · [Phagocyte](DICTIONARY.md#cell.phagocyte) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Skin](DICTIONARY.md#site.skin)
 
-Related questions · [Wound repair](#wound-repair) · [Removal of dying cells](#clearing-debris) · [Recruitment into tissue](#cell-recruitment) · [A wound, a limb and a person](#infected-wound)
+Related questions · [Wound repair](#wound-repair) · [Removal of dying cells](#clearing-debris) · [Recruitment into tissue](#cell-recruitment) · [A wound, a limb and a person](#infected-wound) · [Barrier recovery during sepsis](#epidermal-restoration)
 
 [Back to Recovery](#f12) · [All questions](ATLAS.md)
 
@@ -4754,7 +4855,7 @@ Evidence · [Prevalence of moderate or severe cognitive impairment among survivo
 
 Dictionary · [Regain everyday function](DICTIONARY.md#fn.regain) · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Activities of daily living](DICTIONARY.md#read.adl) · [Cognitive function assessment](DICTIONARY.md#read.cognition) · [Health-related quality of life](DICTIONARY.md#read.health)
 
-Related questions · [Specific symptoms and global health](#sepsis-aftercare) · [Early stability and later illness](#pneumonia-course) · [Life after hospital discharge](#covid-rehabilitation)
+Related questions · [Specific symptoms and global health](#sepsis-aftercare) · [Early stability and later illness](#pneumonia-course) · [Life after hospital discharge](#covid-rehabilitation) · [Barrier recovery during sepsis](#epidermal-restoration)
 
 [Back to Recovery](#f12) · [All questions](ATLAS.md)
 
@@ -4927,7 +5028,7 @@ Shared study labels · NCT00866619
 
 Dictionary · [Preserve health at a given burden of infection](DICTIONARY.md#fn.disease-tolerance) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Blood parasite density](DICTIONARY.md#read.parasite-density) · [Measured body temperature](DICTIONARY.md#read.temperature) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
 
-Related questions · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Organ injury during acute illness](#kidney-injury) · [Specificity of oral tolerance](#food-tolerance)
+Related questions · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Organ injury during acute illness](#kidney-injury) · [Specificity of oral tolerance](#food-tolerance) · [Skin circulation and clinical course](#sepsis-perfusion)
 
 [Back to Recovery](#f12) · [All questions](ATLAS.md)
 
