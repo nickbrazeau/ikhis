@@ -55,9 +55,9 @@ function home() {
     <section class="intro"><div>
       <div class="eyebrow">Human immune atlas &nbsp; / &nbsp; Edition ${esc(edition.version)}</div>
       <h1>How human immunity works</h1>
-      <p>Follow a response from a human experiment to a clinical outcome. Or start with an illness and trace the evidence back to the immune function in question.</p>
+      <p>Compare a measured immune response with a clinical outcome. Or start with an illness and trace the evidence back to the immune function in question.</p>
       <div class="intro-links">
-        <a href="#host">${icon("HOST")} HOST experiments ${icon("arrow")}</a>
+        <a href="#host">${icon("HOST")} HOST measurements ${icon("arrow")}</a>
         <a href="#clinical">${icon("PATHOGEN")} Clinical examples ${icon("arrow")}</a>
       </div>
     </div>${tissueGuide()}</section>
@@ -78,7 +78,7 @@ function home() {
       <p><a href="#interventions">Start with a treatment or vaccine ${icon("arrow")}</a></p>
       <p><a href="#disorders">Find immune disorders by IUIS group ${icon("arrow")}</a></p></div>
       <aside><h2>How to read an entry</h2>
-        <p>Each question keeps the experimental response, clinical observation and interpretation separate. Check who was measured, when and against what comparison.</p>
+        <p>Each question keeps the measured response, clinical observation and interpretation separate. Check who was measured, when and against what comparison.</p>
         <p>In ${entries.filter(q=>q.link==="Individual follow-up").length} questions, individual follow-up is the main comparison. <a href="#followup">Trace measurement and follow-up</a> to see who contributed to each result and where the sequence remains unclear.</p>
         <p><a href="#synthesis">Read twelve worked comparisons ${icon("arrow")}</a></p>
         <a class="anchor" href="#coverage">Coverage, limitations and downloads ${icon("arrow")}</a></aside>
@@ -110,6 +110,7 @@ function familyPage(f) {
       <div class="chapter-intro">
         <div class="eyebrow">${f.id} &nbsp; / &nbsp; ${esc(f.name)}</div>
         <h1>${esc(chapter.title)}</h1><p class="question">${esc(chapter.lead)}</p>
+        ${immuneMap.backlink(f.id)}
         <div class="shortcuts">
           <button class="anchor" data-scroll="family-questions">${total(qs.length,"question")} ${icon("down")}</button>
           ${join(["HOST","PATHOGEN","CONTEXT"],a=>`<a href="#${a.toLowerCase()}?family=${f.id}" class="${a}">${counts(a)} ${armName[a]}</a>`)}

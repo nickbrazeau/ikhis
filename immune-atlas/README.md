@@ -1,11 +1,64 @@
-# IKHIS · Human immune atlas
+# IKHIS · The human immune network
 
-**Research edition 0.3.0 · 28 December 2026**
-[Offline reader](index.html) · [Print edition](../output/pdf/IKHIS-human-immune-atlas.pdf) · [Atlas](ATLAS.md) · [Dictionary](DICTIONARY.md) · [Coverage](COVERAGE.md) · [Blueprint](../research/BLUEPRINT.md)
+**[Open the network](index.html)** · [One-page poster](../output/pdf/IKHIS-immune-network.pdf) · [Vector diagram](network.svg) · [GraphML](network.graphml)
 
-**What does an immune function contribute in a particular human setting?** Start with an experimental measurement or a clinical observation. Each of the 286 questions brings the two together, explains where the comparison breaks down and identifies evidence that could change the interpretation.
+![Illustrated overview of connections among twelve families of human immunity.](overview.svg)
 
-Download [index.html](index.html) and open the file locally. It contains the data, search, filters, charts and side-by-side comparisons. Only the links to outside sources require internet access. Export a filtered set of observations as CSV, or use **Coverage** for the complete CSV and JSON catalog. The [PDF](../output/pdf/IKHIS-human-immune-atlas.pdf) includes bookmarks and internal links. The Markdown guides below open directly on GitHub.
+Download [index.html](index.html) and open it locally. The map, definitions and human evidence work offline. Only external reading links need a connection. The full diagram contains 54 links between families. The overview highlights 19 of them.
+
+## Reading the map
+
+- **Overview** shows all twelve families. Select an illustration to zoom to a region or select a line to see its exact endpoints. A family name above the diagram opens its concepts and comparisons.
+- **Full network** shows every biological concept and labeled link. Drag to move. Scroll, pinch or use the zoom buttons. Hover over a connection or focus it with the keyboard to trace both endpoints. The fit button frames the selection. Select a concept to highlight its neighbors or a connection to read the explanation. Switch between the close-up and **On map** for context.
+- **Paths** traces one example per family. Each step uses an existing link in the direction shown on the diagram. Select a step to inspect its sources and the limits of the comparison.
+- **Search** finds family names, concepts, aliases, relationships, questions, outcomes and publication identifiers. Press `/` to search, the arrow keys to pan, `+` or `−` to zoom, `Home` for the overview and `Escape` to close a selection. The browser’s Back button retraces selected items.
+- **Evidence** opens the study index. Choose **View in the network** on a question, result, source, term or chapter to return to its diagram.
+
+### What the symbols mean
+
+Each concept has one home region for navigation. A color identifies that region. A function can act in several places. Filled labels identify functions. Outlined labels have a cell, molecule or tissue symbol. The main sheet includes all 75 functions, 54 cells or cell states, 91 molecules or complexes and 42 tissues or compartments in the current dictionary.
+
+| Mark | Count | How to read it |
+|---|---:|---|
+| Arrow | 145 | Read the verb from the subject to the object. An action can involve intermediate steps. |
+| Bar | 7 | The subject can restrain the activity shown at the bar. |
+| Open circle | 163 | Read the label for a location, a class, a component or another contextual relationship. |
+| Dashed line with a square | 14 | The label describes something measured or compared in a study. |
+
+A crossing has no meaning unless the two lines end on a labeled concept. The diagram represents selected relationships. It makes no claim about the effect of following an entire path or the absence of an undrawn connection.
+
+### Where the human studies fit
+
+Each of the 286 question diagrams branches to a selected HOST result and a selected PATHOGEN result. The source appears beneath each result. Branches meet when the source identifier is the same. A shared paper alone cannot establish individual follow-up. Select either result for the original population, comparison, timing, uncertainty and source location.
+
+The [relationship table](data/network_links.tsv) gives the subject, object, relationship type, short label, explanation and reading links. A reading key names a [background source](data/network_reading.tsv). A key starting with `@` names a related [human question](ATLAS.md). At least one observation in that question must tag an endpoint. A study may address only one concept, and even a record tagged with both concepts may never have tested the relationship. The viewer distinguishes these cases and provides direct links to the tagged results.
+
+### Graph data
+
+[GraphML](network.graphml) includes all 1,148 dictionary terms, 12 families, 286 questions, 1,973 observations and 887 source records. Filter edges by `relation` to select the desired view.
+
+| Relation | Meaning |
+|---|---|
+| `action`, `restraint`, `context`, `observation` | The 329 labeled links on the main sheet. The `paths` field gives family and step where applicable. |
+| `index`, `annotation` | A dictionary parent, a question’s family or topic, or a term tagged on a result. |
+| `evidence`, `source` | A question points to a result. A result points to the report containing it. |
+| `comparison` | The featured HOST result is listed first for reading. Use the label and description to assess timing. An illness can predate testing. |
+
+The combined graph has 4,306 vertices and 18,383 links. The 262 concepts on the main sheet form a single connected group when direction is ignored. The export retains 17 terms with no tagged observation, including 15 with no links. In the viewer, **Export** saves the poster as SVG, the relationships as CSV, or the full catalog as JSON. The observation filters in **Evidence** also support CSV export.
+
+To open just the diagram in R with igraph, run this from the repository root.
+
+```r
+library(igraph)
+atlas <- read_graph("immune-atlas/network.graphml", format = "graphml")
+drawn <- c("action", "restraint", "context", "observation")
+network <- subgraph_from_edges(atlas, E(atlas)[relation %in% drawn], delete.vertices = TRUE)
+stopifnot(vcount(network) == 262, ecount(network) == 329, is_connected(network, mode = "weak"))
+```
+
+## Evidence edition 0.3.0 · 28 December 2026
+
+[Study questions](ATLAS.md) · [Evidence reference PDF](../output/pdf/IKHIS-human-immune-atlas.pdf) · [Dictionary](DICTIONARY.md) · [Coverage](COVERAGE.md) · [Blueprint](../research/BLUEPRINT.md)
 
 ## Try a question
 
@@ -27,7 +80,7 @@ In [severe chronic neutropenia](ATLAS.md#neutrophil-supply), the trial measured 
 
 The [blueprint](../research/BLUEPRINT.md) organizes the atlas by immune function. Each observation has one role. A single study can contribute to both arms.
 
-- **HOST** records responses to defined experimental changes or probes in people, tissues and human cell preparations. Assigned therapy, controlled challenge and laboratory assays have different interpretations.
+- **HOST** records human immune measurements. Some studies assign a therapy or a challenge, some use laboratory assays and others observe people over time. The design determines what can be concluded from a change.
 - **PATHOGEN** records naturally occurring events during treatment or in people with inborn or acquired changes in immunity. Exposure can be natural even in a randomized treatment trial. Detection, illness, complications and recovery require different denominators.
 - **Context** includes supporting findings such as an unperturbed tissue comparison or a flare without a defined infection.
 
@@ -53,10 +106,12 @@ The [historical index](INVENTORY.md) accounts for all 160 earlier records, inclu
 
 ## Editing the atlas
 
-Edit the inputs and regenerate the reader, guides and PDF together. Check for an existing result before adding a record. Reuse its identifier when only the interpretation changes. Give a distinct endpoint or time window its own record. Preserve uncertainty, discrepancies and study overlap.
+Edit the inputs and regenerate the diagrams, reader, guides and PDFs together. Check for an existing result before adding a record. Reuse its identifier when only the interpretation changes. Give a distinct endpoint or time window its own record. Preserve uncertainty, discrepancies and study overlap.
 
 | Inputs | Contents |
 |---|---|
+| [Map regions](data/network_regions.tsv), [concepts](data/network_nodes.tsv), [overview](data/network_overview.tsv) | Family colors, short labels, positions and the selection of cross-family links. |
+| [Links](data/network_links.tsv), [reading](data/network_reading.tsv), [paths](data/network_paths.tsv) | Relationship descriptions, references, and ordered paths built from existing links. |
 | [Edition](data/edition.json), [chapters](data/chapters.json), [questions](data/entries.json), [selected comparisons](data/comparisons.json), [synthesis](data/synthesis.json) | Scope, family chapters, results linked to each question, paired readings and interpretation. |
 | [Observations](data/observations.json), [study details](data/studies.json), [registrations](data/registrations.tsv), [source context](data/source_context.tsv), [held reports](data/review.json) | Study, population, result, provenance and limitations. An observation can override its source’s default reading basis. |
 | [Observation context](data/context.tsv), [fields](data/context_fields.json), [clinical guide](data/clinical.json), [topics](data/events.json), [timing](data/followup.json) | Observation-level filters, clinical routes and comparisons over time. |
@@ -71,14 +126,17 @@ Run from the repository root with Python 3.10 or newer. The reader, Markdown che
 ```sh
 python3 -I immune-atlas/tools/build.py
 python3 -I immune-atlas/tools/test_atlas.py
+python3 -I immune-atlas/tools/test_network.py
 python3 -I immune-atlas/tools/lock.py
 ```
 
-The default [build](tools/build.py) compares generated files with the checkout. Use `python3 -I immune-atlas/tools/build.py --write` to regenerate them. Use `--export` followed by a new file path to save the joined catalog as JSON. For browser diagnostics, run `python3 -I immune-atlas/tools/reader_check.py /tmp/ikhis-check.html` with an unused path, then open that file locally. The first line reports the result.
+The default [build](tools/build.py) compares generated files with the checkout. Use `python3 -I immune-atlas/tools/build.py --write` to regenerate them. Use `--export` followed by a new file path to save the joined catalog as JSON. For browser diagnostics, run `python3 -I immune-atlas/tools/reader_check.py /tmp/ikhis-check.html` with an unused path, then open that file locally. Use `python3 -I immune-atlas/tools/reader_check.py --network /tmp/ikhis-map-check.html` for the diagram checks. The first line of each test file reports the result.
 
-The [print builder](tools/print_atlas.py) also needs ReportLab and DejaVu Sans and Serif in regular and bold. The reference build used Python 3.12 and ReportLab 4.4.10. Supply `--font-dir` if needed. Use `python3 -I immune-atlas/tools/print_atlas.py` to write the PDF, or add `--check` to compare it byte for byte. A change in fonts or rendering dependencies can change those bytes.
+The [poster builder](tools/print_network.py) requires `rsvg-convert` from librsvg. Run `python3 -I immune-atlas/tools/print_network.py --write` to build the single sheet or `--check` to reproduce it. Supply `--converter` with the executable path if needed. This rendering used librsvg 2.60.0, Cairo 1.18.4, Arial and Georgia. The SVG is the renderer-independent master.
 
-The [checksum manifest](SHA256SUMS) covers edition inputs, inherited source tables, tools, documentation, generated views and the PDF. Verify it with the [lock checker](tools/lock.py) or `shasum -a 256 -c immune-atlas/SHA256SUMS`. Only regenerate the manifest with `--write` after reviewing changes and rebuilding all views. Checks establish reproducibility and internal consistency. Clinical interpretation requires separate review.
+The [evidence print builder](tools/print_atlas.py) also needs ReportLab and DejaVu Sans and Serif in regular and bold. The reference build used Python 3.12 and ReportLab 4.4.10. Supply `--font-dir` if needed. Use `python3 -I immune-atlas/tools/print_atlas.py` to write the PDF, or add `--check` to compare it byte for byte. A change in fonts or rendering dependencies can change those bytes.
+
+The [checksum manifest](SHA256SUMS) covers edition inputs, inherited source tables, tools, documentation, generated views and both PDFs. Verify it with the [lock checker](tools/lock.py) or `shasum -a 256 -c immune-atlas/SHA256SUMS`. Only regenerate the manifest with `--write` after reviewing changes and rebuilding all views. Checks establish reproducibility and internal consistency. Clinical interpretation requires separate review.
 
 The optional [agent name check](tools/check_agents.py) takes the original [IDSA Supplementary Table 2](https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/supplementary-table-2.xlsx) as a local workbook. [Edition metadata](data/edition.json) records the expected checksum. The comparison checks ingredient names and does not transfer a clinical judgment.
 

@@ -1,0 +1,54 @@
+id	topic	accession	url
+activation	Priming and costimulation of T cells	NBK27118	https://www.ncbi.nlm.nih.gov/books/NBK27118/
+acute	Inflammatory signaling and acute-phase proteins	PMC8073599	https://pmc.ncbi.nlm.nih.gov/articles/PMC8073599/
+adhesion	Regulation of integrin binding	PMC3243613	https://pmc.ncbi.nlm.nih.gov/articles/PMC3243613/
+airway	Airway mucus, hydration and transport	PMC9665957	https://pmc.ncbi.nlm.nih.gov/articles/PMC9665957/
+allergy	IgE and allergic effector cells	PMC2847274	https://pmc.ncbi.nlm.nih.gov/articles/PMC2847274/
+antigen	Human class II molecules and T-cell recognition	PMC6533590	https://pmc.ncbi.nlm.nih.gov/articles/PMC6533590/
+bcell	B-cell activation and functions	PMC4685142	https://pmc.ncbi.nlm.nih.gov/articles/PMC4685142/
+bdev	Human B-cell states and markers	PMC6813733	https://pmc.ncbi.nlm.nih.gov/articles/PMC6813733/
+cascade	Proteins and control of the complement cascade	NBK459482	https://www.ncbi.nlm.nih.gov/books/NBK459482/
+checkpoints	Inhibitory checkpoints in T-cell responses	PMC7554032	https://pmc.ncbi.nlm.nih.gov/articles/PMC7554032/
+chemotaxis	Chemokines, receptors and migration	PMC3880466	https://pmc.ncbi.nlm.nih.gov/articles/PMC3880466/
+class	Where antibody classes act	NBK27162	https://www.ncbi.nlm.nih.gov/books/NBK27162/
+complement	Complement activation and effector functions	NBK27100	https://www.ncbi.nlm.nih.gov/books/NBK27100/
+cr1	Complement receptor 1 and immune complex clearance	PMC7125513	https://pmc.ncbi.nlm.nih.gov/articles/PMC7125513/
+cross	Cross-presentation through MHC class I	PMC7343603	https://pmc.ncbi.nlm.nih.gov/articles/PMC7343603/
+danger	Signals released by tissue injury	PMC4493973	https://pmc.ncbi.nlm.nih.gov/articles/PMC4493973/
+epithelium	Type 2 immune responses in the airway	PMC6020328	https://pmc.ncbi.nlm.nih.gov/articles/PMC6020328/
+filaggrin	Filaggrin and skin barrier function	PMC2721001	https://pmc.ncbi.nlm.nih.gov/articles/PMC2721001/
+follicle	Regulatory cells in lymphoid follicles	PMC5543727	https://pmc.ncbi.nlm.nih.gov/articles/PMC5543727/
+gc	B-cell activation and T-cell help	NBK27142	https://www.ncbi.nlm.nih.gov/books/NBK27142/
+gdage	Human gamma delta memory phenotypes by age and site, Fig. 2C and Fig. S2B	PMC11425769	https://pmc.ncbi.nlm.nih.gov/articles/PMC11425769/
+gdmem	Memory phenotypes of gamma delta T cells	PMC9533841	https://pmc.ncbi.nlm.nih.gov/articles/PMC9533841/
+gut	Inflammation at the gut barrier	PMC5317033	https://pmc.ncbi.nlm.nih.gov/articles/PMC5317033/
+help	Human follicular helper T cells	PMC7909002	https://pmc.ncbi.nlm.nih.gov/articles/PMC7909002/
+il1reg	Antagonists of IL-1 signaling	PMC8009184	https://pmc.ncbi.nlm.nih.gov/articles/PMC8009184/
+ilc	Intestinal innate lymphoid cells	PMC5028403	https://pmc.ncbi.nlm.nih.gov/articles/PMC5028403/
+immune	Origins and roles of immune cells	NBK27092	https://www.ncbi.nlm.nih.gov/books/NBK27092/
+immunoglobulin	Structure and functions of immunoglobulins	PMC3670108	https://pmc.ncbi.nlm.nih.gov/articles/PMC3670108/
+innate	Innate responses, cytokines and cell recruitment	NBK27122	https://www.ncbi.nlm.nih.gov/books/NBK27122/
+iron	Iron handling in inflammation	PMC6536698	https://pmc.ncbi.nlm.nih.gov/articles/PMC6536698/
+kidney	Cellular changes in acute kidney injury	PMC3204829	https://pmc.ncbi.nlm.nih.gov/articles/PMC3204829/
+killing	Cytotoxic T-cell activity	NBK27101	https://www.ncbi.nlm.nih.gov/books/NBK27101/
+lymphoid	Organization of nodes and their blood supply	PMC3932544	https://pmc.ncbi.nlm.nih.gov/articles/PMC3932544/
+macrophages	Macrophage diversity across tissues	PMC5492929	https://pmc.ncbi.nlm.nih.gov/articles/PMC5492929/
+marrow	Neutrophil production, retention and release	PMC6741587	https://pmc.ncbi.nlm.nih.gov/articles/PMC6741587/
+memory	Persistence and recall of immune responses	NBK27158	https://www.ncbi.nlm.nih.gov/books/NBK27158/
+mhc	Processing and presentation of peptides	NBK27137	https://www.ncbi.nlm.nih.gov/books/NBK27137/
+mucosa	Intestinal epithelial and immune cells	PMC11412483	https://pmc.ncbi.nlm.nih.gov/articles/PMC11412483/
+nk	Human natural killer cell biology	PMC9905317	https://pmc.ncbi.nlm.nih.gov/articles/PMC9905317/
+pdc	Subtypes of human dendritic cells	PMC6313400	https://pmc.ncbi.nlm.nih.gov/articles/PMC6313400/
+precursors	Lymphocyte development in marrow and thymus	NBK27123	https://www.ncbi.nlm.nih.gov/books/NBK27123/
+repair	Fibroblasts and extracellular matrix in wound repair	PMC8784641	https://pmc.ncbi.nlm.nih.gov/articles/PMC8784641/
+resolution	Macrophages and resolution of inflammation	PMC6597225	https://pmc.ncbi.nlm.nih.gov/articles/PMC6597225/
+self	Self-tolerance and its limits	NBK27174	https://www.ncbi.nlm.nih.gov/books/NBK27174/
+sensors	Receptor signaling and inflammation	PMC3282411	https://pmc.ncbi.nlm.nih.gov/articles/PMC3282411/
+skin	Immune cells in human skin	PMC4292093	https://pmc.ncbi.nlm.nih.gov/articles/PMC4292093/
+splenic	Human splenic anatomy and lymphocyte populations	PMC12484289	https://pmc.ncbi.nlm.nih.gov/articles/PMC12484289/
+survival	IL-21 and BAFF in B-cell responses	PMC3342005	https://pmc.ncbi.nlm.nih.gov/articles/PMC3342005/
+thymus	Human T-cell development in the thymus	PMC11113765	https://pmc.ncbi.nlm.nih.gov/articles/PMC11113765/
+tmemory	Memory T-cell populations	PMC8485749	https://pmc.ncbi.nlm.nih.gov/articles/PMC8485749/
+tolerance	Disease tolerance and tissue protection	PMC3564547	https://pmc.ncbi.nlm.nih.gov/articles/PMC3564547/
+trained	Longer-term changes in innate responses	PMC9575643	https://pmc.ncbi.nlm.nih.gov/articles/PMC9575643/
+treg	Regulatory T-cell functions	PMC10324551	https://pmc.ncbi.nlm.nih.gov/articles/PMC10324551/

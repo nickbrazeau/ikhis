@@ -1,18 +1,22 @@
-# IKHIS
+# IKHIS · The human immune network
 
-**An atlas and dictionary of human immune functions.** Start with a measured response or a clinical infection. Follow the evidence in either direction and see how much of the explanation holds up.
+**[Interactive network](immune-atlas/index.html)** · **[One-page poster](output/pdf/IKHIS-immune-network.pdf)** · [Scalable diagram](immune-atlas/network.svg) · [GraphML](immune-atlas/network.graphml)
 
-## Human immune atlas · 0.3.0 · 28 December 2026
+The atlas connects **262 immune concepts** through **329 labeled relationships** across **12 families**. Choose a family to zoom in, select a line to read what it means, or follow one of twelve paths from a biological process to a human study.
 
-**[Read the atlas](immune-atlas/ATLAS.md)** · **[Download the print edition](output/pdf/IKHIS-human-immune-atlas.pdf)** · [Offline reader](immune-atlas/index.html) · [Dictionary](immune-atlas/DICTIONARY.md) · [Scope and rebuild](immune-atlas/README.md)
+[![Twelve illustrated immune families connected by nineteen examples from the full network.](immune-atlas/overview.svg)](immune-atlas/network.svg)
+
+Download [index.html](immune-atlas/index.html) and open it in a browser. The entire map, dictionary and evidence index travel in that one file. Choose **Full network** to see the whole diagram. **Paths** walks through one example per family, including airway clearance, T-cell priming and the return of an antibody response. A sequence of arrows cannot establish a clinical effect on its own.
+
+## Evidence behind the map · 0.3.0 · 28 December 2026
+
+[Study questions](immune-atlas/ATLAS.md) · [Dictionary](immune-atlas/DICTIONARY.md) · [Evidence reference PDF](output/pdf/IKHIS-human-immune-atlas.pdf) · [Map key, scope and rebuild](immune-atlas/README.md)
 
 The [12 function families](research/BLUEPRINT.md#the-first-function-map) cover **286 questions**. Each puts a measured human response beside a clinical observation. The [worked comparisons](immune-atlas/SYNTHESIS.md) examine one question per family. The [follow-up guide](immune-atlas/FOLLOWUP.md) shows when a study actually linked a measurement and an outcome in the same people.
 
 The [coverage report](immune-atlas/COVERAGE.md) accounts for 1,973 distinct observations, 887 source records and 1,148 dictionary terms. A report can contribute to several questions. The same participants can appear in multiple reports.
 
 The [evidence review](immune-atlas/VERIFICATION.md) follows the 245 observations that relied on abstracts in the preceding edition. We checked 75 in articles or author manuscripts. Additional material supports 153 more, sometimes only part of a result. This includes checks against the authors’ own plain language summaries. The remaining 17 still rely on abstracts. The review tracks the same 14 highlighted pairs and explains which uncertainties persist.
-
-Download [index.html](immune-atlas/index.html) and open it locally to search, compare observations, inspect the source behind a number or export a selected set. The file includes its data and works without a server. The PDF has a linked contents page. Use its bookmarks to move between family chapters, clinical readings, evidence and sources.
 
 | Start with | Example |
 |---|---|

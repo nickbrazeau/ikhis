@@ -73,7 +73,7 @@ function browse(path) {
       "Start with a diagnosis. These "+disorderByTerm.size+" topics span 11 tables, including acquired phenocopies. Each topic links to one host measurement and one clinical observation. The studies cover selected conditions and cannot establish a diagnosis.",
       disorders,[]],
     events: ["Arm 02 · PATHOGEN","Infections and outcomes",
-      "Choose a clinical topic to see its role in each study. Open an observation for its denominator, source and links to the human experiments.",
+      "Choose a clinical topic to see its role in each study. Open an observation for its denominator, source and links to the host measurements.",
       eventTopics,[["group","All clinical topics",options(unique(eventTopics.map(t=>t.group)))],
         ["family","All families",familyOptions]]],
     settings: ["Arm 02 · PATHOGEN","Clinical settings",
@@ -112,7 +112,7 @@ function browse(path) {
   if (shared[path]) return shared[path];
   const rows = observations.filter(o=>o.arm===arm);
   const titles = {
-    HOST:["Arm 01 · HOST","Human experiments","Look up an intervention, challenge, cell type or readout. Each record identifies what changed, where it was measured and when."],
+    HOST:["Arm 01 · HOST","Host measurements","Look up an intervention, challenge, cell type or readout. Each record identifies what changed, where it was measured and when."],
     PATHOGEN:["Arm 02 · PATHOGEN","Clinical observations","Start with an infection, symptom, immune disorder or treatment. Distinguish detection from illness, complications and recovery."],
     CONTEXT:["Supporting evidence","Context","These records describe additional tissue measurements, symptoms, timing or study design outside the two principal arms."]
   };

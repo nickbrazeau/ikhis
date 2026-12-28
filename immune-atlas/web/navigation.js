@@ -1,7 +1,12 @@
 function route(fragment=location.hash) {
   const [address,...bits] = fragment.slice(1).split("?");
-  const [path,key=""] = (address||"functions").split("/");
+  const [path,key=""] = (address||"network").split("/");
   const params = new URLSearchParams(bits.join("?"));
+  if (path==="network") {
+    immuneMap.show(address.split("/").slice(1).join("/"));
+    return;
+  }
+  immuneMap.close();
   const q = path==="q" && Q.get(key);
   const obs = path==="o" && O.get(key);
   const active = q ? "functions" : obs ? obs.arm.toLowerCase() :
@@ -33,7 +38,7 @@ function route(fragment=location.hash) {
   } else if (obs) {
     main.innerHTML = `<div class="page narrow">
       <a class="return" href="#${obs.arm.toLowerCase()}">${icon("left")} ${armName[obs.arm]} index</a>
-      ${sectionHead(obs.role+" · "+obs.id,obs.outcome)}${observation(obs,true)}</div>`;
+      ${sectionHead(obs.role+" · "+obs.id,obs.outcome)}${immuneMap.backlink("o/"+obs.id)}${observation(obs,true)}</div>`;
   } else if (path==="source" && S.has(key)) main.innerHTML=sourcePage(S.get(key));
   else if (path==="registry" && R.has(key)) main.innerHTML=regPage(R.get(key));
   else if (["interventions","disorders","events","settings","questions","host","pathogen","dictionary","sources","registries","context","inventory","search"].includes(path)) {
@@ -131,6 +136,7 @@ document.querySelector("#foot").innerHTML = `<b>IKHIS &nbsp; · &nbsp; v${esc(ed
 document.addEventListener("keydown",e=>{
   if (e.key==="/" && !e.metaKey && !e.ctrlKey && !e.altKey && !e.target.matches("input,textarea,select")) {
     e.preventDefault();
+    if (document.body.classList.contains("map-open")) return;
     lookup.elements.q.focus();
     lookup.elements.q.select();
   }

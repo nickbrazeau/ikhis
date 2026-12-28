@@ -9,6 +9,10 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import quote, urlparse
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import immune_network  # noqa: E402
+import diagram  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 RESEARCH = ROOT.parent / "research"
 ARMS = ("HOST", "PATHOGEN", "CONTEXT")
@@ -861,6 +865,7 @@ def collection():
                 families=families(), entries=entries,
                 observations=observations, studies=studies,
                 terms=dictionary(), history=history, pilot=earlier_pilot(), plots=curated("plots"))
+    data["network"] = immune_network.collection()
     data["verification"] = evidence_review(data)
     return data
 
@@ -1041,6 +1046,7 @@ def validate(data):
         observed_terms = {t for i in panel["observations"] for t in obs[i]["terms"]}
         require(set(info["terms"]) <= observed_terms, f"{k} tissue terms need a cited observation")
     require(data["verification"] == evidence_review(data), "Stale evidence review")
+    immune_network.validate(data)
     return data
 
 
@@ -2152,12 +2158,13 @@ def markdown(data):
     return {name: "\n".join(lines).rstrip() + "\n" for name, lines in ledgers.items()}
 
 
-def offline(data):
+def offline(data, sheet=None):
     html = read(ROOT / "web/index.html")
     encoded = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
-    scripts = ("app.js", "guides.js", "references.js", "explore.js", "navigation.js")
+    scripts = ("app.js", "guides.js", "references.js", "explore.js", "focus.js", "network.js", "navigation.js")
     javascript = "\n".join(read(ROOT / "web" / name) for name in scripts)
-    for marker, body in (("STYLE", read(ROOT / "web/style.css")),
+    style = "\n".join(read(ROOT / "web" / name) for name in ("style.css", "network.css"))
+    for marker, body in (("STYLE", style), ("NETWORK", diagram.templates(data, sheet or diagram.poster(data))),
                          ("SCRIPT", javascript), ("CATALOG", encoded)):
         token = f"/*{marker}*/"
         require(html.count(token) == 1, f"Missing or duplicate {token}")
@@ -2171,7 +2178,10 @@ def main():
     parser.add_argument("--export", type=Path, help="also write the joined JSON catalog here")
     args = parser.parse_args()
     data = validate(collection())
-    files = {**markdown(data), "index.html": offline(data)}
+    sheet = diagram.poster(data)
+    files = {**markdown(data), "index.html": offline(data, sheet), "network.svg": sheet,
+             "overview.svg": diagram.overview_sheet(data),
+             "network.graphml": immune_network.graphml(data)}
     stale = []
     for file, content in files.items():
         path = ROOT / file

@@ -259,7 +259,8 @@ function checkPages() {
   }
   for(const hash of links){
     const [prefix,key] = hash.slice(1).split("?")[0].split("/");
-    if(key&&prefix==="compare")check(key.split(",").every(k=>O.has(k)),"bad pair "+hash);
+    if(prefix==="network")check(immuneMap.valid(hash.slice(9)),"bad network link "+hash);
+    else if(key&&prefix==="compare")check(key.split(",").every(k=>O.has(k)),"bad pair "+hash);
     else if(key)check(({q:Q,o:O,term:T,archive:H,pilot:Pilot,events:Topics,settings:Profiles,disorders:Disorders,followup:Followup,source:S,family:F,tissues:F,case:Cases,registry:R,synthesis:Synthesis})[prefix]?.has(key),"bad target "+hash);
     else check(["functions","host","context","pathogen","dictionary","clinical","registries","inventory","questions","coverage","sources","search","vocabulary","tissues","pilot","events","settings","disorders","interventions","followup","synthesis"].includes(prefix),"unknown index "+hash);
   }

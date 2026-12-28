@@ -30,6 +30,8 @@ PATTERNS = ("*.md", "data/*.json", "data/*.tsv", "web/*.html", "web/*.css",
 def snapshot():
     paths = {ROOT / path for path in INHERITED}
     paths.update((ROOT / "README.md", EDITION / "index.html",
+                  EDITION / "overview.svg", EDITION / "network.svg", EDITION / "network.graphml",
+                  ROOT / "output/pdf/IKHIS-immune-network.pdf",
                   ROOT / "output/pdf/IKHIS-human-immune-atlas.pdf"))
     for pattern in PATTERNS:
         paths.update(p for p in EDITION.glob(pattern) if not p.name.startswith("."))

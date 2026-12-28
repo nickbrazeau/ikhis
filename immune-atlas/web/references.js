@@ -122,7 +122,7 @@ function sourcePage(s) {
   const other=studies.filter(r=>r!==s && observationsBySource.get(r.id).some(o=>studyGroup(o).some(id=>direct.includes(id))));
   return `<div class="page narrow">
     <a class="return" href="#sources">${icon("left")} Sources</a>
-    ${sectionHead("Source record · "+s.id,sourceLabel(s))}${sourceNote(s)}
+    ${sectionHead("Source record · "+s.id,sourceLabel(s))}${immuneMap.backlink("s/"+s.id)}${sourceNote(s)}
     ${summaryFields([["Study labels",groups.join(" · ")],...profile(s),
       ...(s.includes?.length?[["Overlap noted",s.includes.join(" · ")]]:[])])}
     ${s.age_headings.length?'<p class="fine">Age indexing uses PubMed headings and cannot establish who contributed to each measurement.</p>':""}

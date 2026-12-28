@@ -1,0 +1,263 @@
+id	family	col	row	name
+fn.maintain-neutrophil-supply	F01	0	0	Neutrophil supply
+site.blood	F01	1	0	Blood
+fn.release-marrow	F01	2	0	Marrow egress
+mol.cxcr4	F01	3	0	CXCR4
+mol.cxcl12	F01	4	0	CXCL12
+cell.neutrophil	F01	0	1	Neutrophil
+cell.myeloid-progenitor	F01	1	1	Myeloid progenitor
+cell.hspc	F01	2	1	Blood stem cells & progenitors
+site.marrow	F01	3	1	Bone marrow
+site.femur	F01	4	1	Femoral marrow
+mol.cd52	F01	0	2	CD52
+fn.rebuild-lymphocytes	F01	1	2	Lymphocyte recovery
+fn.renew-cells	F01	2	2	Cell renewal
+site.thymus	F01	4	2	Thymus
+fn.maintain-repertoire	F01	0	3	Repertoire diversity
+fn.thymic-output	F01	2	3	Thymic output
+cell.thymocyte	F01	3	3	Thymocyte
+site.thymic-cortex	F01	4	3	Thymic cortex
+cell.naive	F01	0	4	Naive T cell
+fn.select-thymus	F01	1	4	Thymic selection
+site.thymic-medulla	F01	2	4	Thymic medulla
+cell.tec	F01	3	4	Thymic epithelium
+mol.aire	F01	4	4	AIRE
+site.nasal	F02	0	0	Nasal mucosa
+site.airway	F02	1	0	Respiratory tract
+site.bronchial	F02	2	0	Bronchial lining
+site.mouth	F02	3	0	Oral mucosa
+site.saliva	F02	4	0	Saliva
+mol.cftr	F02	0	1	CFTR
+fn.hydrate	F02	1	1	Mucus hydration
+site.cilia	F02	2	1	Motile cilia
+fn.clear-surfaces	F02	3	1	Surface clearance
+fn.secrete-surface	F02	4	1	Surface secretions
+site.dermis	F02	0	2	Dermis
+site.skin	F02	1	2	Skin
+cell.epithelium	F02	2	2	Epithelial cell
+cell.goblet	F02	3	2	Goblet cell
+fn.local-antibody	F02	4	2	Mucosal antibody
+site.epidermis	F02	0	3	Epidermis
+cell.keratinocyte	F02	1	3	Keratinocyte
+site.intestine	F02	2	3	Gut mucosa
+site.crypt	F02	3	3	Intestinal crypt
+cell.paneth	F02	4	3	Paneth cell
+fn.maintain-skin-barrier	F02	0	4	Skin barrier
+mol.flg	F02	1	4	Filaggrin
+fn.maintain-intestinal-barrier	F02	2	4	Gut barrier
+site.enterocyte	F02	3	4	Absorptive lining
+site.jejunum	F02	4	4	Jejunum
+mol.ige	F03	1	0	IgE
+mol.fcer1	F03	2	0	FcεRI
+cell.basophil	F03	3	0	Basophil
+cell.eosinophil	F03	4	0	Eosinophil
+mol.tslp	F03	0	1	TSLP
+fn.recognize-allergen	F03	1	1	Allergen sensing
+cell.mast	F03	2	1	Mast cell
+mol.tryptase	F03	3	1	Tryptase
+cell.ilc	F03	4	1	Innate lymphoid cell
+mol.tlr	F03	0	2	Toll-like receptor
+fn.sense-microbial	F03	1	2	Microbial sensing
+fn.distinguish-repeated	F03	2	2	Repeat sensing
+cell.pdc	F03	3	2	Plasmacytoid DC
+mol.bdca2	F03	4	2	BDCA2
+mol.hmgb1	F03	0	3	HMGB1
+fn.sense-injury	F03	1	3	Injury sensing
+fn.trigger-inflammation	F03	2	3	Inflammation
+mol.crp	F03	3	3	CRP
+mol.pct	F03	4	3	Procalcitonin
+mol.urate	F03	0	4	Urate
+mol.inflammasome	F03	1	4	Inflammasome
+mol.il1b	F03	2	4	IL-1β
+mol.il1	F03	3	4	IL-1
+mol.il1ra	F03	4	4	IL-1Ra
+mol.ifna	F04	0	0	IFN-α
+fn.respond-to-type-i-interferon	F04	1	0	Type I IFN response
+mol.ifnb	F04	2	0	IFN-β
+fn.circulate	F04	4	0	Circulation
+fn.release-mediators	F04	0	1	Mediator release
+mol.ifng	F04	1	1	IFN-γ
+mol.cxcl9	F04	2	1	CXCL9
+mol.cxcl10	F04	3	1	CXCL10
+mol.chemokine	F04	4	1	Chemokine
+mol.il6	F04	0	2	IL-6
+mol.tnf	F04	1	2	TNF
+mol.icam1	F04	2	2	ICAM-1
+fn.recruit-cells-into-tissue	F04	3	2	Recruitment
+fn.respond-chemokine	F04	4	2	Chemotaxis
+site.tendon-sheath	F04	0	3	Tendon sheath
+site.synovium	F04	1	3	Synovium
+mol.integrin	F04	2	3	Integrin
+mol.cd11a	F04	3	3	CD11a
+mol.cd18	F04	4	3	CD18
+mol.ox40l	F04	0	4	OX40 ligand
+fn.organize-contact	F04	1	4	Cell contact
+cell.stromal	F04	2	4	Stromal cell
+site.lymphatic	F04	3	4	Lymphatic vessel
+cell.langerhans	F05	0	0	Langerhans cell
+cell.dc	F05	1	0	Dendritic cell
+site.node	F05	2	0	Draining node
+site.lymph-node	F05	3	0	Lymph node
+site.mln	F05	4	0	Mesenteric node
+cell.apc	F05	1	1	Antigen-presenting cell
+mol.cd86	F05	2	1	CD86
+mol.cd28	F05	3	1	CD28
+fn.costimulate	F05	4	1	Costimulation
+fn.cross-present	F05	0	2	Cross-presentation
+fn.process	F05	1	2	Antigen processing
+fn.display	F05	2	2	Peptide display
+fn.prime	F05	4	2	T-cell priming
+mol.mhci	F05	0	3	MHC class I
+mol.tcr	F05	1	3	T-cell receptor
+mol.mhcii	F05	2	3	MHC class II
+mol.cd4	F05	3	3	CD4 coreceptor
+cell.cd4	F05	4	3	CD4 T cell
+site.prostate	F05	0	4	Prostate
+cell.t	F05	1	4	T cell
+mol.hladr	F05	2	4	HLA-DR
+mol.hladq	F05	3	4	HLA-DQ
+fn.expand	F06	1	0	Clonal expansion
+fn.select-clones	F06	2	0	Clonal selection
+fn.differentiate	F06	3	0	Differentiation
+mol.btk	F06	0	1	BTK
+cell.b	F06	1	1	B cell
+cell.naive-b	F06	2	1	Naive B cell
+cell.transitional-b	F06	3	1	Transitional B cell
+mol.baff	F06	4	1	BAFF
+mol.cd20	F06	0	2	CD20
+mol.cd19	F06	1	2	CD19
+cell.fdc	F06	2	2	Follicular DC
+site.gc	F06	3	2	Germinal center
+site.tonsil	F06	4	2	Tonsil
+cell.mzb	F06	1	3	Marginal zone B cell
+cell.tfh	F06	3	3	Follicular helper T cell
+cell.ctfh	F06	4	3	Circulating Tfh-like cell
+mol.cd40l	F06	1	4	CD40 ligand
+mol.il21	F06	2	4	IL-21
+mol.icos	F06	3	4	ICOS
+site.liver	F07	0	0	Liver
+cell.kupffer	F07	1	0	Kupffer cell
+fn.complex-disposal	F07	2	0	Complex clearance
+cell.red	F07	3	0	Red blood cell
+site.red-pulp	F07	0	1	Red pulp
+fn.filter	F07	1	1	Blood filtration
+site.spleen	F07	2	1	Spleen
+site.splenic-marginal	F07	3	1	Marginal zone
+mol.complement	F07	4	1	Complement
+cell.phagocyte	F07	0	2	Phagocyte
+fn.engulf	F07	1	2	Engulfment
+fn.coat	F07	2	2	Opsonization
+fn.activate-complement	F07	3	2	Complement activation
+mol.c1q	F07	4	2	C1q
+fn.after-uptake	F07	0	3	Cargo processing
+mol.oxidase	F07	1	3	NADPH oxidase
+mol.c3	F07	2	3	C3
+mol.c4	F07	3	3	C4
+mol.c1s	F07	4	3	C1s
+mol.terminal	F07	0	4	Terminal complex
+fn.terminal-complement	F07	1	4	Terminal pathway
+mol.c5	F07	2	4	C5
+mol.cfb	F07	3	4	Factor B
+mol.cfd	F07	4	4	Factor D
+cell.melanocyte	F08	0	0	Melanocyte
+cell.cd8	F08	2	0	CD8 T cell
+fn.monitor-cellular	F08	0	1	Cell surveillance
+fn.recognize-cell	F08	1	1	Cell recognition
+cell.ctl	F08	2	1	Cytotoxic T cell
+cell.cart	F08	3	1	CAR T cell
+fn.kill-cell	F08	0	2	Target cell killing
+mol.perforin	F08	1	2	Perforin
+fn.release-granule	F08	2	2	Degranulation
+mol.cd107	F08	3	2	CD107a
+fn.antibody-cell	F08	4	2	Fc recruitment
+mol.cd56	F08	1	3	CD56
+cell.nk	F08	2	3	NK cell
+mol.cd16	F08	3	3	CD16
+mol.slamf7	F08	4	3	SLAMF7
+site.decidua	F08	1	4	Decidua
+cell.dnk	F08	2	4	Decidual NK cell
+mol.nkg2c	F08	3	4	NKG2C
+cell.carnk	F08	4	4	CAR NK cell
+fn.supplement	F09	0	0	Passive antibody
+fn.produce-and-deploy-antibodies	F09	1	0	Antibody production
+fn.switch-class	F09	2	0	Class switching
+mol.aid	F09	3	0	AID
+cell.plasmablast	F09	4	0	Plasmablast
+fn.neutralize	F09	0	1	Neutralization
+fn.bind	F09	1	1	Antigen binding
+mol.antibody	F09	2	1	Antibody
+fn.secrete	F09	3	1	Antibody secretion
+cell.plasma	F09	4	1	Plasma cell
+mol.fcg	F09	0	2	Fcγ receptor
+mol.fc	F09	1	2	Fc region
+mol.igg	F09	2	2	IgG
+mol.igm	F09	3	2	IgM
+mol.cd38	F09	4	2	CD38
+mol.igg4	F09	0	3	IgG4
+fn.transfer	F09	2	3	Maternal transfer
+mol.iga	F09	3	3	IgA
+mol.igd	F09	4	3	IgD
+site.cord	F09	1	4	Cord blood
+site.placenta	F09	2	4	Placenta
+site.milk	F09	3	4	Human milk
+fn.memory-breadth	F10	0	0	Memory breadth
+fn.recall-antigen	F10	1	0	Antigen recall
+cell.memory-b	F10	2	0	Memory B cell
+fn.recall-b	F10	3	0	B-cell recall
+cell.llpc	F10	4	0	Long-lived plasma cell
+fn.recall-t	F10	1	1	T-cell recall
+fn.persist	F10	3	1	Persistence
+mol.bcl2	F10	4	1	BCL2
+cell.gd	F10	0	2	γδ T cell
+cell.memory-t	F10	1	2	Memory T cell
+cell.tem	F10	2	2	Effector memory T cell
+cell.tcm	F10	3	2	Central memory T cell
+fn.retain-and-organize-cells-at-a-site	F10	0	3	Local retention
+cell.trm	F10	1	3	Resident memory T cell
+fn.tissue-memory	F10	2	3	Local memory
+fn.innate-recall	F10	2	4	Innate memory
+cell.monocyte	F10	3	4	Monocyte
+mol.hepcidin	F11	0	0	Hepcidin
+mol.ferritin	F11	1	0	Ferritin
+fn.limit-injury	F11	2	0	Injury limitation
+mol.il10	F11	3	0	IL-10
+fn.regulate-intestinal-inflammation	F11	4	0	Gut regulation
+mol.c1inh	F11	0	1	C1 inhibitor
+fn.protease-control	F11	1	1	Protease control
+fn.limit-activation	F11	2	1	Inflammation control
+mol.il17	F11	3	1	IL-17A
+site.colon	F11	4	1	Colon
+mol.il2	F11	0	2	IL-2
+mol.foxp3	F11	1	2	FOXP3
+fn.regulatory	F11	2	2	Immune restraint
+mol.il22	F11	3	2	IL-22
+cell.mdsc	F11	4	2	Suppressor myeloid cells
+cell.treg	F11	1	3	Regulatory T cell
+cell.tfr	F11	2	3	Follicular regulatory T cell
+fn.checkpoint	F11	3	3	Checkpoint control
+mol.ctla4	F11	4	3	CTLA-4
+fn.allergen	F11	0	4	Allergen tolerance
+fn.self-tolerance	F11	1	4	Self-tolerance
+mol.autoantibody	F11	2	4	Autoantibody
+mol.pd1	F11	4	4	PD-1
+site.edge	F12	0	0	Wound edge
+fn.close	F12	1	0	Wound closure
+cell.fibroblast	F12	2	0	Fibroblast
+fn.replace-loss	F12	3	0	Tissue replacement
+site.kidney	F12	4	0	Kidney
+mol.elastase	F12	0	1	Neutrophil elastase
+mol.mmp9	F12	1	1	MMP-9
+mol.timp1	F12	2	1	TIMP-1
+fn.restore-organ	F12	4	1	Organ recovery
+site.csf	F12	0	2	Cerebrospinal fluid
+fn.resolve-inflammation	F12	1	2	Resolution
+fn.efferocytosis	F12	2	2	Efferocytosis
+fn.limit-damage	F12	3	2	Tissue protection
+fn.regain	F12	4	2	Functional recovery
+mol.hsd1	F12	0	3	11β-HSD1
+cell.macrophage	F12	1	3	Macrophage
+cell.alveolar	F12	2	3	Alveolar macrophage
+fn.disease-tolerance	F12	3	3	Disease tolerance
+mol.fabp2	F12	0	4	I-FABP
+site.alveoli	F12	2	4	Alveolar space
+site.lung	F12	3	4	Lung

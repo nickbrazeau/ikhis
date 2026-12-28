@@ -49,7 +49,7 @@ const total = (n, name) => `${n} ${name}${n === 1 ? "" : "s"}`;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c =>
   ({"&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"})[c]);
 const join = (rows, fn) => rows.map(fn).join("");
-const routes = [["functions","Atlas"],["host","HOST experiments"],["pathogen","PATHOGEN events"],
+const routes = [["network","Network"],["functions","Questions"],["host","HOST measurements"],["pathogen","PATHOGEN events"],
   ["dictionary","Dictionary"],["sources","Sources"],["coverage","Coverage"]];
 const armName = {HOST:"HOST", PATHOGEN:"PATHOGEN", CONTEXT:"Context"};
 const paths = {
@@ -95,7 +95,7 @@ function side(q, arm) {
   const rows = members(q).filter(o => o.arm === arm);
   const first = rows[0], chart = rows.find(o=>plots[o.id]);
   return `<section class="arm ${arm}${!first ? " absent" : ""}">
-    <div class="between">${role(arm)}<span class="fine">${host ? "Experimental" : "Clinical"}</span></div>
+    <div class="between">${role(arm)}<span class="fine">${host ? "Measurement" : "Clinical"}</span></div>
     <p>${esc(host ? q.host : q.clinical)}</p>
     ${chart ? plot(chart) : ""}
     ${first ? `<button class="anchor" data-jump="ev-${first.id}">${total(rows.length,"observation")} ${icon("down")}</button>`
@@ -124,6 +124,7 @@ function reader(q) {
         </div>
       </div>
       <h1>${esc(q.name)}</h1><p class="question">${esc(q.question)}</p>
+      ${immuneMap.backlink("q/"+q.id)}
       <div class="pair">${side(q,"HOST")}${side(q,"PATHOGEN")}</div>
       <section class="reading">
         <div class="read-head">${icon("join")}<h2>Reading the two arms</h2><span class="tag">${esc(q.link)}</span></div>
@@ -272,6 +273,7 @@ function termPage(t) {
   return `<div class="page narrow">
     <a class="return" href="#dictionary">${icon("left")} Dictionary</a>
     ${sectionHead(t.type,t.label,t.definition)}
+    ${immuneMap.backlink(t.id)}
     ${t.apart ? `<p class="notice"><b>Keep distinct</b> ${esc(t.apart)}</p>`:""}
     <dl class="term-info">
       ${t.aliases.length?`<dt>Also indexed as</dt><dd>${esc(t.aliases.join(" · "))}</dd>`:""}

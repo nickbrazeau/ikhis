@@ -422,7 +422,7 @@ class Book:
         pdf.setTitle("IKHIS · Human immune atlas · " + self.info["version"])
         pdf.setAuthor("IKHIS")
         pdf.setCreator("IKHIS print_atlas.py")
-        pdf.setSubject("Paired human experiments and clinical evidence. Research draft. "
+        pdf.setSubject("Paired human measurements and clinical evidence. Research draft. "
                        "Catalog SHA-256 " + self.digest)
         pdf.bookmarkPage("cover")
         cover(pdf, self)
@@ -453,7 +453,7 @@ class Book:
             ("use", "How to read the atlas", "A worked example with linked measurements"),
             ("linkage", "What connects two studies?", "Participants, comparison groups and follow-up"),
             ("families", "The twelve families", "Anatomy, physiology and a worked comparison in each chapter"),
-            ("clinical", "Clinical readings", f"{len(self.data['clinical'])} ways to start from an event and work back to an experiment"),
+            ("clinical", "Clinical readings", f"{len(self.data['clinical'])} ways to trace an event back to a measurement"),
             ("events", "Infections and outcomes", f"{len(self.topics)} clinical topics and their roles in the studies"),
             ("settings", "Clinical settings", f"{len(self.profiles)} profiles of study populations and their comparators"),
             ("disorders", "Immune disorders", f"{len(self.disorder_terms)} selected conditions across 11 IUIS tables"),
@@ -873,7 +873,7 @@ class Book:
         p.heading("Part II   /   Start with a population", "Clinical settings",
                   "Each PATHOGEN observation has one primary location here. A study can appear more "
                   "than once, and participants can have several conditions. Totals count observations. "
-                  "The Q links lead to questions that also include a human experiment.")
+                  "The Q links lead to questions that also include a host measurement.")
         p.gap(6)
         parts = []
         for group, profiles in build.setting_groups(self.data).items():
@@ -1107,7 +1107,7 @@ class Book:
                 page.line("f." + f, "Chapter   /   " + f + "   " + self.C[f]["title"], BOLD, size * .86,
                           GREEN, after=7)
                 rows = []
-                for field, title, color in (("host", "HOST   /   Experimental evidence", GREEN),
+                for field, title, color in (("host", "HOST   /   Immune measurements", GREEN),
                                             ("clinical", "PATHOGEN   /   Clinical evidence", ORANGE),
                                             ("reading", "Interpretation", INK),
                                             ("boundary", "Where the evidence ends", SLATE)):
