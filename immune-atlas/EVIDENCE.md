@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-863 HOST · 879 PATHOGEN · 121 CONTEXT
+863 HOST · 881 PATHOGEN · 121 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -2124,6 +2124,8 @@ Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing)
 
 Abstract · Abstract, endothelial cell comparison
 
+> Catalog note · Posovszky et al. identify the brothers and confirm the two cell populations with residual HLA-DR. Their discussion of antigen presentation concerns dendritic cells. The original abstract attributes allogeneic CD4 proliferation to the endothelial cells. Keep the functional results separate.
+
 Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#mhc-recognition)
@@ -2460,7 +2462,7 @@ Abstract · Article abstract for the immunized groups. Subjects for the entire c
 
 > Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis.
 
-> Checked against · [Krätz thesis, summaries on pages 17 and 19](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Publisher, Subjects and reference to Table 1](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
+> Checked against · [Publisher, Subjects and reference to Table 1 · Study context only](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
@@ -5920,7 +5922,7 @@ Abstract · Abstract, results for both percentages. University of Zurich report 
 
 > Catalog note · The University of Zurich account describes 27 participants and serial sampling for up to two years. It reports early recovery of memory cells. The two percentages for overlap of CD4 effector memory repertoires still come from the abstract.
 
-> Checked against · [University of Zurich, study population and early return of memory cells](https://www.news.uzh.ch/en/articles/media/2022/MS-Stem-Cell-Transplantation.html)
+> Checked against · [University of Zurich, study population and early return of memory cells · Study context only](https://www.news.uzh.ch/en/articles/media/2022/MS-Stem-Cell-Transplantation.html)
 
 Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal) · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
@@ -6492,7 +6494,7 @@ Article result excerpt · Article, Patient characteristics, and abstract, Result
 
 > Catalog note · The study involved four units, three in Italy and one in Spain. Among 24 people who did not finish the series, 16 died, four withdrew, two transferred and two underwent transplantation.
 
-> Checked against · [Patient characteristics](https://www.sciencedirect.com/science/article/abs/pii/S2210740120300334)
+> Checked against · [Patient characteristics · dialysis-attrition](https://www.sciencedirect.com/science/article/abs/pii/S2210740120300334)
 
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
@@ -8871,8 +8873,6 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 Abstract · Abstract, proliferation by time since transplantation
 
 > Catalog note · Terada and colleagues give the count behind the 19% detection result. Arvin describes detections without skin lesions in this series. Neither account gives the timing of each cellular test relative to illness, or the response table after day 100.
-
-> Checked against · [Terada et al., p. 652, discussion, reference 13](https://citeseerx.ist.psu.edu/document?doi=f4d319654bde15da5ce66a12d82eb1d6c07bb294&repid=rep1&type=pdf#page=3) · [Arvin, review of marrow transplantation, Figure 3 discussion and reference 9](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients) · [Malavige, Oxford thesis, p. 36, Wilson 1992](https://doi.org/10.5287/ora-go1rnkkd1)
 
 Follow-up · [Cellular proliferation and recorded reactivation](FOLLOWUP.md#zoster-history)
 
@@ -15040,7 +15040,11 @@ Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-cen
 
 [Warnatz 2006](SOURCES.md#16384931) · ICOS-9 · [PMID 16384931](https://pubmed.ncbi.nlm.nih.gov/16384931/)
 
-Abstract · Abstract, germinal centers and B-cell subsets
+Abstract and secondary review · Cytometry review, ICOS deficiency, references 41 and 54. The original abstract supplies the wording on reduced memory cells and low immunoglobulins in all nine.
+
+> Catalog note · The cytometry review links the nine patients to impaired germinal center formation and a marked switched memory B-cell deficit. It uses stronger language about the absence of these cells than the original abstract. The tissue denominator remains unknown. Counts from later follow-up may include the same people.
+
+> Checked against · [Cytometry review, ICOS deficiency, references 41 and 54](https://onlinelibrary.wiley.com/doi/full/10.1002/cyto.b.20432)
 
 Questions · [Counting helper cells and testing their function](ATLAS.md#follicle-help)
 
@@ -15966,7 +15970,7 @@ Abstract and secondary review · Abstract, marrow findings. Review of Felty synd
 
 > Catalog note · A later review attributes impaired production and no detected abnormal margination to the same 19 patients. It also describes disagreement across other series. The marrow precursor count, rates of release and disappearance, and comparison by prior infection history still rely on the original abstract.
 
-> Checked against · [Review of Felty syndrome, pp. 132–133, reference 59](https://doi.org/10.1016/0049-0172(91)90002-H) · [Review text, neutropenia section and reference 59](https://www.academia.edu/19871553/Feltys_and_pseudo_Feltys_syndromes)
+> Checked against · [Review of Felty syndrome, pp. 132–133, reference 59 · felty-marrow](https://doi.org/10.1016/0049-0172(91)90002-H) · [Review text, neutropenia section and reference 59 · felty-marrow](https://www.academia.edu/19871553/Feltys_and_pseudo_Feltys_syndromes)
 
 Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
@@ -16802,7 +16806,7 @@ Abstract and secondary review · Case-control study, Discussion, reference 39, f
 
 > Catalog note · A later article gives 17 conversions among 90 initially negative participants in this series, distinct from its own study population. The single clinical history, preventive treatment counts and blood test exception rely on the original abstract.
 
-> Checked against · [Discussion of the earlier screening study, reference 39](https://pmc.ncbi.nlm.nih.gov/articles/PMC10331078/)
+> Checked against · [Discussion of the earlier screening study, reference 39 · lee-conversion](https://pmc.ncbi.nlm.nih.gov/articles/PMC10331078/)
 
 Follow-up · [A persistent result before one diagnosis](FOLLOWUP.md#lee-history)
 
@@ -17040,8 +17044,6 @@ Abstract · Abstract, month 6 tenosynovitis finding
 
 > Catalog note · OPERA imaging report. Its 85 participants are a subset of the 180 in the OPERA clinical comparison (PMID 23434570). The parent report identifies the protocol. Two reviews support the overall fall in inflammation on MRI. They do not give the synovitis change in points or verify the month-six contrast between the assigned groups.
 
-> Checked against · [Review of methotrexate trials, discussion of joint imaging, reference 135](https://www.mdpi.com/2077-0383/8/4/515) · [Review of MRI findings in the Discussion, reference 14](https://link.springer.com/article/10.1007/s12325-019-01020-6)
-
 Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
 [Measurement index and dictionary terms](MEASURES.md#opera-imaging)
@@ -17064,7 +17066,7 @@ Abstract and secondary review · Methotrexate review, reference 135, for the dir
 
 > Catalog note · OPERA imaging report. Its 85 participants are a subset of the 180 in the OPERA clinical comparison (PMID 23434570). The parent report identifies the protocol. Two reviews support the overall fall in inflammation on MRI. They do not give the synovitis change in points or verify the month-six contrast between the assigned groups.
 
-> Checked against · [Review of methotrexate trials, discussion of joint imaging, reference 135](https://www.mdpi.com/2077-0383/8/4/515) · [Review of MRI findings in the Discussion, reference 14](https://link.springer.com/article/10.1007/s12325-019-01020-6)
+> Checked against · [Review of methotrexate trials, discussion of joint imaging, reference 135 · opera-synovitis](https://www.mdpi.com/2077-0383/8/4/515) · [Review of MRI findings in the Discussion, reference 14 · opera-synovitis](https://link.springer.com/article/10.1007/s12325-019-01020-6)
 
 Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
@@ -17538,7 +17540,7 @@ Abstract · Abstract, patient antibody responses.
 
 > Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately.
 
-> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
+> Checked against · [CDC dialysis review, hepatitis B immunization, references 85–86 · Study context only](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
 
 Follow-up · [Serological response and clinical outcomes in dialysis](FOLLOWUP.md#dialysis-desmyter) · [Which antibody was absent among cases?](FOLLOWUP.md#desmyter-cases)
 
@@ -18908,7 +18910,7 @@ Abstract and author thesis · Krätz, thesis pp. 17 and 19, German and English s
 
 > Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis.
 
-> Checked against · [Krätz thesis, summaries on pages 17 and 19](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Publisher, Subjects and reference to Table 1](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
+> Checked against · [Krätz thesis, summaries on pages 17 and 19 · switch-initial](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Publisher, Subjects and reference to Table 1 · Study context only](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
@@ -20170,8 +20172,6 @@ Abstract · Abstract, results
 
 > Catalog note · The original abstract uses 626 central catheter episodes. A later review from the group describes 628 in 508 patients. The discrepancy is unresolved. The later text supports the association across treatment groups, without repeating the coefficients or case counts.
 
-> Checked against · [Investigator review, paragraph on 628 episodes and reference 86](https://www.mdpi.com/1422-0067/24/11/9592)
-
 Clinical setting · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
 
 [Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Reported finding
@@ -20755,18 +20755,22 @@ Questions · [Persistence in skin](ATLAS.md#resident-cells)
 <a id="celiac-register"></a>
 ### celiac-register · Infection coded during hospital-based care
 
-**35.5 versus 25.7 per 1,000 person-years. Adjusted hazard ratio 1.29.** 95% CI 1.25–1.33. Admission-only adjusted hazard ratio 1.23 (95% CI 1.17–1.29).
+**Rates were 35.5 versus 25.7 per 1,000 person-years. The adjusted hazard ratio was 1.29 overall and 1.24 beyond the first year.** 95% CI 1.25–1.33 overall and 1.20–1.29 after year one. Admission-only adjusted hazard ratio 1.23 (95% CI 1.17–1.29).
 
 - Nationwide matched register cohort · People with biopsy-defined celiac disease and population comparators in Sweden · Hospital inpatient and outpatient care
 - Index · Disease cohort · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Disease cohort under follow-up · Observational groups
 - Comparison — Celiac disease versus population comparators
 - Denominator — 20,088 individuals with celiac disease and 80,152 comparators. 173,695 and 743,260 person-years.
 - Window — Diagnoses from 2002–2017, follow-up through 2019
-- Limits — Outpatient diagnoses contribute to the primary outcome. The national pathology and patient registers overlap the sampling frame of the earlier biopsy study.
+- Limits — Hospital outpatient diagnoses also counted. The analysis after year one uses a subset of follow-up. The registers overlap the sampling frame of the earlier biopsy study.
 
 [Röckert Tjernberg 2022](SOURCES.md#35973180) · SWEDEN-CELIAC-ESPRESSO · [PMID 35973180](https://pubmed.ncbi.nlm.nih.gov/35973180/)
 
-Abstract · Abstract, methods and results
+Abstract and secondary review · Kurppa et al., reference 92, direction and persistence after the first year. Original abstract, Methods and Results for definitions and all estimates.
+
+> Catalog note · Kurppa and colleagues specifically cite this cohort for the higher frequency of serious infections, including after year one. The abstract supplies the denominators, rates, adjusted hazard ratios, intervals and the definition that includes outpatient visits.
+
+> Checked against · [Kurppa et al., serious infections, reference 92](https://doi.org/10.1053/j.gastro.2023.12.026) · [Review text, hospital infection risk and reference 92](https://trepo.tuni.fi/bitstream/handle/10024/211724/1-s2.0-S0016508524000660-main-2.pdf?isAllowed=y&sequence=1#page=5)
 
 Clinical setting · [Chronic intestinal disease and tissue findings](SETTINGS.md#mucosal-history)
 
@@ -25184,8 +25188,6 @@ Abstract · Abstract, results
 
 > Catalog note · The study involved four units, three in Italy and one in Spain. Among 24 people who did not finish the series, 16 died, four withdrew, two transferred and two underwent transplantation.
 
-> Checked against · [Patient characteristics](https://www.sciencedirect.com/science/article/abs/pii/S2210740120300334)
-
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
 [Hepatitis B](EVENTS.md#hepatitis-b) · Reported finding
@@ -28499,8 +28501,6 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 Abstract · Abstract, reactivation among people assessed after day 100
 
 > Catalog note · Terada and colleagues give the count behind the 19% detection result. Arvin describes detections without skin lesions in this series. Neither account gives the timing of each cellular test relative to illness, or the response table after day 100.
-
-> Checked against · [Terada et al., p. 652, discussion, reference 13](https://citeseerx.ist.psu.edu/document?doi=f4d319654bde15da5ce66a12d82eb1d6c07bb294&repid=rep1&type=pdf#page=3) · [Arvin, review of marrow transplantation, Figure 3 discussion and reference 9](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients) · [Malavige, Oxford thesis, p. 36, Wilson 1992](https://doi.org/10.5287/ora-go1rnkkd1)
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
@@ -34506,7 +34506,7 @@ Questions · [Mixed neutrophil populations and clinical history](ATLAS.md#carrie
 
 Abstract · Abstract, manifestations. Publisher preview, recruitment and participant description.
 
-> Checked against · [Publisher excerpt on participants and study setting](https://www.sciencedirect.com/science/article/pii/S108112062600325X)
+> Checked against · [Publisher excerpt on participants and study setting · Study context only](https://www.sciencedirect.com/science/article/pii/S108112062600325X)
 
 Clinical setting · [X-linked CGD carrier status and clinical history](SETTINGS.md#cgd-carrier)
 
@@ -36092,8 +36092,6 @@ Abstract · Abstract, infection history and skin exudate cellularity
 
 > Catalog note · A later review attributes impaired production and no detected abnormal margination to the same 19 patients. It also describes disagreement across other series. The marrow precursor count, rates of release and disappearance, and comparison by prior infection history still rely on the original abstract.
 
-> Checked against · [Review of Felty syndrome, pp. 132–133, reference 59](https://doi.org/10.1016/0049-0172(91)90002-H) · [Review text, neutropenia section and reference 59](https://www.academia.edu/19871553/Feltys_and_pseudo_Feltys_syndromes)
-
 Clinical setting · [Felty syndrome and symptomatic infection](SETTINGS.md#felty)
 
 [Reported infection histories](EVENTS.md#history) · Reported finding
@@ -37463,8 +37461,6 @@ Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-rete
 Abstract · Abstract, final clinical finding among blood-test converters
 
 > Catalog note · A later article gives 17 conversions among 90 initially negative participants in this series, distinct from its own study population. The single clinical history, preventive treatment counts and blood test exception rely on the original abstract.
-
-> Checked against · [Discussion of the earlier screening study, reference 39](https://pmc.ncbi.nlm.nih.gov/articles/PMC10331078/)
 
 Clinical setting · [Repeated tuberculosis screening during biologic therapy](SETTINGS.md#biologic-retest)
 
@@ -40238,7 +40234,7 @@ Abstract and dissertation evidence · Taal, p. 28, reference 38, for the two per
 
 > Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately.
 
-> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
+> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3 · dialysis-desmyter, desmyter-cases](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38 · dialysis-desmyter, desmyter-cases](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86 · Study context only](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
@@ -40268,7 +40264,7 @@ Abstract · Abstract, patient trial. Staff excluded.
 
 > Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately.
 
-> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
+> Checked against · [CDC dialysis review, hepatitis B immunization, references 85–86 · Study context only](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
@@ -41172,9 +41168,11 @@ Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
 
 [Breedveld 1987](SOURCES.md#3579444) · PMID-3579444 · [PMID 3579444](https://pubmed.ncbi.nlm.nih.gov/3579444/)
 
-Abstract · Abstract, blood counts and clinical infections.
+Abstract · Abstract, blood counts and clinical infections. The later table groups rates by glucocorticoid exposure only.
 
 > Source note · The same investigators also reported on a smaller series with Felty syndrome (PMID 3378123). Participant overlap is unclear. Treat the two series as potentially dependent.
+
+> Catalog note · Dixon et al., Additional file 2, reports 20 major and 95 minor infections and gives rates by glucocorticoid exposure. The supplement labels the row Breedveld 1987 \[42\]. The matching 46-person Dutch cohort is reference 43 in the published bibliography. The table does not check the relation to blood count or provide the number of people in each treatment group.
 
 Clinical setting · [Felty syndrome and symptomatic infection](SETTINGS.md#felty)
 
@@ -41187,7 +41185,7 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 <a id="felty-smaller"></a>
 ### felty-smaller · Clinical infections in relation to circulating granulocyte counts
 
-**More recurrent infections were reported in patients with very low circulating cell counts. Marrow results also varied in this group.** No infection counts by stratum or contrast interval in the abstract.
+**Recurrent major and minor infections were more common in people with very low circulating counts. The authors also observed differences in marrow findings.** No infection counts by stratum or contrast interval in the abstract.
 
 - Prospective observational series · Patients with Felty syndrome · Clinical follow-up
 - Index · Acquired immune change · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Established immune alteration · Marker-defined groups
@@ -41198,9 +41196,13 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
 [Breedveld 1988](SOURCES.md#3378123) · PMID-3378123 · [PMID 3378123](https://pubmed.ncbi.nlm.nih.gov/3378123/)
 
-Abstract · Abstract, blood counts and clinical infections.
+Abstract and secondary review · Tangudu et al., p. 65, series size and infection association. Munshi and Montgomery, references 16–17, recurrence at low counts. Marrow details from the original abstract.
 
 > Source note · Possible overlap with the larger series from these investigators (PMID 3579444).
+
+> Catalog note · Tangudu and colleagues describe Breedveld’s 15-person series, its three-year follow-up and the relation of circulating counts to infection. They cite an earlier review. Munshi and Montgomery discuss recurrent infections at very low counts, citing this series alongside another. Neither source verifies the marrow findings or rules out overlap with the larger series.
+
+> Checked against · [Tangudu et al., Felty syndrome, p. 65](https://iaimjournal.com/wp-content/uploads/2018/06/iaim_2018_0506_10.pdf#page=5) · [Munshi and Montgomery, Felty syndrome, references 16–17](https://pmc.ncbi.nlm.nih.gov/articles/PMC1070837/)
 
 Clinical setting · [Felty syndrome and symptomatic infection](SETTINGS.md#felty)
 
@@ -41364,7 +41366,7 @@ Abstract and dissertation evidence · Taal, p. 28, Desmyter trial at reference 3
 
 > Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately.
 
-> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
+> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3 · dialysis-desmyter, desmyter-cases](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38 · dialysis-desmyter, desmyter-cases](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86 · Study context only](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
@@ -42818,7 +42820,7 @@ Abstract and secondary review · Terada et al., p. 652, reference 13 for 7 of 37
 
 > Catalog note · Terada and colleagues give the count behind the 19% detection result. Arvin describes detections without skin lesions in this series. Neither account gives the timing of each cellular test relative to illness, or the response table after day 100.
 
-> Checked against · [Terada et al., p. 652, discussion, reference 13](https://citeseerx.ist.psu.edu/document?doi=f4d319654bde15da5ce66a12d82eb1d6c07bb294&repid=rep1&type=pdf#page=3) · [Arvin, review of marrow transplantation, Figure 3 discussion and reference 9](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients) · [Malavige, Oxford thesis, p. 36, Wilson 1992](https://doi.org/10.5287/ora-go1rnkkd1)
+> Checked against · [Terada et al., p. 652, discussion, reference 13 · bmt-detection](https://citeseerx.ist.psu.edu/document?doi=f4d319654bde15da5ce66a12d82eb1d6c07bb294&repid=rep1&type=pdf#page=3) · [Arvin, review of marrow transplantation, Figure 3 discussion and reference 9 · bmt-detection](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients) · [Malavige, Oxford thesis, p. 36, Wilson 1992 · bmt-detection](https://doi.org/10.5287/ora-go1rnkkd1)
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
@@ -43062,6 +43064,66 @@ Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
 [Measurement index and dictionary terms](MEASURES.md#dutch-fever-time)
 
+<a id="felty-infection-rate"></a>
+### felty-infection-rate · All infections by glucocorticoid exposure
+
+**The series recorded 20 major and 95 minor infections. Rates for all infections were 24, 29 and 88 per 100 patient-quarters, respectively.** No confidence intervals or adjusted contrasts for these rates in the review table.
+
+- Prospective series with repeated observation periods · Patients with Felty syndrome · Clinical follow-up
+- Index · Acquired immune change · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Established immune alteration · Observational groups
+- Comparison — No glucocorticoid, 1–20 mg and above 20 mg in prednisolone equivalents
+- Denominator — 46 people contributed 431 patient-quarters. The review does not report the number of quarters per exposure group.
+- Window — Three-month intervals from 1982 to 1985
+- Limits — Rates count events. One person could contribute several periods. Disease severity may affect both prescribing and infection. The major events are included in the total.
+
+[Breedveld 1987](SOURCES.md#3579444) · PMID-3579444 · [PMID 3579444](https://pubmed.ncbi.nlm.nih.gov/3579444/)
+
+Abstract and secondary review · Dixon et al., Additional file 2, Table S1, Breedveld 1987 row, outcome and result columns. Original abstract for total periods.
+
+> Source note · The same investigators also reported on a smaller series with Felty syndrome (PMID 3378123). Participant overlap is unclear. Treat the two series as potentially dependent.
+
+> Catalog note · Dixon et al., Additional file 2, reports 20 major and 95 minor infections and gives rates by glucocorticoid exposure. The supplement labels the row Breedveld 1987 \[42\]. The matching 46-person Dutch cohort is reference 43 in the published bibliography. The table does not check the relation to blood count or provide the number of people in each treatment group.
+
+> Checked against · [Dixon et al., Additional file 2, Table S1, Breedveld 1987 · felty-infection-rate, felty-major-rate](https://pmc.ncbi.nlm.nih.gov/articles/PMC3239382/) · [Table S1, observational studies (DOCX) · felty-infection-rate, felty-major-rate](https://pmc-oa-opendata.s3.amazonaws.com/PMC3239382.1/ar3453-S2.DOCX)
+
+Clinical setting · [Felty syndrome and symptomatic infection](SETTINGS.md#felty)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#felty-infection-rate)
+
+<a id="felty-major-rate"></a>
+### felty-major-rate · Major infections by glucocorticoid exposure
+
+**Of 115 infections, 20 were classified as major. Major infection rates were 5, 5 and 8 per 100 patient-quarters, respectively.** No confidence intervals or adjusted contrasts for these rates in the review table.
+
+- Prospective series with repeated observation periods · Patients with Felty syndrome · Clinical follow-up
+- Index · Acquired immune change · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Established immune alteration · Observational groups
+- Comparison — No glucocorticoid, 1–20 mg and above 20 mg in prednisolone equivalents
+- Denominator — 46 people contributed 431 patient-quarters. The review does not report the number of quarters per exposure group.
+- Window — Three-month intervals from 1982 to 1985
+- Limits — Rates count events. One person could contribute several periods. Disease severity may affect both prescribing and infection. The major events are included in the total.
+
+[Breedveld 1987](SOURCES.md#3579444) · PMID-3579444 · [PMID 3579444](https://pubmed.ncbi.nlm.nih.gov/3579444/)
+
+Abstract and secondary review · Dixon et al., Additional file 2, Table S1, Breedveld 1987 row, outcome and result columns. Original abstract for total periods.
+
+> Source note · The same investigators also reported on a smaller series with Felty syndrome (PMID 3378123). Participant overlap is unclear. Treat the two series as potentially dependent.
+
+> Catalog note · Dixon et al., Additional file 2, reports 20 major and 95 minor infections and gives rates by glucocorticoid exposure. The supplement labels the row Breedveld 1987 \[42\]. The matching 46-person Dutch cohort is reference 43 in the published bibliography. The table does not check the relation to blood count or provide the number of people in each treatment group.
+
+> Checked against · [Dixon et al., Additional file 2, Table S1, Breedveld 1987 · felty-infection-rate, felty-major-rate](https://pmc.ncbi.nlm.nih.gov/articles/PMC3239382/) · [Table S1, observational studies (DOCX) · felty-infection-rate, felty-major-rate](https://pmc-oa-opendata.s3.amazonaws.com/PMC3239382.1/ar3453-S2.DOCX)
+
+Clinical setting · [Felty syndrome and symptomatic infection](SETTINGS.md#felty)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#felty-major-rate)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -43248,7 +43310,7 @@ Abstract and secondary review · Investigator review, discussion of catheter epi
 
 > Catalog note · The original abstract uses 626 central catheter episodes. A later review from the group describes 628 in 508 patients. The discrepancy is unresolved. The later text supports the association across treatment groups, without repeating the coefficients or case counts.
 
-> Checked against · [Investigator review, paragraph on 628 episodes and reference 86](https://www.mdpi.com/1422-0067/24/11/9592)
+> Checked against · [Investigator review, paragraph on 628 episodes and reference 86 · bsi-duration](https://www.mdpi.com/1422-0067/24/11/9592)
 
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
@@ -43368,7 +43430,11 @@ Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing)
 
 [Wolf 2001](SOURCES.md#11703350) · PMID-11703350 · [PMID 11703350](https://pubmed.ncbi.nlm.nih.gov/11703350/)
 
-Abstract · Abstract, lineage comparison
+Abstract and secondary review · Posovszky et al., Discussion, reference 21, residual expression in both cell populations. Negative findings in the other lineages from the Wolf abstract.
+
+> Catalog note · Posovszky et al. identify the brothers and confirm the two cell populations with residual HLA-DR. Their discussion of antigen presentation concerns dendritic cells. The original abstract attributes allogeneic CD4 proliferation to the endothelial cells. Keep the functional results separate.
+
+> Checked against · [Posovszky et al., Discussion, reference 21 · mhc-lineage](https://doi.org/10.1016/j.clim.2019.04.012) · [Manuscript, residual HLA-DR in twin brothers · mhc-lineage](https://www.academia.edu/103555572/Persisting_enteropathy_and_disturbed_adaptive_mucosal_immunity_due_to_MHC_class_II_deficiency)
 
 Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
@@ -43432,7 +43498,7 @@ Abstract · Abstract, AID group
 
 > Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis.
 
-> Checked against · [Krätz thesis, summaries on pages 17 and 19](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Publisher, Subjects and reference to Table 1](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
+> Checked against · [Publisher, Subjects and reference to Table 1 · Study context only](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 

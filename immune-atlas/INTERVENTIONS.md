@@ -878,7 +878,7 @@ One study compared the interpretability of blood tests during steroid use. The o
   - Danish patients with renal, urothelial or lung cancer during PD-1 or PD-L1 inhibitor therapy · Time after first high-dose corticosteroid dispensing versus unexposed time
 - Population · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
 
-[All indexed observations](DICTIONARY.md#pt.systemic-steroid) · 9 HOST · 11 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.systemic-steroid) · 9 HOST · 13 PATHOGEN · 1 context
 
 <a id="tx-pt.topical-corticosteroid"></a>
 ### Topical corticosteroid

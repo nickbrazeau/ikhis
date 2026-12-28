@@ -996,6 +996,55 @@ class AtlasTests(unittest.TestCase):
         for episodes, days in [(4, 2893), (24, 2870), (29, 1871), (3, 859), (3, 910)]:
             self.assertIn(f"{1000*episodes/days:.3g}", rows["dutch-fever-time"]["estimate"])
 
+    def test_partial_checks_are_specific_to_the_outcome(self):
+        for key in ("felty-history", "switch-test", "bmt-reactivation", "bmt-proliferation",
+                    "mhc-recognition", "felty-quarters", "adult-overlap", "carrier-survey"):
+            with self.subTest(key=key):
+                self.assertEqual(self.data["verification"]["records"][key], "abstract")
+                rows = [dict(o, access="Abstract and secondary review") if o["id"] == key else o
+                        for o in self.data["observations"]]
+                with self.assertRaisesRegex(ValueError, "checks do not match result access"):
+                    build.evidence_review(dict(self.data, observations=rows))
+        for ids, message in ((["felty-smaller"], "unknown results"),
+                             (["felty-marrow"] * 2, "duplicates a results"),
+                             (["felty-history"], "checks do not match result access")):
+            with self.subTest(ids=ids):
+                src = self.sources["7435511"]
+                checks = [dict(src["checks"][0], results=ids), src["checks"][1]]
+                studies = [dict(s, checks=checks) if s["id"] == src["id"] else s
+                           for s in self.data["studies"]]
+                with self.assertRaisesRegex(ValueError, message):
+                    build.evidence_review(dict(self.data, studies=studies))
+        self.assertNotEqual(build.source_notice(self.sources["7435511"], "felty-history"),
+                            build.source_notice(self.sources["7435511"], "felty-marrow"))
+        self.assertIn("Study context only", self.markdown["SOURCES.md"])
+
+    def test_felty_series_event_counts_and_periods_are_distinct(self):
+        for key, rates in (("felty-infection-rate", [24, 29, 88]), ("felty-major-rate", [5, 5, 8])):
+            row = self.obs[key]
+            self.assertEqual(row["study"], self.obs["felty-quarters"]["study"])
+            self.assertNotEqual(row["study"], self.obs["felty-smaller"]["study"])
+            self.assertNotIn(key, self.data["verification"]["records"])
+            self.assertIn("431 patient-quarters", row["denominator"])
+            self.assertIn("per 100 patient-quarters", row["estimate"])
+            self.assertEqual(self.data["plots"][key]["values"], list(map(str, rates)))
+            self.assertIn("Table S1", row["locator"])
+        self.assertIn(str(20 + 95), self.obs["felty-major-rate"]["estimate"])
+        self.assertIn("20 major and 95 minor", self.obs["felty-infection-rate"]["estimate"])
+        self.assertIn("reference 43", self.sources["3579444"]["catalog_note"])
+
+    def test_secondary_checks_preserve_limits_on_cells_and_windows(self):
+        for key in ("mhc-lineage", "icos-tissue", "celiac-register", "felty-smaller"):
+            self.assertEqual(self.data["verification"]["records"][key], "additional")
+        self.assertIn("Negative findings", self.obs["mhc-lineage"]["locator"])
+        self.assertIn("endothelial", self.obs["mhc-recognition"]["outcome"])
+        self.assertIn("tissue denominator remains unknown", self.sources["16384931"]["catalog_note"])
+        celiac = self.obs["celiac-register"]
+        self.assertIn("1.24 beyond", celiac["estimate"])
+        self.assertIn("1.23", celiac["uncertainty"])
+        self.assertEqual([f"{1000 * n / years:.1f}" for n, years in ((6167, 173695), (19131, 743260))],
+                         self.data["plots"]["celiac-register"]["values"])
+
     def test_public_summary_checks_ratios_without_turning_examples_into_counts(self):
         # Cochrane CD015719, Main findings. Pairs of rounded figures, not events.
         illustrations = {"current": (543, 597), "current-serious": (211, 556),
@@ -1060,11 +1109,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 1863, 866, 1140))
+                         (286, 1865, 866, 1140))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 863, "PATHOGEN": 879, "CONTEXT": 121})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 35)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 55)
+                         {"HOST": 863, "PATHOGEN": 881, "CONTEXT": 121})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 30)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 51)
         self.assertEqual(len(self.data["registrations"]), 262)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 332)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)

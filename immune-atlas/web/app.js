@@ -150,13 +150,22 @@ function reader(q) {
   </div>`;
 }
 
-function sourceNote(s, access=s.access) {
+function applicableChecks(s, observation) {
+  return (s.checks||[]).filter(c=>!observation || !c.results?.length || c.results.includes(observation));
+}
+
+function checkLabel(c) {
+  if(!c.results) return c.label;
+  return c.label+" · "+(c.results.join(", ")||"Study context only");
+}
+
+function sourceNote(s, access=s.access, observation) {
   const ref = /^\d+$/.test(s.id) ? "PMID "+s.id : s.id;
   const links = [ext(s.url,ref)];
   if (s.doi) links.push(ext("https://doi.org/"+s.doi,"DOI"));
   if (s.pmc) links.push(ext("https://pmc.ncbi.nlm.nih.gov/articles/"+s.pmc+"/","PMC"));
   if (s.reading && !s.reading.includes("pmc.ncbi.nlm.nih.gov")) links.push(ext(s.reading,"Reviewed copy"));
-  for (const check of s.checks||[]) links.push(ext(check.url,check.label));
+  for (const check of applicableChecks(s,observation)) links.push(ext(check.url,checkLabel(check)));
   return `<div class="reference"><span class="fine">${esc(s.journal)} · ${esc(access)}</span>
     <h3><a href="#source/${s.id}">${esc(s.title)}</a></h3>
     <div class="refs">${links.join("")}</div>
@@ -179,7 +188,7 @@ function observation(o, standalone=false) {
     <div class="finding"><b>${esc(o.estimate)}</b>${standalone ? plot(o) : ""}</div>
     <dl>${join(fields, ([label,value])=>`<dt>${label}</dt><dd>${esc(value)}</dd>`)}</dl>
     ${studyInfo(o)}
-    ${sourceNote(src,o.access)}
+    ${sourceNote(src,o.access,o.id)}
     <div class="identifiers"><a href="#o/${o.id}">Record · ${o.id}</a>
     ${grade ? `<a href="#coverage">Review of v${data.verification.edition} · ${esc(data.verification.labels[grade])}</a>` : ""}
     ${o.prior ? `<a href="#archive/${o.prior}">Prior record · ${o.prior}</a>` : ""}

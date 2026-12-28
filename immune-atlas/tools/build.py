@@ -672,6 +672,25 @@ ARTICLE_ACCESS = {"Article and tables", "Article results and figures", "Article 
                   "Author manuscript"}
 
 
+def check_evidence_links(sources, obs):
+    """Scope checks where part of a report is still known only from its abstract."""
+    by_source = defaultdict(set)
+    for key, row in obs.items():
+        by_source[row["source"]].add(key)
+    for source, rows in by_source.items():
+        checks = sources[source].get("checks", [])
+        reviewed = {k for k in rows if obs[k]["access"] != "Abstract"}
+        if reviewed == rows and not any("results" in c for c in checks):
+            continue
+        supported = set()
+        for check in checks:
+            require("results" in check, f"{source} needs a result list for each check")
+            references(dict(check, id=source), "results", rows, required=False)
+            supported.update(check["results"])
+        require(supported == reviewed, f"{source} checks do not match result access for "
+                f"{', '.join(sorted(supported ^ reviewed))}")
+
+
 def evidence_review(data):
     """Revisit the same estimates and highlighted pairs, even as new evidence is added."""
     baseline = curated("evidence_baseline")
@@ -698,6 +717,7 @@ def evidence_review(data):
                 nonempty(row, ("corroboration",))
             records[key] = "article" if row["access"] in ARTICLE_ACCESS else "additional"
 
+    check_evidence_links(sources, obs)
     require(notes.keys() == baseline["highlights"].keys(), "Incomplete highlighted pair review")
     pairs = []
     for key, ids in baseline["highlights"].items():
@@ -1073,7 +1093,14 @@ def source_index(data, obs, studies):
     return source_obs, study_sources, registration_sources
 
 
-def source_notice(src):
+def check_label(check):
+    if "results" not in check:
+        return check["label"]
+    scope = ", ".join(check["results"]) or "Study context only"
+    return check["label"] + " · " + scope
+
+
+def source_notice(src, observation=None):
     out = []
     if src.get("notice"):
         label = f"[Source notice]({src['notice_url']})" if src.get("notice_url") else "Source note"
@@ -1082,9 +1109,11 @@ def source_notice(src):
         out += [f"> {label} · {md(src['notice'])}", ""]
     if src.get("catalog_note"):
         out += ["> Catalog note · " + md(src["catalog_note"]), ""]
-    if src.get("checks"):
+    checks = [c for c in src.get("checks", [])
+              if not observation or not c.get("results") or observation in c["results"]]
+    if checks:
         out += ["> Checked against · " + " · ".join(
-            f"[{md(c['label'])}]({c['url']})" for c in src["checks"]), ""]
+            f"[{md(check_label(c))}]({c['url']})" for c in checks), ""]
     return out
 
 
@@ -1993,7 +2022,7 @@ def markdown(data):
                        f"{md(o['access'])} · {md(o['locator'])}", ""]
             if o.get("corroboration"):
                 ledger += ["**Subsequent check** · " + md(o["corroboration"]), ""]
-            ledger += source_notice(src)
+            ledger += source_notice(src, o["id"])
             if k in by_record:
                 key = by_record[k]
                 ledger += ["Clinical setting · " + link("SETTINGS.md", key, profiles[key]["name"]), ""]

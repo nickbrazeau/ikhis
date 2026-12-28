@@ -545,7 +545,7 @@ Ann Rheum Dis · [PMID 24412895](https://pubmed.ncbi.nlm.nih.gov/24412895/) · [
 
 > Catalog note · OPERA imaging report. Its 85 participants are a subset of the 180 in the OPERA clinical comparison (PMID 23434570). The parent report identifies the protocol. Two reviews support the overall fall in inflammation on MRI. They do not give the synovitis change in points or verify the month-six contrast between the assigned groups.
 
-> Checked against · [Review of methotrexate trials, discussion of joint imaging, reference 135](https://www.mdpi.com/2077-0383/8/4/515) · [Review of MRI findings in the Discussion, reference 14](https://link.springer.com/article/10.1007/s12325-019-01020-6)
+> Checked against · [Review of methotrexate trials, discussion of joint imaging, reference 135 · opera-synovitis](https://www.mdpi.com/2077-0383/8/4/515) · [Review of MRI findings in the Discussion, reference 14 · opera-synovitis](https://link.springer.com/article/10.1007/s12325-019-01020-6)
 
 - Study · NCT00660647 · [Inflammation around the tendons on hand MRI](EVIDENCE.md#opera-imaging) · [Change in hand synovitis on MRI](EVIDENCE.md#opera-synovitis)
 - Reported setting · Denmark
@@ -1217,20 +1217,29 @@ Int Arch Allergy Appl Immunol · [PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/
 
 **Factors influencing the incidence of infections in Felty's syndrome.**
 
-Arch Intern Med · [PMID 3579444](https://pubmed.ncbi.nlm.nih.gov/3579444/) · [DOI](https://doi.org/10.1001/archinte.1987.00370050111019) · Abstract
+Arch Intern Med · [PMID 3579444](https://pubmed.ncbi.nlm.nih.gov/3579444/) · [DOI](https://doi.org/10.1001/archinte.1987.00370050111019) · Abstract and secondary review
 
 > Source note · The same investigators also reported on a smaller series with Felty syndrome (PMID 3378123). Participant overlap is unclear. Treat the two series as potentially dependent.
 
-- Study · PMID-3579444 · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-quarters)
+> Catalog note · Dixon et al., Additional file 2, reports 20 major and 95 minor infections and gives rates by glucocorticoid exposure. The supplement labels the row Breedveld 1987 \[42\]. The matching 46-person Dutch cohort is reference 43 in the published bibliography. The table does not check the relation to blood count or provide the number of people in each treatment group.
+
+> Checked against · [Dixon et al., Additional file 2, Table S1, Breedveld 1987 · felty-infection-rate, felty-major-rate](https://pmc.ncbi.nlm.nih.gov/articles/PMC3239382/) · [Table S1, observational studies (DOCX) · felty-infection-rate, felty-major-rate](https://pmc-oa-opendata.s3.amazonaws.com/PMC3239382.1/ar3453-S2.DOCX)
+
+- Study · PMID-3579444 · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-quarters) · [All infections by glucocorticoid exposure](EVIDENCE.md#felty-infection-rate) · [Major infections by glucocorticoid exposure](EVIDENCE.md#felty-major-rate)
+- Reported setting · Netherlands
 
 <a id="3378123"></a>
 ### Breedveld 1988 · 3378123
 
 **Neutropenia and infections in Felty's syndrome.**
 
-Br J Rheumatol · [PMID 3378123](https://pubmed.ncbi.nlm.nih.gov/3378123/) · [DOI](https://doi.org/10.1093/rheumatology/27.3.191) · Abstract
+Br J Rheumatol · [PMID 3378123](https://pubmed.ncbi.nlm.nih.gov/3378123/) · [DOI](https://doi.org/10.1093/rheumatology/27.3.191) · Abstract and secondary review
 
 > Source note · Possible overlap with the larger series from these investigators (PMID 3579444).
+
+> Catalog note · Tangudu and colleagues describe Breedveld’s 15-person series, its three-year follow-up and the relation of circulating counts to infection. They cite an earlier review. Munshi and Montgomery discuss recurrent infections at very low counts, citing this series alongside another. Neither source verifies the marrow findings or rules out overlap with the larger series.
+
+> Checked against · [Tangudu et al., Felty syndrome, p. 65](https://iaimjournal.com/wp-content/uploads/2018/06/iaim_2018_0506_10.pdf#page=5) · [Munshi and Montgomery, Felty syndrome, references 16–17](https://pmc.ncbi.nlm.nih.gov/articles/PMC1070837/)
 
 - Study · PMID-3378123 · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-smaller)
 
@@ -2560,7 +2569,7 @@ Bone Marrow Transplant · [PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/356611
 
 > Catalog note · The original abstract uses 626 central catheter episodes. A later review from the group describes 628 in 508 patients. The discrepancy is unresolved. The later text supports the association across treatment groups, without repeating the coefficients or case counts.
 
-> Checked against · [Investigator review, paragraph on 628 episodes and reference 86](https://www.mdpi.com/1422-0067/24/11/9592)
+> Checked against · [Investigator review, paragraph on 628 episodes and reference 86 · bsi-duration](https://www.mdpi.com/1422-0067/24/11/9592)
 
 - Study · DE-MOOIJ-2022 · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class) · [Regimen-level correlation with bloodstream infection](EVIDENCE.md#bsi-duration)
 
@@ -2636,7 +2645,7 @@ Lancet · [PMID 6139668](https://pubmed.ncbi.nlm.nih.gov/6139668/) · [DOI](http
 
 > Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately.
 
-> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
+> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3 · dialysis-desmyter, desmyter-cases](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38 · dialysis-desmyter, desmyter-cases](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86 · Study context only](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
 
 - Study · DIALYSIS-DESMYTER · [Patients developing hepatitis B surface antibody](EVIDENCE.md#dialysis-antibody) · [All recorded hepatitis B infections](EVIDENCE.md#dialysis-desmyter) · [Hepatitis with detectable hepatitis B surface antigen](EVIDENCE.md#dialysis-hepatitis) · [History of antibody response among patients with infection](EVIDENCE.md#desmyter-cases)
 
@@ -3227,7 +3236,7 @@ Clin Res Hepatol Gastroenterol · [PMID 32144074](https://pubmed.ncbi.nlm.nih.go
 
 > Catalog note · The study involved four units, three in Italy and one in Spain. Among 24 people who did not finish the series, 16 died, four withdrew, two transferred and two underwent transplantation.
 
-> Checked against · [Patient characteristics](https://www.sciencedirect.com/science/article/abs/pii/S2210740120300334)
+> Checked against · [Patient characteristics · dialysis-attrition](https://www.sciencedirect.com/science/article/abs/pii/S2210740120300334)
 
 - Study · PMID-32144074 · [Anti-HBs at least 10 mIU/mL](EVIDENCE.md#dialysis-attrition) · [Reported new hepatitis B infections](EVIDENCE.md#dialysis-incident)
 - Participant groups · Adults (study description)
@@ -4992,7 +5001,7 @@ Am J Med · [PMID 7435511](https://pubmed.ncbi.nlm.nih.gov/7435511/) · [DOI](ht
 
 > Catalog note · A later review attributes impaired production and no detected abnormal margination to the same 19 patients. It also describes disagreement across other series. The marrow precursor count, rates of release and disappearance, and comparison by prior infection history still rely on the original abstract.
 
-> Checked against · [Review of Felty syndrome, pp. 132–133, reference 59](https://doi.org/10.1016/0049-0172(91)90002-H) · [Review text, neutropenia section and reference 59](https://www.academia.edu/19871553/Feltys_and_pseudo_Feltys_syndromes)
+> Checked against · [Review of Felty syndrome, pp. 132–133, reference 59 · felty-marrow](https://doi.org/10.1016/0049-0172(91)90002-H) · [Review text, neutropenia section and reference 59 · felty-marrow](https://www.academia.edu/19871553/Feltys_and_pseudo_Feltys_syndromes)
 
 - Study · JOYCE1980-FELTY · [Release, disappearance and marrow reserve](EVIDENCE.md#felty-marrow) · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history)
 - PubMed age headings · Aged · Middle Aged
@@ -5817,7 +5826,7 @@ J Crohns Colitis · [PMID 29757355](https://pubmed.ncbi.nlm.nih.gov/29757355/) �
 
 > Catalog note · A later article gives 17 conversions among 90 initially negative participants in this series, distinct from its own study population. The single clinical history, preventive treatment counts and blood test exception rely on the original abstract.
 
-> Checked against · [Discussion of the earlier screening study, reference 39](https://pmc.ncbi.nlm.nih.gov/articles/PMC10331078/)
+> Checked against · [Discussion of the earlier screening study, reference 39 · lee-conversion](https://pmc.ncbi.nlm.nih.gov/articles/PMC10331078/)
 
 - Study · LEE2018-SERIAL · [Change in study classification during treatment](EVIDENCE.md#lee-conversion) · [Persistent positive test followed by tuberculosis](EVIDENCE.md#lee-course)
 - PubMed age headings · Adult · Middle Aged · Young Adult
@@ -8557,7 +8566,7 @@ Clin Immunol · [PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/) · [D
 
 > Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis.
 
-> Checked against · [Krätz thesis, summaries on pages 17 and 19](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Publisher, Subjects and reference to Table 1](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
+> Checked against · [Krätz thesis, summaries on pages 17 and 19 · switch-initial](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Publisher, Subjects and reference to Table 1 · Study context only](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
 
 - Study · PMID-33276124 · [Memory phenotype in activation-induced deaminase deficiency](EVIDENCE.md#switch-phenotype) · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test) · [Initial antibody response across the tested subset](EVIDENCE.md#switch-initial)
 - Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
@@ -8901,7 +8910,7 @@ Sci Transl Med · [PMID 36322629](https://pubmed.ncbi.nlm.nih.gov/36322629/) · 
 
 > Catalog note · The University of Zurich account describes 27 participants and serial sampling for up to two years. It reports early recovery of memory cells. The two percentages for overlap of CD4 effector memory repertoires still come from the abstract.
 
-> Checked against · [University of Zurich, study population and early return of memory cells](https://www.news.uzh.ch/en/articles/media/2022/MS-Stem-Cell-Transplantation.html)
+> Checked against · [University of Zurich, study population and early return of memory cells · Study context only](https://www.news.uzh.ch/en/articles/media/2022/MS-Stem-Cell-Transplantation.html)
 
 - Study · MS-RUDER-AUTO · [Overlap of effector memory CD4 receptor repertoires with the earlier sample](EVIDENCE.md#adult-overlap)
 - Participant groups · Adults (study description)
@@ -8967,7 +8976,11 @@ Gastroenterology · [PMID 16890596](https://pubmed.ncbi.nlm.nih.gov/16890596/) �
 
 **Celiac Disease and Serious Infections: A Nationwide Cohort Study From 2002 to 2017.**
 
-Am J Gastroenterol · [PMID 35973180](https://pubmed.ncbi.nlm.nih.gov/35973180/) · [DOI](https://doi.org/10.14309/ajg.0000000000001877) · Abstract
+Am J Gastroenterol · [PMID 35973180](https://pubmed.ncbi.nlm.nih.gov/35973180/) · [DOI](https://doi.org/10.14309/ajg.0000000000001877) · Abstract and secondary review
+
+> Catalog note · Kurppa and colleagues specifically cite this cohort for the higher frequency of serious infections, including after year one. The abstract supplies the denominators, rates, adjusted hazard ratios, intervals and the definition that includes outpatient visits.
+
+> Checked against · [Kurppa et al., serious infections, reference 92](https://doi.org/10.1053/j.gastro.2023.12.026) · [Review text, hospital infection risk and reference 92](https://trepo.tuni.fi/bitstream/handle/10024/211724/1-s2.0-S0016508524000660-main-2.pdf?isAllowed=y&sequence=1#page=5)
 
 - Study · SWEDEN-CELIAC-ESPRESSO · [Infection coded during hospital-based care](EVIDENCE.md#celiac-register)
 - Reported setting · Sweden
@@ -9933,7 +9946,7 @@ N Engl J Med · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/) · [DOI
 
 Ann Allergy Asthma Immunol · [PMID 42425271](https://pubmed.ncbi.nlm.nih.gov/42425271/) · [DOI](https://doi.org/10.1016/j.anai.2026.06.039) · Abstract
 
-> Checked against · [Publisher excerpt on participants and study setting](https://www.sciencedirect.com/science/article/pii/S108112062600325X)
+> Checked against · [Publisher excerpt on participants and study setting · Study context only](https://www.sciencedirect.com/science/article/pii/S108112062600325X)
 
 - Study · US-CGD-CARRIERS · [Infections and inflammatory manifestations reported in a carrier registry](EVIDENCE.md#carrier-survey)
 - Participant groups · Infants and toddlers, Adults, Older adults (study description)
@@ -10898,7 +10911,11 @@ JAMA · [PMID 38762798](https://pubmed.ncbi.nlm.nih.gov/38762798/) · [DOI](http
 
 **Human ICOS deficiency abrogates the germinal center reaction and provides a monogenic model for common variable immunodeficiency.**
 
-Blood · [PMID 16384931](https://pubmed.ncbi.nlm.nih.gov/16384931/) · [DOI](https://doi.org/10.1182/blood-2005-07-2955) · Abstract
+Blood · [PMID 16384931](https://pubmed.ncbi.nlm.nih.gov/16384931/) · [DOI](https://doi.org/10.1182/blood-2005-07-2955) · Abstract and secondary review
+
+> Catalog note · The cytometry review links the nine patients to impaired germinal center formation and a marked switched memory B-cell deficit. It uses stronger language about the absence of these cells than the original abstract. The tissue denominator remains unknown. Counts from later follow-up may include the same people.
+
+> Checked against · [Cytometry review, ICOS deficiency, references 41 and 54](https://onlinelibrary.wiley.com/doi/full/10.1002/cyto.b.20432)
 
 - Study · ICOS-9 · [Germinal centers and switched memory B cells](EVIDENCE.md#icos-tissue)
 - PubMed age headings · Adult · Middle Aged · Child, Preschool
@@ -11073,7 +11090,7 @@ J Infect Dis · [PMID 1309369](https://pubmed.ncbi.nlm.nih.gov/1309369/) · [DOI
 
 > Catalog note · Terada and colleagues give the count behind the 19% detection result. Arvin describes detections without skin lesions in this series. Neither account gives the timing of each cellular test relative to illness, or the response table after day 100.
 
-> Checked against · [Terada et al., p. 652, discussion, reference 13](https://citeseerx.ist.psu.edu/document?doi=f4d319654bde15da5ce66a12d82eb1d6c07bb294&repid=rep1&type=pdf#page=3) · [Arvin, review of marrow transplantation, Figure 3 discussion and reference 9](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients) · [Malavige, Oxford thesis, p. 36, Wilson 1992](https://doi.org/10.5287/ora-go1rnkkd1)
+> Checked against · [Terada et al., p. 652, discussion, reference 13 · bmt-detection](https://citeseerx.ist.psu.edu/document?doi=f4d319654bde15da5ce66a12d82eb1d6c07bb294&repid=rep1&type=pdf#page=3) · [Arvin, review of marrow transplantation, Figure 3 discussion and reference 9 · bmt-detection](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients) · [Malavige, Oxford thesis, p. 36, Wilson 1992 · bmt-detection](https://doi.org/10.5287/ora-go1rnkkd1)
 
 - Study · WILSON-BMT · [Proliferative response before versus after day 100 following transplantation](EVIDENCE.md#bmt-proliferation) · [Clinical or subclinical reactivation and response status after transplant day 100](EVIDENCE.md#bmt-reactivation) · [Recipients with varicella-zoster virus detected in blood](EVIDENCE.md#bmt-detection)
 - PubMed age headings · Adolescent · Adult · Middle Aged · Child · Child, Preschool
@@ -11197,7 +11214,11 @@ RMD Open · [PMID 35246470](https://pubmed.ncbi.nlm.nih.gov/35246470/) · [DOI](
 
 **Residual expression of functional MHC class II molecules in twin brothers with MHC class II deficiency is cell type specific.**
 
-Br J Haematol · [PMID 11703350](https://pubmed.ncbi.nlm.nih.gov/11703350/) · [DOI](https://doi.org/10.1046/j.1365-2141.2001.03105.x) · Abstract
+Br J Haematol · [PMID 11703350](https://pubmed.ncbi.nlm.nih.gov/11703350/) · [DOI](https://doi.org/10.1046/j.1365-2141.2001.03105.x) · Abstract and secondary review
+
+> Catalog note · Posovszky et al. identify the brothers and confirm the two cell populations with residual HLA-DR. Their discussion of antigen presentation concerns dendritic cells. The original abstract attributes allogeneic CD4 proliferation to the endothelial cells. Keep the functional results separate.
+
+> Checked against · [Posovszky et al., Discussion, reference 21 · mhc-lineage](https://doi.org/10.1016/j.clim.2019.04.012) · [Manuscript, residual HLA-DR in twin brothers · mhc-lineage](https://www.academia.edu/103555572/Persisting_enteropathy_and_disturbed_adaptive_mucosal_immunity_due_to_MHC_class_II_deficiency)
 
 - Study · PMID-11703350 · [Residual HLA-DR by cell lineage](EVIDENCE.md#mhc-lineage) · [Response to dermal microvascular endothelial cells after stimulation](EVIDENCE.md#mhc-recognition)
 - PubMed age headings · Child

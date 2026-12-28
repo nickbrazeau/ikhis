@@ -1426,5 +1426,42 @@
       "13.2",
       "25.9"
     ]
+  },
+  "felty-infection-rate": {
+    "label": "All infections per 100 patient-quarters",
+    "groups": [
+      "None",
+      "1–20 mg",
+      ">20 mg"
+    ],
+    "values": [
+      "24",
+      "29",
+      "88"
+    ]
+  },
+  "felty-major-rate": {
+    "label": "Major infections per 100 patient-quarters",
+    "groups": [
+      "None",
+      "1–20 mg",
+      ">20 mg"
+    ],
+    "values": [
+      "5",
+      "5",
+      "8"
+    ]
+  },
+  "celiac-register": {
+    "label": "Hospital diagnoses per 1,000 person-years",
+    "groups": [
+      "Celiac disease",
+      "Comparators"
+    ],
+    "values": [
+      "35.5",
+      "25.7"
+    ]
   }
 }

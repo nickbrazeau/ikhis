@@ -69,7 +69,7 @@ function comparison(keys) {
         <span class="fine">${esc(studyTitle(o.source))} · ${esc(o.access)}</span></div>`)}</div>
     ${join(fields,([label,read])=>`<section class="compare-field"><h3>${label}</h3><div class="pair">
       ${join(rows,(o,i)=>`<div><small>${i+1} · ${esc(studyTitle(o.source))}</small>${esc(read(o))}</div>`)}</div></section>`)}
-    <div class="pair after">${join(rows,o=>sourceNote(S.get(o.source),o.access))}</div>
+    <div class="pair after">${join(rows,o=>sourceNote(S.get(o.source),o.access,o.id))}</div>
     <div class="guide">Each result retains its original scale. The atlas makes no calculation across groups.</div>
     <h2>Questions using these records</h2>${join(getQuestions(rows),questionLink)}
   </div>`;

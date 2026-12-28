@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 1863 observations · 866 source records · 1140 terms
+286 questions across 12 families · 1865 observations · 866 source records · 1140 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 866 source records, 35 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 866 source records, 30 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -466,7 +466,7 @@ Evidence · [Size and transit of the postmitotic pool](EVIDENCE.md#marrow-pool) 
 
 **PATHOGEN** — In Felty syndrome, low blood counts coexisted with rapid release and disappearance. Two prospective series linked very low counts to more infections. In early Scottish arthritis without Felty syndrome most low counts were mild and the rate comparison was inconclusive.
 
-Evidence · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history) · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-quarters) · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-smaller) · [Infection rate with and without recorded neutropenia](EVIDENCE.md#sera-arthritis) · [Infections recorded near a low count](EVIDENCE.md#sera-timing) · [Infection rates by recurrence of low counts](EVIDENCE.md#sera-recurrent) · [Reported infections near episodes of neutropenia](EVIDENCE.md#seville-episodes)
+Evidence · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history) · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-quarters) · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-smaller) · [All infections by glucocorticoid exposure](EVIDENCE.md#felty-infection-rate) · [Major infections by glucocorticoid exposure](EVIDENCE.md#felty-major-rate) · [Infection rate with and without recorded neutropenia](EVIDENCE.md#sera-arthritis) · [Infections recorded near a low count](EVIDENCE.md#sera-timing) · [Infection rates by recurrence of low counts](EVIDENCE.md#sera-recurrent) · [Reported infections near episodes of neutropenia](EVIDENCE.md#seville-episodes)
 
 **Two results in detail** · Same study
 

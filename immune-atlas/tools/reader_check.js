@@ -243,6 +243,14 @@ function checkPages() {
     check(extract.split("\r\n").length===observations.length+1 && !extract.includes("[object Object]"),"CSV");
     check(extract.includes("NCT04038047") && extract.includes("CVID") && extract.includes("study_setting"),"CSV incomplete");
     check(extract.includes("corroboration") && extract.includes("recheck") && extract.includes("DailyMed"),"review CSV");
+    const historical=O.get("felty-history"), marrow=O.get("felty-marrow");
+    check(!csvRows([historical]).includes("reference 59") && csvRows([marrow]).includes("reference 59"),
+      "marrow check assigned to clinical history");
+    check(csvRows([O.get("switch-test")]).includes("Study context only"),"missing context label");
+    jump("o/felty-history");
+    check(!main.querySelector(".reference a[href*='academia.edu/19871553']"),"unrelated result check");
+    jump("o/felty-marrow");
+    check(main.querySelector(".reference a[href*='academia.edu/19871553']"),"missing result check");
     check(extract.includes("topic_roles") && extract.includes("tb=Part of a broader result"),"topic CSV");
     check(csvValue("=A1").charCodeAt(1)===39, "formula escaping");
     jump("family/F12");
@@ -299,7 +307,10 @@ async function checkExports() {
     expect(row.terms===o.terms.join(" "),"terms "+i);
     const src = S.get(o.source);
     expect(row.reading===(src.reading||"") && row.pending_correction===(src.pending_correction?"true":""), "correction "+i);
-    expect((src.checks||[]).every(c=>row.checks.includes(c.url)), "verification "+i);
+    const checked=(src.checks||[]).filter(c=>!c.results?.length || c.results.includes(o.id));
+    const links=row.checks ? row.checks.split("|") : [];
+    expect(links.length===checked.length &&
+      checked.every((c,j)=>links[j].endsWith(" · "+c.url)), "verification "+i);
     expect(row.estimate===o.estimate || row.estimate==="'"+o.estimate,"estimate "+i);
     expect(row.arm===o.arm && row.url===S.get(o.source).url,"record "+i);
  }

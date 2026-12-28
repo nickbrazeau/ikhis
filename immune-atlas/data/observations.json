@@ -3932,10 +3932,11 @@
     "arm": "PATHOGEN",
     "role": "Hospital-based diagnosis",
     "outcome": "Infection coded during hospital-based care",
-    "estimate": "35.5 versus 25.7 per 1,000 person-years. Adjusted hazard ratio 1.29.",
-    "uncertainty": "95% CI 1.25–1.33. Admission-only adjusted hazard ratio 1.23 (95% CI 1.17–1.29).",
-    "qualification": "Outpatient diagnoses contribute to the primary outcome. The national pathology and patient registers overlap the sampling frame of the earlier biopsy study.",
-    "locator": "Abstract, methods and results"
+    "estimate": "Rates were 35.5 versus 25.7 per 1,000 person-years. The adjusted hazard ratio was 1.29 overall and 1.24 beyond the first year.",
+    "uncertainty": "95% CI 1.25–1.33 overall and 1.20–1.29 after year one. Admission-only adjusted hazard ratio 1.23 (95% CI 1.17–1.29).",
+    "qualification": "Hospital outpatient diagnoses also counted. The analysis after year one uses a subset of follow-up. The registers overlap the sampling frame of the earlier biopsy study.",
+    "locator": "Kurppa et al., reference 92, direction and persistence after the first year. Original abstract, Methods and Results for definitions and all estimates.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "29435314",
@@ -4097,7 +4098,8 @@
     "estimate": "Some epidermal Langerhans cells and monocyte-derived dendritic cells had detectable HLA-DR. B cells, blood monocytes and activated T cells tested negative.",
     "uncertainty": "Descriptive result. No interval was extracted.",
     "qualification": "Two relatives may share additional determinants of expression. The presence of the molecule alone does not establish function.",
-    "locator": "Abstract, lineage comparison"
+    "locator": "Posovszky et al., Discussion, reference 21, residual expression in both cell populations. Negative findings in the other lineages from the Wolf abstract.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "11703350",
@@ -4126,7 +4128,8 @@
     "estimate": "The cells expressed HLA-DR following interferon-γ exposure and elicited class II-dependent proliferation of allogeneic CD4 cells.",
     "uncertainty": "No contrast interval reported in the abstract.",
     "qualification": "Recognition across donors cannot establish the patients’ own responses to a particular microbial antigen or predict their clinical course.",
-    "locator": "Abstract, endothelial cell comparison"
+    "locator": "Abstract, endothelial cell comparison",
+    "access": "Abstract"
   },
   {
     "source": "42099591",
@@ -37281,7 +37284,8 @@
     "estimate": "The investigators described poorly formed germinal centers and few class-switched memory B cells. All nine had marked hypogammaglobulinemia.",
     "uncertainty": "Qualitative description without a common tissue measure.",
     "qualification": "Do not count this series as independent of the later update that assembled previous cases.",
-    "locator": "Abstract, germinal centers and B-cell subsets"
+    "locator": "Cytometry review, ICOS deficiency, references 41 and 54. The original abstract supplies the wording on reduced memory cells and low immunoglobulins in all nine.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "28861081",
@@ -46661,7 +46665,8 @@
     "estimate": "An association with more infections was reported for counts below 0.1 × 10⁹/L. Above this level the authors found no clear association between the count and incidence.",
     "uncertainty": "No infection counts by stratum or contrast interval in the abstract.",
     "qualification": "A participant could contribute several periods. Disability, skin ulcers and glucocorticoid exposure also tracked infections. The study does not validate a threshold for a new patient.",
-    "locator": "Abstract, blood counts and clinical infections."
+    "locator": "Abstract, blood counts and clinical infections. The later table groups rates by glucocorticoid exposure only.",
+    "access": "Abstract"
   },
   {
     "source": "3378123",
@@ -46684,10 +46689,11 @@
     "arm": "PATHOGEN",
     "role": "Infections during observation",
     "outcome": "Clinical infections in relation to circulating granulocyte counts",
-    "estimate": "More recurrent infections were reported in patients with very low circulating cell counts. Marrow results also varied in this group.",
+    "estimate": "Recurrent major and minor infections were more common in people with very low circulating counts. The authors also observed differences in marrow findings.",
     "uncertainty": "No infection counts by stratum or contrast interval in the abstract.",
     "qualification": "The marrow and blood findings were correlated. The authors did not show added predictive value of the marrow tests. Participants may overlap with the larger series.",
-    "locator": "Abstract, blood counts and clinical infections."
+    "locator": "Tangudu et al., p. 65, series size and infection association. Munshi and Montgomery, references 16–17, recurrence at low counts. Marrow details from the original abstract.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "30402267",
@@ -49708,5 +49714,59 @@
     "uncertainty": "Compared with week one, the adjusted incidence rate ratios were 6.05 (95% CI 2.20–16.7) in week two and 10.5 (3.66–30.1) in week three.",
     "qualification": "The same person can contribute to several periods. The shrinking population under observation can change the rate. These periods start with treatment and cannot date infection relative to an individual marker test.",
     "locator": "Table 4, counts, time at risk, incidence rates and adjusted model. Supplemental Table 8, p. 11, sensitivity analysis."
+  },
+  {
+    "source": "3579444",
+    "study": "PMID-3579444",
+    "setting": "Acquired immune change",
+    "population": "Patients with Felty syndrome",
+    "design": "Prospective series with repeated observation periods",
+    "compartment": "Clinical follow-up",
+    "denominator": "46 people contributed 431 patient-quarters. The review does not report the number of quarters per exposure group.",
+    "contrast": "No glucocorticoid, 1–20 mg and above 20 mg in prednisolone equivalents",
+    "window": "Three-month intervals from 1982 to 1985",
+    "terms": [
+      "state.felty",
+      "state.ra",
+      "state.neutropenia",
+      "pt.systemic-steroid",
+      "ev.infection-any"
+    ],
+    "id": "felty-infection-rate",
+    "arm": "PATHOGEN",
+    "role": "Observed rates",
+    "outcome": "All infections by glucocorticoid exposure",
+    "estimate": "The series recorded 20 major and 95 minor infections. Rates for all infections were 24, 29 and 88 per 100 patient-quarters, respectively.",
+    "uncertainty": "No confidence intervals or adjusted contrasts for these rates in the review table.",
+    "qualification": "Rates count events. One person could contribute several periods. Disease severity may affect both prescribing and infection. The major events are included in the total.",
+    "locator": "Dixon et al., Additional file 2, Table S1, Breedveld 1987 row, outcome and result columns. Original abstract for total periods.",
+    "access": "Abstract and secondary review"
+  },
+  {
+    "source": "3579444",
+    "study": "PMID-3579444",
+    "setting": "Acquired immune change",
+    "population": "Patients with Felty syndrome",
+    "design": "Prospective series with repeated observation periods",
+    "compartment": "Clinical follow-up",
+    "denominator": "46 people contributed 431 patient-quarters. The review does not report the number of quarters per exposure group.",
+    "contrast": "No glucocorticoid, 1–20 mg and above 20 mg in prednisolone equivalents",
+    "window": "Three-month intervals from 1982 to 1985",
+    "terms": [
+      "state.felty",
+      "state.ra",
+      "state.neutropenia",
+      "pt.systemic-steroid",
+      "ev.infection-any"
+    ],
+    "id": "felty-major-rate",
+    "arm": "PATHOGEN",
+    "role": "Observed rates",
+    "outcome": "Major infections by glucocorticoid exposure",
+    "estimate": "Of 115 infections, 20 were classified as major. Major infection rates were 5, 5 and 8 per 100 patient-quarters, respectively.",
+    "uncertainty": "No confidence intervals or adjusted contrasts for these rates in the review table.",
+    "qualification": "Rates count events. One person could contribute several periods. Disease severity may affect both prescribing and infection. The major events are included in the total.",
+    "locator": "Dixon et al., Additional file 2, Table S1, Breedveld 1987 row, outcome and result columns. Original abstract for total periods.",
+    "access": "Abstract and secondary review"
   }
 ]

@@ -1862,3 +1862,5 @@ dutch-fever-association	-	-	Blood or serum	New event	Defined study endpoint	Mixe
 dutch-fever-mouth	-	-	Blood or serum	New event	Defined study endpoint	Mixed or unspecified microbiology	Therapy or care strategy	Observational groups
 dutch-fever-intestine	-	-	Blood or serum	New event	Defined study endpoint	Mixed or unspecified microbiology	Therapy or care strategy	Observational groups
 dutch-fever-time	-	-	Blood or serum	New event	Defined study endpoint	Mixed or unspecified microbiology	Therapy or care strategy	Descriptive follow-up
+felty-infection-rate	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Established immune alteration	Observational groups
+felty-major-rate	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Established immune alteration	Observational groups

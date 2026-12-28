@@ -3343,7 +3343,7 @@ Definitions · [Any infection](DICTIONARY.md#ev.infection-any) · [Infection-rel
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Severity scales and lower-grade events](#clinical-score) · [Coded encounters and hospital records](#coding)
 
-### Reported finding · 92
+### Reported finding · 94
 
 - **DALE1993-SCN-RCT** · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · Defined study endpoint
   - Matched · [Infection-related event](DICTIONARY.md#ev.infection-related-event)
@@ -3453,6 +3453,12 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **ELIANA-ENSIGN** · [Participants with a reported infection in each interval](EVIDENCE.md#eliana-early) · Trial adverse event
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Early remission and later follow-up](ATLAS.md#target-remission)
+- **PMID-3579444** · [All infections by glucocorticoid exposure](EVIDENCE.md#felty-infection-rate) · Defined study endpoint
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+- **PMID-3579444** · [Major infections by glucocorticoid exposure](EVIDENCE.md#felty-major-rate) · Defined study endpoint
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 - **PMID-3579444** · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-quarters) · Defined study endpoint
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [From marrow to blood and skin](ATLAS.md#marrow-egress)

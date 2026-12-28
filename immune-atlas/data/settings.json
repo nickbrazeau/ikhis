@@ -617,14 +617,16 @@
     "observations": [
       "felty-history",
       "felty-quarters",
-      "felty-smaller"
+      "felty-smaller",
+      "felty-infection-rate",
+      "felty-major-rate"
     ],
     "terms": [
       "state.felty",
       "ev.reported-history"
     ],
     "who": "One investigation examined the movement of cells in people with rheumatoid arthritis and Felty syndrome. Two prospective series related circulating counts to infections.",
-    "comparison": "Compare illness history against the skin measurement, then compare the prospective infection frequencies across blood count groups.",
+    "comparison": "Compare earlier illness with the skin measurement. The prospective reports relate infection to blood counts. The larger series also reports all and major infections separately by glucocorticoid exposure.",
     "limit": "Personal histories and follow-up rates answer different questions. Participant overlap between the two prospective series is unknown. Their severe count abnormalities differ from those seen in early arthritis."
   },
   {

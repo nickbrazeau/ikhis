@@ -1416,7 +1416,7 @@ class Book:
             ids.append((s["pmc"], "https://pmc.ncbi.nlm.nih.gov/articles/" + s["pmc"] + "/", GREEN))
         if s.get("reading"):
             ids.append(("Reading copy", s["reading"], GREEN))
-        ids.extend((c["label"], c["url"], GREEN) for c in s.get("checks", []))
+        ids.extend((build.check_label(c), c["url"], GREEN) for c in s.get("checks", []))
         p.tokens(ids, 7.95)
         if s.get("notice"):
             pending = s.get("pending_correction")

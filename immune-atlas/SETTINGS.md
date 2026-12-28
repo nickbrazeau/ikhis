@@ -645,7 +645,7 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 
 One investigation examined the movement of cells in people with rheumatoid arthritis and Felty syndrome. Two prospective series related circulating counts to infections.
 
-**Comparison** — Compare illness history against the skin measurement, then compare the prospective infection frequencies across blood count groups.
+**Comparison** — Compare earlier illness with the skin measurement. The prospective reports relate infection to blood counts. The larger series also reports all and major infections separately by glucocorticoid exposure.
 
 **Limits** — Personal histories and follow-up rates answer different questions. Participant overlap between the two prospective series is unknown. Their severe count abnormalities differ from those seen in early arthritis.
 
@@ -656,6 +656,8 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 - JOYCE1980-FELTY · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history)
 - PMID-3579444 · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-quarters)
 - PMID-3378123 · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-smaller)
+- PMID-3579444 · [All infections by glucocorticoid exposure](EVIDENCE.md#felty-infection-rate)
+- PMID-3579444 · [Major infections by glucocorticoid exposure](EVIDENCE.md#felty-major-rate)
 
 <a id="thymic-tumors"></a>
 ### Good syndrome and thymic epithelial tumors
