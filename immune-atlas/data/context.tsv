@@ -1848,3 +1848,17 @@ aire-expanded-suppression	Cell or tissue assay	Cellular activity	Blood or serum	
 aire-recent-share	-	Cell abundance	Blood or serum	-	-	-	-	-
 aire-activated-marker	-	Cell state or expression	Blood or serum	-	-	-	-	-
 asplenia-admitted	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Syndrome without specified cause	Course in diagnosed cases	Observational groups
+bmt-detection	-	-	Blood or serum	Detection or carriage	Laboratory detection	Viral	Care around transplantation or immune recovery	Descriptive follow-up
+meyers-response	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+meyers-history	-	-	Clinical follow-up	Reactivation	Recorded clinical history	Viral	Care around transplantation or immune recovery	Observational groups
+switch-initial	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+snds-ent-first	-	-	Clinical follow-up	Health care use	Records, registry or codes	Bacterial	Community or other follow-up	Observational groups
+snds-ent-second	-	-	Clinical follow-up	Health care use	Records, registry or codes	Bacterial	Community or other follow-up	Observational groups
+adcc-older-hai	Functional test on a sample	Antibody activity	Blood or serum	-	-	-	-	-
+adcc-older-function	Functional test on a sample	Antibody activity	Blood or serum	-	-	-	-	-
+dutch-fever-marker	-	Soluble marker	Blood or serum	-	-	-	-	-
+dutch-fever-bsi	-	-	Blood or serum	New event	Defined study endpoint	Mixed or unspecified microbiology	Therapy or care strategy	Descriptive follow-up
+dutch-fever-association	-	-	Blood or serum	New event	Defined study endpoint	Mixed or unspecified microbiology	Therapy or care strategy	Marker association
+dutch-fever-mouth	-	-	Blood or serum	New event	Defined study endpoint	Mixed or unspecified microbiology	Therapy or care strategy	Observational groups
+dutch-fever-intestine	-	-	Blood or serum	New event	Defined study endpoint	Mixed or unspecified microbiology	Therapy or care strategy	Observational groups
+dutch-fever-time	-	-	Blood or serum	New event	Defined study endpoint	Mixed or unspecified microbiology	Therapy or care strategy	Descriptive follow-up

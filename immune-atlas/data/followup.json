@@ -596,7 +596,7 @@
   },
   {
     "id": "zoster-history",
-    "name": "Cellular proliferation and earlier reactivation",
+    "name": "Cellular proliferation and recorded reactivation",
     "questions": [
       "zoster-order"
     ],
@@ -604,7 +604,7 @@
     "clinical": "bmt-reactivation",
     "association": "bmt-reactivation",
     "timing": "Uncertain order",
-    "sequence": "The older transplant report described 12 recipients tested before documented reactivation and a distinct comparison of 14 people evaluated after day 100.",
+    "sequence": "Wilson et al. (1992) described 12 recipients tested before documented reactivation and a distinct comparison of 14 people evaluated after day 100.",
     "finding": "Five of eight with a detectable response in the later comparison had recorded reactivation, compared with none of six without a response.",
     "limit": "A detectable response may have arisen after reactivation. The abstract does not show how the two sets of participants overlap. The later comparison has no secure pre-event interpretation."
   },
@@ -1833,5 +1833,33 @@
     "sequence": "Figure 3 includes cellular data for four of the five H1N1 cases. Four illnesses preceded week 8 and one followed it. The identity of the omitted case is unclear.",
     "finding": "The mean week 8 cellular response was lower among the four cases than among 119 comparison participants.",
     "limit": "At least three of the four cellular measurements came after illness. An association with case status in this subset cannot establish prediction of later illness."
+  },
+  {
+    "id": "meyers-after",
+    "name": "Cellular response after a symptomatic recurrence",
+    "questions": [
+      "zoster-order"
+    ],
+    "measurement": "meyers-response",
+    "clinical": "meyers-history",
+    "association": "meyers-response",
+    "timing": "Illness before testing",
+    "sequence": "The report groups long-term survivors by symptoms after transplantation. For those who had shingles, the cellular response described in the review followed the episode.",
+    "finding": "16 of 18 survivors tested positive after recurrence compared with 15 of 29 without recorded shingles.",
+    "limit": "Recurrence could have strengthened the response. The 47 survivors do not supply an incidence denominator or a pre-illness comparison."
+  },
+  {
+    "id": "dutch-fever",
+    "name": "Citrulline after onset of fever",
+    "questions": [
+      "gut-injury"
+    ],
+    "measurement": "dutch-fever-marker",
+    "clinical": "dutch-fever-association",
+    "association": "dutch-fever-association",
+    "timing": "During illness",
+    "sequence": "Bloodstream surveillance began at fever onset. The first citrulline measurement followed on the next morning at four centers.",
+    "finding": "The continuous analysis in 248 participants gave an unadjusted odds ratio of 1.03 per 1 µmol/L decrease (95% CI 0.97–1.09).",
+    "limit": "Some infections may already have been present. An average association across treatment regimens in a separate study cannot determine the association for individual patients."
   }
 ]

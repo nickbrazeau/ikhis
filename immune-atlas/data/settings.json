@@ -1194,7 +1194,12 @@
       "gut-bloodstream",
       "bsi-class",
       "pal-fever",
-      "pal-composite"
+      "pal-composite",
+      "dutch-fever-bsi",
+      "dutch-fever-association",
+      "dutch-fever-mouth",
+      "dutch-fever-intestine",
+      "dutch-fever-time"
     ],
     "terms": [
       "is.after-autologous-hsct",
@@ -1284,7 +1289,9 @@
       "v212-zoster",
       "bmt-reactivation",
       "hct-ipd",
-      "sickle-ipd"
+      "sickle-ipd",
+      "bmt-detection",
+      "meyers-history"
     ],
     "terms": [
       "is.after-autologous-hsct",
@@ -2363,7 +2370,9 @@
       "udine-second",
       "udine-new",
       "spain-catchup",
-      "spain-birth"
+      "spain-birth",
+      "snds-ent-first",
+      "snds-ent-second"
     ],
     "terms": [
       "drug.nirsevimab",

@@ -1365,5 +1365,66 @@
       "39.1",
       "42.3"
     ]
+  },
+  "snds-one-year": {
+    "label": "RSV admission in year one · 2023 cohort · %",
+    "groups": [
+      "Immunized",
+      "Unimmunized"
+    ],
+    "values": [
+      "0.8",
+      "2.4"
+    ]
+  },
+  "snds-next-birth": {
+    "label": "RSV admission in year one · 2024 cohort · %",
+    "groups": [
+      "Immunized",
+      "Unimmunized"
+    ],
+    "values": [
+      "0.5",
+      "1.9"
+    ]
+  },
+  "adcc-older-hai": {
+    "label": "B component response in selected groups · %",
+    "groups": [
+      "None",
+      "Low",
+      "High"
+    ],
+    "values": [
+      "0",
+      "53",
+      "94"
+    ]
+  },
+  "dutch-fever-mouth": {
+    "label": "People meeting criteria by oral grade · %",
+    "groups": [
+      "0",
+      "1–2",
+      "3–4"
+    ],
+    "values": [
+      "19.3",
+      "7.2",
+      "10.4"
+    ]
+  },
+  "dutch-fever-intestine": {
+    "label": "People meeting criteria by intestinal grade · %",
+    "groups": [
+      "0",
+      "1–2",
+      "Highest"
+    ],
+    "values": [
+      "14.3",
+      "13.2",
+      "25.9"
+    ]
   }
 }

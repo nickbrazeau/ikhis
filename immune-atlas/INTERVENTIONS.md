@@ -1,6 +1,6 @@
 # IKHIS · Treatments, vaccines and other interventions
 
-**Research draft · 2026-12-27 · v0.3.0**
+**Research draft · 2026-12-28 · v0.3.0**
 
 [Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -1041,7 +1041,7 @@ Infant serum measurements include passively acquired antibody. A separate random
   - Infants entering their first RSV season in France, Germany and the UK · Nirsevimab vs standard care
 - Population · [Infant passive immunization](SETTINGS.md#infant-passive)
 
-[All indexed observations](DICTIONARY.md#drug.nirsevimab) · 1 HOST · 14 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.nirsevimab) · 1 HOST · 16 PATHOGEN · 0 context
 
 <a id="tx-drug.omalizumab"></a>
 ### Omalizumab
@@ -1519,7 +1519,7 @@ The trial in adults with HIV distinguished responses to individual vaccine compo
   - Adults living with HIV in the Johannesburg vaccine trial · Inactivated influenza vaccine vs saline
 - Population · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
-[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 63 HOST · 29 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 65 HOST · 29 PATHOGEN · 1 context
 
 
 ## Vaccines against bacterial disease
@@ -1835,7 +1835,7 @@ A diagnostic immunization tested the response and antibody classes on renewed ex
   - People with genetically different antibody class-switch disorders · Measured antibody response and class on re-exposure
 - **PATHOGEN** · No directly indexed observation in this edition.
 
-[All indexed observations](DICTIONARY.md#pt.diagnostic-vaccine-challenge) · 4 HOST · 0 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.diagnostic-vaccine-challenge) · 5 HOST · 0 PATHOGEN · 0 context
 
 <a id="tx-pt.ex-vivo-microbial-stimulation"></a>
 ### Ex vivo stimulation with a microbial preparation

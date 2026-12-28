@@ -1,6 +1,6 @@
 # IKHIS · Human immune atlas
 
-**Research edition 0.3.0 · 27 December 2026**
+**Research edition 0.3.0 · 28 December 2026**
 [Offline reader](index.html) · [Print edition](../output/pdf/IKHIS-human-immune-atlas.pdf) · [Atlas](ATLAS.md) · [Dictionary](DICTIONARY.md) · [Coverage](COVERAGE.md) · [Blueprint](../research/BLUEPRINT.md)
 
 **What does an immune function contribute in a particular human setting?** Start with an experimental measurement or a clinical observation. Each of the 286 questions brings the two together, explains where the comparison breaks down and identifies evidence that could change the interpretation.
@@ -19,7 +19,7 @@ In [severe chronic neutropenia](ATLAS.md#neutrophil-supply), the trial measured 
 | [97 clinical readings](CLINICAL.md) and [63 outcome topics](EVENTS.md) | Start with an infection, test result, complication or recovery. Identify whether the finding was measured directly or included in a broader outcome. |
 | [129 clinical settings](SETTINGS.md) and [35 immune disorders](CONDITIONS.md) | Look up the population at risk, clinical definition and method of finding cases. The disorder guide contains selected examples in each of the 11 IUIS groups. |
 | [153 interventions](INTERVENTIONS.md) | Distinguish treatments being compared from background therapy and interventions used to measure a response. |
-| [130 follow-up comparisons](FOLLOWUP.md) | Trace who was measured, when an event occurred and whether the study linked those records within individuals. |
+| [132 follow-up comparisons](FOLLOWUP.md) | Trace who was measured, when an event occurred and whether the study linked those records within individuals. |
 | [Dictionary](DICTIONARY.md) and [observation ledger](EVIDENCE.md) | Check the definition and original wording. Open the result for its actual denominator, units, time window, estimate, uncertainty and source location. |
 | [Source register](SOURCES.md) and [coverage](COVERAGE.md) | Check reading depth, overlapping reports, registrations, correction notices and remaining gaps. |
 
@@ -31,7 +31,7 @@ The [blueprint](../research/BLUEPRINT.md) organizes the atlas by immune function
 - **PATHOGEN** records naturally occurring events during treatment or in people with inborn or acquired changes in immunity. Exposure can be natural even in a randomized treatment trial. Detection, illness, complications and recovery require different denominators.
 - **Context** includes supporting findings such as an unperturbed tissue comparison or a flare without a defined infection.
 
-The edition contains **1,849 distinct observations** (859 HOST, 870 PATHOGEN, 120 context), **864 source records** and **1,138 terms**. A result can appear in several questions. Several reports can describe one study, and study labels alone cannot establish independent cohorts. The 123 charts illustrate selected comparisons. Compare values within a chart and read the accompanying uncertainty.
+The edition contains **1,863 distinct observations** (863 HOST, 879 PATHOGEN, 121 context), **866 source records** and **1,140 terms**. A result can appear in several questions. Several reports can describe one study, and study labels alone cannot establish independent cohorts. The 128 charts illustrate selected comparisons. Compare values within a chart and read the accompanying uncertainty.
 
 All 286 questions include both arms. The main connection is a shared trial in 117 questions, a shared cohort in 47, separate studies in 43, related observations in 39, individual follow-up in 33 and overlapping trials in seven. A question can include additional comparisons. The highlighted pair has its own description of how the results relate.
 
@@ -41,7 +41,7 @@ The [timing guide](FOLLOWUP.md) distinguishes 49 comparisons with earlier measur
 
 This is a **descriptive collection of selected public human research**. It has no systematic-search denominator. The [coverage report](COVERAGE.md) gives family and question counts and identifies evidence drawn from trial safety reporting, cohorts of diagnosed cases and abstracts. An abstract may omit information available in the paper. A paper with detailed results for one endpoint can still have an abstract-only reading for another. Check the reading basis on the individual observation.
 
-The [evidence review](VERIFICATION.md) revisits all 245 observations supported only by abstracts in v0.2.0. We checked 74 in articles or author manuscripts and 112 against additional material. The remaining 59 still depend on abstracts, including 4 results in 3 of the original 14 highlighted pairs. Excerpts, theses, trial registries and reviews can clarify a result while leaving some estimates or intervals available only in the abstract. A plain language summary from the same authors can check internal consistency. It supplies no independent replication. Evidence access and certainty are separate judgments.
+The [evidence review](VERIFICATION.md) revisits all 245 observations supported only by abstracts in v0.2.0. We checked 75 in articles or author manuscripts and 115 against additional material. The remaining 55 still depend on abstracts, including 4 results in 3 of the original 14 highlighted pairs. Excerpts, theses, trial registries and reviews can clarify a result while leaving some estimates or intervals available only in the abstract. A plain language summary from the same authors can check internal consistency. It supplies no independent replication. Evidence access and certainty are separate judgments.
 
 Open **Coverage** to inspect the results by arm or family. Use **Review of v0.2.0** in the observation filters for the fixed set. The CSV includes the current access label, a `recheck` category for that set and a `corroboration` field where a later check supplements preserved pilot wording. Blank review fields mean that the record falls outside that check. The [original record list](data/evidence_baseline.json) and [comparison notes](data/evidence_notes.json) feed the reader, Markdown and print editions.
 

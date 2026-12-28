@@ -1,6 +1,6 @@
 # IKHIS · Infections and clinical outcomes
 
-**Research draft · 2026-12-27 · v0.3.0**
+**Research draft · 2026-12-28 · v0.3.0**
 
 [Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -940,7 +940,7 @@ Definitions · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus)
 
 Related · [Grouped herpesvirus reports](#herpes-group) · [Reactivation and subclinical events](#reactivation)
 
-### Reported finding · 26
+### Reported finding · 27
 
 - **ZOE-HSCT** · [First confirmed zoster](EVIDENCE.md#p04-p1) · Adjudicated outcome
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Confirmed herpes zoster](DICTIONARY.md#ev.herpes-zoster-confirmed)
@@ -951,7 +951,10 @@ Related · [Grouped herpesvirus reports](#herpes-group) · [Reactivation and sub
 - **ASAN-VZV** · [Clinically identified shingles after transplantation](EVIDENCE.md#asan-episode) · Clinical assessment
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster)
   - Both arms · [Timing of reactivation](ATLAS.md#zoster-order)
-- **WILSON-BMT** · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation) · Clinical and laboratory criteria
+- **WILSON-BMT** · [Recipients with varicella-zoster virus detected in blood](EVIDENCE.md#bmt-detection) · Laboratory detection
+  - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus)
+  - Both arms · [Timing of reactivation](ATLAS.md#zoster-order)
+- **WILSON-BMT** · [Clinical or subclinical reactivation and response status after transplant day 100](EVIDENCE.md#bmt-reactivation) · Clinical and laboratory criteria
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster)
   - Both arms · [Timing of reactivation](ATLAS.md#zoster-order)
 - **US-RA-CLAIMS** · [Time to a first coded herpes zoster event](EVIDENCE.md#claims-zoster) · Records, registry or codes
@@ -1036,9 +1039,12 @@ Related · [Grouped herpesvirus reports](#herpes-group) · [Reactivation and sub
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Confirmed herpes zoster](DICTIONARY.md#ev.herpes-zoster-confirmed) · [Zoster-associated pain](DICTIONARY.md#ev.zoster-associated-pain)
   - Both arms · [Who counts as a case?](ATLAS.md#zoster-populations)
 
-### Defines comparison groups · 2
+### Defines comparison groups · 3
 
 - **HOKKAIDO-SHINGLES** · [Timing of shingles among identified cases](EVIDENCE.md#hokkaido-episodes) · Clinical and laboratory criteria
+  - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster)
+  - Both arms · [Timing of reactivation](ATLAS.md#zoster-order)
+- **PMID-6246177** · [Reported clinical recurrence defining the comparison groups](EVIDENCE.md#meyers-history) · Recorded clinical history
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster)
   - Both arms · [Timing of reactivation](ATLAS.md#zoster-order)
 - **SHINGLES-PREVENTION** · [Confirmed shingles defining the comparison of earlier and later measurements](EVIDENCE.md#sps-rash-groups) · Clinical and laboratory criteria
@@ -1722,11 +1728,11 @@ Related · [Pneumonia](#pneumonia) · [Opportunistic illness and related composi
 
 Ordering a blood culture, detecting an organism, diagnosing an episode and attributing it to vascular access are separate decisions. People, catheter episodes and days with a device can all be denominators.
 
-Definitions · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Blood culture drawn (proxy for infection)](DICTIONARY.md#ev.blood-culture-drawn) · [Infection potentially related to vascular access](DICTIONARY.md#ev.access-infection)
+Definitions · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Blood culture drawn (proxy for infection)](DICTIONARY.md#ev.blood-culture-drawn) · [Infection potentially related to vascular access](DICTIONARY.md#ev.access-infection) · [Mucosal barrier injury–associated bloodstream infection](DICTIONARY.md#event.mbi-lcbi)
 
 Related · [Sepsis and shock](#sepsis) · [Fever and febrile neutropenia](#fever) · [Testing, identification and carriage](#testing)
 
-### Reported finding · 8
+### Reported finding · 13
 
 - **DE-MOOIJ-2022** · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class) · Laboratory detection
   - Matched · [Bloodstream infection](DICTIONARY.md#event.bsi)
@@ -1734,6 +1740,21 @@ Related · [Sepsis and shock](#sepsis) · [Fever and febrile neutropenia](#fever
 - **US-C5-CASES** · [Documented meningococcal disease during treatment](EVIDENCE.md#c5-us-history) · Clinical and laboratory criteria
   - Matched · [Bloodstream infection](DICTIONARY.md#event.bsi)
   - Both arms · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+- **NL-FEVER-2014-19** · [Citrulline and the odds of a qualifying bloodstream infection](EVIDENCE.md#dutch-fever-association) · Defined study endpoint
+  - Matched · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Mucosal barrier injury–associated bloodstream infection](DICTIONARY.md#event.mbi-lcbi)
+  - Both arms · [Intestinal injury during treatment](ATLAS.md#gut-injury)
+- **NL-FEVER-2014-19** · [Bloodstream infections meeting mucosal injury criteria](EVIDENCE.md#dutch-fever-bsi) · Defined study endpoint
+  - Matched · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Mucosal barrier injury–associated bloodstream infection](DICTIONARY.md#event.mbi-lcbi)
+  - Both arms · [Intestinal injury during treatment](ATLAS.md#gut-injury) · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
+- **NL-FEVER-2014-19** · [Qualifying bloodstream infections by intestinal mucositis grade](EVIDENCE.md#dutch-fever-intestine) · Defined study endpoint
+  - Matched · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Mucosal barrier injury–associated bloodstream infection](DICTIONARY.md#event.mbi-lcbi)
+  - Both arms · [Intestinal injury during treatment](ATLAS.md#gut-injury)
+- **NL-FEVER-2014-19** · [Qualifying bloodstream infections by oral mucositis grade](EVIDENCE.md#dutch-fever-mouth) · Defined study endpoint
+  - Matched · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Mucosal barrier injury–associated bloodstream infection](DICTIONARY.md#event.mbi-lcbi)
+  - Both arms · [Intestinal injury during treatment](ATLAS.md#gut-injury) · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
+- **NL-FEVER-2014-19** · [Qualifying infections by time since chemotherapy began](EVIDENCE.md#dutch-fever-time) · Defined study endpoint
+  - Matched · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Mucosal barrier injury–associated bloodstream infection](DICTIONARY.md#event.mbi-lcbi)
+  - Both arms · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 - **HERBERS-2008** · [Bacteremia during fever after conditioning](EVIDENCE.md#gut-bloodstream) · Clinical and laboratory criteria
   - Matched · [Bloodstream infection](DICTIONARY.md#event.bsi)
   - Both arms · [Intestinal injury during treatment](ATLAS.md#gut-injury)
@@ -2416,7 +2437,7 @@ Definitions · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respir
 
 Related · [Respiratory illness and exacerbations](#airway) · [Oral infections and periodontal disease](#mouth) · [Reported infection histories](#history)
 
-### Reported finding · 32
+### Reported finding · 34
 
 - **AID-SIBLINGS** · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis) · Recorded clinical history
   - Matched · [Otitis media](DICTIONARY.md#og.otitis-media)
@@ -2460,6 +2481,12 @@ Related · [Respiratory illness and exacerbations](#airway) · [Oral infections 
 - **NCT00329784** · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri) · Trial adverse event
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
   - Both arms · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+- **NCT04145219** · [Children with reported nasopharyngitis](EVIDENCE.md#matic-nose) · Trial adverse event
+  - Matched · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis)
+  - Both arms · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
+- **NCT04145219** · [Children with reported upper respiratory tract infection](EVIDENCE.md#matic-upper) · Trial adverse event
+  - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+  - Both arms · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
 - **NCT00715104** · [Participants with upper respiratory tract infection listed as nonserious](EVIDENCE.md#neo-respiratory) · Trial adverse event
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
   - Both arms · [A changing repertoire in blood and tissue](ATLAS.md#prostate-clones)
@@ -2484,6 +2511,12 @@ Related · [Respiratory illness and exacerbations](#airway) · [Oral infections 
 - **NCT01985126** · [Participants with a nonserious upper respiratory tract infection report](EVIDENCE.md#sirius-airway) · Trial adverse event
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
   - Both arms · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
+- **FR-SNDS-RSV-2023** · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-ent-first) · Records, registry or codes
+  - Matched · [Admission attributed to a bacterial ear, nose or throat infection](DICTIONARY.md#event.ent-admission)
+  - Both arms · [Infancy and the next season](ATLAS.md#infant-seasons)
+- **FR-SNDS-RSV-2023** · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-ent-second) · Records, registry or codes
+  - Matched · [Admission attributed to a bacterial ear, nose or throat infection](DICTIONARY.md#event.ent-admission)
+  - Both arms · [Infancy and the next season](ATLAS.md#infant-seasons)
 - **FR-SNDS-RSV-2024** · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-other) · Records, registry or codes
   - Matched · [Admission attributed to a bacterial ear, nose or throat infection](DICTIONARY.md#event.ent-admission)
   - Both arms · [Infancy and the next season](ATLAS.md#infant-seasons)
@@ -2508,12 +2541,6 @@ Related · [Respiratory illness and exacerbations](#airway) · [Oral infections 
 - **ITALY-WAS-IPINET** · [Otitis before diagnosis in classic Wiskott–Aldrich syndrome](EVIDENCE.md#was-italy) · Records, registry or codes
   - Matched · [Otitis media](DICTIONARY.md#og.otitis-media)
   - Both arms · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
-- **NCT04145219** · [Children with reported nasopharyngitis](EVIDENCE.md#matic-nose) · Trial adverse event
-  - Matched · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis)
-  - Both arms · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
-- **NCT04145219** · [Children with reported upper respiratory tract infection](EVIDENCE.md#matic-upper) · Trial adverse event
-  - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
-  - Both arms · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
 
 ### Part of a broader result · 14
 
@@ -3039,7 +3066,7 @@ Related · [Cytomegalovirus](#cmv) · [Varicella and herpes zoster](#vzv) · [He
 
 ### Reported finding · 10
 
-- **WILSON-BMT** · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation) · Clinical and laboratory criteria
+- **WILSON-BMT** · [Clinical or subclinical reactivation and response status after transplant day 100](EVIDENCE.md#bmt-reactivation) · Clinical and laboratory criteria
   - Matched · [Reactivation of a latent infection](DICTIONARY.md#ev.reactivation) · [Subclinical reactivation (detection only)](DICTIONARY.md#ev.subclinical-reactivation)
   - Both arms · [Timing of reactivation](ATLAS.md#zoster-order)
 - **CMV-CENTRAL** · [First reactivation and later course in the same CMV cohort](EVIDENCE.md#cmv-central-first) · Defined study endpoint
@@ -4876,7 +4903,7 @@ Definitions · [Laboratory detection](DICTIONARY.md#read.detection) · [Organism
 
 Related · [Respiratory detection and duration](#respiratory-detection) · [Suspected and clinically defined episodes](#case-definitions)
 
-### Reported finding · 58
+### Reported finding · 59
 
 - **AIID-HEALTH-WORKERS** · [Recalled B-cell response by subsequent reported infection](EVIDENCE.md#aiid-cell-groups) · Participant report of test
   - Matched · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
@@ -4902,7 +4929,10 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Susp
 - **PMID-11897281** · [Detection across nasal samples and adjusted infection odds](EVIDENCE.md#asthma-households) · Laboratory detection
   - Matched · [Laboratory detection](DICTIONARY.md#read.detection)
   - Both arms · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
-- **WILSON-BMT** · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation) · Clinical and laboratory criteria
+- **WILSON-BMT** · [Recipients with varicella-zoster virus detected in blood](EVIDENCE.md#bmt-detection) · Laboratory detection
+  - Matched · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+  - Both arms · [Timing of reactivation](ATLAS.md#zoster-order)
+- **WILSON-BMT** · [Clinical or subclinical reactivation and response status after transplant day 100](EVIDENCE.md#bmt-reactivation) · Clinical and laboratory criteria
   - Matched · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
   - Both arms · [Timing of reactivation](ATLAS.md#zoster-order)
 - **ALLEGRETTI-COLONOSCOPY** · [C. difficile at colonoscopy](EVIDENCE.md#bowel-colonoscopy) · Laboratory detection

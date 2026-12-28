@@ -1,16 +1,16 @@
 # IKHIS · Human immune atlas
 
-**Research draft · 2026-12-27 · v0.3.0**
+**Research draft · 2026-12-28 · v0.3.0**
 
 [Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 1849 observations · 864 source records · 1138 terms
+286 questions across 12 families · 1863 observations · 866 source records · 1140 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 864 source records, 40 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 866 source records, 35 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -1234,11 +1234,11 @@ Related questions · [Responses in antibody deficiency](#antibody-response) · [
 
 Evidence · [Citrulline trajectory during intensive treatment](EVIDENCE.md#gut-citrulline)
 
-**PATHOGEN** — In the same small cohort, ten of 20 people with fever had bacteremia. A larger study counted events by catheter episode and separately classified infections associated with mucosal injury.
+**PATHOGEN** — Ten of 20 people with fever in the small cohort had bacteremia. A larger series counted catheter episodes. A prospective Dutch study recorded 63 infections meeting mucosal injury criteria in 60 of 416 people with fever.
 
-Evidence · [Bacteremia during fever after conditioning](EVIDENCE.md#gut-bloodstream) · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class)
+Evidence · [Bacteremia during fever after conditioning](EVIDENCE.md#gut-bloodstream) · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class) · [Bloodstream infections meeting mucosal injury criteria](EVIDENCE.md#dutch-fever-bsi) · [Citrulline and the odds of a qualifying bloodstream infection](EVIDENCE.md#dutch-fever-association) · [Qualifying bloodstream infections by oral mucositis grade](EVIDENCE.md#dutch-fever-mouth) · [Qualifying bloodstream infections by intestinal mucositis grade](EVIDENCE.md#dutch-fever-intestine) · [Qualifying infections by time since chemotherapy began](EVIDENCE.md#dutch-fever-time)
 
-Supporting context · [Regimen-level correlation with bloodstream infection](EVIDENCE.md#bsi-duration)
+Supporting context · [Regimen-level correlation with bloodstream infection](EVIDENCE.md#bsi-duration) · [Citrulline concentration during febrile neutropenia](EVIDENCE.md#dutch-fever-marker)
 
 **Two results in detail** · [Uncertain order](FOLLOWUP.md#gut-fever)
 
@@ -1251,11 +1251,11 @@ The blood marker was measured close to fever. Inflammation from an evolving illn
 
 Shared study labels · HERBERS-2008
 
-Follow-up · [Citrulline around the onset of fever](FOLLOWUP.md#gut-fever)
+Follow-up · [Citrulline around the onset of fever](FOLLOWUP.md#gut-fever) · [Citrulline after onset of fever](FOLLOWUP.md#dutch-fever)
 
-**Shared cohort** — Both reports connect an epithelial marker with clinical illness. One compares people around the time of fever. The other also compares average patterns across treatment regimens.
+**Shared cohort** — An association across treatment regimens differs from one among patients. In the Dutch study, the continuous citrulline comparison in 248 people was imprecise. The measurement followed fever onset and could reflect illness already underway.
 
-**Limits** — These studies cannot distinguish barrier injury from other consequences of treatment, prove the route of infection or establish a prospective threshold. Patients and investigators may overlap across reports.
+**Limits** — Neither a clinical grade nor the bloodstream surveillance definition proves a route of entry. The Dutch supplement and main results disagree on the grouping around the citrulline threshold. These reports do not establish a cutoff for predicting infection.
 
 Dictionary · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier) · [Plasma citrulline](DICTIONARY.md#read.citrulline) · [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) · [Bloodstream infection](DICTIONARY.md#event.bsi)
 
@@ -1949,7 +1949,7 @@ Shared study labels · NCT00819585
 
 **Limits** — Neither the flare comparison nor infection reporting settles the discordance over soluble urate. Cell preparation, exposure history and which protein was measured differ. A diagnosis of gout does not identify the form of urate to which cells were exposed. The cohort and the treatment trial have different comparisons.
 
-Dictionary · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury) · [Urate](DICTIONARY.md#mol.urate) · [Gout](DICTIONARY.md#state.gout) · [Inflammasome](DICTIONARY.md#mol.inflammasome) · [Interleukin-1β](DICTIONARY.md#mol.il1b)
+Dictionary · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury) · [Urate](DICTIONARY.md#mol.urate) · [Gout](DICTIONARY.md#state.gout) · [Inflammasome](DICTIONARY.md#mol.inflammasome) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Interleukin-1 receptor antagonist](DICTIONARY.md#mol.il1ra)
 
 Related questions · [Sensing a change in temperature](#cold-sensing) · [Control of inflammatory flares](#fever-control)
 
@@ -3910,11 +3910,11 @@ Related questions · [Tracking T-cell clones](#tracking-clones) · [From a cell 
 <a id="switch-selection"></a>
 ### Class switching and selection
 
-**Can a broad count of memory B cells conceal a deficit in antibody class switching?**
+**Can a normal percentage of memory B cells conceal a deficit in antibody class switching?**
 
-**HOST** — Investigators separated total memory cells from those with a switched antibody class. A diagnostic immunization tested a later response, and sequencing assessed changes among the cells that had switched.
+**HOST** — In three of four people with AID deficiency, the total memory B-cell percentage was in range. All four had low percentages of class-switched cells. In the separately described immunized subset, some later antibody responses reached the reference range despite a predominance of IgM.
 
-Evidence · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test) · [B-cell proliferation according to tissue and subset](EVIDENCE.md#spleen-division)
+Evidence · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test) · [B-cell proliferation according to tissue and subset](EVIDENCE.md#spleen-division) · [Initial antibody response across the tested subset](EVIDENCE.md#switch-initial)
 
 **PATHOGEN** — A Chinese CD40 ligand series recorded respiratory and severe illness. A separate international series described Pneumocystis at presentation and parasite detection in patients with and without liver involvement.
 
@@ -3927,11 +3927,11 @@ Supporting context · [Memory phenotype in activation-induced deaminase deficien
 - **HOST** · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test) · [Renner 2021](SOURCES.md#33276124) · Abstract
 - **PATHOGEN** · [Presenting respiratory infection and severe infection history](EVIDENCE.md#cd40-history) · [Du 2019](SOURCES.md#31179555) · Article and tables
 
-The 17 participants represent six diagnoses. The immunization summary covers only three groups. The separate clinical series includes several consequences of altered CD40 signaling, so a broad memory count cannot explain the infection histories.
+The 17 participants represent six diagnoses. The article summarizes immunization in only three groups. The clinical series describes several consequences of altered CD40 signaling. The percentage of memory B cells alone cannot explain those infection histories.
 
-**What would change this reading?** Class-specific responses in people with similar total memory counts would more directly assess whether the total conceals impaired switching.
+**What would change this reading?** A comparison of class-specific responses among people with similar percentages of memory B cells would help distinguish overall frequency from the capacity to switch.
 
-**Separate studies** — The antibody pattern describes a component of immune function. CD40 ligand also participates in other interactions, so infection histories cannot be assigned to antibody class alone.
+**Separate studies** — Antibody activity, antibody class and the percentage of memory cells answer different questions. CD40 ligand has other roles, so infection histories alone cannot identify an effect of switching.
 
 **Limits** — The disorder groups and periods are different. The Chinese series measured cell phenotype and illness but supplied no individual cross-tabulation. The diagnostic challenge was separate.
 
@@ -5336,9 +5336,9 @@ Related questions · [Natural killer cell recovery](#nk-recovery) · [Activity a
 
 **How does activity measured at household enrollment relate to peak symptoms among infected contacts?**
 
-**HOST** — Blood-based measurements varied with age and prior exposure. In older vaccine recipients baseline cellular activity did not predict the inhibition response.
+**HOST** — In an older adult vaccine study, baseline cellular activity did not predict the later inhibition response. Investigators chose 50 of 1,249 completers by their antibody response, then tested cell killing in 10 from each of three groups.
 
-Evidence · [Antibody-dependent effector readouts relative to hemagglutination inhibition](EVIDENCE.md#adcc-older) · [Detectable antibody-dependent cellular activity by age](EVIDENCE.md#adcc-age) · [Antibody-dependent natural killer cell response in baseline samples](EVIDENCE.md#adcc-household-test)
+Evidence · [Antibody-dependent effector readouts relative to hemagglutination inhibition](EVIDENCE.md#adcc-older) · [Detectable antibody-dependent cellular activity by age](EVIDENCE.md#adcc-age) · [Antibody-dependent natural killer cell response in baseline samples](EVIDENCE.md#adcc-household-test) · [Seroconversion to the influenza B component in the selected groups](EVIDENCE.md#adcc-older-hai) · [Change in antibody-dependent cell killing in a smaller subset](EVIDENCE.md#adcc-older-function)
 
 **PATHOGEN** — In a household study the symptom association varied by subtype. A pediatric study did not find that pre-existing activity protected against clinical illness.
 
@@ -6890,9 +6890,9 @@ Related questions · [Replacement antibodies](#replacement) · [Responses in ant
 
 Evidence · [Serum RSV neutralizing antibody relative to baseline](EVIDENCE.md#rsv-neutralization)
 
-**PATHOGEN** — In France, two birth cohorts had fewer first-year RSV admissions after immunization. In Italy, the second campaign recorded 20 admissions in new infants and six in the older cohort. In Spain the second-season estimates were imprecise.
+**PATHOGEN** — In both French cohorts, immunized infants had lower first-year RSV admission rates and higher estimated hazards of admission for bacterial ear, nose or throat infection. The latter estimate was imprecise in 2023. In Italy the second campaign recorded 20 admissions in new infants and six in the older cohort.
 
-Evidence · [Hospital admission for RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-admissions) · [RSV-associated hospital admission in surveillance data](EVIDENCE.md#rsv-surveillance) · [Hospitalization attributed to lower respiratory illness with RSV](EVIDENCE.md#snds-rsv) · [RSV-related lower respiratory admission requiring additional support](EVIDENCE.md#snds-care) · [Hospitalization for RSV-associated lower respiratory illness during a full year](EVIDENCE.md#snds-one-year) · [RSV-related lower respiratory admission during year two](EVIDENCE.md#snds-second) · [First-year hospitalization for RSV lower respiratory illness in a new annual cohort](EVIDENCE.md#snds-next-birth) · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-other) · [Hospital admission coded for RSV during the first campaign](EVIDENCE.md#udine-first) · [RSV-coded admission in the same birth cohort during the following season](EVIDENCE.md#udine-second) · [First-season RSV-coded hospitalization during a second annual campaign](EVIDENCE.md#udine-new) · [First hospital admission meeting clinical and laboratory criteria for RSV](EVIDENCE.md#spain-catchup) · [First qualifying admission with a positive RSV test around hospitalization](EVIDENCE.md#spain-birth)
+Evidence · [Hospital admission for RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-admissions) · [RSV-associated hospital admission in surveillance data](EVIDENCE.md#rsv-surveillance) · [Hospitalization attributed to lower respiratory illness with RSV](EVIDENCE.md#snds-rsv) · [RSV-related lower respiratory admission requiring additional support](EVIDENCE.md#snds-care) · [Hospitalization for RSV-associated lower respiratory illness during a full year](EVIDENCE.md#snds-one-year) · [RSV-related lower respiratory admission during year two](EVIDENCE.md#snds-second) · [First-year hospitalization for RSV lower respiratory illness in a new annual cohort](EVIDENCE.md#snds-next-birth) · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-other) · [Hospital admission coded for RSV during the first campaign](EVIDENCE.md#udine-first) · [RSV-coded admission in the same birth cohort during the following season](EVIDENCE.md#udine-second) · [First-season RSV-coded hospitalization during a second annual campaign](EVIDENCE.md#udine-new) · [First hospital admission meeting clinical and laboratory criteria for RSV](EVIDENCE.md#spain-catchup) · [First qualifying admission with a positive RSV test around hospitalization](EVIDENCE.md#spain-birth) · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-ent-first) · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-ent-second)
 
 **Two results in detail** · Different study labels
 
@@ -6905,7 +6905,7 @@ The second year included 37,320 matched pairs from the 2023 cohort. The weighted
 
 **Separate studies** — A second annual campaign, a second year of life and a summary across two seasons answer different questions. The Spanish estimates suggest fewer admissions across both seasons combined. The second-season effect alone remained uncertain in each group.
 
-**Limits** — The serum and admission studies concern different children. The French reports may overlap. The Italian comparison used hospital codes, while the Spanish study required a positive test and sampled cases in season two. Their estimates are not interchangeable.
+**Limits** — The serum and admission studies concern different children. French records may overlap. The additional admission codes cannot identify a cause. The Italian analysis used hospital codes. The Spanish one required a positive test and sampled cases in season two.
 
 Dictionary · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize) · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
 
@@ -7552,32 +7552,32 @@ Related questions · [Recall after transplantation](#zoster-recall) · [Counting
 
 **Did the immune response precede the episode or follow it?**
 
-**HOST** — In one marrow transplant series, T-cell proliferation was undetectable in 12 people tested before reactivation. Average responses were greater later in recovery.
+**HOST** — In the Wilson marrow transplant series, T-cell proliferation was undetectable in 12 people tested before reactivation. Average responses were greater later in recovery.
 
-Evidence · [Proliferative response before and after transplantation recovery](EVIDENCE.md#bmt-proliferation) · [Zoster by pre-event CD4 proliferation index](EVIDENCE.md#p04-h7) · [Detectable cellular response before and after transplantation](EVIDENCE.md#asan-cellular)
+Evidence · [Proliferative response before versus after day 100 following transplantation](EVIDENCE.md#bmt-proliferation) · [Zoster by pre-event CD4 proliferation index](EVIDENCE.md#p04-h7) · [Detectable cellular response before and after transplantation](EVIDENCE.md#asan-cellular) · [Positive lymphocyte response by history of shingles](EVIDENCE.md#meyers-response)
 
-**PATHOGEN** — In the older series, five of eight with a response after day 100 had documented reactivation, compared with none of six without a response. The timing relative to each test is unclear. A later pediatric cohort recorded one episode at month 23.
+**PATHOGEN** — In Wilson et al. (1992), five of eight with a response after day 100 had documented reactivation, compared with none of six without a response. The timing relative to each test is unclear. A later pediatric cohort recorded one episode at month 23.
 
-Evidence · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation) · [Zoster by assignment in Hata trial](EVIDENCE.md#p04-p10) · [Clinically identified shingles after transplantation](EVIDENCE.md#asan-episode) · [Timing of shingles among identified cases](EVIDENCE.md#hokkaido-episodes)
+Evidence · [Clinical or subclinical reactivation and response status after transplant day 100](EVIDENCE.md#bmt-reactivation) · [Zoster by assignment in Hata trial](EVIDENCE.md#p04-p10) · [Clinically identified shingles after transplantation](EVIDENCE.md#asan-episode) · [Timing of shingles among identified cases](EVIDENCE.md#hokkaido-episodes) · [Recipients with varicella-zoster virus detected in blood](EVIDENCE.md#bmt-detection) · [Reported clinical recurrence defining the comparison groups](EVIDENCE.md#meyers-history)
 
 Supporting context · [Antibody before illness and a more than fourfold increase after onset](EVIDENCE.md#hokkaido-serum)
 
 **Two results in detail** · [Uncertain order](FOLLOWUP.md#zoster-history)
 
-- **HOST** · [Proliferative response before and after transplantation recovery](EVIDENCE.md#bmt-proliferation) · [Wilson 1992](SOURCES.md#1309369) · Abstract
-- **PATHOGEN** · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation) · [Wilson 1992](SOURCES.md#1309369) · Abstract
+- **HOST** · [Proliferative response before versus after day 100 following transplantation](EVIDENCE.md#bmt-proliferation) · [Wilson 1992](SOURCES.md#1309369) · Abstract
+- **PATHOGEN** · [Clinical or subclinical reactivation and response status after transplant day 100](EVIDENCE.md#bmt-reactivation) · [Wilson 1992](SOURCES.md#1309369) · Abstract
 
 Five of eight with a response at the later assessment had recorded reactivation. Earlier reactivation could itself elicit that response. The 12 people tested before reactivation and 14 assessed later are different denominators.
 
 **What would change this reading?** The original 14 need dated measurements relative to their own first episode. The separate pediatric case illustrates why the interval from the last sample to illness also matters.
 
-Shared study labels · ASAN-VZV · Hata 2002 · WILSON-BMT
+Shared study labels · ASAN-VZV · Hata 2002 · PMID-6246177 · WILSON-BMT
 
-Follow-up · [Cellular response measured over time](FOLLOWUP.md#hata) · [Cellular proliferation and earlier reactivation](FOLLOWUP.md#zoster-history) · [A child with measurements on both sides of illness](FOLLOWUP.md#asan-zoster) · [Pre-illness antibody and timing among cases](FOLLOWUP.md#hokkaido-zoster)
+Follow-up · [Cellular response measured over time](FOLLOWUP.md#hata) · [Cellular proliferation and recorded reactivation](FOLLOWUP.md#zoster-history) · [A child with measurements on both sides of illness](FOLLOWUP.md#asan-zoster) · [Pre-illness antibody and timing among cases](FOLLOWUP.md#hokkaido-zoster) · [Cellular response after a symptomatic recurrence](FOLLOWUP.md#meyers-after)
 
-**Shared cohort** — One child had measurements on both sides of illness, with a 20-month gap between the last early sample and onset. Another series dated changes in antibody after illness. The trial analysis used only measurements preceding the recorded episode.
+**Shared cohort** — In a separate series of survivors, 16 of 18 tested positive after recurrence versus 15 of 29 without recorded shingles. One child in another cohort had measurements on both sides of illness, with a 20-month gap before onset. The trial model used measurements preceding the recorded episode.
 
-**Limits** — The older series includes subclinical detections and lacks a full timeline. The later reports describe different recipients. Neither supplies the missing dates in the original series.
+**Limits** — A clinical episode can alter the subsequent cellular response. The 7 blood detections among 37 tested by Wilson et al. cannot supply the order of events in the 14 assessed after day 100. Other cohorts cannot fill in these dates.
 
 Dictionary · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Subclinical reactivation (detection only)](DICTIONARY.md#ev.subclinical-reactivation) · [Lymphocyte proliferation stimulation index](DICTIONARY.md#hm.t-cell-proliferation-index) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus)
 
@@ -10434,9 +10434,9 @@ Related questions · [Wound repair](#wound-repair) · [Removal of dying cells](#
 
 Evidence · [WHO grade 3 or 4 oral mucositis](EVIDENCE.md#pal-severe) · [Days with severe mucositis across the treated population](EVIDENCE.md#pal-days) · [Days of severe illness among participants who developed severe mucositis](EVIDENCE.md#pal-among) · [Maximum mucositis severity and proportion with severe disease](EVIDENCE.md#pal-myeloma) · [Cumulative occurrence of moderate or worse oral mucositis](EVIDENCE.md#pal-sarcoma) · [Median maximum mouth pain score on a scale from 0 to 10, higher worse](EVIDENCE.md#pal-pain)
 
-**PATHOGEN** — The myeloma trial counted more events with the longer regimen than with placebo on a measure that included unexplained fever. The separate estimate for febrile neutropenia was less precise. Another transplant cohort classified bloodstream infections by mucosal injury.
+**PATHOGEN** — A myeloma trial compared regimens using a composite that included unexplained fever. A Dutch cohort recorded bloodstream infections by oral grade in 414 people, all of whom already had fever.
 
-Evidence · [Febrile neutropenia](EVIDENCE.md#pal-fever) · [Trial-defined significant infections including fever of unknown origin](EVIDENCE.md#pal-composite) · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class)
+Evidence · [Febrile neutropenia](EVIDENCE.md#pal-fever) · [Trial-defined significant infections including fever of unknown origin](EVIDENCE.md#pal-composite) · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class) · [Bloodstream infections meeting mucosal injury criteria](EVIDENCE.md#dutch-fever-bsi) · [Qualifying bloodstream infections by oral mucositis grade](EVIDENCE.md#dutch-fever-mouth)
 
 **Two results in detail** · Different study labels
 
@@ -10451,7 +10451,7 @@ Shared study labels · PMID-23241739
 
 **Shared trial** — The day count for everyone incorporates injury that never occurred. Time among observed cases answers a different question and selects groups after treatment.
 
-**Limits** — Regimens and grading thresholds differ. The bloodstream classification is not specific to oral tissue. The trials did not establish that faster closure accounted for an infection difference.
+**Limits** — A grade assigned during illness cannot measure how fast the mouth healed. The bloodstream classification does not identify the site of entry. The trials did not establish that faster closure explained an infection difference.
 
 Dictionary · [Restore epithelial coverage](DICTIONARY.md#fn.close) · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [Oral mucosa](DICTIONARY.md#site.mouth)
 

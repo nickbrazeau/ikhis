@@ -312,6 +312,8 @@ mol.il17	Encoding gene	HGNC:5981	IL17A	UniProtKB cross-reference	2026-12-27	-	Un
 mol.il17	Human protein	UniProtKB:Q16552	Interleukin-17A	Reviewed human record	2026-12-27	-	HGNC:5981
 mol.il1b	Encoding gene	HGNC:5992	IL1B	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P01584
 mol.il1b	Human protein	UniProtKB:P01584	Interleukin-1 beta	Reviewed human record	2026-12-27	-	HGNC:5992
+mol.il1ra	Encoding gene	HGNC:6000	IL1RN	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P18510
+mol.il1ra	Human protein	UniProtKB:P18510	Interleukin-1 receptor antagonist protein	Reviewed human record	2026-12-27	-	HGNC:6000
 mol.il2	Encoding gene	HGNC:6001	IL2	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P60568
 mol.il2	Human protein	UniProtKB:P60568	Interleukin-2	Reviewed human record	2026-12-27	-	HGNC:6001
 mol.il21	Encoding gene	HGNC:6005	IL21	UniProtKB cross-reference	2026-12-27	-	UniProtKB:Q9HBE4

@@ -550,6 +550,7 @@
         "P04-P1",
         "P04-P10",
         "asan-episode",
+        "bmt-detection",
         "bmt-reactivation",
         "claims-zoster",
         "oral-surveillance-zoster",
@@ -583,6 +584,7 @@
       ],
       "Defines comparison groups": [
         "hokkaido-episodes",
+        "meyers-history",
         "sps-rash-groups"
       ]
     }
@@ -1037,7 +1039,8 @@
     "terms": [
       "event.bsi",
       "ev.blood-culture-drawn",
-      "ev.access-infection"
+      "ev.access-infection",
+      "event.mbi-lcbi"
     ],
     "reading": "Ordering a blood culture, detecting an organism, diagnosing an episode and attributing it to vascular access are separate decisions. People, catheter episodes and days with a device can all be denominators.",
     "related": [
@@ -1049,6 +1052,11 @@
       "Reported finding": [
         "bsi-class",
         "c5-us-history",
+        "dutch-fever-association",
+        "dutch-fever-bsi",
+        "dutch-fever-intestine",
+        "dutch-fever-mouth",
+        "dutch-fever-time",
         "gut-bloodstream",
         "mind-safety",
         "props-deaths",
@@ -1489,6 +1497,8 @@
         "hae-respiratory",
         "hae-rhinitis",
         "leap-uri",
+        "matic-nose",
+        "matic-upper",
         "neo-respiratory",
         "palisade-uri",
         "pegasus-airway",
@@ -1497,6 +1507,8 @@
         "siga-defined",
         "siga-nasal-history",
         "sirius-airway",
+        "snds-ent-first",
+        "snds-ent-second",
         "snds-other",
         "tonsil-episodes",
         "tonsil-history-two",
@@ -1504,9 +1516,7 @@
         "ureca-colds",
         "visara-sinus",
         "vitiligo-nose",
-        "was-italy",
-        "matic-nose",
-        "matic-upper"
+        "was-italy"
       ],
       "Part of a broader result": [
         "cat-respiratory",
@@ -2670,6 +2680,7 @@
         "aiid-titer-groups",
         "airway-swabs",
         "asthma-households",
+        "bmt-detection",
         "bmt-reactivation",
         "bowel-colonoscopy",
         "bowel-quiescent",

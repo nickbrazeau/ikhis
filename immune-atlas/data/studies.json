@@ -344,7 +344,22 @@
     "pmc": "",
     "id": "1309369",
     "url": "https://pubmed.ncbi.nlm.nih.gov/1309369/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "Terada and colleagues give the count behind the 19% detection result. Arvin describes detections without skin lesions in this series. Neither account gives the timing of each cellular test relative to illness, or the response table after day 100.",
+    "checks": [
+      {
+        "label": "Terada et al., p. 652, discussion, reference 13",
+        "url": "https://citeseerx.ist.psu.edu/document?doi=f4d319654bde15da5ce66a12d82eb1d6c07bb294&repid=rep1&type=pdf#page=3"
+      },
+      {
+        "label": "Arvin, review of marrow transplantation, Figure 3 discussion and reference 9",
+        "url": "https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients"
+      },
+      {
+        "label": "Malavige, Oxford thesis, p. 36, Wilson 1992",
+        "url": "https://doi.org/10.5287/ora-go1rnkkd1"
+      }
+    ]
   },
   {
     "title": "Haemopoietic cell kinetics in humans treated with rGM-CSF.",
@@ -3456,7 +3471,14 @@
     "pmc": "",
     "id": "25649144",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25649144/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "A review summarizes both directions in the original comparison. It gives no donor count. A difference between cells from people with gout and controls would compare different people and is separate from the exposure comparison.",
+    "checks": [
+      {
+        "label": "Review, soluble urate and crystal signaling, reference 56",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9708725/"
+      }
+    ]
   },
   {
     "title": "Dynamics of the cytotoxic T cell response to a model of acute viral infection.",
@@ -4917,7 +4939,15 @@
     "pmc": "",
     "id": "29106590",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29106590/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "catalog_note": "The registry lists 631 and 637 participants who started the two vaccine arms and 623 and 626 who completed them. Figure 1 reports 1,249 completers, of whom 557 met the antibody response definition and 692 did not. The authors selected all 50 for low baseline inhibition titers. The 16 nonresponders also had to have low titers after vaccination. The later groups do not reproduce the randomized comparison.",
+    "reading": "https://academic.oup.com/jid/article/217/1/12/4587730",
+    "checks": [
+      {
+        "label": "NCT00735475, participant flow and results",
+        "url": "https://clinicaltrials.gov/study/NCT00735475?tab=results"
+      }
+    ]
   },
   {
     "title": "Long-Term Effects of G-CSF Therapy in Cyclic Neutropenia.",
@@ -6733,7 +6763,7 @@
     "pmc": "",
     "id": "33276124",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33276124/",
-    "access": "Abstract",
+    "access": "Abstract and author thesis",
     "checks": [
       {
         "label": "Krätz thesis, summaries on pages 17 and 19",
@@ -8235,7 +8265,14 @@
     "pmc": "",
     "id": "36322629",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36322629/",
-    "access": "Abstract"
+    "access": "Abstract",
+    "catalog_note": "The University of Zurich account describes 27 participants and serial sampling for up to two years. It reports early recovery of memory cells. The two percentages for overlap of CD4 effector memory repertoires still come from the abstract.",
+    "checks": [
+      {
+        "label": "University of Zurich, study population and early return of memory cells",
+        "url": "https://www.news.uzh.ch/en/articles/media/2022/MS-Stem-Cell-Transplantation.html"
+      }
+    ]
   },
   {
     "title": "Comparative Safety and Effectiveness of Biologic Therapy for Crohn's Disease: A CA-IBD Cohort Study.",
@@ -9348,13 +9385,18 @@
     "pmc": "",
     "id": "38996837",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38996837/",
-    "access": "Abstract",
+    "access": "Abstract and secondary review",
     "checks": [
       {
         "label": "Publisher excerpt on participants and study setting",
         "url": "https://www.sciencedirect.com/science/article/pii/S2213219824006883"
+      },
+      {
+        "label": "Minerva Clinic, Japanese clinical overview, symptoms across cohorts, reference 10",
+        "url": "https://minerva-clinic.or.jp/genetictesting/gene-list/rfxap/"
       }
-    ]
+    ],
+    "catalog_note": "A Japanese clinical genetics overview attributes the 29 of 35 pneumonia histories to this Turkish study. Its Algerian series has a different denominator. This is a check on the reported number, with no additional patients or case validation."
   },
   {
     "title": "The severe and moderate phenotypes of heritable Mac-1, LFA-1 deficiency: their quantitative definition and relation to leukocyte dysfunction and clinical features.",
@@ -10345,7 +10387,7 @@
     "access": "Abstract and secondary review",
     "notice": "The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.",
     "reading": "https://jamanetwork.com/journals/jamapediatrics/article-abstract/2852670",
-    "catalog_note": "Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. The first-year admission counts and the additional bacterial outcome still rely on the original abstract. The archive lists August 2027 for public access to PMC13458943.",
+    "catalog_note": "Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. Pivon and Gallagher describe the additional ear, nose and throat outcome. Gallagher also gives the rounded admission percentages. The exact RSV admission counts come from the original abstract. These accounts describe the same two French cohorts. The archive lists August 2027 for public access to PMC13458943.",
     "checks": [
       {
         "label": "Figure 1, year-one matched cohorts and weighting",
@@ -10366,6 +10408,14 @@
       {
         "label": "Chiavarini et al., French first-year results, reference 15",
         "url": "https://journals.sagepub.com/doi/full/10.1177/20499361261507886"
+      },
+      {
+        "label": "Pivon, Fréquence Médicale, section on bacterial ear, nose and throat admissions",
+        "url": "https://www.frequencemedicale.com/oncologie/actualites/15299-Le-nirsevimab-confirme-son-efficacite-sur-la-reduction-du-nombre-d-hospitalisations"
+      },
+      {
+        "label": "Gallagher, Drug Topics, first-year percentages and both years of additional outcomes",
+        "url": "https://www.drugtopics.com/view/nirsevimab-s-rsv-protection-fades-by-second-year"
       }
     ]
   },
@@ -11724,5 +11774,50 @@
     "access": "Article and tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13307629/",
     "catalog_note": "The authors compared 20 adults with APECED aged 23–69 with 20 controls aged 22–65. Table 1 combines equal numbers of cells per person. Earlier reports of APECED may include some of the same participants."
+  },
+  {
+    "id": "6246177",
+    "title": "Cell-mediated immunity to varicella-zoster virus after allogeneic marrow transplant.",
+    "author": "Meyers",
+    "journal": "J Infect Dis",
+    "year": "1980",
+    "doi": "10.1093/infdis/141.4.479",
+    "pmc": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6246177/",
+    "access": "Abstract and secondary review",
+    "catalog_note": "The original abstract gives the direction of the comparison in long-term survivors and P = 0.01. Arvin reports counts by history of symptomatic recurrence, with percentages of 89% and 51%. The second fraction, 15/29, is about 51.7%. The counts are retained.",
+    "checks": [
+      {
+        "label": "Arvin, recovery of adaptive immunity after transplantation, reference 43",
+        "url": "https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients"
+      }
+    ]
+  },
+  {
+    "id": "39115709",
+    "title": "Mucositis-associated bloodstream infections in adult haematology patients with fever during neutropenia: risk factors and the impact of mucositis severity.",
+    "author": "de Jonge",
+    "journal": "Support Care Cancer",
+    "year": "2024",
+    "doi": "10.1007/s00520-024-08776-w",
+    "pmc": "PMC11310222",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39115709/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11310222/",
+    "catalog_note": "The observational cohort included 416 adults at six centers. The 798 screened minus the six exclusions listed in the flow diagram leaves 424. Eight people are unaccounted for in that diagram. The related randomized study required unexplained fever at 72 hours. Its registry enrollment of 276 and the trial report’s analysis of 281 cannot serve as denominators for the observational cohort. Supplemental Table 4 reverses the order expected for the citrulline cutoff. The adjusted candidemia estimates differ between Table 3 and Supplemental Table 5. Neither disputed comparison is used here.",
+    "checks": [
+      {
+        "label": "Supplemental appendix, screening p. 4, clinical comparisons pp. 7–10 and rates p. 11",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11310222.1/520_2024_8776_MOESM1_ESM.pdf"
+      },
+      {
+        "label": "Related randomized trial cited as reference 15, analysis population",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2352302622001454"
+      },
+      {
+        "label": "NCT02149329, related randomized trial, eligibility and enrollment",
+        "url": "https://clinicaltrials.gov/study/NCT02149329"
+      }
+    ]
   }
 ]

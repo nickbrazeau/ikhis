@@ -1,12 +1,12 @@
 # IKHIS · Observation ledger
 
-**Research draft · 2026-12-27 · v0.3.0**
+**Research draft · 2026-12-28 · v0.3.0**
 
 [Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-859 HOST · 870 PATHOGEN · 120 CONTEXT
+863 HOST · 879 PATHOGEN · 121 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -1483,18 +1483,22 @@ Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
 <a id="urate-history"></a>
 ### urate-history · Cytokine output on subsequent stimulation
 
-**The authors reported greater proinflammatory output and lower IL-1 receptor antagonist production following exposure.** No contrast interval reported in the abstract.
+**Cells previously exposed to soluble urate released more IL-1β and less IL-1 receptor antagonist on subsequent stimulation.** Only the directions of the differences could be confirmed. No contrast interval was available.
 
 - Ex vivo comparison of responses after prior urate exposure · People with gout and healthy volunteers · Blood mononuclear cells
 - Index · Mixed populations · Cell or tissue assay · Cellular activity · Blood or serum
 - Comparison — Prior soluble urate exposure versus control in healthy donor cells
-- Denominator — Sample count unavailable in abstract
+- Denominator — Number of healthy donors in the exposure comparison unavailable in both accounts.
 - Window — A later response after prior exposure
-- Limits — The study asks about a later response in separated cells. Differences in the physical state of urate across studies remain possible.
+- Limits — The outcome is a response to a later stimulus. It does not show that soluble urate alone caused release. Other reports differ in physical form and the cell populations tested.
 
 [Crișan 2016](SOURCES.md#25649144) · PMID-25649144 · [PMID 25649144](https://pubmed.ncbi.nlm.nih.gov/25649144/)
 
-Abstract · Abstract, ex vivo comparison
+Abstract and secondary review · Review section on soluble urate and crystals, reference 56, for both directions. Original abstract, healthy-donor comparison for sequence and population.
+
+> Catalog note · A review summarizes both directions in the original comparison. It gives no donor count. A difference between cells from people with gout and controls would compare different people and is separate from the exposure comparison.
+
+> Checked against · [Review, soluble urate and crystal signaling, reference 56](https://pmc.ncbi.nlm.nih.gov/articles/PMC9708725/)
 
 Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
 
@@ -3089,18 +3093,22 @@ Questions · [Delivery and target loss](ATLAS.md#granule-release)
 <a id="adcc-older"></a>
 ### adcc-older · Antibody-dependent effector readouts relative to hemagglutination inhibition
 
-**Many participants had detectable cellular activity before vaccination despite low inhibition titers. Baseline cellular activity did not distinguish later inhibition responses.** No contrast interval reported in the abstract.
+**Over 70% had detectable antibody-dependent cellular cytotoxicity (ADCC) antibodies to the H1N1 and B vaccine components despite low HAI titers. Baseline activity did not predict the later HAI response in this analysis.** The report summarizes baseline detection across assays. The direct cytotoxicity comparison used 30 of the 50 participants. No clinical prediction interval was reported.
 
 - Comparison of vaccine-response groups with multiple antibody function assays · Adults aged at least 65 selected by their response to seasonal influenza vaccination · Serum and cell-based readouts
 - Index · Healthy volunteers · Functional test on a sample · Antibody activity · Blood or serum
-- Comparison — Baseline and post-vaccination responses across strata of hemagglutination inhibition
-- Denominator — Three response strata with 16–17 participants each
-- Window — 2008–2009 influenza vaccination
-- Limits — The groups were selected by the later inhibition response. Concordance of changes across assays is different from the value of a baseline predictor.
+- Comparison — Baseline antibody activity across groups defined by later hemagglutination inhibition (HAI)
+- Denominator — 50 of 1,249 completers selected for low baseline inhibition titers. The day 21 groups comprised 16 nonresponders, 17 low and 17 high responders. The parent trial enrolled 1,268.
+- Window — Before vaccination and on day 21, 2008–2009 vaccine
+- Limits — Nonresponders had to have low inhibition titers both before and after vaccination. Responders had to have low baseline titers. Assays can change together without the initial level predicting the later response. The analysis did not test clinical protection.
 
 [Vanderven 2017](SOURCES.md#29106590) · PMID-29106590 · [PMID 29106590](https://pubmed.ncbi.nlm.nih.gov/29106590/)
 
-Abstract · Abstract, response groups
+Article results and figures · Selection of cohort, Figure 1, Results on baseline HAI and Figure 3. Discussion on baseline detection and the analysis cited as Supplementary Figure 2. Registry, participant flow.
+
+> Catalog note · The registry lists 631 and 637 participants who started the two vaccine arms and 623 and 626 who completed them. Figure 1 reports 1,249 completers, of whom 557 met the antibody response definition and 692 did not. The authors selected all 50 for low baseline inhibition titers. The 16 nonresponders also had to have low titers after vaccination. The later groups do not reproduce the randomized comparison.
+
+> Checked against · [NCT00735475, participant flow and results](https://clinicaltrials.gov/study/NCT00735475?tab=results)
 
 Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 
@@ -5908,7 +5916,11 @@ Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
 
 [Ruder 2022](SOURCES.md#36322629) · MS-RUDER-AUTO · [PMID 36322629](https://pubmed.ncbi.nlm.nih.gov/36322629/)
 
-Abstract · Abstract, results
+Abstract · Abstract, results for both percentages. University of Zurich report for location and duration of follow-up.
+
+> Catalog note · The University of Zurich account describes 27 participants and serial sampling for up to two years. It reports early recovery of memory cells. The two percentages for overlap of CD4 effector memory repertoires still come from the abstract.
+
+> Checked against · [University of Zurich, study population and early return of memory cells](https://www.news.uzh.ch/en/articles/media/2022/MS-Stem-Cell-Transplantation.html)
 
 Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal) · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
@@ -8843,7 +8855,7 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 [Measurement index and dictionary terms](MEASURES.md#v212-cancer-marker)
 
 <a id="bmt-proliferation"></a>
-### bmt-proliferation · Proliferative response before and after transplantation recovery
+### bmt-proliferation · Proliferative response before versus after day 100 following transplantation
 
 **None of the 12 tested before reactivation showed proliferation. The mean stimulation index was 1.0 at earlier and 12.0 at later visits.** SD 0.42 and 6.03. P = .003.
 
@@ -8858,7 +8870,11 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 Abstract · Abstract, proliferation by time since transplantation
 
-Follow-up · [Cellular proliferation and earlier reactivation](FOLLOWUP.md#zoster-history)
+> Catalog note · Terada and colleagues give the count behind the 19% detection result. Arvin describes detections without skin lesions in this series. Neither account gives the timing of each cellular test relative to illness, or the response table after day 100.
+
+> Checked against · [Terada et al., p. 652, discussion, reference 13](https://citeseerx.ist.psu.edu/document?doi=f4d319654bde15da5ce66a12d82eb1d6c07bb294&repid=rep1&type=pdf#page=3) · [Arvin, review of marrow transplantation, Figure 3 discussion and reference 9](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients) · [Malavige, Oxford thesis, p. 36, Wilson 1992](https://doi.org/10.5287/ora-go1rnkkd1)
+
+Follow-up · [Cellular proliferation and recorded reactivation](FOLLOWUP.md#zoster-history)
 
 [Earlier record · P04-H11](INVENTORY.md#p04-h11)
 
@@ -18848,6 +18864,104 @@ Questions · [Counting regulatory cells and testing function](ATLAS.md#regulator
 
 [Measurement index and dictionary terms](MEASURES.md#aire-expanded-suppression)
 
+<a id="meyers-response"></a>
+### meyers-response · Positive lymphocyte response by history of shingles
+
+**A positive response was found in 16 of 18 recipients after symptomatic recurrence and 15 of 29 without recorded shingles.** The original abstract reports P = 0.01 for the comparison of survivors. The review provides the counts.
+
+- Comparison of cellular responses by earlier clinical history · Long-term survivors of allogeneic marrow transplantation · Lymphocytes
+- Index · Immune reconstitution · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Recipients with a symptomatic recurrence versus those without documented shingles
+- Denominator — 47 survivors in the comparison described in the review. Numbers initially transplanted and lost to follow-up are unclear.
+- Window — After recurrence in the symptomatic group. Intervals to testing are unclear.
+- Limits — The episode may have changed the subsequent response. A positive test among those without symptoms cannot exclude earlier silent reactivation.
+
+[Meyers 1980](SOURCES.md#6246177) · PMID-6246177 · [PMID 6246177](https://pubmed.ncbi.nlm.nih.gov/6246177/)
+
+Abstract and secondary review · Arvin, paragraph citing Meyers et al., reference 43, for counts and sequence. Meyers et al., abstract, long-term survivors, for the test of association.
+
+> Catalog note · The original abstract gives the direction of the comparison in long-term survivors and P = 0.01. Arvin reports counts by history of symptomatic recurrence, with percentages of 89% and 51%. The second fraction, 15/29, is about 51.7%. The counts are retained.
+
+> Checked against · [Arvin, recovery of adaptive immunity after transplantation, reference 43](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients)
+
+Follow-up · [Cellular response after a symptomatic recurrence](FOLLOWUP.md#meyers-after)
+
+Questions · [Timing of reactivation](ATLAS.md#zoster-order)
+
+[Measurement index and dictionary terms](MEASURES.md#meyers-response)
+
+<a id="switch-initial"></a>
+### switch-initial · Initial antibody response across the tested subset
+
+**The thesis describes an initially reduced response in everyone assessed. Some results reached the reference range at the later assessment even though IgM predominated over IgG.** The two summaries describe one analysis. They do not supply an effect size or the number in range later.
+
+- Cell phenotyping and human diagnostic immunization · Tested participants with antibody class-switch disorders in the Renner series · Serum
+- Index · Inborn disorder · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Initial antibody response compared with the reference range
+- Denominator — Tested subset of a 17-person series with six diagnoses. The thesis gives no count for this first assessment.
+- Window — After the first diagnostic immunization
+- Limits — Total antibody activity can recover while its class distribution remains unusual. The pooled result cannot establish who was tested or how responses varied across the six diagnoses.
+
+[Renner 2021](SOURCES.md#33276124) · PMID-33276124 · [PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/)
+
+Abstract and author thesis · Krätz, thesis pp. 17 and 19, German and English summaries of the second paper. Article, Subjects for the entire cohort.
+
+> Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis.
+
+> Checked against · [Krätz thesis, summaries on pages 17 and 19](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Publisher, Subjects and reference to Table 1](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
+
+Questions · [Class switching and selection](ATLAS.md#switch-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#switch-initial)
+
+<a id="adcc-older-hai"></a>
+### adcc-older-hai · Seroconversion to the influenza B component in the selected groups
+
+**0/16 nonresponders, 9/17 low responders and 16/17 high responders met the component-specific definition (0%, 53% and 94%).** Selected subgroup proportions. The counts give no estimate of the proportion responding in the parent trial.
+
+- Selected groups from the same vaccination trial · Adults aged at least 65 selected by their response to seasonal influenza vaccination · Serum
+- Index · Healthy volunteers · Functional test on a sample · Antibody activity · Blood or serum
+- Comparison — No, low or high overall HAI response, classified using at least two of three vaccine components
+- Denominator — The 50 selected older adults, grouped by response after vaccination (16, 17 and 17).
+- Window — Day 21 compared with baseline
+- Limits — The same inhibition responses contributed to group selection. The result illustrates the selection rule and cannot independently validate it.
+
+[Vanderven 2017](SOURCES.md#29106590) · PMID-29106590 · [PMID 29106590](https://pubmed.ncbi.nlm.nih.gov/29106590/)
+
+Article results and figures · Figures 1 and 2C and Results on postvaccination HAI titers.
+
+> Catalog note · The registry lists 631 and 637 participants who started the two vaccine arms and 623 and 626 who completed them. Figure 1 reports 1,249 completers, of whom 557 met the antibody response definition and 692 did not. The authors selected all 50 for low baseline inhibition titers. The 16 nonresponders also had to have low titers after vaccination. The later groups do not reproduce the randomized comparison.
+
+> Checked against · [NCT00735475, participant flow and results](https://clinicaltrials.gov/study/NCT00735475?tab=results)
+
+Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
+
+[Measurement index and dictionary terms](MEASURES.md#adcc-older-hai)
+
+<a id="adcc-older-function"></a>
+### adcc-older-function · Change in antibody-dependent cell killing in a smaller subset
+
+**For influenza B, the authors report an increase in both responder groups. For the H1N1 component only the high responders had a statistically detectable increase. Neither comparison showed an increase in the nonresponder group.** Paired tests within groups. The text gives no interval for the difference in change between response groups.
+
+- Comparison of vaccine-response groups with multiple antibody function assays · Adults aged at least 65 selected by their response to seasonal influenza vaccination · Serum and cell-based readouts
+- Index · Healthy volunteers · Functional test on a sample · Antibody activity · Blood or serum
+- Comparison — Within-person change by HAI response group
+- Denominator — 30 participants drawn from the 50, with 10 selected from each day 21 HAI response group.
+- Window — Before vaccination and on day 21
+- Limits — Differences in statistical significance between groups do not establish that their changes differed. Direct cell killing and antibody binding to a receptor are separate measurements.
+
+[Vanderven 2017](SOURCES.md#29106590) · PMID-29106590 · [PMID 29106590](https://pubmed.ncbi.nlm.nih.gov/29106590/)
+
+Article results and figures · Results on cytotoxicity after vaccination and Figure 6A, including the paired-test legend.
+
+> Catalog note · The registry lists 631 and 637 participants who started the two vaccine arms and 623 and 626 who completed them. Figure 1 reports 1,249 completers, of whom 557 met the antibody response definition and 692 did not. The authors selected all 50 for low baseline inhibition titers. The 16 nonresponders also had to have low titers after vaccination. The later groups do not reproduce the randomized comparison.
+
+> Checked against · [NCT00735475, participant flow and results](https://clinicaltrials.gov/study/NCT00735475?tab=results)
+
+Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
+
+[Measurement index and dictionary terms](MEASURES.md#adcc-older-function)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -19347,7 +19461,7 @@ Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Wound repa
 <a id="mhc-pneumonia"></a>
 ### mhc-pneumonia · History of pneumonia
 
-**29 of 35 (82.9%) had pneumonia recorded.** Descriptive finding. The abstract gives no interval.
+**29 of 35 (82.9%) had a history of pneumonia.** Descriptive finding. The abstract gives no interval.
 
 - Multicenter chart review · People with MHC class II deficiency at 12 centers in Türkiye · Respiratory history
 - Index · Inborn disorder · Lung · Clinical history · Records, registry or codes · Syndrome without specified cause · Clinical history or selected cases · Selected cases
@@ -19358,9 +19472,11 @@ Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Wound repa
 
 [Gulec Koksal 2024](SOURCES.md#38996837) · PMID-38996837 · [PMID 38996837](https://pubmed.ncbi.nlm.nih.gov/38996837/)
 
-Abstract · Abstract, pneumonia history. Publisher preview, cohort characteristics for age and relatedness.
+Abstract and secondary review · Minerva Clinic, comparison of the Turkish and Algerian cohorts, reference 10, and article abstract for pneumonia. Publisher preview, cohort characteristics for age and relatedness.
 
-> Checked against · [Publisher excerpt on participants and study setting](https://www.sciencedirect.com/science/article/pii/S2213219824006883)
+> Catalog note · A Japanese clinical genetics overview attributes the 29 of 35 pneumonia histories to this Turkish study. Its Algerian series has a different denominator. This is a check on the reported number, with no additional patients or case validation.
+
+> Checked against · [Publisher excerpt on participants and study setting](https://www.sciencedirect.com/science/article/pii/S2213219824006883) · [Minerva Clinic, Japanese clinical overview, symptoms across cohorts, reference 10](https://minerva-clinic.or.jp/genetictesting/gene-list/rfxap/)
 
 Clinical setting · [Deficient expression of MHC class II](SETTINGS.md#presentation)
 
@@ -28367,7 +28483,7 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 [Measurement index and dictionary terms](MEASURES.md#v212-cancer-illness)
 
 <a id="bmt-reactivation"></a>
-### bmt-reactivation · Clinical or subclinical reactivation and a later response measurement
+### bmt-reactivation · Clinical or subclinical reactivation and response status after transplant day 100
 
 **5 of 8 with a detectable response had a recorded reactivation, compared with 0 of 6 without a detectable response.** No interval or comparative test reported for these 14.
 
@@ -28382,6 +28498,10 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 Abstract · Abstract, reactivation among people assessed after day 100
 
+> Catalog note · Terada and colleagues give the count behind the 19% detection result. Arvin describes detections without skin lesions in this series. Neither account gives the timing of each cellular test relative to illness, or the response table after day 100.
+
+> Checked against · [Terada et al., p. 652, discussion, reference 13](https://citeseerx.ist.psu.edu/document?doi=f4d319654bde15da5ce66a12d82eb1d6c07bb294&repid=rep1&type=pdf#page=3) · [Arvin, review of marrow transplantation, Figure 3 discussion and reference 9](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients) · [Malavige, Oxford thesis, p. 36, Wilson 1992](https://doi.org/10.5287/ora-go1rnkkd1)
+
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
 [Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
@@ -28390,7 +28510,7 @@ Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.
 
 [Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
-Follow-up · [Cellular proliferation and earlier reactivation](FOLLOWUP.md#zoster-history)
+Follow-up · [Cellular proliferation and recorded reactivation](FOLLOWUP.md#zoster-history)
 
 [Earlier record · P04-H11](INVENTORY.md#p04-h11)
 
@@ -30919,7 +31039,7 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 <a id="snds-one-year"></a>
 ### snds-one-year · Hospitalization for RSV-associated lower respiratory illness during a full year
 
-**299 immunized and 899 unimmunized infants had a hospitalization. The weighted effectiveness estimate was 66%.** 95% CI 61–70%.
+**299 immunized infants (0.8%) and 899 unimmunized infants (2.4%) had a hospitalization. The weighted effectiveness estimate was 66%.** 95% CI 61–70%.
 
 - National matched analysis extending observation through a second year · Infants born in metropolitan France before the 2023 campaign · National health records
 - Index · Passive immunization · Clinical follow-up · Health care use · Records, registry or codes · Viral · Community or other follow-up · Observational groups
@@ -30930,13 +31050,13 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 
 [Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2023 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
 
-Abstract and secondary review · Figure 1 caption for the 2023 cohort. Chiavarini et al., reference 15, for the effectiveness estimate and interval. Article abstract for infants with admissions.
+Abstract and secondary review · Figure 1 caption for the 2023 cohort. Chiavarini et al., reference 15, for the estimate and interval. Gallagher, year-one rates, for percentages. Article abstract for counts.
 
 > Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. The first-year admission counts and the additional bacterial outcome still rely on the original abstract. The archive lists August 2027 for public access to PMC13458943.
+> Catalog note · Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. Pivon and Gallagher describe the additional ear, nose and throat outcome. Gallagher also gives the rounded admission percentages. The exact RSV admission counts come from the original abstract. These accounts describe the same two French cohorts. The archive lists August 2027 for public access to PMC13458943.
 
-> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ) · [Chiavarini et al., French first-year results, reference 15](https://journals.sagepub.com/doi/full/10.1177/20499361261507886)
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ) · [Chiavarini et al., French first-year results, reference 15](https://journals.sagepub.com/doi/full/10.1177/20499361261507886) · [Pivon, Fréquence Médicale, section on bacterial ear, nose and throat admissions](https://www.frequencemedicale.com/oncologie/actualites/15299-Le-nirsevimab-confirme-son-efficacite-sur-la-reduction-du-nombre-d-hospitalisations) · [Gallagher, Drug Topics, first-year percentages and both years of additional outcomes](https://www.drugtopics.com/view/nirsevimab-s-rsv-protection-fades-by-second-year)
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
@@ -30951,7 +31071,7 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 <a id="snds-second"></a>
 ### snds-second · RSV-related lower respiratory admission during year two
 
-**The weighted hazard ratio was 1.03.** 95% CI 0.73–1.43.
+**Both groups had reported admission proportions of 0.2% after rounding. The weighted hazard ratio was 1.03.** 95% CI 0.73–1.43.
 
 - National matched analysis extending observation through a second year · Infants born in metropolitan France before the 2023 campaign · National health records
 - Index · Passive immunization · Clinical follow-up · Health care use · Records, registry or codes · Viral · Community or other follow-up · Observational groups
@@ -30962,13 +31082,13 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 
 [Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2023 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
 
-Abstract and secondary review · Abstract and Valent et al., Introduction, reference 17, for the estimate and interval. Figure 2 caption for pairs, dates and weighting.
+Abstract and secondary review · Abstract and Valent et al., Introduction, reference 17, for the estimate and interval. Figure 2 caption for pairs, dates and weighting. Gallagher, second-year results, for the rounded percentages.
 
 > Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. The first-year admission counts and the additional bacterial outcome still rely on the original abstract. The archive lists August 2027 for public access to PMC13458943.
+> Catalog note · Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. Pivon and Gallagher describe the additional ear, nose and throat outcome. Gallagher also gives the rounded admission percentages. The exact RSV admission counts come from the original abstract. These accounts describe the same two French cohorts. The archive lists August 2027 for public access to PMC13458943.
 
-> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ) · [Chiavarini et al., French first-year results, reference 15](https://journals.sagepub.com/doi/full/10.1177/20499361261507886)
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ) · [Chiavarini et al., French first-year results, reference 15](https://journals.sagepub.com/doi/full/10.1177/20499361261507886) · [Pivon, Fréquence Médicale, section on bacterial ear, nose and throat admissions](https://www.frequencemedicale.com/oncologie/actualites/15299-Le-nirsevimab-confirme-son-efficacite-sur-la-reduction-du-nombre-d-hospitalisations) · [Gallagher, Drug Topics, first-year percentages and both years of additional outcomes](https://www.drugtopics.com/view/nirsevimab-s-rsv-protection-fades-by-second-year)
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
@@ -30983,7 +31103,7 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 <a id="snds-next-birth"></a>
 ### snds-next-birth · First-year hospitalization for RSV lower respiratory illness in a new annual cohort
 
-**Hospitalization occurred in 456 versus 1,711 infants. Estimated effectiveness was 72%.** 95% CI 69–75%.
+**456 immunized infants (0.5%) and 1,711 unimmunized infants (1.9%) had a hospitalization. The weighted effectiveness estimate was 72%.** 95% CI 69–75%.
 
 - Separate annual matched cohort in the same national health data system · Infants born in metropolitan France before the 2024 campaign · National health records
 - Index · Passive immunization · Clinical follow-up · Health care use · Records, registry or codes · Viral · Community or other follow-up · Observational groups
@@ -30994,13 +31114,13 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 
 [Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2024 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
 
-Abstract and secondary review · Figure 1 caption for the 2024 cohort. Chiavarini et al., reference 15, for the effectiveness estimate and interval. Article abstract for infants with admissions.
+Abstract and secondary review · Figure 1 caption for the 2024 cohort. Chiavarini et al., reference 15, for the estimate and interval. Gallagher, year-one rates, for percentages. Article abstract for counts.
 
 > Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. The first-year admission counts and the additional bacterial outcome still rely on the original abstract. The archive lists August 2027 for public access to PMC13458943.
+> Catalog note · Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. Pivon and Gallagher describe the additional ear, nose and throat outcome. Gallagher also gives the rounded admission percentages. The exact RSV admission counts come from the original abstract. These accounts describe the same two French cohorts. The archive lists August 2027 for public access to PMC13458943.
 
-> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ) · [Chiavarini et al., French first-year results, reference 15](https://journals.sagepub.com/doi/full/10.1177/20499361261507886)
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ) · [Chiavarini et al., French first-year results, reference 15](https://journals.sagepub.com/doi/full/10.1177/20499361261507886) · [Pivon, Fréquence Médicale, section on bacterial ear, nose and throat admissions](https://www.frequencemedicale.com/oncologie/actualites/15299-Le-nirsevimab-confirme-son-efficacite-sur-la-reduction-du-nombre-d-hospitalisations) · [Gallagher, Drug Topics, first-year percentages and both years of additional outcomes](https://www.drugtopics.com/view/nirsevimab-s-rsv-protection-fades-by-second-year)
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
@@ -31015,24 +31135,24 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 <a id="snds-other"></a>
 ### snds-other · Admissions attributed to bacterial ear, nose or throat infection
 
-**For this additional outcome the weighted hazard ratio was 1.43.** 95% CI 1.15–1.78.
+**The weighted hazard ratio for a bacterial ear, nose or throat admission was 1.43.** 95% CI 1.15–1.78.
 
 - Separate annual matched cohort in the same national health data system · Infants born in metropolitan France before the 2024 campaign · National health records
 - Index · Passive immunization · Clinical follow-up · Health care use · Records, registry or codes · Bacterial · Community or other follow-up · Observational groups
 - Comparison — Children with versus without recorded nirsevimab receipt
-- Denominator — 87,763 matched pairs in 2024. Counts for this outcome are absent from the abstract.
+- Denominator — 87,763 matched pairs in the 2024 cohort. Admission counts for this additional outcome were unavailable.
 - Window — First year in the 2024 cohort
-- Limits — Several additional outcomes were considered. Care-seeking behavior, coding and selection can differ. The association cannot establish an adverse effect or a mechanism.
+- Limits — The secondary reports describe mainly acute middle-ear infections. Several additional outcomes were examined. Differences in care-seeking, coding or selection could affect the association. Its cause is unresolved.
 
 [Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2024 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
 
-Abstract · Abstract, first-year ear, nose and throat result in 2024. Figure 1 caption for matching and weighting.
+Abstract and secondary review · Gallagher, section on additional outcomes, and article abstract for the estimate and interval. Pivon, ear, nose and throat section for direction and diagnosis. Figure 1 caption for matching.
 
 > Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. The first-year admission counts and the additional bacterial outcome still rely on the original abstract. The archive lists August 2027 for public access to PMC13458943.
+> Catalog note · Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. Pivon and Gallagher describe the additional ear, nose and throat outcome. Gallagher also gives the rounded admission percentages. The exact RSV admission counts come from the original abstract. These accounts describe the same two French cohorts. The archive lists August 2027 for public access to PMC13458943.
 
-> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ) · [Chiavarini et al., French first-year results, reference 15](https://journals.sagepub.com/doi/full/10.1177/20499361261507886)
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ) · [Chiavarini et al., French first-year results, reference 15](https://journals.sagepub.com/doi/full/10.1177/20499361261507886) · [Pivon, Fréquence Médicale, section on bacterial ear, nose and throat admissions](https://www.frequencemedicale.com/oncologie/actualites/15299-Le-nirsevimab-confirme-son-efficacite-sur-la-reduction-du-nombre-d-hospitalisations) · [Gallagher, Drug Topics, first-year percentages and both years of additional outcomes](https://www.drugtopics.com/view/nirsevimab-s-rsv-protection-fades-by-second-year)
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
@@ -42680,6 +42800,268 @@ Questions · [Splenic filtration](ATLAS.md#splenic-filter)
 
 [Measurement index and dictionary terms](MEASURES.md#asplenia-admitted)
 
+<a id="bmt-detection"></a>
+### bmt-detection · Recipients with varicella-zoster virus detected in blood
+
+**7 of 37 recipients (19%) had a positive blood result.** Descriptive proportion. The reports do not give a precision interval.
+
+- Longitudinal clinical series with antigen response testing · Bone marrow transplant recipients with post-transplant blood sampling · Peripheral blood
+- Index · Immune reconstitution · Blood or serum · Detection or carriage · Laboratory detection · Viral · Care around transplantation or immune recovery · Descriptive follow-up
+- Comparison — Any documented detection within this series
+- Denominator — 37 marrow transplant recipients tested for viral DNA.
+- Window — Post-transplant surveillance. Individual dates and number of tests per person are unavailable.
+- Limits — Some detections occurred without skin lesions. Symptomatic shingles and the combined reactivation outcome have different definitions. The 14 recipients classified by later cellular response form a separate analysis.
+
+[Wilson 1992](SOURCES.md#1309369) · WILSON-BMT · [PMID 1309369](https://pubmed.ncbi.nlm.nih.gov/1309369/)
+
+Abstract and secondary review · Terada et al., p. 652, reference 13 for 7 of 37. Wilson et al. abstract and Malavige p. 36 for 19%. Arvin, discussion of Figure 3 for detections without skin lesions.
+
+> Catalog note · Terada and colleagues give the count behind the 19% detection result. Arvin describes detections without skin lesions in this series. Neither account gives the timing of each cellular test relative to illness, or the response table after day 100.
+
+> Checked against · [Terada et al., p. 652, discussion, reference 13](https://citeseerx.ist.psu.edu/document?doi=f4d319654bde15da5ce66a12d82eb1d6c07bb294&repid=rep1&type=pdf#page=3) · [Arvin, review of marrow transplantation, Figure 3 discussion and reference 9](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients) · [Malavige, Oxford thesis, p. 36, Wilson 1992](https://doi.org/10.5287/ora-go1rnkkd1)
+
+Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
+Questions · [Timing of reactivation](ATLAS.md#zoster-order)
+
+[Measurement index and dictionary terms](MEASURES.md#bmt-detection)
+
+<a id="meyers-history"></a>
+### meyers-history · Reported clinical recurrence defining the comparison groups
+
+**18 survivors had a symptomatic recurrence. The other 29 had no recorded shingles.** These are the sizes of the comparison groups. The proportion with recurrence among all transplant recipients is unavailable.
+
+- Comparison of cellular responses by earlier clinical history · Long-term survivors of allogeneic marrow transplantation · Clinical follow-up
+- Index · Immune reconstitution · Clinical follow-up · Reactivation · Recorded clinical history · Viral · Care around transplantation or immune recovery · Observational groups
+- Comparison — Symptomatic history at the time of the immune comparison
+- Denominator — 47 survivors in the comparison described in the review. Numbers initially transplanted and lost to follow-up are unclear.
+- Window — After transplantation, before the reported response comparison in those with shingles
+- Limits — Survival and availability for testing determine who enters this comparison. People without a clinical episode may still have had an unrecognized reactivation.
+
+[Meyers 1980](SOURCES.md#6246177) · PMID-6246177 · [PMID 6246177](https://pubmed.ncbi.nlm.nih.gov/6246177/)
+
+Abstract and secondary review · Arvin, recovery of adaptive immunity, reference 43 for the history groups. Meyers et al., abstract, long-term survivors.
+
+> Catalog note · The original abstract gives the direction of the comparison in long-term survivors and P = 0.01. Arvin reports counts by history of symptomatic recurrence, with percentages of 89% and 51%. The second fraction, 15/29, is about 51.7%. The counts are retained.
+
+> Checked against · [Arvin, recovery of adaptive immunity after transplantation, reference 43](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients)
+
+Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Defines comparison groups
+
+Follow-up · [Cellular response after a symptomatic recurrence](FOLLOWUP.md#meyers-after)
+
+Questions · [Timing of reactivation](ATLAS.md#zoster-order)
+
+[Measurement index and dictionary terms](MEASURES.md#meyers-history)
+
+<a id="snds-ent-first"></a>
+### snds-ent-first · Admissions attributed to bacterial ear, nose or throat infection
+
+**The weighted hazard ratio for a bacterial ear, nose or throat admission was 1.36.** 95% CI 1.00–1.84. The reported lower bound is the null value.
+
+- National matched analysis extending observation through a second year · Infants born in metropolitan France before the 2023 campaign · National health records
+- Index · Passive immunization · Clinical follow-up · Health care use · Records, registry or codes · Bacterial · Community or other follow-up · Observational groups
+- Comparison — Nirsevimab recipients and matched infants without recorded receipt
+- Denominator — 74,672 infants in 37,336 matched pairs per Figure 1. The abstract gives 37,366 pairs, inconsistent with its overall and sex-specific counts. Event counts for this outcome are unavailable.
+- Window — First year following 2023 immunization
+- Limits — This was one of several additional outcomes. The number admitted cannot be recovered from a hazard ratio. The second year uses many of these same infants.
+
+[Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2023 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
+
+Abstract and secondary review · Figure 1 caption for the first-year 2023 cohort. Gallagher, additional outcomes, and article abstract for the estimate and interval. Pivon, ear, nose and throat section.
+
+> Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
+
+> Catalog note · Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. Pivon and Gallagher describe the additional ear, nose and throat outcome. Gallagher also gives the rounded admission percentages. The exact RSV admission counts come from the original abstract. These accounts describe the same two French cohorts. The archive lists August 2027 for public access to PMC13458943.
+
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ) · [Chiavarini et al., French first-year results, reference 15](https://journals.sagepub.com/doi/full/10.1177/20499361261507886) · [Pivon, Fréquence Médicale, section on bacterial ear, nose and throat admissions](https://www.frequencemedicale.com/oncologie/actualites/15299-Le-nirsevimab-confirme-son-efficacite-sur-la-reduction-du-nombre-d-hospitalisations) · [Gallagher, Drug Topics, first-year percentages and both years of additional outcomes](https://www.drugtopics.com/view/nirsevimab-s-rsv-protection-fades-by-second-year)
+
+Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
+
+[Measurement index and dictionary terms](MEASURES.md#snds-ent-first)
+
+<a id="snds-ent-second"></a>
+### snds-ent-second · Admissions attributed to bacterial ear, nose or throat infection
+
+**The weighted hazard ratio for an ear, nose or throat admission was 1.56.** 95% CI 1.10–2.22.
+
+- National matched analysis extending observation through a second year · Infants born in metropolitan France before the 2023 campaign · National health records
+- Index · Passive immunization · Clinical follow-up · Health care use · Records, registry or codes · Bacterial · Community or other follow-up · Observational groups
+- Comparison — Infants who had received nirsevimab in 2023 versus matched comparators
+- Denominator — 37,320 matched pairs from the 2023 birth cohort in the second year, per Figure 2. They came from 37,336 pairs in year one. Event counts for this outcome are unavailable.
+- Window — September 1, 2024 to August 31, 2025, the second follow-up year for the 2023 cohort
+- Limits — This second year follows infants classified by earlier immunization. It overlaps the calendar interval of first-year follow-up for the new cohort. The interval alone cannot show that the association changed between years.
+
+[Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2023 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
+
+Abstract and secondary review · Figure 2 caption for the 2023 cohort during its second year. Gallagher, additional outcomes, and article abstract for the estimate and interval.
+
+> Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
+
+> Catalog note · Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. Pivon and Gallagher describe the additional ear, nose and throat outcome. Gallagher also gives the rounded admission percentages. The exact RSV admission counts come from the original abstract. These accounts describe the same two French cohorts. The archive lists August 2027 for public access to PMC13458943.
+
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ) · [Chiavarini et al., French first-year results, reference 15](https://journals.sagepub.com/doi/full/10.1177/20499361261507886) · [Pivon, Fréquence Médicale, section on bacterial ear, nose and throat admissions](https://www.frequencemedicale.com/oncologie/actualites/15299-Le-nirsevimab-confirme-son-efficacite-sur-la-reduction-du-nombre-d-hospitalisations) · [Gallagher, Drug Topics, first-year percentages and both years of additional outcomes](https://www.drugtopics.com/view/nirsevimab-s-rsv-protection-fades-by-second-year)
+
+Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
+
+[Measurement index and dictionary terms](MEASURES.md#snds-ent-second)
+
+<a id="dutch-fever-bsi"></a>
+### dutch-fever-bsi · Bloodstream infections meeting mucosal injury criteria
+
+**105 people had 129 bloodstream infections. Of these episodes, 63 in 60 people met mucosal barrier injury criteria. The 60 include 52 with bacterial events and nine with Candida events, with one person in both groups.** 109 of the 129 episodes were detected within 72 hours of fever onset. That timing covers all bloodstream infections, including those outside the mucosal injury category.
+
+- Prospective observational cohort at six Dutch hospitals · Adults with hematologic cancer, high-risk neutropenia and fever after intensive treatment or transplantation · Blood and clinical records
+- Index · Acquired dysfunction · Blood or serum · New event · Defined study endpoint · Mixed or unspecified microbiology · Therapy or care strategy · Descriptive follow-up
+- Comparison — All confirmed episodes and the subset meeting surveillance criteria
+- Denominator — 416 participants with fever. The investigators screened 798 people. This cohort includes patients ineligible for a related randomized trial.
+- Window — Fever during neutropenia, December 2014 to July 2019
+- Limits — The study used a surveillance definition. It cannot establish an oral or intestinal route of entry. One person could have several episodes.
+
+[de Jonge 2024](SOURCES.md#39115709) · NL-FEVER-2014-19 · [PMID 39115709](https://pubmed.ncbi.nlm.nih.gov/39115709/)
+
+Article and tables · Participants, Table 1, Bloodstream infections and the separate bacterial and fungal analyses. Supplemental Figure 1 on p. 4 for screening.
+
+> Catalog note · The observational cohort included 416 adults at six centers. The 798 screened minus the six exclusions listed in the flow diagram leaves 424. Eight people are unaccounted for in that diagram. The related randomized study required unexplained fever at 72 hours. Its registry enrollment of 276 and the trial report’s analysis of 281 cannot serve as denominators for the observational cohort. Supplemental Table 4 reverses the order expected for the citrulline cutoff. The adjusted candidemia estimates differ between Table 3 and Supplemental Table 5. Neither disputed comparison is used here.
+
+> Checked against · [Supplemental appendix, screening p. 4, clinical comparisons pp. 7–10 and rates p. 11](https://pmc-oa-opendata.s3.amazonaws.com/PMC11310222.1/520_2024_8776_MOESM1_ESM.pdf) · [Related randomized trial cited as reference 15, analysis population](https://www.sciencedirect.com/science/article/pii/S2352302622001454) · [NCT02149329, related randomized trial, eligibility and enrollment](https://clinicaltrials.gov/study/NCT02149329)
+
+Clinical setting · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
+
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Reported finding
+
+Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury) · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#dutch-fever-bsi)
+
+<a id="dutch-fever-association"></a>
+### dutch-fever-association · Citrulline and the odds of a qualifying bloodstream infection
+
+**Unadjusted odds ratio 1.03 per 1 µmol/L lower citrulline.** 95% CI 0.97–1.09. The final multivariable model omits this marker and provides no adjusted estimate for it.
+
+- Prospective observational cohort at six Dutch hospitals · Adults with hematologic cancer, high-risk neutropenia and fever after intensive treatment or transplantation · Blood and clinical records
+- Index · Acquired dysfunction · Blood or serum · New event · Defined study endpoint · Mixed or unspecified microbiology · Therapy or care strategy · Marker association
+- Comparison — Per 1 µmol/L lower citrulline in the subset with measurements
+- Denominator — 248 participants tested. The two reported strata account for 49 with a qualifying event.
+- Window — Blood was sampled the morning after fever began. Infection assessment began at fever onset.
+- Limits — The threshold row labels 12/92 and 37/156 in an order inconsistent with the main text and the odds ratio. Its direction is unresolved. This continuous comparison cannot establish prediction before fever.
+
+[de Jonge 2024](SOURCES.md#39115709) · NL-FEVER-2014-19 · [PMID 39115709](https://pubmed.ncbi.nlm.nih.gov/39115709/)
+
+Article and tables · Supplemental Table 4, pp. 7–8, continuous citrulline row and footnote. Main text, Mucositis, and Table 2.
+
+> Catalog note · The observational cohort included 416 adults at six centers. The 798 screened minus the six exclusions listed in the flow diagram leaves 424. Eight people are unaccounted for in that diagram. The related randomized study required unexplained fever at 72 hours. Its registry enrollment of 276 and the trial report’s analysis of 281 cannot serve as denominators for the observational cohort. Supplemental Table 4 reverses the order expected for the citrulline cutoff. The adjusted candidemia estimates differ between Table 3 and Supplemental Table 5. Neither disputed comparison is used here.
+
+> Checked against · [Supplemental appendix, screening p. 4, clinical comparisons pp. 7–10 and rates p. 11](https://pmc-oa-opendata.s3.amazonaws.com/PMC11310222.1/520_2024_8776_MOESM1_ESM.pdf) · [Related randomized trial cited as reference 15, analysis population](https://www.sciencedirect.com/science/article/pii/S2352302622001454) · [NCT02149329, related randomized trial, eligibility and enrollment](https://clinicaltrials.gov/study/NCT02149329)
+
+Clinical setting · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
+
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Reported finding
+
+Follow-up · [Citrulline after onset of fever](FOLLOWUP.md#dutch-fever)
+
+Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
+
+[Measurement index and dictionary terms](MEASURES.md#dutch-fever-association)
+
+<a id="dutch-fever-mouth"></a>
+### dutch-fever-mouth · Qualifying bloodstream infections by oral mucositis grade
+
+**44/228 (19.3%), 10/138 (7.2%) and 5/48 (10.4%) had an event in the respective groups.** Unadjusted odds ratios versus grade 0 were 0.33 (95% CI 0.16–0.67) and 0.49 (0.18–1.30).
+
+- Prospective observational cohort at six Dutch hospitals · Adults with hematologic cancer, high-risk neutropenia and fever after intensive treatment or transplantation · Blood and clinical records
+- Index · Acquired dysfunction · Blood or serum · New event · Defined study endpoint · Mixed or unspecified microbiology · Therapy or care strategy · Observational groups
+- Comparison — Oral grades 0, 1–2 and 3–4
+- Denominator — 414 of 416 people had an oral grade. The three groups account for 59 of the 60 people with a qualifying event.
+- Window — Clinical scoring on day one or two after fever onset
+- Limits — Everyone already had fever. The lower crude event frequencies in groups with oral injury do not establish that injury was protective. This comparison does not measure time to healing.
+
+[de Jonge 2024](SOURCES.md#39115709) · NL-FEVER-2014-19 · [PMID 39115709](https://pubmed.ncbi.nlm.nih.gov/39115709/)
+
+Article and tables · Procedures, Table 1 and Supplemental Table 4, oral grade rows on p. 7.
+
+> Catalog note · The observational cohort included 416 adults at six centers. The 798 screened minus the six exclusions listed in the flow diagram leaves 424. Eight people are unaccounted for in that diagram. The related randomized study required unexplained fever at 72 hours. Its registry enrollment of 276 and the trial report’s analysis of 281 cannot serve as denominators for the observational cohort. Supplemental Table 4 reverses the order expected for the citrulline cutoff. The adjusted candidemia estimates differ between Table 3 and Supplemental Table 5. Neither disputed comparison is used here.
+
+> Checked against · [Supplemental appendix, screening p. 4, clinical comparisons pp. 7–10 and rates p. 11](https://pmc-oa-opendata.s3.amazonaws.com/PMC11310222.1/520_2024_8776_MOESM1_ESM.pdf) · [Related randomized trial cited as reference 15, analysis population](https://www.sciencedirect.com/science/article/pii/S2352302622001454) · [NCT02149329, related randomized trial, eligibility and enrollment](https://clinicaltrials.gov/study/NCT02149329)
+
+Clinical setting · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
+
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Reported finding
+
+Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury) · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#dutch-fever-mouth)
+
+<a id="dutch-fever-intestine"></a>
+### dutch-fever-intestine · Qualifying bloodstream infections by intestinal mucositis grade
+
+**19/133 (14.3%), 32/243 (13.2%) and 7/27 (25.9%) had an event in the respective groups.** Unadjusted odds ratios versus grade 0 were 0.91 (95% CI 0.49–1.68) and 2.10 (0.78–5.64).
+
+- Prospective observational cohort at six Dutch hospitals · Adults with hematologic cancer, high-risk neutropenia and fever after intensive treatment or transplantation · Blood and clinical records
+- Index · Acquired dysfunction · Blood or serum · New event · Defined study endpoint · Mixed or unspecified microbiology · Therapy or care strategy · Observational groups
+- Comparison — Intestinal grades 0, 1–2 and the highest grade group
+- Denominator — 403 people had an intestinal grade. Their groups account for 58 of the 60 people with a qualifying event. Table 1 reports 13 missing grades. The supplement says four.
+- Window — Clinical scoring on day one or two after fever onset
+- Limits — Table 1 calls the highest category grade 3. The supplement calls it grades 3–4. The observed counts do not settle timing or show where infection started.
+
+[de Jonge 2024](SOURCES.md#39115709) · NL-FEVER-2014-19 · [PMID 39115709](https://pubmed.ncbi.nlm.nih.gov/39115709/)
+
+Article and tables · Definitions, Table 1 including missingness footnote and Supplemental Table 4, pp. 7–8.
+
+> Catalog note · The observational cohort included 416 adults at six centers. The 798 screened minus the six exclusions listed in the flow diagram leaves 424. Eight people are unaccounted for in that diagram. The related randomized study required unexplained fever at 72 hours. Its registry enrollment of 276 and the trial report’s analysis of 281 cannot serve as denominators for the observational cohort. Supplemental Table 4 reverses the order expected for the citrulline cutoff. The adjusted candidemia estimates differ between Table 3 and Supplemental Table 5. Neither disputed comparison is used here.
+
+> Checked against · [Supplemental appendix, screening p. 4, clinical comparisons pp. 7–10 and rates p. 11](https://pmc-oa-opendata.s3.amazonaws.com/PMC11310222.1/520_2024_8776_MOESM1_ESM.pdf) · [Related randomized trial cited as reference 15, analysis population](https://www.sciencedirect.com/science/article/pii/S2352302622001454) · [NCT02149329, related randomized trial, eligibility and enrollment](https://clinicaltrials.gov/study/NCT02149329)
+
+Clinical setting · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
+
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Reported finding
+
+Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
+
+[Measurement index and dictionary terms](MEASURES.md#dutch-fever-intestine)
+
+<a id="dutch-fever-time"></a>
+### dutch-fever-time · Qualifying infections by time since chemotherapy began
+
+**4, 24, 29, 3 and 3 episodes gave rates of 1.38, 8.36, 15.5, 3.49 and 3.30 per 1,000 days at risk.** Compared with week one, the adjusted incidence rate ratios were 6.05 (95% CI 2.20–16.7) in week two and 10.5 (3.66–30.1) in week three.
+
+- Prospective observational cohort at six Dutch hospitals · Adults with hematologic cancer, high-risk neutropenia and fever after intensive treatment or transplantation · Blood and clinical records
+- Index · Acquired dysfunction · Blood or serum · New event · Defined study endpoint · Mixed or unspecified microbiology · Therapy or care strategy · Descriptive follow-up
+- Comparison — Five periods starting with the first week of chemotherapy
+- Denominator — 416, 411, 393, 204 and 97 participants contributed 2,893, 2,870, 1,871, 859 and 910 days at risk across the five periods.
+- Window — Days 1–7, 8–14, 15–21, 22–28 and beyond day 28. Observation ended at discharge or the end of neutropenia.
+- Limits — The same person can contribute to several periods. The shrinking population under observation can change the rate. These periods start with treatment and cannot date infection relative to an individual marker test.
+
+[de Jonge 2024](SOURCES.md#39115709) · NL-FEVER-2014-19 · [PMID 39115709](https://pubmed.ncbi.nlm.nih.gov/39115709/)
+
+Article and tables · Table 4, counts, time at risk, incidence rates and adjusted model. Supplemental Table 8, p. 11, sensitivity analysis.
+
+> Catalog note · The observational cohort included 416 adults at six centers. The 798 screened minus the six exclusions listed in the flow diagram leaves 424. Eight people are unaccounted for in that diagram. The related randomized study required unexplained fever at 72 hours. Its registry enrollment of 276 and the trial report’s analysis of 281 cannot serve as denominators for the observational cohort. Supplemental Table 4 reverses the order expected for the citrulline cutoff. The adjusted candidemia estimates differ between Table 3 and Supplemental Table 5. Neither disputed comparison is used here.
+
+> Checked against · [Supplemental appendix, screening p. 4, clinical comparisons pp. 7–10 and rates p. 11](https://pmc-oa-opendata.s3.amazonaws.com/PMC11310222.1/520_2024_8776_MOESM1_ESM.pdf) · [Related randomized trial cited as reference 15, analysis population](https://www.sciencedirect.com/science/article/pii/S2352302622001454) · [NCT02149329, related randomized trial, eligibility and enrollment](https://clinicaltrials.gov/study/NCT02149329)
+
+Clinical setting · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
+
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Reported finding
+
+Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
+
+[Measurement index and dictionary terms](MEASURES.md#dutch-fever-time)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -45249,3 +45631,29 @@ Article and tables · Mattila et al., Table 1 population 14, FOXP3 column and pe
 Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 
 [Measurement index and dictionary terms](MEASURES.md#aire-activated-marker)
+
+<a id="dutch-fever-marker"></a>
+### dutch-fever-marker · Citrulline concentration during febrile neutropenia
+
+**Median citrulline was 8.2 µmol/L. The main results place 156/248 (62.9%) below 10 µmol/L.** Interquartile range 5.2–12.3 µmol/L. The main results and Table 3 use µmol/L. One methods sentence uses mmol/L.
+
+- Prospective observational cohort at six Dutch hospitals · Adults with hematologic cancer, high-risk neutropenia and fever after intensive treatment or transplantation · Blood
+- Index · Acquired dysfunction · Soluble marker · Blood or serum
+- Comparison — Distribution in those with a blood measurement
+- Denominator — 248 of the 416 participants had results. Four of six centers contributed measurements.
+- Window — First morning after fever began, a median of 12 days after starting chemotherapy
+- Limits — The marker was measured after fever started. It may reflect illness already underway. The two sites without testing could differ from the four with results.
+
+[de Jonge 2024](SOURCES.md#39115709) · NL-FEVER-2014-19 · [PMID 39115709](https://pubmed.ncbi.nlm.nih.gov/39115709/)
+
+Article and tables · Procedures for the participating centers and timing. Results, Mucositis, for the distribution and denominator.
+
+> Catalog note · The observational cohort included 416 adults at six centers. The 798 screened minus the six exclusions listed in the flow diagram leaves 424. Eight people are unaccounted for in that diagram. The related randomized study required unexplained fever at 72 hours. Its registry enrollment of 276 and the trial report’s analysis of 281 cannot serve as denominators for the observational cohort. Supplemental Table 4 reverses the order expected for the citrulline cutoff. The adjusted candidemia estimates differ between Table 3 and Supplemental Table 5. Neither disputed comparison is used here.
+
+> Checked against · [Supplemental appendix, screening p. 4, clinical comparisons pp. 7–10 and rates p. 11](https://pmc-oa-opendata.s3.amazonaws.com/PMC11310222.1/520_2024_8776_MOESM1_ESM.pdf) · [Related randomized trial cited as reference 15, analysis population](https://www.sciencedirect.com/science/article/pii/S2352302622001454) · [NCT02149329, related randomized trial, eligibility and enrollment](https://clinicaltrials.gov/study/NCT02149329)
+
+Follow-up · [Citrulline after onset of fever](FOLLOWUP.md#dutch-fever)
+
+Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
+
+[Measurement index and dictionary terms](MEASURES.md#dutch-fever-marker)

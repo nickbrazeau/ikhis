@@ -1,6 +1,6 @@
 # IKHIS · From the pilot to the current observations
 
-**Research draft · 2026-12-27 · v0.3.0**
+**Research draft · 2026-12-28 · v0.3.0**
 
 [Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -244,7 +244,7 @@ The left column identifies the earlier source and arm. The right column links to
 | <a id="p04-h8"></a>[P04-H8](https://pmc.ncbi.nlm.nih.gov/articles/PMC7336559/) · HOST | cellular correlate | [HOST · Zoster hazard per log unit of the cellular response](EVIDENCE.md#v212-cancer-marker) |
 | <a id="p04-h9"></a>[P04-H9](https://pmc.ncbi.nlm.nih.gov/articles/PMC8828160/) · HOST | antibody concentration or response | [HOST · Antibody response by age and visit](EVIDENCE.md#zoe-antibody-age) |
 | <a id="p04-h10"></a>[P04-H10](https://pmc.ncbi.nlm.nih.gov/articles/PMC4327150/) · HOST | humoral and cellular response | [HOST · Antibody concentrations and activated CD4 cells](EVIDENCE.md#transplant-early)<br>[HOST · Geometric mean binding antibody concentration](EVIDENCE.md#transplant-early-igg) |
-| <a id="p04-h11"></a>[P04-H11](https://pubmed.ncbi.nlm.nih.gov/1309369/) · HOST | T-cell proliferation | [HOST · Proliferative response before and after transplantation recovery](EVIDENCE.md#bmt-proliferation)<br>[PATHOGEN · Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation) |
+| <a id="p04-h11"></a>[P04-H11](https://pubmed.ncbi.nlm.nih.gov/1309369/) · HOST | T-cell proliferation | [HOST · Proliferative response before versus after day 100 following transplantation](EVIDENCE.md#bmt-proliferation)<br>[PATHOGEN · Clinical or subclinical reactivation and response status after transplant day 100](EVIDENCE.md#bmt-reactivation) |
 
 ### P05
 

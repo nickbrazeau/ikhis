@@ -682,8 +682,8 @@
     "id": "switch-selection",
     "host": "switch-test",
     "clinical": "cd40-history",
-    "reading": "The 17 participants represent six diagnoses. The immunization summary covers only three groups. The separate clinical series includes several consequences of altered CD40 signaling, so a broad memory count cannot explain the infection histories.",
-    "change": "Class-specific responses in people with similar total memory counts would more directly assess whether the total conceals impaired switching."
+    "reading": "The 17 participants represent six diagnoses. The article summarizes immunization in only three groups. The clinical series describes several consequences of altered CD40 signaling. The percentage of memory B cells alone cannot explain those infection histories.",
+    "change": "A comparison of class-specific responses among people with similar percentages of memory B cells would help distinguish overall frequency from the capacity to switch."
   },
   {
     "id": "switch-diversity",

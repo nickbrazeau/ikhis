@@ -1,6 +1,6 @@
 # IKHIS · Sources and shared populations
 
-**Research draft · 2026-12-27 · v0.3.0**
+**Research draft · 2026-12-28 · v0.3.0**
 
 [Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -2145,7 +2145,11 @@ J Hum Immun · [PMID 42205539](https://pubmed.ncbi.nlm.nih.gov/42205539/) · [DO
 
 **Soluble uric acid primes TLR-induced proinflammatory cytokine production by human primary cells via inhibition of IL-1Ra.**
 
-Ann Rheum Dis · [PMID 25649144](https://pubmed.ncbi.nlm.nih.gov/25649144/) · [DOI](https://doi.org/10.1136/annrheumdis-2014-206564) · Abstract
+Ann Rheum Dis · [PMID 25649144](https://pubmed.ncbi.nlm.nih.gov/25649144/) · [DOI](https://doi.org/10.1136/annrheumdis-2014-206564) · Abstract and secondary review
+
+> Catalog note · A review summarizes both directions in the original comparison. It gives no donor count. A difference between cells from people with gout and controls would compare different people and is separate from the exposure comparison.
+
+> Checked against · [Review, soluble urate and crystal signaling, reference 56](https://pmc.ncbi.nlm.nih.gov/articles/PMC9708725/)
 
 - Study · PMID-25649144 · [Cytokine output on subsequent stimulation](EVIDENCE.md#urate-history)
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
@@ -2490,6 +2494,23 @@ Front Immunol · [PMID 28620390](https://pubmed.ncbi.nlm.nih.gov/28620390/) · [
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · Netherlands
 - Registered studies · [EUDRACT-2012-003169-16](#reg-eudract-2012-003169-16)
+
+<a id="39115709"></a>
+### de Jonge 2024 · 39115709
+
+**Mucositis-associated bloodstream infections in adult haematology patients with fever during neutropenia: risk factors and the impact of mucositis severity.**
+
+Support Care Cancer · [PMID 39115709](https://pubmed.ncbi.nlm.nih.gov/39115709/) · [DOI](https://doi.org/10.1007/s00520-024-08776-w) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11310222/) · Article and tables
+
+> Catalog note · The observational cohort included 416 adults at six centers. The 798 screened minus the six exclusions listed in the flow diagram leaves 424. Eight people are unaccounted for in that diagram. The related randomized study required unexplained fever at 72 hours. Its registry enrollment of 276 and the trial report’s analysis of 281 cannot serve as denominators for the observational cohort. Supplemental Table 4 reverses the order expected for the citrulline cutoff. The adjusted candidemia estimates differ between Table 3 and Supplemental Table 5. Neither disputed comparison is used here.
+
+> Checked against · [Supplemental appendix, screening p. 4, clinical comparisons pp. 7–10 and rates p. 11](https://pmc-oa-opendata.s3.amazonaws.com/PMC11310222.1/520_2024_8776_MOESM1_ESM.pdf) · [Related randomized trial cited as reference 15, analysis population](https://www.sciencedirect.com/science/article/pii/S2352302622001454) · [NCT02149329, related randomized trial, eligibility and enrollment](https://clinicaltrials.gov/study/NCT02149329)
+
+- Study · NL-FEVER-2014-19 · [Citrulline concentration during febrile neutropenia](EVIDENCE.md#dutch-fever-marker) · [Bloodstream infections meeting mucosal injury criteria](EVIDENCE.md#dutch-fever-bsi) · [Citrulline and the odds of a qualifying bloodstream infection](EVIDENCE.md#dutch-fever-association) · [Qualifying bloodstream infections by oral mucositis grade](EVIDENCE.md#dutch-fever-mouth) · [Qualifying bloodstream infections by intestinal mucositis grade](EVIDENCE.md#dutch-fever-intestine) · [Qualifying infections by time since chemotherapy began](EVIDENCE.md#dutch-fever-time)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Netherlands
+- PubMed age headings · Middle Aged · Aged · Adult
+- Registered studies · [NCT02149329](#reg-nct02149329)
 
 <a id="27697500"></a>
 ### de la Morena 2017 · 27697500
@@ -3583,11 +3604,11 @@ JAMA Pediatr · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/) · [D
 
 > Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. The first-year admission counts and the additional bacterial outcome still rely on the original abstract. The archive lists August 2027 for public access to PMC13458943.
+> Catalog note · Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. Pivon and Gallagher describe the additional ear, nose and throat outcome. Gallagher also gives the rounded admission percentages. The exact RSV admission counts come from the original abstract. These accounts describe the same two French cohorts. The archive lists August 2027 for public access to PMC13458943.
 
-> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ) · [Chiavarini et al., French first-year results, reference 15](https://journals.sagepub.com/doi/full/10.1177/20499361261507886)
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ) · [Chiavarini et al., French first-year results, reference 15](https://journals.sagepub.com/doi/full/10.1177/20499361261507886) · [Pivon, Fréquence Médicale, section on bacterial ear, nose and throat admissions](https://www.frequencemedicale.com/oncologie/actualites/15299-Le-nirsevimab-confirme-son-efficacite-sur-la-reduction-du-nombre-d-hospitalisations) · [Gallagher, Drug Topics, first-year percentages and both years of additional outcomes](https://www.drugtopics.com/view/nirsevimab-s-rsv-protection-fades-by-second-year)
 
-- Study · FR-SNDS-RSV-2023 · [Hospitalization for RSV-associated lower respiratory illness during a full year](EVIDENCE.md#snds-one-year) · [RSV-related lower respiratory admission during year two](EVIDENCE.md#snds-second)
+- Study · FR-SNDS-RSV-2023 · [Hospitalization for RSV-associated lower respiratory illness during a full year](EVIDENCE.md#snds-one-year) · [RSV-related lower respiratory admission during year two](EVIDENCE.md#snds-second) · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-ent-first) · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-ent-second)
 - Study · FR-SNDS-RSV-2024 · [First-year hospitalization for RSV lower respiratory illness in a new annual cohort](EVIDENCE.md#snds-next-birth) · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-other)
 - Participant groups · Infants and toddlers (study description)
 - Reported setting · France
@@ -3960,9 +3981,11 @@ J Clin Oncol · [PMID 42525896](https://pubmed.ncbi.nlm.nih.gov/42525896/) · [D
 
 **MHC Class II Deficiency: Clinical, Immunological, and Genetic Insights in a Large Multicenter Cohort.**
 
-J Allergy Clin Immunol Pract · [PMID 38996837](https://pubmed.ncbi.nlm.nih.gov/38996837/) · [DOI](https://doi.org/10.1016/j.jaip.2024.06.046) · Abstract
+J Allergy Clin Immunol Pract · [PMID 38996837](https://pubmed.ncbi.nlm.nih.gov/38996837/) · [DOI](https://doi.org/10.1016/j.jaip.2024.06.046) · Abstract and secondary review
 
-> Checked against · [Publisher excerpt on participants and study setting](https://www.sciencedirect.com/science/article/pii/S2213219824006883)
+> Catalog note · A Japanese clinical genetics overview attributes the 29 of 35 pneumonia histories to this Turkish study. Its Algerian series has a different denominator. This is a check on the reported number, with no additional patients or case validation.
+
+> Checked against · [Publisher excerpt on participants and study setting](https://www.sciencedirect.com/science/article/pii/S2213219824006883) · [Minerva Clinic, Japanese clinical overview, symptoms across cohorts, reference 10](https://minerva-clinic.or.jp/genetictesting/gene-list/rfxap/)
 
 - Study · PMID-38996837 · [History of pneumonia](EVIDENCE.md#mhc-pneumonia)
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
@@ -7015,6 +7038,20 @@ J Exp Med · [PMID 9858517](https://pubmed.ncbi.nlm.nih.gov/9858517/) · [DOI](h
 
 - Study · PMID-9858517 · [Deposition of a complement fragment on dying neutrophils](EVIDENCE.md#dying-coat) · [Macrophage uptake of dying human neutrophils or T cells](EVIDENCE.md#dying-uptake)
 
+<a id="6246177"></a>
+### Meyers 1980 · 6246177
+
+**Cell-mediated immunity to varicella-zoster virus after allogeneic marrow transplant.**
+
+J Infect Dis · [PMID 6246177](https://pubmed.ncbi.nlm.nih.gov/6246177/) · [DOI](https://doi.org/10.1093/infdis/141.4.479) · Abstract and secondary review
+
+> Catalog note · The original abstract gives the direction of the comparison in long-term survivors and P = 0.01. Arvin reports counts by history of symptomatic recurrence, with percentages of 89% and 51%. The second fraction, 15/29, is about 51.7%. The counts are retained.
+
+> Checked against · [Arvin, recovery of adaptive immunity after transplantation, reference 43](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients)
+
+- Study · PMID-6246177 · [Positive lymphocyte response by history of shingles](EVIDENCE.md#meyers-response) · [Reported clinical recurrence defining the comparison groups](EVIDENCE.md#meyers-history)
+- PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Middle Aged
+
 <a id="31697873"></a>
 ### Middleton 2019 · 31697873
 
@@ -8516,13 +8553,13 @@ Malar J · [PMID 27628178](https://pubmed.ncbi.nlm.nih.gov/27628178/) · [DOI](h
 
 **Class Switch Recombination Defects: impact on B cell maturation and antibody responses.**
 
-Clin Immunol · [PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/) · [DOI](https://doi.org/10.1016/j.clim.2020.108638) · Abstract
+Clin Immunol · [PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/) · [DOI](https://doi.org/10.1016/j.clim.2020.108638) · Abstract and author thesis
 
 > Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis.
 
 > Checked against · [Krätz thesis, summaries on pages 17 and 19](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Publisher, Subjects and reference to Table 1](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
 
-- Study · PMID-33276124 · [Memory phenotype in activation-induced deaminase deficiency](EVIDENCE.md#switch-phenotype) · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test)
+- Study · PMID-33276124 · [Memory phenotype in activation-induced deaminase deficiency](EVIDENCE.md#switch-phenotype) · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test) · [Initial antibody response across the tested subset](EVIDENCE.md#switch-initial)
 - Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant
 
@@ -8862,8 +8899,13 @@ Blood · [PMID 28270454](https://pubmed.ncbi.nlm.nih.gov/28270454/) · [DOI](htt
 
 Sci Transl Med · [PMID 36322629](https://pubmed.ncbi.nlm.nih.gov/36322629/) · [DOI](https://doi.org/10.1126/scitranslmed.abq1693) · Abstract
 
+> Catalog note · The University of Zurich account describes 27 participants and serial sampling for up to two years. It reports early recovery of memory cells. The two percentages for overlap of CD4 effector memory repertoires still come from the abstract.
+
+> Checked against · [University of Zurich, study population and early return of memory cells](https://www.news.uzh.ch/en/articles/media/2022/MS-Stem-Cell-Transplantation.html)
+
 - Study · MS-RUDER-AUTO · [Overlap of effector memory CD4 receptor repertoires with the earlier sample](EVIDENCE.md#adult-overlap)
 - Participant groups · Adults (study description)
+- Reported setting · Switzerland
 
 <a id="24326597"></a>
 ### Ruel 2014 · 24326597
@@ -10517,11 +10559,17 @@ J Allergy Clin Immunol · [PMID 24418477](https://pubmed.ncbi.nlm.nih.gov/244184
 
 **Antibody-Dependent Cellular Cytotoxicity Responses to Seasonal Influenza Vaccination in Older Adults.**
 
-J Infect Dis · [PMID 29106590](https://pubmed.ncbi.nlm.nih.gov/29106590/) · [DOI](https://doi.org/10.1093/infdis/jix554) · Abstract
+J Infect Dis · [PMID 29106590](https://pubmed.ncbi.nlm.nih.gov/29106590/) · [DOI](https://doi.org/10.1093/infdis/jix554) · [Reviewed copy](https://academic.oup.com/jid/article/217/1/12/4587730) · Article results and figures
 
-- Study · PMID-29106590 · [Antibody-dependent effector readouts relative to hemagglutination inhibition](EVIDENCE.md#adcc-older)
+> Catalog note · The registry lists 631 and 637 participants who started the two vaccine arms and 623 and 626 who completed them. Figure 1 reports 1,249 completers, of whom 557 met the antibody response definition and 692 did not. The authors selected all 50 for low baseline inhibition titers. The 16 nonresponders also had to have low titers after vaccination. The later groups do not reproduce the randomized comparison.
+
+> Checked against · [NCT00735475, participant flow and results](https://clinicaltrials.gov/study/NCT00735475?tab=results)
+
+- Study · PMID-29106590 · [Antibody-dependent effector readouts relative to hemagglutination inhibition](EVIDENCE.md#adcc-older) · [Seroconversion to the influenza B component in the selected groups](EVIDENCE.md#adcc-older-hai) · [Change in antibody-dependent cell killing in a smaller subset](EVIDENCE.md#adcc-older-function)
 - Participant groups · Older adults (study description)
+- Reported setting · United States
 - PubMed age headings · Aged · Aged, 80 and over
+- Registered studies · [NCT00735475](#reg-nct00735475)
 
 <a id="nct02497469"></a>
 ### VARSITY · NCT02497469
@@ -11021,9 +11069,13 @@ Clin Transl Immunology · [PMID 40766049](https://pubmed.ncbi.nlm.nih.gov/407660
 
 **Subclinical varicella-zoster virus viremia, herpes zoster, and T lymphocyte immunity to varicella-zoster viral antigens after bone marrow transplantation.**
 
-J Infect Dis · [PMID 1309369](https://pubmed.ncbi.nlm.nih.gov/1309369/) · [DOI](https://doi.org/10.1093/infdis/165.1.119) · Abstract
+J Infect Dis · [PMID 1309369](https://pubmed.ncbi.nlm.nih.gov/1309369/) · [DOI](https://doi.org/10.1093/infdis/165.1.119) · Abstract and secondary review
 
-- Study · WILSON-BMT · [Proliferative response before and after transplantation recovery](EVIDENCE.md#bmt-proliferation) · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation)
+> Catalog note · Terada and colleagues give the count behind the 19% detection result. Arvin describes detections without skin lesions in this series. Neither account gives the timing of each cellular test relative to illness, or the response table after day 100.
+
+> Checked against · [Terada et al., p. 652, discussion, reference 13](https://citeseerx.ist.psu.edu/document?doi=f4d319654bde15da5ce66a12d82eb1d6c07bb294&repid=rep1&type=pdf#page=3) · [Arvin, review of marrow transplantation, Figure 3 discussion and reference 9](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients) · [Malavige, Oxford thesis, p. 36, Wilson 1992](https://doi.org/10.5287/ora-go1rnkkd1)
+
+- Study · WILSON-BMT · [Proliferative response before versus after day 100 following transplantation](EVIDENCE.md#bmt-proliferation) · [Clinical or subclinical reactivation and response status after transplant day 100](EVIDENCE.md#bmt-reactivation) · [Recipients with varicella-zoster virus detected in blood](EVIDENCE.md#bmt-detection)
 - PubMed age headings · Adolescent · Adult · Middle Aged · Child · Child, Preschool
 
 <a id="16862044"></a>
@@ -12024,6 +12076,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [31511330](#31511330)
 
+<a id="reg-nct00735475"></a>
+### [NCT00735475](https://clinicaltrials.gov/study/NCT00735475) · A Study to Determine the Immunogenicity and Safety Profile of CSL Limited's Influenza Virus Vaccine Compared to a US Licensed Comparator Influenza Virus Vaccine
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 65 Years
+- Registry location summary · United States
+- Linked reports · [29106590](#29106590)
+
 <a id="reg-nct00744263"></a>
 ### [NCT00744263](https://clinicaltrials.gov/study/NCT00744263) · Study Evaluating the Effiacy of a 13-Valent Pneumococcal Conjugate Vaccine (13vPnC) in Adults
 
@@ -12680,6 +12740,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · United States
 - Linked reports · [30645203](#30645203)
+
+<a id="reg-nct02149329"></a>
+### [NCT02149329](https://clinicaltrials.gov/study/NCT02149329) · Short Versus Extended Antibiotic Treatment With a Carbapenem for High-risk Febrile Neutropenia in Hematology Patients With FUO
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Netherlands
+- Linked reports · [39115709](#39115709)
 
 <a id="reg-nct02156479"></a>
 ### [NCT02156479](https://clinicaltrials.gov/study/NCT02156479) · Clinical Validation of Lophius Biosciences Kit T-Track® CMV in Allo-HSCT Recipients

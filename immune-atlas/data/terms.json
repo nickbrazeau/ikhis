@@ -8594,5 +8594,30 @@
     "aliases": [
       "Emulated target trial"
     ]
+  },
+  {
+    "id": "mol.il1ra",
+    "label": "Interleukin-1 receptor antagonist",
+    "type": "molecule or complex",
+    "definition": "A naturally occurring protein that limits signaling by IL-1α and IL-1β at their receptor.",
+    "apart": "A measurement of this protein differs from expression of its gene, IL1RN, and from receiving the recombinant drug anakinra.",
+    "aliases": [
+      "IL-1Ra",
+      "IL1RN",
+      "IL-1 receptor antagonist",
+      "IL-1ra protein"
+    ]
+  },
+  {
+    "id": "event.mbi-lcbi",
+    "label": "Mucosal barrier injury–associated bloodstream infection",
+    "type": "clinical event",
+    "definition": "A surveillance category for a laboratory-confirmed bloodstream infection that meets specified organism and clinical criteria. These can include neutropenia during cancer treatment.",
+    "apart": "The classification cannot identify where an organism entered the blood. A high mucositis score and an infection meeting this definition are separate observations.",
+    "aliases": [
+      "MBI-LCBI",
+      "MBI LCBI",
+      "Mucosal barrier injury laboratory-confirmed bloodstream infection"
+    ]
   }
 ]

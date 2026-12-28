@@ -989,7 +989,13 @@
       "gut-citrulline",
       "gut-bloodstream",
       "bsi-class",
-      "bsi-duration"
+      "bsi-duration",
+      "dutch-fever-marker",
+      "dutch-fever-bsi",
+      "dutch-fever-association",
+      "dutch-fever-mouth",
+      "dutch-fever-intestine",
+      "dutch-fever-time"
     ],
     "terms": [
       "fn.maintain-intestinal-barrier",
@@ -998,9 +1004,9 @@
       "event.bsi"
     ],
     "host": "After intensive conditioning, plasma citrulline fell and then partly recovered. The marker reflects one aspect of small intestinal epithelial function.",
-    "clinical": "In the same small cohort, ten of 20 people with fever had bacteremia. A larger study counted events by catheter episode and separately classified infections associated with mucosal injury.",
-    "reading": "Both reports connect an epithelial marker with clinical illness. One compares people around the time of fever. The other also compares average patterns across treatment regimens.",
-    "boundary": "These studies cannot distinguish barrier injury from other consequences of treatment, prove the route of infection or establish a prospective threshold. Patients and investigators may overlap across reports.",
+    "clinical": "Ten of 20 people with fever in the small cohort had bacteremia. A larger series counted catheter episodes. A prospective Dutch study recorded 63 infections meeting mucosal injury criteria in 60 of 416 people with fever.",
+    "reading": "An association across treatment regimens differs from one among patients. In the Dutch study, the continuous citrulline comparison in 248 people was imprecise. The measurement followed fever onset and could reflect illness already underway.",
+    "boundary": "Neither a clinical grade nor the bloodstream surveillance definition proves a route of entry. The Dutch supplement and main results disagree on the grouping around the citrulline threshold. These reports do not establish a cutoff for predicting infection.",
     "related": [
       "gut-regulation",
       "chemotherapy-recovery",
@@ -1591,7 +1597,8 @@
       "mol.urate",
       "state.gout",
       "mol.inflammasome",
-      "mol.il1b"
+      "mol.il1b",
+      "mol.il1ra"
     ],
     "host": "Whole blood responded to crystals. Studies of prior exposure to soluble urate disagree about a later response. A trial of downstream IL-1β blockade recorded fewer people with a flare than the active comparator.",
     "clinical": "The gout trial also recorded infectious adverse events over a longer interval. Participants in the cell experiments were separate. In a separate primary care cohort, recorded gout was associated with subsequent pneumonia. The adjusted estimate for urinary infection was near one.",
@@ -3299,7 +3306,7 @@
     "id": "switch-selection",
     "family": "F06",
     "name": "Class switching and selection",
-    "question": "Can a broad count of memory B cells conceal a deficit in antibody class switching?",
+    "question": "Can a normal percentage of memory B cells conceal a deficit in antibody class switching?",
     "link": "Separate studies",
     "observations": [
       "switch-phenotype",
@@ -3310,7 +3317,8 @@
       "xhigm-pneumocystis",
       "xhigm-parasite",
       "spleen-switch",
-      "spleen-division"
+      "spleen-division",
+      "switch-initial"
     ],
     "terms": [
       "fn.switch-class",
@@ -3320,9 +3328,9 @@
       "mol.cd40l",
       "state.cd19"
     ],
-    "host": "Investigators separated total memory cells from those with a switched antibody class. A diagnostic immunization tested a later response, and sequencing assessed changes among the cells that had switched.",
+    "host": "In three of four people with AID deficiency, the total memory B-cell percentage was in range. All four had low percentages of class-switched cells. In the separately described immunized subset, some later antibody responses reached the reference range despite a predominance of IgM.",
     "clinical": "A Chinese CD40 ligand series recorded respiratory and severe illness. A separate international series described Pneumocystis at presentation and parasite detection in patients with and without liver involvement.",
-    "reading": "The antibody pattern describes a component of immune function. CD40 ligand also participates in other interactions, so infection histories cannot be assigned to antibody class alone.",
+    "reading": "Antibody activity, antibody class and the percentage of memory cells answer different questions. CD40 ligand has other roles, so infection histories alone cannot identify an effect of switching.",
     "boundary": "The disorder groups and periods are different. The Chinese series measured cell phenotype and illness but supplied no individual cross-tabulation. The diagnostic challenge was separate.",
     "related": [
       "b-cell-selection",
@@ -4519,7 +4527,9 @@
       "adcc-age",
       "adcc-household-test",
       "adcc-household-symptoms",
-      "adcc-children"
+      "adcc-children",
+      "adcc-older-hai",
+      "adcc-older-function"
     ],
     "terms": [
       "fn.antibody-cell",
@@ -4528,7 +4538,7 @@
       "cell.nk",
       "event.influenza"
     ],
-    "host": "Blood-based measurements varied with age and prior exposure. In older vaccine recipients baseline cellular activity did not predict the inhibition response.",
+    "host": "In an older adult vaccine study, baseline cellular activity did not predict the later inhibition response. Investigators chose 50 of 1,249 completers by their antibody response, then tested cell killing in 10 from each of three groups.",
     "clinical": "In a household study the symptom association varied by subtype. A pediatric study did not find that pre-existing activity protected against clinical illness.",
     "reading": "Receptor engagement, effector activation, target killing and symptoms describe different parts of a possible response. Age and which outcome is studied matter.",
     "boundary": "Blood collection and symptom diaries began on the same day. The 42 contacts in the two subgroups differ from the stated total of 51, and the reported statistic has an ambiguous label. A prospective threshold is unsupported.",
@@ -5971,7 +5981,9 @@
       "udine-second",
       "udine-new",
       "spain-catchup",
-      "spain-birth"
+      "spain-birth",
+      "snds-ent-first",
+      "snds-ent-second"
     ],
     "terms": [
       "fn.neutralize",
@@ -5981,9 +5993,9 @@
       "ev.infection-requiring-hospitalization"
     ],
     "host": "Serum neutralizing activity rose after passive immunization and the measured rise was smaller by day 361. The assay includes the antibody that was given.",
-    "clinical": "In France, two birth cohorts had fewer first-year RSV admissions after immunization. In Italy, the second campaign recorded 20 admissions in new infants and six in the older cohort. In Spain the second-season estimates were imprecise.",
+    "clinical": "In both French cohorts, immunized infants had lower first-year RSV admission rates and higher estimated hazards of admission for bacterial ear, nose or throat infection. The latter estimate was imprecise in 2023. In Italy the second campaign recorded 20 admissions in new infants and six in the older cohort.",
     "reading": "A second annual campaign, a second year of life and a summary across two seasons answer different questions. The Spanish estimates suggest fewer admissions across both seasons combined. The second-season effect alone remained uncertain in each group.",
-    "boundary": "The serum and admission studies concern different children. The French reports may overlap. The Italian comparison used hospital codes, while the Spanish study required a positive test and sampled cases in season two. Their estimates are not interchangeable.",
+    "boundary": "The serum and admission studies concern different children. French records may overlap. The additional admission codes cannot identify a cause. The Italian analysis used hospital codes. The Spanish one required a positive test and sampled cases in season two.",
     "related": [
       "infant-antibody",
       "placental-rsv",
@@ -6555,7 +6567,10 @@
       "asan-cellular",
       "asan-episode",
       "hokkaido-serum",
-      "hokkaido-episodes"
+      "hokkaido-episodes",
+      "bmt-detection",
+      "meyers-response",
+      "meyers-history"
     ],
     "terms": [
       "fn.recall-t",
@@ -6563,10 +6578,10 @@
       "hm.t-cell-proliferation-index",
       "og.varicella-zoster-virus"
     ],
-    "host": "In one marrow transplant series, T-cell proliferation was undetectable in 12 people tested before reactivation. Average responses were greater later in recovery.",
-    "clinical": "In the older series, five of eight with a response after day 100 had documented reactivation, compared with none of six without a response. The timing relative to each test is unclear. A later pediatric cohort recorded one episode at month 23.",
-    "reading": "One child had measurements on both sides of illness, with a 20-month gap between the last early sample and onset. Another series dated changes in antibody after illness. The trial analysis used only measurements preceding the recorded episode.",
-    "boundary": "The older series includes subclinical detections and lacks a full timeline. The later reports describe different recipients. Neither supplies the missing dates in the original series.",
+    "host": "In the Wilson marrow transplant series, T-cell proliferation was undetectable in 12 people tested before reactivation. Average responses were greater later in recovery.",
+    "clinical": "In Wilson et al. (1992), five of eight with a response after day 100 had documented reactivation, compared with none of six without a response. The timing relative to each test is unclear. A later pediatric cohort recorded one episode at month 23.",
+    "reading": "In a separate series of survivors, 16 of 18 tested positive after recurrence versus 15 of 29 without recorded shingles. One child in another cohort had measurements on both sides of illness, with a 20-month gap before onset. The trial model used measurements preceding the recorded episode.",
+    "boundary": "A clinical episode can alter the subsequent cellular response. The 7 blood detections among 37 tested by Wilson et al. cannot supply the order of events in the 14 assessed after day 100. Other cohorts cannot fill in these dates.",
     "related": [
       "zoster-comparisons",
       "zoster-recall",
@@ -9213,7 +9228,9 @@
       "pal-composite",
       "pal-sarcoma",
       "pal-pain",
-      "bsi-class"
+      "bsi-class",
+      "dutch-fever-bsi",
+      "dutch-fever-mouth"
     ],
     "terms": [
       "fn.close",
@@ -9223,9 +9240,9 @@
       "site.mouth"
     ],
     "host": "In one transplant trial, the duration contrast was larger across the 212 treated participants than among severe cases. A myeloma trial with different conditioning found no clear difference in maximum severity. The sarcoma trial also measured pain.",
-    "clinical": "The myeloma trial counted more events with the longer regimen than with placebo on a measure that included unexplained fever. The separate estimate for febrile neutropenia was less precise. Another transplant cohort classified bloodstream infections by mucosal injury.",
+    "clinical": "A myeloma trial compared regimens using a composite that included unexplained fever. A Dutch cohort recorded bloodstream infections by oral grade in 414 people, all of whom already had fever.",
     "reading": "The day count for everyone incorporates injury that never occurred. Time among observed cases answers a different question and selects groups after treatment.",
-    "boundary": "Regimens and grading thresholds differ. The bloodstream classification is not specific to oral tissue. The trials did not establish that faster closure accounted for an infection difference.",
+    "boundary": "A grade assigned during illness cannot measure how fast the mouth healed. The bloodstream classification does not identify the site of entry. The trials did not establish that faster closure explained an infection difference.",
     "related": [
       "wound-repair",
       "gut-injury",

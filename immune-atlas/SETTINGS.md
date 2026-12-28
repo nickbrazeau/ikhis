@@ -1,6 +1,6 @@
 # IKHIS · Clinical settings
 
-**Research draft · 2026-12-27 · v0.3.0**
+**Research draft · 2026-12-28 · v0.3.0**
 
 [Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -1188,6 +1188,11 @@ Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury) · [Limit
 - DE-MOOIJ-2022 · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class)
 - PMID-23241739 · [Febrile neutropenia](EVIDENCE.md#pal-fever)
 - PMID-23241739 · [Trial-defined significant infections including fever of unknown origin](EVIDENCE.md#pal-composite)
+- NL-FEVER-2014-19 · [Bloodstream infections meeting mucosal injury criteria](EVIDENCE.md#dutch-fever-bsi)
+- NL-FEVER-2014-19 · [Citrulline and the odds of a qualifying bloodstream infection](EVIDENCE.md#dutch-fever-association)
+- NL-FEVER-2014-19 · [Qualifying bloodstream infections by oral mucositis grade](EVIDENCE.md#dutch-fever-mouth)
+- NL-FEVER-2014-19 · [Qualifying bloodstream infections by intestinal mucositis grade](EVIDENCE.md#dutch-fever-intestine)
+- NL-FEVER-2014-19 · [Qualifying infections by time since chemotherapy began](EVIDENCE.md#dutch-fever-time)
 
 <a id="organ"></a>
 ### Solid organ transplantation and respiratory illness
@@ -1268,9 +1273,11 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Who coun
 - Hata 2002 · [Zoster by assignment in Hata trial](EVIDENCE.md#p04-p10)
 - TORONTO-ALLO-HCT · [Zoster after allogeneic transplantation](EVIDENCE.md#zoe-donor)
 - V212-001 · [First confirmed zoster in the main efficacy comparison](EVIDENCE.md#v212-zoster)
-- WILSON-BMT · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation)
+- WILSON-BMT · [Clinical or subclinical reactivation and response status after transplant day 100](EVIDENCE.md#bmt-reactivation)
 - PMID-33846960 · [Patients with invasive pneumococcal disease](EVIDENCE.md#hct-ipd)
 - STAR-HCT · [Invasive pneumococcal disease after transplant](EVIDENCE.md#sickle-ipd)
+- WILSON-BMT · [Recipients with varicella-zoster virus detected in blood](EVIDENCE.md#bmt-detection)
+- PMID-6246177 · [Reported clinical recurrence defining the comparison groups](EVIDENCE.md#meyers-history)
 
 ## Immune-directed treatment · Study populations
 
@@ -2294,6 +2301,8 @@ Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy
 - UDINE-2025 · [First-season RSV-coded hospitalization during a second annual campaign](EVIDENCE.md#udine-new)
 - SPAIN-2023-RSV · [First hospital admission meeting clinical and laboratory criteria for RSV](EVIDENCE.md#spain-catchup)
 - SPAIN-2023-RSV · [First qualifying admission with a positive RSV test around hospitalization](EVIDENCE.md#spain-birth)
+- FR-SNDS-RSV-2023 · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-ent-first)
+- FR-SNDS-RSV-2023 · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-ent-second)
 
 <a id="vaccine-time"></a>
 ### Longer observation after vaccination
