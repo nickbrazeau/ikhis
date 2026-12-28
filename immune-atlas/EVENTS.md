@@ -2944,12 +2944,15 @@ Definitions · [Evidence of concurrent infection](DICTIONARY.md#event.concurrent
 
 Related · [Diarrhea and gastroenteritis](#gut) · [Fever and febrile neutropenia](#fever) · [Opportunistic illness and related composites](#opportunistic)
 
-### Reported finding · 3
+### Reported finding · 4
 
 - **MSK-CHECKPOINT-DIARRHEA** · [Clinical management for suspected or confirmed concurrent immune enterocolitis among those testing positive](EVIDENCE.md#checkpoint-overlap) · Clinical assessment
   - Matched · [Evidence of concurrent infection](DICTIONARY.md#event.concurrent)
   - Both arms · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 - **PMID-8391350** · [Clinical or laboratory signs of infection at presentation](EVIDENCE.md#hlh-concurrent) · Clinical assessment
+  - Matched · [Evidence of concurrent infection](DICTIONARY.md#event.concurrent)
+  - Both arms · [Delivery and target loss](ATLAS.md#granule-release)
+- **PMID-8391350** · [Concurrent infection in the familial subgroup](EVIDENCE.md#hlh-siblings) · Clinical assessment
   - Matched · [Evidence of concurrent infection](DICTIONARY.md#event.concurrent)
   - Both arms · [Delivery and target loss](ATLAS.md#granule-release)
 - **REAL-HLH** · [Infection documented when primary HLH was diagnosed](EVIDENCE.md#real-hlh-initial) · Recorded clinical history

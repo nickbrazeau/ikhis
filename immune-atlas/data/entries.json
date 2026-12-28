@@ -4493,6 +4493,7 @@
       "hlh-release",
       "hlh-assays",
       "hlh-concurrent",
+      "hlh-siblings",
       "hlh-timing",
       "hlh-fatal",
       "decidua-pairs",
@@ -4509,7 +4510,7 @@
       "read.lysis"
     ],
     "host": "Granule release differed across familial HLH groups. A second study compared release, stored protein and overall target-cell cytotoxicity against genetic findings.",
-    "clinical": "Pediatric series distinguish infection at presentation from illness arising under treatment. Both inherited disease and infection were documented in the same patients.",
+    "clinical": "In an early series, 13 of 16 children with an affected sibling had evidence of infection at diagnosis. Another series recorded illness during treatment. Finding an infection at presentation did not exclude familial HLH.",
     "reading": "Storage, delivery and the final response of another cell are separable steps. The clinical series clarify why the timing of an infection matters.",
     "boundary": "Current genetic categories and historical family-based classification differ. The clinical reports do not associate an individual functional test with a subsequent event.",
     "related": [
@@ -4977,7 +4978,8 @@
       "essen-order",
       "essen-dna",
       "liver-tetramer",
-      "liver-tetramer-course"
+      "liver-tetramer-course",
+      "liver-tetramer-late"
     ],
     "terms": [
       "fn.monitor-cellular",
@@ -8601,7 +8603,9 @@
       "ambition-serious",
       "pawar-serious",
       "pawar-bacterial",
-      "pawar-abatacept"
+      "pawar-abatacept",
+      "arthritis-rates",
+      "arthritis-joints-esr"
     ],
     "terms": [
       "fn.limit-activation",
@@ -8615,7 +8619,7 @@
       "mol.crp",
       "ev.serious-infection-adverse-event"
     ],
-    "host": "In AMBITION, tocilizumab recipients more often met ACR20. The difference in swollen joints was clearer than that in reported pain. A separate analysis showed how a remission label can depend on the weight given to blood markers.",
+    "host": "In AMBITION, tocilizumab recipients more often met ACR20. The difference in swollen joints was clearer than that in reported pain. In a separate pooled analysis, 30% met the DAS28 remission criterion. Of those who did, only about a fifth met the clinical index criterion.",
     "clinical": "The trial recorded six serious infections across both active groups. In US claims, the serious infection comparison changed with the comparator. The pooled hazard ratio was 1.05 versus TNF inhibitors and 1.40 versus abatacept. Each comparison used its own matched cohort.",
     "reading": "Changing the disease index, comparator or event definition changes the question. A blood marker can fall without a parallel improvement in every symptom.",
     "boundary": "The observational comparison is susceptible to differences in treatment selection. The analyses cannot establish which patients had infections after improvement in a specific trial score.",

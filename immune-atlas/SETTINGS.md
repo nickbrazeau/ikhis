@@ -226,6 +226,7 @@ Questions · [Delivery and target loss](ATLAS.md#granule-release) · [Measures o
 - PMID-11595993 · [Fatal invasive infection among deaths](EVIDENCE.md#hlh-fatal)
 - NCT01818492 · [Severe infections during treatment and serious infection reports around transplant conditioning](EVIDENCE.md#ema-safety)
 - REAL-HLH · [Infection documented when primary HLH was diagnosed](EVIDENCE.md#real-hlh-initial)
+- PMID-8391350 · [Concurrent infection in the familial subgroup](EVIDENCE.md#hlh-siblings)
 
 <a id="fanconi"></a>
 ### Fanconi anemia and marrow failure

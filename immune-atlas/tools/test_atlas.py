@@ -1108,6 +1108,57 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(self.obs["bsi-cumulative"]["study"], case["study"])
         self.assertNotIn("bsi-cumulative", self.data["verification"]["records"])
 
+    def test_two_reports_of_invasive_illness_disagree_on_linkage(self):
+        row = self.obs["sickle-ipd"]
+        self.assertIn("Three of 182", row["estimate"])
+        self.assertIn("one case of meningitis and one death", row["estimate"])
+        for phrase in ("same patient", "different patients", "unresolved"):
+            self.assertIn(phrase, self.sources["42411720"]["catalog_note"])
+        self.assertEqual(self.data["verification"]["records"]["sickle-ipd"], "additional")
+        samples = self.obs["airway-swabs"]
+        self.assertEqual(samples["access"], "Abstract")
+        self.assertIn("18 of 19 children", samples["qualification"])
+        self.assertIn("86 of 193", samples["estimate"])
+        self.assertEqual(self.sources["39739363"]["checks"][0]["results"], [])
+
+    def test_liver_recipients_and_controls_have_separate_ranges(self):
+        results = self.data["verification"]["records"]
+        self.assertEqual(results["liver-tetramer"], "additional")
+        self.assertEqual(results["liver-tetramer-course"], "abstract")
+        self.assertNotIn("liver-tetramer-late", results)
+        groups = self.obs["liver-tetramer-late"]
+        self.assertIn("0.3–5.8% and 0.1–5.0%", groups["uncertainty"])
+        self.assertIn("22 of 25", self.obs["liver-tetramer"]["estimate"])
+        self.assertIn("2 initially seronegative", self.obs["liver-tetramer-course"]["denominator"])
+        self.assertEqual(self.sources["10868622"]["checks"][0]["results"],
+                         ["liver-tetramer", "liver-tetramer-late"])
+
+    def test_remission_indices_use_two_different_denominators(self):
+        whole = self.obs["arthritis-rates"]
+        part = self.obs["arthritis-indices"]
+        self.assertEqual(whole["study"], part["study"])
+        self.assertIn("899", whole["denominator"])
+        self.assertNotIn("899", part["denominator"])
+        self.assertIn("26% and 20.7%", part["uncertainty"])
+        self.assertIn("missed CDAI remission", part["qualification"])
+        plot = self.data["plots"]["arthritis-rates"]
+        self.assertEqual(list(zip(plot["groups"], plot["values"])),
+                         [("DAS28", "30"), ("SDAI", "7.9"), ("CDAI", "6.6")])
+        self.assertIn("opposite group", self.obs["arthritis-joints-esr"]["qualification"])
+
+    def test_familial_subgroup_and_different_tracer_reports(self):
+        broader, familial = (self.obs[k] for k in ("hlh-concurrent", "hlh-siblings"))
+        self.assertEqual(broader["study"], familial["study"])
+        self.assertIn("13 of 16", familial["estimate"])
+        self.assertIn("22/32", broader["estimate"])
+        self.assertIn("included in the 22", familial["uncertainty"])
+        self.assertNotIn("hlh-siblings", self.data["verification"]["records"])
+        late = self.obs["complex-liver"]
+        self.assertNotEqual(late["source"], self.obs["complex-blood"]["source"])
+        self.assertIn("reference 9", late["locator"])
+        self.assertIn("56% vs 74%", late["estimate"])
+        self.assertIn("overlap is unknown", late["qualification"])
+
     def test_public_summary_checks_ratios_without_turning_examples_into_counts(self):
         # Cochrane CD015719, Main findings. Pairs of rounded figures, not events.
         illustrations = {"current": (543, 597), "current-serious": (211, 556),
@@ -1172,11 +1223,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 1871, 866, 1140))
+                         (286, 1875, 866, 1140))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 868, "PATHOGEN": 881, "CONTEXT": 122})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 24)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 44)
+                         {"HOST": 871, "PATHOGEN": 882, "CONTEXT": 122})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 19)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 39)
         self.assertEqual(len(self.data["registrations"]), 262)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 332)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)

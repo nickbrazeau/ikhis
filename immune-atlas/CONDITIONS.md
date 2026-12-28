@@ -211,7 +211,7 @@ Failure to restrain inflammation, altered killing by immune cells and antibodies
 - PATHOGEN · [Identified infection at onset and significant illness during therapy](EVIDENCE.md#hlh-timing) · PMID-11595993
 - Population · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
-[All indexed observations](DICTIONARY.md#state.hlh) · 2 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#state.hlh) · 2 HOST · 4 PATHOGEN · 0 context
 
 <a id="dx-state.ipex"></a>
 ### IPEX syndrome

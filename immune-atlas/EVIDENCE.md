@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-868 HOST · 881 PATHOGEN · 122 CONTEXT
+871 HOST · 882 PATHOGEN · 122 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -670,11 +670,15 @@ Questions · [Immune complex handling](ATLAS.md#complex-clearance) · [Splenic f
 - Comparison — Active lupus vs healthy comparison group
 - Denominator — 10 vs 12 participants
 - Window — At one hour
-- Limits — This study used a different model complex with limited complement fixation. Overlap of participants with the earlier tracer report is unknown.
+- Limits — The later tracer fixed little complement. Its early clearance from blood and subsequent retention in the liver are different outcomes. The earlier report also describes 10 patients and 12 controls, but participant overlap is unknown.
 
 [Davies 2002](SOURCES.md#11953981) · PMID-11953981 · [PMID 11953981](https://pubmed.ncbi.nlm.nih.gov/11953981/)
 
-Abstract · Abstract, results
+Abstract and secondary review · Davies 2002 abstract, Results, one-hour percentages, P value and early blood clearance. Hepburn et al., Introduction, reference 9 for the direction of the liver comparison.
+
+> Catalog note · Hepburn et al. distinguish the earlier tracer study (reference 8, PMID 1430231) from the later study with limited complement activation (reference 9). Their account confirms impaired liver retention with the second tracer. The numerical values, sample sizes and early blood comparison come from the later abstract.
+
+> Checked against · [Hepburn et al., Introduction, two tracer studies, references 8 and 9](https://pmc.ncbi.nlm.nih.gov/articles/PMC1809732/)
 
 Questions · [Immune complex handling](ATLAS.md#complex-clearance)
 
@@ -12759,18 +12763,22 @@ Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-ar
 <a id="arthritis-indices"></a>
 ### arthritis-indices · Clinical remission among those meeting a DAS28 remission criterion
 
-**Only 26% also met simplified index remission and about 21% also met clinical index remission.** The abstract reports conditional percentages without intervals.
+**Among tocilizumab recipients in DAS28 remission, 26% also met the Simplified Disease Activity Index (SDAI) criterion and about 21% met the Clinical Disease Activity Index (CDAI) criterion.** Conditional percentages without intervals. The meeting report gives 26% and 20.7%.
 
 - Reanalysis of trial data comparing remission classifications · Rheumatoid arthritis patients with persistent activity despite disease-modifying therapy · Whole person
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
 - Comparison — Simplified versus clinical disease activity indices in a subset meeting the 28-joint criterion
 - Denominator — Tocilizumab recipients in DAS28 remission. The abstract gives no absolute number for this subgroup.
-- Window — Trial assessment of remission, precise visit unspecified in the abstract
-- Limits — The group in DAS28 remission alone had more swollen joints and lower sedimentation rates than those in the stricter categories. This reanalysis does not estimate remission in all treated patients.
+- Window — The meeting analysis compared remission at six months. The journal abstract does not specify the visit.
+- Limits — Among DAS28 remitters, those who missed CDAI remission had more swollen joints but lower erythrocyte sedimentation rates than patients in SDAI or CDAI remission, according to the journal abstract. The percentages can overlap.
 
 [Smolen 2011](SOURCES.md#21204103) · RA-RESPONSE-INDICES · [PMID 21204103](https://pubmed.ncbi.nlm.nih.gov/21204103/)
 
-Abstract · Abstract, comparisons conditional on DAS28 remission
+Abstract and conference results · Journal abstract, Results. ACR 2009, report 1612, Results and table comparing participants in DAS28 remission by their CDAI or SDAI status.
+
+> Catalog note · Smolen and colleagues reported an 80% sample of three trials (LITHE, OPTION and TOWARD) at ACR 2009. The 899 pooled tocilizumab recipients are not the denominator for agreement among DAS28 remitters. The meeting and journal percentages agree after rounding. The meeting conclusion reverses the ordering of joint count changes in its table. We give the labelled columns and flag that conflict. Relative changes and absolute values at follow-up answer different questions. Count these reports together.
+
+> Checked against · [ACR 2009, report 1612, p. 1323, remission rates and table of six-month changes](https://acrabstracts.org/wp-content/uploads/2018/06/2009_ACR_ARHP_Abstract_Supplement.pdf#page=1329)
 
 Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
 
@@ -14975,7 +14983,7 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 <a id="liver-tetramer"></a>
 ### liver-tetramer · CD8 T cells binding the selected CMV probe
 
-**22 of 25 had detectable binding cells, representing 0.1% to 5.8% of CD8 cells. The abstract reports no clear difference between controls and late recipients.** Observed range, without a comparison interval.
+**Binding cells were detectable in 22 of 25 participants and made up 0.1% to 5.8% of CD8 cells. The authors detected no significant difference between late recipients and controls.** Observed range, without a comparison interval.
 
 - Cross-sectional and longitudinal cell monitoring · Liver transplant recipients and controls eligible for a specified HLA-restricted probe · Peripheral blood
 - Index · Acquired dysfunction · Functional test on a sample · Cell state or expression · Blood or serum
@@ -14986,7 +14994,11 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 
 [Singhal 2000](SOURCES.md#10868622) · LIVER-TETRAMER · [PMID 10868622](https://pubmed.ncbi.nlm.nih.gov/10868622/)
 
-Abstract · Abstract, initial results
+Abstract and secondary review · Abstract, detection in 22 of 25 seropositive participants. Shannon-Lowe, p. 61, group ranges and comparison more than three years after transplant.
+
+> Catalog note · Shannon-Lowe reports the late recipient and control frequencies separately. The abstract gives the pooled detection count. Caltenco-Serrano discusses liver and kidney recipients together, citing Singhal and Engstrand. The review does not identify both liver cases or establish their test sequence.
+
+> Checked against · [Shannon-Lowe, UCL thesis, p. 61, comparison citing Singhal et al. (2000) · liver-tetramer, liver-tetramer-late](https://discovery.ucl.ac.uk/id/eprint/10119954/1/out.pdf#page=62) · [Caltenco-Serrano, p. 181, references 62–63, two organ studies discussed together · Study context only](https://www.medigraphic.com/pdfs/lamicro/mi-2001/mi014e.pdf#page=6)
 
 Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
 
@@ -19102,6 +19114,78 @@ Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 
 [Measurement index and dictionary terms](MEASURES.md#injury-serial-response)
 
+<a id="liver-tetramer-late"></a>
+### liver-tetramer-late · Proportion of CD8 cells binding the CMV probe in each group
+
+**CD8 cells binding the probe accounted for 1.2% of CD8 cells in late recipients and 1.1% in controls.** Observed ranges were 0.3–5.8% and 0.1–5.0%, respectively. The thesis does not specify whether the two summary values are means or medians.
+
+- Cross-sectional comparison from the same report · Liver transplant recipients and controls eligible for a specified HLA-restricted probe · Peripheral blood
+- Index · Acquired dysfunction · Functional test on a sample · Cell state or expression · Blood or serum
+- Comparison — People more than three years after liver transplantation compared with immunocompetent controls
+- Denominator — Late liver recipients and immunocompetent controls within the seropositive comparison. Separate group sizes were not given in the thesis.
+- Window — More than three years after transplantation
+- Limits — The percentages describe cells within a person. They cannot be used to calculate how many people in each group had detectable cells. Failure to detect a difference does not establish equivalence.
+
+[Singhal 2000](SOURCES.md#10868622) · LIVER-TETRAMER · [PMID 10868622](https://pubmed.ncbi.nlm.nih.gov/10868622/)
+
+Abstract and secondary review · Shannon-Lowe, p. 61, last paragraph before section 1.4.2, citing Singhal et al. (2000).
+
+> Catalog note · Shannon-Lowe reports the late recipient and control frequencies separately. The abstract gives the pooled detection count. Caltenco-Serrano discusses liver and kidney recipients together, citing Singhal and Engstrand. The review does not identify both liver cases or establish their test sequence.
+
+> Checked against · [Shannon-Lowe, UCL thesis, p. 61, comparison citing Singhal et al. (2000) · liver-tetramer, liver-tetramer-late](https://discovery.ucl.ac.uk/id/eprint/10119954/1/out.pdf#page=62) · [Caltenco-Serrano, p. 181, references 62–63, two organ studies discussed together · Study context only](https://www.medigraphic.com/pdfs/lamicro/mi-2001/mi014e.pdf#page=6)
+
+Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
+
+[Measurement index and dictionary terms](MEASURES.md#liver-tetramer-late)
+
+<a id="arthritis-rates"></a>
+### arthritis-rates · Remission by each criterion in the pooled treatment group
+
+**Remission was reported for 30% by DAS28, 7.9% by SDAI and 6.6% by CDAI.** Reported percentages without intervals or exact numerators.
+
+- Reanalysis of trial data comparing remission classifications · Rheumatoid arthritis patients with persistent activity despite disease-modifying therapy · Whole person
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
+- Comparison — Three definitions of remission within the same pooled treatment group
+- Denominator — 899 participants in the pooled treatment arms. The meeting report does not list the number evaluated for each index.
+- Window — Six-month analysis at the 2009 meeting
+- Limits — These are marginal percentages. They cannot be added or used to derive exact overlap. The percentages among people already in DAS28 remission use a smaller denominator.
+
+[Smolen 2011](SOURCES.md#21204103) · RA-RESPONSE-INDICES · [PMID 21204103](https://pubmed.ncbi.nlm.nih.gov/21204103/)
+
+Abstract and conference results · ACR 2009, report 1612, Methods and Results, pooled sample and overall remission rates.
+
+> Catalog note · Smolen and colleagues reported an 80% sample of three trials (LITHE, OPTION and TOWARD) at ACR 2009. The 899 pooled tocilizumab recipients are not the denominator for agreement among DAS28 remitters. The meeting and journal percentages agree after rounding. The meeting conclusion reverses the ordering of joint count changes in its table. We give the labelled columns and flag that conflict. Relative changes and absolute values at follow-up answer different questions. Count these reports together.
+
+> Checked against · [ACR 2009, report 1612, p. 1323, remission rates and table of six-month changes](https://acrabstracts.org/wp-content/uploads/2018/06/2009_ACR_ARHP_Abstract_Supplement.pdf#page=1329)
+
+Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#arthritis-rates)
+
+<a id="arthritis-joints-esr"></a>
+### arthritis-joints-esr · Relative changes in swollen joint count and erythrocyte sedimentation rate
+
+**The table gives mean changes of 98.1% vs 49.5% in swollen joint count and 76.2% vs 72.1% in sedimentation rate.** Standard deviations in percentage points were 6.4 vs 58.3 for joints (P &lt; 0.0001) and 32.3 vs 66.1 for sedimentation rate (reported as nonsignificant).
+
+- Reanalysis of trial data comparing remission classifications · Rheumatoid arthritis patients with persistent activity despite disease-modifying therapy · Joint examination and blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Multiple readouts · Whole person
+- Comparison — Met the CDAI remission criterion versus did not, within the group in DAS28 remission
+- Denominator — Participants in DAS28 remission at six months. Counts by CDAI status were not provided.
+- Window — Baseline to month 6
+- Limits — The meeting conclusion describes the larger joint change in the opposite group. These are the table values as labelled. Both indices include joint findings, so grouping by remission selects on the outcome itself.
+
+[Smolen 2011](SOURCES.md#21204103) · RA-RESPONSE-INDICES · [PMID 21204103](https://pubmed.ncbi.nlm.nih.gov/21204103/)
+
+Abstract and conference results · ACR 2009, report 1612, p. 1323, table of relative change, SJC and ESR rows, first two data columns and footnotes.
+
+> Catalog note · Smolen and colleagues reported an 80% sample of three trials (LITHE, OPTION and TOWARD) at ACR 2009. The 899 pooled tocilizumab recipients are not the denominator for agreement among DAS28 remitters. The meeting and journal percentages agree after rounding. The meeting conclusion reverses the ordering of joint count changes in its table. We give the labelled columns and flag that conflict. Relative changes and absolute values at follow-up answer different questions. Count these reports together.
+
+> Checked against · [ACR 2009, report 1612, p. 1323, remission rates and table of six-month changes](https://acrabstracts.org/wp-content/uploads/2018/06/2009_ACR_ARHP_Abstract_Supplement.pdf#page=1329)
+
+Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#arthritis-joints-esr)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -19506,11 +19590,15 @@ Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who return
 - Comparison — Repeated surveillance within the cohort, without an unaffected comparison group
 - Denominator — 193 samples from 19 children
 - Window — July 2019 to August 2020
-- Limits — The unit is a sample. Repeat detections can occur in one child. The investigators found no correlation with respiratory symptoms or lung function in this small series.
+- Limits — The authors’ meeting abstract reports 18 of 19 children with at least one detection. The 45% figure uses samples as the denominator. Neither abstract reports a correlation with respiratory symptoms or lung function.
 
 [Cömert 2025](SOURCES.md#39739363) · PMID-39739363 · [PMID 39739363](https://pubmed.ncbi.nlm.nih.gov/39739363/)
 
-Abstract · Abstract, results
+Abstract · Journal abstract, Results, sample counts. Danish meeting abstract, Results, number of children with a detection.
+
+> Catalog note · The authors’ Danish meeting abstract also reports 86 positive samples out of 193 from 19 children. It distinguishes 18 children with at least one positive sample from the number of samples. This appears to be an earlier account of the same cohort. Both sources are abstracts.
+
+> Checked against · [Danish paediatric society, Cömert et al., 2022 meeting abstract, repeated sampling in children aged 0–3 years (Word) · Study context only](https://www-static.dspap.dk/wp-content/uploads/2022/06/10Comert-H-Respiratory-viruses-over-a-one-year-period-in-0-3-year-old-children-with-cystic-fibrosis.docx?media=1772441746)
 
 Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
 
@@ -21734,7 +21822,11 @@ Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 
 [Henter 1993](SOURCES.md#8391350) · PMID-8391350 · [PMID 8391350](https://pubmed.ncbi.nlm.nih.gov/8391350/)
 
-Abstract · Abstract, family history and concurrent infections
+Abstract and secondary review · Henter abstract, full series and counts by virus. Gholam et al., p. 13, reference 45, evidence of infection at diagnosis in the familial subgroup and the three viruses.
+
+> Catalog note · Gholam and colleagues identify 13 of 16 with evidence of infection at diagnosis in the familial group. Henter and colleagues also report the larger series of 32. The review lists the same three viruses but does not assign an organism to each case.
+
+> Checked against · [Gholam et al., author manuscript, p. 13 and reference 45 on p. 25](https://discovery.ucl.ac.uk/id/eprint/10192504/1/Gilmour_FAMILIAL%20HAEMOPHAGOCYTIC%20LYMPHOHISTIOCYTOSI%20KG.pdf#page=13)
 
 Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
@@ -23529,18 +23621,22 @@ Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-reca
 <a id="sickle-ipd"></a>
 ### sickle-ipd · Invasive pneumococcal disease after transplant
 
-**Three participants had bacteremia with sepsis. None had received a post-transplant pneumococcal vaccine before illness. One also had meningitis and died.** Descriptive result. No interval was extracted.
+**Three of 182 developed invasive pneumococcal disease on days 7–365. All three were hospitalized with bacteremia and sepsis. None had received a pneumococcal vaccine since transplant. There was one case of meningitis and one death from septic shock.** Descriptive result. No interval was extracted.
 
 - Retrospective clinical cohort · Children and young adults with sickle cell disease undergoing first allogeneic transplantation at two centers · Clinical records and microbiology
 - Index · Acquired dysfunction · Clinical follow-up · Serious or severe illness · Clinical and laboratory criteria · Bacterial · Care around transplantation or immune recovery · Descriptive follow-up
 - Comparison — Documented invasive illness after transplantation
 - Denominator — 182 recipients of allogeneic transplantation
 - Window — First 365 days
-- Limits — Only three events were reported. The role of pre-existing splenic dysfunction, transplant history and time to vaccination cannot be separated. Serotypes were unavailable.
+- Limits — The reports disagree on whether the patient with meningitis died. Serotypes were unavailable. Three events cannot separate the effects of splenic dysfunction, transplantation and time to vaccination.
 
 [Hijano 2026](SOURCES.md#42411720) · STAR-HCT · [PMID 42411720](https://pubmed.ncbi.nlm.nih.gov/42411720/)
 
-Abstract · Abstract, first-year events
+Abstract and institutional report · Abstract, first-year illness, sepsis and timing. St. Jude, interview and case summary, for the cohort, bloodstream infections, hospitalizations, meningitis, death and vaccination history.
+
+> Catalog note · The St. Jude account quotes the study team. Both sources report 3 invasive infections in 182 recipients, all with bloodstream infection before post-transplant vaccination, one case of meningitis and one death. The article abstract attributes meningitis and death to the same patient. The institutional account assigns them to different patients. This discrepancy remains unresolved.
+
+> Checked against · [St. Jude, 5 November 2026, interview with Hijano and Sharma and account of hospitalizations](https://www.stjude.org/research/progress/2026/protecting-patients-with-sickle-cell-disease-from-pneumococcal-infection-after-transplant.html)
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
@@ -35388,7 +35484,11 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 
 [Singhal 2000](SOURCES.md#10868622) · LIVER-TETRAMER · [PMID 10868622](https://pubmed.ncbi.nlm.nih.gov/10868622/)
 
-Abstract · Abstract, two symptomatic recipients
+Abstract · Abstract, two initially seronegative liver recipients. The review discusses two organ studies together and does not resolve the order of events in these cases.
+
+> Catalog note · Shannon-Lowe reports the late recipient and control frequencies separately. The abstract gives the pooled detection count. Caltenco-Serrano discusses liver and kidney recipients together, citing Singhal and Engstrand. The review does not identify both liver cases or establish their test sequence.
+
+> Checked against · [Caltenco-Serrano, p. 181, references 62–63, two organ studies discussed together · Study context only](https://www.medigraphic.com/pdfs/lamicro/mi-2001/mi014e.pdf#page=6)
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
@@ -43271,6 +43371,34 @@ Clinical setting · [Felty syndrome and symptomatic infection](SETTINGS.md#felty
 Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
 [Measurement index and dictionary terms](MEASURES.md#felty-major-rate)
+
+<a id="hlh-siblings"></a>
+### hlh-siblings · Concurrent infection in the familial subgroup
+
+**13 of 16 children with familial HLH had clinical or laboratory evidence of infection.** These 13 children are included in the 22 with evidence of infection in the full series. No interval was reported.
+
+- Retrospective pediatric clinical study · Children with hemophagocytic lymphohistiocytosis (HLH) and an affected sibling · Presentation and laboratory evidence
+- Index · Mixed populations · Clinical follow-up · Clinical history · Clinical assessment · Broad infection grouping · Clinical history or selected cases · Descriptive follow-up
+- Comparison — Evidence of infection at diagnosis within the group classified as familial
+- Denominator — 16 of the original 32 children had an affected sibling.
+- Window — At diagnosis
+- Limits — The classification was based on affected siblings. The study does not establish infection as the cause of the episode or identify a genetic defect in each child.
+
+[Henter 1993](SOURCES.md#8391350) · PMID-8391350 · [PMID 8391350](https://pubmed.ncbi.nlm.nih.gov/8391350/)
+
+Abstract and secondary review · Gholam et al., p. 13, last paragraph citing Henter et al. (reference 45). Henter abstract for the affected sibling criterion and the full series.
+
+> Catalog note · Gholam and colleagues identify 13 of 16 with evidence of infection at diagnosis in the familial group. Henter and colleagues also report the larger series of 32. The review lists the same three viruses but does not assign an organism to each case.
+
+> Checked against · [Gholam et al., author manuscript, p. 13 and reference 45 on p. 25](https://discovery.ucl.ac.uk/id/eprint/10192504/1/Gilmour_FAMILIAL%20HAEMOPHAGOCYTIC%20LYMPHOHISTIOCYTOSI%20KG.pdf#page=13)
+
+Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
+
+[Infection accompanying another illness](EVENTS.md#concurrent) · Reported finding
+
+Questions · [Delivery and target loss](ATLAS.md#granule-release)
+
+[Measurement index and dictionary terms](MEASURES.md#hlh-siblings)
 
 ## CONTEXT
 

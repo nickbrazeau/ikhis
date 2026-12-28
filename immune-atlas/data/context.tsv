@@ -1870,3 +1870,7 @@ opera-joint-six	Assigned treatment or comparison	Tissue structure	Joint	-	-	-	-	
 opera-joint-year	Assigned treatment or comparison	Tissue structure	Joint	-	-	-	-	-
 injury-serial-response	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
 bsi-cumulative	-	Clinical association	Blood or serum	-	-	-	-	-
+liver-tetramer-late	Functional test on a sample	Cell state or expression	Blood or serum	-	-	-	-	-
+arthritis-rates	Assigned treatment or comparison	Response classification	Whole person	-	-	-	-	-
+arthritis-joints-esr	Assigned treatment or comparison	Multiple readouts	Whole person	-	-	-	-	-
+hlh-siblings	-	-	Clinical follow-up	Clinical history	Clinical assessment	Broad infection grouping	Clinical history or selected cases	Descriptive follow-up

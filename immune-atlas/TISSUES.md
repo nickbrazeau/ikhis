@@ -326,7 +326,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [CAR natural killer cell](DICTIONARY.md#cell.carnk) | 8 | 3 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 7 | 0 |
 | [CD4 T cell](DICTIONARY.md#cell.cd4) | 68 | 11 | 10 |
-| [CD8 T cell](DICTIONARY.md#cell.cd8) | 21 | 4 | 5 |
+| [CD8 T cell](DICTIONARY.md#cell.cd8) | 22 | 4 | 5 |
 | [Central memory T cell](DICTIONARY.md#cell.tcm) | 2 | 1 | 0 |
 | [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 4 | 0 | 0 |
 | [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) | 3 | 1 | 0 |

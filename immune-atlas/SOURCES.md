@@ -2282,6 +2282,10 @@ Am J Clin Nutr · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/) · 
 
 Acta Paediatr · [PMID 39739363](https://pubmed.ncbi.nlm.nih.gov/39739363/) · [DOI](https://doi.org/10.1111/apa.17544) · Abstract
 
+> Catalog note · The authors’ Danish meeting abstract also reports 86 positive samples out of 193 from 19 children. It distinguishes 18 children with at least one positive sample from the number of samples. This appears to be an earlier account of the same cohort. Both sources are abstracts.
+
+> Checked against · [Danish paediatric society, Cömert et al., 2022 meeting abstract, repeated sampling in children aged 0–3 years (Word) · Study context only](https://www-static.dspap.dk/wp-content/uploads/2022/06/10Comert-H-Respiratory-viruses-over-a-one-year-period-in-0-3-year-old-children-with-cystic-fibrosis.docx?media=1772441746)
+
 - Study · PMID-39739363 · [Respiratory viral detection on routine sampling](EVIDENCE.md#airway-swabs)
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · Denmark
@@ -2435,7 +2439,11 @@ J Clin Invest · [PMID 1430231](https://pubmed.ncbi.nlm.nih.gov/1430231/) · [DO
 
 **Defective Fc-dependent processing of immune complexes in patients with systemic lupus erythematosus.**
 
-Arthritis Rheum · [PMID 11953981](https://pubmed.ncbi.nlm.nih.gov/11953981/) · [DOI](https://doi.org/10.1002/art.10189) · Abstract
+Arthritis Rheum · [PMID 11953981](https://pubmed.ncbi.nlm.nih.gov/11953981/) · [DOI](https://doi.org/10.1002/art.10189) · Abstract and secondary review
+
+> Catalog note · Hepburn et al. distinguish the earlier tracer study (reference 8, PMID 1430231) from the later study with limited complement activation (reference 9). Their account confirms impaired liver retention with the second tracer. The numerical values, sample sizes and early blood comparison come from the later abstract.
+
+> Checked against · [Hepburn et al., Introduction, two tracer studies, references 8 and 9](https://pmc.ncbi.nlm.nih.gov/articles/PMC1809732/)
 
 - Study · PMID-11953981 · [Liver signal retained relative to the peak](EVIDENCE.md#complex-liver)
 - PubMed age headings · Adult
@@ -4381,9 +4389,13 @@ Pediatr Infect Dis J · [PMID 23249922](https://pubmed.ncbi.nlm.nih.gov/23249922
 
 **Familial hemophagocytic lymphohistiocytosis and viral infections.**
 
-Acta Paediatr · [PMID 8391350](https://pubmed.ncbi.nlm.nih.gov/8391350/) · [DOI](https://doi.org/10.1111/j.1651-2227.1993.tb12699.x) · Abstract
+Acta Paediatr · [PMID 8391350](https://pubmed.ncbi.nlm.nih.gov/8391350/) · [DOI](https://doi.org/10.1111/j.1651-2227.1993.tb12699.x) · Abstract and secondary review
 
-- Study · PMID-8391350 · [Clinical or laboratory signs of infection at presentation](EVIDENCE.md#hlh-concurrent)
+> Catalog note · Gholam and colleagues identify 13 of 16 with evidence of infection at diagnosis in the familial group. Henter and colleagues also report the larger series of 32. The review lists the same three viruses but does not assign an organism to each case.
+
+> Checked against · [Gholam et al., author manuscript, p. 13 and reference 45 on p. 25](https://discovery.ucl.ac.uk/id/eprint/10192504/1/Gilmour_FAMILIAL%20HAEMOPHAGOCYTIC%20LYMPHOHISTIOCYTOSI%20KG.pdf#page=13)
+
+- Study · PMID-8391350 · [Clinical or laboratory signs of infection at presentation](EVIDENCE.md#hlh-concurrent) · [Concurrent infection in the familial subgroup](EVIDENCE.md#hlh-siblings)
 - Participant groups · Children and adolescents (study description)
 - PubMed age headings · Child, Preschool
 
@@ -4441,7 +4453,11 @@ Shock · [PMID 23603769](https://pubmed.ncbi.nlm.nih.gov/23603769/) · [DOI](htt
 
 **Invasive Pneumococcal Disease After Hematopoietic Cell Transplantation for Sickle Cell Disease.**
 
-Transpl Infect Dis · [PMID 42411720](https://pubmed.ncbi.nlm.nih.gov/42411720/) · [DOI](https://doi.org/10.1111/tid.70271) · Abstract
+Transpl Infect Dis · [PMID 42411720](https://pubmed.ncbi.nlm.nih.gov/42411720/) · [DOI](https://doi.org/10.1111/tid.70271) · Abstract and institutional report
+
+> Catalog note · The St. Jude account quotes the study team. Both sources report 3 invasive infections in 182 recipients, all with bloodstream infection before post-transplant vaccination, one case of meningitis and one death. The article abstract attributes meningitis and death to the same patient. The institutional account assigns them to different patients. This discrepancy remains unresolved.
+
+> Checked against · [St. Jude, 5 November 2026, interview with Hijano and Sharma and account of hospitalizations](https://www.stjude.org/research/progress/2026/protecting-patients-with-sickle-cell-disease-from-pneumococcal-infection-after-transplant.html)
 
 - Study · STAR-HCT · [Invasive pneumococcal disease after transplant](EVIDENCE.md#sickle-ipd)
 - Participant groups · Children and adolescents, Adults (study description)
@@ -9667,9 +9683,13 @@ Clin Gastroenterol Hepatol · [PMID 36343846](https://pubmed.ncbi.nlm.nih.gov/36
 
 **Direct visualization and quantitation of cytomegalovirus-specific CD8+ cytotoxic T-lymphocytes in liver transplant patients.**
 
-Transplantation · [PMID 10868622](https://pubmed.ncbi.nlm.nih.gov/10868622/) · [DOI](https://doi.org/10.1097/00007890-200006150-00006) · Abstract
+Transplantation · [PMID 10868622](https://pubmed.ncbi.nlm.nih.gov/10868622/) · [DOI](https://doi.org/10.1097/00007890-200006150-00006) · Abstract and secondary review
 
-- Study · LIVER-TETRAMER · [CD8 T cells binding the selected CMV probe](EVIDENCE.md#liver-tetramer) · [Order of symptoms, treatment, test conversion and CD8 detection](EVIDENCE.md#liver-tetramer-course)
+> Catalog note · Shannon-Lowe reports the late recipient and control frequencies separately. The abstract gives the pooled detection count. Caltenco-Serrano discusses liver and kidney recipients together, citing Singhal and Engstrand. The review does not identify both liver cases or establish their test sequence.
+
+> Checked against · [Shannon-Lowe, UCL thesis, p. 61, comparison citing Singhal et al. (2000) · liver-tetramer, liver-tetramer-late](https://discovery.ucl.ac.uk/id/eprint/10119954/1/out.pdf#page=62) · [Caltenco-Serrano, p. 181, references 62–63, two organ studies discussed together · Study context only](https://www.medigraphic.com/pdfs/lamicro/mi-2001/mi014e.pdf#page=6)
+
+- Study · LIVER-TETRAMER · [CD8 T cells binding the selected CMV probe](EVIDENCE.md#liver-tetramer) · [Order of symptoms, treatment, test conversion and CD8 detection](EVIDENCE.md#liver-tetramer-course) · [Proportion of CD8 cells binding the CMV probe in each group](EVIDENCE.md#liver-tetramer-late)
 
 <a id="nct01985126"></a>
 ### SIRIUS · NCT01985126
@@ -9731,9 +9751,13 @@ J Clin Immunol · [PMID 33206257](https://pubmed.ncbi.nlm.nih.gov/33206257/) · 
 
 **Interleukin-6 receptor inhibition with tocilizumab and attainment of disease remission in rheumatoid arthritis: the role of acute-phase reactants.**
 
-Arthritis Rheum · [PMID 21204103](https://pubmed.ncbi.nlm.nih.gov/21204103/) · [DOI](https://doi.org/10.1002/art.27740) · Abstract
+Arthritis Rheum · [PMID 21204103](https://pubmed.ncbi.nlm.nih.gov/21204103/) · [DOI](https://doi.org/10.1002/art.27740) · Abstract and conference results
 
-- Study · RA-RESPONSE-INDICES · [Clinical remission among those meeting a DAS28 remission criterion](EVIDENCE.md#arthritis-indices)
+> Catalog note · Smolen and colleagues reported an 80% sample of three trials (LITHE, OPTION and TOWARD) at ACR 2009. The 899 pooled tocilizumab recipients are not the denominator for agreement among DAS28 remitters. The meeting and journal percentages agree after rounding. The meeting conclusion reverses the ordering of joint count changes in its table. We give the labelled columns and flag that conflict. Relative changes and absolute values at follow-up answer different questions. Count these reports together.
+
+> Checked against · [ACR 2009, report 1612, p. 1323, remission rates and table of six-month changes](https://acrabstracts.org/wp-content/uploads/2018/06/2009_ACR_ARHP_Abstract_Supplement.pdf#page=1329)
+
+- Study · RA-RESPONSE-INDICES · [Clinical remission among those meeting a DAS28 remission criterion](EVIDENCE.md#arthritis-indices) · [Remission by each criterion in the pooled treatment group](EVIDENCE.md#arthritis-rates) · [Relative changes in swollen joint count and erythrocyte sedimentation rate](EVIDENCE.md#arthritis-joints-esr)
 - PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="34597920"></a>

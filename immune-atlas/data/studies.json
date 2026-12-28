@@ -72,7 +72,23 @@
     "pmc": "",
     "id": "10868622",
     "url": "https://pubmed.ncbi.nlm.nih.gov/10868622/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "Shannon-Lowe reports the late recipient and control frequencies separately. The abstract gives the pooled detection count. Caltenco-Serrano discusses liver and kidney recipients together, citing Singhal and Engstrand. The review does not identify both liver cases or establish their test sequence.",
+    "checks": [
+      {
+        "label": "Shannon-Lowe, UCL thesis, p. 61, comparison citing Singhal et al. (2000)",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10119954/1/out.pdf#page=62",
+        "results": [
+          "liver-tetramer",
+          "liver-tetramer-late"
+        ]
+      },
+      {
+        "label": "Caltenco-Serrano, p. 181, references 62–63, two organ studies discussed together",
+        "url": "https://www.medigraphic.com/pdfs/lamicro/mi-2001/mi014e.pdf#page=6",
+        "results": []
+      }
+    ]
   },
   {
     "title": "Activation-induced cytidine deaminase (AID) deficiency causes the autosomal recessive form of the Hyper-IgM syndrome (HIGM2).",
@@ -197,7 +213,14 @@
     "pmc": "",
     "id": "11953981",
     "url": "https://pubmed.ncbi.nlm.nih.gov/11953981/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "Hepburn et al. distinguish the earlier tracer study (reference 8, PMID 1430231) from the later study with limited complement activation (reference 9). Their account confirms impaired liver retention with the second tracer. The numerical values, sample sizes and early blood comparison come from the later abstract.",
+    "checks": [
+      {
+        "label": "Hepburn et al., Introduction, two tracer studies, references 8 and 9",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1809732/"
+      }
+    ]
   },
   {
     "title": "Antibody deficiency and autoimmunity in 22q11.2 deletion syndrome.",
@@ -1982,7 +2005,14 @@
     "pmc": "",
     "id": "21204103",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21204103/",
-    "access": "Abstract"
+    "access": "Abstract and conference results",
+    "catalog_note": "Smolen and colleagues reported an 80% sample of three trials (LITHE, OPTION and TOWARD) at ACR 2009. The 899 pooled tocilizumab recipients are not the denominator for agreement among DAS28 remitters. The meeting and journal percentages agree after rounding. The meeting conclusion reverses the ordering of joint count changes in its table. We give the labelled columns and flag that conflict. Relative changes and absolute values at follow-up answer different questions. Count these reports together.",
+    "checks": [
+      {
+        "label": "ACR 2009, report 1612, p. 1323, remission rates and table of six-month changes",
+        "url": "https://acrabstracts.org/wp-content/uploads/2018/06/2009_ACR_ARHP_Abstract_Supplement.pdf#page=1329"
+      }
+    ]
   },
   {
     "title": "Biomarkers of splenic function in infants with sickle cell anemia: baseline data from the BABY HUG Trial.",
@@ -9803,7 +9833,15 @@
     "pmc": "",
     "id": "39739363",
     "url": "https://pubmed.ncbi.nlm.nih.gov/39739363/",
-    "access": "Abstract"
+    "access": "Abstract",
+    "catalog_note": "The authors’ Danish meeting abstract also reports 86 positive samples out of 193 from 19 children. It distinguishes 18 children with at least one positive sample from the number of samples. This appears to be an earlier account of the same cohort. Both sources are abstracts.",
+    "checks": [
+      {
+        "label": "Danish paediatric society, Cömert et al., 2022 meeting abstract, repeated sampling in children aged 0–3 years (Word)",
+        "url": "https://www-static.dspap.dk/wp-content/uploads/2022/06/10Comert-H-Respiratory-viruses-over-a-one-year-period-in-0-3-year-old-children-with-cystic-fibrosis.docx?media=1772441746",
+        "results": []
+      }
+    ]
   },
   {
     "title": "Efficacy, Safety, and Immunogenicity of the MATISSE (Maternal Immunization Study for Safety and Efficacy) Maternal Respiratory Syncytial Virus Prefusion F Protein Vaccine Trial.",
@@ -10523,7 +10561,14 @@
     "pmc": "",
     "id": "42411720",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42411720/",
-    "access": "Abstract"
+    "access": "Abstract and institutional report",
+    "catalog_note": "The St. Jude account quotes the study team. Both sources report 3 invasive infections in 182 recipients, all with bloodstream infection before post-transplant vaccination, one case of meningitis and one death. The article abstract attributes meningitis and death to the same patient. The institutional account assigns them to different patients. This discrepancy remains unresolved.",
+    "checks": [
+      {
+        "label": "St. Jude, 5 November 2026, interview with Hijano and Sharma and account of hospitalizations",
+        "url": "https://www.stjude.org/research/progress/2026/protecting-patients-with-sickle-cell-disease-from-pneumococcal-infection-after-transplant.html"
+      }
+    ]
   },
   {
     "title": "A national registry for female carriers of chronic granulomatous disease.",
@@ -11043,7 +11088,14 @@
     "pmc": "",
     "id": "8391350",
     "url": "https://pubmed.ncbi.nlm.nih.gov/8391350/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "Gholam and colleagues identify 13 of 16 with evidence of infection at diagnosis in the familial group. Henter and colleagues also report the larger series of 32. The review lists the same three viruses but does not assign an organism to each case.",
+    "checks": [
+      {
+        "label": "Gholam et al., author manuscript, p. 13 and reference 45 on p. 25",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10192504/1/Gilmour_FAMILIAL%20HAEMOPHAGOCYTIC%20LYMPHOHISTIOCYTOSI%20KG.pdf#page=13"
+      }
+    ]
   },
   {
     "title": "A randomized controlled phase III trial of recombinant human granulocyte colony-stimulating factor (filgrastim) for treatment of severe chronic neutropenia.",

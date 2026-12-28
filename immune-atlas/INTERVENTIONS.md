@@ -286,7 +286,7 @@ The vaccine visit preceded a change in treatment. Over full follow-up both group
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 - IDSA · Supplementary Table 2, row 33 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.tocilizumab) · 8 HOST · 8 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.tocilizumab) · 10 HOST · 8 PATHOGEN · 0 context
 
 <a id="tx-pt.tralokinumab"></a>
 ### Tralokinumab (anti-IL-13)

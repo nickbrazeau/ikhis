@@ -147,8 +147,8 @@
     "window": "July 2019 to August 2020",
     "estimate": "86 of 193 samples (45%) tested positive for a respiratory virus.",
     "uncertainty": "Descriptive finding. The abstract gives no interval.",
-    "qualification": "The unit is a sample. Repeat detections can occur in one child. The investigators found no correlation with respiratory symptoms or lung function in this small series.",
-    "locator": "Abstract, results"
+    "qualification": "The authors’ meeting abstract reports 18 of 19 children with at least one detection. The 45% figure uses samples as the denominator. Neither abstract reports a correlation with respiratory symptoms or lung function.",
+    "locator": "Journal abstract, Results, sample counts. Danish meeting abstract, Results, number of children with a detection."
   },
   {
     "source": "15541451",
@@ -805,8 +805,9 @@
     "window": "At one hour",
     "estimate": "Liver activity fell to 56% vs 74% of its peak. Early blood clearance was similar between groups.",
     "uncertainty": "P = .0002 for the liver comparison. No interval in abstract.",
-    "qualification": "This study used a different model complex with limited complement fixation. Overlap of participants with the earlier tracer report is unknown.",
-    "locator": "Abstract, results"
+    "qualification": "The later tracer fixed little complement. Its early clearance from blood and subsequent retention in the liver are different outcomes. The earlier report also describes 10 patients and 12 controls, but participant overlap is unknown.",
+    "locator": "Davies 2002 abstract, Results, one-hour percentages, P value and early blood clearance. Hepburn et al., Introduction, reference 9 for the direction of the liver comparison.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "34526357",
@@ -6308,7 +6309,8 @@
     "estimate": "22/32 had evidence of infection, including 13 considered familial cases. Laboratory findings included Epstein–Barr virus in five children, cytomegalovirus in three and human parvovirus in two.",
     "uncertainty": "No contrast interval reported in the abstract.",
     "qualification": "The 22 include all clinical or laboratory signs of infection. The viral counts do not partition this total. Family history informed classification, and concurrent infection alone could not distinguish familial from other cases.",
-    "locator": "Abstract, family history and concurrent infections"
+    "locator": "Henter abstract, full series and counts by virus. Gholam et al., p. 13, reference 45, evidence of infection at diagnosis in the familial subgroup and the three viruses.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "11595993",
@@ -9912,10 +9914,11 @@
     "arm": "PATHOGEN",
     "role": "Invasive infection",
     "outcome": "Invasive pneumococcal disease after transplant",
-    "estimate": "Three participants had bacteremia with sepsis. None had received a post-transplant pneumococcal vaccine before illness. One also had meningitis and died.",
+    "estimate": "Three of 182 developed invasive pneumococcal disease on days 7–365. All three were hospitalized with bacteremia and sepsis. None had received a pneumococcal vaccine since transplant. There was one case of meningitis and one death from septic shock.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "Only three events were reported. The role of pre-existing splenic dysfunction, transplant history and time to vaccination cannot be separated. Serotypes were unavailable.",
-    "locator": "Abstract, first-year events"
+    "qualification": "The reports disagree on whether the patient with meningitis died. Serotypes were unavailable. Three events cannot separate the effects of splenic dysfunction, transplantation and time to vaccination.",
+    "locator": "Abstract, first-year illness, sepsis and timing. St. Jude, interview and case summary, for the cohort, bloodstream infections, hospitalizations, meningitis, death and vaccination history.",
+    "access": "Abstract and institutional report"
   },
   {
     "source": "25705822",
@@ -32765,7 +32768,7 @@
     "compartment": "Whole person",
     "denominator": "Tocilizumab recipients in DAS28 remission. The abstract gives no absolute number for this subgroup.",
     "contrast": "Simplified versus clinical disease activity indices in a subset meeting the 28-joint criterion",
-    "window": "Trial assessment of remission, precise visit unspecified in the abstract",
+    "window": "The meeting analysis compared remission at six months. The journal abstract does not specify the visit.",
     "terms": [
       "fn.limit-activation",
       "state.ra",
@@ -32778,10 +32781,11 @@
     "arm": "HOST",
     "role": "Agreement of criteria",
     "outcome": "Clinical remission among those meeting a DAS28 remission criterion",
-    "estimate": "Only 26% also met simplified index remission and about 21% also met clinical index remission.",
-    "uncertainty": "The abstract reports conditional percentages without intervals.",
-    "qualification": "The group in DAS28 remission alone had more swollen joints and lower sedimentation rates than those in the stricter categories. This reanalysis does not estimate remission in all treated patients.",
-    "locator": "Abstract, comparisons conditional on DAS28 remission"
+    "estimate": "Among tocilizumab recipients in DAS28 remission, 26% also met the Simplified Disease Activity Index (SDAI) criterion and about 21% met the Clinical Disease Activity Index (CDAI) criterion.",
+    "uncertainty": "Conditional percentages without intervals. The meeting report gives 26% and 20.7%.",
+    "qualification": "Among DAS28 remitters, those who missed CDAI remission had more swollen joints but lower erythrocyte sedimentation rates than patients in SDAI or CDAI remission, according to the journal abstract. The percentages can overlap.",
+    "locator": "Journal abstract, Results. ACR 2009, report 1612, Results and table comparing participants in DAS28 remission by their CDAI or SDAI status.",
+    "access": "Abstract and conference results"
   },
   {
     "source": "30679153",
@@ -37121,10 +37125,11 @@
     "arm": "HOST",
     "role": "Binding measurement",
     "outcome": "CD8 T cells binding the selected CMV probe",
-    "estimate": "22 of 25 had detectable binding cells, representing 0.1% to 5.8% of CD8 cells. The abstract reports no clear difference between controls and late recipients.",
+    "estimate": "Binding cells were detectable in 22 of 25 participants and made up 0.1% to 5.8% of CD8 cells. The authors detected no significant difference between late recipients and controls.",
     "uncertainty": "Observed range, without a comparison interval.",
     "qualification": "Binding to the chosen probe requires the matching HLA type. It cannot measure the entire response or establish killing.",
-    "locator": "Abstract, initial results"
+    "locator": "Abstract, detection in 22 of 25 seropositive participants. Shannon-Lowe, p. 61, group ranges and comparison more than three years after transplant.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "10868622",
@@ -37152,7 +37157,8 @@
     "estimate": "Both lacked a detectable CD8 response before symptoms. Viral measurements fell on treatment, with negative PCR reported when a specific CD8 response became detectable.",
     "uncertainty": "Two case histories with no untreated comparator.",
     "qualification": "These were not the 25 seropositive people in the binding analysis. Treatment, time and immune recovery changed together.",
-    "locator": "Abstract, two symptomatic recipients"
+    "locator": "Abstract, two initially seronegative liver recipients. The review discusses two organ studies together and does not resolve the order of events in these cases.",
+    "access": "Abstract"
   },
   {
     "source": "27311748",
@@ -49939,5 +49945,114 @@
     "qualification": "This analysis summarizes extent and duration together. The eight groups and clinical outcome overlap with the two duration analyses. A group-level association cannot establish individual discrimination.",
     "locator": "MUCOS-05, p. S108, Figure 1A. The preceding meeting abstract describes the subgroup with measurements.",
     "access": "Conference figure"
+  },
+  {
+    "source": "10868622",
+    "study": "LIVER-TETRAMER",
+    "setting": "Acquired dysfunction",
+    "population": "Liver transplant recipients and controls eligible for a specified HLA-restricted probe",
+    "design": "Cross-sectional comparison from the same report",
+    "compartment": "Peripheral blood",
+    "denominator": "Late liver recipients and immunocompetent controls within the seropositive comparison. Separate group sizes were not given in the thesis.",
+    "contrast": "People more than three years after liver transplantation compared with immunocompetent controls",
+    "window": "More than three years after transplantation",
+    "terms": [
+      "og.cytomegalovirus",
+      "fn.monitor-cellular",
+      "state.liver-graft",
+      "read.multimer",
+      "cell.cd8",
+      "mol.mhci"
+    ],
+    "id": "liver-tetramer-late",
+    "arm": "HOST",
+    "role": "Late comparison",
+    "outcome": "Proportion of CD8 cells binding the CMV probe in each group",
+    "estimate": "CD8 cells binding the probe accounted for 1.2% of CD8 cells in late recipients and 1.1% in controls.",
+    "uncertainty": "Observed ranges were 0.3–5.8% and 0.1–5.0%, respectively. The thesis does not specify whether the two summary values are means or medians.",
+    "qualification": "The percentages describe cells within a person. They cannot be used to calculate how many people in each group had detectable cells. Failure to detect a difference does not establish equivalence.",
+    "locator": "Shannon-Lowe, p. 61, last paragraph before section 1.4.2, citing Singhal et al. (2000).",
+    "access": "Abstract and secondary review"
+  },
+  {
+    "source": "21204103",
+    "study": "RA-RESPONSE-INDICES",
+    "setting": "Immunomodulatory therapy",
+    "population": "Rheumatoid arthritis patients with persistent activity despite disease-modifying therapy",
+    "design": "Reanalysis of trial data comparing remission classifications",
+    "compartment": "Whole person",
+    "denominator": "899 participants in the pooled treatment arms. The meeting report does not list the number evaluated for each index.",
+    "contrast": "Three definitions of remission within the same pooled treatment group",
+    "window": "Six-month analysis at the 2009 meeting",
+    "terms": [
+      "fn.limit-activation",
+      "state.ra",
+      "drug.tocilizumab",
+      "read.ra-remission",
+      "read.esr",
+      "read.joint-count"
+    ],
+    "id": "arthritis-rates",
+    "arm": "HOST",
+    "role": "Meeting analysis",
+    "outcome": "Remission by each criterion in the pooled treatment group",
+    "estimate": "Remission was reported for 30% by DAS28, 7.9% by SDAI and 6.6% by CDAI.",
+    "uncertainty": "Reported percentages without intervals or exact numerators.",
+    "qualification": "These are marginal percentages. They cannot be added or used to derive exact overlap. The percentages among people already in DAS28 remission use a smaller denominator.",
+    "locator": "ACR 2009, report 1612, Methods and Results, pooled sample and overall remission rates.",
+    "access": "Abstract and conference results"
+  },
+  {
+    "source": "21204103",
+    "study": "RA-RESPONSE-INDICES",
+    "setting": "Immunomodulatory therapy",
+    "population": "Rheumatoid arthritis patients with persistent activity despite disease-modifying therapy",
+    "design": "Reanalysis of trial data comparing remission classifications",
+    "compartment": "Joint examination and blood",
+    "denominator": "Participants in DAS28 remission at six months. Counts by CDAI status were not provided.",
+    "contrast": "Met the CDAI remission criterion versus did not, within the group in DAS28 remission",
+    "window": "Baseline to month 6",
+    "terms": [
+      "fn.limit-activation",
+      "state.ra",
+      "drug.tocilizumab",
+      "read.ra-remission",
+      "read.esr",
+      "read.joint-count"
+    ],
+    "id": "arthritis-joints-esr",
+    "arm": "HOST",
+    "role": "Clinical and blood measures",
+    "outcome": "Relative changes in swollen joint count and erythrocyte sedimentation rate",
+    "estimate": "The table gives mean changes of 98.1% vs 49.5% in swollen joint count and 76.2% vs 72.1% in sedimentation rate.",
+    "uncertainty": "Standard deviations in percentage points were 6.4 vs 58.3 for joints (P < 0.0001) and 32.3 vs 66.1 for sedimentation rate (reported as nonsignificant).",
+    "qualification": "The meeting conclusion describes the larger joint change in the opposite group. These are the table values as labelled. Both indices include joint findings, so grouping by remission selects on the outcome itself.",
+    "locator": "ACR 2009, report 1612, p. 1323, table of relative change, SJC and ESR rows, first two data columns and footnotes.",
+    "access": "Abstract and conference results"
+  },
+  {
+    "source": "8391350",
+    "study": "PMID-8391350",
+    "setting": "Mixed populations",
+    "population": "Children with hemophagocytic lymphohistiocytosis (HLH) and an affected sibling",
+    "design": "Retrospective pediatric clinical study",
+    "compartment": "Presentation and laboratory evidence",
+    "denominator": "16 of the original 32 children had an affected sibling.",
+    "contrast": "Evidence of infection at diagnosis within the group classified as familial",
+    "window": "At diagnosis",
+    "terms": [
+      "state.hlh",
+      "is.haemophagocytic-lymphohistiocytosis",
+      "event.concurrent"
+    ],
+    "id": "hlh-siblings",
+    "arm": "PATHOGEN",
+    "role": "Familial subgroup",
+    "outcome": "Concurrent infection in the familial subgroup",
+    "estimate": "13 of 16 children with familial HLH had clinical or laboratory evidence of infection.",
+    "uncertainty": "These 13 children are included in the 22 with evidence of infection in the full series. No interval was reported.",
+    "qualification": "The classification was based on affected siblings. The study does not establish infection as the cause of the episode or identify a genetic defect in each child.",
+    "locator": "Gholam et al., p. 13, last paragraph citing Henter et al. (reference 45). Henter abstract for the affected sibling criterion and the full series.",
+    "access": "Abstract and secondary review"
   }
 ]

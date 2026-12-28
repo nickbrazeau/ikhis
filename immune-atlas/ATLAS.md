@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 1871 observations · 866 source records · 1140 terms
+286 questions across 12 families · 1875 observations · 866 source records · 1140 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 866 source records, 24 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 866 source records, 19 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -5306,9 +5306,9 @@ Related questions · [Natural killer cell recovery](#nk-recovery) · [Recall aft
 
 Evidence · [Granule release in different familial forms](EVIDENCE.md#hlh-release) · [Target-cell cytotoxicity, perforin abundance and CD107a response](EVIDENCE.md#hlh-assays) · [Natural killer cell degranulation across pregnancy samples](EVIDENCE.md#decidua-release)
 
-**PATHOGEN** — Pediatric series distinguish infection at presentation from illness arising under treatment. Both inherited disease and infection were documented in the same patients.
+**PATHOGEN** — In an early series, 13 of 16 children with an affected sibling had evidence of infection at diagnosis. Another series recorded illness during treatment. Finding an infection at presentation did not exclude familial HLH.
 
-Evidence · [Clinical or laboratory signs of infection at presentation](EVIDENCE.md#hlh-concurrent) · [Identified infection at onset and significant illness during therapy](EVIDENCE.md#hlh-timing) · [Fatal invasive infection among deaths](EVIDENCE.md#hlh-fatal)
+Evidence · [Clinical or laboratory signs of infection at presentation](EVIDENCE.md#hlh-concurrent) · [Concurrent infection in the familial subgroup](EVIDENCE.md#hlh-siblings) · [Identified infection at onset and significant illness during therapy](EVIDENCE.md#hlh-timing) · [Fatal invasive infection among deaths](EVIDENCE.md#hlh-fatal)
 
 Supporting context · [Protein profiles of blood and decidual innate lymphoid cells](EVIDENCE.md#decidua-pairs) · [Natural killer cells as a share of local leukocytes](EVIDENCE.md#decidua-share) · [Detection of stored cytotoxic proteins in NK cells](EVIDENCE.md#decidua-granules)
 
@@ -5810,7 +5810,7 @@ Related questions · [A cellular test in a clinical decision](#cmv-strategy) · 
 
 **HOST** — A pretransplant study separated a broad CD4 response from a smaller polyfunctional subset. A second study repeated cellular tests after prophylaxis. A third counted CD8 cells that bound a specific probe.
 
-Evidence · [Detection of CMV-specific CD4 cells with multiple functions](EVIDENCE.md#liver-poly) · [CMV-specific interferon response before detection of blood CMV DNA](EVIDENCE.md#essen-order) · [CD8 T cells binding the selected CMV probe](EVIDENCE.md#liver-tetramer)
+Evidence · [Detection of CMV-specific CD4 cells with multiple functions](EVIDENCE.md#liver-poly) · [CMV-specific interferon response before detection of blood CMV DNA](EVIDENCE.md#essen-order) · [CD8 T cells binding the selected CMV probe](EVIDENCE.md#liver-tetramer) · [Proportion of CD8 cells binding the CMV probe in each group](EVIDENCE.md#liver-tetramer-late)
 
 **PATHOGEN** — In the first study, follow-up by baseline test covered 43 of 49 recipients. In a second series, 4 of 8 with later CMV DNA detection had a cellular response first. In a separate pair of patients the CD8 signal appeared during recovery on treatment.
 
@@ -9738,9 +9738,9 @@ Related questions · [Inflammation before clinical arthritis](#synovial-regulati
 
 **Does improvement on an arthritis score extend to joint examination, pain and infection outcomes?**
 
-**HOST** — In AMBITION, tocilizumab recipients more often met ACR20. The difference in swollen joints was clearer than that in reported pain. A separate analysis showed how a remission label can depend on the weight given to blood markers.
+**HOST** — In AMBITION, tocilizumab recipients more often met ACR20. The difference in swollen joints was clearer than that in reported pain. In a separate pooled analysis, 30% met the DAS28 remission criterion. Of those who did, only about a fifth met the clinical index criterion.
 
-Evidence · [ACR20 at the end of the monotherapy comparison](EVIDENCE.md#ambition-response) · [Change in swollen joint count under monotherapy](EVIDENCE.md#ambition-swollen) · [Pain reported during the monotherapy comparison](EVIDENCE.md#ambition-pain) · [Change in C-reactive protein during monotherapy](EVIDENCE.md#ambition-crp) · [Clinical remission among those meeting a DAS28 remission criterion](EVIDENCE.md#arthritis-indices)
+Evidence · [ACR20 at the end of the monotherapy comparison](EVIDENCE.md#ambition-response) · [Change in swollen joint count under monotherapy](EVIDENCE.md#ambition-swollen) · [Pain reported during the monotherapy comparison](EVIDENCE.md#ambition-pain) · [Change in C-reactive protein during monotherapy](EVIDENCE.md#ambition-crp) · [Clinical remission among those meeting a DAS28 remission criterion](EVIDENCE.md#arthritis-indices) · [Remission by each criterion in the pooled treatment group](EVIDENCE.md#arthritis-rates) · [Relative changes in swollen joint count and erythrocyte sedimentation rate](EVIDENCE.md#arthritis-joints-esr)
 
 **PATHOGEN** — The trial recorded six serious infections across both active groups. In US claims, the serious infection comparison changed with the comparator. The pooled hazard ratio was 1.05 versus TNF inhibitors and 1.40 versus abatacept. Each comparison used its own matched cohort.
 
