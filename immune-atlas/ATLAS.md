@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 1865 observations · 866 source records · 1140 terms
+286 questions across 12 families · 1871 observations · 866 source records · 1140 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 866 source records, 30 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 866 source records, 24 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -1238,7 +1238,7 @@ Evidence · [Citrulline trajectory during intensive treatment](EVIDENCE.md#gut-c
 
 Evidence · [Bacteremia during fever after conditioning](EVIDENCE.md#gut-bloodstream) · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class) · [Bloodstream infections meeting mucosal injury criteria](EVIDENCE.md#dutch-fever-bsi) · [Citrulline and the odds of a qualifying bloodstream infection](EVIDENCE.md#dutch-fever-association) · [Qualifying bloodstream infections by oral mucositis grade](EVIDENCE.md#dutch-fever-mouth) · [Qualifying bloodstream infections by intestinal mucositis grade](EVIDENCE.md#dutch-fever-intestine) · [Qualifying infections by time since chemotherapy began](EVIDENCE.md#dutch-fever-time)
 
-Supporting context · [Regimen-level correlation with bloodstream infection](EVIDENCE.md#bsi-duration) · [Citrulline concentration during febrile neutropenia](EVIDENCE.md#dutch-fever-marker)
+Supporting context · [Regimen-level correlation with bloodstream infection](EVIDENCE.md#bsi-duration) · [Cumulative low citrulline and bloodstream infection across regimens](EVIDENCE.md#bsi-cumulative) · [Citrulline concentration during febrile neutropenia](EVIDENCE.md#dutch-fever-marker)
 
 **Two results in detail** · [Uncertain order](FOLLOWUP.md#gut-fever)
 
@@ -1890,7 +1890,7 @@ Related questions · [Blood responses in critical illness](#blood-responsiveness
 
 **HOST** — Two trauma centers measured neutrophil activation in blood drawn near admission. Those who later developed shock had lower induced receptor responses at each center. Another surface marker, CD11b, did not show the same contrast.
 
-Evidence · [Neutrophil receptor response at presentation and subsequent clinical course](EVIDENCE.md#injury-receptor) · [Neutrophil measurements at admission in Utrecht](EVIDENCE.md#trauma-response-a) · [Neutrophil measurements at admission in Cape Town](EVIDENCE.md#trauma-response-b)
+Evidence · [Neutrophil receptor response at presentation and subsequent clinical course](EVIDENCE.md#injury-receptor) · [Change in neutrophil receptor response before shock](EVIDENCE.md#injury-serial-response) · [Neutrophil measurements at admission in Utrecht](EVIDENCE.md#trauma-response-a) · [Neutrophil measurements at admission in Cape Town](EVIDENCE.md#trauma-response-b)
 
 **PATHOGEN** — Shock was recorded in 10 of 36 Dutch and 11 of 73 South African participants. In a separate Chinese study, 115 of 917 early survivors later met criteria for sepsis. Deaths in the first seven days were excluded there.
 
@@ -9772,9 +9772,9 @@ Related questions · [Different signs of improvement in arthritis](#anakinra-art
 
 **Did the arthritis trial show better control of inflammation and fewer serious infections? How does that comparison differ from the national studies?**
 
-**HOST** — In OPERA, a low disease activity target and a stricter remission threshold gave different answers. The 76-person plasma study used a Boolean remission rule. Soluble OX40 ligand fell and then rose again while joint scores stayed low.
+**HOST** — In OPERA, a low disease activity target and a stricter remission threshold gave different answers. Mean tendon sheath scores differed at baseline and six months, then drew closer at one year. In the overlapping plasma study, soluble OX40 ligand fell and then rose again while joint scores stayed low.
 
-Evidence · [Low disease activity by DAS28-CRP below 3.2](EVIDENCE.md#opera-low) · [Remission by DAS28-CRP below 2.6](EVIDENCE.md#opera-remission) · [Inflammation around the tendons on hand MRI](EVIDENCE.md#opera-imaging) · [Change in hand synovitis on MRI](EVIDENCE.md#opera-synovitis) · [Soluble OX40 ligand over time](EVIDENCE.md#opera-ligand) · [Clinical disease activity score in the plasma study](EVIDENCE.md#opera-score) · [Boolean remission in the plasma analysis subset](EVIDENCE.md#opera-boolean)
+Evidence · [Low disease activity by DAS28-CRP below 3.2](EVIDENCE.md#opera-low) · [Remission by DAS28-CRP below 2.6](EVIDENCE.md#opera-remission) · [Tendon sheath inflammation on hand MRI at baseline](EVIDENCE.md#opera-tendons-start) · [Inflammation around the tendons on hand MRI](EVIDENCE.md#opera-imaging) · [Tendon sheath inflammation on hand MRI at month 12](EVIDENCE.md#opera-tendons-year) · [Joint lining inflammation on hand MRI at month 6](EVIDENCE.md#opera-joint-six) · [Joint lining inflammation on hand MRI at month 12](EVIDENCE.md#opera-joint-year) · [Change in hand synovitis on MRI](EVIDENCE.md#opera-synovitis) · [Soluble OX40 ligand over time](EVIDENCE.md#opera-ligand) · [Clinical disease activity score in the plasma study](EVIDENCE.md#opera-score) · [Boolean remission in the plasma analysis subset](EVIDENCE.md#opera-boolean)
 
 **PATHOGEN** — OPERA reported three serious infections per group. One national study tracked mycobacterial diagnoses from the first TNF inhibitor prescription for users and from arthritis diagnosis for people with no recorded TNF inhibitor use. Another used the same start date for users and matched patients taking conventional drugs. A third compared people with and without arthritis.
 

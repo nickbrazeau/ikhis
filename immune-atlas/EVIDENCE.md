@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-863 HOST · 881 PATHOGEN · 121 CONTEXT
+868 HOST · 881 PATHOGEN · 122 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -610,7 +610,11 @@ Questions · [Removal of dying cells](ATLAS.md#clearing-debris)
 
 [Huang 2016](SOURCES.md#26692544) · PMID-26692544 · [PMID 26692544](https://pubmed.ncbi.nlm.nih.gov/26692544/)
 
-Abstract · Abstract, results
+Abstract and secondary review · Zhang et al., Autoimmune diseases, reference 114, reduced engulfment. Huang et al., abstract, Methods and Results for clinical state, comparison conditions and sample sizes.
+
+> Catalog note · Zhang et al. cite this study specifically for the direction of the macrophage comparison. The review describes lupus broadly. The original sample was restricted to serologically active, clinically quiescent disease. The abstract remains the source of that definition and both group counts.
+
+> Checked against · [Zhang et al., Autoimmune diseases, reference 114](https://pmc.ncbi.nlm.nih.gov/articles/PMC8600411/)
 
 Questions · [Removal of dying cells](ATLAS.md#clearing-debris)
 
@@ -1746,7 +1750,11 @@ Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue
 
 [Menzies-Gow 2002](SOURCES.md#12193745) · PMID-12193745 · [PMID 12193745](https://pubmed.ncbi.nlm.nih.gov/12193745/)
 
-Abstract · Abstract, biopsies
+Abstract and secondary review · Review of eosinophil recruitment, reference 69, for the mixed skin infiltrate. Sim et al., Introduction, reference 10, for the neutrophil finding. Original abstract for comparison by atopy.
+
+> Catalog note · A review of eosinophil recruitment attributes the appearance of multiple cell types in the skin to this report. Sim et al. also cite it for the tissue neutrophil finding in atopic volunteers. Neither description checks the separate test of circulating neutrophils.
+
+> Checked against · [Eosinophil recruitment review, skin findings, reference 69 · skin-eotaxin](https://onlinelibrary.wiley.com/doi/10.1111/j.1398-9995.2004.00476.x) · [Sim et al., Introduction, reference 10 · skin-eotaxin](https://pmc.ncbi.nlm.nih.gov/articles/PMC12255321/)
 
 Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 
@@ -1767,6 +1775,8 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 [Menzies-Gow 2002](SOURCES.md#12193745) · PMID-12193745 · [PMID 12193745](https://pubmed.ncbi.nlm.nih.gov/12193745/)
 
 Abstract · Abstract, functional comparison
+
+> Catalog note · A review of eosinophil recruitment attributes the appearance of multiple cell types in the skin to this report. Sim et al. also cite it for the tissue neutrophil finding in atopic volunteers. Neither description checks the separate test of circulating neutrophils.
 
 Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 
@@ -5914,15 +5924,15 @@ Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
 - Comparison — Receptor repertoire before and after transplantation
 - Denominator — 27 transplant recipients, with assay-specific subsets
 - Window — Early follow-up and month 12
-- Limits — Sampling depth, the definition of overlap and redistribution affect the detectable fraction. A shared receptor sequence does not identify a specific surviving cell.
+- Limits — A shared sequence cannot distinguish surviving cells from cells returned with the transplant. Sampling depth and movement between blood and tissue affect apparent overlap.
 
 [Ruder 2022](SOURCES.md#36322629) · MS-RUDER-AUTO · [PMID 36322629](https://pubmed.ncbi.nlm.nih.gov/36322629/)
 
-Abstract · Abstract, results for both percentages. University of Zurich report for location and duration of follow-up.
+Abstract and secondary review · De Matteis et al., Immune Repertoire Renewal, reference 16, for early overlap and subsequent decline. Original abstract for the percentages and the naive repertoire. University of Zurich for the cohort size.
 
-> Catalog note · The University of Zurich account describes 27 participants and serial sampling for up to two years. It reports early recovery of memory cells. The two percentages for overlap of CD4 effector memory repertoires still come from the abstract.
+> Catalog note · The University of Zurich describes 27 participants and up to two years of sampling. De Matteis et al., online in December 2026, explicitly cite Ruder et al. for early persistence of CD4 effector memory clones and describe their subsequent decline. The percentages, month of reassessment and separate finding about naive cells come from the study abstract.
 
-> Checked against · [University of Zurich, study population and early return of memory cells · Study context only](https://www.news.uzh.ch/en/articles/media/2022/MS-Stem-Cell-Transplantation.html)
+> Checked against · [University of Zurich, study population and early return of memory cells · Study context only](https://www.news.uzh.ch/en/articles/media/2022/MS-Stem-Cell-Transplantation.html) · [De Matteis et al., Immune Repertoire Renewal, reference 16 · adult-overlap](https://pmc.ncbi.nlm.nih.gov/articles/PMC13836287/#s1-4-2)
 
 Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal) · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
@@ -9198,13 +9208,17 @@ Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who return
 - Human challenge with baseline antibody assessment · Adults in an experimental RSV infection study · Serum and nasal fluid
 - Index · Healthy volunteers · Controlled human infection · Multiple readouts · Blood with paired assessment
 - Comparison — Baseline levels across all participants and outcomes conditional on infection
-- Denominator — Participant and subgroup counts absent from the abstract
+- Denominator — 35 adult volunteers aged 18–45. The available text does not give the number in each analysis.
 - Window — Before exposure through ensuing illness
-- Limits — Selection into the infected subset changes the comparison. The second analysis cannot establish absence of an effect. Serum and mucosal levels did not correlate in this report.
+- Limits — Selection for relatively low serum titers limits the range for the serum–nasal correlation, which was not significant. Restricting the second comparison to infected people changes the group and cannot establish absence of protection.
 
 [Bagga 2015](SOURCES.md#25977264) · RSV2015 · [PMID 25977264](https://pubmed.ncbi.nlm.nih.gov/25977264/)
 
-Abstract · Abstract, findings
+Abstract and secondary review · Bagga et al., Subjects and Study Design, 35 volunteers and selection criterion. Later report, Introduction, reference 24, whole group and infected subset. The correlation between serum and nasal measurements comes from the original abstract.
+
+> Catalog note · The article excerpt describes 35 adult volunteers selected for relatively low baseline serum antibody levels. A later paper summarizes both comparisons, citing Bagga et al. Its transplant patients are a separate population. The number of infected volunteers, assay denominators and effect intervals remain unresolved.
+
+> Checked against · [Article excerpt, Subjects and Study Design](https://paperity.org/p/92707973/effect-of-preexisting-serum-and-mucosal-antibody-on-experimental-respiratory-syncytial) · [Antibody study in transplant recipients, Introduction, reference 24](https://pmc.ncbi.nlm.nih.gov/articles/PMC8228396/)
 
 [Earlier record · P06-H6](INVENTORY.md#p06-h6)
 
@@ -9743,6 +9757,8 @@ Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
 [Hietbrink 2013](SOURCES.md#23603769) · TRAUMA-UTRECHT · [PMID 23603769](https://pubmed.ncbi.nlm.nih.gov/23603769/)
 
 Abstract · Abstract, Methods and Results
+
+> Catalog note · The abstract dates shock from admission. Kleinertz dates symptoms from injury. The two time origins and event descriptions may differ. The report cited in a later paper on burn injury concerns the decline in receptor response before shock, leaving the presentation comparison supported by the abstract alone. The later Utrecht report may overlap.
 
 Follow-up · [Presentation after injury](FOLLOWUP.md#injury-early)
 
@@ -17029,20 +17045,22 @@ Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 <a id="opera-imaging"></a>
 ### opera-imaging · Inflammation around the tendons on hand MRI
 
-**Mean tenosynovitis scores were 1.3 vs 3.9, with medians of 0 vs 2.** Reported P &lt; 0.035. No interval or visit denominator in the abstract.
+**Mean tenosynovitis scores were 1.3 vs 3.9, with medians of 0 vs 2.** P &lt; 0.035. Observed ranges were 0–11 and 0–18. No contrast interval or visit-specific counts.
 
 - Randomized strategy trial with additional treatment permitted according to disease activity · People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial · Right hand
 - Index · Rheumatic disease · Assigned treatment or comparison · Tissue structure · Joint
 - Comparison — Adalimumab vs placebo on a background of methotrexate and local glucocorticoid treatment
 - Denominator — 42 assigned additional adalimumab and 43 placebo in the imaging report
 - Window — Month 6
-- Limits — This is one of multiple tissue scores. Imaging in a subset cannot explain the clinical treatment comparison in the full trial.
+- Limits — This is one of several tissue scores. The adalimumab group already had a lower mean at baseline. Imaging in this subset cannot explain infections in the full trial.
 
 [Axelsen 2015](SOURCES.md#24412895) · NCT00660647 · [PMID 24412895](https://pubmed.ncbi.nlm.nih.gov/24412895/)
 
-Abstract · Abstract, month 6 tenosynovitis finding
+Abstract and conference results · ACR 2013, report 2802, tenosynovitis rows, six-month column. The meeting text and article abstract give the between-group P value.
 
-> Catalog note · OPERA imaging report. Its 85 participants are a subset of the 180 in the OPERA clinical comparison (PMID 23434570). The parent report identifies the protocol. Two reviews support the overall fall in inflammation on MRI. They do not give the synovitis change in points or verify the month-six contrast between the assigned groups.
+> Catalog note · The 85 participants in the OPERA imaging report came from the 180-person trial (PMID 23434570). Its 2013 conference table gives the same month-six tendon sheath means and medians as the article abstract. The pooled 12-month change in that score differs. The meeting text reports a mean of −3.3 and median of −1. The article abstract gives −5.3 and −4. The meeting change range of −31 to +32 also exceeds the 0–30 scale and repeats the range given for osteitis. The discrepancy is unresolved. Do not count these reports twice.
+
+> Checked against · [ACR 2013, report 2802, table of MRI and clinical status at three visits · opera-imaging, opera-synovitis, opera-tendons-start, opera-tendons-year, opera-joint-six, opera-joint-year](https://acrabstracts.org/wp-content/uploads/2015/09/2013-ACR_ARHP-Annual-Meeting-Abstract-Supplement.pdf#page=1208)
 
 Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
@@ -17058,15 +17076,15 @@ Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 - Comparison — Follow-up vs baseline, both treatment strategies combined
 - Denominator — 85 in the imaging report. Numbers with each scan are absent from the abstract.
 - Window — 12 months
-- Limits — This pooled change does not compare additional adalimumab with placebo. The primary clinical endpoint concerned low disease activity across 28 joints.
+- Limits — Subtracting group means at successive visits cannot reproduce an individual change analysis without knowing who was assessed at both visits. The pooled estimate does not compare strategies.
 
 [Axelsen 2015](SOURCES.md#24412895) · NCT00660647 · [PMID 24412895](https://pubmed.ncbi.nlm.nih.gov/24412895/)
 
-Abstract and secondary review · Methotrexate review, reference 135, for the direction of synovitis change. MRI Discussion, reference 14, for timing. Article abstract for the mean, median and P value.
+Abstract and conference results · ACR 2013, report 2802, synovitis rows and accompanying change summary. Article abstract for the pooled change and P value. Reviews at references 135 and 14 support the direction and timing.
 
-> Catalog note · OPERA imaging report. Its 85 participants are a subset of the 180 in the OPERA clinical comparison (PMID 23434570). The parent report identifies the protocol. Two reviews support the overall fall in inflammation on MRI. They do not give the synovitis change in points or verify the month-six contrast between the assigned groups.
+> Catalog note · The 85 participants in the OPERA imaging report came from the 180-person trial (PMID 23434570). Its 2013 conference table gives the same month-six tendon sheath means and medians as the article abstract. The pooled 12-month change in that score differs. The meeting text reports a mean of −3.3 and median of −1. The article abstract gives −5.3 and −4. The meeting change range of −31 to +32 also exceeds the 0–30 scale and repeats the range given for osteitis. The discrepancy is unresolved. Do not count these reports twice.
 
-> Checked against · [Review of methotrexate trials, discussion of joint imaging, reference 135 · opera-synovitis](https://www.mdpi.com/2077-0383/8/4/515) · [Review of MRI findings in the Discussion, reference 14 · opera-synovitis](https://link.springer.com/article/10.1007/s12325-019-01020-6)
+> Checked against · [Review of methotrexate trials, discussion of joint imaging, reference 135 · opera-synovitis](https://www.mdpi.com/2077-0383/8/4/515) · [Review of MRI findings in the Discussion, reference 14 · opera-synovitis](https://link.springer.com/article/10.1007/s12325-019-01020-6) · [ACR 2013, report 2802, table of MRI and clinical status at three visits · opera-imaging, opera-synovitis, opera-tendons-start, opera-tendons-year, opera-joint-six, opera-joint-year](https://acrabstracts.org/wp-content/uploads/2015/09/2013-ACR_ARHP-Annual-Meeting-Abstract-Supplement.pdf#page=1208)
 
 Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
@@ -18964,6 +18982,126 @@ Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 
 [Measurement index and dictionary terms](MEASURES.md#adcc-older-function)
 
+<a id="opera-tendons-start"></a>
+### opera-tendons-start · Tendon sheath inflammation on hand MRI at baseline
+
+**Mean scores were 5.2 and 7.3 on a 0–30 scale. Medians were 3 and 5, respectively.** Observed ranges were 0–23 and 0–26. No interval for the between-group difference or separate visit counts in the table.
+
+- Randomized strategy trial with additional treatment permitted according to disease activity · People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial · Right hand
+- Index · Rheumatic disease · Assigned treatment or comparison · Tissue structure · Joint
+- Comparison — Adalimumab vs placebo on a background of methotrexate and local glucocorticoid treatment
+- Denominator — 42 assigned additional adalimumab and 43 placebo in the imaging report
+- Window — Baseline
+- Limits — The groups differed before follow-up. The observed difference at this visit cannot be assigned to treatment.
+
+[Axelsen 2015](SOURCES.md#24412895) · NCT00660647 · [PMID 24412895](https://pubmed.ncbi.nlm.nih.gov/24412895/)
+
+Conference table · ACR 2013, report 2802, tenosynovitis rows, zero-month column. The meeting table lists placebo first.
+
+> Catalog note · The 85 participants in the OPERA imaging report came from the 180-person trial (PMID 23434570). Its 2013 conference table gives the same month-six tendon sheath means and medians as the article abstract. The pooled 12-month change in that score differs. The meeting text reports a mean of −3.3 and median of −1. The article abstract gives −5.3 and −4. The meeting change range of −31 to +32 also exceeds the 0–30 scale and repeats the range given for osteitis. The discrepancy is unresolved. Do not count these reports twice.
+
+> Checked against · [ACR 2013, report 2802, table of MRI and clinical status at three visits · opera-imaging, opera-synovitis, opera-tendons-start, opera-tendons-year, opera-joint-six, opera-joint-year](https://acrabstracts.org/wp-content/uploads/2015/09/2013-ACR_ARHP-Annual-Meeting-Abstract-Supplement.pdf#page=1208)
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+[Measurement index and dictionary terms](MEASURES.md#opera-tendons-start)
+
+<a id="opera-tendons-year"></a>
+### opera-tendons-year · Tendon sheath inflammation on hand MRI at month 12
+
+**Mean scores were 1.6 and 2.0 on a 0–30 scale. Medians were 0 and 0, respectively.** Observed ranges were 0–30 and 0–20. No interval for the between-group difference or separate visit counts in the table.
+
+- Randomized strategy trial with additional treatment permitted according to disease activity · People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial · Right hand
+- Index · Rheumatic disease · Assigned treatment or comparison · Tissue structure · Joint
+- Comparison — Adalimumab vs placebo on a background of methotrexate and local glucocorticoid treatment
+- Denominator — 42 assigned additional adalimumab and 43 placebo in the imaging report
+- Window — Month 12
+- Limits — The two medians are at the scale minimum. The means reflect differences elsewhere in the distribution. The report versions disagree on the pooled change.
+
+[Axelsen 2015](SOURCES.md#24412895) · NCT00660647 · [PMID 24412895](https://pubmed.ncbi.nlm.nih.gov/24412895/)
+
+Conference table · ACR 2013, report 2802, tenosynovitis rows, month 12 column. The meeting table lists placebo first.
+
+> Catalog note · The 85 participants in the OPERA imaging report came from the 180-person trial (PMID 23434570). Its 2013 conference table gives the same month-six tendon sheath means and medians as the article abstract. The pooled 12-month change in that score differs. The meeting text reports a mean of −3.3 and median of −1. The article abstract gives −5.3 and −4. The meeting change range of −31 to +32 also exceeds the 0–30 scale and repeats the range given for osteitis. The discrepancy is unresolved. Do not count these reports twice.
+
+> Checked against · [ACR 2013, report 2802, table of MRI and clinical status at three visits · opera-imaging, opera-synovitis, opera-tendons-start, opera-tendons-year, opera-joint-six, opera-joint-year](https://acrabstracts.org/wp-content/uploads/2015/09/2013-ACR_ARHP-Annual-Meeting-Abstract-Supplement.pdf#page=1208)
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+[Measurement index and dictionary terms](MEASURES.md#opera-tendons-year)
+
+<a id="opera-joint-six"></a>
+### opera-joint-six · Joint lining inflammation on hand MRI at month 6
+
+**Mean scores were 5.0 and 4.9 on a 0–21 scale. Medians were 5 and 4, respectively.** Observed ranges were 0–13 and 0–13. No interval for the between-group difference or separate visit counts in the table.
+
+- Randomized strategy trial with additional treatment permitted according to disease activity · People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial · Right hand
+- Index · Rheumatic disease · Assigned treatment or comparison · Tissue structure · Joint
+- Comparison — Adalimumab vs placebo on a background of methotrexate and local glucocorticoid treatment
+- Denominator — 42 assigned additional adalimumab and 43 placebo in the imaging report
+- Window — Month 6
+- Limits — These are scores at one visit. They do not give individual changes or establish that the strategies have equivalent effects.
+
+[Axelsen 2015](SOURCES.md#24412895) · NCT00660647 · [PMID 24412895](https://pubmed.ncbi.nlm.nih.gov/24412895/)
+
+Conference table · ACR 2013, report 2802, synovitis rows, month 6 column. The meeting table lists placebo first.
+
+> Catalog note · The 85 participants in the OPERA imaging report came from the 180-person trial (PMID 23434570). Its 2013 conference table gives the same month-six tendon sheath means and medians as the article abstract. The pooled 12-month change in that score differs. The meeting text reports a mean of −3.3 and median of −1. The article abstract gives −5.3 and −4. The meeting change range of −31 to +32 also exceeds the 0–30 scale and repeats the range given for osteitis. The discrepancy is unresolved. Do not count these reports twice.
+
+> Checked against · [ACR 2013, report 2802, table of MRI and clinical status at three visits · opera-imaging, opera-synovitis, opera-tendons-start, opera-tendons-year, opera-joint-six, opera-joint-year](https://acrabstracts.org/wp-content/uploads/2015/09/2013-ACR_ARHP-Annual-Meeting-Abstract-Supplement.pdf#page=1208)
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+[Measurement index and dictionary terms](MEASURES.md#opera-joint-six)
+
+<a id="opera-joint-year"></a>
+### opera-joint-year · Joint lining inflammation on hand MRI at month 12
+
+**Mean scores were 4.8 and 4.7 on a 0–21 scale. Medians were 4 and 4, respectively.** Observed ranges were 0–15 and 0–15. No interval for the between-group difference or separate visit counts in the table.
+
+- Randomized strategy trial with additional treatment permitted according to disease activity · People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial · Right hand
+- Index · Rheumatic disease · Assigned treatment or comparison · Tissue structure · Joint
+- Comparison — Adalimumab vs placebo on a background of methotrexate and local glucocorticoid treatment
+- Denominator — 42 assigned additional adalimumab and 43 placebo in the imaging report
+- Window — Month 12
+- Limits — These are scores at one visit. They do not give individual changes or establish that the strategies have equivalent effects.
+
+[Axelsen 2015](SOURCES.md#24412895) · NCT00660647 · [PMID 24412895](https://pubmed.ncbi.nlm.nih.gov/24412895/)
+
+Conference table · ACR 2013, report 2802, synovitis rows, month 12 column. The meeting table lists placebo first.
+
+> Catalog note · The 85 participants in the OPERA imaging report came from the 180-person trial (PMID 23434570). Its 2013 conference table gives the same month-six tendon sheath means and medians as the article abstract. The pooled 12-month change in that score differs. The meeting text reports a mean of −3.3 and median of −1. The article abstract gives −5.3 and −4. The meeting change range of −31 to +32 also exceeds the 0–30 scale and repeats the range given for osteitis. The discrepancy is unresolved. Do not count these reports twice.
+
+> Checked against · [ACR 2013, report 2802, table of MRI and clinical status at three visits · opera-imaging, opera-synovitis, opera-tendons-start, opera-tendons-year, opera-joint-six, opera-joint-year](https://acrabstracts.org/wp-content/uploads/2015/09/2013-ACR_ARHP-Annual-Meeting-Abstract-Supplement.pdf#page=1208)
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+[Measurement index and dictionary terms](MEASURES.md#opera-joint-year)
+
+<a id="injury-serial-response"></a>
+### injury-serial-response · Change in neutrophil receptor response before shock
+
+**The authors describe a gradual fall in the induced FcγRII response before clinical signs of shock appeared.** No estimate of the slope or its precision in the available text.
+
+- Prospective clinical series with repeated blood testing · People admitted to intensive care after severe injury in the Dutch study · Circulating neutrophils
+- Index · Acquired dysfunction · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Successive measurements in the period leading up to shock
+- Denominator — 36 people were enrolled, including ten who developed septic shock. Counts at each measurement are unclear.
+- Window — Serial assessments during the first ten days
+- Limits — The course in people who later became cases is distinct from the comparison at presentation. A decline before diagnosis may coincide with evolving illness.
+
+[Hietbrink 2013](SOURCES.md#23603769) · TRAUMA-UTRECHT · [PMID 23603769](https://pubmed.ncbi.nlm.nih.gov/23603769/)
+
+Abstract and secondary review · Original abstract, Results, and discussion in the later article on burn injury, reference 16. That reference describes the serial response in this trauma series.
+
+> Catalog note · The abstract dates shock from admission. Kleinertz dates symptoms from injury. The two time origins and event descriptions may differ. The report cited in a later paper on burn injury concerns the decline in receptor response before shock, leaving the presentation comparison supported by the abstract alone. The later Utrecht report may overlap.
+
+> Checked against · [Article discussion of the serial decline, reference 16 · injury-serial-response](https://www.mdpi.com/1660-4601/18/4/2187)
+
+Questions · [Cell responses after injury](ATLAS.md#trauma-response)
+
+[Measurement index and dictionary terms](MEASURES.md#injury-serial-response)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -20162,15 +20300,17 @@ Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 - Retrospective cohort · People receiving intensive hematology treatment or transplant conditioning · Blood and clinical records
 - Index · Acquired dysfunction · Blood or serum · New event · Laboratory detection · No organism assigned · Therapy or care strategy · Observational groups
 - Comparison — Episodes classified by treatment regimen
-- Denominator — 626 central venous catheter episodes in the original abstract. The later review describes 628 episodes in 508 patients.
+- Denominator — 626 catheter episodes in the journal abstract. The meeting abstract and later review give 628 episodes in 508 people.
 - Window — During treatment-associated catheter episodes
-- Limits — Episodes can recur in one person. The later denominator differs by two and the reason is unclear. The percentages use 626. The categories may overlap and do not prove where an infection began.
+- Limits — The two abstracts agree on event totals. Using 628 gives 42.7% and 28.5% after rounding. The published percentages match 626. One person can contribute multiple episodes. Categories can overlap.
 
 [de Mooij 2022](SOURCES.md#35661156) · DE-MOOIJ-2022 · [PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/35661156/)
 
-Abstract · Abstract, results
+Abstract · Journal abstract, Results. Compare MUCOS-05 meeting abstract, p. S107. The figure and later review do not supply the pooled numerator and denominator together.
 
-> Catalog note · The original abstract uses 626 central catheter episodes. A later review from the group describes 628 in 508 patients. The discrepancy is unresolved. The later text supports the association across treatment groups, without repeating the coefficients or case counts.
+> Catalog note · The journal abstract uses 626 catheter episodes. The earlier MUCOS-05 abstract and a later investigator review use 628 in 508 people. The meeting abstract gives the same 268 laboratory-confirmed and 179 mucosal injury events. The published percentages fit 626 better than 628, but the discrepancy is unresolved. The meeting figure checks the correlations by regimen, without supplying the pooled denominator.
+
+> Checked against · [MUCOS-05, p. S107, meeting abstract for the conflicting episode total · Study context only](https://doi.org/10.1007/s00520-021-06285-8)
 
 Clinical setting · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
 
@@ -28758,11 +28898,15 @@ Questions · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 - Comparison — Lower, intermediate and higher replacement amounts
 - Denominator — 21 adults contributed 305, 170 and 247 infusions across the three periods
 - Window — At least six months per regimen
-- Limits — The denominator counts infusions and the number differs by regimen. With 21 people, the lack of a significant comparison cannot establish equivalence.
+- Limits — Participants contributed unequal numbers of infusions. Seasonal differences and effects persisting from the previous period could influence the result. The study does not establish equivalence.
 
 [Pruzanski 1996](SOURCES.md#8872499) · TORONTO-CVID-DOSE · [PMID 8872499](https://pubmed.ncbi.nlm.nih.gov/8872499/)
 
-Abstract · Abstract, three crossover periods and morbidity scores
+Abstract and secondary review · Eijkhout et al., p. 171, and Brazilian assessment, reference 31, nonsignificant comparison. Original abstract for episode and infusion counts and ratios. See Table V, footnote c, for the conflicting summary.
+
+> Catalog note · Eijkhout et al. describe the three periods, the 21 patients and the lack of a significant difference. A Brazilian assessment also cites the null comparison. A later review’s Table V calls the two higher amounts superior, but its footnote c describes worse results at the highest amount. The episode counts and infusion totals in the original abstract support the footnote’s ordering. They do not establish superiority or equivalence.
+
+> Checked against · [Eijkhout et al., p. 171, Discussion, reference 18](https://upcommons.upc.edu/bitstreams/df1430dc-f65c-4636-a59e-b70b691aa428/download#page=112) · [Brazilian Ministry of Health, p. 2, reference 31](https://www.gov.br/conitec/pt-br/midias/relatorios/portaria/2007/portaria_sas_495_2007.pdf/%40%40display-file/file#page=2) · [Review of dose comparisons, Table V, Pruzanski row and footnote c](https://pmc.ncbi.nlm.nih.gov/articles/PMC3305876/)
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
@@ -29925,7 +30069,7 @@ Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
 <a id="injury-timing"></a>
 ### injury-timing · Septic shock during intensive care after major injury
 
-**Ten patients developed septic shock, all between days eight and ten.** Counts and observed timing only.
+**Ten of 36 participants developed septic shock. The original abstract places all ten on days eight to ten after admission. Kleinertz describes symptoms in nine of ten on days eight to ten after injury.** The event count agrees. The different starting points and event descriptions leave the exact timing unresolved.
 
 - Prospective clinical series with repeated blood testing · People admitted to intensive care after severe injury in the Dutch study · Intensive care
 - Index · Acquired dysfunction · Clinical follow-up · New event · Clinical assessment · Broad infection grouping · New event after illness · Descriptive follow-up
@@ -29936,7 +30080,11 @@ Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
 
 [Hietbrink 2013](SOURCES.md#23603769) · TRAUMA-UTRECHT · [PMID 23603769](https://pubmed.ncbi.nlm.nih.gov/23603769/)
 
-Abstract · Abstract, Results on onset of shock
+Abstract and secondary review · Hietbrink et al., abstract, Results. Kleinertz, discussion on p. 57 and reference 37, for the 36 participants, ten cases and different timing.
+
+> Catalog note · The abstract dates shock from admission. Kleinertz dates symptoms from injury. The two time origins and event descriptions may differ. The report cited in a later paper on burn injury concerns the decline in receptor response before shock, leaving the presentation comparison supported by the abstract alone. The later Utrecht report may overlap.
+
+> Checked against · [Kleinertz, Discussion, p. 57, reference 37 · injury-timing](https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00070233/Diss_Kleinertz.pdf#page=57)
 
 Clinical setting · [Trauma and the early critical care course](SETTINGS.md#trauma)
 
@@ -43300,17 +43448,17 @@ Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 - Retrospective cohort · People receiving intensive hematology treatment or transplant conditioning · Blood and clinical records
 - Index · Acquired dysfunction · Clinical association · Blood or serum
 - Comparison — Episodes classified by treatment regimen
-- Denominator — The original abstract reports 626 catheter episodes, grouped by treatment regimen. The investigators’ later review describes 628 episodes.
+- Denominator — The meeting figure shows eight regimen groups. The accompanying abstract describes citrulline measurements in 251 patients from a cohort of 508. The episode total differs across reports.
 - Window — During treatment-associated catheter episodes
-- Limits — A relationship across regimens need not hold within a regimen or for an individual. The number of points in the correlation is unclear in the abstract.
+- Limits — The correlations compare treatment groups. They cannot quantify the association among people within one group. The two estimates share the same outcome.
 
 [de Mooij 2022](SOURCES.md#35661156) · DE-MOOIJ-2022 · [PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/35661156/)
 
-Abstract and secondary review · Investigator review, discussion of catheter episodes and reference 86, for the association between mucositis and bacteremia. Article abstract for both correlations and the 626-episode denominator.
+Abstract and conference results · MUCOS-05, p. S108, Figure 1B and 1C, with group labels and both correlations. Journal abstract, Results. Investigator review, reference 86, for the association by regimen.
 
-> Catalog note · The original abstract uses 626 central catheter episodes. A later review from the group describes 628 in 508 patients. The discrepancy is unresolved. The later text supports the association across treatment groups, without repeating the coefficients or case counts.
+> Catalog note · The journal abstract uses 626 catheter episodes. The earlier MUCOS-05 abstract and a later investigator review use 628 in 508 people. The meeting abstract gives the same 268 laboratory-confirmed and 179 mucosal injury events. The published percentages fit 626 better than 628, but the discrepancy is unresolved. The meeting figure checks the correlations by regimen, without supplying the pooled denominator.
 
-> Checked against · [Investigator review, paragraph on 628 episodes and reference 86 · bsi-duration](https://www.mdpi.com/1422-0067/24/11/9592)
+> Checked against · [Investigator review, paragraph on 628 episodes and reference 86 · bsi-duration](https://www.mdpi.com/1422-0067/24/11/9592) · [MUCOS-05, pp. S107–S108, episode counts and Figure 1 · bsi-duration, bsi-cumulative](https://pmc.ncbi.nlm.nih.gov/articles/PMC8204071/pdf/#page=107) · [MUCOS-05, p. S107, meeting abstract for the conflicting episode total · Study context only](https://doi.org/10.1007/s00520-021-06285-8)
 
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
@@ -45723,3 +45871,27 @@ Follow-up · [Citrulline after onset of fever](FOLLOWUP.md#dutch-fever)
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
 [Measurement index and dictionary terms](MEASURES.md#dutch-fever-marker)
+
+<a id="bsi-cumulative"></a>
+### bsi-cumulative · Cumulative low citrulline and bloodstream infection across regimens
+
+**The meeting figure reports a correlation of 0.85 across eight regimen groups.** No interval or comparison between correlation coefficients in the figure.
+
+- Retrospective cohort · People receiving intensive hematology treatment or transplant conditioning · Blood and clinical records
+- Index · Acquired dysfunction · Clinical association · Blood or serum
+- Comparison — Area below the citrulline threshold across regimens and percentage of episodes with laboratory-confirmed infection
+- Denominator — The meeting figure shows eight regimen groups. The accompanying abstract describes citrulline measurements in 251 patients from a cohort of 508. The episode total differs across reports.
+- Window — During treatment-associated catheter episodes
+- Limits — This analysis summarizes extent and duration together. The eight groups and clinical outcome overlap with the two duration analyses. A group-level association cannot establish individual discrimination.
+
+[de Mooij 2022](SOURCES.md#35661156) · DE-MOOIJ-2022 · [PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/35661156/)
+
+Conference figure · MUCOS-05, p. S108, Figure 1A. The preceding meeting abstract describes the subgroup with measurements.
+
+> Catalog note · The journal abstract uses 626 catheter episodes. The earlier MUCOS-05 abstract and a later investigator review use 628 in 508 people. The meeting abstract gives the same 268 laboratory-confirmed and 179 mucosal injury events. The published percentages fit 626 better than 628, but the discrepancy is unresolved. The meeting figure checks the correlations by regimen, without supplying the pooled denominator.
+
+> Checked against · [MUCOS-05, pp. S107–S108, episode counts and Figure 1 · bsi-duration, bsi-cumulative](https://pmc.ncbi.nlm.nih.gov/articles/PMC8204071/pdf/#page=107) · [MUCOS-05, p. S107, meeting abstract for the conflicting episode total · Study context only](https://doi.org/10.1007/s00520-021-06285-8)
+
+Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
+
+[Measurement index and dictionary terms](MEASURES.md#bsi-cumulative)

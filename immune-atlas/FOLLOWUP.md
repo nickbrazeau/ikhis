@@ -153,11 +153,11 @@ Questions · [Responses after tissue injury](ATLAS.md#surgery-response)
 
 **Earlier measurement** · TRAUMA-UTRECHT
 
-**Who and when** — 36 people had assessment at presentation. Ten developed shock in the ten-day window, all on days eight to ten.
+**Who and when** — Of 36 people assessed at presentation, ten developed shock. The abstract places all ten on days eight to ten after admission. Kleinertz describes symptoms in nine on days eight to ten after injury.
 
 **Finding** — The initial functional receptor response was lower among those later classified with shock.
 
-**Limits** — The Utrecht series in the subsequent two-center publication may overlap. Treat the matching counts as one possible population when considering replication.
+**Limits** — The initial group contrast relies on the abstract. A serial decline before shock is a separate finding. A later Utrecht report may include the same people.
 
 - HOST · [Neutrophil receptor response at presentation and subsequent clinical course](EVIDENCE.md#injury-receptor) · Association reported here
 - PATHOGEN · [Septic shock during intensive care after major injury](EVIDENCE.md#injury-timing)

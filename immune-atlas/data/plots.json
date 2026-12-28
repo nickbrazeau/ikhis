@@ -1463,5 +1463,73 @@
       "35.5",
       "25.7"
     ]
+  },
+  "opera-imaging": {
+    "label": "Mean tendon sheath score at month 6",
+    "groups": [
+      "Adalimumab",
+      "Placebo"
+    ],
+    "values": [
+      "1.3",
+      "3.9"
+    ]
+  },
+  "opera-tendons-start": {
+    "label": "Mean tendon sheath score · baseline",
+    "groups": [
+      "Adalimumab",
+      "Placebo"
+    ],
+    "values": [
+      "5.2",
+      "7.3"
+    ]
+  },
+  "opera-tendons-year": {
+    "label": "Mean tendon sheath score · month 12",
+    "groups": [
+      "Adalimumab",
+      "Placebo"
+    ],
+    "values": [
+      "1.6",
+      "2.0"
+    ]
+  },
+  "opera-joint-six": {
+    "label": "Mean joint lining score · month 6",
+    "groups": [
+      "Adalimumab",
+      "Placebo"
+    ],
+    "values": [
+      "5.0",
+      "4.9"
+    ]
+  },
+  "opera-joint-year": {
+    "label": "Mean joint lining score · month 12",
+    "groups": [
+      "Adalimumab",
+      "Placebo"
+    ],
+    "values": [
+      "4.8",
+      "4.7"
+    ]
+  },
+  "cvid-per-infusion": {
+    "label": "Episodes per infusion",
+    "groups": [
+      "Lower",
+      "Intermediate",
+      "Higher"
+    ],
+    "values": [
+      "1.59",
+      "1.21",
+      "1.77"
+    ]
   }
 }

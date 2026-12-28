@@ -541,13 +541,13 @@ J Infect Dis · [PMID 17109348](https://pubmed.ncbi.nlm.nih.gov/17109348/) · [D
 
 **A treat-to-target strategy with methotrexate and intra-articular triamcinolone with or without adalimumab effectively reduces MRI synovitis, osteitis and tenosynovitis and halts structural damage progression in early rheumatoid arthritis: results from the OPERA randomised controlled trial.**
 
-Ann Rheum Dis · [PMID 24412895](https://pubmed.ncbi.nlm.nih.gov/24412895/) · [DOI](https://doi.org/10.1136/annrheumdis-2013-204537) · Abstract and secondary review
+Ann Rheum Dis · [PMID 24412895](https://pubmed.ncbi.nlm.nih.gov/24412895/) · [DOI](https://doi.org/10.1136/annrheumdis-2013-204537) · Abstract and conference results
 
-> Catalog note · OPERA imaging report. Its 85 participants are a subset of the 180 in the OPERA clinical comparison (PMID 23434570). The parent report identifies the protocol. Two reviews support the overall fall in inflammation on MRI. They do not give the synovitis change in points or verify the month-six contrast between the assigned groups.
+> Catalog note · The 85 participants in the OPERA imaging report came from the 180-person trial (PMID 23434570). Its 2013 conference table gives the same month-six tendon sheath means and medians as the article abstract. The pooled 12-month change in that score differs. The meeting text reports a mean of −3.3 and median of −1. The article abstract gives −5.3 and −4. The meeting change range of −31 to +32 also exceeds the 0–30 scale and repeats the range given for osteitis. The discrepancy is unresolved. Do not count these reports twice.
 
-> Checked against · [Review of methotrexate trials, discussion of joint imaging, reference 135 · opera-synovitis](https://www.mdpi.com/2077-0383/8/4/515) · [Review of MRI findings in the Discussion, reference 14 · opera-synovitis](https://link.springer.com/article/10.1007/s12325-019-01020-6)
+> Checked against · [Review of methotrexate trials, discussion of joint imaging, reference 135 · opera-synovitis](https://www.mdpi.com/2077-0383/8/4/515) · [Review of MRI findings in the Discussion, reference 14 · opera-synovitis](https://link.springer.com/article/10.1007/s12325-019-01020-6) · [ACR 2013, report 2802, table of MRI and clinical status at three visits · opera-imaging, opera-synovitis, opera-tendons-start, opera-tendons-year, opera-joint-six, opera-joint-year](https://acrabstracts.org/wp-content/uploads/2015/09/2013-ACR_ARHP-Annual-Meeting-Abstract-Supplement.pdf#page=1208)
 
-- Study · NCT00660647 · [Inflammation around the tendons on hand MRI](EVIDENCE.md#opera-imaging) · [Change in hand synovitis on MRI](EVIDENCE.md#opera-synovitis)
+- Study · NCT00660647 · [Inflammation around the tendons on hand MRI](EVIDENCE.md#opera-imaging) · [Change in hand synovitis on MRI](EVIDENCE.md#opera-synovitis) · [Tendon sheath inflammation on hand MRI at baseline](EVIDENCE.md#opera-tendons-start) · [Tendon sheath inflammation on hand MRI at month 12](EVIDENCE.md#opera-tendons-year) · [Joint lining inflammation on hand MRI at month 6](EVIDENCE.md#opera-joint-six) · [Joint lining inflammation on hand MRI at month 12](EVIDENCE.md#opera-joint-year)
 - Reported setting · Denmark
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged · Young Adult
 - Registered studies · [NCT00660647](#reg-nct00660647)
@@ -581,7 +581,11 @@ Blood · [PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/) · [DOI](htt
 
 **Effect of Preexisting Serum and Mucosal Antibody on Experimental Respiratory Syncytial Virus (RSV) Challenge and Infection of Adults.**
 
-J Infect Dis · [PMID 25977264](https://pubmed.ncbi.nlm.nih.gov/25977264/) · [DOI](https://doi.org/10.1093/infdis/jiv281) · Abstract
+J Infect Dis · [PMID 25977264](https://pubmed.ncbi.nlm.nih.gov/25977264/) · [DOI](https://doi.org/10.1093/infdis/jiv281) · Abstract and secondary review
+
+> Catalog note · The article excerpt describes 35 adult volunteers selected for relatively low baseline serum antibody levels. A later paper summarizes both comparisons, citing Bagga et al. Its transplant patients are a separate population. The number of infected volunteers, assay denominators and effect intervals remain unresolved.
+
+> Checked against · [Article excerpt, Subjects and Study Design](https://paperity.org/p/92707973/effect-of-preexisting-serum-and-mucosal-antibody-on-experimental-respiratory-syncytial) · [Antibody study in transplant recipients, Introduction, reference 24](https://pmc.ncbi.nlm.nih.gov/articles/PMC8228396/)
 
 - Study · RSV2015 · [Serum and nasal antibodies before RSV exposure](EVIDENCE.md#rsv-baseline-selection)
 - Participant groups · Adults (study description)
@@ -2567,11 +2571,11 @@ J Immunol · [PMID 32376646](https://pubmed.ncbi.nlm.nih.gov/32376646/) · [DOI]
 
 Bone Marrow Transplant · [PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/35661156/) · [DOI](https://doi.org/10.1038/s41409-022-01719-1) · Abstract and secondary review
 
-> Catalog note · The original abstract uses 626 central catheter episodes. A later review from the group describes 628 in 508 patients. The discrepancy is unresolved. The later text supports the association across treatment groups, without repeating the coefficients or case counts.
+> Catalog note · The journal abstract uses 626 catheter episodes. The earlier MUCOS-05 abstract and a later investigator review use 628 in 508 people. The meeting abstract gives the same 268 laboratory-confirmed and 179 mucosal injury events. The published percentages fit 626 better than 628, but the discrepancy is unresolved. The meeting figure checks the correlations by regimen, without supplying the pooled denominator.
 
-> Checked against · [Investigator review, paragraph on 628 episodes and reference 86 · bsi-duration](https://www.mdpi.com/1422-0067/24/11/9592)
+> Checked against · [Investigator review, paragraph on 628 episodes and reference 86 · bsi-duration](https://www.mdpi.com/1422-0067/24/11/9592) · [MUCOS-05, pp. S107–S108, episode counts and Figure 1 · bsi-duration, bsi-cumulative](https://pmc.ncbi.nlm.nih.gov/articles/PMC8204071/pdf/#page=107) · [MUCOS-05, p. S107, meeting abstract for the conflicting episode total · Study context only](https://doi.org/10.1007/s00520-021-06285-8)
 
-- Study · DE-MOOIJ-2022 · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class) · [Regimen-level correlation with bloodstream infection](EVIDENCE.md#bsi-duration)
+- Study · DE-MOOIJ-2022 · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class) · [Regimen-level correlation with bloodstream infection](EVIDENCE.md#bsi-duration) · [Cumulative low citrulline and bloodstream infection across regimens](EVIDENCE.md#bsi-cumulative)
 
 <a id="36353052"></a>
 ### de Weerd 2022 · 36353052
@@ -4423,9 +4427,13 @@ Nature · [PMID 37468586](https://pubmed.ncbi.nlm.nih.gov/37468586/) · [DOI](ht
 
 **Kinetics of the innate immune response after trauma: implications for the development of late onset sepsis.**
 
-Shock · [PMID 23603769](https://pubmed.ncbi.nlm.nih.gov/23603769/) · [DOI](https://doi.org/10.1097/shk.0b013e318295a40a) · Abstract
+Shock · [PMID 23603769](https://pubmed.ncbi.nlm.nih.gov/23603769/) · [DOI](https://doi.org/10.1097/shk.0b013e318295a40a) · Abstract and secondary review
 
-- Study · TRAUMA-UTRECHT · [Neutrophil receptor response at presentation and subsequent clinical course](EVIDENCE.md#injury-receptor) · [Septic shock during intensive care after major injury](EVIDENCE.md#injury-timing)
+> Catalog note · The abstract dates shock from admission. Kleinertz dates symptoms from injury. The two time origins and event descriptions may differ. The report cited in a later paper on burn injury concerns the decline in receptor response before shock, leaving the presentation comparison supported by the abstract alone. The later Utrecht report may overlap.
+
+> Checked against · [Kleinertz, Discussion, p. 57, reference 37 · injury-timing](https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00070233/Diss_Kleinertz.pdf#page=57) · [Article discussion of the serial decline, reference 16 · injury-serial-response](https://www.mdpi.com/1660-4601/18/4/2187)
+
+- Study · TRAUMA-UTRECHT · [Neutrophil receptor response at presentation and subsequent clinical course](EVIDENCE.md#injury-receptor) · [Septic shock during intensive care after major injury](EVIDENCE.md#injury-timing) · [Change in neutrophil receptor response before shock](EVIDENCE.md#injury-serial-response)
 - PubMed age headings · Adult · Aged · Middle Aged · Young Adult
 
 <a id="42411720"></a>
@@ -4588,7 +4596,11 @@ J Infect Dis · [PMID 24415790](https://pubmed.ncbi.nlm.nih.gov/24415790/) · [D
 
 **Impaired phagocytosis of apoptotic cell material in serologically active clinically quiescent patients with systemic lupus erythematosis.**
 
-Int J Rheum Dis · [PMID 26692544](https://pubmed.ncbi.nlm.nih.gov/26692544/) · [DOI](https://doi.org/10.1111/1756-185x.12826) · Abstract
+Int J Rheum Dis · [PMID 26692544](https://pubmed.ncbi.nlm.nih.gov/26692544/) · [DOI](https://doi.org/10.1111/1756-185x.12826) · Abstract and secondary review
+
+> Catalog note · Zhang et al. cite this study specifically for the direction of the macrophage comparison. The review describes lupus broadly. The original sample was restricted to serologically active, clinically quiescent disease. The abstract remains the source of that definition and both group counts.
+
+> Checked against · [Zhang et al., Autoimmune diseases, reference 114](https://pmc.ncbi.nlm.nih.gov/articles/PMC8600411/)
 
 - Study · PMID-26692544 · [Engulfment of apoptotic material in a serum-free assay](EVIDENCE.md#uptake-without-serum)
 - PubMed age headings · Adult
@@ -7001,7 +7013,11 @@ Lancet Glob Health · [PMID 41109258](https://pubmed.ncbi.nlm.nih.gov/41109258/)
 
 **Eotaxin (CCL11) and eotaxin-2 (CCL24) induce recruitment of eosinophils, basophils, neutrophils, and macrophages as well as features of early- and late-phase allergic reactions following cutaneous injection in human atopic and nonatopic volunteers.**
 
-J Immunol · [PMID 12193745](https://pubmed.ncbi.nlm.nih.gov/12193745/) · [DOI](https://doi.org/10.4049/jimmunol.169.5.2712) · Abstract
+J Immunol · [PMID 12193745](https://pubmed.ncbi.nlm.nih.gov/12193745/) · [DOI](https://doi.org/10.4049/jimmunol.169.5.2712) · Abstract and secondary review
+
+> Catalog note · A review of eosinophil recruitment attributes the appearance of multiple cell types in the skin to this report. Sim et al. also cite it for the tissue neutrophil finding in atopic volunteers. Neither description checks the separate test of circulating neutrophils.
+
+> Checked against · [Eosinophil recruitment review, skin findings, reference 69 · skin-eotaxin](https://onlinelibrary.wiley.com/doi/10.1111/j.1398-9995.2004.00476.x) · [Sim et al., Introduction, reference 10 · skin-eotaxin](https://pmc.ncbi.nlm.nih.gov/articles/PMC12255321/)
 
 - Study · PMID-12193745 · [Cells appearing in skin after local chemokine exposure](EVIDENCE.md#skin-eotaxin) · [Neutrophil responsiveness in a separate cell test](EVIDENCE.md#skin-eotaxin-receptor)
 - PubMed age headings · Adolescent · Adult · Middle Aged
@@ -8308,7 +8324,11 @@ Am J Respir Crit Care Med · [PMID 18658112](https://pubmed.ncbi.nlm.nih.gov/186
 
 **Relationship of the dose of intravenous gammaglobulin to the prevention of infections in adults with common variable immunodeficiency.**
 
-Inflammation · [PMID 8872499](https://pubmed.ncbi.nlm.nih.gov/8872499/) · [DOI](https://doi.org/10.1007/bf01486738) · Abstract
+Inflammation · [PMID 8872499](https://pubmed.ncbi.nlm.nih.gov/8872499/) · [DOI](https://doi.org/10.1007/bf01486738) · Abstract and secondary review
+
+> Catalog note · Eijkhout et al. describe the three periods, the 21 patients and the lack of a significant difference. A Brazilian assessment also cites the null comparison. A later review’s Table V calls the two higher amounts superior, but its footnote c describes worse results at the highest amount. The episode counts and infusion totals in the original abstract support the footnote’s ordering. They do not establish superiority or equivalence.
+
+> Checked against · [Eijkhout et al., p. 171, Discussion, reference 18](https://upcommons.upc.edu/bitstreams/df1430dc-f65c-4636-a59e-b70b691aa428/download#page=112) · [Brazilian Ministry of Health, p. 2, reference 31](https://www.gov.br/conitec/pt-br/midias/relatorios/portaria/2007/portaria_sas_495_2007.pdf/%40%40display-file/file#page=2) · [Review of dose comparisons, Table V, Pruzanski row and footnote c](https://pmc.ncbi.nlm.nih.gov/articles/PMC3305876/)
 
 - Study · TORONTO-CVID-DOSE · [Recorded infections per infusion of replacement immunoglobulin](EVIDENCE.md#cvid-per-infusion)
 - Participant groups · Adults (study description)
@@ -8906,11 +8926,11 @@ Blood · [PMID 28270454](https://pubmed.ncbi.nlm.nih.gov/28270454/) · [DOI](htt
 
 **Dynamics of T cell repertoire renewal following autologous hematopoietic stem cell transplantation in multiple sclerosis.**
 
-Sci Transl Med · [PMID 36322629](https://pubmed.ncbi.nlm.nih.gov/36322629/) · [DOI](https://doi.org/10.1126/scitranslmed.abq1693) · Abstract
+Sci Transl Med · [PMID 36322629](https://pubmed.ncbi.nlm.nih.gov/36322629/) · [DOI](https://doi.org/10.1126/scitranslmed.abq1693) · Abstract and secondary review
 
-> Catalog note · The University of Zurich account describes 27 participants and serial sampling for up to two years. It reports early recovery of memory cells. The two percentages for overlap of CD4 effector memory repertoires still come from the abstract.
+> Catalog note · The University of Zurich describes 27 participants and up to two years of sampling. De Matteis et al., online in December 2026, explicitly cite Ruder et al. for early persistence of CD4 effector memory clones and describe their subsequent decline. The percentages, month of reassessment and separate finding about naive cells come from the study abstract.
 
-> Checked against · [University of Zurich, study population and early return of memory cells · Study context only](https://www.news.uzh.ch/en/articles/media/2022/MS-Stem-Cell-Transplantation.html)
+> Checked against · [University of Zurich, study population and early return of memory cells · Study context only](https://www.news.uzh.ch/en/articles/media/2022/MS-Stem-Cell-Transplantation.html) · [De Matteis et al., Immune Repertoire Renewal, reference 16 · adult-overlap](https://pmc.ncbi.nlm.nih.gov/articles/PMC13836287/#s1-4-2)
 
 - Study · MS-RUDER-AUTO · [Overlap of effector memory CD4 receptor repertoires with the earlier sample](EVIDENCE.md#adult-overlap)
 - Participant groups · Adults (study description)

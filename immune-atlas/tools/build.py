@@ -715,7 +715,12 @@ def evidence_review(data):
                 f"{key} needs a location beyond the abstract")
             if row.get("prior") == key:
                 nonempty(row, ("corroboration",))
-            records[key] = "article" if row["access"] in ARTICLE_ACCESS else "additional"
+            if row["access"] in ARTICLE_ACCESS:
+                require(src["access"] in ARTICLE_ACCESS and src.get("reading"),
+                        f"{key} needs an article-level source and reading link")
+                records[key] = "article"
+            else:
+                records[key] = "additional"
 
     check_evidence_links(sources, obs)
     require(notes.keys() == baseline["highlights"].keys(), "Incomplete highlighted pair review")

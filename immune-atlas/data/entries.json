@@ -992,6 +992,7 @@
       "gut-bloodstream",
       "bsi-class",
       "bsi-duration",
+      "bsi-cumulative",
       "dutch-fever-marker",
       "dutch-fever-bsi",
       "dutch-fever-association",
@@ -1550,6 +1551,7 @@
     "link": "Individual follow-up",
     "observations": [
       "injury-receptor",
+      "injury-serial-response",
       "injury-timing",
       "trauma-response-a",
       "trauma-shock-a",
@@ -8634,7 +8636,11 @@
     "observations": [
       "opera-low",
       "opera-remission",
+      "opera-tendons-start",
       "opera-imaging",
+      "opera-tendons-year",
+      "opera-joint-six",
+      "opera-joint-year",
       "opera-synovitis",
       "opera-ligand",
       "opera-score",
@@ -8656,7 +8662,7 @@
       "ev.ntm-infection-or-disease",
       "ev.serious-infection-adverse-event"
     ],
-    "host": "In OPERA, a low disease activity target and a stricter remission threshold gave different answers. The 76-person plasma study used a Boolean remission rule. Soluble OX40 ligand fell and then rose again while joint scores stayed low.",
+    "host": "In OPERA, a low disease activity target and a stricter remission threshold gave different answers. Mean tendon sheath scores differed at baseline and six months, then drew closer at one year. In the overlapping plasma study, soluble OX40 ligand fell and then rose again while joint scores stayed low.",
     "clinical": "OPERA reported three serious infections per group. One national study tracked mycobacterial diagnoses from the first TNF inhibitor prescription for users and from arthritis diagnosis for people with no recorded TNF inhibitor use. Another used the same start date for users and matched patients taking conventional drugs. A third compared people with and without arthritis.",
     "reading": "More people met the stricter remission threshold with added adalimumab. The trial recorded too few serious infections to compare risks precisely. The national studies addressed a narrower infectious outcome under different treatment histories.",
     "boundary": "The plasma and imaging studies overlap the trial. The report does not link remission to later infection in each participant. Prescribing, baseline lung disease and differences in testing can affect the national comparisons.",

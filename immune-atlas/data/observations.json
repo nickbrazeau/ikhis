@@ -726,7 +726,8 @@
     "estimate": "Patient-derived macrophages engulfed less apoptotic material than control cells.",
     "uncertainty": "A significant difference is reported without a contrast interval in the abstract.",
     "qualification": "The population, cell preparation and target material differ from the earlier serum experiment. The comparison does not establish a fixed defect across all lupus states.",
-    "locator": "Abstract, results"
+    "locator": "Zhang et al., Autoimmune diseases, reference 114, reduced engulfment. Huang et al., abstract, Methods and Results for clinical state, comparison conditions and sample sizes.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "1430231",
@@ -2246,7 +2247,7 @@
     "population": "People receiving intensive hematology treatment or transplant conditioning",
     "design": "Retrospective cohort",
     "compartment": "Blood and clinical records",
-    "denominator": "626 central venous catheter episodes in the original abstract. The later review describes 628 episodes in 508 patients.",
+    "denominator": "626 catheter episodes in the journal abstract. The meeting abstract and later review give 628 episodes in 508 people.",
     "contrast": "Episodes classified by treatment regimen",
     "window": "During treatment-associated catheter episodes",
     "terms": [
@@ -2260,8 +2261,8 @@
     "outcome": "Laboratory-confirmed bloodstream infection by episode",
     "estimate": "268/626 episodes (42.8%) had laboratory-confirmed infection. The mucosal injury category accounted for 179/626 (28.6%).",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "Episodes can recur in one person. The later denominator differs by two and the reason is unclear. The percentages use 626. The categories may overlap and do not prove where an infection began.",
-    "locator": "Abstract, results",
+    "qualification": "The two abstracts agree on event totals. Using 628 gives 42.7% and 28.5% after rounding. The published percentages match 626. One person can contribute multiple episodes. Categories can overlap.",
+    "locator": "Journal abstract, Results. Compare MUCOS-05 meeting abstract, p. S107. The figure and later review do not supply the pooled numerator and denominator together.",
     "access": "Abstract"
   },
   {
@@ -2271,7 +2272,7 @@
     "population": "People receiving intensive hematology treatment or transplant conditioning",
     "design": "Retrospective cohort",
     "compartment": "Blood and clinical records",
-    "denominator": "The original abstract reports 626 catheter episodes, grouped by treatment regimen. The investigators’ later review describes 628 episodes.",
+    "denominator": "The meeting figure shows eight regimen groups. The accompanying abstract describes citrulline measurements in 251 patients from a cohort of 508. The episode total differs across reports.",
     "contrast": "Episodes classified by treatment regimen",
     "window": "During treatment-associated catheter episodes",
     "terms": [
@@ -2286,9 +2287,9 @@
     "outcome": "Regimen-level correlation with bloodstream infection",
     "estimate": "The reported correlations were 0.96 for duration of low citrulline and 0.42 for duration of neutropenia.",
     "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "A relationship across regimens need not hold within a regimen or for an individual. The number of points in the correlation is unclear in the abstract.",
-    "locator": "Investigator review, discussion of catheter episodes and reference 86, for the association between mucositis and bacteremia. Article abstract for both correlations and the 626-episode denominator.",
-    "access": "Abstract and secondary review"
+    "qualification": "The correlations compare treatment groups. They cannot quantify the association among people within one group. The two estimates share the same outcome.",
+    "locator": "MUCOS-05, p. S108, Figure 1B and 1C, with group labels and both correlations. Journal abstract, Results. Investigator review, reference 86, for the association by regimen.",
+    "access": "Abstract and conference results"
   },
   {
     "source": "26179226",
@@ -3395,7 +3396,8 @@
     "estimate": "Eosinophils accumulated in both groups. Early neutrophil infiltration was also reported.",
     "uncertainty": "No contrast interval reported in the abstract.",
     "qualification": "The mixed infiltrate can include indirectly recruited cells. The study did not measure infection.",
-    "locator": "Abstract, biopsies"
+    "locator": "Review of eosinophil recruitment, reference 69, for the mixed skin infiltrate. Sim et al., Introduction, reference 10, for the neutrophil finding. Original abstract for comparison by atopy.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "12193745",
@@ -3423,7 +3425,8 @@
     "estimate": "Despite detectable surface CCR3 in blood, the investigators could not demonstrate a functional neutrophil response to eotaxin in vitro.",
     "uncertainty": "No contrast interval reported in the abstract.",
     "qualification": "The cell test lacks much of the tissue environment. A negative readout cannot rule out all direct effects in tissue.",
-    "locator": "Abstract, functional comparison"
+    "locator": "Abstract, functional comparison",
+    "access": "Abstract"
   },
   {
     "source": "9300720",
@@ -13498,8 +13501,9 @@
     "outcome": "Overlap of effector memory CD4 receptor repertoires with the earlier sample",
     "estimate": "Median overlap was 26% early and 15% at month 12. The investigators described extensive renewal of the naive repertoire.",
     "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Sampling depth, the definition of overlap and redistribution affect the detectable fraction. A shared receptor sequence does not identify a specific surviving cell.",
-    "locator": "Abstract, results for both percentages. University of Zurich report for location and duration of follow-up."
+    "qualification": "A shared sequence cannot distinguish surviving cells from cells returned with the transplant. Sampling depth and movement between blood and tissue affect apparent overlap.",
+    "locator": "De Matteis et al., Immune Repertoire Renewal, reference 16, for early overlap and subsequent decline. Original abstract for the percentages and the naive repertoire. University of Zurich for the cohort size.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "9927101",
@@ -22679,9 +22683,10 @@
     "outcome": "Recorded infections per infusion of replacement immunoglobulin",
     "estimate": "484, 205 and 436 infectious episodes corresponded to 1.59, 1.21 and 1.77 episodes per infusion.",
     "uncertainty": "The abstract reports no significant difference and gives no confidence interval.",
-    "qualification": "The denominator counts infusions and the number differs by regimen. With 21 people, the lack of a significant comparison cannot establish equivalence.",
-    "locator": "Abstract, three crossover periods and morbidity scores",
-    "prior": "P05-P12"
+    "qualification": "Participants contributed unequal numbers of infusions. Seasonal differences and effects persisting from the previous period could influence the result. The study does not establish equivalence.",
+    "locator": "Eijkhout et al., p. 171, and Brazilian assessment, reference 31, nonsignificant comparison. Original abstract for episode and infusion counts and ratios. See Table V, footnote c, for the conflicting summary.",
+    "prior": "P05-P12",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "20675197",
@@ -23060,7 +23065,7 @@
     "population": "Adults in an experimental RSV infection study",
     "design": "Human challenge with baseline antibody assessment",
     "compartment": "Serum and nasal fluid",
-    "denominator": "Participant and subgroup counts absent from the abstract",
+    "denominator": "35 adult volunteers aged 18–45. The available text does not give the number in each analysis.",
     "contrast": "Baseline levels across all participants and outcomes conditional on infection",
     "window": "Before exposure through ensuing illness",
     "terms": [
@@ -23080,9 +23085,10 @@
     "outcome": "Serum and nasal antibodies before RSV exposure",
     "estimate": "Higher serum neutralizing titers and nasal IgA were associated with less infection. Among those with infection, the authors did not find significant protection.",
     "uncertainty": "No effect interval in the abstract.",
-    "qualification": "Selection into the infected subset changes the comparison. The second analysis cannot establish absence of an effect. Serum and mucosal levels did not correlate in this report.",
-    "locator": "Abstract, findings",
-    "prior": "P06-H6"
+    "qualification": "Selection for relatively low serum titers limits the range for the serum–nasal correlation, which was not significant. Restricting the second comparison to infected people changes the group and cannot establish absence of protection.",
+    "locator": "Bagga et al., Subjects and Study Design, 35 volunteers and selection criterion. Later report, Introduction, reference 24, whole group and infected subset. The correlation between serum and nasal measurements comes from the original abstract.",
+    "prior": "P06-H6",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "18658112",
@@ -24731,7 +24737,8 @@
     "estimate": "The stimulated FcγRII response was lower at presentation in participants who subsequently developed shock.",
     "uncertainty": "P = .009 in the abstract. No difference interval reported.",
     "qualification": "A comparison defined by later outcome does not quantify discrimination or clinical usefulness. This report may share participants with the later Utrecht series.",
-    "locator": "Abstract, Methods and Results"
+    "locator": "Abstract, Methods and Results",
+    "access": "Abstract"
   },
   {
     "source": "23603769",
@@ -24752,10 +24759,11 @@
     "arm": "PATHOGEN",
     "role": "Shock after admission",
     "outcome": "Septic shock during intensive care after major injury",
-    "estimate": "Ten patients developed septic shock, all between days eight and ten.",
-    "uncertainty": "Counts and observed timing only.",
+    "estimate": "Ten of 36 participants developed septic shock. The original abstract places all ten on days eight to ten after admission. Kleinertz describes symptoms in nine of ten on days eight to ten after injury.",
+    "uncertainty": "The event count agrees. The different starting points and event descriptions leave the exact timing unresolved.",
     "qualification": "This was a selected severe injury population. The time of formal diagnosis may follow the onset of infection. The later Dutch analysis cannot be assumed independent.",
-    "locator": "Abstract, Results on onset of shock"
+    "locator": "Hietbrink et al., abstract, Results. Kleinertz, discussion on p. 57 and reference 37, for the 36 participants, ten cases and different timing.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "28665985",
@@ -42150,10 +42158,10 @@
     "role": "Imaging subset",
     "outcome": "Inflammation around the tendons on hand MRI",
     "estimate": "Mean tenosynovitis scores were 1.3 vs 3.9, with medians of 0 vs 2.",
-    "uncertainty": "Reported P < 0.035. No interval or visit denominator in the abstract.",
-    "qualification": "This is one of multiple tissue scores. Imaging in a subset cannot explain the clinical treatment comparison in the full trial.",
-    "locator": "Abstract, month 6 tenosynovitis finding",
-    "access": "Abstract"
+    "uncertainty": "P < 0.035. Observed ranges were 0–11 and 0–18. No contrast interval or visit-specific counts.",
+    "qualification": "This is one of several tissue scores. The adalimumab group already had a lower mean at baseline. Imaging in this subset cannot explain infections in the full trial.",
+    "locator": "ACR 2013, report 2802, tenosynovitis rows, six-month column. The meeting text and article abstract give the between-group P value.",
+    "access": "Abstract and conference results"
   },
   {
     "source": "24412895",
@@ -42179,9 +42187,9 @@
     "outcome": "Change in hand synovitis on MRI",
     "estimate": "Mean change was −3.7 points and median change −3.0.",
     "uncertainty": "Reported P < 0.0001 for change over time. No interval in the abstract.",
-    "qualification": "This pooled change does not compare additional adalimumab with placebo. The primary clinical endpoint concerned low disease activity across 28 joints.",
-    "locator": "Methotrexate review, reference 135, for the direction of synovitis change. MRI Discussion, reference 14, for timing. Article abstract for the mean, median and P value.",
-    "access": "Abstract and secondary review"
+    "qualification": "Subtracting group means at successive visits cannot reproduce an individual change analysis without knowing who was assessed at both visits. The pooled estimate does not compare strategies.",
+    "locator": "ACR 2013, report 2802, synovitis rows and accompanying change summary. Article abstract for the pooled change and P value. Reviews at references 135 and 14 support the direction and timing.",
+    "access": "Abstract and conference results"
   },
   {
     "source": "35256729",
@@ -49768,5 +49776,168 @@
     "qualification": "Rates count events. One person could contribute several periods. Disease severity may affect both prescribing and infection. The major events are included in the total.",
     "locator": "Dixon et al., Additional file 2, Table S1, Breedveld 1987 row, outcome and result columns. Original abstract for total periods.",
     "access": "Abstract and secondary review"
+  },
+  {
+    "source": "24412895",
+    "study": "NCT00660647",
+    "setting": "Rheumatic disease",
+    "population": "People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial",
+    "design": "Randomized strategy trial with additional treatment permitted according to disease activity",
+    "compartment": "Right hand",
+    "denominator": "42 assigned additional adalimumab and 43 placebo in the imaging report",
+    "contrast": "Adalimumab vs placebo on a background of methotrexate and local glucocorticoid treatment",
+    "window": "Baseline",
+    "terms": [
+      "state.ra",
+      "drug.adalimumab",
+      "pt.anti-tnf-therapy",
+      "pt.methotrexate",
+      "read.joint-image",
+      "site.tendon-sheath"
+    ],
+    "id": "opera-tendons-start",
+    "arm": "HOST",
+    "role": "Imaging subset",
+    "outcome": "Tendon sheath inflammation on hand MRI at baseline",
+    "estimate": "Mean scores were 5.2 and 7.3 on a 0–30 scale. Medians were 3 and 5, respectively.",
+    "uncertainty": "Observed ranges were 0–23 and 0–26. No interval for the between-group difference or separate visit counts in the table.",
+    "qualification": "The groups differed before follow-up. The observed difference at this visit cannot be assigned to treatment.",
+    "locator": "ACR 2013, report 2802, tenosynovitis rows, zero-month column. The meeting table lists placebo first.",
+    "access": "Conference table"
+  },
+  {
+    "source": "24412895",
+    "study": "NCT00660647",
+    "setting": "Rheumatic disease",
+    "population": "People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial",
+    "design": "Randomized strategy trial with additional treatment permitted according to disease activity",
+    "compartment": "Right hand",
+    "denominator": "42 assigned additional adalimumab and 43 placebo in the imaging report",
+    "contrast": "Adalimumab vs placebo on a background of methotrexate and local glucocorticoid treatment",
+    "window": "Month 12",
+    "terms": [
+      "state.ra",
+      "drug.adalimumab",
+      "pt.anti-tnf-therapy",
+      "pt.methotrexate",
+      "read.joint-image",
+      "site.tendon-sheath"
+    ],
+    "id": "opera-tendons-year",
+    "arm": "HOST",
+    "role": "Imaging subset",
+    "outcome": "Tendon sheath inflammation on hand MRI at month 12",
+    "estimate": "Mean scores were 1.6 and 2.0 on a 0–30 scale. Medians were 0 and 0, respectively.",
+    "uncertainty": "Observed ranges were 0–30 and 0–20. No interval for the between-group difference or separate visit counts in the table.",
+    "qualification": "The two medians are at the scale minimum. The means reflect differences elsewhere in the distribution. The report versions disagree on the pooled change.",
+    "locator": "ACR 2013, report 2802, tenosynovitis rows, month 12 column. The meeting table lists placebo first.",
+    "access": "Conference table"
+  },
+  {
+    "source": "24412895",
+    "study": "NCT00660647",
+    "setting": "Rheumatic disease",
+    "population": "People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial",
+    "design": "Randomized strategy trial with additional treatment permitted according to disease activity",
+    "compartment": "Right hand",
+    "denominator": "42 assigned additional adalimumab and 43 placebo in the imaging report",
+    "contrast": "Adalimumab vs placebo on a background of methotrexate and local glucocorticoid treatment",
+    "window": "Month 6",
+    "terms": [
+      "state.ra",
+      "drug.adalimumab",
+      "pt.anti-tnf-therapy",
+      "pt.methotrexate",
+      "read.joint-image",
+      "site.synovium"
+    ],
+    "id": "opera-joint-six",
+    "arm": "HOST",
+    "role": "Imaging subset",
+    "outcome": "Joint lining inflammation on hand MRI at month 6",
+    "estimate": "Mean scores were 5.0 and 4.9 on a 0–21 scale. Medians were 5 and 4, respectively.",
+    "uncertainty": "Observed ranges were 0–13 and 0–13. No interval for the between-group difference or separate visit counts in the table.",
+    "qualification": "These are scores at one visit. They do not give individual changes or establish that the strategies have equivalent effects.",
+    "locator": "ACR 2013, report 2802, synovitis rows, month 6 column. The meeting table lists placebo first.",
+    "access": "Conference table"
+  },
+  {
+    "source": "24412895",
+    "study": "NCT00660647",
+    "setting": "Rheumatic disease",
+    "population": "People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial",
+    "design": "Randomized strategy trial with additional treatment permitted according to disease activity",
+    "compartment": "Right hand",
+    "denominator": "42 assigned additional adalimumab and 43 placebo in the imaging report",
+    "contrast": "Adalimumab vs placebo on a background of methotrexate and local glucocorticoid treatment",
+    "window": "Month 12",
+    "terms": [
+      "state.ra",
+      "drug.adalimumab",
+      "pt.anti-tnf-therapy",
+      "pt.methotrexate",
+      "read.joint-image",
+      "site.synovium"
+    ],
+    "id": "opera-joint-year",
+    "arm": "HOST",
+    "role": "Imaging subset",
+    "outcome": "Joint lining inflammation on hand MRI at month 12",
+    "estimate": "Mean scores were 4.8 and 4.7 on a 0–21 scale. Medians were 4 and 4, respectively.",
+    "uncertainty": "Observed ranges were 0–15 and 0–15. No interval for the between-group difference or separate visit counts in the table.",
+    "qualification": "These are scores at one visit. They do not give individual changes or establish that the strategies have equivalent effects.",
+    "locator": "ACR 2013, report 2802, synovitis rows, month 12 column. The meeting table lists placebo first.",
+    "access": "Conference table"
+  },
+  {
+    "source": "23603769",
+    "study": "TRAUMA-UTRECHT",
+    "setting": "Acquired dysfunction",
+    "population": "People admitted to intensive care after severe injury in the Dutch study",
+    "design": "Prospective clinical series with repeated blood testing",
+    "compartment": "Circulating neutrophils",
+    "denominator": "36 people were enrolled, including ten who developed septic shock. Counts at each measurement are unclear.",
+    "contrast": "Successive measurements in the period leading up to shock",
+    "window": "Serial assessments during the first ten days",
+    "terms": [
+      "read.fc-response",
+      "cell.neutrophil",
+      "site.blood",
+      "fn.sense-injury"
+    ],
+    "id": "injury-serial-response",
+    "arm": "HOST",
+    "role": "Serial cell responses",
+    "outcome": "Change in neutrophil receptor response before shock",
+    "estimate": "The authors describe a gradual fall in the induced FcγRII response before clinical signs of shock appeared.",
+    "uncertainty": "No estimate of the slope or its precision in the available text.",
+    "qualification": "The course in people who later became cases is distinct from the comparison at presentation. A decline before diagnosis may coincide with evolving illness.",
+    "locator": "Original abstract, Results, and discussion in the later article on burn injury, reference 16. That reference describes the serial response in this trauma series.",
+    "access": "Abstract and secondary review"
+  },
+  {
+    "source": "35661156",
+    "study": "DE-MOOIJ-2022",
+    "setting": "Acquired dysfunction",
+    "population": "People receiving intensive hematology treatment or transplant conditioning",
+    "design": "Retrospective cohort",
+    "compartment": "Blood and clinical records",
+    "denominator": "The meeting figure shows eight regimen groups. The accompanying abstract describes citrulline measurements in 251 patients from a cohort of 508. The episode total differs across reports.",
+    "contrast": "Area below the citrulline threshold across regimens and percentage of episodes with laboratory-confirmed infection",
+    "window": "During treatment-associated catheter episodes",
+    "terms": [
+      "event.bsi",
+      "read.citrulline",
+      "is.haematological-malignancy"
+    ],
+    "id": "bsi-cumulative",
+    "arm": "CONTEXT",
+    "role": "Grouped association",
+    "outcome": "Cumulative low citrulline and bloodstream infection across regimens",
+    "estimate": "The meeting figure reports a correlation of 0.85 across eight regimen groups.",
+    "uncertainty": "No interval or comparison between correlation coefficients in the figure.",
+    "qualification": "This analysis summarizes extent and duration together. The eight groups and clinical outcome overlap with the two duration analyses. A group-level association cannot establish individual discrimination.",
+    "locator": "MUCOS-05, p. S108, Figure 1A. The preceding meeting abstract describes the subgroup with measurements.",
+    "access": "Conference figure"
   }
 ]

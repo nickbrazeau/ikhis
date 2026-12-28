@@ -1864,3 +1864,9 @@ dutch-fever-intestine	-	-	Blood or serum	New event	Defined study endpoint	Mixed 
 dutch-fever-time	-	-	Blood or serum	New event	Defined study endpoint	Mixed or unspecified microbiology	Therapy or care strategy	Descriptive follow-up
 felty-infection-rate	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Established immune alteration	Observational groups
 felty-major-rate	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Established immune alteration	Observational groups
+opera-tendons-start	Assigned treatment or comparison	Tissue structure	Joint	-	-	-	-	-
+opera-tendons-year	Assigned treatment or comparison	Tissue structure	Joint	-	-	-	-	-
+opera-joint-six	Assigned treatment or comparison	Tissue structure	Joint	-	-	-	-	-
+opera-joint-year	Assigned treatment or comparison	Tissue structure	Joint	-	-	-	-	-
+injury-serial-response	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+bsi-cumulative	-	Clinical association	Blood or serum	-	-	-	-	-

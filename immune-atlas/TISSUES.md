@@ -294,7 +294,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 7 | 0 | 3 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 13 | 14 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 268 | 34 | 34 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 269 | 34 | 34 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 68 | 9 |
@@ -304,8 +304,8 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Spleen](DICTIONARY.md#site.spleen) | 10 | 11 | 7 |
 | [Splenic marginal zone](DICTIONARY.md#site.splenic-marginal) | 1 | 0 | 1 |
 | [Splenic red pulp](DICTIONARY.md#site.red-pulp) | 0 | 0 | 1 |
-| [Synovial membrane of a joint](DICTIONARY.md#site.synovium) | 5 | 0 | 0 |
-| [Tendon sheath](DICTIONARY.md#site.tendon-sheath) | 1 | 0 | 0 |
+| [Synovial membrane of a joint](DICTIONARY.md#site.synovium) | 7 | 0 | 0 |
+| [Tendon sheath](DICTIONARY.md#site.tendon-sheath) | 3 | 0 | 0 |
 | [Thymic cortex](DICTIONARY.md#site.thymic-cortex) | 0 | 0 | 2 |
 | [Thymic medulla](DICTIONARY.md#site.thymic-medulla) | 0 | 0 | 2 |
 | [Thymus](DICTIONARY.md#site.thymus) | 9 | 6 | 3 |
@@ -359,7 +359,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Naive B cell](DICTIONARY.md#cell.naive-b) | 4 | 0 | 0 |
 | [Naive T cell](DICTIONARY.md#cell.naive) | 12 | 0 | 2 |
 | [Natural killer cell](DICTIONARY.md#cell.nk) | 30 | 6 | 3 |
-| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 64 | 14 | 6 |
+| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 65 | 14 | 6 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 3 | 0 | 0 |
 | [Plasma cell](DICTIONARY.md#cell.plasma) | 8 | 0 | 4 |

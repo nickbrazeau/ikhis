@@ -253,7 +253,24 @@
     "pmc": "",
     "id": "12193745",
     "url": "https://pubmed.ncbi.nlm.nih.gov/12193745/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "A review of eosinophil recruitment attributes the appearance of multiple cell types in the skin to this report. Sim et al. also cite it for the tissue neutrophil finding in atopic volunteers. Neither description checks the separate test of circulating neutrophils.",
+    "checks": [
+      {
+        "label": "Eosinophil recruitment review, skin findings, reference 69",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1398-9995.2004.00476.x",
+        "results": [
+          "skin-eotaxin"
+        ]
+      },
+      {
+        "label": "Sim et al., Introduction, reference 10",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12255321/",
+        "results": [
+          "skin-eotaxin"
+        ]
+      }
+    ]
   },
   {
     "title": "Antibody persistence and immunological memory at age 4 years after meningococcal group C conjugate vaccination in children in the United kingdom.",
@@ -2828,7 +2845,24 @@
     "pmc": "",
     "id": "23603769",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23603769/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "The abstract dates shock from admission. Kleinertz dates symptoms from injury. The two time origins and event descriptions may differ. The report cited in a later paper on burn injury concerns the decline in receptor response before shock, leaving the presentation comparison supported by the abstract alone. The later Utrecht report may overlap.",
+    "checks": [
+      {
+        "label": "Kleinertz, Discussion, p. 57, reference 37",
+        "url": "https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00070233/Diss_Kleinertz.pdf#page=57",
+        "results": [
+          "injury-timing"
+        ]
+      },
+      {
+        "label": "Article discussion of the serial decline, reference 16",
+        "url": "https://www.mdpi.com/1660-4601/18/4/2187",
+        "results": [
+          "injury-serial-response"
+        ]
+      }
+    ]
   },
   {
     "title": "Multicenter study of banked third-party virus-specific T cells to treat severe viral infections after hematopoietic stem cell transplantation.",
@@ -3065,8 +3099,8 @@
     "pmc": "",
     "id": "24412895",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24412895/",
-    "access": "Abstract and secondary review",
-    "catalog_note": "OPERA imaging report. Its 85 participants are a subset of the 180 in the OPERA clinical comparison (PMID 23434570). The parent report identifies the protocol. Two reviews support the overall fall in inflammation on MRI. They do not give the synovitis change in points or verify the month-six contrast between the assigned groups.",
+    "access": "Abstract and conference results",
+    "catalog_note": "The 85 participants in the OPERA imaging report came from the 180-person trial (PMID 23434570). Its 2013 conference table gives the same month-six tendon sheath means and medians as the article abstract. The pooled 12-month change in that score differs. The meeting text reports a mean of −3.3 and median of −1. The article abstract gives −5.3 and −4. The meeting change range of −31 to +32 also exceeds the 0–30 scale and repeats the range given for osteitis. The discrepancy is unresolved. Do not count these reports twice.",
     "checks": [
       {
         "label": "Review of methotrexate trials, discussion of joint imaging, reference 135",
@@ -3080,6 +3114,18 @@
         "url": "https://link.springer.com/article/10.1007/s12325-019-01020-6",
         "results": [
           "opera-synovitis"
+        ]
+      },
+      {
+        "label": "ACR 2013, report 2802, table of MRI and clinical status at three visits",
+        "url": "https://acrabstracts.org/wp-content/uploads/2015/09/2013-ACR_ARHP-Annual-Meeting-Abstract-Supplement.pdf#page=1208",
+        "results": [
+          "opera-imaging",
+          "opera-synovitis",
+          "opera-tendons-start",
+          "opera-tendons-year",
+          "opera-joint-six",
+          "opera-joint-year"
         ]
       }
     ]
@@ -3720,7 +3766,18 @@
     "pmc": "",
     "id": "25977264",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25977264/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "The article excerpt describes 35 adult volunteers selected for relatively low baseline serum antibody levels. A later paper summarizes both comparisons, citing Bagga et al. Its transplant patients are a separate population. The number of infected volunteers, assay denominators and effect intervals remain unresolved.",
+    "checks": [
+      {
+        "label": "Article excerpt, Subjects and Study Design",
+        "url": "https://paperity.org/p/92707973/effect-of-preexisting-serum-and-mucosal-antibody-on-experimental-respiratory-syncytial"
+      },
+      {
+        "label": "Antibody study in transplant recipients, Introduction, reference 24",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8228396/"
+      }
+    ]
   },
   {
     "title": "An analysis of functional activity via the three complement pathways during hemodialysis sessions: a new insight into the association between the lectin pathway and C5 activation.",
@@ -4025,7 +4082,14 @@
     "pmc": "",
     "id": "26692544",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26692544/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "Zhang et al. cite this study specifically for the direction of the macrophage comparison. The review describes lupus broadly. The original sample was restricted to serologically active, clinically quiescent disease. The abstract remains the source of that definition and both group counts.",
+    "checks": [
+      {
+        "label": "Zhang et al., Autoimmune diseases, reference 114",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8600411/"
+      }
+    ]
   },
   {
     "title": "Risk of Infections Among 2100 Individuals with IgA Deficiency: a Nationwide Cohort Study.",
@@ -7985,7 +8049,7 @@
     "id": "35661156",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35661156/",
     "access": "Abstract and secondary review",
-    "catalog_note": "The original abstract uses 626 central catheter episodes. A later review from the group describes 628 in 508 patients. The discrepancy is unresolved. The later text supports the association across treatment groups, without repeating the coefficients or case counts.",
+    "catalog_note": "The journal abstract uses 626 catheter episodes. The earlier MUCOS-05 abstract and a later investigator review use 628 in 508 people. The meeting abstract gives the same 268 laboratory-confirmed and 179 mucosal injury events. The published percentages fit 626 better than 628, but the discrepancy is unresolved. The meeting figure checks the correlations by regimen, without supplying the pooled denominator.",
     "checks": [
       {
         "label": "Investigator review, paragraph on 628 episodes and reference 86",
@@ -7993,6 +8057,19 @@
         "results": [
           "bsi-duration"
         ]
+      },
+      {
+        "label": "MUCOS-05, pp. S107–S108, episode counts and Figure 1",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8204071/pdf/#page=107",
+        "results": [
+          "bsi-duration",
+          "bsi-cumulative"
+        ]
+      },
+      {
+        "label": "MUCOS-05, p. S107, meeting abstract for the conflicting episode total",
+        "url": "https://doi.org/10.1007/s00520-021-06285-8",
+        "results": []
       }
     ]
   },
@@ -8358,13 +8435,20 @@
     "pmc": "",
     "id": "36322629",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36322629/",
-    "access": "Abstract",
-    "catalog_note": "The University of Zurich account describes 27 participants and serial sampling for up to two years. It reports early recovery of memory cells. The two percentages for overlap of CD4 effector memory repertoires still come from the abstract.",
+    "access": "Abstract and secondary review",
+    "catalog_note": "The University of Zurich describes 27 participants and up to two years of sampling. De Matteis et al., online in December 2026, explicitly cite Ruder et al. for early persistence of CD4 effector memory clones and describe their subsequent decline. The percentages, month of reassessment and separate finding about naive cells come from the study abstract.",
     "checks": [
       {
         "label": "University of Zurich, study population and early return of memory cells",
         "url": "https://www.news.uzh.ch/en/articles/media/2022/MS-Stem-Cell-Transplantation.html",
         "results": []
+      },
+      {
+        "label": "De Matteis et al., Immune Repertoire Renewal, reference 16",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13836287/#s1-4-2",
+        "results": [
+          "adult-overlap"
+        ]
       }
     ]
   },
@@ -11007,7 +11091,22 @@
     "pmc": "",
     "id": "8872499",
     "url": "https://pubmed.ncbi.nlm.nih.gov/8872499/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "Eijkhout et al. describe the three periods, the 21 patients and the lack of a significant difference. A Brazilian assessment also cites the null comparison. A later review’s Table V calls the two higher amounts superior, but its footnote c describes worse results at the highest amount. The episode counts and infusion totals in the original abstract support the footnote’s ordering. They do not establish superiority or equivalence.",
+    "checks": [
+      {
+        "label": "Eijkhout et al., p. 171, Discussion, reference 18",
+        "url": "https://upcommons.upc.edu/bitstreams/df1430dc-f65c-4636-a59e-b70b691aa428/download#page=112"
+      },
+      {
+        "label": "Brazilian Ministry of Health, p. 2, reference 31",
+        "url": "https://www.gov.br/conitec/pt-br/midias/relatorios/portaria/2007/portaria_sas_495_2007.pdf/%40%40display-file/file#page=2"
+      },
+      {
+        "label": "Review of dose comparisons, Table V, Pruzanski row and footnote c",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3305876/"
+      }
+    ]
   },
   {
     "title": "Serotype-specific immunoglobulin G antibody responses to pneumococcal polysaccharide vaccine in children with sickle cell anemia: effects of continued penicillin prophylaxis.",

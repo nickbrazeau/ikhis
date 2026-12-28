@@ -14,17 +14,17 @@ The last column counts individual results supported only by an abstract. See the
 
 | Family | Questions | Both arms | HOST | PATHOGEN | Context | Reports | Abstract-only observations |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Renewal](ATLAS.md#f01) | 25 | 25 | 71 | 94 | 11 | 84 | 9 |
-| [Interfaces](ATLAS.md#f02) | 18 | 18 | 47 | 56 | 11 | 57 | 4 |
-| [Sensing](ATLAS.md#f03) | 14 | 14 | 47 | 35 | 6 | 42 | 2 |
-| [Coordination](ATLAS.md#f04) | 17 | 17 | 64 | 37 | 16 | 62 | 7 |
+| [Renewal](ATLAS.md#f01) | 25 | 25 | 71 | 94 | 11 | 84 | 8 |
+| [Interfaces](ATLAS.md#f02) | 18 | 18 | 47 | 56 | 12 | 57 | 4 |
+| [Sensing](ATLAS.md#f03) | 14 | 14 | 48 | 35 | 6 | 42 | 1 |
+| [Coordination](ATLAS.md#f04) | 17 | 17 | 64 | 37 | 16 | 62 | 5 |
 | [Presentation](ATLAS.md#f05) | 14 | 14 | 43 | 30 | 9 | 44 | 2 |
-| [Selection](ATLAS.md#f06) | 18 | 18 | 68 | 46 | 22 | 72 | 3 |
-| [Extracellular clearance](ATLAS.md#f07) | 22 | 22 | 68 | 61 | 7 | 67 | 6 |
+| [Selection](ATLAS.md#f06) | 18 | 18 | 68 | 46 | 22 | 72 | 2 |
+| [Extracellular clearance](ATLAS.md#f07) | 22 | 22 | 68 | 61 | 7 | 67 | 5 |
 | [Cellular control](ATLAS.md#f08) | 20 | 20 | 54 | 64 | 5 | 60 | 4 |
-| [Antibody function](ATLAS.md#f09) | 40 | 40 | 115 | 149 | 8 | 124 | 5 |
+| [Antibody function](ATLAS.md#f09) | 40 | 40 | 115 | 149 | 8 | 124 | 4 |
 | [Memory](ATLAS.md#f10) | 37 | 37 | 122 | 121 | 17 | 105 | 6 |
-| [Regulation](ATLAS.md#f11) | 36 | 36 | 120 | 136 | 14 | 132 | 3 |
+| [Regulation](ATLAS.md#f11) | 36 | 36 | 124 | 136 | 14 | 132 | 2 |
 | [Recovery](ATLAS.md#f12) | 25 | 25 | 79 | 106 | 13 | 90 | 4 |
 
 <a id="clinical-scope"></a>
@@ -126,7 +126,7 @@ The 286 readings use 283 distinct pairs. A pair can illustrate more than one que
 <a id="abstract-arms"></a>
 ## How much depends on abstracts?
 
-41 of 286 questions include at least one observation read only in an abstract. The other 245 have a source beyond the abstract for every observation.
+35 of 286 questions include at least one observation read only in an abstract. The other 251 have a source beyond the abstract for every observation.
 
 Every question has evidence beyond the abstract in each arm. The two highlighted results can still include an abstract-only observation. A table, figure, results excerpt or registry record can support a finding even when the full article was unavailable.
 
@@ -236,7 +236,7 @@ The main clinical or experimental setting.
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Acquired antibody deficiency | 1 | 12 | 1 |
-| Acquired dysfunction | 114 | 169 | 25 |
+| Acquired dysfunction | 115 | 169 | 26 |
 | Acquired immune change | 3 | 14 | 0 |
 | Adolescent vaccination | 8 | 2 | 0 |
 | Atopic dermatitis | 2 | 0 | 0 |
@@ -267,7 +267,7 @@ The main clinical or experimental setting.
 | Marrow disorder | 1 | 0 | 0 |
 | Mixed populations | 23 | 10 | 9 |
 | Passive immunization | 9 | 26 | 0 |
-| Rheumatic disease | 13 | 12 | 0 |
+| Rheumatic disease | 17 | 12 | 0 |
 | Splenic dysfunction | 3 | 0 | 0 |
 | Vaccinated cohort | 17 | 25 | 0 |
 | Vaccination | 22 | 18 | 2 |
@@ -278,10 +278,10 @@ The main probe or comparison for this response. Assignment to a clinical treatme
 
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
-| Assigned treatment or comparison | 230 | 0 | 0 |
+| Assigned treatment or comparison | 234 | 0 | 0 |
 | Cell or tissue assay | 88 | 0 | 0 |
 | Controlled human infection | 14 | 0 | 0 |
-| Functional test on a sample | 63 | 0 | 0 |
+| Functional test on a sample | 64 | 0 | 0 |
 | Noninfectious challenge | 43 | 0 | 0 |
 | Passive antibody | 3 | 0 | 0 |
 | Physiology or tracer study | 26 | 0 | 0 |
@@ -303,8 +303,8 @@ The level of the result, from a count to a functional response or a model estima
 | Blood sedimentation | 1 | 0 | 0 |
 | Cell abundance | 95 | 0 | 27 |
 | Cell state or expression | 32 | 0 | 22 |
-| Cellular activity | 112 | 0 | 0 |
-| Clinical association | 15 | 0 | 10 |
+| Cellular activity | 113 | 0 | 0 |
+| Clinical association | 15 | 0 | 11 |
 | Clinical course | 13 | 0 | 7 |
 | Clinical decision or exposure | 2 | 0 | 6 |
 | Clonal composition | 18 | 0 | 4 |
@@ -319,7 +319,7 @@ The level of the result, from a count to a functional response or a model estima
 | Response classification | 144 | 0 | 1 |
 | Soluble marker | 39 | 0 | 10 |
 | Symptoms or reactivity | 32 | 0 | 4 |
-| Tissue structure | 22 | 0 | 10 |
+| Tissue structure | 26 | 0 | 10 |
 
 ### Compartment
 
@@ -328,7 +328,7 @@ Where the measurement or clinical observation took place. The original compartme
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Airway | 20 | 55 | 8 |
-| Blood or serum | 528 | 36 | 44 |
+| Blood or serum | 529 | 36 | 45 |
 | Blood with paired assessment | 56 | 25 | 9 |
 | Bone marrow | 13 | 0 | 1 |
 | Cerebrospinal fluid | 4 | 0 | 0 |
@@ -338,7 +338,7 @@ Where the measurement or clinical observation took place. The original compartme
 | Human cells or tissue | 14 | 0 | 0 |
 | Human milk | 2 | 0 | 0 |
 | Intestine | 23 | 5 | 9 |
-| Joint | 13 | 0 | 0 |
+| Joint | 17 | 0 | 0 |
 | Kidney | 0 | 4 | 0 |
 | Liver | 1 | 0 | 1 |
 | Lung | 10 | 19 | 1 |
@@ -558,18 +558,18 @@ A report can contain results read at different levels. The observation record sp
 
 | Material used | Source records | Observations |
 |---|---:|---:|
-| Abstract | 30 | 51 |
+| Abstract | 24 | 44 |
 | Abstract and Cochrane plain language summary | 1 | 5 |
 | Abstract and article excerpts | 6 | 7 |
 | Abstract and author synthesis | 1 | 2 |
 | Abstract and author thesis | 2 | 3 |
-| Abstract and conference results | 1 | 2 |
+| Abstract and conference results | 2 | 5 |
 | Abstract and dissertation evidence | 3 | 7 |
 | Abstract and registry results | 9 | 13 |
 | Abstract and regulatory review | 4 | 8 |
 | Abstract and regulatory table | 2 | 3 |
 | Abstract and secondary assessment tables | 16 | 25 |
-| Abstract and secondary review | 34 | 51 |
+| Abstract and secondary review | 39 | 56 |
 | Abstract and trial results | 1 | 2 |
 | Article abstract and dissertation tables | 5 | 8 |
 | Article abstract and preprint tables | 1 | 2 |
@@ -586,6 +586,8 @@ A report can contain results read at different levels. The observation record sp
 | Article supplement | 0 | 2 |
 | Article table and abstract | 0 | 1 |
 | Author manuscript | 12 | 23 |
+| Conference figure | 0 | 1 |
+| Conference table | 0 | 4 |
 | Dissertation results and table | 0 | 1 |
 | Doctoral dissertation | 1 | 5 |
 | Registry results | 47 | 113 |

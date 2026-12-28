@@ -998,7 +998,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_partial_checks_are_specific_to_the_outcome(self):
         for key in ("felty-history", "switch-test", "bmt-reactivation", "bmt-proliferation",
-                    "mhc-recognition", "felty-quarters", "adult-overlap", "carrier-survey"):
+                    "mhc-recognition", "felty-quarters", "skin-eotaxin-receptor", "carrier-survey"):
             with self.subTest(key=key):
                 self.assertEqual(self.data["verification"]["records"][key], "abstract")
                 rows = [dict(o, access="Abstract and secondary review") if o["id"] == key else o
@@ -1044,6 +1044,69 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("1.23", celiac["uncertainty"])
         self.assertEqual([f"{1000 * n / years:.1f}" for n, years in ((6167, 173695), (19131, 743260))],
                          self.data["plots"]["celiac-register"]["values"])
+
+    def test_review_requires_article_access_on_the_underlying_source(self):
+        for key in ("opera-imaging", "injury-timing", "rsv-baseline-selection", "cvid-per-infusion",
+                    "adult-overlap", "uptake-without-serum", "skin-eotaxin"):
+            with self.subTest(key=key):
+                self.assertEqual(self.data["verification"]["records"][key], "additional")
+                rows = [dict(o, access="Article and tables") if o["id"] == key else o
+                        for o in self.data["observations"]]
+                with self.assertRaisesRegex(ValueError, "article-level source"):
+                    build.evidence_review(dict(self.data, observations=rows))
+        for key in ("rsv-challenge-illness", "sot-tran-response"):
+            self.assertEqual(self.data["verification"]["records"][key], "additional")
+        studies = [dict(s, reading="") if s["id"] == "9300720" else s
+                   for s in self.data["studies"]]
+        with self.assertRaisesRegex(ValueError, "reading link"):
+            build.evidence_review(dict(self.data, studies=studies))
+
+    def test_opera_conference_table_is_one_imaging_subset(self):
+        for key, values in (("opera-tendons-start", ["5.2", "7.3"]),
+                            ("opera-imaging", ["1.3", "3.9"]),
+                            ("opera-tendons-year", ["1.6", "2.0"]),
+                            ("opera-joint-six", ["5.0", "4.9"]),
+                            ("opera-joint-year", ["4.8", "4.7"])):
+            row = self.obs[key]
+            self.assertEqual(row["study"], self.obs["opera-serious"]["study"])
+            self.assertIn("42 assigned", row["denominator"])
+            self.assertEqual(self.data["plots"][key]["groups"], ["Adalimumab", "Placebo"])
+            self.assertEqual(self.data["plots"][key]["values"], values)
+            self.assertIn("2802", row["locator"])
+        for value in ("−3.3", "−5.3", "−31 to +32", "0–30"):
+            self.assertIn(value, self.sources["24412895"]["catalog_note"])
+
+    def test_patient_and_exposure_denominators(self):
+        self.assertIn("35 adult volunteers", self.obs["rsv-baseline-selection"]["denominator"])
+        self.assertIn("low serum", self.obs["rsv-baseline-selection"]["qualification"])
+        repeated = self.obs["cvid-per-infusion"]
+        self.assertIn("21 adults", repeated["denominator"])
+        self.assertEqual([f"{n / infusions:.2f}" for n, infusions in
+                          ((484, 305), (205, 170), (436, 247))],
+                         self.data["plots"]["cvid-per-infusion"]["values"])
+        self.assertIn("footnote c", self.sources["8872499"]["catalog_note"])
+
+    def test_timing_and_serial_decline_do_not_check_the_admission_contrast(self):
+        review = self.data["verification"]["records"]
+        self.assertNotIn("injury-serial-response", review)
+        self.assertEqual(review["injury-receptor"], "abstract")
+        seq = build.index(self.data["followup"])["injury-early"]["sequence"]
+        for text in ("after injury", "after admission", "nine", "all ten"):
+            self.assertIn(text, seq)
+            self.assertIn(text, self.obs["injury-timing"]["estimate"])
+
+    def test_catheter_episode_denominators_and_regimen_correlations(self):
+        case = self.obs["bsi-class"]
+        self.assertEqual(case["access"], "Abstract")
+        for events in (268, 179):
+            self.assertIn(f"{100 * events/626:.1f}%", case["estimate"])
+            self.assertIn(f"{100 * events/628:.1f}%", case["qualification"])
+        self.assertIn("eight regimen groups", self.obs["bsi-duration"]["denominator"])
+        for value in ("0.96", "0.42"):
+            self.assertIn(value, self.obs["bsi-duration"]["estimate"])
+        self.assertIn("0.85", self.obs["bsi-cumulative"]["estimate"])
+        self.assertEqual(self.obs["bsi-cumulative"]["study"], case["study"])
+        self.assertNotIn("bsi-cumulative", self.data["verification"]["records"])
 
     def test_public_summary_checks_ratios_without_turning_examples_into_counts(self):
         # Cochrane CD015719, Main findings. Pairs of rounded figures, not events.
@@ -1109,11 +1172,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 1865, 866, 1140))
+                         (286, 1871, 866, 1140))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 863, "PATHOGEN": 881, "CONTEXT": 121})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 30)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 51)
+                         {"HOST": 868, "PATHOGEN": 881, "CONTEXT": 122})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 24)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 44)
         self.assertEqual(len(self.data["registrations"]), 262)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 332)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)

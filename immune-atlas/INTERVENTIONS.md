@@ -55,7 +55,7 @@ In ulcerative colitis, the trial measured biopsy remission and recorded one seri
 - Population · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 - IDSA · Supplementary Table 2, row 60 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.adalimumab) · 17 HOST · 7 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.adalimumab) · 21 HOST · 7 PATHOGEN · 0 context
 
 <a id="tx-drug.anakinra"></a>
 ### Anakinra
@@ -82,7 +82,7 @@ The registry compares periods around the first course. Disease activity and care
   - People aged 6–87 with inflammatory bowel disease starting anti-TNF treatment at five Swedish hospitals in 1999–2016 · First year on treatment versus the preceding year
 - Population · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
-[All indexed observations](DICTIONARY.md#pt.anti-tnf-therapy) · 31 HOST · 37 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.anti-tnf-therapy) · 35 HOST · 37 PATHOGEN · 0 context
 
 <a id="tx-drug.belimumab"></a>
 ### Belimumab
@@ -714,7 +714,7 @@ The trial assigned an interruption around vaccination. A rise in binding antibod
   - Adults taking methotrexate for inflammatory diseases in UK rheumatology and dermatology clinics. · Assigned temporary interruption versus continuation of methotrexate
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
-[All indexed observations](DICTIONARY.md#pt.methotrexate) · 39 HOST · 11 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.methotrexate) · 43 HOST · 11 PATHOGEN · 0 context
 
 <a id="tx-drug.mmf"></a>
 ### Mycophenolate mofetil
