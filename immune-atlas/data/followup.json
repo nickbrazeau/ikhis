@@ -97,7 +97,7 @@
     "timing": "Earlier measurement",
     "sequence": "Of 36 people assessed at presentation, ten developed shock. The abstract places all ten on days eight to ten after admission. Kleinertz describes symptoms in nine on days eight to ten after injury.",
     "finding": "The initial functional receptor response was lower among those later classified with shock.",
-    "limit": "The initial group contrast relies on the abstract. A serial decline before shock is a separate finding. A later Utrecht report may include the same people."
+    "limit": "Kilpatrick describes the admission difference separately from the serial decline and uses both sepsis and septic shock. The article abstract identifies shock and gives the P value. A later report may include the same people."
   },
   {
     "id": "utrecht",
@@ -1298,7 +1298,7 @@
     "association": "",
     "timing": "Group results only",
     "sequence": "One historical trial described antibody in a vaccine arm and infection surveillance of randomized patients over 435 days.",
-    "finding": "The authors reported 88% serological response and 78% efficacy against all recorded infections.",
+    "finding": "The trial reported an 88% antibody response and 78% efficacy against all recorded infections. A later paper ascribes the response to 170 patients. The study assigned 201 to vaccination.",
     "limit": "The cases lacked evidence of vaccine-induced antibody. Five of seven infections in vaccine recipients preceded completion of vaccination. No dated comparison by earlier antibody response is available. Staff were studied separately."
   },
   {
@@ -1803,8 +1803,8 @@
     "association": "lee-course",
     "timing": "Among later cases",
     "sequence": "Of 90 participants initially classified as negative, 17 converted by the study criteria. The abstract describes a persistently positive blood test after preventive therapy in one person who later received a tuberculosis diagnosis.",
-    "finding": "The one clinical history places the persistent result before the diagnosis. A later paper corroborates the overall conversion count only.",
-    "limit": "The 17 conversions cover more than the blood test alone. The report gives no usable number at risk after a persistently positive blood test, so this account does not estimate that risk."
+    "finding": "One account confirms 17 conversions among 90 initially negative participants. A systematic review records one later diagnosis after preventive therapy. Only Lee’s abstract describes the persistently elevated result in that person.",
+    "limit": "The subgroup of 15 among 78 with bowel disease contributes to the 17 conversions. These counts cover more than the blood test alone. There is one reported exception to normalization, but no total for blood-test converters followed over time and no comparison of subsequent disease rates."
   },
   {
     "id": "uptake-eight",
@@ -1861,5 +1861,33 @@
     "sequence": "Bloodstream surveillance began at fever onset. The first citrulline measurement followed on the next morning at four centers.",
     "finding": "The continuous analysis in 248 participants gave an unadjusted odds ratio of 1.03 per 1 µmol/L decrease (95% CI 0.97–1.09).",
     "limit": "Some infections may already have been present. An average association across treatment regimens in a separate study cannot determine the association for individual patients."
+  },
+  {
+    "id": "felty-toronto-count",
+    "name": "White count and earlier illness in Toronto",
+    "questions": [
+      "marrow-egress"
+    ],
+    "measurement": "felty-toronto-blood",
+    "clinical": "felty-toronto-history",
+    "association": "felty-toronto-history",
+    "timing": "Uncertain order",
+    "sequence": "The investigators reviewed blood counts and infection histories in 34 people with Felty syndrome. They did not provide dates that place each illness relative to the lowest white count.",
+    "finding": "The authors did not detect a relation between the severity of leukopenia and the frequency or severity of infection. The paper describes 41 episodes in 27 people.",
+    "limit": "The total white count differs from a granulocyte count. The size of the analysis group, coefficient and interval are unavailable. A null finding in this series cannot rule out an association."
+  },
+  {
+    "id": "felty-toronto-surgery",
+    "name": "Marrow changes and illness after splenectomy",
+    "questions": [
+      "marrow-egress"
+    ],
+    "measurement": "felty-toronto-paired",
+    "clinical": "felty-toronto-later",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "Twelve people in Toronto underwent splenectomy. Seven had marrow measurements before and after surgery. The infection accounts describe all 12 by their earlier history.",
+    "finding": "Granulocyte production returned to the normal category in six of seven. Some patients continued to have infections after surgery.",
+    "limit": "The paper does not link the two changes for each person. Some infections may have preceded the second marrow examination. Illness itself often influenced selection for surgery."
   }
 ]

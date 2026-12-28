@@ -8619,5 +8619,30 @@
       "MBI LCBI",
       "Mucosal barrier injury laboratory-confirmed bloodstream infection"
     ]
+  },
+  {
+    "id": "read.white-count",
+    "label": "Total white blood cell count",
+    "type": "host measurement",
+    "definition": "The concentration of all white blood cells in a blood sample. A low total is called leukopenia.",
+    "apart": "The total combines several cell types. A change in one can mask a change in another. The neutrophil count measures only part of the total.",
+    "aliases": [
+      "WBC count",
+      "Leukocyte count",
+      "Leucocyte count",
+      "Leukopenia",
+      "Leucopenia"
+    ]
+  },
+  {
+    "id": "read.granulopoiesis",
+    "label": "Marrow granulopoiesis",
+    "type": "host measurement",
+    "definition": "Production and maturation of granulocytes in bone marrow. A marrow examination can classify this process by the appearance and distribution of developing cells.",
+    "apart": "A morphological assessment does not time the movement of cells into blood. A marrow can show abundant developing cells and few mature cells.",
+    "aliases": [
+      "Granulocyte production",
+      "Granulocyte maturation"
+    ]
   }
 ]

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Of 132 comparisons, 49 use an earlier measurement, 12 focus on people who later became cases and 5 update measurements during follow-up. An updated measurement can fall on the day of the event. Another 30 report group results only. The rest involve illness before or during testing, or unclear timing. One study can contribute several comparisons.
+Of 134 comparisons, 49 use an earlier measurement, 12 focus on people who later became cases and 5 update measurements during follow-up. An updated measurement can fall on the day of the event. Another 31 report group results only. The rest involve illness before or during testing, or unclear timing. One study can contribute several comparisons.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -40,17 +40,17 @@ Participants were selected because of a clinical episode. The comparison concern
 
 [Lysis before and during CMV in kidney recipients](#kidney-peaks) · [A hearing test on the second sampling day](#luanda-ear) · [Citrulline after onset of fever](#dutch-fever)
 
-## Uncertain order · 26
+## Uncertain order · 27
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Blood counts during the infection follow-up period](#graft-early) · [Illness among exposed household contacts](#household) · [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and recorded reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order) · [Citrulline around the onset of fever](#gut-fever) · [Antibody at day 14 and test reports during follow-up](#aiid-titer) · [Order of the cellular signal and blood DNA detection](#essen-detection) · [Which antibody was absent among cases?](#desmyter-cases) · [Two antibody draws during the same surveillance year](#kilifi-middle) · [Cellular response measured over the course of follow-up](#cmv-transfer-peak-time) · [Cellular and clinical responses during the same six weeks](#transfer-cmv-responder-time) · [Antibody classification and simultaneous clinical follow-up](#estrada-response) · [A cellular comparison that spans an illness](#uptake-cells)
+[Blood counts during the infection follow-up period](#graft-early) · [Illness among exposed household contacts](#household) · [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and recorded reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order) · [Citrulline around the onset of fever](#gut-fever) · [Antibody at day 14 and test reports during follow-up](#aiid-titer) · [Order of the cellular signal and blood DNA detection](#essen-detection) · [Which antibody was absent among cases?](#desmyter-cases) · [Two antibody draws during the same surveillance year](#kilifi-middle) · [Cellular response measured over the course of follow-up](#cmv-transfer-peak-time) · [Cellular and clinical responses during the same six weeks](#transfer-cmv-responder-time) · [Antibody classification and simultaneous clinical follow-up](#estrada-response) · [A cellular comparison that spans an illness](#uptake-cells) · [White count and earlier illness in Toronto](#felty-toronto-count)
 
-## Group results only · 30
+## Group results only · 31
 
 The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event.
 
-[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection) · [Immune recovery and recurrent malaria during pediatric HIV care](#promote-groups) · [Vaccine response and six confirmed cases](#bcg-testing) · [A six-month count inside the illness window](#postsurgical-thymus) · [A precise serum difference and few subtype cases](#older-h1) · [Serological response and clinical outcomes in dialysis](#dialysis-desmyter) · [Survival and ability to report recovery](#sepsis-rehab) · [Monocyte recovery and secondary infections](#gm-illness) · [Earlier infections and later periodontal assessments](#scn-oral) · [Surface antigen testing after low baseline antibody](#hillel-retest) · [End-of-treatment serum and events across the trial](#matic-window) · [Remission at one year and infections during the year](#opera-window) · [Booster follow-up and core antibody at year 35](#alaska-visit) · [Neutrophil recovery and illness after transplantation](#wan-groups) · [Early antibody, year-nine persistence and illness](#varicella-us-groups) · [Early fluid change and later impairment](#swiss-sequelae)
+[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection) · [Immune recovery and recurrent malaria during pediatric HIV care](#promote-groups) · [Vaccine response and six confirmed cases](#bcg-testing) · [A six-month count inside the illness window](#postsurgical-thymus) · [A precise serum difference and few subtype cases](#older-h1) · [Serological response and clinical outcomes in dialysis](#dialysis-desmyter) · [Survival and ability to report recovery](#sepsis-rehab) · [Monocyte recovery and secondary infections](#gm-illness) · [Earlier infections and later periodontal assessments](#scn-oral) · [Surface antigen testing after low baseline antibody](#hillel-retest) · [End-of-treatment serum and events across the trial](#matic-window) · [Remission at one year and infections during the year](#opera-window) · [Booster follow-up and core antibody at year 35](#alaska-visit) · [Neutrophil recovery and illness after transplantation](#wan-groups) · [Early antibody, year-nine persistence and illness](#varicella-us-groups) · [Early fluid change and later impairment](#swiss-sequelae) · [Marrow changes and illness after splenectomy](#felty-toronto-surgery)
 
 <a id="themba"></a>
 ### CD4 count at viral suppression
@@ -157,7 +157,7 @@ Questions · [Responses after tissue injury](ATLAS.md#surgery-response)
 
 **Finding** — The initial functional receptor response was lower among those later classified with shock.
 
-**Limits** — The initial group contrast relies on the abstract. A serial decline before shock is a separate finding. A later Utrecht report may include the same people.
+**Limits** — Kilpatrick describes the admission difference separately from the serial decline and uses both sepsis and septic shock. The article abstract identifies shock and gives the P value. A later report may include the same people.
 
 - HOST · [Neutrophil receptor response at presentation and subsequent clinical course](EVIDENCE.md#injury-receptor) · Association reported here
 - PATHOGEN · [Septic shock during intensive care after major injury](EVIDENCE.md#injury-timing)
@@ -1515,7 +1515,7 @@ Questions · [Cell mixture and activity across visits](ATLAS.md#cll-time-windows
 
 **Who and when** — One historical trial described antibody in a vaccine arm and infection surveillance of randomized patients over 435 days.
 
-**Finding** — The authors reported 88% serological response and 78% efficacy against all recorded infections.
+**Finding** — The trial reported an 88% antibody response and 78% efficacy against all recorded infections. A later paper ascribes the response to 170 patients. The study assigned 201 to vaccination.
 
 **Limits** — The cases lacked evidence of vaccine-induced antibody. Five of seven infections in vaccine recipients preceded completion of vaccination. No dated comparison by earlier antibody response is available. Staff were studied separately.
 
@@ -2091,9 +2091,9 @@ Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-cen
 
 **Who and when** — Of 90 participants initially classified as negative, 17 converted by the study criteria. The abstract describes a persistently positive blood test after preventive therapy in one person who later received a tuberculosis diagnosis.
 
-**Finding** — The one clinical history places the persistent result before the diagnosis. A later paper corroborates the overall conversion count only.
+**Finding** — One account confirms 17 conversions among 90 initially negative participants. A systematic review records one later diagnosis after preventive therapy. Only Lee’s abstract describes the persistently elevated result in that person.
 
-**Limits** — The 17 conversions cover more than the blood test alone. The report gives no usable number at risk after a persistently positive blood test, so this account does not estimate that risk.
+**Limits** — The subgroup of 15 among 78 with bowel disease contributes to the 17 conversions. These counts cover more than the blood test alone. There is one reported exception to normalization, but no total for blood-test converters followed over time and no comparison of subsequent disease rates.
 
 - HOST · [Change in study classification during treatment](EVIDENCE.md#lee-conversion)
 - PATHOGEN · [Persistent positive test followed by tuberculosis](EVIDENCE.md#lee-course) · Association reported here
@@ -2163,3 +2163,35 @@ Questions · [Timing of reactivation](ATLAS.md#zoster-order)
 - PATHOGEN · [Citrulline and the odds of a qualifying bloodstream infection](EVIDENCE.md#dutch-fever-association) · Association reported here
 
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
+
+<a id="felty-toronto-count"></a>
+### White count and earlier illness in Toronto
+
+**Uncertain order** · SIENKNECHT1977-FELTY
+
+**Who and when** — The investigators reviewed blood counts and infection histories in 34 people with Felty syndrome. They did not provide dates that place each illness relative to the lowest white count.
+
+**Finding** — The authors did not detect a relation between the severity of leukopenia and the frequency or severity of infection. The paper describes 41 episodes in 27 people.
+
+**Limits** — The total white count differs from a granulocyte count. The size of the analysis group, coefficient and interval are unavailable. A null finding in this series cannot rule out an association.
+
+- HOST · [Low total white count and low neutrophil count](EVIDENCE.md#felty-toronto-blood)
+- PATHOGEN · [Patients with infection and the relation to total white count](EVIDENCE.md#felty-toronto-history) · Association reported here
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+<a id="felty-toronto-surgery"></a>
+### Marrow changes and illness after splenectomy
+
+**Group results only** · SIENKNECHT1977-FELTY
+
+**Who and when** — Twelve people in Toronto underwent splenectomy. Seven had marrow measurements before and after surgery. The infection accounts describe all 12 by their earlier history.
+
+**Finding** — Granulocyte production returned to the normal category in six of seven. Some patients continued to have infections after surgery.
+
+**Limits** — The paper does not link the two changes for each person. Some infections may have preceded the second marrow examination. Illness itself often influenced selection for surgery.
+
+- HOST · [Classification of granulocyte production after splenectomy](EVIDENCE.md#felty-toronto-paired)
+- PATHOGEN · [Infections after surgery by earlier infection history](EVIDENCE.md#felty-toronto-later)
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)

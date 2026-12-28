@@ -644,9 +644,9 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 <a id="felty"></a>
 ### Felty syndrome and symptomatic infection
 
-One investigation examined the movement of cells in people with rheumatoid arthritis and Felty syndrome. Two prospective series related circulating counts to infections.
+In Felty syndrome, one series compared local cell movement across infection histories. A Toronto series assessed marrow maturation and blood counts. Two prospective reports related circulating granulocyte counts to infections.
 
-**Comparison** — Compare earlier illness with the skin measurement. The prospective reports relate infection to blood counts. The larger series also reports all and major infections separately by glucocorticoid exposure.
+**Comparison** — Distinguish total white cells from granulocytes and initial histories from post-surgery follow-up. The larger prospective report also gives all and major infections by glucocorticoid exposure.
 
 **Limits** — Personal histories and follow-up rates answer different questions. Participant overlap between the two prospective series is unknown. Their severe count abnormalities differ from those seen in early arthritis.
 
@@ -659,6 +659,8 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 - PMID-3378123 · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-smaller)
 - PMID-3579444 · [All infections by glucocorticoid exposure](EVIDENCE.md#felty-infection-rate)
 - PMID-3579444 · [Major infections by glucocorticoid exposure](EVIDENCE.md#felty-major-rate)
+- SIENKNECHT1977-FELTY · [Patients with infection and the relation to total white count](EVIDENCE.md#felty-toronto-history)
+- SIENKNECHT1977-FELTY · [Infections after surgery by earlier infection history](EVIDENCE.md#felty-toronto-later)
 
 <a id="thymic-tumors"></a>
 ### Good syndrome and thymic epithelial tumors

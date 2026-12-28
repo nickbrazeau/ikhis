@@ -325,7 +325,12 @@
       "sera-arthritis",
       "sera-timing",
       "sera-recurrent",
-      "seville-episodes"
+      "seville-episodes",
+      "felty-toronto-marrow",
+      "felty-toronto-blood",
+      "felty-toronto-history",
+      "felty-toronto-paired",
+      "felty-toronto-later"
     ],
     "terms": [
       "fn.release-marrow",
@@ -334,8 +339,8 @@
       "state.felty"
     ],
     "host": "Tracer studies distinguish transit in marrow from survival in blood. With GM-CSF, three patients with refractory anemia showed earlier release. A lung cancer study found the usual release times but longer persistence in blood.",
-    "clinical": "In Felty syndrome, low blood counts coexisted with rapid release and disappearance. Two prospective series linked very low counts to more infections. In early Scottish arthritis without Felty syndrome most low counts were mild and the rate comparison was inconclusive.",
-    "reading": "Blood counts sum several processes. Even in healthy volunteers whose counts rose, fewer cells reached the test chamber in skin. The direction of a blood change cannot stand in for the local result.",
+    "clinical": "In Felty syndrome, the Toronto series found no clear relation between total white count and infection frequency or severity. Two prospective reports linked very low granulocyte counts to more infections. In early Scottish arthritis most low counts were mild and the rate comparison was inconclusive.",
+    "reading": "Developing granulocytes were abundant in many Toronto marrow samples, yet mature cells were often scarce. The two findings were tabulated separately. In healthy volunteers, blood counts rose while fewer cells reached the sampled skin site. Blood counts alone cannot distinguish maturation, release, survival and local movement.",
     "boundary": "The skin comparison in Felty syndrome used earlier illness. The arthritis cohorts used different thresholds and could count infections before the low blood count. These comparisons cannot identify a defect in cell movement from illness rates.",
     "related": [
       "marrow-release",
@@ -8740,7 +8745,8 @@
       "lee-conversion",
       "lee-course",
       "kim-change",
-      "kim-disease"
+      "kim-disease",
+      "lee-ibd"
     ],
     "terms": [
       "fn.limit-activation",

@@ -73,7 +73,7 @@
     "id": "10868622",
     "url": "https://pubmed.ncbi.nlm.nih.gov/10868622/",
     "access": "Abstract and secondary review",
-    "catalog_note": "Shannon-Lowe reports the late recipient and control frequencies separately. The abstract gives the pooled detection count. Caltenco-Serrano discusses liver and kidney recipients together, citing Singhal and Engstrand. The review does not identify both liver cases or establish their test sequence.",
+    "catalog_note": "Shannon-Lowe reports the late recipient and control frequencies separately. The abstract gives the pooled detection count. Caltenco-Serrano discusses liver and kidney recipients together, citing Singhal and Engstrand. The review does not identify both liver cases or establish their test sequence. Benz et al. cite Singhal alone for the absence of a detectable response before symptoms and the later relationship to PCR negativity. The wording does not specify a time lag.",
     "checks": [
       {
         "label": "Shannon-Lowe, UCL thesis, p. 61, comparison citing Singhal et al. (2000)",
@@ -87,6 +87,13 @@
         "label": "Caltenco-Serrano, p. 181, references 62–63, two organ studies discussed together",
         "url": "https://www.medigraphic.com/pdfs/lamicro/mi-2001/mi014e.pdf#page=6",
         "results": []
+      },
+      {
+        "label": "Benz et al., p. 1202, introduction, sole citation 20 in the passage on primary infection",
+        "url": "https://www.gastrojournal.org/article/S0016508502244984/pdf#page=2",
+        "results": [
+          "liver-tetramer-course"
+        ]
       }
     ]
   },
@@ -277,7 +284,7 @@
     "id": "12193745",
     "url": "https://pubmed.ncbi.nlm.nih.gov/12193745/",
     "access": "Abstract and secondary review",
-    "catalog_note": "A review of eosinophil recruitment attributes the appearance of multiple cell types in the skin to this report. Sim et al. also cite it for the tissue neutrophil finding in atopic volunteers. Neither description checks the separate test of circulating neutrophils.",
+    "catalog_note": "A review of eosinophil recruitment attributes the appearance of multiple cell types in the skin to this report. Sim et al. also cite it for the tissue neutrophil finding in atopic volunteers. Neither description checks the separate test of circulating neutrophils. Bumbacea et al. specifically cite Menzies-Gow for detectable surface CCR3 without evidence of a functional response. This is a separate result from the appearance of cells in skin.",
     "checks": [
       {
         "label": "Eosinophil recruitment review, skin findings, reference 69",
@@ -291,6 +298,13 @@
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12255321/",
         "results": [
           "skin-eotaxin"
+        ]
+      },
+      {
+        "label": "Bumbacea et al., p. 375, Discussion, reference 14, circulating neutrophils",
+        "url": "https://thorax.bmj.com/content/thoraxjnl/59/5/372.full.pdf#page=4",
+        "results": [
+          "skin-eotaxin-receptor"
         ]
       }
     ]
@@ -445,7 +459,18 @@
     "pmc": "",
     "id": "1370226",
     "url": "https://pubmed.ncbi.nlm.nih.gov/1370226/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "Van Pelt et al. cite the Lord GM-CSF study for prolonged circulation of neutrophils. They distinguish it from a separate study of G-CSF and from their own volunteers. Lord’s review describes normal release timing and a longer half-life. The original abstract supplies the approximate fold changes.",
+    "checks": [
+      {
+        "label": "Van Pelt et al., Discussion on enhanced production, reference 38",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0006497120612332"
+      },
+      {
+        "label": "Lord, review of cell kinetics, GM-CSF section of the summary",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1281018/"
+      }
+    ]
   },
   {
     "title": "Immune complex processing in patients with systemic lupus erythematosus. In vivo imaging and clearance studies.",
@@ -576,7 +601,26 @@
     "pmc": "",
     "id": "1512470",
     "url": "https://pubmed.ncbi.nlm.nih.gov/1512470/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "Girolomoni et al. describe the earlier work by Cohen and Katz as showing that cultured cells retained the ability to present recall proteins, without an advantage over fresh cells. Their own comparison used different antigens and gives no counts for the earlier study.",
+    "checks": [
+      {
+        "label": "Girolomoni et al., p. 310, final paragraph, reference 19",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1c7/1384290/1fa4dec1a135/immunology00059-0142.png"
+      },
+      {
+        "label": "Continuation on p. 311, first two lines",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1c7/1384290/7306874aa1d5/immunology00059-0143.png"
+      },
+      {
+        "label": "Discussion, p. 314, left column, comparison with reference 19",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1c7/1384290/e7df7fe3d820/immunology00059-0146.png"
+      },
+      {
+        "label": "Reference 19 on p. 315, Cohen and Katz",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1c7/1384290/6590296b7d01/immunology00059-0147.png"
+      }
+    ]
   },
   {
     "title": "Molecular evaluation of the natural history of asymptomatic parasitemia in Ugandan children.",
@@ -1074,7 +1118,14 @@
     "pmc": "",
     "id": "1704852",
     "url": "https://pubmed.ncbi.nlm.nih.gov/1704852/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "Fossat et al. explicitly distinguish the five patients studied by Roesler from their own series. They cite a separate paper for a proposed explanation. That explanation is outside the reported migration comparison.",
+    "checks": [
+      {
+        "label": "Fossat et al., Discussion, p. 325, preceding Table IV, reference 22",
+        "url": "https://www.academia.edu/77170308/In_vivo_stimulation_of_neutrophil_function_by_lenograstim_glycosylated_rHug_CSF_in_oncohematologic_patients_Results_of_a_phase_I_trial"
+      }
+    ]
   },
   {
     "title": "Serogroup C meningococcal glycoconjugate vaccine in adolescents: persistence of bactericidal antibodies and kinetics of the immune response to a booster vaccine more than 3 years after immunization.",
@@ -2193,7 +2244,15 @@
     "pmc": "",
     "id": "21577178",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21577178/",
-    "access": "Abstract"
+    "access": "Abstract",
+    "catalog_note": "The original abstract reports more asthma and smoking at baseline in the comparison group. Myles et al. independently describe the asthma imbalance. Their discussion does not check hospital outcomes for the 17 recipients and 49 controls.",
+    "checks": [
+      {
+        "label": "Myles et al., Discussion, reference 15, baseline asthma only",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3612580/#b15",
+        "results": []
+      }
+    ]
   },
   {
     "title": "Abdominal ultrasound with scintigraphic and clinical correlates in infants with sickle cell anemia: baseline data from the BABY HUG trial.",
@@ -2913,7 +2972,7 @@
     "id": "23603769",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23603769/",
     "access": "Abstract and secondary review",
-    "catalog_note": "The abstract dates shock from admission. Kleinertz dates symptoms from injury. The two time origins and event descriptions may differ. The report cited in a later paper on burn injury concerns the decline in receptor response before shock, leaving the presentation comparison supported by the abstract alone. The later Utrecht report may overlap.",
+    "catalog_note": "The abstract dates shock from admission. Kleinertz dates symptoms from injury. Kilpatrick distinguishes the admission comparison from the serial decline but uses both sepsis and septic shock when discussing this series. The later Utrecht report may overlap.",
     "checks": [
       {
         "label": "Kleinertz, Discussion, p. 57, reference 37",
@@ -2927,6 +2986,15 @@
         "url": "https://www.mdpi.com/1660-4601/18/4/2187",
         "results": [
           "injury-serial-response"
+        ]
+      },
+      {
+        "label": "Kilpatrick, July 2013 issue commentary, pp. 1–2, reference 4, admission and serial comparisons",
+        "url": "https://www.academia.edu/5978604/What_s_New_in_Shock_July_2013_1",
+        "results": [
+          "injury-receptor",
+          "injury-serial-response",
+          "injury-timing"
         ]
       }
     ]
@@ -5403,13 +5471,42 @@
     "id": "29757355",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29757355/",
     "access": "Abstract and secondary review",
-    "catalog_note": "A later article gives 17 conversions among 90 initially negative participants in this series, distinct from its own study population. The single clinical history, preventive treatment counts and blood test exception rely on the original abstract.",
+    "catalog_note": "This Hong Kong study enrolled 83 people with inflammatory bowel disease and 25 with rheumatic disorders. One review lists all 108 under bowel disease. Its tables also show one group of 14 treated people and one later diagnosis. Lee describes two groups of 14, one positive at baseline and one positive later. The review cannot supply a risk estimate among persistently positive blood tests. Kim et al. describe 15 conversions among 78 people with bowel disease. This is a subgroup of the same study and contributes to its 17 conversions.",
     "checks": [
       {
         "label": "Discussion of the earlier screening study, reference 39",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10331078/",
         "results": [
           "lee-conversion"
+        ]
+      },
+      {
+        "label": "Sodré-Alves et al., supplementary Table 5, Lee [80], one later diagnosis after completion of prevention",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10962359.1/1678-9849-rsbmt-57-e00402-2024-supp5.pdf#page=1",
+        "results": [
+          "lee-course"
+        ]
+      },
+      {
+        "label": "Sodré-Alves et al., supplementary Table 3, Lee [80], one treatment group of 14",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10962359.1/1678-9849-rsbmt-57-e00402-2024-supp3.pdf#page=1",
+        "results": []
+      },
+      {
+        "label": "Sodré-Alves et al., supplementary Table 2, Lee [80], population label differs from the original study",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10962359.1/1678-9849-rsbmt-57-e00402-2024-supp2.pdf#page=1",
+        "results": []
+      },
+      {
+        "label": "Sodré-Alves et al., reference 80 identifies this report",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10962359/#B80",
+        "results": []
+      },
+      {
+        "label": "Kim et al., Discussion, reference 11, inflammatory bowel disease subgroup",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8175966/#s4",
+        "results": [
+          "lee-ibd"
         ]
       }
     ]
@@ -6428,9 +6525,24 @@
         "results": [
           "dialysis-attrition"
         ]
+      },
+      {
+        "label": "Silva Monsalve et al., Table 3, p. 19 and reference 41 on p. 69",
+        "url": "https://revistanefrologia.org/index.php/rcn/article/download/649/990/6436#page=19",
+        "results": [
+          "dialysis-attrition",
+          "dialysis-incident"
+        ]
+      },
+      {
+        "label": "Marjani et al., Table 2, reference 46, antibody response in 248 participants",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11985588/#Tab2",
+        "results": [
+          "dialysis-attrition"
+        ]
       }
     ],
-    "catalog_note": "The study involved four units, three in Italy and one in Spain. Among 24 people who did not finish the series, 16 died, four withdrew, two transferred and two underwent transplantation.",
+    "catalog_note": "The study involved four units, three in Italy and one in Spain. Among 24 people who did not finish the series, 16 died, four withdrew, two transferred and two underwent transplantation. Silva Monsalve et al. cite this study for no new hepatitis B episodes and seven of nine antibody results above the threshold at month 72. Their table also places 81.5% beside a reference to 72 months. The original abstract places 202/248 at completion of the series, and Marjani et al. reproduce this fraction.",
     "reading": "https://www.sciencedirect.com/science/article/pii/S2210740120300334"
   },
   {
@@ -7887,7 +7999,22 @@
     "pmc": "",
     "id": "3513817",
     "url": "https://pubmed.ncbi.nlm.nih.gov/3513817/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "Keever et al. cite the original report for elevated activity on a B-cell readout at weeks 12–14. Rooney describes a decline toward normal by then. These statements can coexist. Klingemann cites Rooney and another report for early recovery after T-cell depletion. Craston describes activity on additional targets by weeks 4–6. The earlier recovery at weeks 2–3 and the identification of a peak rely on Rooney’s abstract.",
+    "checks": [
+      {
+        "label": "Keever et al., Discussion of the later B-cell readout, reference 37",
+        "url": "https://www.researchgate.net/publication/20037278_InterSeukin_2-activated_killer_cells_in_patients_following_transplants_of_soybean_lectin-separated_and_E_rosette-depleted_bone_marrow"
+      },
+      {
+        "label": "Klingemann, p. 91, NK cell recovery after transplantation, references 22 and 23",
+        "url": "https://www.researchgate.net/publication/12573935_Relevance_and_Potential_of_Natural_Killer_Cells_in_Stem_Cell_Transplantation"
+      },
+      {
+        "label": "Craston, UCL thesis, printed pp. 42–43, discussion citing Rooney et al. (1986)",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10104239/1/Cellular_mediators_of_anti-leu.pdf#page=43"
+      }
+    ]
   },
   {
     "title": "BTK inhibitors impair humoral and cellular responses to recombinant zoster vaccine in CLL.",
@@ -8014,7 +8141,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/35274090/",
     "access": "Article and tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8902614/",
-    "catalog_note": "Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort."
+    "catalog_note": "Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort. The adjusted estimates use LASSO with post-selection inference. Table 2 reports the asymmetric interval for the initial immune test exactly as displayed. It need not be symmetric on the log scale."
   },
   {
     "title": "Antibody decay, T cell immunity and breakthrough infections following two SARS-CoV-2 vaccine doses in inflammatory bowel disease patients treated with infliximab and vedolizumab.",
@@ -8200,7 +8327,7 @@
     "id": "35661156",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35661156/",
     "access": "Abstract and secondary review",
-    "catalog_note": "The journal abstract uses 626 catheter episodes. The earlier MUCOS-05 abstract and a later investigator review use 628 in 508 people. The meeting abstract gives the same 268 laboratory-confirmed and 179 mucosal injury events. The published percentages fit 626 better than 628, but the discrepancy is unresolved. The meeting figure checks the correlations by regimen, without supplying the pooled denominator.",
+    "catalog_note": "The journal abstract uses 626 catheter episodes. The earlier MUCOS-05 abstract and a later investigator review use 628 in 508 people. The meeting abstract gives the same 268 laboratory-confirmed and 179 mucosal injury events. The published percentages fit 626 better than 628, but the discrepancy is unresolved. The meeting figure checks the correlations by regimen, without supplying the pooled denominator. Ranga et al. list 179 mucosal injury events, but their preprint places them among 268 central line-associated infections and their journal table uses 626 for that category. The original abstract reports 113 central line-associated infections, 268 laboratory-confirmed infections and 626 catheter episodes. Matching numbers with different definitions cannot resolve the classification.",
     "checks": [
       {
         "label": "Investigator review, paragraph on 628 episodes and reference 86",
@@ -8220,6 +8347,26 @@
       {
         "label": "MUCOS-05, p. S107, meeting abstract for the conflicting episode total",
         "url": "https://doi.org/10.1007/s00520-021-06285-8",
+        "results": []
+      },
+      {
+        "label": "Ranga et al., preprint Table 1, de Mooij 2022 row, discordant unit (Word)",
+        "url": "https://assets-eu.researchsquare.com/files/rs-9577826/v1/e0c59c7244776030e556bb44.docx",
+        "results": []
+      },
+      {
+        "label": "Ranga et al., preprint Figure 2, p. 16, same row and denominator as the preprint table",
+        "url": "https://www.researchsquare.com/article/rs-9577826/latest.pdf#page=16",
+        "results": []
+      },
+      {
+        "label": "Ranga et al., journal article, reference 3 identifies de Mooij 2022",
+        "url": "https://doi.org/10.1007/s42399-026-02476-8",
+        "results": []
+      },
+      {
+        "label": "Indexed journal table, p. 6, changed denominator but same category heading",
+        "url": "https://www.scribd.com/document/1070647373/Burden-of-MBI-LCBI-Among-Central-Line-Associated-Bloodstream-Infections",
         "results": []
       }
     ]
@@ -8271,8 +8418,17 @@
     "pmc": "",
     "id": "3570518",
     "url": "https://pubmed.ncbi.nlm.nih.gov/3570518/",
-    "access": "Abstract",
-    "catalog_note": "The fuller report, PMID 3301101, describes the same three tissue patterns in 15 people. The two reports share a study label to avoid counting possible overlap as replication."
+    "access": "Abstract and doctoral thesis",
+    "catalog_note": "The fuller report, PMID 3301101, describes the same three tissue patterns in 15 people. The two reports share a study label to avoid counting possible overlap as replication. Storr’s thesis cites this short report as reference 23 for prominent IgD-producing cells in adults with low IgA. Reference 24 is the fuller companion paper. The thesis does not independently confirm infection histories for the shorter report.",
+    "checks": [
+      {
+        "label": "Storr, Munich dissertation, pp. 54 and 65, reference 23 for IgD-producing cells",
+        "url": "https://d-nb.info/1370402287/34#page=54",
+        "results": [
+          "siga-nasal"
+        ]
+      }
+    ]
   },
   {
     "title": "Dupilumab Improves Skin Barrier Function in Adults with Atopic Dermatitis: A Prospective Observational Study.",
@@ -9744,8 +9900,15 @@
     "pmc": "",
     "id": "3900232",
     "url": "https://pubmed.ncbi.nlm.nih.gov/3900232/",
-    "access": "Abstract",
-    "notice": "This 1985 series uses a surface protein phenotype. The abstract describes eight people but gives severity groups for seven. It does not establish a molecular diagnosis for every participant."
+    "access": "Abstract and secondary review",
+    "notice": "This 1985 series uses a surface protein phenotype. The abstract describes eight people but gives severity groups for seven. It does not establish a molecular diagnosis for every participant.",
+    "catalog_note": "Anderson and Springer cite this report for both functional differences by severity. Anderson also led the original series. Later summaries of the expanded clinical series cannot complete the severity breakdown in the 1985 abstract.",
+    "checks": [
+      {
+        "label": "Anderson and Springer, Functional Abnormalities, p. 187, reference 4 on p. 191",
+        "url": "https://timothyspringer.org/sites/g/files/omnuum3646/files/Anderson_1987_4883.pdf#page=13"
+      }
+    ]
   },
   {
     "title": "NK- and T-cell repertoire is established early after allogeneic HSCT and is imprinted by CMV reactivation.",
@@ -10734,8 +10897,14 @@
         "label": "Publisher excerpt on participants and study setting",
         "url": "https://www.sciencedirect.com/science/article/pii/S108112062600325X",
         "results": []
+      },
+      {
+        "label": "RAISE conference abstract, 2025, 45 participants in a preliminary report",
+        "url": "https://www.annallergy.org/article/S1081-1206%2825%2900631-3/pdf#page=1",
+        "results": []
       }
-    ]
+    ],
+    "catalog_note": "An earlier RAISE conference abstract reports manifestations in 31 of 45 carriers. It gives 29 and 60% for inflammatory or autoimmune symptoms, although 29/45 is 64.4%. The later report covers 54 respondents. The two summaries cannot be pooled, used as independent series or compared as a trend."
   },
   {
     "title": "Long-Term Clinical Outcomes of Tisagenlecleucel in Pediatric and Young Adult Patients With Relapsed/Refractory ALL.",
@@ -10856,7 +11025,20 @@
     "pmc": "",
     "id": "42910897",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42910897/",
-    "access": "Abstract"
+    "access": "Abstract",
+    "catalog_note": "Two meeting abstracts appear to describe the same Italian series. In 2025 the authors reported 19 negative samples, 41 colonized participants, 20 with acute infection and two missing tests. The 2026 abstract and the journal abstract give 21 negative, 41 colonized and 20 with acute infection. No accessible account explains the change or gives the numbers retested by group.",
+    "checks": [
+      {
+        "label": "Ferraro et al., 2025 ERS abstract PA5904, two missing baseline tests",
+        "url": "https://publications.ersnet.org/content/erj/66/suppl69/pa5904",
+        "results": []
+      },
+      {
+        "label": "Ferraro et al., 2026 ERS abstract PA2798, revised baseline counts and one-year percentages",
+        "url": "https://publications.ersnet.org/content/erj/68/suppl70/pa2798",
+        "results": []
+      }
+    ]
   },
   {
     "title": "Impact of Dupilumab Therapy on Skin Barrier Function in Patients With Moderate-to-Severe Atopic Dermatitis: A Phase IV, Non-Randomized, Open-Label, Parallel-Group Clinical Study.",
@@ -10934,14 +11116,15 @@
     "id": "6139668",
     "url": "https://pubmed.ncbi.nlm.nih.gov/6139668/",
     "access": "Abstract and dissertation evidence",
-    "catalog_note": "The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately.",
+    "catalog_note": "The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately. Yoshida et al. report 88% in 170 dialysis patients, separate from their own series. The 170 cannot be reconciled with the count assigned to vaccination or with all response categories in the Cochrane review. Siddiqi reports infection fractions over 435 days. The published percentages do not all equal the corresponding crude proportions. Edey et al. also list 170 patients but give 75% for seroconversion. They name Desmyter in Table 2 and point to reference 13, which is Burdick. Desmyter is reference 11.",
     "checks": [
       {
         "label": "Cochrane, Desmyter 1983 study table and analyses 1.1–1.3",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/",
         "results": [
           "dialysis-desmyter",
-          "desmyter-cases"
+          "desmyter-cases",
+          "dialysis-antibody"
         ]
       },
       {
@@ -10949,13 +11132,35 @@
         "url": "https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29",
         "results": [
           "dialysis-desmyter",
-          "desmyter-cases"
+          "desmyter-cases",
+          "dialysis-antibody"
         ]
       },
       {
         "label": "CDC dialysis review, hepatitis B immunization, references 85–86",
         "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm",
         "results": []
+      },
+      {
+        "label": "Yoshida et al., J Bras Nefrol 1989, p. 24, left column, and reference 10 on p. 25",
+        "url": "https://bjnephrology.org/wp-content/uploads/2019/12/jbn_v11n1.pdf#page=25",
+        "results": [
+          "dialysis-antibody"
+        ]
+      },
+      {
+        "label": "Siddiqi, Hepatitis B (prevention), p. 10, second dialysis trial and reference 37",
+        "url": "https://www.researchgate.net/publication/282094061_Hepatitis_B_prevention",
+        "results": [
+          "dialysis-desmyter"
+        ]
+      },
+      {
+        "label": "Edey et al., Table 2 and references 11 and 13, discordant percentage and reference number",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1440-1797.2009.01268.x",
+        "results": [
+          "dialysis-antibody"
+        ]
       }
     ]
   },
@@ -11125,7 +11330,18 @@
     "pmc": "",
     "id": "7516191",
     "url": "https://pubmed.ncbi.nlm.nih.gov/7516191/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "The Discussion by Dale et al. cites Brons alone for similar shortening. The numbers in that passage come from healthy volunteers. Holm et al. confirm the group of three and discuss the precursor measurements separately. Neither source supplies the release-time ranges for refractory anemia.",
+    "checks": [
+      {
+        "label": "Dale et al., Discussion excerpt under Citations, reference 32 for the direction of the change",
+        "url": "https://www.researchgate.net/publication/15683298_Cell_cycle_kinetics_of_hematopoiesis_before_and_after_in_vivo_administration_of_GM-CSF_in_refractory_anemia_Evidence_for_a_shortening_of_the_granulocyte_release_time"
+      },
+      {
+        "label": "Holm et al., p. 1006, Discussion, reference 53 for the group of three and precursor findings",
+        "url": "https://www.academia.edu/19131250/Dynamic_cell_cycle_kinetics_in_vitro_and_in_vivo_in_myelodysplastic_syndromes_with_special_reference_to_the_influence_of_hematopoietic_growth_factors"
+      }
+    ]
   },
   {
     "title": "Immunological factors and risk of infection in plateau phase myeloma.",
@@ -11355,7 +11571,33 @@
     "pmc": "",
     "id": "9423810",
     "url": "https://pubmed.ncbi.nlm.nih.gov/9423810/",
-    "access": "Abstract"
+    "access": "Article result excerpt",
+    "catalog_note": "Hübel and colleagues summarize this series of seven volunteers. Dale and Liles coauthored both publications. The chapter checks the transit times, peak blood count relative to baseline and direction of the skin result. It does not reproduce the chamber counts or clarify their spread. A public Discussion excerpt under the Brons paper gives the two transit times with measures of spread. It does not say what the spread represents. The next sentence cites Brons for a similar direction in a different population.",
+    "checks": [
+      {
+        "label": "Hübel et al., chapter 25, p. 369, volunteer study citing reference 74",
+        "url": "https://doi.org/10.1007/978-1-59259-309-5_25",
+        "results": [
+          "marrow-gm",
+          "marrow-gm-skin"
+        ]
+      },
+      {
+        "label": "Chapter text, printed p. 369, marrow and skin responses in seven volunteers",
+        "url": "https://www.academia.edu/40005023/HUMANA_PRESS_Cytokines_and_Chemokines_in_Infectious_Diseases_Handbook_Edited_by",
+        "results": [
+          "marrow-gm",
+          "marrow-gm-skin"
+        ]
+      },
+      {
+        "label": "Dale et al., Discussion excerpt under Citations, transit times immediately before reference 32",
+        "url": "https://www.researchgate.net/publication/15683298_Cell_cycle_kinetics_of_hematopoiesis_before_and_after_in_vivo_administration_of_GM-CSF_in_refractory_anemia_Evidence_for_a_shortening_of_the_granulocyte_release_time",
+        "results": [
+          "marrow-gm"
+        ]
+      }
+    ]
   },
   {
     "title": "Neutrophil kinetics in man.",
@@ -12276,6 +12518,49 @@
       {
         "label": "NCT02149329, related randomized trial, eligibility and enrollment",
         "url": "https://clinicaltrials.gov/study/NCT02149329"
+      }
+    ]
+  },
+  {
+    "id": "596944",
+    "title": "Felty's syndrome. Clinical and serological analysis of 34 cases.",
+    "author": "Sienknecht",
+    "journal": "Ann Rheum Dis",
+    "year": "1977",
+    "doi": "10.1136/ard.36.6.500",
+    "pmc": "PMC1000154",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/596944/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1000154/",
+    "catalog_note": "This Toronto series included 34 people with rheumatoid arthritis, splenomegaly and at least one low blood count. The average age at diagnosis was 56 years (41–72). Follow-up ranged from three months to 11 years. Four died and three were lost. The 18 examined again in 1975 are a subset. The 30 initial marrow examinations, 12 operations and seven paired marrow assessments have different denominators. Table 5 supports 21/30 with increased granulocyte production and 27/30 with normal or increased production. The Discussion calls 90% increased. We follow the table and Results. A separate cellularity row gives an inconsistent percentage for 20/30.",
+    "checks": [
+      {
+        "label": "Methods and eligibility, p. 500",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/634f333d1f0a/annrheumd00081-0012.png"
+      },
+      {
+        "label": "Age and follow-up, p. 501",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/e65b24483157/annrheumd00081-0013.png"
+      },
+      {
+        "label": "Blood counts and marrow assessment at diagnosis, Table 4, p. 502",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/b5b7e71fab86/annrheumd00081-0014.png"
+      },
+      {
+        "label": "Marrow findings, Table 5, p. 503",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/70cc543c11a5/annrheumd00081-0015.png"
+      },
+      {
+        "label": "Paired marrow findings after surgery, Table 7, p. 504",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/5b263a336f65/annrheumd00081-0016.png"
+      },
+      {
+        "label": "Infection histories and later follow-up, p. 505",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/f91a82171c93/annrheumd00081-0017.png"
+      },
+      {
+        "label": "Discussion of clinical correlations, p. 506",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/6036ea94c597/annrheumd00081-0018.png"
       }
     ]
   }

@@ -1885,3 +1885,9 @@ capita-pneumococcal	-	-	Lung	Symptomatic illness	Clinical and laboratory criteri
 measles-archived	-	Antibody activity	Blood or serum	-	-	-	-	-
 bee-aligned	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 switch-series	-	Cell state or expression	Blood or serum	-	-	-	-	-
+lee-ibd	Functional test on a sample	Response classification	Multiple sites	-	-	-	-	-
+felty-toronto-marrow	Cell or tissue assay	Tissue structure	Bone marrow	-	-	-	-	-
+felty-toronto-blood	Cell or tissue assay	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+felty-toronto-history	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Established immune alteration	Marker association
+felty-toronto-paired	Treatment in clinical care	Tissue structure	Bone marrow	-	-	-	-	-
+felty-toronto-later	-	-	Clinical follow-up	Burden or frequency	Recorded clinical history	Broad infection grouping	Established immune alteration	Observational groups

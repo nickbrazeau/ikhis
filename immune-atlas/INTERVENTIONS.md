@@ -259,7 +259,7 @@ This mixed biologic cohort compared screening results and disease by conversion 
   - People with rheumatoid arthritis or ankylosing spondylitis receiving biologic therapy · Converted vs remained negative
 - Population · [Repeated tuberculosis screening during biologic therapy](SETTINGS.md#biologic-retest)
 
-[All indexed observations](DICTIONARY.md#pt.targeted-immunomodulator) · 2 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.targeted-immunomodulator) · 3 HOST · 2 PATHOGEN · 0 context
 
 <a id="tx-drug.tezepelumab"></a>
 ### Tezepelumab

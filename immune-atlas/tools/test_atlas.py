@@ -412,7 +412,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 132)
+        self.assertEqual(len(pairs), 134)
         self.assertEqual(build.index(pairs)["graft-early"]["timing"], "Uncertain order")
         self.assertIn("14,131 and 15,537", self.obs["graft-early-illness"]["denominator"])
         self.assertIn("2/76 vs 2/56", self.obs["lilac-infections"]["estimate"])
@@ -425,7 +425,7 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(icu["timing"], "Updated measurement")
         self.assertIn("two days before infection", icu["sequence"])
         self.assertEqual(self.obs[icu["measurement"]]["arm"], "CONTEXT")
-        self.assertIn("30 report group results only", self.data["edition"]["timing_summary"])
+        self.assertIn("31 report group results only", self.data["edition"]["timing_summary"])
         self.assertIn(self.data["edition"]["timing_summary"], self.markdown["FOLLOWUP.md"])
         self.assertEqual(build.index(pairs)["kidney-peaks"]["timing"], "During illness")
         self.assertEqual(build.index(pairs)["essen-detection"]["timing"], "Uncertain order")
@@ -661,7 +661,7 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(v["records"]["uptake-antibodies"], "article")
         self.assertEqual(v["records"]["uptake-illness"], "article")
         self.assertEqual(v["records"]["lee-conversion"], "additional")
-        self.assertEqual(v["records"]["lee-course"], "abstract")
+        self.assertEqual(v["records"]["lee-course"], "additional")
         self.assertEqual(v["records"]["myeloma-serious"], "additional")
         self.assertEqual(v["records"]["uc-detection"], "article")
         self.assertIn(self.obs["P05-P7"]["corroboration"], self.markdown["EVIDENCE.md"])
@@ -1000,7 +1000,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_partial_checks_are_specific_to_the_outcome(self):
         for key in ("felty-history", "switch-phenotype", "ulcer-activity", "airway-swabs",
-                    "mhc-recognition", "felty-quarters", "skin-eotaxin-receptor", "carrier-survey"):
+                    "mhc-recognition", "felty-quarters", "bsi-class", "carrier-survey"):
             with self.subTest(key=key):
                 self.assertEqual(self.data["verification"]["records"][key], "abstract")
                 rows = [dict(o, access="Abstract and secondary review") if o["id"] == key else o
@@ -1091,7 +1091,11 @@ class AtlasTests(unittest.TestCase):
     def test_timing_and_serial_decline_do_not_check_the_admission_contrast(self):
         review = self.data["verification"]["records"]
         self.assertNotIn("injury-serial-response", review)
-        self.assertEqual(review["injury-receptor"], "abstract")
+        self.assertEqual(review["injury-receptor"], "additional")
+        checks = self.sources["23603769"]["checks"]
+        self.assertEqual([c["label"].split(",")[0] for c in checks
+                          if "injury-receptor" in c["results"]], ["Kilpatrick"])
+        self.assertIn("P = .009 in the abstract", self.obs["injury-receptor"]["uncertainty"])
         seq = build.index(self.data["followup"])["injury-early"]["sequence"]
         for text in ("after injury", "after admission", "nine", "all ten"):
             self.assertIn(text, seq)
@@ -1126,7 +1130,7 @@ class AtlasTests(unittest.TestCase):
     def test_liver_recipients_and_controls_have_separate_ranges(self):
         results = self.data["verification"]["records"]
         self.assertEqual(results["liver-tetramer"], "additional")
-        self.assertEqual(results["liver-tetramer-course"], "abstract")
+        self.assertEqual(results["liver-tetramer-course"], "additional")
         self.assertNotIn("liver-tetramer-late", results)
         groups = self.obs["liver-tetramer-late"]
         self.assertIn("0.3–5.8% and 0.1–5.0%", groups["uncertainty"])
@@ -1293,6 +1297,111 @@ class AtlasTests(unittest.TestCase):
             self.assertIn(f"{(a/(100-a))/(b/(100-b)):.2f}", row["uncertainty"])
             self.assertIn("reference 13", row["locator"])
 
+    def test_dialysis_counts_at_assignment_completion_and_followup(self):
+        antibody = self.obs["dialysis-antibody"]
+        self.assertIn("88%", antibody["estimate"])
+        self.assertIn("75%", antibody["qualification"])
+        self.assertIn("170", antibody["qualification"])
+        self.assertIn("Burdick", self.sources["6139668"]["catalog_note"])
+        for item in self.sources["6139668"]["checks"]:
+            self.assertNotIn("dialysis-hepatitis", item["results"])
+        trial = self.obs["dialysis-desmyter"]
+        for a, b in ((7, 197), (30, 191)):
+            self.assertIn(f"{a}/{b}", trial["estimate"])
+            self.assertIn(f"{a/b:.1%}", trial["qualification"])
+        self.assertIn(f"{401 - (197 + 191)} fewer", trial["qualification"])
+        sera = self.obs["dialysis-attrition"]
+        for a, b in ((202, 248), (7, 9)):
+            self.assertIn(f"{a}/{b}", sera["estimate"])
+            self.assertIn(f"{a/b:.1%}", sera["uncertainty"])
+        event = self.obs["dialysis-incident"]
+        self.assertIn("denominator observed for infection is unclear", event["denominator"])
+        self.assertIn("person-time", event["qualification"])
+        self.assertEqual(event["study"], sera["study"])
+
+    def test_lee_screening_subgroup_is_nested_and_followup_is_a_case(self):
+        all_screen, ibd, course = (self.obs[i] for i in ("lee-conversion", "lee-ibd", "lee-course"))
+        self.assertEqual(len({o["study"] for o in (all_screen, ibd, course)}), 1)
+        self.assertIn(f"17/90 ({17/90:.1%})", all_screen["estimate"])
+        self.assertIn(f"15/{83-5} ({15/78:.1%})", ibd["estimate"])
+        self.assertIn("16 months", ibd["window"])
+        self.assertIn("part of the 17", ibd["qualification"])
+        self.assertIn("One persistently elevated result", course["denominator"])
+        self.assertIn("14 of 17", course["qualification"])
+        self.assertIn("7.1%", course["qualification"])
+        self.assertEqual(build.index(self.data["followup"])["lee-history"]["timing"],
+                         "Among later cases")
+        for check in self.sources["29757355"]["checks"]:
+            if "course" in str(check["results"]):
+                self.assertIn("supplementary Table 5", check["label"])
+        incidence = self.obs["cortis-incident"]
+        self.assertIn("0.60–10.69", incidence["uncertainty"])
+        self.assertIn("post-selection", incidence["uncertainty"])
+
+    def test_felty_series_distinguishes_diagnosis_history_and_paired_followup(self):
+        group = {o["id"].removeprefix("felty-toronto-"): o for o in self.obs.values()
+                 if o["source"] == "596944"}
+        self.assertEqual(set(group), {"marrow", "blood", "history", "paired", "later"})
+        self.assertEqual({item["study"] for item in group.values()}, {"SIENKNECHT1977-FELTY"})
+        marrow = group["marrow"]["estimate"]
+        self.assertEqual([int(n) for n in re.findall(r"(\d+)/30", marrow)],
+                         [21, 6, 3, 1, 17, 12])
+        for n in (21, 21+6):
+            self.assertIn(f"{n/30:.0%}", group["marrow"]["qualification"])
+        self.assertIn("29/33", group["blood"]["estimate"])
+        self.assertIn("41 episodes in 27/34", group["history"]["estimate"])
+        self.assertIn("7 of the 12", group["paired"]["denominator"])
+        self.assertIn("four had 17", group["later"]["estimate"])
+        self.assertIn("separate from the initial 41", group["later"]["uncertainty"])
+        phases = build.index(self.data["followup"])
+        self.assertEqual(phases["felty-toronto-count"]["timing"], "Uncertain order")
+        self.assertEqual(phases["felty-toronto-surgery"]["association"], "")
+        self.assertNotEqual(group["history"]["study"], self.obs["felty-history"]["study"])
+        self.assertEqual(self.entries["marrow-egress"]["focus"]["clinical"], "felty-history")
+
+    def test_blood_transit_and_tissue_recovery_keep_their_own_denominators(self):
+        gm = self.obs["marrow-gm"]
+        for text in ("6.4 ± 0.6", "3.9 ± 0.5", f"{1-3.9/6.4:.0%}", "P < .01"):
+            self.assertIn(text, gm["uncertainty"])
+        self.assertIn("7 volunteers", gm["denominator"])
+        skin = self.obs["marrow-gm-skin"]
+        self.assertIn("No separate number", skin["denominator"])
+        self.assertIn("five volunteers", skin["qualification"])
+        self.assertEqual(self.sources["9423810"]["checks"][-1]["results"], ["marrow-gm"])
+        self.assertIn("5–7 days", self.obs["marrow-anemia"]["estimate"])
+        self.assertIn("3–4 days", self.obs["marrow-anemia"]["estimate"])
+        self.assertIn("Brons abstract", self.obs["marrow-anemia"]["locator"])
+        self.assertIn("six times", self.obs["marrow-lung"]["estimate"])
+        self.assertIn("reference 22", self.obs["P01-H6"]["corroboration"])
+        self.assertIn("assay-specific", self.obs["adhesion-directed"]["uncertainty"])
+
+    def test_confirmation_of_related_readouts_has_limits(self):
+        review = self.data["verification"]["records"]
+        for key in ("nk-lysis", "siga-nasal", "langerhans-recall", "skin-eotaxin-receptor"):
+            self.assertEqual(review[key], "additional")
+        self.assertEqual(review["siga-nasal-history"], "abstract")
+        self.assertIn("without specifying a peak", self.obs["nk-lysis"]["locator"])
+        self.assertIn("slight difference", self.obs["langerhans-recall"]["locator"])
+        self.assertEqual([c["results"] for c in self.sources["12193745"]["checks"]],
+                         [["skin-eotaxin"], ["skin-eotaxin"], ["skin-eotaxin-receptor"]])
+        self.assertEqual(self.sources["10868622"]["checks"][-1]["results"],
+                         ["liver-tetramer-course"])
+        self.assertIn("precise interval", self.obs["liver-tetramer-course"]["qualification"])
+
+    def test_discrepant_secondary_tables_and_meeting_reports(self):
+        self.assertIn("113 central line-associated", self.obs["bsi-class"]["qualification"])
+        for c in self.sources["35661156"]["checks"]:
+            self.assertNotIn("bsi-class", c["results"])
+        for k in ("pcd-baseline", "pcd-state", "carrier-survey", "P06-P3"):
+            self.assertEqual(self.obs[k]["access"], "Abstract")
+            for c in self.sources[self.obs[k]["source"]]["checks"]:
+                self.assertEqual(c["results"], [])
+        self.assertIn("19 negative", self.obs["pcd-baseline"]["qualification"])
+        self.assertIn("21 had negative", self.obs["pcd-baseline"]["estimate"])
+        self.assertIn("two missing", self.obs["pcd-baseline"]["qualification"])
+        self.assertIn(f"{29/45:.1%}", self.sources["42425271"]["catalog_note"])
+        self.assertIn("43 of 54", self.obs["carrier-survey"]["estimate"])
+
     def test_public_summary_checks_ratios_without_turning_examples_into_counts(self):
         # Cochrane CD015719, Main findings. Pairs of rounded figures, not events.
         illustrations = {"current": (543, 597), "current-serious": (211, 556),
@@ -1330,8 +1439,8 @@ class AtlasTests(unittest.TestCase):
         grades = self.data["verification"]["records"]
         for key in ("dialysis-desmyter", "desmyter-cases"):
             self.assertEqual(grades[key], "additional")
-        for key in ("dialysis-antibody", "dialysis-hepatitis"):
-            self.assertEqual(grades[key], "abstract")
+        self.assertEqual(grades["dialysis-antibody"], "additional")
+        self.assertEqual(grades["dialysis-hepatitis"], "abstract")
         self.assertIn("435 patients", self.sources["6139668"]["catalog_note"])
         self.assertIn("401 patients", self.obs["dialysis-desmyter"]["denominator"])
         self.assertIn("7/201", self.obs["desmyter-review-infection"]["estimate"])
@@ -1357,11 +1466,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 1886, 866, 1140))
+                         (286, 1892, 867, 1142))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 876, "PATHOGEN": 886, "CONTEXT": 124})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 16)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 32)
+                         {"HOST": 880, "PATHOGEN": 888, "CONTEXT": 124})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 8)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 17)
         self.assertEqual(len(self.data["registrations"]), 262)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 332)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)

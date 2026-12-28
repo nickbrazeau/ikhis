@@ -46,7 +46,9 @@
       "pt.g-csf",
       "hm.neutrophil-function-ex-vivo",
       "cell.neutrophil"
-    ]
+    ],
+    "access": "Abstract and secondary review",
+    "corroboration": "Fossat et al., p. 325, Discussion, reference 22, report the same five treated participants and migration around half that in healthy controls. The passage gives no control count, assay-specific denominator or uncertainty interval. The pilot wording above is preserved."
   },
   {
     "id": "P01-P6",

@@ -271,7 +271,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar space](DICTIONARY.md#site.alveoli) | 2 | 2 | 2 |
-| [Bone marrow](DICTIONARY.md#site.marrow) | 19 | 0 | 4 |
+| [Bone marrow](DICTIONARY.md#site.marrow) | 21 | 0 | 4 |
 | [Bronchial mucosa](DICTIONARY.md#site.bronchial) | 6 | 0 | 0 |
 | [Cerebrospinal fluid](DICTIONARY.md#site.csf) | 4 | 3 | 0 |
 | [Colon](DICTIONARY.md#site.colon) | 8 | 1 | 2 |
@@ -294,7 +294,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 7 | 0 | 3 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 13 | 14 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 269 | 34 | 34 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 270 | 34 | 34 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 68 | 9 |

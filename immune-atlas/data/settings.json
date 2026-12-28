@@ -620,14 +620,16 @@
       "felty-quarters",
       "felty-smaller",
       "felty-infection-rate",
-      "felty-major-rate"
+      "felty-major-rate",
+      "felty-toronto-history",
+      "felty-toronto-later"
     ],
     "terms": [
       "state.felty",
       "ev.reported-history"
     ],
-    "who": "One investigation examined the movement of cells in people with rheumatoid arthritis and Felty syndrome. Two prospective series related circulating counts to infections.",
-    "comparison": "Compare earlier illness with the skin measurement. The prospective reports relate infection to blood counts. The larger series also reports all and major infections separately by glucocorticoid exposure.",
+    "who": "In Felty syndrome, one series compared local cell movement across infection histories. A Toronto series assessed marrow maturation and blood counts. Two prospective reports related circulating granulocyte counts to infections.",
+    "comparison": "Distinguish total white cells from granulocytes and initial histories from post-surgery follow-up. The larger prospective report also gives all and major infections by glucocorticoid exposure.",
     "limit": "Personal histories and follow-up rates answer different questions. Participant overlap between the two prospective series is unknown. Their severe count abnormalities differ from those seen in early arthritis."
   },
   {

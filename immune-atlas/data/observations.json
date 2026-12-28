@@ -878,8 +878,9 @@
     "window": "Weeks 2–14 after transplant",
     "estimate": "Activity on one target recovered at two to three weeks. On other targets activity peaked at four to six weeks and approached reference levels later.",
     "uncertainty": "Descriptive finding. The abstract gives no interval.",
-    "qualification": "The course depended on the target used. A small historical transplant series has limited relevance to contemporary regimens.",
-    "locator": "Abstract, results"
+    "qualification": "A decline toward normal can leave activity above a comparison value. The cited reports describe activity on different targets. The small series does not give a single recovery time applicable to other transplant populations.",
+    "locator": "Rooney abstract for seven recipients, timing and peak. Keever et al., Discussion, reference 37 for elevated activity on a B-cell readout at weeks 12–14. Klingemann p. 91, references 22–23 for early recovery. Craston, pp. 42–43, for broader activity by weeks 4–6, without specifying a peak.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "21757615",
@@ -2263,8 +2264,8 @@
     "outcome": "Laboratory-confirmed bloodstream infection by episode",
     "estimate": "268/626 episodes (42.8%) had laboratory-confirmed infection. The mucosal injury category accounted for 179/626 (28.6%).",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "The two abstracts agree on event totals. Using 628 gives 42.7% and 28.5% after rounding. The published percentages match 626. One person can contribute multiple episodes. Categories can overlap.",
-    "locator": "Journal abstract, Results. Compare MUCOS-05 meeting abstract, p. S107. The figure and later review do not supply the pooled numerator and denominator together.",
+    "qualification": "The two abstracts agree on event totals. Using 628 gives 42.7% and 28.5% after rounding. The journal percentages match 626. One person can contribute multiple episodes. The original abstract reports 113 central line-associated infections separately. The categories can overlap.",
+    "locator": "Journal abstract, Results. Compare MUCOS-05, p. S107. Both versions of Ranga et al., Table 1, mislabel the larger group. See the source note.",
     "access": "Abstract"
   },
   {
@@ -3425,10 +3426,10 @@
     "role": "Cell activity",
     "outcome": "Neutrophil responsiveness in a separate cell test",
     "estimate": "Despite detectable surface CCR3 in blood, the investigators could not demonstrate a functional neutrophil response to eotaxin in vitro.",
-    "uncertainty": "No contrast interval reported in the abstract.",
+    "uncertainty": "The abstract and discussion supply neither a tested count nor an interval for this comparison.",
     "qualification": "The cell test lacks much of the tissue environment. A negative readout cannot rule out all direct effects in tissue.",
-    "locator": "Abstract, functional comparison",
-    "access": "Abstract"
+    "locator": "Menzies-Gow abstract for the blood and functional comparisons. Bumbacea et al., p. 375, Discussion, reference 14, for detectable receptor and the lack of a demonstrable functional response.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "9300720",
@@ -3994,8 +3995,9 @@
     "outcome": "T-cell proliferation in response to tetanus toxoid presented by epidermal cells",
     "estimate": "Both cell groups supported proliferation. Responses with freshly isolated cells were slightly higher for this antigen.",
     "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "A response to intact protein supports processing and presentation together. This design does not identify which processing step explains differences.",
-    "locator": "Abstract, recall response comparison"
+    "qualification": "Processing and presentation both contribute to this readout. The later authors describe the two groups as similarly effective in this earlier study. No equivalence margin is supplied.",
+    "locator": "Girolomoni et al., pp. 310–311 and 314, reference 19, for presentation by both groups with no cultured-cell advantage. Cohen and Katz abstract for the specific antigen, six days and the slight difference favoring fresh cells.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "22795876",
@@ -8203,7 +8205,8 @@
     "estimate": "One pattern included prominent IgG and IgM production, another IgG and IgD. The remaining samples had few local antibody-producing cells.",
     "uncertainty": "Descriptive result. No interval was extracted.",
     "qualification": "This short report describes nasal biopsies. The fuller paper reports that sinus tissue supplied counts for two participants. Staining does not establish functional compensation.",
-    "locator": "Abstract, results"
+    "locator": "Brandtzaeg abstract for the 15 specimens and three patterns. Storr, p. 54, citing reference 23, p. 483, supports the IgD component only. The bibliography on p. 65 lists the two papers separately.",
+    "access": "Abstract and doctoral thesis"
   },
   {
     "source": "3570518",
@@ -8212,7 +8215,7 @@
     "population": "Adults with selective IgA deficiency",
     "design": "Blinded histological assessment and clinical history",
     "compartment": "Clinical history",
-    "denominator": "15 people in the short series",
+    "denominator": "15 nasal biopsy specimens in the short report. The abstract does not give the number of people with a clinical history in each pattern.",
     "contrast": "Histories grouped by the nasal cell pattern",
     "window": "At biopsy and clinical examination",
     "terms": [
@@ -8231,8 +8234,9 @@
     "outcome": "Upper respiratory infection history by tissue pattern",
     "estimate": "The authors reported more infections with sparse local antibody-producing cells and fewer where IgG- and IgM-producing cells predominated.",
     "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The abstract gives a qualitative ordering. Use the fuller report for counts under two definitions. Treat these as potentially the same participants.",
-    "locator": "Abstract, clinical examination"
+    "qualification": "The clinical ordering comes from the abstract. The fuller report, PMID 3301101, supplies history counts under two definitions and could include the same people. Its counts cannot be assigned to the shorter account.",
+    "locator": "Abstract, clinical examination",
+    "access": "Abstract"
   },
   {
     "source": "26739713",
@@ -14779,9 +14783,9 @@
     "role": "Visit availability",
     "outcome": "Anti-HBs at least 10 mIU/mL",
     "estimate": "202/248 met the criterion after the series and 7/9 at month 72.",
-    "uncertainty": "Descriptive result. No interval was extracted.",
+    "uncertainty": "The authors give 81.5% and 77%. The late fraction 7/9 is about 77.8%. No interval was extracted.",
     "qualification": "Before completion, 16 died, four withdrew, two transferred and two had transplants. This accounts for the first 24 losses. The reduction from 248 to nine at month 72 remains unexplained in the excerpt.",
-    "locator": "Article, Patient characteristics, and abstract, Results."
+    "locator": "Article excerpt, Patient characteristics. Original abstract for timing. Marjani et al., Table 2, reference 46 for 202/248. Silva Monsalve et al., Table 3, p. 19, reference 41 for 7/9 at month 72."
   },
   {
     "source": "32144074",
@@ -14808,9 +14812,9 @@
     "outcome": "Reported new hepatitis B infections",
     "estimate": "No new episodes were reported.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "Observation times differed, person-time was not given in the abstract and few reached the final visit. A zero event report cannot establish complete protection.",
-    "locator": "Abstract, results",
-    "access": "Abstract"
+    "qualification": "Neither account gives a denominator or person-time for this clinical outcome. Nine people contributed to the final antibody measurement. Using nine as the number followed for infections would assume that the two assessments covered the same people.",
+    "locator": "Fabrizi abstract, Results, and Silva Monsalve et al., Table 3, p. 19, reference 41, no new reported episodes.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "28620390",
@@ -16351,8 +16355,8 @@
     "outcome": "Initial categories based on respiratory microbiology and illness",
     "estimate": "21 had negative sputum, 41 were classified as colonized and 20 as having acute infection.",
     "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Participants were already in specialty care. The study used clinical assessments and sputum cultures. A positive culture alone does not separate colonization from acute infection.",
-    "locator": "Abstract, results"
+    "qualification": "The earlier abstract lists 19 negative results and two missing tests in the group of 82. The later reports list 21 negative. They do not say how the discrepancy arose. The clinical assessment matters because a positive culture alone cannot distinguish colonization from acute infection.",
+    "locator": "Journal abstract, Results, and 2026 ERS abstract PA2798. Compare the 2025 ERS abstract PA5904."
   },
   {
     "source": "42910897",
@@ -16379,7 +16383,7 @@
     "estimate": "75% of those colonized remained in that category and 52% of those negative stayed negative. Among those classified with acute infection, 40% entered the colonized group and 40% had negative sputum.",
     "uncertainty": "No contrast interval reported in the abstract.",
     "qualification": "The same category at a later visit could involve a different organism. These are reported percentages, with no final counts by initial group in the abstract.",
-    "locator": "Abstract, results"
+    "locator": "Journal abstract, Results, and 2026 ERS abstract PA2798, same percentages. The earlier ERS abstract gives a different baseline count for the negative group."
   },
   {
     "source": "24420929",
@@ -24757,9 +24761,9 @@
     "outcome": "Neutrophil receptor response at presentation and subsequent clinical course",
     "estimate": "The stimulated FcγRII response was lower at presentation in participants who subsequently developed shock.",
     "uncertainty": "P = .009 in the abstract. No difference interval reported.",
-    "qualification": "A comparison defined by later outcome does not quantify discrimination or clinical usefulness. This report may share participants with the later Utrecht series.",
-    "locator": "Abstract, Methods and Results",
-    "access": "Abstract"
+    "qualification": "The commentary uses sepsis for the admission comparison and describes ten cases of shock. We retain the original definition. The group difference does not establish predictive accuracy. The later Utrecht report may share participants.",
+    "locator": "Kilpatrick, pp. 1–2, reference 4, comparison on admission before the discussion of serial changes. Hietbrink abstract, Results, for the shock definition and P value.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "23603769",
@@ -24783,7 +24787,7 @@
     "estimate": "Ten of 36 participants developed septic shock. The original abstract places all ten on days eight to ten after admission. Kleinertz describes symptoms in nine of ten on days eight to ten after injury.",
     "uncertainty": "The event count agrees. The different starting points and event descriptions leave the exact timing unresolved.",
     "qualification": "This was a selected severe injury population. The time of formal diagnosis may follow the onset of infection. The later Dutch analysis cannot be assumed independent.",
-    "locator": "Hietbrink et al., abstract, Results. Kleinertz, discussion on p. 57 and reference 37, for the 36 participants, ten cases and different timing.",
+    "locator": "Hietbrink et al., abstract, Results. Kleinertz, discussion on p. 57 and reference 37, for the 36 participants, ten cases and different timing. Kilpatrick, pp. 1–2, reference 4, for ten of 36 and the ten-day observation period.",
     "access": "Abstract and secondary review"
   },
   {
@@ -29484,10 +29488,11 @@
     "arm": "HOST",
     "role": "Patient cell function",
     "outcome": "Directed movement of granulocytes",
-    "estimate": "The authors describe greater impairment of directed movement in the severe group. They also describe a difference in tissue mobilization.",
-    "uncertainty": "No migration effect estimate or assay-specific sample count in the abstract.",
+    "estimate": "The authors describe greater impairment of directed movement and of leukocyte entry into tissues in the severe group than in the moderate group.",
+    "uncertainty": "The abstract and the cited comparison give no effect size or assay-specific sample counts for movement.",
     "qualification": "Antigen expression defines these groups. The report predates routine molecular classification. The seven patients described by severity do not account for all eight enrolled.",
-    "locator": "Abstract, severity groups and functional comparisons"
+    "locator": "Anderson abstract for the eight participants and the severity groups. Anderson and Springer, p. 187, first sentence under Functional Abnormalities, reference 4 for both directions.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "40305711",
@@ -35349,7 +35354,7 @@
     "estimate": "43 of 54 reported infections, inflammatory or autoimmune manifestations, or both. The report gives 53% for infections and 62% for inflammatory or autoimmune conditions.",
     "uncertainty": "Categories can overlap. No population interval for the survey percentages.",
     "qualification": "Recruitment through an advocacy group and clinical referrals can favor more symptomatic families. The two rounded percentages cannot reconstruct exact counts.",
-    "locator": "Abstract, manifestations. Publisher preview, recruitment and participant description."
+    "locator": "Journal abstract for manifestations in 54 respondents. Publisher preview for recruitment. The earlier RAISE abstract describes 45 respondents and cannot check these counts."
   },
   {
     "source": "37620741",
@@ -37176,9 +37181,9 @@
     "outcome": "Order of symptoms, treatment, test conversion and CD8 detection",
     "estimate": "Both lacked a detectable CD8 response before symptoms. Viral measurements fell on treatment, with negative PCR reported when a specific CD8 response became detectable.",
     "uncertainty": "Two case histories with no untreated comparator.",
-    "qualification": "These were not the 25 seropositive people in the binding analysis. Treatment, time and immune recovery changed together.",
-    "locator": "Abstract, two initially seronegative liver recipients. The review discusses two organ studies together and does not resolve the order of events in these cases.",
-    "access": "Abstract"
+    "qualification": "These two people were separate from the 25 seropositive participants in the binding analysis. Benz describes PCR negativity after a response emerged. Singhal describes the findings together. Neither account gives a precise interval or separates recovery from treatment.",
+    "locator": "Benz et al., p. 1202, reference 20, for the sequence. Singhal abstract for the two recipients, treatment period and timing of the two test results.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "27311748",
@@ -39302,8 +39307,9 @@
     "outcome": "Labeled granulocytes appearing in blood",
     "estimate": "Release time fell in all three patients from 5–7 days before treatment to 3–4 days during treatment.",
     "uncertainty": "Reported ranges. No confidence interval in the abstract.",
-    "qualification": "The authors measured granulocytes as a group. Cell-cycle times also differed by precursor population.",
-    "locator": "Abstract, results for release time and precursor cells"
+    "qualification": "The study measured granulocytes as a group. An earlier appearance in blood and a change in the time spent in cell division are different findings. The comparison in healthy volunteers has its own time estimates.",
+    "locator": "Dale et al., Discussion, reference 32, for shorter transit. Holm et al., p. 1006, reference 53, for three patients. The ranges and the change in all three come from the Brons abstract.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "1370226",
@@ -39331,8 +39337,9 @@
     "outcome": "Neutrophil release and peripheral half-life",
     "estimate": "Neutrophils increased 3.3-fold. Release followed the usual time course, while the estimated blood half-life was about six times the usual value.",
     "uncertainty": "Approximate ratio. No interval given in the abstract.",
-    "qualification": "Eosinophils contributed to the larger change in all granulocytes. The result also illustrates how longer residence can raise a blood count.",
-    "locator": "Abstract, granulocyte subsets and half-life"
+    "qualification": "Eosinophils contributed to the larger change in all granulocytes. Longer residence can also raise a blood count. The separate G-CSF report concerns a different exposure.",
+    "locator": "Lord et al., original abstract for the numerical changes. Van Pelt et al., Discussion, Enhanced production of neutrophils, reference 38 for longer circulation. Lord review summary for release timing and half-life.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "9423810",
@@ -39360,9 +39367,10 @@
     "role": "Transit and blood count",
     "outcome": "Transit after division during GM-CSF",
     "estimate": "Postmitotic transit was 6.4 days in the comparison and 3.9 days with GM-CSF. Circulating neutrophils peaked at 3.5 times baseline by day 14.",
-    "uncertainty": "The indexed abstract has an incomplete comparison symbol for the transit test. No inference uses that value.",
+    "uncertainty": "The Discussion gives 6.4 ± 0.6 and 3.9 ± 0.5 days, a 39% reduction. The excerpt does not define the spread. Both the abstract and Hübel et al. report P < .01 for transit.",
     "qualification": "A shorter estimate in healthy participants cannot replace a direct measurement in someone with abnormal marrow.",
-    "locator": "Abstract, day 5 marrow and day 14 counts"
+    "locator": "Dale et al., Discussion excerpt before reference 32, for the two estimates, spread and relative change. Hübel et al., p. 369, reference 74, and Dale abstract for timing, peak blood count and P value.",
+    "access": "Article result excerpt"
   },
   {
     "source": "9423810",
@@ -39387,8 +39395,9 @@
     "outcome": "Neutrophils recovered from a skin chamber",
     "estimate": "Chamber recovery was 104 million vs 48.6 million neutrophils, despite higher circulating counts on treatment.",
     "uncertainty": "Reported ±25.0 and ±16.0 million respectively, P < .05. Spread type unspecified in the abstract.",
-    "qualification": "A test of movement to a skin site cannot establish the number of infections a person will experience.",
-    "locator": "Abstract, skin chamber migration"
+    "qualification": "Blood counts rose while fewer cells reached the sampled skin site. These measurements do not establish how many infections a volunteer experienced. The five volunteers mentioned for a separate oral measurement are not a denominator for skin.",
+    "locator": "Hübel et al., p. 369, reference 74 for fewer cells recovered in skin. Dale abstract for the two counts, spread and P value.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "7435511",
@@ -41825,7 +41834,7 @@
     "compartment": "Blood, skin and radiographic assessment",
     "denominator": "108 participants, including 83 with inflammatory bowel disease and 25 with rheumatic disorders. Of 108, 18 were positive and 90 negative at baseline.",
     "contrast": "Follow-up versus baseline classification",
-    "window": "Three years of follow-up",
+    "window": "Three-year study period. Individual follow-up varied.",
     "terms": [
       "pt.targeted-immunomodulator",
       "read.tst",
@@ -41849,9 +41858,9 @@
     "population": "83 people with inflammatory bowel disease and 25 with rheumatic disease",
     "design": "Prospective screening and follow-up around biologic therapy",
     "compartment": "Clinical follow-up after retesting",
-    "denominator": "One individual described among converters. The abstract does not state the number of blood-test converters.",
+    "denominator": "One persistently elevated result is described. Lee does not give the number of blood-test converters with serial follow-up.",
     "contrast": "Clinical course after persistent blood-test positivity",
-    "window": "During three years of follow-up",
+    "window": "Within the three-year study period",
     "terms": [
       "pt.targeted-immunomodulator",
       "read.igra",
@@ -41864,9 +41873,9 @@
     "outcome": "Persistent positive test followed by tuberculosis",
     "estimate": "The authors describe one person whose result remained elevated after preventive treatment and who subsequently developed active tuberculosis.",
     "uncertainty": "Single clinical history. No prospective rate or contrast.",
-    "qualification": "The complete comparison would require follow-up in people whose blood test normalized and in those whose test remained positive. One reported course cannot establish predictive value.",
-    "locator": "Abstract, final clinical finding among blood-test converters",
-    "access": "Abstract"
+    "qualification": "Fourteen of 18 positive at entry and 14 of 17 later converters received preventive therapy. Neither count gives the number with persistent blood-test positivity. The review’s 7.1% cannot be assigned to that subgroup.",
+    "locator": "Lee abstract for the two groups of 14 and the persistent blood-test result. Sodré-Alves et al., supplementary Table 5, Lee [80], for one later diagnosis after preventive treatment. Compare Tables 2 and 3 for the population and count discrepancies.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "31919575",
@@ -42863,9 +42872,9 @@
     "role": "Linked clinical follow-up",
     "outcome": "Newly identified pulmonary tuberculosis after baseline assessment",
     "estimate": "14/376 vs 7/453 developed confirmed disease. The unadjusted hazard ratio was 2.43 and the adjusted hazard ratio was 1.48.",
-    "uncertainty": "95% CIs 0.98–6.01 unadjusted and 0.60–10.69 adjusted.",
+    "uncertainty": "95% CIs 0.98–6.01 unadjusted and 0.60–10.69 adjusted. The authors used post-selection inference for the adjusted interval (P = .13).",
     "qualification": "Only 21 events informed the model and 118 did not complete follow-up. The very wide adjusted interval permits differences in both directions. Events generally reflect recognition of disease rather than the date of acquisition.",
-    "locator": "Cohort description and Table 2, IGRA status in 808 without and 21 with incident disease"
+    "locator": "Cohort description and Table 2, IGRA status in 808 without and 21 with incident disease. Statistical analysis, adjusted Cox model and post-selection intervals."
   },
   {
     "source": "35274090",
@@ -45336,7 +45345,7 @@
     "population": "Patients receiving hemodialysis at 18 centers",
     "design": "Randomized double-blind vaccine trial",
     "compartment": "Serum",
-    "denominator": "401 patients randomized. The review lists 201 vaccine and 200 placebo recipients, with 13 dropouts. The tested denominator is unclear.",
+    "denominator": "401 dialysis patients randomized, 201 to vaccine and 200 to placebo. A later account describes 170 patients for the antibody assessment. How they were selected is unclear.",
     "contrast": "Response among vaccinated patients",
     "window": "After vaccination",
     "terms": [
@@ -45348,11 +45357,11 @@
     "arm": "HOST",
     "role": "Serological response",
     "outcome": "Patients developing hepatitis B surface antibody",
-    "estimate": "88% of patients given the vaccine developed antibody.",
-    "uncertainty": "No interval in the abstract.",
-    "qualification": "The abstract distinguishes participants from staff. It does not provide the denominators needed to compare later cases in responders and nonresponders.",
-    "locator": "Abstract, patient antibody responses.",
-    "access": "Abstract"
+    "estimate": "The trial reported an antibody response of 88% among vaccinated patients. Yoshida et al. also report 88%, in 170 patients.",
+    "uncertainty": "No interval for this response in the abstract. The report does not establish an exact numerator for the 170.",
+    "qualification": "Edey et al. give 75% for seroconversion among 170 fully vaccinated patients, with a mismatched reference number. Taal describes 75% reaching a protective level. The Cochrane tables distinguish complete and partial responses using assignment totals. Eligibility, thresholds and timing may differ. The 88% and 75% cannot be reconciled from these accounts.",
+    "locator": "Desmyter abstract for the response. Yoshida et al., p. 24 and reference 10 for 88% and 170. The citation matches title and year but misprints the page range. Cochrane study table for assignment and Taal p. 28 for the different response criterion. Edey et al., Table 2 for 170 and 75%. Check references 11 and 13.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "6139668",
@@ -45374,10 +45383,10 @@
     "arm": "PATHOGEN",
     "role": "Clinical endpoint",
     "outcome": "All recorded hepatitis B infections",
-    "estimate": "The abstract reports 78% efficacy against all recorded infections. Taal reports 4% with vaccination and 18% with placebo at 435 days.",
-    "uncertainty": "P = 0.00016 in the abstract. The rounded percentages imply about 78% relative reduction. The review instead reports a risk ratio of 0.23 (95% CI 0.10–0.52) using assigned groups.",
-    "qualification": "The thesis percentages and trial abstract are consistent for this comparison despite a conflict about enrollment. The two percentages differ from crude proportions using all assigned patients. The more narrowly defined hepatitis outcome starts later.",
-    "locator": "Taal, p. 28, reference 38, for the two percentages. Trial abstract for efficacy and P value. Cochrane study table and analysis of infections for assigned groups.",
+    "estimate": "The abstract reports 78% efficacy against all recorded infections. Taal and Siddiqi give 4% with vaccination and 18% with placebo at 435 days. Siddiqi also gives 7/197 and 30/191.",
+    "uncertainty": "P = .00016 in the abstract. The two reported percentages imply about 78% relative reduction. Cochrane gives a risk ratio of 0.23 (95% CI 0.10–0.52) using randomized group sizes.",
+    "qualification": "The crude fractions in Siddiqi give 3.6% and 15.7%. The two denominators sum to 388, 13 fewer than randomized. The accounts do not explain the 18% estimate by simple division. The separate hepatitis endpoint starts later.",
+    "locator": "Trial abstract for efficacy and P value. Taal p. 28, reference 38 for the rates. Siddiqi p. 10, reference 37 for fractions and percentages. Cochrane study table and infection analysis for assigned groups.",
     "access": "Abstract and dissertation evidence"
   },
   {
@@ -49943,7 +49952,7 @@
     "estimate": "The authors describe a gradual fall in the induced FcγRII response before clinical signs of shock appeared.",
     "uncertainty": "No estimate of the slope or its precision in the available text.",
     "qualification": "The course in people who later became cases is distinct from the comparison at presentation. A decline before diagnosis may coincide with evolving illness.",
-    "locator": "Original abstract, Results, and discussion in the later article on burn injury, reference 16. That reference describes the serial response in this trauma series.",
+    "locator": "Original abstract, Results, and discussion in the later article on burn injury, reference 16. That reference describes the serial response in this trauma series. Kilpatrick, p. 2, reference 4, for lower values over time.",
     "access": "Abstract and secondary review"
   },
   {
@@ -50375,5 +50384,159 @@
     "qualification": "The same study underlies the paper and thesis. The pooled description cannot establish the proportion with a normal total memory fraction in any one diagnosis.",
     "locator": "Renner et al., Subjects and Concluding remarks. Krätz, thesis, German and English summaries on pp. 17 and 19, memory subsets in the second study.",
     "access": "Abstract and author thesis"
+  },
+  {
+    "source": "29757355",
+    "study": "LEE2018-SERIAL",
+    "setting": "Immune-mediated disease",
+    "population": "Participants with inflammatory bowel disease receiving biologic therapy in Hong Kong",
+    "design": "Prospective screening and follow-up around biologic therapy",
+    "compartment": "Blood, skin and radiographic assessment",
+    "denominator": "78 initially negative participants with inflammatory bowel disease. Lee enrolled 83 in this group, five positive at baseline.",
+    "contrast": "Any positive follow-up test after negative initial screening",
+    "window": "Median follow-up of 16 months in this subgroup",
+    "terms": [
+      "pt.targeted-immunomodulator",
+      "read.tst",
+      "read.igra",
+      "hm.tst-igra-conversion"
+    ],
+    "id": "lee-ibd",
+    "arm": "HOST",
+    "role": "Bowel disease subgroup",
+    "outcome": "Newly positive screening result among participants with inflammatory bowel disease",
+    "estimate": "15/78 (19.2%) had a newly positive result on at least one test.",
+    "uncertainty": "The secondary account gives no interval for this proportion.",
+    "qualification": "These 15 conversions are part of the 17 recorded among 90 participants across both disease groups. They do not count clinical tuberculosis or establish which individual test changed.",
+    "locator": "Kim et al., Discussion, reference 11, for 15/78, the definition and median follow-up. Lee abstract, Results, for 83 enrolled and five positive at baseline.",
+    "access": "Abstract and secondary review"
+  },
+  {
+    "source": "596944",
+    "study": "SIENKNECHT1977-FELTY",
+    "setting": "Acquired immune change",
+    "population": "Adults with Felty syndrome in a Toronto hospital series",
+    "design": "Clinical record review with laboratory assessment at diagnosis",
+    "compartment": "Bone marrow",
+    "denominator": "30 of 34 had marrow examinations at diagnosis.",
+    "contrast": "Separate classifications of production and mature granulocyte abundance",
+    "window": "At diagnosis, before any splenectomy",
+    "terms": [
+      "state.felty",
+      "site.marrow",
+      "read.granulopoiesis"
+    ],
+    "id": "felty-toronto-marrow",
+    "arm": "HOST",
+    "role": "Marrow maturation",
+    "outcome": "Granulocyte production and mature cells in marrow",
+    "estimate": "Granulocyte production was increased in 21/30, normal in 6/30 and reduced in 3/30. Mature granulocytes were absent in 1/30, reduced in 17/30 and normal in 12/30.",
+    "uncertainty": "These are two distributions. The table does not cross-classify individuals.",
+    "qualification": "The 90% in the Results combines increased and normal production. Only 70% had increased production. Neither percentage measures transit time or the number of cells reaching skin.",
+    "locator": "Methods, p. 500. Laboratory evaluation, p. 502. Table 5, p. 503, granulopoiesis and mature granulocytes. Compare Discussion, p. 505.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "596944",
+    "study": "SIENKNECHT1977-FELTY",
+    "setting": "Acquired immune change",
+    "population": "Adults with Felty syndrome in a Toronto hospital series",
+    "design": "Clinical record review with laboratory assessment at diagnosis",
+    "compartment": "Peripheral blood",
+    "denominator": "34 patients in the series. The neutrophil classification covers 33.",
+    "contrast": "Clinical classifications for all white cells and for neutrophils",
+    "window": "Diagnostic review of recorded low counts",
+    "terms": [
+      "state.felty",
+      "read.white-count",
+      "state.neutropenia",
+      "site.blood"
+    ],
+    "id": "felty-toronto-blood",
+    "arm": "HOST",
+    "role": "Circulating cells",
+    "outcome": "Low total white count and low neutrophil count",
+    "estimate": "All but one patient had leukopenia. The investigators report neutropenia in 29/33, including the person without leukopenia.",
+    "uncertainty": "No denominator-specific interval reported. The counts do not make up two mutually exclusive groups.",
+    "qualification": "A low count in any one of three blood cell categories could qualify a patient for this series. The recorded nadirs need not have occurred on the same day as the marrow examination or an illness.",
+    "locator": "Eligibility, p. 500. Laboratory evaluation and Table 4, p. 502. Discussion, p. 505.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "596944",
+    "study": "SIENKNECHT1977-FELTY",
+    "setting": "Acquired immune change",
+    "population": "Adults with Felty syndrome in a Toronto hospital series",
+    "design": "Clinical record review with laboratory assessment at diagnosis",
+    "compartment": "Clinical histories",
+    "denominator": "34 patients, 27 with recorded infections. The number included in the correlation analysis is unclear.",
+    "contrast": "Recorded infections in relation to the degree of leukopenia",
+    "window": "Clinical histories, with subsequent events after surgery reported separately",
+    "terms": [
+      "state.felty",
+      "read.white-count",
+      "ev.reported-history"
+    ],
+    "id": "felty-toronto-history",
+    "arm": "PATHOGEN",
+    "role": "Clinical history",
+    "outcome": "Patients with infection and the relation to total white count",
+    "estimate": "The authors describe 41 episodes in 27/34 people. They found no clear correlation between the degree of leukopenia and the frequency or severity of infection.",
+    "uncertainty": "No correlation coefficient or interval given. Nine episodes were classified clinically as sepsis without an identified organism.",
+    "qualification": "The clinical histories do not supply person-time. A comparison by total white count cannot settle the relationship to a specific granulocyte count. The paper gives no joint table with the marrow findings.",
+    "locator": "Infection, p. 505, initial histories. Discussion, p. 506, leukopenia and infection frequency or severity.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "596944",
+    "study": "SIENKNECHT1977-FELTY",
+    "setting": "Acquired immune change",
+    "population": "Adults with Felty syndrome in a Toronto hospital series",
+    "design": "Before and after assessment in a surgical subgroup",
+    "compartment": "Bone marrow",
+    "denominator": "7 of the 12 people who underwent splenectomy had paired marrow examinations.",
+    "contrast": "Before and after surgery in the same seven people",
+    "window": "Repeat examination a mean of 30.6 months after surgery",
+    "terms": [
+      "state.felty",
+      "site.marrow",
+      "read.granulopoiesis",
+      "state.asplenia",
+      "da.within-person-contrast"
+    ],
+    "id": "felty-toronto-paired",
+    "arm": "HOST",
+    "role": "Paired marrow examinations",
+    "outcome": "Classification of granulocyte production after splenectomy",
+    "estimate": "All seven had increased granulocyte production before surgery. At the second examination six were classified as normal and one still had increased production.",
+    "uncertainty": "Seven pairs without a comparison group. No interval reported.",
+    "qualification": "The seven came from the larger clinical series. The authors did not report a linked comparison of each person’s marrow change and subsequent infection history.",
+    "locator": "Comparison after splenectomy, p. 504, Table 7, granulopoiesis column.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "596944",
+    "study": "SIENKNECHT1977-FELTY",
+    "setting": "Acquired immune change",
+    "population": "Adults with Felty syndrome in a Toronto hospital series",
+    "design": "Clinical follow-up of patients selected for surgery",
+    "compartment": "Clinical follow-up",
+    "denominator": "12 had splenectomy, eight with and four without a previous infection history.",
+    "contrast": "Later events in the two groups defined by prior illness",
+    "window": "Follow-up after surgery varied. The report gives no common observation period for both groups.",
+    "terms": [
+      "state.felty",
+      "state.asplenia",
+      "ev.infection-any"
+    ],
+    "id": "felty-toronto-later",
+    "arm": "PATHOGEN",
+    "role": "Surgical follow-up",
+    "outcome": "Infections after surgery by earlier infection history",
+    "estimate": "Among eight with prior infections, four had 17 subsequent episodes. The other four remained free of bacterial infection, although two developed shingles. Among four without prior infection, one died of sepsis soon after surgery and three remained free of bacterial infection during follow-up.",
+    "uncertainty": "Small selected groups with unequal follow-up and no rate comparison. The 17 episodes are separate from the initial 41.",
+    "qualification": "Infection often prompted surgery. Freedom from bacterial infection does not mean freedom from all infections. There was no concurrent comparison group without surgery.",
+    "locator": "Infection, p. 505, separate histories for eight and four patients after splenectomy. Table 6, p. 504, gives follow-up for all 12.",
+    "access": "Article and tables"
   }
 ]

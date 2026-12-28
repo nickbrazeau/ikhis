@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-876 HOST · 886 PATHOGEN · 124 CONTEXT
+880 HOST · 888 PATHOGEN · 124 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -52,7 +52,13 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
 [Roesler 1991](SOURCES.md#1704852) · ROESLER1991-SCN-FUNCTION · [PMID 1704852](https://pubmed.ncbi.nlm.nih.gov/1704852/)
 
-Abstract · Abstract, migration comparison
+Abstract and secondary review · Abstract, migration comparison
+
+**Subsequent check** · Fossat et al., p. 325, Discussion, reference 22, report the same five treated participants and migration around half that in healthy controls. The passage gives no control count, assay-specific denominator or uncertainty interval. The pilot wording above is preserved.
+
+> Catalog note · Fossat et al. explicitly distinguish the five patients studied by Roesler from their own series. They cite a separate paper for a proposed explanation. That explanation is outside the reported migration comparison.
+
+> Checked against · [Fossat et al., Discussion, p. 325, preceding Table IV, reference 22](https://www.academia.edu/77170308/In_vivo_stimulation_of_neutrophil_function_by_lenograstim_glycosylated_rHug_CSF_in_oncohematologic_patients_Results_of_a_phase_I_trial)
 
 [Earlier record · P01-H6](INVENTORY.md#p01-h6)
 
@@ -694,11 +700,15 @@ Questions · [Immune complex handling](ATLAS.md#complex-clearance)
 - Comparison — Repeated functional measures with different laboratory target cells
 - Denominator — 7 transplant recipients
 - Window — Weeks 2–14 after transplant
-- Limits — The course depended on the target used. A small historical transplant series has limited relevance to contemporary regimens.
+- Limits — A decline toward normal can leave activity above a comparison value. The cited reports describe activity on different targets. The small series does not give a single recovery time applicable to other transplant populations.
 
 [Rooney 1986](SOURCES.md#3513817) · PMID-3513817 · [PMID 3513817](https://pubmed.ncbi.nlm.nih.gov/3513817/)
 
-Abstract · Abstract, results
+Abstract and secondary review · Rooney abstract for seven recipients, timing and peak. Keever et al., Discussion, reference 37 for elevated activity on a B-cell readout at weeks 12–14. Klingemann p. 91, references 22–23 for early recovery. Craston, pp. 42–43, for broader activity by weeks 4–6, without specifying a peak.
+
+> Catalog note · Keever et al. cite the original report for elevated activity on a B-cell readout at weeks 12–14. Rooney describes a decline toward normal by then. These statements can coexist. Klingemann cites Rooney and another report for early recovery after T-cell depletion. Craston describes activity on additional targets by weeks 4–6. The earlier recovery at weeks 2–3 and the identification of a peak rely on Rooney’s abstract.
+
+> Checked against · [Keever et al., Discussion of the later B-cell readout, reference 37](https://www.researchgate.net/publication/20037278_InterSeukin_2-activated_killer_cells_in_patients_following_transplants_of_soybean_lectin-separated_and_E_rosette-depleted_bone_marrow) · [Klingemann, p. 91, NK cell recovery after transplantation, references 22 and 23](https://www.researchgate.net/publication/12573935_Relevance_and_Potential_of_Natural_Killer_Cells_in_Stem_Cell_Transplantation) · [Craston, UCL thesis, printed pp. 42–43, discussion citing Rooney et al. (1986)](https://discovery.ucl.ac.uk/id/eprint/10104239/1/Cellular_mediators_of_anti-leu.pdf#page=43)
 
 Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
@@ -1756,7 +1766,7 @@ Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue
 
 Abstract and secondary review · Review of eosinophil recruitment, reference 69, for the mixed skin infiltrate. Sim et al., Introduction, reference 10, for the neutrophil finding. Original abstract for comparison by atopy.
 
-> Catalog note · A review of eosinophil recruitment attributes the appearance of multiple cell types in the skin to this report. Sim et al. also cite it for the tissue neutrophil finding in atopic volunteers. Neither description checks the separate test of circulating neutrophils.
+> Catalog note · A review of eosinophil recruitment attributes the appearance of multiple cell types in the skin to this report. Sim et al. also cite it for the tissue neutrophil finding in atopic volunteers. Neither description checks the separate test of circulating neutrophils. Bumbacea et al. specifically cite Menzies-Gow for detectable surface CCR3 without evidence of a functional response. This is a separate result from the appearance of cells in skin.
 
 > Checked against · [Eosinophil recruitment review, skin findings, reference 69 · skin-eotaxin](https://onlinelibrary.wiley.com/doi/10.1111/j.1398-9995.2004.00476.x) · [Sim et al., Introduction, reference 10 · skin-eotaxin](https://pmc.ncbi.nlm.nih.gov/articles/PMC12255321/)
 
@@ -1767,7 +1777,7 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 <a id="skin-eotaxin-receptor"></a>
 ### skin-eotaxin-receptor · Neutrophil responsiveness in a separate cell test
 
-**Despite detectable surface CCR3 in blood, the investigators could not demonstrate a functional neutrophil response to eotaxin in vitro.** No contrast interval reported in the abstract.
+**Despite detectable surface CCR3 in blood, the investigators could not demonstrate a functional neutrophil response to eotaxin in vitro.** The abstract and discussion supply neither a tested count nor an interval for this comparison.
 
 - Controlled local challenge with serial skin biopsies · Volunteers with and without atopy · Blood neutrophils
 - Index · Mixed populations · Cell or tissue assay · Cellular activity · Blood or serum
@@ -1778,9 +1788,11 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 
 [Menzies-Gow 2002](SOURCES.md#12193745) · PMID-12193745 · [PMID 12193745](https://pubmed.ncbi.nlm.nih.gov/12193745/)
 
-Abstract · Abstract, functional comparison
+Abstract and secondary review · Menzies-Gow abstract for the blood and functional comparisons. Bumbacea et al., p. 375, Discussion, reference 14, for detectable receptor and the lack of a demonstrable functional response.
 
-> Catalog note · A review of eosinophil recruitment attributes the appearance of multiple cell types in the skin to this report. Sim et al. also cite it for the tissue neutrophil finding in atopic volunteers. Neither description checks the separate test of circulating neutrophils.
+> Catalog note · A review of eosinophil recruitment attributes the appearance of multiple cell types in the skin to this report. Sim et al. also cite it for the tissue neutrophil finding in atopic volunteers. Neither description checks the separate test of circulating neutrophils. Bumbacea et al. specifically cite Menzies-Gow for detectable surface CCR3 without evidence of a functional response. This is a separate result from the appearance of cells in skin.
+
+> Checked against · [Bumbacea et al., p. 375, Discussion, reference 14, circulating neutrophils · skin-eotaxin-receptor](https://thorax.bmj.com/content/thoraxjnl/59/5/372.full.pdf#page=4)
 
 Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 
@@ -2076,11 +2088,15 @@ Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 - Comparison — Freshly isolated versus cultured Langerhans cells with intact recall antigen
 - Denominator — Donor count unspecified in abstract
 - Window — T-cell proliferation at six days
-- Limits — A response to intact protein supports processing and presentation together. This design does not identify which processing step explains differences.
+- Limits — Processing and presentation both contribute to this readout. The later authors describe the two groups as similarly effective in this earlier study. No equivalence margin is supplied.
 
 [Cohen 1992](SOURCES.md#1512470) · PMID-1512470 · [PMID 1512470](https://pubmed.ncbi.nlm.nih.gov/1512470/)
 
-Abstract · Abstract, recall response comparison
+Abstract and secondary review · Girolomoni et al., pp. 310–311 and 314, reference 19, for presentation by both groups with no cultured-cell advantage. Cohen and Katz abstract for the specific antigen, six days and the slight difference favoring fresh cells.
+
+> Catalog note · Girolomoni et al. describe the earlier work by Cohen and Katz as showing that cultured cells retained the ability to present recall proteins, without an advantage over fresh cells. Their own comparison used different antigens and gives no counts for the earlier study.
+
+> Checked against · [Girolomoni et al., p. 310, final paragraph, reference 19](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1c7/1384290/1fa4dec1a135/immunology00059-0142.png) · [Continuation on p. 311, first two lines](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1c7/1384290/7306874aa1d5/immunology00059-0143.png) · [Discussion, p. 314, left column, comparison with reference 19](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1c7/1384290/e7df7fe3d820/immunology00059-0146.png) · [Reference 19 on p. 315, Cohen and Katz](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1c7/1384290/6590296b7d01/immunology00059-0147.png)
 
 Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) · [Recognition of supplied fragments](ATLAS.md#peptide-readout)
 
@@ -6517,7 +6533,7 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 <a id="dialysis-attrition"></a>
 ### dialysis-attrition · Anti-HBs at least 10 mIU/mL
 
-**202/248 met the criterion after the series and 7/9 at month 72.** Descriptive result. No interval was extracted.
+**202/248 met the criterion after the series and 7/9 at month 72.** The authors give 81.5% and 77%. The late fraction 7/9 is about 77.8%. No interval was extracted.
 
 - Open nonrandomized follow-up across two schedules · People on long-term dialysis enrolled in a prospective vaccine study · Serum
 - Index · Acquired dysfunction · Vaccine probe · Response classification · Blood or serum
@@ -6528,11 +6544,11 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 
 [Fabrizi 2020](SOURCES.md#32144074) · PMID-32144074 · [PMID 32144074](https://pubmed.ncbi.nlm.nih.gov/32144074/)
 
-Article result excerpt · Article, Patient characteristics, and abstract, Results.
+Article result excerpt · Article excerpt, Patient characteristics. Original abstract for timing. Marjani et al., Table 2, reference 46 for 202/248. Silva Monsalve et al., Table 3, p. 19, reference 41 for 7/9 at month 72.
 
-> Catalog note · The study involved four units, three in Italy and one in Spain. Among 24 people who did not finish the series, 16 died, four withdrew, two transferred and two underwent transplantation.
+> Catalog note · The study involved four units, three in Italy and one in Spain. Among 24 people who did not finish the series, 16 died, four withdrew, two transferred and two underwent transplantation. Silva Monsalve et al. cite this study for no new hepatitis B episodes and seven of nine antibody results above the threshold at month 72. Their table also places 81.5% beside a reference to 72 months. The original abstract places 202/248 at completion of the series, and Marjani et al. reproduce this fraction.
 
-> Checked against · [Patient characteristics · dialysis-attrition](https://www.sciencedirect.com/science/article/abs/pii/S2210740120300334)
+> Checked against · [Patient characteristics · dialysis-attrition](https://www.sciencedirect.com/science/article/abs/pii/S2210740120300334) · [Silva Monsalve et al., Table 3, p. 19 and reference 41 on p. 69 · dialysis-attrition, dialysis-incident](https://revistanefrologia.org/index.php/rcn/article/download/649/990/6436#page=19) · [Marjani et al., Table 2, reference 46, antibody response in 248 participants · dialysis-attrition](https://pmc.ncbi.nlm.nih.gov/articles/PMC11985588/#Tab2)
 
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
@@ -9788,13 +9804,15 @@ Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
 - Comparison — Patients who developed shock vs those who did not
 - Denominator — 36 patients, ten with subsequent septic shock
 - Window — At presentation, with ten days of clinical follow-up
-- Limits — A comparison defined by later outcome does not quantify discrimination or clinical usefulness. This report may share participants with the later Utrecht series.
+- Limits — The commentary uses sepsis for the admission comparison and describes ten cases of shock. We retain the original definition. The group difference does not establish predictive accuracy. The later Utrecht report may share participants.
 
 [Hietbrink 2013](SOURCES.md#23603769) · TRAUMA-UTRECHT · [PMID 23603769](https://pubmed.ncbi.nlm.nih.gov/23603769/)
 
-Abstract · Abstract, Methods and Results
+Abstract and secondary review · Kilpatrick, pp. 1–2, reference 4, comparison on admission before the discussion of serial changes. Hietbrink abstract, Results, for the shock definition and P value.
 
-> Catalog note · The abstract dates shock from admission. Kleinertz dates symptoms from injury. The two time origins and event descriptions may differ. The report cited in a later paper on burn injury concerns the decline in receptor response before shock, leaving the presentation comparison supported by the abstract alone. The later Utrecht report may overlap.
+> Catalog note · The abstract dates shock from admission. Kleinertz dates symptoms from injury. Kilpatrick distinguishes the admission comparison from the serial decline but uses both sepsis and septic shock when discussing this series. The later Utrecht report may overlap.
+
+> Checked against · [Kilpatrick, July 2013 issue commentary, pp. 1–2, reference 4, admission and serial comparisons · injury-receptor, injury-serial-response, injury-timing](https://www.academia.edu/5978604/What_s_New_in_Shock_July_2013_1)
 
 Follow-up · [Presentation after injury](FOLLOWUP.md#injury-early)
 
@@ -11461,7 +11479,7 @@ Questions · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins
 <a id="adhesion-directed"></a>
 ### adhesion-directed · Directed movement of granulocytes
 
-**The authors describe greater impairment of directed movement in the severe group. They also describe a difference in tissue mobilization.** No migration effect estimate or assay-specific sample count in the abstract.
+**The authors describe greater impairment of directed movement and of leukocyte entry into tissues in the severe group than in the moderate group.** The abstract and the cited comparison give no effect size or assay-specific sample counts for movement.
 
 - Clinical series and patient-cell comparisons · Eight patients with a historical phenotype of inherited adhesion protein deficiency. The abstract describes severity groups for seven. · Patient granulocytes
 - Index · Inborn disorder · Functional test on a sample · Movement or uptake · Human cells or tissue
@@ -11472,9 +11490,13 @@ Questions · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins
 
 [Anderson 1985](SOURCES.md#3900232) · PMID-3900232 · [PMID 3900232](https://pubmed.ncbi.nlm.nih.gov/3900232/)
 
-Abstract · Abstract, severity groups and functional comparisons
+Abstract and secondary review · Anderson abstract for the eight participants and the severity groups. Anderson and Springer, p. 187, first sentence under Functional Abnormalities, reference 4 for both directions.
 
 > Source note · This 1985 series uses a surface protein phenotype. The abstract describes eight people but gives severity groups for seven. It does not establish a molecular diagnosis for every participant.
+
+> Catalog note · Anderson and Springer cite this report for both functional differences by severity. Anderson also led the original series. Later summaries of the expanded clinical series cannot complete the severity breakdown in the 1985 abstract.
+
+> Checked against · [Anderson and Springer, Functional Abnormalities, p. 187, reference 4 on p. 191](https://timothyspringer.org/sites/g/files/omnuum3646/files/Anderson_1987_4883.pdf#page=13)
 
 Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
 
@@ -15038,7 +15060,7 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 
 Abstract and secondary review · Abstract, detection in 22 of 25 seropositive participants. Shannon-Lowe, p. 61, group ranges and comparison more than three years after transplant.
 
-> Catalog note · Shannon-Lowe reports the late recipient and control frequencies separately. The abstract gives the pooled detection count. Caltenco-Serrano discusses liver and kidney recipients together, citing Singhal and Engstrand. The review does not identify both liver cases or establish their test sequence.
+> Catalog note · Shannon-Lowe reports the late recipient and control frequencies separately. The abstract gives the pooled detection count. Caltenco-Serrano discusses liver and kidney recipients together, citing Singhal and Engstrand. The review does not identify both liver cases or establish their test sequence. Benz et al. cite Singhal alone for the absence of a detectable response before symptoms and the later relationship to PCR negativity. The wording does not specify a time lag.
 
 > Checked against · [Shannon-Lowe, UCL thesis, p. 61, comparison citing Singhal et al. (2000) · liver-tetramer, liver-tetramer-late](https://discovery.ucl.ac.uk/id/eprint/10119954/1/out.pdf#page=62) · [Caltenco-Serrano, p. 181, references 62–63, two organ studies discussed together · Study context only](https://www.medigraphic.com/pdfs/lamicro/mi-2001/mi014e.pdf#page=6)
 
@@ -15954,11 +15976,15 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 - Comparison — Before vs during GM-CSF exposure
 - Denominator — 3 patients measured before and during treatment
 - Window — Elapsed time from labeling to appearance in blood
-- Limits — The authors measured granulocytes as a group. Cell-cycle times also differed by precursor population.
+- Limits — The study measured granulocytes as a group. An earlier appearance in blood and a change in the time spent in cell division are different findings. The comparison in healthy volunteers has its own time estimates.
 
 [Brons 1994](SOURCES.md#7516191) · BRONS1994-ANEMIA · [PMID 7516191](https://pubmed.ncbi.nlm.nih.gov/7516191/)
 
-Abstract · Abstract, results for release time and precursor cells
+Abstract and secondary review · Dale et al., Discussion, reference 32, for shorter transit. Holm et al., p. 1006, reference 53, for three patients. The ranges and the change in all three come from the Brons abstract.
+
+> Catalog note · The Discussion by Dale et al. cites Brons alone for similar shortening. The numbers in that passage come from healthy volunteers. Holm et al. confirm the group of three and discuss the precursor measurements separately. Neither source supplies the release-time ranges for refractory anemia.
+
+> Checked against · [Dale et al., Discussion excerpt under Citations, reference 32 for the direction of the change](https://www.researchgate.net/publication/15683298_Cell_cycle_kinetics_of_hematopoiesis_before_and_after_in_vivo_administration_of_GM-CSF_in_refractory_anemia_Evidence_for_a_shortening_of_the_granulocyte_release_time) · [Holm et al., p. 1006, Discussion, reference 53 for the group of three and precursor findings](https://www.academia.edu/19131250/Dynamic_cell_cycle_kinetics_in_vitro_and_in_vivo_in_myelodysplastic_syndromes_with_special_reference_to_the_influence_of_hematopoietic_growth_factors)
 
 Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
@@ -15974,11 +16000,15 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 - Comparison — During GM-CSF versus normal kinetics cited in the report
 - Denominator — The abstract does not state the number of participants.
 - Window — Serial blood measurements during the treatment study
-- Limits — Eosinophils contributed to the larger change in all granulocytes. The result also illustrates how longer residence can raise a blood count.
+- Limits — Eosinophils contributed to the larger change in all granulocytes. Longer residence can also raise a blood count. The separate G-CSF report concerns a different exposure.
 
 [Lord 1992](SOURCES.md#1370226) · LORD1992-LUNG · [PMID 1370226](https://pubmed.ncbi.nlm.nih.gov/1370226/)
 
-Abstract · Abstract, granulocyte subsets and half-life
+Abstract and secondary review · Lord et al., original abstract for the numerical changes. Van Pelt et al., Discussion, Enhanced production of neutrophils, reference 38 for longer circulation. Lord review summary for release timing and half-life.
+
+> Catalog note · Van Pelt et al. cite the Lord GM-CSF study for prolonged circulation of neutrophils. They distinguish it from a separate study of G-CSF and from their own volunteers. Lord’s review describes normal release timing and a longer half-life. The original abstract supplies the approximate fold changes.
+
+> Checked against · [Van Pelt et al., Discussion on enhanced production, reference 38](https://www.sciencedirect.com/science/article/pii/S0006497120612332) · [Lord, review of cell kinetics, GM-CSF section of the summary](https://pubmed.ncbi.nlm.nih.gov/1281018/)
 
 Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
@@ -15987,7 +16017,7 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 <a id="marrow-gm"></a>
 ### marrow-gm · Transit after division during GM-CSF
 
-**Postmitotic transit was 6.4 days in the comparison and 3.9 days with GM-CSF. Circulating neutrophils peaked at 3.5 times baseline by day 14.** The indexed abstract has an incomplete comparison symbol for the transit test. No inference uses that value.
+**Postmitotic transit was 6.4 days in the comparison and 3.9 days with GM-CSF. Circulating neutrophils peaked at 3.5 times baseline by day 14.** The Discussion gives 6.4 ± 0.6 and 3.9 ± 0.5 days, a 39% reduction. The excerpt does not define the spread. Both the abstract and Hübel et al. report P &lt; .01 for transit.
 
 - Serial blood and marrow measurements with a skin response test · Healthy volunteers receiving GM-CSF · Marrow and blood
 - Index · Human physiology · Physiology or tracer study · Model or inferred quantity · Bone marrow
@@ -15998,7 +16028,11 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
 [Dale 1998](SOURCES.md#9423810) · DALE1998-HEALTHY · [PMID 9423810](https://pubmed.ncbi.nlm.nih.gov/9423810/)
 
-Abstract · Abstract, day 5 marrow and day 14 counts
+Article result excerpt · Dale et al., Discussion excerpt before reference 32, for the two estimates, spread and relative change. Hübel et al., p. 369, reference 74, and Dale abstract for timing, peak blood count and P value.
+
+> Catalog note · Hübel and colleagues summarize this series of seven volunteers. Dale and Liles coauthored both publications. The chapter checks the transit times, peak blood count relative to baseline and direction of the skin result. It does not reproduce the chamber counts or clarify their spread. A public Discussion excerpt under the Brons paper gives the two transit times with measures of spread. It does not say what the spread represents. The next sentence cites Brons for a similar direction in a different population.
+
+> Checked against · [Hübel et al., chapter 25, p. 369, volunteer study citing reference 74 · marrow-gm, marrow-gm-skin](https://doi.org/10.1007/978-1-59259-309-5_25) · [Chapter text, printed p. 369, marrow and skin responses in seven volunteers · marrow-gm, marrow-gm-skin](https://www.academia.edu/40005023/HUMANA_PRESS_Cytokines_and_Chemokines_in_Infectious_Diseases_Handbook_Edited_by) · [Dale et al., Discussion excerpt under Citations, transit times immediately before reference 32 · marrow-gm](https://www.researchgate.net/publication/15683298_Cell_cycle_kinetics_of_hematopoiesis_before_and_after_in_vivo_administration_of_GM-CSF_in_refractory_anemia_Evidence_for_a_shortening_of_the_granulocyte_release_time)
 
 Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
@@ -16014,11 +16048,15 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 - Comparison — Normal reference vs during GM-CSF
 - Denominator — 7 volunteers enrolled. No separate number for the chamber test in the abstract.
 - Window — During the same study of up to 14 days
-- Limits — A test of movement to a skin site cannot establish the number of infections a person will experience.
+- Limits — Blood counts rose while fewer cells reached the sampled skin site. These measurements do not establish how many infections a volunteer experienced. The five volunteers mentioned for a separate oral measurement are not a denominator for skin.
 
 [Dale 1998](SOURCES.md#9423810) · DALE1998-HEALTHY · [PMID 9423810](https://pubmed.ncbi.nlm.nih.gov/9423810/)
 
-Abstract · Abstract, skin chamber migration
+Abstract and secondary review · Hübel et al., p. 369, reference 74 for fewer cells recovered in skin. Dale abstract for the two counts, spread and P value.
+
+> Catalog note · Hübel and colleagues summarize this series of seven volunteers. Dale and Liles coauthored both publications. The chapter checks the transit times, peak blood count relative to baseline and direction of the skin result. It does not reproduce the chamber counts or clarify their spread. A public Discussion excerpt under the Brons paper gives the two transit times with measures of spread. It does not say what the spread represents. The next sentence cites Brons for a similar direction in a different population.
+
+> Checked against · [Hübel et al., chapter 25, p. 369, volunteer study citing reference 74 · marrow-gm, marrow-gm-skin](https://doi.org/10.1007/978-1-59259-309-5_25) · [Chapter text, printed p. 369, marrow and skin responses in seven volunteers · marrow-gm, marrow-gm-skin](https://www.academia.edu/40005023/HUMANA_PRESS_Cytokines_and_Chemokines_in_Infectious_Diseases_Handbook_Edited_by)
 
 Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
@@ -16869,16 +16907,16 @@ Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-rete
 - Index · Immune-mediated disease · Functional test on a sample · Response classification · Multiple sites
 - Comparison — Follow-up versus baseline classification
 - Denominator — 108 participants, including 83 with inflammatory bowel disease and 25 with rheumatic disorders. Of 108, 18 were positive and 90 negative at baseline.
-- Window — Three years of follow-up
+- Window — Three-year study period. Individual follow-up varied.
 - Limits — The screening strategy included more than one assessment. The overall conversion count cannot be assigned to the blood test alone.
 
 [Lee 2018](SOURCES.md#29757355) · LEE2018-SERIAL · [PMID 29757355](https://pubmed.ncbi.nlm.nih.gov/29757355/)
 
 Abstract and secondary review · Case-control study, Discussion, reference 39, for 17/90. Original abstract for the baseline breakdown and preventive treatment.
 
-> Catalog note · A later article gives 17 conversions among 90 initially negative participants in this series, distinct from its own study population. The single clinical history, preventive treatment counts and blood test exception rely on the original abstract.
+> Catalog note · This Hong Kong study enrolled 83 people with inflammatory bowel disease and 25 with rheumatic disorders. One review lists all 108 under bowel disease. Its tables also show one group of 14 treated people and one later diagnosis. Lee describes two groups of 14, one positive at baseline and one positive later. The review cannot supply a risk estimate among persistently positive blood tests. Kim et al. describe 15 conversions among 78 people with bowel disease. This is a subgroup of the same study and contributes to its 17 conversions.
 
-> Checked against · [Discussion of the earlier screening study, reference 39 · lee-conversion](https://pmc.ncbi.nlm.nih.gov/articles/PMC10331078/)
+> Checked against · [Discussion of the earlier screening study, reference 39 · lee-conversion](https://pmc.ncbi.nlm.nih.gov/articles/PMC10331078/) · [Sodré-Alves et al., supplementary Table 3, Lee \[80\], one treatment group of 14 · Study context only](https://pmc-oa-opendata.s3.amazonaws.com/PMC10962359.1/1678-9849-rsbmt-57-e00402-2024-supp3.pdf#page=1) · [Sodré-Alves et al., supplementary Table 2, Lee \[80\], population label differs from the original study · Study context only](https://pmc-oa-opendata.s3.amazonaws.com/PMC10962359.1/1678-9849-rsbmt-57-e00402-2024-supp2.pdf#page=1) · [Sodré-Alves et al., reference 80 identifies this report · Study context only](https://pmc.ncbi.nlm.nih.gov/articles/PMC10962359/#B80)
 
 Follow-up · [A persistent result before one diagnosis](FOLLOWUP.md#lee-history)
 
@@ -17222,7 +17260,7 @@ Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
 
 Article and tables · Results, cohort description before Table 1
 
-> Catalog note · Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort.
+> Catalog note · Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort. The adjusted estimates use LASSO with post-selection inference. Table 2 reports the asymmetric interval for the initial immune test exactly as displayed. It need not be symmetric on the log scale.
 
 Follow-up · [Disease present at testing and later diagnoses](FOLLOWUP.md#cortis-episodes)
 
@@ -17599,22 +17637,22 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 <a id="dialysis-antibody"></a>
 ### dialysis-antibody · Patients developing hepatitis B surface antibody
 
-**88% of patients given the vaccine developed antibody.** No interval in the abstract.
+**The trial reported an antibody response of 88% among vaccinated patients. Yoshida et al. also report 88%, in 170 patients.** No interval for this response in the abstract. The report does not establish an exact numerator for the 170.
 
 - Randomized double-blind vaccine trial · Patients receiving hemodialysis at 18 centers · Serum
 - Index · Acquired dysfunction · Vaccine probe · Response classification · Blood or serum
 - Comparison — Response among vaccinated patients
-- Denominator — 401 patients randomized. The review lists 201 vaccine and 200 placebo recipients, with 13 dropouts. The tested denominator is unclear.
+- Denominator — 401 dialysis patients randomized, 201 to vaccine and 200 to placebo. A later account describes 170 patients for the antibody assessment. How they were selected is unclear.
 - Window — After vaccination
-- Limits — The abstract distinguishes participants from staff. It does not provide the denominators needed to compare later cases in responders and nonresponders.
+- Limits — Edey et al. give 75% for seroconversion among 170 fully vaccinated patients, with a mismatched reference number. Taal describes 75% reaching a protective level. The Cochrane tables distinguish complete and partial responses using assignment totals. Eligibility, thresholds and timing may differ. The 88% and 75% cannot be reconciled from these accounts.
 
 [Desmyter 1983](SOURCES.md#6139668) · DIALYSIS-DESMYTER · [PMID 6139668](https://pubmed.ncbi.nlm.nih.gov/6139668/)
 
-Abstract · Abstract, patient antibody responses.
+Abstract and secondary review · Desmyter abstract for the response. Yoshida et al., p. 24 and reference 10 for 88% and 170. The citation matches title and year but misprints the page range. Cochrane study table for assignment and Taal p. 28 for the different response criterion. Edey et al., Table 2 for 170 and 75%. Check references 11 and 13.
 
-> Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately.
+> Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately. Yoshida et al. report 88% in 170 dialysis patients, separate from their own series. The 170 cannot be reconciled with the count assigned to vaccination or with all response categories in the Cochrane review. Siddiqi reports infection fractions over 435 days. The published percentages do not all equal the corresponding crude proportions. Edey et al. also list 170 patients but give 75% for seroconversion. They name Desmyter in Table 2 and point to reference 13, which is Burdick. Desmyter is reference 11.
 
-> Checked against · [CDC dialysis review, hepatitis B immunization, references 85–86 · Study context only](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
+> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3 · dialysis-desmyter, desmyter-cases, dialysis-antibody](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38 · dialysis-desmyter, desmyter-cases, dialysis-antibody](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86 · Study context only](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm) · [Yoshida et al., J Bras Nefrol 1989, p. 24, left column, and reference 10 on p. 25 · dialysis-antibody](https://bjnephrology.org/wp-content/uploads/2019/12/jbn_v11n1.pdf#page=25) · [Edey et al., Table 2 and references 11 and 13, discordant percentage and reference number · dialysis-antibody](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1440-1797.2009.01268.x)
 
 Follow-up · [Serological response and clinical outcomes in dialysis](FOLLOWUP.md#dialysis-desmyter) · [Which antibody was absent among cases?](FOLLOWUP.md#desmyter-cases)
 
@@ -19148,11 +19186,11 @@ Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
 [Hietbrink 2013](SOURCES.md#23603769) · TRAUMA-UTRECHT · [PMID 23603769](https://pubmed.ncbi.nlm.nih.gov/23603769/)
 
-Abstract and secondary review · Original abstract, Results, and discussion in the later article on burn injury, reference 16. That reference describes the serial response in this trauma series.
+Abstract and secondary review · Original abstract, Results, and discussion in the later article on burn injury, reference 16. That reference describes the serial response in this trauma series. Kilpatrick, p. 2, reference 4, for lower values over time.
 
-> Catalog note · The abstract dates shock from admission. Kleinertz dates symptoms from injury. The two time origins and event descriptions may differ. The report cited in a later paper on burn injury concerns the decline in receptor response before shock, leaving the presentation comparison supported by the abstract alone. The later Utrecht report may overlap.
+> Catalog note · The abstract dates shock from admission. Kleinertz dates symptoms from injury. Kilpatrick distinguishes the admission comparison from the serial decline but uses both sepsis and septic shock when discussing this series. The later Utrecht report may overlap.
 
-> Checked against · [Article discussion of the serial decline, reference 16 · injury-serial-response](https://www.mdpi.com/1660-4601/18/4/2187)
+> Checked against · [Article discussion of the serial decline, reference 16 · injury-serial-response](https://www.mdpi.com/1660-4601/18/4/2187) · [Kilpatrick, July 2013 issue commentary, pp. 1–2, reference 4, admission and serial comparisons · injury-receptor, injury-serial-response, injury-timing](https://www.academia.edu/5978604/What_s_New_in_Shock_July_2013_1)
 
 Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 
@@ -19174,7 +19212,7 @@ Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 
 Abstract and secondary review · Shannon-Lowe, p. 61, last paragraph before section 1.4.2, citing Singhal et al. (2000).
 
-> Catalog note · Shannon-Lowe reports the late recipient and control frequencies separately. The abstract gives the pooled detection count. Caltenco-Serrano discusses liver and kidney recipients together, citing Singhal and Engstrand. The review does not identify both liver cases or establish their test sequence.
+> Catalog note · Shannon-Lowe reports the late recipient and control frequencies separately. The abstract gives the pooled detection count. Caltenco-Serrano discusses liver and kidney recipients together, citing Singhal and Engstrand. The review does not identify both liver cases or establish their test sequence. Benz et al. cite Singhal alone for the absence of a detectable response before symptoms and the later relationship to PCR negativity. The wording does not specify a time lag.
 
 > Checked against · [Shannon-Lowe, UCL thesis, p. 61, comparison citing Singhal et al. (2000) · liver-tetramer, liver-tetramer-late](https://discovery.ucl.ac.uk/id/eprint/10119954/1/out.pdf#page=62) · [Caltenco-Serrano, p. 181, references 62–63, two organ studies discussed together · Study context only](https://www.medigraphic.com/pdfs/lamicro/mi-2001/mi014e.pdf#page=6)
 
@@ -19347,6 +19385,106 @@ Registry results · NCT04193189, outcome 3, weeks 52 and 72, and the three group
 Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
 [Measurement index and dictionary terms](MEASURES.md#bee-aligned)
+
+<a id="lee-ibd"></a>
+### lee-ibd · Newly positive screening result among participants with inflammatory bowel disease
+
+**15/78 (19.2%) had a newly positive result on at least one test.** The secondary account gives no interval for this proportion.
+
+- Prospective screening and follow-up around biologic therapy · Participants with inflammatory bowel disease receiving biologic therapy in Hong Kong · Blood, skin and radiographic assessment
+- Index · Immune-mediated disease · Functional test on a sample · Response classification · Multiple sites
+- Comparison — Any positive follow-up test after negative initial screening
+- Denominator — 78 initially negative participants with inflammatory bowel disease. Lee enrolled 83 in this group, five positive at baseline.
+- Window — Median follow-up of 16 months in this subgroup
+- Limits — These 15 conversions are part of the 17 recorded among 90 participants across both disease groups. They do not count clinical tuberculosis or establish which individual test changed.
+
+[Lee 2018](SOURCES.md#29757355) · LEE2018-SERIAL · [PMID 29757355](https://pubmed.ncbi.nlm.nih.gov/29757355/)
+
+Abstract and secondary review · Kim et al., Discussion, reference 11, for 15/78, the definition and median follow-up. Lee abstract, Results, for 83 enrolled and five positive at baseline.
+
+> Catalog note · This Hong Kong study enrolled 83 people with inflammatory bowel disease and 25 with rheumatic disorders. One review lists all 108 under bowel disease. Its tables also show one group of 14 treated people and one later diagnosis. Lee describes two groups of 14, one positive at baseline and one positive later. The review cannot supply a risk estimate among persistently positive blood tests. Kim et al. describe 15 conversions among 78 people with bowel disease. This is a subgroup of the same study and contributes to its 17 conversions.
+
+> Checked against · [Sodré-Alves et al., supplementary Table 3, Lee \[80\], one treatment group of 14 · Study context only](https://pmc-oa-opendata.s3.amazonaws.com/PMC10962359.1/1678-9849-rsbmt-57-e00402-2024-supp3.pdf#page=1) · [Sodré-Alves et al., supplementary Table 2, Lee \[80\], population label differs from the original study · Study context only](https://pmc-oa-opendata.s3.amazonaws.com/PMC10962359.1/1678-9849-rsbmt-57-e00402-2024-supp2.pdf#page=1) · [Sodré-Alves et al., reference 80 identifies this report · Study context only](https://pmc.ncbi.nlm.nih.gov/articles/PMC10962359/#B80) · [Kim et al., Discussion, reference 11, inflammatory bowel disease subgroup · lee-ibd](https://pmc.ncbi.nlm.nih.gov/articles/PMC8175966/#s4)
+
+Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
+
+[Measurement index and dictionary terms](MEASURES.md#lee-ibd)
+
+<a id="felty-toronto-marrow"></a>
+### felty-toronto-marrow · Granulocyte production and mature cells in marrow
+
+**Granulocyte production was increased in 21/30, normal in 6/30 and reduced in 3/30. Mature granulocytes were absent in 1/30, reduced in 17/30 and normal in 12/30.** These are two distributions. The table does not cross-classify individuals.
+
+- Clinical record review with laboratory assessment at diagnosis · Adults with Felty syndrome in a Toronto hospital series · Bone marrow
+- Index · Acquired immune change · Cell or tissue assay · Tissue structure · Bone marrow
+- Comparison — Separate classifications of production and mature granulocyte abundance
+- Denominator — 30 of 34 had marrow examinations at diagnosis.
+- Window — At diagnosis, before any splenectomy
+- Limits — The 90% in the Results combines increased and normal production. Only 70% had increased production. Neither percentage measures transit time or the number of cells reaching skin.
+
+[Sienknecht 1977](SOURCES.md#596944) · SIENKNECHT1977-FELTY · [PMID 596944](https://pubmed.ncbi.nlm.nih.gov/596944/)
+
+Article and tables · Methods, p. 500. Laboratory evaluation, p. 502. Table 5, p. 503, granulopoiesis and mature granulocytes. Compare Discussion, p. 505.
+
+> Catalog note · This Toronto series included 34 people with rheumatoid arthritis, splenomegaly and at least one low blood count. The average age at diagnosis was 56 years (41–72). Follow-up ranged from three months to 11 years. Four died and three were lost. The 18 examined again in 1975 are a subset. The 30 initial marrow examinations, 12 operations and seven paired marrow assessments have different denominators. Table 5 supports 21/30 with increased granulocyte production and 27/30 with normal or increased production. The Discussion calls 90% increased. We follow the table and Results. A separate cellularity row gives an inconsistent percentage for 20/30.
+
+> Checked against · [Methods and eligibility, p. 500](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/634f333d1f0a/annrheumd00081-0012.png) · [Age and follow-up, p. 501](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/e65b24483157/annrheumd00081-0013.png) · [Blood counts and marrow assessment at diagnosis, Table 4, p. 502](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/b5b7e71fab86/annrheumd00081-0014.png) · [Marrow findings, Table 5, p. 503](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/70cc543c11a5/annrheumd00081-0015.png) · [Paired marrow findings after surgery, Table 7, p. 504](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/5b263a336f65/annrheumd00081-0016.png) · [Infection histories and later follow-up, p. 505](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/f91a82171c93/annrheumd00081-0017.png) · [Discussion of clinical correlations, p. 506](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/6036ea94c597/annrheumd00081-0018.png)
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#felty-toronto-marrow)
+
+<a id="felty-toronto-blood"></a>
+### felty-toronto-blood · Low total white count and low neutrophil count
+
+**All but one patient had leukopenia. The investigators report neutropenia in 29/33, including the person without leukopenia.** No denominator-specific interval reported. The counts do not make up two mutually exclusive groups.
+
+- Clinical record review with laboratory assessment at diagnosis · Adults with Felty syndrome in a Toronto hospital series · Peripheral blood
+- Index · Acquired immune change · Cell or tissue assay · Blood count or hemoglobin index · Blood or serum
+- Comparison — Clinical classifications for all white cells and for neutrophils
+- Denominator — 34 patients in the series. The neutrophil classification covers 33.
+- Window — Diagnostic review of recorded low counts
+- Limits — A low count in any one of three blood cell categories could qualify a patient for this series. The recorded nadirs need not have occurred on the same day as the marrow examination or an illness.
+
+[Sienknecht 1977](SOURCES.md#596944) · SIENKNECHT1977-FELTY · [PMID 596944](https://pubmed.ncbi.nlm.nih.gov/596944/)
+
+Article and tables · Eligibility, p. 500. Laboratory evaluation and Table 4, p. 502. Discussion, p. 505.
+
+> Catalog note · This Toronto series included 34 people with rheumatoid arthritis, splenomegaly and at least one low blood count. The average age at diagnosis was 56 years (41–72). Follow-up ranged from three months to 11 years. Four died and three were lost. The 18 examined again in 1975 are a subset. The 30 initial marrow examinations, 12 operations and seven paired marrow assessments have different denominators. Table 5 supports 21/30 with increased granulocyte production and 27/30 with normal or increased production. The Discussion calls 90% increased. We follow the table and Results. A separate cellularity row gives an inconsistent percentage for 20/30.
+
+> Checked against · [Methods and eligibility, p. 500](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/634f333d1f0a/annrheumd00081-0012.png) · [Age and follow-up, p. 501](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/e65b24483157/annrheumd00081-0013.png) · [Blood counts and marrow assessment at diagnosis, Table 4, p. 502](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/b5b7e71fab86/annrheumd00081-0014.png) · [Marrow findings, Table 5, p. 503](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/70cc543c11a5/annrheumd00081-0015.png) · [Paired marrow findings after surgery, Table 7, p. 504](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/5b263a336f65/annrheumd00081-0016.png) · [Infection histories and later follow-up, p. 505](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/f91a82171c93/annrheumd00081-0017.png) · [Discussion of clinical correlations, p. 506](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/6036ea94c597/annrheumd00081-0018.png)
+
+Follow-up · [White count and earlier illness in Toronto](FOLLOWUP.md#felty-toronto-count)
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#felty-toronto-blood)
+
+<a id="felty-toronto-paired"></a>
+### felty-toronto-paired · Classification of granulocyte production after splenectomy
+
+**All seven had increased granulocyte production before surgery. At the second examination six were classified as normal and one still had increased production.** Seven pairs without a comparison group. No interval reported.
+
+- Before and after assessment in a surgical subgroup · Adults with Felty syndrome in a Toronto hospital series · Bone marrow
+- Index · Acquired immune change · Treatment in clinical care · Tissue structure · Bone marrow
+- Comparison — Before and after surgery in the same seven people
+- Denominator — 7 of the 12 people who underwent splenectomy had paired marrow examinations.
+- Window — Repeat examination a mean of 30.6 months after surgery
+- Limits — The seven came from the larger clinical series. The authors did not report a linked comparison of each person’s marrow change and subsequent infection history.
+
+[Sienknecht 1977](SOURCES.md#596944) · SIENKNECHT1977-FELTY · [PMID 596944](https://pubmed.ncbi.nlm.nih.gov/596944/)
+
+Article and tables · Comparison after splenectomy, p. 504, Table 7, granulopoiesis column.
+
+> Catalog note · This Toronto series included 34 people with rheumatoid arthritis, splenomegaly and at least one low blood count. The average age at diagnosis was 56 years (41–72). Follow-up ranged from three months to 11 years. Four died and three were lost. The 18 examined again in 1975 are a subset. The 30 initial marrow examinations, 12 operations and seven paired marrow assessments have different denominators. Table 5 supports 21/30 with increased granulocyte production and 27/30 with normal or increased production. The Discussion calls 90% increased. We follow the table and Results. A separate cellularity row gives an inconsistent percentage for 20/30.
+
+> Checked against · [Methods and eligibility, p. 500](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/634f333d1f0a/annrheumd00081-0012.png) · [Age and follow-up, p. 501](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/e65b24483157/annrheumd00081-0013.png) · [Blood counts and marrow assessment at diagnosis, Table 4, p. 502](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/b5b7e71fab86/annrheumd00081-0014.png) · [Marrow findings, Table 5, p. 503](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/70cc543c11a5/annrheumd00081-0015.png) · [Paired marrow findings after surgery, Table 7, p. 504](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/5b263a336f65/annrheumd00081-0016.png) · [Infection histories and later follow-up, p. 505](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/f91a82171c93/annrheumd00081-0017.png) · [Discussion of clinical correlations, p. 506](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/6036ea94c597/annrheumd00081-0018.png)
+
+Follow-up · [Marrow changes and illness after splenectomy](FOLLOWUP.md#felty-toronto-surgery)
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#felty-toronto-paired)
 
 ## PATHOGEN
 
@@ -19731,6 +19869,10 @@ Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and 
 [Minnema 2011](SOURCES.md#21577178) · INPATIENT2011 · [PMID 21577178](https://pubmed.ncbi.nlm.nih.gov/21577178/)
 
 Abstract · Abstract, Methods and Results
+
+> Catalog note · The original abstract reports more asthma and smoking at baseline in the comparison group. Myles et al. independently describe the asthma imbalance. Their discussion does not check hospital outcomes for the 17 recipients and 49 controls.
+
+> Checked against · [Myles et al., Discussion, reference 15, baseline asthma only · Study context only](https://pmc.ncbi.nlm.nih.gov/articles/PMC3612580/#b15)
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
@@ -20552,15 +20694,15 @@ Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 - Comparison — Episodes classified by treatment regimen
 - Denominator — 626 catheter episodes in the journal abstract. The meeting abstract and later review give 628 episodes in 508 people.
 - Window — During treatment-associated catheter episodes
-- Limits — The two abstracts agree on event totals. Using 628 gives 42.7% and 28.5% after rounding. The published percentages match 626. One person can contribute multiple episodes. Categories can overlap.
+- Limits — The two abstracts agree on event totals. Using 628 gives 42.7% and 28.5% after rounding. The journal percentages match 626. One person can contribute multiple episodes. The original abstract reports 113 central line-associated infections separately. The categories can overlap.
 
 [de Mooij 2022](SOURCES.md#35661156) · DE-MOOIJ-2022 · [PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/35661156/)
 
-Abstract · Journal abstract, Results. Compare MUCOS-05 meeting abstract, p. S107. The figure and later review do not supply the pooled numerator and denominator together.
+Abstract · Journal abstract, Results. Compare MUCOS-05, p. S107. Both versions of Ranga et al., Table 1, mislabel the larger group. See the source note.
 
-> Catalog note · The journal abstract uses 626 catheter episodes. The earlier MUCOS-05 abstract and a later investigator review use 628 in 508 people. The meeting abstract gives the same 268 laboratory-confirmed and 179 mucosal injury events. The published percentages fit 626 better than 628, but the discrepancy is unresolved. The meeting figure checks the correlations by regimen, without supplying the pooled denominator.
+> Catalog note · The journal abstract uses 626 catheter episodes. The earlier MUCOS-05 abstract and a later investigator review use 628 in 508 people. The meeting abstract gives the same 268 laboratory-confirmed and 179 mucosal injury events. The published percentages fit 626 better than 628, but the discrepancy is unresolved. The meeting figure checks the correlations by regimen, without supplying the pooled denominator. Ranga et al. list 179 mucosal injury events, but their preprint places them among 268 central line-associated infections and their journal table uses 626 for that category. The original abstract reports 113 central line-associated infections, 268 laboratory-confirmed infections and 626 catheter episodes. Matching numbers with different definitions cannot resolve the classification.
 
-> Checked against · [MUCOS-05, p. S107, meeting abstract for the conflicting episode total · Study context only](https://doi.org/10.1007/s00520-021-06285-8)
+> Checked against · [MUCOS-05, p. S107, meeting abstract for the conflicting episode total · Study context only](https://doi.org/10.1007/s00520-021-06285-8) · [Ranga et al., preprint Table 1, de Mooij 2022 row, discordant unit (Word) · Study context only](https://assets-eu.researchsquare.com/files/rs-9577826/v1/e0c59c7244776030e556bb44.docx) · [Ranga et al., preprint Figure 2, p. 16, same row and denominator as the preprint table · Study context only](https://www.researchsquare.com/article/rs-9577826/latest.pdf#page=16) · [Ranga et al., journal article, reference 3 identifies de Mooij 2022 · Study context only](https://doi.org/10.1007/s42399-026-02476-8) · [Indexed journal table, p. 6, changed denominator but same category heading · Study context only](https://www.scribd.com/document/1070647373/Burden-of-MBI-LCBI-Among-Central-Line-Associated-Bloodstream-Infections)
 
 Clinical setting · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
 
@@ -23006,15 +23148,15 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 - Blinded histological assessment and clinical history · Adults with selective IgA deficiency · Clinical history
 - Index · Inborn disorder · Airway · Clinical history · Recorded clinical history · Syndrome without specified cause · Clinical history or selected cases · Marker-defined groups
 - Comparison — Histories grouped by the nasal cell pattern
-- Denominator — 15 people in the short series
+- Denominator — 15 nasal biopsy specimens in the short report. The abstract does not give the number of people with a clinical history in each pattern.
 - Window — At biopsy and clinical examination
-- Limits — The abstract gives a qualitative ordering. Use the fuller report for counts under two definitions. Treat these as potentially the same participants.
+- Limits — The clinical ordering comes from the abstract. The fuller report, PMID 3301101, supplies history counts under two definitions and could include the same people. Its counts cannot be assigned to the shorter account.
 
 [Brandtzaeg 1987](SOURCES.md#3570518) · AIRWAY-IGA-1987 · [PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/3570518/)
 
 Abstract · Abstract, clinical examination
 
-> Catalog note · The fuller report, PMID 3301101, describes the same three tissue patterns in 15 people. The two reports share a study label to avoid counting possible overlap as replication.
+> Catalog note · The fuller report, PMID 3301101, describes the same three tissue patterns in 15 people. The two reports share a study label to avoid counting possible overlap as replication. Storr’s thesis cites this short report as reference 23 for prominent IgD-producing cells in adults with low IgA. Reference 24 is the fuller companion paper. The thesis does not independently confirm infection histories for the shorter report.
 
 Clinical setting · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
@@ -25590,13 +25732,15 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 - Comparison — Events observed in a vaccinated cohort with no control group
 - Denominator — 272 enrolled. The report gives 248 vaccine completers and nine final serum results. The denominator observed for infection is unclear.
 - Window — Up to 72 months
-- Limits — Observation times differed, person-time was not given in the abstract and few reached the final visit. A zero event report cannot establish complete protection.
+- Limits — Neither account gives a denominator or person-time for this clinical outcome. Nine people contributed to the final antibody measurement. Using nine as the number followed for infections would assume that the two assessments covered the same people.
 
 [Fabrizi 2020](SOURCES.md#32144074) · PMID-32144074 · [PMID 32144074](https://pubmed.ncbi.nlm.nih.gov/32144074/)
 
-Abstract · Abstract, results
+Abstract and secondary review · Fabrizi abstract, Results, and Silva Monsalve et al., Table 3, p. 19, reference 41, no new reported episodes.
 
-> Catalog note · The study involved four units, three in Italy and one in Spain. Among 24 people who did not finish the series, 16 died, four withdrew, two transferred and two underwent transplantation.
+> Catalog note · The study involved four units, three in Italy and one in Spain. Among 24 people who did not finish the series, 16 died, four withdrew, two transferred and two underwent transplantation. Silva Monsalve et al. cite this study for no new hepatitis B episodes and seven of nine antibody results above the threshold at month 72. Their table also places 81.5% beside a reference to 72 months. The original abstract places 202/248 at completion of the series, and Marjani et al. reproduce this fraction.
+
+> Checked against · [Silva Monsalve et al., Table 3, p. 19 and reference 41 on p. 69 · dialysis-attrition, dialysis-incident](https://revistanefrologia.org/index.php/rcn/article/download/649/990/6436#page=19)
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
@@ -26280,11 +26424,15 @@ Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memor
 - Comparison — Classification among participants at enrollment
 - Denominator — 82 participants
 - Window — Entry assessment
-- Limits — Participants were already in specialty care. The study used clinical assessments and sputum cultures. A positive culture alone does not separate colonization from acute infection.
+- Limits — The earlier abstract lists 19 negative results and two missing tests in the group of 82. The later reports list 21 negative. They do not say how the discrepancy arose. The clinical assessment matters because a positive culture alone cannot distinguish colonization from acute infection.
 
 [Ferraro 2026](SOURCES.md#42910897) · PMID-42910897 · [PMID 42910897](https://pubmed.ncbi.nlm.nih.gov/42910897/)
 
-Abstract · Abstract, results
+Abstract · Journal abstract, Results, and 2026 ERS abstract PA2798. Compare the 2025 ERS abstract PA5904.
+
+> Catalog note · Two meeting abstracts appear to describe the same Italian series. In 2025 the authors reported 19 negative samples, 41 colonized participants, 20 with acute infection and two missing tests. The 2026 abstract and the journal abstract give 21 negative, 41 colonized and 20 with acute infection. No accessible account explains the change or gives the numbers retested by group.
+
+> Checked against · [Ferraro et al., 2025 ERS abstract PA5904, two missing baseline tests · Study context only](https://publications.ersnet.org/content/erj/66/suppl69/pa5904) · [Ferraro et al., 2026 ERS abstract PA2798, revised baseline counts and one-year percentages · Study context only](https://publications.ersnet.org/content/erj/68/suppl70/pa2798)
 
 Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
 
@@ -26310,7 +26458,11 @@ Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
 [Ferraro 2026](SOURCES.md#42910897) · PMID-42910897 · [PMID 42910897](https://pubmed.ncbi.nlm.nih.gov/42910897/)
 
-Abstract · Abstract, results
+Abstract · Journal abstract, Results, and 2026 ERS abstract PA2798, same percentages. The earlier ERS abstract gives a different baseline count for the negative group.
+
+> Catalog note · Two meeting abstracts appear to describe the same Italian series. In 2025 the authors reported 19 negative samples, 41 colonized participants, 20 with acute infection and two missing tests. The 2026 abstract and the journal abstract give 21 negative, 41 colonized and 20 with acute infection. No accessible account explains the change or gives the numbers retested by group.
+
+> Checked against · [Ferraro et al., 2025 ERS abstract PA5904, two missing baseline tests · Study context only](https://publications.ersnet.org/content/erj/66/suppl69/pa5904) · [Ferraro et al., 2026 ERS abstract PA2798, revised baseline counts and one-year percentages · Study context only](https://publications.ersnet.org/content/erj/68/suppl70/pa2798)
 
 Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
 
@@ -30360,11 +30512,11 @@ Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
 
 [Hietbrink 2013](SOURCES.md#23603769) · TRAUMA-UTRECHT · [PMID 23603769](https://pubmed.ncbi.nlm.nih.gov/23603769/)
 
-Abstract and secondary review · Hietbrink et al., abstract, Results. Kleinertz, discussion on p. 57 and reference 37, for the 36 participants, ten cases and different timing.
+Abstract and secondary review · Hietbrink et al., abstract, Results. Kleinertz, discussion on p. 57 and reference 37, for the 36 participants, ten cases and different timing. Kilpatrick, pp. 1–2, reference 4, for ten of 36 and the ten-day observation period.
 
-> Catalog note · The abstract dates shock from admission. Kleinertz dates symptoms from injury. The two time origins and event descriptions may differ. The report cited in a later paper on burn injury concerns the decline in receptor response before shock, leaving the presentation comparison supported by the abstract alone. The later Utrecht report may overlap.
+> Catalog note · The abstract dates shock from admission. Kleinertz dates symptoms from injury. Kilpatrick distinguishes the admission comparison from the serial decline but uses both sepsis and septic shock when discussing this series. The later Utrecht report may overlap.
 
-> Checked against · [Kleinertz, Discussion, p. 57, reference 37 · injury-timing](https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00070233/Diss_Kleinertz.pdf#page=57)
+> Checked against · [Kleinertz, Discussion, p. 57, reference 37 · injury-timing](https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00070233/Diss_Kleinertz.pdf#page=57) · [Kilpatrick, July 2013 issue commentary, pp. 1–2, reference 4, admission and serial comparisons · injury-receptor, injury-serial-response, injury-timing](https://www.academia.edu/5978604/What_s_New_in_Shock_July_2013_1)
 
 Clinical setting · [Trauma and the early critical care course](SETTINGS.md#trauma)
 
@@ -34940,9 +35092,11 @@ Questions · [Mixed neutrophil populations and clinical history](ATLAS.md#carrie
 
 [Stewart-Bates 2026](SOURCES.md#42425271) · US-CGD-CARRIERS · [PMID 42425271](https://pubmed.ncbi.nlm.nih.gov/42425271/)
 
-Abstract · Abstract, manifestations. Publisher preview, recruitment and participant description.
+Abstract · Journal abstract for manifestations in 54 respondents. Publisher preview for recruitment. The earlier RAISE abstract describes 45 respondents and cannot check these counts.
 
-> Checked against · [Publisher excerpt on participants and study setting · Study context only](https://www.sciencedirect.com/science/article/pii/S108112062600325X)
+> Catalog note · An earlier RAISE conference abstract reports manifestations in 31 of 45 carriers. It gives 29 and 60% for inflammatory or autoimmune symptoms, although 29/45 is 64.4%. The later report covers 54 respondents. The two summaries cannot be pooled, used as independent series or compared as a trend.
+
+> Checked against · [Publisher excerpt on participants and study setting · Study context only](https://www.sciencedirect.com/science/article/pii/S108112062600325X) · [RAISE conference abstract, 2025, 45 participants in a preliminary report · Study context only](https://www.annallergy.org/article/S1081-1206%2825%2900631-3/pdf#page=1)
 
 Clinical setting · [X-linked CGD carrier status and clinical history](SETTINGS.md#cgd-carrier)
 
@@ -35672,15 +35826,15 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 - Comparison — Before symptoms and during recovery
 - Denominator — 2 initially seronegative recipients of seropositive grafts in the same report
 - Window — Serial follow-up after transplantation
-- Limits — These were not the 25 seropositive people in the binding analysis. Treatment, time and immune recovery changed together.
+- Limits — These two people were separate from the 25 seropositive participants in the binding analysis. Benz describes PCR negativity after a response emerged. Singhal describes the findings together. Neither account gives a precise interval or separates recovery from treatment.
 
 [Singhal 2000](SOURCES.md#10868622) · LIVER-TETRAMER · [PMID 10868622](https://pubmed.ncbi.nlm.nih.gov/10868622/)
 
-Abstract · Abstract, two initially seronegative liver recipients. The review discusses two organ studies together and does not resolve the order of events in these cases.
+Abstract and secondary review · Benz et al., p. 1202, reference 20, for the sequence. Singhal abstract for the two recipients, treatment period and timing of the two test results.
 
-> Catalog note · Shannon-Lowe reports the late recipient and control frequencies separately. The abstract gives the pooled detection count. Caltenco-Serrano discusses liver and kidney recipients together, citing Singhal and Engstrand. The review does not identify both liver cases or establish their test sequence.
+> Catalog note · Shannon-Lowe reports the late recipient and control frequencies separately. The abstract gives the pooled detection count. Caltenco-Serrano discusses liver and kidney recipients together, citing Singhal and Engstrand. The review does not identify both liver cases or establish their test sequence. Benz et al. cite Singhal alone for the absence of a detectable response before symptoms and the later relationship to PCR negativity. The wording does not specify a time lag.
 
-> Checked against · [Caltenco-Serrano, p. 181, references 62–63, two organ studies discussed together · Study context only](https://www.medigraphic.com/pdfs/lamicro/mi-2001/mi014e.pdf#page=6)
+> Checked against · [Caltenco-Serrano, p. 181, references 62–63, two organ studies discussed together · Study context only](https://www.medigraphic.com/pdfs/lamicro/mi-2001/mi014e.pdf#page=6) · [Benz et al., p. 1202, introduction, sole citation 20 in the passage on primary infection · liver-tetramer-course](https://www.gastrojournal.org/article/S0016508502244984/pdf#page=2)
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
@@ -37894,15 +38048,17 @@ Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-rete
 - Prospective screening and follow-up around biologic therapy · 83 people with inflammatory bowel disease and 25 with rheumatic disease · Clinical follow-up after retesting
 - Index · Immune-mediated disease · Clinical follow-up · Clinical history · Recorded clinical history · Mycobacterial · Therapy or care strategy · Selected cases
 - Comparison — Clinical course after persistent blood-test positivity
-- Denominator — One individual described among converters. The abstract does not state the number of blood-test converters.
-- Window — During three years of follow-up
-- Limits — The complete comparison would require follow-up in people whose blood test normalized and in those whose test remained positive. One reported course cannot establish predictive value.
+- Denominator — One persistently elevated result is described. Lee does not give the number of blood-test converters with serial follow-up.
+- Window — Within the three-year study period
+- Limits — Fourteen of 18 positive at entry and 14 of 17 later converters received preventive therapy. Neither count gives the number with persistent blood-test positivity. The review’s 7.1% cannot be assigned to that subgroup.
 
 [Lee 2018](SOURCES.md#29757355) · LEE2018-SERIAL · [PMID 29757355](https://pubmed.ncbi.nlm.nih.gov/29757355/)
 
-Abstract · Abstract, final clinical finding among blood-test converters
+Abstract and secondary review · Lee abstract for the two groups of 14 and the persistent blood-test result. Sodré-Alves et al., supplementary Table 5, Lee \[80\], for one later diagnosis after preventive treatment. Compare Tables 2 and 3 for the population and count discrepancies.
 
-> Catalog note · A later article gives 17 conversions among 90 initially negative participants in this series, distinct from its own study population. The single clinical history, preventive treatment counts and blood test exception rely on the original abstract.
+> Catalog note · This Hong Kong study enrolled 83 people with inflammatory bowel disease and 25 with rheumatic disorders. One review lists all 108 under bowel disease. Its tables also show one group of 14 treated people and one later diagnosis. Lee describes two groups of 14, one positive at baseline and one positive later. The review cannot supply a risk estimate among persistently positive blood tests. Kim et al. describe 15 conversions among 78 people with bowel disease. This is a subgroup of the same study and contributes to its 17 conversions.
+
+> Checked against · [Sodré-Alves et al., supplementary Table 5, Lee \[80\], one later diagnosis after completion of prevention · lee-course](https://pmc-oa-opendata.s3.amazonaws.com/PMC10962359.1/1678-9849-rsbmt-57-e00402-2024-supp5.pdf#page=1) · [Sodré-Alves et al., supplementary Table 3, Lee \[80\], one treatment group of 14 · Study context only](https://pmc-oa-opendata.s3.amazonaws.com/PMC10962359.1/1678-9849-rsbmt-57-e00402-2024-supp3.pdf#page=1) · [Sodré-Alves et al., supplementary Table 2, Lee \[80\], population label differs from the original study · Study context only](https://pmc-oa-opendata.s3.amazonaws.com/PMC10962359.1/1678-9849-rsbmt-57-e00402-2024-supp2.pdf#page=1) · [Sodré-Alves et al., reference 80 identifies this report · Study context only](https://pmc.ncbi.nlm.nih.gov/articles/PMC10962359/#B80)
 
 Clinical setting · [Repeated tuberculosis screening during biologic therapy](SETTINGS.md#biologic-retest)
 
@@ -38482,7 +38638,7 @@ Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
 
 Article and tables · Methods on the endpoint, cohort description and Table 1, IGRA rows
 
-> Catalog note · Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort.
+> Catalog note · Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort. The adjusted estimates use LASSO with post-selection inference. Table 2 reports the asymmetric interval for the initial immune test exactly as displayed. It need not be symmetric on the log scale.
 
 Clinical setting · [Community assessment in adults with HIV](SETTINGS.md#cortis-hiv)
 
@@ -38495,7 +38651,7 @@ Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis) ·
 <a id="cortis-incident"></a>
 ### cortis-incident · Newly identified pulmonary tuberculosis after baseline assessment
 
-**14/376 vs 7/453 developed confirmed disease. The unadjusted hazard ratio was 2.43 and the adjusted hazard ratio was 1.48.** 95% CIs 0.98–6.01 unadjusted and 0.60–10.69 adjusted.
+**14/376 vs 7/453 developed confirmed disease. The unadjusted hazard ratio was 2.43 and the adjusted hazard ratio was 1.48.** 95% CIs 0.98–6.01 unadjusted and 0.60–10.69 adjusted. The authors used post-selection inference for the adjusted interval (P = .13).
 
 - Observational cohort with testing at enrollment and subsequent surveillance · Adults living with HIV at five South African sites, most already taking antiretroviral therapy · Clinical and respiratory follow-up
 - Index · HIV and community screening · Clinical follow-up · New event · Clinical and laboratory criteria · Mycobacterial · Earlier immune marker · Marker association
@@ -38506,9 +38662,9 @@ Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis) ·
 
 [Mendelsohn 2022](SOURCES.md#35274090) · CORTIS-HR · [PMID 35274090](https://pubmed.ncbi.nlm.nih.gov/35274090/)
 
-Article and tables · Cohort description and Table 2, IGRA status in 808 without and 21 with incident disease
+Article and tables · Cohort description and Table 2, IGRA status in 808 without and 21 with incident disease. Statistical analysis, adjusted Cox model and post-selection intervals.
 
-> Catalog note · Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort.
+> Catalog note · Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort. The adjusted estimates use LASSO with post-selection inference. Table 2 reports the asymmetric interval for the initial immune test exactly as displayed. It need not be symmetric on the log scale.
 
 Clinical setting · [Community assessment in adults with HIV](SETTINGS.md#cortis-hiv)
 
@@ -38536,7 +38692,7 @@ Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)
 
 Article and tables · Results, enrollment and follow-up description before Table 1
 
-> Catalog note · Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort.
+> Catalog note · Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort. The adjusted estimates use LASSO with post-selection inference. Table 2 reports the asymmetric interval for the initial immune test exactly as displayed. It need not be symmetric on the log scale.
 
 Clinical setting · [Community assessment in adults with HIV](SETTINGS.md#cortis-hiv)
 
@@ -40667,22 +40823,22 @@ Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
 <a id="dialysis-desmyter"></a>
 ### dialysis-desmyter · All recorded hepatitis B infections
 
-**The abstract reports 78% efficacy against all recorded infections. Taal reports 4% with vaccination and 18% with placebo at 435 days.** P = 0.00016 in the abstract. The rounded percentages imply about 78% relative reduction. The review instead reports a risk ratio of 0.23 (95% CI 0.10–0.52) using assigned groups.
+**The abstract reports 78% efficacy against all recorded infections. Taal and Siddiqi give 4% with vaccination and 18% with placebo at 435 days. Siddiqi also gives 7/197 and 30/191.** P = .00016 in the abstract. The two reported percentages imply about 78% relative reduction. Cochrane gives a risk ratio of 0.23 (95% CI 0.10–0.52) using randomized group sizes.
 
 - Randomized double-blind vaccine trial · Patients receiving hemodialysis at 18 centers · Clinical follow-up
 - Index · Acquired dysfunction · Clinical follow-up · New event · Defined study endpoint · Viral · Assigned prevention or vaccine · Randomized groups
 - Comparison — Historical hepatitis B vaccine vs placebo
 - Denominator — 401 patients randomized. The review lists 201 vaccine and 200 placebo recipients, with 13 dropouts.
 - Window — 435 days
-- Limits — The thesis percentages and trial abstract are consistent for this comparison despite a conflict about enrollment. The two percentages differ from crude proportions using all assigned patients. The more narrowly defined hepatitis outcome starts later.
+- Limits — The crude fractions in Siddiqi give 3.6% and 15.7%. The two denominators sum to 388, 13 fewer than randomized. The accounts do not explain the 18% estimate by simple division. The separate hepatitis endpoint starts later.
 
 [Desmyter 1983](SOURCES.md#6139668) · DIALYSIS-DESMYTER · [PMID 6139668](https://pubmed.ncbi.nlm.nih.gov/6139668/)
 
-Abstract and dissertation evidence · Taal, p. 28, reference 38, for the two percentages. Trial abstract for efficacy and P value. Cochrane study table and analysis of infections for assigned groups.
+Abstract and dissertation evidence · Trial abstract for efficacy and P value. Taal p. 28, reference 38 for the rates. Siddiqi p. 10, reference 37 for fractions and percentages. Cochrane study table and infection analysis for assigned groups.
 
-> Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately.
+> Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately. Yoshida et al. report 88% in 170 dialysis patients, separate from their own series. The 170 cannot be reconciled with the count assigned to vaccination or with all response categories in the Cochrane review. Siddiqi reports infection fractions over 435 days. The published percentages do not all equal the corresponding crude proportions. Edey et al. also list 170 patients but give 75% for seroconversion. They name Desmyter in Table 2 and point to reference 13, which is Burdick. Desmyter is reference 11.
 
-> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3 · dialysis-desmyter, desmyter-cases](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38 · dialysis-desmyter, desmyter-cases](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86 · Study context only](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
+> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3 · dialysis-desmyter, desmyter-cases, dialysis-antibody](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38 · dialysis-desmyter, desmyter-cases, dialysis-antibody](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86 · Study context only](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm) · [Siddiqi, Hepatitis B (prevention), p. 10, second dialysis trial and reference 37 · dialysis-desmyter](https://www.researchgate.net/publication/282094061_Hepatitis_B_prevention)
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
@@ -40710,7 +40866,7 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 
 Abstract · Abstract, patient trial. Staff excluded.
 
-> Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately.
+> Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately. Yoshida et al. report 88% in 170 dialysis patients, separate from their own series. The 170 cannot be reconciled with the count assigned to vaccination or with all response categories in the Cochrane review. Siddiqi reports infection fractions over 435 days. The published percentages do not all equal the corresponding crude proportions. Edey et al. also list 170 patients but give 75% for seroconversion. They name Desmyter in Table 2 and point to reference 13, which is Burdick. Desmyter is reference 11.
 
 > Checked against · [CDC dialysis review, hepatitis B immunization, references 85–86 · Study context only](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
 
@@ -41812,9 +41968,9 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 
 Abstract and dissertation evidence · Taal, p. 28, Desmyter trial at reference 38. Cochrane review for seven infections in the vaccine arm. Original abstract for absence of a vaccine-induced response.
 
-> Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately.
+> Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately. Yoshida et al. report 88% in 170 dialysis patients, separate from their own series. The 170 cannot be reconciled with the count assigned to vaccination or with all response categories in the Cochrane review. Siddiqi reports infection fractions over 435 days. The published percentages do not all equal the corresponding crude proportions. Edey et al. also list 170 patients but give 75% for seroconversion. They name Desmyter in Table 2 and point to reference 13, which is Burdick. Desmyter is reference 11.
 
-> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3 · dialysis-desmyter, desmyter-cases](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38 · dialysis-desmyter, desmyter-cases](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86 · Study context only](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
+> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3 · dialysis-desmyter, desmyter-cases, dialysis-antibody](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38 · dialysis-desmyter, desmyter-cases, dialysis-antibody](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86 · Study context only](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
@@ -43724,6 +43880,66 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 
 [Measurement index and dictionary terms](MEASURES.md#capita-pneumococcal)
 
+<a id="felty-toronto-history"></a>
+### felty-toronto-history · Patients with infection and the relation to total white count
+
+**The authors describe 41 episodes in 27/34 people. They found no clear correlation between the degree of leukopenia and the frequency or severity of infection.** No correlation coefficient or interval given. Nine episodes were classified clinically as sepsis without an identified organism.
+
+- Clinical record review with laboratory assessment at diagnosis · Adults with Felty syndrome in a Toronto hospital series · Clinical histories
+- Index · Acquired immune change · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Established immune alteration · Marker association
+- Comparison — Recorded infections in relation to the degree of leukopenia
+- Denominator — 34 patients, 27 with recorded infections. The number included in the correlation analysis is unclear.
+- Window — Clinical histories, with subsequent events after surgery reported separately
+- Limits — The clinical histories do not supply person-time. A comparison by total white count cannot settle the relationship to a specific granulocyte count. The paper gives no joint table with the marrow findings.
+
+[Sienknecht 1977](SOURCES.md#596944) · SIENKNECHT1977-FELTY · [PMID 596944](https://pubmed.ncbi.nlm.nih.gov/596944/)
+
+Article and tables · Infection, p. 505, initial histories. Discussion, p. 506, leukopenia and infection frequency or severity.
+
+> Catalog note · This Toronto series included 34 people with rheumatoid arthritis, splenomegaly and at least one low blood count. The average age at diagnosis was 56 years (41–72). Follow-up ranged from three months to 11 years. Four died and three were lost. The 18 examined again in 1975 are a subset. The 30 initial marrow examinations, 12 operations and seven paired marrow assessments have different denominators. Table 5 supports 21/30 with increased granulocyte production and 27/30 with normal or increased production. The Discussion calls 90% increased. We follow the table and Results. A separate cellularity row gives an inconsistent percentage for 20/30.
+
+> Checked against · [Methods and eligibility, p. 500](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/634f333d1f0a/annrheumd00081-0012.png) · [Age and follow-up, p. 501](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/e65b24483157/annrheumd00081-0013.png) · [Blood counts and marrow assessment at diagnosis, Table 4, p. 502](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/b5b7e71fab86/annrheumd00081-0014.png) · [Marrow findings, Table 5, p. 503](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/70cc543c11a5/annrheumd00081-0015.png) · [Paired marrow findings after surgery, Table 7, p. 504](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/5b263a336f65/annrheumd00081-0016.png) · [Infection histories and later follow-up, p. 505](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/f91a82171c93/annrheumd00081-0017.png) · [Discussion of clinical correlations, p. 506](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/6036ea94c597/annrheumd00081-0018.png)
+
+Clinical setting · [Felty syndrome and symptomatic infection](SETTINGS.md#felty)
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+Follow-up · [White count and earlier illness in Toronto](FOLLOWUP.md#felty-toronto-count)
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#felty-toronto-history)
+
+<a id="felty-toronto-later"></a>
+### felty-toronto-later · Infections after surgery by earlier infection history
+
+**Among eight with prior infections, four had 17 subsequent episodes. The other four remained free of bacterial infection, although two developed shingles. Among four without prior infection, one died of sepsis soon after surgery and three remained free of bacterial infection during follow-up.** Small selected groups with unequal follow-up and no rate comparison. The 17 episodes are separate from the initial 41.
+
+- Clinical follow-up of patients selected for surgery · Adults with Felty syndrome in a Toronto hospital series · Clinical follow-up
+- Index · Acquired immune change · Clinical follow-up · Burden or frequency · Recorded clinical history · Broad infection grouping · Established immune alteration · Observational groups
+- Comparison — Later events in the two groups defined by prior illness
+- Denominator — 12 had splenectomy, eight with and four without a previous infection history.
+- Window — Follow-up after surgery varied. The report gives no common observation period for both groups.
+- Limits — Infection often prompted surgery. Freedom from bacterial infection does not mean freedom from all infections. There was no concurrent comparison group without surgery.
+
+[Sienknecht 1977](SOURCES.md#596944) · SIENKNECHT1977-FELTY · [PMID 596944](https://pubmed.ncbi.nlm.nih.gov/596944/)
+
+Article and tables · Infection, p. 505, separate histories for eight and four patients after splenectomy. Table 6, p. 504, gives follow-up for all 12.
+
+> Catalog note · This Toronto series included 34 people with rheumatoid arthritis, splenomegaly and at least one low blood count. The average age at diagnosis was 56 years (41–72). Follow-up ranged from three months to 11 years. Four died and three were lost. The 18 examined again in 1975 are a subset. The 30 initial marrow examinations, 12 operations and seven paired marrow assessments have different denominators. Table 5 supports 21/30 with increased granulocyte production and 27/30 with normal or increased production. The Discussion calls 90% increased. We follow the table and Results. A separate cellularity row gives an inconsistent percentage for 20/30.
+
+> Checked against · [Methods and eligibility, p. 500](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/634f333d1f0a/annrheumd00081-0012.png) · [Age and follow-up, p. 501](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/e65b24483157/annrheumd00081-0013.png) · [Blood counts and marrow assessment at diagnosis, Table 4, p. 502](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/b5b7e71fab86/annrheumd00081-0014.png) · [Marrow findings, Table 5, p. 503](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/70cc543c11a5/annrheumd00081-0015.png) · [Paired marrow findings after surgery, Table 7, p. 504](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/5b263a336f65/annrheumd00081-0016.png) · [Infection histories and later follow-up, p. 505](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/f91a82171c93/annrheumd00081-0017.png) · [Discussion of clinical correlations, p. 506](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/6036ea94c597/annrheumd00081-0018.png)
+
+Clinical setting · [Felty syndrome and symptomatic infection](SETTINGS.md#felty)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Follow-up · [Marrow changes and illness after splenectomy](FOLLOWUP.md#felty-toronto-surgery)
+
+Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+[Measurement index and dictionary terms](MEASURES.md#felty-toronto-later)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -43908,9 +44124,9 @@ Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 
 Abstract and conference results · MUCOS-05, p. S108, Figure 1B and 1C, with group labels and both correlations. Journal abstract, Results. Investigator review, reference 86, for the association by regimen.
 
-> Catalog note · The journal abstract uses 626 catheter episodes. The earlier MUCOS-05 abstract and a later investigator review use 628 in 508 people. The meeting abstract gives the same 268 laboratory-confirmed and 179 mucosal injury events. The published percentages fit 626 better than 628, but the discrepancy is unresolved. The meeting figure checks the correlations by regimen, without supplying the pooled denominator.
+> Catalog note · The journal abstract uses 626 catheter episodes. The earlier MUCOS-05 abstract and a later investigator review use 628 in 508 people. The meeting abstract gives the same 268 laboratory-confirmed and 179 mucosal injury events. The published percentages fit 626 better than 628, but the discrepancy is unresolved. The meeting figure checks the correlations by regimen, without supplying the pooled denominator. Ranga et al. list 179 mucosal injury events, but their preprint places them among 268 central line-associated infections and their journal table uses 626 for that category. The original abstract reports 113 central line-associated infections, 268 laboratory-confirmed infections and 626 catheter episodes. Matching numbers with different definitions cannot resolve the classification.
 
-> Checked against · [Investigator review, paragraph on 628 episodes and reference 86 · bsi-duration](https://www.mdpi.com/1422-0067/24/11/9592) · [MUCOS-05, pp. S107–S108, episode counts and Figure 1 · bsi-duration, bsi-cumulative](https://pmc.ncbi.nlm.nih.gov/articles/PMC8204071/pdf/#page=107) · [MUCOS-05, p. S107, meeting abstract for the conflicting episode total · Study context only](https://doi.org/10.1007/s00520-021-06285-8)
+> Checked against · [Investigator review, paragraph on 628 episodes and reference 86 · bsi-duration](https://www.mdpi.com/1422-0067/24/11/9592) · [MUCOS-05, pp. S107–S108, episode counts and Figure 1 · bsi-duration, bsi-cumulative](https://pmc.ncbi.nlm.nih.gov/articles/PMC8204071/pdf/#page=107) · [MUCOS-05, p. S107, meeting abstract for the conflicting episode total · Study context only](https://doi.org/10.1007/s00520-021-06285-8) · [Ranga et al., preprint Table 1, de Mooij 2022 row, discordant unit (Word) · Study context only](https://assets-eu.researchsquare.com/files/rs-9577826/v1/e0c59c7244776030e556bb44.docx) · [Ranga et al., preprint Figure 2, p. 16, same row and denominator as the preprint table · Study context only](https://www.researchsquare.com/article/rs-9577826/latest.pdf#page=16) · [Ranga et al., journal article, reference 3 identifies de Mooij 2022 · Study context only](https://doi.org/10.1007/s42399-026-02476-8) · [Indexed journal table, p. 6, changed denominator but same category heading · Study context only](https://www.scribd.com/document/1070647373/Burden-of-MBI-LCBI-Among-Central-Line-Associated-Bloodstream-Infections)
 
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
@@ -44196,9 +44412,11 @@ Questions · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Preve
 
 [Brandtzaeg 1987](SOURCES.md#3570518) · AIRWAY-IGA-1987 · [PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/3570518/)
 
-Abstract · Abstract, results
+Abstract and doctoral thesis · Brandtzaeg abstract for the 15 specimens and three patterns. Storr, p. 54, citing reference 23, p. 483, supports the IgD component only. The bibliography on p. 65 lists the two papers separately.
 
-> Catalog note · The fuller report, PMID 3301101, describes the same three tissue patterns in 15 people. The two reports share a study label to avoid counting possible overlap as replication.
+> Catalog note · The fuller report, PMID 3301101, describes the same three tissue patterns in 15 people. The two reports share a study label to avoid counting possible overlap as replication. Storr’s thesis cites this short report as reference 23 for prominent IgD-producing cells in adults with low IgA. Reference 24 is the fuller companion paper. The thesis does not independently confirm infection histories for the shorter report.
+
+> Checked against · [Storr, Munich dissertation, pp. 54 and 65, reference 23 for IgD-producing cells · siga-nasal](https://d-nb.info/1370402287/34#page=54)
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
@@ -46342,9 +46560,9 @@ Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
 Conference figure · MUCOS-05, p. S108, Figure 1A. The preceding meeting abstract describes the subgroup with measurements.
 
-> Catalog note · The journal abstract uses 626 catheter episodes. The earlier MUCOS-05 abstract and a later investigator review use 628 in 508 people. The meeting abstract gives the same 268 laboratory-confirmed and 179 mucosal injury events. The published percentages fit 626 better than 628, but the discrepancy is unresolved. The meeting figure checks the correlations by regimen, without supplying the pooled denominator.
+> Catalog note · The journal abstract uses 626 catheter episodes. The earlier MUCOS-05 abstract and a later investigator review use 628 in 508 people. The meeting abstract gives the same 268 laboratory-confirmed and 179 mucosal injury events. The published percentages fit 626 better than 628, but the discrepancy is unresolved. The meeting figure checks the correlations by regimen, without supplying the pooled denominator. Ranga et al. list 179 mucosal injury events, but their preprint places them among 268 central line-associated infections and their journal table uses 626 for that category. The original abstract reports 113 central line-associated infections, 268 laboratory-confirmed infections and 626 catheter episodes. Matching numbers with different definitions cannot resolve the classification.
 
-> Checked against · [MUCOS-05, pp. S107–S108, episode counts and Figure 1 · bsi-duration, bsi-cumulative](https://pmc.ncbi.nlm.nih.gov/articles/PMC8204071/pdf/#page=107) · [MUCOS-05, p. S107, meeting abstract for the conflicting episode total · Study context only](https://doi.org/10.1007/s00520-021-06285-8)
+> Checked against · [MUCOS-05, pp. S107–S108, episode counts and Figure 1 · bsi-duration, bsi-cumulative](https://pmc.ncbi.nlm.nih.gov/articles/PMC8204071/pdf/#page=107) · [MUCOS-05, p. S107, meeting abstract for the conflicting episode total · Study context only](https://doi.org/10.1007/s00520-021-06285-8) · [Ranga et al., preprint Table 1, de Mooij 2022 row, discordant unit (Word) · Study context only](https://assets-eu.researchsquare.com/files/rs-9577826/v1/e0c59c7244776030e556bb44.docx) · [Ranga et al., preprint Figure 2, p. 16, same row and denominator as the preprint table · Study context only](https://www.researchsquare.com/article/rs-9577826/latest.pdf#page=16) · [Ranga et al., journal article, reference 3 identifies de Mooij 2022 · Study context only](https://doi.org/10.1007/s42399-026-02476-8) · [Indexed journal table, p. 6, changed denominator but same category heading · Study context only](https://www.scribd.com/document/1070647373/Burden-of-MBI-LCBI-Among-Central-Line-Associated-Bloodstream-Infections)
 
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 

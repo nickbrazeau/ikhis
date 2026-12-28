@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 1886 observations · 866 source records · 1140 terms
+286 questions across 12 families · 1892 observations · 867 source records · 1142 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 866 source records, 16 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 867 source records, 8 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -462,11 +462,11 @@ Related questions · [Circulating neutrophils](#neutrophil-supply) · [Recruitme
 
 **HOST** — Tracer studies distinguish transit in marrow from survival in blood. With GM-CSF, three patients with refractory anemia showed earlier release. A lung cancer study found the usual release times but longer persistence in blood.
 
-Evidence · [Size and transit of the postmitotic pool](EVIDENCE.md#marrow-pool) · [Estimated transit after the last division](EVIDENCE.md#marrow-transit) · [First circulating labeled cells during G-CSF](EVIDENCE.md#marrow-emergence) · [Labeled granulocytes appearing in blood](EVIDENCE.md#marrow-anemia) · [Neutrophil release and peripheral half-life](EVIDENCE.md#marrow-lung) · [Transit after division during GM-CSF](EVIDENCE.md#marrow-gm) · [Neutrophils recovered from a skin chamber](EVIDENCE.md#marrow-gm-skin) · [Release, disappearance and marrow reserve](EVIDENCE.md#felty-marrow)
+Evidence · [Size and transit of the postmitotic pool](EVIDENCE.md#marrow-pool) · [Estimated transit after the last division](EVIDENCE.md#marrow-transit) · [First circulating labeled cells during G-CSF](EVIDENCE.md#marrow-emergence) · [Labeled granulocytes appearing in blood](EVIDENCE.md#marrow-anemia) · [Neutrophil release and peripheral half-life](EVIDENCE.md#marrow-lung) · [Transit after division during GM-CSF](EVIDENCE.md#marrow-gm) · [Neutrophils recovered from a skin chamber](EVIDENCE.md#marrow-gm-skin) · [Release, disappearance and marrow reserve](EVIDENCE.md#felty-marrow) · [Granulocyte production and mature cells in marrow](EVIDENCE.md#felty-toronto-marrow) · [Low total white count and low neutrophil count](EVIDENCE.md#felty-toronto-blood) · [Classification of granulocyte production after splenectomy](EVIDENCE.md#felty-toronto-paired)
 
-**PATHOGEN** — In Felty syndrome, low blood counts coexisted with rapid release and disappearance. Two prospective series linked very low counts to more infections. In early Scottish arthritis without Felty syndrome most low counts were mild and the rate comparison was inconclusive.
+**PATHOGEN** — In Felty syndrome, the Toronto series found no clear relation between total white count and infection frequency or severity. Two prospective reports linked very low granulocyte counts to more infections. In early Scottish arthritis most low counts were mild and the rate comparison was inconclusive.
 
-Evidence · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history) · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-quarters) · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-smaller) · [All infections by glucocorticoid exposure](EVIDENCE.md#felty-infection-rate) · [Major infections by glucocorticoid exposure](EVIDENCE.md#felty-major-rate) · [Infection rate with and without recorded neutropenia](EVIDENCE.md#sera-arthritis) · [Infections recorded near a low count](EVIDENCE.md#sera-timing) · [Infection rates by recurrence of low counts](EVIDENCE.md#sera-recurrent) · [Reported infections near episodes of neutropenia](EVIDENCE.md#seville-episodes)
+Evidence · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history) · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-quarters) · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-smaller) · [All infections by glucocorticoid exposure](EVIDENCE.md#felty-infection-rate) · [Major infections by glucocorticoid exposure](EVIDENCE.md#felty-major-rate) · [Infection rate with and without recorded neutropenia](EVIDENCE.md#sera-arthritis) · [Infections recorded near a low count](EVIDENCE.md#sera-timing) · [Infection rates by recurrence of low counts](EVIDENCE.md#sera-recurrent) · [Reported infections near episodes of neutropenia](EVIDENCE.md#seville-episodes) · [Patients with infection and the relation to total white count](EVIDENCE.md#felty-toronto-history) · [Infections after surgery by earlier infection history](EVIDENCE.md#felty-toronto-later)
 
 **Two results in detail** · Same study
 
@@ -477,9 +477,11 @@ Rapid release from marrow can coexist with rapid loss from blood. A skin measure
 
 **What would change this reading?** A consistent relation between measured release and subsequent local cell recovery would support a supply explanation more directly than a history of symptoms.
 
-Shared study labels · JOYCE1980-FELTY
+Shared study labels · JOYCE1980-FELTY · SIENKNECHT1977-FELTY
 
-**Shared cohort** — Blood counts sum several processes. Even in healthy volunteers whose counts rose, fewer cells reached the test chamber in skin. The direction of a blood change cannot stand in for the local result.
+Follow-up · [White count and earlier illness in Toronto](FOLLOWUP.md#felty-toronto-count) · [Marrow changes and illness after splenectomy](FOLLOWUP.md#felty-toronto-surgery)
+
+**Shared cohort** — Developing granulocytes were abundant in many Toronto marrow samples, yet mature cells were often scarce. The two findings were tabulated separately. In healthy volunteers, blood counts rose while fewer cells reached the sampled skin site. Blood counts alone cannot distinguish maturation, release, survival and local movement.
 
 **Limits** — The skin comparison in Felty syndrome used earlier illness. The arthritis cohorts used different thresholds and could count infections before the low blood count. These comparisons cannot identify a defect in cell movement from illness rates.
 
@@ -9844,7 +9846,7 @@ Related questions · [Cell-specific signal reception](#interferon-response) · [
 
 **HOST** — Both skin and blood results changed during follow-up. Some positive tests reverted, including in people who did not receive preventive treatment. The size of that group was small.
 
-Evidence · [New positive test after negative screening](EVIDENCE.md#athens-positive) · [Return to negative results in early converters](EVIDENCE.md#athens-reverse) · [Screening conversions during treatment for bowel disease](EVIDENCE.md#ibd-new-test) · [Reversion after preventive therapy](EVIDENCE.md#ibd-reverse) · [Change in study classification during treatment](EVIDENCE.md#lee-conversion) · [Conversion of a previously negative blood test](EVIDENCE.md#kim-change)
+Evidence · [New positive test after negative screening](EVIDENCE.md#athens-positive) · [Return to negative results in early converters](EVIDENCE.md#athens-reverse) · [Screening conversions during treatment for bowel disease](EVIDENCE.md#ibd-new-test) · [Reversion after preventive therapy](EVIDENCE.md#ibd-reverse) · [Change in study classification during treatment](EVIDENCE.md#lee-conversion) · [Conversion of a previously negative blood test](EVIDENCE.md#kim-change) · [Newly positive screening result among participants with inflammatory bowel disease](EVIDENCE.md#lee-ibd)
 
 **PATHOGEN** — Two retained cohorts reported no active disease. Another reported a case after persistent positivity. In a fourth, clinical proportions differed by conversion status, with the timing incompletely specified.
 

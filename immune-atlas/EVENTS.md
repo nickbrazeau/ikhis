@@ -3364,7 +3364,7 @@ Definitions · [Any infection](DICTIONARY.md#ev.infection-any) · [Infection-rel
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Severity scales and lower-grade events](#clinical-score) · [Coded encounters and hospital records](#coding)
 
-### Reported finding · 97
+### Reported finding · 98
 
 - **DALE1993-SCN-RCT** · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · Defined study endpoint
   - Matched · [Infection-related event](DICTIONARY.md#ev.infection-related-event)
@@ -3493,6 +3493,9 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 - **PMID-3378123** · [Clinical infections in relation to circulating granulocyte counts](EVIDENCE.md#felty-smaller) · Defined study endpoint
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+- **SIENKNECHT1977-FELTY** · [Infections after surgery by earlier infection history](EVIDENCE.md#felty-toronto-later) · Recorded clinical history
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 - **SYNTHESIS-FINGOLIMOD-2021** · [Relative risk of infection across randomized trials](EVIDENCE.md#fingolimod-synthesis) · Pooled or reviewed reports
@@ -4351,7 +4354,7 @@ Definitions · [Infection history](DICTIONARY.md#ev.reported-history) · [Infect
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Repeat clinical episodes](#repeat)
 
-### Reported finding · 41
+### Reported finding · 42
 
 - **AID-SIBLINGS** · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
@@ -4411,6 +4414,9 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Re
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Recall in 22q11.2 deletion syndrome](ATLAS.md#deletion-recall)
 - **JOYCE1980-FELTY** · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history) · Recorded clinical history
+  - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
+  - Both arms · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+- **SIENKNECHT1977-FELTY** · [Patients with infection and the relation to total white count](EVIDENCE.md#felty-toronto-history) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 - **UKPID-GOOD** · [Recurrent sinus or lung infection at presentation](EVIDENCE.md#good-history) · Recorded clinical history

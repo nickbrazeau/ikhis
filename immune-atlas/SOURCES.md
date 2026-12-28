@@ -439,9 +439,13 @@ Haematologica · [PMID 29519862](https://pubmed.ncbi.nlm.nih.gov/29519862/) · [
 
 **The severe and moderate phenotypes of heritable Mac-1, LFA-1 deficiency: their quantitative definition and relation to leukocyte dysfunction and clinical features.**
 
-J Infect Dis · [PMID 3900232](https://pubmed.ncbi.nlm.nih.gov/3900232/) · [DOI](https://doi.org/10.1093/infdis/152.4.668) · Abstract
+J Infect Dis · [PMID 3900232](https://pubmed.ncbi.nlm.nih.gov/3900232/) · [DOI](https://doi.org/10.1093/infdis/152.4.668) · Abstract and secondary review
 
 > Source note · This 1985 series uses a surface protein phenotype. The abstract describes eight people but gives severity groups for seven. It does not establish a molecular diagnosis for every participant.
+
+> Catalog note · Anderson and Springer cite this report for both functional differences by severity. Anderson also led the original series. Later summaries of the expanded clinical series cannot complete the severity breakdown in the 1985 abstract.
+
+> Checked against · [Anderson and Springer, Functional Abnormalities, p. 187, reference 4 on p. 191](https://timothyspringer.org/sites/g/files/omnuum3646/files/Anderson_1987_4883.pdf#page=13)
 
 - Study · PMID-3900232 · [Directed movement of granulocytes](EVIDENCE.md#adhesion-directed)
 - PubMed age headings · Adolescent · Adult · Child · Infant
@@ -1216,9 +1220,11 @@ Clin Exp Immunol · [PMID 3301101](https://pubmed.ncbi.nlm.nih.gov/3301101/) · 
 
 **Immunohistochemical study of nasal mucosa in patients with selective IgA deficiency.**
 
-Int Arch Allergy Appl Immunol · [PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/3570518/) · [DOI](https://doi.org/10.1159/000234260) · Abstract
+Int Arch Allergy Appl Immunol · [PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/3570518/) · [DOI](https://doi.org/10.1159/000234260) · Abstract and doctoral thesis
 
-> Catalog note · The fuller report, PMID 3301101, describes the same three tissue patterns in 15 people. The two reports share a study label to avoid counting possible overlap as replication.
+> Catalog note · The fuller report, PMID 3301101, describes the same three tissue patterns in 15 people. The two reports share a study label to avoid counting possible overlap as replication. Storr’s thesis cites this short report as reference 23 for prominent IgD-producing cells in adults with low IgA. Reference 24 is the fuller companion paper. The thesis does not independently confirm infection histories for the shorter report.
+
+> Checked against · [Storr, Munich dissertation, pp. 54 and 65, reference 23 for IgD-producing cells · siga-nasal](https://d-nb.info/1370402287/34#page=54)
 
 - Study · AIRWAY-IGA-1987 · [Local immunoglobulin-producing cell patterns](EVIDENCE.md#siga-nasal) · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history)
 - Participant groups · Adults (study description)
@@ -1260,7 +1266,11 @@ Br J Rheumatol · [PMID 3378123](https://pubmed.ncbi.nlm.nih.gov/3378123/) · [D
 
 **Cell cycle kinetics of hematopoiesis before and after in vivo administration of GM-CSF in refractory anemia: evidence for a shortening of the granulocyte release time.**
 
-Ann Hematol · [PMID 7516191](https://pubmed.ncbi.nlm.nih.gov/7516191/) · [DOI](https://doi.org/10.1007/bf01834363) · Abstract
+Ann Hematol · [PMID 7516191](https://pubmed.ncbi.nlm.nih.gov/7516191/) · [DOI](https://doi.org/10.1007/bf01834363) · Abstract and secondary review
+
+> Catalog note · The Discussion by Dale et al. cites Brons alone for similar shortening. The numbers in that passage come from healthy volunteers. Holm et al. confirm the group of three and discuss the precursor measurements separately. Neither source supplies the release-time ranges for refractory anemia.
+
+> Checked against · [Dale et al., Discussion excerpt under Citations, reference 32 for the direction of the change](https://www.researchgate.net/publication/15683298_Cell_cycle_kinetics_of_hematopoiesis_before_and_after_in_vivo_administration_of_GM-CSF_in_refractory_anemia_Evidence_for_a_shortening_of_the_granulocyte_release_time) · [Holm et al., p. 1006, Discussion, reference 53 for the group of three and precursor findings](https://www.academia.edu/19131250/Dynamic_cell_cycle_kinetics_in_vitro_and_in_vivo_in_myelodysplastic_syndromes_with_special_reference_to_the_influence_of_hematopoietic_growth_factors)
 
 - Study · BRONS1994-ANEMIA · [Labeled granulocytes appearing in blood](EVIDENCE.md#marrow-anemia)
 - PubMed age headings · Middle Aged
@@ -1861,7 +1871,11 @@ J Immunother Cancer · [PMID 38609316](https://pubmed.ncbi.nlm.nih.gov/38609316/
 
 **Cultured human Langerhans cells process and present intact protein antigens.**
 
-J Invest Dermatol · [PMID 1512470](https://pubmed.ncbi.nlm.nih.gov/1512470/) · [DOI](https://doi.org/10.1111/1523-1747.ep12616663) · Abstract
+J Invest Dermatol · [PMID 1512470](https://pubmed.ncbi.nlm.nih.gov/1512470/) · [DOI](https://doi.org/10.1111/1523-1747.ep12616663) · Abstract and secondary review
+
+> Catalog note · Girolomoni et al. describe the earlier work by Cohen and Katz as showing that cultured cells retained the ability to present recall proteins, without an advantage over fresh cells. Their own comparison used different antigens and gives no counts for the earlier study.
+
+> Checked against · [Girolomoni et al., p. 310, final paragraph, reference 19](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1c7/1384290/1fa4dec1a135/immunology00059-0142.png) · [Continuation on p. 311, first two lines](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1c7/1384290/7306874aa1d5/immunology00059-0143.png) · [Discussion, p. 314, left column, comparison with reference 19](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1c7/1384290/e7df7fe3d820/immunology00059-0146.png) · [Reference 19 on p. 315, Cohen and Katz](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1c7/1384290/6590296b7d01/immunology00059-0147.png)
 
 - Study · PMID-1512470 · [T-cell proliferation in response to tetanus toxoid presented by epidermal cells](EVIDENCE.md#langerhans-recall)
 
@@ -2334,7 +2348,11 @@ Blood · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/) · [DOI](https
 
 **Effects of granulocyte-macrophage colony-stimulating factor (GM-CSF) on neutrophil kinetics and function in normal human volunteers.**
 
-Am J Hematol · [PMID 9423810](https://pubmed.ncbi.nlm.nih.gov/9423810/) · [DOI](https://doi.org/10.1002/%28sici%291096-8652%28199801%2957:1%3C7::aid-ajh2%3E3.0.co%3B2-0) · Abstract
+Am J Hematol · [PMID 9423810](https://pubmed.ncbi.nlm.nih.gov/9423810/) · [DOI](https://doi.org/10.1002/%28sici%291096-8652%28199801%2957:1%3C7::aid-ajh2%3E3.0.co%3B2-0) · Article result excerpt
+
+> Catalog note · Hübel and colleagues summarize this series of seven volunteers. Dale and Liles coauthored both publications. The chapter checks the transit times, peak blood count relative to baseline and direction of the skin result. It does not reproduce the chamber counts or clarify their spread. A public Discussion excerpt under the Brons paper gives the two transit times with measures of spread. It does not say what the spread represents. The next sentence cites Brons for a similar direction in a different population.
+
+> Checked against · [Hübel et al., chapter 25, p. 369, volunteer study citing reference 74 · marrow-gm, marrow-gm-skin](https://doi.org/10.1007/978-1-59259-309-5_25) · [Chapter text, printed p. 369, marrow and skin responses in seven volunteers · marrow-gm, marrow-gm-skin](https://www.academia.edu/40005023/HUMANA_PRESS_Cytokines_and_Chemokines_in_Infectious_Diseases_Handbook_Edited_by) · [Dale et al., Discussion excerpt under Citations, transit times immediately before reference 32 · marrow-gm](https://www.researchgate.net/publication/15683298_Cell_cycle_kinetics_of_hematopoiesis_before_and_after_in_vivo_administration_of_GM-CSF_in_refractory_anemia_Evidence_for_a_shortening_of_the_granulocyte_release_time)
 
 - Study · DALE1998-HEALTHY · [Transit after division during GM-CSF](EVIDENCE.md#marrow-gm) · [Neutrophils recovered from a skin chamber](EVIDENCE.md#marrow-gm-skin)
 - PubMed age headings · Adult
@@ -2594,9 +2612,9 @@ J Immunol · [PMID 32376646](https://pubmed.ncbi.nlm.nih.gov/32376646/) · [DOI]
 
 Bone Marrow Transplant · [PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/35661156/) · [DOI](https://doi.org/10.1038/s41409-022-01719-1) · Abstract and secondary review
 
-> Catalog note · The journal abstract uses 626 catheter episodes. The earlier MUCOS-05 abstract and a later investigator review use 628 in 508 people. The meeting abstract gives the same 268 laboratory-confirmed and 179 mucosal injury events. The published percentages fit 626 better than 628, but the discrepancy is unresolved. The meeting figure checks the correlations by regimen, without supplying the pooled denominator.
+> Catalog note · The journal abstract uses 626 catheter episodes. The earlier MUCOS-05 abstract and a later investigator review use 628 in 508 people. The meeting abstract gives the same 268 laboratory-confirmed and 179 mucosal injury events. The published percentages fit 626 better than 628, but the discrepancy is unresolved. The meeting figure checks the correlations by regimen, without supplying the pooled denominator. Ranga et al. list 179 mucosal injury events, but their preprint places them among 268 central line-associated infections and their journal table uses 626 for that category. The original abstract reports 113 central line-associated infections, 268 laboratory-confirmed infections and 626 catheter episodes. Matching numbers with different definitions cannot resolve the classification.
 
-> Checked against · [Investigator review, paragraph on 628 episodes and reference 86 · bsi-duration](https://www.mdpi.com/1422-0067/24/11/9592) · [MUCOS-05, pp. S107–S108, episode counts and Figure 1 · bsi-duration, bsi-cumulative](https://pmc.ncbi.nlm.nih.gov/articles/PMC8204071/pdf/#page=107) · [MUCOS-05, p. S107, meeting abstract for the conflicting episode total · Study context only](https://doi.org/10.1007/s00520-021-06285-8)
+> Checked against · [Investigator review, paragraph on 628 episodes and reference 86 · bsi-duration](https://www.mdpi.com/1422-0067/24/11/9592) · [MUCOS-05, pp. S107–S108, episode counts and Figure 1 · bsi-duration, bsi-cumulative](https://pmc.ncbi.nlm.nih.gov/articles/PMC8204071/pdf/#page=107) · [MUCOS-05, p. S107, meeting abstract for the conflicting episode total · Study context only](https://doi.org/10.1007/s00520-021-06285-8) · [Ranga et al., preprint Table 1, de Mooij 2022 row, discordant unit (Word) · Study context only](https://assets-eu.researchsquare.com/files/rs-9577826/v1/e0c59c7244776030e556bb44.docx) · [Ranga et al., preprint Figure 2, p. 16, same row and denominator as the preprint table · Study context only](https://www.researchsquare.com/article/rs-9577826/latest.pdf#page=16) · [Ranga et al., journal article, reference 3 identifies de Mooij 2022 · Study context only](https://doi.org/10.1007/s42399-026-02476-8) · [Indexed journal table, p. 6, changed denominator but same category heading · Study context only](https://www.scribd.com/document/1070647373/Burden-of-MBI-LCBI-Among-Central-Line-Associated-Bloodstream-Infections)
 
 - Study · DE-MOOIJ-2022 · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class) · [Regimen-level correlation with bloodstream infection](EVIDENCE.md#bsi-duration) · [Cumulative low citrulline and bloodstream infection across regimens](EVIDENCE.md#bsi-cumulative)
 
@@ -2670,9 +2688,9 @@ Ther Adv Neurol Disord · [PMID 39399100](https://pubmed.ncbi.nlm.nih.gov/393991
 
 Lancet · [PMID 6139668](https://pubmed.ncbi.nlm.nih.gov/6139668/) · [DOI](https://doi.org/10.1016/s0140-6736%2883%2991089-9) · Abstract and dissertation evidence
 
-> Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately.
+> Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately. Yoshida et al. report 88% in 170 dialysis patients, separate from their own series. The 170 cannot be reconciled with the count assigned to vaccination or with all response categories in the Cochrane review. Siddiqi reports infection fractions over 435 days. The published percentages do not all equal the corresponding crude proportions. Edey et al. also list 170 patients but give 75% for seroconversion. They name Desmyter in Table 2 and point to reference 13, which is Burdick. Desmyter is reference 11.
 
-> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3 · dialysis-desmyter, desmyter-cases](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38 · dialysis-desmyter, desmyter-cases](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86 · Study context only](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
+> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3 · dialysis-desmyter, desmyter-cases, dialysis-antibody](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38 · dialysis-desmyter, desmyter-cases, dialysis-antibody](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86 · Study context only](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm) · [Yoshida et al., J Bras Nefrol 1989, p. 24, left column, and reference 10 on p. 25 · dialysis-antibody](https://bjnephrology.org/wp-content/uploads/2019/12/jbn_v11n1.pdf#page=25) · [Siddiqi, Hepatitis B (prevention), p. 10, second dialysis trial and reference 37 · dialysis-desmyter](https://www.researchgate.net/publication/282094061_Hepatitis_B_prevention) · [Edey et al., Table 2 and references 11 and 13, discordant percentage and reference number · dialysis-antibody](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1440-1797.2009.01268.x)
 
 - Study · DIALYSIS-DESMYTER · [Patients developing hepatitis B surface antibody](EVIDENCE.md#dialysis-antibody) · [All recorded hepatitis B infections](EVIDENCE.md#dialysis-desmyter) · [Hepatitis with detectable hepatitis B surface antigen](EVIDENCE.md#dialysis-hepatitis) · [History of antibody response among patients with infection](EVIDENCE.md#desmyter-cases)
 
@@ -3261,9 +3279,9 @@ J Infect · [PMID 29374589](https://pubmed.ncbi.nlm.nih.gov/29374589/) · [DOI](
 
 Clin Res Hepatol Gastroenterol · [PMID 32144074](https://pubmed.ncbi.nlm.nih.gov/32144074/) · [DOI](https://doi.org/10.1016/j.clinre.2020.01.010) · [Reviewed copy](https://www.sciencedirect.com/science/article/pii/S2210740120300334) · Article result excerpt
 
-> Catalog note · The study involved four units, three in Italy and one in Spain. Among 24 people who did not finish the series, 16 died, four withdrew, two transferred and two underwent transplantation.
+> Catalog note · The study involved four units, three in Italy and one in Spain. Among 24 people who did not finish the series, 16 died, four withdrew, two transferred and two underwent transplantation. Silva Monsalve et al. cite this study for no new hepatitis B episodes and seven of nine antibody results above the threshold at month 72. Their table also places 81.5% beside a reference to 72 months. The original abstract places 202/248 at completion of the series, and Marjani et al. reproduce this fraction.
 
-> Checked against · [Patient characteristics · dialysis-attrition](https://www.sciencedirect.com/science/article/abs/pii/S2210740120300334)
+> Checked against · [Patient characteristics · dialysis-attrition](https://www.sciencedirect.com/science/article/abs/pii/S2210740120300334) · [Silva Monsalve et al., Table 3, p. 19 and reference 41 on p. 69 · dialysis-attrition, dialysis-incident](https://revistanefrologia.org/index.php/rcn/article/download/649/990/6436#page=19) · [Marjani et al., Table 2, reference 46, antibody response in 248 participants · dialysis-attrition](https://pmc.ncbi.nlm.nih.gov/articles/PMC11985588/#Tab2)
 
 - Study · PMID-32144074 · [Anti-HBs at least 10 mIU/mL](EVIDENCE.md#dialysis-attrition) · [Reported new hepatitis B infections](EVIDENCE.md#dialysis-incident)
 - Participant groups · Adults (study description)
@@ -3368,6 +3386,10 @@ Ann Allergy Asthma Immunol · [PMID 41072729](https://pubmed.ncbi.nlm.nih.gov/41
 **Longitudinal Characterization of the Microbiological Status in Primary Ciliary Dyskinesia: An Italian Multicentre Study.**
 
 Pediatr Pulmonol · [PMID 42910897](https://pubmed.ncbi.nlm.nih.gov/42910897/) · [DOI](https://doi.org/10.1002/ppul.71875) · Abstract
+
+> Catalog note · Two meeting abstracts appear to describe the same Italian series. In 2025 the authors reported 19 negative samples, 41 colonized participants, 20 with acute infection and two missing tests. The 2026 abstract and the journal abstract give 21 negative, 41 colonized and 20 with acute infection. No accessible account explains the change or gives the numbers retested by group.
+
+> Checked against · [Ferraro et al., 2025 ERS abstract PA5904, two missing baseline tests · Study context only](https://publications.ersnet.org/content/erj/66/suppl69/pa5904) · [Ferraro et al., 2026 ERS abstract PA2798, revised baseline counts and one-year percentages · Study context only](https://publications.ersnet.org/content/erj/68/suppl70/pa2798)
 
 - Study · PMID-42910897 · [Initial categories based on respiratory microbiology and illness](EVIDENCE.md#pcd-baseline) · [Persistence or change of category](EVIDENCE.md#pcd-state)
 - Participant groups · Children and adolescents, Adults (study description)
@@ -4464,9 +4486,9 @@ Nature · [PMID 37468586](https://pubmed.ncbi.nlm.nih.gov/37468586/) · [DOI](ht
 
 Shock · [PMID 23603769](https://pubmed.ncbi.nlm.nih.gov/23603769/) · [DOI](https://doi.org/10.1097/shk.0b013e318295a40a) · Abstract and secondary review
 
-> Catalog note · The abstract dates shock from admission. Kleinertz dates symptoms from injury. The two time origins and event descriptions may differ. The report cited in a later paper on burn injury concerns the decline in receptor response before shock, leaving the presentation comparison supported by the abstract alone. The later Utrecht report may overlap.
+> Catalog note · The abstract dates shock from admission. Kleinertz dates symptoms from injury. Kilpatrick distinguishes the admission comparison from the serial decline but uses both sepsis and septic shock when discussing this series. The later Utrecht report may overlap.
 
-> Checked against · [Kleinertz, Discussion, p. 57, reference 37 · injury-timing](https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00070233/Diss_Kleinertz.pdf#page=57) · [Article discussion of the serial decline, reference 16 · injury-serial-response](https://www.mdpi.com/1660-4601/18/4/2187)
+> Checked against · [Kleinertz, Discussion, p. 57, reference 37 · injury-timing](https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00070233/Diss_Kleinertz.pdf#page=57) · [Article discussion of the serial decline, reference 16 · injury-serial-response](https://www.mdpi.com/1660-4601/18/4/2187) · [Kilpatrick, July 2013 issue commentary, pp. 1–2, reference 4, admission and serial comparisons · injury-receptor, injury-serial-response, injury-timing](https://www.academia.edu/5978604/What_s_New_in_Shock_July_2013_1)
 
 - Study · TRAUMA-UTRECHT · [Neutrophil receptor response at presentation and subsequent clinical course](EVIDENCE.md#injury-receptor) · [Septic shock during intensive care after major injury](EVIDENCE.md#injury-timing) · [Change in neutrophil receptor response before shock](EVIDENCE.md#injury-serial-response)
 - PubMed age headings · Adult · Aged · Middle Aged · Young Adult
@@ -5883,11 +5905,11 @@ JAMA Oncol · [PMID 27532508](https://pubmed.ncbi.nlm.nih.gov/27532508/) · [DOI
 
 J Crohns Colitis · [PMID 29757355](https://pubmed.ncbi.nlm.nih.gov/29757355/) · [DOI](https://doi.org/10.1093/ecco-jcc/jjy057) · Abstract and secondary review
 
-> Catalog note · A later article gives 17 conversions among 90 initially negative participants in this series, distinct from its own study population. The single clinical history, preventive treatment counts and blood test exception rely on the original abstract.
+> Catalog note · This Hong Kong study enrolled 83 people with inflammatory bowel disease and 25 with rheumatic disorders. One review lists all 108 under bowel disease. Its tables also show one group of 14 treated people and one later diagnosis. Lee describes two groups of 14, one positive at baseline and one positive later. The review cannot supply a risk estimate among persistently positive blood tests. Kim et al. describe 15 conversions among 78 people with bowel disease. This is a subgroup of the same study and contributes to its 17 conversions.
 
-> Checked against · [Discussion of the earlier screening study, reference 39 · lee-conversion](https://pmc.ncbi.nlm.nih.gov/articles/PMC10331078/)
+> Checked against · [Discussion of the earlier screening study, reference 39 · lee-conversion](https://pmc.ncbi.nlm.nih.gov/articles/PMC10331078/) · [Sodré-Alves et al., supplementary Table 5, Lee \[80\], one later diagnosis after completion of prevention · lee-course](https://pmc-oa-opendata.s3.amazonaws.com/PMC10962359.1/1678-9849-rsbmt-57-e00402-2024-supp5.pdf#page=1) · [Sodré-Alves et al., supplementary Table 3, Lee \[80\], one treatment group of 14 · Study context only](https://pmc-oa-opendata.s3.amazonaws.com/PMC10962359.1/1678-9849-rsbmt-57-e00402-2024-supp3.pdf#page=1) · [Sodré-Alves et al., supplementary Table 2, Lee \[80\], population label differs from the original study · Study context only](https://pmc-oa-opendata.s3.amazonaws.com/PMC10962359.1/1678-9849-rsbmt-57-e00402-2024-supp2.pdf#page=1) · [Sodré-Alves et al., reference 80 identifies this report · Study context only](https://pmc.ncbi.nlm.nih.gov/articles/PMC10962359/#B80) · [Kim et al., Discussion, reference 11, inflammatory bowel disease subgroup · lee-ibd](https://pmc.ncbi.nlm.nih.gov/articles/PMC8175966/#s4)
 
-- Study · LEE2018-SERIAL · [Change in study classification during treatment](EVIDENCE.md#lee-conversion) · [Persistent positive test followed by tuberculosis](EVIDENCE.md#lee-course)
+- Study · LEE2018-SERIAL · [Change in study classification during treatment](EVIDENCE.md#lee-conversion) · [Persistent positive test followed by tuberculosis](EVIDENCE.md#lee-course) · [Newly positive screening result among participants with inflammatory bowel disease](EVIDENCE.md#lee-ibd)
 - PubMed age headings · Adult · Middle Aged · Young Adult
 
 <a id="31832822"></a>
@@ -6273,7 +6295,11 @@ Proc Natl Acad Sci U S A · [PMID 2480603](https://pubmed.ncbi.nlm.nih.gov/24806
 
 **Haemopoietic cell kinetics in humans treated with rGM-CSF.**
 
-Int J Cancer · [PMID 1370226](https://pubmed.ncbi.nlm.nih.gov/1370226/) · [DOI](https://doi.org/10.1002/ijc.2910500107) · Abstract
+Int J Cancer · [PMID 1370226](https://pubmed.ncbi.nlm.nih.gov/1370226/) · [DOI](https://doi.org/10.1002/ijc.2910500107) · Abstract and secondary review
+
+> Catalog note · Van Pelt et al. cite the Lord GM-CSF study for prolonged circulation of neutrophils. They distinguish it from a separate study of G-CSF and from their own volunteers. Lord’s review describes normal release timing and a longer half-life. The original abstract supplies the approximate fold changes.
+
+> Checked against · [Van Pelt et al., Discussion on enhanced production, reference 38](https://www.sciencedirect.com/science/article/pii/S0006497120612332) · [Lord, review of cell kinetics, GM-CSF section of the summary](https://pubmed.ncbi.nlm.nih.gov/1281018/)
 
 - Study · LORD1992-LUNG · [Neutrophil release and peripheral half-life](EVIDENCE.md#marrow-lung)
 - PubMed age headings · Middle Aged
@@ -7051,7 +7077,7 @@ Am J Respir Crit Care Med · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/195
 
 EClinicalMedicine · [PMID 35274090](https://pubmed.ncbi.nlm.nih.gov/35274090/) · [DOI](https://doi.org/10.1016/j.eclinm.2022.101328) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8902614/) · Article and tables
 
-> Catalog note · Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort.
+> Catalog note · Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort. The adjusted estimates use LASSO with post-selection inference. Table 2 reports the asymmetric interval for the initial immune test exactly as displayed. It need not be symmetric on the log scale.
 
 - Study · CORTIS-HR · [Interferon release assay positivity at entry](EVIDENCE.md#cortis-response) · [Pulmonary tuberculosis classified as present at enrollment](EVIDENCE.md#cortis-prevalent) · [Newly identified pulmonary tuberculosis after baseline assessment](EVIDENCE.md#cortis-incident) · [Absence of reported symptoms at diagnosis](EVIDENCE.md#cortis-symptoms)
 - Participant groups · Adults (study description)
@@ -7078,9 +7104,9 @@ Lancet Glob Health · [PMID 41109258](https://pubmed.ncbi.nlm.nih.gov/41109258/)
 
 J Immunol · [PMID 12193745](https://pubmed.ncbi.nlm.nih.gov/12193745/) · [DOI](https://doi.org/10.4049/jimmunol.169.5.2712) · Abstract and secondary review
 
-> Catalog note · A review of eosinophil recruitment attributes the appearance of multiple cell types in the skin to this report. Sim et al. also cite it for the tissue neutrophil finding in atopic volunteers. Neither description checks the separate test of circulating neutrophils.
+> Catalog note · A review of eosinophil recruitment attributes the appearance of multiple cell types in the skin to this report. Sim et al. also cite it for the tissue neutrophil finding in atopic volunteers. Neither description checks the separate test of circulating neutrophils. Bumbacea et al. specifically cite Menzies-Gow for detectable surface CCR3 without evidence of a functional response. This is a separate result from the appearance of cells in skin.
 
-> Checked against · [Eosinophil recruitment review, skin findings, reference 69 · skin-eotaxin](https://onlinelibrary.wiley.com/doi/10.1111/j.1398-9995.2004.00476.x) · [Sim et al., Introduction, reference 10 · skin-eotaxin](https://pmc.ncbi.nlm.nih.gov/articles/PMC12255321/)
+> Checked against · [Eosinophil recruitment review, skin findings, reference 69 · skin-eotaxin](https://onlinelibrary.wiley.com/doi/10.1111/j.1398-9995.2004.00476.x) · [Sim et al., Introduction, reference 10 · skin-eotaxin](https://pmc.ncbi.nlm.nih.gov/articles/PMC12255321/) · [Bumbacea et al., p. 375, Discussion, reference 14, circulating neutrophils · skin-eotaxin-receptor](https://thorax.bmj.com/content/thoraxjnl/59/5/372.full.pdf#page=4)
 
 - Study · PMID-12193745 · [Cells appearing in skin after local chemokine exposure](EVIDENCE.md#skin-eotaxin) · [Neutrophil responsiveness in a separate cell test](EVIDENCE.md#skin-eotaxin-receptor)
 - PubMed age headings · Adolescent · Adult · Middle Aged
@@ -7186,6 +7212,10 @@ Science · [PMID 31672891](https://pubmed.ncbi.nlm.nih.gov/31672891/) · [DOI](h
 **Comparison of hospitalized solid organ transplant recipients and nonimmunocompromised patients with pandemic H1N1 infection: a retrospective cohort study.**
 
 Transplantation · [PMID 21577178](https://pubmed.ncbi.nlm.nih.gov/21577178/) · [DOI](https://doi.org/10.1097/tp.0b013e3182200e5c) · Abstract
+
+> Catalog note · The original abstract reports more asthma and smoking at baseline in the comparison group. Myles et al. independently describe the asthma imbalance. Their discussion does not check hospital outcomes for the 17 recipients and 49 controls.
+
+> Checked against · [Myles et al., Discussion, reference 15, baseline asthma only · Study context only](https://pmc.ncbi.nlm.nih.gov/articles/PMC3612580/#b15)
 
 - Study · INPATIENT2011 · [Outcomes after hospital admission with influenza](EVIDENCE.md#p06-p3)
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
@@ -8791,7 +8821,11 @@ Lancet Rheumatol · [PMID 38251591](https://pubmed.ncbi.nlm.nih.gov/38251591/) �
 
 **In vitro functions of neutrophils induced by treatment with rhG-CSF in severe congenital neutropenia.**
 
-Eur J Haematol · [PMID 1704852](https://pubmed.ncbi.nlm.nih.gov/1704852/) · [DOI](https://doi.org/10.1111/j.1600-0609.1991.tb00531.x) · Abstract
+Eur J Haematol · [PMID 1704852](https://pubmed.ncbi.nlm.nih.gov/1704852/) · [DOI](https://doi.org/10.1111/j.1600-0609.1991.tb00531.x) · Abstract and secondary review
+
+> Catalog note · Fossat et al. explicitly distinguish the five patients studied by Roesler from their own series. They cite a separate paper for a proposed explanation. That explanation is outside the reported migration comparison.
+
+> Checked against · [Fossat et al., Discussion, p. 325, preceding Table IV, reference 22](https://www.academia.edu/77170308/In_vivo_stimulation_of_neutrophil_function_by_lenograstim_glycosylated_rHug_CSF_in_oncohematologic_patients_Results_of_a_phase_I_trial)
 
 - Study · ROESLER1991-SCN-FUNCTION · [Directed cell migration](EVIDENCE.md#p01-h6)
 
@@ -8852,7 +8886,11 @@ J Am Heart Assoc · [PMID 42999988](https://pubmed.ncbi.nlm.nih.gov/42999988/) �
 
 **Natural killer cell activity following T-cell depleted allogeneic bone marrow transplantation.**
 
-Br J Haematol · [PMID 3513817](https://pubmed.ncbi.nlm.nih.gov/3513817/) · [DOI](https://doi.org/10.1111/j.1365-2141.1986.tb02952.x) · Abstract
+Br J Haematol · [PMID 3513817](https://pubmed.ncbi.nlm.nih.gov/3513817/) · [DOI](https://doi.org/10.1111/j.1365-2141.1986.tb02952.x) · Abstract and secondary review
+
+> Catalog note · Keever et al. cite the original report for elevated activity on a B-cell readout at weeks 12–14. Rooney describes a decline toward normal by then. These statements can coexist. Klingemann cites Rooney and another report for early recovery after T-cell depletion. Craston describes activity on additional targets by weeks 4–6. The earlier recovery at weeks 2–3 and the identification of a peak rely on Rooney’s abstract.
+
+> Checked against · [Keever et al., Discussion of the later B-cell readout, reference 37](https://www.researchgate.net/publication/20037278_InterSeukin_2-activated_killer_cells_in_patients_following_transplants_of_soybean_lectin-separated_and_E_rosette-depleted_bone_marrow) · [Klingemann, p. 91, NK cell recovery after transplantation, references 22 and 23](https://www.researchgate.net/publication/12573935_Relevance_and_Potential_of_Natural_Killer_Cells_in_Stem_Cell_Transplantation) · [Craston, UCL thesis, printed pp. 42–43, discussion citing Rooney et al. (1986)](https://discovery.ucl.ac.uk/id/eprint/10104239/1/Cellular_mediators_of_anti-leu.pdf#page=43)
 
 - Study · PMID-3513817 · [Time course of natural killer cell activity](EVIDENCE.md#nk-lysis)
 - PubMed age headings · Adolescent · Adult · Middle Aged
@@ -9586,6 +9624,22 @@ Blood · [PMID 26261239](https://pubmed.ncbi.nlm.nih.gov/26261239/) · [DOI](htt
 - Reported setting · France
 - PubMed age headings · Adult
 
+<a id="596944"></a>
+### Sienknecht 1977 · 596944
+
+**Felty's syndrome. Clinical and serological analysis of 34 cases.**
+
+Ann Rheum Dis · [PMID 596944](https://pubmed.ncbi.nlm.nih.gov/596944/) · [DOI](https://doi.org/10.1136/ard.36.6.500) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1000154/) · Article and tables
+
+> Catalog note · This Toronto series included 34 people with rheumatoid arthritis, splenomegaly and at least one low blood count. The average age at diagnosis was 56 years (41–72). Follow-up ranged from three months to 11 years. Four died and three were lost. The 18 examined again in 1975 are a subset. The 30 initial marrow examinations, 12 operations and seven paired marrow assessments have different denominators. Table 5 supports 21/30 with increased granulocyte production and 27/30 with normal or increased production. The Discussion calls 90% increased. We follow the table and Results. A separate cellularity row gives an inconsistent percentage for 20/30.
+
+> Checked against · [Methods and eligibility, p. 500](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/634f333d1f0a/annrheumd00081-0012.png) · [Age and follow-up, p. 501](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/e65b24483157/annrheumd00081-0013.png) · [Blood counts and marrow assessment at diagnosis, Table 4, p. 502](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/b5b7e71fab86/annrheumd00081-0014.png) · [Marrow findings, Table 5, p. 503](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/70cc543c11a5/annrheumd00081-0015.png) · [Paired marrow findings after surgery, Table 7, p. 504](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/5b263a336f65/annrheumd00081-0016.png) · [Infection histories and later follow-up, p. 505](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/f91a82171c93/annrheumd00081-0017.png) · [Discussion of clinical correlations, p. 506](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/6036ea94c597/annrheumd00081-0018.png)
+
+- Study · SIENKNECHT1977-FELTY · [Granulocyte production and mature cells in marrow](EVIDENCE.md#felty-toronto-marrow) · [Low total white count and low neutrophil count](EVIDENCE.md#felty-toronto-blood) · [Patients with infection and the relation to total white count](EVIDENCE.md#felty-toronto-history) · [Classification of granulocyte production after splenectomy](EVIDENCE.md#felty-toronto-paired) · [Infections after surgery by earlier infection history](EVIDENCE.md#felty-toronto-later)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Canada
+- PubMed age headings · Adolescent · Adult · Aged · Middle Aged
+
 <a id="25802354"></a>
 ### Sigurgeirsson 2015 · 25802354
 
@@ -9736,9 +9790,9 @@ Clin Gastroenterol Hepatol · [PMID 36343846](https://pubmed.ncbi.nlm.nih.gov/36
 
 Transplantation · [PMID 10868622](https://pubmed.ncbi.nlm.nih.gov/10868622/) · [DOI](https://doi.org/10.1097/00007890-200006150-00006) · Abstract and secondary review
 
-> Catalog note · Shannon-Lowe reports the late recipient and control frequencies separately. The abstract gives the pooled detection count. Caltenco-Serrano discusses liver and kidney recipients together, citing Singhal and Engstrand. The review does not identify both liver cases or establish their test sequence.
+> Catalog note · Shannon-Lowe reports the late recipient and control frequencies separately. The abstract gives the pooled detection count. Caltenco-Serrano discusses liver and kidney recipients together, citing Singhal and Engstrand. The review does not identify both liver cases or establish their test sequence. Benz et al. cite Singhal alone for the absence of a detectable response before symptoms and the later relationship to PCR negativity. The wording does not specify a time lag.
 
-> Checked against · [Shannon-Lowe, UCL thesis, p. 61, comparison citing Singhal et al. (2000) · liver-tetramer, liver-tetramer-late](https://discovery.ucl.ac.uk/id/eprint/10119954/1/out.pdf#page=62) · [Caltenco-Serrano, p. 181, references 62–63, two organ studies discussed together · Study context only](https://www.medigraphic.com/pdfs/lamicro/mi-2001/mi014e.pdf#page=6)
+> Checked against · [Shannon-Lowe, UCL thesis, p. 61, comparison citing Singhal et al. (2000) · liver-tetramer, liver-tetramer-late](https://discovery.ucl.ac.uk/id/eprint/10119954/1/out.pdf#page=62) · [Caltenco-Serrano, p. 181, references 62–63, two organ studies discussed together · Study context only](https://www.medigraphic.com/pdfs/lamicro/mi-2001/mi014e.pdf#page=6) · [Benz et al., p. 1202, introduction, sole citation 20 in the passage on primary infection · liver-tetramer-course](https://www.gastrojournal.org/article/S0016508502244984/pdf#page=2)
 
 - Study · LIVER-TETRAMER · [CD8 T cells binding the selected CMV probe](EVIDENCE.md#liver-tetramer) · [Order of symptoms, treatment, test conversion and CD8 detection](EVIDENCE.md#liver-tetramer-course) · [Proportion of CD8 cells binding the CMV probe in each group](EVIDENCE.md#liver-tetramer-late)
 
@@ -10041,7 +10095,9 @@ N Engl J Med · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/) · [DOI
 
 Ann Allergy Asthma Immunol · [PMID 42425271](https://pubmed.ncbi.nlm.nih.gov/42425271/) · [DOI](https://doi.org/10.1016/j.anai.2026.06.039) · Abstract
 
-> Checked against · [Publisher excerpt on participants and study setting · Study context only](https://www.sciencedirect.com/science/article/pii/S108112062600325X)
+> Catalog note · An earlier RAISE conference abstract reports manifestations in 31 of 45 carriers. It gives 29 and 60% for inflammatory or autoimmune symptoms, although 29/45 is 64.4%. The later report covers 54 respondents. The two summaries cannot be pooled, used as independent series or compared as a trend.
+
+> Checked against · [Publisher excerpt on participants and study setting · Study context only](https://www.sciencedirect.com/science/article/pii/S108112062600325X) · [RAISE conference abstract, 2025, 45 participants in a preliminary report · Study context only](https://www.annallergy.org/article/S1081-1206%2825%2900631-3/pdf#page=1)
 
 - Study · US-CGD-CARRIERS · [Infections and inflammatory manifestations reported in a carrier registry](EVIDENCE.md#carrier-survey)
 - Participant groups · Infants and toddlers, Adults, Older adults (study description)
