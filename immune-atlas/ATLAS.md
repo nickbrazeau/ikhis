@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 1892 observations · 867 source records · 1142 terms
+286 questions across 12 families · 1949 observations · 884 source records · 1146 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 867 source records, 8 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 884 source records, 8 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -506,8 +506,8 @@ Evidence · [Infections in six-month periods](EVIDENCE.md#whim-six-clinical) · 
 
 **Two results in detail** · Same study
 
-- **HOST** · [Neutrophil and lymphocyte frequencies in marrow](EVIDENCE.md#whim-marrow) · [McDermott 2014](SOURCES.md#24523241) · Article result excerpt
-- **PATHOGEN** · [Infections in six-month periods](EVIDENCE.md#whim-six-clinical) · [McDermott 2014](SOURCES.md#24523241) · Article result excerpt
+- **HOST** · [Neutrophil and lymphocyte frequencies in marrow](EVIDENCE.md#whim-marrow) · [McDermott 2014](SOURCES.md#24523241) · Article and table excerpts
+- **PATHOGEN** · [Infections in six-month periods](EVIDENCE.md#whim-six-clinical) · [McDermott 2014](SOURCES.md#24523241) · Article and table excerpts
 
 The marrow proportions in three adults can fall when other populations expand. Their earlier infection histories also span more time than the treated interval.
 
@@ -1094,9 +1094,9 @@ Start here · [Skin permeability](#skin-barrier) · Across families · [Sustaini
 
 **Does less water loss through skin explain fewer skin infections?**
 
-**HOST** — In atopic dermatitis, lesional skin lost less water with dupilumab than with placebo at day 42. The estimated difference was −7.99 g/m²/h. Differences varied across visits.
+**HOST** — Affected skin lost less water on average with dupilumab than with placebo on days 3 and 42. The day 42 difference was −7.99 g/m²/h among groups with 34 and 22 observed readings. Intervals for days 7 through 28 included zero.
 
-Evidence · [Lesional transepidermal water loss](EVIDENCE.md#p03-h1) · [Basal water loss on skin without a visible lesion](EVIDENCE.md#adrn-intact) · [Area under the water-loss curve during a surface challenge](EVIDENCE.md#adrn-curve)
+Evidence · [Lesional transepidermal water loss](EVIDENCE.md#p03-h1) · [Basal water loss on skin without a visible lesion](EVIDENCE.md#adrn-intact) · [Area under the water-loss curve during a surface challenge](EVIDENCE.md#adrn-curve) · [Basal water loss at consecutive blinded visits on affected skin](EVIDENCE.md#adrn-lesion-series)
 
 **PATHOGEN** — The same trial listed two people with boils, both in the placebo-first group. A separate pooled analysis found a lower rate of adjudicated non-herpetic skin infection with dupilumab.
 
@@ -1304,9 +1304,9 @@ Related questions · [Airway clearance](#airway-clearance) · [Responses in anti
 
 **Does a skin swab count as a skin infection?**
 
-**HOST** — The surface organism was detected in all participants in one dermatitis report. The study measured a change in abundance at day 28. That result measures the skin surface.
+**HOST** — All participants in the ADRN-09 analysis carried S. aureus at entry. Surface measurements on affected skin were lower with dupilumab at day 3 and at the primary day 28 comparison. The day 7 interval included no difference.
 
-Evidence · [Surface Staphylococcus aureus abundance](EVIDENCE.md#dermatitis-burden)
+Evidence · [Surface Staphylococcus aureus abundance](EVIDENCE.md#dermatitis-burden) · [Early change in the surface measurement of S. aureus on affected skin](EVIDENCE.md#adrn-burden-series)
 
 **PATHOGEN** — The same trial listed boils as adverse events. In a separate preschool trial, 10 vs 19 children had adjudicated non-herpetic skin infections. The estimate for all infections was less conclusive.
 
@@ -1342,7 +1342,7 @@ Related questions · [Skin permeability](#skin-barrier) · [Recruitment into tis
 
 **HOST** — In one randomized study, the average improvement in a tissue expression score exceeded 100%. Two thirds of treated participants met a clinical response threshold. A surface bacterial signal fell during treatment and later returned toward baseline.
 
-Evidence · [Average improvement on a composite lesional gene expression scale](EVIDENCE.md#explore-rna) · [At least a 75% reduction in eczema severity](EVIDENCE.md#explore-easi) · [Abundance of S. aureus in lesional skin over time](EVIDENCE.md#explore-surface)
+Evidence · [Average improvement on a composite lesional gene expression scale](EVIDENCE.md#explore-rna) · [At least a 75% reduction in eczema severity](EVIDENCE.md#explore-easi) · [Abundance of S. aureus in lesional skin over time](EVIDENCE.md#explore-surface) · [Mean percentage change in eczema area and severity](EVIDENCE.md#explore-mean)
 
 **PATHOGEN** — The adverse-event table listed two people with infected dermatitis in the placebo group and none in the active group. Folliculitis showed the reverse pattern. A separate pediatric cohort counted coded skin and soft tissue diagnoses during systemic care.
 
@@ -1438,28 +1438,32 @@ Related questions · [Filaggrin and the skin barrier](#skin-inheritance) · [Cou
 
 **Do measures of the skin barrier and clinical events describe the same treatment response?**
 
-**HOST** — In a small study, target lesions lost water more slowly and their outer layer held more water at week 16. A separate expression analysis used biopsies from 13 participants who continued therapy for two years, with a placebo comparison only at week 16.
+**HOST** — All 16 TraSki participants had paired water-loss measurements. Lesional water loss fell and hydration rose. In a separate study the expression analysis followed a selected group of 13 participants into year two. The number of available profiles varied by visit.
 
 Evidence · [Water loss across target lesions during treatment](EVIDENCE.md#tralo-tewl) · [Water content in the outer skin layer](EVIDENCE.md#tralo-hydration) · [Change in the skin gene expression profile](EVIDENCE.md#tralo-transcript)
 
-**PATHOGEN** — A trial pool recorded fewer skin infections requiring systemic therapy with tralokinumab than with placebo. A registry found a higher unadjusted hazard of skin infection with tralokinumab than with dupilumab.
+**PATHOGEN** — TraSki counted four herpes simplex events but did not report how many people had them. Pooled placebo-controlled trials recorded fewer skin infections requiring systemic therapy with tralokinumab. A registry comparing tralokinumab with dupilumab found a higher unadjusted hazard.
 
-Evidence · [Skin infections requiring systemic treatment](EVIDENCE.md#tralo-skin) · [Reports of eczema herpeticum](EVIDENCE.md#tralo-eczema) · [Recurrent skin infections including herpetic events](EVIDENCE.md#ad-bioday)
+Evidence · [Skin infections requiring systemic treatment](EVIDENCE.md#tralo-skin) · [Reports of eczema herpeticum](EVIDENCE.md#tralo-eczema) · [Recurrent skin infections including herpetic events](EVIDENCE.md#ad-bioday) · [Herpes simplex reports during TraSki](EVIDENCE.md#traski-simplex) · [Common cold reports during TraSki](EVIDENCE.md#traski-cold) · [COVID-19 reports during TraSki](EVIDENCE.md#traski-covid) · [Pityriasis versicolor in the TraSki safety table](EVIDENCE.md#traski-skin)
 
 **Two results in detail** · Overlapping studies
 
-- **HOST** · [Change in the skin gene expression profile](EVIDENCE.md#tralo-transcript) · [Guttman-Yassky 2024](SOURCES.md#38563683) · Article and table excerpts
+- **HOST** · [Change in the skin gene expression profile](EVIDENCE.md#tralo-transcript) · [Guttman-Yassky 2024](SOURCES.md#38563683) · Article and tables
 - **PATHOGEN** · [Skin infections requiring systemic treatment](EVIDENCE.md#tralo-skin) · [Simpson 2022](SOURCES.md#36082590) · Article and tables
 
 The biopsy trial contributes to the pooled clinical comparison. The sampled lesions reflect a subset of participants, while infections were counted across entire treatment groups.
 
 **What would change this reading?** A clinical contrast that persists after excluding the biopsy trial would give a separate check on the treatment result. Individual mediation would remain unresolved.
 
+Shared study labels · NCT04556461
+
 Study overlap · NCT03131648
+
+Follow-up · [Paired skin measurements and adverse-event reports](FOLLOWUP.md#traski-series)
 
 **Overlapping trials** — The comparators differ. A placebo comparison can favor treatment while an active comparison favors another drug. The registry also uses a different definition and time scale.
 
-**Limits** — The trial pool includes the biopsy trial and does not link a person’s water loss to later infection. Treatment selection, initial severity and how clinicians record events could explain some of the registry difference.
+**Limits** — No report relates each participant’s change in water loss to later infection. The trial pool includes the biopsy trial. Initial severity, care choices and how clinicians record events can influence the registry comparison.
 
 Dictionary · [Maintain the skin barrier](DICTIONARY.md#fn.maintain-skin-barrier) · [Tralokinumab (anti-IL-13)](DICTIONARY.md#pt.tralokinumab) · [Skin](DICTIONARY.md#site.skin) · [Basal transepidermal water loss](DICTIONARY.md#hm.tewl-basal) · [Skin biopsy gene expression](DICTIONARY.md#hm.skin-biopsy-gene-expression)
 
@@ -1474,7 +1478,7 @@ Related questions · [Comparing eczema treatments](#skin-comparators) · [Filagg
 
 **HOST** — In a separate randomized study, average water loss differed more clearly on affected skin at day 42. On unaffected skin the intervals included zero for basal water loss and the challenge summary.
 
-Evidence · [Lesional transepidermal water loss](EVIDENCE.md#p03-h1) · [Basal water loss on skin without a visible lesion](EVIDENCE.md#adrn-intact) · [Area under the water-loss curve during a surface challenge](EVIDENCE.md#adrn-curve)
+Evidence · [Lesional transepidermal water loss](EVIDENCE.md#p03-h1) · [Basal water loss on skin without a visible lesion](EVIDENCE.md#adrn-intact) · [Area under the water-loss curve during a surface challenge](EVIDENCE.md#adrn-curve) · [Basal water loss at consecutive blinded visits on affected skin](EVIDENCE.md#adrn-lesion-series)
 
 **PATHOGEN** — Across seven trials, overall infection rates were similar. The coded skin category captured 40 vs 55 people. Clinical adjudication of nonherpetic skin infections in six contributing trials captured 113 vs 122.
 
@@ -1504,13 +1508,13 @@ Related questions · [Skin permeability](#skin-barrier) · [Viral events in ecze
 
 **Why do estimates differ when the report counts repeated events or narrows the diagnosis?**
 
-**HOST** — The response in the small EXPLORE trial described the area and severity of eczema. It supplied no measure of whether a patient would have a later viral episode.
+**HOST** — In EXPLORE, the mean eczema score fell 75.2% with dupilumab. The proportion of participants whose score fell by at least 75% was 66.7%. Neither measure links a person’s response to a later viral episode.
 
-Evidence · [At least a 75% reduction in eczema severity](EVIDENCE.md#explore-easi)
+Evidence · [At least a 75% reduction in eczema severity](EVIDENCE.md#explore-easi) · [Mean percentage change in eczema area and severity](EVIDENCE.md#explore-mean)
 
 **PATHOGEN** — In the larger pooled report, the broad herpesvirus category had a ratio of 1.22 for affected people and 1.39 for events. A composite restricted to eczema herpeticum or zoster gave 0.31 for affected people.
 
-Evidence · [People and events in the broad herpesvirus category](EVIDENCE.md#ad-pool-herpes) · [Eczema herpeticum or herpes zoster](EVIDENCE.md#ad-pool-composite) · [Examples of separately coded adverse events](EVIDENCE.md#ad-pool-terms) · [All infections, skin infections and selected viral outcomes](EVIDENCE.md#ad-meta-eight)
+Evidence · [People and events in the broad herpesvirus category](EVIDENCE.md#ad-pool-herpes) · [Eczema herpeticum or herpes zoster](EVIDENCE.md#ad-pool-composite) · [Examples of separately coded adverse events](EVIDENCE.md#ad-pool-terms) · [All infections, skin infections and selected viral outcomes](EVIDENCE.md#ad-meta-eight) · [Herpes simplex reports during TraSki](EVIDENCE.md#traski-simplex)
 
 **Two results in detail** · Different study labels
 
@@ -2104,13 +2108,13 @@ Related questions · [Mast cells in chronic urticaria](#mast-cell-response) · [
 
 **Does a change in inflammatory cells beneath an airway surface imply that the surface has recovered?**
 
-**HOST** — Tezepelumab and placebo groups differed in the change in submucosal eosinophils. The neutrophil estimate was less precise. A smaller biopsy set supplied separate measurements of intact epithelial coverage.
+**HOST** — The change in eosinophils differed between groups. In the smaller set with paired assessments of the bronchial lining, the estimated difference in intact coverage was 2.20 percentage points (95% CI −6.61 to 11.01). The registry expresses each group’s change as a ratio.
 
-Evidence · [Change in eosinophil density below the bronchial epithelium](EVIDENCE.md#cascade-eos) · [Change in neutrophil density in bronchial tissue](EVIDENCE.md#cascade-neut) · [Change in the fraction of bronchial epithelium judged intact](EVIDENCE.md#cascade-epithelium)
+Evidence · [Change in eosinophil density below the bronchial epithelium](EVIDENCE.md#cascade-eos) · [Change in neutrophil density in bronchial tissue](EVIDENCE.md#cascade-neut) · [Change in the fraction of bronchial epithelium judged intact](EVIDENCE.md#cascade-epithelium) · [Percentage-point change in intact bronchial lining](EVIDENCE.md#cascade-intact-points) · [Absolute changes in damaged and denuded surface](EVIDENCE.md#cascade-surface-loss) · [Absolute change in reticular basement membrane thickness](EVIDENCE.md#cascade-width) · [Final relative to initial reticular basement membrane thickness](EVIDENCE.md#cascade-width-ratio)
 
-**PATHOGEN** — Nasopharyngitis was reported in 22 and 21 people in the full treatment groups. These totals include participants without paired tissue measurements.
+**PATHOGEN** — The registers agree that 22 and 21 people reported nasopharyngitis but name different reporting periods. The paper and the EMA disagree on the severe infection count. Serious influenza in the registry has a separate definition.
 
-Evidence · [Participants with reported nasopharyngitis](EVIDENCE.md#cascade-nose)
+Evidence · [Participants with reported nasopharyngitis](EVIDENCE.md#cascade-nose) · [Influenza recorded as a serious adverse event](EVIDENCE.md#cascade-influenza) · [Severe infection as an event of special interest](EVIDENCE.md#cascade-severe)
 
 **Two results in detail** · Same study
 
@@ -2121,13 +2125,15 @@ The biopsy comparison required evaluable tissue. The clinical comparison used th
 
 **What would change this reading?** A relationship with subsequent lower-airway outcomes within the paired biopsy group would better support clinical relevance of the measured tissue change.
 
-> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began. The scope of a published correction remains unverified for PMID 34256031.
 
 Shared study labels · NCT03688074
 
+Follow-up · [Bronchial coverage and nasal illness](FOLLOWUP.md#cascade-paired)
+
 **Shared trial** — A large relative change in one cell population can coexist with little separation in the average integrity measure. Cell counts and epithelial appearance answer different questions even at one site.
 
-**Limits** — Neither the paired biopsies nor the safety table establish a link between an individual’s tissue response and subsequent illness. Morphology alone cannot establish restored barrier function.
+**Limits** — The published group summaries cannot link an individual’s tissue response with later illness. The severe infection discrepancy is unresolved. Microscopic appearance alone does not show that barrier function recovered.
 
 Dictionary · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation) · [Bronchial mucosa](DICTIONARY.md#site.bronchial) · [Thymic stromal lymphopoietin](DICTIONARY.md#mol.tslp) · [Tezepelumab](DICTIONARY.md#drug.tezepelumab) · [Eosinophil](DICTIONARY.md#cell.eosinophil) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Epithelial cell](DICTIONARY.md#cell.epithelium)
 
@@ -2142,11 +2148,11 @@ Related questions · [Airway signals, asthma attacks and respiratory illness](#a
 
 **HOST** — The severe asthma trial found changes in exhaled nitric oxide, blood eosinophils and lung function. The number with results differed across measures. The annual attack rate was lower in the active group.
 
-Evidence · [Change in fractional exhaled nitric oxide](EVIDENCE.md#nav-feno) · [Change in circulating eosinophil count](EVIDENCE.md#nav-blood) · [Change in prebronchodilator FEV₁](EVIDENCE.md#nav-volume) · [Annualized rate of asthma exacerbations](EVIDENCE.md#nav-annual)
+Evidence · [Change in fractional exhaled nitric oxide](EVIDENCE.md#nav-feno) · [Change in circulating eosinophil count](EVIDENCE.md#nav-blood) · [Change in prebronchodilator FEV₁](EVIDENCE.md#nav-volume) · [Annualized rate of asthma exacerbations](EVIDENCE.md#nav-annual) · [Early change in prebronchodilator FEV₁](EVIDENCE.md#nav-volume-early) · [Annual asthma attack rates by initial blood eosinophil count](EVIDENCE.md#nav-eos-strata)
 
-**PATHOGEN** — A pooled analysis counted people whose attacks overlapped reported respiratory illness. Its window began seven days before an attack. The original trial also reported respiratory diagnoses separately, with different patterns by label.
+**PATHOGEN** — NAVIGATOR recorded 46 people with severe infection in each group. Upper respiratory labels showed different patterns. A pooled analysis separately counted people with a reported respiratory illness near an attack, starting seven days before it.
 
-Evidence · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#nav-illness) · [Participants with an asthma exacerbation overlapping a reported respiratory illness attributed to infection](EVIDENCE.md#tez-overlap)
+Evidence · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#nav-illness) · [Participants with an asthma exacerbation overlapping a reported respiratory illness attributed to infection](EVIDENCE.md#tez-overlap) · [Participants with a severe infection](EVIDENCE.md#nav-severe)
 
 **Two results in detail** · Overlapping studies
 
@@ -2160,6 +2166,8 @@ Fewer attacks can reduce the number coinciding with infection even if infection 
 Shared study labels · NCT03347279
 
 Study overlap · NCT03347279
+
+Follow-up · [Lower attack rates and severe infections in NAVIGATOR](FOLLOWUP.md#nav-illness-groups)
 
 **Overlapping trials** — An overlap can become less common because attacks become less common. Exacerbation rates count episodes, while the pooled comparison counts affected people over time. The two measures cannot be subtracted.
 
@@ -2496,13 +2504,13 @@ Related questions · [Recruitment into tissue](#cell-recruitment) · [Cell turno
 
 **Can a change in a surface protein establish that fewer infections required admission?**
 
-**HOST** — An earlier study compared granulocyte movement across phenotypes. In a later trial, seven of nine children were evaluable for CD18 and all nine for CD11a. The markers rose from low baseline levels and remained measurable at two years.
+**HOST** — A study of granulocyte movement and a separate trial of cell therapy addressed different outcomes. Seven of nine children were evaluable for CD18 and nine for CD11a in the trial. A cord blood series described normal CD18 at day 60 in all five children.
 
-Evidence · [Directed movement of granulocytes](EVIDENCE.md#adhesion-directed) · [CD18 surface expression on neutrophils](EVIDENCE.md#lad-cd18) · [CD11a surface expression on neutrophils](EVIDENCE.md#lad-cd11a)
+Evidence · [Directed movement of granulocytes](EVIDENCE.md#adhesion-directed) · [CD18 surface expression on neutrophils](EVIDENCE.md#lad-cd18) · [CD11a surface expression on neutrophils](EVIDENCE.md#lad-cd11a) · [Blood cell CD18 before and after cord blood transplantation](EVIDENCE.md#lad-cord-marker) · [CD18 on blood neutrophils during recovery](EVIDENCE.md#lad-third-cd18) · [Two granulocyte marker pairs after cord blood transplantation](EVIDENCE.md#lad-cord-pairs)
 
-**PATHOGEN** — The trial report described fewer infection admissions after treatment. A regulatory review found that investigators changed event definitions and had incomplete and conflicting histories. It judged the comparison uninterpretable.
+**PATHOGEN** — The cell therapy trial reported fewer admissions for infection. The FDA found that definitions changed and histories were incomplete or inconsistent. In the separate cord blood series, two children had sepsis and two had CMV in blood during follow-up.
 
-Evidence · [Infection-related hospital admissions before and after treatment](EVIDENCE.md#lad-admissions)
+Evidence · [Infection-related hospital admissions before and after treatment](EVIDENCE.md#lad-admissions) · [Pneumonia before cord blood transplantation](EVIDENCE.md#lad-cord-history) · [Sepsis during cord blood transplant follow-up](EVIDENCE.md#lad-cord-sepsis) · [CMV detected in blood after cord blood transplantation](EVIDENCE.md#lad-cord-cmv) · [BK-associated bladder illness during transplant care](EVIDENCE.md#lad-third-bk) · [Recurrent fever requiring hospital care before transplantation](EVIDENCE.md#lad-cord-fever)
 
 Supporting context · [Persistent neutrophilia](EVIDENCE.md#lad-count)
 
@@ -2515,13 +2523,15 @@ The study measured surface protein after treatment and compared admissions with 
 
 **What would change this reading?** A reduction sustained with the early period included and with the same admission definition before and after treatment would reduce those concerns.
 
-Shared study labels · RP-L201-0318
+Shared study labels · PMID-32154133 · PMID-32425689 · PMID-39845947 · RP-L201-0318
 
-**Shared trial** — The measured proteins are parts of a shared receptor. Their recovery gives a more direct answer about the surface of a blood cell than about cell behavior in tissue or the clinical course.
+Follow-up · [CD18 recovery and a series of transplant complications](FOLLOWUP.md#lad-cord) · [Neutrophil expression and illness during transplant care](FOLLOWUP.md#lad-third) · [Admission history before the two-year marker assessment](FOLLOWUP.md#lad-fever)
 
-**Limits** — No concurrent group supplied an admission rate. Excluding early follow-up and using a different recording system for past illness can change the apparent difference. The earlier cell study involved other people.
+**Shared trial** — The blood tests describe recovery of a surface marker. The cord blood series records complications over a longer interval but does not date each event relative to marker recovery. The two counts may include some of the same children.
 
-Dictionary · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue) · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Integrin beta-2](DICTIONARY.md#mol.cd18) · [Integrin alpha-L](DICTIONARY.md#mol.cd11a) · [Surface expression of a leukocyte protein](DICTIONARY.md#read.surface-expression) · [Marnetegragene autotemcel](DICTIONARY.md#pt.marne-cel)
+**Limits** — The FDA judged the admission comparison uninterpretable. A clinical history, a complication after transplantation and an annualized admission rate have different denominators. Neither the series nor the case reports supply comparable admission histories for the trial.
+
+Dictionary · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue) · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Integrin beta-2](DICTIONARY.md#mol.cd18) · [Integrin alpha-L](DICTIONARY.md#mol.cd11a) · [Surface expression of a leukocyte protein](DICTIONARY.md#read.surface-expression) · [Marnetegragene autotemcel](DICTIONARY.md#pt.marne-cel) · [Umbilical cord blood transplantation](DICTIONARY.md#pt.cord-graft) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct)
 
 Related questions · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Circulating neutrophils](#neutrophil-supply)
 
@@ -3342,15 +3352,15 @@ Related questions · [New T cells in infancy](#infant-reconstitution) · [Antige
 
 **Does recovery of a presentation marker establish that fewer patients develop a second infection?**
 
-**HOST** — A small trial found more frequent normalization of monocyte HLA-DR after GM-CSF. An observational cohort showed overlapping values in patients with different later outcomes.
+**HOST** — A small trial found more frequent normalization of monocyte HLA-DR after GM-CSF. In Lyon, median expression increased across the first week in an observational cohort. The number with measurements fell from 899 to 650.
 
 Evidence · [Participants with normalization of monocyte HLA-DR](EVIDENCE.md#gm-expression) · [Duration of mechanical ventilation](EVIDENCE.md#gm-ventilation)
 
-**PATHOGEN** — A retrospective review of the 38 trial participants found secondary infections in 13/19 vs 15/19. A separate trial recorded 11% in each group and stopped early.
+**PATHOGEN** — In a review of the 38 trial participants, 13/19 vs 15/19 had secondary infections. A separate trial recorded 11% in each group and stopped early. In Lyon, 190 of 1,023 adults developed a first ICU-acquired infection.
 
-Evidence · [Participants with a secondary infection after study entry](EVIDENCE.md#gm-people) · [Secondary infections counted as episodes](EVIDENCE.md#gm-episodes) · [Episodes classified as device associated](EVIDENCE.md#gm-devices) · [People with at least one ICU-acquired infection](EVIDENCE.md#grid-acquisition) · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary)
+Evidence · [Participants with a secondary infection after study entry](EVIDENCE.md#gm-people) · [Secondary infections counted as episodes](EVIDENCE.md#gm-episodes) · [Episodes classified as device associated](EVIDENCE.md#gm-devices) · [People with at least one ICU-acquired infection](EVIDENCE.md#grid-acquisition) · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary) · [First infection acquired during intensive care](EVIDENCE.md#lyon-icu) · [First ICU-acquired infection by earlier HLA-DR level](EVIDENCE.md#lyon-icu-dr)
 
-Supporting context · [Monocyte HLA-DR abundance at the first sample](EVIDENCE.md#sepsis-dr) · [Change in monocyte HLA-DR from the first to the second visit](EVIDENCE.md#sepsis-dr-change)
+Supporting context · [Monocyte HLA-DR abundance at the first sample](EVIDENCE.md#sepsis-dr) · [Change in monocyte HLA-DR from the first to the second visit](EVIDENCE.md#sepsis-dr-change) · [Monocyte HLA-DR across the first week](EVIDENCE.md#lyon-dr)
 
 **Two results in detail** · [Group results only](FOLLOWUP.md#gm-illness)
 
@@ -3363,11 +3373,11 @@ The trial showed more marker recovery during treatment. A later chart review cou
 
 Shared study labels · NCT00252915
 
-Follow-up · [Monocyte recovery and secondary infections](FOLLOWUP.md#gm-illness)
+Follow-up · [Monocyte recovery and secondary infections](FOLLOWUP.md#gm-illness) · [Changing marker associations in intensive care](FOLLOWUP.md#lyon-icu-first)
 
-**Shared trial** — A treatment can change the marker used for entry. The same trial had 28 vs 27 infection episodes, illustrating how episode totals and the number of people affected can move differently.
+**Shared trial** — The small trial recorded 28 vs 27 episodes, so counts of episodes and affected people tell different stories. In Lyon the association of lower expression with infection was clearest at days 5–7, among patients still available for measurement.
 
-**Limits** — The retrospective review and the second trial used different definitions and time at risk. Neither establishes equivalence or whether an individual marker change explained that person’s clinical course.
+**Limits** — The observational models allow for death and discharge but cannot show that changing HLA-DR prevents infection. Differences between the three visits were not tested directly. Clinical definitions and observation times also differ across the trials.
 
 Dictionary · [HLA-DR](DICTIONARY.md#mol.hladr) · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf) · [Critical illness](DICTIONARY.md#state.icu) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display)
 
@@ -4626,15 +4636,15 @@ Related questions · [Splenic filtration](#splenic-filter) · [Size and function
 
 **Does an enlarged spleen in infancy retain normal filtering activity?**
 
-**HOST** — Spleen volume poorly distinguished scan categories. Red cell inclusions tracked impaired uptake. The randomized comparison left a wide interval around worsening of the primary scan measure.
+**HOST** — In BABY HUG, spleen volume poorly distinguished scan categories. Red cell inclusions tracked impaired uptake. In a separate Jamaican series, 11 of 12 children with a palpable spleen in a selected subgroup had no uptake on scanning.
 
 Evidence · [Worsening of qualitative splenic tracer uptake](EVIDENCE.md#baby-change) · [B-cell proliferation according to tissue and subset](EVIDENCE.md#spleen-division)
 
-**PATHOGEN** — Sepsis or bacteremia episodes were infrequent in both groups. The clinical counts refer to the trial population, while the primary scan comparison required paired images.
+**PATHOGEN** — In BABY HUG, few sepsis or bacteremia episodes occurred. A Kingston cohort recorded eight severe episodes in seven children. Among 52 tested by age one, all four children with severe infection had an elevated pit count by that age.
 
-Evidence · [Episodes of sepsis or bacteremia](EVIDENCE.md#baby-sepsis)
+Evidence · [Episodes of sepsis or bacteremia](EVIDENCE.md#baby-sepsis) · [Children and episodes of severe bacterial infection](EVIDENCE.md#kingston-severe) · [First severe infection by timing of an elevated pit count](EVIDENCE.md#kingston-first)
 
-Supporting context · [Spleen size and classification of tracer uptake](EVIDENCE.md#baby-imaging) · [Association of red cell inclusions with splenic uptake](EVIDENCE.md#baby-filtration) · [Marginal zone and class-switched B cells during development](EVIDENCE.md#spleen-switch)
+Supporting context · [Spleen size and classification of tracer uptake](EVIDENCE.md#baby-imaging) · [Association of red cell inclusions with splenic uptake](EVIDENCE.md#baby-filtration) · [Marginal zone and class-switched B cells during development](EVIDENCE.md#spleen-switch) · [Palpable spleen and colloid uptake in a selected subgroup](EVIDENCE.md#kingston-scan) · [Age at the first recorded high pitted red cell count](EVIDENCE.md#kingston-pits)
 
 **Two results in detail** · Same study
 
@@ -4647,9 +4657,11 @@ The scan comparison used 144 infants with paired images. The episode counts conc
 
 Shared study labels · NCT00006400
 
-**Shared trial** — The number screened, the number randomized and the number with paired measurements differ. A visible enlarged organ can coexist with low measured activity.
+Follow-up · [Age at elevated pit count and first severe infection](FOLLOWUP.md#kingston-early)
 
-**Limits** — These reports arise from one program. They do not demonstrate that the scan result in an individual child explained later events.
+**Shared trial** — An enlarged spleen can have impaired filtering activity. A blood marker adds information about filtration, but an abnormal result may first be recorded during illness.
+
+**Limits** — The randomized trial and Jamaican cohort used different measures and clinical definitions. Neither estimates future infection rates jointly by earlier spleen volume and scan category. The scanned subset in Kingston was selected on clinical grounds.
 
 Dictionary · [Filter circulating cells and particles](DICTIONARY.md#fn.filter) · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Spleen](DICTIONARY.md#site.spleen) · [Splenic tracer uptake](DICTIONARY.md#read.spleen) · [Red cell inclusions and pits](DICTIONARY.md#read.inclusions) · [Hydroxyurea](DICTIONARY.md#drug.hydroxyurea)
 
@@ -6862,7 +6874,9 @@ Evidence · [Serum RSV neutralizing antibody relative to baseline](EVIDENCE.md#r
 
 **PATHOGEN** — A separate trial counted 11 versus 60 RSV-associated admissions. Of these, 5 versus 19 also met its definition of very severe disease. US surveillance estimated fewer admissions among immunized infants using a different comparison.
 
-Evidence · [Hospital admission for RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-admissions) · [Very severe RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-very-severe) · [RSV-associated hospital admission in surveillance data](EVIDENCE.md#rsv-surveillance)
+Evidence · [Hospital admission for RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-admissions) · [Very severe RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-very-severe) · [RSV-associated hospital admission in surveillance data](EVIDENCE.md#rsv-surveillance) · [Hospital admission for infant RSV illness by earlier cord titer](EVIDENCE.md#kilifi-cord-admit)
+
+Supporting context · [Cord neutralizing activity before RSV hospitalization](EVIDENCE.md#kilifi-cord)
 
 **Two results in detail** · Different study labels
 
@@ -6871,11 +6885,13 @@ Evidence · [Hospital admission for RSV-associated lower respiratory tract infec
 
 Serum activity reflects supplied antibody and potentially an infant’s own response after infection. The hospitalization trial counted admissions in a different group of infants.
 
-**What would change this reading?** Serum results preceding illness in the same followed infants would clarify the relationship between measured activity and later admission.
+**What would change this reading?** Serum results in the same immunized infants before their subsequent admissions would connect the two trials’ endpoints. The Kilifi pairs address naturally transferred antibody.
 
-**Separate studies** — The experiments show that measurable activity persists. The clinical comparisons address hospital admission in the first season. The two sources do not define an individual protective threshold.
+Follow-up · [Cord antibody and later hospitalization in Kilifi](FOLLOWUP.md#kilifi-birth)
 
-**Limits** — The serum series and admission trial used different populations. The trial publication and registry counts differ. Selection into testing affects surveillance. Both admission estimates here rely on abstracts.
+**Separate studies** — The passive immunization studies used separate groups for serum activity and admissions. In a Kenyan cohort, cord activity and later admission were linked in the same infants. The estimate was imprecise.
+
+**Limits** — The trial and registry report different admission counts. Selection into testing affects surveillance. In Kilifi only 30 of 64 cases had the required specimens. Naturally transferred antibody differs from an administered product.
 
 Dictionary · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize)
 
@@ -6920,13 +6936,15 @@ Related questions · [Passive antibody in infancy](#infant-antibody) · [Antibod
 
 **How do maternal response, transfer at birth and infant illness differ?**
 
-**HOST** — Maternal neutralizing activity rose after vaccination. Newborn and maternal titers were correlated, while the newborn-to-maternal ratio varied with the interval to delivery.
+**HOST** — In MATISSE, newborn and maternal neutralizing titers were correlated. The ratio varied with time to delivery. In PREPARE, cord binding IgG was higher after maternal vaccination despite a lower cord to maternal ratio.
 
-Evidence · [Maternal combined neutralizing titers relative to baseline](EVIDENCE.md#matisse-maternal) · [Ratio of newborn to maternal neutralizing titer for combined RSV subtypes](EVIDENCE.md#matisse-transfer)
+Evidence · [Maternal combined neutralizing titers relative to baseline](EVIDENCE.md#matisse-maternal) · [Ratio of newborn to maternal neutralizing titer for combined RSV subtypes](EVIDENCE.md#matisse-transfer) · [Maternal IgG binding to RSV F protein](EVIDENCE.md#prepare-rise) · [Cord to maternal ratio of binding IgG at delivery](EVIDENCE.md#prepare-transfer) · [Maternal rise in binding IgG by infant illness group](EVIDENCE.md#prepare-sa-rise) · [Binding IgG at birth by subsequent RSV outcome](EVIDENCE.md#prepare-sa-cord)
 
-**PATHOGEN** — The severe illness endpoint met the prespecified interim criterion. The broader medically attended endpoint did not. Later estimates for severe disease extend the same trial.
+**PATHOGEN** — In MATISSE the severe illness endpoint met its interim criterion and the broader medically attended endpoint did not. PREPARE missed its primary efficacy criterion. Its South African substudy linked antibody results to infant outcomes through 90 days.
 
-Evidence · [Severe medically attended RSV lower respiratory tract illness](EVIDENCE.md#matisse-primary-severe) · [Medically attended RSV lower respiratory illness of any severity](EVIDENCE.md#matisse-primary) · [Adjudicated severe medically attended RSV lower respiratory tract illness](EVIDENCE.md#matisse-severe-90) · [Adjudicated severe medically attended RSV lower respiratory tract illness](EVIDENCE.md#matisse-severe-180)
+Evidence · [Severe medically attended RSV lower respiratory tract illness](EVIDENCE.md#matisse-primary-severe) · [Medically attended RSV lower respiratory illness of any severity](EVIDENCE.md#matisse-primary) · [Adjudicated severe medically attended RSV lower respiratory tract illness](EVIDENCE.md#matisse-severe-90) · [Adjudicated severe medically attended RSV lower respiratory tract illness](EVIDENCE.md#matisse-severe-180) · [Medically significant RSV lower respiratory illness in the per-protocol analysis](EVIDENCE.md#prepare-primary) · [RSV lower respiratory illness with severe hypoxemia](EVIDENCE.md#prepare-severe) · [Maternal antibody rise and a broad RSV endpoint](EVIDENCE.md#prepare-sa-disease) · [Maternal antibody rise and infant RSV illness with severe hypoxemia](EVIDENCE.md#prepare-sa-hypoxemia) · [Cord binding antibody and infant illness by severity](EVIDENCE.md#prepare-sa-birth) · [Hospital admission for infant RSV illness by earlier cord titer](EVIDENCE.md#kilifi-cord-admit)
+
+Supporting context · [Cord neutralizing activity before RSV hospitalization](EVIDENCE.md#kilifi-cord)
 
 **Two results in detail** · Same study
 
@@ -6935,15 +6953,17 @@ Evidence · [Severe medically attended RSV lower respiratory tract illness](EVID
 
 Transfer ratios use maternal and newborn samples at birth. The severe illness comparison uses randomized groups. Differences by interval to delivery also reflect which pregnancies ended earlier.
 
-**What would change this reading?** Evidence relating individual cord results to later severe illness at comparable gestational ages would clarify the contribution of transfer.
+**What would change this reading?** Earlier cord results and later illness in the same MATISSE infants at comparable gestational ages would clarify the role of transfer. PREPARE assessed cord results after a different vaccine.
 
-Shared study labels · NCT04424316
+Shared study labels · NCT02624947 · NCT04424316
 
-**Shared trial** — A high correlation does not imply a ratio near one for every pair. The two primary clinical endpoints used related cases and the same observation window.
+Follow-up · [Transfer ratios and the parent trial’s clinical endpoint](FOLLOWUP.md#prepare-groups) · [Maternal antibody change and infant RSV illness](FOLLOWUP.md#prepare-sa-maternal) · [Cord antibody before two infant RSV outcomes](FOLLOWUP.md#prepare-sa-newborn) · [Cord antibody and later hospitalization in Kilifi](FOLLOWUP.md#kilifi-birth)
 
-**Limits** — The subgroup analyses do not establish an optimum time or a protective titer. Counts in the two reports and across the two windows overlap.
+**Shared trial** — In the PREPARE vaccine group in South Africa, a larger maternal antibody rise was associated with fewer severe infant cases. The estimate was sensitive to adjustment for multiple comparisons. The corresponding analysis of cord concentrations was imprecise.
 
-Dictionary · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Placenta](DICTIONARY.md#site.placenta) · [Maternal–infant antibody transfer ratio](DICTIONARY.md#read.ratio)
+**Limits** — The trials used different vaccines and endpoints. PREPARE analyses share participants and the severe cases also enter the broader outcome. Neither study establishes a protective titer or an optimum schedule.
+
+Dictionary · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Placenta](DICTIONARY.md#site.placenta) · [Maternal–infant antibody transfer ratio](DICTIONARY.md#read.ratio) · [Binding antibody concentration](DICTIONARY.md#hm.binding-antibody-concentration)
 
 Related questions · [Passive antibody in infancy](#infant-antibody) · [Antibodies at a mucosal surface](#surface-antibodies) · [Antibody function at birth](#cord-function)
 
@@ -7700,15 +7720,15 @@ Related questions · [Selection in a lymph node](#b-cell-selection) · [Response
 <a id="influenza-hiv"></a>
 ### Vaccination in adults living with HIV
 
-**How do vaccine responses and confirmed influenza illness compare in one trial?**
+**When does an antibody response tell us about later influenza illness in adults living with HIV?**
 
-**HOST** — In Johannesburg, 188 of 506 participants contributed to the antibody analysis. Depending on the component, 53% to 61% of vaccine recipients and 2% to 4% of controls met the seroconversion criterion.
+**HOST** — The Johannesburg trial measured seroconversion in 188 of 506 adults. A separate Soweto trial in pregnancy found that 65% of the double-dose group and 49% of the single-dose group with paired results met the H1N1 response criterion.
 
-Evidence · [Seroconversion by hemagglutination inhibition](EVIDENCE.md#hiv-hai)
+Evidence · [Seroconversion by hemagglutination inhibition](EVIDENCE.md#hiv-hai) · [H1N1 antibody after vaccination by two measures](EVIDENCE.md#sa-paired-hai) · [A later rise in antibody among women with confirmed illness](EVIDENCE.md#sa-case-rise) · [Maternal IgG binding to the H1 hemagglutinin stalk](EVIDENCE.md#sa-stalk-igg) · [H1N1 seroconversion after three vaccination schedules](EVIDENCE.md#soweto-hai) · [Seroconversion by prior HIV treatment](EVIDENCE.md#hiv-hai-strata)
 
-**PATHOGEN** — Confirmed influenza occurred less often after vaccination in two trials. In Johannesburg the interval for efficacy was wide even for the confirmed outcome. Both broader illness intervals included zero. A smaller military clinic trial found fewer self-reported respiratory symptoms.
+**PATHOGEN** — Confirmed illness was less frequent after vaccination than after placebo in Johannesburg and in the military clinic. Broad symptom definitions gave different results. In Soweto, 20 of 265 double-dose recipients and 21 of 266 single-dose recipients had confirmed influenza. The interval for that comparison was wide.
 
-Evidence · [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu) · [Influenza-like illness](EVIDENCE.md#hiv-ili) · [Acute respiratory illness](EVIDENCE.md#hiv-ari) · [Symptomatic influenza confirmed by the laboratory](EVIDENCE.md#clinic-influenza) · [Participants with respiratory symptoms](EVIDENCE.md#clinic-symptoms)
+Evidence · [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu) · [Influenza-like illness](EVIDENCE.md#hiv-ili) · [Acute respiratory illness](EVIDENCE.md#hiv-ari) · [Symptomatic influenza confirmed by the laboratory](EVIDENCE.md#clinic-influenza) · [Participants with respiratory symptoms](EVIDENCE.md#clinic-symptoms) · [Laboratory-confirmed influenza during maternal follow-up](EVIDENCE.md#sa-mothers-hiv) · [Antibody results before later confirmed H1N1 illness](EVIDENCE.md#sa-paired-cases) · [Confirmed maternal influenza in the serial blood sample subset](EVIDENCE.md#sa-serial-illness) · [Two earlier antibody measurements and later H1N1 illness](EVIDENCE.md#sa-stalk-outcome) · [First confirmed maternal influenza across three vaccine groups](EVIDENCE.md#soweto-confirmed) · [Confirmed maternal H1N1 in the three vaccine groups](EVIDENCE.md#soweto-h1n1) · [Confirmed influenza by prior HIV treatment](EVIDENCE.md#hiv-flu-strata)
 
 **Two results in detail** · [Group results only](FOLLOWUP.md#hiv-groups)
 
@@ -7717,19 +7737,19 @@ Evidence · [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu) · [In
 
 Seroconversion was more frequent after vaccination in the 188 tested participants. The confirmed illness comparison covers the larger trial. The 15 illnesses cannot be allocated to serologic response groups from those totals.
 
-**What would change this reading?** Subsequent laboratory-confirmed episodes among tested participants by earlier response would connect the two endpoints.
+**What would change this reading?** Counts of subsequent confirmed episodes by earlier response among the 188 tested adults would connect these endpoints in Johannesburg. The linked results in pregnancy come from other trials.
 
-Shared study labels · NCT00757900
+Shared study labels · NCT00757900 · NCT01306682 · NCT01527825
 
-Follow-up · [An antibody substudy and its parent trial](FOLLOWUP.md#hiv-groups)
+Follow-up · [An antibody substudy and its parent trial](FOLLOWUP.md#hiv-groups) · [Earlier titers in three later influenza cases](FOLLOWUP.md#sa-paired) · [A fourfold rise around confirmed maternal illness](FOLLOWUP.md#sa-rise-after) · [Two earlier antibody measures and ten later illnesses](FOLLOWUP.md#sa-stalk) · [Antibody response and confirmed H1N1 across vaccine schedules](FOLLOWUP.md#soweto-groups)
 
-**Shared trial** — The strength of the comparison depends on what counted as illness. Symptoms can reflect several causes. The antibody result in one subgroup does not distinguish recall from a first response.
+**Shared trial** — The Johannesburg tables do not link titers to later cases. An earlier pregnancy trial did. Ten women in its HIV subgroup had H1N1 illness in the analysis of two antibody measurements. Neither adjusted estimate was precise enough to establish an association.
 
-**Limits** — The clinic used interviews and the Johannesburg trial counted illness visits. The tables do not connect individual responses to later cases. Different HIV treatment histories also limit comparisons.
+**Limits** — The 2011 pregnancy analyses reuse participants and address different questions. An antibody rise measured after illness can miss confirmed cases. It cannot be used as the earlier vaccine response. In the independent 2013 trial, the uncertainty around illness still allows substantial differences between schedules.
 
-Dictionary · [Established HIV infection](DICTIONARY.md#state.hiv) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Influenza](DICTIONARY.md#event.influenza) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Recall an antibody response](DICTIONARY.md#fn.recall-b)
+Dictionary · [Established HIV infection](DICTIONARY.md#state.hiv) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Influenza](DICTIONARY.md#event.influenza) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Seroconversion](DICTIONARY.md#read.seroconversion)
 
-Related questions · [Early inflammatory signals](#early-signals) · [Responses in antibody deficiency](#antibody-response) · [Inflammation during preventive care](#inflammation-followup) · [Cellular memory and symptoms](#influenza-recall) · [Influenza schedules and illness](#influenza-comparators)
+Related questions · [Early inflammatory signals](#early-signals) · [Responses in antibody deficiency](#antibody-response) · [Inflammation during preventive care](#inflammation-followup) · [Cellular memory and symptoms](#influenza-recall) · [Influenza schedules and illness](#influenza-comparators) · [Influenza antibody in early life](#placental-influenza)
 
 [Back to Memory](#f10) · [All questions](ATLAS.md)
 
@@ -8102,8 +8122,6 @@ Evidence · [Recurrent clinical malaria meeting the primary fever and parasitemi
 The 179 children selected for cellular analysis had no observed malaria over the 18-month selection period. The larger comparison counted repeated episodes among 8,922 children. Selection removes the contrast needed during that period.
 
 **What would change this reading?** Measurements in a sample selected independently of later illness would permit a comparison of children who did and did not have episodes.
-
-> The scope of a published correction remains unverified for PMID 25913272.
 
 Shared study labels · NCT00866619
 
@@ -10788,7 +10806,7 @@ Related questions · [Immune breadth before a malaria season](#malaria-memory-co
 
 **HOST** — The main iron measures did not clearly separate the groups at six months. After severe malarial anemia, fewer children in the delayed group met the zinc protoporphyrin criterion at twelve months. Other definitions gave a different answer.
 
-Evidence · [Ferritin and hepcidin in the randomized groups](EVIDENCE.md#iron-markers) · [Hemoglobin concentration](EVIDENCE.md#iron-hgb) · [Hemoglobin and iron status at six months](EVIDENCE.md#iron-six-status) · [Zinc protoporphyrin after severe malarial anemia](EVIDENCE.md#iron-year-status) · [Soluble transferrin receptor after severe malarial anemia](EVIDENCE.md#iron-year-receptor) · [General cognitive ability after cerebral malaria](EVIDENCE.md#iron-cognition-cm) · [General cognitive ability after severe malarial anemia](EVIDENCE.md#iron-cognition-sma)
+Evidence · [Ferritin and hepcidin in the randomized groups](EVIDENCE.md#iron-markers) · [Hemoglobin concentration](EVIDENCE.md#iron-hgb) · [Zinc protoporphyrin at six months by enrollment group](EVIDENCE.md#iron-six-status) · [Zinc protoporphyrin after severe malarial anemia](EVIDENCE.md#iron-year-status) · [Average soluble transferrin receptor across follow-up after severe malarial anemia](EVIDENCE.md#iron-year-receptor) · [General cognitive ability after cerebral malaria](EVIDENCE.md#iron-cognition-cm) · [General cognitive ability after severe malarial anemia](EVIDENCE.md#iron-cognition-sma) · [Hemoglobin at six months by enrollment group](EVIDENCE.md#iron-six-hgb) · [Average zinc protoporphyrin across follow-up after severe malarial anemia](EVIDENCE.md#iron-mean-zpp)
 
 **PATHOGEN** — The malaria rate intervals included no difference within each enrollment group. Nine children with cerebral malaria died before study iron. Some survivors aged out of cognitive testing.
 
@@ -10796,8 +10814,8 @@ Evidence · [Deaths before study treatment in cerebral malaria](EVIDENCE.md#iron
 
 **Two results in detail** · Same study
 
-- **HOST** · [Zinc protoporphyrin after severe malarial anemia](EVIDENCE.md#iron-year-status) · [Cusick 2020](SOURCES.md#32005992) · Article result excerpt
-- **PATHOGEN** · [Febrile malaria after severe malarial anemia](EVIDENCE.md#iron-malaria-sma) · [Cusick 2020](SOURCES.md#32005992) · Article result excerpt
+- **HOST** · [Zinc protoporphyrin after severe malarial anemia](EVIDENCE.md#iron-year-status) · [Cusick 2020](SOURCES.md#32005992) · Article and tables
+- **PATHOGEN** · [Febrile malaria after severe malarial anemia](EVIDENCE.md#iron-malaria-sma) · [Cusick 2020](SOURCES.md#32005992) · Article and tables
 
 The late marker comparison includes 66 of 77 children assigned after severe malarial anemia. The interval for the malaria rate ratio allows substantial differences in either direction. Some events preceded the marker.
 
@@ -10805,7 +10823,7 @@ The late marker comparison includes 66 of 77 children assigned after severe mala
 
 Shared study labels · NCT01093989
 
-**Shared trial** — One trial contributed a short-term blood comparison, later laboratory outcomes, illness surveillance and developmental testing. The marker, timing and population determine which contrast is available.
+**Shared trial** — The zinc protoporphyrin threshold was assessed separately at six and twelve months. The models for average concentrations combine those visits. Neither analysis gives illness rates after a known change in an individual child.
 
 **Limits** — A later subgroup finding does not establish an effect on clinical malaria or cognitive recovery. The publications share children, use different denominators and sometimes reverse the order of groups.
 
@@ -10820,9 +10838,9 @@ Related questions · [Iron incorporation and later illness](#iron-uptake) · [Re
 
 **How can greater red cell incorporation coexist with less hemoglobin at the interim visit?**
 
-**HOST** — At the start of supplementation each group was at a different stage of recovery. Incorporation was greater at the later start. At the same calendar visit the delayed group had lower hemoglobin. By day 56 the authors reported no clear separation.
+**HOST** — The groups began supplementation at different stages of recovery. Incorporation was higher at the later start. On day 28 the delayed group had lower hemoglobin. By day 56, ferritin was similar but the soluble receptor comparison remained uncertain.
 
-Evidence · [Iron incorporated into red cells near the start of supplementation](EVIDENCE.md#iron-tracer) · [Hemoglobin at the interim visit](EVIDENCE.md#iron-midpoint) · [Hemoglobin and laboratory measures of iron status](EVIDENCE.md#iron-recovery)
+Evidence · [Iron incorporated into red cells near the start of supplementation](EVIDENCE.md#iron-tracer) · [Hemoglobin at the interim visit](EVIDENCE.md#iron-midpoint) · [Hemoglobin and laboratory measures of iron status](EVIDENCE.md#iron-recovery) · [Zinc protoporphyrin at the final common visit](EVIDENCE.md#iron-recovery-zpp) · [Soluble transferrin receptor at the final common visit](EVIDENCE.md#iron-recovery-stfr)
 
 **PATHOGEN** — A secondary analysis found more all-cause visits per week in the immediate group. The comparison limited to malaria visits was less precise. Repeat visits affected both measures.
 
@@ -10830,7 +10848,7 @@ Evidence · [Children returning sick and total visits](EVIDENCE.md#iron-visits) 
 
 **Two results in detail** · Same study
 
-- **HOST** · [Iron incorporated into red cells near the start of supplementation](EVIDENCE.md#iron-tracer) · [Cusick 2016](SOURCES.md#27358418) · Article result excerpt
+- **HOST** · [Iron incorporated into red cells near the start of supplementation](EVIDENCE.md#iron-tracer) · [Cusick 2016](SOURCES.md#27358418) · Article results and figures
 - **PATHOGEN** · [Children returning sick and total visits](EVIDENCE.md#iron-visits) · [Jaramillo 2017](SOURCES.md#28854208) · Article and tables
 
 The incorporation comparison lists the delayed group first. The iron label was given at day 28 versus day zero, at different stages of recovery. The visit table reverses group order and includes noninfectious problems.
@@ -10975,8 +10993,6 @@ Across repeated Ugandan visits, older children had slightly lower temperatures a
 
 **What would change this reading?** Separating changes within children over time from differences between children would clarify what the age association represents.
 
-> The scope of a published correction remains unverified for PMID 25913272.
-
 Shared study labels · NCT00866619
 
 **Related observations** — The Ugandan analyses separate two associations that can each lower the number of febrile episodes. Looking only at a clinical case count would conceal the difference.
@@ -11042,7 +11058,7 @@ Supporting context · [Baseline serum markers in people subsequently experiencin
 
 **Two results in detail** · Different study labels
 
-- **HOST** · [Extracellular trap readout in blood neutrophils](EVIDENCE.md#ulcer-neutrophils) · [Fadini 2016](SOURCES.md#26740598) · Article and table excerpts
+- **HOST** · [Extracellular trap readout in blood neutrophils](EVIDENCE.md#ulcer-neutrophils) · [Fadini 2016](SOURCES.md#26740598) · Article and tables
 - **PATHOGEN** · [Amputation on the index foot](EVIDENCE.md#ulcer-amputation) · [Ndosi 2018](SOURCES.md#29083500) · Article and tables
 
 Among 52 people with amputations, 12 also had documented healing of the index ulcer. The procedures concerned other ulcers on the foot. Ten preceded and two followed index healing. The blood assay came from another study.

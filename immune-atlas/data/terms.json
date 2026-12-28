@@ -8644,5 +8644,50 @@
       "Granulocyte production",
       "Granulocyte maturation"
     ]
+  },
+  {
+    "id": "read.reticular-thickness",
+    "label": "Reticular basement membrane thickness",
+    "type": "host measurement",
+    "definition": "Microscopic width of the layer beneath the airway epithelium, usually reported in micrometres. It is one measure of airway remodelling.",
+    "apart": "This width and the proportion of the surface that retains its epithelial cells describe different features. Neither directly measures permeability.",
+    "aliases": [
+      "RBM thickness",
+      "Reticular basement membrane"
+    ]
+  },
+  {
+    "id": "event.special-interest",
+    "label": "Infection of special interest",
+    "type": "clinical event",
+    "definition": "An infection singled out for additional safety assessment under the rules of a study. The definition can require both a clinical classification and a qualifying event.",
+    "apart": "A regulatory seriousness label alone may be insufficient to reproduce this category. Its definition can also include events that do not meet seriousness criteria.",
+    "aliases": [
+      "Infectious adverse event of special interest",
+      "Infection AESI"
+    ]
+  },
+  {
+    "id": "design.subdistribution",
+    "label": "Subdistribution hazard ratio",
+    "definition": "A model comparison of how an event accumulates over time when another event can prevent it. In the Fine–Gray model, people who have already had a competing event remain represented in the risk set.",
+    "apart": "This differs from the rate ratio among people still eligible for the event. A subdistribution hazard ratio cannot be read as a ratio of probabilities at a particular date.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Fine–Gray model",
+      "Subhazard ratio",
+      "sHR"
+    ]
+  },
+  {
+    "id": "read.stfr",
+    "label": "Soluble transferrin receptor",
+    "type": "host measurement",
+    "aliases": [
+      "sTfR",
+      "Soluble transferrin receptor concentration"
+    ],
+    "definition": "A circulating form of the receptor that cells use to take up iron. Its concentration reflects iron demand and the activity of red cell precursors.",
+    "apart": "A concentration, a proportion above a study cutoff and an adjusted average over visits have different interpretations. Check the timing of recovery from anemia."
   }
 ]

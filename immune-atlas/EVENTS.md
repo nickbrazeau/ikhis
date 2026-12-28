@@ -70,14 +70,17 @@ Related · [Skin and soft tissue infection](#skin) · [Testing, identification a
 <a id="bk-virus"></a>
 ## BK polyomavirus
 
-Detection in blood and disease affecting a kidney graft have different ascertainment rules. Graft injury can have other causes, and biopsy populations are selected.
+Detection in blood, symptomatic bladder disease and kidney graft injury have different ascertainment rules. Biopsies select a subset and graft injury can have other causes.
 
 Definitions · [BK polyomavirus](DICTIONARY.md#og.bk) · [BK virus event](DICTIONARY.md#event.bk) · [BK virus nephropathy](DICTIONARY.md#event.bk-kidney)
 
 Related · [Acute kidney injury](#kidney) · [Testing, identification and carriage](#testing)
 
-### Reported finding · 5
+### Reported finding · 6
 
+- **PMID-39845947** · [BK-associated bladder illness during transplant care](EVIDENCE.md#lad-third-bk) · Clinical and laboratory criteria
+  - Matched · [BK polyomavirus](DICTIONARY.md#og.bk) · [BK virus event](DICTIONARY.md#event.bk)
+  - Both arms · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
 - **TRANSFORM** · [Any BK virus infection at two years](EVIDENCE.md#transform-bk-any) · Defined study endpoint
   - Matched · [BK polyomavirus](DICTIONARY.md#og.bk) · [BK virus event](DICTIONARY.md#event.bk)
   - Both arms · [Detection and injury in the graft](ATLAS.md#bk-organ)
@@ -103,7 +106,7 @@ Definitions · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detec
 
 Related · [Reactivation and subclinical events](#reactivation) · [Repeat clinical episodes](#repeat)
 
-### Reported finding · 48
+### Reported finding · 49
 
 - **NCT02156479** · [Patients with CMV disease rather than reactivation alone](EVIDENCE.md#allo-disease) · Clinical and laboratory criteria
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv)
@@ -177,6 +180,9 @@ Related · [Reactivation and subclinical events](#reactivation) · [Repeat clini
 - **HANNOVER-NK** · [CMV reactivation by blood antigen surveillance](EVIDENCE.md#hanno-event) · Laboratory detection
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood)
   - Both arms · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
+- **PMID-32154133** · [CMV detected in blood after cord blood transplantation](EVIDENCE.md#lad-cord-cmv) · Laboratory detection
+  - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood)
+  - Both arms · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
 - **LIVER-CMV-POLY** · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event) · Defined study endpoint
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV infection as reported by a study](DICTIONARY.md#event.cmv-reported)
   - Both arms · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
@@ -424,7 +430,7 @@ Definitions · [Herpes simplex virus](DICTIONARY.md#og.herpes-simplex-virus) · 
 
 Related · [Grouped herpesvirus reports](#herpes-group) · [Skin and soft tissue infection](#skin)
 
-### Reported finding · 2
+### Reported finding · 3
 
 - **ADVN-EH** · [History of eczema herpeticum and filaggrin variation](EVIDENCE.md#ad-flg-history) · Recorded clinical history
   - Matched · [Herpes simplex virus](DICTIONARY.md#og.herpes-simplex-virus) · [Eczema herpeticum](DICTIONARY.md#ev.eczema-herpeticum)
@@ -432,6 +438,9 @@ Related · [Grouped herpesvirus reports](#herpes-group) · [Skin and soft tissue
 - **ECZTRA-POOL** · [Reports of eczema herpeticum](EVIDENCE.md#tralo-eczema) · Trial adverse event
   - Matched · [Eczema herpeticum](DICTIONARY.md#ev.eczema-herpeticum)
   - Both arms · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
+- **NCT04556461** · [Herpes simplex reports during TraSki](EVIDENCE.md#traski-simplex) · Trial adverse event
+  - Matched · [Herpes simplex virus](DICTIONARY.md#og.herpes-simplex-virus)
+  - Both arms · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13) · [Viral events in eczema](ATLAS.md#skin-viral)
 
 ### Part of a broader result · 3
 
@@ -478,7 +487,7 @@ Definitions · [Influenza](DICTIONARY.md#event.influenza)
 
 Related · [Influenza-like illness](#flu-like) · [Respiratory detection and duration](#respiratory-detection)
 
-### Reported finding · 33
+### Reported finding · 40
 
 - **FI-KT** · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1) · Laboratory detection
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
@@ -486,6 +495,9 @@ Related · [Influenza-like illness](#flu-like) · [Respiratory detection and dur
 - **PMID-25141276** · [Pre-existing antibody-dependent cellular activity in relation to clinical illness](EVIDENCE.md#adcc-children) · Clinical and laboratory criteria
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [Antibodies and effector cells](ATLAS.md#antibody-effector)
+- **NCT03688074** · [Influenza recorded as a serious adverse event](EVIDENCE.md#cascade-influenza) · Trial adverse event
+  - Matched · [Influenza](DICTIONARY.md#event.influenza)
+  - Both arms · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
 - **Tasker military clinic influenza trial** · [Symptomatic influenza confirmed by the laboratory](EVIDENCE.md#clinic-influenza) · Clinical and laboratory criteria
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
@@ -531,6 +543,9 @@ Related · [Influenza-like illness](#flu-like) · [Respiratory detection and dur
 - **NCT00757900** · [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu) · Clinical and laboratory criteria
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+- **NCT00757900** · [Confirmed influenza by prior HIV treatment](EVIDENCE.md#hiv-flu-strata) · Clinical and laboratory criteria
+  - Matched · [Influenza](DICTIONARY.md#event.influenza)
+  - Both arms · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
 - **NCT01430689** · [First laboratory-confirmed influenza illness in the infant](EVIDENCE.md#mali-flu) · Clinical and laboratory criteria
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [Influenza antibody in early life](ATLAS.md#placental-influenza)
@@ -554,7 +569,16 @@ Related · [Influenza-like illness](#flu-like) · [Respiratory detection and dur
   - Both arms · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 - **NCT01306682** · [Laboratory-confirmed influenza during maternal follow-up](EVIDENCE.md#sa-mothers-hiv) · Clinical and laboratory criteria
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
-  - Both arms · [Influenza antibody in early life](ATLAS.md#placental-influenza)
+  - Both arms · [Influenza antibody in early life](ATLAS.md#placental-influenza) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+- **NCT01306682** · [Antibody results before later confirmed H1N1 illness](EVIDENCE.md#sa-paired-cases) · Clinical and laboratory criteria
+  - Matched · [Influenza](DICTIONARY.md#event.influenza)
+  - Both arms · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+- **NCT01306682** · [Confirmed maternal influenza in the serial blood sample subset](EVIDENCE.md#sa-serial-illness) · Clinical and laboratory criteria
+  - Matched · [Influenza](DICTIONARY.md#event.influenza)
+  - Both arms · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+- **NCT01306682** · [Two earlier antibody measurements and later H1N1 illness](EVIDENCE.md#sa-stalk-outcome) · Clinical and laboratory criteria
+  - Matched · [Influenza](DICTIONARY.md#event.influenza)
+  - Both arms · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
 - **NCT03699839** · [Participants with laboratory-confirmed influenza by either testing route](EVIDENCE.md#sot-flu-any) · Surveillance
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
@@ -567,6 +591,12 @@ Related · [Influenza-like illness](#flu-like) · [Respiratory detection and dur
 - **TRANSGRIPE-1-2** · [Confirmed influenza during symptom-based follow-up](EVIDENCE.md#sot-tran-cases) · Clinical and laboratory criteria
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [When does the booster comparison start?](ATLAS.md#organ-booster)
+- **NCT01527825** · [First confirmed maternal influenza across three vaccine groups](EVIDENCE.md#soweto-confirmed) · Clinical and laboratory criteria
+  - Matched · [Influenza](DICTIONARY.md#event.influenza)
+  - Both arms · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+- **NCT01527825** · [Confirmed maternal H1N1 in the three vaccine groups](EVIDENCE.md#soweto-h1n1) · Clinical and laboratory criteria
+  - Matched · [Influenza](DICTIONARY.md#event.influenza)
+  - Both arms · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
 - **CAMBRIDGE-GRAFT-VACCINE** · [Reported influenza in the following season](EVIDENCE.md#srl-flu-season) · Recorded clinical history
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine)
@@ -676,8 +706,11 @@ Definitions · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Repeat
 
 Related · [Lower respiratory illness in adults and infants](#lower-airway) · [Respiratory detection and duration](#respiratory-detection)
 
-### Reported finding · 22
+### Reported finding · 28
 
+- **KILIFI-CORD-2002** · [Hospital admission for infant RSV illness by earlier cord titer](EVIDENCE.md#kilifi-cord-admit) · Clinical and laboratory criteria
+  - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
+  - Both arms · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 - **KILIFI-RSV** · [Adjusted incidence of a second RSV infection in the first six months after a first](EVIDENCE.md#kilifi-repeat) · Surveillance
   - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Repeat RSV infection](DICTIONARY.md#event.repeat-rsv)
   - Both arms · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
@@ -699,6 +732,21 @@ Related · [Lower respiratory illness in adults and infants](#lower-airway) · [
 - **PMID-22092594** · [RSV lower respiratory illness with symptoms and a positive respiratory test](EVIDENCE.md#neonatal-rsv) · Clinical and laboratory criteria
   - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
   - Both arms · [Signals in early infancy](ATLAS.md#neonatal-response)
+- **NCT02624947** · [Medically significant RSV lower respiratory illness in the per-protocol analysis](EVIDENCE.md#prepare-primary) · Adjudicated outcome
+  - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
+  - Both arms · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+- **NCT02624947** · [Cord binding antibody and infant illness by severity](EVIDENCE.md#prepare-sa-birth) · Adjudicated outcome
+  - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
+  - Both arms · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+- **NCT02624947** · [Maternal antibody rise and a broad RSV endpoint](EVIDENCE.md#prepare-sa-disease) · Adjudicated outcome
+  - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
+  - Both arms · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+- **NCT02624947** · [Maternal antibody rise and infant RSV illness with severe hypoxemia](EVIDENCE.md#prepare-sa-hypoxemia) · Adjudicated outcome
+  - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
+  - Both arms · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+- **NCT02624947** · [RSV lower respiratory illness with severe hypoxemia](EVIDENCE.md#prepare-severe) · Adjudicated outcome
+  - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
+  - Both arms · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 - **NCT05437510** · [Hospital admission for RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-admissions) · Clinical and laboratory criteria
   - Matched · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
   - Both arms · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy and the next season](ATLAS.md#infant-seasons)
@@ -796,7 +844,7 @@ Definitions · [COVID-19](DICTIONARY.md#event.covid) · [COVID-19 clinical sever
 
 Related · [Respiratory detection and duration](#respiratory-detection) · [Recovery and persistent effects](#recovery)
 
-### Reported finding · 26
+### Reported finding · 27
 
 - **AIID-HEALTH-WORKERS** · [Recalled B-cell response by subsequent reported infection](EVIDENCE.md#aiid-cell-groups) · Participant report of test
   - Matched · [Participant-reported positive SARS-CoV-2 test](DICTIONARY.md#event.reported-test)
@@ -870,6 +918,9 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Reco
 - **NAPLES-TET-44** · [COVID-19 during vaccination follow-up](EVIDENCE.md#thymic-cases) · Clinical assessment
   - Matched · [COVID-19](DICTIONARY.md#event.covid)
   - Both arms · [The order of vaccination, testing and illness](ATLAS.md#thymic-booster)
+- **NCT04556461** · [COVID-19 reports during TraSki](EVIDENCE.md#traski-covid) · Trial adverse event
+  - Matched · [COVID-19](DICTIONARY.md#event.covid)
+  - Both arms · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
 - **VROOM · ISRCTN11442263** · [Hospitalization or death due to COVID-19](EVIDENCE.md#vroom-hospital) · Defined study endpoint
   - Matched · [COVID-19](DICTIONARY.md#event.covid)
   - Both arms · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
@@ -1903,8 +1954,11 @@ Definitions · [Lower respiratory tract infection report](DICTIONARY.md#event.lr
 
 Related · [Pneumonia](#pneumonia) · [Respiratory syncytial virus](#rsv) · [Respiratory illness and exacerbations](#airway)
 
-### Reported finding · 6
+### Reported finding · 12
 
+- **KILIFI-CORD-2002** · [Hospital admission for infant RSV illness by earlier cord titer](EVIDENCE.md#kilifi-cord-admit) · Clinical and laboratory criteria
+  - Matched · [Symptomatic RSV lower respiratory infection in infancy](DICTIONARY.md#event.infant-lri)
+  - Both arms · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 - **NCT00329784** · [Children with a lower respiratory tract infection report](EVIDENCE.md#leap-lri) · Trial adverse event
   - Matched · [Lower respiratory tract infection report](DICTIONARY.md#event.lrt-reported)
   - Both arms · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
@@ -1923,6 +1977,21 @@ Related · [Pneumonia](#pneumonia) · [Respiratory syncytial virus](#rsv) · [Re
 - **PMID-22092594** · [RSV lower respiratory illness with symptoms and a positive respiratory test](EVIDENCE.md#neonatal-rsv) · Clinical and laboratory criteria
   - Matched · [Symptomatic RSV lower respiratory infection in infancy](DICTIONARY.md#event.infant-lri)
   - Both arms · [Signals in early infancy](ATLAS.md#neonatal-response)
+- **NCT02624947** · [Medically significant RSV lower respiratory illness in the per-protocol analysis](EVIDENCE.md#prepare-primary) · Adjudicated outcome
+  - Matched · [Symptomatic RSV lower respiratory infection in infancy](DICTIONARY.md#event.infant-lri)
+  - Both arms · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+- **NCT02624947** · [Cord binding antibody and infant illness by severity](EVIDENCE.md#prepare-sa-birth) · Adjudicated outcome
+  - Matched · [Symptomatic RSV lower respiratory infection in infancy](DICTIONARY.md#event.infant-lri)
+  - Both arms · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+- **NCT02624947** · [Maternal antibody rise and a broad RSV endpoint](EVIDENCE.md#prepare-sa-disease) · Adjudicated outcome
+  - Matched · [Symptomatic RSV lower respiratory infection in infancy](DICTIONARY.md#event.infant-lri)
+  - Both arms · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+- **NCT02624947** · [Maternal antibody rise and infant RSV illness with severe hypoxemia](EVIDENCE.md#prepare-sa-hypoxemia) · Adjudicated outcome
+  - Matched · [Symptomatic RSV lower respiratory infection in infancy](DICTIONARY.md#event.infant-lri)
+  - Both arms · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+- **NCT02624947** · [RSV lower respiratory illness with severe hypoxemia](EVIDENCE.md#prepare-severe) · Adjudicated outcome
+  - Matched · [Symptomatic RSV lower respiratory infection in infancy](DICTIONARY.md#event.infant-lri)
+  - Both arms · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 
 <a id="meningitis"></a>
 ## Meningitis and encephalitis
@@ -2029,7 +2098,7 @@ Definitions · [Pneumonia](DICTIONARY.md#og.pneumonia)
 
 Related · [Lower respiratory illness in adults and infants](#lower-airway) · [Pneumococcal disease](#pneumococcus) · [Pneumocystis pneumonia](#pneumocystis)
 
-### Reported finding · 18
+### Reported finding · 19
 
 - **NCT00744263** · [First community-acquired pneumonia from any cause](EVIDENCE.md#capita-all) · Defined study endpoint
   - Matched · [Pneumonia](DICTIONARY.md#og.pneumonia)
@@ -2061,6 +2130,9 @@ Related · [Lower respiratory illness in adults and infants](#lower-airway) · [
 - **ITALY-CLL-16** · [People with at least one pneumonia episode](EVIDENCE.md#italy-ibr-pneumonia) · Records, registry or codes
   - Matched · [Pneumonia](DICTIONARY.md#og.pneumonia)
   - Both arms · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery)
+- **PMID-32154133** · [Pneumonia before cord blood transplantation](EVIDENCE.md#lad-cord-history) · Recorded clinical history
+  - Matched · [Pneumonia](DICTIONARY.md#og.pneumonia)
+  - Both arms · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
 - **PMID-38578558** · [Recurrent or unresolved pneumonia](EVIDENCE.md#lad-pneumonia) · Recorded clinical history
   - Matched · [Pneumonia](DICTIONARY.md#og.pneumonia)
   - Both arms · [Recruitment into tissue](ATLAS.md#cell-recruitment)
@@ -2371,7 +2443,7 @@ Definitions · [Cellulitis](DICTIONARY.md#og.cellulitis) · [Folliculitis](DICTI
 
 Related · [Herpes simplex and eczema herpeticum](#simplex) · [Infected ulcers, healing and recurrence](#wounds) · [Infections in safety reports](#safety)
 
-### Reported finding · 15
+### Reported finding · 16
 
 - **Adult seven-trial pool** · [At least one adjudicated non-herpetic skin infection](EVIDENCE.md#p03-p3) · Adjudicated outcome
   - Matched · [Adjudicated skin infection](DICTIONARY.md#ev.skin-infection-adjudicated)
@@ -2418,6 +2490,9 @@ Related · [Herpes simplex and eczema herpeticum](#simplex) · [Infected ulcers,
 - **ECZTRA-POOL** · [Skin infections requiring systemic treatment](EVIDENCE.md#tralo-skin) · Trial adverse event
   - Matched · [Skin infection](DICTIONARY.md#ev.skin-infection)
   - Both arms · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
+- **NCT04556461** · [Pityriasis versicolor in the TraSki safety table](EVIDENCE.md#traski-skin) · Trial adverse event
+  - Matched · [Skin infection](DICTIONARY.md#ev.skin-infection)
+  - Both arms · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
 
 ### Part of a broader result · 8
 
@@ -2455,7 +2530,7 @@ Definitions · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respir
 
 Related · [Respiratory illness and exacerbations](#airway) · [Oral infections and periodontal disease](#mouth) · [Reported infection histories](#history)
 
-### Reported finding · 34
+### Reported finding · 35
 
 - **AID-SIBLINGS** · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis) · Recorded clinical history
   - Matched · [Otitis media](DICTIONARY.md#og.otitis-media)
@@ -2547,6 +2622,9 @@ Related · [Respiratory illness and exacerbations](#airway) · [Oral infections 
 - **NCT03562377** · [Upper respiratory tract infection in the nonserious adverse-event table](EVIDENCE.md#tralo-urti) · Trial adverse event
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
   - Both arms · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
+- **NCT04556461** · [Common cold reports during TraSki](EVIDENCE.md#traski-cold) · Trial adverse event
+  - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+  - Both arms · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
 - **URECA-STLOUIS** · [Number of reported upper respiratory illnesses in the first year](EVIDENCE.md#ureca-colds) · Symptoms or diary
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
   - Both arms · [Signals in early infancy](ATLAS.md#neonatal-response)
@@ -2890,8 +2968,11 @@ Definitions · [Fever](DICTIONARY.md#ev.fever) · [Febrile neutropenia](DICTIONA
 
 Related · [Bloodstream infection and vascular access](#bloodstream) · [Infection accompanying another illness](#concurrent) · [Testing, identification and carriage](#testing)
 
-### Reported finding · 10
+### Reported finding · 11
 
+- **PMID-32425689** · [Recurrent fever requiring hospital care before transplantation](EVIDENCE.md#lad-cord-fever) · Recorded clinical history
+  - Matched · [Fever](DICTIONARY.md#ev.fever)
+  - Both arms · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
 - **PMID-7510813** · [Duration of febrile neutropenia](EVIDENCE.md#lenograstim-febrile) · Defined study endpoint
   - Matched · [Febrile neutropenia](DICTIONARY.md#event.fn)
   - Both arms · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
@@ -2986,7 +3067,7 @@ Definitions · [Secondary infection during acute care](DICTIONARY.md#event.secon
 
 Related · [Sepsis and shock](#sepsis) · [Repeat clinical episodes](#repeat) · [Hospital and intensive care use](#admissions)
 
-### Reported finding · 16
+### Reported finding · 18
 
 - **NCT00252915** · [Episodes classified as device associated](EVIDENCE.md#gm-devices) · Records, registry or codes
   - Matched · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
@@ -3018,6 +3099,12 @@ Related · [Sepsis and shock](#sepsis) · [Repeat clinical episodes](#repeat) ·
 - **NCT02186522** · [Confirmed and clinically likely secondary infections](EVIDENCE.md#infect-outcomes) · Adjudicated outcome
   - Matched · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
   - Both arms · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+- **IMMUNOSEPSIS-LYON** · [First infection acquired during intensive care](EVIDENCE.md#lyon-icu) · Adjudicated outcome
+  - Matched · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
+  - Both arms · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+- **IMMUNOSEPSIS-LYON** · [First ICU-acquired infection by earlier HLA-DR level](EVIDENCE.md#lyon-icu-dr) · Adjudicated outcome
+  - Matched · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
+  - Both arms · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 - **BERLIN-MEASLES** · [Probability of an infectious diagnosis at a repeat emergency visit](EVIDENCE.md#measles-berlin) · Records, registry or codes
   - Matched · [Infection recorded after an earlier illness](DICTIONARY.md#event.later-infection)
   - Both arms · [Breadth of memory after measles](ATLAS.md#post-measles)
@@ -3223,7 +3310,7 @@ Definitions · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Septic shock
 
 Related · [Bloodstream infection and vascular access](#bloodstream) · [Infection during or after an earlier illness or operation](#secondary) · [Organ support, discharge and clinical stability](#support) · [All-cause and attributed death](#mortality)
 
-### Reported finding · 12
+### Reported finding · 13
 
 - **PMID-30029846** · [Hospital admission with sepsis after childhood splenectomy](EVIDENCE.md#asplenia-children) · Records, registry or codes
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
@@ -3255,6 +3342,9 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
 - **TRAUMA-UTRECHT** · [Septic shock during intensive care after major injury](EVIDENCE.md#injury-timing) · Clinical assessment
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Septic shock during clinical follow-up](DICTIONARY.md#event.shock)
   - Both arms · [Cell responses after injury](ATLAS.md#trauma-response)
+- **PMID-32154133** · [Sepsis during cord blood transplant follow-up](EVIDENCE.md#lad-cord-sepsis) · Clinical assessment
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+  - Both arms · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
 - **TRAUMA-UTRECHT** · [Septic shock after injury in Utrecht](EVIDENCE.md#trauma-shock-a) · Clinical assessment
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Septic shock during clinical follow-up](DICTIONARY.md#event.shock)
   - Both arms · [Cell responses after injury](ATLAS.md#trauma-response)
@@ -3277,7 +3367,7 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-### Course during or after illness · 23
+### Course during or after illness · 25
 
 - **AM-ARDS** · [All-cause survival](EVIDENCE.md#am-survival) · Defined study endpoint
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
@@ -3309,6 +3399,12 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
 - **UF-SEPSIS-MYEL** · [Hospital-acquired infection by the course of the blood-cell fraction](EVIDENCE.md#icu-myeloid-illness) · Defined study endpoint
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+- **IMMUNOSEPSIS-LYON** · [First infection acquired during intensive care](EVIDENCE.md#lyon-icu) · Adjudicated outcome
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+  - Both arms · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+- **IMMUNOSEPSIS-LYON** · [First ICU-acquired infection by earlier HLA-DR level](EVIDENCE.md#lyon-icu-dr) · Adjudicated outcome
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+  - Both arms · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 - **OULU-SKIN** · [Deaths in the biopsy substudy](EVIDENCE.md#oulu-biopsy-followup) · Clinical assessment
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
@@ -3364,7 +3460,7 @@ Definitions · [Any infection](DICTIONARY.md#ev.infection-any) · [Infection-rel
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Severity scales and lower-grade events](#clinical-score) · [Coded encounters and hospital records](#coding)
 
-### Reported finding · 98
+### Reported finding · 100
 
 - **DALE1993-SCN-RCT** · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · Defined study endpoint
   - Matched · [Infection-related event](DICTIONARY.md#ev.infection-related-event)
@@ -3549,6 +3645,12 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **IPEX-INTERNATIONAL** · [Recorded infection frequency during immunosuppression](EVIDENCE.md#ipex-infections) · Records, registry or codes
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
+- **KINGSTON-PIT-1976** · [First severe infection by timing of an elevated pit count](EVIDENCE.md#kingston-first) · Defined study endpoint
+  - Matched · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
+  - Both arms · [Size and function of the spleen](ATLAS.md#infant-spleen)
+- **KINGSTON-PIT-1976** · [Children and episodes of severe bacterial infection](EVIDENCE.md#kingston-severe) · Defined study endpoint
+  - Matched · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
+  - Both arms · [Size and function of the spleen](ATLAS.md#infant-spleen)
 - **PMID-7510813** · [Duration of clinically or microbiologically documented infections](EVIDENCE.md#lenograstim-illness) · Defined study endpoint
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
@@ -3760,7 +3862,7 @@ Definitions · [Infection requiring hospital admission](DICTIONARY.md#ev.infecti
 
 Related · [Serious and severe infection](#severe) · [Coded encounters and hospital records](#coding) · [Organ support, discharge and clinical stability](#support)
 
-### Reported finding · 50
+### Reported finding · 51
 
 - **CHEN-MARKETSCAN** · [First infection-related hospitalization during treatment](EVIDENCE.md#abatacept-admissions) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
@@ -3831,6 +3933,9 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **NCT01754701** · [Children returning sick and total visits](EVIDENCE.md#iron-visits) · Clinical assessment
   - Matched · [Unscheduled visit for illness](DICTIONARY.md#event.sick-visit)
   - Both arms · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
+- **KILIFI-CORD-2002** · [Hospital admission for infant RSV illness by earlier cord titer](EVIDENCE.md#kilifi-cord-admit) · Clinical and laboratory criteria
+  - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+  - Both arms · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 - **RP-L201-0318** · [Infection-related hospital admissions before and after treatment](EVIDENCE.md#lad-admissions) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
@@ -3997,7 +4102,7 @@ Definitions · [Infection reported as an adverse event](DICTIONARY.md#ev.infecti
 
 Related · [Serious and severe infection](#severe) · [Coded encounters and hospital records](#coding) · [Severity scales and lower-grade events](#clinical-score)
 
-### Reported finding · 103
+### Reported finding · 110
 
 - **VARSITY** · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
@@ -4086,7 +4191,13 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **NCT03056339** · [Participants with the nonserious adverse-event term for infections and infestations](EVIDENCE.md#carnk-registered-events) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [One cell therapy trial, three reports](ATLAS.md#carnk-followup)
+- **NCT03688074** · [Influenza recorded as a serious adverse event](EVIDENCE.md#cascade-influenza) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
 - **NCT03688074** · [Participants with reported nasopharyngitis](EVIDENCE.md#cascade-nose) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
+- **NCT03688074** · [Severe infection as an event of special interest](EVIDENCE.md#cascade-severe) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
 - **NCT02237196** · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#cat-respiratory) · Trial adverse event
@@ -4180,6 +4291,9 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
   - Matched · [Infectious event in safety reporting](DICTIONARY.md#event.safety-record)
   - Both arms · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 - **NCT03347279** · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#nav-illness) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
+- **NCT03347279** · [Participants with a severe infection](EVIDENCE.md#nav-severe) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
 - **NCT00715104** · [Participants with upper respiratory tract infection listed as nonserious](EVIDENCE.md#neo-respiratory) · Trial adverse event
@@ -4281,6 +4395,18 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **NCT02059291** · [Infections and serious infections during active treatment](EVIDENCE.md#traps-infections) · Trial adverse event
   - Matched · [Infectious event in safety reporting](DICTIONARY.md#event.safety-record)
   - Both arms · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+- **NCT04556461** · [Common cold reports during TraSki](EVIDENCE.md#traski-cold) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
+- **NCT04556461** · [COVID-19 reports during TraSki](EVIDENCE.md#traski-covid) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
+- **NCT04556461** · [Herpes simplex reports during TraSki](EVIDENCE.md#traski-simplex) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13) · [Viral events in eczema](ATLAS.md#skin-viral)
+- **NCT04556461** · [Pityriasis versicolor in the TraSki safety table](EVIDENCE.md#traski-skin) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
 - **VARSITY** · [People with infections or infestations per unit of exposure](EVIDENCE.md#varsity-adverse) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital)
@@ -4354,7 +4480,7 @@ Definitions · [Infection history](DICTIONARY.md#ev.reported-history) · [Infect
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Repeat clinical episodes](#repeat)
 
-### Reported finding · 42
+### Reported finding · 44
 
 - **AID-SIBLINGS** · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
@@ -4428,6 +4554,12 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Re
 - **ICOS-15** · [Recurrent and respiratory infections](EVIDENCE.md#icos-infections) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Counting helper cells and testing their function](ATLAS.md#follicle-help)
+- **PMID-32425689** · [Recurrent fever requiring hospital care before transplantation](EVIDENCE.md#lad-cord-fever) · Recorded clinical history
+  - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
+  - Both arms · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+- **PMID-32154133** · [Pneumonia before cord blood transplantation](EVIDENCE.md#lad-cord-history) · Recorded clinical history
+  - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
+  - Both arms · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
 - **PMID-38578558** · [Recurrent or unresolved pneumonia](EVIDENCE.md#lad-pneumonia) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Recruitment into tissue](ATLAS.md#cell-recruitment)
@@ -4494,11 +4626,11 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Re
 
 Safety reporting can define seriousness by hospitalization or consequences. Clinical severity can instead be a graded assessment. Look for the study’s specific definition and follow-up time.
 
-Definitions · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event) · [Infection meeting seriousness criteria](DICTIONARY.md#event.serious-report)
+Definitions · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event) · [Infection meeting seriousness criteria](DICTIONARY.md#event.serious-report) · [Infection of special interest](DICTIONARY.md#event.special-interest)
 
 Related · [Severity scales and lower-grade events](#clinical-score) · [Infections in safety reports](#safety) · [Hospital and intensive care use](#admissions)
 
-### Reported finding · 64
+### Reported finding · 69
 
 - **GEMINI programme** · [Serious infection of any type](EVIDENCE.md#p02-p12) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
@@ -4566,6 +4698,12 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
 - **NCT03056339** · [Bacterial and viral adverse reactions by severity grade](EVIDENCE.md#carnk-early) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [One cell therapy trial, three reports](ATLAS.md#carnk-followup) · [Tracking treatment and patient response](ATLAS.md#carnk-denominators)
+- **NCT03688074** · [Influenza recorded as a serious adverse event](EVIDENCE.md#cascade-influenza) · Trial adverse event
+  - Matched · [Infection meeting seriousness criteria](DICTIONARY.md#event.serious-report)
+  - Both arms · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
+- **NCT03688074** · [Severe infection as an event of special interest](EVIDENCE.md#cascade-severe) · Trial adverse event
+  - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event) · [Infection of special interest](DICTIONARY.md#event.special-interest)
+  - Both arms · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
 - **CGD-IFNG** · [Total serious infections including repeat episodes](EVIDENCE.md#cgd-repeats) · Defined study endpoint
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Activity after ingestion](ATLAS.md#after-engulfment)
@@ -4629,6 +4767,12 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
 - **NCT01084252** · [Participants with a grade 3 or higher infection](EVIDENCE.md#isa-infection) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab)
+- **KINGSTON-PIT-1976** · [First severe infection by timing of an elevated pit count](EVIDENCE.md#kingston-first) · Defined study endpoint
+  - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+  - Both arms · [Size and function of the spleen](ATLAS.md#infant-spleen)
+- **KINGSTON-PIT-1976** · [Children and episodes of severe bacterial infection](EVIDENCE.md#kingston-severe) · Defined study endpoint
+  - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+  - Both arms · [Size and function of the spleen](ATLAS.md#infant-spleen)
 - **LAD2-ADULT-REVIEW** · [History of severe infection after infancy](EVIDENCE.md#lad2-lifetime) · Recorded clinical history
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Movement, blood counts and a changing history](ATLAS.md#adhesion-history)
@@ -4650,6 +4794,9 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
 - **UK-MYELOMA-IVIG** · [Serious infection episodes](EVIDENCE.md#myeloma-serious) · Defined study endpoint
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Episodes, people and observation time](ATLAS.md#replacement-endpoints) · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
+- **NCT03347279** · [Participants with a severe infection](EVIDENCE.md#nav-severe) · Trial adverse event
+  - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+  - Both arms · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
 - **NCT00660647** · [Serious infections reported during treatment for early rheumatoid arthritis](EVIDENCE.md#opera-serious) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
@@ -4873,7 +5020,7 @@ Definitions · [Suspected infection](DICTIONARY.md#ev.suspected-infection) · [C
 
 Related · [Testing, identification and carriage](#testing) · [Treatment use, changes and response](#treatment) · [Coded encounters and hospital records](#coding)
 
-### Reported finding · 4
+### Reported finding · 5
 
 - **PMID-19494217** · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected) · Trial adverse event
   - Matched · [Suspected infection](DICTIONARY.md#ev.suspected-infection)
@@ -4887,8 +5034,11 @@ Related · [Testing, identification and carriage](#testing) · [Treatment use, c
 - **COCHRANE-2026-HAEM** · [People with clinically documented infection after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant) · Pooled or reviewed reports
   - Matched · [Clinically documented infection](DICTIONARY.md#ev.clinically-documented-infection)
   - Both arms · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
+- **PMID-32154133** · [Sepsis during cord blood transplant follow-up](EVIDENCE.md#lad-cord-sepsis) · Clinical assessment
+  - Matched · [Clinically documented infection](DICTIONARY.md#ev.clinically-documented-infection)
+  - Both arms · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
 
-### Case or testing criterion · 18
+### Case or testing criterion · 20
 
 - **ORANGE-2010-META** · [Pneumonia incidence in relation to the trough IgG concentration](EVIDENCE.md#cvid-trough) · Pooled or reviewed reports
   - Matched · [Infection counted by clinical syndrome](DICTIONARY.md#ev.syndrome-defined-infection)
@@ -4905,6 +5055,12 @@ Related · [Testing, identification and carriage](#testing) · [Treatment use, c
 - **PMID-7510813** · [Duration of clinically or microbiologically documented infections](EVIDENCE.md#lenograstim-illness) · Defined study endpoint
   - Matched · [Clinically documented infection](DICTIONARY.md#ev.clinically-documented-infection)
   - Both arms · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
+- **IMMUNOSEPSIS-LYON** · [First infection acquired during intensive care](EVIDENCE.md#lyon-icu) · Adjudicated outcome
+  - Matched · [Clinically documented infection](DICTIONARY.md#ev.clinically-documented-infection)
+  - Both arms · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+- **IMMUNOSEPSIS-LYON** · [First ICU-acquired infection by earlier HLA-DR level](EVIDENCE.md#lyon-icu-dr) · Adjudicated outcome
+  - Matched · [Clinically documented infection](DICTIONARY.md#ev.clinically-documented-infection)
+  - Both arms · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 - **HASKOGLU-MHCII** · [Pneumonia as an initial manifestation](EVIDENCE.md#mhc-initial) · Records, registry or codes
   - Matched · [Infection counted by clinical syndrome](DICTIONARY.md#ev.syndrome-defined-infection)
   - Both arms · [Antigen display and recognition](ATLAS.md#antigen-display) · [Class II function after transplantation](ATLAS.md#class-ii-recovery)

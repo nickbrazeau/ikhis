@@ -1544,5 +1544,44 @@
       "7.9",
       "6.6"
     ]
+  },
+  "soweto-hai": {
+    "label": "H1N1 seroconversion · %",
+    "groups": [
+      "Single dose",
+      "Double dose",
+      "Two single doses"
+    ],
+    "values": [
+      "49",
+      "65",
+      "52"
+    ]
+  },
+  "soweto-h1n1": {
+    "label": "Confirmed H1N1 · %",
+    "groups": [
+      "Single dose",
+      "Double dose",
+      "Two single doses"
+    ],
+    "values": [
+      "5",
+      "3",
+      "4"
+    ]
+  },
+  "soweto-confirmed": {
+    "label": "Confirmed influenza · %",
+    "groups": [
+      "Single dose",
+      "Double dose",
+      "Two single doses"
+    ],
+    "values": [
+      "8",
+      "8",
+      "9"
+    ]
   }
 }

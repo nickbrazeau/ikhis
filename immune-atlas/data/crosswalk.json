@@ -159,7 +159,8 @@
       "da.between-arm-difference",
       "da.lesional-and-non-lesional-skin",
       "site.skin"
-    ]
+    ],
+    "corroboration": "Simpson et al., Figure 7A, supplies the day 42 count missing from the pilot extraction above. There were 34 vs 22 observed readings (56 total) and a nominal P of .03. The registry model used 44 vs 26 people eligible across visits. This is the same trial."
   },
   {
     "id": "P03-P3",

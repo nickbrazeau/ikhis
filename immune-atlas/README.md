@@ -19,7 +19,7 @@ In [severe chronic neutropenia](ATLAS.md#neutrophil-supply), the trial measured 
 | [97 clinical readings](CLINICAL.md) and [63 outcome topics](EVENTS.md) | Start with an infection, test result, complication or recovery. Identify whether the finding was measured directly or included in a broader outcome. |
 | [129 clinical settings](SETTINGS.md) and [35 immune disorders](CONDITIONS.md) | Look up the population at risk, clinical definition and method of finding cases. The disorder guide contains selected examples in each of the 11 IUIS groups. |
 | [153 interventions](INTERVENTIONS.md) | Distinguish treatments being compared from background therapy and interventions used to measure a response. |
-| [134 follow-up comparisons](FOLLOWUP.md) | Trace who was measured, when an event occurred and whether the study linked those records within individuals. |
+| [150 follow-up comparisons](FOLLOWUP.md) | Trace who was measured, when an event occurred and whether the study linked those records within individuals. |
 | [Dictionary](DICTIONARY.md) and [observation ledger](EVIDENCE.md) | Check the definition and original wording. Open the result for its actual denominator, units, time window, estimate, uncertainty and source location. |
 | [Source register](SOURCES.md) and [coverage](COVERAGE.md) | Check reading depth, overlapping reports, registrations, correction notices and remaining gaps. |
 
@@ -31,11 +31,11 @@ The [blueprint](../research/BLUEPRINT.md) organizes the atlas by immune function
 - **PATHOGEN** records naturally occurring events during treatment or in people with inborn or acquired changes in immunity. Exposure can be natural even in a randomized treatment trial. Detection, illness, complications and recovery require different denominators.
 - **Context** includes supporting findings such as an unperturbed tissue comparison or a flare without a defined infection.
 
-The edition contains **1,892 distinct observations** (880 HOST, 888 PATHOGEN, 124 context), **867 source records** and **1,142 terms**. A result can appear in several questions. Several reports can describe one study, and study labels alone cannot establish independent cohorts. The 138 charts illustrate selected comparisons. Compare values within a chart and read the accompanying uncertainty.
+The edition contains **1,949 distinct observations** (905 HOST, 916 PATHOGEN, 128 context), **884 source records** and **1,146 terms**. A result can appear in several questions. Several reports can describe one study, and study labels alone cannot establish independent cohorts. The 141 charts illustrate selected comparisons. Compare values within a chart and read the accompanying uncertainty.
 
 All 286 questions include both arms. The main connection is a shared trial in 117 questions, a shared cohort in 47, separate studies in 43, related observations in 39, individual follow-up in 33 and overlapping trials in seven. A question can include additional comparisons. The highlighted pair has its own description of how the results relate.
 
-The [timing guide](FOLLOWUP.md) distinguishes 49 comparisons with earlier measurements, 12 restricted to later cases and five that update the measurement during follow-up. An updated value can fall on the day of the event. Another 31 comparisons report only group results. The rest involve illness before or during testing, or uncertain timing. Timing alone cannot establish a causal mechanism.
+The [timing guide](FOLLOWUP.md) distinguishes 53 comparisons with earlier measurements, 13 restricted to later cases and five that update the measurement during follow-up. An updated value can fall on the day of the event. Another 37 comparisons report only group results. The rest involve illness before or during testing, or uncertain timing. Timing alone cannot establish a causal mechanism.
 
 ## What this edition can support
 
@@ -45,7 +45,7 @@ The [evidence review](VERIFICATION.md) revisits all 245 observations supported o
 
 Open **Coverage** to inspect the results by arm or family. Use **Review of v0.2.0** in the observation filters for the fixed set. The CSV includes the current access label, a `recheck` category for that set and a `corroboration` field where a later check supplements preserved pilot wording. When only some findings in a report have supporting material, the source register names the specific result IDs next to each link. The reader and CSV omit checks that apply only to other results. A link marked **Study context only** cannot verify an outcome. Blank review fields mean that the record falls outside the original check. The [original record list](data/evidence_baseline.json) and [comparison notes](data/evidence_notes.json) feed the reader, Markdown and print editions.
 
-Three included reports have unresolved correction notices. The [source register](SOURCES.md) also lists two reports withheld pending clarification. Independent human clinical and methods review remains pending. The worked comparisons are retrospective. The edition provides no individual risk predictions or treatment recommendations. See [IDSA guidance](https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/) for the agents it covers.
+We clarified three of the five original correction warnings. The other two remain unresolved, as does a later warning for [CASCADE](SOURCES.md#34256031). The [source register](SOURCES.md#withheld) also lists two reports withheld pending clarification. Independent human clinical and methods review remains pending. The worked comparisons are retrospective. The edition provides no individual risk predictions or treatment recommendations. See [IDSA guidance](https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/) for the agents it covers.
 
 ## Continuity with the pilots
 

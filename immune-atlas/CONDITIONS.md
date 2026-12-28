@@ -271,7 +271,7 @@ The number of circulating cells gives a different answer from a test of movement
 - PATHOGEN · [Infection-related hospital admissions before and after treatment](EVIDENCE.md#lad-admissions) · RP-L201-0318
 - Population · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
 
-[All indexed observations](DICTIONARY.md#state.lad) · 3 HOST · 5 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#state.lad) · 6 HOST · 10 PATHOGEN · 1 context
 
 <a id="dx-state.lad2"></a>
 ### Leukocyte adhesion deficiency type II

@@ -1222,7 +1222,7 @@
     "host": "rsv-neutralization",
     "clinical": "rsv-admissions",
     "reading": "Serum activity reflects supplied antibody and potentially an infant’s own response after infection. The hospitalization trial counted admissions in a different group of infants.",
-    "change": "Serum results preceding illness in the same followed infants would clarify the relationship between measured activity and later admission."
+    "change": "Serum results in the same immunized infants before their subsequent admissions would connect the two trials’ endpoints. The Kilifi pairs address naturally transferred antibody."
   },
   {
     "id": "infant-seasons",
@@ -1236,7 +1236,7 @@
     "host": "matisse-transfer",
     "clinical": "matisse-primary-severe",
     "reading": "Transfer ratios use maternal and newborn samples at birth. The severe illness comparison uses randomized groups. Differences by interval to delivery also reflect which pregnancies ended earlier.",
-    "change": "Evidence relating individual cord results to later severe illness at comparable gestational ages would clarify the contribution of transfer."
+    "change": "Earlier cord results and later illness in the same MATISSE infants at comparable gestational ages would clarify the role of transfer. PREPARE assessed cord results after a different vaccine."
   },
   {
     "id": "placental-influenza",
@@ -1376,7 +1376,7 @@
     "host": "hiv-hai",
     "clinical": "hiv-flu",
     "reading": "Seroconversion was more frequent after vaccination in the 188 tested participants. The confirmed illness comparison covers the larger trial. The 15 illnesses cannot be allocated to serologic response groups from those totals.",
-    "change": "Subsequent laboratory-confirmed episodes among tested participants by earlier response would connect the two endpoints."
+    "change": "Counts of subsequent confirmed episodes by earlier response among the 188 tested adults would connect these endpoints in Johannesburg. The linked results in pregnancy come from other trials."
   },
   {
     "id": "influenza-comparators",

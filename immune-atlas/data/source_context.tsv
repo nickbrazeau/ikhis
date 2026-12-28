@@ -282,7 +282,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 26657141	Infants and toddlers|Children and adolescents|Adults	Study description	United States	Adolescent|Adult|Middle Aged|Infant|Young Adult	-
 26692544	-	-	-	Adult	-
 26739713	-	-	Sweden	Adolescent|Adult|Aged|Child|Middle Aged|Young Adult	-
-26740598	-	-	-	Aged|Middle Aged	-
+26740598	Adults|Older adults	Study description	-	Aged|Middle Aged	-
 26843153	Children and adolescents	Study description	Uganda	Child, Preschool	NCT01093989
 26893500	Adults	Study description	-	Adult|Middle Aged|Young Adult	NCT00619489 NCT00783692 NCT00783718 NCT00790933 NCT01177228 NCT01224171
 26942345	Pregnancy or postpartum|Infants and toddlers	Study description	Belgium and Canada	Adult|Infant, Newborn|Pregnancy|Young Adult	NCT01446289
@@ -677,7 +677,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 38429096	Infants and toddlers|Children and adolescents|Adults	Study description	United States	Adolescent|Adult|Child|Child, Preschool|Infant|Young Adult	-
 38432583	Adults|Older adults	Study description	Netherlands	Aged|Middle Aged	EUDRACT-2014-001372-66
 38477987	Adults	Study description	Multi-country	-	NCT04558918 NCT04820530
-38531691	Adults	Study description	-	Adult|Middle Aged|Young Adult	-
+38531691	Adults	Study description	Germany	Adult|Middle Aged|Young Adult	NCT04556461 EUDRACT-2019-000598-22
 38557723	Children and adolescents|Adults	Study description	-	-	-
 38563683	Adults	Study description	-	Adult|Middle Aged	NCT03131648 NCT03587805
 38578558	Children and adolescents	Study description	Egypt	Child	-
@@ -844,7 +844,7 @@ NCT03389893	Adults	Registry baseline	United States	-	NCT03389893
 NCT03464136	Adults	Registry baseline	Multi-country	-	NCT03464136
 NCT03500549	Adults|Older adults	Registry baseline	Multi-country	-	NCT03500549
 NCT03562377	Adults	Registry baseline	Canada and the United States	-	NCT03562377
-NCT03688074	Adults|Older adults	Registry baseline	Multi-country	-	NCT03688074
+NCT03688074	Adults|Older adults	Registry baseline	Multi-country	-	NCT03688074 EUDRACT-2018-002069-21
 NCT04145219	Children and adolescents	Study description	Multi-country	-	NCT04145219 EUDRACT-2019-000560-22
 NCT04193189	Adults	Registry baseline	Multi-country	-	NCT04193189
 NCT04447417	Children and adolescents|Adults	Study description	Canada and the United States	-	NCT04447417 EUDRACT-2020-000314-15
@@ -866,3 +866,20 @@ NCT04851964	Adults|Older adults	Registry baseline	Multi-country	-	NCT04851964
 6246177	-	-	-	Adolescent|Adult|Child|Child, Preschool|Middle Aged	-
 39115709	Adults|Older adults	Study description	Netherlands	Middle Aged|Aged|Adult	NCT02149329
 596944	Adults|Older adults	Study description	Canada	Adolescent|Adult|Aged|Middle Aged	-
+EUDRACT-2018-002069-21	Adults|Older adults	Registry baseline	Multi-country	-	NCT03688074 EUDRACT-2018-002069-21
+34256031	Adults|Older adults	Study description	Multi-country	-	NCT03688074 EUDRACT-2018-002069-21
+30596775	Pregnancy or postpartum	Study description	South Africa	Adult|Pregnancy	NCT01306669 NCT01306682
+28369198	Pregnancy or postpartum	Study description	South Africa	Adult|Pregnancy	NCT01306669 NCT01306682
+31565750	Pregnancy or postpartum	Study description	South Africa	Pregnancy	NCT01306669 NCT01306682
+31911146	Pregnancy or postpartum|Infants and toddlers	Study description	South Africa	Adolescent|Adult|Infant|Infant, Newborn|Pregnancy|Young Adult	NCT01527825
+32154133	Infants and toddlers|Children and adolescents	Study description	China	-	-
+39845947	Children and adolescents	Study description	-	Child	-
+32425689	Children and adolescents	Study description	-	-	-
+7092288	Infants and toddlers|Children and adolescents	Study description	Jamaica	Adult|Child, Preschool|Infant	-
+40986015	Adults|Older adults	Study description	France	Aged|Middle Aged	NCT02803346 NCT04067674
+32726529	Pregnancy or postpartum|Infants and toddlers	Study description	Multi-country	Adolescent|Adult|Infant|Infant, Newborn|Pregnancy|Young Adult	NCT02624947
+36655191	Pregnancy or postpartum|Infants and toddlers	Study description	South Africa	-	NCT02624947
+27851799	Infants and toddlers	Study description	Kenya	Infant	-
+DIMDI-O-4056.02-2-0-AA7C9C-20230822133409	Adults	Study description	Germany	-	NCT04556461 EUDRACT-2019-000598-22
+33979488	Children and adolescents|Adults|Older adults	Study description	Multi-country	Adolescent|Adult|Aged|Aged, 80 and over|Child|Middle Aged|Young Adult	NCT03347279
+37723356	Children and adolescents|Adults|Older adults	Study description	Multi-country	Adolescent|Adult|Aged|Aged, 80 and over|Child|Middle Aged|Young Adult	NCT03347279

@@ -1489,7 +1489,7 @@ whim-cross-sites	-	-	Clinical follow-up	Burden or frequency	Records, registry or
 whim-cross-admissions	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Crossover periods
 whim-course	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Established immune alteration	Descriptive follow-up
 whim-organ	-	-	Clinical follow-up	Organ complication	Recorded clinical history	Broad infection grouping	Established immune alteration	Descriptive follow-up
-iron-six-status	Assigned treatment or comparison	Multiple readouts	Blood or serum	-	-	-	-	-
+iron-six-status	Assigned treatment or comparison	Response classification	Blood or serum	-	-	-	-	-
 iron-year-status	Assigned treatment or comparison	Response classification	Blood or serum	-	-	-	-	-
 iron-year-receptor	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
 iron-early-loss	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Parasitic	Course in diagnosed cases	Randomized groups
@@ -1891,3 +1891,60 @@ felty-toronto-blood	Cell or tissue assay	Blood count or hemoglobin index	Blood o
 felty-toronto-history	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Established immune alteration	Marker association
 felty-toronto-paired	Treatment in clinical care	Tissue structure	Bone marrow	-	-	-	-	-
 felty-toronto-later	-	-	Clinical follow-up	Burden or frequency	Recorded clinical history	Broad infection grouping	Established immune alteration	Observational groups
+cascade-intact-points	Assigned treatment or comparison	Tissue structure	Airway	-	-	-	-	-
+cascade-surface-loss	Assigned treatment or comparison	Tissue structure	Airway	-	-	-	-	-
+cascade-width	Assigned treatment or comparison	Tissue structure	Airway	-	-	-	-	-
+cascade-width-ratio	Assigned treatment or comparison	Tissue structure	Airway	-	-	-	-	-
+cascade-influenza	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Viral	Therapy or care strategy	Randomized groups
+cascade-severe	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+sa-paired-hai	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+sa-paired-cases	-	-	Airway	Symptomatic illness	Clinical and laboratory criteria	Viral	Earlier immune marker	Selected cases
+sa-case-rise	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+sa-serial-illness	-	-	Airway	Symptomatic illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized groups
+sa-stalk-igg	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+sa-stalk-outcome	-	-	Airway	Symptomatic illness	Clinical and laboratory criteria	Viral	Earlier immune marker	Marker association
+soweto-hai	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+soweto-confirmed	-	-	Airway	Symptomatic illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized regimens or strategies
+soweto-h1n1	-	-	Airway	Symptomatic illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized regimens or strategies
+hiv-hai-strata	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+hiv-flu-strata	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized groups
+lad-cord-marker	Reconstitution or replacement	Cell state or expression	Blood or serum	-	-	-	-	-
+lad-cord-history	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Syndrome without specified cause	Clinical history or selected cases	One series or uncontrolled exposure
+lad-cord-sepsis	-	-	Clinical follow-up	Serious or severe illness	Clinical assessment	Bacterial	Care around transplantation or immune recovery	One series or uncontrolled exposure
+lad-cord-cmv	-	-	Blood or serum	Detection or carriage	Laboratory detection	Viral	Care around transplantation or immune recovery	One series or uncontrolled exposure
+lad-third-cd18	Reconstitution or replacement	Cell state or expression	Blood or serum	-	-	-	-	-
+lad-third-bk	-	-	Clinical follow-up	Organ complication	Clinical and laboratory criteria	Viral	Care around transplantation or immune recovery	One series or uncontrolled exposure
+lad-cord-pairs	Reconstitution or replacement	Cell state or expression	Blood or serum	-	-	-	-	-
+lad-cord-fever	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Syndrome without specified cause	Clinical history or selected cases	One series or uncontrolled exposure
+kingston-scan	-	Clinical association	Blood with paired assessment	-	-	-	-	-
+kingston-pits	-	Response classification	Blood or serum	-	-	-	-	-
+kingston-severe	-	-	Clinical follow-up	Serious or severe illness	Defined study endpoint	Bacterial	Established immune alteration	Descriptive follow-up
+kingston-first	-	-	Clinical follow-up	Serious or severe illness	Defined study endpoint	Bacterial	Established immune alteration	Marker-defined groups
+lyon-dr	-	Cell state or expression	Blood or serum	-	-	-	-	-
+lyon-icu	-	-	Clinical follow-up	New event	Adjudicated outcome	Broad infection grouping	New event after illness	Descriptive follow-up
+lyon-icu-dr	-	-	Clinical follow-up	New event	Adjudicated outcome	Broad infection grouping	Earlier immune marker	Marker-defined groups
+iron-recovery-zpp	Assigned treatment or comparison	Red cell biochemistry	Blood or serum	-	-	-	-	-
+iron-recovery-stfr	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+iron-six-hgb	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+iron-mean-zpp	Assigned treatment or comparison	Red cell biochemistry	Blood or serum	-	-	-	-	-
+prepare-rise	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+prepare-transfer	Vaccine probe	Antibody amount or binding	Maternal and infant blood	-	-	-	-	-
+prepare-primary	-	-	Lung	Symptomatic illness	Adjudicated outcome	Viral	Assigned prevention or vaccine	Randomized groups
+prepare-severe	-	-	Lung	Serious or severe illness	Adjudicated outcome	Viral	Assigned prevention or vaccine	Randomized groups
+prepare-sa-rise	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+prepare-sa-cord	Vaccine probe	Antibody amount or binding	Maternal and infant blood	-	-	-	-	-
+prepare-sa-disease	-	-	Lung	Composite or mixed endpoints	Adjudicated outcome	Viral	Timing uncertain	Marker association
+prepare-sa-hypoxemia	-	-	Lung	Serious or severe illness	Adjudicated outcome	Viral	Timing uncertain	Marker association
+prepare-sa-birth	-	-	Lung	Composite or mixed endpoints	Adjudicated outcome	Viral	Earlier immune marker	Marker association
+kilifi-cord	-	Antibody activity	Maternal and infant blood	-	-	-	-	-
+kilifi-cord-admit	-	-	Clinical follow-up	Health care use	Clinical and laboratory criteria	Viral	Earlier immune marker	Marker association
+traski-simplex	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Viral	Therapy or care strategy	One series or uncontrolled exposure
+traski-cold	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	One series or uncontrolled exposure
+traski-covid	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Viral	Therapy or care strategy	One series or uncontrolled exposure
+traski-skin	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Fungal	Therapy or care strategy	One series or uncontrolled exposure
+nav-volume-early	Assigned treatment or comparison	Organ function	Lung	-	-	-	-	-
+nav-eos-strata	Assigned treatment or comparison	Clinical course	Whole person	-	-	-	-	-
+nav-severe	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+adrn-lesion-series	Assigned treatment or comparison	Organ function	Skin	-	-	-	-	-
+adrn-burden-series	Assigned treatment or comparison	Organism or burden	Skin	-	-	-	-	-
+explore-mean	Assigned treatment or comparison	Symptoms or reactivity	Skin	-	-	-	-	-

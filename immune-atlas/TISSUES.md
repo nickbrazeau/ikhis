@@ -272,13 +272,13 @@ Each count includes observations directly tagged with the term. A record may hav
 |---|---:|---:|---:|
 | [Alveolar space](DICTIONARY.md#site.alveoli) | 2 | 2 | 2 |
 | [Bone marrow](DICTIONARY.md#site.marrow) | 21 | 0 | 4 |
-| [Bronchial mucosa](DICTIONARY.md#site.bronchial) | 6 | 0 | 0 |
+| [Bronchial mucosa](DICTIONARY.md#site.bronchial) | 10 | 0 | 0 |
 | [Cerebrospinal fluid](DICTIONARY.md#site.csf) | 4 | 3 | 0 |
 | [Colon](DICTIONARY.md#site.colon) | 8 | 1 | 2 |
 | [Decidua](DICTIONARY.md#site.decidua) | 1 | 0 | 3 |
 | [Dermis](DICTIONARY.md#site.dermis) | 1 | 0 | 1 |
 | [Draining lymph node](DICTIONARY.md#site.node) | 16 | 0 | 4 |
-| [Epidermis](DICTIONARY.md#site.epidermis) | 17 | 0 | 1 |
+| [Epidermis](DICTIONARY.md#site.epidermis) | 18 | 0 | 1 |
 | [Femoral head marrow](DICTIONARY.md#site.femur) | 0 | 0 | 1 |
 | [Germinal center](DICTIONARY.md#site.gc) | 17 | 1 | 11 |
 | [Human milk](DICTIONARY.md#site.milk) | 2 | 1 | 0 |
@@ -287,21 +287,21 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Jejunum](DICTIONARY.md#site.jejunum) | 0 | 0 | 3 |
 | [Kidney](DICTIONARY.md#site.kidney) | 3 | 6 | 0 |
 | [Liver](DICTIONARY.md#site.liver) | 2 | 2 | 4 |
-| [Lung](DICTIONARY.md#site.lung) | 7 | 11 | 4 |
+| [Lung](DICTIONARY.md#site.lung) | 8 | 11 | 4 |
 | [Lymph node](DICTIONARY.md#site.lymph-node) | 2 | 1 | 3 |
 | [Lymphatic vessel](DICTIONARY.md#site.lymphatic) | 1 | 0 | 0 |
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 7 | 0 | 3 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 13 | 14 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 270 | 34 | 34 |
-| [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 274 | 34 | 35 |
+| [Placenta](DICTIONARY.md#site.placenta) | 7 | 0 | 1 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
-| [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 68 | 9 |
+| [Respiratory tract](DICTIONARY.md#site.airway) | 20 | 78 | 9 |
 | [Saliva](DICTIONARY.md#site.saliva) | 6 | 1 | 0 |
-| [Skin](DICTIONARY.md#site.skin) | 75 | 29 | 11 |
+| [Skin](DICTIONARY.md#site.skin) | 78 | 29 | 11 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 1 | 1 | 2 |
-| [Spleen](DICTIONARY.md#site.spleen) | 10 | 11 | 7 |
+| [Spleen](DICTIONARY.md#site.spleen) | 10 | 13 | 9 |
 | [Splenic marginal zone](DICTIONARY.md#site.splenic-marginal) | 1 | 0 | 1 |
 | [Splenic red pulp](DICTIONARY.md#site.red-pulp) | 0 | 0 | 1 |
 | [Synovial membrane of a joint](DICTIONARY.md#site.synovium) | 7 | 0 | 0 |
@@ -333,8 +333,8 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Decidual natural killer cell](DICTIONARY.md#cell.dnk) | 1 | 0 | 3 |
 | [Dendritic cell](DICTIONARY.md#cell.dc) | 14 | 1 | 3 |
 | [Effector memory T cell](DICTIONARY.md#cell.tem) | 3 | 0 | 1 |
-| [Eosinophil](DICTIONARY.md#cell.eosinophil) | 9 | 1 | 0 |
-| [Epithelial cell](DICTIONARY.md#cell.epithelium) | 8 | 0 | 3 |
+| [Eosinophil](DICTIONARY.md#cell.eosinophil) | 10 | 1 | 0 |
+| [Epithelial cell](DICTIONARY.md#cell.epithelium) | 10 | 0 | 3 |
 | [Fibroblast](DICTIONARY.md#cell.fibroblast) | 1 | 0 | 0 |
 | [Follicular dendritic cell](DICTIONARY.md#cell.fdc) | 0 | 0 | 1 |
 | [Follicular helper T cell](DICTIONARY.md#cell.tfh) | 9 | 0 | 7 |
@@ -353,20 +353,20 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Melanocyte](DICTIONARY.md#cell.melanocyte) | 1 | 0 | 0 |
 | [Memory B cell](DICTIONARY.md#cell.memory-b) | 21 | 6 | 8 |
 | [Memory T cell](DICTIONARY.md#cell.memory-t) | 0 | 0 | 2 |
-| [Monocyte](DICTIONARY.md#cell.monocyte) | 20 | 3 | 4 |
+| [Monocyte](DICTIONARY.md#cell.monocyte) | 20 | 4 | 5 |
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 0 | 0 | 2 |
 | [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) | 1 | 1 | 1 |
 | [Naive B cell](DICTIONARY.md#cell.naive-b) | 4 | 0 | 0 |
 | [Naive T cell](DICTIONARY.md#cell.naive) | 12 | 0 | 2 |
 | [Natural killer cell](DICTIONARY.md#cell.nk) | 30 | 6 | 3 |
-| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 66 | 14 | 6 |
+| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 68 | 14 | 6 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 3 | 0 | 0 |
 | [Plasma cell](DICTIONARY.md#cell.plasma) | 8 | 0 | 4 |
 | [Plasmablast](DICTIONARY.md#cell.plasmablast) | 11 | 0 | 1 |
 | [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) | 4 | 0 | 4 |
 | [Professional antigen-presenting cell](DICTIONARY.md#cell.apc) | 1 | 0 | 0 |
-| [Red blood cell](DICTIONARY.md#cell.red) | 15 | 0 | 0 |
+| [Red blood cell](DICTIONARY.md#cell.red) | 18 | 0 | 0 |
 | [Regulatory T cell](DICTIONARY.md#cell.treg) | 10 | 7 | 7 |
 | [Stromal cell](DICTIONARY.md#cell.stromal) | 0 | 0 | 2 |
 | [T cell](DICTIONARY.md#cell.t) | 31 | 2 | 8 |

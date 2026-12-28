@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Of 134 comparisons, 49 use an earlier measurement, 12 focus on people who later became cases and 5 update measurements during follow-up. An updated measurement can fall on the day of the event. Another 31 report group results only. The rest involve illness before or during testing, or unclear timing. One study can contribute several comparisons.
+Of 150 comparisons, 53 use an earlier measurement, 13 focus on people who later became cases and 5 update measurements during follow-up. An updated measurement can fall on the day of the event. Another 37 report group results only. The rest involve illness before or during testing, or unclear timing. One study can contribute several comparisons.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
-## Earlier measurement · 49
+## Earlier measurement · 53
 
 People had a measurement before the recorded outcome or before follow-up for it began. Some analyses use only those with a sample or a previous episode.
 
-[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived donations before rash onset](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly) · [A blood response before routine infection surveillance](#prism-detect) · [Disease present at testing and later diagnoses](#cortis-episodes) · [Blood response and disease after screening](#predict-blood) · [Skin classification and later tuberculosis](#predict-skin) · [Serum binding and later symptoms](#serum-screen) · [Mucosal IgA alongside serum IgG](#joint-screen) · [Uptake and subsequent infection in a plasma donor](#plasma-uptake) · [Before the booster and before the test report](#aiid-entry) · [Response at day 14 and later reported tests](#aiid-later) · [Estimated cell mixture and the next three months](#pmcc-count) · [Stimulated response at separate visits](#pmcc-panel) · [When the earlier measurement also helps define illness](#four-season-serology) · [Inhibitor concentration and discharge disability](#luanda-impairment) · [Restriction to children alive for repeat assessment](#luanda-survival) · [Skin staining at admission and subsequent survival](#oulu-staining-time) · [Early local measurement and 30-day survival](#oulu-local-time) · [Type IV collagen staining and the smaller follow-up sample](#oulu-type-iv-time) · [Before and after rash in the placebo group](#sps-rash) · [Serum antibody around rash onset](#sps-rash-serum) · [Testing before replacement in stable myeloma](#myeloma-vaccine-response)
+[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived donations before rash onset](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly) · [A blood response before routine infection surveillance](#prism-detect) · [Disease present at testing and later diagnoses](#cortis-episodes) · [Blood response and disease after screening](#predict-blood) · [Skin classification and later tuberculosis](#predict-skin) · [Serum binding and later symptoms](#serum-screen) · [Mucosal IgA alongside serum IgG](#joint-screen) · [Uptake and subsequent infection in a plasma donor](#plasma-uptake) · [Before the booster and before the test report](#aiid-entry) · [Response at day 14 and later reported tests](#aiid-later) · [Estimated cell mixture and the next three months](#pmcc-count) · [Stimulated response at separate visits](#pmcc-panel) · [When the earlier measurement also helps define illness](#four-season-serology) · [Inhibitor concentration and discharge disability](#luanda-impairment) · [Restriction to children alive for repeat assessment](#luanda-survival) · [Skin staining at admission and subsequent survival](#oulu-staining-time) · [Early local measurement and 30-day survival](#oulu-local-time) · [Type IV collagen staining and the smaller follow-up sample](#oulu-type-iv-time) · [Before and after rash in the placebo group](#sps-rash) · [Serum antibody around rash onset](#sps-rash-serum) · [Testing before replacement in stable myeloma](#myeloma-vaccine-response) · [Two earlier antibody measures and ten later illnesses](#sa-stalk) · [Changing marker associations in intensive care](#lyon-icu-first) · [Cord antibody before two infant RSV outcomes](#prepare-sa-newborn) · [Cord antibody and later hospitalization in Kilifi](#kilifi-birth)
 
 ## Updated measurement · 5
 
@@ -22,17 +22,17 @@ The model updates the test result or response status during follow-up. Check eac
 
 [Vaccination and infection in kidney recipients](#norway) · [Cellular response measured over time](#hata) · [Updated binding results and zoster](#v212) · [A cell fraction that changed during intensive care](#icu-changing-fraction) · [Updated cell counts during CMV surveillance](#utrecht-nk)
 
-## Among later cases · 12
+## Among later cases · 13
 
 The measurement preceded the event. The analysis concerns a subset such as people later infected or people who died. It cannot supply the event rate among everyone enrolled.
 
-[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Clinical malaria around a later positive smear](#prism-condition) · [Antibody results in children with later bacteremia](#props-five) · [Hepatitis after an apparent vaccine response](#stevens-cases) · [A child with measurements on both sides of illness](#asan-zoster) · [Pre-illness antibody and timing among cases](#hokkaido-zoster) · [Week 10 antibody status among later influenza cases](#transgripe-cases) · [A persistent result before one diagnosis](#lee-history) · [Week 8 antibody results among nine later cases](#uptake-eight)
+[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Clinical malaria around a later positive smear](#prism-condition) · [Antibody results in children with later bacteremia](#props-five) · [Hepatitis after an apparent vaccine response](#stevens-cases) · [A child with measurements on both sides of illness](#asan-zoster) · [Pre-illness antibody and timing among cases](#hokkaido-zoster) · [Week 10 antibody status among later influenza cases](#transgripe-cases) · [A persistent result before one diagnosis](#lee-history) · [Week 8 antibody results among nine later cases](#uptake-eight) · [Earlier titers in three later influenza cases](#sa-paired)
 
-## Illness before testing · 7
+## Illness before testing · 9
 
 The reported clinical episode began before the linked immune assessment. The later test may reflect that episode.
 
-[Immune tests after suspected shingles](#rzv-cll-time) · [Antibody measurement after meningococcal disease](#menc-after) · [Earlier illness and response classification in a referral series](#siga-survey-time) · [Recurrent illness before assessment of antibody response](#siga-clinic-time) · [A different referral group in the same study](#ataxia-survey-time) · [Recovery measured from a detected episode](#cmv-interval) · [Cellular response after a symptomatic recurrence](#meyers-after)
+[Immune tests after suspected shingles](#rzv-cll-time) · [Antibody measurement after meningococcal disease](#menc-after) · [Earlier illness and response classification in a referral series](#siga-survey-time) · [Recurrent illness before assessment of antibody response](#siga-clinic-time) · [A different referral group in the same study](#ataxia-survey-time) · [Recovery measured from a detected episode](#cmv-interval) · [Cellular response after a symptomatic recurrence](#meyers-after) · [A fourfold rise around confirmed maternal illness](#sa-rise-after) · [Admission history before the two-year marker assessment](#lad-fever)
 
 ## During illness · 3
 
@@ -40,17 +40,17 @@ Participants were selected because of a clinical episode. The comparison concern
 
 [Lysis before and during CMV in kidney recipients](#kidney-peaks) · [A hearing test on the second sampling day](#luanda-ear) · [Citrulline after onset of fever](#dutch-fever)
 
-## Uncertain order · 27
+## Uncertain order · 30
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Blood counts during the infection follow-up period](#graft-early) · [Illness among exposed household contacts](#household) · [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and recorded reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order) · [Citrulline around the onset of fever](#gut-fever) · [Antibody at day 14 and test reports during follow-up](#aiid-titer) · [Order of the cellular signal and blood DNA detection](#essen-detection) · [Which antibody was absent among cases?](#desmyter-cases) · [Two antibody draws during the same surveillance year](#kilifi-middle) · [Cellular response measured over the course of follow-up](#cmv-transfer-peak-time) · [Cellular and clinical responses during the same six weeks](#transfer-cmv-responder-time) · [Antibody classification and simultaneous clinical follow-up](#estrada-response) · [A cellular comparison that spans an illness](#uptake-cells) · [White count and earlier illness in Toronto](#felty-toronto-count)
+[Blood counts during the infection follow-up period](#graft-early) · [Illness among exposed household contacts](#household) · [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and recorded reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order) · [Citrulline around the onset of fever](#gut-fever) · [Antibody at day 14 and test reports during follow-up](#aiid-titer) · [Order of the cellular signal and blood DNA detection](#essen-detection) · [Which antibody was absent among cases?](#desmyter-cases) · [Two antibody draws during the same surveillance year](#kilifi-middle) · [Cellular response measured over the course of follow-up](#cmv-transfer-peak-time) · [Cellular and clinical responses during the same six weeks](#transfer-cmv-responder-time) · [Antibody classification and simultaneous clinical follow-up](#estrada-response) · [A cellular comparison that spans an illness](#uptake-cells) · [White count and earlier illness in Toronto](#felty-toronto-count) · [Neutrophil expression and illness during transplant care](#lad-third) · [Age at elevated pit count and first severe infection](#kingston-early) · [Maternal antibody change and infant RSV illness](#prepare-sa-maternal)
 
-## Group results only · 31
+## Group results only · 37
 
 The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event.
 
-[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection) · [Immune recovery and recurrent malaria during pediatric HIV care](#promote-groups) · [Vaccine response and six confirmed cases](#bcg-testing) · [A six-month count inside the illness window](#postsurgical-thymus) · [A precise serum difference and few subtype cases](#older-h1) · [Serological response and clinical outcomes in dialysis](#dialysis-desmyter) · [Survival and ability to report recovery](#sepsis-rehab) · [Monocyte recovery and secondary infections](#gm-illness) · [Earlier infections and later periodontal assessments](#scn-oral) · [Surface antigen testing after low baseline antibody](#hillel-retest) · [End-of-treatment serum and events across the trial](#matic-window) · [Remission at one year and infections during the year](#opera-window) · [Booster follow-up and core antibody at year 35](#alaska-visit) · [Neutrophil recovery and illness after transplantation](#wan-groups) · [Early antibody, year-nine persistence and illness](#varicella-us-groups) · [Early fluid change and later impairment](#swiss-sequelae) · [Marrow changes and illness after splenectomy](#felty-toronto-surgery)
+[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection) · [Immune recovery and recurrent malaria during pediatric HIV care](#promote-groups) · [Vaccine response and six confirmed cases](#bcg-testing) · [A six-month count inside the illness window](#postsurgical-thymus) · [A precise serum difference and few subtype cases](#older-h1) · [Serological response and clinical outcomes in dialysis](#dialysis-desmyter) · [Survival and ability to report recovery](#sepsis-rehab) · [Monocyte recovery and secondary infections](#gm-illness) · [Earlier infections and later periodontal assessments](#scn-oral) · [Surface antigen testing after low baseline antibody](#hillel-retest) · [End-of-treatment serum and events across the trial](#matic-window) · [Remission at one year and infections during the year](#opera-window) · [Booster follow-up and core antibody at year 35](#alaska-visit) · [Neutrophil recovery and illness after transplantation](#wan-groups) · [Early antibody, year-nine persistence and illness](#varicella-us-groups) · [Early fluid change and later impairment](#swiss-sequelae) · [Marrow changes and illness after splenectomy](#felty-toronto-surgery) · [Bronchial coverage and nasal illness](#cascade-paired) · [Antibody response and confirmed H1N1 across vaccine schedules](#soweto-groups) · [CD18 recovery and a series of transplant complications](#lad-cord) · [Transfer ratios and the parent trial’s clinical endpoint](#prepare-groups) · [Paired skin measurements and adverse-event reports](#traski-series) · [Lower attack rates and severe infections in NAVIGATOR](#nav-illness-groups)
 
 <a id="themba"></a>
 ### CD4 count at viral suppression
@@ -745,7 +745,7 @@ Questions · [Timing of reactivation](ATLAS.md#zoster-order)
 
 **Group results only** · NCT00757900
 
-**Who and when** — Serology covered 97 vaccine recipients and 91 controls. The clinical comparison covered 255 and 251. The larger trial counts provide no separate outcome tally for the serology subset.
+**Who and when** — The antibody and clinical tables both separate adults with no prior antiretroviral therapy from those on stable treatment. Serology covered 93 and 95, respectively. Clinical surveillance covered 157 and 349. The reports give no case counts specific to the serology subset.
 
 **Finding** — The vaccine and control group comparisons address both seroconversion and laboratory-confirmed illness.
 
@@ -2195,3 +2195,259 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 - PATHOGEN · [Infections after surgery by earlier infection history](EVIDENCE.md#felty-toronto-later)
 
 Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
+
+<a id="cascade-paired"></a>
+### Bronchial coverage and nasal illness
+
+**Group results only** · NCT03688074
+
+**Who and when** — Intact coverage was compared from baseline to the final treatment visit in 45 and 46 participants. The safety records cover 59 and 57 people. The registries give different end dates for safety reporting.
+
+**Finding** — The article reports a difference of 2.20 percentage points in the change in intact coverage. The 22 and 21 people with nasopharyngitis contributed 28 and 22 episodes.
+
+**Limits** — Some illnesses may have preceded the final tissue measurement. The report does not identify the cases among people with paired biopsies or link the two changes within a person.
+
+- HOST · [Percentage-point change in intact bronchial lining](EVIDENCE.md#cascade-intact-points)
+- PATHOGEN · [Participants with reported nasopharyngitis](EVIDENCE.md#cascade-nose)
+
+Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
+
+<a id="sa-paired"></a>
+### Earlier titers in three later influenza cases
+
+**Among later cases** · NCT01306682
+
+**Who and when** — Of 80 women with paired samples, three already had H1N1 illness by the second visit. Three others had confirmed H1N1 14–29 days after that visit.
+
+**Finding** — One later case was above the 1:40 cutoff on both measures and two were below it.
+
+**Limits** — The case profiles do not give vaccine efficacy or a risk estimate for a new patient. The time of illness determines whether a postvaccination measurement can be used.
+
+- HOST · [H1N1 antibody after vaccination by two measures](EVIDENCE.md#sa-paired-hai)
+- PATHOGEN · [Antibody results before later confirmed H1N1 illness](EVIDENCE.md#sa-paired-cases) · Association reported here
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+<a id="sa-rise-after"></a>
+### A fourfold rise around confirmed maternal illness
+
+**Illness before testing** · NCT01306682
+
+**Who and when** — Serial antibody follow-up began a month after assignment. Seventeen confirmed cases other than B/Yamagata occurred after that visit. Later blood samples were scheduled around delivery and 24 weeks postpartum.
+
+**Finding** — Nine of the 17 cases met the serologic criterion. The median HAI titer before illness was 10 in those nine and 30 in the other eight (P = .083).
+
+**Limits** — The rise describes an interval that includes illness. It is distinct from the initial vaccine response. Some confirmed cases had no recorded fourfold rise.
+
+- HOST · [A later rise in antibody among women with confirmed illness](EVIDENCE.md#sa-case-rise) · Association reported here
+- PATHOGEN · [Confirmed maternal influenza in the serial blood sample subset](EVIDENCE.md#sa-serial-illness)
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+<a id="sa-stalk"></a>
+### Two earlier antibody measures and ten later illnesses
+
+**Earlier measurement** · NCT01306682
+
+**Who and when** — In the analysis of 140 pregnant women with HIV, the authors used the one-month measurement in vaccinated women and the baseline measurement in controls. They excluded earlier cases in vaccine recipients.
+
+**Finding** — Ten women developed confirmed H1N1 illness. The model considered binding IgG and HAI together. Both adjusted estimates had intervals extending below and above one.
+
+**Limits** — The measurements were not randomized. Different reference visits and few cases limit inference. This subgroup overlaps other analyses of the 2011 pregnancy trial.
+
+- HOST · [Maternal IgG binding to the H1 hemagglutinin stalk](EVIDENCE.md#sa-stalk-igg)
+- PATHOGEN · [Two earlier antibody measurements and later H1N1 illness](EVIDENCE.md#sa-stalk-outcome) · Association reported here
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+<a id="soweto-groups"></a>
+### Antibody response and confirmed H1N1 across vaccine schedules
+
+**Group results only** · NCT01527825
+
+**Who and when** — The study followed all 800 participants for illness from enrollment. The seroconversion comparison used 680 women tested in the scheduled windows. Illness could precede the later samples.
+
+**Finding** — Seroconversion was more frequent in the double-dose group than in the single-dose group. H1N1 illness was recorded in 8 of 265 and 14 of 266, respectively, with an imprecise relative efficacy estimate.
+
+**Limits** — The trial compared active schedules. Neither these group totals nor the all-strain comparison estimates individual protection conditional on the measured response.
+
+- HOST · [H1N1 seroconversion after three vaccination schedules](EVIDENCE.md#soweto-hai)
+- PATHOGEN · [Confirmed maternal H1N1 in the three vaccine groups](EVIDENCE.md#soweto-h1n1)
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+<a id="lad-cord"></a>
+### CD18 recovery and a series of transplant complications
+
+**Group results only** · PMID-32154133
+
+**Who and when** — Five children had a day 60 CD18 assessment. The authors summarized complications over 8–38 months of follow-up.
+
+**Finding** — All five results were described as normal. Two children had sepsis at some point after transplantation.
+
+**Limits** — The report gives no comparison by marker level or separate count of cases beginning after the marker assessment. People and episodes are different denominators.
+
+- HOST · [Blood cell CD18 before and after cord blood transplantation](EVIDENCE.md#lad-cord-marker)
+- PATHOGEN · [Sepsis during cord blood transplant follow-up](EVIDENCE.md#lad-cord-sepsis)
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+<a id="lad-third"></a>
+### Neutrophil expression and illness during transplant care
+
+**Uncertain order** · PMID-39845947
+
+**Who and when** — The child had a day 28 marker result after the third transplant. The clinical account dates clearance of BK virus to before discharge but does not give the day of cystitis.
+
+**Finding** — Both recovery of CD18 expression and bladder illness were documented in this child.
+
+**Limits** — Either could have come first. The admission was already in progress. The report supplies neither an admission rate nor a comparison group.
+
+- HOST · [CD18 on blood neutrophils during recovery](EVIDENCE.md#lad-third-cd18)
+- PATHOGEN · [BK-associated bladder illness during transplant care](EVIDENCE.md#lad-third-bk) · Association reported here
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+<a id="lad-fever"></a>
+### Admission history before the two-year marker assessment
+
+**Illness before testing** · PMID-32425689
+
+**Who and when** — Fever requiring hospital care preceded diagnosis. The authors evaluated granulocyte markers before cord blood transplantation and again at two years.
+
+**Finding** — The clinical history accompanied low expression before transplantation. The follow-up account described normal expression at two years.
+
+**Limits** — There is no comparable count of admissions before and after treatment. The later assessment cannot predict earlier events.
+
+- HOST · [Two granulocyte marker pairs after cord blood transplantation](EVIDENCE.md#lad-cord-pairs) · Association reported here
+- PATHOGEN · [Recurrent fever requiring hospital care before transplantation](EVIDENCE.md#lad-cord-fever)
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+<a id="kingston-early"></a>
+### Age at elevated pit count and first severe infection
+
+**Uncertain order** · KINGSTON-PIT-1976
+
+**Who and when** — The Kingston team followed 130 children. For 52 it had pit counts by age one and compared time to first severe illness by age at the first elevated count.
+
+**Finding** — All four affected children in this subset belonged to the early-rise group. In the full series, six children had an earlier high result and one first had it during illness.
+
+**Limits** — The groups were defined over the first year. The time comparison did not start everyone free of illness at a common first birthday. It cannot establish how well a measurement taken before illness would predict future events.
+
+- CONTEXT · [Age at the first recorded high pitted red cell count](EVIDENCE.md#kingston-pits)
+- PATHOGEN · [First severe infection by timing of an elevated pit count](EVIDENCE.md#kingston-first) · Association reported here
+
+Questions · [Size and function of the spleen](ATLAS.md#infant-spleen)
+
+<a id="lyon-icu-first"></a>
+### Changing marker associations in intensive care
+
+**Earlier measurement** · IMMUNOSEPSIS-LYON
+
+**Who and when** — Marker visits were timed from study inclusion. The event plot starts at ICU admission. Investigators excluded measurements after the first diagnosis and treated death and discharge as competing events.
+
+**Finding** — Among 1,023 participants there were 190 first infections. The estimate for days 5–7 was higher than the two early estimates. Only 650 participants still had a measurement in that window.
+
+**Limits** — Later availability selects a different group. The study did not assign treatment, establish that the association changed over time or exclude infection already developing before its clinical diagnosis.
+
+- CONTEXT · [Monocyte HLA-DR across the first week](EVIDENCE.md#lyon-dr)
+- PATHOGEN · [First ICU-acquired infection by earlier HLA-DR level](EVIDENCE.md#lyon-icu-dr) · Association reported here
+
+Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+
+<a id="prepare-groups"></a>
+### Transfer ratios and the parent trial’s clinical endpoint
+
+**Group results only** · NCT02624947
+
+**Who and when** — Cord to maternal ratios were available in 3,839 pairs. The primary per-protocol clinical analysis followed 4,195 infants for 90 days.
+
+**Finding** — The vaccine group had higher cord binding antibody despite a smaller cord to maternal ratio. The efficacy estimate for medically significant illness missed the prespecified criterion.
+
+**Limits** — These aggregate results do not relate the ratio for each pair to that infant’s illness. The South African analysis models distinct antibody measurements in a subset.
+
+- HOST · [Cord to maternal ratio of binding IgG at delivery](EVIDENCE.md#prepare-transfer)
+- PATHOGEN · [Medically significant RSV lower respiratory illness in the per-protocol analysis](EVIDENCE.md#prepare-primary)
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+<a id="prepare-sa-maternal"></a>
+### Maternal antibody change and infant RSV illness
+
+**Uncertain order** · NCT02624947
+
+**Who and when** — The maternal baseline preceded delivery. Day 14 was scheduled from vaccination. Some births in the trial occurred earlier. For those infants the order of the second sample and first illness is unverified. The 14 severe cases were among 52 broader cases.
+
+**Finding** — The odds ratio per tenfold higher fold rise was 0.19 for severe illness and 0.69 for the broader outcome. The severe comparison had Holm-adjusted P = .100.
+
+**Limits** — These are correlated endpoints and multiple markers were tested. The analysis does not estimate the effect of changing the antibody response, or formally compare the two associations.
+
+- HOST · [Maternal rise in binding IgG by infant illness group](EVIDENCE.md#prepare-sa-rise)
+- PATHOGEN · [Maternal antibody rise and infant RSV illness with severe hypoxemia](EVIDENCE.md#prepare-sa-hypoxemia) · Association reported here
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+<a id="prepare-sa-newborn"></a>
+### Cord antibody before two infant RSV outcomes
+
+**Earlier measurement** · NCT02624947
+
+**Who and when** — Cord blood preceded clinical surveillance. Cord binding results were available for 50 of the 52 broad cases with paired maternal measurements, including all 14 severe cases.
+
+**Finding** — Neither adjusted interval excluded one. The absolute concentration in cord blood and the maternal increase after vaccination gave different point estimates.
+
+**Limits** — Both estimates use participants from PREPARE. They do not establish the contribution of transfer efficiency, which would also require the maternal level at delivery.
+
+- HOST · [Binding IgG at birth by subsequent RSV outcome](EVIDENCE.md#prepare-sa-cord)
+- PATHOGEN · [Cord binding antibody and infant illness by severity](EVIDENCE.md#prepare-sa-birth) · Association reported here
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+<a id="kilifi-birth"></a>
+### Cord antibody and later hospitalization in Kilifi
+
+**Earlier measurement** · KILIFI-CORD-2002
+
+**Who and when** — Of 64 infants admitted with confirmed RSV lower respiratory illness in the first six months, 30 had the required cord and follow-up specimens. Sixty controls were matched by birth date and location.
+
+**Finding** — The odds ratio per doubling of the cord titer was 0.79, with a 95% interval from 0.47 to 1.31.
+
+**Limits** — The design selects children by admission and specimen availability. Controls could have had an infection without admission. The study cannot estimate the efficacy of a supplied antibody or maternal vaccine.
+
+- CONTEXT · [Cord neutralizing activity before RSV hospitalization](EVIDENCE.md#kilifi-cord)
+- PATHOGEN · [Hospital admission for infant RSV illness by earlier cord titer](EVIDENCE.md#kilifi-cord-admit) · Association reported here
+
+Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+<a id="traski-series"></a>
+### Paired skin measurements and adverse-event reports
+
+**Group results only** · NCT04556461
+
+**Who and when** — All 16 participants had paired water-loss results. The safety table counts clinical reports during the study, without dates relative to the week 16 assessment.
+
+**Finding** — Mean water loss from target lesions declined. The table lists four herpes simplex reports among 41 adverse events of all kinds in 13 participants.
+
+**Limits** — The report does not give a count of people with herpes simplex or link individual changes in water loss to subsequent illness. This series also differs from the placebo-controlled trials.
+
+- HOST · [Water loss across target lesions during treatment](EVIDENCE.md#tralo-tewl)
+- PATHOGEN · [Herpes simplex reports during TraSki](EVIDENCE.md#traski-simplex)
+
+Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
+
+<a id="nav-illness-groups"></a>
+### Lower attack rates and severe infections in NAVIGATOR
+
+**Group results only** · NCT03347279
+
+**Who and when** — The trial counted asthma attacks over 52 weeks. The safety paragraph counts people with severe infections. It does not give their dates relative to attacks.
+
+**Finding** — Annual attack rates were 0.93 vs 2.10. Severe infections were reported for 46 participants in each treatment group.
+
+**Limits** — Attack rates allow repeat episodes. Severe infection counts refer to people and include other diagnoses. The reports do not say which attacks occurred in the affected individuals.
+
+- HOST · [Annualized rate of asthma exacerbations](EVIDENCE.md#nav-annual)
+- PATHOGEN · [Participants with a severe infection](EVIDENCE.md#nav-severe)
+
+Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)

@@ -512,7 +512,7 @@ function evidenceReview() {
       ${join(v.pairs,r=>`<div class="review-note"><a href="#q/${r.id}"><b>${esc(Q.get(r.id).name)}</b></a>
         <small>${r.original.map(k=>`<a href="#o/${k}">${O.get(k).arm} · ${esc(v.labels[v.records[k]])}</a>`).join(" · ")}</small>
         <p>${esc(r.note)}</p></div>`)}`)}
-    ${detail("Correction checks and withheld reports",join(v.notices,r=>{
+    ${detail("Correction checks and withheld reports",join([...v.notices,...v.later_notices],r=>{
       const src=S.get(r.source), held=data.review.find(a=>a.source===r.source);
       const target=src?`#source/${r.source}`:held.notice_url;
       return `<div class="review-note"><b>${esc(r.status)}</b> · <a href="${esc(target)}"${src?"":' target="_blank" rel="noopener noreferrer"'}>PMID ${r.source}</a>

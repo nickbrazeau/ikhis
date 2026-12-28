@@ -376,13 +376,13 @@ Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Contro
 <a id="adhesion"></a>
 ### Leukocyte adhesion disorders
 
-Referral series describe people with type I leukocyte adhesion deficiency. A separate trial followed nine children after cell therapy.
+Referral series describe people with type I leukocyte adhesion deficiency. A separate trial followed nine children after cell therapy. A five-child series and individual case reports describe the course around transplantation.
 
-**Comparison** — Distinguish presentation at referral from a change in the annualized frequency of admissions. The marker analyses used different subsets.
+**Comparison** — Compare referral histories, reported complications during follow-up and the trial’s annualized admission endpoint separately. Check the cell type and visit for each CD18 measurement.
 
 **Limits** — The FDA review found that inconsistent definitions and missing records precluded interpreting the admission comparison. Receptor expression and recruitment into tissue also require distinct measurements.
 
-Dictionary · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Marnetegragene autotemcel](DICTIONARY.md#pt.marne-cel)
+Dictionary · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Marnetegragene autotemcel](DICTIONARY.md#pt.marne-cel) · [Umbilical cord blood transplantation](DICTIONARY.md#pt.cord-graft)
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Wound repair](ATLAS.md#wound-repair) · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
 
@@ -391,6 +391,11 @@ Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Wound repa
 - PMID-33391282 · [Patients recorded with skin infections](EVIDENCE.md#lad-india-skin)
 - PMID-33391282 · [Lower respiratory tract infection](EVIDENCE.md#lad-india-chest)
 - RP-L201-0318 · [Infection-related hospital admissions before and after treatment](EVIDENCE.md#lad-admissions)
+- PMID-32154133 · [Pneumonia before cord blood transplantation](EVIDENCE.md#lad-cord-history)
+- PMID-32154133 · [Sepsis during cord blood transplant follow-up](EVIDENCE.md#lad-cord-sepsis)
+- PMID-32154133 · [CMV detected in blood after cord blood transplantation](EVIDENCE.md#lad-cord-cmv)
+- PMID-39845947 · [BK-associated bladder illness during transplant care](EVIDENCE.md#lad-third-bk)
+- PMID-32425689 · [Recurrent fever requiring hospital care before transplantation](EVIDENCE.md#lad-cord-fever)
 
 <a id="pad"></a>
 ### Primary antibody deficiencies and replacement
@@ -897,6 +902,7 @@ Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · 
 - NCT00757900 · [Acute respiratory illness](EVIDENCE.md#hiv-ari)
 - Yamanaka influenza cohort · [Influenza illness in two CD4 strata](EVIDENCE.md#uptake-stratified)
 - Yamanaka influenza cohort · [Order of illness and the week 8 measurement in vaccinated participants](EVIDENCE.md#uptake-case-titers)
+- NCT00757900 · [Confirmed influenza by prior HIV treatment](EVIDENCE.md#hiv-flu-strata)
 
 ## Transplantation and cell therapy · Study populations
 
@@ -1332,6 +1338,9 @@ Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-c
 - NCT02237196 · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#cat-respiratory)
 - NCT01405963 · [Participants with reported nasopharyngitis](EVIDENCE.md#amg-illness)
 - NCT04851964 · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#waypoint-respiratory)
+- NCT03688074 · [Influenza recorded as a serious adverse event](EVIDENCE.md#cascade-influenza)
+- NCT03688074 · [Severe infection as an event of special interest](EVIDENCE.md#cascade-severe)
+- NCT03347279 · [Participants with a severe infection](EVIDENCE.md#nav-severe)
 
 <a id="btki"></a>
 ### BTK inhibitor treatment in leukemia
@@ -1729,6 +1738,10 @@ Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinica
 - TRINETX-US-CHILDREN · [Coded skin and soft tissue infection during follow-up](EVIDENCE.md#peds-us-skin)
 - TRINETX-US-CHILDREN · [Coded respiratory tract infection in the pediatric treatment cohort](EVIDENCE.md#peds-us-airway)
 - BIODAY-AD · [Upper respiratory infections per unit of observed treatment time](EVIDENCE.md#bioday-upper)
+- NCT04556461 · [Herpes simplex reports during TraSki](EVIDENCE.md#traski-simplex)
+- NCT04556461 · [Common cold reports during TraSki](EVIDENCE.md#traski-cold)
+- NCT04556461 · [COVID-19 reports during TraSki](EVIDENCE.md#traski-covid)
+- NCT04556461 · [Pityriasis versicolor in the TraSki safety table](EVIDENCE.md#traski-skin)
 
 <a id="inflammatory-trials"></a>
 ### Targeted treatment in distinct inflammatory conditions
@@ -1867,6 +1880,8 @@ Questions · [Splenic filtration](ATLAS.md#splenic-filter) · [Size and function
 - PARIS-SCA-SPLENECTOMY · [Invasive bacterial infections after surgery](EVIDENCE.md#paris-invasive)
 - PARIS-SCA-SPLENECTOMY · [Age at surgery and later invasive bacterial infection](EVIDENCE.md#paris-age)
 - PMID-24374533 · [Death within 30 days of an admission for sepsis](EVIDENCE.md#asplenia-admitted)
+- KINGSTON-PIT-1976 · [Children and episodes of severe bacterial infection](EVIDENCE.md#kingston-severe)
+- KINGSTON-PIT-1976 · [First severe infection by timing of an elevated pit count](EVIDENCE.md#kingston-first)
 
 <a id="cirrhosis"></a>
 ### Acute deterioration of cirrhosis
@@ -2367,12 +2382,13 @@ A birth cohort followed children through repeated episodes. A separate community
 
 Dictionary · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
 
-Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
+Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory) · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 
 - KILIFI-RSV · [Adjusted incidence of a second RSV infection in the first six months after a first](EVIDENCE.md#kilifi-repeat)
 - KILIFI-RSV · [Severe lower respiratory illness among identified infections](EVIDENCE.md#kilifi-severe)
 - NCT03621930 · [Seasonal RSV illness by symptomatic PCR testing or seroconversion](EVIDENCE.md#rsv-older-cases)
 - NCT03621930 · [Admissions or deaths attributed to RSV in the observed seasons](EVIDENCE.md#rsv-older-hospital)
+- KILIFI-CORD-2002 · [Hospital admission for infant RSV illness by earlier cord titer](EVIDENCE.md#kilifi-cord-admit)
 
 <a id="uganda-surveys"></a>
 ### Scheduled surveys and clinical illness in Uganda
@@ -2495,7 +2511,7 @@ Participants entered vaccination trials during pregnancy. Outcomes concern pregn
 
 Dictionary · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Established HIV infection](DICTIONARY.md#state.hiv)
 
-Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv) · [Influenza antibody in early life](ATLAS.md#placental-influenza) · [Antibody in human milk](ATLAS.md#milk-antibodies)
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv) · [Influenza antibody in early life](ATLAS.md#placental-influenza) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Antibody in human milk](ATLAS.md#milk-antibodies)
 
 - NCT04424316 · [Severe medically attended RSV lower respiratory tract illness](EVIDENCE.md#matisse-primary-severe)
 - NCT04424316 · [Medically attended RSV lower respiratory illness of any severity](EVIDENCE.md#matisse-primary)
@@ -2509,6 +2525,16 @@ Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv) · [Influe
 - SA-MATERNAL-FC · [Influenza in relation to post-vaccination complement deposition](EVIDENCE.md#sa-fc-disease)
 - NCT00142389 · [Laboratory-confirmed influenza in infants](EVIDENCE.md#dhaka-infant)
 - NCT00142389 · [Respiratory illness with fever](EVIDENCE.md#dhaka-feeding)
+- NCT01306682 · [Antibody results before later confirmed H1N1 illness](EVIDENCE.md#sa-paired-cases)
+- NCT01306682 · [Confirmed maternal influenza in the serial blood sample subset](EVIDENCE.md#sa-serial-illness)
+- NCT01306682 · [Two earlier antibody measurements and later H1N1 illness](EVIDENCE.md#sa-stalk-outcome)
+- NCT01527825 · [First confirmed maternal influenza across three vaccine groups](EVIDENCE.md#soweto-confirmed)
+- NCT01527825 · [Confirmed maternal H1N1 in the three vaccine groups](EVIDENCE.md#soweto-h1n1)
+- NCT02624947 · [Medically significant RSV lower respiratory illness in the per-protocol analysis](EVIDENCE.md#prepare-primary)
+- NCT02624947 · [RSV lower respiratory illness with severe hypoxemia](EVIDENCE.md#prepare-severe)
+- NCT02624947 · [Maternal antibody rise and a broad RSV endpoint](EVIDENCE.md#prepare-sa-disease)
+- NCT02624947 · [Maternal antibody rise and infant RSV illness with severe hypoxemia](EVIDENCE.md#prepare-sa-hypoxemia)
+- NCT02624947 · [Cord binding antibody and infant illness by severity](EVIDENCE.md#prepare-sa-birth)
 
 <a id="aiid"></a>
 ### Working adults reporting tests after vaccination
@@ -2694,6 +2720,8 @@ Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness
 - NCT00252915 · [Participants with a secondary infection after study entry](EVIDENCE.md#gm-people)
 - NCT00252915 · [Secondary infections counted as episodes](EVIDENCE.md#gm-episodes)
 - NCT00252915 · [Episodes classified as device associated](EVIDENCE.md#gm-devices)
+- IMMUNOSEPSIS-LYON · [First infection acquired during intensive care](EVIDENCE.md#lyon-icu)
+- IMMUNOSEPSIS-LYON · [First ICU-acquired infection by earlier HLA-DR level](EVIDENCE.md#lyon-icu-dr)
 
 <a id="iron-kampala"></a>
 ### Recovery, iron status and later illness in Kampala

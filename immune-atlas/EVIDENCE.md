@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-880 HOST · 888 PATHOGEN · 124 CONTEXT
+905 HOST · 916 PATHOGEN · 128 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -104,7 +104,11 @@ Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions 
 
 Registry results · Secondary basal water loss, Day 42 Lesional, mixed model
 
-> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+**Subsequent check** · Simpson et al., Figure 7A, supplies the day 42 count missing from the pilot extraction above. There were 34 vs 22 observed readings (56 total) and a nominal P of .03. The registry model used 44 vs 26 people eligible across visits. This is the same trial.
+
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups. Simpson et al. report observed numbers in Figures 3 and 7. The registry gives the exact contrasts, intervals and populations eligible for analysis across visits. These sources describe the same trial.
+
+> Checked against · [Simpson et al., Figure 7 · Water loss and visit counts · P03-H1, adrn-intact, adrn-curve](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/52de/10716365/1ee5f1d2cd57/nihms-1920179-f0008.jpg)
 
 [Earlier record · P03-H1](INVENTORY.md#p03-h1)
 
@@ -1054,9 +1058,9 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 
 Article and table excerpts · Table 4, Overall, reproduced by Nunes on p. 13. Abstract, Results.
 
-> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator.
+> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator. The preview supplies the surveillance window and symptom definition. The registry was first posted near the end of surveillance. Its narrower primary illness endpoint specifies a first, matched, culture-confirmed episode at least 14 days after vaccination. The reproduced Table 2 does not identify the 15 episodes this way. The two strata describe previous HIV treatment, which was not assigned by the vaccine trial.
 
-> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11)
+> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11) · [Trial article preview, enrollment and assessment of vaccine efficacy](https://paperity.org/p/42752857/trivalent-inactivated-influenza-vaccine-in-african-adults-infected-with-human) · [Trial registration, first posted 23 September 2008](https://clinicaltrials.gov/study/NCT00757900)
 
 Follow-up · [An antibody substudy and its parent trial](FOLLOWUP.md#hiv-groups)
 
@@ -1312,15 +1316,17 @@ Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 - Randomized treatment · People with moderate or severe atopic dermatitis · Lesional skin
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Organism or burden · Skin
 - Comparison — Dupilumab vs placebo
-- Denominator — 45 vs 26 in the outcome population
+- Denominator — 45 vs 26 with baseline and day 28 measurements
 - Window — Day 28 in the blinded period
 - Limits — The surface assay is distinct from a clinical skin infection diagnosis. Other time points and laboratory methods use different estimates.
 
 [ADRN-09](SOURCES.md#nct03389893) · ADRN-09 · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893?tab=results)
 
-Registry results · Primary outcome at day 28, ClinicalTrials.gov results and earlier P03-H4 extraction.
+Registry results · Registry primary outcome and P03-H4 extraction for the day 28 ratio and interval. Simpson et al., Figure 3A, confirms the numbers observed, direction and P &lt; .001.
 
-> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups. Simpson et al. report observed numbers in Figures 3 and 7. The registry gives the exact contrasts, intervals and populations eligible for analysis across visits. These sources describe the same trial.
+
+> Checked against · [Simpson et al., Figure 3 · Surface abundance and visit counts · dermatitis-burden](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/52de/10716365/2bf58d23b764/nihms-1920179-f0004.jpg)
 
 [Earlier record · P03-H4](INVENTORY.md#p03-h4)
 
@@ -2211,22 +2217,22 @@ Questions · [Class II function after transplantation](ATLAS.md#class-ii-recover
 <a id="gm-expression"></a>
 ### gm-expression · Participants with normalization of monocyte HLA-DR
 
-**19/19 versus 3/19 had normalization.** P &lt; 0.001.
+**Normalization was reported for 19/19 versus 3/19 over the treatment interval.** P &lt; 0.001.
 
 - Multicenter randomized double-blind trial · Adults with severe sepsis or septic shock and repeatedly low monocyte HLA-DR · Blood monocytes
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell state or expression · Blood or serum
 - Comparison — GM-CSF versus placebo
-- Denominator — 19 per group
-- Window — During the eight-day treatment interval
-- Limits — Normalization during the intervention does not establish persistence at day 28. The selected marker does not directly measure antigen-specific recognition or protection.
+- Denominator — 19 allocated per group. A complete set of 19 measurements in each group at the final visit is not established.
+- Window — During the eight-day treatment interval. One account labels the comparison day 9.
+- Limits — The timing accounts differ. One intervention participant died within visits 1–9. Cumulative normalization cannot establish persistence at a fixed later visit or directly measure antigen-specific function.
 
 [Meisel 2009](SOURCES.md#19590022) · NCT00252915 · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/)
 
-Abstract and dissertation evidence · Journal abstract and Baumann dissertation, pp. 55–56, response during treatment.
+Abstract and dissertation evidence · Journal abstract. Baumann pp. 55–56 for the treatment interval. Schefold, section 2.2, p. 18 for day 9. Zimmer, pp. 31 and 43, Table 10 for deaths by visit.
 
-> Catalog note · The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants.
+> Catalog note · The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants. The Schefold account uses day 9 for the marker comparison. Baumann describes response during treatment. Zimmer reports a death in the intervention group within visits 1–9. The randomized denominators cannot establish complete testing on day 9.
 
-> Checked against · [Baumann 2015, pp. 55–56](https://d-nb.info/1068208236/34#page=56) · [Zimmer 2019, Table 10](https://d-nb.info/1202043739/34#page=42) · [Baumann, Table 11](https://d-nb.info/1068208236/34#page=80)
+> Checked against · [Baumann 2015, pp. 55–56](https://d-nb.info/1068208236/34#page=56) · [Zimmer 2019, Table 10](https://d-nb.info/1202043739/34#page=43) · [Baumann, Table 11](https://d-nb.info/1068208236/34#page=80) · [Schefold, section 2.2, p. 18, day 9 account](https://d-nb.info/1011948060/34#page=18) · [Zimmer, p. 31, visit definitions and timing](https://d-nb.info/1202043739/34#page=31)
 
 Follow-up · [Monocyte recovery and secondary infections](FOLLOWUP.md#gm-illness)
 
@@ -2244,15 +2250,15 @@ Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 - Comparison — GM-CSF versus placebo
 - Denominator — 19 per group
 - Window — Visits 1–9 in Baumann. Exact elapsed interval unresolved.
-- Limits — The control mean exceeds eight full days. The visit labels do not establish a fixed interval or how hours were counted. This secondary comparison also depends on survival and care decisions.
+- Limits — The control mean exceeds eight full days. The visit labels do not establish how hours were counted. Zimmer’s full trial row gives no visit interval. The subgroup row in Table 13 covers a different population.
 
 [Meisel 2009](SOURCES.md#19590022) · NCT00252915 · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/)
 
-Abstract and dissertation evidence · Journal abstract, Baumann Table 11 (p. 80) and Zimmer Table 10.
+Abstract and dissertation evidence · Journal abstract. Baumann Table 11 (p. 80), Zimmer Table 10 (p. 43) and Schefold, p. 18.
 
-> Catalog note · The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants.
+> Catalog note · The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants. The Schefold account uses day 9 for the marker comparison. Baumann describes response during treatment. Zimmer reports a death in the intervention group within visits 1–9. The randomized denominators cannot establish complete testing on day 9.
 
-> Checked against · [Baumann 2015, pp. 55–56](https://d-nb.info/1068208236/34#page=56) · [Zimmer 2019, Table 10](https://d-nb.info/1202043739/34#page=42) · [Baumann, Table 11](https://d-nb.info/1068208236/34#page=80)
+> Checked against · [Baumann 2015, pp. 55–56](https://d-nb.info/1068208236/34#page=56) · [Zimmer 2019, Table 10](https://d-nb.info/1202043739/34#page=43) · [Baumann, Table 11](https://d-nb.info/1068208236/34#page=80) · [Schefold, section 2.2, p. 18, day 9 account](https://d-nb.info/1011948060/34#page=18) · [Zimmer, p. 31, visit definitions and timing](https://d-nb.info/1202043739/34#page=31)
 
 Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
@@ -7704,11 +7710,11 @@ Questions · [When a higher count includes regulatory cells](ATLAS.md#expansion-
 
 [Fadini 2016](SOURCES.md#26740598) · DFU-SYSTEMIC · [PMID 26740598](https://pubmed.ncbi.nlm.nih.gov/26740598/)
 
-Article and table excerpts · Human Results, Table 1, systemic groups and Figure 4D–K.
+Article and tables · Human Results and Table 1, systemic groups. Figure 4D–E and J–K, p. 1067. The panel references in the prose differ from the caption.
 
-> Catalog note · Only human observations are included. The wound validation and circulating-marker cohorts have separate labels. Individual overlap is unclear. The 4.5-month average applies to the systemic cohort.
+> Catalog note · Only human observations are included. The wound validation and circulating-marker cohorts have separate labels. Individual overlap is unclear. The 4.5-month average applies to the systemic cohort. Table 1 reports adult and older adult groups. Figures 1E–G summarize the local validation series. The Figure 4 caption assigns the fold comparisons to J–K, while the text refers to I–J. No count for a specific cellular panel is inferred from the larger systemic groups.
 
-> Checked against · [Human study, Table 1 and Figures 1 and 4](https://www.academia.edu/56612247/NETosis_delays_diabetic_wound_healing_in_mice_and_humans)
+> Checked against · [Human study, Table 1 and Figures 1 and 4](https://www.academia.edu/56612247/NETosis_delays_diabetic_wound_healing_in_mice_and_humans) · [Deposited journal article, pp. 1063–1067, Table 1 and Figures 1 and 4](https://zenodo.org/api/records/14459407/files/fulltext.pdf/content)
 
 Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
@@ -8512,15 +8518,17 @@ Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 - Randomized placebo-controlled trial · Adults in the blinded phase of the eczema trial · Nonlesional epidermis
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Skin
 - Comparison — Dupilumab vs placebo
-- Denominator — 44 vs 26 in the analysis. The observed number at each visit is not posted.
+- Denominator — 39 vs 26 observed at day 42. The registry model includes 44 vs 26 with basal water loss measured at any follow-up visit.
 - Window — Day 42, blinded follow-up
 - Limits — The interval includes no difference. The comparison of affected skin in the same trial answers a separate question. Neither contrast tests a difference between sites.
 
 [ADRN-09](SOURCES.md#nct03389893) · ADRN-09 · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893?tab=results)
 
-Registry results · Registered water-loss outcome, nonlesional day 42 and corresponding analysis
+Registry results · Registry outcome 4, nonlesional day 42, model estimates and analysis. Simpson et al., Figure 7B, visit counts and direction.
 
-> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups. Simpson et al. report observed numbers in Figures 3 and 7. The registry gives the exact contrasts, intervals and populations eligible for analysis across visits. These sources describe the same trial.
+
+> Checked against · [Simpson et al., Figure 7 · Water loss and visit counts · P03-H1, adrn-intact, adrn-curve](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/52de/10716365/1ee5f1d2cd57/nihms-1920179-f0008.jpg)
 
 [Earlier record · P03-H2](INVENTORY.md#p03-h2)
 
@@ -8536,15 +8544,17 @@ Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Counting skin infect
 - Randomized placebo-controlled trial · Adults in the blinded phase of the eczema trial · Nonlesional epidermis
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Functional challenge outcome · Skin
 - Comparison — Dupilumab vs placebo
-- Denominator — 43 vs 26 in this analysis
+- Denominator — 29 vs 20 observed at day 42. The registry model includes 43 vs 26 with a curve area at any follow-up visit.
 - Window — Day 42, blinded follow-up
 - Limits — A summary across the challenge cannot be compared numerically with an unchallenged water-loss reading. The intervals at the blinded visits included zero.
 
 [ADRN-09](SOURCES.md#nct03389893) · ADRN-09 · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893?tab=results)
 
-Registry results · Registry, area under the TEWL curve at day 42, estimate and analysis
+Registry results · Registry outcome 5, area under the water-loss curve at day 42. Simpson et al., Figure 7D, visit counts and direction.
 
-> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups. Simpson et al. report observed numbers in Figures 3 and 7. The registry gives the exact contrasts, intervals and populations eligible for analysis across visits. These sources describe the same trial.
+
+> Checked against · [Simpson et al., Figure 7 · Water loss and visit counts · P03-H1, adrn-intact, adrn-curve](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/52de/10716365/1ee5f1d2cd57/nihms-1920179-f0008.jpg)
 
 [Earlier record · P03-H3](INVENTORY.md#p03-h3)
 
@@ -8555,18 +8565,22 @@ Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Counting skin infect
 <a id="explore-easi"></a>
 ### explore-easi · At least a 75% reduction in eczema severity
 
-**66.7% vs 14.8% achieved EASI-75. Difference 51.9 percentage points.** 95% CI 29.59–74.12 percentage points.
+**66.7% vs 14.8% achieved EASI-75. Difference 51.9 percentage points.** 95% CI 29.59–74.12 percentage points. Nominal P = .0001. Secondary comparisons were not adjusted for multiplicity.
 
 - Randomized double-blind placebo-controlled trial · Adults with moderate to severe atopic dermatitis in EXPLORE · Skin
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Skin
 - Comparison — Dupilumab vs placebo
-- Denominator — 27 vs 27 randomized
+- Denominator — 27 vs 27 randomized and treated. The report lists 26 vs 25 still in the study at week 16.
 - Window — Week 16
-- Limits — The 50%, 75% and 90% thresholds classify the same participants. This response definition concerns visible signs.
+- Limits — Missing categorical responses counted as failures, including after rescue therapy. The 50%, 75% and 90% categories overlap. This outcome describes visible signs.
 
 [EXPLORE](SOURCES.md#nct01979016) · NCT01979016 · [NCT01979016](https://clinicaltrials.gov/study/NCT01979016?tab=results)
 
-Registry results · Registry, percentage meeting EASI thresholds at week 16, EASI-75 row and analysis
+Registry results · Registry outcome 9, EASI-75 row, difference and interval. Sponsor summary Table 7, pp. 39–40, proportions and analysis. R668-AD-1307 synopsis, p. 91, retention and rescue rule.
+
+> Catalog note · R668-AD-1307. The registered analyses describe a repeated measures model in free text but list covariance analysis for the mean and a Cochran–Mantel–Haenszel test for the response categories. Table 7 of the sponsor clinical summary supports the latter two methods. Week 16 study retention differs from continued treatment.
+
+> Checked against · [Sponsor efficacy summary hosted by PMDA, R668-AD-1307, Table 7 and footnotes, pp. 39–40 · explore-easi](https://www.pmda.go.jp/drugs/2018/P20180129001/780069000_23000AMX00015_K101_1.pdf#page=39) · [Study synopsis, R668-AD-1307, analysis and retention at p. 91 · explore-easi](https://www.pmda.go.jp/drugs/2018/P20180129001/780069000_23000AMX00015_K103_1.pdf#page=91)
 
 Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts) · [Viral events in eczema](ATLAS.md#skin-viral)
 
@@ -8580,15 +8594,17 @@ Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcri
 - Randomized double-blind placebo-controlled trial · Adults with moderate to severe atopic dermatitis in EXPLORE · Skin biopsies
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Gene expression · Skin
 - Comparison — Dupilumab vs placebo
-- Denominator — 54 randomized adults. Visit-specific numbers contributing to this expression summary were not verified.
+- Denominator — 27 vs 25 of the 54 randomized adults provided skin for exploratory analyses. The numbers contributing to each expression estimate at each visit remain unverified.
 - Window — Weeks 4 and 16
-- Limits — This scale summarizes a pattern of transcripts. A value above 100% can occur and does not describe the fraction of participants with healed skin.
+- Limits — This scale summarizes a pattern of transcripts. A value above 100% can occur and does not describe the fraction of participants with healed skin. Missing mechanistic data were not imputed.
 
 [Guttman-Yassky 2019](SOURCES.md#30194992) · NCT01979016 · [PMID 30194992](https://pubmed.ncbi.nlm.nih.gov/30194992/)
 
-Article results and figures · Results, Figures 1D–E for the transcriptome and 5C for filaggrin staining
+Article results and figures · Results, Patients, for biopsy availability. Figures 1D–E for the transcriptome and 5C for filaggrin staining.
 
-> Catalog note · The group comparison uses a reference expression pattern. Epidermal thickness and protein staining have separate analyses and denominators.
+> Catalog note · The group comparison uses a reference expression pattern. Epidermal thickness and protein staining have separate analyses and denominators. The EXPLORE trial is R668-AD-1307. The primary endpoint was mean percentage change in the eczema score. The proportion reaching a 75% reduction was secondary. The journal report refers to Table E6 for visit-specific availability of skin specimens.
+
+> Checked against · [Published report, Patients and Figure 1, sample availability and tissue results · explore-rna](https://doi.org/10.1016/j.jaci.2018.08.022)
 
 [Earlier record · P03-H5](INVENTORY.md#p03-h5)
 
@@ -10691,7 +10707,7 @@ Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 <a id="clinic-cd4"></a>
 ### clinic-cd4 · CD4 cell count around vaccination
 
-**The investigators reported no detected effect on CD4 count or plasma HIV RNA.** Neither source supplies an effect size or interval for these outcomes.
+**The investigators reported no detected effect on CD4 count or plasma HIV RNA.** No effect size or interval for these outcomes was available in the material reviewed.
 
 - Double-blind randomized trial of influenza vaccination versus saline · People living with HIV attending an outpatient military clinic. · Peripheral blood
 - Index · Acquired dysfunction · Vaccine probe · Cell abundance · Blood or serum
@@ -10704,9 +10720,9 @@ Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
 Abstract and secondary assessment tables · Article abstract, final Results sentence. WHO Table 4b, note 3, CD4 count and viral load.
 
-> Catalog note · WHO Table 4b distinguishes symptomatic laboratory-confirmed illness from infection detected by culture or serology. Its fourth note flags incomplete testing. The Atashili analysis uses the broader symptom counts.
+> Catalog note · WHO Table 4b distinguishes symptomatic laboratory-confirmed illness from infection detected by culture or serology. Its fourth note flags incomplete testing. The Atashili analysis uses the broader symptom counts. Appendix 9 of the Norwegian assessment reports three months of follow-up. It distinguishes overall retention from return to the clinic for testing among symptomatic participants.
 
-> Checked against · [WHO evidence table 4b, notes 1, 3, 4 and 10](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf) · [Atashili and colleagues, Tables 1 and 2, Tasker 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/)
+> Checked against · [WHO evidence table 4b, notes 1, 3, 4 and 10](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf) · [Atashili and colleagues, Tables 1 and 2, Tasker 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/) · [Norwegian evidence report, Appendix 9, p. 100, study and follow-up tables](https://www.fhi.no/globalassets/dokumenterfiler/rapporter/2009-og-eldre/rapport_2009_12_influensavaksine.pdf#page=102)
 
 Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
@@ -11597,22 +11613,24 @@ Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
 <a id="tralo-tewl"></a>
 ### tralo-tewl · Water loss across target lesions during treatment
 
-**Mean transepidermal water loss in target lesions declined by 33%.** P = 0.01. Absolute flux and an interval for change are absent from the abstract.
+**Mean water loss from target lesions fell from 25.44 to 17.13 g/m²/h. The clinical report gives a 32.67% reduction, rounded to 33% in the article.** P = .01038 in the study report, rounded to .01 in the article. No numerical interval for the change is given.
 
-- Repeated measurements in a treatment series · People with moderate-to-severe atopic dermatitis receiving tralokinumab. · Lesional skin
+- Single-arm TraSki study in Kiel · Adults with moderate-to-severe atopic dermatitis in the German TraSki study · Lesional skin
 - Index · Immunomodulatory therapy · Treatment in clinical care · Organ function · Skin
 - Comparison — Target lesions at follow-up versus their own baseline
-- Denominator — 16 adults in one observed group. The number of paired measurements for this endpoint is unclear.
+- Denominator — All 16 participants had lesional and nonlesional measurements at baseline and week 16.
 - Window — 16 weeks
-- Limits — The study also sampled clinically unaffected and irritated skin. A within-lesion comparison cannot separate treatment from improvement over time or other care.
+- Limits — The treatment series has no concurrent control. Paired water-loss data do not establish the denominator for hydration or tell us which participants reported adverse events.
 
-[Sander 2024](SOURCES.md#38531691) · PMID-38531691 · [PMID 38531691](https://pubmed.ncbi.nlm.nih.gov/38531691/)
+[Sander 2024](SOURCES.md#38531691) · NCT04556461 · [PMID 38531691](https://pubmed.ncbi.nlm.nih.gov/38531691/)
 
-Abstract and secondary review · Biomarker review, Table 1, Sander row, and skin barrier review, reference 145, for direction. Sander abstract for the magnitude and P value.
+Abstract and clinical study report · TraSki clinical study report v2.0, p. 5, section 19, complete pairs, p. 6, primary analysis, and p. 10, Figures 1–2. Sander abstract, Results.
 
-> Catalog note · A review table identifies one group of 16 adults and 16 weeks of observation. Two reviews confirm less water loss and higher hydration. Paired sample counts, numerical changes and P values still depend on the primary report, available here as an abstract.
+> Catalog note · The TraSki clinical report provides the paired water-loss denominator and absolute values. The hydration comparison uses the journal abstract and Stölzl et al., ADF P039. Its absolute change is 8.00 units. Dividing by baseline gives 57.9% and dividing by the final mean gives 36.7%. This arithmetic fits the two reported percentages. The authors do not specify why they differ.
 
-> Checked against · [Biomarker review, Table 1, Sander et al., reference 77](https://pmc.ncbi.nlm.nih.gov/articles/PMC12855363/) · [Review of skin barrier function, reference 145](https://www.mdpi.com/2073-4409/15/12/1130)
+> Checked against · [Biomarker review, Table 1, Sander et al., reference 77 · tralo-tewl, tralo-hydration](https://pmc.ncbi.nlm.nih.gov/articles/PMC12855363/) · [Review of skin barrier function, reference 145 · tralo-tewl, tralo-hydration](https://www.mdpi.com/2073-4409/15/12/1130) · [TraSki clinical report, pp. 5–6, section 19 and primary result · tralo-tewl](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=5) · [ADF 2023, abstract P039, Stölzl et al., target lesion means · tralo-hydration, tralo-tewl](https://onlinelibrary.wiley.com/doi/10.1111/exd.14726) · [EADV 2023, abstract 4846, p. 292, hydration and water loss · tralo-hydration, tralo-tewl](https://eadv.org/wp-content/uploads/scientific-abstracts/EADV-congress-2023/Atopic-dermatitis-eczema.pdf#page=292) · [Tandon et al., study identification on pp. 1 and 8 · Study context only](https://www.jidonline.org/article/S0022-202X%2824%2903035-5/pdf#page=8)
+
+Follow-up · [Paired skin measurements and adverse-event reports](FOLLOWUP.md#traski-series)
 
 Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
 
@@ -11621,20 +11639,24 @@ Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
 <a id="tralo-transcript"></a>
 ### tralo-transcript · Change in the skin gene expression profile
 
-**At week 16, the summary of expression in lesional skin improved by 39% in the selected treatment group. Placebo showed 15% worsening. The treated subset showed 85% improvement at two years.** The percentages summarize an expression profile. No single effect interval extracted.
+**At week 16, the summary of expression in lesional skin improved by 39% in the selected treatment group. Placebo showed 15% worsening. The treated subset showed 85% improvement at two years.** Panel B shows standard errors as bars. No numerical intervals were extracted for these expression summaries.
 
 - Randomized trial substudy with a separate extension · A biopsy subset from adults with atopic dermatitis in ECZTRA 1. Some analyses also used a long-term extension. · Lesion biopsy
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Gene expression · Skin
 - Comparison — Change in a skin expression profile at week 16 with a placebo comparison, and later change among treatment continuers
-- Denominator — 50 consented to biopsy, 35 on active treatment and 15 on placebo. The transcriptome analysis followed 13 treated participants with both week-16 and two-year biopsies.
+- Denominator — 50 in the biopsy group (35 active, 15 placebo). Thirteen treated participants entered the two-year biopsy subset. Figure 3A shows 7, 6 and 13 lesional profiles at baseline, week 16 and year two, and 6 and 5 for placebo at the first two visits.
 - Window — Week 16 in ECZTRA 1 and two years in the extension
-- Limits — The 13 participants with later samples were selected after randomization. The full 35 cannot serve as their denominator. Only the week-16 comparison includes placebo. None of the percentages is a fraction of patients responding.
+- Limits — Panel B gives no separate denominator. Thirteen complete pairs cannot be assumed. Only week 16 has a placebo comparison. Selection into long follow-up may be related to treatment response.
 
 [Guttman-Yassky 2024](SOURCES.md#38563683) · NCT03131648 · [PMID 38563683](https://pubmed.ncbi.nlm.nih.gov/38563683/)
 
-Article and table excerpts · Table 1, biopsy selection in Figure S1B and expression results in Figure 3B
+Article and tables · pp. 1564–1568, Table 1, Figure 3A for numbers of profiles, Figure 3B for percent improvement and Results for subgroup selection.
 
 > Source note · The ECZTRA 1 population also contributed to a pooled safety analysis under PMID 36082590. The extension does not retain the original randomized comparison.
+
+> Catalog note · The 13 treated participants in the extension are a subset of the original biopsy cohort. Figure 3A shows different profile counts at successive visits. Figure 3B gives the expression summary without separate counts.
+
+> Checked against · [Deposited article, Figure 3 and Table 1, pp. 1565–1568](https://lilloa.hal.science/hal-04679825/document#page=7)
 
 Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
 
@@ -13160,11 +13182,11 @@ Questions · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing
 
 Registry results · Posted outcome 1, eosinophils, row denominators and ANCOVA description.
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. All estimates here come from the registry.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. The estimates in this registry entry use the posted results. The corrected article and EU results describe the same trial.
 
-> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable.
+> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable. The US event table and the European results show the same counts despite different stated reporting windows. Match the treatment names because the US adverse-event table reverses the column order used in the efficacy results.
 
-> Checked against · [EMA assessment of tezepelumab, p. 67, Figure 19 and surrounding text · cascade-eos, cascade-neut](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=67) · [Diver et al., corrected report, Figure 2A, Table 2 and adverse events · cascade-eos, cascade-neut, cascade-nose](https://doi.org/10.1016/S2213-2600(21)00226-5)
+> Checked against · [EMA assessment of tezepelumab, p. 67, Figure 19 and surrounding text · cascade-eos, cascade-neut](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=67) · [Diver et al., corrected report, Figure 2A, Table 2 and adverse events · cascade-eos, cascade-neut, cascade-nose](https://doi.org/10.1016/S2213-2600(21)00226-5) · [Analysis plan, section 4.2.8.1, pp. 53–54, separate safety summaries · Study context only](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=53)
 
 Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
 
@@ -13186,11 +13208,11 @@ Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-c
 
 Registry results · Posted outcome 1, neutrophils, row denominators and ANCOVA description.
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. All estimates here come from the registry.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. The estimates in this registry entry use the posted results. The corrected article and EU results describe the same trial.
 
-> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable.
+> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable. The US event table and the European results show the same counts despite different stated reporting windows. Match the treatment names because the US adverse-event table reverses the column order used in the efficacy results.
 
-> Checked against · [EMA assessment of tezepelumab, p. 67, Figure 19 and surrounding text · cascade-eos, cascade-neut](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=67) · [Diver et al., corrected report, Figure 2A, Table 2 and adverse events · cascade-eos, cascade-neut, cascade-nose](https://doi.org/10.1016/S2213-2600(21)00226-5)
+> Checked against · [EMA assessment of tezepelumab, p. 67, Figure 19 and surrounding text · cascade-eos, cascade-neut](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=67) · [Diver et al., corrected report, Figure 2A, Table 2 and adverse events · cascade-eos, cascade-neut, cascade-nose](https://doi.org/10.1016/S2213-2600(21)00226-5) · [Analysis plan, section 4.2.8.1, pp. 53–54, separate safety summaries · Study context only](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=53)
 
 Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
 
@@ -13212,11 +13234,11 @@ Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-c
 
 Registry results · Posted outcome 3, intact epithelium row, including the paired sample counts. Table 2 of the article gives the same counts but analyzes absolute changes.
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. All estimates here come from the registry.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. The estimates in this registry entry use the posted results. The corrected article and EU results describe the same trial.
 
-> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable.
+> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable. The US event table and the European results show the same counts despite different stated reporting windows. Match the treatment names because the US adverse-event table reverses the column order used in the efficacy results.
 
-> Checked against · [Table 2 of the corrected article uses absolute change in epithelial integrity · cascade-epithelium](https://www.sciencedirect.com/science/article/pii/S2213260021002265)
+> Checked against · [Table 2 of the corrected article uses absolute change in epithelial integrity · cascade-epithelium](https://www.sciencedirect.com/science/article/pii/S2213260021002265) · [Analysis plan, section 4.2.8.1, pp. 53–54, separate safety summaries · Study context only](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=53)
 
 Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
 
@@ -13225,7 +13247,7 @@ Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-c
 <a id="nav-blood"></a>
 ### nav-blood · Change in circulating eosinophil count
 
-**Adjusted mean changes −170.02 vs −40.15 cells/µL.** Group standard errors 9.222 and 9.254 cells/µL.
+**Adjusted mean changes −170.02 vs −40.15 cells/µL.** Group SEs 9.222 and 9.254 cells/µL in the registry. Table 2 reports an adjusted difference of −130 cells/µL (95% CI −156 to −104).
 
 - Randomized placebo-controlled trial · Adolescents and adults with severe uncontrolled asthma in NAVIGATOR · Blood
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
@@ -13236,9 +13258,11 @@ Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-c
 
 [NAVIGATOR](SOURCES.md#nct03347279) · NCT03347279 · [NCT03347279](https://clinicaltrials.gov/study/NCT03347279?tab=results)
 
-Registry results · Posted outcome 18, blood eosinophils.
+Registry results · Posted outcome 18, blood eosinophils. Menzies-Gow et al. 2021, Table 2, blood eosinophil row for the contrast.
 
-> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period.
+> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period. The registered arm changes for biomarkers have greater numerical precision than Table 2 of the parent report. The later spirometry paper agrees with the registry on both arm changes, the contrast and its interval.
+
+> Checked against · [Primary report, Table 2, biomarker changes and full lung function analysis](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2034975#page=7) · [Later analysis, Table 1, numbers with available lung function by visit](https://pmc.ncbi.nlm.nih.gov/articles/PMC10567907/#Tab1)
 
 Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
 
@@ -13247,7 +13271,7 @@ Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#a
 <a id="nav-feno"></a>
 ### nav-feno · Change in fractional exhaled nitric oxide
 
-**Adjusted mean changes −17.29 vs −3.46 parts per billion.** Group standard errors 1.156 and 1.165 parts per billion.
+**Adjusted mean changes −17.29 vs −3.46 parts per billion.** Group SEs 1.156 and 1.165 parts per billion in the registry. Table 2 reports an adjusted difference of −13.8 parts per billion (95% CI −17.1 to −10.6).
 
 - Randomized placebo-controlled trial · Adolescents and adults with severe uncontrolled asthma in NAVIGATOR · Exhaled air
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Soluble marker · Airway
@@ -13258,9 +13282,11 @@ Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#a
 
 [NAVIGATOR](SOURCES.md#nct03347279) · NCT03347279 · [NCT03347279](https://clinicaltrials.gov/study/NCT03347279?tab=results)
 
-Registry results · Posted outcome 8, clinic FeNO.
+Registry results · Posted outcome 8, clinic FeNO. Menzies-Gow et al. 2021, Table 2, FENO row for the contrast.
 
-> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period.
+> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period. The registered arm changes for biomarkers have greater numerical precision than Table 2 of the parent report. The later spirometry paper agrees with the registry on both arm changes, the contrast and its interval.
+
+> Checked against · [Primary report, Table 2, biomarker changes and full lung function analysis](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2034975#page=7) · [Later analysis, Table 1, numbers with available lung function by visit](https://pmc.ncbi.nlm.nih.gov/articles/PMC10567907/#Tab1)
 
 Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
 
@@ -13274,15 +13300,17 @@ Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#a
 - Randomized placebo-controlled trial · Adolescents and adults with severe uncontrolled asthma in NAVIGATOR · Lung
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Lung
 - Comparison — Tezepelumab versus placebo
-- Denominator — 471 vs 453 with spirometry results
+- Denominator — 471 vs 453 with week 52 results. The model included all 528 vs 531 treated participants.
 - Window — Change from baseline at week 52
-- Limits — This comparison measures lung function at a scheduled visit. A person can have intervening attacks and still contribute to that visit.
+- Limits — The registry and later Table 1 report a 0.10 L change on placebo. The initial Table 2 reports 0.09 L and gives the full analysis numbers. Both give the same adjusted difference. The imputation footnote does not establish the reason for the discrepancy.
 
 [NAVIGATOR](SOURCES.md#nct03347279) · NCT03347279 · [NCT03347279](https://clinicaltrials.gov/study/NCT03347279?tab=results)
 
-Registry results · Posted outcome 3, week 52 lung function and contrast.
+Registry results · Posted outcome 3. Menzies-Gow et al. 2021, Table 2 and footnote †. Menzies-Gow et al. 2023, Table 1, prebronchodilator FEV₁ and note on observed samples.
 
-> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period.
+> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period. The registered arm changes for biomarkers have greater numerical precision than Table 2 of the parent report. The later spirometry paper agrees with the registry on both arm changes, the contrast and its interval.
+
+> Checked against · [Primary report, Table 2, biomarker changes and full lung function analysis](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2034975#page=7) · [Later analysis, Table 1, numbers with available lung function by visit](https://pmc.ncbi.nlm.nih.gov/articles/PMC10567907/#Tab1)
 
 Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
 
@@ -13302,9 +13330,13 @@ Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#a
 
 [NAVIGATOR](SOURCES.md#nct03347279) · NCT03347279 · [NCT03347279](https://clinicaltrials.gov/study/NCT03347279?tab=results)
 
-Registry results · Posted outcome 1, annual rate in the entire primary population.
+Registry results · Posted outcome 1, annual rate in the entire primary population. Menzies-Gow et al. 2021, primary endpoint and Figure 1.
 
-> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period.
+> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period. The registered arm changes for biomarkers have greater numerical precision than Table 2 of the parent report. The later spirometry paper agrees with the registry on both arm changes, the contrast and its interval.
+
+> Checked against · [Primary report, Table 2, biomarker changes and full lung function analysis](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2034975#page=7) · [Later analysis, Table 1, numbers with available lung function by visit](https://pmc.ncbi.nlm.nih.gov/articles/PMC10567907/#Tab1)
+
+Follow-up · [Lower attack rates and severe infections in NAVIGATOR](FOLLOWUP.md#nav-illness-groups)
 
 Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
 
@@ -16089,7 +16121,7 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 <a id="whim-brief"></a>
 ### whim-brief · Blood cell populations during initial exposure
 
-**All three reached normal circulating counts of neutrophils, monocytes and lymphocytes. Monocytes peaked at 3–6 hours and neutrophils at 9–12 hours. Mean CD4 counts were 313/µL off therapy and 2,025/µL at peak.** The off-therapy and peak CD4 means had standard errors of 104 and 101/µL. They summarize repeated values in three people.
+**All three reached normal circulating counts of neutrophils, monocytes and lymphocytes. Monocytes peaked at 3–6 hours and neutrophils at 9–12 hours. Mean CD4 counts were 313/µL off therapy and 2,025/µL at peak.** The off-treatment and peak means had standard errors of 104 and 101/µL. Peak counts summarize repeated observations in three people. The other treatment column uses only two people.
 
 - Open-label phase 1 trial with a later six-month report · Three adults with WHIM syndrome · Peripheral blood
 - Index · Inborn disorder · Physiology or tracer study · Blood count or hemoglobin index · Blood or serum
@@ -16100,7 +16132,11 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
 [McDermott 2011](SOURCES.md#21890643) · NCT00967785 · [PMID 21890643](https://pubmed.ncbi.nlm.nih.gov/21890643/)
 
-Article and table excerpts · Results on blood leukocyte counts, Figures 3–4 and Table 1, CD4 row
+Article and tables · Results, p. 4959, circulating leukocyte counts, Figures 3–4 and Table 1, p. 4960, CD4 row.
+
+> Catalog note · The same three people took part in the later study (PMID 24523241). Peak results combine repeated measurements. Table 1 gives an additional comparison for only two participants. That column is excluded here.
+
+> Checked against · [Deposited article, pp. 4959–4960, Figures 3–4 and Table 1](https://www.academia.edu/58117702/The_CXCR4_antagonist_plerixafor_corrects_panleukopenia_in_patients_with_WHIM_syndrome)
 
 Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
 
@@ -16120,7 +16156,11 @@ Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
 
 [McDermott 2014](SOURCES.md#24523241) · NCT00967785 · [PMID 24523241](https://pubmed.ncbi.nlm.nih.gov/24523241/)
 
-Article result excerpt · Results, Bone marrow data, discussion of supplemental figures 5 and 6
+Article and table excerpts · Results, Bone marrow data, discussion of supplemental figures 5 and 6
+
+> Catalog note · This extension follows the three adults described in PMID 21890643. Infection counts were reviewed retrospectively. The reported mean per six months is preserved without inferring an integer count from a rounded rate.
+
+> Checked against · [Blood, Results, infection history and Figure 5](https://ashpublications.org/blood/article/123/15/2308/32255/A-phase-1-clinical-trial-of-long-term-low-dose) · [Publisher sections on circulating cells, immune measurements and marrow](https://www.sciencedirect.com/science/article/pii/S0006497120357669)
 
 Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
 
@@ -16140,7 +16180,11 @@ Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
 
 [McDermott 2014](SOURCES.md#24523241) · NCT00967785 · [PMID 24523241](https://pubmed.ncbi.nlm.nih.gov/24523241/)
 
-Article result excerpt · Abstract and Results, leukocyte response, Figure 1
+Article and table excerpts · Abstract and Results, leukocyte response, Figure 1
+
+> Catalog note · This extension follows the three adults described in PMID 21890643. Infection counts were reviewed retrospectively. The reported mean per six months is preserved without inferring an integer count from a rounded rate.
+
+> Checked against · [Blood, Results, infection history and Figure 5](https://ashpublications.org/blood/article/123/15/2308/32255/A-phase-1-clinical-trial-of-long-term-low-dose) · [Publisher sections on circulating cells, immune measurements and marrow](https://www.sciencedirect.com/science/article/pii/S0006497120357669)
 
 Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
 
@@ -16209,22 +16253,24 @@ Questions · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
 [Measurement index and dictionary terms](MEASURES.md#whim-cross-alc)
 
 <a id="iron-six-status"></a>
-### iron-six-status · Hemoglobin and iron status at six months
+### iron-six-status · Zinc protoporphyrin at six months by enrollment group
 
-**The authors found no significant difference in hemoglobin or in the proportion meeting the zinc protoporphyrin criterion in any of the three groups.** The available text gives the conclusion but no contrast interval for each six-month result.
+**The numbers at or above 80 µmol/mol heme were 10/31 vs 8/37 after cerebral malaria, 14/36 vs 19/34 after severe malarial anemia and 5/16 vs 9/19 in the community group.** P = .32, .15 and .33, respectively. No interval for the differences in Table 3.
 
 - Randomized timing of iron, with separate analyses by enrollment diagnosis · Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Blood
-- Index · Children recovering from malaria · Assigned treatment or comparison · Multiple readouts · Blood or serum
+- Index · Children recovering from malaria · Assigned treatment or comparison · Response classification · Blood or serum
 - Comparison — Delayed vs immediate iron within each enrollment group
-- Denominator — 79 with cerebral malaria, 77 with severe malarial anemia and 35 community children randomized. Outcome counts can be smaller.
+- Denominator — For zinc protoporphyrin, 31 vs 37 children after cerebral malaria, 36 vs 34 after severe malarial anemia and 16 vs 19 from the community, always delayed vs immediate.
 - Window — Six months
-- Limits — These were primary measures. A nonsignificant comparison cannot establish that recovery was equivalent.
+- Limits — This was a primary outcome. The six-month denominator differs from the number assigned and from the number with a 12-month measurement. These data do not establish equal recovery.
 
 [Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
 
-Article result excerpt · Results, primary iron outcomes accompanying Table 3
+Article and tables · Table 3, iron deficiency row by enrollment group. Results paragraph immediately preceding the table.
 
-> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other. The indexed publisher text includes the methods, results and Tables 1–5. The Results prose attributes the receptor difference to month 12. The methods and Table 4 footnotes specify a baseline-adjusted model of each child’s average over months 6 and 12. Table 3 labels hemoglobin g/L on the numerical scale labeled g/dL in Tables 2 and 4. The six-month entry reports directions without resolving that unit conflict. Table 5 puts delayed treatment first, reversing the earlier tables.
+
+> Checked against · [Publisher article, Statistical analysis and Tables 1–5](https://ajcn.nutrition.org/article/S0002-9165(22)01102-9/fulltext)
 
 Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 
@@ -16244,31 +16290,35 @@ Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 
 [Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
 
-Article result excerpt · Results on 12-month iron status, discussion of Supplemental Table 2
+Article and tables · Results on 12-month iron status, discussion of Supplemental Table 2
 
-> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other. The indexed publisher text includes the methods, results and Tables 1–5. The Results prose attributes the receptor difference to month 12. The methods and Table 4 footnotes specify a baseline-adjusted model of each child’s average over months 6 and 12. Table 3 labels hemoglobin g/L on the numerical scale labeled g/dL in Tables 2 and 4. The six-month entry reports directions without resolving that unit conflict. Table 5 puts delayed treatment first, reversing the earlier tables.
+
+> Checked against · [Publisher article, Statistical analysis and Tables 1–5](https://ajcn.nutrition.org/article/S0002-9165(22)01102-9/fulltext)
 
 Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 
 [Measurement index and dictionary terms](MEASURES.md#iron-year-status)
 
 <a id="iron-year-receptor"></a>
-### iron-year-receptor · Soluble transferrin receptor after severe malarial anemia
+### iron-year-receptor · Average soluble transferrin receptor across follow-up after severe malarial anemia
 
-**Mean soluble transferrin receptor concentrations were 6.1 vs 7.8 mg/L.** Reported P = .03. No interval in the abstract.
+**Adjusted geometric means were 6.1 vs 7.8 mg/L. The reported ratio uses the reverse order, immediate divided by delayed, and was 1.3.** Reported SE 1.1 in each group. Ratio 95% CI 1.0–1.6, P = .03. The interval bounds are rounded.
 
 - Randomized timing of iron, with separate analyses by enrollment diagnosis · Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Blood
 - Index · Children recovering from malaria · Assigned treatment or comparison · Soluble marker · Blood or serum
 - Comparison — Delayed vs immediate iron
-- Denominator — 38 vs 39 assigned with severe malarial anemia. The available passage gives no separate count for this test.
-- Window — Twelve months
-- Limits — A change in the group average can coexist with no detectable difference in the fraction above a cutoff. This is a later subgroup outcome.
+- Denominator — 38 delayed and 39 immediate assignments with severe malarial anemia. Table 4 does not give assay-specific numbers.
+- Window — Average of the 6- and 12-month values, adjusted for the baseline measurement
+- Limits — Although the narrative refers to 12 months, the statistical methods and Table 4 explicitly model the average of two visits. The separate 12-month result concerns the fraction above a marker threshold.
 
 [Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
 
-Article result excerpt · Abstract and Results on 12-month measurements accompanying Table 4
+Article and tables · Statistical analysis. Table 4, severe malarial anemia, sTfR row and footnotes 1, 2 and 4. Compare the Results paragraph on later iron status.
 
-> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other. The indexed publisher text includes the methods, results and Tables 1–5. The Results prose attributes the receptor difference to month 12. The methods and Table 4 footnotes specify a baseline-adjusted model of each child’s average over months 6 and 12. Table 3 labels hemoglobin g/L on the numerical scale labeled g/dL in Tables 2 and 4. The six-month entry reports directions without resolving that unit conflict. Table 5 puts delayed treatment first, reversing the earlier tables.
+
+> Checked against · [Publisher article, Statistical analysis and Tables 1–5](https://ajcn.nutrition.org/article/S0002-9165(22)01102-9/fulltext)
 
 Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 
@@ -16328,13 +16378,17 @@ Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 - Comparison — Delayed group at day 28 vs immediate group at day 0
 - Denominator — 50 assigned to each group, 41 delayed and 46 immediate with the primary assessment
 - Window — Each group assessed for incorporation of the label given at its own starting point
-- Limits — The two estimates refer to different stages of recovery. They do not measure total iron uptake over the full course or establish a clinical benefit.
+- Limits — These means describe incorporation at each group’s own start. At the same study visit on day 28, the immediate group’s mean was 6.2% (SE 0.9), compared with 16.5% (SE 1.7) in the delayed group. Neither contrast measures illness.
 
 [Cusick 2016](SOURCES.md#27358418) · NCT01754701 · [PMID 27358418](https://pubmed.ncbi.nlm.nih.gov/27358418/)
 
-Article result excerpt · Results, study flow and Figure 1, and abstract, primary incorporation comparison
+Article results and figures · Results, flow paragraph and Figure 1. Results, Iron incorporation, comparisons at each start and at day 28.
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31263880/) · The published correction revises the method for calculating growth indices, two Table 1 entries and wording in a later results paragraph. The primary incorporation contrast here uses the abstract and the sample counts in the participant flow paragraph. No corrected growth values or later associations are used.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31263880/) · The published correction revises the method for calculating growth indices, two entries in Table 1 and wording in a later results paragraph. The estimates used here concern group summaries of incorporation and blood results in Figures 1–2 and the accompanying text. No corrected growth values or later associations are used.
+
+> Catalog note · The full Results and Figures 1–2 distinguish the assessment at each group’s start from the same-day comparison. Day 28 hemoglobin is reported in g/L in the abstract. The Results sentence labels the same numbers g/dL, inconsistent with the g/L threshold immediately afterward. This record uses the abstract unit and flags the conflict.
+
+> Checked against · [Publisher article, Results and Figures 1–2](https://www.sciencedirect.com/science/article/pii/S0022316623007058)
 
 Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
 
@@ -16348,15 +16402,19 @@ Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
 - Randomized comparison of immediate and delayed iron · Children aged 6–59 months in Kampala with malaria, anemia and elevated zinc protoporphyrin · Peripheral blood
 - Index · Malaria with anemia · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
 - Comparison — Delayed vs immediate iron
-- Denominator — 50 assigned per group. The abstract does not specify how many contributed to this measurement.
+- Denominator — 41 delayed and 43 immediate recipients with hemoglobin results of 50 allocated per group
 - Window — Day 28
-- Limits — At this visit children assigned to delay were only starting supplementation. A common visit date and a common stage of treatment answer different questions.
+- Limits — The abstract reports g/L. The Results sentence prints g/dL for the same values but uses g/L in the next threshold. The atlas uses the abstract unit. At this visit the delayed group was just starting supplementation.
 
 [Cusick 2016](SOURCES.md#27358418) · NCT01754701 · [PMID 27358418](https://pubmed.ncbi.nlm.nih.gov/27358418/)
 
-Article result excerpt · Abstract, interim hematologic outcomes
+Article results and figures · Figure 2 caption for numbers measured. Results, day 28, and abstract, hemoglobin units.
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31263880/) · The published correction revises the method for calculating growth indices, two Table 1 entries and wording in a later results paragraph. The primary incorporation contrast here uses the abstract and the sample counts in the participant flow paragraph. No corrected growth values or later associations are used.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31263880/) · The published correction revises the method for calculating growth indices, two entries in Table 1 and wording in a later results paragraph. The estimates used here concern group summaries of incorporation and blood results in Figures 1–2 and the accompanying text. No corrected growth values or later associations are used.
+
+> Catalog note · The full Results and Figures 1–2 distinguish the assessment at each group’s start from the same-day comparison. Day 28 hemoglobin is reported in g/L in the abstract. The Results sentence labels the same numbers g/dL, inconsistent with the g/L threshold immediately afterward. This record uses the abstract unit and flags the conflict.
+
+> Checked against · [Publisher article, Results and Figures 1–2](https://www.sciencedirect.com/science/article/pii/S0022316623007058)
 
 Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
 
@@ -16365,20 +16423,24 @@ Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
 <a id="iron-recovery"></a>
 ### iron-recovery · Hemoglobin and laboratory measures of iron status
 
-**The authors reported no significant difference in hemoglobin, zinc protoporphyrin, ferritin, soluble transferrin receptor, hepcidin or C-reactive protein.** No contrast intervals in the abstract.
+**Hemoglobin was at most 100 g/L in 3/42 vs 2/42. Ferritin averaged about 40 µg/L in both groups. The authors described hepcidin and C-reactive protein as normalized.** Ferritin P = .94. The six measurements used different numbers of children. The individual marker comparisons do not establish equivalence.
 
 - Randomized comparison of immediate and delayed iron · Children aged 6–59 months in Kampala with malaria, anemia and elevated zinc protoporphyrin · Peripheral blood
 - Index · Malaria with anemia · Assigned treatment or comparison · Multiple readouts · Blood or serum
 - Comparison — Delayed vs immediate iron
-- Denominator — 100 randomized, 4 withdrawn and 2 lost to follow-up. Exact numbers per marker unavailable in the passage.
+- Denominator — Delayed versus immediate counts at day 56 were 42/42 for hemoglobin, 42/45 for zinc protoporphyrin, 43/43 for ferritin and soluble receptor, 43/42 for hepcidin and 41/43 for C-reactive protein.
 - Window — Day 56
-- Limits — These findings do not by themselves demonstrate equivalence. The study of 100 children is distinct from the larger severe malaria trial in the same city.
+- Limits — Zinc protoporphyrin remained elevated on average and the soluble receptor comparison was borderline. The children in this study of 100 are distinct from the larger trial in the same city.
 
 [Cusick 2016](SOURCES.md#27358418) · NCT01754701 · [PMID 27358418](https://pubmed.ncbi.nlm.nih.gov/27358418/)
 
-Article result excerpt · Abstract, day 56 results, and Results, participant flow
+Article results and figures · Results, day 56 comparisons, and Figure 2 caption for each measurement.
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31263880/) · The published correction revises the method for calculating growth indices, two Table 1 entries and wording in a later results paragraph. The primary incorporation contrast here uses the abstract and the sample counts in the participant flow paragraph. No corrected growth values or later associations are used.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31263880/) · The published correction revises the method for calculating growth indices, two entries in Table 1 and wording in a later results paragraph. The estimates used here concern group summaries of incorporation and blood results in Figures 1–2 and the accompanying text. No corrected growth values or later associations are used.
+
+> Catalog note · The full Results and Figures 1–2 distinguish the assessment at each group’s start from the same-day comparison. Day 28 hemoglobin is reported in g/L in the abstract. The Results sentence labels the same numbers g/dL, inconsistent with the g/L threshold immediately afterward. This record uses the abstract unit and flags the conflict.
+
+> Checked against · [Publisher article, Results and Figures 1–2](https://www.sciencedirect.com/science/article/pii/S0022316623007058)
 
 Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
 
@@ -17317,22 +17379,22 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 <a id="tralo-hydration"></a>
 ### tralo-hydration · Water content in the outer skin layer
 
-**Mean hydration in the stratum corneum of target lesions increased by 58%.** P = .004. No interval for the change reported in the abstract.
+**Mean target-lesion hydration rose from 13.81 to 21.81 instrument units in ADF P039. The journal abstract reports a 58% increase. The conference abstracts report 36.68%.** P = .004. No interval for the change was available.
 
-- Repeated measurements in a treatment series · People with moderate-to-severe atopic dermatitis receiving tralokinumab. · Lesional skin
+- Single-arm TraSki study in Kiel · Adults with moderate-to-severe atopic dermatitis in the German TraSki study · Lesional skin
 - Index · Immunomodulatory therapy · Treatment in clinical care · Organ function · Skin
 - Comparison — Target lesions at follow-up versus their own baseline
-- Denominator — 16 adults in one observed group. The number of paired measurements for this endpoint is unclear.
+- Denominator — 16 enrolled. The conference report gives group means without a separate count of complete hydration pairs.
 - Window — 16 weeks
-- Limits — The study measured hydration and water loss at the same lesions. The amount of water present and its rate of passage through skin describe separate properties.
+- Limits — The 8.00-unit change is 57.9% of the initial value and 36.7% of the final value. The denominators explain the arithmetic, but the authors do not identify the reason for the discrepancy. Hydration and water loss are different outcomes.
 
-[Sander 2024](SOURCES.md#38531691) · PMID-38531691 · [PMID 38531691](https://pubmed.ncbi.nlm.nih.gov/38531691/)
+[Sander 2024](SOURCES.md#38531691) · NCT04556461 · [PMID 38531691](https://pubmed.ncbi.nlm.nih.gov/38531691/)
 
-Abstract and secondary review · Biomarker review, Table 1, Sander row, and skin barrier review, reference 145, for direction. Sander abstract for the magnitude and P value.
+Abstract and secondary review · Sander abstract for 58%. ADF 2023 P039 for means and P value. EADV 2023 abstract 4846 for 36.68%. Skin barrier review, reference 145, for direction.
 
-> Catalog note · A review table identifies one group of 16 adults and 16 weeks of observation. Two reviews confirm less water loss and higher hydration. Paired sample counts, numerical changes and P values still depend on the primary report, available here as an abstract.
+> Catalog note · The TraSki clinical report provides the paired water-loss denominator and absolute values. The hydration comparison uses the journal abstract and Stölzl et al., ADF P039. Its absolute change is 8.00 units. Dividing by baseline gives 57.9% and dividing by the final mean gives 36.7%. This arithmetic fits the two reported percentages. The authors do not specify why they differ.
 
-> Checked against · [Biomarker review, Table 1, Sander et al., reference 77](https://pmc.ncbi.nlm.nih.gov/articles/PMC12855363/) · [Review of skin barrier function, reference 145](https://www.mdpi.com/2073-4409/15/12/1130)
+> Checked against · [Biomarker review, Table 1, Sander et al., reference 77 · tralo-tewl, tralo-hydration](https://pmc.ncbi.nlm.nih.gov/articles/PMC12855363/) · [Review of skin barrier function, reference 145 · tralo-tewl, tralo-hydration](https://www.mdpi.com/2073-4409/15/12/1130) · [ADF 2023, abstract P039, Stölzl et al., target lesion means · tralo-hydration, tralo-tewl](https://onlinelibrary.wiley.com/doi/10.1111/exd.14726) · [EADV 2023, abstract 4846, p. 292, hydration and water loss · tralo-hydration, tralo-tewl](https://eadv.org/wp-content/uploads/scientific-abstracts/EADV-congress-2023/Atopic-dermatitis-eczema.pdf#page=292) · [Tandon et al., study identification on pp. 1 and 8 · Study context only](https://www.jidonline.org/article/S0022-202X%2824%2903035-5/pdf#page=8)
 
 Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
 
@@ -19486,6 +19548,634 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
 [Measurement index and dictionary terms](MEASURES.md#felty-toronto-paired)
 
+<a id="cascade-intact-points"></a>
+### cascade-intact-points · Percentage-point change in intact bronchial lining
+
+**Adjusted change in intact coverage was −0.45 vs −2.65 percentage points. The between-group difference was 2.20 points.** 95% CI −6.61 to 11.01 points, nominal P = .62. The interval allows a decrease or an increase.
+
+- Randomized placebo-controlled trial · Adults with uncontrolled asthma in the CASCADE bronchial biopsy study · Bronchial biopsy
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Airway
+- Comparison — Tezepelumab versus placebo
+- Denominator — 45 vs 46 paired observations. At baseline 47 vs 51 were measured and at the final visit 47 vs 47.
+- Window — Baseline to end of treatment at week 28, extended up to week 48 during the pandemic
+- Limits — The registry gives ratios on these same paired samples. A two-point difference is an absolute contrast, not a relative percentage. The two presentations are dependent.
+
+[Diver 2021](SOURCES.md#34256031) · NCT03688074 · [PMID 34256031](https://pubmed.ncbi.nlm.nih.gov/34256031/)
+
+Article and tables · Corrected article, Table 2, p. 1308, intact epithelium. Figure 1 for the larger analysis groups.
+
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · Page 1299 identifies the version corrected on 2 November 2021. The indexed notice does not establish what changed. We use this corrected version for the absolute biopsy changes and for the authors’ statement about severe infection, which conflicts with the regulatory account. The trial registers are separate records of the same participants.
+
+> Catalog note · CASCADE had 116 treated participants. Table 2 gives adjusted changes in percentage points and micrometres. Registered outcomes 2 and 3 use ratios. Neither the baseline nor the final visit alone has the same denominator as the paired analysis. P values are nominal. Safety figures on pp. 1307–1308 and in the EMA assessment on p. 177 differ. The authors describe a further 12 weeks of follow-up. The exact observation window for each published safety count remains uncertain. Supplementary Table S6 counts 4 vs 8 serious events in 3 vs 7 participants. The table includes one influenza report and does not say which events had the investigator designation for severe infection.
+
+> Checked against · [US trial results, serious events and other adverse events](https://clinicaltrials.gov/study/NCT03688074?tab=results) · [Protocol v4, pp. 99 and 102, sections 8.3.2 and 8.3.8, collection and classification](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/Prot_000.pdf#page=102) · [Analysis plan v3, pp. 29 and 43, two safety periods](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=43) · [Analysis plan v3, pp. 60–61, section 8.1.4, investigator category and qualifying criteria](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=60) · [EMA assessment, CASCADE, p. 177, on-treatment and special-interest events](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=177) · [EU trial results, adverse events through the end of the study](https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-002069-21/results) · [Diver et al., Supplement, Table S6, printed pp. 11–12, safety counts](https://ars.els-cdn.com/content/image/1-s2.0-S2213260021002265-mmc1.pdf#page=12) · [Analysis plan, section 4.2.8.1, pp. 53–54, separate safety summaries](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=53)
+
+Follow-up · [Bronchial coverage and nasal illness](FOLLOWUP.md#cascade-paired)
+
+Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
+
+[Measurement index and dictionary terms](MEASURES.md#cascade-intact-points)
+
+<a id="cascade-surface-loss"></a>
+### cascade-surface-loss · Absolute changes in damaged and denuded surface
+
+**Damaged coverage changed by 0.49 vs −2.45 points. Denuded coverage changed by −0.59 vs 5.32 points. The reported differences were 2.94 and −5.91 percentage points.** 95% CIs −4.10 to 9.98 and −13.49 to 1.66 points. Nominal P values were .41 and .12.
+
+- Randomized placebo-controlled trial · Adults with uncontrolled asthma in the CASCADE bronchial biopsy study · Bronchial biopsy
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Airway
+- Comparison — Tezepelumab versus placebo
+- Denominator — 45 vs 46 evaluable for integrity among 59 vs 57 in the safety groups
+- Window — Baseline to end of treatment at week 28, extended up to week 48 during the pandemic
+- Limits — The same sampled surface contributed to all three categories. The changes were modelled separately and need not sum to zero. These structural measurements do not count infections.
+
+[Diver 2021](SOURCES.md#34256031) · NCT03688074 · [PMID 34256031](https://pubmed.ncbi.nlm.nih.gov/34256031/)
+
+Article and tables · Corrected article, Table 2, p. 1308, damaged and denuded epithelium.
+
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · Page 1299 identifies the version corrected on 2 November 2021. The indexed notice does not establish what changed. We use this corrected version for the absolute biopsy changes and for the authors’ statement about severe infection, which conflicts with the regulatory account. The trial registers are separate records of the same participants.
+
+> Catalog note · CASCADE had 116 treated participants. Table 2 gives adjusted changes in percentage points and micrometres. Registered outcomes 2 and 3 use ratios. Neither the baseline nor the final visit alone has the same denominator as the paired analysis. P values are nominal. Safety figures on pp. 1307–1308 and in the EMA assessment on p. 177 differ. The authors describe a further 12 weeks of follow-up. The exact observation window for each published safety count remains uncertain. Supplementary Table S6 counts 4 vs 8 serious events in 3 vs 7 participants. The table includes one influenza report and does not say which events had the investigator designation for severe infection.
+
+> Checked against · [US trial results, serious events and other adverse events](https://clinicaltrials.gov/study/NCT03688074?tab=results) · [Protocol v4, pp. 99 and 102, sections 8.3.2 and 8.3.8, collection and classification](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/Prot_000.pdf#page=102) · [Analysis plan v3, pp. 29 and 43, two safety periods](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=43) · [Analysis plan v3, pp. 60–61, section 8.1.4, investigator category and qualifying criteria](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=60) · [EMA assessment, CASCADE, p. 177, on-treatment and special-interest events](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=177) · [EU trial results, adverse events through the end of the study](https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-002069-21/results) · [Diver et al., Supplement, Table S6, printed pp. 11–12, safety counts](https://ars.els-cdn.com/content/image/1-s2.0-S2213260021002265-mmc1.pdf#page=12) · [Analysis plan, section 4.2.8.1, pp. 53–54, separate safety summaries](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=53)
+
+Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
+
+[Measurement index and dictionary terms](MEASURES.md#cascade-surface-loss)
+
+<a id="cascade-width"></a>
+### cascade-width · Absolute change in reticular basement membrane thickness
+
+**Adjusted changes were −0.50 vs −0.33 μm. The published difference was −0.16 μm.** 95% CI −0.74 to 0.41 μm, nominal P = .57.
+
+- Randomized placebo-controlled trial · Adults with uncontrolled asthma in the CASCADE bronchial biopsy study · Bronchial biopsy
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Airway
+- Comparison — Tezepelumab versus placebo
+- Denominator — 42 vs 40 paired measurements. At baseline 46 vs 48 were measured and at the final visit 45 vs 44.
+- Window — Baseline to end of treatment at week 28, extended up to week 48 during the pandemic
+- Limits — Subtracting rounded estimates yields −0.17 μm. The table gives −0.16 μm for the contrast. These samples form a smaller set than the paired assessments of epithelial coverage.
+
+[Diver 2021](SOURCES.md#34256031) · NCT03688074 · [PMID 34256031](https://pubmed.ncbi.nlm.nih.gov/34256031/)
+
+Article and tables · Corrected article, Table 2, p. 1308, thickness and paired counts.
+
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · Page 1299 identifies the version corrected on 2 November 2021. The indexed notice does not establish what changed. We use this corrected version for the absolute biopsy changes and for the authors’ statement about severe infection, which conflicts with the regulatory account. The trial registers are separate records of the same participants.
+
+> Catalog note · CASCADE had 116 treated participants. Table 2 gives adjusted changes in percentage points and micrometres. Registered outcomes 2 and 3 use ratios. Neither the baseline nor the final visit alone has the same denominator as the paired analysis. P values are nominal. Safety figures on pp. 1307–1308 and in the EMA assessment on p. 177 differ. The authors describe a further 12 weeks of follow-up. The exact observation window for each published safety count remains uncertain. Supplementary Table S6 counts 4 vs 8 serious events in 3 vs 7 participants. The table includes one influenza report and does not say which events had the investigator designation for severe infection.
+
+> Checked against · [US trial results, serious events and other adverse events](https://clinicaltrials.gov/study/NCT03688074?tab=results) · [Protocol v4, pp. 99 and 102, sections 8.3.2 and 8.3.8, collection and classification](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/Prot_000.pdf#page=102) · [Analysis plan v3, pp. 29 and 43, two safety periods](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=43) · [Analysis plan v3, pp. 60–61, section 8.1.4, investigator category and qualifying criteria](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=60) · [EMA assessment, CASCADE, p. 177, on-treatment and special-interest events](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=177) · [EU trial results, adverse events through the end of the study](https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-002069-21/results) · [Diver et al., Supplement, Table S6, printed pp. 11–12, safety counts](https://ars.els-cdn.com/content/image/1-s2.0-S2213260021002265-mmc1.pdf#page=12) · [Analysis plan, section 4.2.8.1, pp. 53–54, separate safety summaries](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=53)
+
+Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
+
+[Measurement index and dictionary terms](MEASURES.md#cascade-width)
+
+<a id="cascade-width-ratio"></a>
+### cascade-width-ratio · Final relative to initial reticular basement membrane thickness
+
+**The adjusted geometric mean ratios were 0.87 vs 0.90.** Within-group 90% CIs 0.79–0.95 and 0.81–0.99. The registry gives no interval for a between-group contrast here.
+
+- Randomized placebo-controlled trial · Adults with uncontrolled asthma in the CASCADE bronchial biopsy study · Bronchial biopsy
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Airway
+- Comparison — Tezepelumab versus placebo
+- Denominator — 42 vs 40 paired measurements in the same trial.
+- Window — Baseline to end of treatment at week 28, extended up to week 48 during the pandemic
+- Limits — Each ratio describes a change within a group. Neither interval compares the two groups. The article reports the difference in changes in micrometres for these participants.
+
+[CASCADE](SOURCES.md#nct03688074) · NCT03688074 · [NCT03688074](https://clinicaltrials.gov/study/NCT03688074?tab=results)
+
+Registry results · US registry, posted outcome 2, reticular basement membrane thickness, participant counts and geometric least-squares means.
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. The estimates in this registry entry use the posted results. The corrected article and EU results describe the same trial.
+
+> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable. The US event table and the European results show the same counts despite different stated reporting windows. Match the treatment names because the US adverse-event table reverses the column order used in the efficacy results.
+
+> Checked against · [Corrected report, Table 2, matched thickness analysis on an absolute scale · cascade-width-ratio](https://www.sciencedirect.com/science/article/pii/S2213260021002265#tbl2) · [Analysis plan, section 4.2.8.1, pp. 53–54, separate safety summaries · Study context only](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=53)
+
+Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
+
+[Measurement index and dictionary terms](MEASURES.md#cascade-width-ratio)
+
+<a id="sa-paired-hai"></a>
+### sa-paired-hai · H1N1 antibody after vaccination by two measures
+
+**52/77 (67.5%) had HAI titers of at least 1:40. By microneutralization, 60/77 (77.9%) reached that threshold.** 95% CIs 55.9–77.8% and 67.0–86.6%, respectively. No interval for the paired difference is shown.
+
+- Nested study of vaccinated participants · Vaccinated participants living with HIV in the 2011 South African pregnancy trial · Maternal plasma
+- Index · Acquired dysfunction · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Hemagglutination inhibition and neutralization at the same titer cutoff
+- Denominator — 80 women had paired samples. Three had confirmed H1N1 before the second sample, leaving 77 in this strain-specific comparison.
+- Window — About one month after vaccination, before the three later H1N1 illnesses
+- Limits — These are proportions above a threshold. Seroconversion also required a fourfold rise. The identical number on the two assay scales does not imply identical protection.
+
+[Nunes 2018](SOURCES.md#30596775) · NCT01306682 · [PMID 30596775](https://pubmed.ncbi.nlm.nih.gov/30596775/)
+
+Article and tables · Table 2, postvaccination A/H1N1 rows for titers ≥1:40. Results, Study cohorts and early exclusions. Table 3, first three cases.
+
+> Catalog note · The study used paired samples from vaccinated participants in two parallel 2011 cohorts described by Madhi et al. (PMID 25184864). The observations here concern the 80 women living with HIV. Three early A/H1N1 cases account for the difference between baseline and postvaccination denominators for that strain.
+
+Follow-up · [Earlier titers in three later influenza cases](FOLLOWUP.md#sa-paired)
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+[Measurement index and dictionary terms](MEASURES.md#sa-paired-hai)
+
+<a id="sa-case-rise"></a>
+### sa-case-rise · A later rise in antibody among women with confirmed illness
+
+**One of 4 vaccine recipients (25%) and 8 of 13 placebo recipients (61.5%) had a fourfold or greater rise in the corresponding HAI titer.** P = .29. No confidence interval reported for this small comparison.
+
+- Serologic follow-up within a placebo-controlled trial · Participants living with HIV in the 2011 South African pregnancy trial who provided serial samples · Maternal plasma
+- Index · Acquired dysfunction · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Vaccinated and placebo recipients with a confirmed episode after the second visit
+- Denominator — 17 of 20 women with PCR-confirmed influenza other than B/Yamagata had illness after the second immunogenicity visit. Four received vaccine and 13 received placebo.
+- Window — Serial comparisons from one month after assignment to delivery and up to 24 weeks postpartum, with at least 21 days between specimens
+- Limits — The rise was assessed across visits around illness, after the initial vaccine response. Wide spacing between visits could miss a rise. Restricting the comparison to cases also breaks the original randomized comparison.
+
+[Madhi 2017](SOURCES.md#28369198) · NCT01306682 · [PMID 28369198](https://pubmed.ncbi.nlm.nih.gov/28369198/)
+
+Article and tables · Methods, definition of serologically diagnosed infection. Results, p. 1776, paragraph on 17 cases after the second visit.
+
+> Catalog note · A second analysis of the maternal vaccine trials reported in PMID 25184864. Table 4 uses 88 and 78 women with HIV who contributed serial results, compared with 100 and 94 in the original clinical comparison. Both sets of denominators yield 7 and 16 confirmed illnesses. Do not add the cases across reports.
+
+Follow-up · [A fourfold rise around confirmed maternal illness](FOLLOWUP.md#sa-rise-after)
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+[Measurement index and dictionary terms](MEASURES.md#sa-case-rise)
+
+<a id="sa-stalk-igg"></a>
+### sa-stalk-igg · Maternal IgG binding to the H1 hemagglutinin stalk
+
+**Geometric mean IgG concentrations rose from 116.5 to 209.3 arbitrary units/mL after vaccination and from 104.6 to 107.7 with placebo. Reported fold changes were 1.79 and 1.03.** 95% CIs for fold changes 1.55–2.07 and 0.94–1.12. P &lt; .0001 for the between-group comparison.
+
+- Retrospective antibody analysis within a randomized trial · Pregnant participants living with HIV in the paired antibody analysis of the 2011 trial · Maternal plasma
+- Index · Acquired dysfunction · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Vaccine versus placebo in the subset with available samples
+- Denominator — 72 vaccinated and 68 placebo recipients with HIV, separate from 145 women without HIV
+- Window — Before assignment and about one month later
+- Limits — The host comparison measures binding before and after assignment in both groups. The subsequent illness analysis uses a different reference visit in the placebo group.
+
+[Dhar 2020](SOURCES.md#31565750) · NCT01306682 · [PMID 31565750](https://pubmed.ncbi.nlm.nih.gov/31565750/)
+
+Article and tables · Table 1, women living with HIV, and Study Design. For timing in the illness model see Statistical Analysis.
+
+> Catalog note · A substudy of the 2011 South African pregnancy trials reported in PMID 25184864. The 140 women living with HIV comprise 72 vaccine and 68 placebo recipients. The 140 vaccine recipients across both trials are a different group. Supplementary Table 6 restricts the analysis to participants with HIV. Main Table 6 pools both cohorts.
+
+> Checked against · [Supplementary Table 6, model restricted to participants living with HIV (Word)](https://pmc-oa-opendata.s3.amazonaws.com/PMC7428398.1/ciz927_suppl_supplementary_material.docx)
+
+Follow-up · [Two earlier antibody measures and ten later illnesses](FOLLOWUP.md#sa-stalk)
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+[Measurement index and dictionary terms](MEASURES.md#sa-stalk-igg)
+
+<a id="soweto-hai"></a>
+### soweto-hai · H1N1 seroconversion after three vaccination schedules
+
+**113/230 (49%), 150/230 (65%) and 115/220 (52%) met the H1N1 seroconversion criterion, respectively.** P &lt; .001 for double versus single dose and P = .51 for two single doses versus one. No intervals reported for those differences.
+
+- Randomized comparison of three active vaccination schedules · Pregnant women living with HIV in the 2013 Soweto trial · Maternal serum
+- Index · Acquired dysfunction · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Single dose, double dose or two single doses, with the first as reference
+- Denominator — 230, 230 and 220 women with results at the protocol visits, respectively. The two tables use the same 230 single-dose recipients.
+- Window — 28–35 days after completion, measured after the first injection for the first two groups and after the second for the last group
+- Limits — Seroconversion required a fourfold rise and a final titer of at least 1:40. Both the measurement and the analysis population differ from clinical follow-up.
+
+[Nunes 2020](SOURCES.md#31911146) · NCT01527825 · [PMID 31911146](https://pubmed.ncbi.nlm.nih.gov/31911146/)
+
+Article and tables · Methods, Outcomes. Tables 2 and 3, maternal A/H1N1pdm09 seroconversion. Table 3, footnote † for group-specific timing.
+
+> Catalog note · The 2013 Soweto study compared three active vaccine schedules among 800 women with HIV. It is distinct from the placebo-controlled trial in 2011. Tables 2 and 3 share the single-dose reference group. Table 3 footnote † identifies the final visit for each schedule despite a row label referring to the first injection. Table 4 counts maternal and infant illnesses separately.
+
+> Checked against · [Registration of the three-schedule trial](https://clinicaltrials.gov/study/NCT01527825)
+
+Follow-up · [Antibody response and confirmed H1N1 across vaccine schedules](FOLLOWUP.md#soweto-groups)
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+[Measurement index and dictionary terms](MEASURES.md#soweto-hai)
+
+<a id="hiv-hai-strata"></a>
+### hiv-hai-strata · Seroconversion by prior HIV treatment
+
+**Without prior treatment, H1N1 responses were 17/49 vs 0/44, H3N2 25/49 vs 0/44 and B 22/49 vs 1/44. On stable treatment the respective counts were 34/48 vs 2/47, 34/48 vs 2/47 and 30/48 vs 3/47.** The table reports P &lt; .0001 for the vaccine comparison within each stratum and strain. No interval for the difference between strata is shown.
+
+- Randomized vaccine substudy · Adults living with HIV in Johannesburg, with and without stable antiretroviral treatment · Serum
+- Index · Acquired dysfunction · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Influenza vaccine versus saline within each antiretroviral treatment stratum
+- Denominator — Without prior antiretroviral treatment, 49 vaccine and 44 saline recipients. On stable treatment, 48 and 47. These are the same 188 tested adults as in the overall analysis.
+- Window — After vaccination. The reproduced table does not specify the day.
+- Limits — Prior treatment was not randomized. The strata recover the overall counts for each strain. Participants can respond to more than one strain.
+
+[Madhi 2011](SOURCES.md#21148531) · NCT00757900 · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/)
+
+Article and table excerpts · Table 4 reproduced in Nunes, p. 13, treatment-naive and stable-treatment columns.
+
+> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator. The preview supplies the surveillance window and symptom definition. The registry was first posted near the end of surveillance. Its narrower primary illness endpoint specifies a first, matched, culture-confirmed episode at least 14 days after vaccination. The reproduced Table 2 does not identify the 15 episodes this way. The two strata describe previous HIV treatment, which was not assigned by the vaccine trial.
+
+> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11) · [Trial article preview, enrollment and assessment of vaccine efficacy](https://paperity.org/p/42752857/trivalent-inactivated-influenza-vaccine-in-african-adults-infected-with-human) · [Trial registration, first posted 23 September 2008](https://clinicaltrials.gov/study/NCT00757900)
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+[Measurement index and dictionary terms](MEASURES.md#hiv-hai-strata)
+
+<a id="lad-cord-marker"></a>
+### lad-cord-marker · Blood cell CD18 before and after cord blood transplantation
+
+**CD18-positive neutrophils were 0.8% in one child and 2.4–3.6% in the other four at presentation. The authors described normal CD18 expression in all five at day 60.** Descriptive results. The text gives no numerical values at day 60.
+
+- Single-center transplant series · Children with type I leukocyte adhesion deficiency at one center in China · Peripheral blood
+- Index · Inborn disorder · Reconstitution or replacement · Cell state or expression · Blood or serum
+- Comparison — Expression at presentation and the assessment after cord blood transplantation
+- Denominator — Five consecutive cord blood transplant recipients
+- Window — At diagnosis and on day 60 after transplantation
+- Limits — Baseline percentages refer to neutrophils. The day 60 assessment describes peripheral blood leukocytes. A quantitative paired change for a common cell population cannot be extracted.
+
+[Qian 2020](SOURCES.md#32154133) · PMID-32154133 · [PMID 32154133](https://pubmed.ncbi.nlm.nih.gov/32154133/)
+
+Article results · Methods, Chimerism studies and CD18 expression. Results, initial characteristics and paragraph before Figures 1–5.
+
+> Catalog note · Five consecutive children at Fudan University received cord blood transplants from September 2016 to September 2018. The clinical and laboratory summaries below use the Results text. CD18 was assessed at day 60. The article does not give a date relative to that visit for each reported complication.
+
+Follow-up · [CD18 recovery and a series of transplant complications](FOLLOWUP.md#lad-cord)
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#lad-cord-marker)
+
+<a id="lad-third-cd18"></a>
+### lad-third-cd18 · CD18 on blood neutrophils during recovery
+
+**The proportion of CD18-positive neutrophils was 0.2% at presentation and above 99% by day 28 after the third transplant. The authors report stable expression for 18 months.** Single case. No group comparison or interval.
+
+- Published case report · A child with type I leukocyte adhesion deficiency · Peripheral blood
+- Index · Inborn disorder · Reconstitution or replacement · Cell state or expression · Blood or serum
+- Comparison — Neutrophil marker at presentation and after the third transplant
+- Denominator — One child
+- Window — At presentation, day 28 after the third transplant and through 18 months
+- Limits — The original measurement preceded a sequence of transplants. It is not a measurement immediately before the third transplant.
+
+[Kiumarsi 2024](SOURCES.md#39845947) · PMID-39845947 · [PMID 39845947](https://pubmed.ncbi.nlm.nih.gov/39845947/)
+
+Article results · Case presentation and Immune reconstruction after haploidentical HSCT, neutrophil results.
+
+> Catalog note · A single child underwent three transplants. The marker result is timed from the third transplant. The day specified for the hepatic complication does not date the separate urinary complication.
+
+Follow-up · [Neutrophil expression and illness during transplant care](FOLLOWUP.md#lad-third)
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#lad-third-cd18)
+
+<a id="lad-cord-pairs"></a>
+### lad-cord-pairs · Two granulocyte marker pairs after cord blood transplantation
+
+**The CD11a/CD18 and CD11b/CD18 measurements were both below 1% at diagnosis. Both were described as normal at the two-year assessment.** Single case. No group comparison or interval.
+
+- Published case report · A child with type I leukocyte adhesion deficiency · Peripheral blood
+- Index · Inborn disorder · Reconstitution or replacement · Cell state or expression · Blood or serum
+- Comparison — Surface marker pairs on granulocytes at diagnosis and after transplantation
+- Denominator — One child
+- Window — At diagnosis and at the two-year assessment after transplantation
+- Limits — The report measures dual expression on granulocytes. The results cannot be substituted for a single-marker percentage on neutrophils in another study.
+
+[Chakraborty 2020](SOURCES.md#32425689) · PMID-32425689 · [PMID 32425689](https://pubmed.ncbi.nlm.nih.gov/32425689/)
+
+Article results and figures · Case report, diagnostic evaluation and final follow-up paragraph. Figure 1.
+
+> Catalog note · The case description and Figure 1 concern one child. Normalization is the authors’ qualitative assessment. The report does not tabulate admissions or time free of infection during follow-up.
+
+Follow-up · [Admission history before the two-year marker assessment](FOLLOWUP.md#lad-fever)
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#lad-cord-pairs)
+
+<a id="iron-recovery-zpp"></a>
+### iron-recovery-zpp · Zinc protoporphyrin at the final common visit
+
+**Geometric mean concentrations were 132 vs 115 µmol/mol heme. Only 5/42 vs 9/45 had a value below 80.** 95% CIs 114–152 and 101–130 µmol/mol heme, respectively. P = .14 for the mean comparison.
+
+- Randomized comparison of immediate and delayed iron · Children aged 6–59 months in Kampala with malaria, anemia and elevated zinc protoporphyrin · Peripheral blood
+- Index · Malaria with anemia · Assigned treatment or comparison · Red cell biochemistry · Blood or serum
+- Comparison — Delayed vs immediate iron
+- Denominator — 42 children in the delayed group and 45 in the immediate group at day 56
+- Window — Day 56
+- Limits — A decline from day 28 can leave most children above the study threshold. A comparison of concentrations is different from a comparison of the proportions below a cutoff.
+
+[Cusick 2016](SOURCES.md#27358418) · NCT01754701 · [PMID 27358418](https://pubmed.ncbi.nlm.nih.gov/27358418/)
+
+Article results and figures · Results, day 56 zinc protoporphyrin and Figure 2 caption.
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31263880/) · The published correction revises the method for calculating growth indices, two entries in Table 1 and wording in a later results paragraph. The estimates used here concern group summaries of incorporation and blood results in Figures 1–2 and the accompanying text. No corrected growth values or later associations are used.
+
+> Catalog note · The full Results and Figures 1–2 distinguish the assessment at each group’s start from the same-day comparison. Day 28 hemoglobin is reported in g/L in the abstract. The Results sentence labels the same numbers g/dL, inconsistent with the g/L threshold immediately afterward. This record uses the abstract unit and flags the conflict.
+
+> Checked against · [Publisher article, Results and Figures 1–2](https://www.sciencedirect.com/science/article/pii/S0022316623007058)
+
+Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-recovery-zpp)
+
+<a id="iron-recovery-stfr"></a>
+### iron-recovery-stfr · Soluble transferrin receptor at the final common visit
+
+**Geometric mean soluble transferrin receptor was 5.7 vs 4.7 mg/L.** 95% CIs 4.9–6.6 and 4.3–5.3 mg/L, respectively. P = .05 as printed.
+
+- Randomized comparison of immediate and delayed iron · Children aged 6–59 months in Kampala with malaria, anemia and elevated zinc protoporphyrin · Peripheral blood
+- Index · Malaria with anemia · Assigned treatment or comparison · Soluble marker · Blood or serum
+- Comparison — Delayed vs immediate iron
+- Denominator — 43 delayed and 43 immediate recipients with results at day 56
+- Window — Day 56
+- Limits — The intervals describe each group. The reported P value does not establish identical recovery. The final measurement cannot determine the timing of earlier illness visits.
+
+[Cusick 2016](SOURCES.md#27358418) · NCT01754701 · [PMID 27358418](https://pubmed.ncbi.nlm.nih.gov/27358418/)
+
+Article results and figures · Results, day 56 soluble transferrin receptor, and Figure 2 caption.
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31263880/) · The published correction revises the method for calculating growth indices, two entries in Table 1 and wording in a later results paragraph. The estimates used here concern group summaries of incorporation and blood results in Figures 1–2 and the accompanying text. No corrected growth values or later associations are used.
+
+> Catalog note · The full Results and Figures 1–2 distinguish the assessment at each group’s start from the same-day comparison. Day 28 hemoglobin is reported in g/L in the abstract. The Results sentence labels the same numbers g/dL, inconsistent with the g/L threshold immediately afterward. This record uses the abstract unit and flags the conflict.
+
+> Checked against · [Publisher article, Results and Figures 1–2](https://www.sciencedirect.com/science/article/pii/S0022316623007058)
+
+Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-recovery-stfr)
+
+<a id="iron-six-hgb"></a>
+### iron-six-hgb · Hemoglobin at six months by enrollment group
+
+**Mean hemoglobin was lower with delay in the cerebral malaria group and higher with delay in the severe malarial anemia and community groups.** P = .13, .16 and .79, respectively. No interval for these between-group differences in Table 3.
+
+- Randomized timing of iron, with separate analyses by enrollment diagnosis · Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Blood
+- Index · Children recovering from malaria · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
+- Comparison — Delayed vs immediate iron within each enrollment group
+- Denominator — 27 vs 31 after cerebral malaria, 33 vs 28 after severe malarial anemia and 16 vs 18 from the community. The authors attribute missing hemoglobin tests to collection errors.
+- Window — Six months
+- Limits — Table 3 gives a unit inconsistent with the numerical scale in Tables 2 and 4. Direction and reported tests are retained without treating the printed units as resolved.
+
+[Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
+
+Article and tables · Table 3, hemoglobin row and footnote 3. Compare Tables 2 and 4 for the unit discrepancy.
+
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other. The indexed publisher text includes the methods, results and Tables 1–5. The Results prose attributes the receptor difference to month 12. The methods and Table 4 footnotes specify a baseline-adjusted model of each child’s average over months 6 and 12. Table 3 labels hemoglobin g/L on the numerical scale labeled g/dL in Tables 2 and 4. The six-month entry reports directions without resolving that unit conflict. Table 5 puts delayed treatment first, reversing the earlier tables.
+
+> Checked against · [Publisher article, Statistical analysis and Tables 1–5](https://ajcn.nutrition.org/article/S0002-9165(22)01102-9/fulltext)
+
+Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-six-hgb)
+
+<a id="iron-mean-zpp"></a>
+### iron-mean-zpp · Average zinc protoporphyrin across follow-up after severe malarial anemia
+
+**Adjusted geometric means were 82 vs 108 µmol/mol heme. The immediate-to-delayed ratio was 1.3.** Reported SE 1.1 for each group. 95% CI 1.1–1.6 for the ratio, P = .01.
+
+- Randomized timing of iron, with separate analyses by enrollment diagnosis · Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Blood
+- Index · Children recovering from malaria · Assigned treatment or comparison · Red cell biochemistry · Blood or serum
+- Comparison — Delayed vs immediate iron
+- Denominator — 38 delayed and 39 immediate assignments with severe malarial anemia. Table 4 does not give assay-specific numbers.
+- Window — Average of the 6- and 12-month values, adjusted for the baseline measurement
+- Limits — The model averages measurements at two visits before transformation. The month 12 prevalence uses a single visit, a binary classification and its own denominators.
+
+[Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
+
+Article and tables · Statistical analysis. Table 4, severe malarial anemia, ZPP row and footnotes 1, 2 and 4.
+
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other. The indexed publisher text includes the methods, results and Tables 1–5. The Results prose attributes the receptor difference to month 12. The methods and Table 4 footnotes specify a baseline-adjusted model of each child’s average over months 6 and 12. Table 3 labels hemoglobin g/L on the numerical scale labeled g/dL in Tables 2 and 4. The six-month entry reports directions without resolving that unit conflict. Table 5 puts delayed treatment first, reversing the earlier tables.
+
+> Checked against · [Publisher article, Statistical analysis and Tables 1–5](https://ajcn.nutrition.org/article/S0002-9165(22)01102-9/fulltext)
+
+Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
+
+[Measurement index and dictionary terms](MEASURES.md#iron-mean-zpp)
+
+<a id="prepare-rise"></a>
+### prepare-rise · Maternal IgG binding to RSV F protein
+
+**The geometric mean fold rise in binding IgG was 18.59 vs 0.99.** 95% CIs 17.84–19.36 and 0.97–1.02, respectively.
+
+- Randomized placebo-controlled maternal vaccination trial · Pregnant participants and infants in the multinational PREPARE trial · Maternal serum
+- Index · Passive immunization · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Maternal vaccine versus placebo
+- Denominator — 2,642 vs 1,370 maternal day 14 binding measurements in the per-protocol immunogenicity population
+- Window — Screening to day 14, with a two-day visit allowance
+- Limits — The table counts measurements by visit. Binding and neutralization have different analysis sets. The group response does not indicate which infants developed illness.
+
+[Madhi 2020](SOURCES.md#32726529) · NCT02624947 · [PMID 32726529](https://pubmed.ncbi.nlm.nih.gov/32726529/)
+
+Author manuscript · Madhi et al., Table 3, anti-F IgG, day 14 counts and geometric mean fold rise.
+
+> Catalog note · PREPARE randomized 4,636 pregnant participants. The antibody and infant efficacy analyses have separate eligibility rules. The primary per-protocol analysis used centrally confirmed results. The expanded analysis also used records from hospital admissions. The subsequent South African analysis in PMID 36655191 reuses participants in this study.
+
+> Checked against · [PREPARE registration and publication link](https://clinicaltrials.gov/study/NCT02624947)
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+[Measurement index and dictionary terms](MEASURES.md#prepare-rise)
+
+<a id="prepare-transfer"></a>
+### prepare-transfer · Cord to maternal ratio of binding IgG at delivery
+
+**Cord to maternal ratios were 1.17 vs 1.43. The corresponding cord geometric means were 9,501 vs 752 in assay units.** 95% CIs for the ratios were 1.14–1.19 and 1.38–1.47. For the cord means, 9,224–9,787 and 719–785.
+
+- Randomized placebo-controlled maternal vaccination trial · Pregnant participants and infants in the multinational PREPARE trial · Maternal and newborn sera
+- Index · Passive immunization · Vaccine probe · Antibody amount or binding · Maternal and infant blood
+- Comparison — Infants of maternal vaccine versus placebo recipients
+- Denominator — 2,517 vs 1,322 pairs with anti-F IgG ratios, from 2,557 vs 1,343 infant measurements
+- Window — Delivery or up to 72 hours afterwards. The study allowed a newborn blood sample within that window if cord blood was unavailable.
+- Limits — The vaccinated group had a lower ratio alongside a higher absolute cord concentration. The maternal denominator had also increased. A higher ratio alone does not imply a larger amount transferred.
+
+[Madhi 2020](SOURCES.md#32726529) · NCT02624947 · [PMID 32726529](https://pubmed.ncbi.nlm.nih.gov/32726529/)
+
+Author manuscript · Madhi et al., Table 3, anti-F IgG at delivery, infant results, paired ratios and per-protocol immunogenicity footnote.
+
+> Catalog note · PREPARE randomized 4,636 pregnant participants. The antibody and infant efficacy analyses have separate eligibility rules. The primary per-protocol analysis used centrally confirmed results. The expanded analysis also used records from hospital admissions. The subsequent South African analysis in PMID 36655191 reuses participants in this study.
+
+> Checked against · [PREPARE registration and publication link](https://clinicaltrials.gov/study/NCT02624947)
+
+Follow-up · [Transfer ratios and the parent trial’s clinical endpoint](FOLLOWUP.md#prepare-groups)
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+[Measurement index and dictionary terms](MEASURES.md#prepare-transfer)
+
+<a id="prepare-sa-rise"></a>
+### prepare-sa-rise · Maternal rise in binding IgG by infant illness group
+
+**The geometric mean fold rise was 20 for controls, 17 for the broad case group and 9 for those with severe hypoxemia.** Reported 95% CIs 3–158, 3–95 and 3–31, respectively. These are group summaries, separate from the adjusted odds ratios.
+
+- Antibody analysis within the vaccine group of a randomized trial · Vaccinated participants and their infants in the South African PREPARE substudy · Maternal serum
+- Index · Passive immunization · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Infants outside the broad case definition, infants meeting it and the nested subgroup with severe hypoxemia
+- Denominator — 1,462 of 1,553 vaccine assignments had both maternal measurements. Figure 1 lists 1,410 controls, 52 broad cases and 14 severe cases within the 52. Table 1 lists 1,419 controls with a day 14 result.
+- Window — Maternal measurements at enrollment and day 14. Infant outcomes through 90 days of age.
+- Limits — Some deliveries in the parent trial preceded day 14. The substudy does not establish whether every second sample preceded infant illness. Table 1 lacks a separate denominator for each model. Cases overlap across definitions.
+
+[Fong 2023](SOURCES.md#36655191) · NCT02624947 · [PMID 36655191](https://pubmed.ncbi.nlm.nih.gov/36655191/)
+
+Article and tables · Figure 1, vaccine arm, paired measurements. Table 1, EIA D14 row, geometric mean fold rise for controls and both case groups.
+
+> [Source notice](https://pmc.ncbi.nlm.nih.gov/articles/PMC10166513/) · The correction adds acknowledgments, funding information and a statement on data availability. The notice identifies no change to the results.
+
+> Catalog note · The South African PREPARE substudy included 2,337 randomized pregnancies. The analysis relates measurements to illness within vaccine and control groups. It uses an expanded case definition and overlapping endpoints. Figure 1 identifies 1,410 vaccinated controls with both maternal samples. Table 1 lists 1,419 controls for the day 14 binding result alone. The two numbers are not interchangeable. See Madhi et al., PMID 32726529, for the parent comparison. Substudy eligibility follows the maternal cohort. The parent trial reports 86 births less than 14 days after treatment, 50 in the vaccine group. The number of those pregnancies included here is unknown. Day 14 is measured from vaccination, not from birth.
+
+> Checked against · [Supplementary statistical methods, pp. 24–25, multiplicity and interpretation](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/ofac693_supplementary_data.pdf#page=24) · [Figures 2–3, cord concentration and maternal antibody change, pp. 7–9](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/PMC9835761.1.pdf#page=7) · [Supplementary Table 4, p. 14, and risk score methods, pp. 22–23](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/ofac693_supplementary_data.pdf#page=14) · [Parent trial, Table 1, interval from study treatment to delivery](https://pmc.ncbi.nlm.nih.gov/articles/PMC7299433/#t0001)
+
+Follow-up · [Maternal antibody change and infant RSV illness](FOLLOWUP.md#prepare-sa-maternal)
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+[Measurement index and dictionary terms](MEASURES.md#prepare-sa-rise)
+
+<a id="prepare-sa-cord"></a>
+### prepare-sa-cord · Binding IgG at birth by subsequent RSV outcome
+
+**Geometric mean cord concentrations were 8,450 for controls, 9,035 for the broader case definition and 6,843 for the severe subgroup, in assay units.** Table 1 reports 95% CIs 1,667–42,837, 2,876–28,379 and 2,190–21,377, respectively.
+
+- Antibody analysis within the vaccine group of a randomized trial · Vaccinated participants and their infants in the South African PREPARE substudy · Paired parent and newborn sera
+- Index · Passive immunization · Vaccine probe · Antibody amount or binding · Maternal and infant blood
+- Comparison — Infants outside the broad case definition, infants meeting it and the nested subgroup with severe hypoxemia
+- Denominator — Cord samples from 1,391 controls and 50 broad cases, including 14 with severe hypoxemia
+- Window — Cord blood at birth. Infant outcomes through day 90.
+- Limits — Two of the 52 broad cases did not contribute this measurement. The absolute level in cord blood cannot be interpreted as the maternal fold rise or the cord to maternal ratio.
+
+[Fong 2023](SOURCES.md#36655191) · NCT02624947 · [PMID 36655191](https://pubmed.ncbi.nlm.nih.gov/36655191/)
+
+Article and tables · Table 1, vaccine recipients, EIA Cord row, group sizes and geometric means.
+
+> [Source notice](https://pmc.ncbi.nlm.nih.gov/articles/PMC10166513/) · The correction adds acknowledgments, funding information and a statement on data availability. The notice identifies no change to the results.
+
+> Catalog note · The South African PREPARE substudy included 2,337 randomized pregnancies. The analysis relates measurements to illness within vaccine and control groups. It uses an expanded case definition and overlapping endpoints. Figure 1 identifies 1,410 vaccinated controls with both maternal samples. Table 1 lists 1,419 controls for the day 14 binding result alone. The two numbers are not interchangeable. See Madhi et al., PMID 32726529, for the parent comparison. Substudy eligibility follows the maternal cohort. The parent trial reports 86 births less than 14 days after treatment, 50 in the vaccine group. The number of those pregnancies included here is unknown. Day 14 is measured from vaccination, not from birth.
+
+> Checked against · [Supplementary statistical methods, pp. 24–25, multiplicity and interpretation](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/ofac693_supplementary_data.pdf#page=24) · [Figures 2–3, cord concentration and maternal antibody change, pp. 7–9](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/PMC9835761.1.pdf#page=7) · [Supplementary Table 4, p. 14, and risk score methods, pp. 22–23](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/ofac693_supplementary_data.pdf#page=14) · [Parent trial, Table 1, interval from study treatment to delivery](https://pmc.ncbi.nlm.nih.gov/articles/PMC7299433/#t0001)
+
+Follow-up · [Cord antibody before two infant RSV outcomes](FOLLOWUP.md#prepare-sa-newborn)
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+[Measurement index and dictionary terms](MEASURES.md#prepare-sa-cord)
+
+<a id="nav-volume-early"></a>
+### nav-volume-early · Early change in prebronchodilator FEV₁
+
+**Adjusted mean changes were 0.16 vs 0.05 L, an estimated difference of 0.11 L.** SE 0.02 L in each group. The 95% CI for the difference was 0.07–0.15 L.
+
+- Randomized placebo-controlled trial · Adolescents and adults with severe uncontrolled asthma in NAVIGATOR · Lung
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Lung
+- Comparison — Tezepelumab versus placebo
+- Denominator — 514 vs 507 with results at week 2, from the 528 vs 531 treated participants in the analysis
+- Window — Baseline to week 2
+- Limits — This visit precedes the final lung function comparison. The groups with results at weeks 2 and 52 are different sizes. No individual linkage to subsequent respiratory illness is supplied.
+
+[Menzies-Gow 2023](SOURCES.md#37723356) · NCT03347279 · [PMID 37723356](https://pubmed.ncbi.nlm.nih.gov/37723356/)
+
+Article and tables · Menzies-Gow et al. 2023, Table 1, week 2 prebronchodilator FEV₁ and analysis footnote.
+
+> Catalog note · Table 1 distinguishes the number with measured lung function at each visit from the full population in the repeated-measures model. At week 52 it gives a placebo change of 0.10 L versus 0.09 L in the initial paper. Both report a difference of 0.13 L. The cause of the small discrepancy was not established.
+
+> Checked against · [Parent report, Table 2 and statistical footnote](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2034975#page=7)
+
+Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
+
+[Measurement index and dictionary terms](MEASURES.md#nav-volume-early)
+
+<a id="nav-eos-strata"></a>
+### nav-eos-strata · Annual asthma attack rates by initial blood eosinophil count
+
+**Below 300 cells/µL, annual rates were 1.02 vs 1.73, rate ratio 0.59. At or above 300, rates were 0.79 vs 2.66, rate ratio 0.30.** 95% CIs for the rate ratios 0.46–0.75 and 0.22–0.40, respectively.
+
+- Randomized placebo-controlled trial · Adolescents and adults with severe uncontrolled asthma in NAVIGATOR · Clinical follow-up
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Clinical course · Whole person
+- Comparison — Tezepelumab versus placebo within each baseline stratum
+- Denominator — 309 vs 309 with fewer than 300 cells/µL at baseline and 219 vs 222 at or above 300. These groups partition the 1,059 treated participants.
+- Window — 52 weeks
+- Limits — These groups use the baseline count. They do not identify individuals whose eosinophil counts subsequently fell. The two comparisons cannot by themselves establish an interaction or identify infection-related attacks.
+
+[Menzies-Gow 2021](SOURCES.md#33979488) · NCT03347279 · [PMID 33979488](https://pubmed.ncbi.nlm.nih.gov/33979488/)
+
+Article and tables · Menzies-Gow et al. 2021, Table 1, baseline strata. Primary endpoint, Figure 1 and subgroup analysis. Registered outcome 2 for the lower stratum.
+
+> Catalog note · NAVIGATOR randomized 529 and 532 participants. The analyses include the 528 and 531 who received active treatment or placebo. Biomarker rows give visit-specific counts. Table 2 includes all treated participants for the key lung function analysis using multiple imputation. The later lung function paper and the trial registry are other accounts of the same trial.
+
+> Checked against · [NAVIGATOR results, including disease activity and lung function](https://clinicaltrials.gov/study/NCT03347279?tab=results)
+
+Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
+
+[Measurement index and dictionary terms](MEASURES.md#nav-eos-strata)
+
+<a id="adrn-lesion-series"></a>
+### adrn-lesion-series · Basal water loss at consecutive blinded visits on affected skin
+
+**The differences on days 3, 7, 14, 21 and 28 were −9.53, −1.08, 0.47, −5.97 and −7.10 g/m²/h, respectively.** Respective 95% intervals were −17.44 to −1.63, −11.47 to 9.32, −6.98 to 7.92, −13.76 to 1.82 and −14.76 to 0.56. Only the first excluded zero during this period.
+
+- Randomized placebo-controlled trial · Adults in the blinded phase of the eczema trial · Lesional skin
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Skin
+- Comparison — Dupilumab minus placebo at each visit
+- Denominator — 43 vs 23, 39 vs 21, 40 vs 25, 35 vs 20 and 37 vs 25 with readings on days 3, 7, 14, 21 and 28, respectively. The registry model includes 44 vs 26.
+- Window — Days 3 through 28 during blinded treatment
+- Limits — Water loss started lower in the active group. The model adjusted for baseline. Visit comparisons are exploratory and involve overlapping groups. The later day 42 difference does not establish continuous improvement.
+
+[Simpson 2023](SOURCES.md#37315812) · ADRN-09 · [PMID 37315812](https://pubmed.ncbi.nlm.nih.gov/37315812/)
+
+Article and tables · Simpson et al., Results on barrier function and Figure 7A, visit counts and timing. ClinicalTrials.gov outcome 4, lesional analyses, for exact adjusted differences and intervals.
+
+> Catalog note · ADRN-09 randomized 72 adults and analyzed 71. Each figure gives the number with data at each visit. In Figure 7B the day 3 total of 66 disagrees with the printed groups of 45 and 23. We use the consistent day 42 row and keep the registry model populations separate.
+
+> Checked against · [ADRN-09 results, primary and secondary outcomes · adrn-burden-series, adrn-lesion-series](https://clinicaltrials.gov/study/NCT03389893?tab=results) · [Simpson et al., Figure 7 · Water loss and visit counts · adrn-lesion-series](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/52de/10716365/1ee5f1d2cd57/nihms-1920179-f0008.jpg)
+
+Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Counting skin infection](ATLAS.md#skin-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#adrn-lesion-series)
+
+<a id="adrn-burden-series"></a>
+### adrn-burden-series · Early change in the surface measurement of S. aureus on affected skin
+
+**The registered geometric mean ratio was 0.28 on day 3 and 0.37 on day 7. The article shows lower values on both days.** Day 3 95% CI 0.09–0.80, P = .019. Day 7 95% CI 0.09–1.51, P = .165. These are secondary visit comparisons.
+
+- Randomized treatment · People with moderate or severe atopic dermatitis · Lesional skin
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Organism or burden · Skin
+- Comparison — Dupilumab vs placebo
+- Denominator — 45 vs 26 with data on day 3 and the same group counts on day 7
+- Window — Days 3 and 7 of blinded treatment
+- Limits — The paper describes an approximately 7.5-fold separation across measures on day 3. That figure does not match the reciprocal of 0.28 for this measure. The surface measurement can include nonviable material. It does not diagnose infection.
+
+[Simpson 2023](SOURCES.md#37315812) · ADRN-09 · [PMID 37315812](https://pubmed.ncbi.nlm.nih.gov/37315812/)
+
+Article and tables · Simpson et al., Results on abundance and Figure 3A, visit counts, direction and day 3 P = .02. Registry outcome 2, day 3 and day 7 analyses, for the ratios, intervals and exact P values.
+
+> Catalog note · ADRN-09 randomized 72 adults and analyzed 71. Each figure gives the number with data at each visit. In Figure 7B the day 3 total of 66 disagrees with the printed groups of 45 and 23. We use the consistent day 42 row and keep the registry model populations separate.
+
+> Checked against · [ADRN-09 results, primary and secondary outcomes · adrn-burden-series, adrn-lesion-series](https://clinicaltrials.gov/study/NCT03389893?tab=results) · [Simpson et al., Figure 3 · Surface abundance and visit counts · adrn-burden-series](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/52de/10716365/2bf58d23b764/nihms-1920179-f0004.jpg)
+
+Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
+
+[Measurement index and dictionary terms](MEASURES.md#adrn-burden-series)
+
+<a id="explore-mean"></a>
+### explore-mean · Mean percentage change in eczema area and severity
+
+**The adjusted mean change in EASI was −75.2% vs −5.8%, a difference of −69.4 percentage points.** 95% CI −92.5 to −46.2 percentage points. P &lt; .0001.
+
+- Randomized double-blind placebo-controlled trial · Adults with moderate to severe atopic dermatitis in EXPLORE · Skin
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Symptoms or reactivity · Skin
+- Comparison — Dupilumab minus placebo
+- Denominator — 27 vs 27 randomized and treated. Of these, 26 vs 25 continued in the study through week 16.
+- Window — Baseline to week 16
+- Limits — The analysis carried the last available value forward for missing observations and excluded observations after rescue therapy. A mean fall of 75% and the proportion of people reaching a 75% fall answer different questions.
+
+[Guttman-Yassky 2019](SOURCES.md#30194992) · NCT01979016 · [PMID 30194992](https://pubmed.ncbi.nlm.nih.gov/30194992/)
+
+Article results and figures · Guttman-Yassky et al., Results, Patients and Efficacy, retention, direction and P value. R668-AD-1307 clinical efficacy summary Table 7, pp. 39–40, adjusted means and method. Registry outcome 1 for the interval.
+
+> Catalog note · The group comparison uses a reference expression pattern. Epidermal thickness and protein staining have separate analyses and denominators. The EXPLORE trial is R668-AD-1307. The primary endpoint was mean percentage change in the eczema score. The proportion reaching a 75% reduction was secondary. The journal report refers to Table E6 for visit-specific availability of skin specimens.
+
+> Checked against · [Sponsor efficacy summary hosted by PMDA, R668-AD-1307, Table 7 and footnotes, pp. 39–40 · explore-mean](https://www.pmda.go.jp/drugs/2018/P20180129001/780069000_23000AMX00015_K101_1.pdf#page=39) · [Study synopsis, R668-AD-1307, analysis and retention at p. 91 · explore-mean](https://www.pmda.go.jp/drugs/2018/P20180129001/780069000_23000AMX00015_K103_1.pdf#page=91) · [Registry results, primary eczema score and EASI thresholds · explore-mean](https://clinicaltrials.gov/study/NCT01979016?tab=results)
+
+Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts) · [Viral events in eczema](ATLAS.md#skin-viral)
+
+[Measurement index and dictionary terms](MEASURES.md#explore-mean)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -19672,7 +20362,9 @@ Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinica
 
 Registry results · Other adverse events, furuncle, EG000 then EG001
 
-> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups. Simpson et al. report observed numbers in Figures 3 and 7. The registry gives the exact contrasts, intervals and populations eligible for analysis across visits. These sources describe the same trial.
+
+> Checked against · [ADRN-09 posted adverse events, Furuncle (public registry data) · P03-P8](https://clinicaltrials.gov/api/v2/studies/NCT03389893?fields=AdverseEventsModule)
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
@@ -20309,16 +21001,16 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 - Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
 - Comparison — Inactivated influenza vaccine vs saline
 - Denominator — 255 allocated to vaccine and 251 to placebo. Of the 506, 349 were on stable antiretroviral treatment.
-- Window — Illness visits during the influenza season
+- Window — From enrollment (11 April to 13 June 2008) through 30 September 2008, with weekly reminders or calls
 - Limits — These are events during symptomatic surveillance. The denominator for antibody testing was smaller. The wide interval reflects limited information from 15 events.
 
 [Madhi 2011](SOURCES.md#21148531) · NCT00757900 · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/)
 
-Article and table excerpts · Table 2, Overall, reproduced by Épaulard on p. 11. Rate units from the published abstract.
+Article and table excerpts · Table 2, Overall, reproduced by Épaulard on p. 11. Rate units from the published abstract. Article preview, enrollment and Assessment of Vaccine Efficacy.
 
-> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator.
+> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator. The preview supplies the surveillance window and symptom definition. The registry was first posted near the end of surveillance. Its narrower primary illness endpoint specifies a first, matched, culture-confirmed episode at least 14 days after vaccination. The reproduced Table 2 does not identify the 15 episodes this way. The two strata describe previous HIV treatment, which was not assigned by the vaccine trial.
 
-> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11)
+> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11) · [Trial article preview, enrollment and assessment of vaccine efficacy](https://paperity.org/p/42752857/trivalent-inactivated-influenza-vaccine-in-african-adults-infected-with-human) · [Trial registration, first posted 23 September 2008](https://clinicaltrials.gov/study/NCT00757900)
 
 Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
@@ -22738,7 +23430,7 @@ Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#matern
 
 [Influenza](EVENTS.md#influenza) · Reported finding
 
-Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
+Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
 
 [Measurement index and dictionary terms](MEASURES.md#sa-mothers-hiv)
 
@@ -23564,7 +24256,9 @@ Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
 Article and tables · Table 1 and Methods, primary case definition
 
-> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/26169866/) · The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/26169866/) · The Lancet’s Department of Error, volume 386, p. 30, first entry, concerns the acknowledgments in the appendix. The online update was made on 3 July 2015. The notice says the printed version was correct. The next correction on that page refers to AVERT. The notice describes no change to the results used here, Tables 1 and 2.
+
+> Checked against · [Department of Error, first paragraph on p. 30, on the final page shared with the preceding correspondence](https://www.researchgate.net/publication/279634764_Stem_cells_in_age-related_macular_degeneration_and_Stargardt%27s_macular_dystrophy)
 
 Clinical setting · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
 
@@ -23590,7 +24284,9 @@ Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) 
 
 Article and tables · Table 2, children aged 5–17 months
 
-> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/26169866/) · The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/26169866/) · The Lancet’s Department of Error, volume 386, p. 30, first entry, concerns the acknowledgments in the appendix. The online update was made on 3 July 2015. The notice says the printed version was correct. The next correction on that page refers to AVERT. The notice describes no change to the results used here, Tables 1 and 2.
+
+> Checked against · [Department of Error, first paragraph on p. 30, on the final page shared with the preceding correspondence](https://www.researchgate.net/publication/279634764_Stem_cells_in_age-related_macular_degeneration_and_Stargardt%27s_macular_dystrophy)
 
 Clinical setting · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
 
@@ -27375,22 +28071,22 @@ Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
 <a id="ulcer-elastase"></a>
 ### ulcer-elastase · Local neutrophil elastase by wound infection status
 
-**Local elastase was 76% higher in the group with infection.** P = .012. No interval for the relative contrast extracted.
+**Local elastase was 76% higher in wounds with documented infection. The area under the receiver operating characteristic curve for distinguishing infection at this assessment was 0.815.** P = .012 for the group difference. The area under the curve had a 95% CI of 0.686–0.944.
 
 - Observational human wound validation cohort · People with diabetic foot ulcers in the human component of the study · Foot ulcer and clinical follow-up
 - Index · Disease cohort · Skin · Any infection · Clinical and laboratory criteria · Mixed or unspecified microbiology · Timing uncertain · Observational groups
 - Comparison — Microbiologically documented infection vs no documented infection
 - Denominator — 20 wounds with microbiologically documented infection and 25 without in the 45-person validation cohort.
 - Window — At wound assessment
-- Limits — The measurement and infection classification describe the same wound assessment. Infection may contribute to local inflammation. This is not a prediction of new infection.
+- Limits — Elastase and infection status were assessed together in 45 people. The discrimination estimate concerns current infection. It does not measure performance in a new cohort or prediction of future illness.
 
 [Fadini 2016](SOURCES.md#26740598) · DFU-LOCAL · [PMID 26740598](https://pubmed.ncbi.nlm.nih.gov/26740598/)
 
-Article and table excerpts · Human validation cohort, Table 1 and Figure 1F.
+Article and tables · Human validation cohort, Table 1 and Figure 1F–G, pp. 1063–1065.
 
-> Catalog note · Only human observations are included. The wound validation and circulating-marker cohorts have separate labels. Individual overlap is unclear. The 4.5-month average applies to the systemic cohort.
+> Catalog note · Only human observations are included. The wound validation and circulating-marker cohorts have separate labels. Individual overlap is unclear. The 4.5-month average applies to the systemic cohort. Table 1 reports adult and older adult groups. Figures 1E–G summarize the local validation series. The Figure 4 caption assigns the fold comparisons to J–K, while the text refers to I–J. No count for a specific cellular panel is inferred from the larger systemic groups.
 
-> Checked against · [Human study, Table 1 and Figures 1 and 4](https://www.academia.edu/56612247/NETosis_delays_diabetic_wound_healing_in_mice_and_humans)
+> Checked against · [Human study, Table 1 and Figures 1 and 4](https://www.academia.edu/56612247/NETosis_delays_diabetic_wound_healing_in_mice_and_humans) · [Deposited journal article, pp. 1063–1067, Table 1 and Figures 1 and 4](https://zenodo.org/api/records/14459407/files/fulltext.pdf/content)
 
 Clinical setting · [An established foot ulcer in diabetes](SETTINGS.md#diabetic-ulcer)
 
@@ -28369,6 +29065,10 @@ Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 [EXPLORE](SOURCES.md#nct01979016) · NCT01979016 · [NCT01979016](https://clinicaltrials.gov/study/NCT01979016?tab=results)
 
 Registry results · Registry adverse events, time frame, threshold and three nonserious terms
+
+> Catalog note · R668-AD-1307. The registered analyses describe a repeated measures model in free text but list covariance analysis for the mean and a Cochran–Mantel–Haenszel test for the response categories. Table 7 of the sponsor clinical summary supports the latter two methods. Week 16 study retention differs from continued treatment.
+
+> Checked against · [Posted safety results, infections and procedural events · explore-terms](https://clinicaltrials.gov/api/v2/studies/NCT01979016?fields=AdverseEventsModule)
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
@@ -31951,16 +32651,16 @@ Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 - Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Symptoms or diary · Syndrome without specified cause · Assigned prevention or vaccine · Randomized groups
 - Comparison — Influenza vaccine versus saline
 - Denominator — 55 assigned vaccine and 47 saline.
-- Window — Follow-up after vaccination. End of symptom surveillance unspecified.
+- Window — Three months during the winter of 1995, according to the Norwegian review
 - Limits — The symptom interview can capture causes other than influenza. The review uses this broader outcome in its calculation. WHO records culture attendance for only 20 of 39 participants reporting illness.
 
 [Tasker 1999](SOURCES.md#10498559) · Tasker military clinic influenza trial · [PMID 10498559](https://pubmed.ncbi.nlm.nih.gov/10498559/)
 
-Abstract and secondary assessment tables · Abstract for the symptom counts and P value. Atashili Table 2, Tasker 1999 row, for the same counts and risk difference. WHO Table 4b, note 4.
+Abstract and secondary assessment tables · Abstract for the symptom counts and P value. Atashili Table 2, Tasker 1999 row, for the same counts and risk difference. WHO Table 4b, note 4. Norwegian review, Appendix 9, p. 100, study and risk of bias tables.
 
-> Catalog note · WHO Table 4b distinguishes symptomatic laboratory-confirmed illness from infection detected by culture or serology. Its fourth note flags incomplete testing. The Atashili analysis uses the broader symptom counts.
+> Catalog note · WHO Table 4b distinguishes symptomatic laboratory-confirmed illness from infection detected by culture or serology. Its fourth note flags incomplete testing. The Atashili analysis uses the broader symptom counts. Appendix 9 of the Norwegian assessment reports three months of follow-up. It distinguishes overall retention from return to the clinic for testing among symptomatic participants.
 
-> Checked against · [WHO evidence table 4b, notes 1, 3, 4 and 10](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf) · [Atashili and colleagues, Tables 1 and 2, Tasker 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/)
+> Checked against · [WHO evidence table 4b, notes 1, 3, 4 and 10](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf) · [Atashili and colleagues, Tables 1 and 2, Tasker 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/) · [Norwegian evidence report, Appendix 9, p. 100, study and follow-up tables](https://www.fhi.no/globalassets/dokumenterfiler/rapporter/2009-og-eldre/rapport_2009_12_influensavaksine.pdf#page=102)
 
 Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
@@ -31979,16 +32679,16 @@ Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · 
 - Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
 - Comparison — Influenza vaccine versus saline
 - Denominator — 55 assigned vaccine and 47 saline.
-- Window — Follow-up after vaccination. End of surveillance unspecified.
+- Window — Three months during the winter of 1995, according to the Norwegian review
 - Limits — WHO records that 20 of 39 reporting illness presented for culture. Its separate 93% efficacy figure concerns infection by culture or serology. A zero count in 55 recipients does not imply complete protection. The pilot applied its prespecified correction for the empty cell.
 
 [Tasker 1999](SOURCES.md#10498559) · Tasker military clinic influenza trial · [PMID 10498559](https://pubmed.ncbi.nlm.nih.gov/10498559/)
 
-Abstract and secondary assessment tables · Article abstract for confirmed cases and interval. WHO Table 4b, notes 4 and 10, for testing coverage and the two efficacy endpoints.
+Abstract and secondary assessment tables · Article abstract for confirmed cases and interval. WHO Table 4b, notes 4 and 10, for testing coverage and the two efficacy endpoints. Norwegian review, Appendix 9, p. 100, study and risk of bias tables.
 
-> Catalog note · WHO Table 4b distinguishes symptomatic laboratory-confirmed illness from infection detected by culture or serology. Its fourth note flags incomplete testing. The Atashili analysis uses the broader symptom counts.
+> Catalog note · WHO Table 4b distinguishes symptomatic laboratory-confirmed illness from infection detected by culture or serology. Its fourth note flags incomplete testing. The Atashili analysis uses the broader symptom counts. Appendix 9 of the Norwegian assessment reports three months of follow-up. It distinguishes overall retention from return to the clinic for testing among symptomatic participants.
 
-> Checked against · [WHO evidence table 4b, notes 1, 3, 4 and 10](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf) · [Atashili and colleagues, Tables 1 and 2, Tasker 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/)
+> Checked against · [WHO evidence table 4b, notes 1, 3, 4 and 10](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf) · [Atashili and colleagues, Tables 1 and 2, Tasker 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/) · [Norwegian evidence report, Appendix 9, p. 100, study and follow-up tables](https://www.fhi.no/globalassets/dokumenterfiler/rapporter/2009-og-eldre/rapport_2009_12_influensavaksine.pdf#page=102)
 
 Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
@@ -34517,30 +35217,32 @@ Questions · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing
 <a id="cascade-nose"></a>
 ### cascade-nose · Participants with reported nasopharyngitis
 
-**22/59 vs 21/57 participants had a report of nasopharyngitis.** Descriptive counts of affected participants. No interval for the contrast is posted. The registry lists nonserious events at a 3% reporting threshold.
+**22/59 vs 21/57 participants had a report of nasopharyngitis. The corresponding numbers of episodes were 28 vs 22.** The two registries agree on both sets of counts. The US listing threshold for nonserious events was 3%. Supplementary Table S6 says above 3% in either group. No interval for the group difference is posted.
 
 - Randomized placebo-controlled trial · Adults with uncontrolled asthma in the CASCADE bronchial biopsy study · Trial safety follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
 - Comparison — Tezepelumab versus placebo
 - Denominator — 59 vs 57 in the safety population
-- Window — Baseline to end of treatment at week 28, extended up to week 48 during the pandemic
-- Limits — All treated participants contributed to safety surveillance. Some did not have evaluable biopsies. A symptom label does not identify a pathogen.
+- Window — US results specify first dose to end of treatment at week 28 or up to week 48. EU results specify first dose to study end.
+- Limits — The corrected article reports 22 vs 21 affected participants. The EMA reports 32.2% vs 31.6% on treatment. The reporting windows differ. Without event dates the discrepancy cannot be assigned to a particular period. These are symptom labels without microbiological confirmation.
 
 [CASCADE](SOURCES.md#nct03688074) · NCT03688074 · [NCT03688074](https://clinicaltrials.gov/study/NCT03688074?tab=results)
 
-Registry results · Other adverse events, infections and infestations, nasopharyngitis.
+Registry results · US and EU results, nonserious events, nasopharyngitis. Compare Diver et al., p. 1307 and Table S6, and EMA assessment, p. 177.
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. All estimates here come from the registry.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. The estimates in this registry entry use the posted results. The corrected article and EU results describe the same trial.
 
-> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable.
+> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable. The US event table and the European results show the same counts despite different stated reporting windows. Match the treatment names because the US adverse-event table reverses the column order used in the efficacy results.
 
-> Checked against · [Diver et al., corrected report, Figure 2A, Table 2 and adverse events · cascade-eos, cascade-neut, cascade-nose](https://doi.org/10.1016/S2213-2600(21)00226-5)
+> Checked against · [Diver et al., corrected report, Figure 2A, Table 2 and adverse events · cascade-eos, cascade-neut, cascade-nose](https://doi.org/10.1016/S2213-2600(21)00226-5) · [EU trial results, adverse events and prespecified reporting window · cascade-nose](https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-002069-21/results) · [EMA assessment p. 177, on-treatment adverse events · cascade-nose](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=177) · [Diver et al., Supplement, Table S6, printed pp. 11–12, safety counts · cascade-nose](https://ars.els-cdn.com/content/image/1-s2.0-S2213260021002265-mmc1.pdf#page=12) · [Analysis plan, section 4.2.8.1, pp. 53–54, separate safety summaries · Study context only](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=53)
 
 Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
 
 [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
 
 [Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Follow-up · [Bronchial coverage and nasal illness](FOLLOWUP.md#cascade-paired)
 
 Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
 
@@ -34562,7 +35264,9 @@ Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-c
 
 Registry results · Other adverse events, infections and infestations, three respiratory terms.
 
-> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period.
+> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period. The registered arm changes for biomarkers have greater numerical precision than Table 2 of the parent report. The later spirometry paper agrees with the registry on both arm changes, the contrast and its interval.
+
+> Checked against · [Primary report, Table 2, biomarker changes and full lung function analysis](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2034975#page=7) · [Later analysis, Table 1, numbers with available lung function by visit](https://pmc.ncbi.nlm.nih.gov/articles/PMC10567907/#Tab1)
 
 Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
 
@@ -36706,11 +37410,15 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 - Comparison — Three prior years divided into six-month periods vs six months receiving plerixafor
 - Denominator — 3 participants contributing 1.5 patient-years on treatment
 - Window — Retrospective review of earlier and on-treatment records
-- Limits — Repeated periods in three people are correlated. Earlier history and the study period could differ in surveillance, season or concurrent care.
+- Limits — Records for the same three people cover different lengths of time. Repeated periods can be correlated. Season, care or surveillance could differ. The reported averages do not identify the exact number of episodes.
 
 [McDermott 2014](SOURCES.md#24523241) · NCT00967785 · [PMID 24523241](https://pubmed.ncbi.nlm.nih.gov/24523241/)
 
-Article result excerpt · Results, infection rate in six-month intervals, and Methods, medical record review
+Article and table excerpts · Methods, medical record review. Results, prior and on-treatment infections and Figure 5. Discussion for 1.5 patient-years.
+
+> Catalog note · This extension follows the three adults described in PMID 21890643. Infection counts were reviewed retrospectively. The reported mean per six months is preserved without inferring an integer count from a rounded rate.
+
+> Checked against · [Blood, Results, infection history and Figure 5](https://ashpublications.org/blood/article/123/15/2308/32255/A-phase-1-clinical-trial-of-long-term-low-dose) · [Publisher sections on circulating cells, immune measurements and marrow](https://www.sciencedirect.com/science/article/pii/S0006497120357669)
 
 Clinical setting · [WHIM syndrome and active treatment periods](SETTINGS.md#whim-treatment)
 
@@ -36918,9 +37626,11 @@ Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
 
 [Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
 
-Article result excerpt · Results on participant flow and Figure 1
+Article and tables · Results on participant flow and Figure 1
 
-> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other. The indexed publisher text includes the methods, results and Tables 1–5. The Results prose attributes the receptor difference to month 12. The methods and Table 4 footnotes specify a baseline-adjusted model of each child’s average over months 6 and 12. Table 3 labels hemoglobin g/L on the numerical scale labeled g/dL in Tables 2 and 4. The six-month entry reports directions without resolving that unit conflict. Table 5 puts delayed treatment first, reversing the earlier tables.
+
+> Checked against · [Publisher article, Statistical analysis and Tables 1–5](https://ajcn.nutrition.org/article/S0002-9165(22)01102-9/fulltext)
 
 Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
 
@@ -36946,9 +37656,11 @@ Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 
 [Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
 
-Article result excerpt · Table 5, Cerebral malaria, all visits and footnote 1
+Article and tables · Table 5, Cerebral malaria, all visits and footnote 1
 
-> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other. The indexed publisher text includes the methods, results and Tables 1–5. The Results prose attributes the receptor difference to month 12. The methods and Table 4 footnotes specify a baseline-adjusted model of each child’s average over months 6 and 12. Table 3 labels hemoglobin g/L on the numerical scale labeled g/dL in Tables 2 and 4. The six-month entry reports directions without resolving that unit conflict. Table 5 puts delayed treatment first, reversing the earlier tables.
+
+> Checked against · [Publisher article, Statistical analysis and Tables 1–5](https://ajcn.nutrition.org/article/S0002-9165(22)01102-9/fulltext)
 
 Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
 
@@ -36972,9 +37684,11 @@ Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 
 [Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
 
-Article result excerpt · Table 5, Severe malarial anemia, all visits and footnote 1
+Article and tables · Table 5, Severe malarial anemia, all visits and footnote 1
 
-> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other. The indexed publisher text includes the methods, results and Tables 1–5. The Results prose attributes the receptor difference to month 12. The methods and Table 4 footnotes specify a baseline-adjusted model of each child’s average over months 6 and 12. Table 3 labels hemoglobin g/L on the numerical scale labeled g/dL in Tables 2 and 4. The six-month entry reports directions without resolving that unit conflict. Table 5 puts delayed treatment first, reversing the earlier tables.
+
+> Checked against · [Publisher article, Statistical analysis and Tables 1–5](https://ajcn.nutrition.org/article/S0002-9165(22)01102-9/fulltext)
 
 Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
 
@@ -36998,9 +37712,11 @@ Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 
 [Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
 
-Article result excerpt · Table 5, Community children, all visits and footnote 1
+Article and tables · Table 5, Community children, all visits and footnote 1
 
-> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other. The indexed publisher text includes the methods, results and Tables 1–5. The Results prose attributes the receptor difference to month 12. The methods and Table 4 footnotes specify a baseline-adjusted model of each child’s average over months 6 and 12. Table 3 labels hemoglobin g/L on the numerical scale labeled g/dL in Tables 2 and 4. The six-month entry reports directions without resolving that unit conflict. Table 5 puts delayed treatment first, reversing the earlier tables.
+
+> Checked against · [Publisher article, Statistical analysis and Tables 1–5](https://ajcn.nutrition.org/article/S0002-9165(22)01102-9/fulltext)
 
 Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
 
@@ -37013,7 +37729,7 @@ Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 <a id="iron-malaria-stay"></a>
 ### iron-malaria-stay · Malaria admissions after severe malarial anemia
 
-**Inpatient rates were 14.7 vs 37.3 per 100 person-years. Rate ratio 0.39.** 95% CI 0.14–1.12, P = .08. Outpatient rate ratio 1.28, 95% CI 0.46–3.58.
+**Inpatient rates were 14.7 vs 37.3 per 100 person-years. Rate ratio 0.39.** 95% CI 0.14–1.12, P = .08. Outpatient rates were 32.2 vs 25.3 per 100 person-years, rate ratio 1.28 (95% CI 0.46–3.58), P = .64.
 
 - Randomized timing of iron, with separate analyses by enrollment diagnosis · Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Hospital encounters
 - Index · Children recovering from malaria · Clinical follow-up · Health care use · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
@@ -37024,9 +37740,11 @@ Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 
 [Cusick 2020](SOURCES.md#32005992) · NCT01093989 · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/)
 
-Article result excerpt · Table 5, Severe malarial anemia, inpatient and outpatient rows
+Article and tables · Table 5, Severe malarial anemia, inpatient and outpatient rows
 
-> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other. The indexed publisher text includes the methods, results and Tables 1–5. The Results prose attributes the receptor difference to month 12. The methods and Table 4 footnotes specify a baseline-adjusted model of each child’s average over months 6 and 12. Table 3 labels hemoglobin g/L on the numerical scale labeled g/dL in Tables 2 and 4. The six-month entry reports directions without resolving that unit conflict. Table 5 puts delayed treatment first, reversing the earlier tables.
+
+> Checked against · [Publisher article, Statistical analysis and Tables 1–5](https://ajcn.nutrition.org/article/S0002-9165(22)01102-9/fulltext)
 
 Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
 
@@ -40773,16 +41491,16 @@ Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara
 - Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Defined study endpoint · Syndrome without specified cause · Assigned prevention or vaccine · Randomized groups
 - Comparison — Inactivated influenza vaccine vs saline
 - Denominator — 255 allocated to vaccine and 251 to placebo. Of the 506, 349 were on stable antiretroviral treatment.
-- Window — Illness visits during the influenza season
-- Limits — This syndromic endpoint can include causes other than influenza. The categories may overlap. Do not add them to the confirmed cases.
+- Window — From enrollment (11 April to 13 June 2008) through 30 September 2008, with weekly reminders or calls
+- Limits — The definition required at least three of four symptom groups for less than seven days. Participants could attend with two groups or another illness. This syndrome may overlap confirmed influenza and other visit categories.
 
 [Madhi 2011](SOURCES.md#21148531) · NCT00757900 · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/)
 
-Article and table excerpts · Table 2, Overall, reproduced by Épaulard on p. 11.
+Article and table excerpts · Table 2, Overall, reproduced by Épaulard on p. 11. Article preview, enrollment and Assessment of Vaccine Efficacy.
 
-> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator.
+> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator. The preview supplies the surveillance window and symptom definition. The registry was first posted near the end of surveillance. Its narrower primary illness endpoint specifies a first, matched, culture-confirmed episode at least 14 days after vaccination. The reproduced Table 2 does not identify the 15 episodes this way. The two strata describe previous HIV treatment, which was not assigned by the vaccine trial.
 
-> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11)
+> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11) · [Trial article preview, enrollment and assessment of vaccine efficacy](https://paperity.org/p/42752857/trivalent-inactivated-influenza-vaccine-in-african-adults-infected-with-human) · [Trial registration, first posted 23 September 2008](https://clinicaltrials.gov/study/NCT00757900)
 
 Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
@@ -40801,16 +41519,16 @@ Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
 - Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Defined study endpoint · Syndrome without specified cause · Assigned prevention or vaccine · Randomized groups
 - Comparison — Inactivated influenza vaccine vs saline
 - Denominator — 255 allocated to vaccine and 251 to placebo. Of the 506, 349 were on stable antiretroviral treatment.
-- Window — Illness visits during the influenza season
-- Limits — This syndromic endpoint can include causes other than influenza. The categories may overlap. Do not add them to the confirmed cases.
+- Window — From enrollment (11 April to 13 June 2008) through 30 September 2008, with weekly reminders or calls
+- Limits — The invitation to attend covered two or more symptom groups or another illness. The table uses acute respiratory illness as a separate endpoint. Visits can overlap the other categories.
 
 [Madhi 2011](SOURCES.md#21148531) · NCT00757900 · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/)
 
-Article and table excerpts · Table 2, Overall, reproduced by Épaulard on p. 11.
+Article and table excerpts · Table 2, Overall, reproduced by Épaulard on p. 11. Article preview, enrollment and Assessment of Vaccine Efficacy.
 
-> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator.
+> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator. The preview supplies the surveillance window and symptom definition. The registry was first posted near the end of surveillance. Its narrower primary illness endpoint specifies a first, matched, culture-confirmed episode at least 14 days after vaccination. The reproduced Table 2 does not identify the 15 episodes this way. The two strata describe previous HIV treatment, which was not assigned by the vaccine trial.
 
-> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11)
+> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11) · [Trial article preview, enrollment and assessment of vaccine efficacy](https://paperity.org/p/42752857/trivalent-inactivated-influenza-vaccine-in-african-adults-infected-with-human) · [Trial registration, first posted 23 September 2008](https://clinicaltrials.gov/study/NCT00757900)
 
 Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
@@ -41044,11 +41762,11 @@ Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 
 [Fadini 2016](SOURCES.md#26740598) · DFU-LOCAL · [PMID 26740598](https://pubmed.ncbi.nlm.nih.gov/26740598/)
 
-Article and table excerpts · Local validation, Results p. 1063, Figure 1E and Table 1.
+Article and tables · Local validation, Results p. 1063, Figure 1E and Table 1.
 
-> Catalog note · Only human observations are included. The wound validation and circulating-marker cohorts have separate labels. Individual overlap is unclear. The 4.5-month average applies to the systemic cohort.
+> Catalog note · Only human observations are included. The wound validation and circulating-marker cohorts have separate labels. Individual overlap is unclear. The 4.5-month average applies to the systemic cohort. Table 1 reports adult and older adult groups. Figures 1E–G summarize the local validation series. The Figure 4 caption assigns the fold comparisons to J–K, while the text refers to I–J. No count for a specific cellular panel is inferred from the larger systemic groups.
 
-> Checked against · [Human study, Table 1 and Figures 1 and 4](https://www.academia.edu/56612247/NETosis_delays_diabetic_wound_healing_in_mice_and_humans)
+> Checked against · [Human study, Table 1 and Figures 1 and 4](https://www.academia.edu/56612247/NETosis_delays_diabetic_wound_healing_in_mice_and_humans) · [Deposited journal article, pp. 1063–1067, Table 1 and Figures 1 and 4](https://zenodo.org/api/records/14459407/files/fulltext.pdf/content)
 
 Clinical setting · [An established foot ulcer in diabetes](SETTINGS.md#diabetic-ulcer)
 
@@ -43940,6 +44658,860 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
 [Measurement index and dictionary terms](MEASURES.md#felty-toronto-later)
 
+<a id="cascade-influenza"></a>
+### cascade-influenza · Influenza recorded as a serious adverse event
+
+**One serious influenza event affected 1/59 participants with tezepelumab vs 0/57 with placebo.** One report without a comparative interval. Both registers report 3/59 vs 7/57 people with any serious adverse event. Supplementary Table S6 gives 4 vs 8 serious events across all causes.
+
+- Randomized placebo-controlled trial · Adults with uncontrolled asthma in the CASCADE bronchial biopsy study · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Viral · Therapy or care strategy · Randomized groups
+- Comparison — Tezepelumab versus placebo
+- Denominator — 59 treated with tezepelumab and 57 with placebo, all in the safety analysis.
+- Window — From the first dose to study end in the EU record. The US results name the end of treatment.
+- Limits — The table does not establish laboratory confirmation or the separate investigator designation for severe infection. Influenza-like illness was a different nonserious event term. Neither the event date nor overlap with biopsy assessments is available.
+
+[CASCADE 2021](SOURCES.md#eudract-2018-002069-21) · NCT03688074 · [EUDRACT-2018-002069-21](https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-002069-21/results)
+
+Registry results · EudraCT 2018-002069-21, serious events, Infections and infestations, Influenza. US results, corresponding row. Diver et al., Table S6. Analysis plan, section 8.1.4.
+
+> Catalog note · Results version 1, published 26 November 2021. This is the same trial as NCT03688074. Both registers assign 59 people to tezepelumab and 57 to placebo. They agree on serious events, influenza and nasopharyngitis, but give different end dates for reporting. The EU results cover the study, whereas the US record names the end of treatment. The analysis plan distinguishes these periods. Aggregate reports do not give individual dates or investigator classifications. The analysis plan counts events on treatment through the earliest of 35 days after the last dose, death or withdrawal. The study period extends to completion or withdrawal. The EMA gives 0% vs 10.5% with any serious event in the on-treatment summary, compared with 3/59 vs 7/57 in the registers.
+
+> Checked against · [US trial results, serious events and other adverse events](https://clinicaltrials.gov/study/NCT03688074?tab=results) · [Protocol v4, pp. 99 and 102, sections 8.3.2 and 8.3.8, collection and classification](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/Prot_000.pdf#page=102) · [Analysis plan v3, pp. 29 and 43, two safety periods](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=43) · [Analysis plan v3, pp. 60–61, section 8.1.4, investigator category and qualifying criteria](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=60) · [EMA assessment, CASCADE, p. 177, on-treatment and special-interest events](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=177) · [Diver et al., corrected report, pp. 1307–1308, safety results](https://doi.org/10.1016/S2213-2600(21)00226-5) · [Diver et al., Supplement, Table S6, printed pp. 11–12, safety counts](https://ars.els-cdn.com/content/image/1-s2.0-S2213260021002265-mmc1.pdf#page=12) · [Analysis plan, section 4.2.8.1, pp. 53–54, separate safety summaries](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=53)
+
+Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
+
+[Measurement index and dictionary terms](MEASURES.md#cascade-influenza)
+
+<a id="cascade-severe"></a>
+### cascade-severe · Severe infection as an event of special interest
+
+**The corrected paper reports no severe infections in either group. The EMA describes one serious event of severe infection with placebo and none with tezepelumab. The discrepancy remains unresolved.** These are competing accounts of the same trial. They do not support a single agreed count or comparative rate.
+
+- Randomized placebo-controlled trial · Adults with uncontrolled asthma in the CASCADE bronchial biopsy study · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Tezepelumab versus placebo
+- Denominator — 59 treated with tezepelumab and 57 with placebo, all in the safety analysis.
+- Window — Trial safety surveillance. The paper does not specify the exact cutoff for this statement. The regulatory account presents on-treatment safety results.
+- Limits — The analysis plan required an investigator designation plus a qualifying criterion such as seriousness. An influenza report in a registry does not document that designation. The discrepancy with the regulatory review cannot be explained by the names of the categories alone.
+
+[Diver 2021](SOURCES.md#34256031) · NCT03688074 · [PMID 34256031](https://pubmed.ncbi.nlm.nih.gov/34256031/)
+
+Article and tables · Diver et al., corrected Results, p. 1308, below Table 2. EMA assessment, p. 177. Protocol section 8.3.8 and analysis plan section 8.1.4 on pp. 60–61.
+
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · Page 1299 identifies the version corrected on 2 November 2021. The indexed notice does not establish what changed. We use this corrected version for the absolute biopsy changes and for the authors’ statement about severe infection, which conflicts with the regulatory account. The trial registers are separate records of the same participants.
+
+> Catalog note · CASCADE had 116 treated participants. Table 2 gives adjusted changes in percentage points and micrometres. Registered outcomes 2 and 3 use ratios. Neither the baseline nor the final visit alone has the same denominator as the paired analysis. P values are nominal. Safety figures on pp. 1307–1308 and in the EMA assessment on p. 177 differ. The authors describe a further 12 weeks of follow-up. The exact observation window for each published safety count remains uncertain. Supplementary Table S6 counts 4 vs 8 serious events in 3 vs 7 participants. The table includes one influenza report and does not say which events had the investigator designation for severe infection.
+
+> Checked against · [US trial results, serious events and other adverse events](https://clinicaltrials.gov/study/NCT03688074?tab=results) · [Protocol v4, pp. 99 and 102, sections 8.3.2 and 8.3.8, collection and classification](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/Prot_000.pdf#page=102) · [Analysis plan v3, pp. 29 and 43, two safety periods](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=43) · [Analysis plan v3, pp. 60–61, section 8.1.4, investigator category and qualifying criteria](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=60) · [EMA assessment, CASCADE, p. 177, on-treatment and special-interest events](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=177) · [EU trial results, adverse events through the end of the study](https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-002069-21/results) · [Diver et al., Supplement, Table S6, printed pp. 11–12, safety counts](https://ars.els-cdn.com/content/image/1-s2.0-S2213260021002265-mmc1.pdf#page=12) · [Analysis plan, section 4.2.8.1, pp. 53–54, separate safety summaries](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=53)
+
+Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
+
+[Measurement index and dictionary terms](MEASURES.md#cascade-severe)
+
+<a id="sa-paired-cases"></a>
+### sa-paired-cases · Antibody results before later confirmed H1N1 illness
+
+**Two of the three later cases had HAI titers below 1:40 and one had a titer above it. The same two fell below 1:40 by neutralization.** Three cases only. The authors give no interval for a comparison by prior titer in this subset.
+
+- Nested study of vaccinated participants · Vaccinated participants living with HIV in the 2011 South African pregnancy trial · Clinical surveillance in pregnancy and after delivery
+- Index · Acquired dysfunction · Airway · Symptomatic illness · Clinical and laboratory criteria · Viral · Earlier immune marker · Selected cases
+- Comparison — Preceding antibody levels among cases after the second blood sample
+- Denominator — Three later A/H1N1 cases among the 77 with postvaccination results for that strain. Three earlier H1N1 cases and an H3N2 case are separate.
+- Window — 44–49 days after vaccination, 14–29 days after the preceding measurement
+- Limits — This description starts with people who became ill. It cannot establish a protective threshold. The 80 participants come from the larger vaccinated group in the 2011 trial.
+
+[Nunes 2018](SOURCES.md#30596775) · NCT01306682 · [PMID 30596775](https://pubmed.ncbi.nlm.nih.gov/30596775/)
+
+Article and tables · Results, Influenza infection in the two study cohorts. Table 3, cases 4–6, and Table 2 for the strain-specific denominator.
+
+> Catalog note · The study used paired samples from vaccinated participants in two parallel 2011 cohorts described by Madhi et al. (PMID 25184864). The observations here concern the 80 women living with HIV. Three early A/H1N1 cases account for the difference between baseline and postvaccination denominators for that strain.
+
+Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+Follow-up · [Earlier titers in three later influenza cases](FOLLOWUP.md#sa-paired)
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+[Measurement index and dictionary terms](MEASURES.md#sa-paired-cases)
+
+<a id="sa-serial-illness"></a>
+### sa-serial-illness · Confirmed maternal influenza in the serial blood sample subset
+
+**7/88 (8.0%) vs 16/78 (20.5%) had PCR-confirmed illness across all strains. Estimated vaccine efficacy in the subset was 61.2%. Excluding B/Yamagata left 7 vs 13 cases.** All strains, 95% CI 10.7–83.2% for efficacy, P = .019.
+
+- Serologic follow-up within a placebo-controlled trial · Participants living with HIV in the 2011 South African pregnancy trial who provided serial samples · Clinical surveillance in pregnancy and after delivery
+- Index · Acquired dysfunction · Airway · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Influenza vaccine versus placebo among participants with serial samples
+- Denominator — 88 vaccinated and 78 placebo recipients with serial samples, from the original 100 and 94
+- Window — Clinical surveillance from enrollment through 24 weeks after delivery. The antibody-rise analysis starts later.
+- Limits — The all-strain counts match the main paper. The smaller denominators change the percentages. Only 17 of the 20 cases excluding B/Yamagata occurred after the second visit.
+
+[Madhi 2017](SOURCES.md#28369198) · NCT01306682 · [PMID 28369198](https://pubmed.ncbi.nlm.nih.gov/28369198/)
+
+Article and tables · Table 4, first two rows, HIV cohort in 2011. Results, p. 1776. Compare Madhi et al. 2014, Table 4.
+
+> Catalog note · A second analysis of the maternal vaccine trials reported in PMID 25184864. Table 4 uses 88 and 78 women with HIV who contributed serial results, compared with 100 and 94 in the original clinical comparison. Both sets of denominators yield 7 and 16 confirmed illnesses. Do not add the cases across reports.
+
+Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+Follow-up · [A fourfold rise around confirmed maternal illness](FOLLOWUP.md#sa-rise-after)
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+[Measurement index and dictionary terms](MEASURES.md#sa-serial-illness)
+
+<a id="sa-stalk-outcome"></a>
+### sa-stalk-outcome · Two earlier antibody measurements and later H1N1 illness
+
+**Adjusted odds ratio 0.25 for H1 stalk IgG and 0.75 for H1N1 HAI titer in the analysis restricted to women living with HIV.** 95% CIs 0.02–2.18 (P = .21) and 0.19–2.93 (P = .68), respectively.
+
+- Retrospective antibody analysis within a randomized trial · Pregnant participants living with HIV in the paired antibody analysis of the 2011 trial · Clinical surveillance in pregnancy and after delivery
+- Index · Acquired dysfunction · Airway · Symptomatic illness · Clinical and laboratory criteria · Viral · Earlier immune marker · Marker association
+- Comparison — Association of each antibody measurement with PCR-confirmed A/H1N1, adjusted for the other measurement
+- Denominator — 10 women with H1N1 illness and 130 without it in the group living with HIV
+- Window — During active surveillance, after the one-month sample for vaccine recipients or the baseline sample for placebo recipients. Earlier illness excluded in vaccine recipients.
+- Limits — The supplement does not specify the unit of increase for the odds ratios. Both intervals include one. The pooled model for 285 women addresses a different population. These associations cannot establish vaccine efficacy.
+
+[Dhar 2020](SOURCES.md#31565750) · NCT01306682 · [PMID 31565750](https://pubmed.ncbi.nlm.nih.gov/31565750/)
+
+Article and tables · Study Design and Statistical Analysis. Table 5, notes a–b. Results, p. 1078. Supplementary Table 6, both rows. Main Table 6 pools both cohorts.
+
+> Catalog note · A substudy of the 2011 South African pregnancy trials reported in PMID 25184864. The 140 women living with HIV comprise 72 vaccine and 68 placebo recipients. The 140 vaccine recipients across both trials are a different group. Supplementary Table 6 restricts the analysis to participants with HIV. Main Table 6 pools both cohorts.
+
+> Checked against · [Supplementary Table 6, model restricted to participants living with HIV (Word)](https://pmc-oa-opendata.s3.amazonaws.com/PMC7428398.1/ciz927_suppl_supplementary_material.docx)
+
+Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+Follow-up · [Two earlier antibody measures and ten later illnesses](FOLLOWUP.md#sa-stalk)
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+[Measurement index and dictionary terms](MEASURES.md#sa-stalk-outcome)
+
+<a id="soweto-confirmed"></a>
+### soweto-confirmed · First confirmed maternal influenza across three vaccine groups
+
+**21/266 (8%), 20/265 (8%) and 24/269 (9%) had PCR-confirmed influenza. Relative efficacy compared with a single dose was 4.4% for a double dose and −13.0% for two single doses.** 95% CIs −72.2% to 46.9% (P = .88) and −98.0% to 35.5% (P = .67), respectively.
+
+- Randomized comparison of three active vaccination schedules · Pregnant women living with HIV in the 2013 Soweto trial · Clinical surveillance in pregnancy and after delivery
+- Index · Acquired dysfunction · Airway · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized regimens or strategies
+- Comparison — Single dose, double dose or two single doses, with the first as reference
+- Denominator — All 800 women, with 266, 265 and 269 in the three groups, respectively
+- Window — Weekly illness surveillance from enrollment through 24 weeks postpartum
+- Limits — The trial was designed around seroconversion. These intervals do not establish similar clinical effects. Some participants had more than one strain, so the strain counts cannot be added to recover the number of women.
+
+[Nunes 2020](SOURCES.md#31911146) · NCT01527825 · [PMID 31911146](https://pubmed.ncbi.nlm.nih.gov/31911146/)
+
+Article and tables · Table 4, mothers, PCR-confirmed influenza and table note. Methods, surveillance, primary outcome and sample size.
+
+> Catalog note · The 2013 Soweto study compared three active vaccine schedules among 800 women with HIV. It is distinct from the placebo-controlled trial in 2011. Tables 2 and 3 share the single-dose reference group. Table 3 footnote † identifies the final visit for each schedule despite a row label referring to the first injection. Table 4 counts maternal and infant illnesses separately.
+
+> Checked against · [Registration of the three-schedule trial](https://clinicaltrials.gov/study/NCT01527825)
+
+Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+[Measurement index and dictionary terms](MEASURES.md#soweto-confirmed)
+
+<a id="soweto-h1n1"></a>
+### soweto-h1n1 · Confirmed maternal H1N1 in the three vaccine groups
+
+**14/266 (5%), 8/265 (3%) and 12/269 (4%) had PCR-confirmed H1N1. Relative efficacy was 42.6% for a double dose and 13.6% for two single doses, each versus a single dose.** 95% CIs −34.4% to 75.6% (P = .19) and −83.2% to 59.3% (P = .70), respectively.
+
+- Randomized comparison of three active vaccination schedules · Pregnant women living with HIV in the 2013 Soweto trial · Clinical surveillance in pregnancy and after delivery
+- Index · Acquired dysfunction · Airway · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized regimens or strategies
+- Comparison — Single dose, double dose or two single doses, with the first as reference
+- Denominator — All 800 women, with 266, 265 and 269 in the three groups, respectively
+- Window — Weekly illness surveillance from enrollment through 24 weeks postpartum
+- Limits — This endpoint matches the strain in the serology comparison. It is a subset of all influenza illnesses and does not show which cases had met the earlier antibody criterion.
+
+[Nunes 2020](SOURCES.md#31911146) · NCT01527825 · [PMID 31911146](https://pubmed.ncbi.nlm.nih.gov/31911146/)
+
+Article and tables · Table 4, mothers, PCR-confirmed A/H1N1pdm09 row and table note.
+
+> Catalog note · The 2013 Soweto study compared three active vaccine schedules among 800 women with HIV. It is distinct from the placebo-controlled trial in 2011. Tables 2 and 3 share the single-dose reference group. Table 3 footnote † identifies the final visit for each schedule despite a row label referring to the first injection. Table 4 counts maternal and infant illnesses separately.
+
+> Checked against · [Registration of the three-schedule trial](https://clinicaltrials.gov/study/NCT01527825)
+
+Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+Follow-up · [Antibody response and confirmed H1N1 across vaccine schedules](FOLLOWUP.md#soweto-groups)
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+[Measurement index and dictionary terms](MEASURES.md#soweto-h1n1)
+
+<a id="hiv-flu-strata"></a>
+### hiv-flu-strata · Confirmed influenza by prior HIV treatment
+
+**Without prior treatment there were 0 vs 6 confirmed illnesses. On stable treatment there were 3 vs 6. Together these account for the 3 vs 12 illnesses in the overall analysis.** The efficacy interval in Table 2 refers to the combined trial. No interval is displayed for the individual strata.
+
+- Randomized vaccine follow-up · Adults living with HIV in the Johannesburg vaccine trial · Symptom visits and respiratory samples
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Influenza vaccine versus saline within each antiretroviral treatment stratum
+- Denominator — Without prior treatment, 80 vaccine and 77 saline recipients. On stable treatment, 175 and 174. These are the same 506 adults as in the overall clinical analysis.
+- Window — From enrollment (11 April to 13 June 2008) through 30 September 2008, with weekly reminders or calls
+- Limits — The antibody comparison used smaller groups in both strata. Stratifying by HIV treatment does not link each illness to an earlier antibody response. The zero is a count of observed events.
+
+[Madhi 2011](SOURCES.md#21148531) · NCT00757900 · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/)
+
+Article and table excerpts · Table 2 reproduced in Épaulard, p. 11, influenza virus A or B by treatment stratum. Article preview, Assessment of Vaccine Efficacy.
+
+> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator. The preview supplies the surveillance window and symptom definition. The registry was first posted near the end of surveillance. Its narrower primary illness endpoint specifies a first, matched, culture-confirmed episode at least 14 days after vaccination. The reproduced Table 2 does not identify the 15 episodes this way. The two strata describe previous HIV treatment, which was not assigned by the vaccine trial.
+
+> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11) · [Trial article preview, enrollment and assessment of vaccine efficacy](https://paperity.org/p/42752857/trivalent-inactivated-influenza-vaccine-in-african-adults-infected-with-human) · [Trial registration, first posted 23 September 2008](https://clinicaltrials.gov/study/NCT00757900)
+
+Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+[Measurement index and dictionary terms](MEASURES.md#hiv-flu-strata)
+
+<a id="lad-cord-history"></a>
+### lad-cord-history · Pneumonia before cord blood transplantation
+
+**The report lists five cases of pneumonia before transplantation in this series of five children.** No interval or common person-time denominator reported.
+
+- Single-center transplant series · Children with type I leukocyte adhesion deficiency at one center in China · Clinical history and follow-up
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Syndrome without specified cause · Clinical history or selected cases · One series or uncontrolled exposure
+- Comparison — Recorded diagnoses among children entering the series
+- Denominator — Five consecutive cord blood transplant recipients
+- Window — History before transplantation, without a common observation period
+- Limits — The text counts cases and does not establish the number of episodes per child. Other diagnoses overlap. This cannot serve as the baseline rate of hospital admissions.
+
+[Qian 2020](SOURCES.md#32154133) · PMID-32154133 · [PMID 32154133](https://pubmed.ncbi.nlm.nih.gov/32154133/)
+
+Article results · Results, clinical characteristics immediately before Table 2.
+
+> Catalog note · Five consecutive children at Fudan University received cord blood transplants from September 2016 to September 2018. The clinical and laboratory summaries below use the Results text. CD18 was assessed at day 60. The article does not give a date relative to that visit for each reported complication.
+
+Clinical setting · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
+
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#lad-cord-history)
+
+<a id="lad-cord-sepsis"></a>
+### lad-cord-sepsis · Sepsis during cord blood transplant follow-up
+
+**Two of the five children developed sepsis.** Two children. No comparative estimate or confidence interval.
+
+- Single-center transplant series · Children with type I leukocyte adhesion deficiency at one center in China · Clinical history and follow-up
+- Index · Inborn disorder · Clinical follow-up · Serious or severe illness · Clinical assessment · Bacterial · Care around transplantation or immune recovery · One series or uncontrolled exposure
+- Comparison — Children with reported sepsis within the series
+- Denominator — Five consecutive cord blood transplant recipients
+- Window — During transplant follow-up, median 19 months (range 8–38). Timing relative to day 60 is unspecified.
+- Limits — The authors also describe two patients with sepsis before transplantation. Matching counts do not establish recurrence in the same two children or similar incidence over time.
+
+[Qian 2020](SOURCES.md#32154133) · PMID-32154133 · [PMID 32154133](https://pubmed.ncbi.nlm.nih.gov/32154133/)
+
+Article results · Results, Complications and survival. Compare the pre-transplant list preceding Table 2.
+
+> Catalog note · Five consecutive children at Fudan University received cord blood transplants from September 2016 to September 2018. The clinical and laboratory summaries below use the Results text. CD18 was assessed at day 60. The article does not give a date relative to that visit for each reported complication.
+
+Clinical setting · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
+
+[Sepsis and shock](EVENTS.md#sepsis) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Reported finding
+
+Follow-up · [CD18 recovery and a series of transplant complications](FOLLOWUP.md#lad-cord)
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#lad-cord-sepsis)
+
+<a id="lad-cord-cmv"></a>
+### lad-cord-cmv · CMV detected in blood after cord blood transplantation
+
+**Two of five children had CMV viremia during follow-up.** Two children. No common time-specific risk or interval reported.
+
+- Single-center transplant series · Children with type I leukocyte adhesion deficiency at one center in China · Clinical history and follow-up
+- Index · Inborn disorder · Blood or serum · Detection or carriage · Laboratory detection · Viral · Care around transplantation or immune recovery · One series or uncontrolled exposure
+- Comparison — Children with a report of viremia within the series
+- Denominator — Five consecutive cord blood transplant recipients
+- Window — During transplant follow-up, median 19 months (range 8–38). Timing relative to day 60 is unspecified.
+- Limits — Blood detection alone does not establish tissue disease or a hospital admission. The counts for viremia and sepsis cannot be added as distinct people.
+
+[Qian 2020](SOURCES.md#32154133) · PMID-32154133 · [PMID 32154133](https://pubmed.ncbi.nlm.nih.gov/32154133/)
+
+Article results · Results, Complications and survival, CMV viremia.
+
+> Catalog note · Five consecutive children at Fudan University received cord blood transplants from September 2016 to September 2018. The clinical and laboratory summaries below use the Results text. CD18 was assessed at day 60. The article does not give a date relative to that visit for each reported complication.
+
+Clinical setting · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#lad-cord-cmv)
+
+<a id="lad-third-bk"></a>
+### lad-third-bk · BK-associated bladder illness during transplant care
+
+**The authors attributed hemorrhagic cystitis to BK virus. Blood and urine findings cleared before discharge.** Single case. No group comparison or interval.
+
+- Published case report · A child with type I leukocyte adhesion deficiency · Clinical history and follow-up
+- Index · Inborn disorder · Clinical follow-up · Organ complication · Clinical and laboratory criteria · Viral · Care around transplantation or immune recovery · One series or uncontrolled exposure
+- Comparison — Clinical course in the same child
+- Denominator — One child
+- Window — During the third transplant admission, before discharge
+- Limits — Day 20 in this report refers to another complication. The order of bladder illness and the day 28 marker assessment is unresolved. This is an event during an admission, not a new admission for infection.
+
+[Kiumarsi 2024](SOURCES.md#39845947) · PMID-39845947 · [PMID 39845947](https://pubmed.ncbi.nlm.nih.gov/39845947/)
+
+Article results · Case presentation, Third salvage transplant, complications and discharge paragraph.
+
+> Catalog note · A single child underwent three transplants. The marker result is timed from the third transplant. The day specified for the hepatic complication does not date the separate urinary complication.
+
+Clinical setting · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
+
+[BK polyomavirus](EVENTS.md#bk-virus) · Reported finding
+
+Follow-up · [Neutrophil expression and illness during transplant care](FOLLOWUP.md#lad-third)
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#lad-third-bk)
+
+<a id="lad-cord-fever"></a>
+### lad-cord-fever · Recurrent fever requiring hospital care before transplantation
+
+**The child had repeated episodes of fever that required hospitalization. No admission count was given.** Single case. No group comparison or interval.
+
+- Published case report · A child with type I leukocyte adhesion deficiency · Clinical history and follow-up
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Syndrome without specified cause · Clinical history or selected cases · One series or uncontrolled exposure
+- Comparison — Clinical history before the later marker assessment
+- Denominator — One child
+- Window — Before diagnosis and cord blood transplantation
+- Limits — Fever does not establish a particular infection. The child was described as healthy at two years. That visit does not establish an infection-free interval or a reduction in admission rates.
+
+[Chakraborty 2020](SOURCES.md#32425689) · PMID-32425689 · [PMID 32425689](https://pubmed.ncbi.nlm.nih.gov/32425689/)
+
+Article results and figures · Case report, presentation before referral and final follow-up paragraph.
+
+> Catalog note · The case description and Figure 1 concern one child. Normalization is the authors’ qualitative assessment. The report does not tabulate admissions or time free of infection during follow-up.
+
+Clinical setting · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
+
+[Fever and febrile neutropenia](EVENTS.md#fever) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+Follow-up · [Admission history before the two-year marker assessment](FOLLOWUP.md#lad-fever)
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#lad-cord-fever)
+
+<a id="kingston-severe"></a>
+### kingston-severe · Children and episodes of severe bacterial infection
+
+**Eight severe episodes occurred in seven children. Six of the seven had a raised pit count before the episode. One first had a raised count at the episode.** Seven affected children. The episode count includes a repeat event.
+
+- Longitudinal observational cohort · Children with homozygous sickle cell anemia followed in Kingston, Jamaica · Clinic and hospital records
+- Index · Inborn disorder · Clinical follow-up · Serious or severe illness · Defined study endpoint · Bacterial · Established immune alteration · Descriptive follow-up
+- Comparison — Timing of an elevated pit count in the children who experienced severe infection
+- Denominator — 130 children aged 0–4 years in the full series
+- Window — Follow-up for up to 18 months
+- Limits — The definition required a positive blood, cerebrospinal fluid or postmortem finding, or purulent meningitis without an isolate. It differs from the BABY HUG composite. Not every marker result preceded illness.
+
+[Rogers 1982](SOURCES.md#7092288) · KINGSTON-PIT-1976 · [PMID 7092288](https://pubmed.ncbi.nlm.nih.gov/7092288/)
+
+Article and tables · Methods, p. 339, severe illness definition. Results and Table 1, p. 340, timing by child.
+
+> Catalog note · The Kingston series includes 130 children with sickle cell anemia. The 14 scanned children, the 52 with testing by age one and the seven with severe illness are subsets of that series. Their overlap is only partly described. Reference distributions in Figure 2 include a separate comparison after splenectomy. This study is separate from BABY HUG.
+
+Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+Questions · [Size and function of the spleen](ATLAS.md#infant-spleen)
+
+[Measurement index and dictionary terms](MEASURES.md#kingston-severe)
+
+<a id="kingston-first"></a>
+### kingston-first · First severe infection by timing of an elevated pit count
+
+**First severe infection was recorded for 4/17 children with an early rise vs 0/35 with a later rise or no documented rise.** Log-rank P &lt; .01 for time to first severe infection. Table 2 gives no interval for the contrast.
+
+- Longitudinal observational cohort · Children with homozygous sickle cell anemia followed in Kingston, Jamaica · Clinic and hospital records
+- Index · Inborn disorder · Clinical follow-up · Serious or severe illness · Defined study endpoint · Bacterial · Established immune alteration · Marker-defined groups
+- Comparison — Rise by age 12 months versus a later or unrecorded rise
+- Denominator — The 52 tested by age one. The early-rise group contained 17 children and the comparison group 35.
+- Window — Time to first severe infection in the early-tested subset
+- Limits — The four children are a subset of the seven affected in the full series. A result first measured during illness can help define the early-rise group. A zero count does not imply zero risk.
+
+[Rogers 1982](SOURCES.md#7092288) · KINGSTON-PIT-1976 · [PMID 7092288](https://pubmed.ncbi.nlm.nih.gov/7092288/)
+
+Article and tables · Table 2, p. 341, observed first infections and log-rank analysis. Compare Table 1 and the Results, pp. 339–340.
+
+> Catalog note · The Kingston series includes 130 children with sickle cell anemia. The 14 scanned children, the 52 with testing by age one and the seven with severe illness are subsets of that series. Their overlap is only partly described. Reference distributions in Figure 2 include a separate comparison after splenectomy. This study is separate from BABY HUG.
+
+Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+Follow-up · [Age at elevated pit count and first severe infection](FOLLOWUP.md#kingston-early)
+
+Questions · [Size and function of the spleen](ATLAS.md#infant-spleen)
+
+[Measurement index and dictionary terms](MEASURES.md#kingston-first)
+
+<a id="lyon-icu"></a>
+### lyon-icu · First infection acquired during intensive care
+
+**190/1,023 (19%) developed an ICU-acquired infection. The other 833 had no recorded event of this kind.** Descriptive proportion. Individual time at risk varied with survival and length of stay.
+
+- Single-center observational cohort, 2005–2024 · Adults with septic shock in intensive care in Lyon, France · Multiple clinical sites
+- Index · Acquired dysfunction · Clinical follow-up · New event · Adjudicated outcome · Broad infection grouping · New event after illness · Descriptive follow-up
+- Comparison — People with a first qualifying infection during intensive care
+- Denominator — 1,023 adults with septic shock
+- Window — During intensive care. The reported mean delay to infection was 10 days. Figure 1C shows events from ICU admission to day 30.
+- Limits — Blinded clinical review accepted clinical or radiologic findings with or without microbiological confirmation. The event is distinct from the infection responsible for shock. Repeated events were not counted.
+
+[Monneret 2025](SOURCES.md#40986015) · IMMUNOSEPSIS-LYON · [PMID 40986015](https://pubmed.ncbi.nlm.nih.gov/40986015/)
+
+Article and tables · Results, Baseline characteristics and outcome occurrence. Table 1 and Figure 1C. Supplementary Methods, p. 2, and Supplementary Table 2.
+
+> [Source notice](https://pmc.ncbi.nlm.nih.gov/articles/PMC12640307/) · The publisher restored the cropped lower parts of Figure 2, panels G and H. The estimates here are from Table 1, Figures 1C–D and 3C, and the supplementary material.
+
+> Catalog note · IMMUNOSEPSIS is a single-center cohort assembled in Lyon from March 2005 through December 2024. The study excluded pre-existing immunosuppression and participation in interventions that could affect the immune results. Entry definitions changed over time. The counts at successive visits describe available samples. The adjusted models also depend on prior outcomes. Earlier reports from this center could share participants. Supplementary Methods lists two registrations for successive versions of IMMUNOSEPSIS. Their dates cover parts of the study period. Neither registration supplies the denominator for this analysis. The authors time measurements from study inclusion and plot events from ICU admission.
+
+> Checked against · [Supplement, pp. 2–4, eligibility, blinded review and competing events](https://pmc-oa-opendata.s3.amazonaws.com/PMC12504386.1/134_2025_8110_MOESM1_ESM.pdf#page=2) · [Supplementary Figure 2, sample availability](https://pmc-oa-opendata.s3.amazonaws.com/PMC12504386.1/134_2025_8110_MOESM2_ESM.pdf#page=3) · [Figure 3C, adjusted models on PDF p. 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12504386.1/PMC12504386.1.pdf#page=8)
+
+Clinical setting · [New infections during intensive care](SETTINGS.md#secondary)
+
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
+
+Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+
+[Measurement index and dictionary terms](MEASURES.md#lyon-icu)
+
+<a id="lyon-icu-dr"></a>
+### lyon-icu-dr · First ICU-acquired infection by earlier HLA-DR level
+
+**Adjusted subdistribution hazard ratios were 1.02, 1.06 and 1.53 for successive windows.** Printed 95% CIs 0.71–1.47 (P = .97), 0.73–1.53 (P = .780) and 1.1–2.32 (P = .048). The last lower bound has fewer digits and is retained as printed.
+
+- Single-center observational cohort, 2005–2024 · Adults with septic shock in intensive care in Lyon, France · Multiple clinical sites
+- Index · Acquired dysfunction · Clinical follow-up · New event · Adjudicated outcome · Broad infection grouping · Earlier immune marker · Marker-defined groups
+- Comparison — Lower versus higher HLA-DR group at each visit, with adjustment for age and two severity scores and with death and ICU discharge as competing events
+- Denominator — 1,023 at entry. Sample counts were 899, 886 and 650. The separate numbers still eligible for the infection model at each visit are not given in Figure 3C.
+- Window — Days 1–2, 3–4 and 5–7 after study inclusion. The investigators excluded measurements after the first infection.
+- Limits — Figure 3C includes 8,000 antibodies per cell in the lower category, whereas the text says below 8,000. The last estimate concerns those observable later. The separate tests do not establish a difference between visits.
+
+[Monneret 2025](SOURCES.md#40986015) · IMMUNOSEPSIS-LYON · [PMID 40986015](https://pubmed.ncbi.nlm.nih.gov/40986015/)
+
+Article and tables · Figure 3C, mHLA-DR rows and caption. Statistical analysis and Supplementary Methods, pp. 2–4. Supplementary Figure 2 counts samples.
+
+> [Source notice](https://pmc.ncbi.nlm.nih.gov/articles/PMC12640307/) · The publisher restored the cropped lower parts of Figure 2, panels G and H. The estimates here are from Table 1, Figures 1C–D and 3C, and the supplementary material.
+
+> Catalog note · IMMUNOSEPSIS is a single-center cohort assembled in Lyon from March 2005 through December 2024. The study excluded pre-existing immunosuppression and participation in interventions that could affect the immune results. Entry definitions changed over time. The counts at successive visits describe available samples. The adjusted models also depend on prior outcomes. Earlier reports from this center could share participants. Supplementary Methods lists two registrations for successive versions of IMMUNOSEPSIS. Their dates cover parts of the study period. Neither registration supplies the denominator for this analysis. The authors time measurements from study inclusion and plot events from ICU admission.
+
+> Checked against · [Supplement, pp. 2–4, eligibility, blinded review and competing events](https://pmc-oa-opendata.s3.amazonaws.com/PMC12504386.1/134_2025_8110_MOESM1_ESM.pdf#page=2) · [Supplementary Figure 2, sample availability](https://pmc-oa-opendata.s3.amazonaws.com/PMC12504386.1/134_2025_8110_MOESM2_ESM.pdf#page=3) · [Figure 3C, adjusted models on PDF p. 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12504386.1/PMC12504386.1.pdf#page=8)
+
+Clinical setting · [New infections during intensive care](SETTINGS.md#secondary)
+
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
+
+Follow-up · [Changing marker associations in intensive care](FOLLOWUP.md#lyon-icu-first)
+
+Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+
+[Measurement index and dictionary terms](MEASURES.md#lyon-icu-dr)
+
+<a id="prepare-primary"></a>
+### prepare-primary · Medically significant RSV lower respiratory illness in the per-protocol analysis
+
+**41/2,765 (1.48%) vs 35/1,430 (2.45%) met the primary endpoint. Estimated efficacy was 39.4%.** The prespecified 97.52% CI was −1.0% to 63.7%. The ordinary 95% CI was 5.3–61.2%.
+
+- Randomized placebo-controlled maternal vaccination trial · Pregnant participants and infants in the multinational PREPARE trial · Infant lower respiratory tract
+- Index · Passive immunization · Lung · Symptomatic illness · Adjudicated outcome · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Maternal vaccine versus placebo
+- Denominator — 2,765 vs 1,430 infants in the per-protocol comparison
+- Window — Birth through 90 days of age
+- Limits — The lower bound of the prespecified interval missed the 30% success criterion. The ordinary 95% interval does not replace this test. The severe endpoint and hospitalizations are separate, overlapping outcomes.
+
+[Madhi 2020](SOURCES.md#32726529) · NCT02624947 · [PMID 32726529](https://pubmed.ncbi.nlm.nih.gov/32726529/)
+
+Author manuscript · Madhi et al., Table 4, first row, per-protocol population. Statistical analysis, prespecified confidence level and criterion.
+
+> Catalog note · PREPARE randomized 4,636 pregnant participants. The antibody and infant efficacy analyses have separate eligibility rules. The primary per-protocol analysis used centrally confirmed results. The expanded analysis also used records from hospital admissions. The subsequent South African analysis in PMID 36655191 reuses participants in this study.
+
+> Checked against · [PREPARE registration and publication link](https://clinicaltrials.gov/study/NCT02624947)
+
+Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Lower respiratory illness in adults and infants](EVENTS.md#lower-airway) · Reported finding
+
+Follow-up · [Transfer ratios and the parent trial’s clinical endpoint](FOLLOWUP.md#prepare-groups)
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+[Measurement index and dictionary terms](MEASURES.md#prepare-primary)
+
+<a id="prepare-severe"></a>
+### prepare-severe · RSV lower respiratory illness with severe hypoxemia
+
+**With protocol confirmation, 14/2,765 vs 14/1,430 met this endpoint, estimated efficacy 48.3%. With hospital records also eligible, 27/2,980 vs 34/1,547 met it, estimated efficacy 58.8%.** 95% CIs −8.2% to 75.3% and 31.9–75.0%, respectively, without adjustment for multiple secondary comparisons.
+
+- Randomized placebo-controlled maternal vaccination trial · Pregnant participants and infants in the multinational PREPARE trial · Infant lower respiratory tract
+- Index · Passive immunization · Lung · Serious or severe illness · Adjudicated outcome · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Maternal vaccine versus placebo
+- Denominator — 2,765 vs 1,430 infants per protocol and 2,980 vs 1,547 in the expanded intention-to-treat analysis
+- Window — Birth through 90 days of age
+- Limits — The two comparisons reuse children. The shift reflects different populations and ascertainment rules. Overlap with the South African substudy prevents treating its cases as additional events.
+
+[Madhi 2020](SOURCES.md#32726529) · NCT02624947 · [PMID 32726529](https://pubmed.ncbi.nlm.nih.gov/32726529/)
+
+Author manuscript · Madhi et al., Table 4, severe hypoxemia, first 90 days and analysis population footnotes.
+
+> Catalog note · PREPARE randomized 4,636 pregnant participants. The antibody and infant efficacy analyses have separate eligibility rules. The primary per-protocol analysis used centrally confirmed results. The expanded analysis also used records from hospital admissions. The subsequent South African analysis in PMID 36655191 reuses participants in this study.
+
+> Checked against · [PREPARE registration and publication link](https://clinicaltrials.gov/study/NCT02624947)
+
+Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Lower respiratory illness in adults and infants](EVENTS.md#lower-airway) · Reported finding
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+[Measurement index and dictionary terms](MEASURES.md#prepare-severe)
+
+<a id="prepare-sa-disease"></a>
+### prepare-sa-disease · Maternal antibody rise and a broad RSV endpoint
+
+**Adjusted odds ratio 0.69 for medically significant lower respiratory illness, hospitalization or severe hypoxemia associated with RSV.** 95% CI 0.37–1.27. Nominal P = .230, Holm-adjusted P = 1.000, q = .776.
+
+- Antibody analysis within the vaccine group of a randomized trial · Vaccinated participants and their infants in the South African PREPARE substudy · Infant lower respiratory tract
+- Index · Passive immunization · Lung · Composite or mixed endpoints · Adjudicated outcome · Viral · Timing uncertain · Marker association
+- Comparison — Per tenfold higher maternal fold rise in binding IgG, adjusted for maternal risk score and time from vaccination to birth
+- Denominator — 52 infants with an event among vaccine recipients with both maternal measurements. Figure 1 identifies 1,410 paired controls for the broad endpoint.
+- Window — Maternal change from vaccination to day 14. Infant illness through age 90 days. Order relative to the second sample is uncertain for early deliveries.
+- Limits — The composite includes severe cases. It differs from the original trial’s primary endpoint. This analysis compares responses within the vaccinated group.
+
+[Fong 2023](SOURCES.md#36655191) · NCT02624947 · [PMID 36655191](https://pubmed.ncbi.nlm.nih.gov/36655191/)
+
+Article and tables · Figures 1 and 3C, endpoint 1, EIA fold change. Methods, clinical endpoints and logistic regression.
+
+> [Source notice](https://pmc.ncbi.nlm.nih.gov/articles/PMC10166513/) · The correction adds acknowledgments, funding information and a statement on data availability. The notice identifies no change to the results.
+
+> Catalog note · The South African PREPARE substudy included 2,337 randomized pregnancies. The analysis relates measurements to illness within vaccine and control groups. It uses an expanded case definition and overlapping endpoints. Figure 1 identifies 1,410 vaccinated controls with both maternal samples. Table 1 lists 1,419 controls for the day 14 binding result alone. The two numbers are not interchangeable. See Madhi et al., PMID 32726529, for the parent comparison. Substudy eligibility follows the maternal cohort. The parent trial reports 86 births less than 14 days after treatment, 50 in the vaccine group. The number of those pregnancies included here is unknown. Day 14 is measured from vaccination, not from birth.
+
+> Checked against · [Supplementary statistical methods, pp. 24–25, multiplicity and interpretation](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/ofac693_supplementary_data.pdf#page=24) · [Figures 2–3, cord concentration and maternal antibody change, pp. 7–9](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/PMC9835761.1.pdf#page=7) · [Supplementary Table 4, p. 14, and risk score methods, pp. 22–23](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/ofac693_supplementary_data.pdf#page=14) · [Parent trial, Table 1, interval from study treatment to delivery](https://pmc.ncbi.nlm.nih.gov/articles/PMC7299433/#t0001)
+
+Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Lower respiratory illness in adults and infants](EVENTS.md#lower-airway) · Reported finding
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+[Measurement index and dictionary terms](MEASURES.md#prepare-sa-disease)
+
+<a id="prepare-sa-hypoxemia"></a>
+### prepare-sa-hypoxemia · Maternal antibody rise and infant RSV illness with severe hypoxemia
+
+**Adjusted odds ratio 0.19 for RSV lower respiratory illness with severe hypoxemia.** 95% CI 0.06–0.62. Nominal P = .006, Holm-adjusted P = .100, q = .100.
+
+- Antibody analysis within the vaccine group of a randomized trial · Vaccinated participants and their infants in the South African PREPARE substudy · Infant lower respiratory tract
+- Index · Passive immunization · Lung · Serious or severe illness · Adjudicated outcome · Viral · Timing uncertain · Marker association
+- Comparison — Per tenfold higher maternal fold rise in binding IgG, adjusted for maternal risk score and time from vaccination to birth
+- Denominator — 14 cases of severe hypoxemia among the 52 broader cases in the group with paired maternal measurements. The model-specific denominator is not printed in Figure 3D.
+- Window — Maternal change from vaccination to day 14. Infant illness through age 90 days. Order relative to the second sample is uncertain for early deliveries.
+- Limits — The main report uses a Holm threshold of .10. The supplement describes .05 for stronger evidence. Few events and many comparisons limit inference. A larger maternal response was not randomly assigned.
+
+[Fong 2023](SOURCES.md#36655191) · NCT02624947 · [PMID 36655191](https://pubmed.ncbi.nlm.nih.gov/36655191/)
+
+Article and tables · Figures 1 and 3D, endpoint 2, EIA fold change. Results, p. 8. Supplementary statistical methods, pp. 24–25.
+
+> [Source notice](https://pmc.ncbi.nlm.nih.gov/articles/PMC10166513/) · The correction adds acknowledgments, funding information and a statement on data availability. The notice identifies no change to the results.
+
+> Catalog note · The South African PREPARE substudy included 2,337 randomized pregnancies. The analysis relates measurements to illness within vaccine and control groups. It uses an expanded case definition and overlapping endpoints. Figure 1 identifies 1,410 vaccinated controls with both maternal samples. Table 1 lists 1,419 controls for the day 14 binding result alone. The two numbers are not interchangeable. See Madhi et al., PMID 32726529, for the parent comparison. Substudy eligibility follows the maternal cohort. The parent trial reports 86 births less than 14 days after treatment, 50 in the vaccine group. The number of those pregnancies included here is unknown. Day 14 is measured from vaccination, not from birth.
+
+> Checked against · [Supplementary statistical methods, pp. 24–25, multiplicity and interpretation](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/ofac693_supplementary_data.pdf#page=24) · [Figures 2–3, cord concentration and maternal antibody change, pp. 7–9](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/PMC9835761.1.pdf#page=7) · [Supplementary Table 4, p. 14, and risk score methods, pp. 22–23](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/ofac693_supplementary_data.pdf#page=14) · [Parent trial, Table 1, interval from study treatment to delivery](https://pmc.ncbi.nlm.nih.gov/articles/PMC7299433/#t0001)
+
+Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Lower respiratory illness in adults and infants](EVENTS.md#lower-airway) · Reported finding
+
+Follow-up · [Maternal antibody change and infant RSV illness](FOLLOWUP.md#prepare-sa-maternal)
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+[Measurement index and dictionary terms](MEASURES.md#prepare-sa-hypoxemia)
+
+<a id="prepare-sa-birth"></a>
+### prepare-sa-birth · Cord binding antibody and infant illness by severity
+
+**The adjusted odds ratio was 1.34 for the broad endpoint and 0.56 for RSV illness with severe hypoxemia.** 95% CIs 0.59–3.04 and 0.15–1.99. Nominal P = .486 and .366, respectively. Both Holm-adjusted P values were 1.000.
+
+- Antibody analysis within the vaccine group of a randomized trial · Vaccinated participants and their infants in the South African PREPARE substudy · Infant lower respiratory tract
+- Index · Passive immunization · Lung · Composite or mixed endpoints · Adjudicated outcome · Viral · Earlier immune marker · Marker association
+- Comparison — Per tenfold higher cord binding IgG concentration, adjusted for maternal risk score
+- Denominator — Table 1 lists 50 broad and 14 severe cases with cord binding results and 1,391 controls. Figure 2 uses controls defined separately for each outcome.
+- Window — Birth through 90 days of age
+- Limits — Both intervals include one. The methods and Supplementary Table 4 restrict adjustment for time to delivery to maternal markers. The Figure 2 caption and supplementary risk score methods imply it also applied to cord results. All agree on adjustment for maternal risk score.
+
+[Fong 2023](SOURCES.md#36655191) · NCT02624947 · [PMID 36655191](https://pubmed.ncbi.nlm.nih.gov/36655191/)
+
+Article and tables · Table 1, EIA Cord counts. Figure 2E–F, EIA Cord estimates and caption. Statistical Methods and supplement, pp. 14 and 22–23, for the adjustment discrepancy.
+
+> [Source notice](https://pmc.ncbi.nlm.nih.gov/articles/PMC10166513/) · The correction adds acknowledgments, funding information and a statement on data availability. The notice identifies no change to the results.
+
+> Catalog note · The South African PREPARE substudy included 2,337 randomized pregnancies. The analysis relates measurements to illness within vaccine and control groups. It uses an expanded case definition and overlapping endpoints. Figure 1 identifies 1,410 vaccinated controls with both maternal samples. Table 1 lists 1,419 controls for the day 14 binding result alone. The two numbers are not interchangeable. See Madhi et al., PMID 32726529, for the parent comparison. Substudy eligibility follows the maternal cohort. The parent trial reports 86 births less than 14 days after treatment, 50 in the vaccine group. The number of those pregnancies included here is unknown. Day 14 is measured from vaccination, not from birth.
+
+> Checked against · [Supplementary statistical methods, pp. 24–25, multiplicity and interpretation](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/ofac693_supplementary_data.pdf#page=24) · [Figures 2–3, cord concentration and maternal antibody change, pp. 7–9](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/PMC9835761.1.pdf#page=7) · [Supplementary Table 4, p. 14, and risk score methods, pp. 22–23](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/ofac693_supplementary_data.pdf#page=14) · [Parent trial, Table 1, interval from study treatment to delivery](https://pmc.ncbi.nlm.nih.gov/articles/PMC7299433/#t0001)
+
+Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Lower respiratory illness in adults and infants](EVENTS.md#lower-airway) · Reported finding
+
+Follow-up · [Cord antibody before two infant RSV outcomes](FOLLOWUP.md#prepare-sa-newborn)
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+[Measurement index and dictionary terms](MEASURES.md#prepare-sa-birth)
+
+<a id="kilifi-cord-admit"></a>
+### kilifi-cord-admit · Hospital admission for infant RSV illness by earlier cord titer
+
+**The conditional logistic regression odds ratio for RSV-associated admission was 0.79 per doubling of cord titer.** 95% CI 0.47–1.31, P = .4.
+
+- Matched case-control analysis within a birth cohort · Infants in a nested study of the Kilifi Birth Cohort, Kenya · Clinical admissions and respiratory confirmation
+- Index · Community cohort · Clinical follow-up · Health care use · Clinical and laboratory criteria · Viral · Earlier immune marker · Marker association
+- Comparison — Per one-unit increase on the log₂ neutralization scale, corresponding to a doubling of the measured titer
+- Denominator — 30 hospitalized infants and 60 matched controls with the required specimens. The source cohort had 64 qualifying admissions in the age window.
+- Window — First six months of life, with cases identified in 2002–2007
+- Limits — The interval includes lower and higher odds. Controls did not meet the hospital case definition but could have had RSV. The selected case fraction cannot estimate admission incidence.
+
+[Nyiro 2016](SOURCES.md#27851799) · KILIFI-CORD-2002 · [PMID 27851799](https://pubmed.ncbi.nlm.nih.gov/27851799/)
+
+Article and tables · Statistical analysis, conditional logistic regression. Results following Figure 3, first six months combined.
+
+> Catalog note · The nested case-control study selected admissions in 2002–2007 from the Kilifi Birth Cohort. It shares location and years with the 2002–2005 Kilifi RSV follow-up (PMIDs 23059788 and 23983183). The exact participant overlap is unknown. Treat the samples as potentially overlapping.
+
+Clinical setting · [Respiratory surveillance at different ages](SETTINGS.md#rsv-course)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Lower respiratory illness in adults and infants](EVENTS.md#lower-airway) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
+Follow-up · [Cord antibody and later hospitalization in Kilifi](FOLLOWUP.md#kilifi-birth)
+
+Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-cord-admit)
+
+<a id="traski-simplex"></a>
+### traski-simplex · Herpes simplex reports during TraSki
+
+**Four herpes simplex reports accounted for 9.76% of the 41 events.** The percentage uses 41 events as its denominator. The number of distinct participants with this diagnosis is unavailable.
+
+- Single-arm TraSki study in Kiel · Adults with moderate-to-severe atopic dermatitis in the German TraSki study · Clinical safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Viral · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Count in a single treated series
+- Denominator — 16 participants. Thirteen had at least one of the 41 adverse events across all categories.
+- Window — Cumulative report during the 16-week study, without onset dates for this category
+- Limits — The report gives neither site nor laboratory confirmation. Herpes simplex does not by itself identify eczema herpeticum. Repeated reports in one person are possible.
+
+[TraSki 2023](SOURCES.md#dimdi-o-4056.02-2-0-aa7c9c-20230822133409) · NCT04556461 · [DIMDI-O-4056.02-2-0-AA7C9C-20230822133409](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf)
+
+Clinical study report · TraSki report, pp. 5 and 7, safety set and counts. Table 1, p. 12, event category. Compare Table 2, pp. 12–13, all events per person.
+
+> Catalog note · The German public report dated 22 August 2023 identifies TRA-WEI-0015-I and EudraCT 2019-000598-22. The US registration uses the same study code. This report contains results for the 16 adults described by Sander et al. (PMID 38531691). Table 1 counts events. Table 2 counts all adverse events per participant without identifying who experienced a particular diagnosis.
+
+> Checked against · [Study code and registration, report p. 2](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=2) · [Paired measurements and results, pp. 5–6](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=5) · [Event counts, Tables 1–2, pp. 12–13](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=12) · [EU register, German entry](https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-000598-22/DE)
+
+Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[Herpes simplex and eczema herpeticum](EVENTS.md#simplex) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Follow-up · [Paired skin measurements and adverse-event reports](FOLLOWUP.md#traski-series)
+
+Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13) · [Viral events in eczema](ATLAS.md#skin-viral)
+
+[Measurement index and dictionary terms](MEASURES.md#traski-simplex)
+
+<a id="traski-cold"></a>
+### traski-cold · Common cold reports during TraSki
+
+**Three common cold reports accounted for 7.32% of events.** The percentage uses 41 events as its denominator. The number of distinct participants with this diagnosis is unavailable.
+
+- Single-arm TraSki study in Kiel · Adults with moderate-to-severe atopic dermatitis in the German TraSki study · Clinical safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Count in a single treated series
+- Denominator — 16 participants. Thirteen had at least one of the 41 adverse events across all categories.
+- Window — Cumulative report during the 16-week study, without onset dates for this category
+- Limits — The label is syndromic. The separate COVID-19 category cannot establish the cause of a reported cold.
+
+[TraSki 2023](SOURCES.md#dimdi-o-4056.02-2-0-aa7c9c-20230822133409) · NCT04556461 · [DIMDI-O-4056.02-2-0-AA7C9C-20230822133409](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf)
+
+Clinical study report · TraSki report, pp. 5 and 7, safety set and counts. Table 1, p. 12, event category. Compare Table 2, pp. 12–13, all events per person.
+
+> Catalog note · The German public report dated 22 August 2023 identifies TRA-WEI-0015-I and EudraCT 2019-000598-22. The US registration uses the same study code. This report contains results for the 16 adults described by Sander et al. (PMID 38531691). Table 1 counts events. Table 2 counts all adverse events per participant without identifying who experienced a particular diagnosis.
+
+> Checked against · [Study code and registration, report p. 2](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=2) · [Paired measurements and results, pp. 5–6](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=5) · [Event counts, Tables 1–2, pp. 12–13](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=12) · [EU register, German entry](https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-000598-22/DE)
+
+Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
+
+[Measurement index and dictionary terms](MEASURES.md#traski-cold)
+
+<a id="traski-covid"></a>
+### traski-covid · COVID-19 reports during TraSki
+
+**Two COVID-19 reports accounted for 4.88% of events.** The percentage uses 41 events as its denominator. The number of distinct participants with this diagnosis is unavailable.
+
+- Single-arm TraSki study in Kiel · Adults with moderate-to-severe atopic dermatitis in the German TraSki study · Clinical safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Viral · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Count in a single treated series
+- Denominator — 16 participants. Thirteen had at least one of the 41 adverse events across all categories.
+- Window — Cumulative report during the 16-week study, without onset dates for this category
+- Limits — The table does not describe testing coverage or overlap between people with cold and COVID-19 reports.
+
+[TraSki 2023](SOURCES.md#dimdi-o-4056.02-2-0-aa7c9c-20230822133409) · NCT04556461 · [DIMDI-O-4056.02-2-0-AA7C9C-20230822133409](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf)
+
+Clinical study report · TraSki report, pp. 5 and 7, safety set and counts. Table 1, p. 12, event category. Compare Table 2, pp. 12–13, all events per person.
+
+> Catalog note · The German public report dated 22 August 2023 identifies TRA-WEI-0015-I and EudraCT 2019-000598-22. The US registration uses the same study code. This report contains results for the 16 adults described by Sander et al. (PMID 38531691). Table 1 counts events. Table 2 counts all adverse events per participant without identifying who experienced a particular diagnosis.
+
+> Checked against · [Study code and registration, report p. 2](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=2) · [Paired measurements and results, pp. 5–6](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=5) · [Event counts, Tables 1–2, pp. 12–13](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=12) · [EU register, German entry](https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-000598-22/DE)
+
+Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
+
+[Measurement index and dictionary terms](MEASURES.md#traski-covid)
+
+<a id="traski-skin"></a>
+### traski-skin · Pityriasis versicolor in the TraSki safety table
+
+**One report of pityriasis versicolor accounted for 2.44% of events.** The percentage uses 41 events as its denominator. The number of distinct participants with this diagnosis is unavailable.
+
+- Single-arm TraSki study in Kiel · Adults with moderate-to-severe atopic dermatitis in the German TraSki study · Clinical safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Fungal · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Count in a single treated series
+- Denominator — 16 participants. Thirteen had at least one of the 41 adverse events across all categories.
+- Window — Cumulative report during the 16-week study, without onset dates for this category
+- Limits — This named skin diagnosis is separate from worsening dermatitis. The safety listing does not say whether the infection required systemic treatment.
+
+[TraSki 2023](SOURCES.md#dimdi-o-4056.02-2-0-aa7c9c-20230822133409) · NCT04556461 · [DIMDI-O-4056.02-2-0-AA7C9C-20230822133409](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf)
+
+Clinical study report · TraSki report, pp. 5 and 7, safety set and counts. Table 1, p. 12, event category. Compare Table 2, pp. 12–13, all events per person.
+
+> Catalog note · The German public report dated 22 August 2023 identifies TRA-WEI-0015-I and EudraCT 2019-000598-22. The US registration uses the same study code. This report contains results for the 16 adults described by Sander et al. (PMID 38531691). Table 1 counts events. Table 2 counts all adverse events per participant without identifying who experienced a particular diagnosis.
+
+> Checked against · [Study code and registration, report p. 2](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=2) · [Paired measurements and results, pp. 5–6](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=5) · [Event counts, Tables 1–2, pp. 12–13](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=12) · [EU register, German entry](https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-000598-22/DE)
+
+Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
+
+[Measurement index and dictionary terms](MEASURES.md#traski-skin)
+
+<a id="nav-severe"></a>
+### nav-severe · Participants with a severe infection
+
+**46/528 vs 46/531 participants had a severe infection, reported as 8.7% in each group.** No interval for the difference in the published safety paragraph. Equal displayed percentages do not establish equivalence.
+
+- Randomized placebo-controlled trial · Adolescents and adults with severe uncontrolled asthma in NAVIGATOR · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Tezepelumab versus placebo
+- Denominator — 528 vs 531 treated participants
+- Window — Trial safety follow-up. The publication does not state a separate end date for this category in the safety paragraph.
+- Limits — Severe infection is a separate classification from an asthma attack, an upper respiratory diagnosis or any serious adverse event. A person can contribute to several categories.
+
+[Menzies-Gow 2021](SOURCES.md#33979488) · NCT03347279 · [PMID 33979488](https://pubmed.ncbi.nlm.nih.gov/33979488/)
+
+Article and tables · Menzies-Gow et al. 2021, Results, Safety, severe infections. Participant flow for the treated denominators.
+
+> Catalog note · NAVIGATOR randomized 529 and 532 participants. The analyses include the 528 and 531 who received active treatment or placebo. Biomarker rows give visit-specific counts. Table 2 includes all treated participants for the key lung function analysis using multiple imputation. The later lung function paper and the trial registry are other accounts of the same trial.
+
+> Checked against · [NAVIGATOR results, including disease activity and lung function](https://clinicaltrials.gov/study/NCT03347279?tab=results)
+
+Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+Follow-up · [Lower attack rates and severe infections in NAVIGATOR](FOLLOWUP.md#nav-illness-groups)
+
+Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
+
+[Measurement index and dictionary terms](MEASURES.md#nav-severe)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -44166,7 +45738,11 @@ Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
 [Simpson 2023](SOURCES.md#37315812) · ADRN-09 · [PMID 37315812](https://pubmed.ncbi.nlm.nih.gov/37315812/)
 
-Article and tables · Results, study population and Table 1, with baseline colonization in the abstract
+Article and tables · Simpson et al., Results, Characteristics of study population and skin colonization at entry. Table I gives the groups.
+
+> Catalog note · ADRN-09 randomized 72 adults and analyzed 71. Each figure gives the number with data at each visit. In Figure 7B the day 3 total of 66 disagrees with the printed groups of 45 and 23. We use the consistent day 42 row and keep the registry model populations separate.
+
+> Checked against · [Simpson et al., baseline population and carriage · dermatitis-carriage](https://www.jacionline.org/article/S0091-6749(23)00754-6/fulltext)
 
 Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
@@ -46613,3 +48189,101 @@ Abstract and author thesis · Renner et al., Subjects and Concluding remarks. Kr
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#switch-series)
+
+<a id="kingston-scan"></a>
+### kingston-scan · Palpable spleen and colloid uptake in a selected subgroup
+
+**Eleven of 12 children with a palpable spleen showed no uptake. Their pit counts ranged from 9% to 18%. The child with uptake had a count of 3%. Neither of the other two children had detectable uptake.** Small selected series. No interval for agreement was reported.
+
+- Longitudinal observational cohort · Children with homozygous sickle cell anemia followed in Kingston, Jamaica · Red cells and spleen
+- Index · Inborn disorder · Clinical association · Blood with paired assessment
+- Comparison — Examination findings, pitted red cells and splenic uptake in the same children
+- Denominator — 14 of the 130 children underwent scans for clinical indications. Twelve had a palpable spleen and two had never had one felt on examination.
+- Window — During follow-up in early childhood, with scans obtained when clinically indicated
+- Limits — One child without uptake had a normal pit count. Palpation is different from measured volume. Clinical indications for scanning prevent estimating the accuracy of a test in the entire cohort.
+
+[Rogers 1982](SOURCES.md#7092288) · KINGSTON-PIT-1976 · [PMID 7092288](https://pubmed.ncbi.nlm.nih.gov/7092288/)
+
+Article and tables · Methods and Results, pp. 339–340, 14 clinically indicated scans. Discussion, p. 341, interpretation of the 10% cutoff.
+
+> Catalog note · The Kingston series includes 130 children with sickle cell anemia. The 14 scanned children, the 52 with testing by age one and the seven with severe illness are subsets of that series. Their overlap is only partly described. Reference distributions in Figure 2 include a separate comparison after splenectomy. This study is separate from BABY HUG.
+
+Questions · [Size and function of the spleen](ATLAS.md#infant-spleen)
+
+[Measurement index and dictionary terms](MEASURES.md#kingston-scan)
+
+<a id="kingston-pits"></a>
+### kingston-pits · Age at the first recorded high pitted red cell count
+
+**17/52 had reached the study threshold by 12 months. The remaining 35 had a later rise or none recorded.** Descriptive counts from Table 2. The study selected the cutoff.
+
+- Longitudinal observational cohort · Children with homozygous sickle cell anemia followed in Kingston, Jamaica · Peripheral blood
+- Index · Inborn disorder · Response classification · Blood or serum
+- Comparison — A pitted red cell fraction of at least 10% by age one versus a later rise or none recorded
+- Denominator — 52 of 130 children had a first measurement at or before age 12 months
+- Window — Serial testing over as much as 18 months, with classification by age 12 months
+- Limits — The first observed high value depends on visit timing. A count can rise by the visit for an infection. This classification does not measure the size of the spleen.
+
+[Rogers 1982](SOURCES.md#7092288) · KINGSTON-PIT-1976 · [PMID 7092288](https://pubmed.ncbi.nlm.nih.gov/7092288/)
+
+Article and tables · Methods, p. 339. Table 2 and Discussion, p. 341, first raised count and cutoff.
+
+> Catalog note · The Kingston series includes 130 children with sickle cell anemia. The 14 scanned children, the 52 with testing by age one and the seven with severe illness are subsets of that series. Their overlap is only partly described. Reference distributions in Figure 2 include a separate comparison after splenectomy. This study is separate from BABY HUG.
+
+Follow-up · [Age at elevated pit count and first severe infection](FOLLOWUP.md#kingston-early)
+
+Questions · [Size and function of the spleen](ATLAS.md#infant-spleen)
+
+[Measurement index and dictionary terms](MEASURES.md#kingston-pits)
+
+<a id="lyon-dr"></a>
+### lyon-dr · Monocyte HLA-DR across the first week
+
+**Median HLA-DR was 4,388, 4,940 and 6,603 antibodies bound per monocyte, respectively.** Interquartile ranges 2,697–7,713, 2,790–8,496 and 3,693–10,930.
+
+- Single-center observational cohort, 2005–2024 · Adults with septic shock in intensive care in Lyon, France · Circulating monocytes
+- Index · Acquired dysfunction · Cell state or expression · Blood or serum
+- Comparison — Available measurements at each of three study visits
+- Denominator — Of 1,023 adults, 899, 886 and 650 had measurements in successive windows. Discharge, death and missing measurements all change the groups.
+- Window — Days 1–2, 3–4 and 5–7 after study entry
+- Limits — The three medians come from changing groups. Subtracting them cannot estimate the typical change within an individual. This cohort observed recovery without assigning treatment.
+
+[Monneret 2025](SOURCES.md#40986015) · IMMUNOSEPSIS-LYON · [PMID 40986015](https://pubmed.ncbi.nlm.nih.gov/40986015/)
+
+Article and tables · Table 1, immune marker rows. Figure 1D and Supplementary Figure 2 for windows and measurements. Supplementary Methods, Patients.
+
+> [Source notice](https://pmc.ncbi.nlm.nih.gov/articles/PMC12640307/) · The publisher restored the cropped lower parts of Figure 2, panels G and H. The estimates here are from Table 1, Figures 1C–D and 3C, and the supplementary material.
+
+> Catalog note · IMMUNOSEPSIS is a single-center cohort assembled in Lyon from March 2005 through December 2024. The study excluded pre-existing immunosuppression and participation in interventions that could affect the immune results. Entry definitions changed over time. The counts at successive visits describe available samples. The adjusted models also depend on prior outcomes. Earlier reports from this center could share participants. Supplementary Methods lists two registrations for successive versions of IMMUNOSEPSIS. Their dates cover parts of the study period. Neither registration supplies the denominator for this analysis. The authors time measurements from study inclusion and plot events from ICU admission.
+
+> Checked against · [Supplement, pp. 2–4, eligibility, blinded review and competing events](https://pmc-oa-opendata.s3.amazonaws.com/PMC12504386.1/134_2025_8110_MOESM1_ESM.pdf#page=2) · [Supplementary Figure 2, sample availability](https://pmc-oa-opendata.s3.amazonaws.com/PMC12504386.1/134_2025_8110_MOESM2_ESM.pdf#page=3) · [Figure 3C, adjusted models on PDF p. 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12504386.1/PMC12504386.1.pdf#page=8)
+
+Follow-up · [Changing marker associations in intensive care](FOLLOWUP.md#lyon-icu-first)
+
+Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+
+[Measurement index and dictionary terms](MEASURES.md#lyon-dr)
+
+<a id="kilifi-cord"></a>
+### kilifi-cord · Cord neutralizing activity before RSV hospitalization
+
+**Mean log₂ neutralizing titers were 10.65 in the admission group and 10.8 in controls.** 95% CIs 10.3–11.0 and 10.6–11.1, respectively. P = .4 for the comparison.
+
+- Matched case-control analysis within a birth cohort · Infants in a nested study of the Kilifi Birth Cohort, Kenya · Umbilical cord blood
+- Index · Community cohort · Antibody activity · Maternal and infant blood
+- Comparison — Infants later admitted with confirmed RSV lower respiratory illness versus controls matched on birth date and location
+- Denominator — 30 of 64 qualifying infants had stored cord blood and both required follow-up specimens. The investigators selected 60 controls, two per case.
+- Window — At birth, before clinical follow-up through the first six months
+- Limits — This is naturally acquired maternal antibody. The study did not assign an antibody product. Requiring follow-up specimens after the cord measurement may select a different subset of infants.
+
+[Nyiro 2016](SOURCES.md#27851799) · KILIFI-CORD-2002 · [PMID 27851799](https://pubmed.ncbi.nlm.nih.gov/27851799/)
+
+Article and tables · Study site and population. Results, sample selection before Table 1 and cord concentrations before Figure 1.
+
+> Catalog note · The nested case-control study selected admissions in 2002–2007 from the Kilifi Birth Cohort. It shares location and years with the 2002–2005 Kilifi RSV follow-up (PMIDs 23059788 and 23983183). The exact participant overlap is unknown. Treat the samples as potentially overlapping.
+
+Follow-up · [Cord antibody and later hospitalization in Kilifi](FOLLOWUP.md#kilifi-birth)
+
+Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-cord)

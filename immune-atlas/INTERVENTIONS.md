@@ -138,7 +138,7 @@ The eczema score combines several signs. Individual safety labels in the trial a
 - Population · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 - IDSA · Supplementary Table 2, row 21 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#pt.dupilumab) · 20 HOST · 23 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.dupilumab) · 23 HOST · 23 PATHOGEN · 0 context
 
 <a id="tx-drug.emapalumab"></a>
 ### Emapalumab
@@ -272,7 +272,7 @@ The bronchial biopsy analysis included fewer people than the trial’s safety ta
   - Adults with uncontrolled asthma in the CASCADE bronchial biopsy study · Tezepelumab versus placebo
 - Population · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
 
-[All indexed observations](DICTIONARY.md#drug.tezepelumab) · 17 HOST · 6 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.tezepelumab) · 23 HOST · 9 PATHOGEN · 0 context
 
 <a id="tx-drug.tocilizumab"></a>
 ### Tocilizumab
@@ -300,7 +300,7 @@ A vaccine trial measured a serum response. A pooled safety analysis counted skin
 - Population · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 - IDSA · Supplementary Table 2, row 39 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#pt.tralokinumab) · 6 HOST · 5 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.tralokinumab) · 6 HOST · 9 PATHOGEN · 0 context
 
 <a id="tx-pt.ustekinumab"></a>
 ### Ustekinumab (anti-IL-12/23)
@@ -1308,7 +1308,7 @@ The trial compared two units with one. The report gives overall infection counts
   - Children and young adults with hematologic cancers, ages 1.1–21.4 at transplantation · Both groups combined for counts, with a separate comparison by randomized assignment
 - Population · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
-[All indexed observations](DICTIONARY.md#pt.cord-graft) · 4 HOST · 6 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.cord-graft) · 6 HOST · 8 PATHOGEN · 0 context
 
 
 ## Infection prevention and monitoring
@@ -1349,7 +1349,7 @@ The pediatric trial compared antiretroviral regimens in children living with HIV
   - Children with HIV in Tororo, Uganda, either starting antiretroviral treatment or already receiving it · Lopinavir–ritonavir based vs nonnucleoside reverse transcriptase inhibitor based treatment
 - Population · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
 
-[All indexed observations](DICTIONARY.md#pt.art) · 16 HOST · 18 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.art) · 17 HOST · 19 PATHOGEN · 1 context
 
 <a id="tx-pt.antiviral-prophylaxis"></a>
 ### Antiviral prophylaxis
@@ -1456,7 +1456,7 @@ In Bangladesh, researchers tested milk from a subset of mothers and counted conf
   - Infants of pregnant trial participants in Bangladesh · Maternal influenza versus pneumococcal vaccination
 - Population · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
 
-[All indexed observations](DICTIONARY.md#pt.maternal-flu) · 7 HOST · 8 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.maternal-flu) · 11 HOST · 13 PATHOGEN · 0 context
 
 <a id="tx-pt.maternal-rsv"></a>
 ### Maternal RSV vaccination
@@ -1469,7 +1469,7 @@ The transfer analysis separated vaccinated families by time to delivery. The sev
   - Pregnant participants and infants in the multinational MATISSE trial · Maternal vaccine versus placebo
 - Population · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
 
-[All indexed observations](DICTIONARY.md#pt.maternal-rsv) · 2 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.maternal-rsv) · 6 HOST · 9 PATHOGEN · 0 context
 
 <a id="tx-pt.maternal-gbs"></a>
 ### Maternal vaccination against group B streptococcus
@@ -1519,7 +1519,7 @@ The trial in adults with HIV distinguished responses to individual vaccine compo
   - Adults living with HIV in the Johannesburg vaccine trial · Inactivated influenza vaccine vs saline
 - Population · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
-[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 65 HOST · 29 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 66 HOST · 30 PATHOGEN · 1 context
 
 
 ## Vaccines against bacterial disease
@@ -1971,7 +1971,7 @@ The larger Kampala study assessed iron markers and recorded malaria in the same 
   - Children aged 18 months to under five in Kampala with elevated zinc protoporphyrin, enrolled after cerebral malaria, severe malarial anemia or in the community · Delayed vs immediate iron
 - Population · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
 
-[All indexed observations](DICTIONARY.md#pt.iron) · 10 HOST · 7 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.iron) · 14 HOST · 7 PATHOGEN · 0 context
 
 <a id="tx-pt.peanut-oit"></a>
 ### Peanut oral immunotherapy

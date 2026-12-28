@@ -36,13 +36,14 @@
       "event.bk",
       "event.bk-kidney"
     ],
-    "reading": "Detection in blood and disease affecting a kidney graft have different ascertainment rules. Graft injury can have other causes, and biopsy populations are selected.",
+    "reading": "Detection in blood, symptomatic bladder disease and kidney graft injury have different ascertainment rules. Biopsies select a subset and graft injury can have other causes.",
     "related": [
       "kidney",
       "testing"
     ],
     "uses": {
       "Reported finding": [
+        "lad-third-bk",
         "transform-bk-any",
         "transform-bk-blood",
         "transform-bk-organ",
@@ -96,6 +97,7 @@
         "gvhd-acute",
         "gvhd-chronic",
         "hanno-event",
+        "lad-cord-cmv",
         "liver-poly-event",
         "lung-blood-group",
         "lung-dual-test",
@@ -246,7 +248,8 @@
     "uses": {
       "Reported finding": [
         "ad-flg-history",
-        "tralo-eczema"
+        "tralo-eczema",
+        "traski-simplex"
       ],
       "Part of a broader result": [
         "ad-meta-eight",
@@ -293,6 +296,7 @@
       "Reported finding": [
         "P06-P1",
         "adcc-children",
+        "cascade-influenza",
         "clinic-influenza",
         "dhaka-infant",
         "fi-kt-admission",
@@ -308,6 +312,7 @@
         "four-season-pcr",
         "granzyme-later",
         "hiv-flu",
+        "hiv-flu-strata",
         "mali-flu",
         "mf-cases",
         "mf-relative",
@@ -316,10 +321,15 @@
         "sa-fc-disease",
         "sa-infant",
         "sa-mothers-hiv",
+        "sa-paired-cases",
+        "sa-serial-illness",
+        "sa-stalk-outcome",
         "sot-flu-any",
         "sot-flu-screen",
         "sot-flu-symptoms",
         "sot-tran-cases",
+        "soweto-confirmed",
+        "soweto-h1n1",
         "srl-flu-season",
         "uptake-case-titers",
         "uptake-illness",
@@ -403,6 +413,7 @@
     ],
     "uses": {
       "Reported finding": [
+        "kilifi-cord-admit",
         "kilifi-repeat",
         "kilifi-severe",
         "matisse-primary",
@@ -410,6 +421,11 @@
         "matisse-severe-180",
         "matisse-severe-90",
         "neonatal-rsv",
+        "prepare-primary",
+        "prepare-sa-birth",
+        "prepare-sa-disease",
+        "prepare-sa-hypoxemia",
+        "prepare-severe",
         "rsv-admissions",
         "rsv-older-cases",
         "rsv-older-hospital",
@@ -501,6 +517,7 @@
         "renal-care-december",
         "renal-care-matched",
         "thymic-cases",
+        "traski-covid",
         "vroom-hospital",
         "vroom-infections"
       ],
@@ -1174,12 +1191,18 @@
     ],
     "uses": {
       "Reported finding": [
+        "kilifi-cord-admit",
         "leap-lri",
         "matisse-primary",
         "matisse-primary-severe",
         "matisse-severe-180",
         "matisse-severe-90",
-        "neonatal-rsv"
+        "neonatal-rsv",
+        "prepare-primary",
+        "prepare-sa-birth",
+        "prepare-sa-disease",
+        "prepare-sa-hypoxemia",
+        "prepare-severe"
       ]
     }
   },
@@ -1274,6 +1297,7 @@
         "flu-age-pneumonia",
         "gout-pneumonia",
         "italy-ibr-pneumonia",
+        "lad-cord-history",
         "lad-pneumonia",
         "mhc-initial",
         "mhc-pneumonia",
@@ -1455,7 +1479,8 @@
         "peds-us-skin",
         "petite-eczema",
         "petite-impetigo",
-        "tralo-skin"
+        "tralo-skin",
+        "traski-skin"
       ],
       "Part of a broader result": [
         "ad-meta-eight",
@@ -1519,6 +1544,7 @@
         "tonsil-episodes",
         "tonsil-history-two",
         "tralo-urti",
+        "traski-cold",
         "ureca-colds",
         "visara-sinus",
         "vitiligo-nose",
@@ -1695,6 +1721,7 @@
     ],
     "uses": {
       "Reported finding": [
+        "lad-cord-fever",
         "lenograstim-febrile",
         "marrow-fever",
         "pal-fever",
@@ -1770,6 +1797,8 @@
         "infect-early",
         "infect-later",
         "infect-outcomes",
+        "lyon-icu",
+        "lyon-icu-dr",
         "measles-berlin",
         "measles-later",
         "mott-illness",
@@ -1936,6 +1965,7 @@
         "french-sepsis",
         "injury-late",
         "injury-timing",
+        "lad-cord-sepsis",
         "trauma-shock-a",
         "trauma-shock-b"
       ],
@@ -1956,6 +1986,8 @@
         "grid-acquisition",
         "icu-combined-course",
         "icu-myeloid-illness",
+        "lyon-icu",
+        "lyon-icu-dr",
         "oulu-biopsy-followup",
         "oulu-collagen-followup",
         "oulu-course",
@@ -2057,6 +2089,8 @@
         "informs-steroids",
         "injury-late",
         "ipex-infections",
+        "kingston-first",
+        "kingston-severe",
         "lenograstim-illness",
         "liver-plasma-followup",
         "measles-berlin",
@@ -2186,6 +2220,7 @@
         "iron-fever",
         "iron-malaria-stay",
         "iron-visits",
+        "kilifi-cord-admit",
         "lad-admissions",
         "lupus-adjustment",
         "lupus-admission",
@@ -2301,7 +2336,9 @@
         "care2-extension",
         "carnk-early",
         "carnk-registered-events",
+        "cascade-influenza",
         "cascade-nose",
+        "cascade-severe",
         "cat-respiratory",
         "dara-infections",
         "elevate-density",
@@ -2333,6 +2370,7 @@
         "mind-safety",
         "mkd-infections",
         "nav-illness",
+        "nav-severe",
         "neo-respiratory",
         "newdiabetes-infection",
         "palisade-ge",
@@ -2366,6 +2404,10 @@
         "transform-fungal",
         "transform-viral",
         "traps-infections",
+        "traski-cold",
+        "traski-covid",
+        "traski-simplex",
+        "traski-skin",
         "varsity-adverse",
         "vexas-anakinra",
         "vexas-azacitidine",
@@ -2445,6 +2487,8 @@
         "good-history",
         "higm4-history",
         "icos-infections",
+        "lad-cord-fever",
+        "lad-cord-history",
         "lad-pneumonia",
         "lad2-course",
         "lad2-lifetime",
@@ -2476,7 +2520,8 @@
     "terms": [
       "ev.serious-or-severe-infection",
       "ev.serious-infection-adverse-event",
-      "event.serious-report"
+      "event.serious-report",
+      "event.special-interest"
     ],
     "reading": "Safety reporting can define seriousness by hospitalization or consequences. Clinical severity can instead be a graded assessment. Look for the study’s specific definition and follow-up time.",
     "related": [
@@ -2508,6 +2553,8 @@
         "caps-registry-serious",
         "care-serious",
         "carnk-early",
+        "cascade-influenza",
+        "cascade-severe",
         "cgd-repeats",
         "cll-before-after",
         "cord-expanded-viral",
@@ -2529,6 +2576,8 @@
         "ipi-alone-records",
         "ipi-combo-records",
         "isa-infection",
+        "kingston-first",
+        "kingston-severe",
         "lad2-lifetime",
         "melanoma-infection",
         "ms-ig",
@@ -2536,6 +2585,7 @@
         "ms-serious",
         "myeloma-cohort-stage",
         "myeloma-serious",
+        "nav-severe",
         "opera-serious",
         "oral-surveillance-serious",
         "psoriasis-serious",
@@ -2648,7 +2698,8 @@
         "caps-suspected",
         "ig-meta-current",
         "ig-meta-earlier",
-        "ig-meta-transplant"
+        "ig-meta-transplant",
+        "lad-cord-sepsis"
       ],
       "Case or testing criterion": [
         "cvid-trough",
@@ -2656,6 +2707,8 @@
         "italy-ibr-pneumonia",
         "lad-pneumonia",
         "lenograstim-illness",
+        "lyon-icu",
+        "lyon-icu-dr",
         "mhc-initial",
         "mhc-pneumonia",
         "myeloma-invasive",

@@ -17,7 +17,9 @@ EUDRACT-2014-001372-66	Tacrolimus monotherapy in kidney transplant recipients at
 EUDRACT-2015-000939-33	VARSITY · Vedolizumab and adalimumab for ulcerative colitis	18 Years – 85 Years	Multi-country
 EUDRACT-2015-004458-16	LIBERTY AD ADOL · Adolescent atopic dermatitis	12 Years – 17 Years	Multi-country
 EUDRACT-2016-004997-16	LIBERTY AD PEDS · Childhood atopic dermatitis with topical therapy	6 Years – 11 Years	Multi-country
+EUDRACT-2018-002069-21	CASCADE · Tezepelumab and airway inflammation in adults with uncontrolled asthma	18 Years – 75 Years	Multi-country
 EUDRACT-2019-000560-22	MATIC · House dust mite allergy in children	5 Years – 11 Years	Multi-country
+EUDRACT-2019-000598-22	TraSki · Effects of tralokinumab on skin barrier function in atopic dermatitis	From 18 Years	Germany
 EUDRACT-2020-000314-15	BALISTAD · Skin barrier function in atopic dermatitis	12 Years – 65 Years	Multi-country
 EUDRACT-2020-001518-40	PELISTAD · Skin barrier function in children	6 Years – 11 Years	Multi-country
 EUDRACT-2021-004558-44	RECOVAC · Repeat vaccination in kidney transplant recipients	From 18 Years	Netherlands
@@ -120,6 +122,7 @@ NCT01446289	Immune Response Induced by a Vaccine Against Group B Streptococcus a
 NCT01459562	First in Human Study of an Anti-IFN Gamma Monoclonal Antibody in Healthy Volunteers	18 Years – 50 Years	United Kingdom
 NCT01484496	A Study of Belimumab Administered Subcutaneously in Subjects With Systemic Lupus Erythematosus (SLE)	From 18 Years	Multi-country
 NCT01500733	PCI-32765 for Special Cases of Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma	From 18 Years	United States
+NCT01527825	Immunogenicity and Safety of Different Dosing Schedules of Trivalent Influenza Vaccine in HIV-infected Pregnant Women	18 Years – 39 Years	South Africa
 NCT01548404	Study of Dupilumab in Adult Patients With Extrinsic Moderate-to-Severe Atopic Dermatitis	From 18 Years	Multi-country
 NCT01552369	"CMV Antiviral Prevention Strategies in D+R-Liver Transplants (""CAPSIL"")"	18 Years – 99 Years	United States
 NCT01590095	WASH Benefits Bangladesh	1 Day – 63 Years	Bangladesh
@@ -177,6 +180,7 @@ NCT02477696	Study of Acalabrutinib (ACP-196) Versus Ibrutinib in Previously Trea
 NCT02497469	An Efficacy and Safety Study of Vedolizumab Intravenous (IV) Compared to Adalimumab Subcutaneous (SC) in Participants With Ulcerative Colitis	18 Years – 85 Years	Multi-country
 NCT02538172	Cell-mediated Immunity for Prevention of CMV Disease	From 18 Years	Switzerland
 NCT02545868	A Study to Evaluate the Effects of Ocrelizumab on Immune Responses In Participants With Relapsing Forms of Multiple Sclerosis	18 Years – 55 Years	Multi-country
+NCT02624947	A Study to Determine the Safety and Efficacy of the RSV F Vaccine to Protect Infants Via Maternal Immunization	18 Years – 40 Years	Multi-country
 NCT02635776	Peanut Allergy Oral Immunotherapy Study of AR101 for Desensitization in Children and Adults (PALISADE)	4 Years – 55 Years	Multi-country
 NCT02655458	Elotuzumab in Autologous Stem Cell Transplantation (ASCT) and Lenalidomide Maintenance for Multiple Myeloma	From 18 Years	United States
 NCT02671175	Post-discharge Malaria Chemoprevention(PMC) Study	60 Months	Multi-country
@@ -187,6 +191,7 @@ NCT02731729	Ipilimumab vs Ipilimumab Plus Nivolumab in Patients With Stage III-I
 NCT02751255	Daratumumab in Combination With ATRA	From 18 Years	Netherlands
 NCT02755649	A Study to Assess the Efficacy and Safety of Dupilumab in Participants With Severe Atopic Dermatitis (AD) That Are Not Controlled With Oral Cyclosporine A (CSA) or for Those Who Cannot Take Oral CSA Because it is Not Medically Advisable	From 18 Years	Multi-country
 NCT02755948	Cell Mediated Immunity Against RSV and Influenza in a Human Experimental Challenge	18 Years – 55 Years	United Kingdom
+NCT02803346	Evaluation of Immunosuppression in Septic Shock: Biomarkers and Pharmacological Restoration (IMMUNOSEPSIS)	From 18 Years	France
 NCT02847598	Study to Evaluate BIIB059 (Litifilimab) in Cutaneous Lupus Erythematosus (CLE) With or Without Systemic Lupus Erythematosus (SLE)	18 Years – 75 Years	Multi-country
 NCT02878330	A Study to Evaluate the Safety and Efficacy of MEDI8897 for the Prevention of Medically Attended RSV LRTI in Healthy Preterm Infants.	365 Days	Multi-country
 NCT02910583	Ibrutinib Plus Venetoclax in Subjects With Treatment-naive Chronic Lymphocytic Leukemia /Small Lymphocytic Lymphoma (CLL/SLL)	18 Years – 70 Years	Multi-country
@@ -234,6 +239,7 @@ NCT03995108	Efficacy and Safety Study of Mavorixafor in Participants With Warts,
 NCT04038047	A Prospective Study to Evaluate Biological and Clinical Effects of Significantly Corrected CFTR Function	From 12 Years	United States
 NCT04052425	Topical Ruxolitinib Evaluation in Vitiligo Study 1 (TRuE-V1)	From 12 Years	Multi-country
 NCT04057573	Topical Ruxolitinib Evaluation in Vitiligo Study 2 (TRuE-V2)	From 12 Years	Multi-country
+NCT04067674	Septic Shock-induced Immunosuppression	From 18 Years	France
 NCT04145219	House Dust Mite Allergy Trial In Children	5 Years – 11 Years	Multi-country
 NCT04152161	Bacille Calmette Guerin (BCG) Revaccination of Healthy Adolescents for the Prevention of Mycobacterium Tuberculosis Sustained Infection	10 Years – 18 Years	South Africa
 NCT04193189	B-Enhancement of HBV Vaccination in Persons Living With HIV (BEe-HIVe): Evaluation of HEPLISAV-B	18 Years – 70 Years	Multi-country
@@ -250,6 +256,7 @@ NCT04530344	Assess the Long Term Efficacy and Safety of Ruxolitinib Cream in Par
 NCT04537663	Prevention Of Respiratory Tract Infection And Covid-19 Through BCG Vaccination In Vulnerable Older Adults	From 60 Years	Netherlands
 NCT04538794	A Study of CDX-0159 in Patients With Chronic Spontaneous Urticaria	18 Years – 75 Years	Multi-country
 NCT04548869	A Single Dose Study of the Safety, Pharmacokinetics and Pharmacodynamics of CDX-0159 in Patients With Cold Contact Urticaria, Symptomatic Dermographism, or Cholinergic Urticaria	18 Years – 75 Years	Germany
+NCT04556461	Effects of Tralokinumab Treatment of Atopic Dermatitis on Skin Barrier Function	From 18 Years	Germany
 NCT04558918	Study of Efficacy and Safety of Twice Daily Oral LNP023 in Adult PNH Patients With Residual Anemia Despite Anti-C5 Antibody Treatment	From 18 Years	Multi-country
 NCT04718870	Dupilumab-PEdiatric Skin Barrier Function and LIpidomics STudy in Patients With Atopic Dermatitis	6 Years – 11 Years	Multi-country
 NCT04754698	COVID-19 CoronaVac in Patients With Autoimmune Rheumatic Diseases and HIV/AIDS	From 18 Years	Brazil

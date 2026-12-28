@@ -270,7 +270,16 @@ def validate_context(data, entries, obs, sources, terms):
     for k, s in sources.items():
         references(s, "registrations", regs, required=False)
         referenced.update(s["registrations"])
-        if re.fullmatch(r"DNB-[0-9]{9}[0-9X]", k):
+        if k.startswith("DIMDI-"):
+            # German clinical study reports can be public even when the EU
+            # registration has no results page. Preserve the document ID.
+            document = k.removeprefix("DIMDI-").replace(".", "_")
+            require(re.fullmatch(r"O-[A-Z0-9_]+(?:-[A-Z0-9]+)+", document)
+                    and s["access"] == "Clinical study report" and s.get("catalog_note")
+                    and any(ref.startswith("EUDRACT-") for ref in s["registrations"])
+                    and s["url"] == f"https://portal.dimdi.de/data/ctr/{document}.pdf",
+                    f"{k} inconsistent German clinical study report")
+        elif re.fullmatch(r"DNB-[0-9]{9}[0-9X]", k):
             require(s["access"] == "Doctoral dissertation" and s.get("catalog_note") and
                     s["url"] == f"https://d-nb.info/{k[4:]}/34",
                     f"{k} inconsistent German National Library record")
@@ -757,10 +766,19 @@ def evidence_review(data):
         notices.append(dict(source=source, status="Restored" if source in sources else "Withheld",
                             records=[k for k, row in obs.items() if row["source"] == source]))
 
+    # New warnings belong in the current review, outside the frozen cohort of notices.
+    original_sources = {row["source"] for row in notices}
+    later_notices = []
+    for source, study in sorted(sources.items()):
+        if study.get("pending_correction") and source not in original_sources:
+            nonempty(study, ("notice_url", "notice"))
+            later_notices.append(dict(source=source, status="Later warning",
+                                      records=[k for k, o in obs.items() if o["source"] == source]))
+
     counts = Counter(records.values())
     return dict(edition=baseline["edition"], commit=baseline["commit"], records=records,
                 labels=REVIEW_LABELS.copy(), pairs=pairs, families=families, notices=notices,
-                counts={key: counts[key] for key in REVIEW_LABELS})
+                later_notices=later_notices, counts={key: counts[key] for key in REVIEW_LABELS})
 
 
 def collection():
@@ -896,6 +914,8 @@ def validate(data):
         nonempty(s, ("title", "access", "author", "journal", "url"))
         if k.isdigit():
             require(s["url"] == f"https://pubmed.ncbi.nlm.nih.gov/{k}/", f"Wrong PMID for {k}")
+            nonempty(s, ("year",))
+        elif k.startswith("DIMDI-"):
             nonempty(s, ("year",))
         elif k.startswith("DNB-"):
             require(re.fullmatch(r"DNB-[0-9]{9}[0-9X]", k) and s.get("year"),
@@ -1384,12 +1404,13 @@ def verification_md(data, questions, obs, studies):
         out += ["| " + link("ATLAS.md", key, questions[key]["name"]) +
                 f" | {results} | {md(row['note'])} |"]
     out += ["", anchor("notices"), "## Correction notices", "",
-            "The first group had a warning in the earlier edition. The second group was withheld. "
-            "A report returns to the atlas only when the scope of the correction has been checked. "
+            "The original review includes reports with warnings and reports withheld in the earlier edition. "
+            "Later warnings identify additional reports whose correction scope is unresolved. "
+            "They do not change the original counts. "
             "The source entry gives the relevant notice and supporting references.", "",
             "| Report | Current status | Review |", "|---|---|---|"]
     withheld = {r["source"]: r for r in data["review"]}
-    for row in v["notices"]:
+    for row in v["notices"] + v["later_notices"]:
         key = row["source"]
         if key in withheld:
             label = link("SOURCES.md", "withheld", "PMID " + key)

@@ -618,7 +618,7 @@
     "clinical": "hiv-flu",
     "association": "",
     "timing": "Group results only",
-    "sequence": "Serology covered 97 vaccine recipients and 91 controls. The clinical comparison covered 255 and 251. The larger trial counts provide no separate outcome tally for the serology subset.",
+    "sequence": "The antibody and clinical tables both separate adults with no prior antiretroviral therapy from those on stable treatment. Serology covered 93 and 95, respectively. Clinical surveillance covered 157 and 349. The reports give no case counts specific to the serology subset.",
     "finding": "The vaccine and control group comparisons address both seroconversion and laboratory-confirmed illness.",
     "limit": "The group results do not supply the subsequent number of cases among responders and nonresponders. An individual association cannot be recovered from the two summaries."
   },
@@ -1889,5 +1889,230 @@
     "sequence": "Twelve people in Toronto underwent splenectomy. Seven had marrow measurements before and after surgery. The infection accounts describe all 12 by their earlier history.",
     "finding": "Granulocyte production returned to the normal category in six of seven. Some patients continued to have infections after surgery.",
     "limit": "The paper does not link the two changes for each person. Some infections may have preceded the second marrow examination. Illness itself often influenced selection for surgery."
+  },
+  {
+    "id": "cascade-paired",
+    "name": "Bronchial coverage and nasal illness",
+    "questions": [
+      "airway-cells"
+    ],
+    "measurement": "cascade-intact-points",
+    "clinical": "cascade-nose",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "Intact coverage was compared from baseline to the final treatment visit in 45 and 46 participants. The safety records cover 59 and 57 people. The registries give different end dates for safety reporting.",
+    "finding": "The article reports a difference of 2.20 percentage points in the change in intact coverage. The 22 and 21 people with nasopharyngitis contributed 28 and 22 episodes.",
+    "limit": "Some illnesses may have preceded the final tissue measurement. The report does not identify the cases among people with paired biopsies or link the two changes within a person."
+  },
+  {
+    "id": "sa-paired",
+    "name": "Earlier titers in three later influenza cases",
+    "questions": [
+      "influenza-hiv"
+    ],
+    "measurement": "sa-paired-hai",
+    "clinical": "sa-paired-cases",
+    "association": "sa-paired-cases",
+    "timing": "Among later cases",
+    "sequence": "Of 80 women with paired samples, three already had H1N1 illness by the second visit. Three others had confirmed H1N1 14–29 days after that visit.",
+    "finding": "One later case was above the 1:40 cutoff on both measures and two were below it.",
+    "limit": "The case profiles do not give vaccine efficacy or a risk estimate for a new patient. The time of illness determines whether a postvaccination measurement can be used."
+  },
+  {
+    "id": "sa-rise-after",
+    "name": "A fourfold rise around confirmed maternal illness",
+    "questions": [
+      "influenza-hiv"
+    ],
+    "measurement": "sa-case-rise",
+    "clinical": "sa-serial-illness",
+    "association": "sa-case-rise",
+    "timing": "Illness before testing",
+    "sequence": "Serial antibody follow-up began a month after assignment. Seventeen confirmed cases other than B/Yamagata occurred after that visit. Later blood samples were scheduled around delivery and 24 weeks postpartum.",
+    "finding": "Nine of the 17 cases met the serologic criterion. The median HAI titer before illness was 10 in those nine and 30 in the other eight (P = .083).",
+    "limit": "The rise describes an interval that includes illness. It is distinct from the initial vaccine response. Some confirmed cases had no recorded fourfold rise."
+  },
+  {
+    "id": "sa-stalk",
+    "name": "Two earlier antibody measures and ten later illnesses",
+    "questions": [
+      "influenza-hiv"
+    ],
+    "measurement": "sa-stalk-igg",
+    "clinical": "sa-stalk-outcome",
+    "association": "sa-stalk-outcome",
+    "timing": "Earlier measurement",
+    "sequence": "In the analysis of 140 pregnant women with HIV, the authors used the one-month measurement in vaccinated women and the baseline measurement in controls. They excluded earlier cases in vaccine recipients.",
+    "finding": "Ten women developed confirmed H1N1 illness. The model considered binding IgG and HAI together. Both adjusted estimates had intervals extending below and above one.",
+    "limit": "The measurements were not randomized. Different reference visits and few cases limit inference. This subgroup overlaps other analyses of the 2011 pregnancy trial."
+  },
+  {
+    "id": "soweto-groups",
+    "name": "Antibody response and confirmed H1N1 across vaccine schedules",
+    "questions": [
+      "influenza-hiv"
+    ],
+    "measurement": "soweto-hai",
+    "clinical": "soweto-h1n1",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The study followed all 800 participants for illness from enrollment. The seroconversion comparison used 680 women tested in the scheduled windows. Illness could precede the later samples.",
+    "finding": "Seroconversion was more frequent in the double-dose group than in the single-dose group. H1N1 illness was recorded in 8 of 265 and 14 of 266, respectively, with an imprecise relative efficacy estimate.",
+    "limit": "The trial compared active schedules. Neither these group totals nor the all-strain comparison estimates individual protection conditional on the measured response."
+  },
+  {
+    "id": "lad-cord",
+    "name": "CD18 recovery and a series of transplant complications",
+    "questions": [
+      "adhesion-restoration"
+    ],
+    "measurement": "lad-cord-marker",
+    "clinical": "lad-cord-sepsis",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "Five children had a day 60 CD18 assessment. The authors summarized complications over 8–38 months of follow-up.",
+    "finding": "All five results were described as normal. Two children had sepsis at some point after transplantation.",
+    "limit": "The report gives no comparison by marker level or separate count of cases beginning after the marker assessment. People and episodes are different denominators."
+  },
+  {
+    "id": "lad-third",
+    "name": "Neutrophil expression and illness during transplant care",
+    "questions": [
+      "adhesion-restoration"
+    ],
+    "measurement": "lad-third-cd18",
+    "clinical": "lad-third-bk",
+    "association": "lad-third-bk",
+    "timing": "Uncertain order",
+    "sequence": "The child had a day 28 marker result after the third transplant. The clinical account dates clearance of BK virus to before discharge but does not give the day of cystitis.",
+    "finding": "Both recovery of CD18 expression and bladder illness were documented in this child.",
+    "limit": "Either could have come first. The admission was already in progress. The report supplies neither an admission rate nor a comparison group."
+  },
+  {
+    "id": "lad-fever",
+    "name": "Admission history before the two-year marker assessment",
+    "questions": [
+      "adhesion-restoration"
+    ],
+    "measurement": "lad-cord-pairs",
+    "clinical": "lad-cord-fever",
+    "association": "lad-cord-pairs",
+    "timing": "Illness before testing",
+    "sequence": "Fever requiring hospital care preceded diagnosis. The authors evaluated granulocyte markers before cord blood transplantation and again at two years.",
+    "finding": "The clinical history accompanied low expression before transplantation. The follow-up account described normal expression at two years.",
+    "limit": "There is no comparable count of admissions before and after treatment. The later assessment cannot predict earlier events."
+  },
+  {
+    "id": "kingston-early",
+    "name": "Age at elevated pit count and first severe infection",
+    "questions": [
+      "infant-spleen"
+    ],
+    "measurement": "kingston-pits",
+    "clinical": "kingston-first",
+    "association": "kingston-first",
+    "timing": "Uncertain order",
+    "sequence": "The Kingston team followed 130 children. For 52 it had pit counts by age one and compared time to first severe illness by age at the first elevated count.",
+    "finding": "All four affected children in this subset belonged to the early-rise group. In the full series, six children had an earlier high result and one first had it during illness.",
+    "limit": "The groups were defined over the first year. The time comparison did not start everyone free of illness at a common first birthday. It cannot establish how well a measurement taken before illness would predict future events."
+  },
+  {
+    "id": "lyon-icu-first",
+    "name": "Changing marker associations in intensive care",
+    "questions": [
+      "monocyte-expression"
+    ],
+    "measurement": "lyon-dr",
+    "clinical": "lyon-icu-dr",
+    "association": "lyon-icu-dr",
+    "timing": "Earlier measurement",
+    "sequence": "Marker visits were timed from study inclusion. The event plot starts at ICU admission. Investigators excluded measurements after the first diagnosis and treated death and discharge as competing events.",
+    "finding": "Among 1,023 participants there were 190 first infections. The estimate for days 5–7 was higher than the two early estimates. Only 650 participants still had a measurement in that window.",
+    "limit": "Later availability selects a different group. The study did not assign treatment, establish that the association changed over time or exclude infection already developing before its clinical diagnosis."
+  },
+  {
+    "id": "prepare-groups",
+    "name": "Transfer ratios and the parent trial’s clinical endpoint",
+    "questions": [
+      "placental-rsv"
+    ],
+    "measurement": "prepare-transfer",
+    "clinical": "prepare-primary",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "Cord to maternal ratios were available in 3,839 pairs. The primary per-protocol clinical analysis followed 4,195 infants for 90 days.",
+    "finding": "The vaccine group had higher cord binding antibody despite a smaller cord to maternal ratio. The efficacy estimate for medically significant illness missed the prespecified criterion.",
+    "limit": "These aggregate results do not relate the ratio for each pair to that infant’s illness. The South African analysis models distinct antibody measurements in a subset."
+  },
+  {
+    "id": "prepare-sa-maternal",
+    "name": "Maternal antibody change and infant RSV illness",
+    "questions": [
+      "placental-rsv"
+    ],
+    "measurement": "prepare-sa-rise",
+    "clinical": "prepare-sa-hypoxemia",
+    "association": "prepare-sa-hypoxemia",
+    "timing": "Uncertain order",
+    "sequence": "The maternal baseline preceded delivery. Day 14 was scheduled from vaccination. Some births in the trial occurred earlier. For those infants the order of the second sample and first illness is unverified. The 14 severe cases were among 52 broader cases.",
+    "finding": "The odds ratio per tenfold higher fold rise was 0.19 for severe illness and 0.69 for the broader outcome. The severe comparison had Holm-adjusted P = .100.",
+    "limit": "These are correlated endpoints and multiple markers were tested. The analysis does not estimate the effect of changing the antibody response, or formally compare the two associations."
+  },
+  {
+    "id": "prepare-sa-newborn",
+    "name": "Cord antibody before two infant RSV outcomes",
+    "questions": [
+      "placental-rsv"
+    ],
+    "measurement": "prepare-sa-cord",
+    "clinical": "prepare-sa-birth",
+    "association": "prepare-sa-birth",
+    "timing": "Earlier measurement",
+    "sequence": "Cord blood preceded clinical surveillance. Cord binding results were available for 50 of the 52 broad cases with paired maternal measurements, including all 14 severe cases.",
+    "finding": "Neither adjusted interval excluded one. The absolute concentration in cord blood and the maternal increase after vaccination gave different point estimates.",
+    "limit": "Both estimates use participants from PREPARE. They do not establish the contribution of transfer efficiency, which would also require the maternal level at delivery."
+  },
+  {
+    "id": "kilifi-birth",
+    "name": "Cord antibody and later hospitalization in Kilifi",
+    "questions": [
+      "infant-antibody",
+      "placental-rsv"
+    ],
+    "measurement": "kilifi-cord",
+    "clinical": "kilifi-cord-admit",
+    "association": "kilifi-cord-admit",
+    "timing": "Earlier measurement",
+    "sequence": "Of 64 infants admitted with confirmed RSV lower respiratory illness in the first six months, 30 had the required cord and follow-up specimens. Sixty controls were matched by birth date and location.",
+    "finding": "The odds ratio per doubling of the cord titer was 0.79, with a 95% interval from 0.47 to 1.31.",
+    "limit": "The design selects children by admission and specimen availability. Controls could have had an infection without admission. The study cannot estimate the efficacy of a supplied antibody or maternal vaccine."
+  },
+  {
+    "id": "traski-series",
+    "name": "Paired skin measurements and adverse-event reports",
+    "questions": [
+      "skin-il13"
+    ],
+    "measurement": "tralo-tewl",
+    "clinical": "traski-simplex",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "All 16 participants had paired water-loss results. The safety table counts clinical reports during the study, without dates relative to the week 16 assessment.",
+    "finding": "Mean water loss from target lesions declined. The table lists four herpes simplex reports among 41 adverse events of all kinds in 13 participants.",
+    "limit": "The report does not give a count of people with herpes simplex or link individual changes in water loss to subsequent illness. This series also differs from the placebo-controlled trials."
+  },
+  {
+    "id": "nav-illness-groups",
+    "name": "Lower attack rates and severe infections in NAVIGATOR",
+    "questions": [
+      "airway-attacks"
+    ],
+    "measurement": "nav-annual",
+    "clinical": "nav-severe",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The trial counted asthma attacks over 52 weeks. The safety paragraph counts people with severe infections. It does not give their dates relative to attacks.",
+    "finding": "Annual attack rates were 0.93 vs 2.10. Severe infections were reported for 46 participants in each treatment group.",
+    "limit": "Attack rates allow repeat episodes. Severe infection counts refer to people and include other diagnoses. The reports do not say which attacks occurred in the affected individuals."
   }
 ]

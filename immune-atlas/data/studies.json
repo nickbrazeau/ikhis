@@ -39,7 +39,7 @@
     "id": "10498559",
     "url": "https://pubmed.ncbi.nlm.nih.gov/10498559/",
     "access": "Abstract and secondary assessment tables",
-    "catalog_note": "WHO Table 4b distinguishes symptomatic laboratory-confirmed illness from infection detected by culture or serology. Its fourth note flags incomplete testing. The Atashili analysis uses the broader symptom counts.",
+    "catalog_note": "WHO Table 4b distinguishes symptomatic laboratory-confirmed illness from infection detected by culture or serology. Its fourth note flags incomplete testing. The Atashili analysis uses the broader symptom counts. Appendix 9 of the Norwegian assessment reports three months of follow-up. It distinguishes overall retention from return to the clinic for testing among symptomatic participants.",
     "checks": [
       {
         "label": "WHO evidence table 4b, notes 1, 3, 4 and 10",
@@ -48,6 +48,10 @@
       {
         "label": "Atashili and colleagues, Tables 1 and 2, Tasker 1999",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/"
+      },
+      {
+        "label": "Norwegian evidence report, Appendix 9, p. 100, study and follow-up tables",
+        "url": "https://www.fhi.no/globalassets/dokumenterfiler/rapporter/2009-og-eldre/rapport_2009_12_influensavaksine.pdf#page=102"
       }
     ]
   },
@@ -1576,7 +1580,7 @@
     "id": "19590022",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19590022/",
     "access": "Abstract and dissertation evidence",
-    "catalog_note": "The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants.",
+    "catalog_note": "The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants. The Schefold account uses day 9 for the marker comparison. Baumann describes response during treatment. Zimmer reports a death in the intervention group within visits 1–9. The randomized denominators cannot establish complete testing on day 9.",
     "checks": [
       {
         "label": "Baumann 2015, pp. 55–56",
@@ -1584,11 +1588,19 @@
       },
       {
         "label": "Zimmer 2019, Table 10",
-        "url": "https://d-nb.info/1202043739/34#page=42"
+        "url": "https://d-nb.info/1202043739/34#page=43"
       },
       {
         "label": "Baumann, Table 11",
         "url": "https://d-nb.info/1068208236/34#page=80"
+      },
+      {
+        "label": "Schefold, section 2.2, p. 18, day 9 account",
+        "url": "https://d-nb.info/1011948060/34#page=18"
+      },
+      {
+        "label": "Zimmer, p. 31, visit definitions and timing",
+        "url": "https://d-nb.info/1202043739/34#page=31"
       }
     ]
   },
@@ -2056,9 +2068,17 @@
       {
         "label": "Table 2 in Épaulard, p. 11",
         "url": "https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11"
+      },
+      {
+        "label": "Trial article preview, enrollment and assessment of vaccine efficacy",
+        "url": "https://paperity.org/p/42752857/trivalent-inactivated-influenza-vaccine-in-african-adults-infected-with-human"
+      },
+      {
+        "label": "Trial registration, first posted 23 September 2008",
+        "url": "https://clinicaltrials.gov/study/NCT00757900"
       }
     ],
-    "catalog_note": "Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator."
+    "catalog_note": "Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator. The preview supplies the surveillance window and symptom definition. The registry was first posted near the end of surveillance. Its narrower primary illness endpoint specifies a first, matched, culture-confirmed episode at least 14 days after vaccination. The reproduced Table 2 does not identify the 15 episodes this way. The two strata describe previous HIV treatment, which was not assigned by the vaccine trial."
   },
   {
     "title": "Residual NADPH oxidase and survival in chronic granulomatous disease.",
@@ -2380,8 +2400,15 @@
     "pmc": "PMC3208300",
     "id": "21890643",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21890643/",
-    "access": "Article and table excerpts",
-    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3208300/"
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3208300/",
+    "catalog_note": "The same three people took part in the later study (PMID 24523241). Peak results combine repeated measurements. Table 1 gives an additional comparison for only two participants. That column is excluded here.",
+    "checks": [
+      {
+        "label": "Deposited article, pp. 4959–4960, Figures 3–4 and Table 1",
+        "url": "https://www.academia.edu/58117702/The_CXCR4_antagonist_plerixafor_corrects_panleukopenia_in_patients_with_WHIM_syndrome"
+      }
+    ]
   },
   {
     "title": "Anti-HBs antibody persistence following primary vaccination with an investigational AS02(v)-adjuvanted hepatitis B vaccine in patients with renal insufficiency.",
@@ -3342,8 +3369,19 @@
     "pmc": "PMC3983611",
     "id": "24523241",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24523241/",
-    "access": "Article result excerpt",
-    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3983611/"
+    "access": "Article and table excerpts",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3983611/",
+    "catalog_note": "This extension follows the three adults described in PMID 21890643. Infection counts were reviewed retrospectively. The reported mean per six months is preserved without inferring an integer count from a rounded rate.",
+    "checks": [
+      {
+        "label": "Blood, Results, infection history and Figure 5",
+        "url": "https://ashpublications.org/blood/article/123/15/2308/32255/A-phase-1-clinical-trial-of-long-term-low-dose"
+      },
+      {
+        "label": "Publisher sections on circulating cells, immune measurements and marrow",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0006497120357669"
+      }
+    ]
   },
   {
     "title": "Poor CD4 recovery and risk of subsequent progression to AIDS or death despite viral suppression in a South African cohort.",
@@ -3878,9 +3916,14 @@
     "id": "25913272",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25913272/",
     "access": "Article and tables",
-    "notice": "The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.",
+    "notice": "The Lancet’s Department of Error, volume 386, p. 30, first entry, concerns the acknowledgments in the appendix. The online update was made on 3 July 2015. The notice says the printed version was correct. The next correction on that page refers to AVERT. The notice describes no change to the results used here, Tables 1 and 2.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/26169866/",
-    "pending_correction": true
+    "checks": [
+      {
+        "label": "Department of Error, first paragraph on p. 30, on the final page shared with the preceding correspondence",
+        "url": "https://www.researchgate.net/publication/279634764_Stem_cells_in_age-related_macular_degeneration_and_Stargardt%27s_macular_dystrophy"
+      }
+    ]
   },
   {
     "title": "Efficacy of an adjuvanted herpes zoster subunit vaccine in older adults.",
@@ -4268,12 +4311,16 @@
     "pmc": "",
     "id": "26740598",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26740598/",
-    "access": "Article and table excerpts",
-    "catalog_note": "Only human observations are included. The wound validation and circulating-marker cohorts have separate labels. Individual overlap is unclear. The 4.5-month average applies to the systemic cohort.",
+    "access": "Article and tables",
+    "catalog_note": "Only human observations are included. The wound validation and circulating-marker cohorts have separate labels. Individual overlap is unclear. The 4.5-month average applies to the systemic cohort. Table 1 reports adult and older adult groups. Figures 1E–G summarize the local validation series. The Figure 4 caption assigns the fold comparisons to J–K, while the text refers to I–J. No count for a specific cellular panel is inferred from the larger systemic groups.",
     "checks": [
       {
         "label": "Human study, Table 1 and Figures 1 and 4",
         "url": "https://www.academia.edu/56612247/NETosis_delays_diabetic_wound_healing_in_mice_and_humans"
+      },
+      {
+        "label": "Deposited journal article, pp. 1063–1067, Table 1 and Figures 1 and 4",
+        "url": "https://zenodo.org/api/records/14459407/files/fulltext.pdf/content"
       }
     ]
   },
@@ -4497,10 +4544,17 @@
     "pmc": "PMC4997284",
     "id": "27358418",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27358418/",
-    "access": "Article result excerpt",
+    "access": "Article results and figures",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4997284/",
-    "notice": "The published correction revises the method for calculating growth indices, two Table 1 entries and wording in a later results paragraph. The primary incorporation contrast here uses the abstract and the sample counts in the participant flow paragraph. No corrected growth values or later associations are used.",
-    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/31263880/"
+    "notice": "The published correction revises the method for calculating growth indices, two entries in Table 1 and wording in a later results paragraph. The estimates used here concern group summaries of incorporation and blood results in Figures 1–2 and the accompanying text. No corrected growth values or later associations are used.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/31263880/",
+    "catalog_note": "The full Results and Figures 1–2 distinguish the assessment at each group’s start from the same-day comparison. Day 28 hemoglobin is reported in g/L in the abstract. The Results sentence labels the same numbers g/dL, inconsistent with the g/L threshold immediately afterward. This record uses the abstract unit and flags the conflict.",
+    "checks": [
+      {
+        "label": "Publisher article, Results and Figures 1–2",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0022316623007058"
+      }
+    ]
   },
   {
     "title": "Effect of a Primary Care Management Intervention on Mental Health-Related Quality of Life Among Survivors of Sepsis: A Randomized Clinical Trial.",
@@ -5671,7 +5725,37 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/30194992/",
     "access": "Article results and figures",
     "reading": "https://www.sciencedirect.com/science/article/pii/S0091674918312661",
-    "catalog_note": "The group comparison uses a reference expression pattern. Epidermal thickness and protein staining have separate analyses and denominators."
+    "catalog_note": "The group comparison uses a reference expression pattern. Epidermal thickness and protein staining have separate analyses and denominators. The EXPLORE trial is R668-AD-1307. The primary endpoint was mean percentage change in the eczema score. The proportion reaching a 75% reduction was secondary. The journal report refers to Table E6 for visit-specific availability of skin specimens.",
+    "checks": [
+      {
+        "label": "Sponsor efficacy summary hosted by PMDA, R668-AD-1307, Table 7 and footnotes, pp. 39–40",
+        "url": "https://www.pmda.go.jp/drugs/2018/P20180129001/780069000_23000AMX00015_K101_1.pdf#page=39",
+        "results": [
+          "explore-mean"
+        ]
+      },
+      {
+        "label": "Study synopsis, R668-AD-1307, analysis and retention at p. 91",
+        "url": "https://www.pmda.go.jp/drugs/2018/P20180129001/780069000_23000AMX00015_K103_1.pdf#page=91",
+        "results": [
+          "explore-mean"
+        ]
+      },
+      {
+        "label": "Registry results, primary eczema score and EASI thresholds",
+        "url": "https://clinicaltrials.gov/study/NCT01979016?tab=results",
+        "results": [
+          "explore-mean"
+        ]
+      },
+      {
+        "label": "Published report, Patients and Figure 1, sample availability and tissue results",
+        "url": "https://doi.org/10.1016/j.jaci.2018.08.022",
+        "results": [
+          "explore-rna"
+        ]
+      }
+    ]
   },
   {
     "title": "Clinical and laboratory features of seventy-eight UK patients with Good's syndrome (thymoma and hypogammaglobulinaemia).",
@@ -6469,9 +6553,15 @@
     "pmc": "PMC7198296",
     "id": "32005992",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32005992/",
-    "access": "Article result excerpt",
+    "access": "Article and tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7198296/",
-    "catalog_note": "The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other."
+    "catalog_note": "The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other. The indexed publisher text includes the methods, results and Tables 1–5. The Results prose attributes the receptor difference to month 12. The methods and Table 4 footnotes specify a baseline-adjusted model of each child’s average over months 6 and 12. Table 3 labels hemoglobin g/L on the numerical scale labeled g/dL in Tables 2 and 4. The six-month entry reports directions without resolving that unit conflict. Table 5 puts delayed treatment first, reversing the earlier tables.",
+    "checks": [
+      {
+        "label": "Publisher article, Statistical analysis and Tables 1–5",
+        "url": "https://ajcn.nutrition.org/article/S0002-9165(22)01102-9/fulltext"
+      }
+    ]
   },
   {
     "title": "Use of CAR-Transduced Natural Killer Cells in CD19-Positive Lymphoid Tumors.",
@@ -9083,7 +9173,40 @@
     "pmc": "PMC10716365",
     "id": "37315812",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37315812/",
-    "access": "Article and tables"
+    "access": "Article and tables",
+    "catalog_note": "ADRN-09 randomized 72 adults and analyzed 71. Each figure gives the number with data at each visit. In Figure 7B the day 3 total of 66 disagrees with the printed groups of 45 and 23. We use the consistent day 42 row and keep the registry model populations separate.",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10716365/",
+    "checks": [
+      {
+        "label": "ADRN-09 results, primary and secondary outcomes",
+        "url": "https://clinicaltrials.gov/study/NCT03389893?tab=results",
+        "results": [
+          "adrn-burden-series",
+          "adrn-lesion-series"
+        ]
+      },
+      {
+        "label": "Simpson et al., Figure 3 · Surface abundance and visit counts",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/52de/10716365/2bf58d23b764/nihms-1920179-f0004.jpg",
+        "results": [
+          "adrn-burden-series"
+        ]
+      },
+      {
+        "label": "Simpson et al., Figure 7 · Water loss and visit counts",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/52de/10716365/1ee5f1d2cd57/nihms-1920179-f0008.jpg",
+        "results": [
+          "adrn-lesion-series"
+        ]
+      },
+      {
+        "label": "Simpson et al., baseline population and carriage",
+        "url": "https://www.jacionline.org/article/S0091-6749(23)00754-6/fulltext",
+        "results": [
+          "dermatitis-carriage"
+        ]
+      }
+    ]
   },
   {
     "title": "Humoral vaccine response and breakthrough infections in kidney transplant recipients during the COVID-19 pandemic: a nationwide cohort study.",
@@ -9658,15 +9781,51 @@
     "id": "38531691",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38531691/",
     "access": "Abstract and secondary review",
-    "catalog_note": "A review table identifies one group of 16 adults and 16 weeks of observation. Two reviews confirm less water loss and higher hydration. Paired sample counts, numerical changes and P values still depend on the primary report, available here as an abstract.",
+    "catalog_note": "The TraSki clinical report provides the paired water-loss denominator and absolute values. The hydration comparison uses the journal abstract and Stölzl et al., ADF P039. Its absolute change is 8.00 units. Dividing by baseline gives 57.9% and dividing by the final mean gives 36.7%. This arithmetic fits the two reported percentages. The authors do not specify why they differ.",
     "checks": [
       {
         "label": "Biomarker review, Table 1, Sander et al., reference 77",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12855363/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12855363/",
+        "results": [
+          "tralo-tewl",
+          "tralo-hydration"
+        ]
       },
       {
         "label": "Review of skin barrier function, reference 145",
-        "url": "https://www.mdpi.com/2073-4409/15/12/1130"
+        "url": "https://www.mdpi.com/2073-4409/15/12/1130",
+        "results": [
+          "tralo-tewl",
+          "tralo-hydration"
+        ]
+      },
+      {
+        "label": "TraSki clinical report, pp. 5–6, section 19 and primary result",
+        "url": "https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=5",
+        "results": [
+          "tralo-tewl"
+        ]
+      },
+      {
+        "label": "ADF 2023, abstract P039, Stölzl et al., target lesion means",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/exd.14726",
+        "results": [
+          "tralo-hydration",
+          "tralo-tewl"
+        ]
+      },
+      {
+        "label": "EADV 2023, abstract 4846, p. 292, hydration and water loss",
+        "url": "https://eadv.org/wp-content/uploads/scientific-abstracts/EADV-congress-2023/Atopic-dermatitis-eczema.pdf#page=292",
+        "results": [
+          "tralo-hydration",
+          "tralo-tewl"
+        ]
+      },
+      {
+        "label": "Tandon et al., study identification on pp. 1 and 8",
+        "url": "https://www.jidonline.org/article/S0022-202X%2824%2903035-5/pdf#page=8",
+        "results": []
       }
     ]
   },
@@ -9691,9 +9850,16 @@
     "pmc": "",
     "id": "38563683",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38563683/",
-    "access": "Article and table excerpts",
+    "access": "Article and tables",
     "notice": "The ECZTRA 1 population also contributed to a pooled safety analysis under PMID 36082590. The extension does not retain the original randomized comparison.",
-    "reading": "https://onlinelibrary.wiley.com/doi/full/10.1111/all.16108"
+    "reading": "https://onlinelibrary.wiley.com/doi/full/10.1111/all.16108",
+    "catalog_note": "The 13 treated participants in the extension are a subset of the original biopsy cohort. Figure 3A shows different profile counts at successive visits. Figure 3B gives the expression summary without separate counts.",
+    "checks": [
+      {
+        "label": "Deposited article, Figure 3 and Table 1, pp. 1565–1568",
+        "url": "https://lilloa.hal.science/hal-04679825/document#page=7"
+      }
+    ]
   },
   {
     "title": "Analysis of Clinical, Immunological and Molecular Features of Leukocyte Adhesion Deficiency Type I in Egyptian Children.",
@@ -11928,7 +12094,31 @@
     "year": "",
     "doi": "",
     "pmc": "",
-    "access": "Registry results"
+    "access": "Registry results",
+    "catalog_note": "R668-AD-1307. The registered analyses describe a repeated measures model in free text but list covariance analysis for the mean and a Cochran–Mantel–Haenszel test for the response categories. Table 7 of the sponsor clinical summary supports the latter two methods. Week 16 study retention differs from continued treatment.",
+    "checks": [
+      {
+        "label": "Sponsor efficacy summary hosted by PMDA, R668-AD-1307, Table 7 and footnotes, pp. 39–40",
+        "url": "https://www.pmda.go.jp/drugs/2018/P20180129001/780069000_23000AMX00015_K101_1.pdf#page=39",
+        "results": [
+          "explore-easi"
+        ]
+      },
+      {
+        "label": "Study synopsis, R668-AD-1307, analysis and retention at p. 91",
+        "url": "https://www.pmda.go.jp/drugs/2018/P20180129001/780069000_23000AMX00015_K103_1.pdf#page=91",
+        "results": [
+          "explore-easi"
+        ]
+      },
+      {
+        "label": "Posted safety results, infections and procedural events",
+        "url": "https://clinicaltrials.gov/api/v2/studies/NCT01979016?fields=AdverseEventsModule",
+        "results": [
+          "explore-terms"
+        ]
+      }
+    ]
   },
   {
     "id": "NCT01981616",
@@ -12110,7 +12300,17 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results",
-    "catalog_note": "The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period."
+    "catalog_note": "The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period. The registered arm changes for biomarkers have greater numerical precision than Table 2 of the parent report. The later spirometry paper agrees with the registry on both arm changes, the contrast and its interval.",
+    "checks": [
+      {
+        "label": "Primary report, Table 2, biomarker changes and full lung function analysis",
+        "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2034975#page=7"
+      },
+      {
+        "label": "Later analysis, Table 1, numbers with available lung function by visit",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10567907/#Tab1"
+      }
+    ]
   },
   {
     "id": "NCT03389893",
@@ -12122,7 +12322,32 @@
     "access": "Registry results",
     "doi": "",
     "pmc": "",
-    "catalog_note": "The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups."
+    "catalog_note": "The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups. Simpson et al. report observed numbers in Figures 3 and 7. The registry gives the exact contrasts, intervals and populations eligible for analysis across visits. These sources describe the same trial.",
+    "checks": [
+      {
+        "label": "Simpson et al., Figure 3 · Surface abundance and visit counts",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/52de/10716365/2bf58d23b764/nihms-1920179-f0004.jpg",
+        "results": [
+          "dermatitis-burden"
+        ]
+      },
+      {
+        "label": "Simpson et al., Figure 7 · Water loss and visit counts",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/52de/10716365/1ee5f1d2cd57/nihms-1920179-f0008.jpg",
+        "results": [
+          "P03-H1",
+          "adrn-intact",
+          "adrn-curve"
+        ]
+      },
+      {
+        "label": "ADRN-09 posted adverse events, Furuncle (public registry data)",
+        "url": "https://clinicaltrials.gov/api/v2/studies/NCT03389893?fields=AdverseEventsModule",
+        "results": [
+          "P03-P8"
+        ]
+      }
+    ]
   },
   {
     "id": "NCT03464136",
@@ -12176,8 +12401,8 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results",
-    "catalog_note": "This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable.",
-    "notice": "The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. All estimates here come from the registry.",
+    "catalog_note": "This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable. The US event table and the European results show the same counts despite different stated reporting windows. Match the treatment names because the US adverse-event table reverses the column order used in the efficacy results.",
+    "notice": "The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. The estimates in this registry entry use the posted results. The corrected article and EU results describe the same trial.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/34739888/",
     "checks": [
       {
@@ -12203,6 +12428,39 @@
         "results": [
           "cascade-epithelium"
         ]
+      },
+      {
+        "label": "EU trial results, adverse events and prespecified reporting window",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-002069-21/results",
+        "results": [
+          "cascade-nose"
+        ]
+      },
+      {
+        "label": "EMA assessment p. 177, on-treatment adverse events",
+        "url": "https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=177",
+        "results": [
+          "cascade-nose"
+        ]
+      },
+      {
+        "label": "Corrected report, Table 2, matched thickness analysis on an absolute scale",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2213260021002265#tbl2",
+        "results": [
+          "cascade-width-ratio"
+        ]
+      },
+      {
+        "label": "Diver et al., Supplement, Table S6, printed pp. 11–12, safety counts",
+        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2213260021002265-mmc1.pdf#page=12",
+        "results": [
+          "cascade-nose"
+        ]
+      },
+      {
+        "label": "Analysis plan, section 4.2.8.1, pp. 53–54, separate safety summaries",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=53",
+        "results": []
       }
     ]
   },
@@ -12561,6 +12819,380 @@
       {
         "label": "Discussion of clinical correlations, p. 506",
         "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/194c/1000154/6036ea94c597/annrheumd00081-0018.png"
+      }
+    ]
+  },
+  {
+    "id": "EUDRACT-2018-002069-21",
+    "author": "CASCADE",
+    "journal": "EU Clinical Trials Register",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-002069-21/results",
+    "title": "Adverse events in CASCADE, EudraCT 2018-002069-21",
+    "year": "2021",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results",
+    "catalog_note": "Results version 1, published 26 November 2021. This is the same trial as NCT03688074. Both registers assign 59 people to tezepelumab and 57 to placebo. They agree on serious events, influenza and nasopharyngitis, but give different end dates for reporting. The EU results cover the study, whereas the US record names the end of treatment. The analysis plan distinguishes these periods. Aggregate reports do not give individual dates or investigator classifications. The analysis plan counts events on treatment through the earliest of 35 days after the last dose, death or withdrawal. The study period extends to completion or withdrawal. The EMA gives 0% vs 10.5% with any serious event in the on-treatment summary, compared with 3/59 vs 7/57 in the registers.",
+    "checks": [
+      {
+        "label": "US trial results, serious events and other adverse events",
+        "url": "https://clinicaltrials.gov/study/NCT03688074?tab=results"
+      },
+      {
+        "label": "Protocol v4, pp. 99 and 102, sections 8.3.2 and 8.3.8, collection and classification",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/Prot_000.pdf#page=102"
+      },
+      {
+        "label": "Analysis plan v3, pp. 29 and 43, two safety periods",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=43"
+      },
+      {
+        "label": "Analysis plan v3, pp. 60–61, section 8.1.4, investigator category and qualifying criteria",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=60"
+      },
+      {
+        "label": "EMA assessment, CASCADE, p. 177, on-treatment and special-interest events",
+        "url": "https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=177"
+      },
+      {
+        "label": "Diver et al., corrected report, pp. 1307–1308, safety results",
+        "url": "https://doi.org/10.1016/S2213-2600(21)00226-5"
+      },
+      {
+        "label": "Diver et al., Supplement, Table S6, printed pp. 11–12, safety counts",
+        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2213260021002265-mmc1.pdf#page=12"
+      },
+      {
+        "label": "Analysis plan, section 4.2.8.1, pp. 53–54, separate safety summaries",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=53"
+      }
+    ]
+  },
+  {
+    "id": "34256031",
+    "title": "Effect of tezepelumab on airway inflammatory cells, remodelling, and hyperresponsiveness in patients with moderate-to-severe uncontrolled asthma (CASCADE): a double-blind, randomised, placebo-controlled, phase 2 trial.",
+    "author": "Diver",
+    "journal": "Lancet Respir Med",
+    "year": "2021",
+    "doi": "10.1016/S2213-2600(21)00226-5",
+    "pmc": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34256031/",
+    "access": "Article and tables",
+    "catalog_note": "CASCADE had 116 treated participants. Table 2 gives adjusted changes in percentage points and micrometres. Registered outcomes 2 and 3 use ratios. Neither the baseline nor the final visit alone has the same denominator as the paired analysis. P values are nominal. Safety figures on pp. 1307–1308 and in the EMA assessment on p. 177 differ. The authors describe a further 12 weeks of follow-up. The exact observation window for each published safety count remains uncertain. Supplementary Table S6 counts 4 vs 8 serious events in 3 vs 7 participants. The table includes one influenza report and does not say which events had the investigator designation for severe infection.",
+    "reading": "https://www.sciencedirect.com/science/article/pii/S2213260021002265",
+    "pending_correction": true,
+    "notice": "Page 1299 identifies the version corrected on 2 November 2021. The indexed notice does not establish what changed. We use this corrected version for the absolute biopsy changes and for the authors’ statement about severe infection, which conflicts with the regulatory account. The trial registers are separate records of the same participants.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/34739888/",
+    "checks": [
+      {
+        "label": "US trial results, serious events and other adverse events",
+        "url": "https://clinicaltrials.gov/study/NCT03688074?tab=results"
+      },
+      {
+        "label": "Protocol v4, pp. 99 and 102, sections 8.3.2 and 8.3.8, collection and classification",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/Prot_000.pdf#page=102"
+      },
+      {
+        "label": "Analysis plan v3, pp. 29 and 43, two safety periods",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=43"
+      },
+      {
+        "label": "Analysis plan v3, pp. 60–61, section 8.1.4, investigator category and qualifying criteria",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=60"
+      },
+      {
+        "label": "EMA assessment, CASCADE, p. 177, on-treatment and special-interest events",
+        "url": "https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=177"
+      },
+      {
+        "label": "EU trial results, adverse events through the end of the study",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-002069-21/results"
+      },
+      {
+        "label": "Diver et al., Supplement, Table S6, printed pp. 11–12, safety counts",
+        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2213260021002265-mmc1.pdf#page=12"
+      },
+      {
+        "label": "Analysis plan, section 4.2.8.1, pp. 53–54, separate safety summaries",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=53"
+      }
+    ]
+  },
+  {
+    "id": "30596775",
+    "title": "Neutralization and hemagglutination-inhibition antibodies following influenza vaccination of HIV-infected and HIV-uninfected pregnant women.",
+    "author": "Nunes",
+    "journal": "PLoS One",
+    "year": "2018",
+    "doi": "10.1371/journal.pone.0210124",
+    "pmc": "PMC6312282",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30596775/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6312282/",
+    "catalog_note": "The study used paired samples from vaccinated participants in two parallel 2011 cohorts described by Madhi et al. (PMID 25184864). The observations here concern the 80 women living with HIV. Three early A/H1N1 cases account for the difference between baseline and postvaccination denominators for that strain."
+  },
+  {
+    "id": "28369198",
+    "title": "Contribution of Serologic Assays in the Evaluation of Influenza Virus Infection Rates and Vaccine Efficacy in Pregnant Women: Report From Randomized Controlled Trials.",
+    "author": "Madhi",
+    "journal": "Clin Infect Dis",
+    "year": "2017",
+    "doi": "10.1093/cid/cix241",
+    "pmc": "PMC5447878",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28369198/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5447878/",
+    "catalog_note": "A second analysis of the maternal vaccine trials reported in PMID 25184864. Table 4 uses 88 and 78 women with HIV who contributed serial results, compared with 100 and 94 in the original clinical comparison. Both sets of denominators yield 7 and 16 confirmed illnesses. Do not add the cases across reports."
+  },
+  {
+    "id": "31565750",
+    "title": "Hemagglutinin Stalk Antibody Responses Following Trivalent Inactivated Influenza Vaccine Immunization of Pregnant Women and Association With Protection From Influenza Virus Illness.",
+    "author": "Dhar",
+    "journal": "Clin Infect Dis",
+    "year": "2020",
+    "doi": "10.1093/cid/ciz927",
+    "pmc": "PMC7428398",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31565750/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7428398/",
+    "catalog_note": "A substudy of the 2011 South African pregnancy trials reported in PMID 25184864. The 140 women living with HIV comprise 72 vaccine and 68 placebo recipients. The 140 vaccine recipients across both trials are a different group. Supplementary Table 6 restricts the analysis to participants with HIV. Main Table 6 pools both cohorts.",
+    "checks": [
+      {
+        "label": "Supplementary Table 6, model restricted to participants living with HIV (Word)",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7428398.1/ciz927_suppl_supplementary_material.docx"
+      }
+    ]
+  },
+  {
+    "id": "31911146",
+    "title": "Immunogenicity and safety of different dosing schedules of trivalent inactivated influenza vaccine in pregnant women with HIV: a randomised controlled trial.",
+    "author": "Nunes",
+    "journal": "Lancet HIV",
+    "year": "2020",
+    "doi": "10.1016/S2352-3018(19)30322-4",
+    "pmc": "PMC7167514",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31911146/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7167514/",
+    "catalog_note": "The 2013 Soweto study compared three active vaccine schedules among 800 women with HIV. It is distinct from the placebo-controlled trial in 2011. Tables 2 and 3 share the single-dose reference group. Table 3 footnote † identifies the final visit for each schedule despite a row label referring to the first injection. Table 4 counts maternal and infant illnesses separately.",
+    "checks": [
+      {
+        "label": "Registration of the three-schedule trial",
+        "url": "https://clinicaltrials.gov/study/NCT01527825"
+      }
+    ]
+  },
+  {
+    "id": "32154133",
+    "title": "Successful umbilical cord blood transplantation in children with leukocyte adhesion deficiency type I.",
+    "author": "Qian",
+    "journal": "Transl Pediatr",
+    "year": "2020",
+    "doi": "10.21037/tp.2020.01.06",
+    "pmc": "PMC7036647",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32154133/",
+    "access": "Article results",
+    "reading": "https://tp.amegroups.org/article/view/35576/html",
+    "catalog_note": "Five consecutive children at Fudan University received cord blood transplants from September 2016 to September 2018. The clinical and laboratory summaries below use the Results text. CD18 was assessed at day 60. The article does not give a date relative to that visit for each reported complication."
+  },
+  {
+    "id": "39845947",
+    "title": "Dual in vivo T cell depleted haploidentical hematopoietic stem cell transplantation with post-transplant cyclophosphamide and anti-thymocyte globulin as a third salvage transplant for leukocyte adhesion deficiency with graft failure: a case...",
+    "author": "Kiumarsi",
+    "journal": "Front Immunol",
+    "year": "2024",
+    "doi": "10.3389/fimmu.2024.1475448",
+    "pmc": "PMC11751042",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39845947/",
+    "access": "Article results",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11751042/",
+    "catalog_note": "A single child underwent three transplants. The marker result is timed from the third transplant. The day specified for the hepatic complication does not date the separate urinary complication."
+  },
+  {
+    "id": "32425689",
+    "title": "Successful reconstitution of leukocyte adhesion defect after umbilical cord blood stem cell transplant.",
+    "author": "Chakraborty",
+    "journal": "Cent Eur J Immunol",
+    "year": "2020",
+    "doi": "10.5114/ceji.2020.94713",
+    "pmc": "PMC7226562",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32425689/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7226562/",
+    "catalog_note": "The case description and Figure 1 concern one child. Normalization is the authors’ qualitative assessment. The report does not tabulate admissions or time free of infection during follow-up."
+  },
+  {
+    "id": "7092288",
+    "title": "Early rise in the \"pitted\" red cell count as a guide to susceptibility to infection in childhood sickle cell anaemia.",
+    "author": "Rogers",
+    "journal": "Arch Dis Child",
+    "year": "1982",
+    "doi": "10.1136/adc.57.5.338",
+    "pmc": "PMC1627578",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7092288/",
+    "access": "Article and tables",
+    "reading": "https://adc.bmj.com/content/archdischild/57/5/338.full.pdf",
+    "catalog_note": "The Kingston series includes 130 children with sickle cell anemia. The 14 scanned children, the 52 with testing by age one and the seven with severe illness are subsets of that series. Their overlap is only partly described. Reference distributions in Figure 2 include a separate comparison after splenectomy. This study is separate from BABY HUG."
+  },
+  {
+    "id": "40986015",
+    "title": "Monocyte HLA-DR expression in septic shock patients: insights from a 20-year real-world cohort of 1023 cases.",
+    "author": "Monneret",
+    "journal": "Intensive Care Med",
+    "year": "2025",
+    "doi": "10.1007/s00134-025-08110-w",
+    "pmc": "PMC12504386",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40986015/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12504386/",
+    "catalog_note": "IMMUNOSEPSIS is a single-center cohort assembled in Lyon from March 2005 through December 2024. The study excluded pre-existing immunosuppression and participation in interventions that could affect the immune results. Entry definitions changed over time. The counts at successive visits describe available samples. The adjusted models also depend on prior outcomes. Earlier reports from this center could share participants. Supplementary Methods lists two registrations for successive versions of IMMUNOSEPSIS. Their dates cover parts of the study period. Neither registration supplies the denominator for this analysis. The authors time measurements from study inclusion and plot events from ICU admission.",
+    "notice_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12640307/",
+    "notice": "The publisher restored the cropped lower parts of Figure 2, panels G and H. The estimates here are from Table 1, Figures 1C–D and 3C, and the supplementary material.",
+    "checks": [
+      {
+        "label": "Supplement, pp. 2–4, eligibility, blinded review and competing events",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12504386.1/134_2025_8110_MOESM1_ESM.pdf#page=2"
+      },
+      {
+        "label": "Supplementary Figure 2, sample availability",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12504386.1/134_2025_8110_MOESM2_ESM.pdf#page=3"
+      },
+      {
+        "label": "Figure 3C, adjusted models on PDF p. 8",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12504386.1/PMC12504386.1.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "id": "32726529",
+    "title": "Respiratory Syncytial Virus Vaccination during Pregnancy and Effects in Infants.",
+    "author": "Madhi",
+    "journal": "N Engl J Med",
+    "year": "2020",
+    "doi": "10.1056/NEJMoa1908380",
+    "pmc": "PMC7299433",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32726529/",
+    "access": "Author manuscript",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7299433/",
+    "catalog_note": "PREPARE randomized 4,636 pregnant participants. The antibody and infant efficacy analyses have separate eligibility rules. The primary per-protocol analysis used centrally confirmed results. The expanded analysis also used records from hospital admissions. The subsequent South African analysis in PMID 36655191 reuses participants in this study.",
+    "checks": [
+      {
+        "label": "PREPARE registration and publication link",
+        "url": "https://clinicaltrials.gov/study/NCT02624947"
+      }
+    ]
+  },
+  {
+    "id": "36655191",
+    "title": "Antibody Correlates of Protection From Severe Respiratory Syncytial Virus Disease in a Vaccine Efficacy Trial.",
+    "author": "Fong",
+    "journal": "Open Forum Infect Dis",
+    "year": "2023",
+    "doi": "10.1093/ofid/ofac693",
+    "pmc": "PMC9835761",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36655191/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9835761/",
+    "catalog_note": "The South African PREPARE substudy included 2,337 randomized pregnancies. The analysis relates measurements to illness within vaccine and control groups. It uses an expanded case definition and overlapping endpoints. Figure 1 identifies 1,410 vaccinated controls with both maternal samples. Table 1 lists 1,419 controls for the day 14 binding result alone. The two numbers are not interchangeable. See Madhi et al., PMID 32726529, for the parent comparison. Substudy eligibility follows the maternal cohort. The parent trial reports 86 births less than 14 days after treatment, 50 in the vaccine group. The number of those pregnancies included here is unknown. Day 14 is measured from vaccination, not from birth.",
+    "notice_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10166513/",
+    "notice": "The correction adds acknowledgments, funding information and a statement on data availability. The notice identifies no change to the results.",
+    "checks": [
+      {
+        "label": "Supplementary statistical methods, pp. 24–25, multiplicity and interpretation",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/ofac693_supplementary_data.pdf#page=24"
+      },
+      {
+        "label": "Figures 2–3, cord concentration and maternal antibody change, pp. 7–9",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/PMC9835761.1.pdf#page=7"
+      },
+      {
+        "label": "Supplementary Table 4, p. 14, and risk score methods, pp. 22–23",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/ofac693_supplementary_data.pdf#page=14"
+      },
+      {
+        "label": "Parent trial, Table 1, interval from study treatment to delivery",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7299433/#t0001"
+      }
+    ]
+  },
+  {
+    "id": "27851799",
+    "title": "Absence of Association between Cord Specific Antibody Levels and Severe Respiratory Syncytial Virus (RSV) Disease in Early Infants: A Case Control Study from Coastal Kenya.",
+    "author": "Nyiro",
+    "journal": "PLoS One",
+    "year": "2016",
+    "doi": "10.1371/journal.pone.0166706",
+    "pmc": "PMC5113039",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27851799/",
+    "access": "Article and tables",
+    "reading": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0166706",
+    "catalog_note": "The nested case-control study selected admissions in 2002–2007 from the Kilifi Birth Cohort. It shares location and years with the 2002–2005 Kilifi RSV follow-up (PMIDs 23059788 and 23983183). The exact participant overlap is unknown. Treat the samples as potentially overlapping."
+  },
+  {
+    "id": "DIMDI-O-4056.02-2-0-AA7C9C-20230822133409",
+    "title": "TraSki · Effects of tralokinumab treatment of atopic dermatitis on skin barrier function",
+    "journal": "Kiel University Hospital · Clinical study report v2.0",
+    "author": "TraSki",
+    "year": "2023",
+    "url": "https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf",
+    "access": "Clinical study report",
+    "doi": "",
+    "pmc": "",
+    "catalog_note": "The German public report dated 22 August 2023 identifies TRA-WEI-0015-I and EudraCT 2019-000598-22. The US registration uses the same study code. This report contains results for the 16 adults described by Sander et al. (PMID 38531691). Table 1 counts events. Table 2 counts all adverse events per participant without identifying who experienced a particular diagnosis.",
+    "checks": [
+      {
+        "label": "Study code and registration, report p. 2",
+        "url": "https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=2"
+      },
+      {
+        "label": "Paired measurements and results, pp. 5–6",
+        "url": "https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=5"
+      },
+      {
+        "label": "Event counts, Tables 1–2, pp. 12–13",
+        "url": "https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=12"
+      },
+      {
+        "label": "EU register, German entry",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-000598-22/DE"
+      }
+    ]
+  },
+  {
+    "id": "33979488",
+    "title": "Tezepelumab in Adults and Adolescents with Severe, Uncontrolled Asthma.",
+    "author": "Menzies-Gow",
+    "journal": "N Engl J Med",
+    "year": "2021",
+    "doi": "10.1056/NEJMoa2034975",
+    "pmc": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33979488/",
+    "access": "Article and tables",
+    "catalog_note": "NAVIGATOR randomized 529 and 532 participants. The analyses include the 528 and 531 who received active treatment or placebo. Biomarker rows give visit-specific counts. Table 2 includes all treated participants for the key lung function analysis using multiple imputation. The later lung function paper and the trial registry are other accounts of the same trial.",
+    "reading": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2034975",
+    "checks": [
+      {
+        "label": "NAVIGATOR results, including disease activity and lung function",
+        "url": "https://clinicaltrials.gov/study/NCT03347279?tab=results"
+      }
+    ]
+  },
+  {
+    "id": "37723356",
+    "title": "Effect of Tezepelumab on Lung Function in Patients With Severe, Uncontrolled Asthma in the Phase 3 NAVIGATOR Study.",
+    "author": "Menzies-Gow",
+    "journal": "Adv Ther",
+    "year": "2023",
+    "doi": "10.1007/s12325-023-02659-y",
+    "pmc": "PMC10567907",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37723356/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10567907/",
+    "catalog_note": "Table 1 distinguishes the number with measured lung function at each visit from the full population in the repeated-measures model. At week 52 it gives a placebo change of 0.10 L versus 0.09 L in the initial paper. Both report a difference of 0.13 L. The cause of the small discrepancy was not established.",
+    "checks": [
+      {
+        "label": "Parent report, Table 2 and statistical footnote",
+        "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2034975#page=7"
       }
     ]
   }

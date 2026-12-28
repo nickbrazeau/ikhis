@@ -59,11 +59,11 @@ The same 14 pairs had 22 abstract-only results. Abstracts remain the sole source
 <a id="notices"></a>
 ## Correction notices
 
-The first group had a warning in the earlier edition. The second group was withheld. A report returns to the atlas only when the scope of the correction has been checked. The source entry gives the relevant notice and supporting references.
+The original review includes reports with warnings and reports withheld in the earlier edition. Later warnings identify additional reports whose correction scope is unresolved. They do not change the original counts. The source entry gives the relevant notice and supporting references.
 
 | Report | Current status | Review |
 |---|---|---|
-| [PMID 25913272](SOURCES.md#25913272) | Scope unresolved | The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2. |
+| [PMID 25913272](SOURCES.md#25913272) | Scope checked | The Lancet’s Department of Error, volume 386, p. 30, first entry, concerns the acknowledgments in the appendix. The online update was made on 3 July 2015. The notice says the printed version was correct. The next correction on that page refers to AVERT. The notice describes no change to the results used here, Tables 1 and 2. |
 | [PMID 31522849](SOURCES.md#31522849) | Scope unresolved | An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups. |
 | [PMID 35320592](SOURCES.md#35320592) | Scope checked | Hepatology 80, E90 corrects the year 35 booster to Engerix-B (GlaxoSmithKline). The archived methods name Recombivax HB in error. The correction changes the product attribution only. |
 | [PMID 40175001](SOURCES.md#40175001) | Scope checked | The April correction concerned affiliations. The August notice (PMID 40769682) identifies the appendix as corrected on 4 August 2025 without specifying individual changes. The four results here are in the main text and Tables 3–4, with corresponding findings in the NIHR report. No appendix-only estimates were taken. |
@@ -71,6 +71,7 @@ The first group had a warning in the earlier edition. The second group was withh
 | [PMID 30765242](SOURCES.md#withheld) | Withheld | The indexed 2020 correction could be identified but its scope was unresolved. This article contributed no numerical result. The registry, a country analysis and a separate analysis of the antibody association are identified individually. |
 | [PMID 14962793](SOURCES.md#withheld) | Withheld | The journal lists a corrigendum on page 220 of volume 113. Its scope could not be verified. No result from this paper enters the family comparison. |
 | [PMID 21237715](SOURCES.md#21237715) | Restored | The erratum on p. 159 adds an omitted acknowledgment of support for PB from the NIHR Biomedical Centre in Oxford. The archive includes that sentence. The notice changes no analysis or result. |
+| [PMID 34256031](SOURCES.md#34256031) | Later warning | Page 1299 identifies the version corrected on 2 November 2021. The indexed notice does not establish what changed. We use this corrected version for the absolute biopsy changes and for the authors’ statement about severe infection, which conflicts with the regulatory account. The trial registers are separate records of the same participants. |
 
 <a id="article"></a>
 ## Article or author manuscript · 75
@@ -300,7 +301,7 @@ The first group had a warning in the earlier edition. The second group was withh
 | [tc-hk-fever](EVIDENCE.md#tc-hk-fever) | PATHOGEN | Fever during neutropenia in a regimen subgroup | [Lee 2020](SOURCES.md#31832822) | Abstract and conference results |
 | [tonsil-hypertrophy](EVIDENCE.md#tonsil-hypertrophy) | CONTEXT | Germinal center area in enlarged tonsils | [Gorfien 1999](SOURCES.md#10214789) | Abstract and secondary review |
 | [tralo-hydration](EVIDENCE.md#tralo-hydration) | HOST | Water content in the outer skin layer | [Sander 2024](SOURCES.md#38531691) | Abstract and secondary review |
-| [tralo-tewl](EVIDENCE.md#tralo-tewl) | HOST | Water loss across target lesions during treatment | [Sander 2024](SOURCES.md#38531691) | Abstract and secondary review |
+| [tralo-tewl](EVIDENCE.md#tralo-tewl) | HOST | Water loss across target lesions during treatment | [Sander 2024](SOURCES.md#38531691) | Abstract and clinical study report |
 | [uptake-without-serum](EVIDENCE.md#uptake-without-serum) | HOST | Engulfment of apoptotic material in a serum-free assay | [Huang 2016](SOURCES.md#26692544) | Abstract and secondary review |
 | [urate-history](EVIDENCE.md#urate-history) | HOST | Cytokine output on subsequent stimulation | [Crișan 2016](SOURCES.md#25649144) | Abstract and secondary review |
 | [varicella-clinical](EVIDENCE.md#varicella-clinical) | PATHOGEN | Varicella more than 42 days after vaccination | [Kuter 2004](SOURCES.md#14872179) | Abstract and secondary assessment tables |

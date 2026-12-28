@@ -866,14 +866,15 @@
       "adrn-intact",
       "adrn-curve",
       "P03-P8",
-      "P03-P3"
+      "P03-P3",
+      "adrn-lesion-series"
     ],
     "terms": [
       "fn.maintain-skin-barrier",
       "site.skin",
       "hm.tewl-basal"
     ],
-    "host": "In atopic dermatitis, lesional skin lost less water with dupilumab than with placebo at day 42. The estimated difference was −7.99 g/m²/h. Differences varied across visits.",
+    "host": "Affected skin lost less water on average with dupilumab than with placebo on days 3 and 42. The day 42 difference was −7.99 g/m²/h among groups with 34 and 22 observed readings. Intervals for days 7 through 28 included zero.",
     "clinical": "The same trial listed two people with boils, both in the placebo-first group. A separate pooled analysis found a lower rate of adjudicated non-herpetic skin infection with dupilumab.",
     "reading": "Water loss measures one property of the skin barrier. The pooled trials give a clearer estimate of clinical events than the individual trial’s adverse event list.",
     "boundary": "Exact dates of the boils are unavailable and follow-up included open treatment. Improvement in the underlying dermatitis could affect both measurements. The pooled result cannot identify water loss as the explanation.",
@@ -1070,7 +1071,8 @@
       "P03-P8",
       "child-skin-infections",
       "child-all-infections",
-      "P03-P3"
+      "P03-P3",
+      "adrn-burden-series"
     ],
     "terms": [
       "fn.maintain-skin-barrier",
@@ -1079,7 +1081,7 @@
       "ev.colonization-or-carriage",
       "ev.skin-infection-adjudicated"
     ],
-    "host": "The surface organism was detected in all participants in one dermatitis report. The study measured a change in abundance at day 28. That result measures the skin surface.",
+    "host": "All participants in the ADRN-09 analysis carried S. aureus at entry. Surface measurements on affected skin were lower with dupilumab at day 3 and at the primary day 28 comparison. The day 7 interval included no difference.",
     "clinical": "The same trial listed boils as adverse events. In a separate preschool trial, 10 vs 19 children had adjudicated non-herpetic skin infections. The estimate for all infections was less conclusive.",
     "reading": "Colonization, a change in quantity, a coded boil and a clinically assessed skin infection have distinct meanings. An analysis of all infections can obscure a specific clinical pattern.",
     "boundary": "Individual swab values were not paired here with later diagnoses. Disease control and concomitant skin care could influence both endpoints. Different ages and follow-up periods limit direct comparisons.",
@@ -1100,7 +1102,8 @@
       "explore-easi",
       "explore-surface",
       "explore-terms",
-      "peds-us-skin"
+      "peds-us-skin",
+      "explore-mean"
     ],
     "terms": [
       "fn.maintain-skin-barrier",
@@ -1196,7 +1199,11 @@
       "tralo-transcript",
       "tralo-skin",
       "tralo-eczema",
-      "ad-bioday"
+      "ad-bioday",
+      "traski-simplex",
+      "traski-cold",
+      "traski-covid",
+      "traski-skin"
     ],
     "terms": [
       "fn.maintain-skin-barrier",
@@ -1205,10 +1212,10 @@
       "hm.tewl-basal",
       "hm.skin-biopsy-gene-expression"
     ],
-    "host": "In a small study, target lesions lost water more slowly and their outer layer held more water at week 16. A separate expression analysis used biopsies from 13 participants who continued therapy for two years, with a placebo comparison only at week 16.",
-    "clinical": "A trial pool recorded fewer skin infections requiring systemic therapy with tralokinumab than with placebo. A registry found a higher unadjusted hazard of skin infection with tralokinumab than with dupilumab.",
+    "host": "All 16 TraSki participants had paired water-loss measurements. Lesional water loss fell and hydration rose. In a separate study the expression analysis followed a selected group of 13 participants into year two. The number of available profiles varied by visit.",
+    "clinical": "TraSki counted four herpes simplex events but did not report how many people had them. Pooled placebo-controlled trials recorded fewer skin infections requiring systemic therapy with tralokinumab. A registry comparing tralokinumab with dupilumab found a higher unadjusted hazard.",
     "reading": "The comparators differ. A placebo comparison can favor treatment while an active comparison favors another drug. The registry also uses a different definition and time scale.",
-    "boundary": "The trial pool includes the biopsy trial and does not link a person’s water loss to later infection. Treatment selection, initial severity and how clinicians record events could explain some of the registry difference.",
+    "boundary": "No report relates each participant’s change in water loss to later infection. The trial pool includes the biopsy trial. Initial severity, care choices and how clinicians record events can influence the registry comparison.",
     "related": [
       "skin-comparators",
       "skin-inheritance",
@@ -1232,7 +1239,8 @@
       "ad-pool-other",
       "ad-pool-severe",
       "ad-meta-eight",
-      "ad-meta-mono"
+      "ad-meta-mono",
+      "adrn-lesion-series"
     ],
     "terms": [
       "fn.maintain-skin-barrier",
@@ -1262,7 +1270,9 @@
       "ad-pool-herpes",
       "ad-pool-composite",
       "ad-pool-terms",
-      "ad-meta-eight"
+      "ad-meta-eight",
+      "traski-simplex",
+      "explore-mean"
     ],
     "terms": [
       "fn.maintain-skin-barrier",
@@ -1270,7 +1280,7 @@
       "ev.clinically-important-herpesviral-infection",
       "ev.eczema-herpeticum"
     ],
-    "host": "The response in the small EXPLORE trial described the area and severity of eczema. It supplied no measure of whether a patient would have a later viral episode.",
+    "host": "In EXPLORE, the mean eczema score fell 75.2% with dupilumab. The proportion of participants whose score fell by at least 75% was 66.7%. Neither measure links a person’s response to a later viral episode.",
     "clinical": "In the larger pooled report, the broad herpesvirus category had a ratio of 1.22 for affected people and 1.39 for events. A composite restricted to eczema herpeticum or zoster gave 0.31 for affected people.",
     "reading": "Repeat episodes count only in the event analysis. Narrowing the diagnosis also removes common events such as oral herpes and can change the direction of the comparison.",
     "boundary": "The composite included only 27 affected people. Its two components have different clinical meanings. The meta-analysis and the pooled report may include the same individuals.",
@@ -1775,7 +1785,13 @@
       "cascade-eos",
       "cascade-neut",
       "cascade-epithelium",
-      "cascade-nose"
+      "cascade-nose",
+      "cascade-intact-points",
+      "cascade-surface-loss",
+      "cascade-width",
+      "cascade-width-ratio",
+      "cascade-influenza",
+      "cascade-severe"
     ],
     "terms": [
       "fn.trigger-inflammation",
@@ -1786,10 +1802,10 @@
       "cell.neutrophil",
       "cell.epithelium"
     ],
-    "host": "Tezepelumab and placebo groups differed in the change in submucosal eosinophils. The neutrophil estimate was less precise. A smaller biopsy set supplied separate measurements of intact epithelial coverage.",
-    "clinical": "Nasopharyngitis was reported in 22 and 21 people in the full treatment groups. These totals include participants without paired tissue measurements.",
+    "host": "The change in eosinophils differed between groups. In the smaller set with paired assessments of the bronchial lining, the estimated difference in intact coverage was 2.20 percentage points (95% CI −6.61 to 11.01). The registry expresses each group’s change as a ratio.",
+    "clinical": "The registers agree that 22 and 21 people reported nasopharyngitis but name different reporting periods. The paper and the EMA disagree on the severe infection count. Serious influenza in the registry has a separate definition.",
     "reading": "A large relative change in one cell population can coexist with little separation in the average integrity measure. Cell counts and epithelial appearance answer different questions even at one site.",
-    "boundary": "Neither the paired biopsies nor the safety table establish a link between an individual’s tissue response and subsequent illness. Morphology alone cannot establish restored barrier function.",
+    "boundary": "The published group summaries cannot link an individual’s tissue response with later illness. The severe infection discrepancy is unresolved. Microscopic appearance alone does not show that barrier function recovered.",
     "related": [
       "airway-attacks",
       "allergen-time",
@@ -1808,7 +1824,10 @@
       "nav-volume",
       "nav-annual",
       "nav-illness",
-      "tez-overlap"
+      "tez-overlap",
+      "nav-volume-early",
+      "nav-eos-strata",
+      "nav-severe"
     ],
     "terms": [
       "fn.trigger-inflammation",
@@ -1821,7 +1840,7 @@
       "event.illness-overlap"
     ],
     "host": "The severe asthma trial found changes in exhaled nitric oxide, blood eosinophils and lung function. The number with results differed across measures. The annual attack rate was lower in the active group.",
-    "clinical": "A pooled analysis counted people whose attacks overlapped reported respiratory illness. Its window began seven days before an attack. The original trial also reported respiratory diagnoses separately, with different patterns by label.",
+    "clinical": "NAVIGATOR recorded 46 people with severe infection in each group. Upper respiratory labels showed different patterns. A pooled analysis separately counted people with a reported respiratory illness near an attack, starting seven days before it.",
     "reading": "An overlap can become less common because attacks become less common. Exacerbation rates count episodes, while the pooled comparison counts affected people over time. The two measures cannot be subtracted.",
     "boundary": "The pooled analysis reuses trial participants and depends on investigator reports. It cannot identify the effect on infections confirmed by a laboratory or establish what caused each attack.",
     "related": [
@@ -2077,7 +2096,15 @@
       "lad-count",
       "lad-cd18",
       "lad-cd11a",
-      "lad-admissions"
+      "lad-admissions",
+      "lad-cord-marker",
+      "lad-cord-history",
+      "lad-cord-sepsis",
+      "lad-cord-cmv",
+      "lad-third-cd18",
+      "lad-third-bk",
+      "lad-cord-pairs",
+      "lad-cord-fever"
     ],
     "terms": [
       "fn.recruit-cells-into-tissue",
@@ -2085,12 +2112,14 @@
       "mol.cd18",
       "mol.cd11a",
       "read.surface-expression",
-      "pt.marne-cel"
+      "pt.marne-cel",
+      "pt.cord-graft",
+      "state.hct"
     ],
-    "host": "An earlier study compared granulocyte movement across phenotypes. In a later trial, seven of nine children were evaluable for CD18 and all nine for CD11a. The markers rose from low baseline levels and remained measurable at two years.",
-    "clinical": "The trial report described fewer infection admissions after treatment. A regulatory review found that investigators changed event definitions and had incomplete and conflicting histories. It judged the comparison uninterpretable.",
-    "reading": "The measured proteins are parts of a shared receptor. Their recovery gives a more direct answer about the surface of a blood cell than about cell behavior in tissue or the clinical course.",
-    "boundary": "No concurrent group supplied an admission rate. Excluding early follow-up and using a different recording system for past illness can change the apparent difference. The earlier cell study involved other people.",
+    "host": "A study of granulocyte movement and a separate trial of cell therapy addressed different outcomes. Seven of nine children were evaluable for CD18 and nine for CD11a in the trial. A cord blood series described normal CD18 at day 60 in all five children.",
+    "clinical": "The cell therapy trial reported fewer admissions for infection. The FDA found that definitions changed and histories were incomplete or inconsistent. In the separate cord blood series, two children had sepsis and two had CMV in blood during follow-up.",
+    "reading": "The blood tests describe recovery of a surface marker. The cord blood series records complications over a longer interval but does not date each event relative to marker recovery. The two counts may include some of the same children.",
+    "boundary": "The FDA judged the admission comparison uninterpretable. A clinical history, a complication after transplantation and an annualized admission rate have different denominators. Neither the series nor the case reports supply comparable admission histories for the trial.",
     "related": [
       "cell-recruitment",
       "adhesion-history",
@@ -2825,7 +2854,10 @@
       "grid-acquisition",
       "sepsis-dr",
       "sepsis-dr-change",
-      "sepsis-secondary"
+      "sepsis-secondary",
+      "lyon-dr",
+      "lyon-icu",
+      "lyon-icu-dr"
     ],
     "terms": [
       "mol.hladr",
@@ -2835,10 +2867,10 @@
       "event.secondary",
       "fn.display"
     ],
-    "host": "A small trial found more frequent normalization of monocyte HLA-DR after GM-CSF. An observational cohort showed overlapping values in patients with different later outcomes.",
-    "clinical": "A retrospective review of the 38 trial participants found secondary infections in 13/19 vs 15/19. A separate trial recorded 11% in each group and stopped early.",
-    "reading": "A treatment can change the marker used for entry. The same trial had 28 vs 27 infection episodes, illustrating how episode totals and the number of people affected can move differently.",
-    "boundary": "The retrospective review and the second trial used different definitions and time at risk. Neither establishes equivalence or whether an individual marker change explained that person’s clinical course.",
+    "host": "A small trial found more frequent normalization of monocyte HLA-DR after GM-CSF. In Lyon, median expression increased across the first week in an observational cohort. The number with measurements fell from 899 to 650.",
+    "clinical": "In a review of the 38 trial participants, 13/19 vs 15/19 had secondary infections. A separate trial recorded 11% in each group and stopped early. In Lyon, 190 of 1,023 adults developed a first ICU-acquired infection.",
+    "reading": "The small trial recorded 28 vs 27 episodes, so counts of episodes and affected people tell different stories. In Lyon the association of lower expression with infection was clearest at days 5–7, among patients still available for measurement.",
+    "boundary": "The observational models allow for death and discharge but cannot show that changing HLA-DR prevents infection. Differences between the three visits were not tested directly. Clinical definitions and observation times also differ across the trials.",
     "related": [
       "blood-responsiveness",
       "class-ii-recovery",
@@ -3940,7 +3972,11 @@
       "baby-change",
       "baby-sepsis",
       "spleen-switch",
-      "spleen-division"
+      "spleen-division",
+      "kingston-scan",
+      "kingston-pits",
+      "kingston-severe",
+      "kingston-first"
     ],
     "terms": [
       "fn.filter",
@@ -3950,10 +3986,10 @@
       "read.inclusions",
       "drug.hydroxyurea"
     ],
-    "host": "Spleen volume poorly distinguished scan categories. Red cell inclusions tracked impaired uptake. The randomized comparison left a wide interval around worsening of the primary scan measure.",
-    "clinical": "Sepsis or bacteremia episodes were infrequent in both groups. The clinical counts refer to the trial population, while the primary scan comparison required paired images.",
-    "reading": "The number screened, the number randomized and the number with paired measurements differ. A visible enlarged organ can coexist with low measured activity.",
-    "boundary": "These reports arise from one program. They do not demonstrate that the scan result in an individual child explained later events.",
+    "host": "In BABY HUG, spleen volume poorly distinguished scan categories. Red cell inclusions tracked impaired uptake. In a separate Jamaican series, 11 of 12 children with a palpable spleen in a selected subgroup had no uptake on scanning.",
+    "clinical": "In BABY HUG, few sepsis or bacteremia episodes occurred. A Kingston cohort recorded eight severe episodes in seven children. Among 52 tested by age one, all four children with severe infection had an elevated pit count by that age.",
+    "reading": "An enlarged spleen can have impaired filtering activity. A blood marker adds information about filtration, but an abnormal result may first be recorded during illness.",
+    "boundary": "The randomized trial and Jamaican cohort used different measures and clinical definitions. Neither estimates future infection rates jointly by earlier spleen volume and scan category. The scanned subset in Kingston was selected on clinical grounds.",
     "related": [
       "splenic-filter",
       "spleen-prevention"
@@ -5961,7 +5997,9 @@
       "rsv-neutralization",
       "rsv-admissions",
       "rsv-very-severe",
-      "rsv-surveillance"
+      "rsv-surveillance",
+      "kilifi-cord",
+      "kilifi-cord-admit"
     ],
     "terms": [
       "drug.nirsevimab",
@@ -5972,8 +6010,8 @@
     ],
     "host": "After passive immunization, serum neutralizing activity against respiratory syncytial virus (RSV) remained above baseline at successive visits. This includes supplied antibody.",
     "clinical": "A separate trial counted 11 versus 60 RSV-associated admissions. Of these, 5 versus 19 also met its definition of very severe disease. US surveillance estimated fewer admissions among immunized infants using a different comparison.",
-    "reading": "The experiments show that measurable activity persists. The clinical comparisons address hospital admission in the first season. The two sources do not define an individual protective threshold.",
-    "boundary": "The serum series and admission trial used different populations. The trial publication and registry counts differ. Selection into testing affects surveillance. Both admission estimates here rely on abstracts.",
+    "reading": "The passive immunization studies used separate groups for serum activity and admissions. In a Kenyan cohort, cord activity and later admission were linked in the same infants. The estimate was imprecise.",
+    "boundary": "The trial and registry report different admission counts. Selection into testing affects surveillance. In Kilifi only 30 of 64 cases had the required specimens. Naturally transferred antibody differs from an administered product.",
     "related": [
       "replacement",
       "antibody-response",
@@ -6035,19 +6073,31 @@
       "matisse-primary-severe",
       "matisse-primary",
       "matisse-severe-90",
-      "matisse-severe-180"
+      "matisse-severe-180",
+      "prepare-rise",
+      "prepare-transfer",
+      "prepare-primary",
+      "prepare-severe",
+      "prepare-sa-rise",
+      "prepare-sa-cord",
+      "prepare-sa-disease",
+      "prepare-sa-hypoxemia",
+      "prepare-sa-birth",
+      "kilifi-cord",
+      "kilifi-cord-admit"
     ],
     "terms": [
       "fn.transfer",
       "pt.maternal-rsv",
       "event.rsv",
       "site.placenta",
-      "read.ratio"
+      "read.ratio",
+      "hm.binding-antibody-concentration"
     ],
-    "host": "Maternal neutralizing activity rose after vaccination. Newborn and maternal titers were correlated, while the newborn-to-maternal ratio varied with the interval to delivery.",
-    "clinical": "The severe illness endpoint met the prespecified interim criterion. The broader medically attended endpoint did not. Later estimates for severe disease extend the same trial.",
-    "reading": "A high correlation does not imply a ratio near one for every pair. The two primary clinical endpoints used related cases and the same observation window.",
-    "boundary": "The subgroup analyses do not establish an optimum time or a protective titer. Counts in the two reports and across the two windows overlap.",
+    "host": "In MATISSE, newborn and maternal neutralizing titers were correlated. The ratio varied with time to delivery. In PREPARE, cord binding IgG was higher after maternal vaccination despite a lower cord to maternal ratio.",
+    "clinical": "In MATISSE the severe illness endpoint met its interim criterion and the broader medically attended endpoint did not. PREPARE missed its primary efficacy criterion. Its South African substudy linked antibody results to infant outcomes through 90 days.",
+    "reading": "In the PREPARE vaccine group in South Africa, a larger maternal antibody rise was associated with fewer severe infant cases. The estimate was sensitive to adjustment for multiple comparisons. The corresponding analysis of cord concentrations was imprecise.",
+    "boundary": "The trials used different vaccines and endpoints. PREPARE analyses share participants and the severe cases also enter the broader outcome. Neither study establishes a protective titer or an optimum schedule.",
     "related": [
       "infant-antibody",
       "surface-antibodies",
@@ -6712,7 +6762,7 @@
     "id": "influenza-hiv",
     "family": "F10",
     "name": "Vaccination in adults living with HIV",
-    "question": "How do vaccine responses and confirmed influenza illness compare in one trial?",
+    "question": "When does an antibody response tell us about later influenza illness in adults living with HIV?",
     "link": "Shared trial",
     "observations": [
       "hiv-hai",
@@ -6720,25 +6770,40 @@
       "hiv-ili",
       "hiv-ari",
       "clinic-influenza",
-      "clinic-symptoms"
+      "clinic-symptoms",
+      "sa-mothers-hiv",
+      "sa-paired-hai",
+      "sa-paired-cases",
+      "sa-case-rise",
+      "sa-serial-illness",
+      "sa-stalk-igg",
+      "sa-stalk-outcome",
+      "soweto-hai",
+      "soweto-confirmed",
+      "soweto-h1n1",
+      "hiv-hai-strata",
+      "hiv-flu-strata"
     ],
     "terms": [
       "state.hiv",
       "pt.influenza-vaccine",
       "event.influenza",
       "read.hai",
-      "fn.recall-b"
+      "fn.recall-b",
+      "pt.maternal-flu",
+      "read.seroconversion"
     ],
-    "host": "In Johannesburg, 188 of 506 participants contributed to the antibody analysis. Depending on the component, 53% to 61% of vaccine recipients and 2% to 4% of controls met the seroconversion criterion.",
-    "clinical": "Confirmed influenza occurred less often after vaccination in two trials. In Johannesburg the interval for efficacy was wide even for the confirmed outcome. Both broader illness intervals included zero. A smaller military clinic trial found fewer self-reported respiratory symptoms.",
-    "reading": "The strength of the comparison depends on what counted as illness. Symptoms can reflect several causes. The antibody result in one subgroup does not distinguish recall from a first response.",
-    "boundary": "The clinic used interviews and the Johannesburg trial counted illness visits. The tables do not connect individual responses to later cases. Different HIV treatment histories also limit comparisons.",
+    "host": "The Johannesburg trial measured seroconversion in 188 of 506 adults. A separate Soweto trial in pregnancy found that 65% of the double-dose group and 49% of the single-dose group with paired results met the H1N1 response criterion.",
+    "clinical": "Confirmed illness was less frequent after vaccination than after placebo in Johannesburg and in the military clinic. Broad symptom definitions gave different results. In Soweto, 20 of 265 double-dose recipients and 21 of 266 single-dose recipients had confirmed influenza. The interval for that comparison was wide.",
+    "reading": "The Johannesburg tables do not link titers to later cases. An earlier pregnancy trial did. Ten women in its HIV subgroup had H1N1 illness in the analysis of two antibody measurements. Neither adjusted estimate was precise enough to establish an association.",
+    "boundary": "The 2011 pregnancy analyses reuse participants and address different questions. An antibody rise measured after illness can miss confirmed cases. It cannot be used as the earlier vaccine response. In the independent 2013 trial, the uncertainty around illness still allows substantial differences between schedules.",
     "related": [
       "early-signals",
       "antibody-response",
       "inflammation-followup",
       "influenza-recall",
-      "influenza-comparators"
+      "influenza-comparators",
+      "placental-influenza"
     ]
   },
   {
@@ -9607,7 +9672,9 @@
       "iron-malaria-cm",
       "iron-malaria-cc",
       "iron-cognition-cm",
-      "iron-cognition-sma"
+      "iron-cognition-sma",
+      "iron-six-hgb",
+      "iron-mean-zpp"
     ],
     "terms": [
       "fn.replace-loss",
@@ -9619,7 +9686,7 @@
     ],
     "host": "The main iron measures did not clearly separate the groups at six months. After severe malarial anemia, fewer children in the delayed group met the zinc protoporphyrin criterion at twelve months. Other definitions gave a different answer.",
     "clinical": "The malaria rate intervals included no difference within each enrollment group. Nine children with cerebral malaria died before study iron. Some survivors aged out of cognitive testing.",
-    "reading": "One trial contributed a short-term blood comparison, later laboratory outcomes, illness surveillance and developmental testing. The marker, timing and population determine which contrast is available.",
+    "reading": "The zinc protoporphyrin threshold was assessed separately at six and twelve months. The models for average concentrations combine those visits. Neither analysis gives illness rates after a known change in an individual child.",
     "boundary": "A later subgroup finding does not establish an effect on clinical malaria or cognitive recovery. The publications share children, use different denominators and sometimes reverse the order of groups.",
     "related": [
       "iron-uptake",
@@ -9639,7 +9706,9 @@
       "iron-recovery",
       "iron-visits",
       "iron-fever",
-      "iron-severity"
+      "iron-severity",
+      "iron-recovery-zpp",
+      "iron-recovery-stfr"
     ],
     "terms": [
       "fn.replace-loss",
@@ -9649,7 +9718,7 @@
       "event.sick-visit",
       "ev.uncomplicated-malaria"
     ],
-    "host": "At the start of supplementation each group was at a different stage of recovery. Incorporation was greater at the later start. At the same calendar visit the delayed group had lower hemoglobin. By day 56 the authors reported no clear separation.",
+    "host": "The groups began supplementation at different stages of recovery. Incorporation was higher at the later start. On day 28 the delayed group had lower hemoglobin. By day 56, ferritin was similar but the soluble receptor comparison remained uncertain.",
     "clinical": "A secondary analysis found more all-cause visits per week in the immediate group. The comparison limited to malaria visits was less precise. Repeat visits affected both measures.",
     "reading": "Iron entering new red cells, hemoglobin already circulating, children who returned sick and the total number of visits have different denominators.",
     "boundary": "The count of visits depends on care seeking and repeated illness. This secondary analysis cannot assign later symptoms to the tracer result. The other Kampala study used different eligibility criteria.",

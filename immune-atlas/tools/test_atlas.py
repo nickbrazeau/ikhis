@@ -121,7 +121,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_correction_scope_and_same_trial_verification(self):
         pending = {s["id"] for s in self.sources.values() if s.get("pending_correction")}
-        self.assertEqual(pending, {"25913272", "31522849", "7510813"})
+        self.assertEqual(pending, {"34256031", "31522849", "7510813"})
         for key in pending:
             self.assertIn(self.sources[key]["notice"][:35], self.markdown["SOURCES.md"])
         for key in ("29227470", "32870250", "33730455", "35120656"):
@@ -412,7 +412,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 134)
+        self.assertEqual(len(pairs), 150)
         self.assertEqual(build.index(pairs)["graft-early"]["timing"], "Uncertain order")
         self.assertIn("14,131 and 15,537", self.obs["graft-early-illness"]["denominator"])
         self.assertIn("2/76 vs 2/56", self.obs["lilac-infections"]["estimate"])
@@ -420,12 +420,12 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(build.index(pairs)["rzv-cll-time"]["timing"], "Illness before testing")
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
         self.assertEqual(Counter(r["timing"] for r in eligible), {
-            "Earlier measurement": 49, "Among later cases": 12, "Updated measurement": 5})
+            "Earlier measurement": 53, "Among later cases": 13, "Updated measurement": 5})
         icu = build.index(pairs)["icu-changing-fraction"]
         self.assertEqual(icu["timing"], "Updated measurement")
         self.assertIn("two days before infection", icu["sequence"])
         self.assertEqual(self.obs[icu["measurement"]]["arm"], "CONTEXT")
-        self.assertIn("31 report group results only", self.data["edition"]["timing_summary"])
+        self.assertIn("37 report group results only", self.data["edition"]["timing_summary"])
         self.assertIn(self.data["edition"]["timing_summary"], self.markdown["FOLLOWUP.md"])
         self.assertEqual(build.index(pairs)["kidney-peaks"]["timing"], "During illness")
         self.assertEqual(build.index(pairs)["essen-detection"]["timing"], "Uncertain order")
@@ -651,7 +651,7 @@ class AtlasTests(unittest.TestCase):
     def test_review_notices_and_mixed_source_access(self):
         v = self.data["verification"]
         statuses = {r["source"]: r["status"] for r in v["notices"]}
-        self.assertEqual(statuses, {"25913272": "Scope unresolved", "31522849": "Scope unresolved",
+        self.assertEqual(statuses, {"25913272": "Scope checked", "31522849": "Scope unresolved",
                                     "7510813": "Scope unresolved", "40175001": "Scope checked",
                                     "35320592": "Scope checked", "21237715": "Restored",
                                     "14962793": "Withheld", "30765242": "Withheld"})
@@ -1402,6 +1402,114 @@ class AtlasTests(unittest.TestCase):
         self.assertIn(f"{29/45:.1%}", self.sources["42425271"]["catalog_note"])
         self.assertIn("43 of 54", self.obs["carrier-survey"]["estimate"])
 
+    def test_new_warnings_are_outside_the_original_review(self):
+        review = self.data["verification"]
+        earlier = {r["source"] for r in review["notices"]}
+        self.assertEqual(len(earlier), 8)
+        self.assertNotIn("34256031", earlier)
+        self.assertEqual({r["source"] for r in review["later_notices"]}, {"34256031"})
+        for row in review["later_notices"]:
+            source = row["source"]
+            self.assertTrue(self.sources[source]["pending_correction"])
+            self.assertIn(self.sources[source]["notice"][:45], self.markdown["VERIFICATION.md"])
+            self.assertEqual(set(row["records"]), {o["id"] for o in self.obs.values() if o["source"] == source})
+        self.assertFalse(self.sources["25913272"].get("pending_correction"))
+        self.assertIn("acknowledgments", self.sources["25913272"]["notice"])
+
+    def test_airway_measurements_and_safety_use_distinct_units(self):
+        o = self.obs
+        self.assertIn("42 vs 40", o["cascade-width"]["denominator"])
+        self.assertIn("−0.16 μm", o["cascade-width"]["estimate"])
+        self.assertIn("45 vs 46", o["cascade-epithelium"]["denominator"])
+        self.assertIn("28 vs 22", o["cascade-nose"]["estimate"])
+        self.assertIn("22/59 vs 21/57", o["cascade-nose"]["estimate"])
+        self.assertIn("1/59", o["cascade-influenza"]["estimate"])
+        self.assertIn("unresolved", o["cascade-severe"]["estimate"])
+        self.assertIn("471 vs 453", o["nav-volume"]["denominator"])
+        self.assertIn("0.09 L", o["nav-volume"]["qualification"])
+        self.assertIn("0.10 L", o["nav-volume"]["estimate"])
+        self.assertIn("46/528 vs 46/531", o["nav-severe"]["estimate"])
+        self.assertEqual(build.index(self.data["followup"])["cascade-paired"]["timing"],
+                         "Group results only")
+
+    def test_influenza_series_respect_study_and_time(self):
+        pairs = build.index(self.data["followup"])
+        o = self.obs
+        self.assertEqual(pairs["sa-paired"]["timing"], "Among later cases")
+        self.assertEqual(pairs["sa-rise-after"]["timing"], "Illness before testing")
+        self.assertEqual(pairs["sa-stalk"]["timing"], "Earlier measurement")
+        self.assertIn("52/77", o["sa-paired-hai"]["estimate"])
+        self.assertIn("7/88", o["sa-serial-illness"]["estimate"])
+        self.assertIn("150/230", o["soweto-hai"]["estimate"])
+        self.assertIn("20/265", o["soweto-confirmed"]["estimate"])
+        self.assertEqual(len({o[k]["study"] for k in
+                              ("sa-paired-hai", "soweto-confirmed", "hiv-flu-strata")}), 3)
+        self.assertEqual(o["sa-paired-hai"]["study"], o["sa-serial-illness"]["study"])
+
+    def test_uncertain_timing_and_competing_events(self):
+        pairs = build.index(self.data["followup"])
+        for key in ("lad-third", "kingston-early", "prepare-sa-maternal"):
+            self.assertEqual(pairs[key]["timing"], "Uncertain order")
+        self.assertEqual(pairs["lad-cord"]["timing"], "Group results only")
+        self.assertEqual(pairs["lad-fever"]["timing"], "Illness before testing")
+        self.assertIn("4/17", self.obs["kingston-first"]["estimate"])
+        self.assertIn("0/35", self.obs["kingston-first"]["estimate"])
+        self.assertIn("ICU admission", self.obs["lyon-icu"]["window"])
+        self.assertIn("study inclusion", self.obs["lyon-icu-dr"]["window"])
+        self.assertIn("899, 886 and 650", self.obs["lyon-icu-dr"]["denominator"])
+        self.assertIn("1.1–2.32", self.obs["lyon-icu-dr"]["uncertainty"])
+        self.assertIn("design.subdistribution", self.obs["lyon-icu-dr"]["terms"])
+        self.assertEqual(self.sources["40986015"]["registrations"], ["NCT02803346", "NCT04067674"])
+
+    def test_antibody_comparisons_preserve_nested_endpoints(self):
+        o = self.obs
+        self.assertIn("72 hours", o["prepare-transfer"]["window"])
+        self.assertIn("41/2,765", o["prepare-primary"]["estimate"])
+        self.assertIn("14 cases", o["prepare-sa-hypoxemia"]["denominator"])
+        self.assertIn("Holm-adjusted P = .100", o["prepare-sa-hypoxemia"]["uncertainty"])
+        self.assertIn("Figure 2 caption", o["prepare-sa-birth"]["qualification"])
+        for key in ("prepare-sa-disease", "prepare-sa-hypoxemia"):
+            self.assertEqual(o[key]["context"]["frame"], "Timing uncertain")
+        self.assertEqual(build.index(self.data["followup"])["prepare-sa-newborn"]["timing"],
+                         "Earlier measurement")
+        self.assertNotEqual(o["matisse-transfer"]["study"], o["prepare-transfer"]["study"])
+        self.assertIn("0.79", o["kilifi-cord-admit"]["estimate"])
+        self.assertIn("60 matched controls", o["kilifi-cord-admit"]["denominator"])
+
+    def test_skin_visit_counts_and_original_registry_extraction(self):
+        o = self.obs
+        self.assertIn("44 vs 26", o["P03-H1"]["denominator"])
+        self.assertIn("34 vs 22", o["P03-H1"]["corroboration"])
+        self.assertIn("39 vs 26", o["adrn-intact"]["denominator"])
+        self.assertIn("29 vs 20", o["adrn-curve"]["denominator"])
+        self.assertEqual(o["adrn-lesion-series"]["study"], o["P03-H1"]["study"])
+        self.assertIn("0.28", o["adrn-burden-series"]["estimate"])
+        self.assertIn("−75.2%", o["explore-mean"]["estimate"])
+        self.assertIn("66.7%", o["explore-easi"]["estimate"])
+        self.assertIn("27 vs 25", o["explore-rna"]["denominator"])
+
+    def test_skin_report_identity_and_counting_unit(self):
+        k = self.obs["traski-simplex"]["source"]
+        self.assertTrue(k.startswith("DIMDI-"))
+        self.assertIn("EUDRACT-2019-000598-22", self.sources[k]["registrations"])
+        self.assertIn("41 events", self.obs["traski-simplex"]["estimate"])
+        self.assertIn("All 16", self.obs["tralo-tewl"]["denominator"])
+        self.assertIn("57.9%", self.obs["tralo-hydration"]["qualification"])
+        for field, value in (("url", "https://portal.dimdi.de/data/ctr/other.pdf"),
+                             ("registrations", ["NCT04556461"]), ("access", "Registry results")):
+            with self.subTest(field=field), self.assertRaisesRegex(ValueError, "German clinical study report"):
+                data = copy.deepcopy(self.data)
+                build.index(data["studies"])[k][field] = value
+                build.validate(data)
+
+    def test_follow_up_means_and_single_visit_thresholds(self):
+        for key in ("iron-mean-zpp", "iron-year-receptor"):
+            self.assertIn("6- and 12-month", self.obs[key]["window"])
+        self.assertEqual(self.obs["iron-mean-zpp"]["context"]["readout"], "Red cell biochemistry")
+        self.assertEqual(self.obs["iron-year-status"]["context"]["readout"], "Response classification")
+        self.assertIn("6.1 vs 7.8", self.obs["iron-year-receptor"]["estimate"])
+        self.assertIn("5/42 vs 9/45", self.obs["iron-recovery-zpp"]["estimate"])
+
     def test_public_summary_checks_ratios_without_turning_examples_into_counts(self):
         # Cochrane CD015719, Main findings. Pairs of rounded figures, not events.
         illustrations = {"current": (543, 597), "current-serious": (211, 556),
@@ -1466,13 +1574,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 1892, 867, 1142))
+                         (286, 1949, 884, 1146))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 880, "PATHOGEN": 888, "CONTEXT": 124})
+                         {"HOST": 905, "PATHOGEN": 916, "CONTEXT": 128})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 8)
         self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 17)
-        self.assertEqual(len(self.data["registrations"]), 262)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 332)
+        self.assertEqual(len(self.data["registrations"]), 269)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 345)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):

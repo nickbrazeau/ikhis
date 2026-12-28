@@ -1562,8 +1562,8 @@ class Book:
                f"{status['Withheld']} remain withheld.", SANS, 10, after=7)
         p.tokens([("PMID " + row["source"] + "   /   " + row["status"],
                    "s." + row["source"] if row["records"] else "withheld",
-                   ORANGE if row["status"] in ("Scope unresolved", "Withheld") else GREEN)
-                  for row in review["notices"]])
+                   ORANGE if row["status"] in ("Scope unresolved", "Withheld", "Later warning") else GREEN)
+                  for row in review["notices"] + review["later_notices"]])
         self.store(p)
 
         def heading(page):
@@ -1592,16 +1592,14 @@ class Book:
         p = Page("Scope and credits", "Review decisions")
         p.mark("notes", "Scope and credits", 0)
         p.heading("Review decisions", "What this edition covers",
-                  "The collection samples human evidence across twelve functional families. Its scope "
-                  "is the published question list. Coverage of a family does not establish that every "
-                  "eligible report, treatment, diagnosis or tissue has been reviewed.")
+                  "The atlas covers selected human studies across twelve functional families. The "
+                  "question list defines its scope. Coverage within each family is selective.")
         p.gap(7)
         p.para("Reading the two arms", SERIF, 15.6, after=5)
-        p.para("A planned change in people, human tissue or cells can test a host response. An illness "
-               "observed during follow-up can address a clinical question even in the same randomized "
-               "trial. Use the actual outcome and comparator to distinguish detection, symptoms, "
-               "progression and recovery. An immune measurement taken after illness begins can reflect "
-               "the illness itself.", SANS, 10.35, after=7)
+        p.para("One trial can measure a host response and follow participants for illness. "
+               "Read the outcome and comparator to distinguish detection, symptoms, progression and "
+               "recovery. When the immune measurement follows illness, the illness itself may have "
+               "changed the result.", SANS, 10.35, after=7)
         p.para("Results retain the units, time window and reported uncertainty. A missing event count "
                "is unknown. Zero means the authors observed no events. This edition does not pool "
                "estimates or grade individual risk.", SANS, 10.35, after=13)
@@ -1614,12 +1612,11 @@ class Book:
         for side, part in enumerate((levels[:length], levels[length:])):
             col = Panel(WIDTH / 2 - 8)
             for label, count in part:
-                col.pair(f"{count:,}", label, col=31, size=9.55, after=3.6)
+                col.pair(f"{count:,}", label, col=31, size=9.55, after=3.1)
             p.put(col, x=(WIDTH / 2 + 8) * side, y=top)
         p.rule(pad=9)
-        p.para("Withheld reports contribute no observations. Notes in the source register identify "
-               "other corrections, ambiguities and overlapping analyses. Consult the source and "
-               "any subsequent notice before reuse.", SANS, 10.1, SUB)
+        p.para("Withheld reports contribute no observations. Check the source register for corrections, "
+               "ambiguities and overlapping analyses before reuse.", SANS, 10.1, SUB)
         p.gap(10)
         p.line("verification", "Evidence review   /   Changes since v" + self.data["verification"]["edition"],
                BOLD, 10.1, GREEN)

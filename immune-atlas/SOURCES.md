@@ -76,6 +76,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT01057771 | [24096366](#24096366) · [22778122](#22778122) |
 | NCT01061203 | [28689794](#28689794) · [EUDRACT-2009-011235-12](#eudract-2009-011235-12) |
 | NCT01093989 | [26843153](#26843153) · [32005992](#32005992) · [32403115](#32403115) |
+| NCT01306682 | [25184864](#25184864) · [30596775](#30596775) · [28369198](#28369198) · [31565750](#31565750) |
 | NCT01405963 | [24846652](#24846652) · [NCT01405963](#nct01405963) |
 | NCT01427309 | [25119609](#25119609) · [26212007](#26212007) · [NCT01427309](#nct01427309) |
 | NCT01430403 | [28870461](#28870461) · [28608756](#28608756) |
@@ -94,18 +95,22 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT02247739 | [28754491](#28754491) · [NCT02247739](#nct02247739) |
 | NCT02297542 | [32500087](#32500087) · [33430191](#33430191) · [35441156](#35441156) |
 | NCT02435849 | [29385370](#29385370) · [36399695](#36399695) · [42525896](#42525896) |
+| NCT02624947 | [32726529](#32726529) · [36655191](#36655191) |
 | NCT02635776 | [30449234](#30449234) · [NCT02635776](#nct02635776) |
 | NCT02730299 | [NCT02730299](#nct02730299) · [34157093](#34157093) |
 | NCT02847598-A | [40488251](#40488251) · [36069871](#36069871) · [NCT02847598](#nct02847598) |
 | NCT03056339 | [32023374](#32023374) · [38238616](#38238616) · [NCT03056339](#nct03056339) |
 | NCT03107793 | [35120656](#35120656) · [NCT03107793](#nct03107793) |
+| NCT03347279 | [NCT03347279](#nct03347279) · [37723356](#37723356) · [33979488](#33979488) |
 | NCT03464136 | [35691323](#35691323) · [NCT03464136](#nct03464136) |
 | NCT03562377 | [NCT03562377](#nct03562377) · [33744356](#33744356) |
+| NCT03688074 | [NCT03688074](#nct03688074) · [34256031](#34256031) · [EUDRACT-2018-002069-21](#eudract-2018-002069-21) |
 | NCT04038047 | [37845149](#37845149) · [36976651](#36976651) |
 | NCT04145219 | [NCT04145219](#nct04145219) · [39678704](#39678704) |
 | NCT04193189 | [39616603](#39616603) · [40601334](#40601334) · [NCT04193189](#nct04193189) |
 | NCT04343729 | [37662953](#37662953) · [32785710](#32785710) · [34917633](#34917633) |
 | NCT04424316 | [39746212](#39746212) · [37018474](#37018474) |
+| NCT04556461 | [38531691](#38531691) · [DIMDI-O-4056.02-2-0-AA7C9C-20230822133409](#dimdi-o-4056.02-2-0-aa7c9c-20230822133409) |
 | NCT04718870 | [41611123](#41611123) · [NCT04718870](#nct04718870) |
 | NCT04851964 | [NCT04851964](#nct04851964) · [41493192](#41493192) |
 | OULU-SKIN | [19552820](#19552820) · [26032240](#26032240) · [27514616](#27514616) · [20484539](#20484539) |
@@ -226,7 +231,9 @@ N Engl J Med · [PMID 23190222](https://pubmed.ncbi.nlm.nih.gov/23190222/) · [D
 
 ClinicalTrials.gov · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893?tab=results) · Registry results
 
-> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups.
+> Catalog note · The baseline table reports enrollment in the United States. This describes the trial as a whole. Individual analyses may use smaller groups. Simpson et al. report observed numbers in Figures 3 and 7. The registry gives the exact contrasts, intervals and populations eligible for analysis across visits. These sources describe the same trial.
+
+> Checked against · [Simpson et al., Figure 3 · Surface abundance and visit counts · dermatitis-burden](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/52de/10716365/2bf58d23b764/nihms-1920179-f0004.jpg) · [Simpson et al., Figure 7 · Water loss and visit counts · P03-H1, adrn-intact, adrn-curve](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/52de/10716365/1ee5f1d2cd57/nihms-1920179-f0008.jpg) · [ADRN-09 posted adverse events, Furuncle (public registry data) · P03-P8](https://clinicaltrials.gov/api/v2/studies/NCT03389893?fields=AdverseEventsModule)
 
 - Study · ADRN-09 · [Lesional transepidermal water loss](EVIDENCE.md#p03-h1) · [Participants with a furuncle](EVIDENCE.md#p03-p8) · [Surface Staphylococcus aureus abundance](EVIDENCE.md#dermatitis-burden) · [Basal water loss on skin without a visible lesion](EVIDENCE.md#adrn-intact) · [Area under the water-loss curve during a surface challenge](EVIDENCE.md#adrn-curve)
 - Participant groups · Adults (registry baseline)
@@ -1604,16 +1611,32 @@ Cell Immunol · [PMID 34864514](https://pubmed.ncbi.nlm.nih.gov/34864514/) · [D
 
 ClinicalTrials.gov · [NCT03688074](https://clinicaltrials.gov/study/NCT03688074?tab=results) · Registry results
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. All estimates here come from the registry.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. The estimates in this registry entry use the posted results. The corrected article and EU results describe the same trial.
 
-> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable.
+> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable. The US event table and the European results show the same counts despite different stated reporting windows. Match the treatment names because the US adverse-event table reverses the column order used in the efficacy results.
 
-> Checked against · [EMA assessment of tezepelumab, p. 67, Figure 19 and surrounding text · cascade-eos, cascade-neut](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=67) · [Diver et al., corrected report, Figure 2A, Table 2 and adverse events · cascade-eos, cascade-neut, cascade-nose](https://doi.org/10.1016/S2213-2600(21)00226-5) · [Table 2 of the corrected article uses absolute change in epithelial integrity · cascade-epithelium](https://www.sciencedirect.com/science/article/pii/S2213260021002265)
+> Checked against · [EMA assessment of tezepelumab, p. 67, Figure 19 and surrounding text · cascade-eos, cascade-neut](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=67) · [Diver et al., corrected report, Figure 2A, Table 2 and adverse events · cascade-eos, cascade-neut, cascade-nose](https://doi.org/10.1016/S2213-2600(21)00226-5) · [Table 2 of the corrected article uses absolute change in epithelial integrity · cascade-epithelium](https://www.sciencedirect.com/science/article/pii/S2213260021002265) · [EU trial results, adverse events and prespecified reporting window · cascade-nose](https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-002069-21/results) · [EMA assessment p. 177, on-treatment adverse events · cascade-nose](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=177) · [Corrected report, Table 2, matched thickness analysis on an absolute scale · cascade-width-ratio](https://www.sciencedirect.com/science/article/pii/S2213260021002265#tbl2) · [Diver et al., Supplement, Table S6, printed pp. 11–12, safety counts · cascade-nose](https://ars.els-cdn.com/content/image/1-s2.0-S2213260021002265-mmc1.pdf#page=12) · [Analysis plan, section 4.2.8.1, pp. 53–54, separate safety summaries · Study context only](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=53)
 
-- Study · NCT03688074 · [Change in eosinophil density below the bronchial epithelium](EVIDENCE.md#cascade-eos) · [Change in neutrophil density in bronchial tissue](EVIDENCE.md#cascade-neut) · [Change in the fraction of bronchial epithelium judged intact](EVIDENCE.md#cascade-epithelium) · [Participants with reported nasopharyngitis](EVIDENCE.md#cascade-nose)
+- Study · NCT03688074 · [Change in eosinophil density below the bronchial epithelium](EVIDENCE.md#cascade-eos) · [Change in neutrophil density in bronchial tissue](EVIDENCE.md#cascade-neut) · [Change in the fraction of bronchial epithelium judged intact](EVIDENCE.md#cascade-epithelium) · [Participants with reported nasopharyngitis](EVIDENCE.md#cascade-nose) · [Final relative to initial reticular basement membrane thickness](EVIDENCE.md#cascade-width-ratio)
 - Participant groups · Adults, Older adults (registry baseline)
 - Reported setting · Multi-country
-- Registered studies · [NCT03688074](#reg-nct03688074)
+- Registered studies · [NCT03688074](#reg-nct03688074) · [EUDRACT-2018-002069-21](#reg-eudract-2018-002069-21)
+
+<a id="eudract-2018-002069-21"></a>
+### CASCADE 2021 · EUDRACT-2018-002069-21
+
+**Adverse events in CASCADE, EudraCT 2018-002069-21**
+
+EU Clinical Trials Register · [EUDRACT-2018-002069-21](https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-002069-21/results) · Registry results
+
+> Catalog note · Results version 1, published 26 November 2021. This is the same trial as NCT03688074. Both registers assign 59 people to tezepelumab and 57 to placebo. They agree on serious events, influenza and nasopharyngitis, but give different end dates for reporting. The EU results cover the study, whereas the US record names the end of treatment. The analysis plan distinguishes these periods. Aggregate reports do not give individual dates or investigator classifications. The analysis plan counts events on treatment through the earliest of 35 days after the last dose, death or withdrawal. The study period extends to completion or withdrawal. The EMA gives 0% vs 10.5% with any serious event in the on-treatment summary, compared with 3/59 vs 7/57 in the registers.
+
+> Checked against · [US trial results, serious events and other adverse events](https://clinicaltrials.gov/study/NCT03688074?tab=results) · [Protocol v4, pp. 99 and 102, sections 8.3.2 and 8.3.8, collection and classification](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/Prot_000.pdf#page=102) · [Analysis plan v3, pp. 29 and 43, two safety periods](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=43) · [Analysis plan v3, pp. 60–61, section 8.1.4, investigator category and qualifying criteria](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=60) · [EMA assessment, CASCADE, p. 177, on-treatment and special-interest events](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=177) · [Diver et al., corrected report, pp. 1307–1308, safety results](https://doi.org/10.1016/S2213-2600(21)00226-5) · [Diver et al., Supplement, Table S6, printed pp. 11–12, safety counts](https://ars.els-cdn.com/content/image/1-s2.0-S2213260021002265-mmc1.pdf#page=12) · [Analysis plan, section 4.2.8.1, pp. 53–54, separate safety summaries](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=53)
+
+- Study · NCT03688074 · [Influenza recorded as a serious adverse event](EVIDENCE.md#cascade-influenza)
+- Participant groups · Adults, Older adults (registry baseline)
+- Reported setting · Multi-country
+- Registered studies · [NCT03688074](#reg-nct03688074) · [EUDRACT-2018-002069-21](#reg-eudract-2018-002069-21)
 
 <a id="29296857"></a>
 ### Casneuf 2017 · 29296857
@@ -1666,6 +1689,18 @@ Cochrane Database Syst Rev · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43
 > Checked against · [Cochrane, Main findings by transplant status, 8 December 2026](https://www.cochrane.org/evidence/CD015719_do-concentrated-antibodies-immunoglobulin-extend-life-and-help-prevent-infections-people-blood)
 
 - Study · COCHRANE-2026-HAEM · [People with at least one clinically documented infection without an allogeneic transplant](EVIDENCE.md#ig-meta-current) · [People with at least one serious infection without an allogeneic transplant](EVIDENCE.md#ig-meta-current-serious) · [All-cause mortality without an allogeneic transplant](EVIDENCE.md#ig-meta-current-mortality) · [People with clinically documented infection after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant) · [All-cause mortality after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant-mortality)
+
+<a id="32425689"></a>
+### Chakraborty 2020 · 32425689
+
+**Successful reconstitution of leukocyte adhesion defect after umbilical cord blood stem cell transplant.**
+
+Cent Eur J Immunol · [PMID 32425689](https://pubmed.ncbi.nlm.nih.gov/32425689/) · [DOI](https://doi.org/10.5114/ceji.2020.94713) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7226562/) · Article results and figures
+
+> Catalog note · The case description and Figure 1 concern one child. Normalization is the authors’ qualitative assessment. The report does not tabulate admissions or time free of infection during follow-up.
+
+- Study · PMID-32425689 · [Two granulocyte marker pairs after cord blood transplantation](EVIDENCE.md#lad-cord-pairs) · [Recurrent fever requiring hospital care before transplantation](EVIDENCE.md#lad-cord-fever)
+- Participant groups · Children and adolescents (study description)
 
 <a id="38429096"></a>
 ### Chandrakasan 2024 · 38429096
@@ -2279,11 +2314,15 @@ Am J Clin Nutr · [PMID 26843153](https://pubmed.ncbi.nlm.nih.gov/26843153/) · 
 
 **Delaying Iron Therapy until 28 Days after Antimalarial Treatment Is Associated with Greater Iron Incorporation and Equivalent Hematologic Recovery after 56 Days in Children: A Randomized Controlled Trial.**
 
-J Nutr · [PMID 27358418](https://pubmed.ncbi.nlm.nih.gov/27358418/) · [DOI](https://doi.org/10.3945/jn.116.233239) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4997284/) · Article result excerpt
+J Nutr · [PMID 27358418](https://pubmed.ncbi.nlm.nih.gov/27358418/) · [DOI](https://doi.org/10.3945/jn.116.233239) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4997284/) · Article results and figures
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31263880/) · The published correction revises the method for calculating growth indices, two Table 1 entries and wording in a later results paragraph. The primary incorporation contrast here uses the abstract and the sample counts in the participant flow paragraph. No corrected growth values or later associations are used.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31263880/) · The published correction revises the method for calculating growth indices, two entries in Table 1 and wording in a later results paragraph. The estimates used here concern group summaries of incorporation and blood results in Figures 1–2 and the accompanying text. No corrected growth values or later associations are used.
 
-- Study · NCT01754701 · [Iron incorporated into red cells near the start of supplementation](EVIDENCE.md#iron-tracer) · [Hemoglobin at the interim visit](EVIDENCE.md#iron-midpoint) · [Hemoglobin and laboratory measures of iron status](EVIDENCE.md#iron-recovery)
+> Catalog note · The full Results and Figures 1–2 distinguish the assessment at each group’s start from the same-day comparison. Day 28 hemoglobin is reported in g/L in the abstract. The Results sentence labels the same numbers g/dL, inconsistent with the g/L threshold immediately afterward. This record uses the abstract unit and flags the conflict.
+
+> Checked against · [Publisher article, Results and Figures 1–2](https://www.sciencedirect.com/science/article/pii/S0022316623007058)
+
+- Study · NCT01754701 · [Iron incorporated into red cells near the start of supplementation](EVIDENCE.md#iron-tracer) · [Hemoglobin at the interim visit](EVIDENCE.md#iron-midpoint) · [Hemoglobin and laboratory measures of iron status](EVIDENCE.md#iron-recovery) · [Zinc protoporphyrin at the final common visit](EVIDENCE.md#iron-recovery-zpp) · [Soluble transferrin receptor at the final common visit](EVIDENCE.md#iron-recovery-stfr)
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · Uganda
 - PubMed age headings · Child, Preschool · Infant
@@ -2294,11 +2333,13 @@ J Nutr · [PMID 27358418](https://pubmed.ncbi.nlm.nih.gov/27358418/) · [DOI](ht
 
 **Delayed iron improves iron status without altering malaria risk in severe malarial anemia.**
 
-Am J Clin Nutr · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/) · [DOI](https://doi.org/10.1093/ajcn/nqaa004) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7198296/) · Article result excerpt
+Am J Clin Nutr · [PMID 32005992](https://pubmed.ncbi.nlm.nih.gov/32005992/) · [DOI](https://doi.org/10.1093/ajcn/nqaa004) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7198296/) · Article and tables
 
-> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
+> Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other. The indexed publisher text includes the methods, results and Tables 1–5. The Results prose attributes the receptor difference to month 12. The methods and Table 4 footnotes specify a baseline-adjusted model of each child’s average over months 6 and 12. Table 3 labels hemoglobin g/L on the numerical scale labeled g/dL in Tables 2 and 4. The six-month entry reports directions without resolving that unit conflict. Table 5 puts delayed treatment first, reversing the earlier tables.
 
-- Study · NCT01093989 · [Hemoglobin and iron status at six months](EVIDENCE.md#iron-six-status) · [Zinc protoporphyrin after severe malarial anemia](EVIDENCE.md#iron-year-status) · [Soluble transferrin receptor after severe malarial anemia](EVIDENCE.md#iron-year-receptor) · [Deaths before study treatment in cerebral malaria](EVIDENCE.md#iron-early-loss) · [Febrile malaria after cerebral malaria](EVIDENCE.md#iron-malaria-cm) · [Febrile malaria after severe malarial anemia](EVIDENCE.md#iron-malaria-sma) · [Febrile malaria after community enrollment](EVIDENCE.md#iron-malaria-cc) · [Malaria admissions after severe malarial anemia](EVIDENCE.md#iron-malaria-stay)
+> Checked against · [Publisher article, Statistical analysis and Tables 1–5](https://ajcn.nutrition.org/article/S0002-9165(22)01102-9/fulltext)
+
+- Study · NCT01093989 · [Zinc protoporphyrin at six months by enrollment group](EVIDENCE.md#iron-six-status) · [Zinc protoporphyrin after severe malarial anemia](EVIDENCE.md#iron-year-status) · [Average soluble transferrin receptor across follow-up after severe malarial anemia](EVIDENCE.md#iron-year-receptor) · [Deaths before study treatment in cerebral malaria](EVIDENCE.md#iron-early-loss) · [Febrile malaria after cerebral malaria](EVIDENCE.md#iron-malaria-cm) · [Febrile malaria after severe malarial anemia](EVIDENCE.md#iron-malaria-sma) · [Febrile malaria after community enrollment](EVIDENCE.md#iron-malaria-cc) · [Malaria admissions after severe malarial anemia](EVIDENCE.md#iron-malaria-stay) · [Hemoglobin at six months by enrollment group](EVIDENCE.md#iron-six-hgb) · [Average zinc protoporphyrin across follow-up after severe malarial anemia](EVIDENCE.md#iron-mean-zpp)
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · Uganda
 - PubMed age headings · Child, Preschool · Infant
@@ -2720,6 +2761,23 @@ Bone Marrow Transplant · [PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/328013
 - Reported setting · Spain
 - PubMed age headings · Child · Young Adult
 
+<a id="31565750"></a>
+### Dhar 2020 · 31565750
+
+**Hemagglutinin Stalk Antibody Responses Following Trivalent Inactivated Influenza Vaccine Immunization of Pregnant Women and Association With Protection From Influenza Virus Illness.**
+
+Clin Infect Dis · [PMID 31565750](https://pubmed.ncbi.nlm.nih.gov/31565750/) · [DOI](https://doi.org/10.1093/cid/ciz927) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7428398/) · Article and tables
+
+> Catalog note · A substudy of the 2011 South African pregnancy trials reported in PMID 25184864. The 140 women living with HIV comprise 72 vaccine and 68 placebo recipients. The 140 vaccine recipients across both trials are a different group. Supplementary Table 6 restricts the analysis to participants with HIV. Main Table 6 pools both cohorts.
+
+> Checked against · [Supplementary Table 6, model restricted to participants living with HIV (Word)](https://pmc-oa-opendata.s3.amazonaws.com/PMC7428398.1/ciz927_suppl_supplementary_material.docx)
+
+- Study · NCT01306682 · [Maternal IgG binding to the H1 hemagglutinin stalk](EVIDENCE.md#sa-stalk-igg) · [Two earlier antibody measurements and later H1N1 illness](EVIDENCE.md#sa-stalk-outcome)
+- Participant groups · Pregnancy or postpartum (study description)
+- Reported setting · South Africa
+- PubMed age headings · Pregnancy
+- Registered studies · [NCT01306669](#reg-nct01306669) · [NCT01306682](#reg-nct01306682)
+
 <a id="10411546"></a>
 ### Dhodapkar 1999 · 10411546
 
@@ -2808,6 +2866,24 @@ J Clin Immunol · [PMID 35246784](https://pubmed.ncbi.nlm.nih.gov/35246784/) · 
 
 - Study · AID-SIBLINGS · [Size of germinal centers](EVIDENCE.md#aid-centers) · [Switched memory B cells and serum antibody classes](EVIDENCE.md#aid-switched) · [Fraction of sequences with variable-region changes](EVIDENCE.md#aid-sequence) · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis)
 - Participant groups · Children and adolescents (study description)
+
+<a id="34256031"></a>
+### Diver 2021 · 34256031
+
+**Effect of tezepelumab on airway inflammatory cells, remodelling, and hyperresponsiveness in patients with moderate-to-severe uncontrolled asthma (CASCADE): a double-blind, randomised, placebo-controlled, phase 2 trial.**
+
+Lancet Respir Med · [PMID 34256031](https://pubmed.ncbi.nlm.nih.gov/34256031/) · [DOI](https://doi.org/10.1016/S2213-2600%2821%2900226-5) · [Reviewed copy](https://www.sciencedirect.com/science/article/pii/S2213260021002265) · Article and tables
+
+> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · Page 1299 identifies the version corrected on 2 November 2021. The indexed notice does not establish what changed. We use this corrected version for the absolute biopsy changes and for the authors’ statement about severe infection, which conflicts with the regulatory account. The trial registers are separate records of the same participants.
+
+> Catalog note · CASCADE had 116 treated participants. Table 2 gives adjusted changes in percentage points and micrometres. Registered outcomes 2 and 3 use ratios. Neither the baseline nor the final visit alone has the same denominator as the paired analysis. P values are nominal. Safety figures on pp. 1307–1308 and in the EMA assessment on p. 177 differ. The authors describe a further 12 weeks of follow-up. The exact observation window for each published safety count remains uncertain. Supplementary Table S6 counts 4 vs 8 serious events in 3 vs 7 participants. The table includes one influenza report and does not say which events had the investigator designation for severe infection.
+
+> Checked against · [US trial results, serious events and other adverse events](https://clinicaltrials.gov/study/NCT03688074?tab=results) · [Protocol v4, pp. 99 and 102, sections 8.3.2 and 8.3.8, collection and classification](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/Prot_000.pdf#page=102) · [Analysis plan v3, pp. 29 and 43, two safety periods](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=43) · [Analysis plan v3, pp. 60–61, section 8.1.4, investigator category and qualifying criteria](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=60) · [EMA assessment, CASCADE, p. 177, on-treatment and special-interest events](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=177) · [EU trial results, adverse events through the end of the study](https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-002069-21/results) · [Diver et al., Supplement, Table S6, printed pp. 11–12, safety counts](https://ars.els-cdn.com/content/image/1-s2.0-S2213260021002265-mmc1.pdf#page=12) · [Analysis plan, section 4.2.8.1, pp. 53–54, separate safety summaries](https://cdn.clinicaltrials.gov/large-docs/74/NCT03688074/SAP_001.pdf#page=53)
+
+- Study · NCT03688074 · [Percentage-point change in intact bronchial lining](EVIDENCE.md#cascade-intact-points) · [Absolute changes in damaged and denuded surface](EVIDENCE.md#cascade-surface-loss) · [Absolute change in reticular basement membrane thickness](EVIDENCE.md#cascade-width) · [Severe infection as an event of special interest](EVIDENCE.md#cascade-severe)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT03688074](#reg-nct03688074) · [EUDRACT-2018-002069-21](#reg-eudract-2018-002069-21)
 
 <a id="35651713"></a>
 ### Djebbari 2022 · 35651713
@@ -3252,6 +3328,10 @@ Int J Inflam · [PMID 23738227](https://pubmed.ncbi.nlm.nih.gov/23738227/) · [D
 
 ClinicalTrials.gov · [NCT01979016](https://clinicaltrials.gov/study/NCT01979016?tab=results) · Registry results
 
+> Catalog note · R668-AD-1307. The registered analyses describe a repeated measures model in free text but list covariance analysis for the mean and a Cochran–Mantel–Haenszel test for the response categories. Table 7 of the sponsor clinical summary supports the latter two methods. Week 16 study retention differs from continued treatment.
+
+> Checked against · [Sponsor efficacy summary hosted by PMDA, R668-AD-1307, Table 7 and footnotes, pp. 39–40 · explore-easi](https://www.pmda.go.jp/drugs/2018/P20180129001/780069000_23000AMX00015_K101_1.pdf#page=39) · [Study synopsis, R668-AD-1307, analysis and retention at p. 91 · explore-easi](https://www.pmda.go.jp/drugs/2018/P20180129001/780069000_23000AMX00015_K103_1.pdf#page=91) · [Posted safety results, infections and procedural events · explore-terms](https://clinicaltrials.gov/api/v2/studies/NCT01979016?fields=AdverseEventsModule)
+
 - Study · NCT01979016 · [At least a 75% reduction in eczema severity](EVIDENCE.md#explore-easi) · [Selected reported infections by adverse-event term](EVIDENCE.md#explore-terms)
 - Participant groups · Adults (registry baseline)
 - Reported setting · Multi-country
@@ -3293,14 +3373,15 @@ Clin Res Hepatol Gastroenterol · [PMID 32144074](https://pubmed.ncbi.nlm.nih.go
 
 **NETosis Delays Diabetic Wound Healing in Mice and Humans.**
 
-Diabetes · [PMID 26740598](https://pubmed.ncbi.nlm.nih.gov/26740598/) · [DOI](https://doi.org/10.2337/db15-0863) · Article and table excerpts
+Diabetes · [PMID 26740598](https://pubmed.ncbi.nlm.nih.gov/26740598/) · [DOI](https://doi.org/10.2337/db15-0863) · Article and tables
 
-> Catalog note · Only human observations are included. The wound validation and circulating-marker cohorts have separate labels. Individual overlap is unclear. The 4.5-month average applies to the systemic cohort.
+> Catalog note · Only human observations are included. The wound validation and circulating-marker cohorts have separate labels. Individual overlap is unclear. The 4.5-month average applies to the systemic cohort. Table 1 reports adult and older adult groups. Figures 1E–G summarize the local validation series. The Figure 4 caption assigns the fold comparisons to J–K, while the text refers to I–J. No count for a specific cellular panel is inferred from the larger systemic groups.
 
-> Checked against · [Human study, Table 1 and Figures 1 and 4](https://www.academia.edu/56612247/NETosis_delays_diabetic_wound_healing_in_mice_and_humans)
+> Checked against · [Human study, Table 1 and Figures 1 and 4](https://www.academia.edu/56612247/NETosis_delays_diabetic_wound_healing_in_mice_and_humans) · [Deposited journal article, pp. 1063–1067, Table 1 and Figures 1 and 4](https://zenodo.org/api/records/14459407/files/fulltext.pdf/content)
 
 - Study · DFU-SYSTEMIC · [Extracellular trap readout in blood neutrophils](EVIDENCE.md#ulcer-neutrophils)
 - Study · DFU-LOCAL · [Local neutrophil elastase by wound infection status](EVIDENCE.md#ulcer-elastase) · [Local elastase according to later wound severity](EVIDENCE.md#ulcer-local-course)
+- Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Aged · Middle Aged
 
 <a id="7472817"></a>
@@ -3499,6 +3580,24 @@ J Natl Cancer Inst · [PMID 25255802](https://pubmed.ncbi.nlm.nih.gov/25255802/)
 - Reported setting · United States
 - PubMed age headings · Aged · Middle Aged
 - Registered studies · [NCT00715104](#reg-nct00715104)
+
+<a id="36655191"></a>
+### Fong 2023 · 36655191
+
+**Antibody Correlates of Protection From Severe Respiratory Syncytial Virus Disease in a Vaccine Efficacy Trial.**
+
+Open Forum Infect Dis · [PMID 36655191](https://pubmed.ncbi.nlm.nih.gov/36655191/) · [DOI](https://doi.org/10.1093/ofid/ofac693) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9835761/) · Article and tables
+
+> [Source notice](https://pmc.ncbi.nlm.nih.gov/articles/PMC10166513/) · The correction adds acknowledgments, funding information and a statement on data availability. The notice identifies no change to the results.
+
+> Catalog note · The South African PREPARE substudy included 2,337 randomized pregnancies. The analysis relates measurements to illness within vaccine and control groups. It uses an expanded case definition and overlapping endpoints. Figure 1 identifies 1,410 vaccinated controls with both maternal samples. Table 1 lists 1,419 controls for the day 14 binding result alone. The two numbers are not interchangeable. See Madhi et al., PMID 32726529, for the parent comparison. Substudy eligibility follows the maternal cohort. The parent trial reports 86 births less than 14 days after treatment, 50 in the vaccine group. The number of those pregnancies included here is unknown. Day 14 is measured from vaccination, not from birth.
+
+> Checked against · [Supplementary statistical methods, pp. 24–25, multiplicity and interpretation](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/ofac693_supplementary_data.pdf#page=24) · [Figures 2–3, cord concentration and maternal antibody change, pp. 7–9](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/PMC9835761.1.pdf#page=7) · [Supplementary Table 4, p. 14, and risk score methods, pp. 22–23](https://pmc-oa-opendata.s3.amazonaws.com/PMC9835761.1/ofac693_supplementary_data.pdf#page=14) · [Parent trial, Table 1, interval from study treatment to delivery](https://pmc.ncbi.nlm.nih.gov/articles/PMC7299433/#t0001)
+
+- Study · NCT02624947 · [Maternal rise in binding IgG by infant illness group](EVIDENCE.md#prepare-sa-rise) · [Binding IgG at birth by subsequent RSV outcome](EVIDENCE.md#prepare-sa-cord) · [Maternal antibody rise and a broad RSV endpoint](EVIDENCE.md#prepare-sa-disease) · [Maternal antibody rise and infant RSV illness with severe hypoxemia](EVIDENCE.md#prepare-sa-hypoxemia) · [Cord binding antibody and infant illness by severity](EVIDENCE.md#prepare-sa-birth)
+- Participant groups · Pregnancy or postpartum, Infants and toddlers (study description)
+- Reported setting · South Africa
+- Registered studies · [NCT02624947](#reg-nct02624947)
 
 <a id="31511330"></a>
 ### Fox 2019 · 31511330
@@ -4089,9 +4188,11 @@ Lancet · [PMID 30032978](https://pubmed.ncbi.nlm.nih.gov/30032978/) · [DOI](ht
 
 J Allergy Clin Immunol · [PMID 30194992](https://pubmed.ncbi.nlm.nih.gov/30194992/) · [DOI](https://doi.org/10.1016/j.jaci.2018.08.022) · [Reviewed copy](https://www.sciencedirect.com/science/article/pii/S0091674918312661) · Article results and figures
 
-> Catalog note · The group comparison uses a reference expression pattern. Epidermal thickness and protein staining have separate analyses and denominators.
+> Catalog note · The group comparison uses a reference expression pattern. Epidermal thickness and protein staining have separate analyses and denominators. The EXPLORE trial is R668-AD-1307. The primary endpoint was mean percentage change in the eczema score. The proportion reaching a 75% reduction was secondary. The journal report refers to Table E6 for visit-specific availability of skin specimens.
 
-- Study · NCT01979016 · [Average improvement on a composite lesional gene expression scale](EVIDENCE.md#explore-rna)
+> Checked against · [Sponsor efficacy summary hosted by PMDA, R668-AD-1307, Table 7 and footnotes, pp. 39–40 · explore-mean](https://www.pmda.go.jp/drugs/2018/P20180129001/780069000_23000AMX00015_K101_1.pdf#page=39) · [Study synopsis, R668-AD-1307, analysis and retention at p. 91 · explore-mean](https://www.pmda.go.jp/drugs/2018/P20180129001/780069000_23000AMX00015_K103_1.pdf#page=91) · [Registry results, primary eczema score and EASI thresholds · explore-mean](https://clinicaltrials.gov/study/NCT01979016?tab=results) · [Published report, Patients and Figure 1, sample availability and tissue results · explore-rna](https://doi.org/10.1016/j.jaci.2018.08.022)
+
+- Study · NCT01979016 · [Average improvement on a composite lesional gene expression scale](EVIDENCE.md#explore-rna) · [Mean percentage change in eczema area and severity](EVIDENCE.md#explore-mean)
 - Participant groups · Adults (registry baseline)
 - Reported setting · Multi-country
 - PubMed age headings · Adult · Middle Aged
@@ -4102,9 +4203,13 @@ J Allergy Clin Immunol · [PMID 30194992](https://pubmed.ncbi.nlm.nih.gov/301949
 
 **Targeting IL-13 with tralokinumab normalizes type 2 inflammation in atopic dermatitis both early and at 2 years.**
 
-Allergy · [PMID 38563683](https://pubmed.ncbi.nlm.nih.gov/38563683/) · [DOI](https://doi.org/10.1111/all.16108) · [Reviewed copy](https://onlinelibrary.wiley.com/doi/full/10.1111/all.16108) · Article and table excerpts
+Allergy · [PMID 38563683](https://pubmed.ncbi.nlm.nih.gov/38563683/) · [DOI](https://doi.org/10.1111/all.16108) · [Reviewed copy](https://onlinelibrary.wiley.com/doi/full/10.1111/all.16108) · Article and tables
 
 > Source note · The ECZTRA 1 population also contributed to a pooled safety analysis under PMID 36082590. The extension does not retain the original randomized comparison.
+
+> Catalog note · The 13 treated participants in the extension are a subset of the original biopsy cohort. Figure 3A shows different profile counts at successive visits. Figure 3B gives the expression summary without separate counts.
+
+> Checked against · [Deposited article, Figure 3 and Table 1, pp. 1565–1568](https://lilloa.hal.science/hal-04679825/document#page=7)
 
 - Study · NCT03131648 · [Change in the skin gene expression profile](EVIDENCE.md#tralo-transcript)
 - Participant groups · Adults (study description)
@@ -5418,6 +5523,19 @@ J Exp Med · [PMID 20123959](https://pubmed.ncbi.nlm.nih.gov/20123959/) · [DOI]
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Multi-country
 
+<a id="39845947"></a>
+### Kiumarsi 2024 · 39845947
+
+**Dual in vivo T cell depleted haploidentical hematopoietic stem cell transplantation with post-transplant cyclophosphamide and anti-thymocyte globulin as a third salvage transplant for leukocyte adhesion deficiency with graft failure: a case...**
+
+Front Immunol · [PMID 39845947](https://pubmed.ncbi.nlm.nih.gov/39845947/) · [DOI](https://doi.org/10.3389/fimmu.2024.1475448) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11751042/) · Article results
+
+> Catalog note · A single child underwent three transplants. The marker result is timed from the third transplant. The day specified for the hepatic complication does not date the separate urinary complication.
+
+- Study · PMID-39845947 · [CD18 on blood neutrophils during recovery](EVIDENCE.md#lad-third-cd18) · [BK-associated bladder illness during transplant care](EVIDENCE.md#lad-third-bk)
+- Participant groups · Children and adolescents (study description)
+- PubMed age headings · Child
+
 <a id="23690518"></a>
 ### Klein 2013 · 23690518
 
@@ -6398,11 +6516,11 @@ J Pediatr Surg · [PMID 30029846](https://pubmed.ncbi.nlm.nih.gov/30029846/) · 
 
 Clin Infect Dis · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/) · [DOI](https://doi.org/10.1093/cid/ciq004) · Article and table excerpts
 
-> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator.
+> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator. The preview supplies the surveillance window and symptom definition. The registry was first posted near the end of surveillance. Its narrower primary illness endpoint specifies a first, matched, culture-confirmed episode at least 14 days after vaccination. The reproduced Table 2 does not identify the 15 episodes this way. The two strata describe previous HIV treatment, which was not assigned by the vaccine trial.
 
-> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11)
+> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11) · [Trial article preview, enrollment and assessment of vaccine efficacy](https://paperity.org/p/42752857/trivalent-inactivated-influenza-vaccine-in-african-adults-infected-with-human) · [Trial registration, first posted 23 September 2008](https://clinicaltrials.gov/study/NCT00757900)
 
-- Study · NCT00757900 · [Seroconversion by hemagglutination inhibition](EVIDENCE.md#hiv-hai) · [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu) · [Influenza-like illness](EVIDENCE.md#hiv-ili) · [Acute respiratory illness](EVIDENCE.md#hiv-ari)
+- Study · NCT00757900 · [Seroconversion by hemagglutination inhibition](EVIDENCE.md#hiv-hai) · [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu) · [Influenza-like illness](EVIDENCE.md#hiv-ili) · [Acute respiratory illness](EVIDENCE.md#hiv-ari) · [Seroconversion by prior HIV treatment](EVIDENCE.md#hiv-hai-strata) · [Confirmed influenza by prior HIV treatment](EVIDENCE.md#hiv-flu-strata)
 - Participant groups · Adults (study description)
 - Reported setting · South Africa
 - PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
@@ -6421,6 +6539,38 @@ N Engl J Med · [PMID 25184864](https://pubmed.ncbi.nlm.nih.gov/25184864/) · [D
 - Reported setting · South Africa
 - PubMed age headings · Adult · Infant · Infant, Newborn · Pregnancy · Young Adult
 - Registered studies · [NCT01306669](#reg-nct01306669) · [NCT01306682](#reg-nct01306682)
+
+<a id="28369198"></a>
+### Madhi 2017 · 28369198
+
+**Contribution of Serologic Assays in the Evaluation of Influenza Virus Infection Rates and Vaccine Efficacy in Pregnant Women: Report From Randomized Controlled Trials.**
+
+Clin Infect Dis · [PMID 28369198](https://pubmed.ncbi.nlm.nih.gov/28369198/) · [DOI](https://doi.org/10.1093/cid/cix241) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5447878/) · Article and tables
+
+> Catalog note · A second analysis of the maternal vaccine trials reported in PMID 25184864. Table 4 uses 88 and 78 women with HIV who contributed serial results, compared with 100 and 94 in the original clinical comparison. Both sets of denominators yield 7 and 16 confirmed illnesses. Do not add the cases across reports.
+
+- Study · NCT01306682 · [A later rise in antibody among women with confirmed illness](EVIDENCE.md#sa-case-rise) · [Confirmed maternal influenza in the serial blood sample subset](EVIDENCE.md#sa-serial-illness)
+- Participant groups · Pregnancy or postpartum (study description)
+- Reported setting · South Africa
+- PubMed age headings · Adult · Pregnancy
+- Registered studies · [NCT01306669](#reg-nct01306669) · [NCT01306682](#reg-nct01306682)
+
+<a id="32726529"></a>
+### Madhi 2020 · 32726529
+
+**Respiratory Syncytial Virus Vaccination during Pregnancy and Effects in Infants.**
+
+N Engl J Med · [PMID 32726529](https://pubmed.ncbi.nlm.nih.gov/32726529/) · [DOI](https://doi.org/10.1056/NEJMoa1908380) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7299433/) · Author manuscript
+
+> Catalog note · PREPARE randomized 4,636 pregnant participants. The antibody and infant efficacy analyses have separate eligibility rules. The primary per-protocol analysis used centrally confirmed results. The expanded analysis also used records from hospital admissions. The subsequent South African analysis in PMID 36655191 reuses participants in this study.
+
+> Checked against · [PREPARE registration and publication link](https://clinicaltrials.gov/study/NCT02624947)
+
+- Study · NCT02624947 · [Maternal IgG binding to RSV F protein](EVIDENCE.md#prepare-rise) · [Cord to maternal ratio of binding IgG at delivery](EVIDENCE.md#prepare-transfer) · [Medically significant RSV lower respiratory illness in the per-protocol analysis](EVIDENCE.md#prepare-primary) · [RSV lower respiratory illness with severe hypoxemia](EVIDENCE.md#prepare-severe)
+- Participant groups · Pregnancy or postpartum, Infants and toddlers (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adolescent · Adult · Infant · Infant, Newborn · Pregnancy · Young Adult
+- Registered studies · [NCT02624947](#reg-nct02624947)
 
 <a id="33341870"></a>
 ### Madhi 2021 · 33341870
@@ -6874,7 +7024,11 @@ AJR Am J Roentgenol · [PMID 21606305](https://pubmed.ncbi.nlm.nih.gov/21606305/
 
 **The CXCR4 antagonist plerixafor corrects panleukopenia in patients with WHIM syndrome.**
 
-Blood · [PMID 21890643](https://pubmed.ncbi.nlm.nih.gov/21890643/) · [DOI](https://doi.org/10.1182/blood-2011-07-368084) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3208300/) · Article and table excerpts
+Blood · [PMID 21890643](https://pubmed.ncbi.nlm.nih.gov/21890643/) · [DOI](https://doi.org/10.1182/blood-2011-07-368084) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3208300/) · Article and tables
+
+> Catalog note · The same three people took part in the later study (PMID 24523241). Peak results combine repeated measurements. Table 1 gives an additional comparison for only two participants. That column is excluded here.
+
+> Checked against · [Deposited article, pp. 4959–4960, Figures 3–4 and Table 1](https://www.academia.edu/58117702/The_CXCR4_antagonist_plerixafor_corrects_panleukopenia_in_patients_with_WHIM_syndrome)
 
 - Study · NCT00967785 · [Blood cell populations during initial exposure](EVIDENCE.md#whim-brief)
 - Participant groups · Adults (study description)
@@ -6887,7 +7041,11 @@ Blood · [PMID 21890643](https://pubmed.ncbi.nlm.nih.gov/21890643/) · [DOI](htt
 
 **A phase 1 clinical trial of long-term, low-dose treatment of WHIM syndrome with the CXCR4 antagonist plerixafor.**
 
-Blood · [PMID 24523241](https://pubmed.ncbi.nlm.nih.gov/24523241/) · [DOI](https://doi.org/10.1182/blood-2013-09-527226) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3983611/) · Article result excerpt
+Blood · [PMID 24523241](https://pubmed.ncbi.nlm.nih.gov/24523241/) · [DOI](https://doi.org/10.1182/blood-2013-09-527226) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3983611/) · Article and table excerpts
+
+> Catalog note · This extension follows the three adults described in PMID 21890643. Infection counts were reviewed retrospectively. The reported mean per six months is preserved without inferring an integer count from a rounded rate.
+
+> Checked against · [Blood, Results, infection history and Figure 5](https://ashpublications.org/blood/article/123/15/2308/32255/A-phase-1-clinical-trial-of-long-term-low-dose) · [Publisher sections on circulating cells, immune measurements and marrow](https://www.sciencedirect.com/science/article/pii/S0006497120357669)
 
 - Study · NCT00967785 · [Neutrophil and lymphocyte frequencies in marrow](EVIDENCE.md#whim-marrow) · [Leukocyte response during repeated treatment](EVIDENCE.md#whim-six) · [Infections in six-month periods](EVIDENCE.md#whim-six-clinical)
 - Participant groups · Adults (study description)
@@ -7060,9 +7218,9 @@ Vaccine · [PMID 29042204](https://pubmed.ncbi.nlm.nih.gov/29042204/) · [DOI](h
 
 Am J Respir Crit Care Med · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/) · [DOI](https://doi.org/10.1164/rccm.200903-0363oc) · Abstract and dissertation evidence
 
-> Catalog note · The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants.
+> Catalog note · The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants. The Schefold account uses day 9 for the marker comparison. Baumann describes response during treatment. Zimmer reports a death in the intervention group within visits 1–9. The randomized denominators cannot establish complete testing on day 9.
 
-> Checked against · [Baumann 2015, pp. 55–56](https://d-nb.info/1068208236/34#page=56) · [Zimmer 2019, Table 10](https://d-nb.info/1202043739/34#page=42) · [Baumann, Table 11](https://d-nb.info/1068208236/34#page=80)
+> Checked against · [Baumann 2015, pp. 55–56](https://d-nb.info/1068208236/34#page=56) · [Zimmer 2019, Table 10](https://d-nb.info/1202043739/34#page=43) · [Baumann, Table 11](https://d-nb.info/1068208236/34#page=80) · [Schefold, section 2.2, p. 18, day 9 account](https://d-nb.info/1011948060/34#page=18) · [Zimmer, p. 31, visit definitions and timing](https://d-nb.info/1202043739/34#page=31)
 
 - Study · NCT00252915 · [Participants with normalization of monocyte HLA-DR](EVIDENCE.md#gm-expression) · [Duration of mechanical ventilation](EVIDENCE.md#gm-ventilation)
 - Participant groups · Adults (study description)
@@ -7110,6 +7268,40 @@ J Immunol · [PMID 12193745](https://pubmed.ncbi.nlm.nih.gov/12193745/) · [DOI]
 
 - Study · PMID-12193745 · [Cells appearing in skin after local chemokine exposure](EVIDENCE.md#skin-eotaxin) · [Neutrophil responsiveness in a separate cell test](EVIDENCE.md#skin-eotaxin-receptor)
 - PubMed age headings · Adolescent · Adult · Middle Aged
+
+<a id="33979488"></a>
+### Menzies-Gow 2021 · 33979488
+
+**Tezepelumab in Adults and Adolescents with Severe, Uncontrolled Asthma.**
+
+N Engl J Med · [PMID 33979488](https://pubmed.ncbi.nlm.nih.gov/33979488/) · [DOI](https://doi.org/10.1056/NEJMoa2034975) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2034975) · Article and tables
+
+> Catalog note · NAVIGATOR randomized 529 and 532 participants. The analyses include the 528 and 531 who received active treatment or placebo. Biomarker rows give visit-specific counts. Table 2 includes all treated participants for the key lung function analysis using multiple imputation. The later lung function paper and the trial registry are other accounts of the same trial.
+
+> Checked against · [NAVIGATOR results, including disease activity and lung function](https://clinicaltrials.gov/study/NCT03347279?tab=results)
+
+- Study · NCT03347279 · [Annual asthma attack rates by initial blood eosinophil count](EVIDENCE.md#nav-eos-strata) · [Participants with a severe infection](EVIDENCE.md#nav-severe)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Child · Middle Aged · Young Adult
+- Registered studies · [NCT03347279](#reg-nct03347279)
+
+<a id="37723356"></a>
+### Menzies-Gow 2023 · 37723356
+
+**Effect of Tezepelumab on Lung Function in Patients With Severe, Uncontrolled Asthma in the Phase 3 NAVIGATOR Study.**
+
+Adv Ther · [PMID 37723356](https://pubmed.ncbi.nlm.nih.gov/37723356/) · [DOI](https://doi.org/10.1007/s12325-023-02659-y) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10567907/) · Article and tables
+
+> Catalog note · Table 1 distinguishes the number with measured lung function at each visit from the full population in the repeated-measures model. At week 52 it gives a placebo change of 0.10 L versus 0.09 L in the initial paper. Both report a difference of 0.13 L. The cause of the small discrepancy was not established.
+
+> Checked against · [Parent report, Table 2 and statistical footnote](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2034975#page=7)
+
+- Study · NCT03347279 · [Early change in prebronchodilator FEV₁](EVIDENCE.md#nav-volume-early)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Child · Middle Aged · Young Adult
+- Registered studies · [NCT03347279](#reg-nct03347279)
 
 <a id="33744356"></a>
 ### Merola 2021 · 33744356
@@ -7312,6 +7504,25 @@ Front Immunol · [PMID 28878775](https://pubmed.ncbi.nlm.nih.gov/28878775/) · [
 - Participant groups · Infants and toddlers (study description)
 - Reported setting · Mozambique and Tanzania
 - Registered studies · [NCT00866619](#reg-nct00866619)
+
+<a id="40986015"></a>
+### Monneret 2025 · 40986015
+
+**Monocyte HLA-DR expression in septic shock patients: insights from a 20-year real-world cohort of 1023 cases.**
+
+Intensive Care Med · [PMID 40986015](https://pubmed.ncbi.nlm.nih.gov/40986015/) · [DOI](https://doi.org/10.1007/s00134-025-08110-w) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12504386/) · Article and tables
+
+> [Source notice](https://pmc.ncbi.nlm.nih.gov/articles/PMC12640307/) · The publisher restored the cropped lower parts of Figure 2, panels G and H. The estimates here are from Table 1, Figures 1C–D and 3C, and the supplementary material.
+
+> Catalog note · IMMUNOSEPSIS is a single-center cohort assembled in Lyon from March 2005 through December 2024. The study excluded pre-existing immunosuppression and participation in interventions that could affect the immune results. Entry definitions changed over time. The counts at successive visits describe available samples. The adjusted models also depend on prior outcomes. Earlier reports from this center could share participants. Supplementary Methods lists two registrations for successive versions of IMMUNOSEPSIS. Their dates cover parts of the study period. Neither registration supplies the denominator for this analysis. The authors time measurements from study inclusion and plot events from ICU admission.
+
+> Checked against · [Supplement, pp. 2–4, eligibility, blinded review and competing events](https://pmc-oa-opendata.s3.amazonaws.com/PMC12504386.1/134_2025_8110_MOESM1_ESM.pdf#page=2) · [Supplementary Figure 2, sample availability](https://pmc-oa-opendata.s3.amazonaws.com/PMC12504386.1/134_2025_8110_MOESM2_ESM.pdf#page=3) · [Figure 3C, adjusted models on PDF p. 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12504386.1/PMC12504386.1.pdf#page=8)
+
+- Study · IMMUNOSEPSIS-LYON · [Monocyte HLA-DR across the first week](EVIDENCE.md#lyon-dr) · [First infection acquired during intensive care](EVIDENCE.md#lyon-icu) · [First ICU-acquired infection by earlier HLA-DR level](EVIDENCE.md#lyon-icu-dr)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · France
+- PubMed age headings · Aged · Middle Aged
+- Registered studies · [NCT02803346](#reg-nct02803346) · [NCT04067674](#reg-nct04067674)
 
 <a id="35743415"></a>
 ### Montero-Vilchez 2022 · 35743415
@@ -7574,7 +7785,9 @@ Lancet · [PMID 21296403](https://pubmed.ncbi.nlm.nih.gov/21296403/) · [DOI](ht
 
 ClinicalTrials.gov · [NCT03347279](https://clinicaltrials.gov/study/NCT03347279?tab=results) · Registry results
 
-> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period.
+> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period. The registered arm changes for biomarkers have greater numerical precision than Table 2 of the parent report. The later spirometry paper agrees with the registry on both arm changes, the contrast and its interval.
+
+> Checked against · [Primary report, Table 2, biomarker changes and full lung function analysis](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2034975#page=7) · [Later analysis, Table 1, numbers with available lung function by visit](https://pmc.ncbi.nlm.nih.gov/articles/PMC10567907/#Tab1)
 
 - Study · NCT03347279 · [Change in circulating eosinophil count](EVIDENCE.md#nav-blood) · [Change in fractional exhaled nitric oxide](EVIDENCE.md#nav-feno) · [Change in prebronchodilator FEV₁](EVIDENCE.md#nav-volume) · [Annualized rate of asthma exacerbations](EVIDENCE.md#nav-annual) · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#nav-illness)
 - Participant groups · Children and adolescents, Adults, Older adults (registry baseline)
@@ -7717,6 +7930,52 @@ J Infect Dis · [PMID 15181569](https://pubmed.ncbi.nlm.nih.gov/15181569/) · [D
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · Uganda
 - PubMed age headings · Child, Preschool · Infant
+
+<a id="30596775"></a>
+### Nunes 2018 · 30596775
+
+**Neutralization and hemagglutination-inhibition antibodies following influenza vaccination of HIV-infected and HIV-uninfected pregnant women.**
+
+PLoS One · [PMID 30596775](https://pubmed.ncbi.nlm.nih.gov/30596775/) · [DOI](https://doi.org/10.1371/journal.pone.0210124) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6312282/) · Article and tables
+
+> Catalog note · The study used paired samples from vaccinated participants in two parallel 2011 cohorts described by Madhi et al. (PMID 25184864). The observations here concern the 80 women living with HIV. Three early A/H1N1 cases account for the difference between baseline and postvaccination denominators for that strain.
+
+- Study · NCT01306682 · [H1N1 antibody after vaccination by two measures](EVIDENCE.md#sa-paired-hai) · [Antibody results before later confirmed H1N1 illness](EVIDENCE.md#sa-paired-cases)
+- Participant groups · Pregnancy or postpartum (study description)
+- Reported setting · South Africa
+- PubMed age headings · Adult · Pregnancy
+- Registered studies · [NCT01306669](#reg-nct01306669) · [NCT01306682](#reg-nct01306682)
+
+<a id="31911146"></a>
+### Nunes 2020 · 31911146
+
+**Immunogenicity and safety of different dosing schedules of trivalent inactivated influenza vaccine in pregnant women with HIV: a randomised controlled trial.**
+
+Lancet HIV · [PMID 31911146](https://pubmed.ncbi.nlm.nih.gov/31911146/) · [DOI](https://doi.org/10.1016/S2352-3018%2819%2930322-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7167514/) · Article and tables
+
+> Catalog note · The 2013 Soweto study compared three active vaccine schedules among 800 women with HIV. It is distinct from the placebo-controlled trial in 2011. Tables 2 and 3 share the single-dose reference group. Table 3 footnote † identifies the final visit for each schedule despite a row label referring to the first injection. Table 4 counts maternal and infant illnesses separately.
+
+> Checked against · [Registration of the three-schedule trial](https://clinicaltrials.gov/study/NCT01527825)
+
+- Study · NCT01527825 · [H1N1 seroconversion after three vaccination schedules](EVIDENCE.md#soweto-hai) · [First confirmed maternal influenza across three vaccine groups](EVIDENCE.md#soweto-confirmed) · [Confirmed maternal H1N1 in the three vaccine groups](EVIDENCE.md#soweto-h1n1)
+- Participant groups · Pregnancy or postpartum, Infants and toddlers (study description)
+- Reported setting · South Africa
+- PubMed age headings · Adolescent · Adult · Infant · Infant, Newborn · Pregnancy · Young Adult
+- Registered studies · [NCT01527825](#reg-nct01527825)
+
+<a id="27851799"></a>
+### Nyiro 2016 · 27851799
+
+**Absence of Association between Cord Specific Antibody Levels and Severe Respiratory Syncytial Virus (RSV) Disease in Early Infants: A Case Control Study from Coastal Kenya.**
+
+PLoS One · [PMID 27851799](https://pubmed.ncbi.nlm.nih.gov/27851799/) · [DOI](https://doi.org/10.1371/journal.pone.0166706) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5113039/) · [Reviewed copy](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0166706) · Article and tables
+
+> Catalog note · The nested case-control study selected admissions in 2002–2007 from the Kilifi Birth Cohort. It shares location and years with the 2002–2005 Kilifi RSV follow-up (PMIDs 23059788 and 23983183). The exact participant overlap is unknown. Treat the samples as potentially overlapping.
+
+- Study · KILIFI-CORD-2002 · [Cord neutralizing activity before RSV hospitalization](EVIDENCE.md#kilifi-cord) · [Hospital admission for infant RSV illness by earlier cord titer](EVIDENCE.md#kilifi-cord-admit)
+- Participant groups · Infants and toddlers (study description)
+- Reported setting · Kenya
+- PubMed age headings · Infant
 
 <a id="41788029"></a>
 ### Núñez 2026 · 41788029
@@ -8461,6 +8720,19 @@ Sci Transl Med · [PMID 27030598](https://pubmed.ncbi.nlm.nih.gov/27030598/) · 
 - Study · PMID-27030598 · [Diversity of antigen-reactive receptor sequences](EVIDENCE.md#vz-diversity)
 - Participant groups · Adults (study description)
 
+<a id="32154133"></a>
+### Qian 2020 · 32154133
+
+**Successful umbilical cord blood transplantation in children with leukocyte adhesion deficiency type I.**
+
+Transl Pediatr · [PMID 32154133](https://pubmed.ncbi.nlm.nih.gov/32154133/) · [DOI](https://doi.org/10.21037/tp.2020.01.06) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7036647/) · [Reviewed copy](https://tp.amegroups.org/article/view/35576/html) · Article results
+
+> Catalog note · Five consecutive children at Fudan University received cord blood transplants from September 2016 to September 2018. The clinical and laboratory summaries below use the Results text. CD18 was assessed at day 60. The article does not give a date relative to that visit for each reported complication.
+
+- Study · PMID-32154133 · [Blood cell CD18 before and after cord blood transplantation](EVIDENCE.md#lad-cord-marker) · [Pneumonia before cord blood transplantation](EVIDENCE.md#lad-cord-history) · [Sepsis during cord blood transplant follow-up](EVIDENCE.md#lad-cord-sepsis) · [CMV detected in blood after cord blood transplantation](EVIDENCE.md#lad-cord-cmv)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · China
+
 <a id="25498324"></a>
 ### Quezada 2015 · 25498324
 
@@ -8841,6 +9113,20 @@ Lancet Glob Health · [PMID 30287125](https://pubmed.ncbi.nlm.nih.gov/30287125/)
 - Reported setting · Multi-country
 - PubMed age headings · Child, Preschool · Infant · Infant, Newborn
 
+<a id="7092288"></a>
+### Rogers 1982 · 7092288
+
+**Early rise in the "pitted" red cell count as a guide to susceptibility to infection in childhood sickle cell anaemia.**
+
+Arch Dis Child · [PMID 7092288](https://pubmed.ncbi.nlm.nih.gov/7092288/) · [DOI](https://doi.org/10.1136/adc.57.5.338) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1627578/) · [Reviewed copy](https://adc.bmj.com/content/archdischild/57/5/338.full.pdf) · Article and tables
+
+> Catalog note · The Kingston series includes 130 children with sickle cell anemia. The 14 scanned children, the 52 with testing by age one and the seven with severe illness are subsets of that series. Their overlap is only partly described. Reference distributions in Figure 2 include a separate comparison after splenectomy. This study is separate from BABY HUG.
+
+- Study · KINGSTON-PIT-1976 · [Palpable spleen and colloid uptake in a selected subgroup](EVIDENCE.md#kingston-scan) · [Age at the first recorded high pitted red cell count](EVIDENCE.md#kingston-pits) · [Children and episodes of severe bacterial infection](EVIDENCE.md#kingston-severe) · [First severe infection by timing of an elevated pit count](EVIDENCE.md#kingston-first)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Jamaica
+- PubMed age headings · Adult · Child, Preschool · Infant
+
 <a id="21217080"></a>
 ### Rogers 2011 · 21217080
 
@@ -9008,7 +9294,9 @@ J Health Popul Nutr · [PMID 17615905](https://pubmed.ncbi.nlm.nih.gov/17615905/
 
 Lancet · [PMID 25913272](https://pubmed.ncbi.nlm.nih.gov/25913272/) · [DOI](https://doi.org/10.1016/s0140-6736%2815%2960721-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5626001/) · Article and tables
 
-> **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/26169866/) · The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/26169866/) · The Lancet’s Department of Error, volume 386, p. 30, first entry, concerns the acknowledgments in the appendix. The online update was made on 3 July 2015. The notice says the printed version was correct. The next correction on that page refers to AVERT. The notice describes no change to the results used here, Tables 1 and 2.
+
+> Checked against · [Department of Error, first paragraph on p. 30, on the final page shared with the preceding correspondence](https://www.researchgate.net/publication/279634764_Stem_cells_in_age-related_macular_degeneration_and_Stargardt%27s_macular_dystrophy)
 
 - Study · NCT00866619 · [Recurrent clinical malaria meeting the primary fever and parasitemia definition or severe disease criteria](EVIDENCE.md#rtss-clinical) · [Children with at least one episode meeting the primary severe malaria definition](EVIDENCE.md#rtss-severe)
 - Participant groups · Infants and toddlers (study description)
@@ -9212,13 +9500,15 @@ J Med Virol · [PMID 23983183](https://pubmed.ncbi.nlm.nih.gov/23983183/) · [DO
 
 Br J Dermatol · [PMID 38531691](https://pubmed.ncbi.nlm.nih.gov/38531691/) · [DOI](https://doi.org/10.1093/bjd/ljae138) · Abstract and secondary review
 
-> Catalog note · A review table identifies one group of 16 adults and 16 weeks of observation. Two reviews confirm less water loss and higher hydration. Paired sample counts, numerical changes and P values still depend on the primary report, available here as an abstract.
+> Catalog note · The TraSki clinical report provides the paired water-loss denominator and absolute values. The hydration comparison uses the journal abstract and Stölzl et al., ADF P039. Its absolute change is 8.00 units. Dividing by baseline gives 57.9% and dividing by the final mean gives 36.7%. This arithmetic fits the two reported percentages. The authors do not specify why they differ.
 
-> Checked against · [Biomarker review, Table 1, Sander et al., reference 77](https://pmc.ncbi.nlm.nih.gov/articles/PMC12855363/) · [Review of skin barrier function, reference 145](https://www.mdpi.com/2073-4409/15/12/1130)
+> Checked against · [Biomarker review, Table 1, Sander et al., reference 77 · tralo-tewl, tralo-hydration](https://pmc.ncbi.nlm.nih.gov/articles/PMC12855363/) · [Review of skin barrier function, reference 145 · tralo-tewl, tralo-hydration](https://www.mdpi.com/2073-4409/15/12/1130) · [TraSki clinical report, pp. 5–6, section 19 and primary result · tralo-tewl](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=5) · [ADF 2023, abstract P039, Stölzl et al., target lesion means · tralo-hydration, tralo-tewl](https://onlinelibrary.wiley.com/doi/10.1111/exd.14726) · [EADV 2023, abstract 4846, p. 292, hydration and water loss · tralo-hydration, tralo-tewl](https://eadv.org/wp-content/uploads/scientific-abstracts/EADV-congress-2023/Atopic-dermatitis-eczema.pdf#page=292) · [Tandon et al., study identification on pp. 1 and 8 · Study context only](https://www.jidonline.org/article/S0022-202X%2824%2903035-5/pdf#page=8)
 
-- Study · PMID-38531691 · [Water loss across target lesions during treatment](EVIDENCE.md#tralo-tewl) · [Water content in the outer skin layer](EVIDENCE.md#tralo-hydration)
+- Study · NCT04556461 · [Water loss across target lesions during treatment](EVIDENCE.md#tralo-tewl) · [Water content in the outer skin layer](EVIDENCE.md#tralo-hydration)
 - Participant groups · Adults (study description)
+- Reported setting · Germany
 - PubMed age headings · Adult · Middle Aged · Young Adult
+- Registered studies · [NCT04556461](#reg-nct04556461) · [EUDRACT-2019-000598-22](#reg-eudract-2019-000598-22)
 
 <a id="31553834"></a>
 ### Sands 2019 · 31553834
@@ -9714,7 +10004,11 @@ Br J Dermatol · [PMID 36082590](https://pubmed.ncbi.nlm.nih.gov/36082590/) · [
 
 J Allergy Clin Immunol · [PMID 37315812](https://pubmed.ncbi.nlm.nih.gov/37315812/) · [DOI](https://doi.org/10.1016/j.jaci.2023.05.026) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10716365/) · Article and tables
 
-- Study · ADRN-09 · [Presence of S. aureus on skin at enrollment](EVIDENCE.md#dermatitis-carriage)
+> Catalog note · ADRN-09 randomized 72 adults and analyzed 71. Each figure gives the number with data at each visit. In Figure 7B the day 3 total of 66 disagrees with the printed groups of 45 and 23. We use the consistent day 42 row and keep the registry model populations separate.
+
+> Checked against · [ADRN-09 results, primary and secondary outcomes · adrn-burden-series, adrn-lesion-series](https://clinicaltrials.gov/study/NCT03389893?tab=results) · [Simpson et al., Figure 3 · Surface abundance and visit counts · adrn-burden-series](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/52de/10716365/2bf58d23b764/nihms-1920179-f0004.jpg) · [Simpson et al., Figure 7 · Water loss and visit counts · adrn-lesion-series](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/52de/10716365/1ee5f1d2cd57/nihms-1920179-f0008.jpg) · [Simpson et al., baseline population and carriage · dermatitis-carriage](https://www.jacionline.org/article/S0091-6749(23)00754-6/fulltext)
+
+- Study · ADRN-09 · [Presence of S. aureus on skin at enrollment](EVIDENCE.md#dermatitis-carriage) · [Basal water loss at consecutive blinded visits on affected skin](EVIDENCE.md#adrn-lesion-series) · [Early change in the surface measurement of S. aureus on affected skin](EVIDENCE.md#adrn-burden-series)
 - Participant groups · Adults (registry baseline)
 - Reported setting · United States
 - Registered studies · [NCT03389893](#reg-nct03389893)
@@ -10291,9 +10585,9 @@ Lancet Infect Dis · [PMID 27261067](https://pubmed.ncbi.nlm.nih.gov/27261067/) 
 
 Ann Intern Med · [PMID 10498559](https://pubmed.ncbi.nlm.nih.gov/10498559/) · [DOI](https://doi.org/10.7326/0003-4819-131-6-199909210-00006) · Abstract and secondary assessment tables
 
-> Catalog note · WHO Table 4b distinguishes symptomatic laboratory-confirmed illness from infection detected by culture or serology. Its fourth note flags incomplete testing. The Atashili analysis uses the broader symptom counts.
+> Catalog note · WHO Table 4b distinguishes symptomatic laboratory-confirmed illness from infection detected by culture or serology. Its fourth note flags incomplete testing. The Atashili analysis uses the broader symptom counts. Appendix 9 of the Norwegian assessment reports three months of follow-up. It distinguishes overall retention from return to the clinic for testing among symptomatic participants.
 
-> Checked against · [WHO evidence table 4b, notes 1, 3, 4 and 10](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf) · [Atashili and colleagues, Tables 1 and 2, Tasker 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/)
+> Checked against · [WHO evidence table 4b, notes 1, 3, 4 and 10](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf) · [Atashili and colleagues, Tables 1 and 2, Tasker 1999](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/) · [Norwegian evidence report, Appendix 9, p. 100, study and follow-up tables](https://www.fhi.no/globalassets/dokumenterfiler/rapporter/2009-og-eldre/rapport_2009_12_influensavaksine.pdf#page=102)
 
 - Study · Tasker military clinic influenza trial · [CD4 cell count around vaccination](EVIDENCE.md#clinic-cd4) · [Participants with respiratory symptoms](EVIDENCE.md#clinic-symptoms) · [Symptomatic influenza confirmed by the laboratory](EVIDENCE.md#clinic-influenza)
 - Participant groups · Adults (study description)
@@ -10450,6 +10744,22 @@ EU Clinical Trials Register · [EUDRACT-2011-003243-21](https://www.clinicaltria
 - Participant groups · Adults (registry baseline)
 - Reported setting · Spain
 - Registered studies · [NCT01761435](#reg-nct01761435) · [EUDRACT-2011-003243-21](#reg-eudract-2011-003243-21)
+
+<a id="dimdi-o-4056.02-2-0-aa7c9c-20230822133409"></a>
+### TraSki 2023 · DIMDI-O-4056.02-2-0-AA7C9C-20230822133409
+
+**TraSki · Effects of tralokinumab treatment of atopic dermatitis on skin barrier function**
+
+Kiel University Hospital · Clinical study report v2.0 · [DIMDI-O-4056.02-2-0-AA7C9C-20230822133409](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf) · Clinical study report
+
+> Catalog note · The German public report dated 22 August 2023 identifies TRA-WEI-0015-I and EudraCT 2019-000598-22. The US registration uses the same study code. This report contains results for the 16 adults described by Sander et al. (PMID 38531691). Table 1 counts events. Table 2 counts all adverse events per participant without identifying who experienced a particular diagnosis.
+
+> Checked against · [Study code and registration, report p. 2](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=2) · [Paired measurements and results, pp. 5–6](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=5) · [Event counts, Tables 1–2, pp. 12–13](https://portal.dimdi.de/data/ctr/O-4056_02-2-0-AA7C9C-20230822133409.pdf#page=12) · [EU register, German entry](https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-000598-22/DE)
+
+- Study · NCT04556461 · [Herpes simplex reports during TraSki](EVIDENCE.md#traski-simplex) · [Common cold reports during TraSki](EVIDENCE.md#traski-cold) · [COVID-19 reports during TraSki](EVIDENCE.md#traski-covid) · [Pityriasis versicolor in the TraSki safety table](EVIDENCE.md#traski-skin)
+- Participant groups · Adults (study description)
+- Reported setting · Germany
+- Registered studies · [NCT04556461](#reg-nct04556461) · [EUDRACT-2019-000598-22](#reg-eudract-2019-000598-22)
 
 <a id="39166365"></a>
 ### Tsai 2024 · 39166365
@@ -11849,6 +12159,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [35083774](#35083774) · [NCT03345914](#nct03345914)
 
+<a id="reg-eudract-2018-002069-21"></a>
+### [EUDRACT-2018-002069-21](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2018-002069-21) · CASCADE · Tezepelumab and airway inflammation in adults with uncontrolled asthma
+
+- Register · EU Clinical Trials Register
+- Age eligibility · 18 Years – 75 Years
+- Registry location summary · Multi-country
+- Linked reports · [NCT03688074](#nct03688074) · [EUDRACT-2018-002069-21](#eudract-2018-002069-21) · [34256031](#34256031)
+
 <a id="reg-eudract-2019-000560-22"></a>
 ### [EUDRACT-2019-000560-22](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2019-000560-22) · MATIC · House dust mite allergy in children
 
@@ -11856,6 +12174,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 5 Years – 11 Years
 - Registry location summary · Multi-country
 - Linked reports · [39678704](#39678704) · [NCT04145219](#nct04145219)
+
+<a id="reg-eudract-2019-000598-22"></a>
+### [EUDRACT-2019-000598-22](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2019-000598-22) · TraSki · Effects of tralokinumab on skin barrier function in atopic dermatitis
+
+- Register · EU Clinical Trials Register
+- Age eligibility · From 18 Years
+- Registry location summary · Germany
+- Linked reports · [38531691](#38531691) · [DIMDI-O-4056.02-2-0-AA7C9C-20230822133409](#dimdi-o-4056.02-2-0-aa7c9c-20230822133409)
 
 <a id="reg-eudract-2020-000314-15"></a>
 ### [EUDRACT-2020-000314-15](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2020-000314-15) · BALISTAD · Skin barrier function in atopic dermatitis
@@ -12520,7 +12846,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Age eligibility · 18 Years – 39 Years
 - Registry location summary · South Africa
-- Linked reports · [25184864](#25184864) · [32868130](#32868130) · [38743692](#38743692)
+- Linked reports · [25184864](#25184864) · [32868130](#32868130) · [38743692](#38743692) · [30596775](#30596775) · [28369198](#28369198) · [31565750](#31565750)
 
 <a id="reg-nct01306682"></a>
 ### [NCT01306682](https://clinicaltrials.gov/study/NCT01306682) · Influenza Vaccination of HIV Infected Pregnant Women: Safety and Immunogenicity
@@ -12528,7 +12854,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Age eligibility · 18 Years – 39 Years
 - Registry location summary · South Africa
-- Linked reports · [25184864](#25184864) · [38743692](#38743692)
+- Linked reports · [25184864](#25184864) · [38743692](#38743692) · [30596775](#30596775) · [28369198](#28369198) · [31565750](#31565750)
 
 <a id="reg-nct01307332"></a>
 ### [NCT01307332](https://clinicaltrials.gov/study/NCT01307332) · Advanced MRI Measures of Repair in Alemtuzumab Treated Patients
@@ -12655,6 +12981,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · United States
 - Linked reports · [26337493](#26337493) · [32508208](#32508208)
+
+<a id="reg-nct01527825"></a>
+### [NCT01527825](https://clinicaltrials.gov/study/NCT01527825) · Immunogenicity and Safety of Different Dosing Schedules of Trivalent Influenza Vaccine in HIV-infected Pregnant Women
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 39 Years
+- Registry location summary · South Africa
+- Linked reports · [31911146](#31911146)
 
 <a id="reg-nct01548404"></a>
 ### [NCT01548404](https://clinicaltrials.gov/study/NCT01548404) · Study of Dupilumab in Adult Patients With Extrinsic Moderate-to-Severe Atopic Dermatitis
@@ -13109,6 +13443,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [32727835](#32727835)
 
+<a id="reg-nct02624947"></a>
+### [NCT02624947](https://clinicaltrials.gov/study/NCT02624947) · A Study to Determine the Safety and Efficacy of the RSV F Vaccine to Protect Infants Via Maternal Immunization
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 40 Years
+- Registry location summary · Multi-country
+- Linked reports · [32726529](#32726529) · [36655191](#36655191)
+
 <a id="reg-nct02635776"></a>
 ### [NCT02635776](https://clinicaltrials.gov/study/NCT02635776) · Peanut Allergy Oral Immunotherapy Study of AR101 for Desensitization in Children and Adults (PALISADE)
 
@@ -13187,6 +13529,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 18 Years – 55 Years
 - Registry location summary · United Kingdom
 - Linked reports · [42387215](#42387215)
+
+<a id="reg-nct02803346"></a>
+### [NCT02803346](https://clinicaltrials.gov/study/NCT02803346) · Evaluation of Immunosuppression in Septic Shock: Biomarkers and Pharmacological Restoration (IMMUNOSEPSIS)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · France
+- Linked reports · [40986015](#40986015)
 
 <a id="reg-nct02847598"></a>
 ### [NCT02847598](https://clinicaltrials.gov/study/NCT02847598) · Study to Evaluate BIIB059 (Litifilimab) in Cutaneous Lupus Erythematosus (CLE) With or Without Systemic Lupus Erythematosus (SLE)
@@ -13362,7 +13712,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Age eligibility · 12 Years – 80 Years
 - Registry location summary · Multi-country
-- Linked reports · [41072729](#41072729) · [NCT03347279](#nct03347279)
+- Linked reports · [41072729](#41072729) · [NCT03347279](#nct03347279) · [33979488](#33979488) · [37723356](#37723356)
 
 <a id="reg-nct03347396"></a>
 ### [NCT03347396](https://clinicaltrials.gov/study/NCT03347396) · A Study to Assess the Efficacy and Safety of BIVV009 (Sutimlimab) in Participants With Primary Cold Agglutinin Disease Who Have a Recent History of Blood Transfusion (Cardinal Study)
@@ -13490,7 +13840,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Age eligibility · 18 Years – 75 Years
 - Registry location summary · Multi-country
-- Linked reports · [NCT03688074](#nct03688074)
+- Linked reports · [NCT03688074](#nct03688074) · [EUDRACT-2018-002069-21](#eudract-2018-002069-21) · [34256031](#34256031)
 
 <a id="reg-nct03699839"></a>
 ### [NCT03699839](https://clinicaltrials.gov/study/NCT03699839) · Reducing the Burden of Influenza After Solid-Organ Transplantation
@@ -13563,6 +13913,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 12 Years
 - Registry location summary · Multi-country
 - Linked reports · [36260792](#36260792) · [41125994](#41125994)
+
+<a id="reg-nct04067674"></a>
+### [NCT04067674](https://clinicaltrials.gov/study/NCT04067674) · Septic Shock-induced Immunosuppression
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · France
+- Linked reports · [40986015](#40986015)
 
 <a id="reg-nct04145219"></a>
 ### [NCT04145219](https://clinicaltrials.gov/study/NCT04145219) · House Dust Mite Allergy Trial In Children
@@ -13691,6 +14049,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Germany
 - Linked reports · [36385701](#36385701)
 
+<a id="reg-nct04556461"></a>
+### [NCT04556461](https://clinicaltrials.gov/study/NCT04556461) · Effects of Tralokinumab Treatment of Atopic Dermatitis on Skin Barrier Function
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Germany
+- Linked reports · [38531691](#38531691) · [DIMDI-O-4056.02-2-0-AA7C9C-20230822133409](#dimdi-o-4056.02-2-0-aa7c9c-20230822133409)
+
 <a id="reg-nct04558918"></a>
 ### [NCT04558918](https://clinicaltrials.gov/study/NCT04558918) · Study of Efficacy and Safety of Twice Daily Oral LNP023 in Adult PNH Patients With Residual Anemia Despite Anti-C5 Antibody Treatment
 
@@ -13784,9 +14150,9 @@ A registration contributes evidence only when a specific result in the ledger ci
 
 The cited report remains in the edition with a warning. A check against a later account of the same patients adds no independent participants. Follow each note for the result retained, the reason and the limits of verification.
 
-- [RTS,S 2015](#25913272) · The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.
 - [Chinthrajah 2019](#31522849) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
 - [Gisselbrecht 1994](#7510813) · An indexed correction in The Lancet, 26 March 1994, page 804, has no separate PubMed identifier. Its content remains unresolved. The outcomes retained here are supported by the later French assessment of the same trial. The sepsis comparison is omitted.
+- [Diver 2021](#34256031) · Page 1299 identifies the version corrected on 2 November 2021. The indexed notice does not establish what changed. We use this corrected version for the absolute biopsy changes and for the authors’ statement about severe infection, which conflicts with the regulatory account. The trial registers are separate records of the same participants.
 
 <a id="withheld"></a>
 ## Withheld reports

@@ -347,14 +347,20 @@
       "lad-pneumonia",
       "lad-india-skin",
       "lad-india-chest",
-      "lad-admissions"
+      "lad-admissions",
+      "lad-cord-history",
+      "lad-cord-sepsis",
+      "lad-cord-cmv",
+      "lad-third-bk",
+      "lad-cord-fever"
     ],
     "terms": [
       "state.lad",
-      "pt.marne-cel"
+      "pt.marne-cel",
+      "pt.cord-graft"
     ],
-    "who": "Referral series describe people with type I leukocyte adhesion deficiency. A separate trial followed nine children after cell therapy.",
-    "comparison": "Distinguish presentation at referral from a change in the annualized frequency of admissions. The marker analyses used different subsets.",
+    "who": "Referral series describe people with type I leukocyte adhesion deficiency. A separate trial followed nine children after cell therapy. A five-child series and individual case reports describe the course around transplantation.",
+    "comparison": "Compare referral histories, reported complications during follow-up and the trial’s annualized admission endpoint separately. Check the cell type and visit for each CD18 measurement.",
     "limit": "The FDA review found that inconsistent definitions and missing records precluded interpreting the admission comparison. Receptor expression and recruitment into tissue also require distinct measurements."
   },
   {
@@ -872,7 +878,8 @@
       "hiv-ili",
       "hiv-ari",
       "uptake-stratified",
-      "uptake-case-titers"
+      "uptake-case-titers",
+      "hiv-flu-strata"
     ],
     "terms": [
       "state.hiv",
@@ -1354,7 +1361,10 @@
       "tez-overlap",
       "cat-respiratory",
       "amg-illness",
-      "waypoint-respiratory"
+      "waypoint-respiratory",
+      "cascade-influenza",
+      "cascade-severe",
+      "nav-severe"
     ],
     "terms": [
       "drug.tezepelumab",
@@ -1778,7 +1788,11 @@
       "tralo-urti",
       "peds-us-skin",
       "peds-us-airway",
-      "bioday-upper"
+      "bioday-upper",
+      "traski-simplex",
+      "traski-cold",
+      "traski-covid",
+      "traski-skin"
     ],
     "terms": [
       "is.atopic-dermatitis",
@@ -1933,7 +1947,9 @@
       "freiburg-health",
       "paris-invasive",
       "paris-age",
-      "asplenia-admitted"
+      "asplenia-admitted",
+      "kingston-severe",
+      "kingston-first"
     ],
     "terms": [
       "state.asplenia",
@@ -2443,7 +2459,8 @@
       "kilifi-repeat",
       "kilifi-severe",
       "rsv-older-cases",
-      "rsv-older-hospital"
+      "rsv-older-hospital",
+      "kilifi-cord-admit"
     ],
     "terms": [
       "event.rsv"
@@ -2582,7 +2599,17 @@
       "sa-mothers-hiv",
       "sa-fc-disease",
       "dhaka-infant",
-      "dhaka-feeding"
+      "dhaka-feeding",
+      "sa-paired-cases",
+      "sa-serial-illness",
+      "sa-stalk-outcome",
+      "soweto-confirmed",
+      "soweto-h1n1",
+      "prepare-primary",
+      "prepare-severe",
+      "prepare-sa-disease",
+      "prepare-sa-hypoxemia",
+      "prepare-sa-birth"
     ],
     "terms": [
       "pt.maternal-flu",
@@ -2775,7 +2802,9 @@
       "infect-later",
       "gm-people",
       "gm-episodes",
-      "gm-devices"
+      "gm-devices",
+      "lyon-icu",
+      "lyon-icu-dr"
     ],
     "terms": [
       "state.icu",
