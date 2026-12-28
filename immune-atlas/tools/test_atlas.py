@@ -350,7 +350,7 @@ class AtlasTests(unittest.TestCase):
         self.assertTrue(all(q in limited for q in selected))
         text = self.markdown["COVERAGE.md"]
         self.assertIn(f"{len(limited)} of {len(self.entries)} questions include at least one", text)
-        self.assertIn(f"{len(selected)} selections use at least one", text)
+        self.assertIn(f"abstract alone in {len(selected)} of the {len(self.entries)} selections", text)
         self.assertFalse(any(q["abstract_arms"] for q in self.entries.values()))
         self.assertIn("Every question has evidence beyond the abstract in each arm", text)
         self.assertNotIn("| Arm supported by abstracts alone |", text)
@@ -777,7 +777,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_responses_have_distinct_denominators_and_levels_of_support(self):
         grades = self.data["verification"]["records"]
-        self.assertEqual(grades["switch-test"], "abstract")
+        self.assertEqual(grades["switch-test"], "additional")
+        self.assertEqual(grades["switch-phenotype"], "abstract")
         self.assertIn("17 people across six diagnoses", self.obs["switch-test"]["denominator"])
         self.assertIn("number immunized", self.obs["switch-test"]["denominator"])
         self.assertEqual(grades["subclass-early"], "additional")
@@ -949,8 +950,9 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(self.obs["switch-initial"]["study"], self.obs["switch-test"]["study"])
         for new in ("bmt-detection", "meyers-response", "switch-initial"):
             self.assertNotIn(new, records)
-        for original in ("bmt-reactivation", "bmt-proliferation", "switch-test", "switch-phenotype"):
-            self.assertEqual(records[original], "abstract")
+        for original in ("bmt-reactivation", "bmt-proliferation", "switch-test"):
+            self.assertEqual(records[original], "additional")
+        self.assertEqual(records["switch-phenotype"], "abstract")
 
     def test_french_first_year_and_extension_are_distinct(self):
         cohorts = [("snds-one-year", "snds-ent-first", 37336, [299, 899], "1.36"),
@@ -997,7 +999,7 @@ class AtlasTests(unittest.TestCase):
             self.assertIn(f"{1000*episodes/days:.3g}", rows["dutch-fever-time"]["estimate"])
 
     def test_partial_checks_are_specific_to_the_outcome(self):
-        for key in ("felty-history", "switch-test", "bmt-reactivation", "bmt-proliferation",
+        for key in ("felty-history", "switch-phenotype", "ulcer-activity", "airway-swabs",
                     "mhc-recognition", "felty-quarters", "skin-eotaxin-receptor", "carrier-survey"):
             with self.subTest(key=key):
                 self.assertEqual(self.data["verification"]["records"][key], "abstract")
@@ -1159,6 +1161,138 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("56% vs 74%", late["estimate"])
         self.assertIn("overlap is unknown", late["qualification"])
 
+    def test_hospital_case_series_and_eligibility_are_distinct(self):
+        workplace = self.obs["measles-workplace"]
+        self.assertIn("106 staff", workplace["denominator"])
+        self.assertIn("83 born after 1965", workplace["denominator"])
+        self.assertEqual(4 + 8 + 50 + 2 + 19, 83)
+        for cases, exposed in [(6, 50), (1, 4), (1, 8)]:
+            self.assertIn(f"{cases}/{exposed}", workplace["estimate"])
+        self.assertIn(f"{1 - (6/50)/(1/4):.0%}", workplace["estimate"])
+        self.assertIn("−207% to 93%", workplace["uncertainty"])
+        self.assertIn("four of the five", self.obs["measles-convalescent"]["qualification"])
+        earlier = self.obs["measles-archived"]
+        self.assertEqual(earlier["arm"], "CONTEXT")
+        self.assertEqual(earlier["study"], workplace["study"])
+        self.assertIn("Two of four", earlier["estimate"])
+        self.assertNotEqual(earlier["study"], self.obs["measles-donors"]["study"])
+        self.assertIn("18 of 36 noncases", self.obs["measles-pairs"]["denominator"])
+        self.assertIn("other dormitories", self.obs["measles-donors"]["population"])
+
+    def test_primary_and_late_serology_use_different_visit_sets(self):
+        primary, late, registry, aligned = (self.obs["bee-" + k] for k in
+                                           ("primary", "late", "registry", "aligned"))
+        self.assertEqual({row["study"] for row in (primary, late, registry, aligned)}, {"NCT04193189"})
+        for n in (187 + 189 + 187, 187 + 188 + 186, 174 + 169 + 165):
+            self.assertIn(str(n), primary["denominator"])
+        self.assertIn("173, 177 and 174", late["denominator"])
+        self.assertIn("159, 161 and 153", registry["denominator"])
+        self.assertIn("97.2%", late["estimate"])
+        self.assertNotIn("97.2%", registry["estimate"])
+        self.assertIn("week 52", aligned["window"])
+        self.assertIn("week 72", aligned["window"])
+        # Reconstruct the response count from the three qualifying categories
+        # of posted outcome 4. Only the two-dose group changes visits.
+        for row, positive, n in ((registry, 45 + 77 + 15, 159), (aligned, 39 + 84 + 22, 162)):
+            for count, total in [(positive, n), (25 + 76 + 55, 161), (32 + 39 + 17, 153)]:
+                self.assertIn(f"{count}/{total}", row["estimate"])
+                if row is registry and total == 159:
+                    self.assertIn("86.1%", row["estimate"])
+                    self.assertIn(f"{count/total:.1%}", row["uncertainty"])
+                else:
+                    self.assertIn(f"{count/total:.1%}", row["estimate"])
+        self.assertIn("21.3–42.3, 28.9–48.1 and 0.7–14.2", aligned["uncertainty"])
+        self.assertIn("97.5%", aligned["uncertainty"])
+
+    def test_trial_assignment_and_repeat_events(self):
+        rows = {k: self.obs["cord-expanded-" + k]
+                for k in ("anc", "treated", "repeat", "risk", "events", "viral")}
+        self.assertEqual({r["study"] for r in rows.values()}, {"NCT02730299"})
+        self.assertIn("day 43", rows["anc"]["qualification"])
+        self.assertIn("12 vs 22", rows["anc"]["estimate"])
+        self.assertIn("10 vs 20", rows["treated"]["estimate"])
+        for phrase in ("125", "117", "108", "assigned to omidubicel"):
+            self.assertIn(phrase, rows["treated"]["qualification"])
+        self.assertIn("Post hoc", rows["repeat"]["design"])
+        self.assertIn("10 months", rows["repeat"]["qualification"])
+        self.assertIn("0.4–0.8", rows["repeat"]["uncertainty"])
+        self.assertIn("37% vs 57%", rows["risk"]["estimate"])
+        self.assertIn("24 vs 38", rows["events"]["estimate"])
+        self.assertIn("10% with omidubicel and 26%", rows["viral"]["estimate"])
+
+    def test_airway_scales_and_visit_sets(self):
+        self.assertIn("14 vs 13", self.obs["amg-early"]["denominator"])
+        self.assertIn("14 vs 12", self.obs["amg-volume"]["denominator"])
+        self.assertIn("9.91 percentage points", self.obs["amg-volume"]["estimate"])
+        self.assertIn("−12.064% vs −19.366%", self.obs["amg-observed"]["estimate"])
+        self.assertIn("45 vs 46", self.obs["cascade-epithelium"]["denominator"])
+        self.assertIn("48 vs 51", self.obs["cascade-eos"]["denominator"])
+        self.assertIn("90% CI", self.obs["cascade-eos"]["uncertainty"])
+        self.assertIn("percentage points", self.obs["cascade-epithelium"]["qualification"])
+        self.assertEqual(self.obs["cascade-epithelium"]["access"], "Registry results")
+        self.assertIn("probable", self.obs["skin-series-infection"]["estimate"])
+
+    def test_capsular_responses_and_case_definitions(self):
+        activity, binding = (self.obs["capita-3-" + k] for k in ("activity", "binding"))
+        self.assertIn("915 vs 904", activity["denominator"])
+        self.assertIn("902 vs 861", binding["denominator"])
+        self.assertIn("13 vs 7", activity["estimate"])
+        self.assertIn("0.53 vs 0.34", binding["estimate"])
+        self.assertIn("half the detection limit", activity["qualification"])
+        self.assertIn("half the quantification limit", activity["qualification"])
+        self.assertNotIn("mol.igg", activity["terms"])
+        self.assertNotIn("read.opa", binding["terms"])
+        for k, cases, effect, level in [("pneumonia", "49 versus 90", "45.6%", "95.2%"),
+                                        ("modified", "66 vs 106", "37.7%", "95.2%"),
+                                        ("pneumococcal", "135 vs 174", "22.4%", "95%"),
+                                        ("all", "747 versus 787", "5.1%", "95%")]:
+            row = self.obs["capita-" + k]
+            self.assertEqual(row["study"], activity["study"])
+            self.assertIn(cases, row["estimate"])
+            self.assertIn(effect, row["estimate"])
+            self.assertIn(level, row["uncertainty"])
+
+    def test_repeated_events_and_available_tissue(self):
+        self.assertIn("Figure 5A", self.obs["cmv-central"]["locator"])
+        self.assertIn("slopes", self.obs["cmv-central"]["uncertainty"])
+        self.assertIn("Table 3", self.obs["cmv-central-event"]["locator"])
+        self.assertIn("reference", self.obs["cmv-central-event"]["uncertainty"])
+        self.assertEqual(39 + 28 - 23, 37 + 7)
+        self.assertIn("44 people", self.obs["cmv-central-first"]["estimate"])
+        follow = build.index(self.data["followup"])
+        self.assertEqual(follow["cmv-central"]["timing"], "Uncertain order")
+        node = self.obs["hiv-node-vaccines"]
+        self.assertIn("15 enrolled, 11 analyzed", node["denominator"])
+        self.assertIn("six of the nine vector recipients", node["denominator"])
+        self.assertIn("Six of eight", node["qualification"])
+        self.assertIn("All nine", node["estimate"])
+
+    def test_partial_corroboration_is_scoped_to_reported_outcomes(self):
+        records = self.data["verification"]["records"]
+        for k in ("bmt-proliferation", "bmt-reactivation", "switch-test",
+                  "lad2-lifetime", "epidermal-recovery", "siga-registry", "siga-respiratory"):
+            self.assertEqual(records[k], "additional")
+        for k in ("bmt-proliferation", "bmt-reactivation"):
+            self.assertIn("reference 134", self.obs[k]["locator"])
+        self.assertIn("Wilson abstract for the 12", self.obs["bmt-proliferation"]["locator"])
+        self.assertIn("predominantly IgM", self.obs["switch-test"]["estimate"])
+        self.assertIn("low-normal", self.obs["switch-initial"]["qualification"])
+        for item in self.sources["33276124"]["checks"]:
+            self.assertNotIn("switch-phenotype", item["results"])
+        self.assertIn("delay", self.obs["epidermal-recovery"]["locator"])
+        self.assertIn("not returned to baseline", self.obs["epidermal-recovery"]["estimate"])
+        self.assertIn("Gazit abstract", self.obs["lad2-lifetime"]["locator"])
+        self.assertIn(f"{29/153:.2%}", self.obs["ulcer-activity"]["estimate"])
+        self.assertEqual(self.sources["29346149"]["checks"][0]["results"], [])
+        for key, a, b, ratio in [("siga-registry", 36.1, 18.8, "2.4"),
+                                 ("siga-respiratory", 17.8, 6.3, "3.2")]:
+            row = self.obs[key]
+            self.assertIn("prevalence ratio", row["estimate"])
+            self.assertIn(ratio, row["estimate"])
+            self.assertIn(f"{a/b:.2f}", row["uncertainty"])
+            self.assertIn(f"{(a/(100-a))/(b/(100-b)):.2f}", row["uncertainty"])
+            self.assertIn("reference 13", row["locator"])
+
     def test_public_summary_checks_ratios_without_turning_examples_into_counts(self):
         # Cochrane CD015719, Main findings. Pairs of rounded figures, not events.
         illustrations = {"current": (543, 597), "current-serious": (211, 556),
@@ -1223,11 +1357,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 1875, 866, 1140))
+                         (286, 1886, 866, 1140))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 871, "PATHOGEN": 882, "CONTEXT": 122})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 19)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 39)
+                         {"HOST": 876, "PATHOGEN": 886, "CONTEXT": 124})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 16)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 32)
         self.assertEqual(len(self.data["registrations"]), 262)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 332)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)

@@ -374,7 +374,9 @@ Front Immunol · [PMID 31379811](https://pubmed.ncbi.nlm.nih.gov/31379811/) · [
 
 ClinicalTrials.gov · [NCT01405963](https://clinicaltrials.gov/study/NCT01405963?tab=results) · Registry results
 
-- Study · NCT01405963 · [Early change in FEV₁ during a controlled allergen assessment](EVIDENCE.md#amg-early) · [Participants with reported nasopharyngitis](EVIDENCE.md#amg-illness)
+> Checked against · [Gauvreau et al., Results on study completion and late responses](https://www.nejm.org/doi/full/10.1056/NEJMoa1402895)
+
+- Study · NCT01405963 · [Early change in FEV₁ during a controlled allergen assessment](EVIDENCE.md#amg-early) · [Participants with reported nasopharyngitis](EVIDENCE.md#amg-illness) · [Observed mean percentage change in FEV₁ at the largest late fall](EVIDENCE.md#amg-observed)
 - Participant groups · Adults (registry baseline)
 - Reported setting · Canada
 - Registered studies · [NCT01405963](#reg-nct01405963)
@@ -837,7 +839,11 @@ Pediatr Pulmonol · [PMID 36807558](https://pubmed.ncbi.nlm.nih.gov/36807558/) �
 
 ClinicalTrials.gov · [NCT04193189](https://clinicaltrials.gov/study/NCT04193189?tab=results) · Registry results
 
-- Study · NCT04193189 · [Registry proportion with a seroprotection response in randomized group A](EVIDENCE.md#bee-registry)
+> Catalog note · Group A includes adults with prior nonresponse. Group B is separate. Outcome 1 uses intervals from completion of vaccination. Outcomes 3 and 4 use scheduled visit windows, even for delayed vaccinations. At week 72 the registry has 473 observations in group A. The journal reports 524. The reason for the different counts remains unclear. At week 72, outcome 4 counts 45, 77 and 15 two-dose participants in the three response categories. That sum divided by 159 gives 86.16%. Outcome 3 prints 86.1%. Both values are retained.
+
+> Checked against · [Group A analysis plan, pp. 20–21, timing of comparisons and handling of repeated measurements](https://cdn.clinicaltrials.gov/large-docs/89/NCT04193189/SAP_003.pdf#page=20) · [Marks et al., end-of-study report, Results and figure](https://jamanetwork.com/journals/jama/fullarticle/2835910)
+
+- Study · NCT04193189 · [Registry proportion with a seroprotection response in randomized group A](EVIDENCE.md#bee-registry) · [Antibody response at the same scheduled interval from the last dose](EVIDENCE.md#bee-aligned)
 - Participant groups · Adults (registry baseline)
 - Reported setting · Multi-country
 - Registered studies · [NCT04193189](#reg-nct04193189)
@@ -1082,9 +1088,11 @@ Nat Commun · [PMID 38395969](https://pubmed.ncbi.nlm.nih.gov/38395969/) · [DOI
 
 **Polysaccharide conjugate vaccine against pneumococcal pneumonia in adults.**
 
-N Engl J Med · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/) · [DOI](https://doi.org/10.1056/nejmoa1408544) · [Reviewed copy](https://www.nejm.org/doi/full/10.1056/NEJMoa1408544) · Article and table excerpts
+N Engl J Med · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/) · [DOI](https://doi.org/10.1056/nejmoa1408544) · [Reviewed copy](https://www.nejm.org/doi/full/10.1056/NEJMoa1408544) · Article and tables
 
-- Study · NCT00744263 · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia) · [First vaccine-type invasive pneumococcal disease](EVIDENCE.md#capita-invasive) · [Community-acquired pneumonia from any cause](EVIDENCE.md#capita-all) · [First nonbacteremic, noninvasive vaccine-type pneumonia](EVIDENCE.md#capita-noninvasive)
+> Catalog note · The trial excluded certain events after randomization from the per-protocol analysis, including illness after a diagnosis of immunosuppression. The modified intention-to-treat analysis retains more cases. It requires symptom onset at least 14 days after vaccination. Two endpoints tested at both interim and final analyses have 95.2% intervals. Other endpoints have 95% intervals.
+
+- Study · NCT00744263 · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia) · [First vaccine-type invasive pneumococcal disease](EVIDENCE.md#capita-invasive) · [First community-acquired pneumonia from any cause](EVIDENCE.md#capita-all) · [First nonbacteremic, noninvasive vaccine-type pneumonia](EVIDENCE.md#capita-noninvasive) · [First vaccine-type pneumonia under the broader eligibility rule](EVIDENCE.md#capita-modified) · [First confirmed pneumococcal pneumonia of any serotype](EVIDENCE.md#capita-pneumococcal)
 - Participant groups · Older adults (study description)
 - Reported setting · Netherlands
 - PubMed age headings · Aged · Aged, 80 and over
@@ -1586,9 +1594,11 @@ Cell Immunol · [PMID 34864514](https://pubmed.ncbi.nlm.nih.gov/34864514/) · [D
 
 ClinicalTrials.gov · [NCT03688074](https://clinicaltrials.gov/study/NCT03688074?tab=results) · Registry results
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The journal report has a separate correction. Only the primary registry results are extracted here. The numerical scope of the journal correction was not verified.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. All estimates here come from the registry.
 
-> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts.
+> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable.
+
+> Checked against · [EMA assessment of tezepelumab, p. 67, Figure 19 and surrounding text · cascade-eos, cascade-neut](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=67) · [Diver et al., corrected report, Figure 2A, Table 2 and adverse events · cascade-eos, cascade-neut, cascade-nose](https://doi.org/10.1016/S2213-2600(21)00226-5) · [Table 2 of the corrected article uses absolute change in epithelial integrity · cascade-epithelium](https://www.sciencedirect.com/science/article/pii/S2213260021002265)
 
 - Study · NCT03688074 · [Change in eosinophil density below the bronchial epithelium](EVIDENCE.md#cascade-eos) · [Change in neutrophil density in bronchial tissue](EVIDENCE.md#cascade-neut) · [Change in the fraction of bronchial epithelium judged intact](EVIDENCE.md#cascade-epithelium) · [Participants with reported nasopharyngitis](EVIDENCE.md#cascade-nose)
 - Participant groups · Adults, Older adults (registry baseline)
@@ -1724,11 +1734,11 @@ Lupus · [PMID 28467293](https://pubmed.ncbi.nlm.nih.gov/28467293/) · [DOI](htt
 
 **Measles antibody: reevaluation of protective titers.**
 
-J Infect Dis · [PMID 2230231](https://pubmed.ncbi.nlm.nih.gov/2230231/) · [DOI](https://doi.org/10.1093/infdis/162.5.1036) · Article and table excerpts
+J Infect Dis · [PMID 2230231](https://pubmed.ncbi.nlm.nih.gov/2230231/) · [DOI](https://doi.org/10.1093/infdis/162.5.1036) · [Reviewed copy](https://www.researchgate.net/publication/20926293_Measles_Antibody_Reevaluation_of_Protective_Titers) · Article and tables
 
-> Catalog note · The abstract implies detectable neutralization throughout the lower group. The detailed Results explicitly describe one case with undetectable neutralization. The atlas uses the Results and dates the donations against the outbreak and rash separately.
+> Catalog note · The abstract implies detectable neutralization throughout the lower group. The detailed Results explicitly describe one case with undetectable neutralization. The atlas uses the Results and dates the donations against the outbreak and rash separately. The final 80 included 37 and 40 donors from two targeted residence towers plus three cases from other residences. The study separately describes excluding one confirmed case with a donation only three days before rash. These are selected donors, not a sample for estimating the campus attack rate.
 
-> Checked against · [Article text and tables](https://www.researchgate.net/publication/20926293_Measles_Antibody_Reevaluation_of_Protective_Titers)
+> Checked against · [Journal of Infectious Diseases, pp. 1036–1042](https://doi.org/10.1093/infdis/162.5.1036)
 
 - Study · MEASLES-DONORS · [Pre-illness neutralization and binding antibody detection](EVIDENCE.md#measles-before) · [Donors meeting the clinical case definition during the outbreak](EVIDENCE.md#measles-donors) · [Fourfold antibody rise in donors with repeat measurements](EVIDENCE.md#measles-pairs)
 - Reported setting · United States
@@ -1783,9 +1793,14 @@ Br J Dermatol · [PMID 29432648](https://pubmed.ncbi.nlm.nih.gov/29432648/) · [
 
 **Skin effector memory T cells do not recirculate and provide immune protection in alemtuzumab-treated CTCL patients.**
 
-Sci Transl Med · [PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/) · [DOI](https://doi.org/10.1126/scitranslmed.3003008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/) · Article and figures
+Sci Transl Med · [PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/) · [DOI](https://doi.org/10.1126/scitranslmed.3003008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/) · Article results and figures
+
+> Catalog note · Table I lists 18 people aged 59–86. The infection column contains one pneumonia entry. The clinical narrative describes the diagnosis as probable. The remaining skin cell analyses used subsets of this treatment series.
+
+> Checked against · [Clark et al., author manuscript, Table I, clinical response and infections](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/#T1) · [Clark et al., Figure 2, blood and skin lymphocytes](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/#F2)
 
 - Study · CLARK-CTCL · [Remaining skin lymphocytes when circulating T cells were undetectable](EVIDENCE.md#skin-remains) · [Serious infectious complications during observation](EVIDENCE.md#skin-series-infection)
+- Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Aged · Aged, 80 and over · Middle Aged
 
 <a id="19319128"></a>
@@ -3654,6 +3669,8 @@ BMJ Open · [PMID 30413497](https://pubmed.ncbi.nlm.nih.gov/30413497/) · [DOI](
 
 ClinicalTrials.gov · [NCT02730299](https://clinicaltrials.gov/study/NCT02730299?tab=results) · Registry results
 
+> Checked against · [Horwitz et al., Table 2 and Figures 3 and 7, published trial results](https://pmc.ncbi.nlm.nih.gov/articles/PMC9710469/)
+
 - Study · NCT02730299 · [Time to neutrophil engraftment with donor cells](EVIDENCE.md#cord-expanded-anc) · [Participants with a qualifying bacterial or fungal infection](EVIDENCE.md#cord-expanded-events) · [Days alive outside the hospital](EVIDENCE.md#cord-expanded-days)
 - Participant groups · Children and adolescents, Adults (registry baseline)
 - Reported setting · Multi-country
@@ -3719,9 +3736,11 @@ N Engl J Med · [PMID 3086721](https://pubmed.ncbi.nlm.nih.gov/3086721/) · [DOI
 
 **Effects of an anti-TSLP antibody on allergen-induced asthmatic responses.**
 
-N Engl J Med · [PMID 24846652](https://pubmed.ncbi.nlm.nih.gov/24846652/) · [DOI](https://doi.org/10.1056/nejmoa1402895) · Abstract and registry results
+N Engl J Med · [PMID 24846652](https://pubmed.ncbi.nlm.nih.gov/24846652/) · [DOI](https://doi.org/10.1056/nejmoa1402895) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1402895) · Article results and figures
 
-> Catalog note · The article abstract and the matching registry give different scales for the same late response. The registration and its baseline table identify the population. The analysis unit is a participant at a visit.
+> Catalog note · The article abstract and the matching registry give different scales for the same late response. The registration and its baseline table identify the population. The analysis unit is a participant at a visit. The trial enrolled 31 adults and 27 completed follow-up. The journal describes one AMG 157 recipient withdrawing before the late response. At day 84, the registry shows one fewer placebo measurement in the late than the early analysis and equal active counts. The reasons for this difference remain unclear. Reported contrasts and observed group means also use different analyses.
+
+> Checked against · [NCT01405963, early and late measurements, posted outcomes 6 and 1](https://clinicaltrials.gov/study/NCT01405963?tab=results)
 
 - Study · NCT01405963 · [Difference in the late fall in FEV₁ after an allergen assessment](EVIDENCE.md#amg-volume)
 - Participant groups · Adults (study description)
@@ -3734,7 +3753,11 @@ N Engl J Med · [PMID 24846652](https://pubmed.ncbi.nlm.nih.gov/24846652/) · [D
 
 **Leukocyte adhesion deficiency type II: long-term follow-up and review of the literature.**
 
-J Clin Immunol · [PMID 20099014](https://pubmed.ncbi.nlm.nih.gov/20099014/) · [DOI](https://doi.org/10.1007/s10875-009-9354-0) · Abstract
+J Clin Immunol · [PMID 20099014](https://pubmed.ncbi.nlm.nih.gov/20099014/) · [DOI](https://doi.org/10.1007/s10875-009-9354-0) · Abstract and secondary review
+
+> Catalog note · Rosenzweig and Holland cite Gazit for a decline in infection frequency and severity over time. Hüllen et al. link the adult follow-up with earlier reports of the same person. Their table records infections across ages. Neither source supplies the original severity history by age.
+
+> Checked against · [Hüllen et al., supplementary Table 2, PDF pp. 42–43, linked reports and duration of follow-up only · Study context only](https://pure.eur.nl/ws/files/184576659/Hullen_J_Inh_Met_Dis_2021.pdf#page=42) · [Rosenzweig and Holland, leukocyte adhesion deficiency type 2, final sentence and reference 22 · lad2-lifetime](https://pmc.ncbi.nlm.nih.gov/articles/PMC3407815/#S7)
 
 - Study · LAD2-ADULT-REVIEW · [History of severe infection after infancy](EVIDENCE.md#lad2-lifetime)
 - Participant groups · Adults (study description)
@@ -4138,11 +4161,11 @@ Am J Respir Crit Care Med · [PMID 25730467](https://pubmed.ncbi.nlm.nih.gov/257
 
 **Measles Outbreak Among Previously Immunized Healthcare Workers, the Netherlands, 2014.**
 
-J Infect Dis · [PMID 27923955](https://pubmed.ncbi.nlm.nih.gov/27923955/) · [DOI](https://doi.org/10.1093/infdis/jiw480) · [Reviewed copy](https://academic.oup.com/jid/article/214/12/1980/2631197) · Article result excerpt
+J Infect Dis · [PMID 27923955](https://pubmed.ncbi.nlm.nih.gov/27923955/) · [DOI](https://doi.org/10.1093/infdis/jiw480) · [Reviewed copy](https://academic.oup.com/jid/article/214/12/1980/2631197) · Article and tables
 
-> Catalog note · A workplace outbreak with small numbers of clinical cases and limited pre-illness specimens. The estimate of vaccine effectiveness has a very broad interval.
+> Catalog note · A workplace outbreak with small numbers of clinical cases and limited pre-illness specimens. The estimate of vaccine effectiveness has a very broad interval. The abstract and the Results use different levels of detail about who contributed to the comparison. Of 106 potentially exposed workers, 83 were born after 1965. The vaccination groups numbered four with no doses, eight with one, 50 with two, two with three and 19 with unknown status. The two-dose estimate uses 54 people.
 
-- Study · NL-MEASLES-2014 · [Laboratory-confirmed measles in a workplace](EVIDENCE.md#measles-workplace) · [Neutralizing activity during convalescence](EVIDENCE.md#measles-convalescent)
+- Study · NL-MEASLES-2014 · [Laboratory-confirmed measles in a workplace](EVIDENCE.md#measles-workplace) · [Neutralizing activity during convalescence](EVIDENCE.md#measles-convalescent) · [Neutralizing antibody in serum stored before illness among staff who later had measles](EVIDENCE.md#measles-archived)
 - Participant groups · Adults (study description)
 - Reported setting · Netherlands
 - PubMed age headings · Adult
@@ -4570,9 +4593,13 @@ Surgery · [PMID 1641768](https://pubmed.ncbi.nlm.nih.gov/1641768/) · Abstract 
 
 **Omidubicel vs standard myeloablative umbilical cord blood transplantation: results of a phase 3 randomized study.**
 
-Blood · [PMID 34157093](https://pubmed.ncbi.nlm.nih.gov/34157093/) · [DOI](https://doi.org/10.1182/blood.2021011719) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9710469/) · Article result excerpt
+Blood · [PMID 34157093](https://pubmed.ncbi.nlm.nih.gov/34157093/) · [DOI](https://doi.org/10.1182/blood.2021011719) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9710469/) · Article results and figures
 
-- Study · NCT02730299 · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk)
+> Catalog note · The published study and NCT02730299 describe one trial. The main analysis retained all 125 people as assigned. By day 90, 117 had received a transplant. The authors also show neutrophil recovery and infection density by graft received in 108 recipients. The printed hospital-free range for controls ends at 84 days and the registry range ends at 79 days. The reason is unclear.
+
+> Checked against · [Blood, Table 2, Figures 3 and 7 and statistical considerations](https://ashpublications.org/blood/article-pdf/138/16/1429/1828387/bloodbld2021011719.pdf) · [Figure 1, participant flow and crossover](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/965be93c933e/gr1.jpg) · [Figure 3, engraftment by graft received](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/250f984d9dda/gr3.jpg) · [Figure 7, first events and repeated infections](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/017bac19a10d/gr7.jpg)
+
+- Study · NCT02730299 · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk) · [Neutrophil engraftment by graft received](EVIDENCE.md#cord-expanded-treated) · [Cumulative incidence of a first grade 3 viral infection](EVIDENCE.md#cord-expanded-viral) · [Infection density across all reported infections, grades 1–3](EVIDENCE.md#cord-expanded-repeat)
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
@@ -5542,7 +5569,11 @@ Acta Anaesthesiol Scand · [PMID 27514616](https://pubmed.ncbi.nlm.nih.gov/27514
 
 **Characterisation of epidermal regeneration in vivo: a 60-day follow-up study.**
 
-J Wound Care · [PMID 23924838](https://pubmed.ncbi.nlm.nih.gov/23924838/) · [DOI](https://doi.org/10.12968/jowc.2013.22.8.395) · Abstract
+J Wound Care · [PMID 23924838](https://pubmed.ncbi.nlm.nih.gov/23924838/) · [DOI](https://doi.org/10.12968/jowc.2013.22.8.395) · Abstract and doctoral thesis
+
+> Catalog note · Wallblom cites Kottner for the sequence of epithelial closure followed by barrier recovery. The thesis distinguishes this published observation from measurements in its own study. The visit times and the late mechanical findings still come from Kottner’s abstract.
+
+> Checked against · [Wallblom, doctoral thesis, p. 48, last paragraph and reference 73 on PDF p. 93](https://lucris.lub.lu.se/ws/portalfiles/portal/264074265/Avhandling_Karl_Wallblom_LUCRIS.pdf#page=50)
 
 - Study · PMID-23924838 · [Time course of epithelial cover, water loss and tissue mechanics](EVIDENCE.md#epidermal-recovery)
 - Participant groups · Adults (study description)
@@ -6117,11 +6148,13 @@ J Clin Immunol · [PMID 22289994](https://pubmed.ncbi.nlm.nih.gov/22289994/) · 
 
 **Poor CMV-specific CD8+ T central memory subset recovery at early stage post-HSCT associates with refractory and recurrent CMV reactivation.**
 
-J Infect · [PMID 27311748](https://pubmed.ncbi.nlm.nih.gov/27311748/) · [DOI](https://doi.org/10.1016/j.jinf.2016.04.033) · [Reviewed copy](https://www.journalofinfection.com/article/S0163-4453(16)30119-0/fulltext) · Article and table excerpts
+J Infect · [PMID 27311748](https://pubmed.ncbi.nlm.nih.gov/27311748/) · [DOI](https://doi.org/10.1016/j.jinf.2016.04.033) · [Reviewed copy](https://www.journalofinfection.com/article/S0163-4453(16)30119-0/fulltext) · Article and tables
+
+> Catalog note · The cohort required survival beyond three months. The day-30 blood measurement could come after the first recorded episode. Figure 4 shows the combined clinical endpoint. Figure 5A compares the trajectory of the broader CD8 population over six months. Figure 5B concerns its central memory subset.
 
 > Checked against · [Cohort and episodes, Tables 1–2](https://www.journalofinfection.com/article/S0163445316301190/pdf#page=3) · [Day-30 comparison](https://www.journalofinfection.com/article/S0163445316301190/pdf#page=5)
 
-- Study · CMV-CENTRAL · [Central memory phenotype among CMV-specific CD8 cells](EVIDENCE.md#cmv-central) · [Refractory or recurrent CMV reactivation by day-30 phenotype](EVIDENCE.md#cmv-central-event) · [First reactivation and later course in the same CMV cohort](EVIDENCE.md#cmv-central-first)
+- Study · CMV-CENTRAL · [Recovery of CMV-specific CD8 cells by day-30 central memory group](EVIDENCE.md#cmv-central) · [Refractory or recurrent CMV reactivation by day-30 phenotype](EVIDENCE.md#cmv-central-event) · [First reactivation and later course in the same CMV cohort](EVIDENCE.md#cmv-central-first)
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · China
 - PubMed age headings · Adolescent · Adult · Middle Aged · Child · Child, Preschool · Young Adult
@@ -6188,6 +6221,10 @@ N Engl J Med · [PMID 32374962](https://pubmed.ncbi.nlm.nih.gov/32374962/) · [D
 **Testing Elevated Protease Activity: Prospective Analysis of 160 Wounds.**
 
 Adv Skin Wound Care · [PMID 29346149](https://pubmed.ncbi.nlm.nih.gov/29346149/) · [DOI](https://doi.org/10.1097/01.asw.0000527965.64870.03) · Abstract
+
+> Catalog note · Ligresti et al. cite this report for an 18% rate but give no denominator. The original abstract reports 29 of 153 valid measurements, or 18.95%. Dividing by all 160 wounds would give 18.13%. The later citation cannot establish which denominator it used or verify the original count. The later study discloses funding and test donations from the manufacturer on p. 78.
+
+> Checked against · [Ligresti et al., p. 77, discussion and reference 20, percentage without a denominator · Study context only](https://gscarr.gsconlinepress.com/sites/default/files/fulltext_pdf/GSCARR-2025-0105.pdf#page=6)
 
 - Study · PROTEASE-SERIES · [Elevated combined protease activity](EVIDENCE.md#ulcer-activity)
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged · Young Adult
@@ -6275,9 +6312,11 @@ J Allergy Clin Immunol · [PMID 20471071](https://pubmed.ncbi.nlm.nih.gov/204710
 
 **Risk of Infections Among 2100 Individuals with IgA Deficiency: a Nationwide Cohort Study.**
 
-J Clin Immunol · [PMID 26739713](https://pubmed.ncbi.nlm.nih.gov/26739713/) · [DOI](https://doi.org/10.1007/s10875-015-0230-9) · Abstract
+J Clin Immunol · [PMID 26739713](https://pubmed.ncbi.nlm.nih.gov/26739713/) · [DOI](https://doi.org/10.1007/s10875-015-0230-9) · Abstract and secondary review
 
-> Catalog note · The stated prevalence ratios for any and respiratory infection differ from division of the printed percentages. The abstract does not establish whether the differences reflect modeling or a reporting issue. Laboratory ascertainment and clinical record periods can overlap.
+> Catalog note · The stated prevalence ratios for any and respiratory infection differ from division of the printed percentages. The abstract does not establish whether the differences reflect modeling or a reporting issue. Laboratory ascertainment and clinical record periods can overlap. Ahmadiafshar et al. repeat both Swedish prevalence ratios in the discussion of a separate Iranian series. Neither source identifies why the displayed percentages yield different crude ratios. Computing odds ratios from the rounded percentages gives approximately 2.44 and 3.22. This arithmetic resemblance cannot establish which measure the authors estimated.
+
+> Checked against · [Ahmadiafshar et al., discussion on p. 25, reference 13 on p. 27](https://publish.kne-publishing.com/index.php/IGJ/article/download/8386/10397/12588#page=4)
 
 - Study · SWEDEN-IGA · [At least one coded infection in hospital care](EVIDENCE.md#siga-registry) · [Respiratory infection codes](EVIDENCE.md#siga-respiratory)
 - Reported setting · Sweden
@@ -6611,7 +6650,11 @@ Expert Rev Clin Immunol · [PMID 37837270](https://pubmed.ncbi.nlm.nih.gov/37837
 
 **HepB-CpG vs HepB-Alum Vaccine in People With HIV and Prior Vaccine Nonresponse: The BEe-HIVe Randomized Clinical Trial.**
 
-JAMA · [PMID 39616603](https://pubmed.ncbi.nlm.nih.gov/39616603/) · [DOI](https://doi.org/10.1001/jama.2024.24490) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11610526/) · Article and figures
+JAMA · [PMID 39616603](https://pubmed.ncbi.nlm.nih.gov/39616603/) · [DOI](https://doi.org/10.1001/jama.2024.24490) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11610526/) · Article results and figures
+
+> Catalog note · Group A included 563 randomized participants, 187, 189 and 187 in order. Two withdrew before vaccination, one in each three-dose group. Of the 561 who started vaccination, 508 had an observed result in the primary visit window. The registry also lists a separate group B.
+
+> Checked against · [Marks et al., Study Population, Figures 1 and 2 and primary efficacy analysis](https://jamanetwork.com/journals/jama/fullarticle/2827546) · [NCT04193189, participant flow and first posted outcome, group A only](https://clinicaltrials.gov/study/NCT04193189?tab=results)
 
 - Study · NCT04193189 · [Proportion reaching the anti-HBs criterion at the primary visit](EVIDENCE.md#bee-primary)
 - Participant groups · Adults (study description)
@@ -6627,6 +6670,10 @@ JAMA · [PMID 39616603](https://pubmed.ncbi.nlm.nih.gov/39616603/) · [DOI](http
 JAMA · [PMID 40601334](https://pubmed.ncbi.nlm.nih.gov/40601334/) · [DOI](https://doi.org/10.1001/jama.2025.9894) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12224048/) · Article results and figure legend
 
 > [Source notice](https://clinicaltrials.gov/study/NCT04193189?tab=results) · At week 72, group A in the registry uses 159, 161 and 153 available observations, compared with 173, 177 and 174 in the paper. The second percentage differs by 0.3 percentage points. The exact handling of visit windows and missing measurements remains unresolved.
+
+> Catalog note · The journal’s end-of-study analysis covers 524 people across three groups. The registry’s scheduled week-72 results cover 473. The differences of 14, 16 and 21 people are differences in group counts. The summaries do not identify which individuals differ.
+
+> Checked against · [Marks et al., end-of-study Results and Figure B–C, denominators by visit](https://jamanetwork.com/journals/jama/fullarticle/2835910)
 
 - Study · NCT04193189 · [Proportion meeting the serum antibody criterion at the end of the study](EVIDENCE.md#bee-late)
 - Participant groups · Adults (study description)
@@ -8403,7 +8450,11 @@ Allergol Immunopathol (Madr) · [PMID 25498324](https://pubmed.ncbi.nlm.nih.gov/
 
 **Persons with HIV Develop Spike-Specific Lymph Node Germinal Center Responses following SARS-CoV-2 Vaccination.**
 
-J Immunol · [PMID 36779802](https://pubmed.ncbi.nlm.nih.gov/36779802/) · [DOI](https://doi.org/10.4049/jimmunol.2200920) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10038880/) · Article and figures
+J Immunol · [PMID 36779802](https://pubmed.ncbi.nlm.nih.gov/36779802/) · [DOI](https://doi.org/10.4049/jimmunol.2200920) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10038880/) · Article results and figures
+
+> Catalog note · Of 15 enrolled adults with HIV, four lacked follow-up material. The 11 analyzed were aged 25–62 and receiving antiretroviral therapy. Five had evidence of earlier infection. Eight had node samples after vaccination and six of those also had baseline node samples.
+
+> Checked against · [Quinn et al., Figure 4, responses in the sampled lymph nodes](https://pmc.ncbi.nlm.nih.gov/articles/PMC10038880/#F4)
 
 - Study · QUINN-NODE · [Spike-specific germinal center B-cell and helper responses](EVIDENCE.md#hiv-node-vaccines)
 - Participant groups · Adults (study description)
@@ -8600,11 +8651,11 @@ Malar J · [PMID 27628178](https://pubmed.ncbi.nlm.nih.gov/27628178/) · [DOI](h
 
 Clin Immunol · [PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/) · [DOI](https://doi.org/10.1016/j.clim.2020.108638) · Abstract and author thesis
 
-> Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis.
+> Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis. Citation excerpts from Renner’s paper describe responses for individual diagnoses. They appear under the Renner title on pages for papers cited as references 28, 29–30 and 56. These excerpts can change with the public display. The three illustrative examples do not give a subgroup denominator. The AID-specific fractions still come from the abstract.
 
-> Checked against · [Krätz thesis, summaries on pages 17 and 19 · switch-initial](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Publisher, Subjects and reference to Table 1 · Study context only](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
+> Checked against · [Krätz thesis, summaries on pages 17 and 19 · switch-initial, switch-series, switch-test](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Renner et al., Subjects and Concluding remarks, memory subsets across diagnoses · switch-series, switch-test, switch-initial](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981) · [Renner et al., indexed figure caption in citations to Agematsu et al., reference 28, reduced response in three groups · switch-test](https://www.researchgate.net/figure/B-cell-subpopulations-and-defect-of-IgD-CD27-memory-B-cells-in-XHIM-patients-MNCs-of_fig1_13575769) · [Renner et al., article excerpt in citations to reference 56, Table 1 and Figure 1 discussion of the UNG group · switch-test](https://www.researchgate.net/publication/236182340_Identification_of_B_Cell_Defects_Using_Age-Defined_Reference_Ranges_for_In_Vivo_and_In_Vitro_B_Cell_Differentiation) · [Renner et al., Figure 1E discussion in citations to references 29–30, different antibody responses in CD40 ligand and UNG deficiency · switch-test, switch-initial](https://www.researchgate.net/figure/Mutations-of-the-CD40L-Gene-and-Immunostaining-Types-in-Patients-With-XHIM_tbl1_13538694)
 
-- Study · PMID-33276124 · [Memory phenotype in activation-induced deaminase deficiency](EVIDENCE.md#switch-phenotype) · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test) · [Initial antibody response across the tested subset](EVIDENCE.md#switch-initial)
+- Study · PMID-33276124 · [Memory phenotype in activation-induced deaminase deficiency](EVIDENCE.md#switch-phenotype) · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test) · [Initial antibody response across the tested subset](EVIDENCE.md#switch-initial) · [Variation in blood memory B-cell subsets across the clinical series](EVIDENCE.md#switch-series)
 - Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant
 
@@ -9000,7 +9051,7 @@ Ann Rheum Dis · [PMID 29592917](https://pubmed.ncbi.nlm.nih.gov/29592917/) · [
 
 **A unique dendritic cell subset accumulates in the celiac lesion and efficiently activates gluten-reactive T cells.**
 
-Gastroenterology · [PMID 16890596](https://pubmed.ncbi.nlm.nih.gov/16890596/) · [DOI](https://doi.org/10.1053/j.gastro.2006.06.002) · [Reviewed copy](https://www.gastrojournal.org/article/S0016508506012315/pdf#page=8) · Article and figures
+Gastroenterology · [PMID 16890596](https://pubmed.ncbi.nlm.nih.gov/16890596/) · [DOI](https://doi.org/10.1053/j.gastro.2006.06.002) · [Reviewed copy](https://www.gastrojournal.org/article/S0016508506012315/pdf#page=8) · Article results and figures
 
 > [Source notice](https://www.gastrojournal.org/article/S0016508506012315/pdf#page=13) · The journal replaced Figures 1 and 2, which show tissue staining. The functional comparison here appears in Figure 6. See Gastroenterology 132 (2007), pages 826–827.
 
@@ -10537,9 +10588,13 @@ J Eur Acad Dermatol Venereol · [PMID 40176741](https://pubmed.ncbi.nlm.nih.gov/
 
 **Immunogenicity of the 13-Valent Pneumococcal Conjugate Vaccine in Older Adults With and Without Comorbidities in the Community-Acquired Pneumonia Immunization Trial in Adults (CAPiTA).**
 
-Clin Infect Dis · [PMID 29017280](https://pubmed.ncbi.nlm.nih.gov/29017280/) · [DOI](https://doi.org/10.1093/cid/cix419) · [Reviewed copy](https://academic.oup.com/cid/article/65/5/787/3920608) · Article and table excerpts
+Clin Infect Dis · [PMID 29017280](https://pubmed.ncbi.nlm.nih.gov/29017280/) · [DOI](https://doi.org/10.1093/cid/cix419) · [Reviewed copy](https://academic.oup.com/cid/article/65/5/787/3920608) · Article and tables
 
-- Study · NCT00744263 · [Functional titers and binding IgG for vaccine serotypes](EVIDENCE.md#capita-opsonic)
+> Catalog note · This report analyzes the immunogenicity subset of NCT00744263. Tables 2 and 3 give numbers with a valid result for a given serotype and visit. The fold changes use paired results. We show serotype 3 because the earlier 30-person study also assessed it. The two studies used different assays.
+
+> Checked against · [Table 2, visit counts, geometric means and footnote on low values](https://academic.oup.com/view-large/96465687)
+
+- Study · NCT00744263 · [Functional titers and binding IgG for vaccine serotypes](EVIDENCE.md#capita-opsonic) · [Serotype 3 opsonophagocytic activity over two years](EVIDENCE.md#capita-3-activity) · [Serotype 3 IgG concentration over two years](EVIDENCE.md#capita-3-binding)
 - Participant groups · Older adults (study description)
 - Reported setting · Netherlands
 - PubMed age headings · Aged · Aged, 80 and over
@@ -11132,9 +11187,9 @@ Clin Transl Immunology · [PMID 40766049](https://pubmed.ncbi.nlm.nih.gov/407660
 
 J Infect Dis · [PMID 1309369](https://pubmed.ncbi.nlm.nih.gov/1309369/) · [DOI](https://doi.org/10.1093/infdis/165.1.119) · Abstract and secondary review
 
-> Catalog note · Terada and colleagues give the count behind the 19% detection result. Arvin describes detections without skin lesions in this series. Neither account gives the timing of each cellular test relative to illness, or the response table after day 100.
+> Catalog note · The 37 recipients assessed for blood detection, the 12 tested before documented reactivation and the 14 in the later cellular comparison are distinct denominators. Terada gives the detection count. Arvin, a coauthor of the original report, summarizes the two cellular findings in a 1996 review of the same study. It does not show how the groups overlap or establish individual event order.
 
-> Checked against · [Terada et al., p. 652, discussion, reference 13 · bmt-detection](https://citeseerx.ist.psu.edu/document?doi=f4d319654bde15da5ce66a12d82eb1d6c07bb294&repid=rep1&type=pdf#page=3) · [Arvin, review of marrow transplantation, Figure 3 discussion and reference 9 · bmt-detection](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients) · [Malavige, Oxford thesis, p. 36, Wilson 1992 · bmt-detection](https://doi.org/10.5287/ora-go1rnkkd1)
+> Checked against · [Terada et al., p. 652, discussion, reference 13 · bmt-detection](https://citeseerx.ist.psu.edu/document?doi=f4d319654bde15da5ce66a12d82eb1d6c07bb294&repid=rep1&type=pdf#page=3) · [Arvin, review of marrow transplantation, Figure 3 discussion and reference 9 · bmt-detection](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients) · [Malavige, Oxford thesis, p. 36, Wilson 1992 · bmt-detection](https://doi.org/10.5287/ora-go1rnkkd1) · [Arvin 1996, p. 540, paragraph on marrow transplantation, reference 134 · bmt-proliferation, bmt-reactivation, bmt-detection](https://www.sciencedirect.com/science/article/pii/S0891552005703123/pdf#page=12)
 
 - Study · WILSON-BMT · [Proliferative response before versus after day 100 following transplantation](EVIDENCE.md#bmt-proliferation) · [Clinical or subclinical reactivation and response status after transplant day 100](EVIDENCE.md#bmt-reactivation) · [Recipients with varicella-zoster virus detected in blood](EVIDENCE.md#bmt-detection)
 - PubMed age headings · Adolescent · Adult · Middle Aged · Child · Child, Preschool

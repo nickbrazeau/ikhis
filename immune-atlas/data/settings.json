@@ -902,7 +902,9 @@
       "lenograstim-documented",
       "lenograstim-febrile",
       "asan-episode",
-      "hokkaido-episodes"
+      "hokkaido-episodes",
+      "cord-expanded-viral",
+      "cord-expanded-repeat"
     ],
     "terms": [
       "state.hct",
@@ -2206,7 +2208,9 @@
       "bcg-respiratory",
       "prime-covid",
       "prime-admit",
-      "capita-noninvasive"
+      "capita-noninvasive",
+      "capita-modified",
+      "capita-pneumococcal"
     ],
     "terms": [
       "pt.pneumococcal-conjugate-vaccine",

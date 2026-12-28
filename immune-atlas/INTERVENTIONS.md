@@ -272,7 +272,7 @@ The bronchial biopsy analysis included fewer people than the trial’s safety ta
   - Adults with uncontrolled asthma in the CASCADE bronchial biopsy study · Tezepelumab versus placebo
 - Population · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
 
-[All indexed observations](DICTIONARY.md#drug.tezepelumab) · 16 HOST · 6 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.tezepelumab) · 17 HOST · 6 PATHOGEN · 0 context
 
 <a id="tx-drug.tocilizumab"></a>
 ### Tocilizumab
@@ -1217,7 +1217,7 @@ The same trial compared graft products. The event endpoint used the first infect
   - People with hematologic cancers in an international cord blood transplant trial · Omidubicel vs standard cord blood transplantation
 - Population · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
-[All indexed observations](DICTIONARY.md#pt.expanded-cord) · 1 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.expanded-cord) · 2 HOST · 5 PATHOGEN · 0 context
 
 <a id="tx-drug.sipuleucel"></a>
 ### Sipuleucel-T
@@ -1308,7 +1308,7 @@ The trial compared two units with one. The report gives overall infection counts
   - Children and young adults with hematologic cancers, ages 1.1–21.4 at transplantation · Both groups combined for counts, with a separate comparison by randomized assignment
 - Population · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
-[All indexed observations](DICTIONARY.md#pt.cord-graft) · 3 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.cord-graft) · 4 HOST · 6 PATHOGEN · 0 context
 
 
 ## Infection prevention and monitoring
@@ -1622,7 +1622,7 @@ The trial tested sera in a substudy and counted first episodes of vaccine-type p
   - Community-dwelling adults aged at least 65 years in the Netherlands · 13-valent conjugate vaccine versus placebo
 - Population · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
-[All indexed observations](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · 8 HOST · 5 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · 10 HOST · 7 PATHOGEN · 0 context
 
 <a id="tx-pt.pneumococcal-polysaccharide-vaccine"></a>
 ### Pneumococcal polysaccharide vaccine
@@ -1699,7 +1699,7 @@ The HIV cohort followed vaccine responders and nonresponders for new infection. 
   - US military HIV cohort participants without evidence of hepatitis B at initial assessment · Initial anti-HBs at or above 10 IU/L versus below that criterion
 - Population · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
-[All indexed observations](DICTIONARY.md#pt.hepatitis-b-vaccine) · 23 HOST · 14 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.hepatitis-b-vaccine) · 24 HOST · 14 PATHOGEN · 0 context
 
 <a id="tx-pt.hpv-vaccine"></a>
 ### Human papillomavirus vaccination

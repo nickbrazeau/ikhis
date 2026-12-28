@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 1875 observations · 866 source records · 1140 terms
+286 questions across 12 families · 1886 observations · 866 source records · 1140 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 866 source records, 19 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 866 source records, 16 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -880,7 +880,7 @@ Related questions · [Rebuilding the adult T-cell pool](#adult-renewal) · [New 
 
 **HOST** — In a randomized cord blood trial, neutrophil engraftment took a median of 12 vs 22 days. Two trials of growth factors after marrow transplantation also found earlier count recovery.
 
-Evidence · [Time to neutrophil engraftment with donor cells](EVIDENCE.md#cord-expanded-anc) · [Time to reach the trial’s neutrophil count threshold](EVIDENCE.md#marrow-anc) · [Time to recovery at two neutrophil thresholds](EVIDENCE.md#lenograstim-anc)
+Evidence · [Time to neutrophil engraftment with donor cells](EVIDENCE.md#cord-expanded-anc) · [Neutrophil engraftment by graft received](EVIDENCE.md#cord-expanded-treated) · [Time to reach the trial’s neutrophil count threshold](EVIDENCE.md#marrow-anc) · [Time to recovery at two neutrophil thresholds](EVIDENCE.md#lenograstim-anc)
 
 **PATHOGEN** — In the cord blood trial, cumulative incidence of a first qualifying infection was 37% vs 57%. One marrow study found no clear difference in fever or antibiotic days. The lenograstim assessment reported shorter median durations of fever with neutropenia and of infection.
 
@@ -889,7 +889,7 @@ Evidence · [Cumulative incidence of the first qualifying infection](EVIDENCE.md
 **Two results in detail** · Same study
 
 - **HOST** · [Time to neutrophil engraftment with donor cells](EVIDENCE.md#cord-expanded-anc) · [Gamida Cell](SOURCES.md#nct02730299) · Registry results
-- **PATHOGEN** · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk) · [Horwitz 2021](SOURCES.md#34157093) · Article result excerpt
+- **PATHOGEN** · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk) · [Horwitz 2021](SOURCES.md#34157093) · Article results and figures
 
 The graft comparison favored earlier recovery and fewer first events. The grafts differed in more than the time of neutrophil return.
 
@@ -916,11 +916,11 @@ Related questions · [Recovery after cord blood transplantation](#cord-blood) ·
 
 **HOST** — The cord graft trial followed neutrophil recovery and illness in the same randomized groups. In a separate growth-factor trial, two groups shared a median recovery time of 11 days. The study reported clinical outcomes by assignment.
 
-Evidence · [Time to neutrophil engraftment with donor cells](EVIDENCE.md#cord-expanded-anc) · [Time to neutrophil recovery to 0.5 × 10⁹/L](EVIDENCE.md#wan-engraftment)
+Evidence · [Time to neutrophil engraftment with donor cells](EVIDENCE.md#cord-expanded-anc) · [Neutrophil engraftment by graft received](EVIDENCE.md#cord-expanded-treated) · [Time to neutrophil recovery to 0.5 × 10⁹/L](EVIDENCE.md#wan-engraftment)
 
-**PATHOGEN** — The cord trial combined specified bacterial infections and invasive fungal disease. A separate antifungal trial counted proven or probable cases in its primary endpoint. A growth-factor trial distinguished early occurrence from later deaths attributed to fungal disease.
+**PATHOGEN** — In the cord blood trial, the authors counted a first bacterial or invasive fungal event through day 100, a first severe viral event over a year and repeated infections per time at risk. The two other trials used different definitions of fungal illness and death.
 
-Evidence · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk) · [Participants with a qualifying bacterial or fungal infection](EVIDENCE.md#cord-expanded-events) · [Proven or probable invasive fungal infection](EVIDENCE.md#park-ifd) · [Participants who needed to change antifungal agents before engraftment](EVIDENCE.md#park-switch) · [Deaths in the first 100 days](EVIDENCE.md#park-survival) · [Cumulative incidence of proven or probable disease](EVIDENCE.md#wan-fungal) · [Deaths attributed to invasive fungal disease](EVIDENCE.md#wan-mortality)
+Evidence · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk) · [Participants with a qualifying bacterial or fungal infection](EVIDENCE.md#cord-expanded-events) · [Cumulative incidence of a first grade 3 viral infection](EVIDENCE.md#cord-expanded-viral) · [Infection density across all reported infections, grades 1–3](EVIDENCE.md#cord-expanded-repeat) · [Proven or probable invasive fungal infection](EVIDENCE.md#park-ifd) · [Participants who needed to change antifungal agents before engraftment](EVIDENCE.md#park-switch) · [Deaths in the first 100 days](EVIDENCE.md#park-survival) · [Cumulative incidence of proven or probable disease](EVIDENCE.md#wan-fungal) · [Deaths attributed to invasive fungal disease](EVIDENCE.md#wan-mortality)
 
 **Two results in detail** · Different study labels
 
@@ -935,7 +935,7 @@ Shared study labels · NCT02730299 · PMID-26392095
 
 Follow-up · [Neutrophil recovery and illness after transplantation](FOLLOWUP.md#wan-groups)
 
-**Shared trial** — A treatment change before engraftment can occur without a confirmed case. Among patients receiving preventive care, a study can count fewer deaths without detecting fewer incident cases.
+**Shared trial** — A cumulative incidence describes a first event. Infection density can reflect repeated episodes. The cord blood trial also changed from groups as assigned to groups as treated for the density analysis.
 
 **Limits** — Keep case certainty, time at risk and treatment strategy visible. The reports do not establish an isolated effect of neutrophil count on fungal disease or a common definition across trials.
 
@@ -2176,7 +2176,7 @@ Related questions · [Bronchial inflammation and epithelial integrity](#airway-c
 
 **HOST** — A small trial reported early and late falls in expiratory volume on two visits. The adjusted intervals are wide. The later visit also had fewer evaluable measurements.
 
-Evidence · [Early change in FEV₁ during a controlled allergen assessment](EVIDENCE.md#amg-early) · [Difference in the late fall in FEV₁ after an allergen assessment](EVIDENCE.md#amg-volume)
+Evidence · [Early change in FEV₁ during a controlled allergen assessment](EVIDENCE.md#amg-early) · [Difference in the late fall in FEV₁ after an allergen assessment](EVIDENCE.md#amg-volume) · [Observed mean percentage change in FEV₁ at the largest late fall](EVIDENCE.md#amg-observed)
 
 **PATHOGEN** — Nasopharyngitis was recorded for four people in each group. The groups contributing to safety follow-up were larger than those with late spirometry.
 
@@ -2195,7 +2195,7 @@ The two assessment days yielded different point estimates with fewer people meas
 
 Shared study labels · NCT01405963
 
-**Shared trial** — The relative attenuation in the paper and the adjusted difference in percentage points in the registry describe the same response. The reported intervals do not test whether effects differed by phase.
+**Shared trial** — The paper reports a smaller late fall relative to placebo. The registry gives observed means and an adjusted difference in percentage points. These summaries describe the same visits. Their intervals do not compare the early and late phases directly.
 
 **Limits** — The experiment concerns a controlled allergic response. It cannot determine infection frequency in patients with severe asthma or attribute an illness report to an allergen.
 
@@ -2790,8 +2790,8 @@ Supporting context · [Position of dendritic cells and T cells by depth](EVIDENC
 
 **Two results in detail** · Same study
 
-- **HOST** · [Remaining skin lymphocytes when circulating T cells were undetectable](EVIDENCE.md#skin-remains) · [Clark 2012](SOURCES.md#22261031) · Article and figures
-- **PATHOGEN** · [Serious infectious complications during observation](EVIDENCE.md#skin-series-infection) · [Clark 2012](SOURCES.md#22261031) · Article and figures
+- **HOST** · [Remaining skin lymphocytes when circulating T cells were undetectable](EVIDENCE.md#skin-remains) · [Clark 2012](SOURCES.md#22261031) · Article results and figures
+- **PATHOGEN** · [Serious infectious complications during observation](EVIDENCE.md#skin-series-infection) · [Clark 2012](SOURCES.md#22261031) · Article results and figures
 
 Skin lymphocytes persisted when circulating T cells were undetectable. A probable pneumonia death in the treatment series says little about protection at the skin surface.
 
@@ -3032,7 +3032,7 @@ Supporting context · [Detection of a specific gluten peptide–HLA complex](EVI
 
 **Two results in detail** · Different study labels
 
-- **HOST** · [Activation of gluten-reactive T cells](EVIDENCE.md#gut-activation) · [Ráki 2006](SOURCES.md#16890596) · Article and figures
+- **HOST** · [Activation of gluten-reactive T cells](EVIDENCE.md#gut-activation) · [Ráki 2006](SOURCES.md#16890596) · Article results and figures
 - **PATHOGEN** · [Pneumonia as an initial manifestation](EVIDENCE.md#mhc-initial) · [Haskologlu 2026](SOURCES.md#42099591) · Article and tables
 
 Cells from three intestinal donors activated T cells in a laboratory comparison. Pneumonia at presentation reflects a systemic deficiency in separate patients. It cannot locate the presenting cell in the intestine.
@@ -3920,18 +3920,18 @@ Evidence · [Response to diagnostic immunization with a new antigen](EVIDENCE.md
 
 Evidence · [Presenting respiratory infection and severe infection history](EVIDENCE.md#cd40-history) · [Pneumocystis as a presenting feature](EVIDENCE.md#xhigm-pneumocystis) · [Recorded identification of Cryptosporidium](EVIDENCE.md#xhigm-parasite)
 
-Supporting context · [Memory phenotype in activation-induced deaminase deficiency](EVIDENCE.md#switch-phenotype) · [Class-switched antibody sequences and selection for binding](EVIDENCE.md#switch-transcripts) · [Memory B-cell distribution](EVIDENCE.md#cd40-memory) · [Marginal zone and class-switched B cells during development](EVIDENCE.md#spleen-switch)
+Supporting context · [Variation in blood memory B-cell subsets across the clinical series](EVIDENCE.md#switch-series) · [Memory phenotype in activation-induced deaminase deficiency](EVIDENCE.md#switch-phenotype) · [Class-switched antibody sequences and selection for binding](EVIDENCE.md#switch-transcripts) · [Memory B-cell distribution](EVIDENCE.md#cd40-memory) · [Marginal zone and class-switched B cells during development](EVIDENCE.md#spleen-switch)
 
 **Two results in detail** · Different study labels
 
-- **HOST** · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test) · [Renner 2021](SOURCES.md#33276124) · Abstract
+- **HOST** · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test) · [Renner 2021](SOURCES.md#33276124) · Article result excerpt
 - **PATHOGEN** · [Presenting respiratory infection and severe infection history](EVIDENCE.md#cd40-history) · [Du 2019](SOURCES.md#31179555) · Article and tables
 
 The 17 participants represent six diagnoses. The article summarizes immunization in only three groups. The clinical series describes several consequences of altered CD40 signaling. The percentage of memory B cells alone cannot explain those infection histories.
 
 **What would change this reading?** A comparison of class-specific responses among people with similar percentages of memory B cells would help distinguish overall frequency from the capacity to switch.
 
-**Separate studies** — Antibody activity, antibody class and the percentage of memory cells answer different questions. CD40 ligand has other roles, so infection histories alone cannot identify an effect of switching.
+**Separate studies** — The percentage of memory cells, total antibody activity and antibody class can differ. In one UNG case, IgM increased despite a low percentage of switched memory cells. The separate CD40 ligand histories cannot isolate the contribution of switching to illness.
 
 **Limits** — The disorder groups and periods are different. The Chinese series measured cell phenotype and illness but supplied no individual cross-tabulation. The diagnostic challenge was separate.
 
@@ -4698,18 +4698,18 @@ Related questions · [Size and function of the spleen](#infant-spleen) · [Splen
 
 **Do antibody binding, opsonic activity and different clinical endpoints move together?**
 
-**HOST** — An early study showed that binding and functional results depended on the assay. In CAPiTA, group-level binding and opsonophagocytic activity persisted above baseline for two years.
+**HOST** — The earlier study measured binding and activity separately. In the CAPiTA subset, the serotype 3 functional titer rose from 8 to 59 at one month and fell to 13 at two years in the vaccine group. Binding IgG also rose and fell, with a different number of samples.
 
-Evidence · [Serum antibody rise to the tested pneumococcal types](EVIDENCE.md#pneumo-binding) · [Functional comparison using type 3](EVIDENCE.md#pneumo-functional) · [Functional titers and binding IgG for vaccine serotypes](EVIDENCE.md#capita-opsonic)
+Evidence · [Serum antibody rise to the tested pneumococcal types](EVIDENCE.md#pneumo-binding) · [Functional comparison using type 3](EVIDENCE.md#pneumo-functional) · [Functional titers and binding IgG for vaccine serotypes](EVIDENCE.md#capita-opsonic) · [Serotype 3 opsonophagocytic activity over two years](EVIDENCE.md#capita-3-activity) · [Serotype 3 IgG concentration over two years](EVIDENCE.md#capita-3-binding)
 
-**PATHOGEN** — In CAPiTA, the estimate favored vaccination for vaccine-type pneumonia, including the subset without bacteremia or invasive disease. The trial also found fewer invasive episodes. The interval for pneumonia from any cause included no benefit.
+**PATHOGEN** — For a first vaccine-type pneumonia, estimated efficacy was 45.6% per protocol and 37.7% in the modified analysis. Keeping the modified analysis, the estimates were 22.4% for any pneumococcal type and 5.1% for pneumonia from any cause.
 
-Evidence · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia) · [First nonbacteremic, noninvasive vaccine-type pneumonia](EVIDENCE.md#capita-noninvasive) · [First vaccine-type invasive pneumococcal disease](EVIDENCE.md#capita-invasive) · [Community-acquired pneumonia from any cause](EVIDENCE.md#capita-all)
+Evidence · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia) · [First nonbacteremic, noninvasive vaccine-type pneumonia](EVIDENCE.md#capita-noninvasive) · [First vaccine-type invasive pneumococcal disease](EVIDENCE.md#capita-invasive) · [First vaccine-type pneumonia under the broader eligibility rule](EVIDENCE.md#capita-modified) · [First confirmed pneumococcal pneumonia of any serotype](EVIDENCE.md#capita-pneumococcal) · [First community-acquired pneumonia from any cause](EVIDENCE.md#capita-all)
 
 **Two results in detail** · Same study
 
-- **HOST** · [Functional titers and binding IgG for vaccine serotypes](EVIDENCE.md#capita-opsonic) · [van Deursen 2017](SOURCES.md#29017280) · Article and table excerpts
-- **PATHOGEN** · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia) · [Bonten 2015](SOURCES.md#25785969) · Article and table excerpts
+- **HOST** · [Functional titers and binding IgG for vaccine serotypes](EVIDENCE.md#capita-opsonic) · [van Deursen 2017](SOURCES.md#29017280) · Article and tables
+- **PATHOGEN** · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia) · [Bonten 2015](SOURCES.md#25785969) · Article and tables
 
 Functional activity was measured in a substudy. The clinical trial counted first episodes meeting its type-specific pneumonia definition. Both observations reflect vaccine assignment.
 
@@ -4717,7 +4717,7 @@ Functional activity was measured in a substudy. The clinical trial counted first
 
 Shared study labels · NCT00744263
 
-**Shared trial** — The set of illnesses a vaccine might affect is narrower than a syndrome with many causes. The functional assays covered specified serotypes.
+**Shared trial** — Two choices change the comparison. The trial first varied which episodes qualified for analysis and then how specifically pneumonia was defined. The interval for all-cause pneumonia included zero. The narrower endpoints overlap.
 
 **Limits** — The clinical trial and immunogenicity subset share a registration. Their group results do not identify an individual protective titer or isolate mediation.
 
@@ -5232,7 +5232,7 @@ Related questions · [Natural killer cell recovery](#nk-recovery) · [Cell respo
 
 **HOST** — In one cohort, a smaller central memory population at day 30 was associated with lower later CD8 recovery. In a second, specific T-cell recovery could follow infection by weeks.
 
-Evidence · [Central memory phenotype among CMV-specific CD8 cells](EVIDENCE.md#cmv-central) · [Recovery of CMV-specific interferon-producing T cells](EVIDENCE.md#cmv-recovery)
+Evidence · [Recovery of CMV-specific CD8 cells by day-30 central memory group](EVIDENCE.md#cmv-central) · [Recovery of CMV-specific interferon-producing T cells](EVIDENCE.md#cmv-recovery)
 
 **PATHOGEN** — First reactivation occurred in 79 of 107 recipients, at a median of 33 days. Either a refractory or a recurrent episode occurred in 44, including 23 who met both definitions. In the second cohort, infection and later cellular responses were more frequent among people already seropositive.
 
@@ -5240,8 +5240,8 @@ Evidence · [First reactivation and later course in the same CMV cohort](EVIDENC
 
 **Two results in detail** · [Uncertain order](FOLLOWUP.md#cmv-central)
 
-- **HOST** · [Central memory phenotype among CMV-specific CD8 cells](EVIDENCE.md#cmv-central) · [Liu 2016](SOURCES.md#27311748) · Article and table excerpts
-- **PATHOGEN** · [Refractory or recurrent CMV reactivation by day-30 phenotype](EVIDENCE.md#cmv-central-event) · [Liu 2016](SOURCES.md#27311748) · Article and table excerpts
+- **HOST** · [Recovery of CMV-specific CD8 cells by day-30 central memory group](EVIDENCE.md#cmv-central) · [Liu 2016](SOURCES.md#27311748) · Article and tables
+- **PATHOGEN** · [Refractory or recurrent CMV reactivation by day-30 phenotype](EVIDENCE.md#cmv-central-event) · [Liu 2016](SOURCES.md#27311748) · Article and tables
 
 The day-30 result can follow the first detection. An immune memory pattern in survivors may therefore reflect an earlier episode or later recovery.
 
@@ -7564,8 +7564,8 @@ Supporting context · [Antibody before illness and a more than fourfold increase
 
 **Two results in detail** · [Uncertain order](FOLLOWUP.md#zoster-history)
 
-- **HOST** · [Proliferative response before versus after day 100 following transplantation](EVIDENCE.md#bmt-proliferation) · [Wilson 1992](SOURCES.md#1309369) · Abstract
-- **PATHOGEN** · [Clinical or subclinical reactivation and response status after transplant day 100](EVIDENCE.md#bmt-reactivation) · [Wilson 1992](SOURCES.md#1309369) · Abstract
+- **HOST** · [Proliferative response before versus after day 100 following transplantation](EVIDENCE.md#bmt-proliferation) · [Wilson 1992](SOURCES.md#1309369) · Abstract and secondary review
+- **PATHOGEN** · [Clinical or subclinical reactivation and response status after transplant day 100](EVIDENCE.md#bmt-reactivation) · [Wilson 1992](SOURCES.md#1309369) · Abstract and secondary review
 
 Five of eight with a response at the later assessment had recorded reactivation. Earlier reactivation could itself elicit that response. The 12 people tested before reactivation and 14 assessed later are different denominators.
 
@@ -8014,9 +8014,9 @@ Related questions · [Hepatitis B memory across decades](#hepb-decades) · [Term
 
 **When a vaccine response is measured, what can we learn about later hepatitis B?**
 
-**HOST** — The randomized trial compared responses after prior nonresponse and followed them to week 72. A separate, earlier cohort measured antibody after routine vaccination.
+**HOST** — In the trial of people with prior nonresponse, 508 had a primary result. The registry compares all groups at week 72 and again at equal time since the last scheduled dose. The latter uses week 52 for the two-dose group. The earlier clinical cohort involved different people.
 
-Evidence · [Proportion reaching the anti-HBs criterion at the primary visit](EVIDENCE.md#bee-primary) · [Proportion meeting the serum antibody criterion at the end of the study](EVIDENCE.md#bee-late) · [Registry proportion with a seroprotection response in randomized group A](EVIDENCE.md#bee-registry) · [Participants reaching the study response criterion](EVIDENCE.md#mil-hbv-response)
+Evidence · [Proportion reaching the anti-HBs criterion at the primary visit](EVIDENCE.md#bee-primary) · [Proportion meeting the serum antibody criterion at the end of the study](EVIDENCE.md#bee-late) · [Registry proportion with a seroprotection response in randomized group A](EVIDENCE.md#bee-registry) · [Antibody response at the same scheduled interval from the last dose](EVIDENCE.md#bee-aligned) · [Participants reaching the study response criterion](EVIDENCE.md#mil-hbv-response)
 
 **PATHOGEN** — The earlier cohort linked an individual response to later infection. Observed risk differed by antibody response, while the analysis by vaccination status in the wider cohort was inconclusive.
 
@@ -8690,16 +8690,16 @@ Related questions · [Antibodies at a mucosal surface](#surface-antibodies) · [
 
 Evidence · [Pre-illness neutralization and binding antibody detection](EVIDENCE.md#measles-before)
 
-**PATHOGEN** — Eight of nine donors in the lower group and none of 71 in the higher group met the clinical definition. The investigators drew the dividing line at the highest result among cases. Five hospital cases with paired specimens in another outbreak all had large antibody rises.
+**PATHOGEN** — Eight of nine donors in the lower group and none of 71 in the higher group met the clinical definition. In a separate hospital outbreak, six of 50 twice-vaccinated staff and one of four unvaccinated staff had measles.
 
 Evidence · [Donors meeting the clinical case definition during the outbreak](EVIDENCE.md#measles-donors) · [Laboratory-confirmed measles in a workplace](EVIDENCE.md#measles-workplace)
 
-Supporting context · [Fourfold antibody rise in donors with repeat measurements](EVIDENCE.md#measles-pairs) · [Neutralizing activity during convalescence](EVIDENCE.md#measles-convalescent)
+Supporting context · [Fourfold antibody rise in donors with repeat measurements](EVIDENCE.md#measles-pairs) · [Neutralizing antibody in serum stored before illness among staff who later had measles](EVIDENCE.md#measles-archived) · [Neutralizing activity during convalescence](EVIDENCE.md#measles-convalescent)
 
 **Two results in detail** · [Earlier measurement](FOLLOWUP.md#donors)
 
-- **HOST** · [Pre-illness neutralization and binding antibody detection](EVIDENCE.md#measles-before) · [Chen 1990](SOURCES.md#2230231) · Article and table excerpts
-- **PATHOGEN** · [Donors meeting the clinical case definition during the outbreak](EVIDENCE.md#measles-donors) · [Chen 1990](SOURCES.md#2230231) · Article and table excerpts
+- **HOST** · [Pre-illness neutralization and binding antibody detection](EVIDENCE.md#measles-before) · [Chen 1990](SOURCES.md#2230231) · Article and tables
+- **PATHOGEN** · [Donors meeting the clinical case definition during the outbreak](EVIDENCE.md#measles-donors) · [Chen 1990](SOURCES.md#2230231) · Article and tables
 
 Samples preceded rash by 12 to 36 days but could follow exposure. Three cases were added to the 77 dormitory donors. The cutoff used the known outcomes, so the split cannot estimate population risk.
 
@@ -8709,9 +8709,9 @@ Shared study labels · MEASLES-DONORS
 
 Follow-up · [Archived donations before rash onset](FOLLOWUP.md#donors)
 
-**Individual follow-up** — The archived samples predate rash, but exposure could have preceded collection. Even among university noncases, seven of 18 with paired samples showed a substantial rise. A later high result cannot recover an earlier one.
+**Individual follow-up** — Samples before rash can still follow exposure. Seven of 18 university noncases with paired samples had a large rise. All five hospital cases with convalescent samples did too. Only four of those five had earlier archived samples.
 
-**Limits** — The cutoff was selected with outcomes already known. It needs an independent evaluation. Recruitment, prior vaccination, exposure and selection for repeat testing also differed between the outbreaks.
+**Limits** — The investigators chose the university cutoff using the highest reading among cases. The hospital’s archived samples came from cases alone. Neither comparison independently validates a level that predicts who will remain well.
 
 Dictionary · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Measles](DICTIONARY.md#event.measles) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Paired serum samples](DICTIONARY.md#design.paired-sera)
 

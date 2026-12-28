@@ -1237,12 +1237,18 @@ Definitions · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Inva
 
 Related · [Pneumonia](#pneumonia) · [Bloodstream infection and vascular access](#bloodstream) · [Meningitis and encephalitis](#meningitis)
 
-### Reported finding · 10
+### Reported finding · 12
 
 - **NCT00744263** · [First vaccine-type invasive pneumococcal disease](EVIDENCE.md#capita-invasive) · Clinical and laboratory criteria
   - Matched · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Invasive pneumococcal disease](DICTIONARY.md#event.invasive-disease)
   - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+- **NCT00744263** · [First vaccine-type pneumonia under the broader eligibility rule](EVIDENCE.md#capita-modified) · Clinical and laboratory criteria
+  - Matched · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus)
+  - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 - **NCT00744263** · [First nonbacteremic, noninvasive vaccine-type pneumonia](EVIDENCE.md#capita-noninvasive) · Clinical and laboratory criteria
+  - Matched · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus)
+  - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+- **NCT00744263** · [First confirmed pneumococcal pneumonia of any serotype](EVIDENCE.md#capita-pneumococcal) · Clinical and laboratory criteria
   - Matched · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus)
   - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 - **NCT00744263** · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia) · Clinical and laboratory criteria
@@ -2023,12 +2029,18 @@ Definitions · [Pneumonia](DICTIONARY.md#og.pneumonia)
 
 Related · [Lower respiratory illness in adults and infants](#lower-airway) · [Pneumococcal disease](#pneumococcus) · [Pneumocystis pneumonia](#pneumocystis)
 
-### Reported finding · 16
+### Reported finding · 18
 
-- **NCT00744263** · [Community-acquired pneumonia from any cause](EVIDENCE.md#capita-all) · Defined study endpoint
+- **NCT00744263** · [First community-acquired pneumonia from any cause](EVIDENCE.md#capita-all) · Defined study endpoint
+  - Matched · [Pneumonia](DICTIONARY.md#og.pneumonia)
+  - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+- **NCT00744263** · [First vaccine-type pneumonia under the broader eligibility rule](EVIDENCE.md#capita-modified) · Clinical and laboratory criteria
   - Matched · [Pneumonia](DICTIONARY.md#og.pneumonia)
   - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 - **NCT00744263** · [First nonbacteremic, noninvasive vaccine-type pneumonia](EVIDENCE.md#capita-noninvasive) · Clinical and laboratory criteria
+  - Matched · [Pneumonia](DICTIONARY.md#og.pneumonia)
+  - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+- **NCT00744263** · [First confirmed pneumococcal pneumonia of any serotype](EVIDENCE.md#capita-pneumococcal) · Clinical and laboratory criteria
   - Matched · [Pneumonia](DICTIONARY.md#og.pneumonia)
   - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 - **NCT00744263** · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia) · Clinical and laboratory criteria
@@ -2182,7 +2194,7 @@ Definitions · [Respiratory infection reported in clinical follow-up](DICTIONARY
 
 Related · [Respiratory detection and duration](#respiratory-detection) · [Lower respiratory illness in adults and infants](#lower-airway) · [Upper respiratory, ear and sinus illness](#ear-nose-throat)
 
-### Reported finding · 39
+### Reported finding · 41
 
 - **PMID-11897281** · [Lower respiratory involvement at the first detected rhinovirus infection](EVIDENCE.md#asthma-lower) · Symptoms or diary
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
@@ -2196,10 +2208,16 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Lowe
 - **CAPTIVATE-MRD** · [Complete resolution of upper respiratory tract infection](EVIDENCE.md#cap-resolve) · Trial adverse event
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
   - Both arms · [Recovery after a second treatment assignment](ATLAS.md#cll-strata)
-- **NCT00744263** · [Community-acquired pneumonia from any cause](EVIDENCE.md#capita-all) · Defined study endpoint
+- **NCT00744263** · [First community-acquired pneumonia from any cause](EVIDENCE.md#capita-all) · Defined study endpoint
+  - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+  - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+- **NCT00744263** · [First vaccine-type pneumonia under the broader eligibility rule](EVIDENCE.md#capita-modified) · Clinical and laboratory criteria
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
   - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 - **NCT00744263** · [First nonbacteremic, noninvasive vaccine-type pneumonia](EVIDENCE.md#capita-noninvasive) · Clinical and laboratory criteria
+  - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+  - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+- **NCT00744263** · [First confirmed pneumococcal pneumonia of any serotype](EVIDENCE.md#capita-pneumococcal) · Clinical and laboratory criteria
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
   - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 - **NCT00744263** · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia) · Clinical and laboratory criteria
@@ -2244,6 +2262,9 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Lowe
 - **NCT01654289** · [Number of people affected and number of respiratory episodes](EVIDENCE.md#mepari2-events) · Symptoms or diary
   - Matched · [Diary-defined respiratory episode or exacerbation](DICTIONARY.md#ev.symptom-diary-respiratory-episode)
   - Both arms · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
+- **PMID-26240793** · [Clinically defined respiratory infection episodes during follow-up](EVIDENCE.md#mite-diary) · Symptoms or diary
+  - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+  - Both arms · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
 - **PMID-26605703** · [Respiratory infection episodes during allergen immunotherapy](EVIDENCE.md#mite-illness) · Recorded clinical history
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
   - Both arms · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes) · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
@@ -2298,9 +2319,6 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Lowe
 - **DHAKA-MORBIDITY** · [Frequency and duration of reported respiratory tract infection](EVIDENCE.md#zinc-respiratory) · Symptoms or diary
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
   - Both arms · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes)
-- **PMID-26240793** · [Clinically defined respiratory infection episodes during follow-up](EVIDENCE.md#mite-diary) · Symptoms or diary
-  - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
-  - Both arms · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
 
 ### Part of a broader result · 6
 
@@ -3346,7 +3364,7 @@ Definitions · [Any infection](DICTIONARY.md#ev.infection-any) · [Infection-rel
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Severity scales and lower-grade events](#clinical-score) · [Coded encounters and hospital records](#coding)
 
-### Reported finding · 94
+### Reported finding · 97
 
 - **DALE1993-SCN-RCT** · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · Defined study endpoint
   - Matched · [Infection-related event](DICTIONARY.md#ev.infection-related-event)
@@ -3399,7 +3417,13 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **NCT00744263** · [First vaccine-type invasive pneumococcal disease](EVIDENCE.md#capita-invasive) · Clinical and laboratory criteria
   - Matched · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
   - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+- **NCT00744263** · [First vaccine-type pneumonia under the broader eligibility rule](EVIDENCE.md#capita-modified) · Clinical and laboratory criteria
+  - Matched · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
+  - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 - **NCT00744263** · [First nonbacteremic, noninvasive vaccine-type pneumonia](EVIDENCE.md#capita-noninvasive) · Clinical and laboratory criteria
+  - Matched · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
+  - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+- **NCT00744263** · [First confirmed pneumococcal pneumonia of any serotype](EVIDENCE.md#capita-pneumococcal) · Clinical and laboratory criteria
   - Matched · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
   - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 - **NCT00744263** · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia) · Clinical and laboratory criteria
@@ -3432,6 +3456,9 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **NCT02730299** · [Participants with a qualifying bacterial or fungal infection](EVIDENCE.md#cord-expanded-events) · Defined study endpoint
   - Matched · [First qualifying bacterial or fungal infection](DICTIONARY.md#event.bacterial-fungal)
   - Both arms · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+- **NCT02730299** · [Infection density across all reported infections, grades 1–3](EVIDENCE.md#cord-expanded-repeat) · Defined study endpoint
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 - **NCT02730299** · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk) · Defined study endpoint
   - Matched · [First qualifying bacterial or fungal infection](DICTIONARY.md#event.bacterial-fungal)
   - Both arms · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
@@ -4465,7 +4492,7 @@ Definitions · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-
 
 Related · [Severity scales and lower-grade events](#clinical-score) · [Infections in safety reports](#safety) · [Hospital and intensive care use](#admissions)
 
-### Reported finding · 63
+### Reported finding · 64
 
 - **GEMINI programme** · [Serious infection of any type](EVIDENCE.md#p02-p12) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
@@ -4539,6 +4566,9 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
 - **MGB-RPDR-CLL-NHL** · [Odds of a coded infection and of severe infection](EVIDENCE.md#cll-before-after) · Records, registry or codes
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Starting and continuing replacement](ATLAS.md#cll-cycles)
+- **NCT02730299** · [Cumulative incidence of a first grade 3 viral infection](EVIDENCE.md#cord-expanded-viral) · Defined study endpoint
+  - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+  - Both arms · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 - **NEWCASTLE-22Q** · [Severe or recurrent infections in the clinical history](EVIDENCE.md#deletion-history) · Recorded clinical history
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Recall in 22q11.2 deletion syndrome](ATLAS.md#deletion-recall)
@@ -4720,7 +4750,7 @@ Definitions · [Total infection severity score](DICTIONARY.md#event.tiss) · [In
 
 Related · [Serious and severe infection](#severe) · [Infections in safety reports](#safety)
 
-### Reported finding · 20
+### Reported finding · 22
 
 - **BLISS-76** · [At least one grade 3 or 4 infection](EVIDENCE.md#bliss-severe) · Trial adverse event
   - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
@@ -4734,9 +4764,15 @@ Related · [Serious and severe infection](#severe) · [Infections in safety repo
 - **NCT02730299** · [Participants with a qualifying bacterial or fungal infection](EVIDENCE.md#cord-expanded-events) · Defined study endpoint
   - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
   - Both arms · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+- **NCT02730299** · [Infection density across all reported infections, grades 1–3](EVIDENCE.md#cord-expanded-repeat) · Defined study endpoint
+  - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
+  - Both arms · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 - **NCT02730299** · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk) · Defined study endpoint
   - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
   - Both arms · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+- **NCT02730299** · [Cumulative incidence of a first grade 3 viral infection](EVIDENCE.md#cord-expanded-viral) · Defined study endpoint
+  - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
+  - Both arms · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 - **DUBRAVA-MYELOMA** · [Serious infections by time under observation](EVIDENCE.md#dub-periods) · Records, registry or codes
   - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
   - Both arms · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)

@@ -928,6 +928,8 @@ Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal) · [Reco
 - PMID-7510813 · [Duration of febrile neutropenia](EVIDENCE.md#lenograstim-febrile)
 - ASAN-VZV · [Clinically identified shingles after transplantation](EVIDENCE.md#asan-episode)
 - HOKKAIDO-SHINGLES · [Timing of shingles among identified cases](EVIDENCE.md#hokkaido-episodes)
+- NCT02730299 · [Cumulative incidence of a first grade 3 viral infection](EVIDENCE.md#cord-expanded-viral)
+- NCT02730299 · [Infection density across all reported infections, grades 1–3](EVIDENCE.md#cord-expanded-repeat)
 
 <a id="cart"></a>
 ### CD19-directed cellular therapy
@@ -2131,13 +2133,15 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) · [Changin
 
 - NCT00744263 · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia)
 - NCT00744263 · [First vaccine-type invasive pneumococcal disease](EVIDENCE.md#capita-invasive)
-- NCT00744263 · [Community-acquired pneumonia from any cause](EVIDENCE.md#capita-all)
+- NCT00744263 · [First community-acquired pneumonia from any cause](EVIDENCE.md#capita-all)
 - NCT03296423 · [At least one new infection after discharge](EVIDENCE.md#activate-first)
 - NCT03296423 · [Second infection during follow-up](EVIDENCE.md#activate-return)
 - NCT04417335 · [Cumulative incidence of a respiratory infection requiring medical intervention](EVIDENCE.md#bcg-respiratory)
 - NCT04537663 · [COVID-19 events](EVIDENCE.md#prime-covid)
 - NCT04537663 · [COVID-19-related admissions](EVIDENCE.md#prime-admit)
 - NCT00744263 · [First nonbacteremic, noninvasive vaccine-type pneumonia](EVIDENCE.md#capita-noninvasive)
+- NCT00744263 · [First vaccine-type pneumonia under the broader eligibility rule](EVIDENCE.md#capita-modified)
+- NCT00744263 · [First confirmed pneumococcal pneumonia of any serotype](EVIDENCE.md#capita-pneumococcal)
 
 <a id="newborn-illness"></a>
 ### Early invasive disease and maternal antibody

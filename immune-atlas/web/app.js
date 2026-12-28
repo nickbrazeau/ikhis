@@ -507,8 +507,8 @@ function evidenceReview() {
       <tbody>${join([...v.families,{...v.counts,total:records.length}],r=>`<tr>
         <th scope="row">${r.id?`<a href="#family/${r.id}">${esc(F.get(r.id).name)}</a>`:"All distinct"}</th>
         ${join(keys,key=>`<td>${r[key]}</td>`)}<td>${r.total}</td></tr>`)}</tbody></table></div>`)}
-    ${detail(`${limited.length} of ${v.pairs.length} original pairs still include an abstract-only result`,`
-      <p>The same highlighted pairs originally had ${total} abstract-only results. ${remaining} of those estimates still depend on an abstract.</p>
+    ${detail(`Original pairs with an abstract-only result (${limited.length} of ${v.pairs.length})`,`
+      <p>The same highlighted pairs originally had ${total} abstract-only results. Abstracts remain the sole source for ${remaining} of those estimates.</p>
       ${join(v.pairs,r=>`<div class="review-note"><a href="#q/${r.id}"><b>${esc(Q.get(r.id).name)}</b></a>
         <small>${r.original.map(k=>`<a href="#o/${k}">${O.get(k).arm} · ${esc(v.labels[v.records[k]])}</a>`).join(" · ")}</small>
         <p>${esc(r.note)}</p></div>`)}`)}
@@ -556,8 +556,8 @@ function coverage() {
     <p>Each question highlights a HOST result and a clinical result.
       ${new Set(entries.map(q=>q.focus.host+","+q.focus.clinical)).size} different pairs appear across ${entries.length} questions.
       The relationship beside the pair applies only to those results. A shared study does not establish that the same people contributed to both, and different labels cannot prove independence.</p>
-    <p><a href="#questions?pairAccess=abstract">${entries.filter(q=>q.focus.abstract_arms.length).length} selected pairs</a>
-      include at least one abstract-only result.
+    <p>At least one result relies on an abstract alone in
+      <a href="#questions?pairAccess=abstract">${entries.filter(q=>q.focus.abstract_arms.length).length} of the ${entries.length} selected pairs</a>.
       <a href="#questions?pairAccess=pending">${entries.filter(q=>q.focus.corrections.length).length} pairs</a>
       include a report with an unresolved correction.</p>
     <h2>How much depends on abstracts?</h2>

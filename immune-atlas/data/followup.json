@@ -449,7 +449,7 @@
     "clinical": "measles-donors",
     "association": "measles-donors",
     "timing": "Earlier measurement",
-    "sequence": "The university outbreak started on January 28. Donations between January 31 and February 7 preceded rash by 12 to 36 days among the eight cases. The 80 donors included three additional nonresident cases.",
+    "sequence": "The university outbreak started on January 28. Donations between January 31 and February 7 preceded rash by 12 to 36 days among the eight cases. The 80 donors included three cases from other dormitories.",
     "finding": "Eight of nine donors in the lower group and none in the higher group met the clinical definition. Seven of the eight cases had serologic confirmation.",
     "limit": "The dividing line was the highest result observed in cases. It was chosen retrospectively and cannot be validated in this comparison. The 18 donors with paired results were all noncases."
   },
@@ -606,7 +606,7 @@
     "timing": "Uncertain order",
     "sequence": "Wilson et al. (1992) described 12 recipients tested before documented reactivation and a distinct comparison of 14 people evaluated after day 100.",
     "finding": "Five of eight with a detectable response in the later comparison had recorded reactivation, compared with none of six without a response.",
-    "limit": "A detectable response may have arisen after reactivation. The abstract does not show how the two sets of participants overlap. The later comparison has no secure pre-event interpretation."
+    "limit": "Reactivation could have preceded the later test. Neither the abstract nor the review shows how the groups of 12 and 14 overlap or dates each response against the episode."
   },
   {
     "id": "hiv-groups",

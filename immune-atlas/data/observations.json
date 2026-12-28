@@ -432,7 +432,8 @@
     "estimate": "The dendritic cell–enriched fractions elicited a stronger T-cell response than the macrophage-enriched fractions.",
     "uncertainty": "Three donors. No pooled contrast interval was available in the figure.",
     "qualification": "The cell fractions were enriched and still contained other cells. The assay cannot rank every cell type displaying a peptide in intact tissue.",
-    "locator": "Figure 6B and accompanying results, with cell composition in Figure 5B."
+    "locator": "Ráki et al., p. 435, Figure 6B and accompanying Results for three biopsy donors. Figure 5B describes cell composition. The correction addresses Figures 1 and 2.",
+    "access": "Article results and figures"
   },
   {
     "source": "30593798",
@@ -3693,7 +3694,8 @@
     "estimate": "Viable memory T cells remained in sampled skin, including both CD4 and CD8 cells, despite loss of detectable circulating T cells.",
     "uncertainty": "Descriptive result. No interval was extracted.",
     "qualification": "Some skin cells expressed markers of regulatory T cells. Phenotype and survival in the sampled sites establish neither long-term behavior nor protection.",
-    "locator": "Figure 2A–C and results on remaining skin T cells"
+    "locator": "Figure 2A–C and Results on remaining skin T cells. Table I describes the full treatment series.",
+    "access": "Article results and figures"
   },
   {
     "source": "22261031",
@@ -3702,7 +3704,7 @@
     "population": "Patients with refractory leukemic cutaneous T-cell lymphoma",
     "design": "Treated case series with paired tissue assessments",
     "compartment": "Respiratory disease and clinical surveillance",
-    "denominator": "18 patients in the treatment series",
+    "denominator": "18 patients aged 59–86 years in the treatment series",
     "contrast": "Events described in the treated group",
     "window": "Treatment and subsequent observation, without a common surveillance duration",
     "terms": [
@@ -3717,10 +3719,11 @@
     "arm": "PATHOGEN",
     "role": "Serious infection",
     "outcome": "Serious infectious complications during observation",
-    "estimate": "One probable pneumonia death was described two months after starting therapy. Investigators reported no evidence of CMV reactivation.",
+    "estimate": "One of 18 had a pneumonia entry. The authors describe death from respiratory distress after two months of therapy and considered pneumonia probable. They found no evidence of CMV reactivation.",
     "uncertainty": "Descriptive result. No interval was extracted.",
     "qualification": "This patient had substantial prior lung disease. Participants received prophylaxis, and observation was neither randomized nor designed to measure protection by residual skin cells.",
-    "locator": "Clinical response and infections surrounding Table I"
+    "locator": "Table I, Infection column, and accompanying Results on clinical response, pulmonary history and CMV.",
+    "access": "Article results and figures"
   },
   {
     "source": "35089814",
@@ -4792,7 +4795,7 @@
     "population": "People with genetically different antibody class-switch disorders",
     "design": "Cell phenotyping and human diagnostic immunization",
     "compartment": "Blood B cells and serum",
-    "denominator": "17 people across six diagnoses in the full cohort. The number immunized in each of the three groups is unclear.",
+    "denominator": "17 people across six diagnoses in the full cohort. The caption illustrates one person from each of three groups. It does not give the number immunized by diagnosis.",
     "contrast": "Measured antibody response and class on re-exposure",
     "window": "Primary and repeat responses",
     "terms": [
@@ -4808,11 +4811,11 @@
     "arm": "HOST",
     "role": "Antibody response",
     "outcome": "Response to diagnostic immunization with a new antigen",
-    "estimate": "The authors reported weak antibody responses without the expected amplification or class switch in the immunized CD40 ligand, UNG and NEMO deficiency groups.",
+    "estimate": "The authors describe weaker responses in the CD40 ligand, UNG and NEMO deficiency groups. The CD40 ligand example showed neither amplification nor switching. In the UNG example, the later response reached the reference range after a delay and remained predominantly IgM.",
     "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The thesis describes some later antibody levels within the reference range despite reduced switching. It pools results and omits tested counts by diagnosis. The finding about AID concerns another subset.",
-    "locator": "Article abstract for the immunized groups. Subjects for the entire cohort. Krätz thesis, summaries on pp. 17 and 19.",
-    "access": "Abstract"
+    "qualification": "The abstract summarizes impaired memory amplification and switching. The text describes an increase in IgM in the UNG example. An increase in one class does not establish normal switching. These examples cannot give the frequency of either pattern.",
+    "locator": "Renner abstract and caption excerpt citing reference 28 for the three groups. Figure 1E discussion citing references 29–30 for the two examples. Text citing references 56–57 for amplified IgM.",
+    "access": "Article result excerpt"
   },
   {
     "source": "24418477",
@@ -5298,7 +5301,7 @@
     "population": "People living with HIV receiving antiretroviral therapy",
     "design": "Longitudinal, nonrandomized vaccination study",
     "compartment": "Blood and draining lymph node",
-    "denominator": "11 participants. Two received an mRNA series, nine an adenovirus-vectored vaccine and six of the latter had evaluable node samples.",
+    "denominator": "15 enrolled, 11 analyzed. Two received mRNA vaccines and nine a vector vaccine. Eight provided node samples after vaccination, both mRNA recipients and six of the nine vector recipients.",
     "contrast": "Blood and node recognition by received vaccine",
     "window": "Serial visits before and after vaccination, including follow-up through three months in a subset",
     "terms": [
@@ -5316,10 +5319,11 @@
     "arm": "HOST",
     "role": "Compartment comparison",
     "outcome": "Spike-specific germinal center B-cell and helper responses",
-    "estimate": "Node responses were detected in both mRNA recipients and 1/6 sampled vector vaccine recipients. All nine vector vaccine recipients had detectable blood antibody.",
+    "estimate": "Both mRNA recipients had spike-specific germinal center responses in the node. One of the six sampled vector recipients showed an increase in spike-specific germinal center B cells. All nine vector recipients had detectable serum antibody.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "Group size and selection preclude a vaccine comparison. A serum response can be observed even when a particular node sample lacks a measurable response.",
-    "locator": "Figures 1 and 4, paired blood and draining node results, and abstract for the nine blood responses"
+    "qualification": "Six of eight with follow-up node samples also provided baseline node samples. That count answers a different question from how many vector recipients had node data. A missing sample cannot be counted as a negative, and the small groups do not support a vaccine comparison.",
+    "locator": "Quinn et al., Table I and Results on enrollment, Figures 1A and 4A–B for blood and node measurements. The abstract summarizes blood antibody detection in all nine vector recipients.",
+    "access": "Article results and figures"
   },
   {
     "source": "37362086",
@@ -5890,9 +5894,10 @@
     "role": "Opsonophagocytic activity",
     "outcome": "Functional titers and binding IgG for vaccine serotypes",
     "estimate": "Both measures were higher for all 13 serotypes than baseline and placebo at each post-vaccination time in all three age categories.",
-    "uncertainty": "At least 93.4% of samples collected at each time. No single interval represents all serotypes and visits.",
-    "qualification": "Assay and visit denominators can differ from the 1,955 evaluable participants. Comparisons by age or comorbidity were exploratory. The nested study did not relate each person’s assay result to later pneumonia.",
-    "locator": "Study population, Figure 1 and Table 1, with longitudinal immunogenicity results"
+    "uncertainty": "At least 93.4% of samples were collected on time at each visit. The age and comorbidity analyses were exploratory. No single interval represents all serotypes and visits.",
+    "qualification": "The number with a valid measurement depends on assay, serotype and visit. The 1,955 evaluable participants are a subset of the clinical trial. The report does not link each person’s assay result to a subsequent pneumonia episode.",
+    "locator": "Study population, Figure 1 and Table 1. Results on activity and binding, Tables 2–5 and the age subgroup analysis.",
+    "access": "Article and tables"
   },
   {
     "source": "25785969",
@@ -5917,8 +5922,9 @@
     "outcome": "First episode of community-acquired pneumonia due to a vaccine serotype",
     "estimate": "49 versus 90 people. Vaccine efficacy 45.6%.",
     "uncertainty": "95.2% CI 21.8–62.5%.",
-    "qualification": "This is a serotype-specific endpoint. The published confidence level differs from the invasive-disease comparison.",
-    "locator": "Figure 1, Statistical Analysis and efficacy results by endpoint"
+    "qualification": "The per-protocol analysis excludes some episodes after changes in immune status or other eligibility criteria. The confidence level accounts for interim and final testing. The modified analysis counts more cases in both groups.",
+    "locator": "Bonten et al., Efficacy, Figure 1 and Table 2, confirmed vaccine-type community-acquired pneumonia, first episode, per protocol.",
+    "access": "Article and tables"
   },
   {
     "source": "25785969",
@@ -5943,7 +5949,8 @@
     "estimate": "7 versus 28 people. Vaccine efficacy 75.0%.",
     "uncertainty": "95% CI 41.4–90.8%.",
     "qualification": "A vaccine-type invasive case may also meet a respiratory definition. The outcomes cannot be added.",
-    "locator": "Figure 1, Statistical Analysis and efficacy results by endpoint"
+    "locator": "Bonten et al., Figure 1 and Table 2, first invasive episode involving a vaccine serotype, per protocol.",
+    "access": "Article and tables"
   },
   {
     "source": "25785969",
@@ -5963,11 +5970,12 @@
     "id": "capita-all",
     "arm": "PATHOGEN",
     "role": "Respiratory illness",
-    "outcome": "Community-acquired pneumonia from any cause",
+    "outcome": "First community-acquired pneumonia from any cause",
     "estimate": "747 versus 787 people. Vaccine efficacy 5.1%.",
     "uncertainty": "95% CI −5.1 to 14.2%.",
-    "qualification": "Both case definition and analysis population differ from the primary per-protocol comparison. The interval includes zero.",
-    "locator": "Figure 1, Statistical Analysis and efficacy results by endpoint"
+    "qualification": "The modified analysis includes nonpneumococcal illness as well as pneumococcal pneumonia of any serotype. The interval includes zero. These cases overlap the narrower pneumonia endpoints.",
+    "locator": "Bonten et al., Table 2, first episode from any cause in the modified intention-to-treat analysis.",
+    "access": "Article and tables"
   },
   {
     "source": "25477495",
@@ -8249,9 +8257,10 @@
     "role": "Coded infection",
     "outcome": "At least one coded infection in hospital care",
     "estimate": "36.1% vs 18.8% had at least one hospital-recorded infection. The authors reported a prevalence ratio of 2.4.",
-    "uncertainty": "Reported 95% CI 2.2–2.6. The displayed percentages alone give a crude ratio near 1.92. The abstract does not resolve the difference.",
+    "uncertainty": "Reported 95% CI 2.2–2.6. Dividing the printed percentages gives 1.92. Their crude odds ratio is 2.44. The two calculations have different meanings and cannot identify the authors’ method.",
     "qualification": "The selection criterion was serum IgA. Full diagnostic criteria for selective deficiency were not verified. Testing and referral can differ. Diagnoses from outside hospital care were not captured.",
-    "locator": "Abstract, Methods and Results on hospital diagnosis codes"
+    "locator": "Ludvigsson abstract, Methods and Results for control count, hospital diagnosis codes, percentages and interval. Ahmadiafshar et al., p. 25, reference 13 for the Swedish cohort size and reported ratio of 2.4.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "22289994",
@@ -8677,7 +8686,7 @@
     "population": "Adults with treated HIV and prior nonresponse to hepatitis B vaccine at 41 sites in ten countries",
     "design": "BEe-HIVe randomized immunization trial, group A",
     "compartment": "Serum",
-    "denominator": "561 adults randomized. The three primary response analyses included 174, 169 and 165 participants.",
+    "denominator": "563 adults randomized. Of 561 who started vaccination (187, 188 and 186), 508 contributed in-window primary results (174, 169 and 165).",
     "contrast": "Two-dose CpG-adjuvanted, three-dose CpG-adjuvanted and three-dose alum-adjuvanted vaccine groups, respectively",
     "window": "Week 12 for the first group and week 28 for both three-dose groups",
     "terms": [
@@ -8691,9 +8700,10 @@
     "role": "Antibody response",
     "outcome": "Proportion reaching the anti-HBs criterion at the primary visit",
     "estimate": "162/174 (93.1%), 168/169 (99.4%) and 133/165 (80.6%), respectively. Stratified differences versus the alum group were 12.5 and 18.4 percentage points.",
-    "uncertainty": "97.5% CIs 4.1–20.9 and 10.4–26.2 percentage points.",
-    "qualification": "The primary visits occurred at different times. The trial assessed antibody in people with a previous nonresponse and cannot establish clinical efficacy against incident disease.",
-    "locator": "Figure 2A and primary efficacy analysis"
+    "uncertainty": "97.5% CIs 4.1–20.9 and 10.4–26.2 percentage points. The second interval accounts for repeated monitoring.",
+    "qualification": "The prespecified visits differed by group. The primary analysis used observed results within each window. An imputation analysis was separate. The endpoint was antibody response after prior nonresponse, without a comparison of incident illness.",
+    "locator": "Marks et al., Study Population and Figure 1 for assignments and withdrawals. Primary efficacy analysis and Figure 2A–B for counts, stratified differences and intervals.",
+    "access": "Article results and figures"
   },
   {
     "source": "40601334",
@@ -8702,7 +8712,7 @@
     "population": "BEe-HIVe group A participants with HIV and prior vaccine nonresponse",
     "design": "Prespecified secondary follow-up of a randomized trial",
     "compartment": "Serum",
-    "denominator": "Published analysis counts of 173, 177 and 174 participants, respectively",
+    "denominator": "524 people across the three published groups, 173, 177 and 174 participants, respectively",
     "contrast": "Two-dose CpG, three-dose CpG and three-dose alum groups, respectively",
     "window": "Week 72, corresponding to 68 or 48 weeks after the final dose",
     "terms": [
@@ -8716,9 +8726,10 @@
     "role": "Antibody persistence",
     "outcome": "Proportion meeting the serum antibody criterion at the end of the study",
     "estimate": "86.1%, 97.2% and 57.5%, respectively.",
-    "uncertainty": "Group contrast intervals are displayed in the paper’s figure and were not extracted here.",
-    "qualification": "The publication and registry give different analysis counts. Their populations cannot be assumed identical.",
-    "locator": "End-of-study report, results and Figure B"
+    "uncertainty": "The paper describes stratified differences with 97.5% intervals. The exact limits for the publication groups were not extracted.",
+    "qualification": "The registry gives smaller counts for each group at week 72. The percentages in two groups coincide after rounding. This does not establish that the same participants contributed to both analyses.",
+    "locator": "End-of-study report, Methods and Results, Figure B for the endpoint and legend C for the scheduled visit summaries.",
+    "access": "Article results and figure legend"
   },
   {
     "source": "NCT04193189",
@@ -8727,7 +8738,7 @@
     "population": "Adults with treated HIV included in randomized group A",
     "design": "Registry results for the prespecified time point",
     "compartment": "Serum",
-    "denominator": "159, 161 and 153 participants with observed data for the week 72 visit",
+    "denominator": "473 participants with results in the week 72 window, 159, 161 and 153 in group A",
     "contrast": "Two-dose CpG, three-dose CpG and three-dose alum groups, respectively",
     "window": "Week 72 available observations",
     "terms": [
@@ -8740,10 +8751,10 @@
     "arm": "HOST",
     "role": "Antibody persistence",
     "outcome": "Registry proportion with a seroprotection response in randomized group A",
-    "estimate": "86.1%, 96.9% and 57.5%, respectively.",
-    "uncertainty": "Group-specific intervals are not supplied for group A in this outcome table.",
-    "qualification": "The separate group B result in the table is a different cohort. The registry’s available-visit counts are smaller than those reported in the paper.",
-    "locator": "Results, outcome 3, percentage with seroprotection response, week 72, first three groups"
+    "estimate": "The registry posts 86.1%, 96.9% and 57.5%. Summing antibody categories at or above 10 mIU/mL gives 137/159, 156/161 and 88/153.",
+    "uncertainty": "For two-dose CpG, 137/159 rounds to 86.2%, 0.1 percentage point above the posted value. The discrepancy is unresolved. No group A arm-specific intervals appear in this table.",
+    "qualification": "At this scheduled visit, 68 weeks had elapsed since the last planned dose in the two-dose group and 48 in both three-dose groups. The published end-of-study analysis has larger counts. The registry also lists a separate group B.",
+    "locator": "NCT04193189, outcome 3, week 72. Counts calculated from outcome 4, week 72, three categories at or above 10 mIU/mL. Group A only in both tables."
   },
   {
     "source": "19487908",
@@ -17744,7 +17755,7 @@
     "source": "2230231",
     "study": "MEASLES-DONORS",
     "setting": "Community cohort",
-    "population": "Boston University blood donors selected for an outbreak investigation. The comparison included 77 residence hall donors and three additional nonresident cases.",
+    "population": "Boston University donors in an outbreak investigation. The 80 included 77 donors from two residence towers and three cases from other dormitories.",
     "design": "Retrospective outbreak study using archived donations",
     "compartment": "Serum",
     "denominator": "80 donors with stored samples, eight clinical cases and 72 noncases.",
@@ -17763,13 +17774,14 @@
     "estimate": "Seven of eight cases had measurable neutralization. None of the eight had measurable binding antibody by enzyme immunoassay. Binding antibody was also undetectable in three of 72 noncases.",
     "uncertainty": "Descriptive paired assay results. One case had neither signal.",
     "qualification": "The detailed Results and the abstract differ on detectability. The donation dates overlap the outbreak. A sample taken before rash may still follow exposure.",
-    "locator": "Methods, blood drive, and Results, cases and noncases, comparison by assay."
+    "locator": "Chen et al., Study Population, dates of blood collection and Results on cases and noncases, pp. 1037–1038. The detailed Results distinguish one case without detectable neutralization.",
+    "access": "Article and tables"
   },
   {
     "source": "2230231",
     "study": "MEASLES-DONORS",
     "setting": "Community cohort",
-    "population": "Boston University blood donors selected for an outbreak investigation. The comparison included 77 residence hall donors and three additional nonresident cases.",
+    "population": "Boston University donors in an outbreak investigation. The 80 included 77 donors from two residence towers and three cases from other dormitories.",
     "design": "Retrospective outbreak study using archived donations",
     "compartment": "Archived serum linked to clinical assessment",
     "denominator": "80 donors in the reported comparison, nine in the lower and 71 in the higher group",
@@ -17788,19 +17800,20 @@
     "outcome": "Donors meeting the clinical case definition during the outbreak",
     "estimate": "Eight of nine versus none of 71 met the clinical definition. Seven of the eight clinical cases were confirmed serologically.",
     "uncertainty": "Reported Fisher test P < .0001. This comparison uses a cutoff chosen from the same cases.",
-    "qualification": "The investigators used the highest result among cases to divide the groups. The separation is descriptive and cannot validate that cutoff. Three nonresident cases were included by design. One clinical case lacked confirmatory serum.",
-    "locator": "Methods, case definition and donor selection. Results, comparison of cases and noncases."
+    "qualification": "The investigators used the highest result among cases to divide the groups. The separation is descriptive and cannot validate that cutoff. Three cases from other dormitories were included by design. One clinical case lacked confirmatory serum.",
+    "locator": "Chen et al., Study Population and case definition, Results on cases and noncases, including the highest titer among cases and the Fisher test.",
+    "access": "Article and tables"
   },
   {
     "source": "2230231",
     "study": "MEASLES-DONORS",
     "setting": "Community cohort",
-    "population": "Boston University blood donors selected for an outbreak investigation. The comparison included 77 residence hall donors and three additional nonresident cases.",
+    "population": "Boston University donors in an outbreak investigation. The 80 included 77 donors from two residence towers and three cases from other dormitories.",
     "design": "Retrospective outbreak study using archived donations",
     "compartment": "Serum",
     "denominator": "18 of 36 noncases who did not receive vaccine during outbreak control contributed paired results, out of 72 noncases.",
     "contrast": "Two baseline neutralization bands used for paired testing",
-    "window": "Blood drive during the outbreak and repeat sampling afterward",
+    "window": "Blood drive from January 31 to February 7 and repeat sampling from March 25 to May 19, 1985",
     "terms": [
       "event.measles",
       "read.neutralization",
@@ -17814,7 +17827,8 @@
     "estimate": "Seven of 11 versus none of seven showed a fourfold or greater rise in neutralizing activity.",
     "uncertainty": "P < .02.",
     "qualification": "The two bands here differ from those in the case comparison. These participants did not meet the clinical definition. A rise alone cannot establish illness.",
-    "locator": "Results and Table 2, paired specimens among noncases."
+    "locator": "Chen et al., blood collection dates and Results on noncases, pp. 1038–1039, Table 2.",
+    "access": "Article and tables"
   },
   {
     "source": "27923955",
@@ -17823,7 +17837,7 @@
     "population": "Healthcare workers at a Dutch hospital during a measles outbreak",
     "design": "Outbreak investigation with stored and convalescent samples",
     "compartment": "Clinical and laboratory follow-up",
-    "denominator": "106 potentially exposed staff in the effectiveness analysis. Eight laboratory-confirmed cases in the investigation.",
+    "denominator": "106 staff potentially exposed. The analysis included 83 born after 1965. It compared 50 twice-vaccinated with four unvaccinated staff for the two-dose estimate.",
     "contrast": "Two prior vaccine doses compared with no vaccination in the outbreak study",
     "window": "Weeks 12–20 of 2014",
     "terms": [
@@ -17836,10 +17850,11 @@
     "arm": "PATHOGEN",
     "role": "Illness among staff",
     "outcome": "Laboratory-confirmed measles in a workplace",
-    "estimate": "Of eight cases, six had been vaccinated twice, one once and one was unvaccinated. The estimated effectiveness of two doses was 52%.",
+    "estimate": "Eight cases were PCR-confirmed. Cases occurred in 6/50 twice-vaccinated staff (12%), 1/4 unvaccinated staff (25%) and 1/8 once-vaccinated staff. Estimated effectiveness for two doses was 52%.",
     "uncertainty": "95% CI −207% to 93%.",
-    "qualification": "The wide interval permits markedly different effects. Vaccination history among cases is not the fraction affected among vaccinated staff. This estimate should not be generalized to other populations.",
-    "locator": "Results, case descriptions, Table 1 and abstract, vaccine effectiveness"
+    "qualification": "The estimate uses one minus the ratio of 12% to 25%. The four unvaccinated workers had a higher median age and only one had measles. Vaccination status was unknown in 19 of the 83. The wide interval includes effects in either direction.",
+    "locator": "Hahné et al., Results on the eight healthcare workers, Table 1 and Estimated Vaccine Effectiveness, age restriction, vaccination groups and attack rates.",
+    "access": "Article and tables"
   },
   {
     "source": "27923955",
@@ -17863,8 +17878,9 @@
     "outcome": "Neutralizing activity during convalescence",
     "estimate": "All five cases with available convalescent serum showed at least a fourfold rise in neutralizing activity.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "The rise followed the onset of illness. A large convalescent response cannot recover the antibody level immediately before exposure. Only five of the eight cases supplied this comparison.",
-    "locator": "Results, Table 1, convalescent specimens"
+    "qualification": "These rises followed illness onset. Matching sample availability in Tables 1 and 2 shows that four of the five with convalescent serum also had archived serum. The size of a rise cannot recover the antibody level just before exposure.",
+    "locator": "Hahné et al., Results on the eight healthcare workers, Table 1, paired illness and convalescent specimens.",
+    "access": "Article and tables"
   },
   {
     "source": "15090457",
@@ -18057,7 +18073,7 @@
     "population": "Patients with a range of acute and chronic wounds",
     "design": "Single-center prospective study of a wound activity assay",
     "compartment": "Wound material",
-    "denominator": "160 wounds in 143 people. The test yielded a valid result in 153 wounds.",
+    "denominator": "160 wounds in 143 people, with valid results in 153 wounds.",
     "contrast": "Distribution across wounds with an interpretable assay",
     "window": "At wound assessment",
     "terms": [
@@ -18068,9 +18084,9 @@
     "arm": "CONTEXT",
     "role": "Wound activity",
     "outcome": "Elevated combined protease activity",
-    "estimate": "29 of 153 valid wound measurements (19%) had elevated activity.",
+    "estimate": "29 of 153 valid wound measurements (18.95%) had elevated activity.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "Several wounds could come from one patient. The readout combines enzymes, and the series included different kinds of wounds. Elevated activity was also observed in wounds showing signs of healing.",
+    "qualification": "Several wounds could come from one person. The readout combines enzymes. Some healing wounds also showed elevated activity. A later citation gives 18% without a denominator, so it cannot verify the fraction among valid measurements.",
     "locator": "Abstract, Results, assay validity and wound subgroups"
   },
   {
@@ -22056,10 +22072,10 @@
     "outcome": "Proliferative response before versus after day 100 following transplantation",
     "estimate": "None of the 12 tested before reactivation showed proliferation. The mean stimulation index was 1.0 at earlier and 12.0 at later visits.",
     "uncertainty": "SD 0.42 and 6.03. P = .003.",
-    "qualification": "The authors considered re-exposure as an explanation for recovery of a response. The abstract does not establish the event order for every participant.",
-    "locator": "Abstract, proliferation by time since transplantation",
+    "qualification": "The 12 were selected by timing relative to reactivation. The index means compare visits relative to transplant day 100. The two summaries do not establish that the same 12 people contributed to both means.",
+    "locator": "Arvin 1996, p. 540, reference 134, no detectable proliferative response among those tested before reactivation. Wilson abstract for the 12 tested, stimulation indices, standard deviations and P value.",
     "prior": "P04-H11",
-    "access": "Abstract"
+    "access": "Abstract and secondary review"
   },
   {
     "source": "1309369",
@@ -22088,10 +22104,10 @@
     "outcome": "Clinical or subclinical reactivation and response status after transplant day 100",
     "estimate": "5 of 8 with a detectable response had a recorded reactivation, compared with 0 of 6 without a detectable response.",
     "uncertainty": "No interval or comparative test reported for these 14.",
-    "qualification": "The assay may have followed reactivation. This comparison cannot establish that a preexisting response predicted an episode. The transplant type was unspecified.",
-    "locator": "Abstract, reactivation among people assessed after day 100",
+    "qualification": "Reactivation may have preceded the test and could itself have changed the response. Neither account establishes individual event order or the graft types of the 14 people in this comparison.",
+    "locator": "Wilson abstract and Arvin 1996, p. 540, reference 134. Both report clinical or subclinical reactivation by cellular response after day 100.",
     "prior": "P04-H11",
-    "access": "Abstract"
+    "access": "Abstract and secondary review"
   },
   {
     "source": "29529222",
@@ -23418,8 +23434,8 @@
     "outcome": "Time to neutrophil engraftment with donor cells",
     "estimate": "Median 12 vs 22 days. The registry definition includes evidence of donor origin.",
     "uncertainty": "95% CIs 10–14 and 19–25 days.",
-    "qualification": "Time to engraftment and the proportion of graft recipients who ultimately engraft describe distinct outcomes. Other graft properties also differed.",
-    "locator": "Posted results, outcome 1, intention-to-treat analysis"
+    "qualification": "People who were not transplanted or had not engrafted by day 42 were assigned day 43 for this analysis. The median therefore describes all randomized participants under that rule. It is not a median restricted to successful grafts.",
+    "locator": "Registry outcome 1. Horwitz et al., Statistical considerations and Table 2, including the day 43 rule."
   },
   {
     "source": "NCT02730299",
@@ -23471,8 +23487,9 @@
     "outcome": "Cumulative incidence of the first qualifying infection",
     "estimate": "37% vs 57% for first grade 2–3 bacterial or invasive fungal infection.",
     "uncertainty": "P = .027 in the abstract, rounded to .03 in Results. No difference interval extracted.",
-    "qualification": "The two published percentages are estimates for a combined outcome. The registry gives participant counts for this same trial. Neither report supplies a second independent group.",
-    "locator": "Results on infections and Figure 7A as described in text, abstract for P value"
+    "qualification": "The combined endpoint counts first events after randomization. The cumulative incidence estimates and the registry counts refer to the same trial. They do not measure the frequency of repeated infections.",
+    "locator": "Statistical considerations, Results and Figure 7A, analysis by random assignment. Abstract for the more precise P value.",
+    "access": "Article results and figures"
   },
   {
     "source": "NCT02730299",
@@ -24635,10 +24652,11 @@
     "arm": "HOST",
     "role": "Recovery across measurements",
     "outcome": "Time course of epithelial cover, water loss and tissue mechanics",
-    "estimate": "Epidermal coverage was nearly complete at eight days. Barrier recovery took about three weeks. Mechanical properties were still below baseline at day 60.",
+    "estimate": "Epidermal coverage was nearly complete at eight days. Barrier recovery took about three weeks. Elastic and viscoelastic deformation and recovery had not returned to baseline at day 60.",
     "uncertainty": "Approximate times without intervals in the abstract.",
-    "qualification": "The assessments have different units. A visually covered area may remain abnormal on a permeability or deformation test. The study did not follow infection.",
-    "locator": "Abstract, Results"
+    "qualification": "Visible cover returned before barrier function. The assessments use different units, and a covered area can still differ from baseline on a mechanical test. Infection was not a study outcome.",
+    "locator": "Kottner abstract, Results, for the time points and mechanical properties. Wallblom, p. 48, reference 73, for the delay in barrier recovery after epithelial closure.",
+    "access": "Abstract and doctoral thesis"
   },
   {
     "source": "28641580",
@@ -28765,8 +28783,9 @@
     "outcome": "History of severe infection after infancy",
     "estimate": "The report describes no severe infection since infancy and mild neutrophilia at the last evaluation.",
     "uncertainty": "No systematic interval estimate or comparison group.",
-    "qualification": "The abstract does not document comparable ascertainment across ages. Less severe episodes could still occur. This case cannot serve as an untreated control for a different patient.",
-    "locator": "Abstract, Case report"
+    "qualification": "The age-specific description comes from a single history. The review cites it for declining severity over time. Ascertainment can vary with age, and less severe illness could still occur. The course of this one person cannot define a typical trajectory.",
+    "locator": "Gazit abstract for the absence of severe infection after infancy and the late blood count. Rosenzweig and Holland, type 2 section, reference 22 for the direction of change over time. Hüllen et al., supplementary Table 2 for follow-up length and overlapping reports only.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "17513176",
@@ -33419,9 +33438,9 @@
     "role": "Tissue structure",
     "outcome": "Change in the fraction of bronchial epithelium judged intact",
     "estimate": "Adjusted geometric mean ratios of the final to initial intact fraction were 0.87 vs 0.84.",
-    "uncertainty": "Group 90% CIs 0.61–1.23 and 0.59–1.19. No contrast interval posted.",
-    "qualification": "The ratios are relative changes in a fraction. They are neither absolute percentages of intact lining nor a measure of transport through it.",
-    "locator": "Posted outcome 3, intact epithelium row."
+    "uncertainty": "Group 90% CIs 0.61–1.23 and 0.59–1.19. No contrast interval was posted for the registry ratio.",
+    "qualification": "A ratio compares the final intact fraction with its starting value. The article gives the difference in percentage points on a separate scale. Neither analysis measures transport through the lining.",
+    "locator": "Posted outcome 3, intact epithelium row, including the paired sample counts. Table 2 of the article gives the same counts but analyzes absolute changes."
   },
   {
     "source": "NCT03688074",
@@ -33635,10 +33654,11 @@
     "arm": "HOST",
     "role": "Allergen response",
     "outcome": "Difference in the late fall in FEV₁ after an allergen assessment",
-    "estimate": "The maximum fall was 34.0% smaller with active treatment on day 42 and 45.9% smaller on day 84. Posted adjusted differences in the signed changes were 7.65 and 9.91 percentage points.",
+    "estimate": "The maximum fall was 34.0% smaller with active treatment at day 42 and 45.9% smaller at day 84. The paper reports falls of 11.7% vs 21.6% at day 84. Posted adjusted differences were 7.65 and 9.91 percentage points.",
     "uncertainty": "95% CIs for the absolute contrasts −1.30 to 16.60 and 1.59 to 18.23 points, respectively. P = .09 and .02.",
-    "qualification": "The paper expresses relative attenuation. The posted analysis expresses the same measurements in percentage points adjusted for baseline. Positive values mean less decline. The visits reuse participants.",
-    "locator": "Abstract, late response and Methods. Evaluable counts, contrasts and intervals from NCT01405963, outcome 1."
+    "qualification": "Positive adjusted contrasts mean less decline. The paper expresses relative attenuation. The registry also lists observed means that differ from the article values. The visit counts do not resolve who provided both measurements.",
+    "locator": "Gauvreau et al., Results on participants, early and late responses and Figure 2. NCT01405963, outcome 1 for visit counts, adjusted contrasts and intervals.",
+    "access": "Article results and figures"
   },
   {
     "source": "NCT01405963",
@@ -33664,7 +33684,7 @@
     "outcome": "Early change in FEV₁ during a controlled allergen assessment",
     "estimate": "Adjusted differences in the signed change were 8.57 and 10.27 percentage points, respectively.",
     "uncertainty": "95% CIs 0.01–17.13 and −0.46 to 21.00 points.",
-    "qualification": "This was a secondary early response. A positive difference means less decline. One additional placebo recipient contributed to the early compared with the late result on day 84.",
+    "qualification": "A positive contrast means a smaller fall. The registry includes one more placebo measurement in the early analysis than in the late analysis at day 84. The paper describes an active recipient withdrawing before a late measurement. The summaries cannot match people across analyses.",
     "locator": "Posted outcome 6, visit-specific counts and treatment contrasts."
   },
   {
@@ -37182,11 +37202,12 @@
     "id": "cmv-central",
     "arm": "HOST",
     "role": "Day 30 phenotype",
-    "outcome": "Central memory phenotype among CMV-specific CD8 cells",
-    "estimate": "The lower day-30 central memory group showed poorer reconstitution of CMV-specific CD8 cells over the first six months.",
-    "uncertainty": "Longitudinal comparison P = .026. No common effect interval extracted.",
-    "qualification": "The multimer identifies a defined binding population. Memory phenotype adds a second criterion and does not establish target lysis.",
-    "locator": "Eligibility and Table 1, response over six months and Figure 3"
+    "outcome": "Recovery of CMV-specific CD8 cells by day-30 central memory group",
+    "estimate": "The group with fewer central memory cells on day 30 showed slower recovery of the broader CMV-specific CD8 population over the first six months.",
+    "uncertainty": "Difference in slopes over time, P = .026. The study does not give an interval for that difference here.",
+    "qualification": "The grouping measure is one subset of the population followed over time. The comparison concerns a trajectory across visits. A difference at the final visit alone would answer a separate question.",
+    "locator": "Liu et al., Eligibility and Table 1, Results on reconstitution over six months and Figure 5A. Figure 3D concerns the day-30 comparison.",
+    "access": "Article and tables"
   },
   {
     "source": "27311748",
@@ -37212,9 +37233,10 @@
     "role": "Repeated or refractory episodes",
     "outcome": "Refractory or recurrent CMV reactivation by day-30 phenotype",
     "estimate": "37/54 (68.5%) versus 7/53 (13.2%) had refractory or recurrent CMV reactivation. The two components overlapped.",
-    "uncertainty": "P < .001. The multivariable model reports a hazard ratio of 0.207 (95% CI 0.066–0.558, P = .002) for the day-30 marker. The model reference coding is not verified here.",
+    "uncertainty": "P < .001. Table 3 reports a hazard ratio of 0.207 (95% CI 0.066–0.558, P = .002) for the day-30 marker. The table lists both groups without explicitly labelling the reference.",
     "qualification": "The raw proportions are in lower-to-higher order. Avoid applying that order to the adjusted hazard ratio. First reactivation occurred as early as day nine, so some events could influence the marker. The analysis excludes early deaths.",
-    "locator": "Figures 3–4 and associated Results, Table 2 for the overlap of events"
+    "locator": "Liu et al., Results on the combined outcome and Figure 4, counts by day-30 group. Table 3 gives the adjusted model. Table 2 and the accompanying text give the overlapping counts.",
+    "access": "Article and tables"
   },
   {
     "source": "19239337",
@@ -43616,7 +43638,8 @@
     "estimate": "33 vaccine recipients and 60 controls. Reported efficacy 45.0%.",
     "uncertainty": "95.2% CI 14.2–65.3%. P = .007.",
     "qualification": "These events also contribute to the broader vaccine-type pneumonia comparison. A noninvasive pneumonia cannot be added to that total as an independent event.",
-    "locator": "Secondary efficacy results, confirmed nonbacteremic and noninvasive community-acquired pneumonia"
+    "locator": "Bonten et al., Table 2, first confirmed nonbacteremic and noninvasive vaccine-type pneumonia, per protocol.",
+    "access": "Article and tables"
   },
   {
     "source": "32320566",
@@ -43750,8 +43773,9 @@
     "outcome": "First reactivation and later course in the same CMV cohort",
     "estimate": "79/107 had a first reactivation. Among 39 with refractory reactivation and 28 with recurrence, 23 met both criteria. The union counted 44 people. Six developed CMV disease.",
     "uncertainty": "First reactivation at median day 33 (range 9–76). Recurrence at median day 86 (range 66–187).",
-    "qualification": "Reactivation, persistence, recurrence and clinical disease may refer to the same recipients. First events did not all occur after the day-30 measurement.",
-    "locator": "Methods on survival, Tables 1–2 and Results on initial and recurrent episodes"
+    "qualification": "The 44 people with either outcome are 39 plus 28 minus the 23 counted twice. The six cases of clinical disease were among those with a refractory episode. First events could precede the day-30 measurement.",
+    "locator": "Liu et al., survival eligibility, Tables 1–2 and Results on first episodes, persistence and recurrence. The text gives 23 of 28 recurrences with a refractory first episode.",
+    "access": "Article and tables"
   },
   {
     "source": "38531691",
@@ -44925,9 +44949,10 @@
     "role": "Hospital records",
     "outcome": "Respiratory infection codes",
     "estimate": "17.8% vs 6.3% had a respiratory diagnosis. The reported prevalence ratio was 3.2.",
-    "uncertainty": "No interval for the respiratory outcome in the abstract. The crude ratio from the displayed percentages is about 2.83.",
+    "uncertainty": "No interval for this outcome in the abstract. Dividing the printed percentages gives 2.83. Their crude odds ratio is 3.22. This calculation cannot establish how the authors obtained 3.2.",
     "qualification": "The reported ratio and the crude calculation differ. Hospital contacts can reflect referral patterns, prior illness and follow-up. The study did not examine mucosal function.",
-    "locator": "Abstract, respiratory infection comparison"
+    "locator": "Ludvigsson abstract for the controls, percentages and respiratory diagnoses. Ahmadiafshar et al., p. 25, reference 13, respiratory tract infection ratio of 3.2.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "43175153",
@@ -49467,8 +49492,8 @@
     "outcome": "Initial antibody response across the tested subset",
     "estimate": "The thesis describes an initially reduced response in everyone assessed. Some results reached the reference range at the later assessment even though IgM predominated over IgG.",
     "uncertainty": "The two summaries describe one analysis. They do not supply an effect size or the number in range later.",
-    "qualification": "Total antibody activity can recover while its class distribution remains unusual. The pooled result cannot establish who was tested or how responses varied across the six diagnoses.",
-    "locator": "Krätz, thesis pp. 17 and 19, German and English summaries of the second paper. Article, Subjects for the entire cohort.",
+    "qualification": "The thesis describes the overall response. The paper reports an initially low-normal IgM result in one UNG example and an early value in range that failed to rise in a CD40 ligand example. A weak response over time does not mean every measurement fell below range.",
+    "locator": "Krätz thesis pp. 17 and 19 for the pooled result. Renner et al., Subjects for the entire cohort and Figure 1E discussion citing references 29–30 for two examples.",
     "access": "Abstract and author thesis"
   },
   {
@@ -50054,5 +50079,301 @@
     "qualification": "The classification was based on affected siblings. The study does not establish infection as the cause of the episode or identify a genetic defect in each child.",
     "locator": "Gholam et al., p. 13, last paragraph citing Henter et al. (reference 45). Henter abstract for the affected sibling criterion and the full series.",
     "access": "Abstract and secondary review"
+  },
+  {
+    "source": "34157093",
+    "study": "NCT02730299",
+    "setting": "Acquired dysfunction",
+    "population": "People with hematologic cancers in an international cord blood transplant trial",
+    "design": "As-treated analysis within a randomized trial",
+    "compartment": "Circulating neutrophils",
+    "denominator": "52 omidubicel and 56 standard cord blood recipients in the as-treated analysis",
+    "contrast": "Omidubicel versus standard cord blood, classified by the graft received",
+    "window": "Through day 42 after transplantation",
+    "terms": [
+      "pt.cord-graft",
+      "pt.expanded-cord",
+      "read.engraftment",
+      "cell.neutrophil",
+      "fn.maintain-neutrophil-supply"
+    ],
+    "id": "cord-expanded-treated",
+    "arm": "HOST",
+    "role": "Recipients by graft received",
+    "outcome": "Neutrophil engraftment by graft received",
+    "estimate": "The cumulative incidence of engraftment was 96% vs 89%. Median times were 10 vs 20 days.",
+    "uncertainty": "The 95% intervals for the median times were 8–13 and 18–24 days. The report gives P < .001 for the time comparison.",
+    "qualification": "Of 125 people assigned, 117 received a transplant by day 90 after randomization and could be grouped by assignment. The 108 analyzed by graft received include one person assigned to omidubicel who received standard cord blood. Selection after assignment can change the comparison.",
+    "locator": "Horwitz et al., Figure 1 and Statistical considerations for the three analysis groups. Hematopoietic recovery, Figure 3A and text. Compare Table 2 for results by assignment.",
+    "access": "Article results and figures"
+  },
+  {
+    "source": "34157093",
+    "study": "NCT02730299",
+    "setting": "Acquired dysfunction",
+    "population": "People with hematologic cancers in an international cord blood transplant trial",
+    "design": "Randomized phase 3 trial",
+    "compartment": "Clinical follow-up",
+    "denominator": "62 vs 63 assigned, 125 in the intention-to-treat analysis",
+    "contrast": "Omidubicel vs standard cord blood transplantation",
+    "window": "Random assignment through the first year after transplantation",
+    "terms": [
+      "pt.cord-graft",
+      "pt.expanded-cord",
+      "design.first-event",
+      "design.cumulative-risk",
+      "event.grade-infection",
+      "ev.serious-or-severe-infection"
+    ],
+    "id": "cord-expanded-viral",
+    "arm": "PATHOGEN",
+    "role": "First severe viral event",
+    "outcome": "Cumulative incidence of a first grade 3 viral infection",
+    "estimate": "The first-year estimates were 10% with omidubicel and 26% with standard cord blood.",
+    "uncertainty": "P = .02. No interval for the contrast was reported with the figure.",
+    "qualification": "The trial used a longer window and different severity criteria here than for the bacterial or invasive fungal endpoint. Lower grades and later recurrences do not contribute to this estimate.",
+    "locator": "Horwitz et al., Results on infections and Figure 7B, intention-to-treat analysis and risk sets.",
+    "access": "Article results and figures"
+  },
+  {
+    "source": "34157093",
+    "study": "NCT02730299",
+    "setting": "Acquired dysfunction",
+    "population": "People with hematologic cancers in an international cord blood transplant trial",
+    "design": "Post hoc analysis by graft received within a randomized trial",
+    "compartment": "Clinical follow-up",
+    "denominator": "52 omidubicel and 56 standard cord blood recipients in the as-treated analysis",
+    "contrast": "Omidubicel versus standard cord blood, classified by the graft received",
+    "window": "Days 0–30 and 31–365 after transplantation in the first-year model",
+    "terms": [
+      "pt.cord-graft",
+      "pt.expanded-cord",
+      "event.grade-infection",
+      "ev.infection-any",
+      "da.person-time-at-risk"
+    ],
+    "id": "cord-expanded-repeat",
+    "arm": "PATHOGEN",
+    "role": "Repeated events",
+    "outcome": "Infection density across all reported infections, grades 1–3",
+    "estimate": "The authors report a ratio of 0.6 for infection density with omidubicel relative to standard cord blood.",
+    "uncertainty": "95% CI 0.4–0.8, P < .001.",
+    "qualification": "This exploratory model counted repeat infections and allowed for time at risk. Follow-up in the study had a median of 10 months and ranged from 1 to 19 months. The first-year window does not imply a full year of follow-up for everyone or measure the chance of at least one event.",
+    "locator": "Horwitz et al., Statistical considerations on the post hoc generalized estimating equations, Results on follow-up and infection density, Figure 7C, all infections grades 1–3, labelled risk ratio.",
+    "access": "Article results and figures"
+  },
+  {
+    "source": "NCT01405963",
+    "study": "NCT01405963",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with mild allergic asthma in the AMG 157 study",
+    "design": "Randomized placebo-controlled trial",
+    "compartment": "Lung",
+    "denominator": "Tezepelumab and placebo groups, 15 vs 15 at day 42 and 14 vs 12 at day 84",
+    "contrast": "Tezepelumab versus placebo",
+    "window": "Three to seven hours after the assessment on days 42 and 84",
+    "terms": [
+      "drug.tezepelumab",
+      "mol.tslp",
+      "state.asthma",
+      "fn.recognize-allergen",
+      "read.fev1",
+      "site.lung"
+    ],
+    "id": "amg-observed",
+    "arm": "HOST",
+    "role": "Visit means",
+    "outcome": "Observed mean percentage change in FEV₁ at the largest late fall",
+    "estimate": "The registry shows −16.949% vs −20.645% at day 42 and −12.064% vs −19.366% at day 84.",
+    "uncertainty": "Standard deviations in percentage points were 14.209 vs 11.554 at day 42 and 9.131 vs 14.686 at day 84.",
+    "qualification": "Subtracting these observed group means cannot recover the reported adjusted contrast. The authors accounted for baseline and repeated visits. The day 84 counts come from the late response row.",
+    "locator": "NCT01405963, outcome 1, day 42 and day 84 rows, means and standard deviations. Read placebo second here. The adjusted results are in the separate analysis fields.",
+    "access": "Registry results"
+  },
+  {
+    "source": "29017280",
+    "study": "NCT00744263",
+    "setting": "Healthy volunteers",
+    "population": "Vaccine-naive adults aged 65 and older in the Netherlands, including an 80-plus stratum",
+    "design": "CAPiTA nested immunogenicity study",
+    "compartment": "Serum",
+    "denominator": "Valid activity results for vaccine vs placebo at baseline, month 1, month 12 and month 24 were 966 vs 962, 948 vs 942, 928 vs 924 and 915 vs 904.",
+    "contrast": "13-valent pneumococcal conjugate vaccine versus placebo and baseline",
+    "window": "Before and 1, 12 and 24 months after vaccination",
+    "terms": [
+      "pt.pneumococcal-conjugate-vaccine",
+      "event.pneumococcus",
+      "read.opa",
+      "fn.coat"
+    ],
+    "id": "capita-3-activity",
+    "arm": "HOST",
+    "role": "Functional antibody by visit",
+    "outcome": "Serotype 3 opsonophagocytic activity over two years",
+    "estimate": "Geometric mean titers were 8 vs 8 before vaccination, 59 vs 8 at one month, 19 vs 8 at one year and 13 vs 7 at two years.",
+    "uncertainty": "At one month, 95% CIs were 54.0–64.8 and 7.5–8.3. At two years they were 12.0–13.9 and 7.0–7.7. These intervals describe groups separately.",
+    "qualification": "The paper lists 12 as the quantification limit. Values below it received a substitute, so a mean can fall below 12. The methods and Table 4 specify half the quantification limit. Table 2 says half the detection limit. The group means do not define an individual threshold.",
+    "locator": "van Deursen et al., Immunogenicity Analyses, Table 2, serotype 3 and footnotes a–d, and Figure 2. Compare the footnote on low values in Table 4.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "29017280",
+    "study": "NCT00744263",
+    "setting": "Healthy volunteers",
+    "population": "Vaccine-naive adults aged 65 and older in the Netherlands, including an 80-plus stratum",
+    "design": "CAPiTA nested immunogenicity study",
+    "compartment": "Serum",
+    "denominator": "Valid IgG results for vaccine vs placebo at baseline, month 1, month 12 and month 24 were 940 vs 941, 965 vs 936, 921 vs 888 and 902 vs 861.",
+    "contrast": "13-valent pneumococcal conjugate vaccine versus placebo and baseline",
+    "window": "Before and 1, 12 and 24 months after vaccination",
+    "terms": [
+      "pt.pneumococcal-conjugate-vaccine",
+      "event.pneumococcus",
+      "mol.igg",
+      "fn.coat",
+      "fn.bind",
+      "read.vaccine-antibody"
+    ],
+    "id": "capita-3-binding",
+    "arm": "HOST",
+    "role": "Binding antibody by visit",
+    "outcome": "Serotype 3 IgG concentration over two years",
+    "estimate": "Geometric means in μg/mL were 0.44 vs 0.47 before vaccination, 1.35 vs 0.45 at one month, 0.70 vs 0.42 at one year and 0.53 vs 0.34 at two years.",
+    "uncertainty": "At one month the 95% CIs were 1.25–1.45 and 0.42–0.49 μg/mL. At two years they were 0.49–0.57 and 0.31–0.37 μg/mL.",
+    "qualification": "These are binding concentrations. The separate activity assay has different units and denominators. Their group means do not establish whether both changed together within a participant.",
+    "locator": "van Deursen et al., Immunogenicity Analyses and Table 3, serotype 3, visit-specific concentrations and footnotes a–d.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "25785969",
+    "study": "NCT00744263",
+    "setting": "Healthy volunteers",
+    "population": "Community-dwelling adults aged at least 65 years in the Netherlands",
+    "design": "CAPiTA randomized double-blind trial",
+    "compartment": "Lower respiratory tract",
+    "denominator": "42,240 received vaccine and 42,256 received placebo. Modified intention-to-treat analysis.",
+    "contrast": "13-valent conjugate vaccine versus placebo",
+    "window": "Symptom onset at least 14 days after vaccination. Mean follow-up 3.97 years.",
+    "terms": [
+      "pt.pneumococcal-conjugate-vaccine",
+      "event.pneumococcus",
+      "og.pneumonia",
+      "ev.bacterial-infection",
+      "ev.respiratory-illness"
+    ],
+    "id": "capita-modified",
+    "arm": "PATHOGEN",
+    "role": "Modified intention-to-treat analysis",
+    "outcome": "First vaccine-type pneumonia under the broader eligibility rule",
+    "estimate": "66 vs 106 people met the endpoint. Estimated efficacy was 37.7%.",
+    "uncertainty": "95.2% CI 14.3–55.1%, P = .003.",
+    "qualification": "The corresponding per-protocol analysis counted 49 vs 90. Changing eligibility changes the set of episodes. It cannot isolate the contribution of post-enrollment immunosuppression.",
+    "locator": "Bonten et al., Table 2, first episode of vaccine-type community-acquired pneumonia, modified intention-to-treat row and footnotes.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "25785969",
+    "study": "NCT00744263",
+    "setting": "Healthy volunteers",
+    "population": "Community-dwelling adults aged at least 65 years in the Netherlands",
+    "design": "CAPiTA randomized double-blind trial",
+    "compartment": "Lower respiratory tract",
+    "denominator": "42,240 received vaccine and 42,256 received placebo. Modified intention-to-treat analysis.",
+    "contrast": "13-valent conjugate vaccine versus placebo",
+    "window": "Symptom onset at least 14 days after vaccination. Mean follow-up 3.97 years.",
+    "terms": [
+      "pt.pneumococcal-conjugate-vaccine",
+      "event.pneumococcus",
+      "og.pneumonia",
+      "ev.bacterial-infection",
+      "ev.respiratory-illness"
+    ],
+    "id": "capita-pneumococcal",
+    "arm": "PATHOGEN",
+    "role": "Modified intention-to-treat analysis",
+    "outcome": "First confirmed pneumococcal pneumonia of any serotype",
+    "estimate": "135 vs 174 people met the endpoint. Estimated efficacy was 22.4%.",
+    "uncertainty": "95% CI 2.3–38.5%. The reported multiplicity-adjusted P value was .05.",
+    "qualification": "This exploratory endpoint includes nonvaccine and undetermined pneumococcal types. It excludes pneumonia without a pneumococcal diagnosis and overlaps the vaccine-type outcome.",
+    "locator": "Bonten et al., Table 2, first episode of community-acquired pneumonia due to any pneumococcal strain, modified intention-to-treat row and footnotes.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "27923955",
+    "study": "NL-MEASLES-2014",
+    "setting": "Community cohort",
+    "population": "Healthcare workers at a Dutch hospital during a measles outbreak",
+    "design": "Outbreak investigation with stored and convalescent samples",
+    "compartment": "Serum",
+    "denominator": "Five of eight cases with stored serum, four twice vaccinated and one unvaccinated",
+    "contrast": "Stored measurements among twice-vaccinated cases relative to the paper’s historical reference level",
+    "window": "Three samples collected within a year before illness and two collected eight years earlier",
+    "terms": [
+      "event.measles",
+      "design.paired-sera",
+      "read.neutralization",
+      "fn.recall-b"
+    ],
+    "id": "measles-archived",
+    "arm": "CONTEXT",
+    "role": "Archived samples in cases",
+    "outcome": "Neutralizing antibody in serum stored before illness among staff who later had measles",
+    "estimate": "All four twice-vaccinated cases had measurable activity. Two of four were above the reference level of 120 mIU/mL in their stored samples.",
+    "uncertainty": "Counts among cases only. The text and Table 2 differ by one unit for one measurement, with no change to the count above the reference level.",
+    "qualification": "The authors selected cases for this comparison. Without stored results from exposed staff who remained well, these counts cannot estimate illness risk at any antibody level. The archived value may also differ from the level at exposure.",
+    "locator": "Hahné et al., Results, Preillness Serological Results, and Table 2. Compare Table 1 for the separate convalescent sample set.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "NCT04193189",
+    "study": "NCT04193189",
+    "setting": "Acquired dysfunction",
+    "population": "Adults with treated HIV included in randomized group A",
+    "design": "Group A contrasts from the trial registry",
+    "compartment": "Serum",
+    "denominator": "162, 161 and 153 observed results in the three scheduled visit windows",
+    "contrast": "Two-dose CpG vs three-dose alum, three-dose CpG vs three-dose alum, then three-dose vs two-dose CpG",
+    "window": "48 weeks after the last planned dose, week 52 for two doses and week 72 for three doses",
+    "terms": [
+      "state.hiv",
+      "pt.hepatitis-b-vaccine",
+      "read.hbs",
+      "fn.persist"
+    ],
+    "id": "bee-aligned",
+    "arm": "HOST",
+    "role": "Time since the last scheduled dose",
+    "outcome": "Antibody response at the same scheduled interval from the last dose",
+    "estimate": "Response was 89.5% with two-dose CpG (145/162), 96.9% with three-dose CpG (156/161) and 57.5% with three-dose alum (88/153). Stratified differences were 32.3, 38.8 and 7.2 percentage points in comparison order.",
+    "uncertainty": "Two-sided 97.5% CIs in percentage points were 21.3–42.3, 28.9–48.1 and 0.7–14.2, respectively.",
+    "qualification": "The contrasts account for sex at birth and diabetes. Subtracting the rounded percentages ignores that stratification. The three-dose groups contribute the same visits as in the week 72 analysis. Timing follows the scheduled dates even when a dose was late.",
+    "locator": "NCT04193189, outcome 3, weeks 52 and 72, and the three group A statistical analyses at 48 weeks after the last scheduled vaccination. Counts calculated from outcome 4 at those visits."
+  },
+  {
+    "source": "33276124",
+    "study": "PMID-33276124",
+    "setting": "Inborn disorder",
+    "population": "People with genetically different antibody class-switch disorders",
+    "design": "Cell phenotyping and human diagnostic immunization",
+    "compartment": "Blood B cells and serum",
+    "denominator": "17 people across six diagnoses in the series. Counts with each phenotype measured are not specified in the summaries.",
+    "contrast": "Total memory and class-switched memory percentages across diagnoses",
+    "window": "At immune assessment",
+    "terms": [
+      "fn.switch-class",
+      "cell.memory-b",
+      "mol.igm",
+      "hm.blood-leukocyte-subset-counts",
+      "read.memory-b-fraction"
+    ],
+    "id": "switch-series",
+    "arm": "CONTEXT",
+    "role": "Memory subsets across diagnoses",
+    "outcome": "Variation in blood memory B-cell subsets across the clinical series",
+    "estimate": "The distribution of memory subsets ranged from typical values to very small fractions. A low fraction of class-switched memory cells was a common finding across the disorders assessed.",
+    "uncertainty": "Descriptive summary. No pooled effect or interval is available from these passages.",
+    "qualification": "The same study underlies the paper and thesis. The pooled description cannot establish the proportion with a normal total memory fraction in any one diagnosis.",
+    "locator": "Renner et al., Subjects and Concluding remarks. Krätz, thesis, German and English summaries on pp. 17 and 19, memory subsets in the second study.",
+    "access": "Abstract and author thesis"
   }
 ]

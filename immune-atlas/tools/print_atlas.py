@@ -499,7 +499,7 @@ class Book:
                       for q in self.Q.values())
         selected = sum(bool(q["focus"]["abstract_arms"]) for q in self.Q.values())
         page.para(f"Abstracts alone support {n} observations across {limited} questions. "
-                  f"{selected} highlighted pairs include an abstract-only result. We read "
+                  f"Those results appear in {selected} of the {len(self.Q)} highlighted pairs. We read "
                   f"{a} of {len(self.S)} sources only in abstract. Individual results can have "
                   "a different reading depth from their source.", SANS, 9.9, SUB)
         self.store(page)
@@ -1571,10 +1571,9 @@ class Book:
             remaining = sum(len(row["remaining"]) for row in rows)
             pairs = sum(bool(row["remaining"]) for row in rows)
             page.heading("Evidence review", "Original highlighted results",
-                         f"Of {sum(len(row['original']) for row in rows)} results formerly read only "
-                         f"in an abstract, {remaining} still depend on one. These affect {pairs} of "
-                         f"the original {len(rows)} pairs. Links below lead to the same observations "
-                         "as in the earlier edition.")
+                         f"Abstracts remain the sole source for {remaining} of the {sum(len(row['original']) for row in rows)} "
+                         f"results under review across {pairs} of the {len(rows)} original pairs. "
+                         "Links below lead to the same observations as in the earlier edition.")
         panels = []
         for row in rows:
             k = row["id"]

@@ -1874,3 +1874,14 @@ liver-tetramer-late	Functional test on a sample	Cell state or expression	Blood o
 arthritis-rates	Assigned treatment or comparison	Response classification	Whole person	-	-	-	-	-
 arthritis-joints-esr	Assigned treatment or comparison	Multiple readouts	Whole person	-	-	-	-	-
 hlh-siblings	-	-	Clinical follow-up	Clinical history	Clinical assessment	Broad infection grouping	Clinical history or selected cases	Descriptive follow-up
+cord-expanded-treated	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-
+cord-expanded-viral	-	-	Clinical follow-up	Serious or severe illness	Defined study endpoint	Viral	Care around transplantation or immune recovery	Randomized groups
+cord-expanded-repeat	-	-	Clinical follow-up	Any infection	Defined study endpoint	Several specified classes	Care around transplantation or immune recovery	As treated after randomization
+amg-observed	Noninfectious challenge	Functional challenge outcome	Lung	-	-	-	-	-
+capita-3-activity	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+capita-3-binding	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+capita-modified	-	-	Lung	Symptomatic illness	Clinical and laboratory criteria	Bacterial	Assigned prevention or vaccine	Randomized groups
+capita-pneumococcal	-	-	Lung	Symptomatic illness	Clinical and laboratory criteria	Bacterial	Assigned prevention or vaccine	Randomized groups
+measles-archived	-	Antibody activity	Blood or serum	-	-	-	-	-
+bee-aligned	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+switch-series	-	Cell state or expression	Blood or serum	-	-	-	-	-

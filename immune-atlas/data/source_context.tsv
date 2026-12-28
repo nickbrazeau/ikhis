@@ -160,7 +160,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 22127708	Adults	Study description	Multi-country	Adult|Middle Aged	NCT00410384
 22172305	Infants and toddlers|Children and adolescents	Study description	Malawi	Child, Preschool|Infant	ISRCTN89727873
 22226319	Adults	Study description	-	Adult|Middle Aged|Young Adult	-
-22261031	-	-	-	Aged|Aged, 80 and over|Middle Aged	-
+22261031	Adults|Older adults	Study description	-	Aged|Aged, 80 and over|Middle Aged	-
 22264504	Infants and toddlers|Children and adolescents|Adults	Study description	-	Adolescent|Adult|Child|Child, Preschool|Infant|Young Adult	-
 22275291	Adults	Study description	Multi-country	Adult|Middle Aged	NCT00410384 NCT00424476
 22286307	Adults	Study description	-	Adolescent|Adult|Middle Aged|Young Adult	-

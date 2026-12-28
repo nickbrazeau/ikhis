@@ -553,7 +553,7 @@ Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
 **Earlier measurement** · MEASLES-DONORS
 
-**Who and when** — The university outbreak started on January 28. Donations between January 31 and February 7 preceded rash by 12 to 36 days among the eight cases. The 80 donors included three additional nonresident cases.
+**Who and when** — The university outbreak started on January 28. Donations between January 31 and February 7 preceded rash by 12 to 36 days among the eight cases. The 80 donors included three cases from other dormitories.
 
 **Finding** — Eight of nine donors in the lower group and none in the higher group met the clinical definition. Seven of the eight cases had serologic confirmation.
 
@@ -733,7 +733,7 @@ Questions · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
 
 **Finding** — Five of eight with a detectable response in the later comparison had recorded reactivation, compared with none of six without a response.
 
-**Limits** — A detectable response may have arisen after reactivation. The abstract does not show how the two sets of participants overlap. The later comparison has no secure pre-event interpretation.
+**Limits** — Reactivation could have preceded the later test. Neither the abstract nor the review shows how the groups of 12 and 14 overlap or dates each response against the episode.
 
 - HOST · [Proliferative response before versus after day 100 following transplantation](EVIDENCE.md#bmt-proliferation)
 - PATHOGEN · [Clinical or subclinical reactivation and response status after transplant day 100](EVIDENCE.md#bmt-reactivation) · Association reported here
@@ -1055,7 +1055,7 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 
 **Limits** — The day-30 sample can reflect an earlier episode. This comparison concerns a selected clinical course and cannot establish prediction of the first event.
 
-- HOST · [Central memory phenotype among CMV-specific CD8 cells](EVIDENCE.md#cmv-central)
+- HOST · [Recovery of CMV-specific CD8 cells by day-30 central memory group](EVIDENCE.md#cmv-central)
 - PATHOGEN · [Refractory or recurrent CMV reactivation by day-30 phenotype](EVIDENCE.md#cmv-central-event) · Association reported here
 
 Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)

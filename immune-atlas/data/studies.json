@@ -402,7 +402,7 @@
     "id": "1309369",
     "url": "https://pubmed.ncbi.nlm.nih.gov/1309369/",
     "access": "Abstract and secondary review",
-    "catalog_note": "Terada and colleagues give the count behind the 19% detection result. Arvin describes detections without skin lesions in this series. Neither account gives the timing of each cellular test relative to illness, or the response table after day 100.",
+    "catalog_note": "The 37 recipients assessed for blood detection, the 12 tested before documented reactivation and the 14 in the later cellular comparison are distinct denominators. Terada gives the detection count. Arvin, a coauthor of the original report, summarizes the two cellular findings in a 1996 review of the same study. It does not show how the groups overlap or establish individual event order.",
     "checks": [
       {
         "label": "Terada et al., p. 652, discussion, reference 13",
@@ -422,6 +422,15 @@
         "label": "Malavige, Oxford thesis, p. 36, Wilson 1992",
         "url": "https://doi.org/10.5287/ora-go1rnkkd1",
         "results": [
+          "bmt-detection"
+        ]
+      },
+      {
+        "label": "Arvin 1996, p. 540, paragraph on marrow transplantation, reference 134",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0891552005703123/pdf#page=12",
+        "results": [
+          "bmt-proliferation",
+          "bmt-reactivation",
           "bmt-detection"
         ]
       }
@@ -1017,7 +1026,7 @@
     "pmc": "",
     "id": "16890596",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16890596/",
-    "access": "Article and figures",
+    "access": "Article results and figures",
     "notice": "The journal replaced Figures 1 and 2, which show tissue staining. The functional comparison here appears in Figure 6. See Gastroenterology 132 (2007), pages 826–827.",
     "reading": "https://www.gastrojournal.org/article/S0016508506012315/pdf#page=8",
     "notice_url": "https://www.gastrojournal.org/article/S0016508506012315/pdf#page=13"
@@ -1667,7 +1676,22 @@
     "pmc": "",
     "id": "20099014",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20099014/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "Rosenzweig and Holland cite Gazit for a decline in infection frequency and severity over time. Hüllen et al. link the adult follow-up with earlier reports of the same person. Their table records infections across ages. Neither source supplies the original severity history by age.",
+    "checks": [
+      {
+        "label": "Hüllen et al., supplementary Table 2, PDF pp. 42–43, linked reports and duration of follow-up only",
+        "url": "https://pure.eur.nl/ws/files/184576659/Hullen_J_Inh_Met_Dis_2021.pdf#page=42",
+        "results": []
+      },
+      {
+        "label": "Rosenzweig and Holland, leukocyte adhesion deficiency type 2, final sentence and reference 22",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3407815/#S7",
+        "results": [
+          "lad2-lifetime"
+        ]
+      }
+    ]
   },
   {
     "title": "Chronic mucocutaneous candidiasis in APECED or thymoma patients correlates with autoimmunity to Th17-associated cytokines.",
@@ -2427,7 +2451,19 @@
     "pmc": "PMC3373186",
     "id": "22261031",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22261031/",
-    "access": "Article and figures"
+    "access": "Article results and figures",
+    "catalog_note": "Table I lists 18 people aged 59–86. The infection column contains one pneumonia entry. The clinical narrative describes the diagnosis as probable. The remaining skin cell analyses used subsets of this treatment series.",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/",
+    "checks": [
+      {
+        "label": "Clark et al., author manuscript, Table I, clinical response and infections",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/#T1"
+      },
+      {
+        "label": "Clark et al., Figure 2, blood and skin lymphocytes",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/#F2"
+      }
+    ]
   },
   {
     "title": "Demethylation analysis of the FOXP3 locus shows quantitative defects of regulatory T cells in IPEX-like syndrome.",
@@ -2507,12 +2543,13 @@
     "pmc": "",
     "id": "2230231",
     "url": "https://pubmed.ncbi.nlm.nih.gov/2230231/",
-    "access": "Article and table excerpts",
-    "catalog_note": "The abstract implies detectable neutralization throughout the lower group. The detailed Results explicitly describe one case with undetectable neutralization. The atlas uses the Results and dates the donations against the outbreak and rash separately.",
+    "access": "Article and tables",
+    "catalog_note": "The abstract implies detectable neutralization throughout the lower group. The detailed Results explicitly describe one case with undetectable neutralization. The atlas uses the Results and dates the donations against the outbreak and rash separately. The final 80 included 37 and 40 donors from two targeted residence towers plus three cases from other residences. The study separately describes excluding one confirmed case with a donation only three days before rash. These are selected donors, not a sample for estimating the campus attack rate.",
+    "reading": "https://www.researchgate.net/publication/20926293_Measles_Antibody_Reevaluation_of_Protective_Titers",
     "checks": [
       {
-        "label": "Article text and tables",
-        "url": "https://www.researchgate.net/publication/20926293_Measles_Antibody_Reevaluation_of_Protective_Titers"
+        "label": "Journal of Infectious Diseases, pp. 1036–1042",
+        "url": "https://doi.org/10.1093/infdis/162.5.1036"
       }
     ]
   },
@@ -2975,7 +3012,14 @@
     "pmc": "",
     "id": "23924838",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23924838/",
-    "access": "Abstract"
+    "access": "Abstract and doctoral thesis",
+    "catalog_note": "Wallblom cites Kottner for the sequence of epithelial closure followed by barrier recovery. The thesis distinguishes this published observation from measurements in its own study. The visit times and the late mechanical findings still come from Kottner’s abstract.",
+    "checks": [
+      {
+        "label": "Wallblom, doctoral thesis, p. 48, last paragraph and reference 73 on PDF p. 93",
+        "url": "https://lucris.lub.lu.se/ws/portalfiles/portal/264074265/Avhandling_Karl_Wallblom_LUCRIS.pdf#page=50"
+      }
+    ]
   },
   {
     "title": "Immune competence after alemtuzumab treatment of multiple sclerosis.",
@@ -3345,8 +3389,15 @@
     "pmc": "",
     "id": "24846652",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24846652/",
-    "access": "Abstract and registry results",
-    "catalog_note": "The article abstract and the matching registry give different scales for the same late response. The registration and its baseline table identify the population. The analysis unit is a participant at a visit."
+    "access": "Article results and figures",
+    "catalog_note": "The article abstract and the matching registry give different scales for the same late response. The registration and its baseline table identify the population. The analysis unit is a participant at a visit. The trial enrolled 31 adults and 27 completed follow-up. The journal describes one AMG 157 recipient withdrawing before the late response. At day 84, the registry shows one fewer placebo measurement in the late than the early analysis and equal active counts. The reasons for this difference remain unclear. Reported contrasts and observed group means also use different analyses.",
+    "reading": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1402895",
+    "checks": [
+      {
+        "label": "NCT01405963, early and late measurements, posted outcomes 6 and 1",
+        "url": "https://clinicaltrials.gov/study/NCT01405963?tab=results"
+      }
+    ]
   },
   {
     "title": "Improved survival after transplantation of more donor plasmacytoid dendritic or naïve T cells from unrelated-donor marrow grafts: results from BMTCTN 0201.",
@@ -3653,8 +3704,9 @@
     "pmc": "",
     "id": "25785969",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25785969/",
-    "access": "Article and table excerpts",
-    "reading": "https://www.nejm.org/doi/full/10.1056/NEJMoa1408544"
+    "access": "Article and tables",
+    "reading": "https://www.nejm.org/doi/full/10.1056/NEJMoa1408544",
+    "catalog_note": "The trial excluded certain events after randomization from the per-protocol analysis, including illness after a diagnosis of immunosuppression. The modified intention-to-treat analysis retains more cases. It requires symptom onset at least 14 days after vaccination. Two endpoints tested at both interim and final analyses have 95.2% intervals. Other endpoints have 95% intervals."
   },
   {
     "title": "The effect of tofacitinib on pneumococcal and influenza vaccine responses in rheumatoid arthritis.",
@@ -4130,8 +4182,14 @@
     "pmc": "",
     "id": "26739713",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26739713/",
-    "access": "Abstract",
-    "catalog_note": "The stated prevalence ratios for any and respiratory infection differ from division of the printed percentages. The abstract does not establish whether the differences reflect modeling or a reporting issue. Laboratory ascertainment and clinical record periods can overlap."
+    "access": "Abstract and secondary review",
+    "catalog_note": "The stated prevalence ratios for any and respiratory infection differ from division of the printed percentages. The abstract does not establish whether the differences reflect modeling or a reporting issue. Laboratory ascertainment and clinical record periods can overlap. Ahmadiafshar et al. repeat both Swedish prevalence ratios in the discussion of a separate Iranian series. Neither source identifies why the displayed percentages yield different crude ratios. Computing odds ratios from the rounded percentages gives approximately 2.44 and 3.22. This arithmetic resemblance cannot establish which measure the authors estimated.",
+    "checks": [
+      {
+        "label": "Ahmadiafshar et al., discussion on p. 25, reference 13 on p. 27",
+        "url": "https://publish.kne-publishing.com/index.php/IGJ/article/download/8386/10397/12588#page=4"
+      }
+    ]
   },
   {
     "title": "NETosis Delays Diabetic Wound Healing in Mice and Humans.",
@@ -4335,7 +4393,7 @@
     "pmc": "",
     "id": "27311748",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27311748/",
-    "access": "Article and table excerpts",
+    "access": "Article and tables",
     "reading": "https://www.journalofinfection.com/article/S0163-4453(16)30119-0/fulltext",
     "checks": [
       {
@@ -4346,7 +4404,8 @@
         "label": "Day-30 comparison",
         "url": "https://www.journalofinfection.com/article/S0163445316301190/pdf#page=5"
       }
-    ]
+    ],
+    "catalog_note": "The cohort required survival beyond three months. The day-30 blood measurement could come after the first recorded episode. Figure 4 shows the combined clinical endpoint. Figure 5A compares the trajectory of the broader CD8 population over six months. Figure 5B concerns its central memory subset."
   },
   {
     "title": "Seven-Year Efficacy of RTS,S/AS01 Malaria Vaccine among Young African Children.",
@@ -4583,9 +4642,9 @@
     "pmc": "",
     "id": "27923955",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27923955/",
-    "access": "Article result excerpt",
+    "access": "Article and tables",
     "reading": "https://academic.oup.com/jid/article/214/12/1980/2631197",
-    "catalog_note": "A workplace outbreak with small numbers of clinical cases and limited pre-illness specimens. The estimate of vaccine effectiveness has a very broad interval."
+    "catalog_note": "A workplace outbreak with small numbers of clinical cases and limited pre-illness specimens. The estimate of vaccine effectiveness has a very broad interval. The abstract and the Results use different levels of detail about who contributed to the comparison. Of 106 potentially exposed workers, 83 were born after 1965. The vaccination groups numbered four with no doses, eight with one, 50 with two, two with three and 19 with unknown status. The two-dose estimate uses 54 people."
   },
   {
     "title": "Effect of 2 Years of Treatment With Sublingual Grass Pollen Immunotherapy on Nasal Response to Allergen Challenge at 3 Years Among Patients With Moderate to Severe Seasonal Allergic Rhinitis: The GRASS Randomized Clinical Trial.",
@@ -4995,8 +5054,15 @@
     "pmc": "",
     "id": "29017280",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29017280/",
-    "access": "Article and table excerpts",
-    "reading": "https://academic.oup.com/cid/article/65/5/787/3920608"
+    "access": "Article and tables",
+    "reading": "https://academic.oup.com/cid/article/65/5/787/3920608",
+    "catalog_note": "This report analyzes the immunogenicity subset of NCT00744263. Tables 2 and 3 give numbers with a valid result for a given serotype and visit. The fold changes use paired results. We show serotype 3 because the earlier 30-person study also assessed it. The two studies used different assays.",
+    "checks": [
+      {
+        "label": "Table 2, visit counts, geometric means and footnote on low values",
+        "url": "https://academic.oup.com/view-large/96465687"
+      }
+    ]
   },
   {
     "title": "Immune reconstitution and survival of 100 SCID patients post-hematopoietic cell transplant: a PIDTC natural history study.",
@@ -5156,7 +5222,15 @@
     "pmc": "",
     "id": "29346149",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29346149/",
-    "access": "Abstract"
+    "access": "Abstract",
+    "catalog_note": "Ligresti et al. cite this report for an 18% rate but give no denominator. The original abstract reports 29 of 153 valid measurements, or 18.95%. Dividing by all 160 wounds would give 18.13%. The later citation cannot establish which denominator it used or verify the original count. The later study discloses funding and test donations from the manufacturer on p. 78.",
+    "checks": [
+      {
+        "label": "Ligresti et al., p. 77, discussion and reference 20, percentage without a denominator",
+        "url": "https://gscarr.gsconlinepress.com/sites/default/files/fulltext_pdf/GSCARR-2025-0105.pdf#page=6",
+        "results": []
+      }
+    ]
   },
   {
     "title": "Functional activity of maternal and cord antibodies elicited by an investigational group B Streptococcus trivalent glycoconjugate vaccine in pregnant women.",
@@ -6908,16 +6982,44 @@
         "label": "Krätz thesis, summaries on pages 17 and 19",
         "url": "https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf",
         "results": [
+          "switch-initial",
+          "switch-series",
+          "switch-test"
+        ]
+      },
+      {
+        "label": "Renner et al., Subjects and Concluding remarks, memory subsets across diagnoses",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981",
+        "results": [
+          "switch-series",
+          "switch-test",
           "switch-initial"
         ]
       },
       {
-        "label": "Publisher, Subjects and reference to Table 1",
-        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981",
-        "results": []
+        "label": "Renner et al., indexed figure caption in citations to Agematsu et al., reference 28, reduced response in three groups",
+        "url": "https://www.researchgate.net/figure/B-cell-subpopulations-and-defect-of-IgD-CD27-memory-B-cells-in-XHIM-patients-MNCs-of_fig1_13575769",
+        "results": [
+          "switch-test"
+        ]
+      },
+      {
+        "label": "Renner et al., article excerpt in citations to reference 56, Table 1 and Figure 1 discussion of the UNG group",
+        "url": "https://www.researchgate.net/publication/236182340_Identification_of_B_Cell_Defects_Using_Age-Defined_Reference_Ranges_for_In_Vivo_and_In_Vitro_B_Cell_Differentiation",
+        "results": [
+          "switch-test"
+        ]
+      },
+      {
+        "label": "Renner et al., Figure 1E discussion in citations to references 29–30, different antibody responses in CD40 ligand and UNG deficiency",
+        "url": "https://www.researchgate.net/figure/Mutations-of-the-CD40L-Gene-and-Immunostaining-Types-in-Patients-With-XHIM_tbl1_13538694",
+        "results": [
+          "switch-test",
+          "switch-initial"
+        ]
       }
     ],
-    "catalog_note": "The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis."
+    "catalog_note": "The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis. Citation excerpts from Renner’s paper describe responses for individual diagnoses. They appear under the Renner title on pages for papers cited as references 28, 29–30 and 56. These excerpts can change with the public display. The three illustrative examples do not give a subgroup denominator. The AID-specific fractions still come from the abstract."
   },
   {
     "title": "Association of Group B Streptococcus (GBS) Serum Serotype-Specific Anticapsular Immunoglobulin G Concentration and Risk Reduction for Invasive GBS Disease in South African Infants: An Observational Birth-Cohort, Matched Case-Control Study.",
@@ -7305,8 +7407,27 @@
     "pmc": "PMC9710469",
     "id": "34157093",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34157093/",
-    "access": "Article result excerpt",
-    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710469/"
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710469/",
+    "catalog_note": "The published study and NCT02730299 describe one trial. The main analysis retained all 125 people as assigned. By day 90, 117 had received a transplant. The authors also show neutrophil recovery and infection density by graft received in 108 recipients. The printed hospital-free range for controls ends at 84 days and the registry range ends at 79 days. The reason is unclear.",
+    "checks": [
+      {
+        "label": "Blood, Table 2, Figures 3 and 7 and statistical considerations",
+        "url": "https://ashpublications.org/blood/article-pdf/138/16/1429/1828387/bloodbld2021011719.pdf"
+      },
+      {
+        "label": "Figure 1, participant flow and crossover",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/965be93c933e/gr1.jpg"
+      },
+      {
+        "label": "Figure 3, engraftment by graft received",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/250f984d9dda/gr3.jpg"
+      },
+      {
+        "label": "Figure 7, first events and repeated infections",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/017bac19a10d/gr7.jpg"
+      }
+    ]
   },
   {
     "title": "SARS-CoV-2 mRNA vaccines induce persistent human germinal centre responses.",
@@ -8612,7 +8733,15 @@
     "pmc": "PMC10038880",
     "id": "36779802",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36779802/",
-    "access": "Article and figures"
+    "access": "Article results and figures",
+    "catalog_note": "Of 15 enrolled adults with HIV, four lacked follow-up material. The 11 analyzed were aged 25–62 and receiving antiretroviral therapy. Five had evidence of earlier infection. Eight had node samples after vaccination and six of those also had baseline node samples.",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10038880/",
+    "checks": [
+      {
+        "label": "Quinn et al., Figure 4, responses in the sampled lymph nodes",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10038880/#F4"
+      }
+    ]
   },
   {
     "title": "Impact of elexacaftor/tezacaftor/ivacaftor on bacterial cultures from people with cystic fibrosis.",
@@ -9775,7 +9904,19 @@
     "pmc": "PMC11610526",
     "id": "39616603",
     "url": "https://pubmed.ncbi.nlm.nih.gov/39616603/",
-    "access": "Article and figures"
+    "access": "Article results and figures",
+    "catalog_note": "Group A included 563 randomized participants, 187, 189 and 187 in order. Two withdrew before vaccination, one in each three-dose group. Of the 561 who started vaccination, 508 had an observed result in the primary visit window. The registry also lists a separate group B.",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11610526/",
+    "checks": [
+      {
+        "label": "Marks et al., Study Population, Figures 1 and 2 and primary efficacy analysis",
+        "url": "https://jamanetwork.com/journals/jama/fullarticle/2827546"
+      },
+      {
+        "label": "NCT04193189, participant flow and first posted outcome, group A only",
+        "url": "https://clinicaltrials.gov/study/NCT04193189?tab=results"
+      }
+    ]
   },
   {
     "id": "39678704",
@@ -10169,7 +10310,15 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/40601334/",
     "access": "Article results and figure legend",
     "notice": "At week 72, group A in the registry uses 159, 161 and 153 available observations, compared with 173, 177 and 174 in the paper. The second percentage differs by 0.3 percentage points. The exact handling of visit windows and missing measurements remains unresolved.",
-    "notice_url": "https://clinicaltrials.gov/study/NCT04193189?tab=results"
+    "notice_url": "https://clinicaltrials.gov/study/NCT04193189?tab=results",
+    "catalog_note": "The journal’s end-of-study analysis covers 524 people across three groups. The registry’s scheduled week-72 results cover 473. The differences of 14, 16 and 21 people are differences in group counts. The summaries do not identify which individuals differ.",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12224048/",
+    "checks": [
+      {
+        "label": "Marks et al., end-of-study Results and Figure B–C, denominators by visit",
+        "url": "https://jamanetwork.com/journals/jama/fullarticle/2835910"
+      }
+    ]
   },
   {
     "title": "Real-world outcomes of infections following tisagenlecleucel in patients with B-cell ALL: a CIBMTR analysis.",
@@ -11435,7 +11584,13 @@
     "year": "",
     "doi": "",
     "pmc": "",
-    "access": "Registry results"
+    "access": "Registry results",
+    "checks": [
+      {
+        "label": "Gauvreau et al., Results on study completion and late responses",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1402895"
+      }
+    ]
   },
   {
     "id": "NCT01427309",
@@ -11631,7 +11786,13 @@
     "year": "",
     "doi": "",
     "pmc": "",
-    "access": "Registry results"
+    "access": "Registry results",
+    "checks": [
+      {
+        "label": "Horwitz et al., Table 2 and Figures 3 and 7, published trial results",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710469/"
+      }
+    ]
   },
   {
     "id": "NCT02847598",
@@ -11773,9 +11934,35 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results",
-    "catalog_note": "This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts.",
-    "notice": "The journal report has a separate correction. Only the primary registry results are extracted here. The numerical scope of the journal correction was not verified.",
-    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/34739888/"
+    "catalog_note": "This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable.",
+    "notice": "The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. All estimates here come from the registry.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/34739888/",
+    "checks": [
+      {
+        "label": "EMA assessment of tezepelumab, p. 67, Figure 19 and surrounding text",
+        "url": "https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=67",
+        "results": [
+          "cascade-eos",
+          "cascade-neut"
+        ]
+      },
+      {
+        "label": "Diver et al., corrected report, Figure 2A, Table 2 and adverse events",
+        "url": "https://doi.org/10.1016/S2213-2600(21)00226-5",
+        "results": [
+          "cascade-eos",
+          "cascade-neut",
+          "cascade-nose"
+        ]
+      },
+      {
+        "label": "Table 2 of the corrected article uses absolute change in epithelial integrity",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2213260021002265",
+        "results": [
+          "cascade-epithelium"
+        ]
+      }
+    ]
   },
   {
     "id": "NCT04145219",
@@ -11798,7 +11985,18 @@
     "access": "Registry results",
     "url": "https://clinicaltrials.gov/study/NCT04193189?tab=results",
     "doi": "",
-    "pmc": ""
+    "pmc": "",
+    "catalog_note": "Group A includes adults with prior nonresponse. Group B is separate. Outcome 1 uses intervals from completion of vaccination. Outcomes 3 and 4 use scheduled visit windows, even for delayed vaccinations. At week 72 the registry has 473 observations in group A. The journal reports 524. The reason for the different counts remains unclear. At week 72, outcome 4 counts 45, 77 and 15 two-dose participants in the three response categories. That sum divided by 159 gives 86.16%. Outcome 3 prints 86.1%. Both values are retained.",
+    "checks": [
+      {
+        "label": "Group A analysis plan, pp. 20–21, timing of comparisons and handling of repeated measurements",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/89/NCT04193189/SAP_003.pdf#page=20"
+      },
+      {
+        "label": "Marks et al., end-of-study report, Results and figure",
+        "url": "https://jamanetwork.com/journals/jama/fullarticle/2835910"
+      }
+    ]
   },
   {
     "id": "NCT04447417",

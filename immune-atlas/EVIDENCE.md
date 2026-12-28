@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-871 HOST · 882 PATHOGEN · 122 CONTEXT
+876 HOST · 886 PATHOGEN · 124 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -444,7 +444,7 @@ Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
 [Ráki 2006](SOURCES.md#16890596) · PMID-16890596 · [PMID 16890596](https://pubmed.ncbi.nlm.nih.gov/16890596/)
 
-Article and figures · Figure 6B and accompanying results, with cell composition in Figure 5B.
+Article results and figures · Ráki et al., p. 435, Figure 6B and accompanying Results for three biopsy donors. Figure 5B describes cell composition. The correction addresses Figures 1 and 2.
 
 > [Source notice](https://www.gastrojournal.org/article/S0016508506012315/pdf#page=13) · The journal replaced Figures 1 and 2, which show tissue staining. The functional comparison here appears in Figure 6. See Gastroenterology 132 (2007), pages 826–827.
 
@@ -1908,7 +1908,11 @@ Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redi
 
 [Clark 2012](SOURCES.md#22261031) · CLARK-CTCL · [PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/)
 
-Article and figures · Figure 2A–C and results on remaining skin T cells
+Article results and figures · Figure 2A–C and Results on remaining skin T cells. Table I describes the full treatment series.
+
+> Catalog note · Table I lists 18 people aged 59–86. The infection column contains one pneumonia entry. The clinical narrative describes the diagnosis as probable. The remaining skin cell analyses used subsets of this treatment series.
+
+> Checked against · [Clark et al., author manuscript, Table I, clinical response and infections](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/#T1) · [Clark et al., Figure 2, blood and skin lymphocytes](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/#F2)
 
 Questions · [Persistence in skin](ATLAS.md#resident-cells)
 
@@ -2461,22 +2465,22 @@ Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 <a id="switch-test"></a>
 ### switch-test · Response to diagnostic immunization with a new antigen
 
-**The authors reported weak antibody responses without the expected amplification or class switch in the immunized CD40 ligand, UNG and NEMO deficiency groups.** No contrast interval reported in the abstract.
+**The authors describe weaker responses in the CD40 ligand, UNG and NEMO deficiency groups. The CD40 ligand example showed neither amplification nor switching. In the UNG example, the later response reached the reference range after a delay and remained predominantly IgM.** No contrast interval reported in the abstract.
 
 - Cell phenotyping and human diagnostic immunization · People with genetically different antibody class-switch disorders · Blood B cells and serum
 - Index · Inborn disorder · Vaccine probe · Antibody amount or binding · Blood or serum
 - Comparison — Measured antibody response and class on re-exposure
-- Denominator — 17 people across six diagnoses in the full cohort. The number immunized in each of the three groups is unclear.
+- Denominator — 17 people across six diagnoses in the full cohort. The caption illustrates one person from each of three groups. It does not give the number immunized by diagnosis.
 - Window — Primary and repeat responses
-- Limits — The thesis describes some later antibody levels within the reference range despite reduced switching. It pools results and omits tested counts by diagnosis. The finding about AID concerns another subset.
+- Limits — The abstract summarizes impaired memory amplification and switching. The text describes an increase in IgM in the UNG example. An increase in one class does not establish normal switching. These examples cannot give the frequency of either pattern.
 
 [Renner 2021](SOURCES.md#33276124) · PMID-33276124 · [PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/)
 
-Abstract · Article abstract for the immunized groups. Subjects for the entire cohort. Krätz thesis, summaries on pp. 17 and 19.
+Article result excerpt · Renner abstract and caption excerpt citing reference 28 for the three groups. Figure 1E discussion citing references 29–30 for the two examples. Text citing references 56–57 for amplified IgM.
 
-> Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis.
+> Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis. Citation excerpts from Renner’s paper describe responses for individual diagnoses. They appear under the Renner title on pages for papers cited as references 28, 29–30 and 56. These excerpts can change with the public display. The three illustrative examples do not give a subgroup denominator. The AID-specific fractions still come from the abstract.
 
-> Checked against · [Publisher, Subjects and reference to Table 1 · Study context only](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
+> Checked against · [Krätz thesis, summaries on pages 17 and 19 · switch-initial, switch-series, switch-test](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Renner et al., Subjects and Concluding remarks, memory subsets across diagnoses · switch-series, switch-test, switch-initial](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981) · [Renner et al., indexed figure caption in citations to Agematsu et al., reference 28, reduced response in three groups · switch-test](https://www.researchgate.net/figure/B-cell-subpopulations-and-defect-of-IgD-CD27-memory-B-cells-in-XHIM-patients-MNCs-of_fig1_13575769) · [Renner et al., article excerpt in citations to reference 56, Table 1 and Figure 1 discussion of the UNG group · switch-test](https://www.researchgate.net/publication/236182340_Identification_of_B_Cell_Defects_Using_Age-Defined_Reference_Ranges_for_In_Vivo_and_In_Vitro_B_Cell_Differentiation) · [Renner et al., Figure 1E discussion in citations to references 29–30, different antibody responses in CD40 ligand and UNG deficiency · switch-test, switch-initial](https://www.researchgate.net/figure/Mutations-of-the-CD40L-Gene-and-Immunostaining-Types-in-Patients-With-XHIM_tbl1_13538694)
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
@@ -2715,18 +2719,22 @@ Questions · [Serum follow-up and separate lymph node studies](ATLAS.md#node-imm
 <a id="hiv-node-vaccines"></a>
 ### hiv-node-vaccines · Spike-specific germinal center B-cell and helper responses
 
-**Node responses were detected in both mRNA recipients and 1/6 sampled vector vaccine recipients. All nine vector vaccine recipients had detectable blood antibody.** Descriptive result. No interval was extracted.
+**Both mRNA recipients had spike-specific germinal center responses in the node. One of the six sampled vector recipients showed an increase in spike-specific germinal center B cells. All nine vector recipients had detectable serum antibody.** Descriptive result. No interval was extracted.
 
 - Longitudinal, nonrandomized vaccination study · People living with HIV receiving antiretroviral therapy · Blood and draining lymph node
 - Index · Acquired dysfunction · Vaccine probe · Multiple readouts · Blood with paired assessment
 - Comparison — Blood and node recognition by received vaccine
-- Denominator — 11 participants. Two received an mRNA series, nine an adenovirus-vectored vaccine and six of the latter had evaluable node samples.
+- Denominator — 15 enrolled, 11 analyzed. Two received mRNA vaccines and nine a vector vaccine. Eight provided node samples after vaccination, both mRNA recipients and six of the nine vector recipients.
 - Window — Serial visits before and after vaccination, including follow-up through three months in a subset
-- Limits — Group size and selection preclude a vaccine comparison. A serum response can be observed even when a particular node sample lacks a measurable response.
+- Limits — Six of eight with follow-up node samples also provided baseline node samples. That count answers a different question from how many vector recipients had node data. A missing sample cannot be counted as a negative, and the small groups do not support a vaccine comparison.
 
 [Quinn 2023](SOURCES.md#36779802) · QUINN-NODE · [PMID 36779802](https://pubmed.ncbi.nlm.nih.gov/36779802/)
 
-Article and figures · Figures 1 and 4, paired blood and draining node results, and abstract for the nine blood responses
+Article results and figures · Quinn et al., Table I and Results on enrollment, Figures 1A and 4A–B for blood and node measurements. The abstract summarizes blood antibody detection in all nine vector recipients.
+
+> Catalog note · Of 15 enrolled adults with HIV, four lacked follow-up material. The 11 analyzed were aged 25–62 and receiving antiretroviral therapy. Five had evidence of earlier infection. Eight had node samples after vaccination and six of those also had baseline node samples.
+
+> Checked against · [Quinn et al., Figure 4, responses in the sampled lymph nodes](https://pmc.ncbi.nlm.nih.gov/articles/PMC10038880/#F4)
 
 Questions · [Serum follow-up and separate lymph node studies](ATLAS.md#node-immunization)
 
@@ -2943,18 +2951,22 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 <a id="capita-opsonic"></a>
 ### capita-opsonic · Functional titers and binding IgG for vaccine serotypes
 
-**Both measures were higher for all 13 serotypes than baseline and placebo at each post-vaccination time in all three age categories.** At least 93.4% of samples collected at each time. No single interval represents all serotypes and visits.
+**Both measures were higher for all 13 serotypes than baseline and placebo at each post-vaccination time in all three age categories.** At least 93.4% of samples were collected on time at each visit. The age and comorbidity analyses were exploratory. No single interval represents all serotypes and visits.
 
 - CAPiTA nested immunogenicity study · Vaccine-naive adults aged 65 and older in the Netherlands, including an 80-plus stratum · Serum
 - Index · Healthy volunteers · Vaccine probe · Antibody activity · Blood or serum
 - Comparison — 13-valent pneumococcal conjugate vaccine versus placebo and baseline
 - Denominator — 2,011 enrolled in the substudy, 1,006 vaccine and 1,005 placebo. Table 1 has 981 vs 974 evaluable participants, a reduction of 56 overall.
 - Window — Before and 1, 12 and 24 months after vaccination
-- Limits — Assay and visit denominators can differ from the 1,955 evaluable participants. Comparisons by age or comorbidity were exploratory. The nested study did not relate each person’s assay result to later pneumonia.
+- Limits — The number with a valid measurement depends on assay, serotype and visit. The 1,955 evaluable participants are a subset of the clinical trial. The report does not link each person’s assay result to a subsequent pneumonia episode.
 
 [van Deursen 2017](SOURCES.md#29017280) · NCT00744263 · [PMID 29017280](https://pubmed.ncbi.nlm.nih.gov/29017280/)
 
-Article and table excerpts · Study population, Figure 1 and Table 1, with longitudinal immunogenicity results
+Article and tables · Study population, Figure 1 and Table 1. Results on activity and binding, Tables 2–5 and the age subgroup analysis.
+
+> Catalog note · This report analyzes the immunogenicity subset of NCT00744263. Tables 2 and 3 give numbers with a valid result for a given serotype and visit. The fold changes use paired results. We show serotype 3 because the earlier 30-person study also assessed it. The two studies used different assays.
+
+> Checked against · [Table 2, visit counts, geometric means and footnote on low values](https://academic.oup.com/view-large/96465687)
 
 Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 
@@ -4009,18 +4021,22 @@ Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 <a id="bee-primary"></a>
 ### bee-primary · Proportion reaching the anti-HBs criterion at the primary visit
 
-**162/174 (93.1%), 168/169 (99.4%) and 133/165 (80.6%), respectively. Stratified differences versus the alum group were 12.5 and 18.4 percentage points.** 97.5% CIs 4.1–20.9 and 10.4–26.2 percentage points.
+**162/174 (93.1%), 168/169 (99.4%) and 133/165 (80.6%), respectively. Stratified differences versus the alum group were 12.5 and 18.4 percentage points.** 97.5% CIs 4.1–20.9 and 10.4–26.2 percentage points. The second interval accounts for repeated monitoring.
 
 - BEe-HIVe randomized immunization trial, group A · Adults with treated HIV and prior nonresponse to hepatitis B vaccine at 41 sites in ten countries · Serum
 - Index · Acquired dysfunction · Vaccine probe · Response classification · Blood or serum
 - Comparison — Two-dose CpG-adjuvanted, three-dose CpG-adjuvanted and three-dose alum-adjuvanted vaccine groups, respectively
-- Denominator — 561 adults randomized. The three primary response analyses included 174, 169 and 165 participants.
+- Denominator — 563 adults randomized. Of 561 who started vaccination (187, 188 and 186), 508 contributed in-window primary results (174, 169 and 165).
 - Window — Week 12 for the first group and week 28 for both three-dose groups
-- Limits — The primary visits occurred at different times. The trial assessed antibody in people with a previous nonresponse and cannot establish clinical efficacy against incident disease.
+- Limits — The prespecified visits differed by group. The primary analysis used observed results within each window. An imputation analysis was separate. The endpoint was antibody response after prior nonresponse, without a comparison of incident illness.
 
 [Marks 2025](SOURCES.md#39616603) · NCT04193189 · [PMID 39616603](https://pubmed.ncbi.nlm.nih.gov/39616603/)
 
-Article and figures · Figure 2A and primary efficacy analysis
+Article results and figures · Marks et al., Study Population and Figure 1 for assignments and withdrawals. Primary efficacy analysis and Figure 2A–B for counts, stratified differences and intervals.
+
+> Catalog note · Group A included 563 randomized participants, 187, 189 and 187 in order. Two withdrew before vaccination, one in each three-dose group. Of the 561 who started vaccination, 508 had an observed result in the primary visit window. The registry also lists a separate group B.
+
+> Checked against · [Marks et al., Study Population, Figures 1 and 2 and primary efficacy analysis](https://jamanetwork.com/journals/jama/fullarticle/2827546) · [NCT04193189, participant flow and first posted outcome, group A only](https://clinicaltrials.gov/study/NCT04193189?tab=results)
 
 Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
@@ -4029,20 +4045,24 @@ Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 <a id="bee-late"></a>
 ### bee-late · Proportion meeting the serum antibody criterion at the end of the study
 
-**86.1%, 97.2% and 57.5%, respectively.** Group contrast intervals are displayed in the paper’s figure and were not extracted here.
+**86.1%, 97.2% and 57.5%, respectively.** The paper describes stratified differences with 97.5% intervals. The exact limits for the publication groups were not extracted.
 
 - Prespecified secondary follow-up of a randomized trial · BEe-HIVe group A participants with HIV and prior vaccine nonresponse · Serum
 - Index · Acquired dysfunction · Vaccine probe · Response classification · Blood or serum
 - Comparison — Two-dose CpG, three-dose CpG and three-dose alum groups, respectively
-- Denominator — Published analysis counts of 173, 177 and 174 participants, respectively
+- Denominator — 524 people across the three published groups, 173, 177 and 174 participants, respectively
 - Window — Week 72, corresponding to 68 or 48 weeks after the final dose
-- Limits — The publication and registry give different analysis counts. Their populations cannot be assumed identical.
+- Limits — The registry gives smaller counts for each group at week 72. The percentages in two groups coincide after rounding. This does not establish that the same participants contributed to both analyses.
 
 [Marks 2025](SOURCES.md#40601334) · NCT04193189 · [PMID 40601334](https://pubmed.ncbi.nlm.nih.gov/40601334/)
 
-Article results and figure legend · End-of-study report, results and Figure B
+Article results and figure legend · End-of-study report, Methods and Results, Figure B for the endpoint and legend C for the scheduled visit summaries.
 
 > [Source notice](https://clinicaltrials.gov/study/NCT04193189?tab=results) · At week 72, group A in the registry uses 159, 161 and 153 available observations, compared with 173, 177 and 174 in the paper. The second percentage differs by 0.3 percentage points. The exact handling of visit windows and missing measurements remains unresolved.
+
+> Catalog note · The journal’s end-of-study analysis covers 524 people across three groups. The registry’s scheduled week-72 results cover 473. The differences of 14, 16 and 21 people are differences in group counts. The summaries do not identify which individuals differ.
+
+> Checked against · [Marks et al., end-of-study Results and Figure B–C, denominators by visit](https://jamanetwork.com/journals/jama/fullarticle/2835910)
 
 Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
@@ -4051,18 +4071,22 @@ Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 <a id="bee-registry"></a>
 ### bee-registry · Registry proportion with a seroprotection response in randomized group A
 
-**86.1%, 96.9% and 57.5%, respectively.** Group-specific intervals are not supplied for group A in this outcome table.
+**The registry posts 86.1%, 96.9% and 57.5%. Summing antibody categories at or above 10 mIU/mL gives 137/159, 156/161 and 88/153.** For two-dose CpG, 137/159 rounds to 86.2%, 0.1 percentage point above the posted value. The discrepancy is unresolved. No group A arm-specific intervals appear in this table.
 
 - Registry results for the prespecified time point · Adults with treated HIV included in randomized group A · Serum
 - Index · Acquired dysfunction · Vaccine probe · Response classification · Blood or serum
 - Comparison — Two-dose CpG, three-dose CpG and three-dose alum groups, respectively
-- Denominator — 159, 161 and 153 participants with observed data for the week 72 visit
+- Denominator — 473 participants with results in the week 72 window, 159, 161 and 153 in group A
 - Window — Week 72 available observations
-- Limits — The separate group B result in the table is a different cohort. The registry’s available-visit counts are smaller than those reported in the paper.
+- Limits — At this scheduled visit, 68 weeks had elapsed since the last planned dose in the two-dose group and 48 in both three-dose groups. The published end-of-study analysis has larger counts. The registry also lists a separate group B.
 
 [BEe-HIVe](SOURCES.md#nct04193189) · NCT04193189 · [NCT04193189](https://clinicaltrials.gov/study/NCT04193189?tab=results)
 
-Registry results · Results, outcome 3, percentage with seroprotection response, week 72, first three groups
+Registry results · NCT04193189, outcome 3, week 72. Counts calculated from outcome 4, week 72, three categories at or above 10 mIU/mL. Group A only in both tables.
+
+> Catalog note · Group A includes adults with prior nonresponse. Group B is separate. Outcome 1 uses intervals from completion of vaccination. Outcomes 3 and 4 use scheduled visit windows, even for delayed vaccinations. At week 72 the registry has 473 observations in group A. The journal reports 524. The reason for the different counts remains unclear. At week 72, outcome 4 counts 45, 77 and 15 two-dose participants in the three response categories. That sum divided by 159 gives 86.16%. Outcome 3 prints 86.1%. Both values are retained.
+
+> Checked against · [Group A analysis plan, pp. 20–21, timing of comparisons and handling of repeated measurements](https://cdn.clinicaltrials.gov/large-docs/89/NCT04193189/SAP_003.pdf#page=20) · [Marks et al., end-of-study report, Results and figure](https://jamanetwork.com/journals/jama/fullarticle/2835910)
 
 Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
@@ -7543,7 +7567,7 @@ Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 
 **Seven of eight cases had measurable neutralization. None of the eight had measurable binding antibody by enzyme immunoassay. Binding antibody was also undetectable in three of 72 noncases.** Descriptive paired assay results. One case had neither signal.
 
-- Retrospective outbreak study using archived donations · Boston University blood donors selected for an outbreak investigation. The comparison included 77 residence hall donors and three additional nonresident cases. · Serum
+- Retrospective outbreak study using archived donations · Boston University donors in an outbreak investigation. The 80 included 77 donors from two residence towers and three cases from other dormitories. · Serum
 - Index · Community cohort · Functional test on a sample · Antibody activity · Blood or serum
 - Comparison — Neutralization compared with binding antibody detection in stored samples
 - Denominator — 80 donors with stored samples, eight clinical cases and 72 noncases.
@@ -7552,11 +7576,11 @@ Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 
 [Chen 1990](SOURCES.md#2230231) · MEASLES-DONORS · [PMID 2230231](https://pubmed.ncbi.nlm.nih.gov/2230231/)
 
-Article and table excerpts · Methods, blood drive, and Results, cases and noncases, comparison by assay.
+Article and tables · Chen et al., Study Population, dates of blood collection and Results on cases and noncases, pp. 1037–1038. The detailed Results distinguish one case without detectable neutralization.
 
-> Catalog note · The abstract implies detectable neutralization throughout the lower group. The detailed Results explicitly describe one case with undetectable neutralization. The atlas uses the Results and dates the donations against the outbreak and rash separately.
+> Catalog note · The abstract implies detectable neutralization throughout the lower group. The detailed Results explicitly describe one case with undetectable neutralization. The atlas uses the Results and dates the donations against the outbreak and rash separately. The final 80 included 37 and 40 donors from two targeted residence towers plus three cases from other residences. The study separately describes excluding one confirmed case with a donation only three days before rash. These are selected donors, not a sample for estimating the campus attack rate.
 
-> Checked against · [Article text and tables](https://www.researchgate.net/publication/20926293_Measles_Antibody_Reevaluation_of_Protective_Titers)
+> Checked against · [Journal of Infectious Diseases, pp. 1036–1042](https://doi.org/10.1093/infdis/162.5.1036)
 
 Follow-up · [Archived donations before rash onset](FOLLOWUP.md#donors)
 
@@ -8880,13 +8904,15 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 - Comparison — Earlier vs later after transplantation
 - Denominator — 12 tested before documented reactivation. The abstract omits the complete serial sample denominator.
 - Window — Before vs after day 100
-- Limits — The authors considered re-exposure as an explanation for recovery of a response. The abstract does not establish the event order for every participant.
+- Limits — The 12 were selected by timing relative to reactivation. The index means compare visits relative to transplant day 100. The two summaries do not establish that the same 12 people contributed to both means.
 
 [Wilson 1992](SOURCES.md#1309369) · WILSON-BMT · [PMID 1309369](https://pubmed.ncbi.nlm.nih.gov/1309369/)
 
-Abstract · Abstract, proliferation by time since transplantation
+Abstract and secondary review · Arvin 1996, p. 540, reference 134, no detectable proliferative response among those tested before reactivation. Wilson abstract for the 12 tested, stimulation indices, standard deviations and P value.
 
-> Catalog note · Terada and colleagues give the count behind the 19% detection result. Arvin describes detections without skin lesions in this series. Neither account gives the timing of each cellular test relative to illness, or the response table after day 100.
+> Catalog note · The 37 recipients assessed for blood detection, the 12 tested before documented reactivation and the 14 in the later cellular comparison are distinct denominators. Terada gives the detection count. Arvin, a coauthor of the original report, summarizes the two cellular findings in a 1996 review of the same study. It does not show how the groups overlap or establish individual event order.
+
+> Checked against · [Arvin 1996, p. 540, paragraph on marrow transplantation, reference 134 · bmt-proliferation, bmt-reactivation, bmt-detection](https://www.sciencedirect.com/science/article/pii/S0891552005703123/pdf#page=12)
 
 Follow-up · [Cellular proliferation and recorded reactivation](FOLLOWUP.md#zoster-history)
 
@@ -9266,11 +9292,13 @@ Questions · [Local and circulating responses](ATLAS.md#airway-timing)
 - Comparison — Omidubicel vs standard cord blood transplantation
 - Denominator — 62 vs 63 assigned, 125 in the intention-to-treat analysis
 - Window — Through 42 days after transplantation
-- Limits — Time to engraftment and the proportion of graft recipients who ultimately engraft describe distinct outcomes. Other graft properties also differed.
+- Limits — People who were not transplanted or had not engrafted by day 42 were assigned day 43 for this analysis. The median therefore describes all randomized participants under that rule. It is not a median restricted to successful grafts.
 
 [Gamida Cell](SOURCES.md#nct02730299) · NCT02730299 · [NCT02730299](https://clinicaltrials.gov/study/NCT02730299?tab=results)
 
-Registry results · Posted results, outcome 1, intention-to-treat analysis
+Registry results · Registry outcome 1. Horwitz et al., Statistical considerations and Table 2, including the day 43 rule.
+
+> Checked against · [Horwitz et al., Table 2 and Figures 3 and 7, published trial results](https://pmc.ncbi.nlm.nih.gov/articles/PMC9710469/)
 
 Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
@@ -9687,18 +9715,22 @@ Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) ·
 <a id="epidermal-recovery"></a>
 ### epidermal-recovery · Time course of epithelial cover, water loss and tissue mechanics
 
-**Epidermal coverage was nearly complete at eight days. Barrier recovery took about three weeks. Mechanical properties were still below baseline at day 60.** Approximate times without intervals in the abstract.
+**Epidermal coverage was nearly complete at eight days. Barrier recovery took about three weeks. Elastic and viscoelastic deformation and recovery had not returned to baseline at day 60.** Approximate times without intervals in the abstract.
 
 - Prospective study after a standardized skin injury · 32 healthy volunteers, mean age 28.6 years · Forearm skin
 - Index · Healthy volunteers · Noninfectious challenge · Multiple readouts · Skin
 - Comparison — Recovery relative to baseline across several readouts
 - Denominator — 32 participants, late visit counts unavailable in the abstract
 - Window — 60 days
-- Limits — The assessments have different units. A visually covered area may remain abnormal on a permeability or deformation test. The study did not follow infection.
+- Limits — Visible cover returned before barrier function. The assessments use different units, and a covered area can still differ from baseline on a mechanical test. Infection was not a study outcome.
 
 [Kottner 2013](SOURCES.md#23924838) · PMID-23924838 · [PMID 23924838](https://pubmed.ncbi.nlm.nih.gov/23924838/)
 
-Abstract · Abstract, Results
+Abstract and doctoral thesis · Kottner abstract, Results, for the time points and mechanical properties. Wallblom, p. 48, reference 73, for the delay in barrier recovery after epithelial closure.
+
+> Catalog note · Wallblom cites Kottner for the sequence of epithelial closure followed by barrier recovery. The thesis distinguishes this published observation from measurements in its own study. The visit times and the late mechanical findings still come from Kottner’s abstract.
+
+> Checked against · [Wallblom, doctoral thesis, p. 48, last paragraph and reference 73 on PDF p. 93](https://lucris.lub.lu.se/ws/portalfiles/portal/264074265/Avhandling_Karl_Wallblom_LUCRIS.pdf#page=50)
 
 Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
@@ -13106,9 +13138,11 @@ Questions · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing
 
 Registry results · Posted outcome 1, eosinophils, row denominators and ANCOVA description.
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The journal report has a separate correction. Only the primary registry results are extracted here. The numerical scope of the journal correction was not verified.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. All estimates here come from the registry.
 
-> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts.
+> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable.
+
+> Checked against · [EMA assessment of tezepelumab, p. 67, Figure 19 and surrounding text · cascade-eos, cascade-neut](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=67) · [Diver et al., corrected report, Figure 2A, Table 2 and adverse events · cascade-eos, cascade-neut, cascade-nose](https://doi.org/10.1016/S2213-2600(21)00226-5)
 
 Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
 
@@ -13130,9 +13164,11 @@ Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-c
 
 Registry results · Posted outcome 1, neutrophils, row denominators and ANCOVA description.
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The journal report has a separate correction. Only the primary registry results are extracted here. The numerical scope of the journal correction was not verified.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. All estimates here come from the registry.
 
-> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts.
+> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable.
+
+> Checked against · [EMA assessment of tezepelumab, p. 67, Figure 19 and surrounding text · cascade-eos, cascade-neut](https://www.ema.europa.eu/en/documents/assessment-report/tezspire-epar-public-assessment-report_en.pdf#page=67) · [Diver et al., corrected report, Figure 2A, Table 2 and adverse events · cascade-eos, cascade-neut, cascade-nose](https://doi.org/10.1016/S2213-2600(21)00226-5)
 
 Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
 
@@ -13141,22 +13177,24 @@ Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-c
 <a id="cascade-epithelium"></a>
 ### cascade-epithelium · Change in the fraction of bronchial epithelium judged intact
 
-**Adjusted geometric mean ratios of the final to initial intact fraction were 0.87 vs 0.84.** Group 90% CIs 0.61–1.23 and 0.59–1.19. No contrast interval posted.
+**Adjusted geometric mean ratios of the final to initial intact fraction were 0.87 vs 0.84.** Group 90% CIs 0.61–1.23 and 0.59–1.19. No contrast interval was posted for the registry ratio.
 
 - Randomized placebo-controlled trial · Adults with uncontrolled asthma in the CASCADE bronchial biopsy study · Bronchial biopsy
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Airway
 - Comparison — Tezepelumab versus placebo
 - Denominator — 45 vs 46 evaluable for integrity among 59 vs 57 in the safety groups
 - Window — Baseline to end of treatment at week 28, extended up to week 48 during the pandemic
-- Limits — The ratios are relative changes in a fraction. They are neither absolute percentages of intact lining nor a measure of transport through it.
+- Limits — A ratio compares the final intact fraction with its starting value. The article gives the difference in percentage points on a separate scale. Neither analysis measures transport through the lining.
 
 [CASCADE](SOURCES.md#nct03688074) · NCT03688074 · [NCT03688074](https://clinicaltrials.gov/study/NCT03688074?tab=results)
 
-Registry results · Posted outcome 3, intact epithelium row.
+Registry results · Posted outcome 3, intact epithelium row, including the paired sample counts. Table 2 of the article gives the same counts but analyzes absolute changes.
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The journal report has a separate correction. Only the primary registry results are extracted here. The numerical scope of the journal correction was not verified.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. All estimates here come from the registry.
 
-> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts.
+> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable.
+
+> Checked against · [Table 2 of the corrected article uses absolute change in epithelial integrity · cascade-epithelium](https://www.sciencedirect.com/science/article/pii/S2213260021002265)
 
 Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
 
@@ -13253,20 +13291,22 @@ Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#a
 <a id="amg-volume"></a>
 ### amg-volume · Difference in the late fall in FEV₁ after an allergen assessment
 
-**The maximum fall was 34.0% smaller with active treatment on day 42 and 45.9% smaller on day 84. Posted adjusted differences in the signed changes were 7.65 and 9.91 percentage points.** 95% CIs for the absolute contrasts −1.30 to 16.60 and 1.59 to 18.23 points, respectively. P = .09 and .02.
+**The maximum fall was 34.0% smaller with active treatment at day 42 and 45.9% smaller at day 84. The paper reports falls of 11.7% vs 21.6% at day 84. Posted adjusted differences were 7.65 and 9.91 percentage points.** 95% CIs for the absolute contrasts −1.30 to 16.60 and 1.59 to 18.23 points, respectively. P = .09 and .02.
 
 - Randomized placebo-controlled trial · Adults with mild allergic asthma in the AMG 157 study · Lung
 - Index · Immunomodulatory therapy · Noninfectious challenge · Functional challenge outcome · Lung
 - Comparison — Tezepelumab versus placebo
 - Denominator — 31 randomized, 16 active and 15 placebo. At days 42 and 84 the registry lists 15 vs 15 and 14 vs 12 for this outcome.
 - Window — Late response on study days 42 and 84
-- Limits — The paper expresses relative attenuation. The posted analysis expresses the same measurements in percentage points adjusted for baseline. Positive values mean less decline. The visits reuse participants.
+- Limits — Positive adjusted contrasts mean less decline. The paper expresses relative attenuation. The registry also lists observed means that differ from the article values. The visit counts do not resolve who provided both measurements.
 
 [Gauvreau 2014](SOURCES.md#24846652) · NCT01405963 · [PMID 24846652](https://pubmed.ncbi.nlm.nih.gov/24846652/)
 
-Abstract and registry results · Abstract, late response and Methods. Evaluable counts, contrasts and intervals from NCT01405963, outcome 1.
+Article results and figures · Gauvreau et al., Results on participants, early and late responses and Figure 2. NCT01405963, outcome 1 for visit counts, adjusted contrasts and intervals.
 
-> Catalog note · The article abstract and the matching registry give different scales for the same late response. The registration and its baseline table identify the population. The analysis unit is a participant at a visit.
+> Catalog note · The article abstract and the matching registry give different scales for the same late response. The registration and its baseline table identify the population. The analysis unit is a participant at a visit. The trial enrolled 31 adults and 27 completed follow-up. The journal describes one AMG 157 recipient withdrawing before the late response. At day 84, the registry shows one fewer placebo measurement in the late than the early analysis and equal active counts. The reasons for this difference remain unclear. Reported contrasts and observed group means also use different analyses.
+
+> Checked against · [NCT01405963, early and late measurements, posted outcomes 6 and 1](https://clinicaltrials.gov/study/NCT01405963?tab=results)
 
 Questions · [Airflow early and late in an allergic response](ATLAS.md#allergen-time)
 
@@ -13282,11 +13322,13 @@ Questions · [Airflow early and late in an allergic response](ATLAS.md#allergen-
 - Comparison — Tezepelumab versus placebo
 - Denominator — 15 vs 15 at day 42 and 14 vs 13 at day 84
 - Window — Early response on study days 42 and 84
-- Limits — This was a secondary early response. A positive difference means less decline. One additional placebo recipient contributed to the early compared with the late result on day 84.
+- Limits — A positive contrast means a smaller fall. The registry includes one more placebo measurement in the early analysis than in the late analysis at day 84. The paper describes an active recipient withdrawing before a late measurement. The summaries cannot match people across analyses.
 
 [AMG 157 asthma trial](SOURCES.md#nct01405963) · NCT01405963 · [NCT01405963](https://clinicaltrials.gov/study/NCT01405963?tab=results)
 
 Registry results · Posted outcome 6, visit-specific counts and treatment contrasts.
+
+> Checked against · [Gauvreau et al., Results on study completion and late responses](https://www.nejm.org/doi/full/10.1056/NEJMoa1402895)
 
 Questions · [Airflow early and late in an allergic response](ATLAS.md#allergen-time)
 
@@ -15005,20 +15047,22 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 [Measurement index and dictionary terms](MEASURES.md#liver-tetramer)
 
 <a id="cmv-central"></a>
-### cmv-central · Central memory phenotype among CMV-specific CD8 cells
+### cmv-central · Recovery of CMV-specific CD8 cells by day-30 central memory group
 
-**The lower day-30 central memory group showed poorer reconstitution of CMV-specific CD8 cells over the first six months.** Longitudinal comparison P = .026. No common effect interval extracted.
+**The group with fewer central memory cells on day 30 showed slower recovery of the broader CMV-specific CD8 population over the first six months.** Difference in slopes over time, P = .026. The study does not give an interval for that difference here.
 
 - Assessment of a phenotype within CMV-binding CD8 cells · Recipients of allogeneic blood-forming cell grafts followed prospectively · Peripheral blood
 - Index · Acquired dysfunction · Functional test on a sample · Cell state or expression · Blood or serum
 - Comparison — Lower versus higher early central memory subset
 - Denominator — 107 recipients aged 2–57 who survived more than three months. Day-30 comparison of 54 in the lower group and 53 in the higher group.
 - Window — Day 30 and cellular recovery through month six
-- Limits — The multimer identifies a defined binding population. Memory phenotype adds a second criterion and does not establish target lysis.
+- Limits — The grouping measure is one subset of the population followed over time. The comparison concerns a trajectory across visits. A difference at the final visit alone would answer a separate question.
 
 [Liu 2016](SOURCES.md#27311748) · CMV-CENTRAL · [PMID 27311748](https://pubmed.ncbi.nlm.nih.gov/27311748/)
 
-Article and table excerpts · Eligibility and Table 1, response over six months and Figure 3
+Article and tables · Liu et al., Eligibility and Table 1, Results on reconstitution over six months and Figure 5A. Figure 3D concerns the day-30 comparison.
+
+> Catalog note · The cohort required survival beyond three months. The day-30 blood measurement could come after the first recorded episode. Figure 4 shows the combined clinical endpoint. Figure 5A compares the trajectory of the broader CD8 population over six months. Figure 5B concerns its central memory subset.
 
 > Checked against · [Cohort and episodes, Tables 1–2](https://www.journalofinfection.com/article/S0163445316301190/pdf#page=3) · [Day-30 comparison](https://www.journalofinfection.com/article/S0163445316301190/pdf#page=5)
 
@@ -18932,15 +18976,15 @@ Questions · [Timing of reactivation](ATLAS.md#zoster-order)
 - Comparison — Initial antibody response compared with the reference range
 - Denominator — Tested subset of a 17-person series with six diagnoses. The thesis gives no count for this first assessment.
 - Window — After the first diagnostic immunization
-- Limits — Total antibody activity can recover while its class distribution remains unusual. The pooled result cannot establish who was tested or how responses varied across the six diagnoses.
+- Limits — The thesis describes the overall response. The paper reports an initially low-normal IgM result in one UNG example and an early value in range that failed to rise in a CD40 ligand example. A weak response over time does not mean every measurement fell below range.
 
 [Renner 2021](SOURCES.md#33276124) · PMID-33276124 · [PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/)
 
-Abstract and author thesis · Krätz, thesis pp. 17 and 19, German and English summaries of the second paper. Article, Subjects for the entire cohort.
+Abstract and author thesis · Krätz thesis pp. 17 and 19 for the pooled result. Renner et al., Subjects for the entire cohort and Figure 1E discussion citing references 29–30 for two examples.
 
-> Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis.
+> Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis. Citation excerpts from Renner’s paper describe responses for individual diagnoses. They appear under the Renner title on pages for papers cited as references 28, 29–30 and 56. These excerpts can change with the public display. The three illustrative examples do not give a subgroup denominator. The AID-specific fractions still come from the abstract.
 
-> Checked against · [Krätz thesis, summaries on pages 17 and 19 · switch-initial](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Publisher, Subjects and reference to Table 1 · Study context only](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
+> Checked against · [Krätz thesis, summaries on pages 17 and 19 · switch-initial, switch-series, switch-test](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Renner et al., Subjects and Concluding remarks, memory subsets across diagnoses · switch-series, switch-test, switch-initial](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981) · [Renner et al., Figure 1E discussion in citations to references 29–30, different antibody responses in CD40 ligand and UNG deficiency · switch-test, switch-initial](https://www.researchgate.net/figure/Mutations-of-the-CD40L-Gene-and-Immunostaining-Types-in-Patients-With-XHIM_tbl1_13538694)
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
@@ -19185,6 +19229,124 @@ Abstract and conference results · ACR 2009, report 1612, p. 1323, table of rela
 Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
 
 [Measurement index and dictionary terms](MEASURES.md#arthritis-joints-esr)
+
+<a id="cord-expanded-treated"></a>
+### cord-expanded-treated · Neutrophil engraftment by graft received
+
+**The cumulative incidence of engraftment was 96% vs 89%. Median times were 10 vs 20 days.** The 95% intervals for the median times were 8–13 and 18–24 days. The report gives P &lt; .001 for the time comparison.
+
+- As-treated analysis within a randomized trial · People with hematologic cancers in an international cord blood transplant trial · Circulating neutrophils
+- Index · Acquired dysfunction · Reconstitution or replacement · Cell abundance · Blood or serum
+- Comparison — Omidubicel versus standard cord blood, classified by the graft received
+- Denominator — 52 omidubicel and 56 standard cord blood recipients in the as-treated analysis
+- Window — Through day 42 after transplantation
+- Limits — Of 125 people assigned, 117 received a transplant by day 90 after randomization and could be grouped by assignment. The 108 analyzed by graft received include one person assigned to omidubicel who received standard cord blood. Selection after assignment can change the comparison.
+
+[Horwitz 2021](SOURCES.md#34157093) · NCT02730299 · [PMID 34157093](https://pubmed.ncbi.nlm.nih.gov/34157093/)
+
+Article results and figures · Horwitz et al., Figure 1 and Statistical considerations for the three analysis groups. Hematopoietic recovery, Figure 3A and text. Compare Table 2 for results by assignment.
+
+> Catalog note · The published study and NCT02730299 describe one trial. The main analysis retained all 125 people as assigned. By day 90, 117 had received a transplant. The authors also show neutrophil recovery and infection density by graft received in 108 recipients. The printed hospital-free range for controls ends at 84 days and the registry range ends at 79 days. The reason is unclear.
+
+> Checked against · [Blood, Table 2, Figures 3 and 7 and statistical considerations](https://ashpublications.org/blood/article-pdf/138/16/1429/1828387/bloodbld2021011719.pdf) · [Figure 1, participant flow and crossover](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/965be93c933e/gr1.jpg) · [Figure 3, engraftment by graft received](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/250f984d9dda/gr3.jpg) · [Figure 7, first events and repeated infections](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/017bac19a10d/gr7.jpg)
+
+Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+
+[Measurement index and dictionary terms](MEASURES.md#cord-expanded-treated)
+
+<a id="amg-observed"></a>
+### amg-observed · Observed mean percentage change in FEV₁ at the largest late fall
+
+**The registry shows −16.949% vs −20.645% at day 42 and −12.064% vs −19.366% at day 84.** Standard deviations in percentage points were 14.209 vs 11.554 at day 42 and 9.131 vs 14.686 at day 84.
+
+- Randomized placebo-controlled trial · Adults with mild allergic asthma in the AMG 157 study · Lung
+- Index · Immunomodulatory therapy · Noninfectious challenge · Functional challenge outcome · Lung
+- Comparison — Tezepelumab versus placebo
+- Denominator — Tezepelumab and placebo groups, 15 vs 15 at day 42 and 14 vs 12 at day 84
+- Window — Three to seven hours after the assessment on days 42 and 84
+- Limits — Subtracting these observed group means cannot recover the reported adjusted contrast. The authors accounted for baseline and repeated visits. The day 84 counts come from the late response row.
+
+[AMG 157 asthma trial](SOURCES.md#nct01405963) · NCT01405963 · [NCT01405963](https://clinicaltrials.gov/study/NCT01405963?tab=results)
+
+Registry results · NCT01405963, outcome 1, day 42 and day 84 rows, means and standard deviations. Read placebo second here. The adjusted results are in the separate analysis fields.
+
+> Checked against · [Gauvreau et al., Results on study completion and late responses](https://www.nejm.org/doi/full/10.1056/NEJMoa1402895)
+
+Questions · [Airflow early and late in an allergic response](ATLAS.md#allergen-time)
+
+[Measurement index and dictionary terms](MEASURES.md#amg-observed)
+
+<a id="capita-3-activity"></a>
+### capita-3-activity · Serotype 3 opsonophagocytic activity over two years
+
+**Geometric mean titers were 8 vs 8 before vaccination, 59 vs 8 at one month, 19 vs 8 at one year and 13 vs 7 at two years.** At one month, 95% CIs were 54.0–64.8 and 7.5–8.3. At two years they were 12.0–13.9 and 7.0–7.7. These intervals describe groups separately.
+
+- CAPiTA nested immunogenicity study · Vaccine-naive adults aged 65 and older in the Netherlands, including an 80-plus stratum · Serum
+- Index · Healthy volunteers · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — 13-valent pneumococcal conjugate vaccine versus placebo and baseline
+- Denominator — Valid activity results for vaccine vs placebo at baseline, month 1, month 12 and month 24 were 966 vs 962, 948 vs 942, 928 vs 924 and 915 vs 904.
+- Window — Before and 1, 12 and 24 months after vaccination
+- Limits — The paper lists 12 as the quantification limit. Values below it received a substitute, so a mean can fall below 12. The methods and Table 4 specify half the quantification limit. Table 2 says half the detection limit. The group means do not define an individual threshold.
+
+[van Deursen 2017](SOURCES.md#29017280) · NCT00744263 · [PMID 29017280](https://pubmed.ncbi.nlm.nih.gov/29017280/)
+
+Article and tables · van Deursen et al., Immunogenicity Analyses, Table 2, serotype 3 and footnotes a–d, and Figure 2. Compare the footnote on low values in Table 4.
+
+> Catalog note · This report analyzes the immunogenicity subset of NCT00744263. Tables 2 and 3 give numbers with a valid result for a given serotype and visit. The fold changes use paired results. We show serotype 3 because the earlier 30-person study also assessed it. The two studies used different assays.
+
+> Checked against · [Table 2, visit counts, geometric means and footnote on low values](https://academic.oup.com/view-large/96465687)
+
+Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#capita-3-activity)
+
+<a id="capita-3-binding"></a>
+### capita-3-binding · Serotype 3 IgG concentration over two years
+
+**Geometric means in μg/mL were 0.44 vs 0.47 before vaccination, 1.35 vs 0.45 at one month, 0.70 vs 0.42 at one year and 0.53 vs 0.34 at two years.** At one month the 95% CIs were 1.25–1.45 and 0.42–0.49 μg/mL. At two years they were 0.49–0.57 and 0.31–0.37 μg/mL.
+
+- CAPiTA nested immunogenicity study · Vaccine-naive adults aged 65 and older in the Netherlands, including an 80-plus stratum · Serum
+- Index · Healthy volunteers · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — 13-valent pneumococcal conjugate vaccine versus placebo and baseline
+- Denominator — Valid IgG results for vaccine vs placebo at baseline, month 1, month 12 and month 24 were 940 vs 941, 965 vs 936, 921 vs 888 and 902 vs 861.
+- Window — Before and 1, 12 and 24 months after vaccination
+- Limits — These are binding concentrations. The separate activity assay has different units and denominators. Their group means do not establish whether both changed together within a participant.
+
+[van Deursen 2017](SOURCES.md#29017280) · NCT00744263 · [PMID 29017280](https://pubmed.ncbi.nlm.nih.gov/29017280/)
+
+Article and tables · van Deursen et al., Immunogenicity Analyses and Table 3, serotype 3, visit-specific concentrations and footnotes a–d.
+
+> Catalog note · This report analyzes the immunogenicity subset of NCT00744263. Tables 2 and 3 give numbers with a valid result for a given serotype and visit. The fold changes use paired results. We show serotype 3 because the earlier 30-person study also assessed it. The two studies used different assays.
+
+> Checked against · [Table 2, visit counts, geometric means and footnote on low values](https://academic.oup.com/view-large/96465687)
+
+Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#capita-3-binding)
+
+<a id="bee-aligned"></a>
+### bee-aligned · Antibody response at the same scheduled interval from the last dose
+
+**Response was 89.5% with two-dose CpG (145/162), 96.9% with three-dose CpG (156/161) and 57.5% with three-dose alum (88/153). Stratified differences were 32.3, 38.8 and 7.2 percentage points in comparison order.** Two-sided 97.5% CIs in percentage points were 21.3–42.3, 28.9–48.1 and 0.7–14.2, respectively.
+
+- Group A contrasts from the trial registry · Adults with treated HIV included in randomized group A · Serum
+- Index · Acquired dysfunction · Vaccine probe · Response classification · Blood or serum
+- Comparison — Two-dose CpG vs three-dose alum, three-dose CpG vs three-dose alum, then three-dose vs two-dose CpG
+- Denominator — 162, 161 and 153 observed results in the three scheduled visit windows
+- Window — 48 weeks after the last planned dose, week 52 for two doses and week 72 for three doses
+- Limits — The contrasts account for sex at birth and diabetes. Subtracting the rounded percentages ignores that stratification. The three-dose groups contribute the same visits as in the week 72 analysis. Timing follows the scheduled dates even when a dose was late.
+
+[BEe-HIVe](SOURCES.md#nct04193189) · NCT04193189 · [NCT04193189](https://clinicaltrials.gov/study/NCT04193189?tab=results)
+
+Registry results · NCT04193189, outcome 3, weeks 52 and 72, and the three group A statistical analyses at 48 weeks after the last scheduled vaccination. Counts calculated from outcome 4 at those visits.
+
+> Catalog note · Group A includes adults with prior nonresponse. Group B is separate. Outcome 1 uses intervals from completion of vaccination. Outcomes 3 and 4 use scheduled visit windows, even for delayed vaccinations. At week 72 the registry has 473 observations in group A. The journal reports 524. The reason for the different counts remains unclear. At week 72, outcome 4 counts 45, 77 and 15 two-dose participants in the three response categories. That sum divided by 159 gives 86.16%. Outcome 3 prints 86.1%. Both values are retained.
+
+> Checked against · [Group A analysis plan, pp. 20–21, timing of comparisons and handling of repeated measurements](https://cdn.clinicaltrials.gov/large-docs/89/NCT04193189/SAP_003.pdf#page=20) · [Marks et al., end-of-study report, Results and figure](https://jamanetwork.com/journals/jama/fullarticle/2835910)
+
+Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
+
+[Measurement index and dictionary terms](MEASURES.md#bee-aligned)
 
 ## PATHOGEN
 
@@ -20955,18 +21117,22 @@ Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
 <a id="skin-series-infection"></a>
 ### skin-series-infection · Serious infectious complications during observation
 
-**One probable pneumonia death was described two months after starting therapy. Investigators reported no evidence of CMV reactivation.** Descriptive result. No interval was extracted.
+**One of 18 had a pneumonia entry. The authors describe death from respiratory distress after two months of therapy and considered pneumonia probable. They found no evidence of CMV reactivation.** Descriptive result. No interval was extracted.
 
 - Treated case series with paired tissue assessments · Patients with refractory leukemic cutaneous T-cell lymphoma · Respiratory disease and clinical surveillance
 - Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Recorded clinical history · Broad infection grouping · Therapy or care strategy · One series or uncontrolled exposure
 - Comparison — Events described in the treated group
-- Denominator — 18 patients in the treatment series
+- Denominator — 18 patients aged 59–86 years in the treatment series
 - Window — Treatment and subsequent observation, without a common surveillance duration
 - Limits — This patient had substantial prior lung disease. Participants received prophylaxis, and observation was neither randomized nor designed to measure protection by residual skin cells.
 
 [Clark 2012](SOURCES.md#22261031) · CLARK-CTCL · [PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/)
 
-Article and figures · Clinical response and infections surrounding Table I
+Article results and figures · Table I, Infection column, and accompanying Results on clinical response, pulmonary history and CMV.
+
+> Catalog note · Table I lists 18 people aged 59–86. The infection column contains one pneumonia entry. The clinical narrative describes the diagnosis as probable. The remaining skin cell analyses used subsets of this treatment series.
+
+> Checked against · [Clark et al., author manuscript, Table I, clinical response and infections](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/#T1) · [Clark et al., Figure 2, blood and skin lymphocytes](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/#F2)
 
 Clinical setting · [Immune intervention during cancer care](SETTINGS.md#malignancy)
 
@@ -21598,11 +21764,13 @@ Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
 - Comparison — 13-valent conjugate vaccine versus placebo
 - Denominator — 84,496 enrolled, 42,240 received vaccine and 42,256 placebo. Case exclusions for the per-protocol analysis were endpoint specific.
 - Window — Mean 3.97 years
-- Limits — This is a serotype-specific endpoint. The published confidence level differs from the invasive-disease comparison.
+- Limits — The per-protocol analysis excludes some episodes after changes in immune status or other eligibility criteria. The confidence level accounts for interim and final testing. The modified analysis counts more cases in both groups.
 
 [Bonten 2015](SOURCES.md#25785969) · NCT00744263 · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/)
 
-Article and table excerpts · Figure 1, Statistical Analysis and efficacy results by endpoint
+Article and tables · Bonten et al., Efficacy, Figure 1 and Table 2, confirmed vaccine-type community-acquired pneumonia, first episode, per protocol.
+
+> Catalog note · The trial excluded certain events after randomization from the per-protocol analysis, including illness after a diagnosis of immunosuppression. The modified intention-to-treat analysis retains more cases. It requires symptom onset at least 14 days after vaccination. Two endpoints tested at both interim and final analyses have 95.2% intervals. Other endpoints have 95% intervals.
 
 Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
@@ -21632,7 +21800,9 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 
 [Bonten 2015](SOURCES.md#25785969) · NCT00744263 · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/)
 
-Article and table excerpts · Figure 1, Statistical Analysis and efficacy results by endpoint
+Article and tables · Bonten et al., Figure 1 and Table 2, first invasive episode involving a vaccine serotype, per protocol.
+
+> Catalog note · The trial excluded certain events after randomization from the per-protocol analysis, including illness after a diagnosis of immunosuppression. The modified intention-to-treat analysis retains more cases. It requires symptom onset at least 14 days after vaccination. Two endpoints tested at both interim and final analyses have 95.2% intervals. Other endpoints have 95% intervals.
 
 Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
@@ -21645,7 +21815,7 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 [Measurement index and dictionary terms](MEASURES.md#capita-invasive)
 
 <a id="capita-all"></a>
-### capita-all · Community-acquired pneumonia from any cause
+### capita-all · First community-acquired pneumonia from any cause
 
 **747 versus 787 people. Vaccine efficacy 5.1%.** 95% CI −5.1 to 14.2%.
 
@@ -21654,11 +21824,13 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 - Comparison — 13-valent conjugate vaccine versus placebo
 - Denominator — 42,240 received vaccine and 42,256 received placebo. Modified intention-to-treat analysis.
 - Window — Mean 3.97 years
-- Limits — Both case definition and analysis population differ from the primary per-protocol comparison. The interval includes zero.
+- Limits — The modified analysis includes nonpneumococcal illness as well as pneumococcal pneumonia of any serotype. The interval includes zero. These cases overlap the narrower pneumonia endpoints.
 
 [Bonten 2015](SOURCES.md#25785969) · NCT00744263 · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/)
 
-Article and table excerpts · Figure 1, Statistical Analysis and efficacy results by endpoint
+Article and tables · Bonten et al., Table 2, first episode from any cause in the modified intention-to-treat analysis.
+
+> Catalog note · The trial excluded certain events after randomization from the per-protocol analysis, including illness after a diagnosis of immunosuppression. The modified intention-to-treat analysis retains more cases. It requires symptom onset at least 14 days after vaccination. Two endpoints tested at both interim and final analyses have 95.2% intervals. Other endpoints have 95% intervals.
 
 Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
@@ -22857,7 +23029,7 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 <a id="siga-registry"></a>
 ### siga-registry · At least one coded infection in hospital care
 
-**36.1% vs 18.8% had at least one hospital-recorded infection. The authors reported a prevalence ratio of 2.4.** Reported 95% CI 2.2–2.6. The displayed percentages alone give a crude ratio near 1.92. The abstract does not resolve the difference.
+**36.1% vs 18.8% had at least one hospital-recorded infection. The authors reported a prevalence ratio of 2.4.** Reported 95% CI 2.2–2.6. Dividing the printed percentages gives 1.92. Their crude odds ratio is 2.44. The two calculations have different meanings and cannot identify the authors’ method.
 
 - Nationwide linkage to inpatient and hospital outpatient records · People with serum IgA below 0.07 g/L in six Swedish university hospitals and matched population controls · Hospital diagnoses
 - Index · Laboratory-defined immune state · Clinical follow-up · Clinical history · Records, registry or codes · Broad infection grouping · Timing uncertain · Observational groups
@@ -22868,9 +23040,11 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
 [Ludvigsson 2016](SOURCES.md#26739713) · SWEDEN-IGA · [PMID 26739713](https://pubmed.ncbi.nlm.nih.gov/26739713/)
 
-Abstract · Abstract, Methods and Results on hospital diagnosis codes
+Abstract and secondary review · Ludvigsson abstract, Methods and Results for control count, hospital diagnosis codes, percentages and interval. Ahmadiafshar et al., p. 25, reference 13 for the Swedish cohort size and reported ratio of 2.4.
 
-> Catalog note · The stated prevalence ratios for any and respiratory infection differ from division of the printed percentages. The abstract does not establish whether the differences reflect modeling or a reporting issue. Laboratory ascertainment and clinical record periods can overlap.
+> Catalog note · The stated prevalence ratios for any and respiratory infection differ from division of the printed percentages. The abstract does not establish whether the differences reflect modeling or a reporting issue. Laboratory ascertainment and clinical record periods can overlap. Ahmadiafshar et al. repeat both Swedish prevalence ratios in the discussion of a separate Iranian series. Neither source identifies why the displayed percentages yield different crude ratios. Computing odds ratios from the rounded percentages gives approximately 2.44 and 3.22. This arithmetic resemblance cannot establish which measure the authors estimated.
+
+> Checked against · [Ahmadiafshar et al., discussion on p. 25, reference 13 on p. 27](https://publish.kne-publishing.com/index.php/IGJ/article/download/8386/10397/12588#page=4)
 
 Clinical setting · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
@@ -26991,20 +27165,20 @@ Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 
 **Eight of nine versus none of 71 met the clinical definition. Seven of the eight clinical cases were confirmed serologically.** Reported Fisher test P &lt; .0001. This comparison uses a cutoff chosen from the same cases.
 
-- Retrospective outbreak study using archived donations · Boston University blood donors selected for an outbreak investigation. The comparison included 77 residence hall donors and three additional nonresident cases. · Archived serum linked to clinical assessment
+- Retrospective outbreak study using archived donations · Boston University donors in an outbreak investigation. The 80 included 77 donors from two residence towers and three cases from other dormitories. · Archived serum linked to clinical assessment
 - Index · Community cohort · Blood with paired assessment · Symptomatic illness · Clinical assessment · Viral · Earlier immune marker · Marker-defined groups
 - Comparison — Lower versus higher of the study-defined baseline neutralization groups
 - Denominator — 80 donors in the reported comparison, nine in the lower and 71 in the higher group
 - Window — University outbreak, January 28 to March 20, 1985
-- Limits — The investigators used the highest result among cases to divide the groups. The separation is descriptive and cannot validate that cutoff. Three nonresident cases were included by design. One clinical case lacked confirmatory serum.
+- Limits — The investigators used the highest result among cases to divide the groups. The separation is descriptive and cannot validate that cutoff. Three cases from other dormitories were included by design. One clinical case lacked confirmatory serum.
 
 [Chen 1990](SOURCES.md#2230231) · MEASLES-DONORS · [PMID 2230231](https://pubmed.ncbi.nlm.nih.gov/2230231/)
 
-Article and table excerpts · Methods, case definition and donor selection. Results, comparison of cases and noncases.
+Article and tables · Chen et al., Study Population and case definition, Results on cases and noncases, including the highest titer among cases and the Fisher test.
 
-> Catalog note · The abstract implies detectable neutralization throughout the lower group. The detailed Results explicitly describe one case with undetectable neutralization. The atlas uses the Results and dates the donations against the outbreak and rash separately.
+> Catalog note · The abstract implies detectable neutralization throughout the lower group. The detailed Results explicitly describe one case with undetectable neutralization. The atlas uses the Results and dates the donations against the outbreak and rash separately. The final 80 included 37 and 40 donors from two targeted residence towers plus three cases from other residences. The study separately describes excluding one confirmed case with a donation only three days before rash. These are selected donors, not a sample for estimating the campus attack rate.
 
-> Checked against · [Article text and tables](https://www.researchgate.net/publication/20926293_Measles_Antibody_Reevaluation_of_Protective_Titers)
+> Checked against · [Journal of Infectious Diseases, pp. 1036–1042](https://doi.org/10.1093/infdis/162.5.1036)
 
 Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
 
@@ -27019,20 +27193,20 @@ Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
 <a id="measles-workplace"></a>
 ### measles-workplace · Laboratory-confirmed measles in a workplace
 
-**Of eight cases, six had been vaccinated twice, one once and one was unvaccinated. The estimated effectiveness of two doses was 52%.** 95% CI −207% to 93%.
+**Eight cases were PCR-confirmed. Cases occurred in 6/50 twice-vaccinated staff (12%), 1/4 unvaccinated staff (25%) and 1/8 once-vaccinated staff. Estimated effectiveness for two doses was 52%.** 95% CI −207% to 93%.
 
 - Outbreak investigation with stored and convalescent samples · Healthcare workers at a Dutch hospital during a measles outbreak · Clinical and laboratory follow-up
 - Index · Community cohort · Clinical follow-up · New event · Clinical and laboratory criteria · Viral · Community or other follow-up · Observational groups
 - Comparison — Two prior vaccine doses compared with no vaccination in the outbreak study
-- Denominator — 106 potentially exposed staff in the effectiveness analysis. Eight laboratory-confirmed cases in the investigation.
+- Denominator — 106 staff potentially exposed. The analysis included 83 born after 1965. It compared 50 twice-vaccinated with four unvaccinated staff for the two-dose estimate.
 - Window — Weeks 12–20 of 2014
-- Limits — The wide interval permits markedly different effects. Vaccination history among cases is not the fraction affected among vaccinated staff. This estimate should not be generalized to other populations.
+- Limits — The estimate uses one minus the ratio of 12% to 25%. The four unvaccinated workers had a higher median age and only one had measles. Vaccination status was unknown in 19 of the 83. The wide interval includes effects in either direction.
 
 [Hahné 2016](SOURCES.md#27923955) · NL-MEASLES-2014 · [PMID 27923955](https://pubmed.ncbi.nlm.nih.gov/27923955/)
 
-Article result excerpt · Results, case descriptions, Table 1 and abstract, vaccine effectiveness
+Article and tables · Hahné et al., Results on the eight healthcare workers, Table 1 and Estimated Vaccine Effectiveness, age restriction, vaccination groups and attack rates.
 
-> Catalog note · A workplace outbreak with small numbers of clinical cases and limited pre-illness specimens. The estimate of vaccine effectiveness has a very broad interval.
+> Catalog note · A workplace outbreak with small numbers of clinical cases and limited pre-illness specimens. The estimate of vaccine effectiveness has a very broad interval. The abstract and the Results use different levels of detail about who contributed to the comparison. Of 106 potentially exposed workers, 83 were born after 1965. The vaccination groups numbered four with no doses, eight with one, 50 with two, two with three and 19 with unknown status. The two-dose estimate uses 54 people.
 
 Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
 
@@ -28730,13 +28904,15 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 - Comparison — Detectable vs undetectable cellular response at the later assessment
 - Denominator — 37 tested for viral detection. Fourteen assessed after day 100 in the comparison.
 - Window — Test after day 100. Timing of recorded reactivation relative to testing unclear.
-- Limits — The assay may have followed reactivation. This comparison cannot establish that a preexisting response predicted an episode. The transplant type was unspecified.
+- Limits — Reactivation may have preceded the test and could itself have changed the response. Neither account establishes individual event order or the graft types of the 14 people in this comparison.
 
 [Wilson 1992](SOURCES.md#1309369) · WILSON-BMT · [PMID 1309369](https://pubmed.ncbi.nlm.nih.gov/1309369/)
 
-Abstract · Abstract, reactivation among people assessed after day 100
+Abstract and secondary review · Wilson abstract and Arvin 1996, p. 540, reference 134. Both report clinical or subclinical reactivation by cellular response after day 100.
 
-> Catalog note · Terada and colleagues give the count behind the 19% detection result. Arvin describes detections without skin lesions in this series. Neither account gives the timing of each cellular test relative to illness, or the response table after day 100.
+> Catalog note · The 37 recipients assessed for blood detection, the 12 tested before documented reactivation and the 14 in the later cellular comparison are distinct denominators. Terada gives the detection count. Arvin, a coauthor of the original report, summarizes the two cellular findings in a 1996 review of the same study. It does not show how the groups overlap or establish individual event order.
+
+> Checked against · [Arvin 1996, p. 540, paragraph on marrow transplantation, reference 134 · bmt-proliferation, bmt-reactivation, bmt-detection](https://www.sciencedirect.com/science/article/pii/S0891552005703123/pdf#page=12)
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
@@ -29532,6 +29708,8 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 
 Registry results · Posted results, outcome 2, intention-to-treat population
 
+> Checked against · [Horwitz et al., Table 2 and Figures 3 and 7, published trial results](https://pmc.ncbi.nlm.nih.gov/articles/PMC9710469/)
+
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
 [Broad groupings of infections](EVENTS.md#mixed) · Reported finding
@@ -29552,11 +29730,15 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infe
 - Comparison — Omidubicel vs standard cord blood transplantation
 - Denominator — 62 vs 63 assigned, 125 in the intention-to-treat analysis
 - Window — Randomization through day 100 after transplantation
-- Limits — The two published percentages are estimates for a combined outcome. The registry gives participant counts for this same trial. Neither report supplies a second independent group.
+- Limits — The combined endpoint counts first events after randomization. The cumulative incidence estimates and the registry counts refer to the same trial. They do not measure the frequency of repeated infections.
 
 [Horwitz 2021](SOURCES.md#34157093) · NCT02730299 · [PMID 34157093](https://pubmed.ncbi.nlm.nih.gov/34157093/)
 
-Article result excerpt · Results on infections and Figure 7A as described in text, abstract for P value
+Article results and figures · Statistical considerations, Results and Figure 7A, analysis by random assignment. Abstract for the more precise P value.
+
+> Catalog note · The published study and NCT02730299 describe one trial. The main analysis retained all 125 people as assigned. By day 90, 117 had received a transplant. The authors also show neutrophil recovery and infection density by graft received in 108 recipients. The printed hospital-free range for controls ends at 84 days and the registry range ends at 79 days. The reason is unclear.
+
+> Checked against · [Blood, Table 2, Figures 3 and 7 and statistical considerations](https://ashpublications.org/blood/article-pdf/138/16/1429/1828387/bloodbld2021011719.pdf) · [Figure 1, participant flow and crossover](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/965be93c933e/gr1.jpg) · [Figure 3, engraftment by graft received](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/250f984d9dda/gr3.jpg) · [Figure 7, first events and repeated infections](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/017bac19a10d/gr7.jpg)
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
@@ -29583,6 +29765,8 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infe
 [Gamida Cell](SOURCES.md#nct02730299) · NCT02730299 · [NCT02730299](https://clinicaltrials.gov/study/NCT02730299?tab=results)
 
 Registry results · Posted results, outcome 3, and comparison with published hospital use results
+
+> Checked against · [Horwitz et al., Table 2 and Figures 3 and 7, published trial results](https://pmc.ncbi.nlm.nih.gov/articles/PMC9710469/)
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
@@ -32136,11 +32320,15 @@ Questions · [Movement, blood counts and a changing history](ATLAS.md#adhesion-h
 - Comparison — Infancy vs later clinical history
 - Denominator — One adult reviewed at age 20
 - Window — After infancy through the record review
-- Limits — The abstract does not document comparable ascertainment across ages. Less severe episodes could still occur. This case cannot serve as an untreated control for a different patient.
+- Limits — The age-specific description comes from a single history. The review cites it for declining severity over time. Ascertainment can vary with age, and less severe illness could still occur. The course of this one person cannot define a typical trajectory.
 
 [Gazit 2010](SOURCES.md#20099014) · LAD2-ADULT-REVIEW · [PMID 20099014](https://pubmed.ncbi.nlm.nih.gov/20099014/)
 
-Abstract · Abstract, Case report
+Abstract and secondary review · Gazit abstract for the absence of severe infection after infancy and the late blood count. Rosenzweig and Holland, type 2 section, reference 22 for the direction of change over time. Hüllen et al., supplementary Table 2 for follow-up length and overlapping reports only.
+
+> Catalog note · Rosenzweig and Holland cite Gazit for a decline in infection frequency and severity over time. Hüllen et al. link the adult follow-up with earlier reports of the same person. Their table records infections across ages. Neither source supplies the original severity history by age.
+
+> Checked against · [Hüllen et al., supplementary Table 2, PDF pp. 42–43, linked reports and duration of follow-up only · Study context only](https://pure.eur.nl/ws/files/184576659/Hullen_J_Inh_Met_Dis_2021.pdf#page=42) · [Rosenzweig and Holland, leukocyte adhesion deficiency type 2, final sentence and reference 22 · lad2-lifetime](https://pmc.ncbi.nlm.nih.gov/articles/PMC3407815/#S7)
 
 Clinical setting · [Type II leukocyte adhesion deficiency](SETTINGS.md#adhesion-type-ii)
 
@@ -34190,9 +34378,11 @@ Questions · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing
 
 Registry results · Other adverse events, infections and infestations, nasopharyngitis.
 
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The journal report has a separate correction. Only the primary registry results are extracted here. The numerical scope of the journal correction was not verified.
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The article is marked corrected on 2 November 2021. The indexed notice does not establish which values changed. All estimates here come from the registry.
 
-> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts.
+> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts. Figure 19 of the EMA review agrees with the 48 vs 51 paired cell counts and the 90% intervals. Its reference to 52 weeks differs from the registry window of 28 weeks with extensions to week 48. The corrected article reports absolute changes in epithelial coverage in Table 2. The registry reports ratios. Those scales are not interchangeable.
+
+> Checked against · [Diver et al., corrected report, Figure 2A, Table 2 and adverse events · cascade-eos, cascade-neut, cascade-nose](https://doi.org/10.1016/S2213-2600(21)00226-5)
 
 Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
 
@@ -34275,6 +34465,8 @@ Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#a
 [AMG 157 asthma trial](SOURCES.md#nct01405963) · NCT01405963 · [NCT01405963](https://clinicaltrials.gov/study/NCT01405963?tab=results)
 
 Registry results · Other adverse events, infections and infestations, nasopharyngitis.
+
+> Checked against · [Gauvreau et al., Results on study completion and late responses](https://www.nejm.org/doi/full/10.1056/NEJMoa1402895)
 
 Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
 
@@ -35501,7 +35693,7 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 <a id="cmv-central-event"></a>
 ### cmv-central-event · Refractory or recurrent CMV reactivation by day-30 phenotype
 
-**37/54 (68.5%) versus 7/53 (13.2%) had refractory or recurrent CMV reactivation. The two components overlapped.** P &lt; .001. The multivariable model reports a hazard ratio of 0.207 (95% CI 0.066–0.558, P = .002) for the day-30 marker. The model reference coding is not verified here.
+**37/54 (68.5%) versus 7/53 (13.2%) had refractory or recurrent CMV reactivation. The two components overlapped.** P &lt; .001. Table 3 reports a hazard ratio of 0.207 (95% CI 0.066–0.558, P = .002) for the day-30 marker. The table lists both groups without explicitly labelling the reference.
 
 - Assessment of a phenotype within CMV-binding CD8 cells · Recipients of allogeneic blood-forming cell grafts followed prospectively · Surveillance follow-up
 - Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Viral · Care around transplantation or immune recovery · Marker-defined groups
@@ -35512,7 +35704,9 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 
 [Liu 2016](SOURCES.md#27311748) · CMV-CENTRAL · [PMID 27311748](https://pubmed.ncbi.nlm.nih.gov/27311748/)
 
-Article and table excerpts · Figures 3–4 and associated Results, Table 2 for the overlap of events
+Article and tables · Liu et al., Results on the combined outcome and Figure 4, counts by day-30 group. Table 3 gives the adjusted model. Table 2 and the accompanying text give the overlapping counts.
+
+> Catalog note · The cohort required survival beyond three months. The day-30 blood measurement could come after the first recorded episode. Figure 4 shows the combined clinical endpoint. Figure 5A compares the trajectory of the broader CD8 population over six months. Figure 5B concerns its central memory subset.
 
 > Checked against · [Cohort and episodes, Tables 1–2](https://www.journalofinfection.com/article/S0163445316301190/pdf#page=3) · [Day-30 comparison](https://www.journalofinfection.com/article/S0163445316301190/pdf#page=5)
 
@@ -39068,7 +39262,9 @@ Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
 [Bonten 2015](SOURCES.md#25785969) · NCT00744263 · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/)
 
-Article and table excerpts · Secondary efficacy results, confirmed nonbacteremic and noninvasive community-acquired pneumonia
+Article and tables · Bonten et al., Table 2, first confirmed nonbacteremic and noninvasive vaccine-type pneumonia, per protocol.
+
+> Catalog note · The trial excluded certain events after randomization from the per-protocol analysis, including illness after a diagnosis of immunosuppression. The modified intention-to-treat analysis retains more cases. It requires symptom onset at least 14 days after vaccination. Two endpoints tested at both interim and final analyses have 95.2% intervals. Other endpoints have 95% intervals.
 
 Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
@@ -39214,11 +39410,13 @@ Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 - Comparison — First qualifying reactivation versus refractory or recurrent course in the cohort
 - Denominator — 107 recipients meeting survival and immunologic eligibility criteria
 - Window — After transplantation, median follow-up 240 days, range 112–372
-- Limits — Reactivation, persistence, recurrence and clinical disease may refer to the same recipients. First events did not all occur after the day-30 measurement.
+- Limits — The 44 people with either outcome are 39 plus 28 minus the 23 counted twice. The six cases of clinical disease were among those with a refractory episode. First events could precede the day-30 measurement.
 
 [Liu 2016](SOURCES.md#27311748) · CMV-CENTRAL · [PMID 27311748](https://pubmed.ncbi.nlm.nih.gov/27311748/)
 
-Article and table excerpts · Methods on survival, Tables 1–2 and Results on initial and recurrent episodes
+Article and tables · Liu et al., survival eligibility, Tables 1–2 and Results on first episodes, persistence and recurrence. The text gives 23 of 28 recurrences with a refractory first episode.
+
+> Catalog note · The cohort required survival beyond three months. The day-30 blood measurement could come after the first recorded episode. Figure 4 shows the combined clinical endpoint. Figure 5A compares the trajectory of the broader CD8 population over six months. Figure 5B concerns its central memory subset.
 
 > Checked against · [Cohort and episodes, Tables 1–2](https://www.journalofinfection.com/article/S0163445316301190/pdf#page=3) · [Day-30 comparison](https://www.journalofinfection.com/article/S0163445316301190/pdf#page=5)
 
@@ -40167,7 +40365,7 @@ Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
 <a id="siga-respiratory"></a>
 ### siga-respiratory · Respiratory infection codes
 
-**17.8% vs 6.3% had a respiratory diagnosis. The reported prevalence ratio was 3.2.** No interval for the respiratory outcome in the abstract. The crude ratio from the displayed percentages is about 2.83.
+**17.8% vs 6.3% had a respiratory diagnosis. The reported prevalence ratio was 3.2.** No interval for this outcome in the abstract. Dividing the printed percentages gives 2.83. Their crude odds ratio is 3.22. This calculation cannot establish how the authors obtained 3.2.
 
 - Nationwide linkage to inpatient and hospital outpatient records · People with serum IgA below 0.07 g/L in six Swedish university hospitals and matched population controls · Hospital diagnoses
 - Index · Laboratory-defined immune state · Clinical follow-up · Clinical history · Records, registry or codes · Syndrome without specified cause · Timing uncertain · Observational groups
@@ -40178,9 +40376,11 @@ Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
 
 [Ludvigsson 2016](SOURCES.md#26739713) · SWEDEN-IGA · [PMID 26739713](https://pubmed.ncbi.nlm.nih.gov/26739713/)
 
-Abstract · Abstract, respiratory infection comparison
+Abstract and secondary review · Ludvigsson abstract for the controls, percentages and respiratory diagnoses. Ahmadiafshar et al., p. 25, reference 13, respiratory tract infection ratio of 3.2.
 
-> Catalog note · The stated prevalence ratios for any and respiratory infection differ from division of the printed percentages. The abstract does not establish whether the differences reflect modeling or a reporting issue. Laboratory ascertainment and clinical record periods can overlap.
+> Catalog note · The stated prevalence ratios for any and respiratory infection differ from division of the printed percentages. The abstract does not establish whether the differences reflect modeling or a reporting issue. Laboratory ascertainment and clinical record periods can overlap. Ahmadiafshar et al. repeat both Swedish prevalence ratios in the discussion of a separate Iranian series. Neither source identifies why the displayed percentages yield different crude ratios. Computing odds ratios from the rounded percentages gives approximately 2.44 and 3.22. This arithmetic resemblance cannot establish which measure the authors estimated.
+
+> Checked against · [Ahmadiafshar et al., discussion on p. 25, reference 13 on p. 27](https://publish.kne-publishing.com/index.php/IGJ/article/download/8386/10397/12588#page=4)
 
 Clinical setting · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
@@ -43066,9 +43266,9 @@ Questions · [Splenic filtration](ATLAS.md#splenic-filter)
 
 Abstract and secondary review · Terada et al., p. 652, reference 13 for 7 of 37. Wilson et al. abstract and Malavige p. 36 for 19%. Arvin, discussion of Figure 3 for detections without skin lesions.
 
-> Catalog note · Terada and colleagues give the count behind the 19% detection result. Arvin describes detections without skin lesions in this series. Neither account gives the timing of each cellular test relative to illness, or the response table after day 100.
+> Catalog note · The 37 recipients assessed for blood detection, the 12 tested before documented reactivation and the 14 in the later cellular comparison are distinct denominators. Terada gives the detection count. Arvin, a coauthor of the original report, summarizes the two cellular findings in a 1996 review of the same study. It does not show how the groups overlap or establish individual event order.
 
-> Checked against · [Terada et al., p. 652, discussion, reference 13 · bmt-detection](https://citeseerx.ist.psu.edu/document?doi=f4d319654bde15da5ce66a12d82eb1d6c07bb294&repid=rep1&type=pdf#page=3) · [Arvin, review of marrow transplantation, Figure 3 discussion and reference 9 · bmt-detection](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients) · [Malavige, Oxford thesis, p. 36, Wilson 1992 · bmt-detection](https://doi.org/10.5287/ora-go1rnkkd1)
+> Checked against · [Terada et al., p. 652, discussion, reference 13 · bmt-detection](https://citeseerx.ist.psu.edu/document?doi=f4d319654bde15da5ce66a12d82eb1d6c07bb294&repid=rep1&type=pdf#page=3) · [Arvin, review of marrow transplantation, Figure 3 discussion and reference 9 · bmt-detection](https://www.researchgate.net/publication/12448001_Varicella-Zoster_Virus_Pathogenesis_Immunity_and_Clinical_Management_in_Hematopoietic_Cell_Transplant_Recipients) · [Malavige, Oxford thesis, p. 36, Wilson 1992 · bmt-detection](https://doi.org/10.5287/ora-go1rnkkd1) · [Arvin 1996, p. 540, paragraph on marrow transplantation, reference 134 · bmt-proliferation, bmt-reactivation, bmt-detection](https://www.sciencedirect.com/science/article/pii/S0891552005703123/pdf#page=12)
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
@@ -43399,6 +43599,130 @@ Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
 [Measurement index and dictionary terms](MEASURES.md#hlh-siblings)
+
+<a id="cord-expanded-viral"></a>
+### cord-expanded-viral · Cumulative incidence of a first grade 3 viral infection
+
+**The first-year estimates were 10% with omidubicel and 26% with standard cord blood.** P = .02. No interval for the contrast was reported with the figure.
+
+- Randomized phase 3 trial · People with hematologic cancers in an international cord blood transplant trial · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Serious or severe illness · Defined study endpoint · Viral · Care around transplantation or immune recovery · Randomized groups
+- Comparison — Omidubicel vs standard cord blood transplantation
+- Denominator — 62 vs 63 assigned, 125 in the intention-to-treat analysis
+- Window — Random assignment through the first year after transplantation
+- Limits — The trial used a longer window and different severity criteria here than for the bacterial or invasive fungal endpoint. Lower grades and later recurrences do not contribute to this estimate.
+
+[Horwitz 2021](SOURCES.md#34157093) · NCT02730299 · [PMID 34157093](https://pubmed.ncbi.nlm.nih.gov/34157093/)
+
+Article results and figures · Horwitz et al., Results on infections and Figure 7B, intention-to-treat analysis and risk sets.
+
+> Catalog note · The published study and NCT02730299 describe one trial. The main analysis retained all 125 people as assigned. By day 90, 117 had received a transplant. The authors also show neutrophil recovery and infection density by graft received in 108 recipients. The printed hospital-free range for controls ends at 84 days and the registry range ends at 79 days. The reason is unclear.
+
+> Checked against · [Blood, Table 2, Figures 3 and 7 and statistical considerations](https://ashpublications.org/blood/article-pdf/138/16/1429/1828387/bloodbld2021011719.pdf) · [Figure 1, participant flow and crossover](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/965be93c933e/gr1.jpg) · [Figure 3, engraftment by graft received](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/250f984d9dda/gr3.jpg) · [Figure 7, first events and repeated infections](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/017bac19a10d/gr7.jpg)
+
+Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
+
+Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+
+[Measurement index and dictionary terms](MEASURES.md#cord-expanded-viral)
+
+<a id="cord-expanded-repeat"></a>
+### cord-expanded-repeat · Infection density across all reported infections, grades 1–3
+
+**The authors report a ratio of 0.6 for infection density with omidubicel relative to standard cord blood.** 95% CI 0.4–0.8, P &lt; .001.
+
+- Post hoc analysis by graft received within a randomized trial · People with hematologic cancers in an international cord blood transplant trial · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Any infection · Defined study endpoint · Several specified classes · Care around transplantation or immune recovery · As treated after randomization
+- Comparison — Omidubicel versus standard cord blood, classified by the graft received
+- Denominator — 52 omidubicel and 56 standard cord blood recipients in the as-treated analysis
+- Window — Days 0–30 and 31–365 after transplantation in the first-year model
+- Limits — This exploratory model counted repeat infections and allowed for time at risk. Follow-up in the study had a median of 10 months and ranged from 1 to 19 months. The first-year window does not imply a full year of follow-up for everyone or measure the chance of at least one event.
+
+[Horwitz 2021](SOURCES.md#34157093) · NCT02730299 · [PMID 34157093](https://pubmed.ncbi.nlm.nih.gov/34157093/)
+
+Article results and figures · Horwitz et al., Statistical considerations on the post hoc generalized estimating equations, Results on follow-up and infection density, Figure 7C, all infections grades 1–3, labelled risk ratio.
+
+> Catalog note · The published study and NCT02730299 describe one trial. The main analysis retained all 125 people as assigned. By day 90, 117 had received a transplant. The authors also show neutrophil recovery and infection density by graft received in 108 recipients. The printed hospital-free range for controls ends at 84 days and the registry range ends at 79 days. The reason is unclear.
+
+> Checked against · [Blood, Table 2, Figures 3 and 7 and statistical considerations](https://ashpublications.org/blood/article-pdf/138/16/1429/1828387/bloodbld2021011719.pdf) · [Figure 1, participant flow and crossover](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/965be93c933e/gr1.jpg) · [Figure 3, engraftment by graft received](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/250f984d9dda/gr3.jpg) · [Figure 7, first events and repeated infections](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/41c4/9710469/017bac19a10d/gr7.jpg)
+
+Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
+
+Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+
+[Measurement index and dictionary terms](MEASURES.md#cord-expanded-repeat)
+
+<a id="capita-modified"></a>
+### capita-modified · First vaccine-type pneumonia under the broader eligibility rule
+
+**66 vs 106 people met the endpoint. Estimated efficacy was 37.7%.** 95.2% CI 14.3–55.1%, P = .003.
+
+- CAPiTA randomized double-blind trial · Community-dwelling adults aged at least 65 years in the Netherlands · Lower respiratory tract
+- Index · Healthy volunteers · Lung · Symptomatic illness · Clinical and laboratory criteria · Bacterial · Assigned prevention or vaccine · Randomized groups
+- Comparison — 13-valent conjugate vaccine versus placebo
+- Denominator — 42,240 received vaccine and 42,256 received placebo. Modified intention-to-treat analysis.
+- Window — Symptom onset at least 14 days after vaccination. Mean follow-up 3.97 years.
+- Limits — The corresponding per-protocol analysis counted 49 vs 90. Changing eligibility changes the set of episodes. It cannot isolate the contribution of post-enrollment immunosuppression.
+
+[Bonten 2015](SOURCES.md#25785969) · NCT00744263 · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/)
+
+Article and tables · Bonten et al., Table 2, first episode of vaccine-type community-acquired pneumonia, modified intention-to-treat row and footnotes.
+
+> Catalog note · The trial excluded certain events after randomization from the per-protocol analysis, including illness after a diagnosis of immunosuppression. The modified intention-to-treat analysis retains more cases. It requires symptom onset at least 14 days after vaccination. Two endpoints tested at both interim and final analyses have 95.2% intervals. Other endpoints have 95% intervals.
+
+Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
+
+[Pneumococcal disease](EVENTS.md#pneumococcus) · Reported finding
+
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#capita-modified)
+
+<a id="capita-pneumococcal"></a>
+### capita-pneumococcal · First confirmed pneumococcal pneumonia of any serotype
+
+**135 vs 174 people met the endpoint. Estimated efficacy was 22.4%.** 95% CI 2.3–38.5%. The reported multiplicity-adjusted P value was .05.
+
+- CAPiTA randomized double-blind trial · Community-dwelling adults aged at least 65 years in the Netherlands · Lower respiratory tract
+- Index · Healthy volunteers · Lung · Symptomatic illness · Clinical and laboratory criteria · Bacterial · Assigned prevention or vaccine · Randomized groups
+- Comparison — 13-valent conjugate vaccine versus placebo
+- Denominator — 42,240 received vaccine and 42,256 received placebo. Modified intention-to-treat analysis.
+- Window — Symptom onset at least 14 days after vaccination. Mean follow-up 3.97 years.
+- Limits — This exploratory endpoint includes nonvaccine and undetermined pneumococcal types. It excludes pneumonia without a pneumococcal diagnosis and overlaps the vaccine-type outcome.
+
+[Bonten 2015](SOURCES.md#25785969) · NCT00744263 · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/)
+
+Article and tables · Bonten et al., Table 2, first episode of community-acquired pneumonia due to any pneumococcal strain, modified intention-to-treat row and footnotes.
+
+> Catalog note · The trial excluded certain events after randomization from the per-protocol analysis, including illness after a diagnosis of immunosuppression. The modified intention-to-treat analysis retains more cases. It requires symptom onset at least 14 days after vaccination. Two endpoints tested at both interim and final analyses have 95.2% intervals. Other endpoints have 95% intervals.
+
+Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
+
+[Pneumococcal disease](EVENTS.md#pneumococcus) · Reported finding
+
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#capita-pneumococcal)
 
 ## CONTEXT
 
@@ -43772,9 +44096,7 @@ Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
 
 Abstract · Abstract, AID group
 
-> Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis.
-
-> Checked against · [Publisher, Subjects and reference to Table 1 · Study context only](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
+> Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis. Citation excerpts from Renner’s paper describe responses for individual diagnoses. They appear under the Renner title on pages for papers cited as references 28, 29–30 and 56. These excerpts can change with the public display. The three illustrative examples do not give a subgroup denominator. The AID-specific fractions still come from the abstract.
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
@@ -44455,20 +44777,20 @@ Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
 **Seven of 11 versus none of seven showed a fourfold or greater rise in neutralizing activity.** P &lt; .02.
 
-- Retrospective outbreak study using archived donations · Boston University blood donors selected for an outbreak investigation. The comparison included 77 residence hall donors and three additional nonresident cases. · Serum
+- Retrospective outbreak study using archived donations · Boston University donors in an outbreak investigation. The 80 included 77 donors from two residence towers and three cases from other dormitories. · Serum
 - Index · Community cohort · Antibody activity · Blood or serum
 - Comparison — Two baseline neutralization bands used for paired testing
 - Denominator — 18 of 36 noncases who did not receive vaccine during outbreak control contributed paired results, out of 72 noncases.
-- Window — Blood drive during the outbreak and repeat sampling afterward
+- Window — Blood drive from January 31 to February 7 and repeat sampling from March 25 to May 19, 1985
 - Limits — The two bands here differ from those in the case comparison. These participants did not meet the clinical definition. A rise alone cannot establish illness.
 
 [Chen 1990](SOURCES.md#2230231) · MEASLES-DONORS · [PMID 2230231](https://pubmed.ncbi.nlm.nih.gov/2230231/)
 
-Article and table excerpts · Results and Table 2, paired specimens among noncases.
+Article and tables · Chen et al., blood collection dates and Results on noncases, pp. 1038–1039, Table 2.
 
-> Catalog note · The abstract implies detectable neutralization throughout the lower group. The detailed Results explicitly describe one case with undetectable neutralization. The atlas uses the Results and dates the donations against the outbreak and rash separately.
+> Catalog note · The abstract implies detectable neutralization throughout the lower group. The detailed Results explicitly describe one case with undetectable neutralization. The atlas uses the Results and dates the donations against the outbreak and rash separately. The final 80 included 37 and 40 donors from two targeted residence towers plus three cases from other residences. The study separately describes excluding one confirmed case with a donation only three days before rash. These are selected donors, not a sample for estimating the campus attack rate.
 
-> Checked against · [Article text and tables](https://www.researchgate.net/publication/20926293_Measles_Antibody_Reevaluation_of_Protective_Titers)
+> Checked against · [Journal of Infectious Diseases, pp. 1036–1042](https://doi.org/10.1093/infdis/162.5.1036)
 
 Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
 
@@ -44484,13 +44806,13 @@ Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
 - Comparison — Change in neutralizing activity among cases with paired testing
 - Denominator — Five of eight cases with a convalescent sample
 - Window — During illness and convalescence
-- Limits — The rise followed the onset of illness. A large convalescent response cannot recover the antibody level immediately before exposure. Only five of the eight cases supplied this comparison.
+- Limits — These rises followed illness onset. Matching sample availability in Tables 1 and 2 shows that four of the five with convalescent serum also had archived serum. The size of a rise cannot recover the antibody level just before exposure.
 
 [Hahné 2016](SOURCES.md#27923955) · NL-MEASLES-2014 · [PMID 27923955](https://pubmed.ncbi.nlm.nih.gov/27923955/)
 
-Article result excerpt · Results, Table 1, convalescent specimens
+Article and tables · Hahné et al., Results on the eight healthcare workers, Table 1, paired illness and convalescent specimens.
 
-> Catalog note · A workplace outbreak with small numbers of clinical cases and limited pre-illness specimens. The estimate of vaccine effectiveness has a very broad interval.
+> Catalog note · A workplace outbreak with small numbers of clinical cases and limited pre-illness specimens. The estimate of vaccine effectiveness has a very broad interval. The abstract and the Results use different levels of detail about who contributed to the comparison. Of 106 potentially exposed workers, 83 were born after 1965. The vaccination groups numbered four with no doses, eight with one, 50 with two, two with three and 19 with unknown status. The two-dose estimate uses 54 people.
 
 Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
 
@@ -44519,18 +44841,22 @@ Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 <a id="ulcer-activity"></a>
 ### ulcer-activity · Elevated combined protease activity
 
-**29 of 153 valid wound measurements (19%) had elevated activity.** Descriptive result. No interval was extracted.
+**29 of 153 valid wound measurements (18.95%) had elevated activity.** Descriptive result. No interval was extracted.
 
 - Single-center prospective study of a wound activity assay · Patients with a range of acute and chronic wounds · Wound material
 - Index · Mixed populations · Soluble marker · Skin
 - Comparison — Distribution across wounds with an interpretable assay
-- Denominator — 160 wounds in 143 people. The test yielded a valid result in 153 wounds.
+- Denominator — 160 wounds in 143 people, with valid results in 153 wounds.
 - Window — At wound assessment
-- Limits — Several wounds could come from one patient. The readout combines enzymes, and the series included different kinds of wounds. Elevated activity was also observed in wounds showing signs of healing.
+- Limits — Several wounds could come from one person. The readout combines enzymes. Some healing wounds also showed elevated activity. A later citation gives 18% without a denominator, so it cannot verify the fraction among valid measurements.
 
 [Lockmann 2018](SOURCES.md#29346149) · PROTEASE-SERIES · [PMID 29346149](https://pubmed.ncbi.nlm.nih.gov/29346149/)
 
 Abstract · Abstract, Results, assay validity and wound subgroups
+
+> Catalog note · Ligresti et al. cite this report for an 18% rate but give no denominator. The original abstract reports 29 of 153 valid measurements, or 18.95%. Dividing by all 160 wounds would give 18.13%. The later citation cannot establish which denominator it used or verify the original count. The later study discloses funding and test donations from the manufacturer on p. 78.
+
+> Checked against · [Ligresti et al., p. 77, discussion and reference 20, percentage without a denominator · Study context only](https://gscarr.gsconlinepress.com/sites/default/files/fulltext_pdf/GSCARR-2025-0105.pdf#page=6)
 
 Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
@@ -46023,3 +46349,49 @@ Conference figure · MUCOS-05, p. S108, Figure 1A. The preceding meeting abstrac
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
 [Measurement index and dictionary terms](MEASURES.md#bsi-cumulative)
+
+<a id="measles-archived"></a>
+### measles-archived · Neutralizing antibody in serum stored before illness among staff who later had measles
+
+**All four twice-vaccinated cases had measurable activity. Two of four were above the reference level of 120 mIU/mL in their stored samples.** Counts among cases only. The text and Table 2 differ by one unit for one measurement, with no change to the count above the reference level.
+
+- Outbreak investigation with stored and convalescent samples · Healthcare workers at a Dutch hospital during a measles outbreak · Serum
+- Index · Community cohort · Antibody activity · Blood or serum
+- Comparison — Stored measurements among twice-vaccinated cases relative to the paper’s historical reference level
+- Denominator — Five of eight cases with stored serum, four twice vaccinated and one unvaccinated
+- Window — Three samples collected within a year before illness and two collected eight years earlier
+- Limits — The authors selected cases for this comparison. Without stored results from exposed staff who remained well, these counts cannot estimate illness risk at any antibody level. The archived value may also differ from the level at exposure.
+
+[Hahné 2016](SOURCES.md#27923955) · NL-MEASLES-2014 · [PMID 27923955](https://pubmed.ncbi.nlm.nih.gov/27923955/)
+
+Article and tables · Hahné et al., Results, Preillness Serological Results, and Table 2. Compare Table 1 for the separate convalescent sample set.
+
+> Catalog note · A workplace outbreak with small numbers of clinical cases and limited pre-illness specimens. The estimate of vaccine effectiveness has a very broad interval. The abstract and the Results use different levels of detail about who contributed to the comparison. Of 106 potentially exposed workers, 83 were born after 1965. The vaccination groups numbered four with no doses, eight with one, 50 with two, two with three and 19 with unknown status. The two-dose estimate uses 54 people.
+
+Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
+
+[Measurement index and dictionary terms](MEASURES.md#measles-archived)
+
+<a id="switch-series"></a>
+### switch-series · Variation in blood memory B-cell subsets across the clinical series
+
+**The distribution of memory subsets ranged from typical values to very small fractions. A low fraction of class-switched memory cells was a common finding across the disorders assessed.** Descriptive summary. No pooled effect or interval is available from these passages.
+
+- Cell phenotyping and human diagnostic immunization · People with genetically different antibody class-switch disorders · Blood B cells and serum
+- Index · Inborn disorder · Cell state or expression · Blood or serum
+- Comparison — Total memory and class-switched memory percentages across diagnoses
+- Denominator — 17 people across six diagnoses in the series. Counts with each phenotype measured are not specified in the summaries.
+- Window — At immune assessment
+- Limits — The same study underlies the paper and thesis. The pooled description cannot establish the proportion with a normal total memory fraction in any one diagnosis.
+
+[Renner 2021](SOURCES.md#33276124) · PMID-33276124 · [PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/)
+
+Abstract and author thesis · Renner et al., Subjects and Concluding remarks. Krätz, thesis, German and English summaries on pp. 17 and 19, memory subsets in the second study.
+
+> Catalog note · The article’s Subjects section describes 17 people aged eight months to 48 years, median 12. This is the entire cohort. The two thesis summaries give the findings of the same study in German and English. Neither supplies tested counts by diagnosis. Citation excerpts from Renner’s paper describe responses for individual diagnoses. They appear under the Renner title on pages for papers cited as references 28, 29–30 and 56. These excerpts can change with the public display. The three illustrative examples do not give a subgroup denominator. The AID-specific fractions still come from the abstract.
+
+> Checked against · [Krätz thesis, summaries on pages 17 and 19 · switch-initial, switch-series, switch-test](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf) · [Renner et al., Subjects and Concluding remarks, memory subsets across diagnoses · switch-series, switch-test, switch-initial](https://www.sciencedirect.com/science/article/abs/pii/S1521661620307981)
+
+Questions · [Class switching and selection](ATLAS.md#switch-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#switch-series)

@@ -246,7 +246,9 @@ function checkPages() {
     const historical=O.get("felty-history"), marrow=O.get("felty-marrow");
     check(!csvRows([historical]).includes("reference 59") && csvRows([marrow]).includes("reference 59"),
       "marrow check assigned to clinical history");
-    check(csvRows([O.get("switch-test")]).includes("Study context only"),"missing context label");
+    check(csvRows([O.get("ulcer-activity")]).includes("Study context only"),"missing context label");
+    check(csvRows([O.get("switch-test")]).includes("Figure 1E discussion") &&
+      !csvRows([O.get("switch-phenotype")]).includes("Figure 1E discussion"),"separate phenotype and response sources");
     jump("o/felty-history");
     check(!main.querySelector(".reference a[href*='academia.edu/19871553']"),"unrelated result check");
     jump("o/felty-marrow");

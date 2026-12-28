@@ -8,7 +8,7 @@ Selected human studies. Independent clinical review is pending. This edition is 
 
 The [v0.2.0 baseline](data/evidence_baseline.json) fixes the original observations, highlighted comparisons and correction notices at commit `527ec5e3a28338a1ba3d51426d575810016cf2a6`. New results cannot replace an earlier estimate in these counts.
 
-Of 245 observations previously supported by abstracts alone, 75 were checked in an article or author manuscript and 131 have additional material. Abstracts alone support the other 39.
+Of 245 observations previously supported by abstracts alone, 75 were checked in an article or author manuscript and 138 have additional material. Abstracts alone support the other 32.
 
 Additional material includes individual tables, excerpts, registry results, author theses, meeting reports, regulatory assessments, reviews and plain language summaries. An author’s summary can check internal consistency. It supplies no independent replication. The linked record identifies what each source supports. Some exact estimates or intervals in this group appear only in the abstract. A denominator or baseline table alone cannot confirm an effect. These categories describe access. Study design, precision, potential bias and clinical relevance still require judgment.
 
@@ -23,21 +23,21 @@ Within each family an observation counts once. An observation can inform several
 | [Renewal](ATLAS.md#f01) | 28 | 9 | 11 | 8 |
 | [Interfaces](ATLAS.md#f02) | 17 | 3 | 10 | 4 |
 | [Sensing](ATLAS.md#f03) | 9 | 2 | 6 | 1 |
-| [Coordination](ATLAS.md#f04) | 24 | 9 | 10 | 5 |
+| [Coordination](ATLAS.md#f04) | 24 | 9 | 11 | 4 |
 | [Presentation](ATLAS.md#f05) | 11 | 5 | 4 | 2 |
-| [Selection](ATLAS.md#f06) | 10 | 3 | 5 | 2 |
+| [Selection](ATLAS.md#f06) | 10 | 3 | 6 | 1 |
 | [Extracellular clearance](ATLAS.md#f07) | 18 | 3 | 11 | 4 |
 | [Cellular control](ATLAS.md#f08) | 19 | 11 | 6 | 2 |
-| [Antibody function](ATLAS.md#f09) | 52 | 13 | 35 | 4 |
-| [Memory](ATLAS.md#f10) | 25 | 3 | 17 | 5 |
+| [Antibody function](ATLAS.md#f09) | 52 | 13 | 37 | 2 |
+| [Memory](ATLAS.md#f10) | 25 | 3 | 19 | 3 |
 | [Regulation](ATLAS.md#f11) | 28 | 13 | 14 | 1 |
-| [Recovery](ATLAS.md#f12) | 19 | 5 | 10 | 4 |
-| **All distinct** | 245 | 75 | 131 | 39 |
+| [Recovery](ATLAS.md#f12) | 19 | 5 | 11 | 3 |
+| **All distinct** | 245 | 75 | 138 | 32 |
 
 <a id="highlights"></a>
 ## Highlighted comparisons
 
-The same 14 pairs had 22 abstract-only results. 4 results in 3 pairs still depend on an abstract. A change in source access cannot establish a link between people in different studies.
+The same 14 pairs had 22 abstract-only results. Abstracts remain the sole source for 1 of those results across 1 of the 14 pairs. A change in source access cannot establish a link between people in different studies.
 
 | Original question | Results that relied on abstracts and their current support | Interpretation |
 |---|---|---|
@@ -46,13 +46,13 @@ The same 14 pairs had 22 abstract-only results. 4 results in 3 pairs still depen
 | [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance) | [HOST](EVIDENCE.md#flg-return) — Additional material | The dissertation tables distinguish water loss at baseline from recovery after disruption. A history of skin infection comes from a different population. |
 | [Comparing eczema treatments](ATLAS.md#skin-comparators) | [HOST](EVIDENCE.md#barrier-active) — Article or author manuscript | The article confirms the nonlesional comparison. The values at weeks four and twelve are changes from baseline with abrocitinib. A separate contrast on affected skin is dated to week four. Neither gives a visit-specific difference between drugs on unaffected skin. |
 | [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity) | [HOST](EVIDENCE.md#synovial-macrophages) — Additional material | Reviews confirm the early change in the lining and the absence of a clear difference in cell death. Only the meeting abstract supplies the numerical changes. No direct test comparing the changes was verified. |
-| [Class switching and selection](ATLAS.md#switch-selection) | [HOST](EVIDENCE.md#switch-test) — Abstract only | The thesis reports low initial antibody activity across the tested subset and some later values in range. Its two language summaries cover one study. They do not give counts tested by diagnosis or confirm the original subgroup results. |
+| [Class switching and selection](ATLAS.md#switch-selection) | [HOST](EVIDENCE.md#switch-test) — Additional material | The paper illustrates reduced responses in three diagnostic groups. Its discussion describes amplified IgM in one UNG case, so the abstract’s summary cannot be extended to every antibody class. The thesis gives a pooled result. Counts tested by diagnosis remain unclear, and the AID-specific proportions still rely on the abstract. |
 | [Mixed neutrophil populations and clinical history](ATLAS.md#carrier-function) | [HOST](EVIDENCE.md#carrier-dhr) — Article or author manuscript · [PATHOGEN](EVIDENCE.md#carrier-history) — Article or author manuscript | The figures distinguish the 162 people with laboratory results from the 93 with clinical information. Family relationships and missing records limit interpretation of the clinical comparison. |
 | [Infancy and the next season](ATLAS.md#infant-seasons) | [PATHOGEN](EVIDENCE.md#snds-second) — Additional material | Figure 2 gives 37,320 pairs. A separate article cites the French hazard ratio and interval. The linked serum measurements came from different children. No antibody result can be assigned to an individual admission. |
 | [Replacement in myeloma](ATLAS.md#myeloma-replacement) | [HOST](EVIDENCE.md#myeloma-challenge) — Additional material · [PATHOGEN](EVIDENCE.md#myeloma-serious) — Additional material | A review coauthored by a trial investigator narrows the subgroup to poor responders with normal circulating neutrophil counts. The 54-person comparison still lacks treatment effects and uncertainty by subgroup. |
 | [Variation within IgA deficiency](ATLAS.md#selective-iga) | [HOST](EVIDENCE.md#siga-response) — Article or author manuscript · [PATHOGEN](EVIDENCE.md#siga-history) — Article or author manuscript | The manuscript identifies the histories as earlier and gives counts by response. Table 2 percentages imply 33 responders with histories among 35 classified. The two unaccounted-for records and the overlap between histories remain unresolved. |
 | [Specific antibody response and recurrent illness](ATLAS.md#subclass-response) | [HOST](EVIDENCE.md#subclass-early) — Additional material · [PATHOGEN](EVIDENCE.md#subclass-clinical) — Additional material | The Spanish Association of Vaccinology confirms that 12 of the 69 clinical responders had an inadequate antibody response. It also reports 42 clinical responses among 45 previous conjugate vaccine recipients. The two reviews describe the clinical assessment window differently. |
-| [Timing of reactivation](ATLAS.md#zoster-order) | [HOST](EVIDENCE.md#bmt-proliferation) — Abstract only · [PATHOGEN](EVIDENCE.md#bmt-reactivation) — Abstract only | A second account confirms 7 blood detections among 37 tested. The cellular result in 12 people and the later comparison of 14 still rely on the abstract. Meyers et al. measured responses after illness in a different group of survivors. |
+| [Timing of reactivation](ATLAS.md#zoster-order) | [HOST](EVIDENCE.md#bmt-proliferation) — Additional material · [PATHOGEN](EVIDENCE.md#bmt-reactivation) — Additional material | Arvin’s 1996 review confirms the absent response before reactivation and the later comparison of five of eight versus none of six. The 12 tested before reactivation and the stimulation indices come from Wilson’s abstract. The review does not resolve individual timing. Terada reports seven blood detections among 37 tested. |
 | [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence) | [HOST](EVIDENCE.md#dialysis-passive) — Additional material · [PATHOGEN](EVIDENCE.md#stevens-cases) — Additional material | A thesis corroborates the 50% response. A CDC review describes three cases after a primary response. The abstract reports four after apparent response. The reason for the difference and individual transfusion histories remain unknown. |
 | [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting) | [HOST](EVIDENCE.md#kim-change) — Additional material · [PATHOGEN](EVIDENCE.md#kim-disease) — Additional material | A secondary review confirms 14 conversions among 119 people and two diagnoses among converters. It distinguishes time to conversion from time to retesting. The order of testing and diagnosis remains unresolved. |
 
@@ -154,7 +154,7 @@ The first group had a warning in the earlier edition. The second group was withh
 | [wound-time](EVIDENCE.md#wound-time) | HOST | Time to the study-defined skin healing endpoint | [Kiecolt-Glaser 1995](SOURCES.md#7475659) | Article results and figures |
 
 <a id="additional"></a>
-## Additional material · 131
+## Additional material · 138
 
 | Observation | Arm | Outcome | Source | Material supporting this result |
 |---|---|---|---|---|
@@ -176,6 +176,8 @@ The first group had a warning in the earlier edition. The second group was withh
 | [base-infections](EVIDENCE.md#base-infections) | PATHOGEN | Serious infections during treatment | [Sheikh 2021](SOURCES.md#38279368) | Abstract and registry results |
 | [bilag-adjusted](EVIDENCE.md#bilag-adjusted) | PATHOGEN | Relative hazards of serious infection in clinical care | [Rodziewicz 2023](SOURCES.md#38251591) | Article and table excerpts |
 | [bilag-infection](EVIDENCE.md#bilag-infection) | PATHOGEN | Serious infection episodes and people affected | [Rodziewicz 2023](SOURCES.md#38251591) | Article and table excerpts |
+| [bmt-proliferation](EVIDENCE.md#bmt-proliferation) | HOST | Proliferative response before versus after day 100 following transplantation | [Wilson 1992](SOURCES.md#1309369) | Abstract and secondary review |
+| [bmt-reactivation](EVIDENCE.md#bmt-reactivation) | PATHOGEN | Clinical or subclinical reactivation and response status after transplant day 100 | [Wilson 1992](SOURCES.md#1309369) | Abstract and secondary review |
 | [bowel-quiescent](EVIDENCE.md#bowel-quiescent) | PATHOGEN | Carriage of toxigenic C. difficile in remission | [Clayton 2009](SOURCES.md#19319128) | Abstract and secondary review |
 | [bsi-duration](EVIDENCE.md#bsi-duration) | CONTEXT | Regimen-level correlation with bloodstream infection | [de Mooij 2022](SOURCES.md#35661156) | Abstract and conference results |
 | [bsrbr-serious](EVIDENCE.md#bsrbr-serious) | PATHOGEN | Serious infection on new treatment courses | [Rutherford 2018](SOURCES.md#29592917) | Article abstract and dissertation tables |
@@ -196,6 +198,7 @@ The first group had a warning in the earlier edition. The second group was withh
 | [dialysis-desmyter](EVIDENCE.md#dialysis-desmyter) | PATHOGEN | All recorded hepatitis B infections | [Desmyter 1983](SOURCES.md#6139668) | Abstract and dissertation evidence |
 | [dialysis-hbv](EVIDENCE.md#dialysis-hbv) | PATHOGEN | Hepatitis B infection during follow-up | [Stevens 1984](SOURCES.md#6235453) | Abstract and secondary review |
 | [dialysis-passive](EVIDENCE.md#dialysis-passive) | HOST | Measured antibody positivity versus inferred vaccine response | [Stevens 1984](SOURCES.md#6235453) | Abstract and secondary review |
+| [epidermal-recovery](EVIDENCE.md#epidermal-recovery) | HOST | Time course of epithelial cover, water loss and tissue mechanics | [Kottner 2013](SOURCES.md#23924838) | Abstract and doctoral thesis |
 | [felty-marrow](EVIDENCE.md#felty-marrow) | HOST | Release, disappearance and marrow reserve | [Joyce 1980](SOURCES.md#7435511) | Abstract and secondary review |
 | [felty-smaller](EVIDENCE.md#felty-smaller) | PATHOGEN | Clinical infections in relation to circulating granulocyte counts | [Breedveld 1988](SOURCES.md#3378123) | Abstract and secondary review |
 | [flg-cohesion](EVIDENCE.md#flg-cohesion) | HOST | Integrity of the outer epidermal layer after mechanical disturbance | [Angelova-Fischer 2011](SOURCES.md#21410766) | Article abstract and dissertation tables |
@@ -216,6 +219,7 @@ The first group had a warning in the earlier edition. The second group was withh
 | [kim-disease](EVIDENCE.md#kim-disease) | PATHOGEN | Active tuberculosis by conversion status | [Kim 2020](SOURCES.md#31919575) | Abstract and secondary review |
 | [kp-rate-ntm](EVIDENCE.md#kp-rate-ntm) | PATHOGEN | Nontuberculous mycobacterial disease after starting a TNF inhibitor | [Winthrop 2013](SOURCES.md#22523429) | Abstract and secondary assessment tables |
 | [kp-rate-tb](EVIDENCE.md#kp-rate-tb) | PATHOGEN | Tuberculosis after starting a TNF inhibitor | [Winthrop 2013](SOURCES.md#22523429) | Abstract and secondary assessment tables |
+| [lad2-lifetime](EVIDENCE.md#lad2-lifetime) | PATHOGEN | History of severe infection after infancy | [Gazit 2010](SOURCES.md#20099014) | Abstract and secondary review |
 | [lee-conversion](EVIDENCE.md#lee-conversion) | HOST | Change in study classification during treatment | [Lee 2018](SOURCES.md#29757355) | Abstract and secondary review |
 | [liver-patient-uptake](EVIDENCE.md#liver-patient-uptake) | HOST | Neutrophil uptake in participants with cirrhosis | [Taylor 2014](SOURCES.md#25060167) | Abstract and author thesis |
 | [liver-tetramer](EVIDENCE.md#liver-tetramer) | HOST | CD8 T cells binding the selected CMV probe | [Singhal 2000](SOURCES.md#10868622) | Abstract and secondary review |
@@ -256,6 +260,8 @@ The first group had a warning in the earlier edition. The second group was withh
 | [rsv-serum-decay](EVIDENCE.md#rsv-serum-decay) | CONTEXT | Serum antibody change after illness | [Falsey 2006](SOURCES.md#16998887) | Abstract and secondary review |
 | [saliva-carriage](EVIDENCE.md#saliva-carriage) | PATHOGEN | Oral Candida detection and its association with salivary flow | [Radfar 2003](SOURCES.md#12973284) | Abstract and secondary review |
 | [sickle-ipd](EVIDENCE.md#sickle-ipd) | PATHOGEN | Invasive pneumococcal disease after transplant | [Hijano 2026](SOURCES.md#42411720) | Abstract and institutional report |
+| [siga-registry](EVIDENCE.md#siga-registry) | PATHOGEN | At least one coded infection in hospital care | [Ludvigsson 2016](SOURCES.md#26739713) | Abstract and secondary review |
+| [siga-respiratory](EVIDENCE.md#siga-respiratory) | PATHOGEN | Respiratory infection codes | [Ludvigsson 2016](SOURCES.md#26739713) | Abstract and secondary review |
 | [sip-access](EVIDENCE.md#sip-access) | PATHOGEN | Infections judged potentially related to central venous access | [Flanigan 2013](SOURCES.md#23253957) | Abstract and secondary review |
 | [skin-eotaxin](EVIDENCE.md#skin-eotaxin) | HOST | Cells appearing in skin after local chemokine exposure | [Menzies-Gow 2002](SOURCES.md#12193745) | Abstract and secondary review |
 | [skin-origin](EVIDENCE.md#skin-origin) | HOST | Persistence of T cells of recipient origin | [de Almeida 2022](SOURCES.md#35089814) | Abstract and secondary review |
@@ -271,6 +277,7 @@ The first group had a warning in the earlier edition. The second group was withh
 | [stevens-cases](EVIDENCE.md#stevens-cases) | PATHOGEN | History of antibody response among patients with infection | [Stevens 1984](SOURCES.md#6235453) | Abstract and secondary review |
 | [subclass-clinical](EVIDENCE.md#subclass-clinical) | PATHOGEN | Improvement in a group with recurrent respiratory illness | [Estrada 2016](SOURCES.md#26517331) | Abstract and secondary assessment tables |
 | [subclass-early](EVIDENCE.md#subclass-early) | HOST | Inadequate serologic response among people classified as clinically improved | [Estrada 2016](SOURCES.md#26517331) | Abstract and secondary review |
+| [switch-test](EVIDENCE.md#switch-test) | HOST | Response to diagnostic immunization with a new antigen | [Renner 2021](SOURCES.md#33276124) | Article result excerpt |
 | [synovial-death](EVIDENCE.md#synovial-death) | HOST | Evidence of programmed cell death in joint tissue | [Smeets 2003](SOURCES.md#12905468) | Abstract and secondary review |
 | [synovial-macrophages](EVIDENCE.md#synovial-macrophages) | HOST | Macrophages in the lining of an inflamed joint | [Smeets 2003](SOURCES.md#12905468) | Abstract and secondary review |
 | [tc-charts](EVIDENCE.md#tc-charts) | PATHOGEN | Patients with a recorded episode by preventive care group | [Yu 2015](SOURCES.md#26387577) | Abstract and secondary review |
@@ -291,7 +298,7 @@ The first group had a warning in the earlier edition. The second group was withh
 | [zoe-donor](EVIDENCE.md#zoe-donor) | PATHOGEN | Zoster after allogeneic transplantation | [Hall 2026](SOURCES.md#41167523) | Abstract and article excerpts |
 
 <a id="abstract"></a>
-## Abstract only · 39
+## Abstract only · 32
 
 | Observation | Arm | Outcome | Source | Material supporting this result |
 |---|---|---|---|---|
@@ -299,18 +306,14 @@ The first group had a warning in the earlier edition. The second group was withh
 | [P06-P3](EVIDENCE.md#p06-p3) | PATHOGEN | Outcomes after hospital admission with influenza | [Minnema 2011](SOURCES.md#21577178) | Abstract |
 | [adhesion-directed](EVIDENCE.md#adhesion-directed) | HOST | Directed movement of granulocytes | [Anderson 1985](SOURCES.md#3900232) | Abstract |
 | [airway-swabs](EVIDENCE.md#airway-swabs) | PATHOGEN | Respiratory viral detection on routine sampling | [Cömert 2025](SOURCES.md#39739363) | Abstract |
-| [bmt-proliferation](EVIDENCE.md#bmt-proliferation) | HOST | Proliferative response before versus after day 100 following transplantation | [Wilson 1992](SOURCES.md#1309369) | Abstract |
-| [bmt-reactivation](EVIDENCE.md#bmt-reactivation) | PATHOGEN | Clinical or subclinical reactivation and response status after transplant day 100 | [Wilson 1992](SOURCES.md#1309369) | Abstract |
 | [bsi-class](EVIDENCE.md#bsi-class) | PATHOGEN | Laboratory-confirmed bloodstream infection by episode | [de Mooij 2022](SOURCES.md#35661156) | Abstract |
 | [carrier-survey](EVIDENCE.md#carrier-survey) | PATHOGEN | Infections and inflammatory manifestations reported in a carrier registry | [Stewart-Bates 2026](SOURCES.md#42425271) | Abstract |
 | [dialysis-antibody](EVIDENCE.md#dialysis-antibody) | HOST | Patients developing hepatitis B surface antibody | [Desmyter 1983](SOURCES.md#6139668) | Abstract |
 | [dialysis-hepatitis](EVIDENCE.md#dialysis-hepatitis) | PATHOGEN | Hepatitis with detectable hepatitis B surface antigen | [Desmyter 1983](SOURCES.md#6139668) | Abstract |
 | [dialysis-incident](EVIDENCE.md#dialysis-incident) | PATHOGEN | Reported new hepatitis B infections | [Fabrizi 2020](SOURCES.md#32144074) | Abstract |
-| [epidermal-recovery](EVIDENCE.md#epidermal-recovery) | HOST | Time course of epithelial cover, water loss and tissue mechanics | [Kottner 2013](SOURCES.md#23924838) | Abstract |
 | [felty-history](EVIDENCE.md#felty-history) | PATHOGEN | Earlier infection history and skin exudate cells | [Joyce 1980](SOURCES.md#7435511) | Abstract |
 | [felty-quarters](EVIDENCE.md#felty-quarters) | PATHOGEN | Clinical infections in relation to circulating granulocyte counts | [Breedveld 1987](SOURCES.md#3579444) | Abstract |
 | [injury-receptor](EVIDENCE.md#injury-receptor) | HOST | Neutrophil receptor response at presentation and subsequent clinical course | [Hietbrink 2013](SOURCES.md#23603769) | Abstract |
-| [lad2-lifetime](EVIDENCE.md#lad2-lifetime) | PATHOGEN | History of severe infection after infancy | [Gazit 2010](SOURCES.md#20099014) | Abstract |
 | [langerhans-recall](EVIDENCE.md#langerhans-recall) | HOST | T-cell proliferation in response to tetanus toxoid presented by epidermal cells | [Cohen 1992](SOURCES.md#1512470) | Abstract |
 | [lee-course](EVIDENCE.md#lee-course) | PATHOGEN | Persistent positive test followed by tuberculosis | [Lee 2018](SOURCES.md#29757355) | Abstract |
 | [liver-tetramer-course](EVIDENCE.md#liver-tetramer-course) | PATHOGEN | Order of symptoms, treatment, test conversion and CD8 detection | [Singhal 2000](SOURCES.md#10868622) | Abstract |
@@ -327,10 +330,7 @@ The first group had a warning in the earlier edition. The second group was withh
 | [pneumo-functional](EVIDENCE.md#pneumo-functional) | HOST | Functional comparison using type 3 | [Johansen 1982](SOURCES.md#7180463) | Abstract |
 | [siga-nasal](EVIDENCE.md#siga-nasal) | CONTEXT | Local immunoglobulin-producing cell patterns | [Brandtzaeg 1987](SOURCES.md#3570518) | Abstract |
 | [siga-nasal-history](EVIDENCE.md#siga-nasal-history) | PATHOGEN | Upper respiratory infection history by tissue pattern | [Brandtzaeg 1987](SOURCES.md#3570518) | Abstract |
-| [siga-registry](EVIDENCE.md#siga-registry) | PATHOGEN | At least one coded infection in hospital care | [Ludvigsson 2016](SOURCES.md#26739713) | Abstract |
-| [siga-respiratory](EVIDENCE.md#siga-respiratory) | PATHOGEN | Respiratory infection codes | [Ludvigsson 2016](SOURCES.md#26739713) | Abstract |
 | [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) | HOST | Neutrophil responsiveness in a separate cell test | [Menzies-Gow 2002](SOURCES.md#12193745) | Abstract |
 | [spleen-hib-infant](EVIDENCE.md#spleen-hib-infant) | HOST | Antibody concentration against the type b capsule | [Kristensen 1992](SOURCES.md#1465581) | Abstract |
 | [switch-phenotype](EVIDENCE.md#switch-phenotype) | CONTEXT | Memory phenotype in activation-induced deaminase deficiency | [Renner 2021](SOURCES.md#33276124) | Abstract |
-| [switch-test](EVIDENCE.md#switch-test) | HOST | Response to diagnostic immunization with a new antigen | [Renner 2021](SOURCES.md#33276124) | Abstract |
 | [ulcer-activity](EVIDENCE.md#ulcer-activity) | CONTEXT | Elevated combined protease activity | [Lockmann 2018](SOURCES.md#29346149) | Abstract |

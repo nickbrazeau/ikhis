@@ -1372,8 +1372,8 @@ def verification_md(data, questions, obs, studies):
     out += [f"| **All distinct** | {len(records)} | {counts['article']} | {counts['additional']} "
             f"| {counts['abstract']} |", "", anchor("highlights"), "## Highlighted comparisons", "",
             f"The same {len(pairs)} pairs had {sum(len(r['original']) for r in pairs)} "
-            f"abstract-only results. {sum(len(r['remaining']) for r in pairs)} results in "
-            f"{sum(bool(r['remaining']) for r in pairs)} pairs still depend on an abstract. "
+            f"abstract-only results. Abstracts remain the sole source for {sum(len(r['remaining']) for r in pairs)} "
+            f"of those results across {sum(bool(r['remaining']) for r in pairs)} of the {len(pairs)} pairs. "
             "A change in source access cannot establish a link between people in different studies.", "",
             "| Original question | Results that relied on abstracts and their current support | Interpretation |",
             "|---|---|---|"]
@@ -1451,7 +1451,8 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
             "relationship. A study label alone cannot establish a person-level association or independence.", "",
             "| Relationship in the selected pair | Questions |", "|---|---:|"]
     out += [f"| {label} | {count} |" for label, count in Counter(r["relation"] for r in pairs).most_common()]
-    out += ["", f"{sum(bool(r['abstract_arms']) for r in pairs)} selections use at least one abstract-only result. "
+    out += ["", f"At least one result relies on an abstract alone in {sum(bool(r['abstract_arms']) for r in pairs)} "
+            f"of the {len(pairs)} selections. "
             f"{sum(bool(r['corrections']) for r in pairs)} include a report with an unresolved correction. "
             "The table lists selections with either limitation.", "",
             "| Question | Abstract only | Correction scope unresolved |", "|---|---|---|"]

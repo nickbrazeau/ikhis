@@ -287,7 +287,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Jejunum](DICTIONARY.md#site.jejunum) | 0 | 0 | 3 |
 | [Kidney](DICTIONARY.md#site.kidney) | 3 | 6 | 0 |
 | [Liver](DICTIONARY.md#site.liver) | 2 | 2 | 4 |
-| [Lung](DICTIONARY.md#site.lung) | 6 | 11 | 4 |
+| [Lung](DICTIONARY.md#site.lung) | 7 | 11 | 4 |
 | [Lymph node](DICTIONARY.md#site.lymph-node) | 2 | 1 | 3 |
 | [Lymphatic vessel](DICTIONARY.md#site.lymphatic) | 1 | 0 | 0 |
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
@@ -351,7 +351,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Marginal zone B cell](DICTIONARY.md#cell.mzb) | 1 | 0 | 1 |
 | [Mast cell](DICTIONARY.md#cell.mast) | 4 | 1 | 0 |
 | [Melanocyte](DICTIONARY.md#cell.melanocyte) | 1 | 0 | 0 |
-| [Memory B cell](DICTIONARY.md#cell.memory-b) | 21 | 6 | 7 |
+| [Memory B cell](DICTIONARY.md#cell.memory-b) | 21 | 6 | 8 |
 | [Memory T cell](DICTIONARY.md#cell.memory-t) | 0 | 0 | 2 |
 | [Monocyte](DICTIONARY.md#cell.monocyte) | 20 | 3 | 4 |
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 0 | 0 | 2 |
@@ -359,7 +359,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Naive B cell](DICTIONARY.md#cell.naive-b) | 4 | 0 | 0 |
 | [Naive T cell](DICTIONARY.md#cell.naive) | 12 | 0 | 2 |
 | [Natural killer cell](DICTIONARY.md#cell.nk) | 30 | 6 | 3 |
-| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 65 | 14 | 6 |
+| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 66 | 14 | 6 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 3 | 0 | 0 |
 | [Plasma cell](DICTIONARY.md#cell.plasma) | 8 | 0 | 4 |

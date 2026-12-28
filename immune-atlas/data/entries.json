@@ -712,6 +712,7 @@
     "link": "Shared trial",
     "observations": [
       "cord-expanded-anc",
+      "cord-expanded-treated",
       "cord-expanded-risk",
       "cord-expanded-events",
       "cord-expanded-days",
@@ -750,8 +751,11 @@
     "link": "Shared trial",
     "observations": [
       "cord-expanded-anc",
+      "cord-expanded-treated",
       "cord-expanded-risk",
       "cord-expanded-events",
+      "cord-expanded-viral",
+      "cord-expanded-repeat",
       "park-ifd",
       "park-switch",
       "park-survival",
@@ -767,8 +771,8 @@
       "pt.antifungal-prophylaxis"
     ],
     "host": "The cord graft trial followed neutrophil recovery and illness in the same randomized groups. In a separate growth-factor trial, two groups shared a median recovery time of 11 days. The study reported clinical outcomes by assignment.",
-    "clinical": "The cord trial combined specified bacterial infections and invasive fungal disease. A separate antifungal trial counted proven or probable cases in its primary endpoint. A growth-factor trial distinguished early occurrence from later deaths attributed to fungal disease.",
-    "reading": "A treatment change before engraftment can occur without a confirmed case. Among patients receiving preventive care, a study can count fewer deaths without detecting fewer incident cases.",
+    "clinical": "In the cord blood trial, the authors counted a first bacterial or invasive fungal event through day 100, a first severe viral event over a year and repeated infections per time at risk. The two other trials used different definitions of fungal illness and death.",
+    "reading": "A cumulative incidence describes a first event. Infection density can reflect repeated episodes. The cord blood trial also changed from groups as assigned to groups as treated for the density analysis.",
     "boundary": "Keep case certainty, time at risk and treatment strategy visible. The reports do not establish an isolated effect of neutrophil count on fungal disease or a common definition across trials.",
     "related": [
       "engraftment-time",
@@ -1830,6 +1834,7 @@
     "observations": [
       "amg-early",
       "amg-volume",
+      "amg-observed",
       "amg-illness"
     ],
     "terms": [
@@ -1841,7 +1846,7 @@
     ],
     "host": "A small trial reported early and late falls in expiratory volume on two visits. The adjusted intervals are wide. The later visit also had fewer evaluable measurements.",
     "clinical": "Nasopharyngitis was recorded for four people in each group. The groups contributing to safety follow-up were larger than those with late spirometry.",
-    "reading": "The relative attenuation in the paper and the adjusted difference in percentage points in the registry describe the same response. The reported intervals do not test whether effects differed by phase.",
+    "reading": "The paper reports a smaller late fall relative to placebo. The registry gives observed means and an adjusted difference in percentage points. These summaries describe the same visits. Their intervals do not compare the early and late phases directly.",
     "boundary": "The experiment concerns a controlled allergic response. It cannot determine infection frequency in patients with severe asthma or attribute an illness report to an allergen.",
     "related": [
       "airway-cells",
@@ -3313,6 +3318,7 @@
     "question": "Can a normal percentage of memory B cells conceal a deficit in antibody class switching?",
     "link": "Separate studies",
     "observations": [
+      "switch-series",
       "switch-phenotype",
       "switch-test",
       "switch-transcripts",
@@ -3334,7 +3340,7 @@
     ],
     "host": "In three of four people with AID deficiency, the total memory B-cell percentage was in range. All four had low percentages of class-switched cells. In the separately described immunized subset, some later antibody responses reached the reference range despite a predominance of IgM.",
     "clinical": "A Chinese CD40 ligand series recorded respiratory and severe illness. A separate international series described Pneumocystis at presentation and parasite detection in patients with and without liver involvement.",
-    "reading": "Antibody activity, antibody class and the percentage of memory cells answer different questions. CD40 ligand has other roles, so infection histories alone cannot identify an effect of switching.",
+    "reading": "The percentage of memory cells, total antibody activity and antibody class can differ. In one UNG case, IgM increased despite a low percentage of switched memory cells. The separate CD40 ligand histories cannot isolate the contribution of switching to illness.",
     "boundary": "The disorder groups and periods are different. The Chinese series measured cell phenotype and illness but supplied no individual cross-tabulation. The diagnostic challenge was separate.",
     "related": [
       "b-cell-selection",
@@ -3994,9 +4000,13 @@
       "pneumo-binding",
       "pneumo-functional",
       "capita-opsonic",
+      "capita-3-activity",
+      "capita-3-binding",
       "capita-pneumonia",
       "capita-noninvasive",
       "capita-invasive",
+      "capita-modified",
+      "capita-pneumococcal",
       "capita-all"
     ],
     "terms": [
@@ -4007,9 +4017,9 @@
       "pt.pneumococcal-conjugate-vaccine",
       "fn.bind"
     ],
-    "host": "An early study showed that binding and functional results depended on the assay. In CAPiTA, group-level binding and opsonophagocytic activity persisted above baseline for two years.",
-    "clinical": "In CAPiTA, the estimate favored vaccination for vaccine-type pneumonia, including the subset without bacteremia or invasive disease. The trial also found fewer invasive episodes. The interval for pneumonia from any cause included no benefit.",
-    "reading": "The set of illnesses a vaccine might affect is narrower than a syndrome with many causes. The functional assays covered specified serotypes.",
+    "host": "The earlier study measured binding and activity separately. In the CAPiTA subset, the serotype 3 functional titer rose from 8 to 59 at one month and fell to 13 at two years in the vaccine group. Binding IgG also rose and fell, with a different number of samples.",
+    "clinical": "For a first vaccine-type pneumonia, estimated efficacy was 45.6% per protocol and 37.7% in the modified analysis. Keeping the modified analysis, the estimates were 22.4% for any pneumococcal type and 5.1% for pneumonia from any cause.",
+    "reading": "Two choices change the comparison. The trial first varied which episodes qualified for analysis and then how specifically pneumonia was defined. The interval for all-cause pneumonia included zero. The narrower endpoints overlap.",
     "boundary": "The clinical trial and immunogenicity subset share a registration. Their group results do not identify an individual protective titer or isolate mediation.",
     "related": [
       "spleen-prevention",
@@ -7018,6 +7028,7 @@
       "bee-primary",
       "bee-late",
       "bee-registry",
+      "bee-aligned",
       "mil-hbv-response",
       "mil-hbv-events",
       "mil-hbv-chronic",
@@ -7030,7 +7041,7 @@
       "event.hbv",
       "state.hiv"
     ],
-    "host": "The randomized trial compared responses after prior nonresponse and followed them to week 72. A separate, earlier cohort measured antibody after routine vaccination.",
+    "host": "In the trial of people with prior nonresponse, 508 had a primary result. The registry compares all groups at week 72 and again at equal time since the last scheduled dose. The latter uses week 52 for the two-dose group. The earlier clinical cohort involved different people.",
     "clinical": "The earlier cohort linked an individual response to later infection. Observed risk differed by antibody response, while the analysis by vaccination status in the wider cohort was inconclusive.",
     "reading": "The cohort offers a direct link between antibody testing and later events. The trial addresses which study groups reached a marker, without testing their subsequent infection rates here.",
     "boundary": "Vaccination history, response and treatment era select different groups. The week 72 registry and article use different denominators. Only a small number of cohort infections contributed to the chronic outcome.",
@@ -7671,6 +7682,7 @@
       "measles-donors",
       "measles-pairs",
       "measles-workplace",
+      "measles-archived",
       "measles-convalescent"
     ],
     "terms": [
@@ -7681,9 +7693,9 @@
       "design.paired-sera"
     ],
     "host": "Serum donated during a university outbreak preceded the donors’ rashes. Seven of eight cases had detectable neutralizing activity, although none had detectable binding antibody by the other assay.",
-    "clinical": "Eight of nine donors in the lower group and none of 71 in the higher group met the clinical definition. The investigators drew the dividing line at the highest result among cases. Five hospital cases with paired specimens in another outbreak all had large antibody rises.",
-    "reading": "The archived samples predate rash, but exposure could have preceded collection. Even among university noncases, seven of 18 with paired samples showed a substantial rise. A later high result cannot recover an earlier one.",
-    "boundary": "The cutoff was selected with outcomes already known. It needs an independent evaluation. Recruitment, prior vaccination, exposure and selection for repeat testing also differed between the outbreaks.",
+    "clinical": "Eight of nine donors in the lower group and none of 71 in the higher group met the clinical definition. In a separate hospital outbreak, six of 50 twice-vaccinated staff and one of four unvaccinated staff had measles.",
+    "reading": "Samples before rash can still follow exposure. Seven of 18 university noncases with paired samples had a large rise. All five hospital cases with convalescent samples did too. Only four of those five had earlier archived samples.",
+    "boundary": "The investigators chose the university cutoff using the highest reading among cases. The hospital’s archived samples came from cases alone. Neither comparison independently validates a level that predicts who will remain well.",
     "related": [
       "post-measles",
       "influenza-recall",
