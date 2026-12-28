@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-905 HOST · 916 PATHOGEN · 128 CONTEXT
+912 HOST · 933 PATHOGEN · 128 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -2997,18 +2997,24 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 <a id="pnh-activity"></a>
 ### pnh-activity · Functional hemolytic activity during treatment
 
-**184 of 364 samples (51%) met the study criterion for undetectable activity. These measurements tracked with lower LDH.** P = .002 for the association. The report also describes a longitudinal analysis accounting for repeated measurements.
+**184 of 364 samples (51%) met the study criterion for undetectable activity. These measurements tracked with lower LDH.** P = .002 for lower LDH with low activity. In the longitudinal model, CH50 increased by 1.4% per 100 IU/L increase in LDH (95% CI 0.03–2.7).
 
 - Serial clinical and functional monitoring · People with hemolytic paroxysmal nocturnal hemoglobinuria receiving eculizumab · Serum and blood markers
 - Index · Immunomodulatory therapy · Functional test on a sample · Cellular activity · Blood or serum
 - Comparison — Samples with activity below the study criterion versus those with measurable residual activity
 - Denominator — 364 samples from 22 people. Median 18 per participant, range 1–31. The median follow-up from the first sample was 13 months, IQR 10–15.
-- Window — Repeated visits from 2010 through 2012
+- Window — October 2010 to February 2012. Analysis after at least six months of treatment.
 - Limits — Sample counts differ by person. The same person can contribute to both activity groups. These 22 patients belong to a separate study from the randomized hemoglobin comparison.
 
 [Peffault de Latour 2015](SOURCES.md#25477495) · PMID-25477495 · [PMID 25477495](https://pubmed.ncbi.nlm.nih.gov/25477495/)
 
-Article and table excerpts · Results on serial complement activity and hemolysis, p. 778
+Article and tables · Study design and Statistical analysis. Results, p. 778, Figure 2A and accompanying text. The longitudinal model accounts for repeat measurements and the lower measurement limit.
+
+> Catalog note · The primary report follows 22 treated adults aged 21–72 years. The blood analyses use repeated measurements after at least six months of therapy. The paper separately reports the number of people with an upper respiratory illness and a comparison of infections between visits.
+
+> Checked against · [Full article, Patients and Results, pp. 776 and 778](https://www.researchgate.net/publication/269172056_Assessing_complement_blockade_in_patients_with_paroxysmal_nocturnal_hemoglobinuria_receiving_eculizumab)
+
+Follow-up · [Serum activity and infections between visits](FOLLOWUP.md#pnh-ch50)
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
@@ -3028,7 +3034,13 @@ Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complem
 
 [Hillmen 2006](SOURCES.md#16990386) · TRIUMPH-PNH · [PMID 16990386](https://pubmed.ncbi.nlm.nih.gov/16990386/)
 
-Article and table excerpts · Results on hemoglobin stabilization, Table 2 and Figure 1A
+Article and tables · Hillmen et al., Efficacy end points, Results on transfusions and Table 2. FDA clinical review, Tables 9–10, p. 40, for the set points and denominators.
+
+> Catalog note · The trial planned for 75 participants, the number in the registry enrollment field. It randomized 87 across the two groups. All 87 entered the primary analysis. Table 4 lists one serious event of streptococcal bacteremia with eculizumab. The FDA clinical review agrees in Table 21 but gives a different total in Table 22.
+
+> Checked against · [Journal article in the US patent office record, Tables 1, 2 and 4](https://ptacts.uspto.gov/ptacts/public-informations/petitions/1524082/download-documents?artifactId=-lm-Wqmr3n7k66LV5XN4_583aNXffos2ys6fyFosdeHCS1H_GJNtoiQ) · [FDA, primary and secondary endpoints, Tables 9–13, pp. 40–42](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=69) · [FDA, Table 18, upper respiratory event counts, p. 68](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=97) · [FDA, serious adverse events, Tables 21 and 22 disagree](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=91)
+
+Follow-up · [Hemoglobin stability and infection reports in the same trial](FOLLOWUP.md#triumph-groups)
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
@@ -3037,7 +3049,7 @@ Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complem
 <a id="pnh-damage"></a>
 ### pnh-damage · Cumulative lactate dehydrogenase over follow-up
 
-**The median area under the LDH curve was 58,587 versus 411,822 on the study scale, an 85.8% lower value in the active group.** P &lt; 0.001.
+**Median LDH area under the curve was 58,586.5 vs 411,821.8 U·day/L. The paper rounds to 58,587 vs 411,822 and reports an 85.8% lower value with eculizumab.** P &lt; 0.001.
 
 - Double-blind randomized phase III trial · Patients with paroxysmal nocturnal hemoglobinuria · Blood
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Soluble marker · Blood or serum
@@ -3048,7 +3060,11 @@ Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complem
 
 [Hillmen 2006](SOURCES.md#16990386) · TRIUMPH-PNH · [PMID 16990386](https://pubmed.ncbi.nlm.nih.gov/16990386/)
 
-Article and table excerpts · Efficacy results, Table 2
+Article and tables · Hillmen et al., Results on hemolysis accompanying Figure 1A for the rounded medians. FDA clinical review, Table 13, p. 42, for unrounded medians and units.
+
+> Catalog note · The trial planned for 75 participants, the number in the registry enrollment field. It randomized 87 across the two groups. All 87 entered the primary analysis. Table 4 lists one serious event of streptococcal bacteremia with eculizumab. The FDA clinical review agrees in Table 21 but gives a different total in Table 22.
+
+> Checked against · [Journal article in the US patent office record, Tables 1, 2 and 4](https://ptacts.uspto.gov/ptacts/public-informations/petitions/1524082/download-documents?artifactId=-lm-Wqmr3n7k66LV5XN4_583aNXffos2ys6fyFosdeHCS1H_GJNtoiQ) · [FDA, primary and secondary endpoints, Tables 9–13, pp. 40–42](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=69) · [FDA, Table 18, upper respiratory event counts, p. 68](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=97) · [FDA, serious adverse events, Tables 21 and 22 disagree](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=91)
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
@@ -4490,6 +4506,10 @@ Article and tables · Figure 3B and longitudinal immunoglobulin results. See the
 
 > [Source notice](https://www.nejm.org/doi/10.1056/NEJMx150044) · The journal corrected the units used in converting peanut-specific IgG4 and the expression for the IgG4 to IgE ratio in the Figure 3 legend. The atlas reports the direction of change. Clinical allergy counts in Figure 2 also agree with the registry.
 
+> Catalog note · Table S8 compares avoidance with consumption, in that order, across baseline strata. The US registry displays nonserious and serious events separately. The same child can enter both categories.
+
+> Checked against · [LEAP appendix, Table S7 for serious events and S8 for participant and event comparisons](https://www.nejm.org/doi/suppl/10.1056/NEJMoa1414850/suppl_file/nejmoa1414850_appendix.pdf#page=21)
+
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
 [Measurement index and dictionary terms](MEASURES.md#leap-serum)
@@ -4512,6 +4532,10 @@ Article and tables · Figure 2 and Results, negative stratum. Counts checked aga
 
 > [Source notice](https://www.nejm.org/doi/10.1056/NEJMx150044) · The journal corrected the units used in converting peanut-specific IgG4 and the expression for the IgG4 to IgE ratio in the Figure 3 legend. The atlas reports the direction of change. Clinical allergy counts in Figure 2 also agree with the registry.
 
+> Catalog note · Table S8 compares avoidance with consumption, in that order, across baseline strata. The US registry displays nonserious and serious events separately. The same child can enter both categories.
+
+> Checked against · [LEAP appendix, Table S7 for serious events and S8 for participant and event comparisons](https://www.nejm.org/doi/suppl/10.1056/NEJMoa1414850/suppl_file/nejmoa1414850_appendix.pdf#page=21)
+
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
 [Measurement index and dictionary terms](MEASURES.md#leap-negative)
@@ -4533,6 +4557,12 @@ Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 Article and tables · Figure 2 and Results, positive stratum. Counts checked against NCT00329784 outcome 1.
 
 > [Source notice](https://www.nejm.org/doi/10.1056/NEJMx150044) · The journal corrected the units used in converting peanut-specific IgG4 and the expression for the IgG4 to IgE ratio in the Figure 3 legend. The atlas reports the direction of change. Clinical allergy counts in Figure 2 also agree with the registry.
+
+> Catalog note · Table S8 compares avoidance with consumption, in that order, across baseline strata. The US registry displays nonserious and serious events separately. The same child can enter both categories.
+
+> Checked against · [LEAP appendix, Table S7 for serious events and S8 for participant and event comparisons](https://www.nejm.org/doi/suppl/10.1056/NEJMoa1414850/suppl_file/nejmoa1414850_appendix.pdf#page=21)
+
+Follow-up · [Allergy at age five and illnesses recorded since infancy](FOLLOWUP.md#leap-group)
 
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
@@ -4634,25 +4664,29 @@ Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
 Article and tables · Statistical Analysis, participant flow in Figure 1 and primary outcome in Figure 2
 
+> Checked against · [EU results, participant flow and pediatric safety, participants and occurrences](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-004257-41/results) · [FDA clinical review, Table 16, overall results among treated children](https://www.fda.gov/media/135488/download#page=39)
+
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
 [Measurement index and dictionary terms](MEASURES.md#palisade-challenge)
 
 <a id="palisade-events"></a>
-### palisade-events · Participants whose maximum adverse event severity was severe during treatment
+### palisade-events · Maximum adverse event intensity and serious adverse events during treatment
 
-**4.3% vs 0.8% had a maximum adverse event intensity graded severe.** The report gives no interval for this difference. The separate serious event count was nine events in eight active participants vs one event in one placebo participant.
+**16/372 (4.3%) vs 1/124 (0.8%) had events graded severe. Separately, 8/372 (2.2%) vs 1/124 (0.8%) had at least one serious event.** The report gives no comparative interval for these counts.
 
 - Randomized placebo-controlled oral immunotherapy trial · Children and adolescents aged 4–17 years with established peanut allergy in PALISADE · Trial safety follow-up
 - Index · Disease cohort · Assigned treatment or comparison · Clinical course · Whole person
 - Comparison — Active treatment versus placebo
 - Denominator — 496 treated children aged 4–17 (372 active and 124 placebo) among 499 randomized in that age range. The trial also treated 55 older participants.
 - Window — Intervention period excluding the exit food challenge
-- Limits — A serious adverse event and a severe symptom use different classification rules. The severity percentages exclude the exit food challenge.
+- Limits — Severity grades describe intensity. Seriousness uses separate criteria involving the consequences of an event. The groups can overlap. These all-cause results exclude the exit challenge.
 
 [PALISADE 2018](SOURCES.md#30449234) · NCT02635776 · [PMID 30449234](https://pubmed.ncbi.nlm.nih.gov/30449234/)
 
-Article and tables · Safety results, intervention period, severity distribution and paragraph on serious adverse events
+Article and tables · Safety results during treatment. FDA review, Table 16, overall rows, and NCT02635776, serious adverse event totals for ages 4–17.
+
+> Checked against · [EU results, participant flow and pediatric safety, participants and occurrences](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-004257-41/results) · [FDA clinical review, Table 16, overall results among treated children](https://www.fda.gov/media/135488/download#page=39)
 
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
@@ -4676,27 +4710,35 @@ Article and tables · Table 2, weeks 104 and 117. Week 117 counts checked agains
 
 > **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/32771105/) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
 
+> Catalog note · The registry also confirms the continued-exposure arm and week 130 counts. The crude week 156 odds ratio from the counts differs from the value in Table 2. The atlas retains the counts and reported P value. Whether the correction concerns this row is unknown.
+
+> Checked against · [POISED registry, outcomes 1 and 2, counts at weeks 117 and 130](https://clinicaltrials.gov/study/NCT02103270?tab=results)
+
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
 [Measurement index and dictionary terms](MEASURES.md#poised-early)
 
 <a id="poised-late"></a>
-### poised-late · Success at study threshold a year after changing the maintenance plan
+### poised-late · Participants meeting the challenge criterion over a year, using the same two groups
 
-**13% after stopping versus 37% with continued lower exposure.** P = 0.010.
+**At weeks 104, 117, 130, 143 and 156 the counts were 51/60 vs 29/35, 21/60 vs 19/35, 12/60 vs 15/35, 9/60 vs 13/35 and 8/60 vs 13/35. The last visit gives 13% vs 37%.** Reported week 156 P = .010. The correction notice remains unresolved.
 
 - Randomized double-blind trial including withdrawal and continued treatment groups · Participants aged 7–55 years with challenge-confirmed peanut allergy in POISED · Supervised food challenge
 - Index · Disease cohort · Noninfectious challenge · Functional challenge outcome · Whole person
 - Comparison — Stopping versus continued lower exposure after initial therapy
 - Denominator — 60 assigned withdrawal and 35 assigned continued lower exposure
-- Window — Week 156, a year after treatment changed
-- Limits — The comparator here changes to a second active-treatment group. Participants had periodic study challenges. One year of follow-up cannot establish lifelong tolerance.
+- Window — Weeks 104–156, covering the year after the initial treatment period
+- Limits — This comparison follows two initially active groups. The placebo group appears in the primary analysis. Repeated assessments concern the same participants. The trial cannot establish lifelong tolerance.
 
 [Chinthrajah 2019](SOURCES.md#31522849) · NCT02103270 · [PMID 31522849](https://pubmed.ncbi.nlm.nih.gov/31522849/)
 
-Article and tables · Figure 2 and Table 2, week 156
+Article and tables · Figure 2 and Table 2, third comparison block. The registry confirms both groups at weeks 117 and 130.
 
 > **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/32771105/) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
+
+> Catalog note · The registry also confirms the continued-exposure arm and week 130 counts. The crude week 156 odds ratio from the counts differs from the value in Table 2. The atlas retains the counts and reported P value. Whether the correction concerns this row is unknown.
+
+> Checked against · [POISED registry, outcomes 1 and 2, counts at weeks 117 and 130](https://clinicaltrials.gov/study/NCT02103270?tab=results)
 
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
@@ -4719,6 +4761,10 @@ Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 Article and tables · Figure 4 and accompanying biomarker analysis
 
 > **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/32771105/) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
+
+> Catalog note · The registry also confirms the continued-exposure arm and week 130 counts. The crude week 156 odds ratio from the counts differs from the value in Table 2. The atlas retains the counts and reported P value. Whether the correction concerns this row is unknown.
+
+> Checked against · [POISED registry, outcomes 1 and 2, counts at weeks 117 and 130](https://clinicaltrials.gov/study/NCT02103270?tab=results)
 
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
@@ -6783,14 +6829,20 @@ Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
 - COMPACT randomized double-blind crossover trial · People with type I or II hereditary angioedema and frequent recent attacks · Clinical attack surveillance
 - Index · Inborn disorder · Reconstitution or replacement · Symptoms or reactivity · Whole person
-- Comparison — Two active replacement groups compared with their matched placebo periods
-- Denominator — 90 randomized, 79 completed. Available treatment periods came from 43 vs 44 patients for the lower-dose comparison and 43 vs 42 for the higher-dose comparison.
+- Comparison — Lower dose vs high-volume placebo, then higher dose vs low-volume placebo
+- Denominator — 90 randomized and treated, 82 crossed over, 79 completed. The available periods represented 43 vs 44 participants and 43 vs 42, respectively.
 - Window — Two 16-week periods. The efficacy analysis started at week 3 of each period.
-- Limits — Each participant crossed between an active and a placebo period. The analysis used available observations without imputing missing periods. The endpoint was swelling.
+- Limits — The analysis used the available observations for each treatment without imputing missing periods. These comparisons concern swelling attacks.
 
 [Longhurst 2017](SOURCES.md#28328347) · NCT01912456 · [PMID 28328347](https://pubmed.ncbi.nlm.nih.gov/28328347/)
 
-Article and tables · COMPACT, Statistical Analysis and Table 2, time-normalized attacks per month in each treatment sequence
+Article and tables · COMPACT, Methods, treatment assignment and Table 2, time-normalized attacks per month. Study 3001, FDA Tables 1 and 4.
+
+> Catalog note · COMPACT used the higher placebo volume with the lower active dose and the lower placebo volume with the higher active dose. Table 2 separates the sequences. Table 3 pools placebo periods for safety. The trial enrolled people aged 12–72. Eight withdrew during the first period, leaving 82 who crossed over, with three later withdrawals. See FDA Table 3 and section 6.1.10.1.3.
+
+> Checked against · [FDA review of study 3001, Tables 1 and 4, treatment sequences and available periods](https://www.fda.gov/media/106380/download) · [EU results, paired treatment sequences and respiratory adverse events](https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-000916-10/results) · [Published article at Scientia, Table 3 and footnote, p. 8](https://scientiasalut.gencat.cat/bitstream/handle/11351/3846/prevention%20_hereditary_angioedema_attacks_subcutaneous_c1_inhibitor_2017.pdf?isAllowed=y&sequence=1#page=8)
+
+Follow-up · [Swelling attacks and respiratory events in COMPACT](FOLLOWUP.md#hae-periods)
 
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
@@ -6799,18 +6851,20 @@ Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 <a id="hae-recombinant"></a>
 ### hae-recombinant · Mean attack count over four weeks
 
-**Mean attack counts were 2.7 and 4.4 in the two active periods vs 7.2 with placebo. The reported mean differences were −4.4 and −2.8 attacks.** SDs 2.4, 3.2 and 3.6, respectively. P &lt; .0001 and P = .0004 for the two comparisons.
+**Means per 28 days were 2.74, 4.36 and 7.18. The mean differences from placebo were −4.44 and −2.82 attacks.** Registry 95% CIs for the three means were 1.8–3.7, 3.1–5.6 and 5.8–8.6. The article gives SDs of 2.4, 3.2 and 3.6 and P &lt; .0001 and P = .0004 for the differences.
 
 - Randomized crossover trial of recombinant C1 inhibitor · Patients with hereditary angioedema and repeated attacks · Clinical attack diary
 - Index · Inborn disorder · Reconstitution or replacement · Symptoms or reactivity · Whole person
-- Comparison — Two active treatment schedules versus placebo in the same crossover study
-- Denominator — 32 randomized in the crossover, 26 completed
+- Comparison — Twice weekly, once weekly and placebo within the crossover study
+- Denominator — 32 randomized participants in each assigned-period analysis. Of these, 26 completed the study.
 - Window — Four-week periods
-- Limits — The two contrasts share participants. A four-week count should not be combined with a monthly rate across different trial designs.
+- Limits — The trial normalized counts to 28 days. Assigned-period totals of 32 include people who did not complete every period. The safety denominators reflect observed exposure.
 
 [Riedl 2017](SOURCES.md#28754491) · NCT02247739 · [PMID 28754491](https://pubmed.ncbi.nlm.nih.gov/28754491/)
 
-Article results · Table 1 and Results, intention-to-treat analysis of attack counts
+Article results · Riedl et al., intention-to-treat results. Registry primary outcome, OG000–OG002, and ACAAI slides 8–9 for the analysis set and more precise differences.
+
+> Checked against · [Riedl et al., ACAAI 2016, participant flow, attack counts and adverse events, slides 8, 9 and 12](https://www.pharming.com/sites/default/files/imce/Press%20releases/rhC1INH-prophylaxis-ACAAI-presentation.14.11.16.pdf) · [Trial results, first outcome, means and 95% intervals per 28 days](https://clinicaltrials.gov/study/NCT02247739?tab=results)
 
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
@@ -8222,7 +8276,7 @@ Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 - Randomized double-blind active comparator trial · Adults with moderate to severe ulcerative colitis · Colonic biopsies
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Intestine
 - Comparison — Vedolizumab vs adalimumab
-- Denominator — 383 assigned vedolizumab vs 386 adalimumab, all treated. Evaluable biopsy counts unclear in the abstract.
+- Denominator — 385 vs 386 randomized. Of those, 383 received vedolizumab and 386 received adalimumab. Counts of evaluable biopsies may be smaller than the treated groups.
 - Window — Week 14
 - Limits — Two exploratory definitions applied to the same trial participants. Different response percentages do not represent independent confirmation.
 
@@ -8239,20 +8293,24 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission)
 <a id="varsity-scope"></a>
 ### varsity-scope · Mayo endoscopic subscore 0 or 1
 
-**39.7% vs 27.7% met the endpoint. Stratified difference 11.9 percentage points.** 95% CI 5.3–18.5. Registry P = .0005.
+**152/383 (39.7%) vs 107/386 (27.7%) met the endpoint. Stratified difference 11.9 percentage points.** 95% CI 5.3–18.5. Registry P = .0005.
 
 - Randomized double-blind active comparator trial · Adults with moderate to severe ulcerative colitis · Colon
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Intestine
 - Comparison — Vedolizumab vs adalimumab
-- Denominator — 383 assigned vedolizumab vs 386 adalimumab, all treated
+- Denominator — 385 vs 386 randomized. Of those, 383 received vedolizumab and 386 received adalimumab.
 - Window — Week 52
 - Limits — The registry calls this mucosal healing. It requires no histologic criterion. Subtracting rounded percentages does not recover the adjusted difference.
 
-[VARSITY](SOURCES.md#nct02497469) · VARSITY · [NCT02497469](https://clinicaltrials.gov/study/NCT02497469?tab=results)
+[Sands 2019](SOURCES.md#31553834) · VARSITY · [PMID 31553834](https://pubmed.ncbi.nlm.nih.gov/31553834/)
 
-Registry results · Secondary outcome 1, mucosal healing. Also PMID 31553834.
+Article and tables · Sands et al., Endoscopic improvement and Figure 1B. Registry secondary outcome 1, mucosal healing, for the more precise P value.
 
-> Catalog note · The baseline table reports enrollment in multiple countries and regions. This describes the trial as a whole. Individual analyses may use smaller groups.
+> Catalog note · VARSITY randomized 385 and 386 people. Two in the first group received no trial treatment. The efficacy and safety analyses start with 383 and 386. Figure 1 gives endpoint counts and adjusted contrasts. Table 2 defines the exposure-adjusted rate in terms of affected people.
+
+> Checked against · [EU results, participant flow and separate serious-event terms for colitis and infection](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000939-33/results) · [US register, participant flow and precise P values for all three efficacy contrasts](https://clinicaltrials.gov/study/NCT02497469?tab=results)
+
+Follow-up · [Bowel appearance at a visit and adverse events over the trial](FOLLOWUP.md#varsity-exposure)
 
 [Earlier record · P02-H3](INVENTORY.md#p02-h3)
 
@@ -8263,20 +8321,22 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital r
 <a id="varsity-remission"></a>
 ### varsity-remission · Clinical remission by the complete Mayo score
 
-**31.3% vs 22.5% met the primary outcome. Adjusted difference 8.8 percentage points.** 95% CI 2.5–15.0. Registry P = .0061.
+**120/383 (31.3%) vs 87/386 (22.5%) met the primary outcome. Adjusted difference 8.8 percentage points.** 95% CI 2.5–15.0. Registry P = .0061.
 
 - Randomized double-blind active comparator trial · Adults with moderate to severe ulcerative colitis · Symptoms and endoscopy
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Intestine
 - Comparison — Vedolizumab vs adalimumab
-- Denominator — 383 assigned vedolizumab vs 386 adalimumab, all treated
+- Denominator — 385 vs 386 randomized. Of those, 383 received vedolizumab and 386 received adalimumab.
 - Window — Week 52
 - Limits — The outcome requires all subscores to be at most 1 and the total at most 2. Continued corticosteroid use was possible.
 
-[VARSITY](SOURCES.md#nct02497469) · VARSITY · [NCT02497469](https://clinicaltrials.gov/study/NCT02497469?tab=results)
+[Sands 2019](SOURCES.md#31553834) · VARSITY · [PMID 31553834](https://pubmed.ncbi.nlm.nih.gov/31553834/)
 
-Registry results · Primary outcome, clinical remission. Also PMID 31553834.
+Article and tables · Sands et al., Clinical remission and Figure 1A. Registry primary outcome for the more precise P value.
 
-> Catalog note · The baseline table reports enrollment in multiple countries and regions. This describes the trial as a whole. Individual analyses may use smaller groups.
+> Catalog note · VARSITY randomized 385 and 386 people. Two in the first group received no trial treatment. The efficacy and safety analyses start with 383 and 386. Figure 1 gives endpoint counts and adjusted contrasts. Table 2 defines the exposure-adjusted rate in terms of affected people.
+
+> Checked against · [EU results, participant flow and separate serious-event terms for colitis and infection](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000939-33/results) · [US register, participant flow and precise P values for all three efficacy contrasts](https://clinicaltrials.gov/study/NCT02497469?tab=results)
 
 [Earlier record · P02-H3](INVENTORY.md#p02-h3)
 
@@ -8287,7 +8347,7 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [When the o
 <a id="varsity-withdrawal"></a>
 ### varsity-withdrawal · Clinical remission after discontinuing oral corticosteroids
 
-**12.6% vs 21.8% reached steroid-free remission. Adjusted difference −9.3 percentage points.** 95% CI −18.9 to 0.4. Registry P = .0641.
+**14/111 (12.6%) vs 26/119 (21.8%) reached steroid-free remission. Adjusted difference −9.3 percentage points.** 95% CI −18.9 to 0.4. Registry P = .0641.
 
 - Randomized double-blind active comparator trial · Adults with moderate to severe ulcerative colitis · Symptoms and endoscopy
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Intestine
@@ -8296,11 +8356,13 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [When the o
 - Window — Week 52
 - Limits — The interval includes no difference. Baseline treatment defines this subset, so the result cannot be read as the complement of overall clinical remission.
 
-[VARSITY](SOURCES.md#nct02497469) · VARSITY · [NCT02497469](https://clinicaltrials.gov/study/NCT02497469?tab=results)
+[Sands 2019](SOURCES.md#31553834) · VARSITY · [PMID 31553834](https://pubmed.ncbi.nlm.nih.gov/31553834/)
 
-Registry results · Secondary outcome 2, corticosteroid discontinuation and remission. Also PMID 31553834.
+Article and tables · Sands et al., Corticosteroid-free clinical remission and Figure 1C. Registry secondary outcome 2 for the P value.
 
-> Catalog note · The baseline table reports enrollment in multiple countries and regions. This describes the trial as a whole. Individual analyses may use smaller groups.
+> Catalog note · VARSITY randomized 385 and 386 people. Two in the first group received no trial treatment. The efficacy and safety analyses start with 383 and 386. Figure 1 gives endpoint counts and adjusted contrasts. Table 2 defines the exposure-adjusted rate in terms of affected people.
+
+> Checked against · [EU results, participant flow and separate serious-event terms for colitis and infection](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000939-33/results) · [US register, participant flow and precise P values for all three efficacy contrasts](https://clinicaltrials.gov/study/NCT02497469?tab=results)
 
 [Earlier record · P02-H3](INVENTORY.md#p02-h3)
 
@@ -11738,7 +11800,7 @@ Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
 - Randomized active-comparator trial · Adults with ulcerative colitis in the VARSITY trial. · Colonic biopsy and endoscopy
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Multiple readouts · Intestine
 - Comparison — Vedolizumab versus adalimumab, combining the endoscopic assessment with either the Geboes or Robarts index
-- Denominator — 383 versus 386 treated participants. Component-specific sample counts are unavailable in the abstract.
+- Denominator — 383 vs 386 randomized participants who received treatment. These are the trial analysis groups, without separate counts of evaluable biopsies for each index.
 - Window — Week 52
 - Limits — The two scoring rules describe the same trial. Improvement assessed at endoscopy alone and absence of ulcers in another study are different endpoints.
 
@@ -11823,22 +11885,22 @@ Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#c
 
 **83/219 (37.9%) vs 66/221 (29.9%) had an endoscopic response.** Arm-specific 95% CIs 31.4% to 44.7% vs 23.9% to 36.4%. Registry comparison P = .0871.
 
-- Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy. · Ileum and colon
+- Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease assigned to a maintenance strategy after 16 weeks of ustekinumab. Entry required a recorded improvement of at least 70 CDAI points. · Ileum and colon
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Intestine
 - Comparison — A strategy incorporating endoscopy, biomarkers and symptoms versus routine symptom-driven care
 - Denominator — 219 assigned to targeted follow-up and 221 to routine care, from 498 initially treated
 - Window — Week 48, after randomization at week 16
-- Limits — Both groups received ustekinumab. Randomization concerns the maintenance strategy among people who already improved by a clinical score.
+- Limits — Both groups received ustekinumab. The primary analysis counted missing outcomes as nonresponse. A later check of baseline and week 16 scores found ten apparent responders who fell short of the entry threshold.
 
 [Danese 2022](SOURCES.md#35120656) · NCT03107793 · [PMID 35120656](https://pubmed.ncbi.nlm.nih.gov/35120656/)
 
-Abstract and registry results · Abstract, Findings and registry primary outcome 1, week 48.
+Article and tables · Danese et al., participant flow and Figure 2, nonresponder imputation, P = .087. Registry primary outcome 1 for intervals and extra digits.
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/35278403/) · The correction adds the STARDUST study group to the byline. It does not revise outcome counts.
 
-> Catalog note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.
+> Catalog note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions. The institutional copy is a journal proof with editorial queries. Its discussion of participant flow reports that ten people assigned at week 16 did not meet the initial response threshold on later verification. The analysis retained the randomized groups. The trial registration confirms the analysis totals.
 
-> Checked against · [Endoscopy and adverse events](https://clinicaltrials.gov/study/NCT03107793?tab=results)
+> Checked against · [Endoscopy and adverse events](https://clinicaltrials.gov/study/NCT03107793?tab=results) · [European results, response under different missing-data rules, ulcers and safety](https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-002918-43/results)
 
 Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 
@@ -11847,20 +11909,24 @@ Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 <a id="stardust-ulcers"></a>
 ### stardust-ulcers · No visible ulcer in any assessed ileal or colonic segment
 
-**14.2% versus 16.7% met the absence-of-ulcers criterion.** 95% CIs 9.8 to 19.5% and 12.1 to 22.3%, respectively.
+**31/219 (14.2%) versus 37/221 (16.7%) met the absence-of-ulcers criterion.** 95% CIs 9.8–19.5% and 12.1–22.3%. The article reports P = .449.
 
-- Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy. · Ileum and colon
+- Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease assigned to a maintenance strategy after 16 weeks of ustekinumab. Entry required a recorded improvement of at least 70 CDAI points. · Ileum and colon
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Intestine
 - Comparison — A strategy incorporating endoscopy, biomarkers and symptoms versus routine symptom-driven care
 - Denominator — 219 assigned to targeted follow-up and 221 to routine care, from 498 initially treated
 - Window — Observed week 48 row
-- Limits — Use the week 48 row rather than the separate last-observation-carried-forward analysis. This study’s definition of mucosal healing does not require histology.
+- Limits — Missing outcomes counted as nonresponse. Carrying earlier results forward instead gave 14.6% vs 17.6%. Neither definition required histology.
 
 [STARDUST](SOURCES.md#nct03107793) · NCT03107793 · [NCT03107793](https://clinicaltrials.gov/study/NCT03107793?tab=results)
 
-Registry results · Posted results, outcome measure 7, mucosal healing at week 48
+Registry results · Registry outcome 7, week 48 and endpoint rows. Danese et al., Results and Figure 3, mucosal healing with nonresponder imputation.
 
 > Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct. The baseline table reports enrollment in twelve countries. This describes the trial as a whole. Individual analyses may use smaller groups.
+
+> Checked against · [European results, response under different missing-data rules, ulcers and safety](https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-002918-43/results) · [Study proof, Figures 2–3 and Table 3](https://lirias.kuleuven.be/retrieve/7932bcc7-1faa-4a13-8692-138c2d74575a)
+
+Follow-up · [Clinical reports before and after assignment of a monitoring strategy](FOLLOWUP.md#stardust-window)
 
 Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 
@@ -12166,15 +12232,19 @@ Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
 - Open-label randomized trial with nine available control options · Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease · Whole person
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
 - Comparison — Oral ruxolitinib versus investigator-selected therapy
-- Denominator — 309 participants aged 12–73 at 105 centers in 22 countries, 154 assigned ruxolitinib and 155 control
+- Denominator — 310 randomized, 309 included in the analysis after one exclusion for missing written consent. Ages 12–73 at 105 centers in 22 countries. The analysis includes 154 assigned ruxolitinib and 155 control.
 - Window — Day 28
-- Limits — This comparison uses the full randomized population. Patients who improved by day 28 could subsequently lose their response.
+- Limits — Response at day 28 could subsequently be lost. The safety analysis used a smaller population.
 
 [Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
 
-Article and table excerpts · Results on randomized participants and response at day 28
+Article and tables · Figure 1, including the note on consent, Table 1 and Figure 2A, day 28 response.
 
-> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9)
+> Catalog note · REACH2 Figure 1 records 310 randomized and one excluded from all analyses because written consent was missing. The Results text describes the remaining 309. Safety analysis included 302 treated participants. Table 2 includes three control recipients with grade 3 or higher Epstein–Barr virus events. This corrects an earlier atlas transcription of that cell as zero.
+
+> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9) · [Published article held at the University of Brescia, Figure 2 and Table 2](https://iris.unibs.it/bitstream/11379/531211/2/nejmoa1917635.pdf)
+
+Follow-up · [Response and recorded infection through day 28](FOLLOWUP.md#reach2-response)
 
 Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 
@@ -12188,15 +12258,17 @@ Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 - Open-label randomized trial with nine available control options · Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease · Whole person
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
 - Comparison — Oral ruxolitinib versus investigator-selected therapy
-- Denominator — 309 participants aged 12–73 at 105 centers in 22 countries, 154 assigned ruxolitinib and 155 control
+- Denominator — 310 randomized, 309 included in the analysis after one exclusion for missing written consent. Ages 12–73 at 105 centers in 22 countries. The analysis includes 154 assigned ruxolitinib and 155 control.
 - Window — Day 56
-- Limits — These percentages use all randomized recipients as the denominator. They cannot be read as percentages of day 28 responders.
+- Limits — These percentages use all 309 people in the randomized analysis as denominators. They cannot be read as percentages of day 28 responders.
 
 [Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
 
-Article and table excerpts · Results on randomized participants and durable response at day 56
+Article and tables · Figure 1, including the note on consent, and Figure 2B, durable response at day 56.
 
-> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9)
+> Catalog note · REACH2 Figure 1 records 310 randomized and one excluded from all analyses because written consent was missing. The Results text describes the remaining 309. Safety analysis included 302 treated participants. Table 2 includes three control recipients with grade 3 or higher Epstein–Barr virus events. This corrects an earlier atlas transcription of that cell as zero.
+
+> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9) · [Published article held at the University of Brescia, Figure 2 and Table 2](https://iris.unibs.it/bitstream/11379/531211/2/nejmoa1917635.pdf)
 
 Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 
@@ -13946,13 +14018,13 @@ Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 
 [Hillmen 2021](SOURCES.md#33730455) · PEGASUS-PNH · [PMID 33730455](https://pubmed.ncbi.nlm.nih.gov/33730455/)
 
-Abstract and regulatory review · Abstract and CADTH clinical review, Table 14, intention-to-treat proportions and footnotes a–c
+Article and tables · Hillmen et al., Results, Figure 3, and CADTH clinical review, Table 14 and footnotes a–c, for the stratified contrast and withdrawal rule.
 
 > [Source notice](https://www.nejm.org/doi/full/10.1056/NEJMx240003) · The 2024 correction fixes the last author’s surname and initials in print. Trial results are unchanged.
 
-> Catalog note · Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study. PEGASUS took place in 11 countries.
+> Catalog note · Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study. PEGASUS took place in 11 countries. Figure 2B gives two adjusted estimates according to the handling of transfusions. The sponsor submission to the Danish Medicines Council, Tables 8–10, gives the corresponding raw summaries. Table 2 lists a viral respiratory diagnosis. It is distinct from both the unqualified registry term and the FDA grouping.
 
-> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30)
+> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30) · [CADTH review, Table 14, participant disposition and stratified difference](https://www.ncbi.nlm.nih.gov/books/NBK594399/table/t14a/) · [Danish Medicines Council dossier, Tables 8–10, pp. 30–31](https://filer.medicinraadet.dk/media/v1clyouo/bilag-til-medicinradets-anbefaling-vedr-pegcetacoplan-til-pnh-vers-3-0-xx.pdf#page=34)
 
 Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 
@@ -13966,17 +14038,19 @@ Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 - Open-label randomized comparison of two monotherapies · Adults with PNH and anemia despite eculizumab, after a four-week period on both agents · Blood
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
 - Comparison — Pegcetacoplan versus eculizumab, least-squares mean changes in g/dL
-- Denominator — 41 versus 39 in the registry analysis
+- Denominator — 41 vs 39 assigned. At week 16, 36 vs 6 readings remained in the descriptive summary after censoring for transfusion.
 - Window — Baseline to week 16
-- Limits — This concentration is affected by both production and loss.
+- Limits — The model uses repeated measurements and excludes values after transfusion or withdrawal. Among those still measured without a transfusion the raw changes averaged 2.79 vs 0.03 g/dL (SD 2.030 vs 0.437). This subset is selected after randomization.
 
 [PEGASUS](SOURCES.md#nct03500549) · PEGASUS-PNH · [NCT03500549](https://clinicaltrials.gov/study/NCT03500549?tab=results)
 
-Registry results · Registry outcome 1, week 16 estimates
+Registry results · Registry outcome 1. Hillmen et al., Figure 2B and FDA Table 76 for the model. Danish Medicines Council dossier, p. 30, Tables 8–9, adjusted and observed summaries.
 
-> Catalog note · PEGASUS took place in 11 countries.
+> Catalog note · PEGASUS took place in 11 countries. FDA Tables 76–78 treat observations after transfusion or withdrawal as missing. The randomized denominators are distinct from observed values at week 16. Table 27 groups related upper respiratory terms across levels of seriousness.
 
-> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30)
+> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30) · [FDA Tables 76–77, hemoglobin and reticulocyte counts at week 16](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=143) · [FDA Table 78, lactate dehydrogenase at week 16](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=145) · [FDA Table 27, broader grouping of respiratory events](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=73) · [Trial article, Figure 2B, primary and supportive treatment comparisons](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2029073#page=5) · [Week 16 observed measurements and model denominators, Tables 8 and 9](https://filer.medicinraadet.dk/media/v1clyouo/bilag-til-medicinradets-anbefaling-vedr-pegcetacoplan-til-pnh-vers-3-0-xx.pdf#page=34)
+
+Follow-up · [Who remained observable after transfusion?](FOLLOWUP.md#pegasus-period)
 
 Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 
@@ -13990,17 +14064,17 @@ Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 - Open-label randomized comparison of two monotherapies · Adults with PNH and anemia despite eculizumab, after a four-week period on both agents · Blood
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
 - Comparison — Pegcetacoplan versus eculizumab, least-squares mean changes in billion cells per L
-- Denominator — 41 versus 39 in the registry analysis
+- Denominator — 41 vs 39 randomized. The model treats measurements after transfusion or study withdrawal as missing. These are not the numbers still observed at week 16.
 - Window — Baseline to week 16
 - Limits — Fewer immature red cells can accompany improved anemia. This is an indirect reading of turnover.
 
 [PEGASUS](SOURCES.md#nct03500549) · PEGASUS-PNH · [NCT03500549](https://clinicaltrials.gov/study/NCT03500549?tab=results)
 
-Registry results · Registry outcome 3, week 16 estimates
+Registry results · Registry outcome 3, week 16 estimates. FDA integrated review, Table 77, week 16 and model footnote.
 
-> Catalog note · PEGASUS took place in 11 countries.
+> Catalog note · PEGASUS took place in 11 countries. FDA Tables 76–78 treat observations after transfusion or withdrawal as missing. The randomized denominators are distinct from observed values at week 16. Table 27 groups related upper respiratory terms across levels of seriousness.
 
-> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30)
+> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30) · [FDA Tables 76–77, hemoglobin and reticulocyte counts at week 16](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=143) · [FDA Table 78, lactate dehydrogenase at week 16](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=145) · [FDA Table 27, broader grouping of respiratory events](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=73) · [Trial article, Figure 2B, primary and supportive treatment comparisons](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2029073#page=5) · [Week 16 observed measurements and model denominators, Tables 8 and 9](https://filer.medicinraadet.dk/media/v1clyouo/bilag-til-medicinradets-anbefaling-vedr-pegcetacoplan-til-pnh-vers-3-0-xx.pdf#page=34)
 
 Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 
@@ -14014,17 +14088,17 @@ Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 - Open-label randomized comparison of two monotherapies · Adults with PNH and anemia despite eculizumab, after a four-week period on both agents · Blood
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Soluble marker · Blood or serum
 - Comparison — Pegcetacoplan versus eculizumab, least-squares mean changes in U/L
-- Denominator — 41 versus 39 in the registry analysis
+- Denominator — 41 vs 39 randomized. The model treats measurements after transfusion or study withdrawal as missing. These are not the numbers still observed at week 16.
 - Window — Baseline to week 16
 - Limits — The wide interval allows differences in either direction. Failure to show noninferiority for this marker does not erase the hemoglobin result.
 
 [PEGASUS](SOURCES.md#nct03500549) · PEGASUS-PNH · [NCT03500549](https://clinicaltrials.gov/study/NCT03500549?tab=results)
 
-Registry results · Registry outcome 4, week 16 estimates
+Registry results · Registry outcome 4, week 16 estimates. FDA integrated review, Table 78, week 16 and model footnote.
 
-> Catalog note · PEGASUS took place in 11 countries.
+> Catalog note · PEGASUS took place in 11 countries. FDA Tables 76–78 treat observations after transfusion or withdrawal as missing. The randomized denominators are distinct from observed values at week 16. Table 27 groups related upper respiratory terms across levels of seriousness.
 
-> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30)
+> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30) · [FDA Tables 76–77, hemoglobin and reticulocyte counts at week 16](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=143) · [FDA Table 78, lactate dehydrogenase at week 16](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=145) · [FDA Table 27, broader grouping of respiratory events](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=73) · [Trial article, Figure 2B, primary and supportive treatment comparisons](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2029073#page=5) · [Week 16 observed measurements and model denominators, Tables 8 and 9](https://filer.medicinraadet.dk/media/v1clyouo/bilag-til-medicinradets-anbefaling-vedr-pegcetacoplan-til-pnh-vers-3-0-xx.pdf#page=34)
 
 Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 
@@ -14038,17 +14112,17 @@ Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 - Double-blind randomized add-on comparison followed by active treatment · Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab · Blood
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
 - Comparison — Add danicopan versus add placebo under background C5 blockade
-- Denominator — 42 vs 21 in the first 63 efficacy participants. At this cutoff 73 contributed safety data. The later analysis included 57 vs 28.
+- Denominator — 42 vs 21 in the first 63 efficacy participants by 28 June 2022. At this cutoff 73 contributed safety data. The final study included 86 randomized and 85 in the hemoglobin analysis.
 - Window — Baseline to week 12
 - Limits — The later full analysis gave 23.46 g/L (95% CI 16.31 to 30.61) in 85 participants. It includes this interim group. Counting the two as replications would double count participants.
 
 [Lee 2023](SOURCES.md#38030318) · ALPHA-PNH · [PMID 38030318](https://pubmed.ncbi.nlm.nih.gov/38030318/)
 
-Abstract and registry results · NCT04469465, outcome 1 at week 12, interim row and mixed model comparison. Article abstract for the safety cutoff.
+Abstract and registry results · NCT04469465, outcome 1 at week 12, interim row and mixed model comparison. Article abstract for the safety cutoff. Final sponsor report, synopsis p. 4, analysis sets.
 
 > Catalog note · NCT04469465 outcome 1 lists the interim and larger analyses together in g/L. Division by ten reproduces the interim g/dL results in the publication. The larger analysis includes the earlier participants.
 
-> Checked against · [Interim and full efficacy analyses](https://clinicaltrials.gov/study/NCT04469465?tab=results)
+> Checked against · [Interim and full efficacy analyses](https://clinicaltrials.gov/study/NCT04469465?tab=results) · [ALPHA final report, synopsis p. 4, interim and final analysis sets](https://s3.amazonaws.com/ctr-med-7111/ALXN2040-PNH-301/5f3bdb66-e572-42a3-9aff-2abeca73c5f3/8b1e9e9b-49a5-4919-bae6-482bac8dbdc3/Synopsis_-_ALXN2040-PNH-301_Final_CSR_Redacted-v1.pdf#page=4)
 
 Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
 
@@ -14057,22 +14131,22 @@ Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-c
 <a id="alpha-blood"></a>
 ### alpha-blood · Change in hemoglobin
 
-**Adjusted mean change 28.08 versus 4.62 g/L. Difference 23.46 g/L.** 95% CI 16.31 to 30.61 g/L.
+**Adjusted mean change 28.08 versus 4.62 g/L. Difference 23.46 g/L.** 95% CI 16.31 to 30.61 g/L. The sponsor report gives SE 3.585 g/L for the difference.
 
 - Double-blind randomized add-on comparison followed by active treatment · Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab · Blood
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
 - Comparison — Danicopan versus placebo added to C5 treatment
-- Denominator — Full analysis includes 57 versus 28 evaluable participants for this outcome
+- Denominator — 57 vs 28 in the week 12 hemoglobin analysis, of 57 vs 29 randomized.
 - Window — Baseline to week 12
 - Limits — The registry uses g/L. The article abstract uses g/dL. The analyses share participants.
 
 [ALPHA](SOURCES.md#nct04469465) · ALPHA-PNH · [NCT04469465](https://clinicaltrials.gov/study/NCT04469465?tab=results)
 
-Registry results · Registry primary outcome, Full Analysis and difference in LS means
+Registry results · Registry outcome 1, full analysis. Sponsor synopsis p. 10, adjusted means and SE. Final paper, Table 2, hemoglobin row and first outcome footnote.
 
-> Catalog note · The FDA review lists study centers in 18 countries. The number of listed centers is not a count of participants or of centers contributing to any particular outcome.
+> Catalog note · The FDA review lists study centers in 18 countries. The number of listed centers is not a count of participants or of centers contributing to any particular outcome. The final efficacy population was 86. Different outcomes have smaller analysis groups. Figure S3 in the final publication shows how many participants contributed each observed percentage at each visit.
 
-> Checked against · [FDA integrated review, ALPHA trial summary](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218037Orig1s000IntegratedR.pdf#page=32)
+> Checked against · [FDA integrated review, ALPHA trial summary](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218037Orig1s000IntegratedR.pdf#page=32) · [Final study report, synopsis pp. 10–11, between-group differences](https://s3.amazonaws.com/ctr-med-7111/ALXN2040-PNH-301/5f3bdb66-e572-42a3-9aff-2abeca73c5f3/8b1e9e9b-49a5-4919-bae6-482bac8dbdc3/Synopsis_-_ALXN2040-PNH-301_Final_CSR_Redacted-v1.pdf#page=10) · [Supplementary Figure S3, participant counts and unadjusted means](https://pmc-oa-opendata.s3.amazonaws.com/PMC11867134.1/BLOOD_BLD-2024-026299-mmc1.pdf#page=3) · [Final article, Table 2, week 12 outcomes and sample sizes](https://pmc.ncbi.nlm.nih.gov/articles/PMC11867134/#tbl2)
 
 Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
 
@@ -14081,22 +14155,24 @@ Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-c
 <a id="alpha-c3"></a>
 ### alpha-c3 · Change in the percentage with detectable C3 fragments on type III PNH red cells
 
-**Full analysis least-squares mean change −19.00 versus 0.68 percentage points.** SE 1.814 and 2.690 points. No between-group interval in this registry result.
+**Adjusted mean changes were −19.00 vs 0.68 percentage points. The sponsor reported the estimated difference as −19.67 points.** SEs 1.814 and 2.690 points for the group changes and 3.212 for the difference, P &lt; .0001. The contrast is reported separately from the rounded means.
 
 - Double-blind randomized add-on comparison followed by active treatment · Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab · Red cells in blood
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell state or expression · Blood or serum
 - Comparison — Danicopan versus placebo added to C5 treatment
-- Denominator — 56 and 26 evaluable for the full analysis. Only 23 and 10 contributed to the interim analysis of this measurement.
+- Denominator — 56 vs 26 in the registry model, previously 23 vs 10 at interim analysis. The week 12 figure shows observed results for 50 vs 24.
 - Window — Baseline to week 12
 - Limits — The registry expresses deposition relative to a cell population. A smaller fraction does not directly measure the rate of organ clearance.
 
 [ALPHA](SOURCES.md#nct04469465) · ALPHA-PNH · [NCT04469465](https://clinicaltrials.gov/study/NCT04469465?tab=results)
 
-Registry results · Registry outcome 16, C3d PNH type 3 cells, class-specific denominators and Full Analysis
+Registry results · Registry outcome 16, C3d-positive type III cells and analysis populations. Sponsor synopsis p. 11, first C3d contrast. Final publication, Figure S3, for visit counts.
 
-> Catalog note · The FDA review lists study centers in 18 countries. The number of listed centers is not a count of participants or of centers contributing to any particular outcome.
+> Catalog note · The FDA review lists study centers in 18 countries. The number of listed centers is not a count of participants or of centers contributing to any particular outcome. The final efficacy population was 86. Different outcomes have smaller analysis groups. Figure S3 in the final publication shows how many participants contributed each observed percentage at each visit.
 
-> Checked against · [FDA integrated review, ALPHA trial summary](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218037Orig1s000IntegratedR.pdf#page=32)
+> Checked against · [FDA integrated review, ALPHA trial summary](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218037Orig1s000IntegratedR.pdf#page=32) · [Final study report, synopsis pp. 10–11, between-group differences](https://s3.amazonaws.com/ctr-med-7111/ALXN2040-PNH-301/5f3bdb66-e572-42a3-9aff-2abeca73c5f3/8b1e9e9b-49a5-4919-bae6-482bac8dbdc3/Synopsis_-_ALXN2040-PNH-301_Final_CSR_Redacted-v1.pdf#page=10) · [Supplementary Figure S3, participant counts and unadjusted means](https://pmc-oa-opendata.s3.amazonaws.com/PMC11867134.1/BLOOD_BLD-2024-026299-mmc1.pdf#page=3) · [Final article, Table 2, week 12 outcomes and sample sizes](https://pmc.ncbi.nlm.nih.gov/articles/PMC11867134/#tbl2)
+
+Follow-up · [Blood results and urinary diagnoses during the first 12 weeks](FOLLOWUP.md#alpha-early)
 
 Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
 
@@ -14132,15 +14208,17 @@ Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 - Comparison — Switch versus continuation, marginal proportions
 - Denominator — All 62 versus 35 assigned participants
 - Window — At least three of four visits on days 126–168, transfusion criterion over days 14–168
-- Limits — The analysis adjusts for baseline variables and missing data. The percentage in the control arm is a population estimate even though no observed control participant responded.
+- Limits — The fitted logistic model uses a Firth correction and adjusts for baseline variables. Its estimated 2.0% in controls can coexist with 0 of 35 observed responders. Both incomplete assessments were in the switch group.
 
 [APPLY-PNH](SOURCES.md#nct04558918) · APPLY-PNH · [NCT04558918](https://clinicaltrials.gov/study/NCT04558918?tab=results)
 
-Registry results · Registry primary outcome 1, full analysis and marginal difference
+Registry results · Registry primary outcome 1, marginal difference. FDA integrated review, Table 10, model footnote, and statistical reviewer comments before Table 12.
 
 > Catalog note · APPLY-PNH enrolled participants at 39 sites in 12 countries.
 
-> Checked against · [Iptacopan trial report, study populations](https://doi.org/10.1056/NEJMoa2308695)
+> Checked against · [Iptacopan trial report, study populations · Study context only](https://doi.org/10.1056/NEJMoa2308695) · [FDA Tables 10 and 12, adjusted estimates and alternative assumptions · apply-estimate](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=68)
+
+Follow-up · [Modeled response and observed diagnoses in APPLY](FOLLOWUP.md#apply-period)
 
 Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 
@@ -14162,6 +14240,8 @@ Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 
 Article results and figures · APPOINT-PNH, primary efficacy endpoint results and Figure 1C
 
+Follow-up · [Different kinds of missingness in APPOINT](FOLLOWUP.md#appoint-period)
+
 Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 
 [Measurement index and dictionary terms](MEASURES.md#appoint-observed)
@@ -14180,11 +14260,11 @@ Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 
 [APPOINT-PNH](SOURCES.md#nct04820530) · APPOINT-PNH · [NCT04820530](https://clinicaltrials.gov/study/NCT04820530?tab=results)
 
-Registry results · Registry primary outcome 1, definition and full analysis
+Registry results · Registry primary outcome 1. FDA Table 19, primary analysis and its transfusion footnote.
 
 > Catalog note · APPOINT-PNH enrolled participants at 12 sites in eight countries.
 
-> Checked against · [Iptacopan trial report, study populations](https://doi.org/10.1056/NEJMoa2308695)
+> Checked against · [Iptacopan trial report, study populations · Study context only](https://doi.org/10.1056/NEJMoa2308695) · [FDA Table 19, primary analysis and sensitivity to missing values · appoint-estimate](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=84)
 
 Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 
@@ -17607,20 +17687,22 @@ Questions · [Cell mixture and activity across visits](ATLAS.md#cll-time-windows
 <a id="stardust-observed"></a>
 ### stardust-observed · Excluding early withdrawals for endoscopic response
 
-**43.0% vs 32.3% had at least a 50% improvement in SES-CD.** Arm-specific 95% CIs 35.9% to 50.3% vs 25.9% to 39.3%.
+**83/193 (43.0%) vs 64/198 (32.3%) improved by at least 50% on the SES-CD.** Arm-specific 95% CIs 35.9% to 50.3% vs 25.9% to 39.3%. Modified analysis P = .036.
 
-- Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy. · Ileum and colon
+- Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease assigned to a maintenance strategy after 16 weeks of ustekinumab. Entry required a recorded improvement of at least 70 CDAI points. · Ileum and colon
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Intestine
 - Comparison — A strategy incorporating endoscopy, biomarkers and symptoms versus routine symptom-driven care
 - Denominator — 193 vs 198 after premature withdrawals were excluded
 - Window — Week 48, after randomization at week 16
-- Limits — The retained participants may differ between strategies. Same participants as the main analysis, with different handling of missing data.
+- Limits — Excluding early withdrawals removed 26 and 23 people, respectively. Any remaining missing outcomes counted as nonresponse. Selection into this smaller group can change the contrast.
 
 [STARDUST](SOURCES.md#nct03107793) · NCT03107793 · [NCT03107793](https://clinicaltrials.gov/study/NCT03107793?tab=results)
 
-Registry results · Registered results, outcome 2, week 48.
+Registry results · Registry outcome 2. Danese et al., Results following Figure 2, modified nonresponder analysis for counts and P value.
 
 > Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct. The baseline table reports enrollment in twelve countries. This describes the trial as a whole. Individual analyses may use smaller groups.
+
+> Checked against · [European results, response under different missing-data rules, ulcers and safety](https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-002918-43/results) · [Study proof, Figures 2–3 and Table 3](https://lirias.kuleuven.be/retrieve/7932bcc7-1faa-4a13-8692-138c2d74575a)
 
 Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 
@@ -17629,20 +17711,22 @@ Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 <a id="stardust-carried"></a>
 ### stardust-carried · Last observation carried forward for endoscopic response
 
-**40.2% vs 30.8% had at least a 50% improvement in SES-CD.** Arm-specific 95% CIs 33.6% to 47.0% vs 24.8% to 37.3%.
+**88/219 (40.2%) vs 68/221 (30.8%) improved by at least 50% on the SES-CD.** Arm-specific 95% CIs 33.6% to 47.0% vs 24.8% to 37.3%. Sensitivity analysis P = .046.
 
-- Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy. · Ileum and colon
+- Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease assigned to a maintenance strategy after 16 weeks of ustekinumab. Entry required a recorded improvement of at least 70 CDAI points. · Ileum and colon
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Intestine
 - Comparison — A strategy incorporating endoscopy, biomarkers and symptoms versus routine symptom-driven care
-- Denominator — 219 vs 221 randomized responders
+- Denominator — 219 vs 221 assigned to maintenance strategies
 - Window — Week 48, after randomization at week 16
 - Limits — An earlier assessment carried forward can miss later improvement or worsening. Same participants as the main analysis, with different handling of missing data.
 
 [STARDUST](SOURCES.md#nct03107793) · NCT03107793 · [NCT03107793](https://clinicaltrials.gov/study/NCT03107793?tab=results)
 
-Registry results · Registered results, outcome 3, week 48.
+Registry results · Registry outcome 3, week 48. Danese et al., Results and Figure 2, last observation carried forward.
 
 > Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct. The baseline table reports enrollment in twelve countries. This describes the trial as a whole. Individual analyses may use smaller groups.
+
+> Checked against · [European results, response under different missing-data rules, ulcers and safety](https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-002918-43/results) · [Study proof, Figures 2–3 and Table 3](https://lirias.kuleuven.be/retrieve/7932bcc7-1faa-4a13-8692-138c2d74575a)
 
 Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 
@@ -20176,6 +20260,176 @@ Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcri
 
 [Measurement index and dictionary terms](MEASURES.md#explore-mean)
 
+<a id="triumph-free"></a>
+### triumph-free · Transfusion independence during the randomized period
+
+**22/43 (51%) vs 0/44 (0%) required no red cell transfusion.** P &lt; .001. Secondary comparison.
+
+- Double-blind randomized phase III trial · Patients with paroxysmal nocturnal hemoglobinuria · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Clinical decision or exposure · Blood or serum
+- Comparison — Eculizumab versus placebo
+- Denominator — 43 and 44 randomized
+- Window — 26 weeks
+- Limits — One more participant avoided transfusion than met the hemoglobin stabilization endpoint, which also required remaining above an individual threshold.
+
+[Hillmen 2006](SOURCES.md#16990386) · TRIUMPH-PNH · [PMID 16990386](https://pubmed.ncbi.nlm.nih.gov/16990386/)
+
+Article and tables · Hillmen et al., Results on transfusion independence, Figure 2 and text. FDA clinical review, Table 12, p. 42.
+
+> Catalog note · The trial planned for 75 participants, the number in the registry enrollment field. It randomized 87 across the two groups. All 87 entered the primary analysis. Table 4 lists one serious event of streptococcal bacteremia with eculizumab. The FDA clinical review agrees in Table 21 but gives a different total in Table 22.
+
+> Checked against · [Journal article in the US patent office record, Tables 1, 2 and 4](https://ptacts.uspto.gov/ptacts/public-informations/petitions/1524082/download-documents?artifactId=-lm-Wqmr3n7k66LV5XN4_583aNXffos2ys6fyFosdeHCS1H_GJNtoiQ) · [FDA, primary and secondary endpoints, Tables 9–13, pp. 40–42](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=69) · [FDA, Table 18, upper respiratory event counts, p. 68](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=97) · [FDA, serious adverse events, Tables 21 and 22 disagree](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=91)
+
+Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+
+[Measurement index and dictionary terms](MEASURES.md#triumph-free)
+
+<a id="alpha-c3-visits"></a>
+### alpha-c3-visits · Type III red cells with surface C3 by visit
+
+**Mean percentages were 33.4% vs 30.4% at baseline, 14.4% vs 29.4% at week 12, 13.7% vs 11.7% at week 24 and 10.7% vs 14.1% at week 72.** SDs in percentage points were 18.2 vs 16.0, 19.2 vs 16.4, 16.4 vs 14.6 and 13.5 vs 20.1, respectively.
+
+- Double-blind randomized add-on comparison followed by active treatment · Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab · Red cells in blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell state or expression · Blood or serum
+- Comparison — Immediate add-on vs placebo through week 12, then both groups receiving the add-on
+- Denominator — 57 vs 26 measured at baseline, 50 vs 24 at week 12, 50 vs 25 at week 24 and 41 vs 24 at week 72.
+- Window — Baseline and weeks 12, 24 and 72
+- Limits — Counts vary by visit. These are observed averages and cannot recover paired changes. After the switch, neither group was still receiving placebo.
+
+[Kulasekararaj 2025](SOURCES.md#39700502) · ALPHA-PNH · [PMID 39700502](https://pubmed.ncbi.nlm.nih.gov/39700502/)
+
+Article and tables · Kulasekararaj et al., supplementary Figure S3, p. 3, group means, SDs, denominators and treatment key.
+
+> Catalog note · The paper gives 508 days as median treatment duration. The final sponsor synopsis, p. 10, gives median exposure of 505 days. The range is 44–785 days in both, with the same 22 March 2024 cutoff. No reason for the discrepancy was established. A general statement below Table 2 conflicts with the LDH row and the sponsor report. We retain the row-specific statistics.
+
+> Checked against · [Supplementary Figure S3, observed results by visit](https://pmc-oa-opendata.s3.amazonaws.com/PMC11867134.1/BLOOD_BLD-2024-026299-mmc1.pdf#page=3) · [Final study report, synopsis pp. 10–12, exposure and blood measures](https://s3.amazonaws.com/ctr-med-7111/ALXN2040-PNH-301/5f3bdb66-e572-42a3-9aff-2abeca73c5f3/8b1e9e9b-49a5-4919-bae6-482bac8dbdc3/Synopsis_-_ALXN2040-PNH-301_Final_CSR_Redacted-v1.pdf#page=10) · [ALPHA registry results and safety windows](https://clinicaltrials.gov/study/NCT04469465?tab=results)
+
+Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
+
+[Measurement index and dictionary terms](MEASURES.md#alpha-c3-visits)
+
+<a id="alpha-ldh"></a>
+### alpha-ldh · Change in serum lactate dehydrogenase
+
+**Adjusted changes were −25.6 vs −16.9 U/L. The estimated difference was −8.7 U/L.** SE of the difference 13.8 U/L, P = .5306.
+
+- Double-blind randomized add-on comparison followed by active treatment · Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Soluble marker · Blood or serum
+- Comparison — Danicopan versus placebo added to C5 treatment
+- Denominator — 56 vs 28 at week 12
+- Window — Baseline to week 12
+- Limits — The LDH row and clinical study report agree that the group difference is inconclusive. The table’s general statement about improvement across all measures does not fit this row. The same participants contributed other blood measures.
+
+[Kulasekararaj 2025](SOURCES.md#39700502) · ALPHA-PNH · [PMID 39700502](https://pubmed.ncbi.nlm.nih.gov/39700502/)
+
+Article and tables · Kulasekararaj et al., Table 2, LDH row and its footnote. Final sponsor synopsis pp. 11–12, week 12 LDH result.
+
+> Catalog note · The paper gives 508 days as median treatment duration. The final sponsor synopsis, p. 10, gives median exposure of 505 days. The range is 44–785 days in both, with the same 22 March 2024 cutoff. No reason for the discrepancy was established. A general statement below Table 2 conflicts with the LDH row and the sponsor report. We retain the row-specific statistics.
+
+> Checked against · [Supplementary Figure S3, observed results by visit](https://pmc-oa-opendata.s3.amazonaws.com/PMC11867134.1/BLOOD_BLD-2024-026299-mmc1.pdf#page=3) · [Final study report, synopsis pp. 10–12, exposure and blood measures](https://s3.amazonaws.com/ctr-med-7111/ALXN2040-PNH-301/5f3bdb66-e572-42a3-9aff-2abeca73c5f3/8b1e9e9b-49a5-4919-bae6-482bac8dbdc3/Synopsis_-_ALXN2040-PNH-301_Final_CSR_Redacted-v1.pdf#page=10) · [ALPHA registry results and safety windows](https://clinicaltrials.gov/study/NCT04469465?tab=results)
+
+Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
+
+[Measurement index and dictionary terms](MEASURES.md#alpha-ldh)
+
+<a id="pegasus-all-values"></a>
+### pegasus-all-values · Change in hemoglobin including measurements after transfusion
+
+**Adjusted mean changes were 2.66 vs −0.03 g/dL, a difference of 2.69 g/dL.** 95% CI 1.99–3.38 g/dL. SEs of the changes were 0.25 and 0.26 g/dL.
+
+- Open-label randomized comparison of two monotherapies · Adults with PNH and anemia despite eculizumab, after a four-week period on both agents · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
+- Comparison — Pegcetacoplan versus eculizumab, least-squares mean changes in g/dL
+- Denominator — 41 vs 39 randomized. The model includes available data from either side of a transfusion.
+- Window — Baseline to week 16
+- Limits — With all available data the unadjusted changes averaged 2.73 vs −0.15 g/dL (SD 2.0 vs 0.9). The table gives no separate observed counts. Including later readings allows transfusion itself to affect the comparison.
+
+[Hillmen 2021](SOURCES.md#33730455) · PEGASUS-PNH · [PMID 33730455](https://pubmed.ncbi.nlm.nih.gov/33730455/)
+
+Article and tables · Hillmen et al., Results and Figure 2B, all available data. Danish Medicines Council dossier, Table 10, p. 31, unadjusted change.
+
+> [Source notice](https://www.nejm.org/doi/full/10.1056/NEJMx240003) · The 2024 correction fixes the last author’s surname and initials in print. Trial results are unchanged.
+
+> Catalog note · Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study. PEGASUS took place in 11 countries. Figure 2B gives two adjusted estimates according to the handling of transfusions. The sponsor submission to the Danish Medicines Council, Tables 8–10, gives the corresponding raw summaries. Table 2 lists a viral respiratory diagnosis. It is distinct from both the unqualified registry term and the FDA grouping.
+
+> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30) · [CADTH review, Table 14, participant disposition and stratified difference](https://www.ncbi.nlm.nih.gov/books/NBK594399/table/t14a/) · [Danish Medicines Council dossier, Tables 8–10, pp. 30–31](https://filer.medicinraadet.dk/media/v1clyouo/bilag-til-medicinradets-anbefaling-vedr-pegcetacoplan-til-pnh-vers-3-0-xx.pdf#page=34)
+
+Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+
+[Measurement index and dictionary terms](MEASURES.md#pegasus-all-values)
+
+<a id="apply-missing"></a>
+### apply-missing · Hemoglobin response with missing measurements counted as failures
+
+**51/62 (82.3%) vs 0/35 (0%) met the endpoint. The stratified difference was 81.5 percentage points.** 95% CI for the stratified difference 71.6–91.4 percentage points.
+
+- Randomized comparison of switching treatment with continuing the prior therapy · Patients with PNH and persistent anemia while receiving a C5 antibody · Serial blood measurements and transfusion criteria
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Blood with paired assessment
+- Comparison — Switch to iptacopan versus continued C5 treatment, stratified by the randomization factors
+- Denominator — All 62 versus 35 assigned participants
+- Window — At least three of four visits on days 126–168, transfusion criterion over days 14–168
+- Limits — Two switch recipients lacked complete central measurements. Their classification and the analysis method both change relative to the primary model. The difference between 81.5 and 80.2 points cannot be attributed to missingness alone.
+
+[US FDA 2023](SOURCES.md#fda-218276-integratedr) · APPLY-PNH · [FDA-218276-IntegratedR](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf)
+
+Regulatory review · FDA integrated review, statistical comments after Table 11 and Table 12, first endpoint. Table 13, overall row.
+
+> Catalog note · APPLY-PNH randomized participants already receiving C5 inhibition. APPOINT-PNH studied a different group without a concurrent comparator. The FDA requested analyses that count missing responses as failures. The registry estimates use different assumptions. The combined APPOINT safety period stops at the review cutoff.
+
+> Checked against · [Tables 10–12, sponsor and FDA analyses for APPLY, pp. 48–49 · apply-missing](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=68)
+
+Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+
+[Measurement index and dictionary terms](MEASURES.md#apply-missing)
+
+<a id="appoint-local"></a>
+### appoint-local · Sustained hemoglobin response including local laboratory measurements
+
+**35/37 met the endpoint with local values included. The estimated response in all 40 participants was 94.1%.** 95% CI for the model estimate 85.0–100.0%.
+
+- Single-group prospective treatment study · Patients with PNH and anemia without previous complement inhibitor treatment · Serial blood measurements and transfusion criteria
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Model or inferred quantity · Blood with paired assessment
+- Comparison — APPOINT analysis using local values to supplement missing central results
+- Denominator — Of 40 treated participants, 37 were evaluable with local results included, compared with 33 using central results alone.
+- Window — At least three of four visits on days 126–168, transfusion criterion over days 14–168
+- Limits — The primary comparison used central results alone. Adding local measurements recovers information on some participants but still requires assumptions for the rest.
+
+[US FDA 2023](SOURCES.md#fda-218276-integratedr) · APPOINT-PNH · [FDA-218276-IntegratedR](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf)
+
+Regulatory review · FDA integrated review, Table 19, APPOINT, sensitivity analysis 1 and definitions of numerator and denominator, p. 64.
+
+> Catalog note · APPLY-PNH randomized participants already receiving C5 inhibition. APPOINT-PNH studied a different group without a concurrent comparator. The FDA requested analyses that count missing responses as failures. The registry estimates use different assumptions. The combined APPOINT safety period stops at the review cutoff.
+
+> Checked against · [Table 19 and Figure 8, APPOINT sensitivity analyses, pp. 64–66 · appoint-local, appoint-missing](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=84)
+
+Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+
+[Measurement index and dictionary terms](MEASURES.md#appoint-local)
+
+<a id="appoint-missing"></a>
+### appoint-missing · Sustained hemoglobin response with seven missing outcomes assigned nonresponse
+
+**31/40 (77.5%) met the response definition.** Exact 95% CI 61.5–89.2%.
+
+- Single-group prospective treatment study · Patients with PNH and anemia without previous complement inhibitor treatment · Serial blood measurements and transfusion criteria
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Blood with paired assessment
+- Comparison — APPOINT central measurements with unobserved responses counted as failures
+- Denominator — All 40 assigned participants
+- Window — At least three of four visits on days 126–168, transfusion criterion over days 14–168
+- Limits — The 31 responders are the same people observed in the 31/33 analysis. This rule supplies no new measurement for the other seven. The difference from 92.2% reflects analysis choices.
+
+[US FDA 2023](SOURCES.md#fda-218276-integratedr) · APPOINT-PNH · [FDA-218276-IntegratedR](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf)
+
+Regulatory review · FDA integrated review, statistical comments pp. 65–66 and Figure 8, overall group.
+
+> Catalog note · APPLY-PNH randomized participants already receiving C5 inhibition. APPOINT-PNH studied a different group without a concurrent comparator. The FDA requested analyses that count missing responses as failures. The registry estimates use different assumptions. The combined APPOINT safety period stops at the review cutoff.
+
+> Checked against · [Table 19 and Figure 8, APPOINT sensitivity analyses, pp. 64–66 · appoint-local, appoint-missing](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=84)
+
+Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+
+[Measurement index and dictionary terms](MEASURES.md#appoint-missing)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -20280,6 +20534,8 @@ Registry results · Serious events, infection term, EG001 then EG000
 
 > Catalog note · The baseline table reports enrollment in multiple countries and regions. This describes the trial as a whole. Individual analyses may use smaller groups.
 
+> Checked against · [EU results, participant flow and separate serious-event terms for colitis and infection](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000939-33/results) · [Sands et al., Figure 1 and Table 2 for the treated groups](https://publicatio.bibl.u-szeged.hu/19396/1/30999815_Sandsetal.VedolizumabvsadalimumabformoderatetosevereUC.pdf)
+
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
 [Clostridioides difficile](EVENTS.md#c-difficile) · Reported finding
@@ -20290,7 +20546,7 @@ Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS
 
 [Earlier record · P02-P3](INVENTORY.md#p02-p3)
 
-Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions of remission](ATLAS.md#bowel-remission)
+Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
 [Measurement index and dictionary terms](MEASURES.md#p02-p3)
 
@@ -26557,26 +26813,30 @@ Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 <a id="hae-respiratory"></a>
 ### hae-respiratory · Participants with reported upper respiratory tract infection and nasopharyngitis
 
-**Upper respiratory infection was listed for three participants in each of four groups. Nasopharyngitis occurred in 1/43 versus 3/42 and 8/43 versus 3/44 in the two comparisons.** Descriptive result. No interval was extracted.
+**Upper respiratory infection affected 3/43 vs 3/44 and 3/43 vs 3/42. Nasopharyngitis affected 1/43 vs 3/44 and 8/43 vs 3/42, with 1 vs 3 and 9 vs 3 reports.** Descriptive result. No interval was extracted.
 
 - Crossover trial adverse-event registry · Treated participants with hereditary angioedema in the COMPACT trial · Reported nonserious events
 - Index · Inborn disorder · Airway · Symptomatic illness · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Crossover periods
-- Comparison — Active periods versus corresponding placebo periods
-- Denominator — 43 contributed to each active group, 42 to the matched lower-volume placebo and 44 to the matched higher-volume placebo
+- Comparison — Active versus placebo periods within each assigned sequence, lower dose first
+- Denominator — Lower dose and high-volume placebo contributed 43 and 44 participants. Higher dose and low-volume placebo contributed 43 and 42.
 - Window — During treatment over up to 32 weeks
-- Limits — The same participant can appear in two periods or under both terms. The registry has a 5% reporting threshold for nonserious events. These are small unpaired tabulations.
+- Limits — The same participant can appear in two periods or under both terms. The registry lists nonserious events at a 5% threshold. These totals do not identify who reported an event in both periods.
 
 [COMPACT](SOURCES.md#nct01912456) · NCT01912456 · [NCT01912456](https://clinicaltrials.gov/study/NCT01912456?tab=results)
 
-Registry results · Other adverse events, EG000 versus EG003 and EG001 versus EG002
+Registry results · Other adverse events, EG000 vs EG002 and EG001 vs EG003. See the FDA study 3001 treatment sequences in Table 1.
 
-> Catalog note · The baseline table reports enrollment in ten countries. This describes the trial as a whole. Individual analyses may use smaller groups.
+> Catalog note · The baseline table reports enrollment in ten countries. This describes the trial as a whole. Individual analyses may use smaller groups. The group titles describe volume. The order of the sequences in the article and the FDA review corrects a previous reversal of the two placebo denominators here.
+
+> Checked against · [FDA review of study 3001, Tables 1 and 4, treatment sequences and available periods](https://www.fda.gov/media/106380/download) · [Longhurst et al., treatment sequence and pooled safety table](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1613627) · [EU results, paired treatment sequences and respiratory adverse events](https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-000916-10/results)
 
 Clinical setting · [Hereditary angioedema with C1 inhibitor deficiency](SETTINGS.md#angioedema)
 
 [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
 
 [Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Follow-up · [Swelling attacks and respiratory events in COMPACT](FOLLOWUP.md#hae-periods)
 
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
@@ -26589,16 +26849,18 @@ Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
 - Registry safety report · Participants receiving recombinant C1 inhibitor or placebo during a crossover study · Reported nonserious adverse events
 - Index · Inborn disorder · Airway · Symptomatic illness · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Crossover periods
-- Comparison — Two active treatment periods and placebo
+- Comparison — Twice weekly, once weekly and placebo
 - Denominator — 29 participants in each active period and 28 in the placebo period
 - Window — Registry safety window of 20 weeks
 - Limits — There is a reported zero in one group. Categories absent from the listing may instead fall below the 5% threshold. The counts do not provide a paired contrast.
 
 [Recombinant C1 inhibitor study](SOURCES.md#nct02247739) · NCT02247739 · [NCT02247739](https://clinicaltrials.gov/study/NCT02247739?tab=results)
 
-Registry results · Other adverse events, nasopharyngitis, EG000–EG002
+Registry results · Other adverse events, nasopharyngitis, EG000–EG002. Riedl et al., ACAAI 2016, safety table, slide 12.
 
 > Catalog note · The baseline table reports enrollment in eight countries. This describes the trial as a whole. Individual analyses may use smaller groups.
+
+> Checked against · [Riedl et al., ACAAI 2016, participant flow, attack counts and adverse events, slides 8, 9 and 12](https://www.pharming.com/sites/default/files/imce/Press%20releases/rhC1INH-prophylaxis-ACAAI-presentation.14.11.16.pdf)
 
 Clinical setting · [Hereditary angioedema with C1 inhibitor deficiency](SETTINGS.md#angioedema)
 
@@ -28644,11 +28906,15 @@ Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
 - Comparison — Vedolizumab vs adalimumab
 - Denominator — 383 treated with vedolizumab and 386 with adalimumab. Each rate uses total exposure in that group.
 - Window — From first dose through up to 126 days after the last dose, including the final week 68 safety follow-up
-- Limits — The numerator counts people with an event. A repeat episode in the same category does not add a person. The single coded serious event in the registry covers a narrower outcome.
+- Limits — The numerator counts people with an event. A repeat episode in the same category does not add a person. The registry lists colitis and infection attributed to C. difficile as separate terms. Either can contribute to the wider category.
 
 [Sands 2019](SOURCES.md#31553834) · VARSITY · [PMID 31553834](https://pubmed.ncbi.nlm.nih.gov/31553834/)
 
 Article and tables · Table 2, infections and infestations and serious infections and infestations, footnote ¶
+
+> Catalog note · VARSITY randomized 385 and 386 people. Two in the first group received no trial treatment. The efficacy and safety analyses start with 383 and 386. Figure 1 gives endpoint counts and adjusted contrasts. Table 2 defines the exposure-adjusted rate in terms of affected people.
+
+> Checked against · [EU results, participant flow and separate serious-event terms for colitis and infection](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000939-33/results) · [US register, participant flow and precise P values for all three efficacy contrasts](https://clinicaltrials.gov/study/NCT02497469?tab=results)
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
@@ -30859,7 +31125,7 @@ Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 [Measurement index and dictionary terms](MEASURES.md#wan-mortality)
 
 <a id="leap-uri"></a>
-### leap-uri · Children with an upper respiratory tract infection report
+### leap-uri · Children with an upper respiratory tract infection report in the nonserious listing
 
 **Negative stratum, 191 vs 160 children (399 vs 282 events). Positive stratum, 31 vs 26 children (71 vs 53 events).** Descriptive safety counts. The registry gives no comparative interval for this term.
 
@@ -30874,6 +31140,8 @@ Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
 Registry results · Posted results, other adverse events, Infections and infestations, Upper respiratory tract infection (MedDRA 11.1)
 
+> Checked against · [LEAP appendix, Table S7 for serious events and S8 for participant and event comparisons](https://www.nejm.org/doi/suppl/10.1056/NEJMoa1414850/suppl_file/nejmoa1414850_appendix.pdf#page=21)
+
 Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
 [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
@@ -30885,7 +31153,7 @@ Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 [Measurement index and dictionary terms](MEASURES.md#leap-uri)
 
 <a id="leap-lri"></a>
-### leap-lri · Children with a lower respiratory tract infection report
+### leap-lri · Children with a lower respiratory tract infection report in the nonserious listing
 
 **Negative stratum, 83 vs 98 children (134 vs 164 events). Positive stratum, 20 vs 19 children (30 vs 32 events).** Descriptive safety counts. The registry gives no comparative interval for this term.
 
@@ -30900,6 +31168,8 @@ Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
 Registry results · Posted results, other adverse events, Infections and infestations, Lower respiratory tract infection (MedDRA 11.1)
 
+> Checked against · [LEAP appendix, Table S7 for serious events and S8 for participant and event comparisons](https://www.nejm.org/doi/suppl/10.1056/NEJMoa1414850/suppl_file/nejmoa1414850_appendix.pdf#page=21)
+
 Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
 [Lower respiratory illness in adults and infants](EVENTS.md#lower-airway) · Reported finding
@@ -30911,7 +31181,7 @@ Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 [Measurement index and dictionary terms](MEASURES.md#leap-lri)
 
 <a id="leap-ge"></a>
-### leap-ge · Children with a gastroenteritis report
+### leap-ge · Children with a gastroenteritis report in the nonserious listing
 
 **Negative stratum, 173 vs 139 children (308 vs 227 events). Positive stratum, 27 vs 29 children (37 vs 44 events).** Descriptive safety counts. The registry gives no comparative interval for this term.
 
@@ -30926,6 +31196,8 @@ Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
 Registry results · Posted results, other adverse events, Infections and infestations, Gastroenteritis (MedDRA 11.1)
 
+> Checked against · [LEAP appendix, Table S7 for serious events and S8 for participant and event comparisons](https://www.nejm.org/doi/suppl/10.1056/NEJMoa1414850/suppl_file/nejmoa1414850_appendix.pdf#page=21)
+
 Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
 [Diarrhea and gastroenteritis](EVENTS.md#gut) · Reported finding
@@ -30939,7 +31211,7 @@ Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 <a id="palisade-uri"></a>
 ### palisade-uri · Upper respiratory tract infection as a nonserious adverse event
 
-**110 of 372 vs 39 of 124 children and adolescents. Nine of 41 vs one of 14 adults.** Counts of people affected. No event-specific comparative interval in the registry.
+**110/372 vs 39/124 children and adolescents, with 187 vs 57 reports. The US registry lists 9/41 vs 1/14 adults.** Counts of people affected. No event-specific comparative interval in the registry.
 
 - Randomized placebo-controlled trial, age-specific adverse events · Children and adolescents aged 4–17 and adults aged 18–55 in the PALISADE safety analysis · Respiratory adverse events
 - Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
@@ -30950,7 +31222,9 @@ Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
 [Aimmune Therapeutics](SOURCES.md#nct02635776) · NCT02635776 · [NCT02635776](https://clinicaltrials.gov/study/NCT02635776?tab=results)
 
-Registry results · Posted results, other adverse events, Infections and infestations, Upper respiratory tract infection (MedDRA 18.1)
+Registry results · US registry, Other adverse events, Upper respiratory tract infection. EU results, same nonserious term in ages 4–17, for occurrences.
+
+> Checked against · [EU results, participant flow and pediatric safety, participants and occurrences](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-004257-41/results)
 
 Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
@@ -30965,18 +31239,20 @@ Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 <a id="palisade-ge"></a>
 ### palisade-ge · Gastroenteritis as a nonserious adverse event
 
-**24 of 372 vs five of 124 children and adolescents. Two of 41 vs one of 14 adults.** Counts of people affected. No event-specific comparative interval in the registry.
+**24/372 vs 5/124 children and adolescents, with 30 vs 6 reports. The US registry lists 2/41 vs 1/14 adults.** Counts of people affected. No event-specific comparative interval in the registry.
 
 - Randomized placebo-controlled trial, age-specific adverse events · Children and adolescents aged 4–17 and adults aged 18–55 in the PALISADE safety analysis · Gastrointestinal adverse events
 - Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
 - Comparison — Peanut oral immunotherapy vs placebo, by age
 - Denominator — 496 children and adolescents, 55 adults. Each age group has its own placebo comparison.
 - Window — 12 months
-- Limits — The adult control group was small. The 5% threshold applies to the displayed list. The coded event does not identify a pathogen or indicate durable nonreactivity after stopping treatment.
+- Limits — The registry lists viral gastroenteritis separately. Both labels can apply to one child, and serious events appear in a separate table. The 5% threshold concerns the list of nonserious terms.
 
 [Aimmune Therapeutics](SOURCES.md#nct02635776) · NCT02635776 · [NCT02635776](https://clinicaltrials.gov/study/NCT02635776?tab=results)
 
-Registry results · Posted results, other adverse events, Infections and infestations, Gastroenteritis (MedDRA 18.1)
+Registry results · US registry, Other adverse events, Gastroenteritis. EU results, same nonserious term in ages 4–17, for occurrences.
+
+> Checked against · [EU results, participant flow and pediatric safety, participants and occurrences](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-004257-41/results)
 
 Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
@@ -33611,7 +33887,7 @@ Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#c
 
 **29/219 vs 29/221 people (13% in both groups after rounding) had 48 vs 39 events.** No interval for this comparison. The registry describes nonsystematic collection.
 
-- Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy. · Clinical follow-up
+- Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease assigned to a maintenance strategy after 16 weeks of ustekinumab. Entry required a recorded improvement of at least 70 CDAI points. · Clinical follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · Symptomatic illness · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized regimens or strategies
 - Comparison — A strategy incorporating endoscopy, biomarkers and symptoms versus routine symptom-driven care
 - Denominator — 219 assigned to targeted follow-up and 221 to routine care, from 498 initially treated
@@ -33620,19 +33896,21 @@ Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#c
 
 [Danese 2022](SOURCES.md#35120656) · NCT03107793 · [PMID 35120656](https://pubmed.ncbi.nlm.nih.gov/35120656/)
 
-Abstract and registry results · Abstract, Findings and registry, Other adverse events, Nasopharyngitis, maintenance columns EG001 and EG002.
+Article and tables · Danese et al., Table 3, nasopharyngitis. Registry, Other adverse events, maintenance EG001 and EG002 for repeat counts and ascertainment.
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/35278403/) · The correction adds the STARDUST study group to the byline. It does not revise outcome counts.
 
-> Catalog note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.
+> Catalog note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions. The institutional copy is a journal proof with editorial queries. Its discussion of participant flow reports that ten people assigned at week 16 did not meet the initial response threshold on later verification. The analysis retained the randomized groups. The trial registration confirms the analysis totals.
 
-> Checked against · [Endoscopy and adverse events](https://clinicaltrials.gov/study/NCT03107793?tab=results)
+> Checked against · [Endoscopy and adverse events](https://clinicaltrials.gov/study/NCT03107793?tab=results) · [European results, response under different missing-data rules, ulcers and safety](https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-002918-43/results)
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
 [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
 
 [Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Follow-up · [Clinical reports before and after assignment of a monitoring strategy](FOLLOWUP.md#stardust-window)
 
 Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 
@@ -34090,15 +34368,19 @@ Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
 
 [Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
 
-Article and table excerpts · Table 2 and footnotes, day 28 safety population
+Article and tables · Table 2 and footnotes, day 28 safety population
 
-> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9)
+> Catalog note · REACH2 Figure 1 records 310 randomized and one excluded from all analyses because written consent was missing. The Results text describes the remaining 309. Safety analysis included 302 treated participants. Table 2 includes three control recipients with grade 3 or higher Epstein–Barr virus events. This corrects an earlier atlas transcription of that cell as zero.
+
+> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9) · [Published article held at the University of Brescia, Figure 2 and Table 2](https://iris.unibs.it/bitstream/11379/531211/2/nejmoa1917635.pdf)
 
 Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 
 [Cytomegalovirus](EVENTS.md#cmv) · Reported finding
 
 [Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Follow-up · [Response and recorded infection through day 28](FOLLOWUP.md#reach2-response)
 
 Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 
@@ -35535,22 +35817,22 @@ Questions · [A changing repertoire in blood and tissue](ATLAS.md#prostate-clone
 <a id="pegasus-airway"></a>
 ### pegasus-airway · Participants with a nonserious upper respiratory infection report
 
-**1 of 41 versus 1 of 39.** Sparse counts with no comparative interval.
+**1 of 41 versus 1 of 39 people had the single nonserious term.** Sparse counts with no comparative interval.
 
 - Open-label randomized comparison of two monotherapies · Adults with PNH and anemia despite eculizumab, after a four-week period on both agents · Trial safety records
 - Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
 - Comparison — Pegcetacoplan versus eculizumab
 - Denominator — 41 on pegcetacoplan and 39 on eculizumab in the controlled period
 - Window — 16-week randomized period only
-- Limits — The registry uses a 5% listing threshold across reporting groups. The joint run-in and later open-label period have overlapping participants.
+- Limits — This listing uses a 5% threshold across reporting groups. FDA Table 27 combines eight terms and includes events of any seriousness. The joint treatment period and extension also include some of the same people.
 
 [PEGASUS](SOURCES.md#nct03500549) · PEGASUS-PNH · [NCT03500549](https://clinicaltrials.gov/study/NCT03500549?tab=results)
 
 Registry results · Registry adverse events, Other, upper respiratory tract infection, RCP columns
 
-> Catalog note · PEGASUS took place in 11 countries.
+> Catalog note · PEGASUS took place in 11 countries. FDA Tables 76–78 treat observations after transfusion or withdrawal as missing. The randomized denominators are distinct from observed values at week 16. Table 27 groups related upper respiratory terms across levels of seriousness.
 
-> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30)
+> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30) · [FDA Tables 76–77, hemoglobin and reticulocyte counts at week 16](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=143) · [FDA Table 78, lactate dehydrogenase at week 16](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=145) · [FDA Table 27, broader grouping of respiratory events](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=73) · [Trial article, Figure 2B, primary and supportive treatment comparisons](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2029073#page=5) · [Week 16 observed measurements and model denominators, Tables 8 and 9](https://filer.medicinraadet.dk/media/v1clyouo/bilag-til-medicinradets-anbefaling-vedr-pegcetacoplan-til-pnh-vers-3-0-xx.pdf#page=34)
 
 Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
 
@@ -35578,15 +35860,17 @@ Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 
 Registry results · Registry adverse events, Other, urinary tract infection, TP1 columns
 
-> Catalog note · The FDA review lists study centers in 18 countries. The number of listed centers is not a count of participants or of centers contributing to any particular outcome.
+> Catalog note · The FDA review lists study centers in 18 countries. The number of listed centers is not a count of participants or of centers contributing to any particular outcome. The final efficacy population was 86. Different outcomes have smaller analysis groups. Figure S3 in the final publication shows how many participants contributed each observed percentage at each visit.
 
-> Checked against · [FDA integrated review, ALPHA trial summary](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218037Orig1s000IntegratedR.pdf#page=32)
+> Checked against · [FDA integrated review, ALPHA trial summary](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218037Orig1s000IntegratedR.pdf#page=32) · [Final study report, synopsis pp. 10–11, between-group differences](https://s3.amazonaws.com/ctr-med-7111/ALXN2040-PNH-301/5f3bdb66-e572-42a3-9aff-2abeca73c5f3/8b1e9e9b-49a5-4919-bae6-482bac8dbdc3/Synopsis_-_ALXN2040-PNH-301_Final_CSR_Redacted-v1.pdf#page=10) · [Supplementary Figure S3, participant counts and unadjusted means](https://pmc-oa-opendata.s3.amazonaws.com/PMC11867134.1/BLOOD_BLD-2024-026299-mmc1.pdf#page=3) · [Final article, Table 2, week 12 outcomes and sample sizes](https://pmc.ncbi.nlm.nih.gov/articles/PMC11867134/#tbl2)
 
 Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
 
 [Urinary tract infection](EVENTS.md#urinary) · Reported finding
 
 [Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Follow-up · [Blood results and urinary diagnoses during the first 12 weeks](FOLLOWUP.md#alpha-early)
 
 Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
 
@@ -35602,11 +35886,15 @@ Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-c
 - Comparison — Cumulative experience during active treatment
 - Denominator — 84 exposed to danicopan, 57 from the start and 27 after placebo
 - Window — All periods on danicopan, median exposure 508 days
-- Limits — The count includes earlier exposures. The number of reports can exceed the number of people. Do not add this row to the initial safety row.
+- Limits — The article reports median treatment duration of 508 days. The final synopsis reports 505 days of exposure with the same range and cutoff. The reason is unclear. The totals include earlier exposure and must not be added to the initial safety counts.
 
 [Kulasekararaj 2025](SOURCES.md#39700502) · ALPHA-PNH · [PMID 39700502](https://pubmed.ncbi.nlm.nih.gov/39700502/)
 
-Article and tables · Safety results and Table 3, all participants on danicopan
+Article and tables · Kulasekararaj et al., Safety and Table 3, all exposed to danicopan. Compare the sponsor report, synopsis pp. 2 and 10, lock date and median exposure.
+
+> Catalog note · The paper gives 508 days as median treatment duration. The final sponsor synopsis, p. 10, gives median exposure of 505 days. The range is 44–785 days in both, with the same 22 March 2024 cutoff. No reason for the discrepancy was established. A general statement below Table 2 conflicts with the LDH row and the sponsor report. We retain the row-specific statistics.
+
+> Checked against · [Supplementary Figure S3, observed results by visit](https://pmc-oa-opendata.s3.amazonaws.com/PMC11867134.1/BLOOD_BLD-2024-026299-mmc1.pdf#page=3) · [Final study report, synopsis pp. 10–12, exposure and blood measures](https://s3.amazonaws.com/ctr-med-7111/ALXN2040-PNH-301/5f3bdb66-e572-42a3-9aff-2abeca73c5f3/8b1e9e9b-49a5-4919-bae6-482bac8dbdc3/Synopsis_-_ALXN2040-PNH-301_Final_CSR_Redacted-v1.pdf#page=10) · [ALPHA registry results and safety windows](https://clinicaltrials.gov/study/NCT04469465?tab=results)
 
 Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
 
@@ -35621,28 +35909,30 @@ Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-c
 <a id="apply-airway"></a>
 ### apply-airway · Participants with nonserious upper respiratory infection
 
-**2 of 62 versus 3 of 35 participants.** No interval supplied for this event.
+**2 of 62 versus 3 of 35 participants.** The registry gives no interval for nonserious events. FDA Table 30 gives the same participant counts across severities, with risk difference −5.3 points (95% CI −15.6 to 4.9).
 
 - Randomized comparison of switching treatment with continuing the prior therapy · Patients with PNH and persistent anemia while receiving a C5 antibody · Trial safety records
 - Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
 - Comparison — Switch versus continuation
 - Denominator — 62 and 35 in the randomized groups
 - Window — Randomized period to week 24
-- Limits — The registry applies a 5% listing threshold. Exclude the longer exposure columns when comparing random assignment.
+- Limits — The registry lists nonserious terms reaching 5% in a reporting group. The FDA table uses a 2% rule for treatment-emergent events. Both comparisons here use the randomized period.
 
 [APPLY-PNH](SOURCES.md#nct04558918) · APPLY-PNH · [NCT04558918](https://clinicaltrials.gov/study/NCT04558918?tab=results)
 
-Registry results · Registry adverse events, Other, upper respiratory tract infection, first two groups
+Registry results · Registry adverse events, Other, upper respiratory tract infection, first two groups. FDA integrated review, Table 30, pp. 85–86, preferred term and risk difference.
 
 > Catalog note · APPLY-PNH enrolled participants at 39 sites in 12 countries.
 
-> Checked against · [Iptacopan trial report, study populations](https://doi.org/10.1056/NEJMoa2308695)
+> Checked against · [Iptacopan trial report, study populations · Study context only](https://doi.org/10.1056/NEJMoa2308695) · [FDA Table 30, all treatment-emergent reports by term · apply-airway](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=106)
 
 Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
 
 [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
 
 [Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Follow-up · [Modeled response and observed diagnoses in APPLY](FOLLOWUP.md#apply-period)
 
 Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 
@@ -35658,7 +35948,7 @@ Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 - Comparison — One exposed population without a concurrent comparison
 - Denominator — 40 participants
 - Window — Registry safety window up to 48 weeks
-- Limits — The 5% listing threshold concerns adverse-event terms. This window extends beyond the 24-week primary endpoint.
+- Limits — The 5% listing rule applies to nonserious diagnoses. The FDA reports treatment-emergent events through earlier cutoffs. Differences in the window and event definition prevent subtraction to infer new cases.
 
 [APPOINT-PNH](SOURCES.md#nct04820530) · APPOINT-PNH · [NCT04820530](https://clinicaltrials.gov/study/NCT04820530?tab=results)
 
@@ -35666,7 +35956,7 @@ Registry results · Registry adverse events, Other, upper respiratory tract infe
 
 > Catalog note · APPOINT-PNH enrolled participants at 12 sites in eight countries.
 
-> Checked against · [Iptacopan trial report, study populations](https://doi.org/10.1056/NEJMoa2308695)
+> Checked against · [Iptacopan trial report, study populations · Study context only](https://doi.org/10.1056/NEJMoa2308695) · [FDA Table 45, narrower time windows for the same preferred term · appoint-airway](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=123)
 
 Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
 
@@ -40168,9 +40458,11 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 
 [Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
 
-Article and table excerpts · Table 2 and footnotes, day 28 safety population
+Article and tables · Table 2 and footnotes, day 28 safety population
 
-> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9)
+> Catalog note · REACH2 Figure 1 records 310 randomized and one excluded from all analyses because written consent was missing. The Results text describes the remaining 309. Safety analysis included 302 treated participants. Table 2 includes three control recipients with grade 3 or higher Epstein–Barr virus events. This corrects an earlier atlas transcription of that cell as zero.
+
+> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9) · [Published article held at the University of Brescia, Figure 2 and Table 2](https://iris.unibs.it/bitstream/11379/531211/2/nejmoa1917635.pdf)
 
 Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 
@@ -40187,20 +40479,22 @@ Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 <a id="reach2-ebv"></a>
 ### reach2-ebv · Epstein–Barr virus events by grade
 
-**9/152 (6%) versus 8/150 (5%) at any grade. No events of grade 3 or higher were reported in either group.** Descriptive participant counts. No contrast interval supplied. The table lists events meeting a 5% reporting rule in either group.
+**9/152 (6%) versus 8/150 (5%) at any grade. Grade 3 or higher in 0/152 versus 3/150 (2%).** Descriptive participant counts. No contrast interval supplied. The table lists events meeting a 5% reporting rule in either group.
 
 - Open-label randomized trial with nine available control options · Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease · Trial safety follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Viral · Therapy or care strategy · Randomized groups
 - Comparison — Oral ruxolitinib versus investigator-selected therapy
 - Denominator — 302 recipients who received at least one dose, 152 versus 150. The randomized analysis included 309.
 - Window — Through day 28
-- Limits — Reported zero higher-grade events does not establish equal risk, and the event label alone does not establish organ disease.
+- Limits — The three higher-grade control events are part of the eight control recipients with any grade. The diagnosis label does not establish organ involvement. Zero observed events in one group does not establish absence of risk.
 
 [Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
 
-Article and table excerpts · Table 2 and footnotes, day 28 safety population
+Article and tables · Zeiser et al., Table 2, p. 1808, Epstein–Barr virus infection. Read across the four columns for both grades in each group.
 
-> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9)
+> Catalog note · REACH2 Figure 1 records 310 randomized and one excluded from all analyses because written consent was missing. The Results text describes the remaining 309. Safety analysis included 302 treated participants. Table 2 includes three control recipients with grade 3 or higher Epstein–Barr virus events. This corrects an earlier atlas transcription of that cell as zero.
+
+> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9) · [Published article held at the University of Brescia, Figure 2 and Table 2](https://iris.unibs.it/bitstream/11379/531211/2/nejmoa1917635.pdf)
 
 Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 
@@ -40228,9 +40522,11 @@ Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 
 [Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
 
-Article and table excerpts · Table 2 and footnotes, day 28 safety population
+Article and tables · Table 2 and footnotes, day 28 safety population
 
-> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9)
+> Catalog note · REACH2 Figure 1 records 310 randomized and one excluded from all analyses because written consent was missing. The Results text describes the remaining 309. Safety analysis included 302 treated participants. Table 2 includes three control recipients with grade 3 or higher Epstein–Barr virus events. This corrects an earlier atlas transcription of that cell as zero.
+
+> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9) · [Published article held at the University of Brescia, Figure 2 and Table 2](https://iris.unibs.it/bitstream/11379/531211/2/nejmoa1917635.pdf)
 
 Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 
@@ -40258,9 +40554,11 @@ Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 
 [Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
 
-Article and table excerpts · Table 2 and footnotes, day 28 safety population
+Article and tables · Table 2 and footnotes, day 28 safety population
 
-> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9)
+> Catalog note · REACH2 Figure 1 records 310 randomized and one excluded from all analyses because written consent was missing. The Results text describes the remaining 309. Safety analysis included 302 treated participants. Table 2 includes three control recipients with grade 3 or higher Epstein–Barr virus events. This corrects an earlier atlas transcription of that cell as zero.
+
+> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9) · [Published article held at the University of Brescia, Figure 2 and Table 2](https://iris.unibs.it/bitstream/11379/531211/2/nejmoa1917635.pdf)
 
 Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 
@@ -45511,6 +45809,536 @@ Follow-up · [Lower attack rates and severe infections in NAVIGATOR](FOLLOWUP.md
 Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
 
 [Measurement index and dictionary terms](MEASURES.md#nav-severe)
+
+<a id="pnh-airway"></a>
+### pnh-airway · People diagnosed with an upper respiratory infection during follow-up
+
+**7 of 22 people had at least one upper respiratory infection.** No interval or comparative estimate reported for this count.
+
+- Prospective clinical monitoring during treatment · Adults with hemolytic PNH receiving eculizumab at one French center · Upper respiratory tract
+- Index · Immunomodulatory therapy · Airway · New event · Clinical assessment · Syndrome without specified cause · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — One treated group without a parallel control
+- Denominator — 22 adults with at least six months of follow-up on treatment
+- Window — October 2010 to February 2012. Median observation after the first sample was 13 months, IQR 10–15.
+- Limits — There were 364 blood measurements in this series. They do not represent 364 people or independent periods at risk. The respiratory diagnoses are not broken down by activity result.
+
+[Peffault de Latour 2015](SOURCES.md#25477495) · PMID-25477495 · [PMID 25477495](https://pubmed.ncbi.nlm.nih.gov/25477495/)
+
+Article and tables · Peffault de Latour et al., Results, Patients, p. 776. The analysis of residual activity on p. 778 gives the follow-up distribution.
+
+> Catalog note · The primary report follows 22 treated adults aged 21–72 years. The blood analyses use repeated measurements after at least six months of therapy. The paper separately reports the number of people with an upper respiratory illness and a comparison of infections between visits.
+
+> Checked against · [Full article, Patients and Results, pp. 776 and 778](https://www.researchgate.net/publication/269172056_Assessing_complement_blockade_in_patients_with_paroxysmal_nocturnal_hemoglobinuria_receiving_eculizumab)
+
+Clinical setting · [Terminal complement inhibition in clinical care](SETTINGS.md#complement-treatment)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Reported finding
+
+Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+
+[Measurement index and dictionary terms](MEASURES.md#pnh-airway)
+
+<a id="pnh-interval"></a>
+### pnh-interval · Infections between visits according to serum complement activity
+
+**The investigators reported no clear difference in infection frequency by complement activity.** P = .15 for infection in the reported sequence of four comparisons. No effect size or confidence interval given.
+
+- Prospective clinical monitoring during treatment · Adults with hemolytic PNH receiving eculizumab at one French center · Clinical events between visits
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Clinical assessment · Broad infection grouping · Timing uncertain · Marker association
+- Comparison — Measurable versus low activity by the study threshold
+- Denominator — 22 people in the cohort. The article gives no infection counts by CH50 group or number of evaluable intervals for this model.
+- Window — Events between consecutive visits. The report does not specify which adjacent sample defined each interval.
+- Limits — Repeated measurements came from the same people. The event category may be broader than the separate tally of seven people with upper respiratory illness. An inconclusive comparison cannot establish equal rates.
+
+[Peffault de Latour 2015](SOURCES.md#25477495) · PMID-25477495 · [PMID 25477495](https://pubmed.ncbi.nlm.nih.gov/25477495/)
+
+Article and tables · Statistical analysis, clinical outcomes between visits. Results, p. 778, paragraph after Figure 2A is introduced. Table 2 groups results by drug level, a different comparison.
+
+> Catalog note · The primary report follows 22 treated adults aged 21–72 years. The blood analyses use repeated measurements after at least six months of therapy. The paper separately reports the number of people with an upper respiratory illness and a comparison of infections between visits.
+
+> Checked against · [Full article, Patients and Results, pp. 776 and 778](https://www.researchgate.net/publication/269172056_Assessing_complement_blockade_in_patients_with_paroxysmal_nocturnal_hemoglobinuria_receiving_eculizumab)
+
+Clinical setting · [Terminal complement inhibition in clinical care](SETTINGS.md#complement-treatment)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Follow-up · [Serum activity and infections between visits](FOLLOWUP.md#pnh-ch50)
+
+Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+
+[Measurement index and dictionary terms](MEASURES.md#pnh-interval)
+
+<a id="triumph-airway"></a>
+### triumph-airway · Upper respiratory infection in the adverse event table
+
+**6/43 vs 10/44 people had this diagnosis. There were 6 vs 14 reports.** Counts only. The article gives no interval for this term.
+
+- Double-blind randomized trial · Adults with PNH requiring transfusions before study treatment · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Eculizumab vs placebo
+- Denominator — 43 vs 44 randomized participants
+- Window — 26-week treatment period
+- Limits — The article lists diagnoses reported by at least 10% in either group. Nasopharyngitis was coded separately. Serious and frequent categories can overlap.
+
+[Hillmen 2006](SOURCES.md#16990386) · TRIUMPH-PNH · [PMID 16990386](https://pubmed.ncbi.nlm.nih.gov/16990386/)
+
+Article and tables · Hillmen et al., Table 4, most frequent adverse events. FDA clinical review, Table 18, p. 68, for affected participants and events.
+
+> Catalog note · The trial planned for 75 participants, the number in the registry enrollment field. It randomized 87 across the two groups. All 87 entered the primary analysis. Table 4 lists one serious event of streptococcal bacteremia with eculizumab. The FDA clinical review agrees in Table 21 but gives a different total in Table 22.
+
+> Checked against · [Journal article in the US patent office record, Tables 1, 2 and 4](https://ptacts.uspto.gov/ptacts/public-informations/petitions/1524082/download-documents?artifactId=-lm-Wqmr3n7k66LV5XN4_583aNXffos2ys6fyFosdeHCS1H_GJNtoiQ) · [FDA, primary and secondary endpoints, Tables 9–13, pp. 40–42](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=69) · [FDA, Table 18, upper respiratory event counts, p. 68](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=97) · [FDA, serious adverse events, Tables 21 and 22 disagree](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=91)
+
+Clinical setting · [Terminal complement inhibition in clinical care](SETTINGS.md#complement-treatment)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+
+[Measurement index and dictionary terms](MEASURES.md#triumph-airway)
+
+<a id="triumph-infections"></a>
+### triumph-infections · People with any treatment-emergent infection in TRIUMPH
+
+**26/43 (60.5%) vs 28/44 (63.6%) had at least one report. Of these, 3 and 8 respectively had three or more reports.** No comparative interval in Table 22. The percentages do not establish comparable safety.
+
+- Double-blind randomized trial · Adults with PNH requiring transfusions before study treatment · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Eculizumab vs placebo
+- Denominator — 43 vs 44 randomized participants
+- Window — 26-week treatment period
+- Limits — A person can contribute several infections. The severity distribution has a separate denominator. The trial cannot resolve differences for individual rare diagnoses.
+
+[US FDA 2007](SOURCES.md#fda-125166-medr) · TRIUMPH-PNH · [FDA-125166-MedR](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf)
+
+Regulatory review · FDA clinical review of eculizumab, section 7.1.5, Table 22, p. 70, any infection and number of infections per person.
+
+> Catalog note · The TRIUMPH analysis includes the 43 and 44 participants in Hillmen et al. Tables 21 and 22 disagree on serious infection in the active group. The article and the narrative in section 7.1.2 support Table 21. The conflicting entries cannot be treated as independent counts. Other studies in this review do not enter the comparison.
+
+> Checked against · [Section 7.1.2, pp. 61–62, serious adverse events and Table 21](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=90) · [Table 22, p. 70, infection count and severity](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=99) · [Hillmen et al., Table 4, serious and frequent events](https://www.nejm.org/doi/full/10.1056/NEJMoa061648)
+
+Clinical setting · [Terminal complement inhibition in clinical care](SETTINGS.md#complement-treatment)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Follow-up · [Hemoglobin stability and infection reports in the same trial](FOLLOWUP.md#triumph-groups)
+
+Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+
+[Measurement index and dictionary terms](MEASURES.md#triumph-infections)
+
+<a id="triumph-serious"></a>
+### triumph-serious · Serious infection reports with discrepant counts in TRIUMPH
+
+**The FDA narrative and Table 21 give 1/43 vs 4/44 people with serious infection. Table 22 gives 0/43 vs 4/44. The paper lists a serious streptococcal bloodstream infection in the active group.** Unresolved discrepancy within the same review. No comparative interval or pooled estimate.
+
+- Double-blind randomized trial · Adults with PNH requiring transfusions before study treatment · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Eculizumab vs placebo
+- Denominator — 43 vs 44 randomized participants
+- Window — 26-week treatment period
+- Limits — Table 21 grades the serious bloodstream event as moderate. Table 22 counts 0 vs 2 severe reports among 37 vs 57 classified reports. Severity and seriousness answer different questions. This distinction does not explain the conflicting serious infection counts.
+
+[US FDA 2007](SOURCES.md#fda-125166-medr) · TRIUMPH-PNH · [FDA-125166-MedR](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf)
+
+Regulatory review · FDA section 7.1.2, pp. 61–62 and Table 21, Infections and infestations. Compare Table 22, p. 70, and Hillmen et al., Table 4, serious adverse events.
+
+> Catalog note · The TRIUMPH analysis includes the 43 and 44 participants in Hillmen et al. Tables 21 and 22 disagree on serious infection in the active group. The article and the narrative in section 7.1.2 support Table 21. The conflicting entries cannot be treated as independent counts. Other studies in this review do not enter the comparison.
+
+> Checked against · [Section 7.1.2, pp. 61–62, serious adverse events and Table 21](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=90) · [Table 22, p. 70, infection count and severity](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=99) · [Hillmen et al., Table 4, serious and frequent events](https://www.nejm.org/doi/full/10.1056/NEJMoa061648)
+
+Clinical setting · [Terminal complement inhibition in clinical care](SETTINGS.md#complement-treatment)
+
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Part of a broader result
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+
+[Measurement index and dictionary terms](MEASURES.md#triumph-serious)
+
+<a id="pegasus-grouped"></a>
+### pegasus-grouped · People in a grouped upper respiratory infection category
+
+**6/41 (14.6%) vs 5/39 (12.8%) participants had at least one of the grouped diagnoses.** Counts only. The review does not give a comparative interval for this grouping.
+
+- Open-label randomized comparison of two monotherapies · Adults with PNH and anemia despite eculizumab, after a four-week period on both agents · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Pegcetacoplan versus eculizumab
+- Denominator — 41 on pegcetacoplan and 39 on eculizumab in the controlled period
+- Window — 16-week randomized period only
+- Limits — The review groups eight terms, including influenza-like illness, nasopharyngitis and sinusitis. It is broader than the single registry term. Individuals can appear in other overlapping categories.
+
+[US FDA 2021](SOURCES.md#fda-215014-integratedr) · PEGASUS-PNH · [FDA-215014-IntegratedR](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf)
+
+Regulatory review · FDA integrated review, APL2-302, Table 27, p. 59, randomized columns, upper respiratory tract infection and footnote 2.
+
+> Catalog note · APL2-302 is the trial also called PEGASUS. The reviewer groups related adverse event terms for Table 27. The registry reports individual nonserious terms and lists a joint treatment period before randomization. The blood outcome analyses exclude values following transfusion or withdrawal.
+
+> Checked against · [Table 27, p. 59, participant counts and grouped terms](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=73) · [Registry, outcomes and single adverse event terms](https://clinicaltrials.gov/study/NCT03500549?tab=results)
+
+Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+
+[Measurement index and dictionary terms](MEASURES.md#pegasus-grouped)
+
+<a id="pegasus-any"></a>
+### pegasus-any · Participants with any infection recorded during the randomized phase
+
+**12/41 (29.3%) vs 10/39 (25.6%) participants had an infection report.** The table gives no interval for the difference. This small comparison cannot establish equivalence.
+
+- Open-label randomized comparison of two monotherapies · Adults with PNH and anemia despite eculizumab, after a four-week period on both agents · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Pegcetacoplan versus eculizumab
+- Denominator — 41 on pegcetacoplan and 39 on eculizumab in the controlled period
+- Window — 16-week randomized period only
+- Limits — The 11 of 80 participants with an infection during the preceding combined-treatment period do not form a third randomized group. People can have reports in both periods.
+
+[US FDA 2021](SOURCES.md#fda-215014-integratedr) · PEGASUS-PNH · [FDA-215014-IntegratedR](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf)
+
+Regulatory review · FDA integrated review, pp. 58–59, infection summary and Table 27, Infections, all.
+
+> Catalog note · APL2-302 is the trial also called PEGASUS. The reviewer groups related adverse event terms for Table 27. The registry reports individual nonserious terms and lists a joint treatment period before randomization. The blood outcome analyses exclude values following transfusion or withdrawal.
+
+> Checked against · [Table 27, p. 59, participant counts and grouped terms](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=73) · [Registry, outcomes and single adverse event terms](https://clinicaltrials.gov/study/NCT03500549?tab=results)
+
+Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Follow-up · [Who remained observable after transfusion?](FOLLOWUP.md#pegasus-period)
+
+Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+
+[Measurement index and dictionary terms](MEASURES.md#pegasus-any)
+
+<a id="reach2-sepsis"></a>
+### reach2-sepsis · Sepsis as a reported adverse event by grade
+
+**11/152 (7%) vs 6/150 (4%) at any grade. Grade 3 or higher in 10/152 (7%) vs 5/150 (3%).** Descriptive participant counts. No contrast interval supplied. The table lists events meeting a 5% reporting rule in either group.
+
+- Open-label randomized trial with nine available control options · Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Oral ruxolitinib versus investigator-selected therapy
+- Denominator — 302 recipients who received at least one dose, 152 versus 150. The randomized analysis included 309.
+- Window — Through day 28
+- Limits — Higher grades are nested within the any-grade counts. An individual could also appear under a reported site of infection. The table gives no cross-tabulation with the graft-versus-host disease response.
+
+[Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
+
+Article and tables · Zeiser et al., Table 2, p. 1808, Sepsis and safety population footnote.
+
+> Catalog note · REACH2 Figure 1 records 310 randomized and one excluded from all analyses because written consent was missing. The Results text describes the remaining 309. Safety analysis included 302 treated participants. Table 2 includes three control recipients with grade 3 or higher Epstein–Barr virus events. This corrects an earlier atlas transcription of that cell as zero.
+
+> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9) · [Published article held at the University of Brescia, Figure 2 and Table 2](https://iris.unibs.it/bitstream/11379/531211/2/nejmoa1917635.pdf)
+
+Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
+
+[Sepsis and shock](EVENTS.md#sepsis) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
+
+Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach2-sepsis)
+
+<a id="pegasus-viral"></a>
+### pegasus-viral · Participants with the viral upper respiratory infection term
+
+**2/41 vs 2/39 participants had a viral upper respiratory tract infection listed as an adverse event.** Counts only. Table 2 gives no interval for this term.
+
+- Open-label randomized comparison of two monotherapies · Adults with PNH and anemia despite eculizumab, after a four-week period on both agents · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Viral · Therapy or care strategy · Randomized groups
+- Comparison — Pegcetacoplan versus eculizumab
+- Denominator — 41 on pegcetacoplan and 39 on eculizumab in the controlled period
+- Window — 16-week randomized period only
+- Limits — The article lists frequent adverse events during randomized treatment. A coded viral diagnosis does not establish laboratory confirmation. This term is part of the broader FDA category and may overlap with other terms.
+
+[Hillmen 2021](SOURCES.md#33730455) · PEGASUS-PNH · [PMID 33730455](https://pubmed.ncbi.nlm.nih.gov/33730455/)
+
+Article and tables · Hillmen et al., Table 2, viral upper respiratory tract infection, number of participants.
+
+> [Source notice](https://www.nejm.org/doi/full/10.1056/NEJMx240003) · The 2024 correction fixes the last author’s surname and initials in print. Trial results are unchanged.
+
+> Catalog note · Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study. PEGASUS took place in 11 countries. Figure 2B gives two adjusted estimates according to the handling of transfusions. The sponsor submission to the Danish Medicines Council, Tables 8–10, gives the corresponding raw summaries. Table 2 lists a viral respiratory diagnosis. It is distinct from both the unqualified registry term and the FDA grouping.
+
+> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30) · [CADTH review, Table 14, participant disposition and stratified difference](https://www.ncbi.nlm.nih.gov/books/NBK594399/table/t14a/) · [Danish Medicines Council dossier, Tables 8–10, pp. 30–31](https://filer.medicinraadet.dk/media/v1clyouo/bilag-til-medicinradets-anbefaling-vedr-pegcetacoplan-til-pnh-vers-3-0-xx.pdf#page=34)
+
+Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+
+[Measurement index and dictionary terms](MEASURES.md#pegasus-viral)
+
+<a id="appoint-core"></a>
+### appoint-core · Upper respiratory infection through week 24 and through the extension cutoff
+
+**5/40 (12.5%) had a report in the first 24 weeks and 6/40 (15.0%) by the combined cutoff.** Descriptive counts with no concurrent comparator.
+
+- Single-group prospective treatment study · Patients with PNH and anemia without previous complement inhibitor treatment · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — One exposed population without a concurrent comparison
+- Denominator — 40 participants
+- Window — First 24 weeks and combined follow-up to the FDA safety cutoff
+- Limits — The combined window includes the earlier period. Median combined exposure was 45.4 weeks and only 6 of 40 had reached 48 weeks. This is a duration count. The report does not say these six were the people with infections.
+
+[US FDA 2023](SOURCES.md#fda-218276-integratedr) · APPOINT-PNH · [FDA-218276-IntegratedR](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf)
+
+Regulatory review · FDA integrated review, Table 45, pp. 103–104, upper respiratory tract infection. Table 24, p. 77, for treatment duration.
+
+> Catalog note · APPLY-PNH randomized participants already receiving C5 inhibition. APPOINT-PNH studied a different group without a concurrent comparator. The FDA requested analyses that count missing responses as failures. The registry estimates use different assumptions. The combined APPOINT safety period stops at the review cutoff.
+
+> Checked against · [Table 24, duration of exposure in APPOINT, p. 77 · appoint-core](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=97) · [Table 45, APPOINT safety by period, pp. 103–104 · appoint-core](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=123)
+
+Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Follow-up · [Different kinds of missingness in APPOINT](FOLLOWUP.md#appoint-period)
+
+Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+
+[Measurement index and dictionary terms](MEASURES.md#appoint-core)
+
+<a id="hae-pooled"></a>
+### hae-pooled · Participants reporting each respiratory term in the pooled safety analysis
+
+**The authors reported nasopharyngitis in 9/86 vs 6/86 and upper respiratory infection in 6/86 vs 6/86.** Descriptive result. No interval was extracted.
+
+- COMPACT randomized crossover trial, safety table · Treated participants with hereditary angioedema in the COMPACT trial · Reported nonserious events
+- Index · Inborn disorder · Airway · Symptomatic illness · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Crossover periods
+- Comparison — Active periods pooled across both dose groups vs pooled placebo periods
+- Denominator — 86 participants contributed active periods across the two sequences and 86 contributed placebo periods.
+- Window — Two 16-week periods. Table 3 specifies onset within 24 hours of administration and follow-up through resolution.
+- Limits — Table 3 lists nonserious terms reported by at least 5% of participants in a group. These are the same trial observations as the registry breakdown. For the 82 people who crossed over, the table does not show how many reported the same term during both periods.
+
+[Longhurst 2017](SOURCES.md#28328347) · NCT01912456 · [PMID 28328347](https://pubmed.ncbi.nlm.nih.gov/28328347/)
+
+Article and tables · Longhurst et al., Table 3, nonserious adverse events, column totals and safety footnote.
+
+> Catalog note · COMPACT used the higher placebo volume with the lower active dose and the lower placebo volume with the higher active dose. Table 2 separates the sequences. Table 3 pools placebo periods for safety. The trial enrolled people aged 12–72. Eight withdrew during the first period, leaving 82 who crossed over, with three later withdrawals. See FDA Table 3 and section 6.1.10.1.3.
+
+> Checked against · [FDA review of study 3001, Tables 1 and 4, treatment sequences and available periods](https://www.fda.gov/media/106380/download) · [EU results, paired treatment sequences and respiratory adverse events](https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-000916-10/results) · [Published article at Scientia, Table 3 and footnote, p. 8](https://scientiasalut.gencat.cat/bitstream/handle/11351/3846/prevention%20_hereditary_angioedema_attacks_subcutaneous_c1_inhibitor_2017.pdf?isAllowed=y&sequence=1#page=8)
+
+Clinical setting · [Hereditary angioedema with C1 inhibitor deficiency](SETTINGS.md#angioedema)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
+
+[Measurement index and dictionary terms](MEASURES.md#hae-pooled)
+
+<a id="varsity-cdi"></a>
+### varsity-cdi · Reported C. difficile infection per 100 patient-years
+
+**Rates were 1.1 with vedolizumab vs 0.6 with adalimumab per 100 patient-years.** No interval for this comparison in the safety paragraph.
+
+- Randomized double-blind active comparator trial · Adults with moderate to severe ulcerative colitis · Clinical follow-up
+- Index · Immunomodulatory therapy · Intestine · Burden or frequency · Trial adverse event · Bacterial · Therapy or care strategy · Randomized groups
+- Comparison — Vedolizumab vs adalimumab
+- Denominator — 383 treated with vedolizumab and 386 with adalimumab. Each rate uses total exposure in that group.
+- Window — From first dose through up to 126 days after the last dose, including the final week 68 safety follow-up
+- Limits — The authors do not restrict this rate to serious cases or report a microbiological definition here. Two separate serious registry terms each affected 1/383 vs 0/386. They could concern the same person.
+
+[Sands 2019](SOURCES.md#31553834) · VARSITY · [PMID 31553834](https://pubmed.ncbi.nlm.nih.gov/31553834/)
+
+Article and tables · Sands et al., Safety, pp. 1222–1223 and Table 2, footnote ¶. Both registers list separate serious terms for colitis and infection.
+
+> Catalog note · VARSITY randomized 385 and 386 people. Two in the first group received no trial treatment. The efficacy and safety analyses start with 383 and 386. Figure 1 gives endpoint counts and adjusted contrasts. Table 2 defines the exposure-adjusted rate in terms of affected people.
+
+> Checked against · [EU results, participant flow and separate serious-event terms for colitis and infection](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000939-33/results) · [US register, participant flow and precise P values for all three efficacy contrasts](https://clinicaltrials.gov/study/NCT02497469?tab=results)
+
+Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+[Clostridioides difficile](EVENTS.md#c-difficile) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Follow-up · [Bowel appearance at a visit and adverse events over the trial](FOLLOWUP.md#varsity-exposure)
+
+Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
+
+[Measurement index and dictionary terms](MEASURES.md#varsity-cdi)
+
+<a id="varsity-hz"></a>
+### varsity-hz · Reported herpes zoster per 100 patient-years
+
+**Rates were 0.5 with vedolizumab vs 4.2 with adalimumab per 100 patient-years.** No interval for this comparison in the safety paragraph.
+
+- Randomized double-blind active comparator trial · Adults with moderate to severe ulcerative colitis · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Viral · Therapy or care strategy · Randomized groups
+- Comparison — Vedolizumab vs adalimumab
+- Denominator — 383 treated with vedolizumab and 386 with adalimumab. Each rate uses total exposure in that group.
+- Window — From first dose through up to 126 days after the last dose, including the final week 68 safety follow-up
+- Limits — Zoster contributes to a wider safety category. The report gives no laboratory confirmation requirement or severity restriction here. This is a separate term from intestinal infection.
+
+[Sands 2019](SOURCES.md#31553834) · VARSITY · [PMID 31553834](https://pubmed.ncbi.nlm.nih.gov/31553834/)
+
+Article and tables · Sands et al., Safety, pp. 1222–1223, immediately before C. difficile, and Table 2, footnote ¶.
+
+> Catalog note · VARSITY randomized 385 and 386 people. Two in the first group received no trial treatment. The efficacy and safety analyses start with 383 and 386. Figure 1 gives endpoint counts and adjusted contrasts. Table 2 defines the exposure-adjusted rate in terms of affected people.
+
+> Checked against · [EU results, participant flow and separate serious-event terms for colitis and infection](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000939-33/results) · [US register, participant flow and precise P values for all three efficacy contrasts](https://clinicaltrials.gov/study/NCT02497469?tab=results)
+
+Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
+
+[Measurement index and dictionary terms](MEASURES.md#varsity-hz)
+
+<a id="leap-uri-pooled"></a>
+### leap-uri-pooled · Upper respiratory infection across both strata, affected children and repeat events
+
+**187/321 vs 222/319 children, with 337 vs 470 reports. The relative risk was 0.837 and the event rate ratio was 0.720. Table S7 lists 2 vs 0 children with serious reports for this term.** Participant comparison P = .005, event rate comparison P &lt; .001. No interval is shown. The first comparison adjusts for follow-up, the second uses rates per person-year.
+
+- LEAP randomized trial, adverse events pooled over the two baseline skin-test strata · UK infants at high risk of peanut allergy in the randomized LEAP trial · Respiratory adverse events
+- Index · Disease cohort · Clinical follow-up · Burden or frequency · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Avoidance vs consumption, in the order used for the published ratios
+- Denominator — 321 children assigned avoidance and 319 assigned early consumption
+- Window — Enrollment through last visit, up to five years
+- Limits — These ratios have avoidance in the numerator, the reverse of the allergy comparison. The appendix covers many event terms. A child can have serious and nonserious reports, so the two participant counts cannot simply be added.
+
+[Du Toit 2015](SOURCES.md#25705822) · NCT00329784 · [PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/)
+
+Article and tables · Du Toit et al., Supplementary Appendix, Tables S7 and S8, upper respiratory tract infection and Table S8 notes 1–3.
+
+> [Source notice](https://www.nejm.org/doi/10.1056/NEJMx150044) · The journal corrected the units used in converting peanut-specific IgG4 and the expression for the IgG4 to IgE ratio in the Figure 3 legend. The atlas reports the direction of change. Clinical allergy counts in Figure 2 also agree with the registry.
+
+> Catalog note · Table S8 compares avoidance with consumption, in that order, across baseline strata. The US registry displays nonserious and serious events separately. The same child can enter both categories.
+
+> Checked against · [LEAP appendix, Table S7 for serious events and S8 for participant and event comparisons](https://www.nejm.org/doi/suppl/10.1056/NEJMoa1414850/suppl_file/nejmoa1414850_appendix.pdf#page=21)
+
+Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Follow-up · [Allergy at age five and illnesses recorded since infancy](FOLLOWUP.md#leap-group)
+
+Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+
+[Measurement index and dictionary terms](MEASURES.md#leap-uri-pooled)
+
+<a id="leap-lri-pooled"></a>
+### leap-lri-pooled · Lower respiratory infection across both strata, affected children and repeat events
+
+**117/321 vs 103/319 children, with 198 vs 165 reports. The relative risk was 1.129 and the event rate ratio was 1.204. Table S7 lists 1 vs 1 children with serious reports for this term.** Participant comparison P = .231, event rate comparison P = .077. No interval is shown. The first comparison adjusts for follow-up, the second uses rates per person-year.
+
+- LEAP randomized trial, adverse events pooled over the two baseline skin-test strata · UK infants at high risk of peanut allergy in the randomized LEAP trial · Respiratory adverse events
+- Index · Disease cohort · Clinical follow-up · Burden or frequency · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Avoidance vs consumption, in the order used for the published ratios
+- Denominator — 321 children assigned avoidance and 319 assigned early consumption
+- Window — Enrollment through last visit, up to five years
+- Limits — These ratios have avoidance in the numerator, the reverse of the allergy comparison. The appendix covers many event terms. A child can have serious and nonserious reports, so the two participant counts cannot simply be added.
+
+[Du Toit 2015](SOURCES.md#25705822) · NCT00329784 · [PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/)
+
+Article and tables · Du Toit et al., Supplementary Appendix, Tables S7 and S8, lower respiratory tract infection and Table S8 notes 1–3.
+
+> [Source notice](https://www.nejm.org/doi/10.1056/NEJMx150044) · The journal corrected the units used in converting peanut-specific IgG4 and the expression for the IgG4 to IgE ratio in the Figure 3 legend. The atlas reports the direction of change. Clinical allergy counts in Figure 2 also agree with the registry.
+
+> Catalog note · Table S8 compares avoidance with consumption, in that order, across baseline strata. The US registry displays nonserious and serious events separately. The same child can enter both categories.
+
+> Checked against · [LEAP appendix, Table S7 for serious events and S8 for participant and event comparisons](https://www.nejm.org/doi/suppl/10.1056/NEJMoa1414850/suppl_file/nejmoa1414850_appendix.pdf#page=21)
+
+Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
+
+[Lower respiratory illness in adults and infants](EVENTS.md#lower-airway) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+
+[Measurement index and dictionary terms](MEASURES.md#leap-lri-pooled)
+
+<a id="leap-ge-pooled"></a>
+### leap-ge-pooled · Gastroenteritis across both strata, affected children and repeat events
+
+**170/321 vs 203/319 children, with 276 vs 349 reports. The relative risk was 0.832 and the event rate ratio was 0.794. Table S7 lists 5 vs 4 children with serious reports for this term.** Participant comparison P = .010, event rate comparison P = .004. No interval is shown. The first comparison adjusts for follow-up, the second uses rates per person-year.
+
+- LEAP randomized trial, adverse events pooled over the two baseline skin-test strata · UK infants at high risk of peanut allergy in the randomized LEAP trial · Gastrointestinal adverse events
+- Index · Disease cohort · Clinical follow-up · Burden or frequency · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Avoidance vs consumption, in the order used for the published ratios
+- Denominator — 321 children assigned avoidance and 319 assigned early consumption
+- Window — Enrollment through last visit, up to five years
+- Limits — These ratios have avoidance in the numerator, the reverse of the allergy comparison. The appendix covers many event terms. A child can have serious and nonserious reports, so the two participant counts cannot simply be added.
+
+[Du Toit 2015](SOURCES.md#25705822) · NCT00329784 · [PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/)
+
+Article and tables · Du Toit et al., Supplementary Appendix, Tables S7 and S8, gastroenteritis and Table S8 notes 1–3.
+
+> [Source notice](https://www.nejm.org/doi/10.1056/NEJMx150044) · The journal corrected the units used in converting peanut-specific IgG4 and the expression for the IgG4 to IgE ratio in the Figure 3 legend. The atlas reports the direction of change. Clinical allergy counts in Figure 2 also agree with the registry.
+
+> Catalog note · Table S8 compares avoidance with consumption, in that order, across baseline strata. The US registry displays nonserious and serious events separately. The same child can enter both categories.
+
+> Checked against · [LEAP appendix, Table S7 for serious events and S8 for participant and event comparisons](https://www.nejm.org/doi/suppl/10.1056/NEJMoa1414850/suppl_file/nejmoa1414850_appendix.pdf#page=21)
+
+Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
+
+[Diarrhea and gastroenteritis](EVENTS.md#gut) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+
+[Measurement index and dictionary terms](MEASURES.md#leap-ge-pooled)
+
+<a id="palisade-viral"></a>
+### palisade-viral · Participants with the separate viral gastroenteritis label in the nonserious event table
+
+**24/372 vs 7/124 children and adolescents, with 34 vs 9 reports. The US registry lists 4/41 vs 1/14 adults.** Counts of people affected. No event-specific comparative interval in the registry.
+
+- Randomized placebo-controlled trial, age-specific adverse events · Children and adolescents aged 4–17 and adults aged 18–55 in the PALISADE safety analysis · Gastrointestinal adverse events
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Viral · Therapy or care strategy · Randomized groups
+- Comparison — Peanut oral immunotherapy vs placebo, by age
+- Denominator — 496 children and adolescents, 55 adults. Each age group has its own placebo comparison.
+- Window — 12 months
+- Limits — The label describes the reported diagnosis. The table gives no laboratory confirmation rule or overlap with the unqualified gastroenteritis row. The 5% threshold applies to the nonserious listing.
+
+[Aimmune Therapeutics](SOURCES.md#nct02635776) · NCT02635776 · [NCT02635776](https://clinicaltrials.gov/study/NCT02635776?tab=results)
+
+Registry results · US registry, Other adverse events, Gastroenteritis viral. EU results, same nonserious term in ages 4–17, for occurrences.
+
+> Checked against · [EU results, participant flow and pediatric safety, participants and occurrences](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-004257-41/results)
+
+Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
+
+[Diarrhea and gastroenteritis](EVENTS.md#gut) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
+
+[Measurement index and dictionary terms](MEASURES.md#palisade-viral)
 
 ## CONTEXT
 

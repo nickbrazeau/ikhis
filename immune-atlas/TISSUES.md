@@ -283,7 +283,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Germinal center](DICTIONARY.md#site.gc) | 17 | 1 | 11 |
 | [Human milk](DICTIONARY.md#site.milk) | 2 | 1 | 0 |
 | [Intestinal crypt](DICTIONARY.md#site.crypt) | 0 | 0 | 1 |
-| [Intestinal mucosa](DICTIONARY.md#site.intestine) | 19 | 18 | 12 |
+| [Intestinal mucosa](DICTIONARY.md#site.intestine) | 19 | 19 | 12 |
 | [Jejunum](DICTIONARY.md#site.jejunum) | 0 | 0 | 3 |
 | [Kidney](DICTIONARY.md#site.kidney) | 3 | 6 | 0 |
 | [Liver](DICTIONARY.md#site.liver) | 2 | 2 | 4 |
@@ -366,7 +366,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Plasmablast](DICTIONARY.md#cell.plasmablast) | 11 | 0 | 1 |
 | [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) | 4 | 0 | 4 |
 | [Professional antigen-presenting cell](DICTIONARY.md#cell.apc) | 1 | 0 | 0 |
-| [Red blood cell](DICTIONARY.md#cell.red) | 18 | 0 | 0 |
+| [Red blood cell](DICTIONARY.md#cell.red) | 20 | 0 | 0 |
 | [Regulatory T cell](DICTIONARY.md#cell.treg) | 10 | 7 | 7 |
 | [Stromal cell](DICTIONARY.md#cell.stromal) | 0 | 0 | 2 |
 | [T cell](DICTIONARY.md#cell.t) | 31 | 2 | 8 |

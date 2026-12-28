@@ -412,7 +412,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 150)
+        self.assertEqual(len(pairs), 161)
         self.assertEqual(build.index(pairs)["graft-early"]["timing"], "Uncertain order")
         self.assertIn("14,131 and 15,537", self.obs["graft-early-illness"]["denominator"])
         self.assertIn("2/76 vs 2/56", self.obs["lilac-infections"]["estimate"])
@@ -425,7 +425,7 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(icu["timing"], "Updated measurement")
         self.assertIn("two days before infection", icu["sequence"])
         self.assertEqual(self.obs[icu["measurement"]]["arm"], "CONTEXT")
-        self.assertIn("37 report group results only", self.data["edition"]["timing_summary"])
+        self.assertIn("47 report group results only", self.data["edition"]["timing_summary"])
         self.assertIn(self.data["edition"]["timing_summary"], self.markdown["FOLLOWUP.md"])
         self.assertEqual(build.index(pairs)["kidney-peaks"]["timing"], "During illness")
         self.assertEqual(build.index(pairs)["essen-detection"]["timing"], "Uncertain order")
@@ -1510,6 +1510,44 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("6.1 vs 7.8", self.obs["iron-year-receptor"]["estimate"])
         self.assertIn("5/42 vs 9/45", self.obs["iron-recovery-zpp"]["estimate"])
 
+    def test_regulatory_report_identity_and_population_are_preserved(self):
+        for key, bad in (("FDA-125166-MedR", {"registrations": []}),
+                         ("FDA-215014-IntegratedR", {"year": "2000"}),
+                         ("FDA-218276-IntegratedR", {"url": self.sources["FDA-215014-IntegratedR"]["url"]})):
+            data = copy.deepcopy(self.data)
+            build.index(data["studies"])[key].update(bad)
+            with self.subTest(key=key), self.assertRaisesRegex(ValueError, "FDA review"):
+                build.validate(data)
+        self.assertIn("1/43 vs 4/44", self.obs["triumph-serious"]["estimate"])
+        self.assertIn("0/43 vs 4/44", self.obs["triumph-serious"]["estimate"])
+        for key, number in (("pegasus-airway", "1 of 41"), ("pegasus-grouped", "6/41"),
+                            ("pegasus-hgb", "3.84"), ("pegasus-all-values", "2.69"),
+                            ("alpha-ldh", "−8.7"), ("alpha-c3-visits", "14.4% vs 29.4%"),
+                            ("apply-estimate", "80.2"), ("apply-missing", "81.5"),
+                            ("appoint-missing", "31/40")):
+            self.assertIn(number, self.obs[key]["estimate"])
+
+    def test_randomization_safety_and_crossovers_keep_their_own_denominators(self):
+        self.assertIn("310 randomized, 309", self.obs["reach2-day"]["denominator"])
+        self.assertIn("0/152 versus 3/150", self.obs["reach2-ebv"]["estimate"])
+        self.assertIn("10/152 (7%) vs 5/150", self.obs["reach2-sepsis"]["estimate"])
+        compact = self.obs["hae-respiratory"]
+        self.assertIn("1/43 vs 3/44 and 8/43 vs 3/42", compact["estimate"])
+        self.assertIn("EG000 vs EG002 and EG001 vs EG003", compact["locator"])
+        self.assertIn("9/86 vs 6/86", self.obs["hae-pooled"]["estimate"])
+        self.assertIn("82 crossed over", self.obs["hae-attacks"]["denominator"])
+        self.assertIn("da.incidence-rate-people", self.obs["varsity-adverse"]["terms"])
+        self.assertNotIn("da.incidence-rate-episodes", self.obs["varsity-adverse"]["terms"])
+        self.assertIn("152/383", self.obs["varsity-scope"]["estimate"])
+        for key, num in (("stardust-response", "83/219"), ("stardust-observed", "83/193"),
+                         ("stardust-carried", "88/219"), ("stardust-ulcers", "31/219")):
+            self.assertIn(num, self.obs[key]["estimate"])
+        self.assertIn("Avoidance vs consumption", self.obs["leap-uri-pooled"]["contrast"])
+        self.assertIn("337 vs 470", self.obs["leap-uri-pooled"]["estimate"])
+        self.assertIn("187 vs 57 reports", self.obs["palisade-uri"]["estimate"])
+        self.assertIn("8/60 vs 13/35", self.obs["poised-late"]["estimate"])
+        self.assertTrue(self.sources["31522849"]["pending_correction"])
+
     def test_public_summary_checks_ratios_without_turning_examples_into_counts(self):
         # Cochrane CD015719, Main findings. Pairs of rounded figures, not events.
         illustrations = {"current": (543, 597), "current-serious": (211, 556),
@@ -1574,13 +1612,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 1949, 884, 1146))
+                         (286, 1973, 887, 1148))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 905, "PATHOGEN": 916, "CONTEXT": 128})
+                         {"HOST": 912, "PATHOGEN": 933, "CONTEXT": 128})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 8)
         self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 17)
-        self.assertEqual(len(self.data["registrations"]), 269)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 345)
+        self.assertEqual(len(self.data["registrations"]), 273)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 349)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):

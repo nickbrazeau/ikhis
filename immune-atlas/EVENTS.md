@@ -991,7 +991,7 @@ Definitions · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus)
 
 Related · [Grouped herpesvirus reports](#herpes-group) · [Reactivation and subclinical events](#reactivation)
 
-### Reported finding · 27
+### Reported finding · 28
 
 - **ZOE-HSCT** · [First confirmed zoster](EVIDENCE.md#p04-p1) · Adjudicated outcome
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Confirmed herpes zoster](DICTIONARY.md#ev.herpes-zoster-confirmed)
@@ -1047,6 +1047,9 @@ Related · [Grouped herpesvirus reports](#herpes-group) · [Reactivation and sub
 - **NCT00226499** · [Participants with confirmed varicella in the second follow-up phase](EVIDENCE.md#varicella-phase-b) · Adjudicated outcome
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Varicella](DICTIONARY.md#event.varicella)
   - Both arms · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+- **VARSITY** · [Reported herpes zoster per 100 patient-years](EVIDENCE.md#varsity-hz) · Trial adverse event
+  - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster)
+  - Both arms · [Hospital records and infection](ATLAS.md#bowel-hospital)
 - **ZOE-HSCT** · [Hospitalizations related to zoster](EVIDENCE.md#zoe-admissions) · Defined study endpoint
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus)
   - Both arms · [Who counts as a case?](ATLAS.md#zoster-populations)
@@ -1111,14 +1114,14 @@ Definitions · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-diffic
 
 Related · [Diarrhea and gastroenteritis](#gut) · [Testing, identification and carriage](#testing) · [Broad groupings of infections](#mixed)
 
-### Reported finding · 11
+### Reported finding · 12
 
 - **Huang J 2026 cohort** · [Incident clinical C. difficile infection](EVIDENCE.md#p02-p1) · Clinical and laboratory criteria
   - Matched · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [Clostridioides difficile infection](DICTIONARY.md#ev.c-difficile-infection)
   - Both arms · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 - **VARSITY** · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3) · Trial adverse event
   - Matched · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [C. difficile adverse-event or diagnosis code](DICTIONARY.md#ev.c-difficile-coded-term)
-  - Both arms · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions of remission](ATLAS.md#bowel-remission)
+  - Both arms · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital)
 - **ALLEGRETTI-COLONOSCOPY** · [C. difficile at colonoscopy](EVIDENCE.md#bowel-colonoscopy) · Laboratory detection
   - Matched · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile)
   - Both arms · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
@@ -1146,6 +1149,9 @@ Related · [Diarrhea and gastroenteritis](#gut) · [Testing, identification and 
 - **Huang J 2026 cohort** · [Positive C. difficile nucleic acid test regardless of symptoms](EVIDENCE.md#uc-detection) · Laboratory detection
   - Matched · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [C. difficile test positivity](DICTIONARY.md#ev.c-difficile-test-positivity)
   - Both arms · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
+- **VARSITY** · [Reported C. difficile infection per 100 patient-years](EVIDENCE.md#varsity-cdi) · Trial adverse event
+  - Matched · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [C. difficile adverse-event or diagnosis code](DICTIONARY.md#ev.c-difficile-coded-term)
+  - Both arms · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
 ### Part of a broader result · 1
 
@@ -1831,7 +1837,7 @@ Related · [Sepsis and shock](#sepsis) · [Fever and febrile neutropenia](#fever
   - Matched · [Infection potentially related to vascular access](DICTIONARY.md#ev.access-infection)
   - Both arms · [From a cell product to a response in blood](ATLAS.md#cellular-product)
 
-### Part of a broader result · 3
+### Part of a broader result · 4
 
 - **NCT00006400** · [Episodes of sepsis or bacteremia](EVIDENCE.md#baby-sepsis) · Defined study endpoint
   - Matched · [Bloodstream infection](DICTIONARY.md#event.bsi)
@@ -1842,6 +1848,9 @@ Related · [Sepsis and shock](#sepsis) · [Fever and febrile neutropenia](#fever
 - **STAR-HCT** · [Invasive pneumococcal disease after transplant](EVIDENCE.md#sickle-ipd) · Clinical and laboratory criteria
   - Matched · [Bloodstream infection](DICTIONARY.md#event.bsi)
   - Both arms · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
+- **TRIUMPH-PNH** · [Serious infection reports with discrepant counts in TRIUMPH](EVIDENCE.md#triumph-serious) · Trial adverse event
+  - Matched · [Bloodstream infection](DICTIONARY.md#event.bsi)
+  - Both arms · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
 ### Case or testing criterion · 1
 
@@ -1858,15 +1867,21 @@ Definitions · [Diarrheal illness](DICTIONARY.md#event.diarrhea) · [Diarrhea du
 
 Related · [Clostridioides difficile](#c-difficile) · [Cryptosporidiosis](#cryptosporidium) · [Infection accompanying another illness](#concurrent)
 
-### Reported finding · 5
+### Reported finding · 7
 
 - **MSK-CHECKPOINT-DIARRHEA** · [Clinical management for suspected or confirmed concurrent immune enterocolitis among those testing positive](EVIDENCE.md#checkpoint-overlap) · Clinical assessment
   - Matched · [Additional treatment for concurrent bowel inflammation](DICTIONARY.md#event.overlap-care)
   - Both arms · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
-- **NCT00329784** · [Children with a gastroenteritis report](EVIDENCE.md#leap-ge) · Trial adverse event
+- **NCT00329784** · [Children with a gastroenteritis report in the nonserious listing](EVIDENCE.md#leap-ge) · Trial adverse event
+  - Matched · [Gastroenteritis report](DICTIONARY.md#event.ge-reported)
+  - Both arms · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+- **NCT00329784** · [Gastroenteritis across both strata, affected children and repeat events](EVIDENCE.md#leap-ge-pooled) · Trial adverse event
   - Matched · [Gastroenteritis report](DICTIONARY.md#event.ge-reported)
   - Both arms · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 - **NCT02635776** · [Gastroenteritis as a nonserious adverse event](EVIDENCE.md#palisade-ge) · Trial adverse event
+  - Matched · [Gastroenteritis report](DICTIONARY.md#event.ge-reported)
+  - Both arms · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
+- **NCT02635776** · [Participants with the separate viral gastroenteritis label in the nonserious event table](EVIDENCE.md#palisade-viral) · Trial adverse event
   - Matched · [Gastroenteritis report](DICTIONARY.md#event.ge-reported)
   - Both arms · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 - **NCT01590095** · [Seven-day diarrhea prevalence in children](EVIDENCE.md#wash-symptoms) · Symptoms or diary
@@ -1954,12 +1969,15 @@ Definitions · [Lower respiratory tract infection report](DICTIONARY.md#event.lr
 
 Related · [Pneumonia](#pneumonia) · [Respiratory syncytial virus](#rsv) · [Respiratory illness and exacerbations](#airway)
 
-### Reported finding · 12
+### Reported finding · 13
 
 - **KILIFI-CORD-2002** · [Hospital admission for infant RSV illness by earlier cord titer](EVIDENCE.md#kilifi-cord-admit) · Clinical and laboratory criteria
   - Matched · [Symptomatic RSV lower respiratory infection in infancy](DICTIONARY.md#event.infant-lri)
   - Both arms · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Antibody transfer before birth](ATLAS.md#placental-rsv)
-- **NCT00329784** · [Children with a lower respiratory tract infection report](EVIDENCE.md#leap-lri) · Trial adverse event
+- **NCT00329784** · [Children with a lower respiratory tract infection report in the nonserious listing](EVIDENCE.md#leap-lri) · Trial adverse event
+  - Matched · [Lower respiratory tract infection report](DICTIONARY.md#event.lrt-reported)
+  - Both arms · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+- **NCT00329784** · [Lower respiratory infection across both strata, affected children and repeat events](EVIDENCE.md#leap-lri-pooled) · Trial adverse event
   - Matched · [Lower respiratory tract infection report](DICTIONARY.md#event.lrt-reported)
   - Both arms · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 - **NCT04424316** · [Medically attended RSV lower respiratory illness of any severity](EVIDENCE.md#matisse-primary) · Adjudicated outcome
@@ -2530,7 +2548,7 @@ Definitions · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respir
 
 Related · [Respiratory illness and exacerbations](#airway) · [Oral infections and periodontal disease](#mouth) · [Reported infection histories](#history)
 
-### Reported finding · 35
+### Reported finding · 42
 
 - **AID-SIBLINGS** · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis) · Recorded clinical history
   - Matched · [Otitis media](DICTIONARY.md#og.otitis-media)
@@ -2542,6 +2560,9 @@ Related · [Respiratory illness and exacerbations](#airway) · [Oral infections 
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
   - Both arms · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 - **APPOINT-PNH** · [Participants with nonserious upper respiratory infection](EVIDENCE.md#appoint-airway) · Trial adverse event
+  - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+  - Both arms · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+- **APPOINT-PNH** · [Upper respiratory infection through week 24 and through the extension cutoff](EVIDENCE.md#appoint-core) · Trial adverse event
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
   - Both arms · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 - **BIODAY-AD** · [Upper respiratory infections per unit of observed treatment time](EVIDENCE.md#bioday-upper) · Records, registry or codes
@@ -2565,13 +2586,19 @@ Related · [Respiratory illness and exacerbations](#airway) · [Oral infections 
 - **NCT00574288** · [Participants with a nonserious upper respiratory tract infection report](EVIDENCE.md#gen501-airway) · Trial adverse event
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
   - Both arms · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
+- **NCT01912456** · [Participants reporting each respiratory term in the pooled safety analysis](EVIDENCE.md#hae-pooled) · Trial adverse event
+  - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis)
+  - Both arms · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 - **NCT01912456** · [Participants with reported upper respiratory tract infection and nasopharyngitis](EVIDENCE.md#hae-respiratory) · Trial adverse event
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis)
   - Both arms · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 - **NCT02247739** · [Participants with nasopharyngitis](EVIDENCE.md#hae-rhinitis) · Trial adverse event
   - Matched · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis)
   - Both arms · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
-- **NCT00329784** · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri) · Trial adverse event
+- **NCT00329784** · [Children with an upper respiratory tract infection report in the nonserious listing](EVIDENCE.md#leap-uri) · Trial adverse event
+  - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+  - Both arms · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+- **NCT00329784** · [Upper respiratory infection across both strata, affected children and repeat events](EVIDENCE.md#leap-uri-pooled) · Trial adverse event
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
   - Both arms · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 - **NCT04145219** · [Children with reported nasopharyngitis](EVIDENCE.md#matic-nose) · Trial adverse event
@@ -2589,9 +2616,18 @@ Related · [Respiratory illness and exacerbations](#airway) · [Oral infections 
 - **PEGASUS-PNH** · [Participants with a nonserious upper respiratory infection report](EVIDENCE.md#pegasus-airway) · Trial adverse event
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
   - Both arms · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+- **PEGASUS-PNH** · [People in a grouped upper respiratory infection category](EVIDENCE.md#pegasus-grouped) · Trial adverse event
+  - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+  - Both arms · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+- **PEGASUS-PNH** · [Participants with the viral upper respiratory infection term](EVIDENCE.md#pegasus-viral) · Trial adverse event
+  - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+  - Both arms · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 - **NCT00120523** · [Nasopharyngitis during five years](EVIDENCE.md#petite-nose) · Trial adverse event
   - Matched · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis)
   - Both arms · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
+- **PMID-25477495** · [People diagnosed with an upper respiratory infection during follow-up](EVIDENCE.md#pnh-airway) · Clinical assessment
+  - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+  - Both arms · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 - **AIRWAY-IGA-1987** · [Broad history of repeated upper respiratory illness](EVIDENCE.md#siga-broad) · Recorded clinical history
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
   - Both arms · [Variation within IgA deficiency](ATLAS.md#selective-iga)
@@ -2625,6 +2661,9 @@ Related · [Respiratory illness and exacerbations](#airway) · [Oral infections 
 - **NCT04556461** · [Common cold reports during TraSki](EVIDENCE.md#traski-cold) · Trial adverse event
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
   - Both arms · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
+- **TRIUMPH-PNH** · [Upper respiratory infection in the adverse event table](EVIDENCE.md#triumph-airway) · Trial adverse event
+  - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+  - Both arms · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 - **URECA-STLOUIS** · [Number of reported upper respiratory illnesses in the first year](EVIDENCE.md#ureca-colds) · Symptoms or diary
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
   - Both arms · [Signals in early infancy](ATLAS.md#neonatal-response)
@@ -3310,7 +3349,7 @@ Definitions · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Septic shock
 
 Related · [Bloodstream infection and vascular access](#bloodstream) · [Infection during or after an earlier illness or operation](#secondary) · [Organ support, discharge and clinical stability](#support) · [All-cause and attributed death](#mortality)
 
-### Reported finding · 13
+### Reported finding · 14
 
 - **PMID-30029846** · [Hospital admission with sepsis after childhood splenectomy](EVIDENCE.md#asplenia-children) · Records, registry or codes
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
@@ -3345,6 +3384,9 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
 - **PMID-32154133** · [Sepsis during cord blood transplant follow-up](EVIDENCE.md#lad-cord-sepsis) · Clinical assessment
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+- **REACH2** · [Sepsis as a reported adverse event by grade](EVIDENCE.md#reach2-sepsis) · Trial adverse event
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+  - Both arms · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 - **TRAUMA-UTRECHT** · [Septic shock after injury in Utrecht](EVIDENCE.md#trauma-shock-a) · Clinical assessment
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Septic shock during clinical follow-up](DICTIONARY.md#event.shock)
   - Both arms · [Cell responses after injury](ATLAS.md#trauma-response)
@@ -3460,7 +3502,7 @@ Definitions · [Any infection](DICTIONARY.md#ev.infection-any) · [Infection-rel
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Severity scales and lower-grade events](#clinical-score) · [Coded encounters and hospital records](#coding)
 
-### Reported finding · 100
+### Reported finding · 103
 
 - **DALE1993-SCN-RCT** · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · Defined study endpoint
   - Matched · [Infection-related event](DICTIONARY.md#ev.infection-related-event)
@@ -3687,6 +3729,9 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **PAWAR-US-RA** · [Serious bacterial infection during later-line arthritis therapy](EVIDENCE.md#pawar-bacterial) · Records, registry or codes
   - Matched · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
   - Both arms · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
+- **PEGASUS-PNH** · [Participants with any infection recorded during the randomized phase](EVIDENCE.md#pegasus-any) · Trial adverse event
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 - **PIDTC-CGD** · [Frequency of total and CGD-related infections](EVIDENCE.md#pidtc-cgd) · Records, registry or codes
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Functional recovery after cell therapy](ATLAS.md#oxidative-recovery)
@@ -3699,6 +3744,9 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **PMCC-CLL** · [Clinical or microbiologically documented infections in the next interval](EVIDENCE.md#pmcc-windows) · Clinical and laboratory criteria
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Cell mixture and activity across visits](ATLAS.md#cll-time-windows)
+- **PMID-25477495** · [Infections between visits according to serum complement activity](EVIDENCE.md#pnh-interval) · Clinical assessment
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 - **PROPS-II** · [Pneumococcal bacteremia in the antibody case series](EVIDENCE.md#props-cases) · Clinical and laboratory criteria
   - Matched · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
   - Both arms · [Prevention at different ages](ATLAS.md#spleen-prevention)
@@ -3741,6 +3789,9 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **NCT02059291** · [Infections and serious infections during active treatment](EVIDENCE.md#traps-infections) · Trial adverse event
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+- **TRIUMPH-PNH** · [People with any treatment-emergent infection in TRIUMPH](EVIDENCE.md#triumph-infections) · Trial adverse event
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 - **NCT02231879** · [Infections per patient-year with an active comparator](EVIDENCE.md#whim-cross-episodes) · Defined study endpoint
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
@@ -4102,11 +4153,11 @@ Definitions · [Infection reported as an adverse event](DICTIONARY.md#ev.infecti
 
 Related · [Serious and severe infection](#severe) · [Coded encounters and hospital records](#coding) · [Severity scales and lower-grade events](#clinical-score)
 
-### Reported finding · 110
+### Reported finding · 125
 
 - **VARSITY** · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
-  - Both arms · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions of remission](ATLAS.md#bowel-remission)
+  - Both arms · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital)
 - **ADRN-09** · [Participants with a furuncle](EVIDENCE.md#p03-p8) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinical disease](ATLAS.md#skin-carriage)
@@ -4141,6 +4192,9 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 - **APPOINT-PNH** · [Participants with nonserious upper respiratory infection](EVIDENCE.md#appoint-airway) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+- **APPOINT-PNH** · [Upper respiratory infection through week 24 and through the extension cutoff](EVIDENCE.md#appoint-core) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 - **C5-GLOBAL-SAFETY** · [Reports of meningococcal infection during cumulative exposure](EVIDENCE.md#c5-global) · Spontaneous or safety reports
@@ -4242,6 +4296,9 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **NCT00819585** · [Participants with at least one infectious adverse event](EVIDENCE.md#gout-infection) · Trial adverse event
   - Matched · [Infectious event in safety reporting](DICTIONARY.md#event.safety-record)
   - Both arms · [Urate and sterile inflammation](ATLAS.md#urate-form)
+- **NCT01912456** · [Participants reporting each respiratory term in the pooled safety analysis](EVIDENCE.md#hae-pooled) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 - **NCT01912456** · [Participants with reported upper respiratory tract infection and nasopharyngitis](EVIDENCE.md#hae-respiratory) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
@@ -4260,13 +4317,22 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **JIR-FRANCE** · [Infection among adverse event reports for TNF receptor-associated periodic syndrome](EVIDENCE.md#jir-traps) · Spontaneous or safety reports
   - Matched · [Infectious event in safety reporting](DICTIONARY.md#event.safety-record)
   - Both arms · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
-- **NCT00329784** · [Children with a gastroenteritis report](EVIDENCE.md#leap-ge) · Trial adverse event
+- **NCT00329784** · [Children with a gastroenteritis report in the nonserious listing](EVIDENCE.md#leap-ge) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
-- **NCT00329784** · [Children with a lower respiratory tract infection report](EVIDENCE.md#leap-lri) · Trial adverse event
+- **NCT00329784** · [Gastroenteritis across both strata, affected children and repeat events](EVIDENCE.md#leap-ge-pooled) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
-- **NCT00329784** · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri) · Trial adverse event
+- **NCT00329784** · [Children with a lower respiratory tract infection report in the nonserious listing](EVIDENCE.md#leap-lri) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+- **NCT00329784** · [Lower respiratory infection across both strata, affected children and repeat events](EVIDENCE.md#leap-lri-pooled) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+- **NCT00329784** · [Children with an upper respiratory tract infection report in the nonserious listing](EVIDENCE.md#leap-uri) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+- **NCT00329784** · [Upper respiratory infection across both strata, affected children and repeat events](EVIDENCE.md#leap-uri-pooled) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 - **NCT02847598-A** · [Selected herpes-related adverse events](EVIDENCE.md#lilac-infections) · Trial adverse event
@@ -4308,10 +4374,22 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **NCT02635776** · [Upper respiratory tract infection as a nonserious adverse event](EVIDENCE.md#palisade-uri) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
+- **NCT02635776** · [Participants with the separate viral gastroenteritis label in the nonserious event table](EVIDENCE.md#palisade-viral) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 - **LIBERTY-AD-PEDS-ADOL** · [Selected skin infection terms in the two trials](EVIDENCE.md#peds-terms) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Eczema in children and adolescents](ATLAS.md#child-eczema)
 - **PEGASUS-PNH** · [Participants with a nonserious upper respiratory infection report](EVIDENCE.md#pegasus-airway) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+- **PEGASUS-PNH** · [Participants with any infection recorded during the randomized phase](EVIDENCE.md#pegasus-any) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+- **PEGASUS-PNH** · [People in a grouped upper respiratory infection category](EVIDENCE.md#pegasus-grouped) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+- **PEGASUS-PNH** · [Participants with the viral upper respiratory infection term](EVIDENCE.md#pegasus-viral) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 - **NCT04718870** · [Nonserious infectious adverse events during observation](EVIDENCE.md#peli-events) · Trial adverse event
@@ -4342,6 +4420,9 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 - **REACH2** · [Pneumonia adverse events by grade](EVIDENCE.md#reach2-pneumonia) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
+- **REACH2** · [Sepsis as a reported adverse event by grade](EVIDENCE.md#reach2-sepsis) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 - **REACH2** · [Urinary infection adverse events by grade](EVIDENCE.md#reach2-urinary) · Trial adverse event
@@ -4407,9 +4488,24 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **NCT04556461** · [Pityriasis versicolor in the TraSki safety table](EVIDENCE.md#traski-skin) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
+- **TRIUMPH-PNH** · [Upper respiratory infection in the adverse event table](EVIDENCE.md#triumph-airway) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+- **TRIUMPH-PNH** · [People with any treatment-emergent infection in TRIUMPH](EVIDENCE.md#triumph-infections) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+- **TRIUMPH-PNH** · [Serious infection reports with discrepant counts in TRIUMPH](EVIDENCE.md#triumph-serious) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 - **VARSITY** · [People with infections or infestations per unit of exposure](EVIDENCE.md#varsity-adverse) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital)
+- **VARSITY** · [Reported C. difficile infection per 100 patient-years](EVIDENCE.md#varsity-cdi) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Hospital records and infection](ATLAS.md#bowel-hospital)
+- **VARSITY** · [Reported herpes zoster per 100 patient-years](EVIDENCE.md#varsity-hz) · Trial adverse event
+  - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+  - Both arms · [Hospital records and infection](ATLAS.md#bowel-hospital)
 - **UK-VEXAS-6-CENTERS** · [Recorded infection during anakinra treatment](EVIDENCE.md#vexas-anakinra) · Records, registry or codes
   - Matched · [Infectious event in safety reporting](DICTIONARY.md#event.safety-record)
   - Both arms · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
@@ -4630,14 +4726,14 @@ Definitions · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-
 
 Related · [Severity scales and lower-grade events](#clinical-score) · [Infections in safety reports](#safety) · [Hospital and intensive care use](#admissions)
 
-### Reported finding · 69
+### Reported finding · 70
 
 - **GEMINI programme** · [Serious infection of any type](EVIDENCE.md#p02-p12) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [Intestinal inflammation](ATLAS.md#gut-regulation)
 - **VARSITY** · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
-  - Both arms · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions of remission](ATLAS.md#bowel-remission)
+  - Both arms · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital)
 - **Adult seven-trial pool** · [Patients with a serious or severe infection at any site](EVIDENCE.md#ad-pool-severe) · Pooled or reviewed reports
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [Counting skin infection](ATLAS.md#skin-outcomes)
@@ -4827,6 +4923,9 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
 - **TRACTISS** · [Serious events listed under infections and infestations](EVIDENCE.md#tractiss-events) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [Symptoms and gland function](ATLAS.md#gland-response)
+- **TRIUMPH-PNH** · [Serious infection reports with discrepant counts in TRIUMPH](EVIDENCE.md#triumph-serious) · Trial adverse event
+  - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+  - Both arms · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 - **ISA-UK-24** · [Infection at grade 3 or higher](EVIDENCE.md#uk-isa-grade) · Records, registry or codes
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab)
@@ -4903,7 +5002,7 @@ Definitions · [Total infection severity score](DICTIONARY.md#event.tiss) · [In
 
 Related · [Serious and severe infection](#severe) · [Infections in safety reports](#safety)
 
-### Reported finding · 22
+### Reported finding · 23
 
 - **BLISS-76** · [At least one grade 3 or 4 infection](EVIDENCE.md#bliss-severe) · Trial adverse event
   - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
@@ -4957,6 +5056,9 @@ Related · [Serious and severe infection](#severe) · [Infections in safety repo
   - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
   - Both arms · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 - **REACH2** · [Pneumonia adverse events by grade](EVIDENCE.md#reach2-pneumonia) · Trial adverse event
+  - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
+  - Both arms · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
+- **REACH2** · [Sepsis as a reported adverse event by grade](EVIDENCE.md#reach2-sepsis) · Trial adverse event
   - Matched · [Infection graded by intensity](DICTIONARY.md#event.grade-infection)
   - Both arms · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 - **REACH2** · [Urinary infection adverse events by grade](EVIDENCE.md#reach2-urinary) · Trial adverse event
@@ -5020,7 +5122,7 @@ Definitions · [Suspected infection](DICTIONARY.md#ev.suspected-infection) · [C
 
 Related · [Testing, identification and carriage](#testing) · [Treatment use, changes and response](#treatment) · [Coded encounters and hospital records](#coding)
 
-### Reported finding · 5
+### Reported finding · 6
 
 - **PMID-19494217** · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected) · Trial adverse event
   - Matched · [Suspected infection](DICTIONARY.md#ev.suspected-infection)
@@ -5037,6 +5139,9 @@ Related · [Testing, identification and carriage](#testing) · [Treatment use, c
 - **PMID-32154133** · [Sepsis during cord blood transplant follow-up](EVIDENCE.md#lad-cord-sepsis) · Clinical assessment
   - Matched · [Clinically documented infection](DICTIONARY.md#ev.clinically-documented-infection)
   - Both arms · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+- **PMID-25477495** · [People diagnosed with an upper respiratory infection during follow-up](EVIDENCE.md#pnh-airway) · Clinical assessment
+  - Matched · [Clinically documented infection](DICTIONARY.md#ev.clinically-documented-infection)
+  - Both arms · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
 ### Case or testing criterion · 20
 

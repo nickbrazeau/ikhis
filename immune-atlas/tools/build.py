@@ -270,7 +270,16 @@ def validate_context(data, entries, obs, sources, terms):
     for k, s in sources.items():
         references(s, "registrations", regs, required=False)
         referenced.update(s["registrations"])
-        if k.startswith("DIMDI-"):
+        if k.startswith("FDA-"):
+            match = re.fullmatch(r"FDA-([0-9]{6})-(MedR|IntegratedR)", k)
+            require(match and s["access"] == "Regulatory review" and s.get("catalog_note")
+                    and s["registrations"] and re.fullmatch(r"[0-9]{4}", s.get("year", "")),
+                    f"{k} incomplete FDA review record")
+            application, kind = match.groups()
+            suffix = "s0000_MedR" if kind == "MedR" else "Orig1s000IntegratedR"
+            require(s["url"] == "https://www.accessdata.fda.gov/drugsatfda_docs/nda/"
+                    f"{s['year']}/{application}{suffix}.pdf", f"{k} inconsistent FDA review link")
+        elif k.startswith("DIMDI-"):
             # German clinical study reports can be public even when the EU
             # registration has no results page. Preserve the document ID.
             document = k.removeprefix("DIMDI-").replace(".", "_")
@@ -915,7 +924,7 @@ def validate(data):
         if k.isdigit():
             require(s["url"] == f"https://pubmed.ncbi.nlm.nih.gov/{k}/", f"Wrong PMID for {k}")
             nonempty(s, ("year",))
-        elif k.startswith("DIMDI-"):
+        elif k.startswith(("DIMDI-", "FDA-")):
             nonempty(s, ("year",))
         elif k.startswith("DNB-"):
             require(re.fullmatch(r"DNB-[0-9]{9}[0-9X]", k) and s.get("year"),

@@ -828,9 +828,9 @@
   {
     "id": "terminal-complement",
     "host": "pnh-activity",
-    "clinical": "c5-global",
-    "reading": "Repeated samples from 22 people provided the activity measurements. Surveillance reports use exposure years and may capture different fractions of events in trials and routine care.",
-    "change": "Linked measurements and consistently ascertained clinical follow-up in the same participants would distinguish a clinical association from different reporting systems."
+    "clinical": "pnh-interval",
+    "reading": "The same 22 people contributed repeated measurements. The reported association with LDH was clearer than the comparison of infections between visits. The paper gives no effect size for the clinical comparison.",
+    "change": "Counts of people at risk and infections after each measurement, with allowances for repeated visits, would show how precisely a clinical association could be estimated."
   },
   {
     "id": "red-survival",
@@ -850,8 +850,8 @@
     "id": "pnh-response",
     "host": "apply-estimate",
     "clinical": "apply-airway",
-    "reading": "The modeled response probability allows for incomplete observation. The respiratory table counts people actually reported with an event. A model estimate cannot be converted back into an observed responder count.",
-    "change": "Sensitivity to plausible alternative outcomes for participants with missing measurements would show how much the nonzero estimate depends on assumptions."
+    "reading": "A fitted probability can be above zero with no observed control responses. Only the switch group had missing outcomes. The safety table reports observed diagnoses.",
+    "change": "The FDA-requested analysis changed both the treatment of missing responses and the statistical method. A comparison changing one assumption at a time would separate their effects."
   },
   {
     "id": "cad-pathway",
@@ -1641,7 +1641,7 @@
     "id": "acute-gvhd",
     "host": "reach2-later",
     "clinical": "reach2-cmv",
-    "reading": "The day 56 durable response percentages use all 309 randomized recipients. The CMV measure stops at day 28 in 302 treated people and combines infection with reactivation. Some events could precede initial response.",
+    "reading": "The day 56 durable response percentages use 309 of 310 randomized recipients. The CMV measure stops at day 28 in 302 treated people and combines infection with reactivation. Some events could precede initial response.",
     "change": "Following the day 28 responders through day 56 with dated symptoms and test results would connect durability with illness."
   },
   {

@@ -5988,7 +5988,7 @@
     "compartment": "Serum and blood markers",
     "denominator": "364 samples from 22 people. Median 18 per participant, range 1–31. The median follow-up from the first sample was 13 months, IQR 10–15.",
     "contrast": "Samples with activity below the study criterion versus those with measurable residual activity",
-    "window": "Repeated visits from 2010 through 2012",
+    "window": "October 2010 to February 2012. Analysis after at least six months of treatment.",
     "terms": [
       "state.pnh",
       "drug.eculizumab",
@@ -6002,9 +6002,10 @@
     "role": "Serum activity",
     "outcome": "Functional hemolytic activity during treatment",
     "estimate": "184 of 364 samples (51%) met the study criterion for undetectable activity. These measurements tracked with lower LDH.",
-    "uncertainty": "P = .002 for the association. The report also describes a longitudinal analysis accounting for repeated measurements.",
+    "uncertainty": "P = .002 for lower LDH with low activity. In the longitudinal model, CH50 increased by 1.4% per 100 IU/L increase in LDH (95% CI 0.03–2.7).",
     "qualification": "Sample counts differ by person. The same person can contribute to both activity groups. These 22 patients belong to a separate study from the randomized hemoglobin comparison.",
-    "locator": "Results on serial complement activity and hemolysis, p. 778"
+    "locator": "Study design and Statistical analysis. Results, p. 778, Figure 2A and accompanying text. The longitudinal model accounts for repeat measurements and the lower measurement limit.",
+    "access": "Article and tables"
   },
   {
     "source": "16990386",
@@ -6030,7 +6031,8 @@
     "estimate": "21/43 (49%) versus 0/44 maintained hemoglobin above their own qualifying threshold without transfusion. The median qualifying threshold was 7.7 g/dL in both groups.",
     "uncertainty": "P < 0.001.",
     "qualification": "The median summarizes individual thresholds. It was not a common threshold imposed on all participants. The observed zero concerns the stabilization endpoint in the placebo group.",
-    "locator": "Results on hemoglobin stabilization, Table 2 and Figure 1A"
+    "locator": "Hillmen et al., Efficacy end points, Results on transfusions and Table 2. FDA clinical review, Tables 9–10, p. 40, for the set points and denominators.",
+    "access": "Article and tables"
   },
   {
     "source": "16990386",
@@ -6053,10 +6055,11 @@
     "arm": "HOST",
     "role": "Circulating marker",
     "outcome": "Cumulative lactate dehydrogenase over follow-up",
-    "estimate": "The median area under the LDH curve was 58,587 versus 411,822 on the study scale, an 85.8% lower value in the active group.",
+    "estimate": "Median LDH area under the curve was 58,586.5 vs 411,821.8 U·day/L. The paper rounds to 58,587 vs 411,822 and reports an 85.8% lower value with eculizumab.",
     "uncertainty": "P < 0.001.",
     "qualification": "The integral summarizes serial measurements over 26 weeks. Hemoglobin stabilization and this LDH endpoint use the same randomized groups. Neither measures a clinical infection.",
-    "locator": "Efficacy results, Table 2"
+    "locator": "Hillmen et al., Results on hemolysis accompanying Figure 1A for the rounded medians. FDA clinical review, Table 13, p. 42, for unrounded medians and units.",
+    "access": "Article and tables"
   },
   {
     "source": "28704351",
@@ -10160,11 +10163,11 @@
     "id": "palisade-events",
     "arm": "HOST",
     "role": "Treatment tolerability",
-    "outcome": "Participants whose maximum adverse event severity was severe during treatment",
-    "estimate": "4.3% vs 0.8% had a maximum adverse event intensity graded severe.",
-    "uncertainty": "The report gives no interval for this difference. The separate serious event count was nine events in eight active participants vs one event in one placebo participant.",
-    "qualification": "A serious adverse event and a severe symptom use different classification rules. The severity percentages exclude the exit food challenge.",
-    "locator": "Safety results, intervention period, severity distribution and paragraph on serious adverse events"
+    "outcome": "Maximum adverse event intensity and serious adverse events during treatment",
+    "estimate": "16/372 (4.3%) vs 1/124 (0.8%) had events graded severe. Separately, 8/372 (2.2%) vs 1/124 (0.8%) had at least one serious event.",
+    "uncertainty": "The report gives no comparative interval for these counts.",
+    "qualification": "Severity grades describe intensity. Seriousness uses separate criteria involving the consequences of an event. The groups can overlap. These all-cause results exclude the exit challenge.",
+    "locator": "Safety results during treatment. FDA review, Table 16, overall rows, and NCT02635776, serious adverse event totals for ages 4–17."
   },
   {
     "source": "31522849",
@@ -10200,7 +10203,7 @@
     "compartment": "Supervised food challenge",
     "denominator": "60 assigned withdrawal and 35 assigned continued lower exposure",
     "contrast": "Stopping versus continued lower exposure after initial therapy",
-    "window": "Week 156, a year after treatment changed",
+    "window": "Weeks 104–156, covering the year after the initial treatment period",
     "terms": [
       "pt.peanut-oit",
       "state.food-allergy",
@@ -10210,11 +10213,11 @@
     "id": "poised-late",
     "arm": "HOST",
     "role": "Reactivity after withdrawal",
-    "outcome": "Success at study threshold a year after changing the maintenance plan",
-    "estimate": "13% after stopping versus 37% with continued lower exposure.",
-    "uncertainty": "P = 0.010.",
-    "qualification": "The comparator here changes to a second active-treatment group. Participants had periodic study challenges. One year of follow-up cannot establish lifelong tolerance.",
-    "locator": "Figure 2 and Table 2, week 156"
+    "outcome": "Participants meeting the challenge criterion over a year, using the same two groups",
+    "estimate": "At weeks 104, 117, 130, 143 and 156 the counts were 51/60 vs 29/35, 21/60 vs 19/35, 12/60 vs 15/35, 9/60 vs 13/35 and 8/60 vs 13/35. The last visit gives 13% vs 37%.",
+    "uncertainty": "Reported week 156 P = .010. The correction notice remains unresolved.",
+    "qualification": "This comparison follows two initially active groups. The placebo group appears in the primary analysis. Repeated assessments concern the same participants. The trial cannot establish lifelong tolerance.",
+    "locator": "Figure 2 and Table 2, third comparison block. The registry confirms both groups at weeks 117 and 130."
   },
   {
     "source": "31522849",
@@ -15212,8 +15215,8 @@
     "population": "People with type I or II hereditary angioedema and frequent recent attacks",
     "design": "COMPACT randomized double-blind crossover trial",
     "compartment": "Clinical attack surveillance",
-    "denominator": "90 randomized, 79 completed. Available treatment periods came from 43 vs 44 patients for the lower-dose comparison and 43 vs 42 for the higher-dose comparison.",
-    "contrast": "Two active replacement groups compared with their matched placebo periods",
+    "denominator": "90 randomized and treated, 82 crossed over, 79 completed. The available periods represented 43 vs 44 participants and 43 vs 42, respectively.",
+    "contrast": "Lower dose vs high-volume placebo, then higher dose vs low-volume placebo",
     "window": "Two 16-week periods. The efficacy analysis started at week 3 of each period.",
     "terms": [
       "state.hae",
@@ -15228,8 +15231,8 @@
     "outcome": "Change in attack frequency relative to placebo periods",
     "estimate": "Estimated monthly attacks averaged 1.19 vs 3.61 and 0.52 vs 4.03. The respective within-person differences were −2.42 and −3.51 attacks per month.",
     "uncertainty": "95% CIs −3.38 to −1.46 and −4.21 to −2.81 respectively, each P < .001.",
-    "qualification": "Each participant crossed between an active and a placebo period. The analysis used available observations without imputing missing periods. The endpoint was swelling.",
-    "locator": "COMPACT, Statistical Analysis and Table 2, time-normalized attacks per month in each treatment sequence"
+    "qualification": "The analysis used the available observations for each treatment without imputing missing periods. These comparisons concern swelling attacks.",
+    "locator": "COMPACT, Methods, treatment assignment and Table 2, time-normalized attacks per month. Study 3001, FDA Tables 1 and 4."
   },
   {
     "source": "NCT01912456",
@@ -15238,8 +15241,8 @@
     "population": "Treated participants with hereditary angioedema in the COMPACT trial",
     "design": "Crossover trial adverse-event registry",
     "compartment": "Reported nonserious events",
-    "denominator": "43 contributed to each active group, 42 to the matched lower-volume placebo and 44 to the matched higher-volume placebo",
-    "contrast": "Active periods versus corresponding placebo periods",
+    "denominator": "Lower dose and high-volume placebo contributed 43 and 44 participants. Higher dose and low-volume placebo contributed 43 and 42.",
+    "contrast": "Active versus placebo periods within each assigned sequence, lower dose first",
     "window": "During treatment over up to 32 weeks",
     "terms": [
       "state.hae",
@@ -15253,10 +15256,10 @@
     "arm": "PATHOGEN",
     "role": "Clinical safety reports",
     "outcome": "Participants with reported upper respiratory tract infection and nasopharyngitis",
-    "estimate": "Upper respiratory infection was listed for three participants in each of four groups. Nasopharyngitis occurred in 1/43 versus 3/42 and 8/43 versus 3/44 in the two comparisons.",
+    "estimate": "Upper respiratory infection affected 3/43 vs 3/44 and 3/43 vs 3/42. Nasopharyngitis affected 1/43 vs 3/44 and 8/43 vs 3/42, with 1 vs 3 and 9 vs 3 reports.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "The same participant can appear in two periods or under both terms. The registry has a 5% reporting threshold for nonserious events. These are small unpaired tabulations.",
-    "locator": "Other adverse events, EG000 versus EG003 and EG001 versus EG002"
+    "qualification": "The same participant can appear in two periods or under both terms. The registry lists nonserious events at a 5% threshold. These totals do not identify who reported an event in both periods.",
+    "locator": "Other adverse events, EG000 vs EG002 and EG001 vs EG003. See the FDA study 3001 treatment sequences in Table 1."
   },
   {
     "source": "28754491",
@@ -15265,8 +15268,8 @@
     "population": "Patients with hereditary angioedema and repeated attacks",
     "design": "Randomized crossover trial of recombinant C1 inhibitor",
     "compartment": "Clinical attack diary",
-    "denominator": "32 randomized in the crossover, 26 completed",
-    "contrast": "Two active treatment schedules versus placebo in the same crossover study",
+    "denominator": "32 randomized participants in each assigned-period analysis. Of these, 26 completed the study.",
+    "contrast": "Twice weekly, once weekly and placebo within the crossover study",
     "window": "Four-week periods",
     "terms": [
       "state.hae",
@@ -15279,10 +15282,10 @@
     "arm": "HOST",
     "role": "Clinical response",
     "outcome": "Mean attack count over four weeks",
-    "estimate": "Mean attack counts were 2.7 and 4.4 in the two active periods vs 7.2 with placebo. The reported mean differences were −4.4 and −2.8 attacks.",
-    "uncertainty": "SDs 2.4, 3.2 and 3.6, respectively. P < .0001 and P = .0004 for the two comparisons.",
-    "qualification": "The two contrasts share participants. A four-week count should not be combined with a monthly rate across different trial designs.",
-    "locator": "Table 1 and Results, intention-to-treat analysis of attack counts"
+    "estimate": "Means per 28 days were 2.74, 4.36 and 7.18. The mean differences from placebo were −4.44 and −2.82 attacks.",
+    "uncertainty": "Registry 95% CIs for the three means were 1.8–3.7, 3.1–5.6 and 5.8–8.6. The article gives SDs of 2.4, 3.2 and 3.6 and P < .0001 and P = .0004 for the differences.",
+    "qualification": "The trial normalized counts to 28 days. Assigned-period totals of 32 include people who did not complete every period. The safety denominators reflect observed exposure.",
+    "locator": "Riedl et al., intention-to-treat results. Registry primary outcome, OG000–OG002, and ACAAI slides 8–9 for the analysis set and more precise differences."
   },
   {
     "source": "NCT02247739",
@@ -15292,7 +15295,7 @@
     "design": "Registry safety report",
     "compartment": "Reported nonserious adverse events",
     "denominator": "29 participants in each active period and 28 in the placebo period",
-    "contrast": "Two active treatment periods and placebo",
+    "contrast": "Twice weekly, once weekly and placebo",
     "window": "Registry safety window of 20 weeks",
     "terms": [
       "state.hae",
@@ -15308,7 +15311,7 @@
     "estimate": "0/29 and 3/29 during active periods versus 2/28 with placebo.",
     "uncertainty": "Descriptive result. No interval was extracted.",
     "qualification": "There is a reported zero in one group. Categories absent from the listing may instead fall below the 5% threshold. The counts do not provide a paired contrast.",
-    "locator": "Other adverse events, nasopharyngitis, EG000–EG002"
+    "locator": "Other adverse events, nasopharyngitis, EG000–EG002. Riedl et al., ACAAI 2016, safety table, slide 12."
   },
   {
     "source": "29538635",
@@ -19960,7 +19963,7 @@
     "population": "Adults with moderate to severe ulcerative colitis",
     "design": "Randomized double-blind active comparator trial",
     "compartment": "Colonic biopsies",
-    "denominator": "383 assigned vedolizumab vs 386 adalimumab, all treated. Evaluable biopsy counts unclear in the abstract.",
+    "denominator": "385 vs 386 randomized. Of those, 383 received vedolizumab and 386 received adalimumab. Counts of evaluable biopsies may be smaller than the treated groups.",
     "contrast": "Vedolizumab vs adalimumab",
     "window": "Week 14",
     "terms": [
@@ -19985,13 +19988,13 @@
     "access": "Article results and figures"
   },
   {
-    "source": "NCT02497469",
+    "source": "31553834",
     "study": "VARSITY",
     "setting": "Immunomodulatory therapy",
     "population": "Adults with moderate to severe ulcerative colitis",
     "design": "Randomized double-blind active comparator trial",
     "compartment": "Colon",
-    "denominator": "383 assigned vedolizumab vs 386 adalimumab, all treated",
+    "denominator": "385 vs 386 randomized. Of those, 383 received vedolizumab and 386 received adalimumab.",
     "contrast": "Vedolizumab vs adalimumab",
     "window": "Week 52",
     "terms": [
@@ -20009,20 +20012,20 @@
     "arm": "HOST",
     "role": "Endoscopic outcome",
     "outcome": "Mayo endoscopic subscore 0 or 1",
-    "estimate": "39.7% vs 27.7% met the endpoint. Stratified difference 11.9 percentage points.",
+    "estimate": "152/383 (39.7%) vs 107/386 (27.7%) met the endpoint. Stratified difference 11.9 percentage points.",
     "uncertainty": "95% CI 5.3–18.5. Registry P = .0005.",
     "qualification": "The registry calls this mucosal healing. It requires no histologic criterion. Subtracting rounded percentages does not recover the adjusted difference.",
-    "locator": "Secondary outcome 1, mucosal healing. Also PMID 31553834.",
+    "locator": "Sands et al., Endoscopic improvement and Figure 1B. Registry secondary outcome 1, mucosal healing, for the more precise P value.",
     "prior": "P02-H3"
   },
   {
-    "source": "NCT02497469",
+    "source": "31553834",
     "study": "VARSITY",
     "setting": "Immunomodulatory therapy",
     "population": "Adults with moderate to severe ulcerative colitis",
     "design": "Randomized double-blind active comparator trial",
     "compartment": "Symptoms and endoscopy",
-    "denominator": "383 assigned vedolizumab vs 386 adalimumab, all treated",
+    "denominator": "385 vs 386 randomized. Of those, 383 received vedolizumab and 386 received adalimumab.",
     "contrast": "Vedolizumab vs adalimumab",
     "window": "Week 52",
     "terms": [
@@ -20038,14 +20041,14 @@
     "arm": "HOST",
     "role": "Clinical activity",
     "outcome": "Clinical remission by the complete Mayo score",
-    "estimate": "31.3% vs 22.5% met the primary outcome. Adjusted difference 8.8 percentage points.",
+    "estimate": "120/383 (31.3%) vs 87/386 (22.5%) met the primary outcome. Adjusted difference 8.8 percentage points.",
     "uncertainty": "95% CI 2.5–15.0. Registry P = .0061.",
     "qualification": "The outcome requires all subscores to be at most 1 and the total at most 2. Continued corticosteroid use was possible.",
-    "locator": "Primary outcome, clinical remission. Also PMID 31553834.",
+    "locator": "Sands et al., Clinical remission and Figure 1A. Registry primary outcome for the more precise P value.",
     "prior": "P02-H3"
   },
   {
-    "source": "NCT02497469",
+    "source": "31553834",
     "study": "VARSITY",
     "setting": "Immunomodulatory therapy",
     "population": "Adults with moderate to severe ulcerative colitis",
@@ -20067,10 +20070,10 @@
     "arm": "HOST",
     "role": "Clinical activity",
     "outcome": "Clinical remission after discontinuing oral corticosteroids",
-    "estimate": "12.6% vs 21.8% reached steroid-free remission. Adjusted difference −9.3 percentage points.",
+    "estimate": "14/111 (12.6%) vs 26/119 (21.8%) reached steroid-free remission. Adjusted difference −9.3 percentage points.",
     "uncertainty": "95% CI −18.9 to 0.4. Registry P = .0641.",
     "qualification": "The interval includes no difference. Baseline treatment defines this subset, so the result cannot be read as the complement of overall clinical remission.",
-    "locator": "Secondary outcome 2, corticosteroid discontinuation and remission. Also PMID 31553834.",
+    "locator": "Sands et al., Corticosteroid-free clinical remission and Figure 1C. Registry secondary outcome 2 for the P value.",
     "prior": "P02-H3"
   },
   {
@@ -20089,7 +20092,7 @@
       "pt.anti-tnf-therapy",
       "ev.infection-adverse-event",
       "ev.serious-infection-adverse-event",
-      "da.incidence-rate-episodes",
+      "da.incidence-rate-people",
       "da.active-comparator-contrast",
       "drug.adalimumab"
     ],
@@ -20099,7 +20102,7 @@
     "outcome": "People with infections or infestations per unit of exposure",
     "estimate": "103/383 vs 124/386 participants had infections or infestations, giving 23.4 vs 34.6 affected people per 100 patient-years. Serious infections or infestations affected 7/383 vs 8/386, or 1.6 vs 2.2 per 100 patient-years.",
     "uncertainty": "Table 2 gives no interval for the difference between rates.",
-    "qualification": "The numerator counts people with an event. A repeat episode in the same category does not add a person. The single coded serious event in the registry covers a narrower outcome.",
+    "qualification": "The numerator counts people with an event. A repeat episode in the same category does not add a person. The registry lists colitis and infection attributed to C. difficile as separate terms. Either can contribute to the wider category.",
     "locator": "Table 2, infections and infestations and serious infections and infestations, footnote ¶",
     "prior": "P02-P4"
   },
@@ -20836,7 +20839,8 @@
       "is.atopic-dermatitis",
       "pt.dupilumab",
       "site.skin",
-      "read.easi"
+      "read.easi",
+      "design.nonresponse"
     ],
     "id": "explore-easi",
     "arm": "HOST",
@@ -24110,7 +24114,7 @@
     "id": "leap-uri",
     "arm": "PATHOGEN",
     "role": "Reported illness",
-    "outcome": "Children with an upper respiratory tract infection report",
+    "outcome": "Children with an upper respiratory tract infection report in the nonserious listing",
     "estimate": "Negative stratum, 191 vs 160 children (399 vs 282 events). Positive stratum, 31 vs 26 children (71 vs 53 events).",
     "uncertainty": "Descriptive safety counts. The registry gives no comparative interval for this term.",
     "qualification": "Children with multiple reports contribute more events than people. Serious and nonserious events appear separately. The listing threshold was 5%.",
@@ -24135,7 +24139,7 @@
     "id": "leap-lri",
     "arm": "PATHOGEN",
     "role": "Reported illness",
-    "outcome": "Children with a lower respiratory tract infection report",
+    "outcome": "Children with a lower respiratory tract infection report in the nonserious listing",
     "estimate": "Negative stratum, 83 vs 98 children (134 vs 164 events). Positive stratum, 20 vs 19 children (30 vs 32 events).",
     "uncertainty": "Descriptive safety counts. The registry gives no comparative interval for this term.",
     "qualification": "These are coded events. A child may also appear under upper respiratory illness, so adding rows would overcount people. The listing threshold was 5%.",
@@ -24160,7 +24164,7 @@
     "id": "leap-ge",
     "arm": "PATHOGEN",
     "role": "Reported illness",
-    "outcome": "Children with a gastroenteritis report",
+    "outcome": "Children with a gastroenteritis report in the nonserious listing",
     "estimate": "Negative stratum, 173 vs 139 children (308 vs 227 events). Positive stratum, 27 vs 29 children (37 vs 44 events).",
     "uncertainty": "Descriptive safety counts. The registry gives no comparative interval for this term.",
     "qualification": "The smaller positive stratum has few children. The term does not specify an organism. The registry separates serious events. The listing threshold was 5%.",
@@ -24187,10 +24191,10 @@
     "arm": "PATHOGEN",
     "role": "Safety reporting",
     "outcome": "Upper respiratory tract infection as a nonserious adverse event",
-    "estimate": "110 of 372 vs 39 of 124 children and adolescents. Nine of 41 vs one of 14 adults.",
+    "estimate": "110/372 vs 39/124 children and adolescents, with 187 vs 57 reports. The US registry lists 9/41 vs 1/14 adults.",
     "uncertainty": "Counts of people affected. No event-specific comparative interval in the registry.",
     "qualification": "The adult control group was small. The 5% threshold applies to the displayed list. The coded event does not identify a pathogen or indicate durable nonreactivity after stopping treatment.",
-    "locator": "Posted results, other adverse events, Infections and infestations, Upper respiratory tract infection (MedDRA 18.1)"
+    "locator": "US registry, Other adverse events, Upper respiratory tract infection. EU results, same nonserious term in ages 4–17, for occurrences."
   },
   {
     "source": "NCT02635776",
@@ -24213,10 +24217,10 @@
     "arm": "PATHOGEN",
     "role": "Safety reporting",
     "outcome": "Gastroenteritis as a nonserious adverse event",
-    "estimate": "24 of 372 vs five of 124 children and adolescents. Two of 41 vs one of 14 adults.",
+    "estimate": "24/372 vs 5/124 children and adolescents, with 30 vs 6 reports. The US registry lists 2/41 vs 1/14 adults.",
     "uncertainty": "Counts of people affected. No event-specific comparative interval in the registry.",
-    "qualification": "The adult control group was small. The 5% threshold applies to the displayed list. The coded event does not identify a pathogen or indicate durable nonreactivity after stopping treatment.",
-    "locator": "Posted results, other adverse events, Infections and infestations, Gastroenteritis (MedDRA 18.1)"
+    "qualification": "The registry lists viral gastroenteritis separately. Both labels can apply to one child, and serious events appear in a separate table. The 5% threshold concerns the list of nonserious terms.",
+    "locator": "US registry, Other adverse events, Gastroenteritis. EU results, same nonserious term in ages 4–17, for occurrences."
   },
   {
     "source": "28689794",
@@ -29858,7 +29862,7 @@
     "population": "Adults with ulcerative colitis in the VARSITY trial.",
     "design": "Randomized active-comparator trial",
     "compartment": "Colonic biopsy and endoscopy",
-    "denominator": "383 versus 386 treated participants. Component-specific sample counts are unavailable in the abstract.",
+    "denominator": "383 vs 386 randomized participants who received treatment. These are the trial analysis groups, without separate counts of evaluable biopsies for each index.",
     "contrast": "Vedolizumab versus adalimumab, combining the endoscopic assessment with either the Geboes or Robarts index",
     "window": "Week 52",
     "terms": [
@@ -29993,7 +29997,7 @@
     "source": "35120656",
     "study": "NCT03107793",
     "setting": "Immunomodulatory therapy",
-    "population": "Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy.",
+    "population": "Adults with active Crohn’s disease assigned to a maintenance strategy after 16 weeks of ustekinumab. Entry required a recorded improvement of at least 70 CDAI points.",
     "design": "Open-label randomized comparison of maintenance strategies",
     "compartment": "Ileum and colon",
     "denominator": "219 assigned to targeted follow-up and 221 to routine care, from 498 initially treated",
@@ -30004,7 +30008,8 @@
       "pt.ustekinumab",
       "read.ses-cd",
       "read.cdai",
-      "site.intestine"
+      "site.intestine",
+      "design.nonresponse"
     ],
     "id": "stardust-response",
     "arm": "HOST",
@@ -30012,15 +30017,15 @@
     "outcome": "At least 50% improvement in SES-CD from baseline",
     "estimate": "83/219 (37.9%) vs 66/221 (29.9%) had an endoscopic response.",
     "uncertainty": "Arm-specific 95% CIs 31.4% to 44.7% vs 23.9% to 36.4%. Registry comparison P = .0871.",
-    "qualification": "Both groups received ustekinumab. Randomization concerns the maintenance strategy among people who already improved by a clinical score.",
-    "locator": "Abstract, Findings and registry primary outcome 1, week 48.",
-    "access": "Abstract and registry results"
+    "qualification": "Both groups received ustekinumab. The primary analysis counted missing outcomes as nonresponse. A later check of baseline and week 16 scores found ten apparent responders who fell short of the entry threshold.",
+    "locator": "Danese et al., participant flow and Figure 2, nonresponder imputation, P = .087. Registry primary outcome 1 for intervals and extra digits.",
+    "access": "Article and tables"
   },
   {
     "source": "NCT03107793",
     "study": "NCT03107793",
     "setting": "Immunomodulatory therapy",
-    "population": "Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy.",
+    "population": "Adults with active Crohn’s disease assigned to a maintenance strategy after 16 weeks of ustekinumab. Entry required a recorded improvement of at least 70 CDAI points.",
     "design": "Open-label randomized comparison of maintenance strategies",
     "compartment": "Ileum and colon",
     "denominator": "219 assigned to targeted follow-up and 221 to routine care, from 498 initially treated",
@@ -30031,22 +30036,23 @@
       "pt.ustekinumab",
       "read.crohn-ulcers",
       "site.intestine",
-      "site.colon"
+      "site.colon",
+      "design.nonresponse"
     ],
     "id": "stardust-ulcers",
     "arm": "HOST",
     "role": "Endoscopic healing",
     "outcome": "No visible ulcer in any assessed ileal or colonic segment",
-    "estimate": "14.2% versus 16.7% met the absence-of-ulcers criterion.",
-    "uncertainty": "95% CIs 9.8 to 19.5% and 12.1 to 22.3%, respectively.",
-    "qualification": "Use the week 48 row rather than the separate last-observation-carried-forward analysis. This study’s definition of mucosal healing does not require histology.",
-    "locator": "Posted results, outcome measure 7, mucosal healing at week 48"
+    "estimate": "31/219 (14.2%) versus 37/221 (16.7%) met the absence-of-ulcers criterion.",
+    "uncertainty": "95% CIs 9.8–19.5% and 12.1–22.3%. The article reports P = .449.",
+    "qualification": "Missing outcomes counted as nonresponse. Carrying earlier results forward instead gave 14.6% vs 17.6%. Neither definition required histology.",
+    "locator": "Registry outcome 7, week 48 and endpoint rows. Danese et al., Results and Figure 3, mucosal healing with nonresponder imputation."
   },
   {
     "source": "35120656",
     "study": "NCT03107793",
     "setting": "Immunomodulatory therapy",
-    "population": "Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy.",
+    "population": "Adults with active Crohn’s disease assigned to a maintenance strategy after 16 weeks of ustekinumab. Entry required a recorded improvement of at least 70 CDAI points.",
     "design": "Open-label randomized comparison of maintenance strategies",
     "compartment": "Clinical follow-up",
     "denominator": "219 assigned to targeted follow-up and 221 to routine care, from 498 initially treated",
@@ -30065,7 +30071,8 @@
     "estimate": "29/219 vs 29/221 people (13% in both groups after rounding) had 48 vs 39 events.",
     "uncertainty": "No interval for this comparison. The registry describes nonsystematic collection.",
     "qualification": "Both columns include time before strategy assignment. The event totals do not identify how many people had repeats. Do not sum overlapping induction, maintenance and extension periods.",
-    "locator": "Abstract, Findings and registry, Other adverse events, Nasopharyngitis, maintenance columns EG001 and EG002."
+    "locator": "Danese et al., Table 3, nasopharyngitis. Registry, Other adverse events, maintenance EG001 and EG002 for repeat counts and ascertainment.",
+    "access": "Article and tables"
   },
   {
     "source": "36343846",
@@ -30867,7 +30874,7 @@
     "population": "Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease",
     "design": "Open-label randomized trial with nine available control options",
     "compartment": "Whole person",
-    "denominator": "309 participants aged 12–73 at 105 centers in 22 countries, 154 assigned ruxolitinib and 155 control",
+    "denominator": "310 randomized, 309 included in the analysis after one exclusion for missing written consent. Ages 12–73 at 105 centers in 22 countries. The analysis includes 154 assigned ruxolitinib and 155 control.",
     "contrast": "Oral ruxolitinib versus investigator-selected therapy",
     "window": "Day 28",
     "terms": [
@@ -30883,8 +30890,9 @@
     "outcome": "Acute graft-versus-host disease response at day 28",
     "estimate": "96/154 (62%) versus 61/155 (39%) met the complete or partial response criteria.",
     "uncertainty": "Odds ratio 2.64, 95% CI 1.65 to 4.22. P < 0.001.",
-    "qualification": "This comparison uses the full randomized population. Patients who improved by day 28 could subsequently lose their response.",
-    "locator": "Results on randomized participants and response at day 28"
+    "qualification": "Response at day 28 could subsequently be lost. The safety analysis used a smaller population.",
+    "locator": "Figure 1, including the note on consent, Table 1 and Figure 2A, day 28 response.",
+    "access": "Article and tables"
   },
   {
     "source": "32320566",
@@ -30893,7 +30901,7 @@
     "population": "Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease",
     "design": "Open-label randomized trial with nine available control options",
     "compartment": "Whole person",
-    "denominator": "309 participants aged 12–73 at 105 centers in 22 countries, 154 assigned ruxolitinib and 155 control",
+    "denominator": "310 randomized, 309 included in the analysis after one exclusion for missing written consent. Ages 12–73 at 105 centers in 22 countries. The analysis includes 154 assigned ruxolitinib and 155 control.",
     "contrast": "Oral ruxolitinib versus investigator-selected therapy",
     "window": "Day 56",
     "terms": [
@@ -30909,8 +30917,9 @@
     "outcome": "Durable response in acute graft-versus-host disease",
     "estimate": "61/154 (40%) versus 34/155 (22%) met the durable response endpoint.",
     "uncertainty": "Odds ratio 2.38, 95% CI 1.43 to 3.94. P < 0.001.",
-    "qualification": "These percentages use all randomized recipients as the denominator. They cannot be read as percentages of day 28 responders.",
-    "locator": "Results on randomized participants and durable response at day 56"
+    "qualification": "These percentages use all 309 people in the randomized analysis as denominators. They cannot be read as percentages of day 28 responders.",
+    "locator": "Figure 1, including the note on consent, and Figure 2B, durable response at day 56.",
+    "access": "Article and tables"
   },
   {
     "source": "32320566",
@@ -34643,7 +34652,8 @@
     "estimate": "35/41 (85.4%) vs 6/39 (15.4%) met the definition. Stratified risk difference 62.5 percentage points.",
     "uncertainty": "95% CI 48.3–76.8 percentage points for the stratified difference.",
     "qualification": "One participant withdrew early without a transfusion and counted as a failure. Five vs 33 actually received a transfusion. The stratified difference is not simple subtraction of the two percentages.",
-    "locator": "Abstract and CADTH clinical review, Table 14, intention-to-treat proportions and footnotes a–c"
+    "locator": "Hillmen et al., Results, Figure 3, and CADTH clinical review, Table 14 and footnotes a–c, for the stratified contrast and withdrawal rule.",
+    "access": "Article and tables"
   },
   {
     "source": "NCT03500549",
@@ -34652,7 +34662,7 @@
     "population": "Adults with PNH and anemia despite eculizumab, after a four-week period on both agents",
     "design": "Open-label randomized comparison of two monotherapies",
     "compartment": "Blood",
-    "denominator": "41 versus 39 in the registry analysis",
+    "denominator": "41 vs 39 assigned. At week 16, 36 vs 6 readings remained in the descriptive summary after censoring for transfusion.",
     "contrast": "Pegcetacoplan versus eculizumab, least-squares mean changes in g/dL",
     "window": "Baseline to week 16",
     "terms": [
@@ -34661,7 +34671,8 @@
       "drug.pegcetacoplan",
       "mol.c3",
       "mol.c5",
-      "read.hgb"
+      "read.hgb",
+      "design.intercurrent"
     ],
     "id": "pegasus-hgb",
     "arm": "HOST",
@@ -34669,8 +34680,8 @@
     "outcome": "Change in hemoglobin",
     "estimate": "2.37 versus −1.47 g/dL. Adjusted difference 3.84 g/dL.",
     "uncertainty": "95% CI 2.33 to 5.34 g/dL.",
-    "qualification": "This concentration is affected by both production and loss.",
-    "locator": "Registry outcome 1, week 16 estimates"
+    "qualification": "The model uses repeated measurements and excludes values after transfusion or withdrawal. Among those still measured without a transfusion the raw changes averaged 2.79 vs 0.03 g/dL (SD 2.030 vs 0.437). This subset is selected after randomization.",
+    "locator": "Registry outcome 1. Hillmen et al., Figure 2B and FDA Table 76 for the model. Danish Medicines Council dossier, p. 30, Tables 8–9, adjusted and observed summaries."
   },
   {
     "source": "NCT03500549",
@@ -34679,7 +34690,7 @@
     "population": "Adults with PNH and anemia despite eculizumab, after a four-week period on both agents",
     "design": "Open-label randomized comparison of two monotherapies",
     "compartment": "Blood",
-    "denominator": "41 versus 39 in the registry analysis",
+    "denominator": "41 vs 39 randomized. The model treats measurements after transfusion or study withdrawal as missing. These are not the numbers still observed at week 16.",
     "contrast": "Pegcetacoplan versus eculizumab, least-squares mean changes in billion cells per L",
     "window": "Baseline to week 16",
     "terms": [
@@ -34688,7 +34699,8 @@
       "drug.pegcetacoplan",
       "mol.c3",
       "mol.c5",
-      "read.reticulocytes"
+      "read.reticulocytes",
+      "design.intercurrent"
     ],
     "id": "pegasus-reticulocytes",
     "arm": "HOST",
@@ -34697,7 +34709,7 @@
     "estimate": "−135.82 versus 27.79 billion cells per L. Adjusted difference −163.61 billion per L.",
     "uncertainty": "95% CI −189.91 to −137.30 billion per L.",
     "qualification": "Fewer immature red cells can accompany improved anemia. This is an indirect reading of turnover.",
-    "locator": "Registry outcome 3, week 16 estimates"
+    "locator": "Registry outcome 3, week 16 estimates. FDA integrated review, Table 77, week 16 and model footnote."
   },
   {
     "source": "NCT03500549",
@@ -34706,7 +34718,7 @@
     "population": "Adults with PNH and anemia despite eculizumab, after a four-week period on both agents",
     "design": "Open-label randomized comparison of two monotherapies",
     "compartment": "Blood",
-    "denominator": "41 versus 39 in the registry analysis",
+    "denominator": "41 vs 39 randomized. The model treats measurements after transfusion or study withdrawal as missing. These are not the numbers still observed at week 16.",
     "contrast": "Pegcetacoplan versus eculizumab, least-squares mean changes in U/L",
     "window": "Baseline to week 16",
     "terms": [
@@ -34715,7 +34727,8 @@
       "drug.pegcetacoplan",
       "mol.c3",
       "mol.c5",
-      "read.ldh"
+      "read.ldh",
+      "design.intercurrent"
     ],
     "id": "pegasus-ldh",
     "arm": "HOST",
@@ -34724,7 +34737,7 @@
     "estimate": "−14.76 versus −10.12 U/L. Adjusted difference −4.63 U/L.",
     "uncertainty": "95% CI −181.30 to 172.04 U/L.",
     "qualification": "The wide interval allows differences in either direction. Failure to show noninferiority for this marker does not erase the hemoglobin result.",
-    "locator": "Registry outcome 4, week 16 estimates"
+    "locator": "Registry outcome 4, week 16 estimates. FDA integrated review, Table 78, week 16 and model footnote."
   },
   {
     "source": "NCT03500549",
@@ -34750,9 +34763,9 @@
     "arm": "PATHOGEN",
     "role": "Randomized period",
     "outcome": "Participants with a nonserious upper respiratory infection report",
-    "estimate": "1 of 41 versus 1 of 39.",
+    "estimate": "1 of 41 versus 1 of 39 people had the single nonserious term.",
     "uncertainty": "Sparse counts with no comparative interval.",
-    "qualification": "The registry uses a 5% listing threshold across reporting groups. The joint run-in and later open-label period have overlapping participants.",
+    "qualification": "This listing uses a 5% threshold across reporting groups. FDA Table 27 combines eight terms and includes events of any seriousness. The joint treatment period and extension also include some of the same people.",
     "locator": "Registry adverse events, Other, upper respiratory tract infection, RCP columns"
   },
   {
@@ -34762,7 +34775,7 @@
     "population": "Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab",
     "design": "Double-blind randomized add-on comparison followed by active treatment",
     "compartment": "Blood",
-    "denominator": "42 vs 21 in the first 63 efficacy participants. At this cutoff 73 contributed safety data. The later analysis included 57 vs 28.",
+    "denominator": "42 vs 21 in the first 63 efficacy participants by 28 June 2022. At this cutoff 73 contributed safety data. The final study included 86 randomized and 85 in the hemoglobin analysis.",
     "contrast": "Add danicopan versus add placebo under background C5 blockade",
     "window": "Baseline to week 12",
     "terms": [
@@ -34781,7 +34794,7 @@
     "estimate": "Adjusted mean changes were 29.40 versus 4.96 g/L. Their difference was 24.44 g/L, or 2.44 g/dL after rounding.",
     "uncertainty": "95% CI 16.90 to 31.99 g/L, equivalent to 1.69 to 3.20 g/dL after rounding.",
     "qualification": "The later full analysis gave 23.46 g/L (95% CI 16.31 to 30.61) in 85 participants. It includes this interim group. Counting the two as replications would double count participants.",
-    "locator": "NCT04469465, outcome 1 at week 12, interim row and mixed model comparison. Article abstract for the safety cutoff.",
+    "locator": "NCT04469465, outcome 1 at week 12, interim row and mixed model comparison. Article abstract for the safety cutoff. Final sponsor report, synopsis p. 4, analysis sets.",
     "access": "Abstract and registry results"
   },
   {
@@ -34791,7 +34804,7 @@
     "population": "Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab",
     "design": "Double-blind randomized add-on comparison followed by active treatment",
     "compartment": "Blood",
-    "denominator": "Full analysis includes 57 versus 28 evaluable participants for this outcome",
+    "denominator": "57 vs 28 in the week 12 hemoglobin analysis, of 57 vs 29 randomized.",
     "contrast": "Danicopan versus placebo added to C5 treatment",
     "window": "Baseline to week 12",
     "terms": [
@@ -34808,9 +34821,9 @@
     "role": "Full analysis",
     "outcome": "Change in hemoglobin",
     "estimate": "Adjusted mean change 28.08 versus 4.62 g/L. Difference 23.46 g/L.",
-    "uncertainty": "95% CI 16.31 to 30.61 g/L.",
+    "uncertainty": "95% CI 16.31 to 30.61 g/L. The sponsor report gives SE 3.585 g/L for the difference.",
     "qualification": "The registry uses g/L. The article abstract uses g/dL. The analyses share participants.",
-    "locator": "Registry primary outcome, Full Analysis and difference in LS means"
+    "locator": "Registry outcome 1, full analysis. Sponsor synopsis p. 10, adjusted means and SE. Final paper, Table 2, hemoglobin row and first outcome footnote."
   },
   {
     "source": "NCT04469465",
@@ -34819,7 +34832,7 @@
     "population": "Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab",
     "design": "Double-blind randomized add-on comparison followed by active treatment",
     "compartment": "Red cells in blood",
-    "denominator": "56 and 26 evaluable for the full analysis. Only 23 and 10 contributed to the interim analysis of this measurement.",
+    "denominator": "56 vs 26 in the registry model, previously 23 vs 10 at interim analysis. The week 12 figure shows observed results for 50 vs 24.",
     "contrast": "Danicopan versus placebo added to C5 treatment",
     "window": "Baseline to week 12",
     "terms": [
@@ -34838,10 +34851,10 @@
     "arm": "HOST",
     "role": "Surface signal",
     "outcome": "Change in the percentage with detectable C3 fragments on type III PNH red cells",
-    "estimate": "Full analysis least-squares mean change −19.00 versus 0.68 percentage points.",
-    "uncertainty": "SE 1.814 and 2.690 points. No between-group interval in this registry result.",
+    "estimate": "Adjusted mean changes were −19.00 vs 0.68 percentage points. The sponsor reported the estimated difference as −19.67 points.",
+    "uncertainty": "SEs 1.814 and 2.690 points for the group changes and 3.212 for the difference, P < .0001. The contrast is reported separately from the rounded means.",
     "qualification": "The registry expresses deposition relative to a cell population. A smaller fraction does not directly measure the rate of organ clearance.",
-    "locator": "Registry outcome 16, C3d PNH type 3 cells, class-specific denominators and Full Analysis"
+    "locator": "Registry outcome 16, C3d-positive type III cells and analysis populations. Sponsor synopsis p. 11, first C3d contrast. Final publication, Figure S3, for visit counts."
   },
   {
     "source": "NCT04469465",
@@ -34899,8 +34912,8 @@
     "outcome": "Patients and reports of urinary tract infection",
     "estimate": "10 of 84 participants (11.9%) had 12 urinary tract infection events.",
     "uncertainty": "Exposure ranged from 44 to 785 days. No concurrent placebo period for this total.",
-    "qualification": "The count includes earlier exposures. The number of reports can exceed the number of people. Do not add this row to the initial safety row.",
-    "locator": "Safety results and Table 3, all participants on danicopan"
+    "qualification": "The article reports median treatment duration of 508 days. The final synopsis reports 505 days of exposure with the same range and cutoff. The reason is unclear. The totals include earlier exposure and must not be added to the initial safety counts.",
+    "locator": "Kulasekararaj et al., Safety and Table 3, all exposed to danicopan. Compare the sponsor report, synopsis pp. 2 and 10, lock date and median exposure."
   },
   {
     "source": "38477987",
@@ -34954,8 +34967,8 @@
     "outcome": "Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion",
     "estimate": "Estimated response 82.3% versus 2.0%. Adjusted difference 80.2 percentage points.",
     "uncertainty": "95% CI for difference 71.2 to 87.6 points.",
-    "qualification": "The analysis adjusts for baseline variables and missing data. The percentage in the control arm is a population estimate even though no observed control participant responded.",
-    "locator": "Registry primary outcome 1, full analysis and marginal difference"
+    "qualification": "The fitted logistic model uses a Firth correction and adjusts for baseline variables. Its estimated 2.0% in controls can coexist with 0 of 35 observed responders. Both incomplete assessments were in the switch group.",
+    "locator": "Registry primary outcome 1, marginal difference. FDA integrated review, Table 10, model footnote, and statistical reviewer comments before Table 12."
   },
   {
     "source": "NCT04558918",
@@ -34980,9 +34993,9 @@
     "role": "Controlled safety period",
     "outcome": "Participants with nonserious upper respiratory infection",
     "estimate": "2 of 62 versus 3 of 35 participants.",
-    "uncertainty": "No interval supplied for this event.",
-    "qualification": "The registry applies a 5% listing threshold. Exclude the longer exposure columns when comparing random assignment.",
-    "locator": "Registry adverse events, Other, upper respiratory tract infection, first two groups"
+    "uncertainty": "The registry gives no interval for nonserious events. FDA Table 30 gives the same participant counts across severities, with risk difference −5.3 points (95% CI −15.6 to 4.9).",
+    "qualification": "The registry lists nonserious terms reaching 5% in a reporting group. The FDA table uses a 2% rule for treatment-emergent events. Both comparisons here use the randomized period.",
+    "locator": "Registry adverse events, Other, upper respiratory tract infection, first two groups. FDA integrated review, Table 30, pp. 85–86, preferred term and risk difference."
   },
   {
     "source": "38477987",
@@ -35035,7 +35048,7 @@
     "estimate": "Estimated response probability 92.2%.",
     "uncertainty": "95% CI 82.5% to 100.0%.",
     "qualification": "Multiple imputation allowed inclusion of all 40. Protocol transfusion criteria include specified regional differences.",
-    "locator": "Registry primary outcome 1, definition and full analysis"
+    "locator": "Registry primary outcome 1. FDA Table 19, primary analysis and its transfusion footnote."
   },
   {
     "source": "NCT04820530",
@@ -35061,7 +35074,7 @@
     "outcome": "Participants with nonserious upper respiratory infection",
     "estimate": "7 of 40 participants.",
     "uncertainty": "No comparative interval.",
-    "qualification": "The 5% listing threshold concerns adverse-event terms. This window extends beyond the 24-week primary endpoint.",
+    "qualification": "The 5% listing rule applies to nonserious diagnoses. The FDA reports treatment-emergent events through earlier cutoffs. Differences in the window and event definition prevent subtraction to infer new cases.",
     "locator": "Registry adverse events, Other, upper respiratory tract infection"
   },
   {
@@ -42117,7 +42130,8 @@
       "drug.adalimumab",
       "pt.anti-tnf-therapy",
       "pt.methotrexate",
-      "read.ra-low"
+      "read.ra-low",
+      "design.nonresponse"
     ],
     "id": "opera-low",
     "arm": "HOST",
@@ -43710,10 +43724,11 @@
     "arm": "PATHOGEN",
     "role": "Safety surveillance",
     "outcome": "Epstein–Barr virus events by grade",
-    "estimate": "9/152 (6%) versus 8/150 (5%) at any grade. No events of grade 3 or higher were reported in either group.",
+    "estimate": "9/152 (6%) versus 8/150 (5%) at any grade. Grade 3 or higher in 0/152 versus 3/150 (2%).",
     "uncertainty": "Descriptive participant counts. No contrast interval supplied. The table lists events meeting a 5% reporting rule in either group.",
-    "qualification": "Reported zero higher-grade events does not establish equal risk, and the event label alone does not establish organ disease.",
-    "locator": "Table 2 and footnotes, day 28 safety population"
+    "qualification": "The three higher-grade control events are part of the eight control recipients with any grade. The diagnosis label does not establish organ involvement. Zero observed events in one group does not establish absence of risk.",
+    "locator": "Zeiser et al., Table 2, p. 1808, Epstein–Barr virus infection. Read across the four columns for both grades in each group.",
+    "access": "Article and tables"
   },
   {
     "source": "32320566",
@@ -45246,7 +45261,7 @@
     "source": "NCT03107793",
     "study": "NCT03107793",
     "setting": "Immunomodulatory therapy",
-    "population": "Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy.",
+    "population": "Adults with active Crohn’s disease assigned to a maintenance strategy after 16 weeks of ustekinumab. Entry required a recorded improvement of at least 70 CDAI points.",
     "design": "Open-label randomized comparison of maintenance strategies",
     "compartment": "Ileum and colon",
     "denominator": "193 vs 198 after premature withdrawals were excluded",
@@ -45263,19 +45278,19 @@
     "arm": "HOST",
     "role": "Sensitivity analysis",
     "outcome": "Excluding early withdrawals for endoscopic response",
-    "estimate": "43.0% vs 32.3% had at least a 50% improvement in SES-CD.",
-    "uncertainty": "Arm-specific 95% CIs 35.9% to 50.3% vs 25.9% to 39.3%.",
-    "qualification": "The retained participants may differ between strategies. Same participants as the main analysis, with different handling of missing data.",
-    "locator": "Registered results, outcome 2, week 48."
+    "estimate": "83/193 (43.0%) vs 64/198 (32.3%) improved by at least 50% on the SES-CD.",
+    "uncertainty": "Arm-specific 95% CIs 35.9% to 50.3% vs 25.9% to 39.3%. Modified analysis P = .036.",
+    "qualification": "Excluding early withdrawals removed 26 and 23 people, respectively. Any remaining missing outcomes counted as nonresponse. Selection into this smaller group can change the contrast.",
+    "locator": "Registry outcome 2. Danese et al., Results following Figure 2, modified nonresponder analysis for counts and P value."
   },
   {
     "source": "NCT03107793",
     "study": "NCT03107793",
     "setting": "Immunomodulatory therapy",
-    "population": "Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy.",
+    "population": "Adults with active Crohn’s disease assigned to a maintenance strategy after 16 weeks of ustekinumab. Entry required a recorded improvement of at least 70 CDAI points.",
     "design": "Open-label randomized comparison of maintenance strategies",
     "compartment": "Ileum and colon",
-    "denominator": "219 vs 221 randomized responders",
+    "denominator": "219 vs 221 assigned to maintenance strategies",
     "contrast": "A strategy incorporating endoscopy, biomarkers and symptoms versus routine symptom-driven care",
     "window": "Week 48, after randomization at week 16",
     "terms": [
@@ -45289,10 +45304,10 @@
     "arm": "HOST",
     "role": "Sensitivity analysis",
     "outcome": "Last observation carried forward for endoscopic response",
-    "estimate": "40.2% vs 30.8% had at least a 50% improvement in SES-CD.",
-    "uncertainty": "Arm-specific 95% CIs 33.6% to 47.0% vs 24.8% to 37.3%.",
+    "estimate": "88/219 (40.2%) vs 68/221 (30.8%) improved by at least 50% on the SES-CD.",
+    "uncertainty": "Arm-specific 95% CIs 33.6% to 47.0% vs 24.8% to 37.3%. Sensitivity analysis P = .046.",
     "qualification": "An earlier assessment carried forward can miss later improvement or worsening. Same participants as the main analysis, with different handling of missing data.",
-    "locator": "Registered results, outcome 3, week 48."
+    "locator": "Registry outcome 3, week 48. Danese et al., Results and Figure 2, last observation carried forward."
   },
   {
     "source": "16221232",
@@ -52028,7 +52043,8 @@
       "is.atopic-dermatitis",
       "pt.dupilumab",
       "site.skin",
-      "read.easi"
+      "read.easi",
+      "design.intercurrent"
     ],
     "id": "explore-mean",
     "arm": "HOST",
@@ -52038,5 +52054,668 @@
     "uncertainty": "95% CI −92.5 to −46.2 percentage points. P < .0001.",
     "qualification": "The analysis carried the last available value forward for missing observations and excluded observations after rescue therapy. A mean fall of 75% and the proportion of people reaching a 75% fall answer different questions.",
     "locator": "Guttman-Yassky et al., Results, Patients and Efficacy, retention, direction and P value. R668-AD-1307 clinical efficacy summary Table 7, pp. 39–40, adjusted means and method. Registry outcome 1 for the interval."
+  },
+  {
+    "source": "25477495",
+    "study": "PMID-25477495",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with hemolytic PNH receiving eculizumab at one French center",
+    "design": "Prospective clinical monitoring during treatment",
+    "compartment": "Upper respiratory tract",
+    "denominator": "22 adults with at least six months of follow-up on treatment",
+    "contrast": "One treated group without a parallel control",
+    "window": "October 2010 to February 2012. Median observation after the first sample was 13 months, IQR 10–15.",
+    "terms": [
+      "state.pnh",
+      "drug.eculizumab",
+      "mol.c5",
+      "og.upper-respiratory-tract-infection",
+      "ev.clinically-documented-infection"
+    ],
+    "id": "pnh-airway",
+    "arm": "PATHOGEN",
+    "role": "Clinical follow-up",
+    "outcome": "People diagnosed with an upper respiratory infection during follow-up",
+    "estimate": "7 of 22 people had at least one upper respiratory infection.",
+    "uncertainty": "No interval or comparative estimate reported for this count.",
+    "qualification": "There were 364 blood measurements in this series. They do not represent 364 people or independent periods at risk. The respiratory diagnoses are not broken down by activity result.",
+    "locator": "Peffault de Latour et al., Results, Patients, p. 776. The analysis of residual activity on p. 778 gives the follow-up distribution.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "25477495",
+    "study": "PMID-25477495",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with hemolytic PNH receiving eculizumab at one French center",
+    "design": "Prospective clinical monitoring during treatment",
+    "compartment": "Clinical events between visits",
+    "denominator": "22 people in the cohort. The article gives no infection counts by CH50 group or number of evaluable intervals for this model.",
+    "contrast": "Measurable versus low activity by the study threshold",
+    "window": "Events between consecutive visits. The report does not specify which adjacent sample defined each interval.",
+    "terms": [
+      "state.pnh",
+      "drug.eculizumab",
+      "mol.c5",
+      "ev.infection-any",
+      "read.ch50"
+    ],
+    "id": "pnh-interval",
+    "arm": "PATHOGEN",
+    "role": "Marker association",
+    "outcome": "Infections between visits according to serum complement activity",
+    "estimate": "The investigators reported no clear difference in infection frequency by complement activity.",
+    "uncertainty": "P = .15 for infection in the reported sequence of four comparisons. No effect size or confidence interval given.",
+    "qualification": "Repeated measurements came from the same people. The event category may be broader than the separate tally of seven people with upper respiratory illness. An inconclusive comparison cannot establish equal rates.",
+    "locator": "Statistical analysis, clinical outcomes between visits. Results, p. 778, paragraph after Figure 2A is introduced. Table 2 groups results by drug level, a different comparison.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "16990386",
+    "study": "TRIUMPH-PNH",
+    "setting": "Immunomodulatory therapy",
+    "population": "Patients with paroxysmal nocturnal hemoglobinuria",
+    "design": "Double-blind randomized phase III trial",
+    "compartment": "Blood",
+    "denominator": "43 and 44 randomized",
+    "contrast": "Eculizumab versus placebo",
+    "window": "26 weeks",
+    "terms": [
+      "state.pnh",
+      "drug.eculizumab",
+      "mol.c5",
+      "cell.red",
+      "read.transfusion-avoidance"
+    ],
+    "id": "triumph-free",
+    "arm": "HOST",
+    "role": "Secondary clinical response",
+    "outcome": "Transfusion independence during the randomized period",
+    "estimate": "22/43 (51%) vs 0/44 (0%) required no red cell transfusion.",
+    "uncertainty": "P < .001. Secondary comparison.",
+    "qualification": "One more participant avoided transfusion than met the hemoglobin stabilization endpoint, which also required remaining above an individual threshold.",
+    "locator": "Hillmen et al., Results on transfusion independence, Figure 2 and text. FDA clinical review, Table 12, p. 42.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "16990386",
+    "study": "TRIUMPH-PNH",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with PNH requiring transfusions before study treatment",
+    "design": "Double-blind randomized trial",
+    "compartment": "Trial safety records",
+    "denominator": "43 vs 44 randomized participants",
+    "contrast": "Eculizumab vs placebo",
+    "window": "26-week treatment period",
+    "terms": [
+      "state.pnh",
+      "drug.eculizumab",
+      "mol.c5",
+      "ev.infection-adverse-event",
+      "og.upper-respiratory-tract-infection"
+    ],
+    "id": "triumph-airway",
+    "arm": "PATHOGEN",
+    "role": "Randomized period",
+    "outcome": "Upper respiratory infection in the adverse event table",
+    "estimate": "6/43 vs 10/44 people had this diagnosis. There were 6 vs 14 reports.",
+    "uncertainty": "Counts only. The article gives no interval for this term.",
+    "qualification": "The article lists diagnoses reported by at least 10% in either group. Nasopharyngitis was coded separately. Serious and frequent categories can overlap.",
+    "locator": "Hillmen et al., Table 4, most frequent adverse events. FDA clinical review, Table 18, p. 68, for affected participants and events.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "FDA-125166-MedR",
+    "study": "TRIUMPH-PNH",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with PNH requiring transfusions before study treatment",
+    "design": "Double-blind randomized trial",
+    "compartment": "Trial safety records",
+    "denominator": "43 vs 44 randomized participants",
+    "contrast": "Eculizumab vs placebo",
+    "window": "26-week treatment period",
+    "terms": [
+      "state.pnh",
+      "drug.eculizumab",
+      "mol.c5",
+      "ev.infection-adverse-event",
+      "ev.infection-any"
+    ],
+    "id": "triumph-infections",
+    "arm": "PATHOGEN",
+    "role": "Randomized period",
+    "outcome": "People with any treatment-emergent infection in TRIUMPH",
+    "estimate": "26/43 (60.5%) vs 28/44 (63.6%) had at least one report. Of these, 3 and 8 respectively had three or more reports.",
+    "uncertainty": "No comparative interval in Table 22. The percentages do not establish comparable safety.",
+    "qualification": "A person can contribute several infections. The severity distribution has a separate denominator. The trial cannot resolve differences for individual rare diagnoses.",
+    "locator": "FDA clinical review of eculizumab, section 7.1.5, Table 22, p. 70, any infection and number of infections per person."
+  },
+  {
+    "source": "FDA-125166-MedR",
+    "study": "TRIUMPH-PNH",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with PNH requiring transfusions before study treatment",
+    "design": "Double-blind randomized trial",
+    "compartment": "Trial safety records",
+    "denominator": "43 vs 44 randomized participants",
+    "contrast": "Eculizumab vs placebo",
+    "window": "26-week treatment period",
+    "terms": [
+      "state.pnh",
+      "drug.eculizumab",
+      "mol.c5",
+      "ev.infection-adverse-event",
+      "ev.serious-infection-adverse-event",
+      "event.bsi"
+    ],
+    "id": "triumph-serious",
+    "arm": "PATHOGEN",
+    "role": "Randomized period",
+    "outcome": "Serious infection reports with discrepant counts in TRIUMPH",
+    "estimate": "The FDA narrative and Table 21 give 1/43 vs 4/44 people with serious infection. Table 22 gives 0/43 vs 4/44. The paper lists a serious streptococcal bloodstream infection in the active group.",
+    "uncertainty": "Unresolved discrepancy within the same review. No comparative interval or pooled estimate.",
+    "qualification": "Table 21 grades the serious bloodstream event as moderate. Table 22 counts 0 vs 2 severe reports among 37 vs 57 classified reports. Severity and seriousness answer different questions. This distinction does not explain the conflicting serious infection counts.",
+    "locator": "FDA section 7.1.2, pp. 61–62 and Table 21, Infections and infestations. Compare Table 22, p. 70, and Hillmen et al., Table 4, serious adverse events."
+  },
+  {
+    "source": "FDA-215014-IntegratedR",
+    "study": "PEGASUS-PNH",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with PNH and anemia despite eculizumab, after a four-week period on both agents",
+    "design": "Open-label randomized comparison of two monotherapies",
+    "compartment": "Trial safety records",
+    "denominator": "41 on pegcetacoplan and 39 on eculizumab in the controlled period",
+    "contrast": "Pegcetacoplan versus eculizumab",
+    "window": "16-week randomized period only",
+    "terms": [
+      "state.pnh",
+      "drug.eculizumab",
+      "drug.pegcetacoplan",
+      "mol.c3",
+      "mol.c5",
+      "ev.infection-adverse-event",
+      "og.upper-respiratory-tract-infection"
+    ],
+    "id": "pegasus-grouped",
+    "arm": "PATHOGEN",
+    "role": "Randomized period",
+    "outcome": "People in a grouped upper respiratory infection category",
+    "estimate": "6/41 (14.6%) vs 5/39 (12.8%) participants had at least one of the grouped diagnoses.",
+    "uncertainty": "Counts only. The review does not give a comparative interval for this grouping.",
+    "qualification": "The review groups eight terms, including influenza-like illness, nasopharyngitis and sinusitis. It is broader than the single registry term. Individuals can appear in other overlapping categories.",
+    "locator": "FDA integrated review, APL2-302, Table 27, p. 59, randomized columns, upper respiratory tract infection and footnote 2."
+  },
+  {
+    "source": "FDA-215014-IntegratedR",
+    "study": "PEGASUS-PNH",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with PNH and anemia despite eculizumab, after a four-week period on both agents",
+    "design": "Open-label randomized comparison of two monotherapies",
+    "compartment": "Trial safety records",
+    "denominator": "41 on pegcetacoplan and 39 on eculizumab in the controlled period",
+    "contrast": "Pegcetacoplan versus eculizumab",
+    "window": "16-week randomized period only",
+    "terms": [
+      "state.pnh",
+      "drug.eculizumab",
+      "drug.pegcetacoplan",
+      "mol.c3",
+      "mol.c5",
+      "ev.infection-adverse-event",
+      "ev.infection-any"
+    ],
+    "id": "pegasus-any",
+    "arm": "PATHOGEN",
+    "role": "Randomized period",
+    "outcome": "Participants with any infection recorded during the randomized phase",
+    "estimate": "12/41 (29.3%) vs 10/39 (25.6%) participants had an infection report.",
+    "uncertainty": "The table gives no interval for the difference. This small comparison cannot establish equivalence.",
+    "qualification": "The 11 of 80 participants with an infection during the preceding combined-treatment period do not form a third randomized group. People can have reports in both periods.",
+    "locator": "FDA integrated review, pp. 58–59, infection summary and Table 27, Infections, all."
+  },
+  {
+    "source": "39700502",
+    "study": "ALPHA-PNH",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab",
+    "design": "Double-blind randomized add-on comparison followed by active treatment",
+    "compartment": "Red cells in blood",
+    "denominator": "57 vs 26 measured at baseline, 50 vs 24 at week 12, 50 vs 25 at week 24 and 41 vs 24 at week 72.",
+    "contrast": "Immediate add-on vs placebo through week 12, then both groups receiving the add-on",
+    "window": "Baseline and weeks 12, 24 and 72",
+    "terms": [
+      "mol.cfd",
+      "state.pnh",
+      "drug.danicopan",
+      "drug.ravulizumab",
+      "drug.eculizumab",
+      "mol.c5",
+      "mol.c3",
+      "read.complement-deposition",
+      "fn.coat",
+      "cell.red"
+    ],
+    "id": "alpha-c3-visits",
+    "arm": "HOST",
+    "role": "Observed cell fraction",
+    "outcome": "Type III red cells with surface C3 by visit",
+    "estimate": "Mean percentages were 33.4% vs 30.4% at baseline, 14.4% vs 29.4% at week 12, 13.7% vs 11.7% at week 24 and 10.7% vs 14.1% at week 72.",
+    "uncertainty": "SDs in percentage points were 18.2 vs 16.0, 19.2 vs 16.4, 16.4 vs 14.6 and 13.5 vs 20.1, respectively.",
+    "qualification": "Counts vary by visit. These are observed averages and cannot recover paired changes. After the switch, neither group was still receiving placebo.",
+    "locator": "Kulasekararaj et al., supplementary Figure S3, p. 3, group means, SDs, denominators and treatment key."
+  },
+  {
+    "source": "39700502",
+    "study": "ALPHA-PNH",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab",
+    "design": "Double-blind randomized add-on comparison followed by active treatment",
+    "compartment": "Blood",
+    "denominator": "56 vs 28 at week 12",
+    "contrast": "Danicopan versus placebo added to C5 treatment",
+    "window": "Baseline to week 12",
+    "terms": [
+      "mol.cfd",
+      "state.pnh",
+      "drug.danicopan",
+      "drug.ravulizumab",
+      "drug.eculizumab",
+      "mol.c5",
+      "read.ldh"
+    ],
+    "id": "alpha-ldh",
+    "arm": "HOST",
+    "role": "Circulating marker",
+    "outcome": "Change in serum lactate dehydrogenase",
+    "estimate": "Adjusted changes were −25.6 vs −16.9 U/L. The estimated difference was −8.7 U/L.",
+    "uncertainty": "SE of the difference 13.8 U/L, P = .5306.",
+    "qualification": "The LDH row and clinical study report agree that the group difference is inconclusive. The table’s general statement about improvement across all measures does not fit this row. The same participants contributed other blood measures.",
+    "locator": "Kulasekararaj et al., Table 2, LDH row and its footnote. Final sponsor synopsis pp. 11–12, week 12 LDH result."
+  },
+  {
+    "source": "32320566",
+    "study": "REACH2",
+    "setting": "Immunomodulatory therapy",
+    "population": "Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease",
+    "design": "Open-label randomized trial with nine available control options",
+    "compartment": "Trial safety follow-up",
+    "denominator": "302 recipients who received at least one dose, 152 versus 150. The randomized analysis included 309.",
+    "contrast": "Oral ruxolitinib versus investigator-selected therapy",
+    "window": "Through day 28",
+    "terms": [
+      "drug.ruxolitinib",
+      "state.hct",
+      "state.gvhd",
+      "ev.infection-adverse-event",
+      "event.grade-infection",
+      "og.sepsis"
+    ],
+    "id": "reach2-sepsis",
+    "arm": "PATHOGEN",
+    "role": "Safety surveillance",
+    "outcome": "Sepsis as a reported adverse event by grade",
+    "estimate": "11/152 (7%) vs 6/150 (4%) at any grade. Grade 3 or higher in 10/152 (7%) vs 5/150 (3%).",
+    "uncertainty": "Descriptive participant counts. No contrast interval supplied. The table lists events meeting a 5% reporting rule in either group.",
+    "qualification": "Higher grades are nested within the any-grade counts. An individual could also appear under a reported site of infection. The table gives no cross-tabulation with the graft-versus-host disease response.",
+    "locator": "Zeiser et al., Table 2, p. 1808, Sepsis and safety population footnote.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "33730455",
+    "study": "PEGASUS-PNH",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with PNH and anemia despite eculizumab, after a four-week period on both agents",
+    "design": "Open-label randomized comparison of two monotherapies",
+    "compartment": "Blood",
+    "denominator": "41 vs 39 randomized. The model includes available data from either side of a transfusion.",
+    "contrast": "Pegcetacoplan versus eculizumab, least-squares mean changes in g/dL",
+    "window": "Baseline to week 16",
+    "terms": [
+      "state.pnh",
+      "drug.eculizumab",
+      "drug.pegcetacoplan",
+      "mol.c3",
+      "mol.c5",
+      "read.hgb",
+      "design.intercurrent"
+    ],
+    "id": "pegasus-all-values",
+    "arm": "HOST",
+    "role": "Supportive analysis",
+    "outcome": "Change in hemoglobin including measurements after transfusion",
+    "estimate": "Adjusted mean changes were 2.66 vs −0.03 g/dL, a difference of 2.69 g/dL.",
+    "uncertainty": "95% CI 1.99–3.38 g/dL. SEs of the changes were 0.25 and 0.26 g/dL.",
+    "qualification": "With all available data the unadjusted changes averaged 2.73 vs −0.15 g/dL (SD 2.0 vs 0.9). The table gives no separate observed counts. Including later readings allows transfusion itself to affect the comparison.",
+    "locator": "Hillmen et al., Results and Figure 2B, all available data. Danish Medicines Council dossier, Table 10, p. 31, unadjusted change.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "33730455",
+    "study": "PEGASUS-PNH",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with PNH and anemia despite eculizumab, after a four-week period on both agents",
+    "design": "Open-label randomized comparison of two monotherapies",
+    "compartment": "Trial safety records",
+    "denominator": "41 on pegcetacoplan and 39 on eculizumab in the controlled period",
+    "contrast": "Pegcetacoplan versus eculizumab",
+    "window": "16-week randomized period only",
+    "terms": [
+      "state.pnh",
+      "drug.eculizumab",
+      "drug.pegcetacoplan",
+      "mol.c3",
+      "mol.c5",
+      "ev.infection-adverse-event",
+      "da.adverse-event-listing-threshold",
+      "og.upper-respiratory-tract-infection"
+    ],
+    "id": "pegasus-viral",
+    "arm": "PATHOGEN",
+    "role": "Randomized period",
+    "outcome": "Participants with the viral upper respiratory infection term",
+    "estimate": "2/41 vs 2/39 participants had a viral upper respiratory tract infection listed as an adverse event.",
+    "uncertainty": "Counts only. Table 2 gives no interval for this term.",
+    "qualification": "The article lists frequent adverse events during randomized treatment. A coded viral diagnosis does not establish laboratory confirmation. This term is part of the broader FDA category and may overlap with other terms.",
+    "locator": "Hillmen et al., Table 2, viral upper respiratory tract infection, number of participants.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "FDA-218276-IntegratedR",
+    "study": "APPLY-PNH",
+    "setting": "Immunomodulatory therapy",
+    "population": "Patients with PNH and persistent anemia while receiving a C5 antibody",
+    "design": "Randomized comparison of switching treatment with continuing the prior therapy",
+    "compartment": "Serial blood measurements and transfusion criteria",
+    "denominator": "All 62 versus 35 assigned participants",
+    "contrast": "Switch to iptacopan versus continued C5 treatment, stratified by the randomization factors",
+    "window": "At least three of four visits on days 126–168, transfusion criterion over days 14–168",
+    "terms": [
+      "mol.cfb",
+      "state.pnh",
+      "drug.iptacopan",
+      "read.hgb",
+      "design.transfusion-free",
+      "mol.c5",
+      "design.nonresponse"
+    ],
+    "id": "apply-missing",
+    "arm": "HOST",
+    "role": "Sensitivity analysis",
+    "outcome": "Hemoglobin response with missing measurements counted as failures",
+    "estimate": "51/62 (82.3%) vs 0/35 (0%) met the endpoint. The stratified difference was 81.5 percentage points.",
+    "uncertainty": "95% CI for the stratified difference 71.6–91.4 percentage points.",
+    "qualification": "Two switch recipients lacked complete central measurements. Their classification and the analysis method both change relative to the primary model. The difference between 81.5 and 80.2 points cannot be attributed to missingness alone.",
+    "locator": "FDA integrated review, statistical comments after Table 11 and Table 12, first endpoint. Table 13, overall row."
+  },
+  {
+    "source": "FDA-218276-IntegratedR",
+    "study": "APPOINT-PNH",
+    "setting": "Immunomodulatory therapy",
+    "population": "Patients with PNH and anemia without previous complement inhibitor treatment",
+    "design": "Single-group prospective treatment study",
+    "compartment": "Serial blood measurements and transfusion criteria",
+    "denominator": "Of 40 treated participants, 37 were evaluable with local results included, compared with 33 using central results alone.",
+    "contrast": "APPOINT analysis using local values to supplement missing central results",
+    "window": "At least three of four visits on days 126–168, transfusion criterion over days 14–168",
+    "terms": [
+      "mol.cfb",
+      "state.pnh",
+      "drug.iptacopan",
+      "read.hgb",
+      "design.transfusion-free",
+      "design.marginal-response"
+    ],
+    "id": "appoint-local",
+    "arm": "HOST",
+    "role": "Sensitivity analysis",
+    "outcome": "Sustained hemoglobin response including local laboratory measurements",
+    "estimate": "35/37 met the endpoint with local values included. The estimated response in all 40 participants was 94.1%.",
+    "uncertainty": "95% CI for the model estimate 85.0–100.0%.",
+    "qualification": "The primary comparison used central results alone. Adding local measurements recovers information on some participants but still requires assumptions for the rest.",
+    "locator": "FDA integrated review, Table 19, APPOINT, sensitivity analysis 1 and definitions of numerator and denominator, p. 64."
+  },
+  {
+    "source": "FDA-218276-IntegratedR",
+    "study": "APPOINT-PNH",
+    "setting": "Immunomodulatory therapy",
+    "population": "Patients with PNH and anemia without previous complement inhibitor treatment",
+    "design": "Single-group prospective treatment study",
+    "compartment": "Serial blood measurements and transfusion criteria",
+    "denominator": "All 40 assigned participants",
+    "contrast": "APPOINT central measurements with unobserved responses counted as failures",
+    "window": "At least three of four visits on days 126–168, transfusion criterion over days 14–168",
+    "terms": [
+      "mol.cfb",
+      "state.pnh",
+      "drug.iptacopan",
+      "read.hgb",
+      "design.transfusion-free",
+      "design.nonresponse"
+    ],
+    "id": "appoint-missing",
+    "arm": "HOST",
+    "role": "Sensitivity analysis",
+    "outcome": "Sustained hemoglobin response with seven missing outcomes assigned nonresponse",
+    "estimate": "31/40 (77.5%) met the response definition.",
+    "uncertainty": "Exact 95% CI 61.5–89.2%.",
+    "qualification": "The 31 responders are the same people observed in the 31/33 analysis. This rule supplies no new measurement for the other seven. The difference from 92.2% reflects analysis choices.",
+    "locator": "FDA integrated review, statistical comments pp. 65–66 and Figure 8, overall group."
+  },
+  {
+    "source": "FDA-218276-IntegratedR",
+    "study": "APPOINT-PNH",
+    "setting": "Immunomodulatory therapy",
+    "population": "Patients with PNH and anemia without previous complement inhibitor treatment",
+    "design": "Single-group prospective treatment study",
+    "compartment": "Trial safety records",
+    "denominator": "40 participants",
+    "contrast": "One exposed population without a concurrent comparison",
+    "window": "First 24 weeks and combined follow-up to the FDA safety cutoff",
+    "terms": [
+      "mol.cfb",
+      "state.pnh",
+      "drug.iptacopan",
+      "ev.infection-adverse-event",
+      "og.upper-respiratory-tract-infection"
+    ],
+    "id": "appoint-core",
+    "arm": "PATHOGEN",
+    "role": "Clinical follow-up",
+    "outcome": "Upper respiratory infection through week 24 and through the extension cutoff",
+    "estimate": "5/40 (12.5%) had a report in the first 24 weeks and 6/40 (15.0%) by the combined cutoff.",
+    "uncertainty": "Descriptive counts with no concurrent comparator.",
+    "qualification": "The combined window includes the earlier period. Median combined exposure was 45.4 weeks and only 6 of 40 had reached 48 weeks. This is a duration count. The report does not say these six were the people with infections.",
+    "locator": "FDA integrated review, Table 45, pp. 103–104, upper respiratory tract infection. Table 24, p. 77, for treatment duration."
+  },
+  {
+    "source": "28328347",
+    "study": "NCT01912456",
+    "setting": "Inborn disorder",
+    "population": "Treated participants with hereditary angioedema in the COMPACT trial",
+    "design": "COMPACT randomized crossover trial, safety table",
+    "compartment": "Reported nonserious events",
+    "denominator": "86 participants contributed active periods across the two sequences and 86 contributed placebo periods.",
+    "contrast": "Active periods pooled across both dose groups vs pooled placebo periods",
+    "window": "Two 16-week periods. Table 3 specifies onset within 24 hours of administration and follow-up through resolution.",
+    "terms": [
+      "state.hae",
+      "pt.c1inh",
+      "ev.infection-adverse-event",
+      "da.adverse-event-listing-threshold",
+      "og.upper-respiratory-tract-infection",
+      "event.nasopharyngitis"
+    ],
+    "id": "hae-pooled",
+    "arm": "PATHOGEN",
+    "role": "Clinical safety reports",
+    "outcome": "Participants reporting each respiratory term in the pooled safety analysis",
+    "estimate": "The authors reported nasopharyngitis in 9/86 vs 6/86 and upper respiratory infection in 6/86 vs 6/86.",
+    "uncertainty": "Descriptive result. No interval was extracted.",
+    "qualification": "Table 3 lists nonserious terms reported by at least 5% of participants in a group. These are the same trial observations as the registry breakdown. For the 82 people who crossed over, the table does not show how many reported the same term during both periods.",
+    "locator": "Longhurst et al., Table 3, nonserious adverse events, column totals and safety footnote."
+  },
+  {
+    "source": "31553834",
+    "study": "VARSITY",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with moderate to severe ulcerative colitis",
+    "design": "Randomized double-blind active comparator trial",
+    "compartment": "Clinical follow-up",
+    "denominator": "383 treated with vedolizumab and 386 with adalimumab. Each rate uses total exposure in that group.",
+    "contrast": "Vedolizumab vs adalimumab",
+    "window": "From first dose through up to 126 days after the last dose, including the final week 68 safety follow-up",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "pt.anti-tnf-therapy",
+      "ev.infection-adverse-event",
+      "da.incidence-rate-people",
+      "da.active-comparator-contrast",
+      "drug.adalimumab",
+      "og.clostridioides-difficile",
+      "ev.c-difficile-coded-term",
+      "site.intestine"
+    ],
+    "id": "varsity-cdi",
+    "arm": "PATHOGEN",
+    "role": "Trial safety",
+    "outcome": "Reported C. difficile infection per 100 patient-years",
+    "estimate": "Rates were 1.1 with vedolizumab vs 0.6 with adalimumab per 100 patient-years.",
+    "uncertainty": "No interval for this comparison in the safety paragraph.",
+    "qualification": "The authors do not restrict this rate to serious cases or report a microbiological definition here. Two separate serious registry terms each affected 1/383 vs 0/386. They could concern the same person.",
+    "locator": "Sands et al., Safety, pp. 1222–1223 and Table 2, footnote ¶. Both registers list separate serious terms for colitis and infection."
+  },
+  {
+    "source": "31553834",
+    "study": "VARSITY",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with moderate to severe ulcerative colitis",
+    "design": "Randomized double-blind active comparator trial",
+    "compartment": "Clinical follow-up",
+    "denominator": "383 treated with vedolizumab and 386 with adalimumab. Each rate uses total exposure in that group.",
+    "contrast": "Vedolizumab vs adalimumab",
+    "window": "From first dose through up to 126 days after the last dose, including the final week 68 safety follow-up",
+    "terms": [
+      "is.ulcerative-colitis",
+      "pt.vedolizumab",
+      "pt.anti-tnf-therapy",
+      "ev.infection-adverse-event",
+      "da.incidence-rate-people",
+      "da.active-comparator-contrast",
+      "drug.adalimumab",
+      "og.varicella-zoster-virus",
+      "ev.herpes-zoster"
+    ],
+    "id": "varsity-hz",
+    "arm": "PATHOGEN",
+    "role": "Trial safety",
+    "outcome": "Reported herpes zoster per 100 patient-years",
+    "estimate": "Rates were 0.5 with vedolizumab vs 4.2 with adalimumab per 100 patient-years.",
+    "uncertainty": "No interval for this comparison in the safety paragraph.",
+    "qualification": "Zoster contributes to a wider safety category. The report gives no laboratory confirmation requirement or severity restriction here. This is a separate term from intestinal infection.",
+    "locator": "Sands et al., Safety, pp. 1222–1223, immediately before C. difficile, and Table 2, footnote ¶."
+  },
+  {
+    "source": "25705822",
+    "study": "NCT00329784",
+    "setting": "Disease cohort",
+    "population": "UK infants at high risk of peanut allergy in the randomized LEAP trial",
+    "design": "LEAP randomized trial, adverse events pooled over the two baseline skin-test strata",
+    "compartment": "Respiratory adverse events",
+    "denominator": "321 children assigned avoidance and 319 assigned early consumption",
+    "contrast": "Avoidance vs consumption, in the order used for the published ratios",
+    "window": "Enrollment through last visit, up to five years",
+    "terms": [
+      "pt.peanut-early",
+      "ev.infection-adverse-event",
+      "og.upper-respiratory-tract-infection",
+      "design.incidence-rate-ratio",
+      "da.incidence-rate-episodes"
+    ],
+    "id": "leap-uri-pooled",
+    "arm": "PATHOGEN",
+    "role": "Reported illness",
+    "outcome": "Upper respiratory infection across both strata, affected children and repeat events",
+    "estimate": "187/321 vs 222/319 children, with 337 vs 470 reports. The relative risk was 0.837 and the event rate ratio was 0.720. Table S7 lists 2 vs 0 children with serious reports for this term.",
+    "uncertainty": "Participant comparison P = .005, event rate comparison P < .001. No interval is shown. The first comparison adjusts for follow-up, the second uses rates per person-year.",
+    "qualification": "These ratios have avoidance in the numerator, the reverse of the allergy comparison. The appendix covers many event terms. A child can have serious and nonserious reports, so the two participant counts cannot simply be added.",
+    "locator": "Du Toit et al., Supplementary Appendix, Tables S7 and S8, upper respiratory tract infection and Table S8 notes 1–3."
+  },
+  {
+    "source": "25705822",
+    "study": "NCT00329784",
+    "setting": "Disease cohort",
+    "population": "UK infants at high risk of peanut allergy in the randomized LEAP trial",
+    "design": "LEAP randomized trial, adverse events pooled over the two baseline skin-test strata",
+    "compartment": "Respiratory adverse events",
+    "denominator": "321 children assigned avoidance and 319 assigned early consumption",
+    "contrast": "Avoidance vs consumption, in the order used for the published ratios",
+    "window": "Enrollment through last visit, up to five years",
+    "terms": [
+      "pt.peanut-early",
+      "ev.infection-adverse-event",
+      "event.lrt-reported",
+      "design.incidence-rate-ratio",
+      "da.incidence-rate-episodes"
+    ],
+    "id": "leap-lri-pooled",
+    "arm": "PATHOGEN",
+    "role": "Reported illness",
+    "outcome": "Lower respiratory infection across both strata, affected children and repeat events",
+    "estimate": "117/321 vs 103/319 children, with 198 vs 165 reports. The relative risk was 1.129 and the event rate ratio was 1.204. Table S7 lists 1 vs 1 children with serious reports for this term.",
+    "uncertainty": "Participant comparison P = .231, event rate comparison P = .077. No interval is shown. The first comparison adjusts for follow-up, the second uses rates per person-year.",
+    "qualification": "These ratios have avoidance in the numerator, the reverse of the allergy comparison. The appendix covers many event terms. A child can have serious and nonserious reports, so the two participant counts cannot simply be added.",
+    "locator": "Du Toit et al., Supplementary Appendix, Tables S7 and S8, lower respiratory tract infection and Table S8 notes 1–3."
+  },
+  {
+    "source": "25705822",
+    "study": "NCT00329784",
+    "setting": "Disease cohort",
+    "population": "UK infants at high risk of peanut allergy in the randomized LEAP trial",
+    "design": "LEAP randomized trial, adverse events pooled over the two baseline skin-test strata",
+    "compartment": "Gastrointestinal adverse events",
+    "denominator": "321 children assigned avoidance and 319 assigned early consumption",
+    "contrast": "Avoidance vs consumption, in the order used for the published ratios",
+    "window": "Enrollment through last visit, up to five years",
+    "terms": [
+      "pt.peanut-early",
+      "ev.infection-adverse-event",
+      "event.ge-reported",
+      "design.incidence-rate-ratio",
+      "da.incidence-rate-episodes"
+    ],
+    "id": "leap-ge-pooled",
+    "arm": "PATHOGEN",
+    "role": "Reported illness",
+    "outcome": "Gastroenteritis across both strata, affected children and repeat events",
+    "estimate": "170/321 vs 203/319 children, with 276 vs 349 reports. The relative risk was 0.832 and the event rate ratio was 0.794. Table S7 lists 5 vs 4 children with serious reports for this term.",
+    "uncertainty": "Participant comparison P = .010, event rate comparison P = .004. No interval is shown. The first comparison adjusts for follow-up, the second uses rates per person-year.",
+    "qualification": "These ratios have avoidance in the numerator, the reverse of the allergy comparison. The appendix covers many event terms. A child can have serious and nonserious reports, so the two participant counts cannot simply be added.",
+    "locator": "Du Toit et al., Supplementary Appendix, Tables S7 and S8, gastroenteritis and Table S8 notes 1–3."
+  },
+  {
+    "source": "NCT02635776",
+    "study": "NCT02635776",
+    "setting": "Immunomodulatory therapy",
+    "population": "Children and adolescents aged 4–17 and adults aged 18–55 in the PALISADE safety analysis",
+    "design": "Randomized placebo-controlled trial, age-specific adverse events",
+    "compartment": "Gastrointestinal adverse events",
+    "denominator": "496 children and adolescents, 55 adults. Each age group has its own placebo comparison.",
+    "contrast": "Peanut oral immunotherapy vs placebo, by age",
+    "window": "12 months",
+    "terms": [
+      "state.food-allergy",
+      "pt.peanut-oit",
+      "ev.infection-adverse-event",
+      "design.report-threshold",
+      "event.ge-reported"
+    ],
+    "id": "palisade-viral",
+    "arm": "PATHOGEN",
+    "role": "Safety reporting",
+    "outcome": "Participants with the separate viral gastroenteritis label in the nonserious event table",
+    "estimate": "24/372 vs 7/124 children and adolescents, with 34 vs 9 reports. The US registry lists 4/41 vs 1/14 adults.",
+    "uncertainty": "Counts of people affected. No event-specific comparative interval in the registry.",
+    "qualification": "The label describes the reported diagnosis. The table gives no laboratory confirmation rule or overlap with the unqualified gastroenteritis row. The 5% threshold applies to the nonserious listing.",
+    "locator": "US registry, Other adverse events, Gastroenteritis viral. EU results, same nonserious term in ages 4–17, for occurrences."
   }
 ]

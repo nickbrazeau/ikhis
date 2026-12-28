@@ -55,7 +55,7 @@ In ulcerative colitis, the trial measured biopsy remission and recorded one seri
 - Population · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 - IDSA · Supplementary Table 2, row 60 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.adalimumab) · 21 HOST · 7 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.adalimumab) · 21 HOST · 9 PATHOGEN · 0 context
 
 <a id="tx-drug.anakinra"></a>
 ### Anakinra
@@ -82,7 +82,7 @@ The registry compares periods around the first course. Disease activity and care
   - People aged 6–87 with inflammatory bowel disease starting anti-TNF treatment at five Swedish hospitals in 1999–2016 · First year on treatment versus the preceding year
 - Population · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
-[All indexed observations](DICTIONARY.md#pt.anti-tnf-therapy) · 35 HOST · 37 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.anti-tnf-therapy) · 35 HOST · 39 PATHOGEN · 0 context
 
 <a id="tx-drug.belimumab"></a>
 ### Belimumab
@@ -550,7 +550,7 @@ The biopsy study compared cell frequencies at one time. A separate clinical stud
 - Population · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 - IDSA · Supplementary Table 2, row 320 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#pt.vedolizumab) · 16 HOST · 16 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.vedolizumab) · 16 HOST · 18 PATHOGEN · 0 context
 
 
 ## Drugs acting within cells
@@ -754,7 +754,7 @@ The acute graft-versus-host disease trial compared one treatment with a choice o
 - Population · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 - IDSA · Supplementary Table 2, row 213 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.ruxolitinib) · 8 HOST · 12 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.ruxolitinib) · 8 HOST · 13 PATHOGEN · 0 context
 
 <a id="tx-drug.sirolimus"></a>
 ### Sirolimus
@@ -931,10 +931,10 @@ Separate studies in hereditary angioedema assessed replacement activity and repo
 - **HOST** · Direct comparison · [Functional C1 inhibitor, C4 and swelling scores](EVIDENCE.md#hae-protein) · PMID-8628358
   - Patients with hereditary angioedema and reduced functional C1 inhibitor · C1 inhibitor replacement versus placebo
 - **PATHOGEN** · Direct comparison · [Participants with reported upper respiratory tract infection and nasopharyngitis](EVIDENCE.md#hae-respiratory) · NCT01912456
-  - Treated participants with hereditary angioedema in the COMPACT trial · Active periods versus corresponding placebo periods
+  - Treated participants with hereditary angioedema in the COMPACT trial · Active versus placebo periods within each assigned sequence, lower dose first
 - Population · [Hereditary angioedema with C1 inhibitor deficiency](SETTINGS.md#angioedema)
 
-[All indexed observations](DICTIONARY.md#pt.c1inh) · 3 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.c1inh) · 3 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-pt.cftr"></a>
 ### CFTR modulation
@@ -961,7 +961,7 @@ The randomized comparison adds this agent to continuing therapy. Fewer people co
 - Population · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
 - IDSA · Supplementary Table 2, row 84 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.danicopan) · 3 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.danicopan) · 5 HOST · 2 PATHOGEN · 0 context
 
 <a id="tx-drug.eculizumab"></a>
 ### Eculizumab
@@ -975,7 +975,7 @@ A trial assessed transfusion-free hemoglobin stability. Global safety reports sp
 - Population · [Terminal complement inhibition in clinical care](SETTINGS.md#complement-treatment)
 - IDSA · Supplementary Table 2, row 75 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.eculizumab) · 12 HOST · 5 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.eculizumab) · 16 HOST · 13 PATHOGEN · 0 context
 
 <a id="tx-pt.g-csf"></a>
 ### Granulocyte colony-stimulating factor (G-CSF)
@@ -1028,7 +1028,7 @@ Read modeled response and observed counts separately. The randomized switch stud
 - Population · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
 - IDSA · Supplementary Table 2, row 82 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.iptacopan) · 4 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.iptacopan) · 7 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-drug.nirsevimab"></a>
 ### Nirsevimab
@@ -1082,7 +1082,7 @@ In PEGASUS both groups started with the same two drugs. The comparison and the s
 - Population · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
 - IDSA · Supplementary Table 2, row 72 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.pegcetacoplan) · 4 HOST · 1 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.pegcetacoplan) · 5 HOST · 4 PATHOGEN · 0 context
 
 <a id="tx-drug.pegfilgrastim"></a>
 ### Pegfilgrastim
@@ -1109,7 +1109,7 @@ Participants continued either this antibody or eculizumab. The randomized add-on
 - Population · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
 - IDSA · Supplementary Table 2, row 77 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.ravulizumab) · 3 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.ravulizumab) · 5 HOST · 2 PATHOGEN · 0 context
 
 <a id="tx-drug.sutimlimab"></a>
 ### Sutimlimab
@@ -1915,11 +1915,11 @@ The prevention trial grouped infants by the initial skin test. The safety result
 
 - **HOST** · Direct comparison · [Peanut-specific IgG4 over time](EVIDENCE.md#leap-serum) · NCT00329784
   - Infants with severe eczema, egg allergy or both enrolled in the UK LEAP trial · Early peanut consumption versus avoidance
-- **PATHOGEN** · Direct comparison · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri) · NCT00329784
+- **PATHOGEN** · Direct comparison · [Children with an upper respiratory tract infection report in the nonserious listing](EVIDENCE.md#leap-uri) · NCT00329784
   - UK infants at high risk of peanut allergy in the randomized LEAP trial · Early consumption vs avoidance, separately within each baseline stratum
 - Population · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
-[All indexed observations](DICTIONARY.md#pt.peanut-early) · 7 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.peanut-early) · 7 HOST · 6 PATHOGEN · 0 context
 
 <a id="tx-pt.fucose"></a>
 ### Fucose supplementation
@@ -1984,7 +1984,7 @@ The food challenge measured tolerance of a specified amount during treatment. Th
   - Children and adolescents aged 4–17 and adults aged 18–55 in the PALISADE safety analysis · Peanut oral immunotherapy vs placebo, by age
 - Population · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
-[All indexed observations](DICTIONARY.md#pt.peanut-oit) · 5 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.peanut-oit) · 5 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-pt.zinc"></a>
 ### Zinc supplementation

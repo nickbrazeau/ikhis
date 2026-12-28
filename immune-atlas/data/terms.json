@@ -8689,5 +8689,28 @@
     ],
     "definition": "A circulating form of the receptor that cells use to take up iron. Its concentration reflects iron demand and the activity of red cell precursors.",
     "apart": "A concentration, a proportion above a study cutoff and an adjusted average over visits have different interpretations. Check the timing of recovery from anemia."
+  },
+  {
+    "id": "design.nonresponse",
+    "label": "Nonresponder imputation",
+    "definition": "An analysis counts people with a missing response assessment as having failed to meet the endpoint. The original group size remains in the denominator.",
+    "apart": "This is an assumption about missing outcomes. Its effect on a treatment difference depends on which groups have missing data and why. It does not establish that each person failed to respond.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Non-responder imputation",
+      "NRI",
+      "Missing as failure"
+    ]
+  },
+  {
+    "id": "design.intercurrent",
+    "label": "Intercurrent event",
+    "definition": "Something after assignment, such as another treatment, changes how a later outcome can be measured or interpreted.",
+    "apart": "A study can keep the later value, exclude it from a model or count the event as endpoint failure. These choices can answer different questions about the same participants.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Intercurrent events",
+      "Post-transfusion censoring"
+    ]
   }
 ]

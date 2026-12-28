@@ -4074,13 +4074,19 @@
     "family": "F07",
     "name": "Terminal complement and red cell injury",
     "question": "How does monitoring a treatment effect on red cells differ from monitoring infections during therapy?",
-    "link": "Separate studies",
+    "link": "Shared trial",
     "observations": [
       "pnh-activity",
       "pnh-stable",
       "pnh-damage",
       "c5-us-history",
-      "c5-global"
+      "c5-global",
+      "pnh-airway",
+      "pnh-interval",
+      "triumph-free",
+      "triumph-airway",
+      "triumph-infections",
+      "triumph-serious"
     ],
     "terms": [
       "drug.eculizumab",
@@ -4091,10 +4097,10 @@
       "event.meningococcal",
       "fn.terminal-complement"
     ],
-    "host": "Serial samples associated low hemolytic activity with lower LDH. A randomized trial in PNH found more stable hemoglobin without transfusion during active therapy.",
-    "clinical": "US case review describes meningococcal disease during therapy. A global safety database supplied estimated exposure time across clinical indications.",
-    "reading": "The randomized comparison establishes an effect on a specified red cell outcome. Safety reports characterize observed disease, with a different denominator and different underlying illnesses.",
-    "boundary": "A rate of reports per exposure year cannot be read as a causal risk difference. The sources may overlap, and these summaries do not estimate protection from vaccination.",
+    "host": "In one cohort of 22 adults, lower serum complement activity accompanied lower LDH. In TRIUMPH, 21 of 43 eculizumab recipients and none of 44 placebo recipients maintained hemoglobin above an individual threshold without transfusion.",
+    "clinical": "TRIUMPH recorded at least one infection in 26 of 43 vs 28 of 44 participants. Two tables disagree on serious infection. The smaller cohort reported no clear association between activity and infection. A separate surveillance program counted meningococcal disease across indications.",
+    "reading": "The trial compares assigned treatments. The cohort asks whether variation in a marker during treatment tracks illness. A reporting rate from surveillance uses a third denominator, total exposure time.",
+    "boundary": "The trial gives no person-level analysis of response and infection. The cohort does not establish the order of the measurement and each event. The surveillance series can overlap and cannot provide an untreated comparison.",
     "related": [
       "complement-circulation",
       "coat-and-ingest",
@@ -4107,7 +4113,7 @@
     "family": "F07",
     "name": "Red cell survival beyond a serum marker",
     "question": "Can red cells disappear rapidly even when a circulating marker of damage looks normal?",
-    "link": "Related observations",
+    "link": "Shared trial",
     "observations": [
       "pnh-coating",
       "pnh-survival",
@@ -4115,7 +4121,11 @@
       "pegasus-reticulocytes",
       "pegasus-ldh",
       "pegasus-transfusion",
-      "pegasus-airway"
+      "pegasus-airway",
+      "pegasus-grouped",
+      "pegasus-any",
+      "pegasus-all-values",
+      "pegasus-viral"
     ],
     "terms": [
       "fn.coat",
@@ -4128,8 +4138,8 @@
       "drug.pegcetacoplan"
     ],
     "host": "In three selected patients with normal LDH, labeled cells disappeared early and signal accumulated over the liver and spleen. In PEGASUS, treatment groups separated clearly on hemoglobin and reticulocyte count. The LDH difference was imprecise.",
-    "clinical": "The same trial recorded one participant in each arm with the selected respiratory event during the controlled period. The respiratory report supplies no test of whether red-cell clearance is associated with infection.",
-    "reading": "A surface mark, the location of labeled material and a serum enzyme describe different parts of red cell loss. The trial quantifies a treatment contrast in patients with residual anemia.",
+    "clinical": "In PEGASUS one person per group had the unqualified nonserious upper respiratory term, and two per group had the viral term. The FDA grouping included 6 of 41 vs 5 of 39. These categories can overlap.",
+    "reading": "The tracer study describes where labeled cells went. The randomized comparison addresses blood measures and illness in a different group. The hemoglobin contrast was 3.84 g/dL after censoring at transfusion and 2.69 g/dL when later readings were retained.",
     "boundary": "Three tracer studies cannot establish how often this mechanism operates. The trial did not randomize C3 coating itself or estimate a link from red cell survival to infection.",
     "related": [
       "terminal-complement",
@@ -4150,7 +4160,9 @@
       "alpha-blood",
       "alpha-c3",
       "alpha-uti",
-      "alpha-extension"
+      "alpha-extension",
+      "alpha-c3-visits",
+      "alpha-ldh"
     ],
     "terms": [
       "fn.coat",
@@ -4161,7 +4173,7 @@
       "read.hgb",
       "state.pnh"
     ],
-    "host": "Across 12 weeks of ALPHA, the group receiving add-on treatment had a larger hemoglobin increase and a larger fall in red cell C3 deposition. The assays have different evaluable populations.",
+    "host": "Across 12 weeks of ALPHA, the add-on group showed a larger hemoglobin increase and a larger fall in the percentage of red cells with C3. The LDH comparison remained inconclusive. The measurements have different denominators.",
     "clinical": "The initial safety comparison covered 86 people, with four participants reporting the selected urinary event. The later report counts 84 people ever exposed to active treatment.",
     "reading": "The first period compares adding a treatment to continuing shared care. That assignment did not select the background drug.",
     "boundary": "The measurements do not establish whether the change in deposition explains a particular person’s improvement or their later illness. Counting reports across both periods would duplicate follow-up.",
@@ -4183,7 +4195,11 @@
       "apply-airway",
       "appoint-observed",
       "appoint-estimate",
-      "appoint-airway"
+      "appoint-airway",
+      "apply-missing",
+      "appoint-local",
+      "appoint-missing",
+      "appoint-core"
     ],
     "terms": [
       "fn.activate-complement",
@@ -4193,9 +4209,9 @@
       "drug.iptacopan",
       "state.pnh"
     ],
-    "host": "APPLY reported 51 of 60 versus 0 of 35 responders. Its model included 62 versus 35 and estimated 82.3% versus 2.0%. APPOINT also reported a count and an estimate with different denominators.",
-    "clinical": "APPLY reports upper respiratory events over the randomized 24 weeks. The single APPOINT safety group spans up to 48 weeks.",
-    "reading": "The modeled percentages are compatible with the observed counts because they answer a population question with assumptions about incomplete measurements. They are not extra observations.",
+    "host": "In APPLY, no control participant met the response definition. A fitted model estimated a 2.0% control response. A separate analysis counted missing measurements as failures and retained 0 of 35 controls. APPOINT had 31 observed responders among 33 evaluable or 40 enrolled.",
+    "clinical": "At 24 weeks, upper respiratory infections were reported in 2 of 62 vs 3 of 35 in APPLY and 5 of 40 in APPOINT. The longer APPOINT registry listing covers up to 48 weeks.",
+    "reading": "The APPLY model smooths estimated probabilities, including in a group with no observed responses. Both incomplete assessments were in the switch group. In APPOINT, allowing local measurements supplied four additional evaluable results.",
     "boundary": "Only the switch comparison was randomized. Previous treatment, endpoint rules and time observed all matter when reading the two studies together.",
     "related": [
       "red-survival",
@@ -7829,7 +7845,7 @@
       "site.colon"
     ],
     "host": "The same trial measured microscopic inflammation, endoscopic appearance and a clinical score. The group difference in clinical remission favored vedolizumab. In baseline steroid users the estimate for remission off steroids went the other way.",
-    "clinical": "The trial reports how many people had an infection or infestation per 100 patient-years of exposure. The registry lists people with specific serious adverse events, including a single coded event in one group.",
+    "clinical": "The published rate counts people with an infection or infestation per 100 patient-years. The registry lists one affected person in the vedolizumab group for each of two serious C. difficile terms. Overlap is unknown.",
     "reading": "Choosing a stricter response can change both who qualifies and who enters the denominator. The steroid-free comparison was imprecise and its interval includes no difference.",
     "boundary": "Group totals for remission and infection cannot tell us which individuals had both outcomes. Histologic and endoscopic remission use different criteria.",
     "related": [
@@ -7899,10 +7915,10 @@
       "read.crohn-ulcers",
       "hm.mucosal-healing-composite"
     ],
-    "host": "In STARDUST, more people met the definition of endoscopic response than had no visible ulcers. In a separate trial in ulcerative colitis, the phrase mucosal healing required both microscopic and endoscopic improvement. STARDUST response proportions also changed with the handling of missing visits.",
+    "host": "A 50% improvement in the endoscopic score occurred in 38% vs 30% by the primary analysis. The result changed to 43% vs 32% after excluding early withdrawals and 40% vs 31% when carrying earlier observations forward. Absence of ulcers was less common. VARSITY applied a separate definition combining endoscopy and histology in ulcerative colitis.",
     "clinical": "Investigators recorded nasopharyngitis in 29 people in each STARDUST group, with 48 vs 39 events. Reporting began before strategy assignment. There is no breakdown by endoscopic outcome.",
     "reading": "A fall of half in a score can leave visible lesions. A visually healed segment can still lack the tissue evidence required by another definition. Check the disease, site and scoring rule.",
-    "boundary": "Only early clinical responders entered the strategy comparison. Follow-up differed by design and both groups received the same drug. The trial cannot isolate an infection effect of that drug.",
+    "boundary": "The primary comparison prespecified how missing outcomes were counted. The two sensitivity analyses use the same trial. Selection at week 16 depended on recorded response and ten participants fell short on later review. Both groups received the same drug.",
     "related": [
       "crohn-therapy",
       "bowel-remission",
@@ -7953,11 +7969,14 @@
     "observations": [
       "varsity-scope",
       "varsity-adverse",
+      "P02-P3",
       "gemini-clostridial",
       "bowel-weighting",
       "bowel-coded",
       "bowel-multinational",
-      "bowel-sweden"
+      "bowel-sweden",
+      "varsity-cdi",
+      "varsity-hz"
     ],
     "terms": [
       "fn.regulate-intestinal-inflammation",
@@ -7966,8 +7985,8 @@
       "design.hazard-ratio",
       "design.weighting"
     ],
-    "host": "The randomized trial compared visible bowel inflammation under two active treatments. It also counted infection events across all sites.",
-    "clinical": "In one US cohort, the adjusted hazard ratio was 0.54 for all serious infections and 1.20 for gastrointestinal infections. The latter interval extended from 0.57 to 2.53. Swedish follow-up separated earlier and later admissions.",
+    "host": "Of 771 people randomized, 769 received an assigned drug. At week 52, 152/383 vs 107/386 met the endoscopic improvement criterion.",
+    "clinical": "VARSITY reported 1.6 vs 2.2 people with serious infections per 100 patient-years. The C. difficile rates were 1.1 vs 0.6 and had no stated severity restriction. A US cohort found adjusted hazard ratios of 0.54 for all serious infections and 1.20 for serious gastrointestinal infections, with a wide interval for the latter.",
     "reading": "An overall estimate can be driven by events outside the organ under study. Different coding rules, treatment histories and follow-up periods change the counted outcome.",
     "boundary": "The trial and cohorts have different comparisons. The site-specific interval is wide. Overlapping US databases and incomplete clinical details limit inference across reports.",
     "related": [
@@ -8095,7 +8114,8 @@
       "reach2-pneumonia",
       "reach2-urinary",
       "gvhd-acute",
-      "spain-acute"
+      "spain-acute",
+      "reach2-sepsis"
     ],
     "terms": [
       "fn.limit-activation",
@@ -8106,9 +8126,9 @@
       "event.cmv-reported"
     ],
     "host": "In REACH2 more recipients met the initial and durable response criteria on ruxolitinib than on investigator-selected therapy. In both arms fewer met the durable endpoint.",
-    "clinical": "By day 28 the safety table combined CMV infection and reactivation in 39 of 152 versus 31 of 150 treated participants. Grade 3 or higher events occurred in 11 versus 12. Separate rows describe Epstein–Barr virus, pneumonia and urinary events. The Spanish series reported reactivation in 12 of 23 before treatment and 12 of 23 during treatment.",
+    "clinical": "By day 28 the safety table combined CMV infection and reactivation in 39 of 152 versus 31 of 150 treated participants. Grade 3 or higher events occurred in 11 versus 12. Grade 3 or higher Epstein–Barr virus events occurred in 0 vs 3 recipients and sepsis of those grades in 10 vs 5. The Spanish series reported reactivation in 12 of 23 before treatment and 12 of 23 during treatment.",
     "reading": "By day 28, the trial reports both control of inflammation and an infection outcome. Only the response figures here extend to day 56.",
-    "boundary": "Response used all 309 randomized recipients. Safety used 302 who received treatment. The groups do not identify which responders had an infection. A person can qualify for several adverse event rows. The two clinical series have different follow-up. The before and during counts cannot distinguish recurrence from a first recorded reactivation.",
+    "boundary": "Response used 309 of the 310 randomized recipients after one exclusion for missing consent. Safety used 302 who received treatment. The groups do not identify which responders had an infection. A person can qualify for several adverse event rows. The two clinical series have different follow-up. The before and during counts cannot distinguish recurrence from a first recorded reactivation.",
     "related": [
       "chronic-gvhd",
       "graft-source",
@@ -8268,7 +8288,10 @@
       "leap-other",
       "leap-uri",
       "leap-lri",
-      "leap-ge"
+      "leap-ge",
+      "leap-uri-pooled",
+      "leap-lri-pooled",
+      "leap-ge-pooled"
     ],
     "terms": [
       "fn.allergen",
@@ -8279,7 +8302,7 @@
       "mol.igg4"
     ],
     "host": "An infant prevention trial measured antibody profiles and clinical reactivity. Lower peanut allergy prevalence in the original consumption group persisted during a year of planned avoidance and into adolescence.",
-    "clinical": "The original LEAP safety report also counted respiratory and gastrointestinal illnesses during follow-up. More children had upper respiratory reports in the consumption group in both baseline strata. The lower respiratory counts did not follow the same pattern.",
+    "clinical": "The trial recorded upper respiratory events in 222/319 children assigned consumption and 187/321 assigned avoidance. They accounted for 470 and 337 reports. The lower respiratory comparison went in the other direction. The published safety ratios put avoidance first.",
     "reading": "The trial measured peanut allergy with a planned evaluation. It collected illnesses through adverse-event reporting. A durable difference in reactivity to peanut does not imply a general change in resistance to infection.",
     "boundary": "The safety counts and age-five allergy analysis have different denominators. Multiple categories were recorded, with repeated episodes and no requirement for microbiological confirmation. Follow-up into adolescence depended on who returned.",
     "related": [
@@ -8301,7 +8324,8 @@
       "poised-late",
       "poised-basophils",
       "palisade-uri",
-      "palisade-ge"
+      "palisade-ge",
+      "palisade-viral"
     ],
     "terms": [
       "fn.allergen",
@@ -8311,7 +8335,7 @@
       "read.ofc",
       "cell.basophil"
     ],
-    "host": "More participants passed a supervised food challenge during treatment than on placebo. In the withdrawal trial, the fraction passing declined over time. Baseline basophil responses were only modestly informative.",
+    "host": "PALISADE assessed clinical response during treatment. In POISED, 51/60 vs 29/35 passed before withdrawal or continued lower exposure. A year later 8/60 vs 13/35 passed. A correction notice for POISED remains unresolved.",
     "clinical": "During the PALISADE treatment trial, the registry recorded nonserious upper respiratory illnesses and gastroenteritis by age. The separate withdrawal study assessed the duration of clinical nonreactivity.",
     "reading": "Treatment-related desensitization and sustained nonreactivity after stopping require different follow-up. Respiratory illness recorded during treatment cannot tell us who retained tolerance after withdrawal.",
     "boundary": "The trials used different challenge thresholds, populations and schedules. These were medically supervised trials and do not establish safety of exposure outside study care.",
@@ -8989,7 +9013,8 @@
       "hae-attacks",
       "hae-respiratory",
       "hae-recombinant",
-      "hae-rhinitis"
+      "hae-rhinitis",
+      "hae-pooled"
     ],
     "terms": [
       "fn.protease-control",
@@ -8999,7 +9024,7 @@
       "pt.c1inh"
     ],
     "host": "An early study reported recovery of functional inhibitor levels. Two crossover trials documented fewer swelling attacks during replacement periods.",
-    "clinical": "The trial registries list few participants with respiratory adverse events. Several labels can apply to one episode, and the same people contributed to active and control periods.",
+    "clinical": "COMPACT reported nasopharyngitis in nine people during active periods and six during placebo periods. The second trial used shorter periods and smaller safety groups. The same people could contribute to several periods.",
     "reading": "The biochemical and clinical observations explain why an episode of swelling should have its own outcome definition. Registry event tables permit separate inspection of respiratory complaints.",
     "boundary": "C1 inhibitor regulates multiple plasma systems. A change in C4 does not establish which mediator changed swelling. The adverse-event listings support neither a comparative infection estimate nor a conclusion about absence of unlisted events.",
     "related": [

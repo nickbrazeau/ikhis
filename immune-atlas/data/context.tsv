@@ -1948,3 +1948,27 @@ nav-severe	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	
 adrn-lesion-series	Assigned treatment or comparison	Organ function	Skin	-	-	-	-	-
 adrn-burden-series	Assigned treatment or comparison	Organism or burden	Skin	-	-	-	-	-
 explore-mean	Assigned treatment or comparison	Symptoms or reactivity	Skin	-	-	-	-	-
+pnh-airway	-	-	Airway	New event	Clinical assessment	Syndrome without specified cause	Therapy or care strategy	One series or uncontrolled exposure
+pnh-interval	-	-	Clinical follow-up	Any infection	Clinical assessment	Broad infection grouping	Timing uncertain	Marker association
+triumph-free	Assigned treatment or comparison	Clinical decision or exposure	Blood or serum	-	-	-	-	-
+triumph-airway	-	-	Clinical follow-up	New event	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+triumph-infections	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+triumph-serious	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+pegasus-grouped	-	-	Clinical follow-up	New event	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+pegasus-any	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+alpha-c3-visits	Assigned treatment or comparison	Cell state or expression	Blood or serum	-	-	-	-	-
+alpha-ldh	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+reach2-sepsis	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+pegasus-all-values	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+pegasus-viral	-	-	Clinical follow-up	New event	Trial adverse event	Viral	Therapy or care strategy	Randomized groups
+apply-missing	Assigned treatment or comparison	Response classification	Blood with paired assessment	-	-	-	-	-
+appoint-local	Assigned treatment or comparison	Model or inferred quantity	Blood with paired assessment	-	-	-	-	-
+appoint-missing	Assigned treatment or comparison	Response classification	Blood with paired assessment	-	-	-	-	-
+appoint-core	-	-	Clinical follow-up	New event	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	One series or uncontrolled exposure
+hae-pooled	-	-	Airway	Symptomatic illness	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Crossover periods
+varsity-cdi	-	-	Intestine	Burden or frequency	Trial adverse event	Bacterial	Therapy or care strategy	Randomized groups
+varsity-hz	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Viral	Therapy or care strategy	Randomized groups
+leap-uri-pooled	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+leap-lri-pooled	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+leap-ge-pooled	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+palisade-viral	-	-	Clinical follow-up	Any infection	Trial adverse event	Viral	Therapy or care strategy	Randomized groups

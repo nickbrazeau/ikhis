@@ -1088,8 +1088,27 @@
     "pmc": "",
     "id": "16990386",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16990386/",
-    "access": "Article and table excerpts",
-    "reading": "https://www.nejm.org/doi/full/10.1056/NEJMoa061648"
+    "access": "Article and tables",
+    "reading": "https://www.nejm.org/doi/full/10.1056/NEJMoa061648",
+    "catalog_note": "The trial planned for 75 participants, the number in the registry enrollment field. It randomized 87 across the two groups. All 87 entered the primary analysis. Table 4 lists one serious event of streptococcal bacteremia with eculizumab. The FDA clinical review agrees in Table 21 but gives a different total in Table 22.",
+    "checks": [
+      {
+        "label": "Journal article in the US patent office record, Tables 1, 2 and 4",
+        "url": "https://ptacts.uspto.gov/ptacts/public-informations/petitions/1524082/download-documents?artifactId=-lm-Wqmr3n7k66LV5XN4_583aNXffos2ys6fyFosdeHCS1H_GJNtoiQ"
+      },
+      {
+        "label": "FDA, primary and secondary endpoints, Tables 9–13, pp. 40–42",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=69"
+      },
+      {
+        "label": "FDA, Table 18, upper respiratory event counts, p. 68",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=97"
+      },
+      {
+        "label": "FDA, serious adverse events, Tables 21 and 22 disagree",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=91"
+      }
+    ]
   },
   {
     "title": "Serum antibody decay in adults following natural respiratory syncytial virus infection.",
@@ -3667,8 +3686,15 @@
     "pmc": "",
     "id": "25477495",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25477495/",
-    "access": "Article and table excerpts",
-    "reading": "https://ashpublications.org/blood/article-pdf/125/5/775/1388132/775.pdf#page=4"
+    "access": "Article and tables",
+    "reading": "https://ashpublications.org/blood/article-pdf/125/5/775/1388132/775.pdf#page=4",
+    "catalog_note": "The primary report follows 22 treated adults aged 21–72 years. The blood analyses use repeated measurements after at least six months of therapy. The paper separately reports the number of people with an upper respiratory illness and a comparison of infections between visits.",
+    "checks": [
+      {
+        "label": "Full article, Patients and Results, pp. 776 and 778",
+        "url": "https://www.researchgate.net/publication/269172056_Assessing_complement_blockade_in_patients_with_paroxysmal_nocturnal_hemoglobinuria_receiving_eculizumab"
+      }
+    ]
   },
   {
     "title": "Serial characterisation of monocyte and neutrophil function after lung resection.",
@@ -3786,7 +3812,14 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/25705822/",
     "access": "Article and tables",
     "notice": "The journal corrected the units used in converting peanut-specific IgG4 and the expression for the IgG4 to IgE ratio in the Figure 3 legend. The atlas reports the direction of change. Clinical allergy counts in Figure 2 also agree with the registry.",
-    "notice_url": "https://www.nejm.org/doi/10.1056/NEJMx150044"
+    "notice_url": "https://www.nejm.org/doi/10.1056/NEJMx150044",
+    "checks": [
+      {
+        "label": "LEAP appendix, Table S7 for serious events and S8 for participant and event comparisons",
+        "url": "https://www.nejm.org/doi/suppl/10.1056/NEJMoa1414850/suppl_file/nejmoa1414850_appendix.pdf#page=21"
+      }
+    ],
+    "catalog_note": "Table S8 compares avoidance with consumption, in that order, across baseline strata. The US registry displays nonserious and serious events separately. The same child can enter both categories."
   },
   {
     "title": "Impaired Antibody-mediated Protection and Defective IgA B-Cell Memory in Experimental Infection of Adults with Respiratory Syncytial Virus.",
@@ -4814,7 +4847,22 @@
     "id": "28328347",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28328347/",
     "access": "Article and tables",
-    "reading": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1613627"
+    "reading": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1613627",
+    "checks": [
+      {
+        "label": "FDA review of study 3001, Tables 1 and 4, treatment sequences and available periods",
+        "url": "https://www.fda.gov/media/106380/download"
+      },
+      {
+        "label": "EU results, paired treatment sequences and respiratory adverse events",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-000916-10/results"
+      },
+      {
+        "label": "Published article at Scientia, Table 3 and footnote, p. 8",
+        "url": "https://scientiasalut.gencat.cat/bitstream/handle/11351/3846/prevention%20_hereditary_angioedema_attacks_subcutaneous_c1_inhibitor_2017.pdf?isAllowed=y&sequence=1#page=8"
+      }
+    ],
+    "catalog_note": "COMPACT used the higher placebo volume with the lower active dose and the lower placebo volume with the higher active dose. Table 2 separates the sequences. Table 3 pools placebo periods for safety. The trial enrolled people aged 12–72. Eight withdrew during the first period, leaving 82 who crossed over, with three later withdrawals. See FDA Table 3 and section 6.1.10.1.3."
   },
   {
     "title": "Two Doses of Inactivated Influenza Vaccine Improve Immune Response in Solid Organ Transplant Recipients: Results of TRANSGRIPE 1-2, a Randomized Controlled Clinical Trial.",
@@ -5046,7 +5094,17 @@
     "pmc": "",
     "id": "28754491",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28754491/",
-    "access": "Article results"
+    "access": "Article results",
+    "checks": [
+      {
+        "label": "Riedl et al., ACAAI 2016, participant flow, attack counts and adverse events, slides 8, 9 and 12",
+        "url": "https://www.pharming.com/sites/default/files/imce/Press%20releases/rhC1INH-prophylaxis-ACAAI-presentation.14.11.16.pdf"
+      },
+      {
+        "label": "Trial results, first outcome, means and 95% intervals per 28 days",
+        "url": "https://clinicaltrials.gov/study/NCT02247739?tab=results"
+      }
+    ]
   },
   {
     "title": "Sirolimus Associated with Tacrolimus at Low Doses in Elderly Kidney Transplant Patients: A Prospective Randomized Controlled Trial.",
@@ -5842,7 +5900,17 @@
     "id": "30449234",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30449234/",
     "access": "Article and tables",
-    "reading": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1812856"
+    "reading": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1812856",
+    "checks": [
+      {
+        "label": "EU results, participant flow and pediatric safety, participants and occurrences",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-004257-41/results"
+      },
+      {
+        "label": "FDA clinical review, Table 16, overall results among treated children",
+        "url": "https://www.fda.gov/media/135488/download#page=39"
+      }
+    ]
   },
   {
     "title": "Precise tracking of vaccine-responding T cell clones reveals convergent and personalized response in identical twins.",
@@ -6254,7 +6322,14 @@
     "access": "Article and tables",
     "notice": "An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/32771105/",
-    "pending_correction": true
+    "pending_correction": true,
+    "checks": [
+      {
+        "label": "POISED registry, outcomes 1 and 2, counts at weeks 117 and 130",
+        "url": "https://clinicaltrials.gov/study/NCT02103270?tab=results"
+      }
+    ],
+    "catalog_note": "The registry also confirms the continued-exposure arm and week 130 counts. The crude week 156 odds ratio from the counts differs from the value in Table 2. The atlas retains the counts and reported P value. Whether the correction concerns this row is unknown."
   },
   {
     "title": "Vedolizumab versus Adalimumab for Moderate-to-Severe Ulcerative Colitis.",
@@ -6266,7 +6341,18 @@
     "id": "31553834",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31553834/",
     "access": "Article and tables",
-    "reading": "https://publicatio.bibl.u-szeged.hu/19396/1/30999815_Sandsetal.VedolizumabvsadalimumabformoderatetosevereUC.pdf"
+    "reading": "https://publicatio.bibl.u-szeged.hu/19396/1/30999815_Sandsetal.VedolizumabvsadalimumabformoderatetosevereUC.pdf",
+    "checks": [
+      {
+        "label": "EU results, participant flow and separate serious-event terms for colitis and infection",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000939-33/results"
+      },
+      {
+        "label": "US register, participant flow and precise P values for all three efficacy contrasts",
+        "url": "https://clinicaltrials.gov/study/NCT02497469?tab=results"
+      }
+    ],
+    "catalog_note": "VARSITY randomized 385 and 386 people. Two in the first group received no trial treatment. The efficacy and safety analyses start with 383 and 386. Figure 1 gives endpoint counts and adjusted contrasts. Table 2 defines the exposure-adjusted rate in terms of affected people."
   },
   {
     "title": "Effect of daratumumab on normal plasma cells, polyclonal immunoglobulin levels, and vaccination responses in extensively pre-treated multiple myeloma patients.",
@@ -6718,14 +6804,19 @@
     "pmc": "",
     "id": "32320566",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32320566/",
-    "access": "Article and table excerpts",
+    "access": "Article and tables",
     "reading": "https://www.nejm.org/doi/full/10.1056/NEJMoa1917635",
     "checks": [
       {
         "label": "Safety population and definitions",
         "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9"
+      },
+      {
+        "label": "Published article held at the University of Brescia, Figure 2 and Table 2",
+        "url": "https://iris.unibs.it/bitstream/11379/531211/2/nejmoa1917635.pdf"
       }
-    ]
+    ],
+    "catalog_note": "REACH2 Figure 1 records 310 randomized and one excluded from all analyses because written consent was missing. The Results text describes the remaining 309. Safety analysis included 302 treated participants. Table 2 includes three control recipients with grade 3 or higher Epstein–Barr virus events. This corrects an earlier atlas transcription of that cell as zero."
   },
   {
     "title": "Persistence of Varicella-Zoster Virus-Specific Plasma Cells in Adult Human Bone Marrow following Childhood Vaccination.",
@@ -7365,15 +7456,23 @@
     "pmc": "",
     "id": "33730455",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33730455/",
-    "access": "Abstract and regulatory review",
-    "reading": "https://www.ncbi.nlm.nih.gov/books/NBK594399/table/t14a/",
+    "access": "Article and tables",
+    "reading": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2029073",
     "notice": "The 2024 correction fixes the last author’s surname and initials in print. Trial results are unchanged.",
     "notice_url": "https://www.nejm.org/doi/full/10.1056/NEJMx240003",
-    "catalog_note": "Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study. PEGASUS took place in 11 countries.",
+    "catalog_note": "Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study. PEGASUS took place in 11 countries. Figure 2B gives two adjusted estimates according to the handling of transfusions. The sponsor submission to the Danish Medicines Council, Tables 8–10, gives the corresponding raw summaries. Table 2 lists a viral respiratory diagnosis. It is distinct from both the unqualified registry term and the FDA grouping.",
     "checks": [
       {
         "label": "NIHR assessment of PEGASUS, trial setting",
         "url": "https://njl-admin.nihr.ac.uk/document/download/2039855#page=30"
+      },
+      {
+        "label": "CADTH review, Table 14, participant disposition and stratified difference",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK594399/table/t14a/"
+      },
+      {
+        "label": "Danish Medicines Council dossier, Tables 8–10, pp. 30–31",
+        "url": "https://filer.medicinraadet.dk/media/v1clyouo/bilag-til-medicinradets-anbefaling-vedr-pegcetacoplan-til-pnh-vers-3-0-xx.pdf#page=34"
       }
     ]
   },
@@ -8050,16 +8149,21 @@
     "pmc": "",
     "id": "35120656",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35120656/",
-    "access": "Abstract and registry results",
+    "access": "Article and tables",
     "notice": "The correction adds the STARDUST study group to the byline. It does not revise outcome counts.",
-    "catalog_note": "The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.",
+    "catalog_note": "The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions. The institutional copy is a journal proof with editorial queries. Its discussion of participant flow reports that ten people assigned at week 16 did not meet the initial response threshold on later verification. The analysis retained the randomized groups. The trial registration confirms the analysis totals.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/35278403/",
     "checks": [
       {
         "label": "Endoscopy and adverse events",
         "url": "https://clinicaltrials.gov/study/NCT03107793?tab=results"
+      },
+      {
+        "label": "European results, response under different missing-data rules, ulcers and safety",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-002918-43/results"
       }
-    ]
+    ],
+    "reading": "https://lirias.kuleuven.be/retrieve/7932bcc7-1faa-4a13-8692-138c2d74575a"
   },
   {
     "title": "Evaluation of Specific Antibody Responses in Patients with Selective IgA Deficiency and Ataxia Telangiectasia.",
@@ -9500,6 +9604,10 @@
       {
         "label": "Interim and full efficacy analyses",
         "url": "https://clinicaltrials.gov/study/NCT04469465?tab=results"
+      },
+      {
+        "label": "ALPHA final report, synopsis p. 4, interim and final analysis sets",
+        "url": "https://s3.amazonaws.com/ctr-med-7111/ALXN2040-PNH-301/5f3bdb66-e572-42a3-9aff-2abeca73c5f3/8b1e9e9b-49a5-4919-bae6-482bac8dbdc3/Synopsis_-_ALXN2040-PNH-301_Final_CSR_Redacted-v1.pdf#page=4"
       }
     ]
   },
@@ -10280,7 +10388,22 @@
     "id": "39700502",
     "url": "https://pubmed.ncbi.nlm.nih.gov/39700502/",
     "access": "Article and tables",
-    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11867134/"
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11867134/",
+    "checks": [
+      {
+        "label": "Supplementary Figure S3, observed results by visit",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11867134.1/BLOOD_BLD-2024-026299-mmc1.pdf#page=3"
+      },
+      {
+        "label": "Final study report, synopsis pp. 10–12, exposure and blood measures",
+        "url": "https://s3.amazonaws.com/ctr-med-7111/ALXN2040-PNH-301/5f3bdb66-e572-42a3-9aff-2abeca73c5f3/8b1e9e9b-49a5-4919-bae6-482bac8dbdc3/Synopsis_-_ALXN2040-PNH-301_Final_CSR_Redacted-v1.pdf#page=10"
+      },
+      {
+        "label": "ALPHA registry results and safety windows",
+        "url": "https://clinicaltrials.gov/study/NCT04469465?tab=results"
+      }
+    ],
+    "catalog_note": "The paper gives 508 days as median treatment duration. The final sponsor synopsis, p. 10, gives median exposure of 505 days. The range is 44–785 days in both, with the same 22 March 2024 cutoff. No reason for the discrepancy was established. A general statement below Table 2 conflicts with the LDH row and the sponsor report. We retain the row-specific statistics."
   },
   {
     "title": "Spatiotemporal single-cell roadmap of human skin wound healing.",
@@ -11915,7 +12038,13 @@
     "year": "",
     "doi": "",
     "pmc": "",
-    "access": "Registry results"
+    "access": "Registry results",
+    "checks": [
+      {
+        "label": "LEAP appendix, Table S7 for serious events and S8 for participant and event comparisons",
+        "url": "https://www.nejm.org/doi/suppl/10.1056/NEJMoa1414850/suppl_file/nejmoa1414850_appendix.pdf#page=21"
+      }
+    ]
   },
   {
     "id": "NCT00574288",
@@ -12053,7 +12182,21 @@
     "url": "https://clinicaltrials.gov/study/NCT01912456?tab=results",
     "doi": "",
     "pmc": "",
-    "catalog_note": "The baseline table reports enrollment in ten countries. This describes the trial as a whole. Individual analyses may use smaller groups."
+    "catalog_note": "The baseline table reports enrollment in ten countries. This describes the trial as a whole. Individual analyses may use smaller groups. The group titles describe volume. The order of the sequences in the article and the FDA review corrects a previous reversal of the two placebo denominators here.",
+    "checks": [
+      {
+        "label": "FDA review of study 3001, Tables 1 and 4, treatment sequences and available periods",
+        "url": "https://www.fda.gov/media/106380/download"
+      },
+      {
+        "label": "Longhurst et al., treatment sequence and pooled safety table",
+        "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1613627"
+      },
+      {
+        "label": "EU results, paired treatment sequences and respiratory adverse events",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-000916-10/results"
+      }
+    ]
   },
   {
     "id": "NCT01950819",
@@ -12184,7 +12327,13 @@
     "url": "https://clinicaltrials.gov/study/NCT02247739?tab=results",
     "doi": "",
     "pmc": "",
-    "catalog_note": "The baseline table reports enrollment in eight countries. This describes the trial as a whole. Individual analyses may use smaller groups."
+    "catalog_note": "The baseline table reports enrollment in eight countries. This describes the trial as a whole. Individual analyses may use smaller groups.",
+    "checks": [
+      {
+        "label": "Riedl et al., ACAAI 2016, participant flow, attack counts and adverse events, slides 8, 9 and 12",
+        "url": "https://www.pharming.com/sites/default/files/imce/Press%20releases/rhC1INH-prophylaxis-ACAAI-presentation.14.11.16.pdf"
+      }
+    ]
   },
   {
     "id": "NCT02497469",
@@ -12196,7 +12345,17 @@
     "access": "Registry results",
     "doi": "",
     "pmc": "",
-    "catalog_note": "The baseline table reports enrollment in multiple countries and regions. This describes the trial as a whole. Individual analyses may use smaller groups."
+    "catalog_note": "The baseline table reports enrollment in multiple countries and regions. This describes the trial as a whole. Individual analyses may use smaller groups.",
+    "checks": [
+      {
+        "label": "EU results, participant flow and separate serious-event terms for colitis and infection",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000939-33/results"
+      },
+      {
+        "label": "Sands et al., Figure 1 and Table 2 for the treated groups",
+        "url": "https://publicatio.bibl.u-szeged.hu/19396/1/30999815_Sandsetal.VedolizumabvsadalimumabformoderatetosevereUC.pdf"
+      }
+    ]
   },
   {
     "id": "NCT02635776",
@@ -12207,7 +12366,13 @@
     "year": "",
     "doi": "",
     "pmc": "",
-    "access": "Registry results"
+    "access": "Registry results",
+    "checks": [
+      {
+        "label": "EU results, participant flow and pediatric safety, participants and occurrences",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-004257-41/results"
+      }
+    ]
   },
   {
     "id": "NCT02730299",
@@ -12259,7 +12424,17 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results",
-    "catalog_note": "The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct. The baseline table reports enrollment in twelve countries. This describes the trial as a whole. Individual analyses may use smaller groups."
+    "catalog_note": "The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct. The baseline table reports enrollment in twelve countries. This describes the trial as a whole. Individual analyses may use smaller groups.",
+    "checks": [
+      {
+        "label": "European results, response under different missing-data rules, ulcers and safety",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-002918-43/results"
+      },
+      {
+        "label": "Study proof, Figures 2–3 and Table 3",
+        "url": "https://lirias.kuleuven.be/retrieve/7932bcc7-1faa-4a13-8692-138c2d74575a"
+      }
+    ]
   },
   {
     "id": "NCT03112603",
@@ -12371,11 +12546,31 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results",
-    "catalog_note": "PEGASUS took place in 11 countries.",
+    "catalog_note": "PEGASUS took place in 11 countries. FDA Tables 76–78 treat observations after transfusion or withdrawal as missing. The randomized denominators are distinct from observed values at week 16. Table 27 groups related upper respiratory terms across levels of seriousness.",
     "checks": [
       {
         "label": "NIHR assessment of PEGASUS, trial setting",
         "url": "https://njl-admin.nihr.ac.uk/document/download/2039855#page=30"
+      },
+      {
+        "label": "FDA Tables 76–77, hemoglobin and reticulocyte counts at week 16",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=143"
+      },
+      {
+        "label": "FDA Table 78, lactate dehydrogenase at week 16",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=145"
+      },
+      {
+        "label": "FDA Table 27, broader grouping of respiratory events",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=73"
+      },
+      {
+        "label": "Trial article, Figure 2B, primary and supportive treatment comparisons",
+        "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2029073#page=5"
+      },
+      {
+        "label": "Week 16 observed measurements and model denominators, Tables 8 and 9",
+        "url": "https://filer.medicinraadet.dk/media/v1clyouo/bilag-til-medicinradets-anbefaling-vedr-pegcetacoplan-til-pnh-vers-3-0-xx.pdf#page=34"
       }
     ]
   },
@@ -12526,11 +12721,23 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results",
-    "catalog_note": "The FDA review lists study centers in 18 countries. The number of listed centers is not a count of participants or of centers contributing to any particular outcome.",
+    "catalog_note": "The FDA review lists study centers in 18 countries. The number of listed centers is not a count of participants or of centers contributing to any particular outcome. The final efficacy population was 86. Different outcomes have smaller analysis groups. Figure S3 in the final publication shows how many participants contributed each observed percentage at each visit.",
     "checks": [
       {
         "label": "FDA integrated review, ALPHA trial summary",
         "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218037Orig1s000IntegratedR.pdf#page=32"
+      },
+      {
+        "label": "Final study report, synopsis pp. 10–11, between-group differences",
+        "url": "https://s3.amazonaws.com/ctr-med-7111/ALXN2040-PNH-301/5f3bdb66-e572-42a3-9aff-2abeca73c5f3/8b1e9e9b-49a5-4919-bae6-482bac8dbdc3/Synopsis_-_ALXN2040-PNH-301_Final_CSR_Redacted-v1.pdf#page=10"
+      },
+      {
+        "label": "Supplementary Figure S3, participant counts and unadjusted means",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11867134.1/BLOOD_BLD-2024-026299-mmc1.pdf#page=3"
+      },
+      {
+        "label": "Final article, Table 2, week 12 outcomes and sample sizes",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11867134/#tbl2"
       }
     ]
   },
@@ -12548,7 +12755,22 @@
     "checks": [
       {
         "label": "Iptacopan trial report, study populations",
-        "url": "https://doi.org/10.1056/NEJMoa2308695"
+        "url": "https://doi.org/10.1056/NEJMoa2308695",
+        "results": []
+      },
+      {
+        "label": "FDA Tables 10 and 12, adjusted estimates and alternative assumptions",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=68",
+        "results": [
+          "apply-estimate"
+        ]
+      },
+      {
+        "label": "FDA Table 30, all treatment-emergent reports by term",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=106",
+        "results": [
+          "apply-airway"
+        ]
       }
     ]
   },
@@ -12577,7 +12799,22 @@
     "checks": [
       {
         "label": "Iptacopan trial report, study populations",
-        "url": "https://doi.org/10.1056/NEJMoa2308695"
+        "url": "https://doi.org/10.1056/NEJMoa2308695",
+        "results": []
+      },
+      {
+        "label": "FDA Table 19, primary analysis and sensitivity to missing values",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=84",
+        "results": [
+          "appoint-estimate"
+        ]
+      },
+      {
+        "label": "FDA Table 45, narrower time windows for the same preferred term",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=123",
+        "results": [
+          "appoint-airway"
+        ]
       }
     ]
   },
@@ -13193,6 +13430,97 @@
       {
         "label": "Parent report, Table 2 and statistical footnote",
         "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2034975#page=7"
+      }
+    ]
+  },
+  {
+    "id": "FDA-125166-MedR",
+    "title": "Eculizumab in paroxysmal nocturnal hemoglobinuria. Clinical review of BLA 125166, TRIUMPH results",
+    "author": "US FDA",
+    "journal": "Center for Drug Evaluation and Research",
+    "year": "2007",
+    "doi": "",
+    "pmc": "",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf",
+    "access": "Regulatory review",
+    "catalog_note": "The TRIUMPH analysis includes the 43 and 44 participants in Hillmen et al. Tables 21 and 22 disagree on serious infection in the active group. The article and the narrative in section 7.1.2 support Table 21. The conflicting entries cannot be treated as independent counts. Other studies in this review do not enter the comparison.",
+    "checks": [
+      {
+        "label": "Section 7.1.2, pp. 61–62, serious adverse events and Table 21",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=90"
+      },
+      {
+        "label": "Table 22, p. 70, infection count and severity",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=99"
+      },
+      {
+        "label": "Hillmen et al., Table 4, serious and frequent events",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa061648"
+      }
+    ]
+  },
+  {
+    "id": "FDA-215014-IntegratedR",
+    "title": "Pegcetacoplan in paroxysmal nocturnal hemoglobinuria. Integrated review of NDA 215014, PEGASUS results",
+    "author": "US FDA",
+    "journal": "Center for Drug Evaluation and Research",
+    "year": "2021",
+    "doi": "",
+    "pmc": "",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf",
+    "access": "Regulatory review",
+    "catalog_note": "APL2-302 is the trial also called PEGASUS. The reviewer groups related adverse event terms for Table 27. The registry reports individual nonserious terms and lists a joint treatment period before randomization. The blood outcome analyses exclude values following transfusion or withdrawal.",
+    "checks": [
+      {
+        "label": "Table 27, p. 59, participant counts and grouped terms",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=73"
+      },
+      {
+        "label": "Registry, outcomes and single adverse event terms",
+        "url": "https://clinicaltrials.gov/study/NCT03500549?tab=results"
+      }
+    ]
+  },
+  {
+    "id": "FDA-218276-IntegratedR",
+    "title": "Iptacopan for paroxysmal nocturnal hemoglobinuria. Integrated review of NDA 218276, APPLY-PNH and APPOINT-PNH",
+    "author": "US FDA",
+    "journal": "Center for Drug Evaluation and Research",
+    "year": "2023",
+    "doi": "",
+    "pmc": "",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf",
+    "access": "Regulatory review",
+    "catalog_note": "APPLY-PNH randomized participants already receiving C5 inhibition. APPOINT-PNH studied a different group without a concurrent comparator. The FDA requested analyses that count missing responses as failures. The registry estimates use different assumptions. The combined APPOINT safety period stops at the review cutoff.",
+    "checks": [
+      {
+        "label": "Tables 10–12, sponsor and FDA analyses for APPLY, pp. 48–49",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=68",
+        "results": [
+          "apply-missing"
+        ]
+      },
+      {
+        "label": "Table 19 and Figure 8, APPOINT sensitivity analyses, pp. 64–66",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=84",
+        "results": [
+          "appoint-local",
+          "appoint-missing"
+        ]
+      },
+      {
+        "label": "Table 24, duration of exposure in APPOINT, p. 77",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=97",
+        "results": [
+          "appoint-core"
+        ]
+      },
+      {
+        "label": "Table 45, APPOINT safety by period, pp. 103–104",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=123",
+        "results": [
+          "appoint-core"
+        ]
       }
     ]
   }

@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 1949 observations · 884 source records · 1146 terms
+286 questions across 12 families · 1973 observations · 887 source records · 1148 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 884 source records, 8 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 887 source records, 8 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -4746,26 +4746,30 @@ Related questions · [Prevention at different ages](#spleen-prevention) · [Resp
 
 **How does monitoring a treatment effect on red cells differ from monitoring infections during therapy?**
 
-**HOST** — Serial samples associated low hemolytic activity with lower LDH. A randomized trial in PNH found more stable hemoglobin without transfusion during active therapy.
+**HOST** — In one cohort of 22 adults, lower serum complement activity accompanied lower LDH. In TRIUMPH, 21 of 43 eculizumab recipients and none of 44 placebo recipients maintained hemoglobin above an individual threshold without transfusion.
 
-Evidence · [Functional hemolytic activity during treatment](EVIDENCE.md#pnh-activity) · [Hemoglobin stability without transfusion](EVIDENCE.md#pnh-stable) · [Cumulative lactate dehydrogenase over follow-up](EVIDENCE.md#pnh-damage)
+Evidence · [Functional hemolytic activity during treatment](EVIDENCE.md#pnh-activity) · [Hemoglobin stability without transfusion](EVIDENCE.md#pnh-stable) · [Cumulative lactate dehydrogenase over follow-up](EVIDENCE.md#pnh-damage) · [Transfusion independence during the randomized period](EVIDENCE.md#triumph-free)
 
-**PATHOGEN** — US case review describes meningococcal disease during therapy. A global safety database supplied estimated exposure time across clinical indications.
+**PATHOGEN** — TRIUMPH recorded at least one infection in 26 of 43 vs 28 of 44 participants. Two tables disagree on serious infection. The smaller cohort reported no clear association between activity and infection. A separate surveillance program counted meningococcal disease across indications.
 
-Evidence · [Documented meningococcal disease during treatment](EVIDENCE.md#c5-us-history) · [Reports of meningococcal infection during cumulative exposure](EVIDENCE.md#c5-global)
+Evidence · [Documented meningococcal disease during treatment](EVIDENCE.md#c5-us-history) · [Reports of meningococcal infection during cumulative exposure](EVIDENCE.md#c5-global) · [People diagnosed with an upper respiratory infection during follow-up](EVIDENCE.md#pnh-airway) · [Infections between visits according to serum complement activity](EVIDENCE.md#pnh-interval) · [Upper respiratory infection in the adverse event table](EVIDENCE.md#triumph-airway) · [People with any treatment-emergent infection in TRIUMPH](EVIDENCE.md#triumph-infections) · [Serious infection reports with discrepant counts in TRIUMPH](EVIDENCE.md#triumph-serious)
 
-**Two results in detail** · Different study labels
+**Two results in detail** · [Uncertain order](FOLLOWUP.md#pnh-ch50)
 
-- **HOST** · [Functional hemolytic activity during treatment](EVIDENCE.md#pnh-activity) · [Peffault de Latour 2015](SOURCES.md#25477495) · Article and table excerpts
-- **PATHOGEN** · [Reports of meningococcal infection during cumulative exposure](EVIDENCE.md#c5-global) · [Carrillo Infante 2025](SOURCES.md#40938812) · Article and tables
+- **HOST** · [Functional hemolytic activity during treatment](EVIDENCE.md#pnh-activity) · [Peffault de Latour 2015](SOURCES.md#25477495) · Article and tables
+- **PATHOGEN** · [Infections between visits according to serum complement activity](EVIDENCE.md#pnh-interval) · [Peffault de Latour 2015](SOURCES.md#25477495) · Article and tables
 
-Repeated samples from 22 people provided the activity measurements. Surveillance reports use exposure years and may capture different fractions of events in trials and routine care.
+The same 22 people contributed repeated measurements. The reported association with LDH was clearer than the comparison of infections between visits. The paper gives no effect size for the clinical comparison.
 
-**What would change this reading?** Linked measurements and consistently ascertained clinical follow-up in the same participants would distinguish a clinical association from different reporting systems.
+**What would change this reading?** Counts of people at risk and infections after each measurement, with allowances for repeated visits, would show how precisely a clinical association could be estimated.
 
-**Separate studies** — The randomized comparison establishes an effect on a specified red cell outcome. Safety reports characterize observed disease, with a different denominator and different underlying illnesses.
+Shared study labels · PMID-25477495 · TRIUMPH-PNH
 
-**Limits** — A rate of reports per exposure year cannot be read as a causal risk difference. The sources may overlap, and these summaries do not estimate protection from vaccination.
+Follow-up · [Serum activity and infections between visits](FOLLOWUP.md#pnh-ch50) · [Hemoglobin stability and infection reports in the same trial](FOLLOWUP.md#triumph-groups)
+
+**Shared trial** — The trial compares assigned treatments. The cohort asks whether variation in a marker during treatment tracks illness. A reporting rate from surveillance uses a third denominator, total exposure time.
+
+**Limits** — The trial gives no person-level analysis of response and infection. The cohort does not establish the order of the measurement and each event. The surveillance series can overlap and cannot provide an untreated comparison.
 
 Dictionary · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Complement C5](DICTIONARY.md#mol.c5) · [Total hemolytic complement activity](DICTIONARY.md#read.ch50) · [Lactate dehydrogenase](DICTIONARY.md#read.ldh) · [Meningococcal disease](DICTIONARY.md#event.meningococcal) · [Complete the terminal complement response](DICTIONARY.md#fn.terminal-complement)
 
@@ -4780,11 +4784,11 @@ Related questions · [Complement during dialysis](#complement-circulation) · [C
 
 **HOST** — In three selected patients with normal LDH, labeled cells disappeared early and signal accumulated over the liver and spleen. In PEGASUS, treatment groups separated clearly on hemoglobin and reticulocyte count. The LDH difference was imprecise.
 
-Evidence · [C3 on red cells with the PNH phenotype](EVIDENCE.md#pnh-coating) · [Survival of labeled red cells and location of excess signal](EVIDENCE.md#pnh-survival) · [Change in hemoglobin](EVIDENCE.md#pegasus-hgb) · [Change in absolute reticulocyte count](EVIDENCE.md#pegasus-reticulocytes) · [Change in LDH](EVIDENCE.md#pegasus-ldh) · [Trial-defined transfusion avoidance](EVIDENCE.md#pegasus-transfusion)
+Evidence · [C3 on red cells with the PNH phenotype](EVIDENCE.md#pnh-coating) · [Survival of labeled red cells and location of excess signal](EVIDENCE.md#pnh-survival) · [Change in hemoglobin](EVIDENCE.md#pegasus-hgb) · [Change in absolute reticulocyte count](EVIDENCE.md#pegasus-reticulocytes) · [Change in LDH](EVIDENCE.md#pegasus-ldh) · [Trial-defined transfusion avoidance](EVIDENCE.md#pegasus-transfusion) · [Change in hemoglobin including measurements after transfusion](EVIDENCE.md#pegasus-all-values)
 
-**PATHOGEN** — The same trial recorded one participant in each arm with the selected respiratory event during the controlled period. The respiratory report supplies no test of whether red-cell clearance is associated with infection.
+**PATHOGEN** — In PEGASUS one person per group had the unqualified nonserious upper respiratory term, and two per group had the viral term. The FDA grouping included 6 of 41 vs 5 of 39. These categories can overlap.
 
-Evidence · [Participants with a nonserious upper respiratory infection report](EVIDENCE.md#pegasus-airway)
+Evidence · [Participants with a nonserious upper respiratory infection report](EVIDENCE.md#pegasus-airway) · [People in a grouped upper respiratory infection category](EVIDENCE.md#pegasus-grouped) · [Participants with any infection recorded during the randomized phase](EVIDENCE.md#pegasus-any) · [Participants with the viral upper respiratory infection term](EVIDENCE.md#pegasus-viral)
 
 **Two results in detail** · Different study labels
 
@@ -4799,7 +4803,9 @@ The tracer result came from three people with an incomplete response. The respir
 
 Shared study labels · PEGASUS-PNH
 
-**Related observations** — A surface mark, the location of labeled material and a serum enzyme describe different parts of red cell loss. The trial quantifies a treatment contrast in patients with residual anemia.
+Follow-up · [Who remained observable after transfusion?](FOLLOWUP.md#pegasus-period)
+
+**Shared trial** — The tracer study describes where labeled cells went. The randomized comparison addresses blood measures and illness in a different group. The hemoglobin contrast was 3.84 g/dL after censoring at transfusion and 2.69 g/dL when later readings were retained.
 
 **Limits** — Three tracer studies cannot establish how often this mechanism operates. The trial did not randomize C3 coating itself or estimate a link from red cell survival to infection.
 
@@ -4814,15 +4820,15 @@ Related questions · [Terminal complement and red cell injury](#terminal-complem
 
 **When two blood measures change together, which clinical comparison was actually randomized?**
 
-**HOST** — Across 12 weeks of ALPHA, the group receiving add-on treatment had a larger hemoglobin increase and a larger fall in red cell C3 deposition. The assays have different evaluable populations.
+**HOST** — Across 12 weeks of ALPHA, the add-on group showed a larger hemoglobin increase and a larger fall in the percentage of red cells with C3. The LDH comparison remained inconclusive. The measurements have different denominators.
 
-Evidence · [Change in hemoglobin](EVIDENCE.md#alpha-interim) · [Change in hemoglobin](EVIDENCE.md#alpha-blood) · [Change in the percentage with detectable C3 fragments on type III PNH red cells](EVIDENCE.md#alpha-c3)
+Evidence · [Change in hemoglobin](EVIDENCE.md#alpha-interim) · [Change in hemoglobin](EVIDENCE.md#alpha-blood) · [Change in the percentage with detectable C3 fragments on type III PNH red cells](EVIDENCE.md#alpha-c3) · [Type III red cells with surface C3 by visit](EVIDENCE.md#alpha-c3-visits) · [Change in serum lactate dehydrogenase](EVIDENCE.md#alpha-ldh)
 
 **PATHOGEN** — The initial safety comparison covered 86 people, with four participants reporting the selected urinary event. The later report counts 84 people ever exposed to active treatment.
 
 Evidence · [Participants with a nonserious urinary tract infection report](EVIDENCE.md#alpha-uti) · [Patients and reports of urinary tract infection](EVIDENCE.md#alpha-extension)
 
-**Two results in detail** · Same study
+**Two results in detail** · [Group results only](FOLLOWUP.md#alpha-early)
 
 - **HOST** · [Change in the percentage with detectable C3 fragments on type III PNH red cells](EVIDENCE.md#alpha-c3) · [ALPHA](SOURCES.md#nct04469465) · Registry results
 - **PATHOGEN** · [Participants with a nonserious urinary tract infection report](EVIDENCE.md#alpha-uti) · [ALPHA](SOURCES.md#nct04469465) · Registry results
@@ -4834,6 +4840,8 @@ The laboratory analysis omitted some people who contributed safety data. Nonseri
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · ALPHA-PNH
+
+Follow-up · [Blood results and urinary diagnoses during the first 12 weeks](FOLLOWUP.md#alpha-early)
 
 **Shared trial** — The first period compares adding a treatment to continuing shared care. That assignment did not select the background drug.
 
@@ -4850,28 +4858,30 @@ Related questions · [Red cell survival beyond a serum marker](#red-survival) ·
 
 **How can a study observe no responders in a group yet estimate a nonzero response probability?**
 
-**HOST** — APPLY reported 51 of 60 versus 0 of 35 responders. Its model included 62 versus 35 and estimated 82.3% versus 2.0%. APPOINT also reported a count and an estimate with different denominators.
+**HOST** — In APPLY, no control participant met the response definition. A fitted model estimated a 2.0% control response. A separate analysis counted missing measurements as failures and retained 0 of 35 controls. APPOINT had 31 observed responders among 33 evaluable or 40 enrolled.
 
-Evidence · [Hemoglobin increase of at least 2 g/dL without transfusion](EVIDENCE.md#apply-observed) · [Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion](EVIDENCE.md#apply-estimate) · [Hemoglobin increase of at least 2 g/dL without red cell transfusion](EVIDENCE.md#appoint-observed) · [Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion](EVIDENCE.md#appoint-estimate)
+Evidence · [Hemoglobin increase of at least 2 g/dL without transfusion](EVIDENCE.md#apply-observed) · [Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion](EVIDENCE.md#apply-estimate) · [Hemoglobin increase of at least 2 g/dL without red cell transfusion](EVIDENCE.md#appoint-observed) · [Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion](EVIDENCE.md#appoint-estimate) · [Hemoglobin response with missing measurements counted as failures](EVIDENCE.md#apply-missing) · [Sustained hemoglobin response including local laboratory measurements](EVIDENCE.md#appoint-local) · [Sustained hemoglobin response with seven missing outcomes assigned nonresponse](EVIDENCE.md#appoint-missing)
 
-**PATHOGEN** — APPLY reports upper respiratory events over the randomized 24 weeks. The single APPOINT safety group spans up to 48 weeks.
+**PATHOGEN** — At 24 weeks, upper respiratory infections were reported in 2 of 62 vs 3 of 35 in APPLY and 5 of 40 in APPOINT. The longer APPOINT registry listing covers up to 48 weeks.
 
-Evidence · [Participants with nonserious upper respiratory infection](EVIDENCE.md#apply-airway) · [Participants with nonserious upper respiratory infection](EVIDENCE.md#appoint-airway)
+Evidence · [Participants with nonserious upper respiratory infection](EVIDENCE.md#apply-airway) · [Participants with nonserious upper respiratory infection](EVIDENCE.md#appoint-airway) · [Upper respiratory infection through week 24 and through the extension cutoff](EVIDENCE.md#appoint-core)
 
-**Two results in detail** · Same study
+**Two results in detail** · [Group results only](FOLLOWUP.md#apply-period)
 
 - **HOST** · [Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion](EVIDENCE.md#apply-estimate) · [APPLY-PNH](SOURCES.md#nct04558918) · Registry results
 - **PATHOGEN** · [Participants with nonserious upper respiratory infection](EVIDENCE.md#apply-airway) · [APPLY-PNH](SOURCES.md#nct04558918) · Registry results
 
-The modeled response probability allows for incomplete observation. The respiratory table counts people actually reported with an event. A model estimate cannot be converted back into an observed responder count.
+A fitted probability can be above zero with no observed control responses. Only the switch group had missing outcomes. The safety table reports observed diagnoses.
 
-**What would change this reading?** Sensitivity to plausible alternative outcomes for participants with missing measurements would show how much the nonzero estimate depends on assumptions.
+**What would change this reading?** The FDA-requested analysis changed both the treatment of missing responses and the statistical method. A comparison changing one assumption at a time would separate their effects.
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · APPLY-PNH · APPOINT-PNH
 
-**Shared trial** — The modeled percentages are compatible with the observed counts because they answer a population question with assumptions about incomplete measurements. They are not extra observations.
+Follow-up · [Modeled response and observed diagnoses in APPLY](FOLLOWUP.md#apply-period) · [Different kinds of missingness in APPOINT](FOLLOWUP.md#appoint-period)
+
+**Shared trial** — The APPLY model smooths estimated probabilities, including in a group with no observed responses. Both incomplete assessments were in the switch group. In APPOINT, allowing local measurements supplied four additional evaluable results.
 
 **Limits** — Only the switch comparison was randomized. Previous treatment, endpoint rules and time observed all matter when reading the two studies together.
 
@@ -8803,7 +8813,7 @@ Read the comparisons · [Positive C. difficile tests split by symptoms](EVIDENCE
 
 The LEAP and GAP trials provide both immune measurements and adverse-event counts. The allergy endpoints relied on planned evaluations. A listed respiratory event can reflect a report without a diagnostic test, and several reports can concern one child.
 
-Read the comparisons · [Peanut allergy at age five, initially skin-test negative](EVIDENCE.md#leap-negative) · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri) · [Grass pollen antibodies and skin-test responses during and after treatment](EVIDENCE.md#gap-markers) · [Nonserious nasopharyngitis reports](EVIDENCE.md#gap-nose)
+Read the comparisons · [Peanut allergy at age five, initially skin-test negative](EVIDENCE.md#leap-negative) · [Children with an upper respiratory tract infection report in the nonserious listing](EVIDENCE.md#leap-uri) · [Grass pollen antibodies and skin-test responses during and after treatment](EVIDENCE.md#gap-markers) · [Nonserious nasopharyngitis reports](EVIDENCE.md#gap-nose)
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
@@ -8880,13 +8890,13 @@ Related questions · [Antigen display and recognition](#antigen-display) · [Res
 
 Evidence · [Early histologic remission under two scoring rules](EVIDENCE.md#varsity-early) · [Week 52 histologic remission, Geboes score below 2](EVIDENCE.md#p02-h2) · [Mayo endoscopic subscore 0 or 1](EVIDENCE.md#varsity-scope) · [Mucosal healing requiring histologic and endoscopic improvement](EVIDENCE.md#varsity-both) · [Clinical remission by the complete Mayo score](EVIDENCE.md#varsity-remission) · [Clinical remission after discontinuing oral corticosteroids](EVIDENCE.md#varsity-withdrawal)
 
-**PATHOGEN** — The trial reports how many people had an infection or infestation per 100 patient-years of exposure. The registry lists people with specific serious adverse events, including a single coded event in one group.
+**PATHOGEN** — The published rate counts people with an infection or infestation per 100 patient-years. The registry lists one affected person in the vedolizumab group for each of two serious C. difficile terms. Overlap is unknown.
 
 Evidence · [People with infections or infestations per unit of exposure](EVIDENCE.md#varsity-adverse) · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3)
 
 **Two results in detail** · Same study
 
-- **HOST** · [Clinical remission after discontinuing oral corticosteroids](EVIDENCE.md#varsity-withdrawal) · [VARSITY](SOURCES.md#nct02497469) · Registry results
+- **HOST** · [Clinical remission after discontinuing oral corticosteroids](EVIDENCE.md#varsity-withdrawal) · [Sands 2019](SOURCES.md#31553834) · Article and tables
 - **PATHOGEN** · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3) · [VARSITY](SOURCES.md#nct02497469) · Registry results
 
 Steroid-free remission applies to 230 people initially using oral steroids. Safety reporting includes all 769 treated participants. The remission estimate is imprecise, and the infection count cannot be assigned to responders.
@@ -8946,7 +8956,7 @@ Related questions · [Definitions of remission](#bowel-remission) · [What count
 
 **Does a large improvement in an endoscopic score mean all ulcers have disappeared?**
 
-**HOST** — In STARDUST, more people met the definition of endoscopic response than had no visible ulcers. In a separate trial in ulcerative colitis, the phrase mucosal healing required both microscopic and endoscopic improvement. STARDUST response proportions also changed with the handling of missing visits.
+**HOST** — A 50% improvement in the endoscopic score occurred in 38% vs 30% by the primary analysis. The result changed to 43% vs 32% after excluding early withdrawals and 40% vs 31% when carrying earlier observations forward. Absence of ulcers was less common. VARSITY applied a separate definition combining endoscopy and histology in ulcerative colitis.
 
 Evidence · [At least 50% improvement in SES-CD from baseline](EVIDENCE.md#stardust-response) · [Excluding early withdrawals for endoscopic response](EVIDENCE.md#stardust-observed) · [Last observation carried forward for endoscopic response](EVIDENCE.md#stardust-carried) · [No visible ulcer in any assessed ileal or colonic segment](EVIDENCE.md#stardust-ulcers) · [Mucosal healing requiring histologic and endoscopic improvement](EVIDENCE.md#varsity-both)
 
@@ -8954,10 +8964,10 @@ Evidence · [At least 50% improvement in SES-CD from baseline](EVIDENCE.md#stard
 
 Evidence · [Participants with treatment-emergent nasopharyngitis](EVIDENCE.md#stardust-respiratory)
 
-**Two results in detail** · Same study
+**Two results in detail** · [Group results only](FOLLOWUP.md#stardust-window)
 
 - **HOST** · [No visible ulcer in any assessed ileal or colonic segment](EVIDENCE.md#stardust-ulcers) · [STARDUST](SOURCES.md#nct03107793) · Registry results
-- **PATHOGEN** · [Participants with treatment-emergent nasopharyngitis](EVIDENCE.md#stardust-respiratory) · [Danese 2022](SOURCES.md#35120656) · Abstract and registry results
+- **PATHOGEN** · [Participants with treatment-emergent nasopharyngitis](EVIDENCE.md#stardust-respiratory) · [Danese 2022](SOURCES.md#35120656) · Article and tables
 
 Absence of ulcers was less frequent than a large fall in endoscopic score. The safety table lists 29 people in each group with nasopharyngitis, including 16 weeks before strategy assignment. It cannot link illness to residual ulcers.
 
@@ -8967,9 +8977,11 @@ Absence of ulcers was less frequent than a large fall in endoscopic score. The s
 
 Shared study labels · NCT03107793
 
+Follow-up · [Clinical reports before and after assignment of a monitoring strategy](FOLLOWUP.md#stardust-window)
+
 **Shared trial** — A fall of half in a score can leave visible lesions. A visually healed segment can still lack the tissue evidence required by another definition. Check the disease, site and scoring rule.
 
-**Limits** — Only early clinical responders entered the strategy comparison. Follow-up differed by design and both groups received the same drug. The trial cannot isolate an infection effect of that drug.
+**Limits** — The primary comparison prespecified how missing outcomes were counted. The two sensitivity analyses use the same trial. Selection at week 16 depended on recorded response and ten participants fell short on later review. Both groups received the same drug.
 
 Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intestinal-inflammation) · [Crohn's disease](DICTIONARY.md#is.crohns-disease) · [Ustekinumab (anti-IL-12/23)](DICTIONARY.md#pt.ustekinumab) · [Simple Endoscopic Score for Crohn’s Disease](DICTIONARY.md#read.ses-cd) · [Endoscopic absence of ulcers](DICTIONARY.md#read.crohn-ulcers) · [Mucosal healing, histologic plus endoscopic composite](DICTIONARY.md#hm.mucosal-healing-composite)
 
@@ -9014,17 +9026,17 @@ Related questions · [Definitions of remission](#bowel-remission) · [Immune cel
 
 **Does a result for all serious infections also describe illness in the intestine?**
 
-**HOST** — The randomized trial compared visible bowel inflammation under two active treatments. It also counted infection events across all sites.
+**HOST** — Of 771 people randomized, 769 received an assigned drug. At week 52, 152/383 vs 107/386 met the endoscopic improvement criterion.
 
 Evidence · [Mayo endoscopic subscore 0 or 1](EVIDENCE.md#varsity-scope)
 
-**PATHOGEN** — In one US cohort, the adjusted hazard ratio was 0.54 for all serious infections and 1.20 for gastrointestinal infections. The latter interval extended from 0.57 to 2.53. Swedish follow-up separated earlier and later admissions.
+**PATHOGEN** — VARSITY reported 1.6 vs 2.2 people with serious infections per 100 patient-years. The C. difficile rates were 1.1 vs 0.6 and had no stated severity restriction. A US cohort found adjusted hazard ratios of 0.54 for all serious infections and 1.20 for serious gastrointestinal infections, with a wide interval for the latter.
 
-Evidence · [People with infections or infestations per unit of exposure](EVIDENCE.md#varsity-adverse) · [Patients with a clostridial infection term, including the serious subset](EVIDENCE.md#gemini-clostridial) · [First C. difficile episode with a positive test and linked prescription](EVIDENCE.md#bowel-weighting) · [Serious infections overall and by site](EVIDENCE.md#bowel-coded) · [First serious infection by underlying bowel disease](EVIDENCE.md#bowel-multinational) · [Hospital infection diagnoses during matched treatment episodes](EVIDENCE.md#bowel-sweden)
+Evidence · [People with infections or infestations per unit of exposure](EVIDENCE.md#varsity-adverse) · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3) · [Patients with a clostridial infection term, including the serious subset](EVIDENCE.md#gemini-clostridial) · [First C. difficile episode with a positive test and linked prescription](EVIDENCE.md#bowel-weighting) · [Serious infections overall and by site](EVIDENCE.md#bowel-coded) · [First serious infection by underlying bowel disease](EVIDENCE.md#bowel-multinational) · [Hospital infection diagnoses during matched treatment episodes](EVIDENCE.md#bowel-sweden) · [Reported C. difficile infection per 100 patient-years](EVIDENCE.md#varsity-cdi) · [Reported herpes zoster per 100 patient-years](EVIDENCE.md#varsity-hz)
 
 **Two results in detail** · Different study labels
 
-- **HOST** · [Mayo endoscopic subscore 0 or 1](EVIDENCE.md#varsity-scope) · [VARSITY](SOURCES.md#nct02497469) · Registry results
+- **HOST** · [Mayo endoscopic subscore 0 or 1](EVIDENCE.md#varsity-scope) · [Sands 2019](SOURCES.md#31553834) · Article and tables
 - **PATHOGEN** · [Hospital infection diagnoses during matched treatment episodes](EVIDENCE.md#bowel-sweden) · [Karlqvist 2024](SOURCES.md#38994835) · Article results and figures
 
 Endoscopic improvement came from a randomized comparison. Swedish records counted treatment episodes and allowed more than one per person. Only five versus two episodes included the specified intestinal infection.
@@ -9032,6 +9044,8 @@ Endoscopic improvement came from a randomized comparison. Swedish records counte
 **What would change this reading?** Site-specific outcomes over a common interval with repeated episodes accounted for would clarify whether the overall admission comparison extends to the intestine.
 
 Shared study labels · VARSITY
+
+Follow-up · [Bowel appearance at a visit and adverse events over the trial](FOLLOWUP.md#varsity-exposure)
 
 **Shared trial** — An overall estimate can be driven by events outside the organ under study. Different coding rules, treatment histories and follow-up periods change the counted outcome.
 
@@ -9160,24 +9174,26 @@ Related questions · [Delivery and target loss](#granule-release) · [Inflammati
 
 Evidence · [Acute graft-versus-host disease response at day 28](EVIDENCE.md#reach2-day) · [Durable response in acute graft-versus-host disease](EVIDENCE.md#reach2-later)
 
-**PATHOGEN** — By day 28 the safety table combined CMV infection and reactivation in 39 of 152 versus 31 of 150 treated participants. Grade 3 or higher events occurred in 11 versus 12. Separate rows describe Epstein–Barr virus, pneumonia and urinary events. The Spanish series reported reactivation in 12 of 23 before treatment and 12 of 23 during treatment.
+**PATHOGEN** — By day 28 the safety table combined CMV infection and reactivation in 39 of 152 versus 31 of 150 treated participants. Grade 3 or higher events occurred in 11 versus 12. Grade 3 or higher Epstein–Barr virus events occurred in 0 vs 3 recipients and sepsis of those grades in 10 vs 5. The Spanish series reported reactivation in 12 of 23 before treatment and 12 of 23 during treatment.
 
-Evidence · [CMV infection or reactivation of any grade](EVIDENCE.md#reach2-cmv) · [CMV infection or reactivation of grade 3 or higher](EVIDENCE.md#reach2-cmv-grade) · [Epstein–Barr virus events by grade](EVIDENCE.md#reach2-ebv) · [Pneumonia adverse events by grade](EVIDENCE.md#reach2-pneumonia) · [Urinary infection adverse events by grade](EVIDENCE.md#reach2-urinary) · [Reported CMV reactivation during treatment of acute disease](EVIDENCE.md#gvhd-acute) · [CMV reactivation before and during treatment of acute disease](EVIDENCE.md#spain-acute)
+Evidence · [CMV infection or reactivation of any grade](EVIDENCE.md#reach2-cmv) · [CMV infection or reactivation of grade 3 or higher](EVIDENCE.md#reach2-cmv-grade) · [Epstein–Barr virus events by grade](EVIDENCE.md#reach2-ebv) · [Pneumonia adverse events by grade](EVIDENCE.md#reach2-pneumonia) · [Urinary infection adverse events by grade](EVIDENCE.md#reach2-urinary) · [Reported CMV reactivation during treatment of acute disease](EVIDENCE.md#gvhd-acute) · [CMV reactivation before and during treatment of acute disease](EVIDENCE.md#spain-acute) · [Sepsis as a reported adverse event by grade](EVIDENCE.md#reach2-sepsis)
 
 **Two results in detail** · Same study
 
-- **HOST** · [Durable response in acute graft-versus-host disease](EVIDENCE.md#reach2-later) · [Zeiser 2020](SOURCES.md#32320566) · Article and table excerpts
-- **PATHOGEN** · [CMV infection or reactivation of any grade](EVIDENCE.md#reach2-cmv) · [Zeiser 2020](SOURCES.md#32320566) · Article and table excerpts
+- **HOST** · [Durable response in acute graft-versus-host disease](EVIDENCE.md#reach2-later) · [Zeiser 2020](SOURCES.md#32320566) · Article and tables
+- **PATHOGEN** · [CMV infection or reactivation of any grade](EVIDENCE.md#reach2-cmv) · [Zeiser 2020](SOURCES.md#32320566) · Article and tables
 
-The day 56 durable response percentages use all 309 randomized recipients. The CMV measure stops at day 28 in 302 treated people and combines infection with reactivation. Some events could precede initial response.
+The day 56 durable response percentages use 309 of 310 randomized recipients. The CMV measure stops at day 28 in 302 treated people and combines infection with reactivation. Some events could precede initial response.
 
 **What would change this reading?** Following the day 28 responders through day 56 with dated symptoms and test results would connect durability with illness.
 
 Shared study labels · REACH2
 
+Follow-up · [Response and recorded infection through day 28](FOLLOWUP.md#reach2-response)
+
 **Shared trial** — By day 28, the trial reports both control of inflammation and an infection outcome. Only the response figures here extend to day 56.
 
-**Limits** — Response used all 309 randomized recipients. Safety used 302 who received treatment. The groups do not identify which responders had an infection. A person can qualify for several adverse event rows. The two clinical series have different follow-up. The before and during counts cannot distinguish recurrence from a first recorded reactivation.
+**Limits** — Response used 309 of the 310 randomized recipients after one exclusion for missing consent. Safety used 302 who received treatment. The groups do not identify which responders had an infection. A person can qualify for several adverse event rows. The two clinical series have different follow-up. The before and during counts cannot distinguish recurrence from a first recorded reactivation.
 
 Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Oral ruxolitinib](DICTIONARY.md#drug.ruxolitinib) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Graft-versus-host disease](DICTIONARY.md#state.gvhd) · [Response of graft-versus-host disease](DICTIONARY.md#read.gvhd-response) · [CMV infection as reported by a study](DICTIONARY.md#event.cmv-reported)
 
@@ -9336,14 +9352,14 @@ Related questions · [Illness at a given infection burden](#disease-tolerance) �
 
 Evidence · [Peanut-specific IgG4 over time](EVIDENCE.md#leap-serum) · [Peanut allergy at age five, initially skin-test negative](EVIDENCE.md#leap-negative) · [Peanut allergy at age five, initially skin-test positive within trial eligibility](EVIDENCE.md#leap-positive) · [Change in IgG4 recognition of selected peanut epitopes](EVIDENCE.md#leap-specificity) · [Peanut allergy after the avoidance year](EVIDENCE.md#leap-avoidance) · [Peanut allergy at the adolescent assessment](EVIDENCE.md#leap-teen) · [Asthma diagnosis and broader allergic disease burden](EVIDENCE.md#leap-other)
 
-**PATHOGEN** — The original LEAP safety report also counted respiratory and gastrointestinal illnesses during follow-up. More children had upper respiratory reports in the consumption group in both baseline strata. The lower respiratory counts did not follow the same pattern.
+**PATHOGEN** — The trial recorded upper respiratory events in 222/319 children assigned consumption and 187/321 assigned avoidance. They accounted for 470 and 337 reports. The lower respiratory comparison went in the other direction. The published safety ratios put avoidance first.
 
-Evidence · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri) · [Children with a lower respiratory tract infection report](EVIDENCE.md#leap-lri) · [Children with a gastroenteritis report](EVIDENCE.md#leap-ge)
+Evidence · [Children with an upper respiratory tract infection report in the nonserious listing](EVIDENCE.md#leap-uri) · [Children with a lower respiratory tract infection report in the nonserious listing](EVIDENCE.md#leap-lri) · [Children with a gastroenteritis report in the nonserious listing](EVIDENCE.md#leap-ge) · [Upper respiratory infection across both strata, affected children and repeat events](EVIDENCE.md#leap-uri-pooled) · [Lower respiratory infection across both strata, affected children and repeat events](EVIDENCE.md#leap-lri-pooled) · [Gastroenteritis across both strata, affected children and repeat events](EVIDENCE.md#leap-ge-pooled)
 
 **Two results in detail** · Same study
 
 - **HOST** · [Peanut allergy at age five, initially skin-test positive within trial eligibility](EVIDENCE.md#leap-positive) · [Du Toit 2015](SOURCES.md#25705822) · Article and tables
-- **PATHOGEN** · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri) · [NIAID](SOURCES.md#nct00329784) · Registry results
+- **PATHOGEN** · [Children with an upper respiratory tract infection report in the nonserious listing](EVIDENCE.md#leap-uri) · [NIAID](SOURCES.md#nct00329784) · Registry results
 
 The age-five assessment identified peanut allergy in 5 of 47 versus 18 of 51 initially skin-test-positive children. The respiratory table counts repeated reports as well as affected children. It measures a different clinical outcome.
 
@@ -9354,6 +9370,8 @@ The age-five assessment identified peanut allergy in 5 of 47 versus 18 of 51 ini
 Shared study labels · NCT00329784
 
 Study overlap · NCT00329784
+
+Follow-up · [Allergy at age five and illnesses recorded since infancy](FOLLOWUP.md#leap-group)
 
 **Shared trial** — The trial measured peanut allergy with a planned evaluation. It collected illnesses through adverse-event reporting. A durable difference in reactivity to peanut does not imply a general change in resistance to infection.
 
@@ -9370,17 +9388,17 @@ Related questions · [Desensitization after treatment](#allergy-withdrawal) · [
 
 **Does tolerance of an allergen on treatment persist when treatment stops?**
 
-**HOST** — More participants passed a supervised food challenge during treatment than on placebo. In the withdrawal trial, the fraction passing declined over time. Baseline basophil responses were only modestly informative.
+**HOST** — PALISADE assessed clinical response during treatment. In POISED, 51/60 vs 29/35 passed before withdrawal or continued lower exposure. A year later 8/60 vs 13/35 passed. A correction notice for POISED remains unresolved.
 
-Evidence · [Participants tolerating the prespecified challenge threshold without dose-limiting symptoms](EVIDENCE.md#palisade-challenge) · [Participants whose maximum adverse event severity was severe during treatment](EVIDENCE.md#palisade-events) · [Success at the study challenge threshold on treatment and after withdrawal](EVIDENCE.md#poised-early) · [Success at study threshold a year after changing the maintenance plan](EVIDENCE.md#poised-late) · [Baseline basophil activation and subsequent challenge response in the withdrawal group](EVIDENCE.md#poised-basophils)
+Evidence · [Participants tolerating the prespecified challenge threshold without dose-limiting symptoms](EVIDENCE.md#palisade-challenge) · [Maximum adverse event intensity and serious adverse events during treatment](EVIDENCE.md#palisade-events) · [Success at the study challenge threshold on treatment and after withdrawal](EVIDENCE.md#poised-early) · [Participants meeting the challenge criterion over a year, using the same two groups](EVIDENCE.md#poised-late) · [Baseline basophil activation and subsequent challenge response in the withdrawal group](EVIDENCE.md#poised-basophils)
 
 **PATHOGEN** — During the PALISADE treatment trial, the registry recorded nonserious upper respiratory illnesses and gastroenteritis by age. The separate withdrawal study assessed the duration of clinical nonreactivity.
 
-Evidence · [Upper respiratory tract infection as a nonserious adverse event](EVIDENCE.md#palisade-uri) · [Gastroenteritis as a nonserious adverse event](EVIDENCE.md#palisade-ge)
+Evidence · [Upper respiratory tract infection as a nonserious adverse event](EVIDENCE.md#palisade-uri) · [Gastroenteritis as a nonserious adverse event](EVIDENCE.md#palisade-ge) · [Participants with the separate viral gastroenteritis label in the nonserious event table](EVIDENCE.md#palisade-viral)
 
 **Two results in detail** · Different study labels
 
-- **HOST** · [Success at study threshold a year after changing the maintenance plan](EVIDENCE.md#poised-late) · [Chinthrajah 2019](SOURCES.md#31522849) · Article and tables
+- **HOST** · [Participants meeting the challenge criterion over a year, using the same two groups](EVIDENCE.md#poised-late) · [Chinthrajah 2019](SOURCES.md#31522849) · Article and tables
 - **PATHOGEN** · [Upper respiratory tract infection as a nonserious adverse event](EVIDENCE.md#palisade-uri) · [Aimmune Therapeutics](SOURCES.md#nct02635776) · Registry results
 
 A year after the change, fewer people met the challenge threshold after stopping than with continued lower exposure. Upper respiratory reports concern another trial with different age groups and observation periods.
@@ -10036,9 +10054,9 @@ Related questions · [Inflammation and infection during cancer care](#checkpoint
 
 Evidence · [Functional C1 inhibitor, C4 and swelling scores](EVIDENCE.md#hae-protein) · [Change in attack frequency relative to placebo periods](EVIDENCE.md#hae-attacks) · [Mean attack count over four weeks](EVIDENCE.md#hae-recombinant)
 
-**PATHOGEN** — The trial registries list few participants with respiratory adverse events. Several labels can apply to one episode, and the same people contributed to active and control periods.
+**PATHOGEN** — COMPACT reported nasopharyngitis in nine people during active periods and six during placebo periods. The second trial used shorter periods and smaller safety groups. The same people could contribute to several periods.
 
-Evidence · [Participants with reported upper respiratory tract infection and nasopharyngitis](EVIDENCE.md#hae-respiratory) · [Participants with nasopharyngitis](EVIDENCE.md#hae-rhinitis)
+Evidence · [Participants with reported upper respiratory tract infection and nasopharyngitis](EVIDENCE.md#hae-respiratory) · [Participants with nasopharyngitis](EVIDENCE.md#hae-rhinitis) · [Participants reporting each respiratory term in the pooled safety analysis](EVIDENCE.md#hae-pooled)
 
 **Two results in detail** · Same study
 
@@ -10052,6 +10070,8 @@ The crossover counted attacks of swelling in each period. The safety comparison 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · NCT01912456 · NCT02247739
+
+Follow-up · [Swelling attacks and respiratory events in COMPACT](FOLLOWUP.md#hae-periods)
 
 **Shared trial** — The biochemical and clinical observations explain why an episode of swelling should have its own outcome definition. Registry event tables permit separate inspection of respiratory complaints.
 

@@ -26,8 +26,8 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | AM-ARDS | [34112730](#34112730) · [37180160](#37180160) |
 | ANAKINRA-RA-SAFETY | [12687534](#12687534) · [16396977](#16396977) |
 | APIPPRA | [38364839](#38364839) · [41576971](#41576971) |
-| APPLY-PNH | [38477987](#38477987) · [NCT04558918](#nct04558918) |
-| APPOINT-PNH | [38477987](#38477987) · [NCT04820530](#nct04820530) |
+| APPLY-PNH | [38477987](#38477987) · [NCT04558918](#nct04558918) · [FDA-218276-IntegratedR](#fda-218276-integratedr) |
+| APPOINT-PNH | [38477987](#38477987) · [NCT04820530](#nct04820530) · [FDA-218276-IntegratedR](#fda-218276-integratedr) |
 | BEL-PHASE2 | [20039404](#20039404) · [19714604](#19714604) |
 | BLANTYRE-MENINGITIS | [12133656](#12133656) · [14670782](#14670782) |
 | BLANTYRE-PTB | [32102951](#32102951) · [34937802](#34937802) |
@@ -114,7 +114,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT04718870 | [41611123](#41611123) · [NCT04718870](#nct04718870) |
 | NCT04851964 | [NCT04851964](#nct04851964) · [41493192](#41493192) |
 | OULU-SKIN | [19552820](#19552820) · [26032240](#26032240) · [27514616](#27514616) · [20484539](#20484539) |
-| PEGASUS-PNH | [33730455](#33730455) · [NCT03500549](#nct03500549) |
+| PEGASUS-PNH | [33730455](#33730455) · [NCT03500549](#nct03500549) · [FDA-215014-IntegratedR](#fda-215014-integratedr) |
 | PMID-6235453 | [6235453](#6235453) · [15266500](#15266500) |
 | PROPS-II | [7472817](#7472817) · [8969724](#8969724) |
 | QIV-2018-NODE | [32866963](#32866963) · [38935072](#38935072) · [34787567](#34787567) · [39164477](#39164477) |
@@ -126,6 +126,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | TRANSFORM | [31152476](#31152476) · [30801548](#30801548) · [NCT01950819](#nct01950819) |
 | TRANSGRIPE-1-2 | [28362949](#28362949) · [EUDRACT-2011-003243-21](#eudract-2011-003243-21) |
 | TRAUMA-UTRECHT | [23603769](#23603769) · [28665985](#28665985) |
+| TRIUMPH-PNH | [16990386](#16990386) · [FDA-125166-MedR](#fda-125166-medr) |
 | US-MENINGITIS | [7770303](#7770303) · [26362566](#26362566) |
 | US-RENAL-CARE | [34904856](#34904856) · [35973733](#35973733) |
 | V212-001 | [32665955](#32665955) · [29856344](#29856344) |
@@ -247,10 +248,12 @@ ClinicalTrials.gov · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893
 
 ClinicalTrials.gov · [NCT02635776](https://clinicaltrials.gov/study/NCT02635776?tab=results) · Registry results
 
-- Study · NCT02635776 · [Upper respiratory tract infection as a nonserious adverse event](EVIDENCE.md#palisade-uri) · [Gastroenteritis as a nonserious adverse event](EVIDENCE.md#palisade-ge)
+> Checked against · [EU results, participant flow and pediatric safety, participants and occurrences](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-004257-41/results)
+
+- Study · NCT02635776 · [Upper respiratory tract infection as a nonserious adverse event](EVIDENCE.md#palisade-uri) · [Gastroenteritis as a nonserious adverse event](EVIDENCE.md#palisade-ge) · [Participants with the separate viral gastroenteritis label in the nonserious event table](EVIDENCE.md#palisade-viral)
 - Participant groups · Children and adolescents, Adults (registry baseline)
 - Reported setting · Multi-country
-- Registered studies · [NCT02635776](#reg-nct02635776)
+- Registered studies · [NCT02635776](#reg-nct02635776) · [EUDRACT-2015-004257-41](#reg-eudract-2015-004257-41)
 
 <a id="40412417"></a>
 ### Al-Hakim 2025 · 40412417
@@ -326,12 +329,12 @@ Gut Microbes · [PMID 42999039](https://pubmed.ncbi.nlm.nih.gov/42999039/) · [D
 
 ClinicalTrials.gov · [NCT04469465](https://clinicaltrials.gov/study/NCT04469465?tab=results) · Registry results
 
-> Catalog note · The FDA review lists study centers in 18 countries. The number of listed centers is not a count of participants or of centers contributing to any particular outcome.
+> Catalog note · The FDA review lists study centers in 18 countries. The number of listed centers is not a count of participants or of centers contributing to any particular outcome. The final efficacy population was 86. Different outcomes have smaller analysis groups. Figure S3 in the final publication shows how many participants contributed each observed percentage at each visit.
 
-> Checked against · [FDA integrated review, ALPHA trial summary](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218037Orig1s000IntegratedR.pdf#page=32)
+> Checked against · [FDA integrated review, ALPHA trial summary](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218037Orig1s000IntegratedR.pdf#page=32) · [Final study report, synopsis pp. 10–11, between-group differences](https://s3.amazonaws.com/ctr-med-7111/ALXN2040-PNH-301/5f3bdb66-e572-42a3-9aff-2abeca73c5f3/8b1e9e9b-49a5-4919-bae6-482bac8dbdc3/Synopsis_-_ALXN2040-PNH-301_Final_CSR_Redacted-v1.pdf#page=10) · [Supplementary Figure S3, participant counts and unadjusted means](https://pmc-oa-opendata.s3.amazonaws.com/PMC11867134.1/BLOOD_BLD-2024-026299-mmc1.pdf#page=3) · [Final article, Table 2, week 12 outcomes and sample sizes](https://pmc.ncbi.nlm.nih.gov/articles/PMC11867134/#tbl2)
 
 - Study · ALPHA-PNH · [Change in hemoglobin](EVIDENCE.md#alpha-blood) · [Change in the percentage with detectable C3 fragments on type III PNH red cells](EVIDENCE.md#alpha-c3) · [Participants with a nonserious urinary tract infection report](EVIDENCE.md#alpha-uti)
-- Participant groups · Adults (registry baseline)
+- Participant groups · Adults, Older adults (study description)
 - Reported setting · Multi-country
 - Registered studies · [NCT04469465](#reg-nct04469465)
 
@@ -495,7 +498,7 @@ ClinicalTrials.gov · [NCT04558918](https://clinicaltrials.gov/study/NCT04558918
 
 > Catalog note · APPLY-PNH enrolled participants at 39 sites in 12 countries.
 
-> Checked against · [Iptacopan trial report, study populations](https://doi.org/10.1056/NEJMoa2308695)
+> Checked against · [Iptacopan trial report, study populations · Study context only](https://doi.org/10.1056/NEJMoa2308695) · [FDA Tables 10 and 12, adjusted estimates and alternative assumptions · apply-estimate](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=68) · [FDA Table 30, all treatment-emergent reports by term · apply-airway](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=106)
 
 - Study · APPLY-PNH · [Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion](EVIDENCE.md#apply-estimate) · [Participants with nonserious upper respiratory infection](EVIDENCE.md#apply-airway)
 - Participant groups · Adults (registry baseline)
@@ -511,7 +514,7 @@ ClinicalTrials.gov · [NCT04820530](https://clinicaltrials.gov/study/NCT04820530
 
 > Catalog note · APPOINT-PNH enrolled participants at 12 sites in eight countries.
 
-> Checked against · [Iptacopan trial report, study populations](https://doi.org/10.1056/NEJMoa2308695)
+> Checked against · [Iptacopan trial report, study populations · Study context only](https://doi.org/10.1056/NEJMoa2308695) · [FDA Table 19, primary analysis and sensitivity to missing values · appoint-estimate](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=84) · [FDA Table 45, narrower time windows for the same preferred term · appoint-airway](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=123)
 
 - Study · APPOINT-PNH · [Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion](EVIDENCE.md#appoint-estimate) · [Participants with nonserious upper respiratory infection](EVIDENCE.md#appoint-airway)
 - Participant groups · Adults (registry baseline)
@@ -1810,7 +1813,11 @@ Lancet · [PMID 31522849](https://pubmed.ncbi.nlm.nih.gov/31522849/) · [DOI](ht
 
 > **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/32771105/) · An indexed 2020 correction is linked. Its scope remains unresolved. The registry confirms the week 117 counts in the withdrawal and placebo groups.
 
-- Study · NCT02103270 · [Success at the study challenge threshold on treatment and after withdrawal](EVIDENCE.md#poised-early) · [Success at study threshold a year after changing the maintenance plan](EVIDENCE.md#poised-late) · [Baseline basophil activation and subsequent challenge response in the withdrawal group](EVIDENCE.md#poised-basophils)
+> Catalog note · The registry also confirms the continued-exposure arm and week 130 counts. The crude week 156 odds ratio from the counts differs from the value in Table 2. The atlas retains the counts and reported P value. Whether the correction concerns this row is unknown.
+
+> Checked against · [POISED registry, outcomes 1 and 2, counts at weeks 117 and 130](https://clinicaltrials.gov/study/NCT02103270?tab=results)
+
+- Study · NCT02103270 · [Success at the study challenge threshold on treatment and after withdrawal](EVIDENCE.md#poised-early) · [Participants meeting the challenge criterion over a year, using the same two groups](EVIDENCE.md#poised-late) · [Baseline basophil activation and subsequent challenge response in the withdrawal group](EVIDENCE.md#poised-basophils)
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adolescent · Child
@@ -1986,12 +1993,14 @@ Gut · [PMID 26893500](https://pubmed.ncbi.nlm.nih.gov/26893500/) · [DOI](https
 
 ClinicalTrials.gov · [NCT01912456](https://clinicaltrials.gov/study/NCT01912456?tab=results) · Registry results
 
-> Catalog note · The baseline table reports enrollment in ten countries. This describes the trial as a whole. Individual analyses may use smaller groups.
+> Catalog note · The baseline table reports enrollment in ten countries. This describes the trial as a whole. Individual analyses may use smaller groups. The group titles describe volume. The order of the sequences in the article and the FDA review corrects a previous reversal of the two placebo denominators here.
+
+> Checked against · [FDA review of study 3001, Tables 1 and 4, treatment sequences and available periods](https://www.fda.gov/media/106380/download) · [Longhurst et al., treatment sequence and pooled safety table](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1613627) · [EU results, paired treatment sequences and respiratory adverse events](https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-000916-10/results)
 
 - Study · NCT01912456 · [Participants with reported upper respiratory tract infection and nasopharyngitis](EVIDENCE.md#hae-respiratory)
 - Participant groups · Children and adolescents, Adults, Older adults (registry baseline)
 - Reported setting · Multi-country
-- Registered studies · [NCT01912456](#reg-nct01912456)
+- Registered studies · [NCT01912456](#reg-nct01912456) · [EUDRACT-2013-000916-10](#reg-eudract-2013-000916-10)
 
 <a id="37421943"></a>
 ### Connors 2023 · 37421943
@@ -2474,18 +2483,18 @@ J Clin Invest · [PMID 956397](https://pubmed.ncbi.nlm.nih.gov/956397/) · [DOI]
 
 **Treat to target versus standard of care for patients with Crohn's disease treated with ustekinumab (STARDUST): an open-label, multicentre, randomised phase 3b trial.**
 
-Lancet Gastroenterol Hepatol · [PMID 35120656](https://pubmed.ncbi.nlm.nih.gov/35120656/) · [DOI](https://doi.org/10.1016/s2468-1253%2821%2900474-x) · Abstract and registry results
+Lancet Gastroenterol Hepatol · [PMID 35120656](https://pubmed.ncbi.nlm.nih.gov/35120656/) · [DOI](https://doi.org/10.1016/s2468-1253%2821%2900474-x) · [Reviewed copy](https://lirias.kuleuven.be/retrieve/7932bcc7-1faa-4a13-8692-138c2d74575a) · Article and tables
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/35278403/) · The correction adds the STARDUST study group to the byline. It does not revise outcome counts.
 
-> Catalog note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.
+> Catalog note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions. The institutional copy is a journal proof with editorial queries. Its discussion of participant flow reports that ten people assigned at week 16 did not meet the initial response threshold on later verification. The analysis retained the randomized groups. The trial registration confirms the analysis totals.
 
-> Checked against · [Endoscopy and adverse events](https://clinicaltrials.gov/study/NCT03107793?tab=results)
+> Checked against · [Endoscopy and adverse events](https://clinicaltrials.gov/study/NCT03107793?tab=results) · [European results, response under different missing-data rules, ulcers and safety](https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-002918-43/results)
 
 - Study · NCT03107793 · [At least 50% improvement in SES-CD from baseline](EVIDENCE.md#stardust-response) · [Participants with treatment-emergent nasopharyngitis](EVIDENCE.md#stardust-respiratory)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult
-- Registered studies · [NCT03107793](#reg-nct03107793)
+- Registered studies · [NCT03107793](#reg-nct03107793) · [EUDRACT-2016-002918-43](#reg-eudract-2016-002918-43)
 
 <a id="34950923"></a>
 ### Davidson 2022 · 34950923
@@ -3055,7 +3064,11 @@ N Engl J Med · [PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/) · [D
 
 > [Source notice](https://www.nejm.org/doi/10.1056/NEJMx150044) · The journal corrected the units used in converting peanut-specific IgG4 and the expression for the IgG4 to IgE ratio in the Figure 3 legend. The atlas reports the direction of change. Clinical allergy counts in Figure 2 also agree with the registry.
 
-- Study · NCT00329784 · [Peanut-specific IgG4 over time](EVIDENCE.md#leap-serum) · [Peanut allergy at age five, initially skin-test negative](EVIDENCE.md#leap-negative) · [Peanut allergy at age five, initially skin-test positive within trial eligibility](EVIDENCE.md#leap-positive)
+> Catalog note · Table S8 compares avoidance with consumption, in that order, across baseline strata. The US registry displays nonserious and serious events separately. The same child can enter both categories.
+
+> Checked against · [LEAP appendix, Table S7 for serious events and S8 for participant and event comparisons](https://www.nejm.org/doi/suppl/10.1056/NEJMoa1414850/suppl_file/nejmoa1414850_appendix.pdf#page=21)
+
+- Study · NCT00329784 · [Peanut-specific IgG4 over time](EVIDENCE.md#leap-serum) · [Peanut allergy at age five, initially skin-test negative](EVIDENCE.md#leap-negative) · [Peanut allergy at age five, initially skin-test positive within trial eligibility](EVIDENCE.md#leap-positive) · [Upper respiratory infection across both strata, affected children and repeat events](EVIDENCE.md#leap-uri-pooled) · [Lower respiratory infection across both strata, affected children and repeat events](EVIDENCE.md#leap-lri-pooled) · [Gastroenteritis across both strata, affected children and repeat events](EVIDENCE.md#leap-ge-pooled)
 - Participant groups · Infants and toddlers (study description)
 - Reported setting · United Kingdom
 - PubMed age headings · Infant
@@ -4629,28 +4642,33 @@ Elife · [PMID 34726156](https://pubmed.ncbi.nlm.nih.gov/34726156/) · [DOI](htt
 
 **The complement inhibitor eculizumab in paroxysmal nocturnal hemoglobinuria.**
 
-N Engl J Med · [PMID 16990386](https://pubmed.ncbi.nlm.nih.gov/16990386/) · [DOI](https://doi.org/10.1056/nejmoa061648) · [Reviewed copy](https://www.nejm.org/doi/full/10.1056/NEJMoa061648) · Article and table excerpts
+N Engl J Med · [PMID 16990386](https://pubmed.ncbi.nlm.nih.gov/16990386/) · [DOI](https://doi.org/10.1056/nejmoa061648) · [Reviewed copy](https://www.nejm.org/doi/full/10.1056/NEJMoa061648) · Article and tables
 
-- Study · TRIUMPH-PNH · [Hemoglobin stability without transfusion](EVIDENCE.md#pnh-stable) · [Cumulative lactate dehydrogenase over follow-up](EVIDENCE.md#pnh-damage)
-- Participant groups · Adults (study description)
+> Catalog note · The trial planned for 75 participants, the number in the registry enrollment field. It randomized 87 across the two groups. All 87 entered the primary analysis. Table 4 lists one serious event of streptococcal bacteremia with eculizumab. The FDA clinical review agrees in Table 21 but gives a different total in Table 22.
+
+> Checked against · [Journal article in the US patent office record, Tables 1, 2 and 4](https://ptacts.uspto.gov/ptacts/public-informations/petitions/1524082/download-documents?artifactId=-lm-Wqmr3n7k66LV5XN4_583aNXffos2ys6fyFosdeHCS1H_GJNtoiQ) · [FDA, primary and secondary endpoints, Tables 9–13, pp. 40–42](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=69) · [FDA, Table 18, upper respiratory event counts, p. 68](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=97) · [FDA, serious adverse events, Tables 21 and 22 disagree](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=91)
+
+- Study · TRIUMPH-PNH · [Hemoglobin stability without transfusion](EVIDENCE.md#pnh-stable) · [Cumulative lactate dehydrogenase over follow-up](EVIDENCE.md#pnh-damage) · [Transfusion independence during the randomized period](EVIDENCE.md#triumph-free) · [Upper respiratory infection in the adverse event table](EVIDENCE.md#triumph-airway)
+- Participant groups · Adults, Older adults (study description)
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Middle Aged
+- Registered studies · [NCT00122330](#reg-nct00122330)
 
 <a id="33730455"></a>
 ### Hillmen 2021 · 33730455
 
 **Pegcetacoplan versus Eculizumab in Paroxysmal Nocturnal Hemoglobinuria.**
 
-N Engl J Med · [PMID 33730455](https://pubmed.ncbi.nlm.nih.gov/33730455/) · [DOI](https://doi.org/10.1056/nejmoa2029073) · [Reviewed copy](https://www.ncbi.nlm.nih.gov/books/NBK594399/table/t14a/) · Abstract and regulatory review
+N Engl J Med · [PMID 33730455](https://pubmed.ncbi.nlm.nih.gov/33730455/) · [DOI](https://doi.org/10.1056/nejmoa2029073) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2029073) · Article and tables
 
 > [Source notice](https://www.nejm.org/doi/full/10.1056/NEJMx240003) · The 2024 correction fixes the last author’s surname and initials in print. Trial results are unchanged.
 
-> Catalog note · Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study. PEGASUS took place in 11 countries.
+> Catalog note · Table 14 of the CADTH review provides the analysis convention and the stratified comparison from PEGASUS. This is the same randomized study. PEGASUS took place in 11 countries. Figure 2B gives two adjusted estimates according to the handling of transfusions. The sponsor submission to the Danish Medicines Council, Tables 8–10, gives the corresponding raw summaries. Table 2 lists a viral respiratory diagnosis. It is distinct from both the unqualified registry term and the FDA grouping.
 
-> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30)
+> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30) · [CADTH review, Table 14, participant disposition and stratified difference](https://www.ncbi.nlm.nih.gov/books/NBK594399/table/t14a/) · [Danish Medicines Council dossier, Tables 8–10, pp. 30–31](https://filer.medicinraadet.dk/media/v1clyouo/bilag-til-medicinradets-anbefaling-vedr-pegcetacoplan-til-pnh-vers-3-0-xx.pdf#page=34)
 
-- Study · PEGASUS-PNH · [Trial-defined transfusion avoidance](EVIDENCE.md#pegasus-transfusion)
-- Participant groups · Adults (study description)
+- Study · PEGASUS-PNH · [Trial-defined transfusion avoidance](EVIDENCE.md#pegasus-transfusion) · [Change in hemoglobin including measurements after transfusion](EVIDENCE.md#pegasus-all-values) · [Participants with the viral upper respiratory infection term](EVIDENCE.md#pegasus-viral)
+- Participant groups · Adults, Older adults (study description)
 - Reported setting · Multi-country
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
 - Registered studies · [NCT03500549](#reg-nct03500549)
@@ -5778,7 +5796,11 @@ N Engl J Med · [PMID 21190454](https://pubmed.ncbi.nlm.nih.gov/21190454/) · [D
 
 Blood · [PMID 39700502](https://pubmed.ncbi.nlm.nih.gov/39700502/) · [DOI](https://doi.org/10.1182/blood.2024026299) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11867134/) · Article and tables
 
-- Study · ALPHA-PNH · [Patients and reports of urinary tract infection](EVIDENCE.md#alpha-extension)
+> Catalog note · The paper gives 508 days as median treatment duration. The final sponsor synopsis, p. 10, gives median exposure of 505 days. The range is 44–785 days in both, with the same 22 March 2024 cutoff. No reason for the discrepancy was established. A general statement below Table 2 conflicts with the LDH row and the sponsor report. We retain the row-specific statistics.
+
+> Checked against · [Supplementary Figure S3, observed results by visit](https://pmc-oa-opendata.s3.amazonaws.com/PMC11867134.1/BLOOD_BLD-2024-026299-mmc1.pdf#page=3) · [Final study report, synopsis pp. 10–12, exposure and blood measures](https://s3.amazonaws.com/ctr-med-7111/ALXN2040-PNH-301/5f3bdb66-e572-42a3-9aff-2abeca73c5f3/8b1e9e9b-49a5-4919-bae6-482bac8dbdc3/Synopsis_-_ALXN2040-PNH-301_Final_CSR_Redacted-v1.pdf#page=10) · [ALPHA registry results and safety windows](https://clinicaltrials.gov/study/NCT04469465?tab=results)
+
+- Study · ALPHA-PNH · [Patients and reports of urinary tract infection](EVIDENCE.md#alpha-extension) · [Type III red cells with surface C3 by visit](EVIDENCE.md#alpha-c3-visits) · [Change in serum lactate dehydrogenase](EVIDENCE.md#alpha-ldh)
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · Multi-country
 - PubMed age headings · Adult · Aged · Middle Aged
@@ -6055,7 +6077,7 @@ Lancet Haematol · [PMID 38030318](https://pubmed.ncbi.nlm.nih.gov/38030318/) ·
 
 > Catalog note · NCT04469465 outcome 1 lists the interim and larger analyses together in g/L. Division by ten reproduces the interim g/dL results in the publication. The larger analysis includes the earlier participants.
 
-> Checked against · [Interim and full efficacy analyses](https://clinicaltrials.gov/study/NCT04469465?tab=results)
+> Checked against · [Interim and full efficacy analyses](https://clinicaltrials.gov/study/NCT04469465?tab=results) · [ALPHA final report, synopsis p. 4, interim and final analysis sets](https://s3.amazonaws.com/ctr-med-7111/ALXN2040-PNH-301/5f3bdb66-e572-42a3-9aff-2abeca73c5f3/8b1e9e9b-49a5-4919-bae6-482bac8dbdc3/Synopsis_-_ALXN2040-PNH-301_Final_CSR_Redacted-v1.pdf#page=4)
 
 - Study · ALPHA-PNH · [Change in hemoglobin](EVIDENCE.md#alpha-interim)
 - Participant groups · Adults (study description)
@@ -6390,11 +6412,15 @@ Open Forum Infect Dis · [PMID 32500087](https://pubmed.ncbi.nlm.nih.gov/3250008
 
 N Engl J Med · [PMID 28328347](https://pubmed.ncbi.nlm.nih.gov/28328347/) · [DOI](https://doi.org/10.1056/nejmoa1613627) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1613627) · Article and tables
 
-- Study · NCT01912456 · [Change in attack frequency relative to placebo periods](EVIDENCE.md#hae-attacks)
-- Participant groups · Adults (study description)
+> Catalog note · COMPACT used the higher placebo volume with the lower active dose and the lower placebo volume with the higher active dose. Table 2 separates the sequences. Table 3 pools placebo periods for safety. The trial enrolled people aged 12–72. Eight withdrew during the first period, leaving 82 who crossed over, with three later withdrawals. See FDA Table 3 and section 6.1.10.1.3.
+
+> Checked against · [FDA review of study 3001, Tables 1 and 4, treatment sequences and available periods](https://www.fda.gov/media/106380/download) · [EU results, paired treatment sequences and respiratory adverse events](https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-000916-10/results) · [Published article at Scientia, Table 3 and footnote, p. 8](https://scientiasalut.gencat.cat/bitstream/handle/11351/3846/prevention%20_hereditary_angioedema_attacks_subcutaneous_c1_inhibitor_2017.pdf?isAllowed=y&sequence=1#page=8)
+
+- Study · NCT01912456 · [Change in attack frequency relative to placebo periods](EVIDENCE.md#hae-attacks) · [Participants reporting each respiratory term in the pooled safety analysis](EVIDENCE.md#hae-pooled)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
 - Reported setting · Multi-country
 - PubMed age headings · Adult
-- Registered studies · [NCT01912456](#reg-nct01912456)
+- Registered studies · [NCT01912456](#reg-nct01912456) · [EUDRACT-2013-000916-10](#reg-eudract-2013-000916-10)
 
 <a id="2480603"></a>
 ### Lord 1989 · 2480603
@@ -7870,7 +7896,9 @@ ClinicalTrials.gov · [NCT01818492](https://clinicaltrials.gov/study/NCT01818492
 
 ClinicalTrials.gov · [NCT00329784](https://clinicaltrials.gov/study/NCT00329784?tab=results) · Registry results
 
-- Study · NCT00329784 · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri) · [Children with a lower respiratory tract infection report](EVIDENCE.md#leap-lri) · [Children with a gastroenteritis report](EVIDENCE.md#leap-ge)
+> Checked against · [LEAP appendix, Table S7 for serious events and S8 for participant and event comparisons](https://www.nejm.org/doi/suppl/10.1056/NEJMoa1414850/suppl_file/nejmoa1414850_appendix.pdf#page=21)
+
+- Study · NCT00329784 · [Children with an upper respiratory tract infection report in the nonserious listing](EVIDENCE.md#leap-uri) · [Children with a lower respiratory tract infection report in the nonserious listing](EVIDENCE.md#leap-lri) · [Children with a gastroenteritis report in the nonserious listing](EVIDENCE.md#leap-ge)
 - Participant groups · Infants and toddlers (registry baseline)
 - Reported setting · United Kingdom
 - Registered studies · [NCT00329784](#reg-nct00329784)
@@ -8181,11 +8209,13 @@ Ann Rheum Dis · [PMID 32571870](https://pubmed.ncbi.nlm.nih.gov/32571870/) · [
 
 N Engl J Med · [PMID 30449234](https://pubmed.ncbi.nlm.nih.gov/30449234/) · [DOI](https://doi.org/10.1056/nejmoa1812856) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1812856) · Article and tables
 
-- Study · NCT02635776 · [Participants tolerating the prespecified challenge threshold without dose-limiting symptoms](EVIDENCE.md#palisade-challenge) · [Participants whose maximum adverse event severity was severe during treatment](EVIDENCE.md#palisade-events)
+> Checked against · [EU results, participant flow and pediatric safety, participants and occurrences](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-004257-41/results) · [FDA clinical review, Table 16, overall results among treated children](https://www.fda.gov/media/135488/download#page=39)
+
+- Study · NCT02635776 · [Participants tolerating the prespecified challenge threshold without dose-limiting symptoms](EVIDENCE.md#palisade-challenge) · [Maximum adverse event intensity and serious adverse events during treatment](EVIDENCE.md#palisade-events)
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Middle Aged · Young Adult
-- Registered studies · [NCT02635776](#reg-nct02635776)
+- Registered studies · [NCT02635776](#reg-nct02635776) · [EUDRACT-2015-004257-41](#reg-eudract-2015-004257-41)
 
 <a id="35083774"></a>
 ### Paller 2022 · 35083774
@@ -8357,9 +8387,15 @@ Oncoimmunology · [PMID 28932638](https://pubmed.ncbi.nlm.nih.gov/28932638/) · 
 
 **Assessing complement blockade in patients with paroxysmal nocturnal hemoglobinuria receiving eculizumab.**
 
-Blood · [PMID 25477495](https://pubmed.ncbi.nlm.nih.gov/25477495/) · [DOI](https://doi.org/10.1182/blood-2014-03-560540) · [Reviewed copy](https://ashpublications.org/blood/article-pdf/125/5/775/1388132/775.pdf#page=4) · Article and table excerpts
+Blood · [PMID 25477495](https://pubmed.ncbi.nlm.nih.gov/25477495/) · [DOI](https://doi.org/10.1182/blood-2014-03-560540) · [Reviewed copy](https://ashpublications.org/blood/article-pdf/125/5/775/1388132/775.pdf#page=4) · Article and tables
 
-- Study · PMID-25477495 · [Functional hemolytic activity during treatment](EVIDENCE.md#pnh-activity)
+> Catalog note · The primary report follows 22 treated adults aged 21–72 years. The blood analyses use repeated measurements after at least six months of therapy. The paper separately reports the number of people with an upper respiratory illness and a comparison of infections between visits.
+
+> Checked against · [Full article, Patients and Results, pp. 776 and 778](https://www.researchgate.net/publication/269172056_Assessing_complement_blockade_in_patients_with_paroxysmal_nocturnal_hemoglobinuria_receiving_eculizumab)
+
+- Study · PMID-25477495 · [Functional hemolytic activity during treatment](EVIDENCE.md#pnh-activity) · [People diagnosed with an upper respiratory infection during follow-up](EVIDENCE.md#pnh-airway) · [Infections between visits according to serum complement activity](EVIDENCE.md#pnh-interval)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · France
 - PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="38477987"></a>
@@ -8382,9 +8418,9 @@ N Engl J Med · [PMID 38477987](https://pubmed.ncbi.nlm.nih.gov/38477987/) · [D
 
 ClinicalTrials.gov · [NCT03500549](https://clinicaltrials.gov/study/NCT03500549?tab=results) · Registry results
 
-> Catalog note · PEGASUS took place in 11 countries.
+> Catalog note · PEGASUS took place in 11 countries. FDA Tables 76–78 treat observations after transfusion or withdrawal as missing. The randomized denominators are distinct from observed values at week 16. Table 27 groups related upper respiratory terms across levels of seriousness.
 
-> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30)
+> Checked against · [NIHR assessment of PEGASUS, trial setting](https://njl-admin.nihr.ac.uk/document/download/2039855#page=30) · [FDA Tables 76–77, hemoglobin and reticulocyte counts at week 16](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=143) · [FDA Table 78, lactate dehydrogenase at week 16](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=145) · [FDA Table 27, broader grouping of respiratory events](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=73) · [Trial article, Figure 2B, primary and supportive treatment comparisons](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2029073#page=5) · [Week 16 observed measurements and model denominators, Tables 8 and 9](https://filer.medicinraadet.dk/media/v1clyouo/bilag-til-medicinradets-anbefaling-vedr-pegcetacoplan-til-pnh-vers-3-0-xx.pdf#page=34)
 
 - Study · PEGASUS-PNH · [Change in hemoglobin](EVIDENCE.md#pegasus-hgb) · [Change in absolute reticulocyte count](EVIDENCE.md#pegasus-reticulocytes) · [Change in LDH](EVIDENCE.md#pegasus-ldh) · [Participants with a nonserious upper respiratory infection report](EVIDENCE.md#pegasus-airway)
 - Participant groups · Adults, Older adults (registry baseline)
@@ -8897,6 +8933,8 @@ ClinicalTrials.gov · [NCT02247739](https://clinicaltrials.gov/study/NCT02247739
 
 > Catalog note · The baseline table reports enrollment in eight countries. This describes the trial as a whole. Individual analyses may use smaller groups.
 
+> Checked against · [Riedl et al., ACAAI 2016, participant flow, attack counts and adverse events, slides 8, 9 and 12](https://www.pharming.com/sites/default/files/imce/Press%20releases/rhC1INH-prophylaxis-ACAAI-presentation.14.11.16.pdf)
+
 - Study · NCT02247739 · [Participants with nasopharyngitis](EVIDENCE.md#hae-rhinitis)
 - Participant groups · Children and adolescents, Adults, Older adults (registry baseline)
 - Reported setting · Multi-country
@@ -8990,6 +9028,8 @@ Am J Clin Nutr · [PMID 31127812](https://pubmed.ncbi.nlm.nih.gov/31127812/) · 
 **Recombinant human C1 esterase inhibitor for prophylaxis of hereditary angio-oedema: a phase 2, multicentre, randomised, double-blind, placebo-controlled crossover trial.**
 
 Lancet · [PMID 28754491](https://pubmed.ncbi.nlm.nih.gov/28754491/) · [DOI](https://doi.org/10.1016/s0140-6736%2817%2931963-3) · Article results
+
+> Checked against · [Riedl et al., ACAAI 2016, participant flow, attack counts and adverse events, slides 8, 9 and 12](https://www.pharming.com/sites/default/files/imce/Press%20releases/rhC1INH-prophylaxis-ACAAI-presentation.14.11.16.pdf) · [Trial results, first outcome, means and 95% intervals per 28 days](https://clinicaltrials.gov/study/NCT02247739?tab=results)
 
 - Study · NCT02247739 · [Mean attack count over four weeks](EVIDENCE.md#hae-recombinant)
 - Participant groups · Children and adolescents, Adults, Older adults (study description)
@@ -9517,7 +9557,11 @@ Br J Dermatol · [PMID 38531691](https://pubmed.ncbi.nlm.nih.gov/38531691/) · [
 
 N Engl J Med · [PMID 31553834](https://pubmed.ncbi.nlm.nih.gov/31553834/) · [DOI](https://doi.org/10.1056/nejmoa1905725) · [Reviewed copy](https://publicatio.bibl.u-szeged.hu/19396/1/30999815_Sandsetal.VedolizumabvsadalimumabformoderatetosevereUC.pdf) · Article and tables
 
-- Study · VARSITY · [People with infections or infestations per unit of exposure](EVIDENCE.md#varsity-adverse)
+> Catalog note · VARSITY randomized 385 and 386 people. Two in the first group received no trial treatment. The efficacy and safety analyses start with 383 and 386. Figure 1 gives endpoint counts and adjusted contrasts. Table 2 defines the exposure-adjusted rate in terms of affected people.
+
+> Checked against · [EU results, participant flow and separate serious-event terms for colitis and infection](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000939-33/results) · [US register, participant flow and precise P values for all three efficacy contrasts](https://clinicaltrials.gov/study/NCT02497469?tab=results)
+
+- Study · VARSITY · [Mayo endoscopic subscore 0 or 1](EVIDENCE.md#varsity-scope) · [Clinical remission by the complete Mayo score](EVIDENCE.md#varsity-remission) · [Clinical remission after discontinuing oral corticosteroids](EVIDENCE.md#varsity-withdrawal) · [People with infections or infestations per unit of exposure](EVIDENCE.md#varsity-adverse) · [Reported C. difficile infection per 100 patient-years](EVIDENCE.md#varsity-cdi) · [Reported herpes zoster per 100 patient-years](EVIDENCE.md#varsity-hz)
 - Participant groups · Adults (registry baseline)
 - Reported setting · Multi-country
 - PubMed age headings · Adult · Middle Aged
@@ -10338,10 +10382,12 @@ ClinicalTrials.gov · [NCT03107793](https://clinicaltrials.gov/study/NCT03107793
 
 > Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct. The baseline table reports enrollment in twelve countries. This describes the trial as a whole. Individual analyses may use smaller groups.
 
+> Checked against · [European results, response under different missing-data rules, ulcers and safety](https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-002918-43/results) · [Study proof, Figures 2–3 and Table 3](https://lirias.kuleuven.be/retrieve/7932bcc7-1faa-4a13-8692-138c2d74575a)
+
 - Study · NCT03107793 · [No visible ulcer in any assessed ileal or colonic segment](EVIDENCE.md#stardust-ulcers) · [Excluding early withdrawals for endoscopic response](EVIDENCE.md#stardust-observed) · [Last observation carried forward for endoscopic response](EVIDENCE.md#stardust-carried)
 - Participant groups · Adults (registry baseline)
 - Reported setting · Multi-country
-- Registered studies · [NCT03107793](#reg-nct03107793)
+- Registered studies · [NCT03107793](#reg-nct03107793) · [EUDRACT-2016-002918-43](#reg-eudract-2016-002918-43)
 
 <a id="42319091"></a>
 ### Steinberg 2026 · 42319091
@@ -10824,6 +10870,55 @@ J Clin Immunol · [PMID 24789743](https://pubmed.ncbi.nlm.nih.gov/24789743/) · 
 - Study · PMID-24789743 · [Variation among germinal centers in one lymph node](EVIDENCE.md#node-cvid-structure) · [Class-switched plasma cells in the same biopsies](EVIDENCE.md#node-cvid-plasma) · [Evidence of viral infection in sampled lymph nodes](EVIDENCE.md#node-cvid-detection)
 - PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
 
+<a id="fda-125166-medr"></a>
+### US FDA 2007 · FDA-125166-MedR
+
+**Eculizumab in paroxysmal nocturnal hemoglobinuria. Clinical review of BLA 125166, TRIUMPH results**
+
+Center for Drug Evaluation and Research · [FDA-125166-MedR](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf) · Regulatory review
+
+> Catalog note · The TRIUMPH analysis includes the 43 and 44 participants in Hillmen et al. Tables 21 and 22 disagree on serious infection in the active group. The article and the narrative in section 7.1.2 support Table 21. The conflicting entries cannot be treated as independent counts. Other studies in this review do not enter the comparison.
+
+> Checked against · [Section 7.1.2, pp. 61–62, serious adverse events and Table 21](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=90) · [Table 22, p. 70, infection count and severity](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2007/125166s0000_MedR.pdf#page=99) · [Hillmen et al., Table 4, serious and frequent events](https://www.nejm.org/doi/full/10.1056/NEJMoa061648)
+
+- Study · TRIUMPH-PNH · [People with any treatment-emergent infection in TRIUMPH](EVIDENCE.md#triumph-infections) · [Serious infection reports with discrepant counts in TRIUMPH](EVIDENCE.md#triumph-serious)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT00122330](#reg-nct00122330)
+
+<a id="fda-215014-integratedr"></a>
+### US FDA 2021 · FDA-215014-IntegratedR
+
+**Pegcetacoplan in paroxysmal nocturnal hemoglobinuria. Integrated review of NDA 215014, PEGASUS results**
+
+Center for Drug Evaluation and Research · [FDA-215014-IntegratedR](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf) · Regulatory review
+
+> Catalog note · APL2-302 is the trial also called PEGASUS. The reviewer groups related adverse event terms for Table 27. The registry reports individual nonserious terms and lists a joint treatment period before randomization. The blood outcome analyses exclude values following transfusion or withdrawal.
+
+> Checked against · [Table 27, p. 59, participant counts and grouped terms](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215014Orig1s000IntegratedR.pdf#page=73) · [Registry, outcomes and single adverse event terms](https://clinicaltrials.gov/study/NCT03500549?tab=results)
+
+- Study · PEGASUS-PNH · [People in a grouped upper respiratory infection category](EVIDENCE.md#pegasus-grouped) · [Participants with any infection recorded during the randomized phase](EVIDENCE.md#pegasus-any)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT03500549](#reg-nct03500549)
+
+<a id="fda-218276-integratedr"></a>
+### US FDA 2023 · FDA-218276-IntegratedR
+
+**Iptacopan for paroxysmal nocturnal hemoglobinuria. Integrated review of NDA 218276, APPLY-PNH and APPOINT-PNH**
+
+Center for Drug Evaluation and Research · [FDA-218276-IntegratedR](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf) · Regulatory review
+
+> Catalog note · APPLY-PNH randomized participants already receiving C5 inhibition. APPOINT-PNH studied a different group without a concurrent comparator. The FDA requested analyses that count missing responses as failures. The registry estimates use different assumptions. The combined APPOINT safety period stops at the review cutoff.
+
+> Checked against · [Tables 10–12, sponsor and FDA analyses for APPLY, pp. 48–49 · apply-missing](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=68) · [Table 19 and Figure 8, APPOINT sensitivity analyses, pp. 64–66 · appoint-local, appoint-missing](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=84) · [Table 24, duration of exposure in APPOINT, p. 77 · appoint-core](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=97) · [Table 45, APPOINT safety by period, pp. 103–104 · appoint-core](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/218276Orig1s000IntegratedR.pdf#page=123)
+
+- Study · APPLY-PNH · [Hemoglobin response with missing measurements counted as failures](EVIDENCE.md#apply-missing)
+- Study · APPOINT-PNH · [Sustained hemoglobin response including local laboratory measurements](EVIDENCE.md#appoint-local) · [Sustained hemoglobin response with seven missing outcomes assigned nonresponse](EVIDENCE.md#appoint-missing) · [Upper respiratory infection through week 24 and through the extension cutoff](EVIDENCE.md#appoint-core)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT04558918](#reg-nct04558918) · [NCT04820530](#reg-nct04820530)
+
 <a id="nct01254630"></a>
 ### V212-011 · NCT01254630
 
@@ -11058,7 +11153,9 @@ ClinicalTrials.gov · [NCT02497469](https://clinicaltrials.gov/study/NCT02497469
 
 > Catalog note · The baseline table reports enrollment in multiple countries and regions. This describes the trial as a whole. Individual analyses may use smaller groups.
 
-- Study · VARSITY · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3) · [Mayo endoscopic subscore 0 or 1](EVIDENCE.md#varsity-scope) · [Clinical remission by the complete Mayo score](EVIDENCE.md#varsity-remission) · [Clinical remission after discontinuing oral corticosteroids](EVIDENCE.md#varsity-withdrawal)
+> Checked against · [EU results, participant flow and separate serious-event terms for colitis and infection](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000939-33/results) · [Sands et al., Figure 1 and Table 2 for the treated groups](https://publicatio.bibl.u-szeged.hu/19396/1/30999815_Sandsetal.VedolizumabvsadalimumabformoderatetosevereUC.pdf)
+
+- Study · VARSITY · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3)
 - Participant groups · Adults (registry baseline)
 - Reported setting · Multi-country
 - Registered studies · [NCT02497469](#reg-nct02497469) · [EUDRACT-2015-000939-33](#reg-eudract-2015-000939-33)
@@ -11911,11 +12008,13 @@ Leukemia · [PMID 26228813](https://pubmed.ncbi.nlm.nih.gov/26228813/) · [DOI](
 
 **Ruxolitinib for Glucocorticoid-Refractory Acute Graft-versus-Host Disease.**
 
-N Engl J Med · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/) · [DOI](https://doi.org/10.1056/nejmoa1917635) · [Reviewed copy](https://www.nejm.org/doi/full/10.1056/NEJMoa1917635) · Article and table excerpts
+N Engl J Med · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/) · [DOI](https://doi.org/10.1056/nejmoa1917635) · [Reviewed copy](https://www.nejm.org/doi/full/10.1056/NEJMoa1917635) · Article and tables
 
-> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9)
+> Catalog note · REACH2 Figure 1 records 310 randomized and one excluded from all analyses because written consent was missing. The Results text describes the remaining 309. Safety analysis included 302 treated participants. Table 2 includes three control recipients with grade 3 or higher Epstein–Barr virus events. This corrects an earlier atlas transcription of that cell as zero.
 
-- Study · REACH2 · [Acute graft-versus-host disease response at day 28](EVIDENCE.md#reach2-day) · [Durable response in acute graft-versus-host disease](EVIDENCE.md#reach2-later) · [CMV infection or reactivation of any grade](EVIDENCE.md#reach2-cmv) · [CMV infection or reactivation of grade 3 or higher](EVIDENCE.md#reach2-cmv-grade) · [Epstein–Barr virus events by grade](EVIDENCE.md#reach2-ebv) · [Pneumonia adverse events by grade](EVIDENCE.md#reach2-pneumonia) · [Urinary infection adverse events by grade](EVIDENCE.md#reach2-urinary)
+> Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9) · [Published article held at the University of Brescia, Figure 2 and Table 2](https://iris.unibs.it/bitstream/11379/531211/2/nejmoa1917635.pdf)
+
+- Study · REACH2 · [Acute graft-versus-host disease response at day 28](EVIDENCE.md#reach2-day) · [Durable response in acute graft-versus-host disease](EVIDENCE.md#reach2-later) · [CMV infection or reactivation of any grade](EVIDENCE.md#reach2-cmv) · [CMV infection or reactivation of grade 3 or higher](EVIDENCE.md#reach2-cmv-grade) · [Epstein–Barr virus events by grade](EVIDENCE.md#reach2-ebv) · [Pneumonia adverse events by grade](EVIDENCE.md#reach2-pneumonia) · [Urinary infection adverse events by grade](EVIDENCE.md#reach2-urinary) · [Sepsis as a reported adverse event by grade](EVIDENCE.md#reach2-sepsis)
 - Participant groups · Children and adolescents, Adults, Older adults (study description)
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Child · Young Adult
@@ -12103,6 +12202,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Netherlands
 - Linked reports · [28620390](#28620390)
 
+<a id="reg-eudract-2013-000916-10"></a>
+### [EUDRACT-2013-000916-10](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2013-000916-10) · COMPACT · Prevention of hereditary angioedema attacks
+
+- Register · EU Clinical Trials Register
+- Age eligibility · From 12 Years
+- Registry location summary · Multi-country
+- Linked reports · [28328347](#28328347) · [NCT01912456](#nct01912456)
+
 <a id="reg-eudract-2013-003413-18"></a>
 ### [EUDRACT-2013-003413-18](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2013-003413-18) · APIPPRA · Abatacept before clinical rheumatoid arthritis
 
@@ -12143,6 +12250,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [31553834](#31553834) · [34144047](#34144047) · [NCT02497469](#nct02497469)
 
+<a id="reg-eudract-2015-004257-41"></a>
+### [EUDRACT-2015-004257-41](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2015-004257-41) · PALISADE · Oral immunotherapy for peanut allergy
+
+- Register · EU Clinical Trials Register
+- Age eligibility · 4 Years – 55 Years
+- Registry location summary · Multi-country
+- Linked reports · [30449234](#30449234) · [NCT02635776](#nct02635776)
+
 <a id="reg-eudract-2015-004458-16"></a>
 ### [EUDRACT-2015-004458-16](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2015-004458-16) · LIBERTY AD ADOL · Adolescent atopic dermatitis
 
@@ -12150,6 +12265,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 12 Years – 17 Years
 - Registry location summary · Multi-country
 - Linked reports · [31693077](#31693077) · [35083774](#35083774)
+
+<a id="reg-eudract-2016-002918-43"></a>
+### [EUDRACT-2016-002918-43](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2016-002918-43) · STARDUST · Maintenance strategies in Crohn’s disease
+
+- Register · EU Clinical Trials Register
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [35120656](#35120656) · [NCT03107793](#nct03107793)
 
 <a id="reg-eudract-2016-004997-16"></a>
 ### [EUDRACT-2016-004997-16](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2016-004997-16) · LIBERTY AD PEDS · Childhood atopic dermatitis with topical therapy
@@ -12388,6 +12511,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 3 Months – 12 Months
 - Registry location summary · Multi-country
 - Linked reports · [25802354](#25802354) · [NCT00120523](#nct00120523)
+
+<a id="reg-nct00122330"></a>
+### [NCT00122330](https://clinicaltrials.gov/study/NCT00122330) · Study Using Eculizumab in Transfusion Dependent Paroxysmal Nocturnal Hemoglobinuria (PNH) Patients
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [16990386](#16990386) · [FDA-125166-MedR](#fda-125166-medr)
 
 <a id="reg-nct00142389"></a>
 ### [NCT00142389](https://clinicaltrials.gov/study/NCT00142389) · Mother's Gift Project
@@ -13784,7 +13915,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Age eligibility · From 18 Years
 - Registry location summary · Multi-country
-- Linked reports · [33730455](#33730455) · [NCT03500549](#nct03500549)
+- Linked reports · [33730455](#33730455) · [NCT03500549](#nct03500549) · [FDA-215014-IntegratedR](#fda-215014-integratedr)
 
 <a id="reg-nct03525444"></a>
 ### [NCT03525444](https://clinicaltrials.gov/study/NCT03525444) · A Phase 3 Study of VX-445 Combination Therapy in Subjects With Cystic Fibrosis Heterozygous for the F508del Mutation and a Minimal Function Mutation (F/MF)
@@ -14063,7 +14194,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Age eligibility · From 18 Years
 - Registry location summary · Multi-country
-- Linked reports · [38477987](#38477987) · [NCT04558918](#nct04558918)
+- Linked reports · [38477987](#38477987) · [NCT04558918](#nct04558918) · [FDA-218276-IntegratedR](#fda-218276-integratedr)
 
 <a id="reg-nct04718870"></a>
 ### [NCT04718870](https://clinicaltrials.gov/study/NCT04718870) · Dupilumab-PEdiatric Skin Barrier Function and LIpidomics STudy in Patients With Atopic Dermatitis
@@ -14087,7 +14218,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Age eligibility · From 18 Years
 - Registry location summary · Multi-country
-- Linked reports · [38477987](#38477987) · [NCT04820530](#nct04820530)
+- Linked reports · [38477987](#38477987) · [NCT04820530](#nct04820530) · [FDA-218276-IntegratedR](#fda-218276-integratedr)
 
 <a id="reg-nct04851964"></a>
 ### [NCT04851964](https://clinicaltrials.gov/study/NCT04851964) · Efficacy and Safety of Tezepelumab in Participants With Severe Chronic Rhinosinusitis With Nasal Polyposis

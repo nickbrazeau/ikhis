@@ -2114,5 +2114,159 @@
     "sequence": "The trial counted asthma attacks over 52 weeks. The safety paragraph counts people with severe infections. It does not give their dates relative to attacks.",
     "finding": "Annual attack rates were 0.93 vs 2.10. Severe infections were reported for 46 participants in each treatment group.",
     "limit": "Attack rates allow repeat episodes. Severe infection counts refer to people and include other diagnoses. The reports do not say which attacks occurred in the affected individuals."
+  },
+  {
+    "id": "pnh-ch50",
+    "name": "Serum activity and infections between visits",
+    "questions": [
+      "terminal-complement"
+    ],
+    "measurement": "pnh-activity",
+    "clinical": "pnh-interval",
+    "association": "pnh-interval",
+    "timing": "Uncertain order",
+    "sequence": "The cohort supplied repeated blood measurements and infection histories for intervals between visits. It is unclear whether the clinical comparison used activity at the beginning or end of each interval.",
+    "finding": "The paper found lower LDH with lower complement activity. It reported no clear difference in infection frequency by activity.",
+    "limit": "The clinical comparison gives no effect size or count by activity group. Seven people had an upper respiratory illness, but those seven cannot be assigned to the activity groups."
+  },
+  {
+    "id": "triumph-groups",
+    "name": "Hemoglobin stability and infection reports in the same trial",
+    "questions": [
+      "terminal-complement"
+    ],
+    "measurement": "pnh-stable",
+    "clinical": "triumph-infections",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The 26-week randomized phase covered hemoglobin stability and reports of infection.",
+    "finding": "21 of 43 vs none of 44 met the stabilization endpoint. At least one infection was reported for 26 of 43 vs 28 of 44.",
+    "limit": "The reports do not link the individual hemoglobin response to infection. The two FDA tables also disagree about the number of serious infections in the active group."
+  },
+  {
+    "id": "pegasus-period",
+    "name": "Who remained observable after transfusion?",
+    "questions": [
+      "red-survival"
+    ],
+    "measurement": "pegasus-hgb",
+    "clinical": "pegasus-any",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The model excluded hemoglobin measurements after transfusion or withdrawal. At week 16 the raw summary after censoring still included 36 vs 6 of the original 41 vs 39 participants.",
+    "finding": "The adjusted difference in hemoglobin change was 3.84 g/dL. The review counted infection reports in 12 of 41 vs 10 of 39 participants.",
+    "limit": "Both outcomes come from PEGASUS. No analysis links a given participant’s blood response to their safety reports."
+  },
+  {
+    "id": "alpha-early",
+    "name": "Blood results and urinary diagnoses during the first 12 weeks",
+    "questions": [
+      "add-on-complement"
+    ],
+    "measurement": "alpha-c3",
+    "clinical": "alpha-uti",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "During the randomized comparison 56 vs 26 participants entered the C3 model. The safety groups included 57 vs 29 participants.",
+    "finding": "The adjusted difference in the cell percentage was −19.67 points. Three vs one participant had the urinary event.",
+    "limit": "These group summaries cannot establish whether a measured change preceded the event in any of those four people."
+  },
+  {
+    "id": "reach2-response",
+    "name": "Response and recorded infection through day 28",
+    "questions": [
+      "acute-gvhd"
+    ],
+    "measurement": "reach2-day",
+    "clinical": "reach2-cmv",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "REACH2 assessed response at day 28 in 309 of 310 randomized recipients. It summarized adverse events through that day for 302 treated recipients.",
+    "finding": "The trial recorded 39 vs 31 participants with a CMV event. The table combines infection and reactivation.",
+    "limit": "The trial does not provide separate event rates for responders and nonresponders in this table. The day 56 response has a different follow-up window."
+  },
+  {
+    "id": "apply-period",
+    "name": "Modeled response and observed diagnoses in APPLY",
+    "questions": [
+      "pnh-response"
+    ],
+    "measurement": "apply-estimate",
+    "clinical": "apply-airway",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The treatment comparison followed 62 vs 35 people for 24 weeks. Two switch recipients lacked some central measurements.",
+    "finding": "The sponsor estimated an 80.2-point difference in response. The safety comparison recorded upper respiratory infection in two vs three people.",
+    "limit": "The nonzero modeled response in controls does not imply an unobserved infection or a paired outcome."
+  },
+  {
+    "id": "appoint-period",
+    "name": "Different kinds of missingness in APPOINT",
+    "questions": [
+      "pnh-response"
+    ],
+    "measurement": "appoint-observed",
+    "clinical": "appoint-core",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "All 40 participants contributed to the first 24 weeks of safety follow-up. Complete central measurements were available for 33.",
+    "finding": "31 of 33 evaluable participants met the response definition. Five of 40 had a respiratory report in the same period.",
+    "limit": "The trial had no concurrent control. No individual link between the two results was extracted."
+  },
+  {
+    "id": "hae-periods",
+    "name": "Swelling attacks and respiratory events in COMPACT",
+    "questions": [
+      "plasma-regulation"
+    ],
+    "measurement": "hae-attacks",
+    "clinical": "hae-respiratory",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "Patients changed treatment after 16 weeks. Attack counts excluded the first two weeks of each period. Safety reporting included both periods.",
+    "finding": "The two treatment sequences used different placebo volumes. The registry separates the sequences while the published safety table combines the placebo groups.",
+    "limit": "Both tables lack the paired respiratory outcomes needed to count how many people had a report in one period alone. A change in attack frequency cannot be linked to respiratory illness in an individual."
+  },
+  {
+    "id": "stardust-window",
+    "name": "Clinical reports before and after assignment of a monitoring strategy",
+    "questions": [
+      "crohn-monitoring"
+    ],
+    "measurement": "stardust-ulcers",
+    "clinical": "stardust-respiratory",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "Investigators counted events from baseline, assigned maintenance strategies at week 16 and assessed ulcers at week 48.",
+    "finding": "The same number of people reported nasopharyngitis in each group. The registry recorded different numbers of occurrences.",
+    "limit": "Some episodes may have preceded assignment. No cross-tabulation links individual ulcers to respiratory episodes."
+  },
+  {
+    "id": "varsity-exposure",
+    "name": "Bowel appearance at a visit and adverse events over the trial",
+    "questions": [
+      "bowel-hospital"
+    ],
+    "measurement": "varsity-scope",
+    "clinical": "varsity-cdi",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The trial assessed endoscopic improvement at week 52 and collected adverse events from first treatment through up to 126 days after the last dose.",
+    "finding": "Both analyses began with the same 769 treated people. Clinical rates use accumulated exposure time, while the endoscopic outcome counts people meeting a score threshold.",
+    "limit": "The published rate combines periods before and after the endoscopic visit. The registry does not link either serious term to individual response."
+  },
+  {
+    "id": "leap-group",
+    "name": "Allergy at age five and illnesses recorded since infancy",
+    "questions": [
+      "food-tolerance"
+    ],
+    "measurement": "leap-positive",
+    "clinical": "leap-uri-pooled",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The allergy assessment at age five was stratified by the initial skin test. The pooled adverse-event table covers the observation period from infancy.",
+    "finding": "The allergy result here concerns 98 children in one stratum. Safety results include 640 children across both strata. The registry also reports nonserious events within each stratum.",
+    "limit": "The table cannot separate illness by eventual allergy status. Participant and event analyses use the same children and do not represent independent trials."
   }
 ]

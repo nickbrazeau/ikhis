@@ -214,7 +214,8 @@
     "group": "Primary immune disorders and related conditions",
     "observations": [
       "hae-respiratory",
-      "hae-rhinitis"
+      "hae-rhinitis",
+      "hae-pooled"
     ],
     "terms": [
       "state.hae",
@@ -1274,7 +1275,8 @@
       "gvhd-acute",
       "spain-acute",
       "gvhd-chronic",
-      "spain-chronic"
+      "spain-chronic",
+      "reach2-sepsis"
     ],
     "terms": [
       "state.gvhd",
@@ -1337,7 +1339,11 @@
       "mite-illness",
       "matic-upper",
       "matic-nose",
-      "mite-diary"
+      "mite-diary",
+      "leap-uri-pooled",
+      "leap-lri-pooled",
+      "leap-ge-pooled",
+      "palisade-viral"
     ],
     "terms": [
       "state.food-allergy",
@@ -1451,7 +1457,9 @@
       "stardust-respiratory",
       "cal-ust-tnf",
       "cal-ust-vedo",
-      "cal-vedo-tnf"
+      "cal-vedo-tnf",
+      "varsity-cdi",
+      "varsity-hz"
     ],
     "terms": [
       "is.inflammatory-bowel-disease",
@@ -1672,7 +1680,11 @@
       "alpha-uti",
       "alpha-extension",
       "apply-airway",
-      "appoint-airway"
+      "appoint-airway",
+      "pegasus-grouped",
+      "pegasus-any",
+      "pegasus-viral",
+      "appoint-core"
     ],
     "terms": [
       "state.pnh"
@@ -1835,15 +1847,20 @@
     "group": "Immune-directed treatment",
     "observations": [
       "c5-us-history",
-      "c5-global"
+      "c5-global",
+      "pnh-airway",
+      "pnh-interval",
+      "triumph-airway",
+      "triumph-infections",
+      "triumph-serious"
     ],
     "terms": [
       "drug.eculizumab",
       "state.pnh"
     ],
-    "who": "The reports concern patients receiving eculizumab. The case review starts with recognized events. The safety report describes clinical trial and postmarketing experience.",
-    "comparison": "Compare which events were identified and how exposure was counted. A case history and a reporting rate cannot be combined as if both arose from prospective surveillance.",
-    "limit": "Underlying indications, preventive care, reporting completeness and follow-up differ. The reports do not provide a randomized comparison with untreated patients."
+    "who": "Patients receiving eculizumab contribute to a serial PNH cohort, the randomized TRIUMPH comparison and surveillance reports covering several indications.",
+    "comparison": "Separate illness between visits, the randomized treatment period, and reports per exposure year in surveillance. The US case series starts with recognized events.",
+    "limit": "The trial supplies a placebo comparison for reported infections. It cannot establish the incidence of rare diagnoses across indications. The surveillance groups may overlap and reporting completeness varies."
   },
   {
     "id": "screening",

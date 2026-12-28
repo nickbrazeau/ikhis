@@ -407,7 +407,7 @@ Compare a pathway assay in C1q deficiency with restoration of inhibitor activity
 - PATHOGEN · [Participants with nasopharyngitis](EVIDENCE.md#hae-rhinitis) · NCT02247739
 - Population · [Hereditary angioedema with C1 inhibitor deficiency](SETTINGS.md#angioedema)
 
-[All indexed observations](DICTIONARY.md#state.hae) · 3 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#state.hae) · 3 HOST · 3 PATHOGEN · 0 context
 
 <a id="iuis-09"></a>
 ## 9 · Bone marrow failure

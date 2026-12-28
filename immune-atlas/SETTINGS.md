@@ -260,6 +260,7 @@ Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
 - NCT01912456 · [Participants with reported upper respiratory tract infection and nasopharyngitis](EVIDENCE.md#hae-respiratory)
 - NCT02247739 · [Participants with nasopharyngitis](EVIDENCE.md#hae-rhinitis)
+- NCT01912456 · [Participants reporting each respiratory term in the pooled safety analysis](EVIDENCE.md#hae-pooled)
 
 <a id="icos"></a>
 ### ICOS deficiency
@@ -1261,6 +1262,7 @@ Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd) �
 - GVHD-SPAIN-13 · [CMV reactivation before and during treatment of acute disease](EVIDENCE.md#spain-acute)
 - GVHD-MULTICENTER-2015 · [Reported CMV reactivation during treatment of chronic disease](EVIDENCE.md#gvhd-chronic)
 - GVHD-SPAIN-13 · [CMV reactivation before and during treatment of chronic disease](EVIDENCE.md#spain-chronic)
+- REACH2 · [Sepsis as a reported adverse event by grade](EVIDENCE.md#reach2-sepsis)
 
 <a id="hct-vaccination"></a>
 ### Vaccination during recovery from transplantation
@@ -1307,9 +1309,9 @@ Dictionary · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Allergic rh
 
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance) · [Desensitization after treatment](ATLAS.md#allergy-withdrawal) · [Allergic responses across tissues](ATLAS.md#grass-pollen) · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes) · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
 
-- NCT00329784 · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri)
-- NCT00329784 · [Children with a lower respiratory tract infection report](EVIDENCE.md#leap-lri)
-- NCT00329784 · [Children with a gastroenteritis report](EVIDENCE.md#leap-ge)
+- NCT00329784 · [Children with an upper respiratory tract infection report in the nonserious listing](EVIDENCE.md#leap-uri)
+- NCT00329784 · [Children with a lower respiratory tract infection report in the nonserious listing](EVIDENCE.md#leap-lri)
+- NCT00329784 · [Children with a gastroenteritis report in the nonserious listing](EVIDENCE.md#leap-ge)
 - NCT02635776 · [Upper respiratory tract infection as a nonserious adverse event](EVIDENCE.md#palisade-uri)
 - NCT02635776 · [Gastroenteritis as a nonserious adverse event](EVIDENCE.md#palisade-ge)
 - NCT01061203 · [Nonserious nasopharyngitis reports](EVIDENCE.md#gap-nose)
@@ -1318,6 +1320,10 @@ Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance) · [Desens
 - NCT04145219 · [Children with reported upper respiratory tract infection](EVIDENCE.md#matic-upper)
 - NCT04145219 · [Children with reported nasopharyngitis](EVIDENCE.md#matic-nose)
 - PMID-26240793 · [Clinically defined respiratory infection episodes during follow-up](EVIDENCE.md#mite-diary)
+- NCT00329784 · [Upper respiratory infection across both strata, affected children and repeat events](EVIDENCE.md#leap-uri-pooled)
+- NCT00329784 · [Lower respiratory infection across both strata, affected children and repeat events](EVIDENCE.md#leap-lri-pooled)
+- NCT00329784 · [Gastroenteritis across both strata, affected children and repeat events](EVIDENCE.md#leap-ge-pooled)
+- NCT02635776 · [Participants with the separate viral gastroenteritis label in the nonserious event table](EVIDENCE.md#palisade-viral)
 
 <a id="airway-tslp"></a>
 ### Asthma, rhinitis and nasal polyps during TSLP treatment
@@ -1424,6 +1430,8 @@ Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses
 - CA-IBD · [Infections requiring admission, excluding intra-abdominal and perianal abscesses](EVIDENCE.md#cal-ust-tnf)
 - CA-IBD · [Infections requiring admission, excluding intra-abdominal and perianal abscesses](EVIDENCE.md#cal-ust-vedo)
 - CA-IBD · [Infections requiring admission, excluding intra-abdominal and perianal abscesses](EVIDENCE.md#cal-vedo-tnf)
+- VARSITY · [Reported C. difficile infection per 100 patient-years](EVIDENCE.md#varsity-cdi)
+- VARSITY · [Reported herpes zoster per 100 patient-years](EVIDENCE.md#varsity-hz)
 
 <a id="bilag"></a>
 ### Biologic treatment in UK lupus care
@@ -1625,6 +1633,10 @@ Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival) ·
 - ALPHA-PNH · [Patients and reports of urinary tract infection](EVIDENCE.md#alpha-extension)
 - APPLY-PNH · [Participants with nonserious upper respiratory infection](EVIDENCE.md#apply-airway)
 - APPOINT-PNH · [Participants with nonserious upper respiratory infection](EVIDENCE.md#appoint-airway)
+- PEGASUS-PNH · [People in a grouped upper respiratory infection category](EVIDENCE.md#pegasus-grouped)
+- PEGASUS-PNH · [Participants with any infection recorded during the randomized phase](EVIDENCE.md#pegasus-any)
+- PEGASUS-PNH · [Participants with the viral upper respiratory infection term](EVIDENCE.md#pegasus-viral)
+- APPOINT-PNH · [Upper respiratory infection through week 24 and through the extension cutoff](EVIDENCE.md#appoint-core)
 
 <a id="biologic-retest"></a>
 ### Repeated tuberculosis screening during biologic therapy
@@ -1765,11 +1777,11 @@ Questions · [Urate and sterile inflammation](ATLAS.md#urate-form) · [Mast cell
 <a id="complement-treatment"></a>
 ### Terminal complement inhibition in clinical care
 
-The reports concern patients receiving eculizumab. The case review starts with recognized events. The safety report describes clinical trial and postmarketing experience.
+Patients receiving eculizumab contribute to a serial PNH cohort, the randomized TRIUMPH comparison and surveillance reports covering several indications.
 
-**Comparison** — Compare which events were identified and how exposure was counted. A case history and a reporting rate cannot be combined as if both arose from prospective surveillance.
+**Comparison** — Separate illness between visits, the randomized treatment period, and reports per exposure year in surveillance. The US case series starts with recognized events.
 
-**Limits** — Underlying indications, preventive care, reporting completeness and follow-up differ. The reports do not provide a randomized comparison with untreated patients.
+**Limits** — The trial supplies a placebo comparison for reported infections. It cannot establish the incidence of rare diagnoses across indications. The surveillance groups may overlap and reporting completeness varies.
 
 Dictionary · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh)
 
@@ -1777,6 +1789,11 @@ Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complem
 
 - US-C5-CASES · [Documented meningococcal disease during treatment](EVIDENCE.md#c5-us-history)
 - C5-GLOBAL-SAFETY · [Reports of meningococcal infection during cumulative exposure](EVIDENCE.md#c5-global)
+- PMID-25477495 · [People diagnosed with an upper respiratory infection during follow-up](EVIDENCE.md#pnh-airway)
+- PMID-25477495 · [Infections between visits according to serum complement activity](EVIDENCE.md#pnh-interval)
+- TRIUMPH-PNH · [Upper respiratory infection in the adverse event table](EVIDENCE.md#triumph-airway)
+- TRIUMPH-PNH · [People with any treatment-emergent infection in TRIUMPH](EVIDENCE.md#triumph-infections)
+- TRIUMPH-PNH · [Serious infection reports with discrepant counts in TRIUMPH](EVIDENCE.md#triumph-serious)
 
 <a id="screening"></a>
 ### Testing before immunomodulatory therapy
