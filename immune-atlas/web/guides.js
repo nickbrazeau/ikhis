@@ -100,7 +100,7 @@ function sourcesInline(ids) {
       ${icon(o.arm)} <span>${esc(o.outcome)}<small>${esc(studyTitle(o.source))} · ${esc(o.access)}${S.get(o.source).pending_correction?" · Correction scope unresolved":""}</small></span>${icon("right")}</a>`)}</div>`;
 }
 function familyPage(f) {
-  const chapter = C.get(f.id), qs = chapterRows(f), rows = unique(qs.flatMap(members));
+  const chapter = C.get(f.id), qs = chapterRows(f), rows = inFamily(f.id);
   const next = families[(families.indexOf(f)+1)%families.length];
   const counts = a => rows.filter(o=>o.arm===a).length;
   const paths = unique(qs.flatMap(q=>q.terms)).filter(k=>T.get(k).parent===f.id);
@@ -112,6 +112,7 @@ function familyPage(f) {
         <h1>${esc(chapter.title)}</h1><p class="question">${esc(chapter.lead)}</p>
         ${immuneMap.backlink(f.id)}
         <div class="shortcuts">
+          <a class="anchor" href="#network/experiments?family=${f.id}">Experiments ${icon("arrow")}</a>
           <button class="anchor" data-scroll="family-questions">${total(qs.length,"question")} ${icon("down")}</button>
           ${join(["HOST","PATHOGEN","CONTEXT"],a=>`<a href="#${a.toLowerCase()}?family=${f.id}" class="${a}">${counts(a)} ${armName[a]}</a>`)}
         </div>

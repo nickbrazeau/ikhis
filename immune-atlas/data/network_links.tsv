@@ -2,8 +2,8 @@ source	target	kind	verb	explanation	reading
 site.femur	site.marrow	context	sample of	Marrow from the femoral head samples a single skeletal site. A sample there need not represent marrow throughout the body.	@neutrophil-supply
 site.marrow	cell.hspc	context	houses	Bone marrow contains stem cells that renew the blood system and progenitors committed to particular lineages.	immune precursors
 site.marrow	site.thymus	action	sends cells to	Blood-forming precursors leave marrow and enter the thymus, where T cells develop.	precursors thymus
-cell.hspc	cell.myeloid-progenitor	action	give rise to	A branch of blood cell development produces myeloid progenitors.	immune precursors
-cell.myeloid-progenitor	cell.neutrophil	action	matures into	Neutrophils arise from myeloid precursors through several stages of maturation.	immune marrow
+cell.hspc	cell.myeloid-progenitor	action	give rise to	A branch of blood cell development produces myeloid progenitors.	immune precursors precursor-output
+cell.myeloid-progenitor	cell.neutrophil	action	matures into	Neutrophils arise from myeloid precursors through several stages of maturation.	immune marrow cord-phenotype
 cell.hspc	fn.renew-cells	action	sustain	Self-renewal and differentiation of blood stem cells replenish cell populations with different life spans.	immune
 mol.cxcl12	mol.cxcr4	action	binds	Marrow stromal cells supply the chemokine CXCL12. Cells bearing CXCR4 can respond to its local concentration.	marrow
 mol.cxcr4	fn.release-marrow	restraint	limits	CXCR4 signaling helps retain neutrophils in marrow. Movement out of marrow also depends on other signals and the stage of maturation.	marrow @whim-mobilization
@@ -26,7 +26,7 @@ cell.naive	fn.maintain-repertoire	context	adds to	Diverse naive T cells carry re
 site.skin	site.dermis	context	includes	The dermis underlies the epidermis. It contains connective tissue, vessels and resident immune cells.	skin
 site.skin	site.epidermis	context	includes	The epidermis forms the outer cellular layers of the skin.	skin
 cell.keratinocyte	site.epidermis	context	forms	Keratinocytes differentiate as they move toward the skin surface and contribute to its outer protective layer.	skin
-site.epidermis	fn.maintain-skin-barrier	action	provides	The outer layers of the epidermis limit water loss and passage of material across the surface.	filaggrin skin
+site.epidermis	fn.maintain-skin-barrier	action	provides	The outer layers of the epidermis limit water loss and passage of material across the surface.	filaggrin skin skin-ph skin-control
 cell.keratinocyte	mol.flg	action	produces	Differentiating keratinocytes make the precursor from which filaggrin is released.	filaggrin
 mol.flg	fn.maintain-skin-barrier	action	supports	Filaggrin helps organize keratin. Its breakdown products also help maintain hydration in the outer skin.	filaggrin @skin-inheritance
 cell.epithelium	cell.keratinocyte	context	includes	Keratinocytes are the principal epithelial cells of the epidermis.	skin
@@ -35,9 +35,9 @@ site.airway	site.nasal	context	includes	The nasal lining is one region of the re
 site.airway	site.bronchial	context	includes	The bronchial mucosa lines the conducting airways of the lungs.	airway
 site.bronchial	site.cilia	context	bears	Ciliated cells in the bronchial epithelium move mucus along the airway.	airway
 site.airway	fn.hydrate	context	depends on	The properties of the airway surface depend on the balance of water, ions and mucins.	airway
-mol.cftr	fn.hydrate	action	regulates	CFTR contributes to chloride and bicarbonate transport that helps control the airway surface fluid.	airway @airway-hydration
-fn.hydrate	site.cilia	action	supports	An adequately hydrated surface layer leaves room for cilia to beat beneath the mucus.	airway
-site.cilia	fn.clear-surfaces	action	drive	Coordinated beating carries mucus and entrapped material along a surface.	airway @ciliary-transport
+mol.cftr	fn.hydrate	action	regulates	CFTR contributes to chloride and bicarbonate transport that helps control the airway surface fluid.	airway @airway-hydration bronchial-fluid
+fn.hydrate	site.cilia	action	supports	An adequately hydrated surface layer leaves room for cilia to beat beneath the mucus.	airway cilia-motion surface-purines
+site.cilia	fn.clear-surfaces	action	drive	Coordinated beating carries mucus and entrapped material along a surface.	airway @ciliary-transport bronchial-fluid
 cell.goblet	fn.clear-surfaces	action	aids	Goblet cells release mucins. Hydration and ciliary motion help move the resulting gel.	airway
 site.mouth	site.saliva	context	bathed in	Saliva covers oral tissues. Flow, protein concentration and oral disease are separate observations.	@salivary-flow
 site.saliva	fn.secrete-surface	context	example of	Salivary flow is one measure of secretion at a mucosal surface.	@gland-response
@@ -64,8 +64,8 @@ cell.pdc	mol.bdca2	context	expresses	BDCA2 is a surface marker of human plasmacy
 fn.sense-microbial	cell.pdc	context	can involve	Plasmacytoid dendritic cells are specialized for certain nucleic acid signals. A tissue response can also arise in other cells.	pdc
 fn.sense-microbial	fn.distinguish-repeated	context	can precede	The response to a later stimulus can differ after an earlier exposure. Both reduced and enhanced responses occur.	trained
 mol.hmgb1	fn.sense-injury	action	can trigger	Extracellular HMGB1 released from damaged tissue can act as a danger signal. Its extracellular state matters.	danger
-mol.urate	mol.inflammasome	action	crystal signal	Urate crystals can engage inflammasome signaling. Crystalline material and dissolved urate give different comparisons.	danger @urate-form
-mol.inflammasome	mol.il1b	action	matures	Some inflammasomes activate a protease that converts the precursor of IL-1β to its mature form.	sensors danger
+mol.urate	mol.inflammasome	action	crystal signal	Urate crystals can engage inflammasome signaling. Crystalline material and dissolved urate give different comparisons.	danger @urate-form urate-precursor urate-release
+mol.inflammasome	mol.il1b	action	matures	Some inflammasomes activate a protease that converts the precursor of IL-1β to its mature form.	sensors danger urate-release
 fn.sense-injury	fn.trigger-inflammation	action	can initiate	Signals released by injured tissue can initiate inflammation even in the absence of infection.	danger
 fn.sense-microbial	fn.trigger-inflammation	action	can initiate	Pattern recognition can initiate cytokine release and a local inflammatory response.	sensors
 mol.il1b	fn.trigger-inflammation	action	promotes	IL-1β can contribute to local inflammation and systemic fever. The importance of the signal varies with the condition.	innate @periodic-fevers
@@ -85,9 +85,9 @@ mol.cxcl10	mol.chemokine	context	member of	CXCL10 is a chemokine that helps dire
 mol.chemokine	fn.respond-chemokine	action	guides	A cell that senses a chemokine gradient can direct its movement toward a higher local concentration.	innate
 fn.respond-chemokine	fn.recruit-cells-into-tissue	action	supports	Directional movement helps recruit cells into tissue. Adhesion and passage through the vessel wall are additional steps.	innate
 fn.circulate	fn.recruit-cells-into-tissue	action	enables	Circulating cells can enter tissue at sites of recruitment. A falling blood count alone cannot establish tissue entry.	innate
-mol.tnf	mol.icam1	action	can increase	TNF can increase endothelial expression of adhesion molecules, including ICAM-1.	innate
+mol.tnf	mol.icam1	action	can increase	TNF can increase endothelial expression of adhesion molecules, including ICAM-1.	innate lymph-adhesion
 mol.integrin	mol.icam1	action	binds	Activated LFA-1 on a leukocyte can bind ICAM-1 on endothelium. Other integrins have different binding partners.	innate adhesion
-mol.icam1	fn.recruit-cells-into-tissue	action	supports	Adhesion to ICAM-1 helps slow and arrest leukocytes before they move across a vessel wall.	innate
+mol.icam1	fn.recruit-cells-into-tissue	action	supports	Adhesion to ICAM-1 helps slow and arrest leukocytes before they move across a vessel wall.	innate vascular-binding
 mol.cd11a	mol.integrin	context	α chain of	CD11a provides the alpha chain of the leukocyte integrin LFA-1.	adhesion
 mol.cd18	mol.cd11a	context	pairs with	CD18 is the beta chain of LFA-1. It also pairs with several other alpha subunits.	adhesion @adhesion-restoration
 mol.integrin	fn.organize-contact	action	stabilizes	Integrin-mediated adhesion can help stabilize contact between lymphocytes and antigen-presenting cells.	activation
@@ -107,7 +107,7 @@ fn.process	fn.display	action	supplies	Only some products of processing are loade
 fn.process	fn.cross-present	context	special route	Cross-presentation is the route by which material obtained outside a cell can reach the class I display pathway.	cross
 fn.cross-present	mol.mhci	action	loads	In cross-presentation, peptides derived from external material appear on MHC class I.	cross
 mol.mhci	mol.tcr	context	recognized by	A conventional CD8 T cell recognizes peptide together with its class I molecule using a clonotypic receptor.	mhc
-fn.display	mol.tcr	action	engages	A compatible T-cell receptor recognizes the combined surface of peptide and MHC.	mhc
+fn.display	mol.tcr	action	engages	A compatible T-cell receptor recognizes the combined surface of peptide and MHC.	mhc gluten-complex
 fn.display	mol.mhcii	context	class II route	Class II molecules display peptides for recognition by CD4 T cells. A measurement of total class II alone does not identify the peptide.	mhc
 mol.mhcii	mol.hladr	context	includes	HLA-DR is one family of human class II molecules.	antigen
 mol.mhcii	mol.hladq	context	includes	HLA-DQ is a separate family of human class II molecules.	antigen
@@ -116,13 +116,13 @@ cell.cd4	mol.cd4	context	bears	The CD4 protein is a coreceptor on the T-cell pop
 cell.t	mol.tcr	context	expresses	A T cell bears an antigen receptor. A match in receptor sequence and a measured functional response are different observations.	activation
 cell.apc	mol.cd86	context	can express	An activated antigen-presenting cell can display the costimulatory ligand CD86.	activation
 mol.cd86	mol.cd28	action	binds	CD86 on a presenting cell can bind CD28 on a T cell to provide a second signal.	activation
-mol.cd28	fn.costimulate	action	transmits	CD28 transmits costimulatory signals alongside T-cell receptor recognition.	activation
+mol.cd28	fn.costimulate	action	transmits	CD28 transmits costimulatory signals alongside T-cell receptor recognition.	activation cd80-tcell
 fn.costimulate	fn.prime	action	supports	Costimulation contributes to activation of naive T cells that have recognized a suitable antigen.	activation
 fn.display	fn.prime	action	signals	A displayed peptide recognized by a naive T cell provides the antigen-specific part of priming. Other signals also matter.	activation
 fn.prime	cell.cd4	action	can activate	A naive CD4 T cell can be primed when antigen recognition occurs in the appropriate context.	activation
 site.prostate	mol.tcr	observation	sample site	Receptor sequences from T cells sampled in prostate tissue can show clonal enrichment. The sequence alone does not establish which antigen the cells recognize.	@prostate-clones
 fn.select-clones	fn.expand	action	guides	Cells with a suitable receptor can expand after recognition. Changing relative abundance alone does not show new cell division.	gc activation
-fn.select-clones	fn.differentiate	action	can lead to	Selected cells can acquire different functions. Not every member of a clone takes the same fate.	gc
+fn.select-clones	fn.differentiate	action	can lead to	Selected cells can acquire different functions. Not every member of a clone takes the same fate.	gc b-lineages
 cell.transitional-b	cell.naive-b	action	matures into	A transitional B cell can complete maturation to become a naive B cell.	bdev
 cell.naive-b	cell.b	context	subset	A naive B cell has not yet entered an antigen-driven response.	bdev
 mol.baff	cell.transitional-b	action	sustains	BAFF contributes to survival and selection during peripheral B-cell maturation.	bdev survival
@@ -150,35 +150,35 @@ site.spleen	site.splenic-marginal	context	contains	The marginal region of the hu
 fn.filter	fn.complex-disposal	context	related tasks	Filtration of blood cells and removal of immune complexes both occur in organs exposed to circulating blood. Their measurements are not interchangeable.	cr1 @complex-clearance
 fn.filter	fn.engulf	context	can precede	Retention brings material into contact with phagocytes. Retention alone does not demonstrate uptake.	macrophages
 cell.phagocyte	fn.engulf	action	performs	A phagocyte surrounds and internalizes material into a membrane-bound compartment.	macrophages
-fn.coat	fn.engulf	action	promotes	Deposited complement fragments and bound antibody can help phagocytes recognize cargo. A coating assay alone cannot establish uptake.	complement @coat-and-ingest
+fn.coat	fn.engulf	action	promotes	Deposited complement fragments and bound antibody can help phagocytes recognize cargo. A coating assay alone cannot establish uptake.	complement @coat-and-ingest debris-receptors
 fn.engulf	fn.after-uptake	action	precedes	After engulfment, the compartment containing the cargo changes as enzymes and other components arrive.	macrophages
 mol.oxidase	fn.after-uptake	action	aids	The phagocyte NADPH oxidase contributes to the respiratory burst. A measurement of oxidant production is distinct from the final fate of the cargo.	@after-engulfment
 mol.complement	fn.activate-complement	context	undergoes	Complement comprises soluble and membrane-associated proteins. Total protein concentration differs from activation of the system.	cascade
-fn.activate-complement	fn.coat	action	promotes	Activation can deposit C3 fragments on a surface, allowing recognition through complement receptors.	complement
+fn.activate-complement	fn.coat	action	promotes	Activation can deposit C3 fragments on a surface, allowing recognition through complement receptors.	complement c1q-replaced
 mol.c1q	mol.c1s	action	via C1r	Recognition by C1q can start activation of the C1 complex. C1r activates C1s within that complex.	complement
-mol.c1q	fn.activate-complement	action	initiates	C1q contributes to the classical pathway. Other pathways can start without C1q.	complement
+mol.c1q	fn.activate-complement	action	initiates	C1q contributes to the classical pathway. Other pathways can start without C1q.	complement c1q-replaced
 mol.c1s	mol.c4	action	cleaves	Activated C1s cleaves C4 during the classical response.	complement
 mol.c4	mol.c3	action	via convertase	A fragment of C4 combines with a fragment of C2 in a complex that cleaves C3. C4 alone is not the enzyme.	complement
 mol.cfd	mol.cfb	action	cleaves	Factor D cleaves factor B after it has bound an appropriate form of C3.	cascade
 mol.cfb	mol.c3	action	via convertase	A fragment of factor B forms part of an alternative pathway convertase that acts on C3.	cascade
-mol.c3	fn.coat	action	mediates	C3b and derived fragments can mark a surface for receptor-mediated uptake.	complement
+mol.c3	fn.coat	action	mediates	C3b and derived fragments can mark a surface for receptor-mediated uptake.	complement c1q-replaced
 mol.c3	mol.c5	action	via convertase	Additional C3b changes the substrate specificity of a convertase, permitting C5 cleavage. Intact C3 does not directly cleave C5.	complement
 mol.c5	fn.terminal-complement	action	C5b initiates	C5 cleavage releases C5b, the starting component for terminal complex assembly.	complement
-fn.terminal-complement	mol.terminal	action	assembles	C5b recruits further components to assemble the terminal C5b–9 complex. Soluble complex and membrane deposition are different measurements.	complement
+fn.terminal-complement	mol.terminal	action	assembles	C5b recruits further components to assemble the terminal C5b–9 complex. Soluble complex and membrane deposition are different measurements.	complement c1q-complexes
 fn.recognize-cell	fn.monitor-cellular	action	supports	Cell-mediated surveillance requires the recognition of features on a potential target. Different cell types use different recognition systems.	killing
 fn.recognize-cell	cell.ctl	context	TCR on	Conventional cytotoxic T cells use a T-cell receptor to recognize a particular peptide and MHC combination.	killing
 cell.cd8	cell.ctl	action	can become	Activated CD8 T cells can differentiate into cytotoxic effector cells. A CD8 count alone is not a measure of killing.	killing
 cell.melanocyte	fn.monitor-cellular	observation	studied target	In studies of vitiligo, investigators assessed T cells directed toward antigens associated with pigment-producing cells.	@skin-targets
 cell.cart	cell.ctl	context	shares role	CAR T cells can have a cytotoxic role. Recognition through the introduced receptor differs from conventional recognition of peptide and MHC.	@target-remission
-cell.ctl	fn.release-granule	action	performs	A cytotoxic T cell can direct the contents of its granules toward a recognized target.	killing
-cell.nk	fn.release-granule	action	performs	Natural killer cells integrate activating and inhibitory signals. Granule release is one potential response.	nk
-fn.release-granule	mol.cd107	observation	read out by	Surface CD107a can mark granule fusion with the cell membrane. Its appearance alone does not show target loss.	@granule-release
+cell.ctl	fn.release-granule	action	performs	A cytotoxic T cell can direct the contents of its granules toward a recognized target.	killing melanoma-readouts
+cell.nk	fn.release-granule	action	performs	Natural killer cells integrate activating and inhibitory signals. Granule release is one potential response.	nk nk-events nk-antibody
+fn.release-granule	mol.cd107	observation	read out by	Surface CD107a can mark granule fusion with the cell membrane. Its appearance alone does not show target loss.	@granule-release nk-events nk-antibody
 fn.release-granule	mol.perforin	action	releases	Perforin is one of several proteins released from cytotoxic granules.	killing
 mol.perforin	fn.kill-cell	action	supports	Perforin participates in granule-mediated cytotoxicity with granzymes. A measurement of stored protein and a functional test answer different questions.	killing
-fn.recognize-cell	fn.kill-cell	context	may precede	Recognition can precede target cell death. A contact or binding signal alone does not establish the outcome.	killing
+fn.recognize-cell	fn.kill-cell	context	may precede	Recognition can precede target cell death. A contact or binding signal alone does not establish the outcome.	killing melanoma-readouts
 mol.cd56	cell.nk	context	marker on	CD56 is commonly used to describe human NK populations. It is not unique to NK cells.	nk
 mol.cd16	cell.nk	context	expressed on	Many blood NK cells carry CD16, a receptor for the Fc portion of IgG. Expression varies across NK subsets.	nk
-mol.cd16	fn.antibody-cell	action	mediates	CD16 helps recruit an effector cell to an antibody-coated target.	nk
+mol.cd16	fn.antibody-cell	action	mediates	CD16 helps recruit an effector cell to an antibody-coated target.	nk nk-events nk-antibody
 mol.slamf7	fn.release-granule	observation	assay target	Researchers measured NK-cell degranulation by surface CD107a in an antibody comparison targeting SLAMF7. The readout was a marker of granule release.	@myeloma-slamf7
 cell.dnk	cell.nk	context	tissue subset	NK cells in the decidua have a different phenotypic distribution from NK cells in circulating blood.	nk @granule-release
 site.decidua	cell.dnk	context	contains	The maternal uterine lining during pregnancy contains decidual NK cells.	@granule-release
@@ -186,8 +186,8 @@ mol.nkg2c	cell.nk	context	marker on	Some NK populations express the activating r
 cell.carnk	cell.nk	context	derived from	A CAR NK cell belongs to the natural killer lineage. Clinical follow-up includes the effects of other care given around cell therapy.	@carnk-followup
 mol.slamf7	cell.nk	context	also found on	SLAMF7 is a surface protein on several cell types, including NK cells and plasma cells.	@myeloma-slamf7
 cell.plasmablast	cell.plasma	action	matures into	A plasmablast can mature into a plasma cell. Some secreting cells are short lived.	gc
-cell.plasmablast	fn.secrete	action	starts	Plasmablasts can secrete antibody while still dividing.	gc
-cell.plasma	fn.secrete	action	sustains	Plasma cells specialize in sustained antibody secretion. The duration varies with cell survival and tissue support.	gc
+cell.plasmablast	fn.secrete	action	starts	Plasmablasts can secrete antibody while still dividing.	gc marrow-output
+cell.plasma	fn.secrete	action	sustains	Plasma cells specialize in sustained antibody secretion. The duration varies with cell survival and tissue support.	gc marrow-niche marrow-output
 cell.plasma	mol.cd38	context	can express	Plasma cells commonly have high CD38 expression. Other cell types also express this protein.	bdev @myeloma-vaccines
 fn.produce-and-deploy-antibodies	fn.secrete	context	includes	Endogenous antibody production includes secretion by differentiated B-lineage cells.	gc
 mol.aid	fn.switch-class	action	required for	AID participates in immunoglobulin class switching and somatic hypermutation. These two processes change different features of the antibody response.	help @switch-diversity
@@ -210,13 +210,13 @@ fn.transfer	site.cord	observation	measured in	Cord blood provides a sample of th
 site.milk	mol.iga	context	contains	Human milk carries secretory IgA to surfaces in the infant digestive tract. Milk and cord blood sample different routes.	class @milk-antibodies
 site.milk	fn.transfer	context	route for	Antibody in milk supplies a postnatal exposure separate from transplacental transport.	@milk-antibodies
 fn.memory-breadth	fn.recall-antigen	context	scope	A response to one antigen samples only part of the recognition retained across earlier exposures.	memory @post-measles
-fn.recall-antigen	fn.recall-t	context	includes	T cells that have encountered antigen before can respond on re-exposure. The outcome depends on which response is measured.	memory
-fn.recall-antigen	fn.recall-b	context	includes	Recall can involve an increase in antibody or a renewed cellular response. These observations have different time courses.	memory
-cell.memory-b	fn.recall-b	action	supports	Memory B cells can respond to renewed recognition through expansion and differentiation into secreting cells.	memory
+fn.recall-antigen	fn.recall-t	context	includes	T cells that have encountered antigen before can respond on re-exposure. The outcome depends on which response is measured.	memory booster-cells
+fn.recall-antigen	fn.recall-b	context	includes	Recall can involve an increase in antibody or a renewed cellular response. These observations have different time courses.	memory booster-cells toxoid-recall
+cell.memory-b	fn.recall-b	action	supports	Memory B cells can respond to renewed recognition through expansion and differentiation into secreting cells.	memory booster-cells
 cell.memory-b	fn.persist	context	can support	Memory B cells can persist without continuously secreting antibody.	memory
 cell.llpc	fn.persist	action	supports	Long-lived plasma cells can maintain circulating antibody between exposures. They are distinct from the pool of memory B cells.	memory
 cell.llpc	fn.recall-b	context	distinct from	A pre-existing titer can reflect sustained plasma cell output. An increase after re-exposure provides different information about recall.	memory
-cell.memory-t	fn.recall-t	action	supports	A memory T cell can respond again through mediator production, expansion or an effector function.	tmemory
+cell.memory-t	fn.recall-t	action	supports	A memory T cell can respond again through mediator production, expansion or an effector function.	tmemory booster-cells
 cell.memory-t	cell.tem	context	includes	Effector memory cells are a circulating memory phenotype. Their surface markers alone do not measure current effector function.	tmemory
 cell.memory-t	cell.tcm	context	includes	Central memory cells have features associated with trafficking through secondary lymphoid organs.	tmemory
 cell.tem	cell.tcm	context	distinct from	These circulating memory populations differ in homing and phenotypic markers. They are not obligatory sequential stages.	tmemory
@@ -238,10 +238,10 @@ mol.il22	site.colon	action	acts on lining	IL-22 acts on intestinal epithelial ce
 mol.il17	mol.il22	context	can accompany	Some lymphoid populations can produce both mediators. Their receptors and downstream effects differ.	ilc
 mol.c1inh	fn.protease-control	action	supports	C1 inhibitor limits the activity of several plasma proteases in the complement and contact systems.	@plasma-regulation
 fn.protease-control	fn.limit-activation	context	example	Control of a protease cascade is one form of regulation. Swelling and a laboratory measure of complement activity are separate endpoints.	@plasma-regulation
-mol.il2	cell.treg	action	supports	Regulatory T cells depend on signals from IL-2 for their maintenance and function.	treg
+mol.il2	cell.treg	action	supports	Regulatory T cells depend on signals from IL-2 for their maintenance and function.	treg il2-subsets
 mol.foxp3	cell.treg	action	programs	FOXP3 is a transcription factor central to the regulatory T-cell program. A positive marker by itself does not prove suppressive function.	treg
-cell.treg	fn.regulatory	action	mediates	Regulatory T cells can restrain other cells through contact-dependent effects and soluble mediators.	treg
-fn.regulatory	fn.limit-activation	action	supports	Control of other cells can help limit ongoing inflammation. This effect can vary across compartments.	treg
+cell.treg	fn.regulatory	action	mediates	Regulatory T cells can restrain other cells through contact-dependent effects and soluble mediators.	treg human-restraint
+fn.regulatory	fn.limit-activation	action	supports	Control of other cells can help limit ongoing inflammation. This effect can vary across compartments.	treg human-restraint
 cell.tfr	fn.regulatory	context	mediates	Follicular regulatory T cells act in lymphoid follicles and modulate B-cell responses.	follicle
 cell.tfr	cell.treg	context	subset	Follicular regulatory cells share features with regulatory T cells and follicular helper populations.	follicle
 cell.mdsc	fn.regulatory	observation	tested for	Immature myeloid populations can have suppressive activity. A surface phenotype and a test of suppression need separate interpretation.	@regulation-in-icu
@@ -253,8 +253,8 @@ mol.pd1	fn.checkpoint	context	example of	PD-1 can transmit an inhibitory signal 
 fn.checkpoint	fn.regulatory	context	related roles	Inhibitory receptors can limit responses in a cell. The suppressive activity of a regulatory cell is a separate level of control.	checkpoints
 fn.regulatory	mol.il10	context	can involve	Some regulatory populations produce IL-10 as one of several means of limiting inflammatory activity.	treg
 site.edge	fn.close	context	site of	Epithelial cells at a wound edge can move across the exposed surface as the gap closes.	repair @wound-repair
-cell.fibroblast	fn.close	action	supports	Fibroblasts help build and remodel the underlying matrix as epithelial coverage is restored.	repair
-cell.fibroblast	fn.replace-loss	action	supports	Fibroblasts produce extracellular matrix. Replacement by scar and restoration of the original tissue structure are different outcomes.	repair
+cell.fibroblast	fn.close	action	supports	Fibroblasts help build and remodel the underlying matrix as epithelial coverage is restored.	repair skin-pair
+cell.fibroblast	fn.replace-loss	action	supports	Fibroblasts produce extracellular matrix. Replacement by scar and restoration of the original tissue structure are different outcomes.	repair fibroblast-growth
 fn.replace-loss	fn.restore-organ	context	may support	Repair of tissue can support organ recovery. An organ may still have reduced function after a defect is filled.	tolerance
 fn.close	fn.resolve-inflammation	context	can overlap	Restoring epithelial coverage and resolving local inflammation can overlap in time. A closed surface need not have returned to baseline.	repair resolution
 mol.elastase	mol.mmp9	context	proteases	Neutrophil elastase and MMP-9 are distinct enzymes able to remodel extracellular proteins. Concentration is different from enzymatic activity.	repair @meningitis-hearing
@@ -275,7 +275,7 @@ fn.limit-damage	fn.restore-organ	context	related aims	Preserving function during
 site.kidney	fn.restore-organ	observation	organ outcome	Renal recovery can be evaluated at several times after an acute illness. Estimates depend on baseline function and who returns for testing.	kidney @kidney-injury
 fn.restore-organ	fn.regain	context	two scales	Improved organ measures and a person’s ability to resume daily activities need separate follow-up.	@clinical-recovery
 fn.disease-tolerance	fn.regain	context	timing differs	Health at comparable burden during illness is a different question from functional status after illness.	tolerance @disease-tolerance
-cell.epithelium	mol.tslp	action	releases	Barrier epithelia can release TSLP, a signal that influences nearby immune cells in allergic inflammation.	epithelium @airway-cells
+cell.epithelium	mol.tslp	action	releases	Barrier epithelia can release TSLP, a signal that influences nearby immune cells in allergic inflammation.	epithelium @airway-cells mast-signals
 site.epidermis	cell.langerhans	context	houses	Langerhans cells reside in the epidermis, where they sample material from their surroundings.	skin pdc
 cell.pdc	mol.ifna	action	releases	Plasmacytoid dendritic cells can release large quantities of type I interferon. Other cells can also contribute to a tissue response.	pdc @interferon-source
 fn.trigger-inflammation	fn.release-mediators	action	promotes	Local recognition can lead to release of cytokines that communicate with vessels and distant organs.	innate
@@ -299,13 +299,13 @@ site.splenic-marginal	cell.mzb	context	houses	Marginal zone B cells are associat
 cell.neutrophil	cell.phagocyte	context	is a	Neutrophils are short-lived phagocytes. Their abundance and their capacity to ingest material are different quantities.	innate
 cell.b	cell.apc	context	can act as	A B cell can capture a matching antigen and present peptides from it to helper T cells.	gc
 site.gc	fn.switch-class	context	can include	Class switching and affinity selection can accompany the same response. Switching can also take place outside a germinal center.	gc help
-mol.cd40l	fn.switch-class	action	supports	CD40 ligand on helper T cells can engage CD40 on B cells and support switching in a T-dependent response.	gc help
-mol.il21	cell.plasmablast	action	supports	IL-21 from helper T cells can support the differentiation of activated B cells into antibody-secreting cells.	help survival
+mol.cd40l	fn.switch-class	action	supports	CD40 ligand on helper T cells can engage CD40 on B cells and support switching in a T-dependent response.	gc help tonsil-isotypes
+mol.il21	cell.plasmablast	action	supports	IL-21 from helper T cells can support the differentiation of activated B cells into antibody-secreting cells.	help survival b-signals
 fn.differentiate	cell.memory-b	action	can yield	Activated B cells can acquire a memory fate. Other members of a responding population may become secreting cells.	gc memory
 fn.differentiate	cell.plasma	action	can yield	An activated B cell can acquire a plasma cell program and specialize in antibody secretion.	gc
 fn.expand	cell.memory-t	action	can yield	After an expanded T-cell response contracts, some cells can persist as memory populations.	memory tmemory
 cell.plasma	cell.llpc	context	can include	Some plasma cells persist for long periods in supportive niches. Their antibody output can persist between exposures.	gc memory
-fn.recall-b	fn.secrete	action	renews	Memory B cells can differentiate into secreting cells on re-exposure. Existing antibody can precede that recall.	memory
+fn.recall-b	fn.secrete	action	renews	Memory B cells can differentiate into secreting cells on re-exposure. Existing antibody can precede that recall.	memory booster-cells
 mol.igg	mol.c1q	action	can recruit	Clusters of suitable antigen-bound IgG molecules can recruit C1q. Complement activation varies by subclass and arrangement.	complement class
 fn.bind	fn.coat	action	can enable	Surface-bound antibody can mark material for uptake. Some antibodies bind without promoting appreciable uptake.	class complement
 mol.fc	mol.cd16	action	engages	The exposed Fc region of target-bound IgG can engage CD16 on natural killer cells.	class nk
@@ -319,7 +319,7 @@ fn.limit-activation	fn.release-mediators	restraint	can limit	Regulatory feedback
 fn.limit-injury	fn.limit-damage	action	supports	Reducing collateral inflammation can preserve tissue function. Other damage-control processes can contribute independently.	tolerance
 fn.close	fn.maintain-skin-barrier	action	helps restore	Re-epithelialization closes a surface defect. Full barrier function can recover on a different time scale.	repair
 mol.il22	fn.maintain-intestinal-barrier	action	helps maintain	IL-22 signaling to intestinal epithelial cells can support repair and barrier integrity. Its effects depend on the setting.	ilc gut
-mol.il6	mol.hepcidin	action	can induce	During inflammation, IL-6 can stimulate production of hepcidin in the liver. Hepcidin helps control iron availability.	iron
+mol.il6	mol.hepcidin	action	can induce	During inflammation, IL-6 can stimulate production of hepcidin in the liver. Hepcidin helps control iron availability.	iron human-iron
 mol.il6	mol.crp	action	induces	IL-6 signals to hepatocytes to increase production of acute-phase proteins including C-reactive protein.	acute
 cell.monocyte	cell.macrophage	action	can become	Monocytes entering tissue can become macrophages. Some resident macrophage populations instead maintain themselves locally.	macrophages
 fn.distinguish-repeated	fn.innate-recall	context	includes	A persistent change in subsequent innate responsiveness is one possible explanation for an altered repeat response. It is distinct from recall by a selected lymphocyte clone.	trained @trained-responses
@@ -328,3 +328,84 @@ fn.maintain-repertoire	fn.memory-breadth	context	scope differs	Receptor diversit
 cell.cd4	fn.switch-class	action	can support	Activated CD4 helper cells can provide contact and cytokine signals for antibody class switching by B cells.	gc help
 cell.trm	fn.regulate-intestinal-inflammation	context	tissue setting	Resident lymphocytes and local regulation are both studied in the gut. A cell with a resident phenotype need not be a regulatory cell.	gut @checkpoint-colitis
 fn.maintain-neutrophil-supply	fn.circulate	action	replenishes	Marrow output replenishes the circulating pool of neutrophils available for recruitment into tissues.	marrow innate
+mol.csf3	cell.neutrophil	action	raises blood count	A G-CSF intervention can increase the number of circulating neutrophils. A count also reflects tissue traffic, release and survival.	marrow @neutrophil-supply
+mol.csf3	fn.release-marrow	action	can speed transit	In tracer studies, newly labeled neutrophils appear sooner in blood during G-CSF exposure. Transit includes maturation before release.	marrow @marrow-egress
+mol.rara	cell.hspc	restraint	can limit expansion	Blocking the alpha receptor increased the number of cells with a stem and progenitor phenotype in a human culture comparison. The effect on long-term repopulation remains uncertain.	precursor-output
+mol.cftr	fn.clear-surfaces	action	can aid transport	Improving CFTR function can speed particle movement in cultured airway tissue. The transport measurement alone cannot separate effects on mucus from effects on cilia.	bronchial-fluid @airway-hydration
+cell.epithelium	fn.hydrate	action	balances fluid	Airway epithelial cells regulate the liquid layer above them. Extracellular ATP and adenosine help sustain that layer under static culture conditions.	surface-purines
+mol.tslp	cell.mast	action	can activate	In an inflammatory setting, TSLP can stimulate cytokine output from human mast cells. Different secretory programs respond differently.	mast-signals
+cell.mast	mol.il13	action	can secrete	Human mast cells can release IL-13 in response to combinations of inflammatory signals. Other cells can also produce IL-13.	mast-signals
+cell.mast	fn.release-mediators	action	secretes signals	Mast cells can produce soluble mediators without releasing all the material in their granules.	mast-signals
+mol.urate	mol.il1b	action	can raise precursor	Urate crystals can increase intracellular pro-IL-1β. The amount of precursor and the release of mature protein need separate measurements.	urate-precursor urate-release @urate-form
+cell.monocyte	mol.il1b	action	can make	Monocytes can produce the precursor of IL-1β. Processing and release determine how much active cytokine reaches the surrounding tissue.	urate-precursor
+mol.tnf	mol.sele	action	can induce	TNF can induce a transient increase in E-selectin on the surface of human endothelial cells. Its timing differs from the increase in ICAM-1.	lymph-adhesion vascular-binding
+cell.endothelium	mol.sele	action	can display	Activated vascular and lymphatic endothelial cells can display E-selectin. Expression varies with the time and tissue sampled.	lymph-adhesion vascular-binding
+cell.endothelium	mol.icam1	action	can display	Inflammatory signals can increase ICAM-1 on human vessel linings. Surface expression and leukocyte passage are separate observations.	lymph-adhesion
+cell.endothelium	site.lymphatic	context	lines	Lymphatic endothelial cells form a boundary between tissue and the lymphatic lumen.	lymph-adhesion
+mol.sele	fn.recruit-cells-into-tissue	action	aids adhesion	E-selectin contributes to early leukocyte contact with blood vessel walls. Other interactions help cells arrest and cross.	vascular-binding
+mol.icam1	cell.dc	action	aids passage	In an inflamed lymphatic lining, ICAM-1 can support passage of dendritic cells toward the lumen. A resting lining can permit passage through other mechanisms.	lymph-adhesion
+mol.cd80	mol.cd28	action	binds	CD80 is one of the ligands available to CD28. The presence of CD80 on a cell does not show which receptor has engaged it.	activation cd80-tcell
+mol.ctla4	mol.cd80	restraint	can limit display	CTLA-4 can limit the availability of CD80. In human T-cell cultures, more divided cells showed detectable CD80 during CTLA-4 blockade.	cd80-tcell checkpoints
+cell.cd4	mol.cd80	action	can display	A subset of activated human CD4 T cells can express CD80 themselves. Surface detection need not imply contact with a professional presenting cell.	cd80-tcell
+mol.hladq	cell.cd4	action	presents to	HLA-DQ can display a peptide to a matching CD4 T cell. Blocking access to one gluten peptide complex reduced responses in selected human clones.	gut-clone gluten-complex @gluten-recognition
+cell.dc	fn.prime	action	can initiate	Dendritic cells can initiate T-cell responses to previously unfamiliar proteins. An undetected response before exposure can complicate the interpretation.	activation @new-antigen
+mol.il21	mol.il21r	action	signals through	The IL-21 receptor chain helps B cells receive IL-21. Human receptor deficiency alters the response to this signal.	b-signals
+mol.il21r	mol.stat3	action	can activate	IL-21 receptor signaling can activate STAT3 in naive and memory B cells. Other signals also use STAT3.	b-signals
+mol.stat3	mol.prdm1	action	supports induction	In naive B cells, impaired STAT3 function can blunt induction of PRDM1 by IL-21. Memory cells in the same report retained a response.	b-signals
+mol.prdm1	cell.plasma	action	supports maturation	Blimp-1 helps consolidate the plasma cell program. Early transcriptional changes do not establish durable plasma cell survival.	b-signals survival
+mol.il21	fn.expand	action	can promote	In activated human tonsil B cells, IL-21 can increase cell division. Division and selection of a particular antigen receptor are different processes.	tonsil-isotypes
+mol.cd40l	mol.cd40	action	engages	CD40 ligand on an activated helper cell can engage CD40 on a B cell. Purified ligand or receptor stimulation tests only part of this interaction.	help b-signals
+mol.cd40	fn.switch-class	action	supports switching	A CD40 signal can support a change in antibody class. Other signals alter which class appears.	tonsil-isotypes help
+mol.il21	fn.switch-class	action	can bias class	The direction depends on antibody class and the accompanying signals. Human tonsil cultures showed a fall in the IgE-positive fraction in one comparison.	tonsil-isotypes
+mol.il21	fn.secrete	action	can raise output	IL-21 can increase the antibody released by stimulated human B-cell cultures. The amount accumulated depends on cell number and output per cell.	b-signals
+cell.t	cell.b	action	can supply help	In human cell comparisons, the addition of T cells can increase antibody output from B cells. Contact and soluble signals may both contribute.	help @follicle-help
+mol.c3	mol.cr3	action	iC3b binds	A product of C3 called iC3b can be recognized by complement receptor 3 on phagocytes. The molecule first deposited on a surface can undergo further processing.	debris-receptors cascade
+mol.cr3	fn.engulf	action	supports uptake	Blocking CR3 can reduce ingestion of dying cells by human macrophages in serum. CR4 also participates.	debris-receptors
+mol.cd18	mol.cr3	context	part of	CD18 pairs with CD11b to form CR3. The same beta chain can pair with other alpha chains.	debris-receptors
+mol.c1q	fn.engulf	action	can aid uptake	The effect of C1q on uptake of dying cells depends on the phagocyte and whether other serum components are present.	c1q-replaced
+mol.icam1	fn.polarize-granules	action	can orient	Contact with ICAM-1 can orient perforin-containing granules toward a target in resting human NK cells. This can occur without detectable release.	nk-events
+fn.polarize-granules	mol.perforin	observation	positions cargo	Perforin can mark the location of cytotoxic granules inside the cell. Its location and release call for separate measurements.	nk-events @granule-release
+fn.polarize-granules	fn.release-granule	context	distinct steps	A cell can direct granules toward a contact without exposing the release marker CD107a. Different receptor signals can govern these two events.	nk-events
+fn.release-granule	mol.gzmb	action	can release	Granzyme B is one component of cytotoxic granules. Its appearance in surrounding fluid can accompany exposure of a granule membrane marker.	nk-events
+mol.gzmb	fn.kill-cell	action	can contribute	After delivery into the target cell, granzyme B can activate cell death pathways. Measuring material outside the cells does not demonstrate delivery.	nk-events
+mol.cd16	fn.release-granule	action	can trigger	An antibody-coated target can engage CD16 on an NK cell and elicit granule release. A surface marker reports one step in this process.	nk-events nk-antibody
+mol.cd244	fn.release-granule	action	can modify	An additional signal through 2B4 can modify degranulation in the presence of antibody. The effect depends on the accompanying signals.	nk-events
+cell.plasmablast	cell.asc	context	type of	Plasmablasts are relatively early antibody-secreting cells. Their presence in blood can be brief.	marrow-output
+cell.plasma	cell.asc	context	type of	Plasma cells are differentiated antibody-secreting cells. A plasma cell phenotype alone cannot establish extended survival.	marrow-niche marrow-output
+cell.asc	fn.secrete	action	produces antibody	Secretion per cell can differ across compartments and over time. A total concentration also reflects how many cells contribute.	marrow-output
+mol.sdc1	cell.plasma	observation	helps identify	CD138 contributes to the identification of plasma cells alongside markers such as CD38. Other cell types can carry CD138.	marrow-niche @secretion-persistence
+cell.stromal	cell.plasma	action	can aid survival	Contact with marrow stromal cells can help maintain plasma cells and antibody secretion in human cultures. The effect depends on the starting cell population.	marrow-niche
+mol.april	mol.bcma	action	binds	BCMA is one receptor for APRIL. An effect of added APRIL cannot establish which receptor carried the signal.	marrow-support
+cell.plasma	mol.bcma	context	can express	BCMA was detected on marrow plasma cells in samples from people with myeloma, including cells classified as nonmalignant. The marker does not uniquely identify long-lived cells.	marrow-support bcma-marrow
+mol.april	cell.asc	action	can help maintain	APRIL can help sustain the frequency of antibody-secreting cells in the presence of other stromal products. The comparison with APRIL alone showed little change.	marrow-support
+mol.il6	cell.asc	action	can help maintain	Removing an existing IL-6 signal can diminish the number of cells with detectable secretion. Adding more IL-6 to the same environment need not increase that number.	marrow-support
+mol.cd27	cell.memory-b	observation	marks a subset	CD27 helps distinguish subsets of memory cells. The meaning of the marker depends on the accompanying cell panel.	memory-culture tdap-cells @b-cell-memory
+cell.memory-b	cell.asc	action	can yield	Previously primed B cells can generate antibody-secreting descendants. A serum sample alone cannot identify their cellular origin.	memory-culture booster-cells
+fn.recall-b	cell.asc	action	can recruit	After a booster, cells that recognize a familiar antigen can appear in blood. Detecting cells and testing their secretion require separate assays.	tdap-cells booster-cells
+cell.memory-b	mol.cd80	action	can display	Activated human memory B cells can increase surface CD80, a ligand that can affect later T-cell interactions.	memory-culture
+cell.cd4	fn.recall-t	action	can participate	CD4 T cells can respond to a familiar antigen on repeat exposure. The response definition can require several activation markers on the same cell.	booster-cells
+mol.il2	mol.il2ra	action	binds	CD25 binds IL-2 as one part of a receptor assembled from several chains. Receptor abundance alone cannot establish regulatory function.	treg human-restraint
+mol.il2ra	cell.treg	observation	helps identify	Regulatory T cells often express abundant CD25. Other activated cells can also express the marker. A functional assay asks a different question.	human-restraint @regulatory-function
+cell.treg	fn.expand	restraint	can limit division	A regulatory population can limit proliferation of other T cells. The result depends on the responder cells and the setting in which the cells interact.	human-restraint @regulatory-function
+cell.tfr	fn.secrete	restraint	can limit output	In a human cell mixture containing B cells and helper cells, adding follicular regulatory T cells reduced secreted IgG.	follicle @follicular-contact
+mol.il2	cell.nk	action	can shift frequency	The percentage of natural killer cells in blood rose during IL-2 treatment in a lupus study. A change in percentage does not establish more killing per cell.	il2-subsets
+cell.treg	cell.cd4	context	often a subset	The regulatory population in many human studies is measured within CD4 T cells. A percentage within this parent group can change even when the parent percentage remains stable.	il2-subsets human-restraint
+cell.fibroblast	cell.keratinocyte	action	can aid migration	In human cell cultures, more keratinocytes moved when they were in direct contact with fibroblasts. Cell expansion and migration need separate assays.	skin-pair
+cell.keratinocyte	fn.close	action	moves across gaps	Keratinocytes can move across exposed areas during re-epithelialization. Movement in culture models only part of a wound response.	skin-pair @wound-repair
+mol.hbegf	cell.keratinocyte	action	can aid movement	Blocking HB-EGF reduced keratinocyte movement in a human coculture. The work does not identify the only signal acting at the interface.	skin-pair
+mol.tgfb1	cell.keratinocyte	action	can aid movement	Keratinocyte movement decreased in a human cell comparison with TGF-β1 neutralization. Other cellular effects may differ.	skin-pair
+site.marrow	cell.fibroblast	action	cells supply cues	Products of bone marrow mononuclear cells can affect the yield of skin fibroblasts in culture. Transfer to an intact wound remains untested here.	fibroblast-growth
+fn.efferocytosis	mol.humanin	action	linked to a rise	Human macrophages showed increased humanin-associated signals after engulfing apoptotic neutrophils. A change after uptake does not establish a role in tissue recovery.	uptake-signals
+cell.macrophage	mol.humanin	action	can express	RNA and protein measurements in human macrophages support expression of humanin-related products. The precise molecular source may vary.	uptake-signals
+mol.cxcr4	cell.neutrophil	observation	blood count	A CXCR4 antagonist increased time above a blood neutrophil threshold in WHIM syndrome. This readout integrates several routes into and out of blood.	@marrow-release
+cell.epithelium	site.cilia	context	can bear	Ciliated epithelial cells can vary in how fast their cilia beat and how far the coordination of movement extends. Those properties can move in opposite directions.	cilia-motion
+site.airway	fn.clear-surfaces	observation	clearance measured	Movement of a tracer in the airways provides a measure of mucus clearance over a defined interval.	@airway-clearance
+fn.release-mediators	mol.il1b	action	can include	Cells can release IL-1β into their surroundings. Assays of the precursor inside cells and released protein outside cells address different stages.	urate-release @urate-form
+cell.neutrophil	site.skin	observation	counted in	Local samples from skin injury sites can reveal changes in the number of neutrophils that are present. A change in cell number combines several processes.	@skin-resolution
+cell.langerhans	cell.t	action	can elicit division	Human epidermal Langerhans cells presenting a familiar antigen can support T-cell proliferation. The readout combines recognition and subsequent cell division.	@protein-processing @peptide-readout
+site.gc	cell.plasmablast	observation	lineage overlap	Some germinal center B cells in sampled lymph nodes share clonal lineages with plasmablasts in early blood samples after vaccination. A common lineage does not specify a direction of travel.	@b-cell-selection
+cell.epithelium	fn.close	action	covers a wound	Epithelial coverage can return while the tissue beneath the surface is still healing. Closure of a wound and recovery of its barrier function need separate measurements.	@wound-repair
+mol.il2	cell.cd4	observation	subset comparison	An IL-2 trial tracked the percentage of CD4 cells alongside the regulatory subset within them. The broader percentage showed little change.	il2-subsets @expansion-regulation
+cell.b	mol.bcma	context	can express	As B cells differentiate, BCMA expression varies among subsets. Both membrane expression and release of a soluble form can contribute to the measured signal.	bcma-release
+cell.plasmablast	mol.bcma	context	can display	BCMA can be detected on late plasmablasts derived from human blood B cells. Membrane abundance can change when less protein is shed.	bcma-release
+mol.il21	mol.bcma	action	can raise release	Adding IL-21 during a B-cell response to CD40 ligand increased soluble BCMA in the culture fluid. The concentration alone cannot reveal the number of cells bearing surface BCMA.	bcma-release

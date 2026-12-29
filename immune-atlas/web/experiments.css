@@ -1,0 +1,149 @@
+/* A study design and the relationship it informs are two separate labels. */
+.ex-coverage { margin-bottom:14px; container-type:inline-size; }
+.ex-coverage thead th { white-space:nowrap; }
+.ex-coverage a { display:inline-block; padding:5px; min-width:27px; text-decoration:underline; text-underline-offset:3px; }
+.ex-coverage td { padding-block:2px; }
+.ex-coverage .ex-short { display:none; }
+@container (max-width:727px) {
+  .ex-coverage tr { position:relative; }
+  .ex-coverage tr > :nth-child(n+5), .ex-coverage .ex-long { display:none; }
+  .ex-coverage th,.ex-coverage td { padding-inline:4px; font-size:13px; }
+  .ex-coverage th:first-child { width:100%; }
+  .ex-coverage tbody :is(th,td) { padding-block:4px 25px; }
+  .ex-coverage .ex-short { display:block; }
+  .ex-coverage tbody .ex-short {
+    position:absolute; left:4px; bottom:7px; color:#476069; font-size:12px; font-weight:400;
+  }
+}
+.ex-count { display:none; }
+.map-experiments .ex-count { display:block; }
+.map-experiments .m-area.ex-muted { opacity:.35; }
+.map-experiments .overview .m-area text:last-of-type { fill:#145e58; font-weight:600; }
+.map-drawing .experiment-view .m-edge:not(.lit,:hover,:focus-visible,.marked),
+.map-drawing .experiment-view .m-caption:not(.lit,:hover,.marked) { opacity:.09; }
+.map-experiments .experiment-view .m-header { opacity:1!important; }
+.ex-fit, .ex-direction {
+  display:inline-flex; align-items:center; gap:6px; font:600 12px/1.35 var(--sans);
+  letter-spacing:.008em; color:#145d55; white-space:nowrap;
+}
+.ex-fit::before {
+  display:inline-block; content:""; width:9px; height:9px; box-sizing:border-box; flex:none;
+  border:1.8px solid #13645f; border-radius:50%;
+}
+.ex-fit[data-fit="Input varied"]::before {
+  width:8px; height:8px; background:#036860; transform:rotate(45deg); border-radius:0; margin:0 1px;
+}
+.ex-fit[data-fit="Related readout"] { color:#52646a; }
+.ex-fit[data-fit="Related readout"]::before { border:none; border-top:2px dotted #728184; border-radius:0; height:1px; }
+.ex-fit[data-fit="Related readout"], .ex-direction[data-outcome="Inconclusive"] { font-weight:500; }
+.map-relation .ex-fit,.map-sequence .ex-fit { display:flex; margin-top:5px; }
+.ex-ref { margin:10px 0 22px; }
+.ex-ref h3 { display:flex; justify-content:space-between; align-items:center; font:600 15px/1.4 var(--sans); }
+.ex-ref h3 span { font-size:13px; color:var(--sub); }
+.ex-ref .map-line { display:flex; align-items:center; }
+.ex-open,.ex-back,.ex-summary,.ex-list h3 a { display:flex; gap:6px; align-items:center; }
+.ex-open,.ex-back { width:fit-content; font-weight:600; font-size:13px; margin-top:12px; }
+.ex-open svg,.ex-measure svg,.ex-ref svg,.ex-back svg,.ex-list h3 svg { height:15px; width:15px; }
+.ex-list h3 a { color:var(--ink); }
+.ex-back { margin:9px 0 17px; }
+.ex-line small { line-height:1.45; }
+.ex-meta { font-size:12.5px; color:#486268; margin:6px 0 10px; }
+#map-copy .ex-match p,#map-copy .ex-outcome p,#map-copy .ex-boundary p,.ex-roles p { font-size:13.5px; line-height:1.52; margin:7px 0; }
+.ex-match, .ex-outcome, .ex-boundary { padding:16px 0; border-top:1px solid var(--hair); }
+.ex-match > strong { display:block; line-height:1.3; font-size:16px; margin-top:6px; }
+.ex-measure { display:block; margin-top:12px; line-height:1.4; font-weight:600; color:var(--ink); }
+.ex-outcome .ex-measure { margin-top:0; }
+.ex-measure em { color:var(--sub); font-weight:400; font-style:normal; }
+.ex-measure:hover,.ex-record:hover,.ex-open:hover,.ex-list h3 a:hover { color:var(--teal); text-decoration:underline; }
+.ex-record { display:block; width:fit-content; margin:6px 0; font-size:12.5px; }
+.ex-direction {
+  display:inline; padding:2px 6px; color:#204f55; background:#e7f0f2; border-radius:4px; margin-right:3px;
+  font-size:12px; font-weight:600; box-decoration-break:clone; -webkit-box-decoration-break:clone;
+}
+.ex-direction:is([data-outcome="Mixed"],[data-outcome="Inconclusive"],[data-outcome^="No "]) { color:#70501c; background:#f8efd9; }
+.ex-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; margin:13px 0; }
+.ex-pair > div { padding:10px; font-size:13px; line-height:1.42; background:#eaf5f1; border-radius:5px; }
+.ex-pair b { display:block; font-weight:650; margin-bottom:4px; font-size:12px; color:#155f57; }
+.ex-pair > div+div { background:#f0f3f4; }
+.ex-pair > div+div b { color:#415b63; }
+#map-copy .ex-match .ex-scope,#map-copy .ex-outcome .ex-scope,#map-copy .ex-empty {
+  border-left:2px solid #90a5a0; padding:2px 0 2px 11px; font-size:13px; color:#3f575d; margin:12px 0;
+}
+#map-copy .ex-outcome .mini { --accent:#13645f; margin:12px 0; padding:11px; }
+#map-copy .mini small { display:block; margin-top:9px; font-size:12px; }
+#map-copy .mini .bar { grid-template-columns:minmax(0,1.25fr) minmax(30px,1fr) minmax(4em,auto); }
+#map-copy .ex-outcome .map-result { margin:0; }
+#map-copy .ex-outcome dt { margin-top:7px; }
+#map-copy .ex-outcome dt,#map-copy .ex-outcome dd { line-height:1.5; font-size:13px; }
+#experiment-filters {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px;
+  margin:15px 0 10px; min-width:0; border:0; padding:0;
+}
+#experiment-filters label { font-size:12.5px; font-weight:600; color:#395d62; }
+#experiment-filters select {
+  display:block; width:100%; min-width:0; background:white; font:500 13px/1.38 var(--sans);
+  color:var(--ink); margin:3px 0 0; padding:9px 6px; height:39px; border-radius:6px; border:1px solid #b8cdca;
+}
+#experiment-filters .ex-check { display:flex; align-items:center; gap:7px; grid-column:1/-1; padding:4px 0; cursor:pointer; }
+#experiment-filters input { appearance:auto; accent-color:var(--teal); height:16px; width:16px; margin:0; }
+.ex-summary { justify-content:space-between; font-size:13px; margin-top:12px; }
+#map-shell .ex-summary b { font-size:14px; font-weight:600; }
+#map-copy .ex-summary+.map-note { margin:3px 0; }
+#map-copy .ex-list h3 { margin-top:18px; }
+#map-copy .ex-roles p { margin:9px 0 14px; font-size:13px; }
+#map-copy .ex-roles .ex-fit { margin-right:3px; }
+@media (min-width:901px) {
+  :is(.map-experiments,.map-experiment) #map-panel { flex-basis:clamp(359px,31vw,480px); }
+}
+@container (max-width:614px) {
+  .map-modes a { padding-inline:8px; }
+  .map-tools { gap:7px; padding-inline:9px; }
+  .map-tools #map-context { display:none; }
+  .map-tools:not(:has(#map-context a)) { flex-wrap:wrap; }
+  .map-kinds { gap:6px 12px; justify-content:center; }
+}
+@container (max-width:490px) {
+  .map-modes a { padding-inline:7px; font-size:12px; }
+  .map-modes a span { display:none; }
+  .map-modes a[href="#network/full"]::after { content:"map"; }
+  .map-tools .map-zoom button { width:28px; height:30px; }
+  .map-bottom .map-kinds span { font-size:10.8px; }
+}
+@container (max-width:365px) {
+  #map-shell .map-modes a { padding-inline:5px; font-size:11.5px; }
+  .map-tools { padding-inline:5px; }
+}
+@media (max-width:760px), (max-width:900px) and (orientation:portrait) {
+  :is(.map-experiments,.map-experiment) #map-panel { flex-basis:52%; }
+  :is(.map-experiments,.map-experiment) #map-reading { padding-inline:15px; }
+  #map-copy .ex-outcome { padding-block:10px; }
+  #map-copy .ex-outcome p,#map-copy .ex-match p { font-size:14px; }
+  #experiment-filters { margin-top:10px; }
+}
+
+#map-copy :is(.ex-list,.ex-edge,.ex-ref) > h3 {
+  display:flex; align-items:baseline; justify-content:space-between; gap:8px;
+  font-size:15px; margin:20px 0 0; padding-bottom:8px; border-bottom:1px solid var(--hair);
+}
+#map-copy :is(.ex-list,.ex-edge,.ex-ref) > h3 span {
+  font-size:12px; color:#375550; background:#edf4f0; border-radius:10px; line-height:20px;
+  min-width:22px; padding:0 6px; text-align:center;
+}
+.map-experiments .m-arc:not(:hover,:focus-visible) { opacity:.76; }
+.map-focused .map-subject { display:none; }
+/* The diagram shows both groups visually. Keep their labels readable in
+   the panel for screen readers, even when the comparison diagram is open. */
+.map-experiment.map-focused .ex-pair {
+  position:absolute; width:1px; height:1px; margin:-1px; padding:0;
+  overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0;
+}
+@container (max-width:415px) {
+  #map-shell .map-modes a { padding-inline:6px; font-size:12px; }
+  #map-shell .map-modes a[href="#network/full"]::after { content:""; }
+  #map-shell .map-tools { padding-inline:7px; gap:5px; }
+}
+@container (max-width:362px) {
+  #map-shell .map-modes a { padding-inline:4px; font-size:11.5px; }
+  #map-shell .map-tools { padding-inline:5px; gap:4px; }
+  #map-shell .map-zoom button { width:25px; }
+}

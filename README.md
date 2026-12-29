@@ -2,24 +2,31 @@
 
 **[Interactive network](immune-atlas/index.html)** · **[One-page poster](output/pdf/IKHIS-immune-network.pdf)** · [Scalable diagram](immune-atlas/network.svg) · [GraphML](immune-atlas/network.graphml)
 
-The atlas connects **262 immune concepts** through **329 labeled relationships** across **12 families**. Choose a family to zoom in, select a line to read what it means, or follow one of twelve paths from a biological process to a human study.
+The atlas connects **285 immune concepts** through **410 labeled relationships** across **12 families**. Choose a family to zoom in, select a line to read what it means, or follow one of twelve paths from a biological process to a human study.
 
 [![Twelve illustrated immune families connected by nineteen examples from the full network.](immune-atlas/overview.svg)](immune-atlas/network.svg)
 
 Download [index.html](immune-atlas/index.html) and open it in a browser. The entire map, dictionary and evidence index travel in that one file. Choose **Full network** to see the whole diagram. **Paths** walks through one example per family, including airway clearance, T-cell priming and the return of an antibody response. A sequence of arrows cannot establish a clinical effect on its own.
 
-## Evidence behind the map · 0.3.0 · 28 December 2026
+## Human experiments on the map
+
+Choose **Experiments** in the [offline reader](immune-atlas/index.html#network/experiments) or browse the [study guide](immune-atlas/EXPERIMENTS.md). It follows **81 comparisons** from 59 publications across all twelve families. Each comparison shows the condition, the reference and the measurements. A diamond beside a label means investigators varied an input. A hollow circle beside a label means they measured a response. A nearby measurement alone earns neither mark.
+
+Try [surface and soluble BCMA](immune-atlas/EXPERIMENTS.md#bcma-compartments). The two measurements moved in opposite directions. Select either one to see which cells or sample it describes and what remains uncertain. The [comparison with a shuffled reference](immune-atlas/EXPERIMENTS.md#clone-fates) illustrates why some studies provide context without lighting up an arrow.
+
+## Evidence behind the map · 0.4.0 · 29 December 2026
 
 [Study questions](immune-atlas/ATLAS.md) · [Dictionary](immune-atlas/DICTIONARY.md) · [Evidence reference PDF](output/pdf/IKHIS-human-immune-atlas.pdf) · [Map key, scope and rebuild](immune-atlas/README.md)
 
 The [12 function families](research/BLUEPRINT.md#the-first-function-map) cover **286 questions**. Each puts a measured human response beside a clinical observation. The [worked comparisons](immune-atlas/SYNTHESIS.md) examine one question per family. The [follow-up guide](immune-atlas/FOLLOWUP.md) shows when a study actually linked a measurement and an outcome in the same people.
 
-The [coverage report](immune-atlas/COVERAGE.md) accounts for 1,973 distinct observations, 887 source records and 1,148 dictionary terms. A report can contribute to several questions. The same participants can appear in multiple reports.
+The [coverage report](immune-atlas/COVERAGE.md) accounts for 2,063 distinct observations, 924 source records and 1,194 dictionary terms. A report can contribute to several questions. The same participants can appear in multiple reports.
 
-The [evidence review](immune-atlas/VERIFICATION.md) follows the 245 observations that relied on abstracts in the preceding edition. We checked 75 in articles or author manuscripts. Additional material supports 153 more, sometimes only part of a result. This includes checks against the authors’ own plain language summaries. The remaining 17 still rely on abstracts. The review tracks the same 14 highlighted pairs and explains which uncertainties persist.
+The [evidence review](immune-atlas/VERIFICATION.md) follows the 245 observations that relied on abstracts in edition 0.2.0. We checked 75 in articles or author manuscripts. Additional material supports 153 more, sometimes only part of a result. This includes checks against the authors’ own plain language summaries. The remaining 17 still rely on abstracts. The review tracks the same 14 highlighted pairs and explains which uncertainties persist.
 
 | Start with | Example |
 |---|---|
+| [A human experiment](immune-atlas/EXPERIMENTS.md) | Check the control and the result for [APRIL alone](immune-atlas/EXPERIMENTS.md#april-alone) and [APRIL in a mixture](immune-atlas/EXPERIMENTS.md#april-mixture). |
 | [An immune function](immune-atlas/ATLAS.md) | [Circulating neutrophils](immune-atlas/ATLAS.md#neutrophil-supply) connects two outcomes from the same trial. |
 | [A tissue or cell](immune-atlas/TISSUES.md) | [Liver and marrow](immune-atlas/TISSUES.md#f01) separates developmental observations from adult anatomy. |
 | [A clinical observation](immune-atlas/CLINICAL.md) | [Diarrhea during treatment](immune-atlas/ATLAS.md#gut-regulation) distinguishes a positive test from clinical illness. |
@@ -88,6 +95,7 @@ The opening collection covered neutrophil supply, intestinal inflammation, skin 
 | [Opening questions and study guide](research/FIRST_REVIEW.md) | Calibrate on two worked cases and plan four more, with primary sources and unresolved questions. |
 | [Independent reading sheet](research/READER.md) | Give reviewers the next four questions and source links without the draft interpretations. |
 | [Manual review protocol](research/PROTOCOL.md) | Record results, evaluate a connection, use the [blank entry](research/PROTOCOL.md#a-blank-entry-for-manual-review) and check quality. |
+| [Atlas Steward](.codex/agents/atlas_steward.toml) | [Project instructions](AGENTS.md) require this independent, read-only review at the start and end of substantive atlas work. The steward checks scope, evidence and how the diagram represents each result. |
 | [Source review](research/SOURCE_REVIEW.md) | Choose a clinical, experimental or reference source and check where evidence overlaps. |
 | [Earlier worked examples](research/EXAMPLES.md) | Inspect published human studies and [sample dictionary entries](research/EXAMPLES.md#sample-dictionary-entries). |
 

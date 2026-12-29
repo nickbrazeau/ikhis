@@ -303,6 +303,8 @@ class Book:
             idx(data[name]) for name in ("families", "entries", "observations", "studies",
                                          "terms", "chapters", "registrations")]
         self.oq, self.to, self.tq, _ = build.linked(data)
+        self.experiments = idx(data["network"]["experiments"])
+        self.experiment_for = {r["observation"]: x for x in self.experiments.values() for r in x["results"]}
         self.profiles = idx(data["settings"])
         self.topics = idx(data["topics"])
         self.topic_obs, self.topic_terms = build.topic_index(data)
@@ -318,6 +320,9 @@ class Book:
         self.question_codes = {k: f"Q{i:03}" for i, k in enumerate(self.Q, 1)}
         order = ordered(i for q in self.Q.values() for arm in build.ARMS
                         for i in q["observations"] if self.O[i]["arm"] == arm)
+        # Separate experiments keep their own records without assigning them
+        # to the population of a featured question. Preserve earlier E codes.
+        order.extend(k for k in self.experiment_for if not self.oq[k])
         self.obs_codes = {k: f"E{i:03}" for i, k in enumerate(order, 1)}
         self.source_order = sorted(self.S, key=lambda k: (self.S[k]["author"].casefold(),
                                                           self.S[k]["year"], k))
@@ -342,7 +347,7 @@ class Book:
                         raise ValueError("Duplicate destination " + key)
                     self.pointers[key] = num
         expected = {prefix + k for prefix, rows in (
-            ("q.", self.Q), ("o.", self.O), ("t.", self.T),
+            ("q.", self.Q), ("o.", self.O), ("t.", self.T), ("x.", self.experiments),
             ("s.", self.S), ("r.", self.R), ("f.", self.F), ("case.", idx(self.data["clinical"])),
             ("seq.", self.followups), ("setting.", self.profiles), ("dx.", self.disorders),
             ("tx.", self.interventions), ("event.", self.topics)) for k in rows}
@@ -357,12 +362,12 @@ class Book:
         nav.rect(0, 39, WIDTH, .65, LIGHT)
         nav.rect(0, 752, WIDTH, .65, LIGHT)
         x = 0
-        for key, title in (("contents", "Contents"), ("families", "Families"),
+        for key, title in (("contents", "Contents"), ("families", "Families"), ("experiments", "Experiments"),
                            ("clinical", "Clinical"), ("questions", "Questions"),
                            ("evidence", "Evidence"), ("dictionary", "Dictionary"),
                            ("sources", "Sources"), ("credits", "Credits")):
             nav.at(x, 763, title, BOLD, 7.8, GREEN, key)
-            x += width(title, BOLD, 7.8) + 14
+            x += width(title, BOLD, 7.8) + 10
         folio = str(num) + "   /   " + str(len(self.pages))
         nav.at(WIDTH - width(folio, BOLD, 8.4), 763, folio, BOLD, 8.4)
         self.emit(pdf, nav, 0, num)
@@ -453,6 +458,7 @@ class Book:
             ("use", "How to read the atlas", "A worked example with linked measurements"),
             ("linkage", "What connects two studies?", "Participants, comparison groups and follow-up"),
             ("families", "The twelve families", "Anatomy, physiology and a worked comparison in each chapter"),
+            ("experiments", "Human experiments", f"{len(self.experiments)} HOST comparisons and the map links they inform"),
             ("clinical", "Clinical readings", f"{len(self.data['clinical'])} ways to trace an event back to a measurement"),
             ("events", "Infections and outcomes", f"{len(self.topics)} clinical topics and their roles in the studies"),
             ("settings", "Clinical settings", f"{len(self.profiles)} profiles of study populations and their comparators"),
@@ -467,9 +473,9 @@ class Book:
             ("notes", "Scope and credits", "Evidence review, withheld reports, terminology and how to cite this edition"),
         )
         for key, title, detail in sections:
-            page.line(key, title, SERIF, 13.15, after=0.6)
+            page.line(key, title, SERIF, 12.7, after=0.4)
             page.para(detail, SANS, 9.5, SUB)
-            page.rule(pad=1.35)
+            page.rule(pad=.88)
         page.gap(7)
         page.para("This is a research draft for education and review. It summarizes selected public "
                   "human studies. Clinical and methods review remain pending. It offers no treatment "
@@ -539,6 +545,95 @@ class Book:
             p.gap(size * 1.64)
         return p
 
+    def experiment_guide(self):
+        """Index by contrast. Reading a map link never changes the clinical comparison."""
+        net = self.data["network"]
+        names = {node["id"]: node["name"] for node in net["nodes"]}
+        verbs = {(v["source"], v["target"]): v["verb"] for v in net["links"]}
+        section = "Part I   /   Human experiments"
+        overview = Page(section, "Experiments by family")
+        overview.mark("experiments", "Human experiments", 0)
+        overview.heading("Reading the network", "Human experiments",
+                         "An experiment can address one step of a pathway. Start with what changed, "
+                         "then check the reference and the exact measurement. Follow an E number to "
+                         "the participants or samples, time, uncertainty and primary source.")
+        overview.gap(8)
+        for role, explanation in build.experiments.FITS.items():
+            overview.pair(role, explanation, col=107, size=9.8, after=9)
+        overview.gap(10)
+        panel = Panel(WIDTH-24)
+        panel.para("Controls and time points", BOLD, 10.2, GREEN, after=4)
+        panel.para("Controlled comparisons use parallel groups or paired controls. Check assignment before "
+                   "assuming randomization. An estimate from a single trial arm can use its own baseline. "
+                   "A second cell population or a shuffled reference answers a different question. "
+                   "A difference that is unclear does not establish equivalence.", SANS, 9.8)
+        overview.shade(panel)
+        overview.gap(17)
+        for fid, f in self.F.items():
+            xs = [x for x in self.experiments.values() if x["family"] == fid]
+            n = sum(len(x["results"]) for x in xs)
+            overview.line("experiment-family." + fid,
+                          f"{fid}    {f['name']}   ·   {len(xs)} comparisons   /   {n} results",
+                          SANS, 10.2, GREEN, after=0)
+            overview.rule(pad=3.4)
+        overview.gap(10)
+        reports = {self.O[k]["source"] for k in self.experiment_for}
+        overview.para(f"{len(self.experiments)} selected comparisons cover {len(self.experiment_for)} results "
+                      f"from {len(reports)} reports. Multiple results can come from the same people. "
+                      "A study reference can be reused across related links.", SANS, 9.65, SUB)
+        self.store(overview)
+        for fid, f in self.F.items():
+            items = []
+            for x in self.experiments.values():
+                if x["family"] != fid:
+                    continue
+                p = Panel()
+                p.mark("x." + x["id"])
+                p.rule(GREEN, 1, 2)
+                p.gap(4)
+                p.tag("   /   ".join((fid, x["system"], x["group"], x["design"])), after=3)
+                p.para(x["title"], SERIF, 14.2, after=7)
+                side = (WIDTH-12)/2
+                shaded = []
+                for title, field, shade in (("Condition", "change", PALE), ("Reference", "reference", "#EDF1F4")):
+                    inside = Panel(side-18)
+                    inside.para(title, BOLD, 8.3, GREEN if field == "change" else SUB, after=3)
+                    inside.para(x[field], SANS, 9.45)
+                    shaded.append((inside, shade))
+                top, height = p.h, max(part.h for part, _ in shaded) + 18
+                for i, (part, shade) in enumerate(shaded):
+                    offset = i*(side+12)
+                    p.rect(offset, top, side, height, shade)
+                    p.put(part, offset+9, top+9, advance=False)
+                p.gap(height+8)
+                for r in x["results"]:
+                    k = r["observation"]
+                    o = self.O[k]
+                    p.line("o." + k, f"{self.obs_codes[k]}    {r['direction']}   /   {o['outcome']}",
+                           BOLD, 9.45, GREEN, after=2)
+                    p.para(o["estimate"] + " " + o["uncertainty"], SANS, 9.4, after=2)
+                    p.pair("Sample", o["denominator"] + "   ·   " + o["window"], col=55, size=8.9, after=1)
+                    p.pair("Limit", o["qualification"], col=55, size=8.9, after=5)
+                p.rule(pad=3)
+                for b in x["links"]:
+                    a, z = b["source"], b["target"]
+                    ids = ", ".join(self.obs_codes[i] for i in b["observations"])
+                    subject = f"{names[a]}  ·  {verbs[a, z]}  ·  {names[z]}"
+                    p.para(f"{b['fit']}   /   {subject}   /   {ids}", BOLD, 8.5, SUB, after=2.4)
+                    p.para(b["scope"], SANS, 9.2, after=4.5)
+                src = self.S[self.O[x["results"][0]["observation"]]["source"]]
+                note = "   ·   See source note" if src.get("notice") or src.get("catalog_note") else ""
+                p.line("s." + src["id"], f"{src['author']}   ·   {src['year']}   /   {src['journal']}   /   "
+                       f"{src['id']}   ·   {src['access']}{note}", BOLD, 8.65, GREEN, after=0)
+                items.append((x["id"], p))
+
+            def heading(page):
+                page.mark("experiment-family." + fid, fid + "  " + f["name"], 1)
+                page.para(f["name"], SERIF, 21, leading=24, after=9)
+
+            self.pack(section, items, heading, lambda a, b: fid + "   /   " + f["name"],
+                      separation=18, max_gap=55)
+
     def worked_example(self):
         p = Page("Reader’s guide", "How to read a question")
         p.mark("use", "How to read a question", 1)
@@ -582,7 +677,7 @@ class Book:
         for k, f in self.F.items():
             p.rule(pad=4.7)
             qs = self.family_questions[k]
-            arms = Counter(self.O[i]["arm"] for i in {i for q in qs for i in self.Q[q]["observations"]})
+            arms = Counter(self.O[i]["arm"] for i in build.family_results(k, self.data))
             p.at(0, p.h + 1.6, k, BOLD, 8.7, GREEN, "f." + k)
             p.at(31, p.h, f["name"], SERIF, 13, INK, "f." + k)
             for x, value in zip((384, 433, 461), (len(qs), arms["HOST"], arms["PATHOGEN"])):
@@ -1258,6 +1353,9 @@ class Book:
             profile = self.profile_obs[k]
             p.line("setting." + profile, "Setting   /   " + self.profiles[profile]["name"],
                    SANS, 8.8, GREEN, after=1.8)
+        if k in self.experiment_for:
+            x = self.experiment_for[k]
+            p.line("x." + x["id"], "Experiment   /   " + x["title"], SANS, 8.8, GREEN, after=1.8)
         for q in self.oq[k]:
             p.line("q." + q, self.question_codes[q] + "   /   " + self.Q[q]["name"],
                    SANS, 8.8, SUB, after=1.8)
@@ -1270,7 +1368,8 @@ class Book:
         for f, family in self.F.items():
             title = f + "   /   " + family["name"]
 
-            keys = [k for k in self.obs_codes if self.Q[self.oq[k][0]]["family"] == f]
+            keys = [k for k in self.obs_codes if
+                    (self.Q[self.oq[k][0]] if self.oq[k] else self.experiment_for[k])["family"] == f]
             pos = 0
             while pos < len(keys):
                 # Start odd chapters with a worked interpretation alongside one complete record.
@@ -1284,7 +1383,7 @@ class Book:
                     p.mark("familye." + f, title)
                     if len(group) == 1:
                         p.heading(title, family["capability"], size=19.5)
-                        p.para("Records appear under the first question that uses them. The locator opens "
+                        p.para("Records follow their first question or their experiment. The locator opens "
                                "the report record. Follow the S number for links and source notes.",
                                SANS, 9.25, SUB, after=11)
                     else:
@@ -1298,7 +1397,7 @@ class Book:
                         end = pos + 1
                         p.title = title + "   /   " + self.obs_codes[group[0]]
                         parts = [self.evidence_record(group[0])]
-                if len(parts) == 1:
+                if len(parts) == 1 and self.oq[group[0]]:
                     key = self.oq[group[0]][0]
                     q = self.Q[key]
                     inner = Panel(WIDTH - 24)
@@ -1498,7 +1597,7 @@ class Book:
             p.at(pos - width(label, BOLD, 8.45), p.h, label, BOLD, 8.45, SUB)
         p.gap(15)
         for k in [*self.F, None]:
-            reports = build.family_sources(k, self.Q, self.O, self.S) if k else list(self.S.values())
+            reports = build.family_sources(k, self.data, self.O, self.S) if k else list(self.S.values())
             p.rule(pad=4.3)
             p.at(0, p.h, self.F[k]["name"] if k else "All distinct reports", BOLD, 9.25,
                  GREEN if k else INK, "f." + k if k else None)
@@ -1714,6 +1813,7 @@ class Book:
         for k in self.F:
             self.chapter(k)
             self.worked_comparison(k)
+        self.experiment_guide()
         self.clinical()
         self.event_guide()
         self.settings()

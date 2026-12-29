@@ -12,6 +12,7 @@ from urllib.parse import quote, urlparse
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import immune_network  # noqa: E402
 import diagram  # noqa: E402
+import experiments  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 RESEARCH = ROOT.parent / "research"
@@ -866,6 +867,7 @@ def collection():
                 observations=observations, studies=studies,
                 terms=dictionary(), history=history, pilot=earlier_pilot(), plots=curated("plots"))
     data["network"] = immune_network.collection()
+    data["experiment_coverage"] = experiments.coverage(data, lookup)
     data["verification"] = evidence_review(data)
     return data
 
@@ -1003,7 +1005,6 @@ def validate(data):
             require(reused, f"{k} lacks a documented trial overlap")
         if kind == "Separate studies":
             require(not overlap, f"{k} has overlapping studies")
-    require(used == set(obs), f"Unmatched observations {sorted(set(obs) - used)}")
     validate_context(data, entries, obs, sources, terms)
     validate_pilot(data["pilot"], obs, sources)
     validate_followup(data, entries, obs)
@@ -1047,6 +1048,9 @@ def validate(data):
         require(set(info["terms"]) <= observed_terms, f"{k} tissue terms need a cited observation")
     require(data["verification"] == evidence_review(data), "Stale evidence review")
     immune_network.validate(data)
+    require(data["experiment_coverage"] == experiments.coverage(data, obs), "Stale experimental coverage")
+    used.update(r["observation"] for x in data["network"]["experiments"] for r in x["results"])
+    require(used == set(obs), f"Unmatched observations {sorted(set(obs) - used)}")
     return data
 
 
@@ -1082,7 +1086,7 @@ def start(data, title):
     info = data["edition"]
     return [f"# {title}", "",
             f"**{info['status']} · {info['date']} · v{info['version']}**", "",
-            "[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
+            "[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
             "[Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · "
             "[Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · "
             "[Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · "
@@ -1340,10 +1344,17 @@ def measurements_md(data, obs, studies, terms):
     return out
 
 
-def family_sources(family, questions, obs, studies):
-    """One report per family even if several outcomes or questions cite it."""
-    keys = {obs[i]["source"] for q in questions.values() if q["family"] == family
-            for i in q["observations"]}
+def family_results(family, data):
+    """Union by result ID. An experiment can stand alone or reuse an indexed result."""
+    questions = {k for q in data["entries"] if q["family"] == family for k in q["observations"]}
+    measurements = {r["observation"] for x in data["network"]["experiments"] if x["family"] == family
+                    for r in x["results"]}
+    return questions | measurements
+
+
+def family_sources(family, data, obs, studies):
+    """One report per family even if several comparisons cite it."""
+    keys = {obs[i]["source"] for i in family_results(family, data)}
     return [s for k, s in studies.items() if k in keys]
 
 
@@ -1362,7 +1373,7 @@ def population_table(data, questions, obs, studies):
            "| Family | Reports | " + " | ".join(POPULATIONS) + " | Group missing | Location missing |",
            "|---|" + "---:|" * (len(POPULATIONS) + 3)]
     for f in data["families"]:
-        reports = family_sources(f["id"], questions, obs, studies)
+        reports = family_sources(f["id"], data, obs, studies)
         out += ["| " + link("TISSUES.md", f["id"], f["name"]) + " | "
                 + " | ".join(map(str, population_counts(reports))) + " |"]
     out += ["| All distinct reports | " + " | ".join(map(str, population_counts(list(studies.values())))) + " |",
@@ -1453,7 +1464,8 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
     out += ["## Reading these counts", "",
             "The denominator is this dated edition, a purposive selection of public human "
             "studies. The number of eligible studies worldwide is unknown. Each family counts "
-            "its own distinct observations and reports. Shared records can appear in several "
+            "its own distinct observations and reports across questions and experiments. A HOST result "
+            "can belong to an experiment alone. Shared records can appear in several "
             "families. Counts of reports, registrations and study labels cannot measure the "
             "number of independent populations.", "",
             "The last column counts individual results supported only by an abstract. "
@@ -1462,13 +1474,31 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
             "|---|---:|---:|---:|---:|---:|---:|---:|"]
     for f in data["families"]:
         qs = [q for q in questions.values() if q["family"] == f["id"]]
-        ids = {i for q in qs for i in q["observations"]}
+        ids = family_results(f["id"], data)
         srcs = {obs[i]["source"] for i in ids}
         counts = Counter(obs[i]["arm"] for i in ids)
         both = sum(q["link"] not in ("HOST only", "Clinical only") for q in qs)
         out += ["| " + link("ATLAS.md", f["id"], f["name"]) + " | " +
                 " | ".join(map(str, (len(qs), both, *(counts[a] for a in ARMS), len(srcs),
                                      sum(obs[i]["access"] == "Abstract" for i in ids)))) + " |"]
+    summary = data["experiment_coverage"][-1]
+    out += ["", anchor("experiments"), "## What the experimental comparisons cover", "",
+            f"The [guide](EXPERIMENTS.md) follows {summary['results']} HOST results. "
+            f"{summary['standalone']} appear only in experiments and "
+            f"{summary['results'] - summary['standalone']} also appear in questions. "
+            "Each comparison has one family. A report or a marked link can appear in several families.", "",
+            "Controlled includes paired and parallel controls as well as assigned groups. "
+            "Unclear counts comparisons with at least one null or inconclusive result. "
+            "These columns can overlap. Marked links have a varied input or measured response in that selection. "
+            "A related measurement alone earns no marker.", "",
+            "| Family | Comparisons | Controlled | Unclear | HOST results | Reports | Marked links |",
+            "|---|---:|---:|---:|---:|---:|---:|"]
+    families = index(data["families"])
+    for r in data["experiment_coverage"]:
+        fid = r["family"]
+        label = link("EXPERIMENTS.md", fid, families[fid]["name"]) if fid else "All distinct"
+        cells = [str(r[k]) for k in ("comparisons", "controlled", "unclear", "results", "reports", "marked")]
+        out += ["| " + " | ".join([label, *cells]) + " |"]
     out += ["", anchor("clinical-scope"), "## What was observed clinically?", "",
             "These lists flag questions for which all clinical observations share a limitation. "
             "A mixed collection can still include adverse events or outcomes after diagnosis. "
@@ -1949,6 +1979,76 @@ def inventory_md(data, questions, obs):
     return out
 
 
+def experiments_md(data, obs, studies):
+    net = data["network"]
+    items = net["experiments"]
+    questions = index(data["entries"])
+    nodes, regions = (index(net[k]) for k in ("nodes", "regions"))
+    links = {(e["source"], e["target"]): e for e in net["links"]}
+    outcomes = [obs[r["observation"]] for x in items for r in x["results"]]
+    roles = Counter(experiments.markers(net).values())
+    out = start(data, "IKHIS · Human experiments on the map")
+    out += [f"**{len(items)} comparisons · {len(outcomes)} HOST results · "
+            f"{len({o['source'] for o in outcomes})} publications**", "",
+            "Each comparison specifies the condition and its reference. A single report can supply several "
+            "measurements or comparisons. Multiple links to a measurement reuse that result. "
+            "The counts do not measure independence or certainty.", "",
+            "Read higher and lower relative to the reference. Earlier and faster refer to timing. "
+            "A mixed result varies by outcome, time or subgroup. A response can be present in both groups. "
+            "An undetected response or a difference that is unclear does not establish equivalence.", "",
+            "**Controlled** includes parallel cell conditions, paired controls and assigned groups. "
+            "Only the randomized label specifies random allocation. **Over time** uses an earlier measurement, "
+            "including estimates within a single trial arm. **Group comparison** uses populations, cell subsets, "
+            "sites or target systems. **Model reference** compares an observation to a calculated expectation.", "",
+            "## How each comparison relates to an arrow", ""]
+    for label, meaning in experiments.FITS.items():
+        out += [f"- **{label}** · {meaning}"]
+    out += ["", f"The chart marks {roles['Input varied']} links with a varied input and "
+            f"{roles['Response measured']} further links with a measured response. "
+            f"Another {roles['Related readout']} have related measurements only. A link can have several roles "
+            "across studies. An unmarked link can have background references or tagged results. "
+            "See [coverage by family](COVERAGE.md#experiments) for reports, null results and marked links.", "",
+            "| Family | Comparisons | Controlled | HOST results |",
+            "|---|---:|---:|---:|"]
+    for fid, reg in sorted(regions.items()):
+        xs = [x for x in items if x["family"] == fid]
+        out.append(f'| {link("", fid, reg["title"])} | {len(xs)} | '
+                   f'{sum(x["group"] == "Controlled" for x in xs)} | {sum(len(x["results"]) for x in xs)} |')
+    for fid, reg in sorted(regions.items()):
+        out += ["", anchor(fid), f"## {fid} · {reg['title']}", ""]
+        for x in (x for x in items if x["family"] == fid):
+            records = [obs[r["observation"]] for r in x["results"]]
+            first = records[0]
+            s = studies[first["source"]]
+            out += [anchor(x["id"]), "### " + md(x["title"]), "",
+                    f"[Open on the network](index.html#network/experiment/{x['id']}) · "
+                    f"{x['system']} · {x['group']} · {x['design']}", "",
+                    f"**Condition** · {md(x['change'])}", "",
+                    f"**Reference** · {md(x['reference'])}", "",
+                    link("SOURCES.md", s["id"], f"{s['author']} {s['year']}") + " · " + article_address(s),
+                    ""]
+            out += source_notice(s)
+            for r, o in zip(x["results"], records):
+                out += [f"**{r['direction']}** · " + link("EVIDENCE.md", o["id"], o["outcome"]), "",
+                        md(o["estimate"]) + " " + md(o["uncertainty"]), "",
+                        f"- {md(o['population'])} · {md(o['compartment'])}",
+                        f"- {md(o['denominator'])} · {md(o['window'])}",
+                        f"- {md(o['qualification'])}",
+                        f"- {md(o['access'])} · {md(o['locator'])}", ""]
+                if o.get("corroboration"):
+                    out += ["**Subsequent check** · " + md(o["corroboration"]), ""]
+            for b in x["links"]:
+                a, z = b["source"], b["target"]
+                e = links[a, z]
+                label = " · ".join((nodes[a]["name"], e["verb"], nodes[z]["name"]))
+                out += [f"- **{b['fit']}** · [{md(label)}](index.html#network/{a}~{z}) · "
+                        f"{md(b['scope'])} " + joinlinks("EVIDENCE.md", b["observations"], obs, "id")]
+            if x.get("see_also"):
+                out += ["", "Related questions · " + joinlinks("ATLAS.md", x["see_also"], questions, "name")]
+            out += ["", link("", fid, "Back to " + reg["title"]) + " · [All experiments](EXPERIMENTS.md)", ""]
+    return out
+
+
 def markdown(data):
     chapters = index(data["chapters"])
     syntheses = index(data["synthesis"])
@@ -1965,6 +2065,7 @@ def markdown(data):
     disorders_by_term = disorder_terms(data)
     followups = index(data["followup"])
     trace_questions, trace_evidence = followup_index(data)
+    contrasts = {r["observation"]: x for x in data["network"]["experiments"] for r in x["results"]}
     atlas = start(data, "IKHIS · Human immune atlas")
     atlas += [
         f"{len(questions)} questions across {len(data['families'])} families · "
@@ -2028,6 +2129,11 @@ def markdown(data):
                 atlas += ["> " + md(q["source_limit"]), ""]
             if worked["entry"] == k:
                 atlas += [worked_link, ""]
+            examples = {contrasts[i]["id"]: contrasts[i] for i in q["observations"] if i in contrasts}
+            examples.update((x["id"], x) for x in data["network"]["experiments"] if k in x.get("see_also", []))
+            if examples:
+                atlas += ["Related HOST comparisons · " + joinlinks("EXPERIMENTS.md", examples, examples, "title"),
+                          "", "Each experiment has its own participants, reference and limits.", ""]
             common, reused = shared_labels(q, obs, studies)
             if common:
                 atlas += ["Shared study labels · " + md(" · ".join(common)), ""]
@@ -2064,6 +2170,9 @@ def markdown(data):
                        f"{md(o['access'])} · {md(o['locator'])}", ""]
             if o.get("corroboration"):
                 ledger += ["**Subsequent check** · " + md(o["corroboration"]), ""]
+            if k in contrasts:
+                x = contrasts[k]
+                ledger += [link("EXPERIMENTS.md", x["id"], "Experimental comparison · " + x["title"]), ""]
             ledger += source_notice(src, o["id"])
             if k in by_record:
                 key = by_record[k]
@@ -2077,8 +2186,9 @@ def markdown(data):
                 ledger += [link("PILOT.md", slot, "Triangulation pilot · " + slot), ""]
             if o.get("prior"):
                 ledger += [link("INVENTORY.md", o["prior"], "Earlier record · " + o["prior"]), ""]
-            ledger += ["Questions · " + joinlinks("ATLAS.md", obs_entries[k], questions, "name"), "",
-                       link("MEASURES.md", k, "Measurement index and dictionary terms"), ""]
+            if obs_entries[k]:
+                ledger += ["Questions · " + joinlinks("ATLAS.md", obs_entries[k], questions, "name"), ""]
+            ledger += [link("MEASURES.md", k, "Measurement index and dictionary terms"), ""]
     book = start(data, "IKHIS · Dictionary")
     book += ["An entry can have a definition before it has a study in this collection. "
              "Older record identifiers link to the [inventory review](INVENTORY.md). "
@@ -2139,6 +2249,7 @@ def markdown(data):
         if history[k]:
             book += ["Prior inventory · " + ", ".join(link("INVENTORY.md", rs, rs) for rs in history[k]), ""]
     ledgers = {
+        "EXPERIMENTS.md": experiments_md(data, obs, studies),
         "ATLAS.md": atlas, "EVIDENCE.md": ledger, "DICTIONARY.md": book,
         "MEASURES.md": measurements_md(data, obs, studies, terms),
         "TISSUES.md": tissues_md(data, questions, obs, studies, terms, term_obs),
@@ -2161,9 +2272,10 @@ def markdown(data):
 def offline(data, sheet=None):
     html = read(ROOT / "web/index.html")
     encoded = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
-    scripts = ("app.js", "guides.js", "references.js", "explore.js", "focus.js", "network.js", "navigation.js")
+    scripts = ("app.js", "guides.js", "references.js", "explore.js", "experiments.js",
+               "focus.js", "network.js", "navigation.js")
     javascript = "\n".join(read(ROOT / "web" / name) for name in scripts)
-    style = "\n".join(read(ROOT / "web" / name) for name in ("style.css", "network.css"))
+    style = "\n".join(read(ROOT / "web" / name) for name in ("style.css", "network.css", "experiments.css"))
     for marker, body in (("STYLE", style), ("NETWORK", diagram.templates(data, sheet or diagram.poster(data))),
                          ("SCRIPT", javascript), ("CATALOG", encoded)):
         token = f"/*{marker}*/"
@@ -2197,7 +2309,8 @@ def main():
             json.dump(data, file, indent=2, ensure_ascii=False)
             file.write("\n")
     print("IKHIS", data["edition"]["version"], "·",
-          ", ".join(f"{len(v)} {k}" for k, v in data.items() if isinstance(v, list)),
+          ", ".join(f"{len(v)} {k}" for k, v in data.items() if isinstance(v, list) and k != "experiment_coverage"),
+          "·", len(data["network"]["experiments"]), "experimental comparisons",
           "·", len(data["verification"]["records"]), "original observations reviewed")
 
 

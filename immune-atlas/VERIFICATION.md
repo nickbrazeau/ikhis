@@ -1,8 +1,8 @@
 # IKHIS · Evidence review
 
-**Research draft · 2026-12-28 · v0.3.0**
+**Research draft · 2026-12-29 · v0.4.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -120,7 +120,7 @@ The original review includes reports with warnings and reports withheld in the e
 | [lung-five-month](EVIDENCE.md#lung-five-month) | PATHOGEN | Blood detection by cellular test result in recipients stopping prophylaxis at five months | [Westall 2019](SOURCES.md#30247316) | Article and tables |
 | [lung-mixed-cmv](EVIDENCE.md#lung-mixed-cmv) | PATHOGEN | Reported CMV disease under a biopsy or blood antigen criterion | [Campos 2024](SOURCES.md#37988247) | Article and tables |
 | [lung-strategy](EVIDENCE.md#lung-strategy) | PATHOGEN | CMV infection in the transplanted lung | [Westall 2019](SOURCES.md#30247316) | Article and tables |
-| [marrow-transit](EVIDENCE.md#marrow-transit) | HOST | Estimated transit after the last division | [Price 1996](SOURCES.md#8704192) | Article results and figures |
+| [marrow-transit](EVIDENCE.md#marrow-transit) | HOST | Estimated transit time after the last division | [Price 1996](SOURCES.md#8704192) | Article results and figures |
 | [mast-phase2](EVIDENCE.md#mast-phase2) | HOST | Difference in mean change in weekly urticaria activity score | [Metz 2026](SOURCES.md#41747871) | Article and tables |
 | [melanoma-recall](EVIDENCE.md#melanoma-recall) | HOST | Detectable tumor antigen-specific T-cell responses | [Speiser 2010](SOURCES.md#20842051) | Article results and figures |
 | [menc-child](EVIDENCE.md#menc-child) | HOST | Antibody activity, avidity and recall at age four | [Borrow 2002](SOURCES.md#12402208) | Article and tables |

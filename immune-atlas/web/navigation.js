@@ -3,7 +3,7 @@ function route(fragment=location.hash) {
   const [path,key=""] = (address||"network").split("/");
   const params = new URLSearchParams(bits.join("?"));
   if (path==="network") {
-    immuneMap.show(address.split("/").slice(1).join("/"));
+    immuneMap.show(address.split("/").slice(1).join("/"),params);
     return;
   }
   immuneMap.close();
@@ -62,7 +62,7 @@ function csvValue(value) {
 function csvRows(rows) {
   const fields = ["id","arm","study","source","design","role","setting","population","compartment",
     ...Object.keys(data.context_fields),"contrast","outcome","denominator","window","estimate","uncertainty",
-    "qualification","locator","corroboration","recheck","terms","questions","families","access","url","prior","title","author","year",
+    "qualification","locator","corroboration","recheck","terms","questions","families","experiment_id","access","url","prior","title","author","year",
     "journal","doi","pmc","reading","notice","notice_url","pending_correction","checks","catalog_note","population_groups","population_basis",
     "study_setting","age_headings","registrations","includes","profile","profile_name","profile_group","clinical_topics","topic_roles","edition","date"];
   const body = rows.map(o=>{
@@ -74,7 +74,7 @@ function csvRows(rows) {
       clinical_topics:(topicReasons.get(o.id)||[]).map(r=>r.t.id).join(" "),
       topic_roles:(topicReasons.get(o.id)||[]).map(r=>r.t.id+"="+r.use).join("|"),
       terms:o.terms.join(" "),questions:qs.map(q=>q.id).join(" "),
-      families:unique(qs.map(q=>q.family)).join(" "),population_groups:s.population_groups.join("|"),
+      families:resultFamilies(o).join(" "),experiment_id:experimentByResult.get(o.id)?.id,population_groups:s.population_groups.join("|"),
       age_headings:s.age_headings.join("|"),registrations:s.registrations.join(" "),
       checks:applicableChecks(s,o.id).map(c=>checkLabel(c)+" · "+c.url).join("|"),
       includes:(o.includes||s.includes||[]).join("|"),edition:edition.version,date:edition.date};

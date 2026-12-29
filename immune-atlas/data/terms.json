@@ -4270,7 +4270,6 @@
     "apart": "A bulk activity measurement cannot assign the signal to one cell type or establish delivery of granules to a target and subsequent cell death.",
     "type": "host measurement",
     "aliases": [
-      "Granzyme B",
       "GrB",
       "GrzB"
     ]
@@ -8712,5 +8711,467 @@
       "Intercurrent events",
       "Post-transfusion censoring"
     ]
+  },
+  {
+    "id": "read.colony",
+    "label": "Myeloid colony output",
+    "definition": "Number or share of colonies assigned to a myeloid lineage after a growth assay on human precursors.",
+    "apart": "A share can decrease while the absolute number of colonies increases. A colony assay does not measure a circulating count.",
+    "type": "host measurement",
+    "aliases": [
+      "CFU-GM",
+      "Colony-forming units"
+    ]
+  },
+  {
+    "id": "read.expansion",
+    "label": "Cell expansion in culture",
+    "definition": "Change in the number of cells with a defined phenotype relative to an earlier input.",
+    "apart": "More cells can reflect proliferation, improved survival or a change in phenotype. A marker alone cannot establish ancestry.",
+    "type": "host measurement",
+    "aliases": [
+      "Fold expansion"
+    ]
+  },
+  {
+    "id": "mol.csf3",
+    "label": "Granulocyte colony-stimulating factor",
+    "definition": "A signaling protein involved in neutrophil production and the appearance of neutrophils in blood.",
+    "apart": "The natural protein, administration of a growth factor and the resulting blood count are different concepts.",
+    "type": "molecule or complex",
+    "aliases": [
+      "G-CSF",
+      "CSF3",
+      "GCSF"
+    ]
+  },
+  {
+    "id": "mol.rara",
+    "label": "Retinoic acid receptor alpha",
+    "definition": "A nuclear receptor responsive to retinoids. Pharmacologic comparisons in human precursor cultures implicate this receptor in the size of the precursor pool.",
+    "apart": "A change in a marker-defined precursor pool cannot establish how many durable stem cells it contains.",
+    "type": "molecule or complex",
+    "aliases": [
+      "RARα",
+      "RARA",
+      "RAR alpha"
+    ]
+  },
+  {
+    "id": "read.asl-height",
+    "label": "Airway surface liquid height",
+    "definition": "Depth of the liquid covering airway epithelial cells. It gives a local measure of hydration.",
+    "apart": "The depth of liquid, the concentration of solids and the speed of particle movement describe different features of a surface.",
+    "type": "host measurement",
+    "aliases": [
+      "ASL height"
+    ]
+  },
+  {
+    "id": "read.cilia-rate",
+    "label": "Ciliary beat frequency",
+    "definition": "Number of beats per second in a field of motile cilia.",
+    "apart": "High frequency alone cannot establish that cilia move together or move a particle forward.",
+    "type": "host measurement",
+    "aliases": [
+      "CBF"
+    ]
+  },
+  {
+    "id": "read.cilia-range",
+    "label": "Spatial coordination of ciliary beating",
+    "definition": "Extent of the region over which the motions of cilia are correlated in an image sequence.",
+    "apart": "A large region of similar motion can reflect coupling through mucus. Its size alone does not measure transport efficiency.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "mol.il13",
+    "label": "Interleukin-13",
+    "definition": "A cytokine involved in type 2 immunity. Activated mast cells are one of several possible sources.",
+    "apart": "Detection of IL-13 in tissue cannot identify the cells that supplied it.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IL-13",
+      "IL13",
+      "Interleukin 13"
+    ]
+  },
+  {
+    "id": "mol.sele",
+    "label": "E-selectin",
+    "definition": "A cell adhesion molecule expressed by activated endothelium. It participates in the early contact between leukocytes and a vessel wall.",
+    "apart": "A change in E-selectin abundance cannot establish the number of cells that ultimately reach tissue.",
+    "type": "molecule or complex",
+    "aliases": [
+      "SELE",
+      "CD62E"
+    ]
+  },
+  {
+    "id": "cell.endothelium",
+    "label": "Endothelial cell",
+    "definition": "A cell lining a blood or lymphatic vessel. Endothelial cells display adhesion molecules and help control cell passage across the vessel wall.",
+    "apart": "The direction of traffic and the signals controlling it depend on the vessel bed.",
+    "type": "cell or cell state",
+    "aliases": [
+      "Endothelium"
+    ]
+  },
+  {
+    "id": "read.adhesion",
+    "label": "Leukocyte adhesion",
+    "definition": "Number or proportion of immune cells attached to a specified surface in an assay.",
+    "apart": "Attachment is one step. It can occur without crossing the surface or reaching a tissue site.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.transit",
+    "label": "Cell passage across a barrier",
+    "definition": "Movement of identified cells across a layer of cells or a tissue boundary.",
+    "apart": "The direction of movement matters. Entry into a lymphatic lumen is distinct from entry into tissue from blood.",
+    "type": "host measurement",
+    "aliases": [
+      "Transmigration"
+    ]
+  },
+  {
+    "id": "read.hepcidin-urine",
+    "label": "Urinary hepcidin",
+    "definition": "The amount of hepcidin detected in urine, often normalized to creatinine.",
+    "apart": "Excretion can change with kidney handling. It is an indirect measure of production.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.available-iron",
+    "label": "Circulating iron availability",
+    "definition": "Serum iron and the fraction of iron-binding sites on transferrin occupied by iron.",
+    "apart": "A short-term change in circulating iron cannot determine total stores or the eventual red cell response.",
+    "type": "host measurement",
+    "aliases": [
+      "Transferrin saturation",
+      "Serum iron"
+    ]
+  },
+  {
+    "id": "mol.cd80",
+    "label": "CD80",
+    "definition": "A cell-surface ligand shared by CD28 and CTLA-4. Antigen-presenting cells and some activated human T cells can display it.",
+    "apart": "The fraction of cells displaying CD80 does not establish how many receptors it has engaged or how much signaling occurred.",
+    "type": "molecule or complex",
+    "aliases": [
+      "B7-1"
+    ]
+  },
+  {
+    "id": "mol.il21r",
+    "label": "Interleukin-21 receptor subunit",
+    "definition": "The IL-21-binding receptor chain on responding cells. It works with a shared gamma chain to transmit a signal.",
+    "apart": "The IL21R identifier refers to the binding chain. The functional receptor contains another chain.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IL-21R",
+      "IL21R"
+    ]
+  },
+  {
+    "id": "mol.stat3",
+    "label": "Signal transducer and activator of transcription 3",
+    "definition": "A signal-responsive transcription factor. In human B cells, IL-21 can lead to a phosphorylated form of STAT3.",
+    "apart": "A measurement of phosphorylation and the later expression of target genes are different observations.",
+    "type": "molecule or complex",
+    "aliases": [
+      "STAT3"
+    ]
+  },
+  {
+    "id": "mol.cd40",
+    "label": "CD40",
+    "definition": "A receptor expressed by B cells and several other cell types. It can receive a contact signal from a helper T cell.",
+    "apart": "The receptor and its ligand CD40L occur on different sides of this interaction. Experimental receptor stimulation can bypass the helper cell.",
+    "type": "molecule or complex",
+    "aliases": [
+      "TNFRSF5"
+    ]
+  },
+  {
+    "id": "mol.prdm1",
+    "label": "B lymphocyte-induced maturation protein 1",
+    "definition": "A transcriptional regulator encoded by PRDM1 that helps establish antibody-secreting cell identity.",
+    "apart": "PRDM1 RNA can rise before cells acquire a stable secretory phenotype. The transcript alone cannot measure protein activity.",
+    "type": "molecule or complex",
+    "aliases": [
+      "Blimp-1",
+      "PRDM1",
+      "BLIMP1"
+    ]
+  },
+  {
+    "id": "read.phosphorylation",
+    "label": "Protein phosphorylation",
+    "definition": "A chemical modification of a specified protein measured within cells, often as a short-term signaling response.",
+    "apart": "The amount of the modified protein and the amount of total protein can change independently.",
+    "type": "host measurement",
+    "aliases": [
+      "Phosphoprotein response"
+    ]
+  },
+  {
+    "id": "read.class-fraction",
+    "label": "B-cell fraction by antibody class",
+    "definition": "The proportion of a specified cell population carrying an immunoglobulin of a given class or subclass.",
+    "apart": "Changing the size of the parent population can shift a fraction even when the number of cells of interest stays fixed.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.clonal-fate",
+    "label": "Cell states within a clone",
+    "definition": "Distribution of measured cell states among descendants inferred to share an ancestor.",
+    "apart": "Clonal relatedness can be inferred from receptor sequences. A shared sequence alone cannot establish how or when a particular cell changed state.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "mol.cr3",
+    "label": "Complement receptor 3",
+    "definition": "An integrin containing CD11b and CD18. It can bind the complement fragment iC3b and help phagocytes take up coated material.",
+    "apart": "Other integrins contain the same CD18 chain. A CD18 stain cannot identify which receptor is engaged.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CR3",
+      "Mac-1",
+      "CD11b/CD18",
+      "Integrin alphaM-beta2"
+    ]
+  },
+  {
+    "id": "read.fc-binding",
+    "label": "Fc receptor binding",
+    "definition": "Association of an antibody complex with an Fc receptor or its binding domain in a defined assay.",
+    "apart": "A molecular binding measurement does not establish a cellular response or target clearance.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "mol.gzmb",
+    "label": "Granzyme B",
+    "definition": "A protease carried in cytotoxic granules. Its action inside a target cell can contribute to cell death.",
+    "apart": "Protein released into fluid, enzyme activity in a bulk sample and delivery into a target are three different measurements.",
+    "type": "molecule or complex",
+    "aliases": [
+      "GZMB",
+      "Granzyme-B"
+    ]
+  },
+  {
+    "id": "mol.cd244",
+    "label": "CD244",
+    "definition": "A cell-surface receptor also called 2B4. Its interaction with CD48 can modify responses to other signals on a human natural killer cell.",
+    "apart": "The effect depends on the cellular context. A second signal can change the proportion of cells that respond without directly measuring cell killing.",
+    "type": "molecule or complex",
+    "aliases": [
+      "2B4",
+      "SLAMF4"
+    ]
+  },
+  {
+    "id": "fn.polarize-granules",
+    "label": "Orient cytotoxic granules toward a contact",
+    "definition": "Move a concentration of granules toward the part of a lymphocyte in contact with another cell.",
+    "apart": "Granules can move toward a contact without releasing their contents.",
+    "type": "function",
+    "aliases": [
+      "Granule polarization"
+    ],
+    "parent": "F08"
+  },
+  {
+    "id": "read.polarization",
+    "label": "Polarized granule location",
+    "definition": "Fraction of cell pairs in which granules point toward the contact between the cells.",
+    "apart": "An image of location does not measure release or subsequent target damage.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.granzyme-protein",
+    "label": "Extracellular granzyme B protein",
+    "definition": "Granzyme B detected outside cells in an assay of granule contents.",
+    "apart": "Protein concentration in the surrounding fluid cannot establish activity inside the target.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "cell.asc",
+    "label": "Antibody-secreting cell",
+    "definition": "A B-lineage cell that secretes immunoglobulin. Studies use this broad term for both circulating plasmablasts and more mature plasma cells.",
+    "apart": "Depending on the assay, the label can describe a cell with a secretory phenotype or a cell actively releasing antibody. It does not specify lifespan.",
+    "type": "cell or cell state",
+    "aliases": [
+      "ASC"
+    ]
+  },
+  {
+    "id": "mol.sdc1",
+    "label": "Syndecan-1",
+    "definition": "A surface proteoglycan often used with other markers to identify plasma cells in human marrow.",
+    "apart": "CD138 also occurs outside the plasma cell lineage. It cannot establish persistence or secretion by itself.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CD138",
+      "SDC1",
+      "Syndecan 1"
+    ]
+  },
+  {
+    "id": "mol.april",
+    "label": "A proliferation-inducing ligand",
+    "definition": "A soluble factor that can support antibody-secreting cells in the presence of other cues from the marrow environment.",
+    "apart": "The same factor tested in isolation and in a mixture of stromal products may give different results.",
+    "type": "molecule or complex",
+    "aliases": [
+      "APRIL",
+      "TNFSF13",
+      "CD256"
+    ]
+  },
+  {
+    "id": "mol.bcma",
+    "label": "B-cell maturation antigen",
+    "definition": "A receptor for APRIL and BAFF expressed by antibody-secreting cells, including marrow plasma cells.",
+    "apart": "A receptor detected on a cell may be available for more than one ligand. Receptor expression alone cannot identify a survival signal.",
+    "type": "molecule or complex",
+    "aliases": [
+      "BCMA",
+      "TNFRSF17",
+      "CD269"
+    ]
+  },
+  {
+    "id": "read.secretion-rate",
+    "label": "Antibody secretion rate per cell",
+    "definition": "The amount of antibody attributed to an individual secreting cell per unit time. The rate may be estimated from an entire culture.",
+    "apart": "An estimate from concentration and cell numbers depends on how many cells remain alive and how secretion changes between samples.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.cell-recovery",
+    "label": "Viable cell recovery",
+    "definition": "Number of live cells recovered from an assay, often relative to the number present at the beginning.",
+    "apart": "A low recovery can reflect death, changes in the markers used for counting or difficulty retrieving cells from a tissue model.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "mol.cd27",
+    "label": "CD27",
+    "definition": "A surface receptor used with other markers to distinguish several B-cell populations, including subsets of memory B cells.",
+    "apart": "Some memory B cells lack CD27 and other cell types express it. CD27 alone cannot prove memory or antigen specificity.",
+    "type": "molecule or complex",
+    "aliases": [
+      "TNFRSF7"
+    ]
+  },
+  {
+    "id": "read.antigen-cell-count",
+    "label": "Concentration of antigen-binding cells",
+    "definition": "Cells meeting a specified marker and antigen-binding definition per unit volume in a sample.",
+    "apart": "Antigen binding during cell identification need not imply secretion. A blood concentration also reflects trafficking.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "mol.il2ra",
+    "label": "Interleukin-2 receptor alpha chain",
+    "definition": "A receptor chain that binds IL-2 and contributes to high-affinity recognition when assembled with other chains. Many regulatory T cells express CD25.",
+    "apart": "Activated conventional T cells can also display CD25. A CD25-positive sample does not isolate a unique regulatory lineage.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CD25",
+      "IL2RA",
+      "IL-2Rα",
+      "IL-2 receptor alpha"
+    ]
+  },
+  {
+    "id": "read.nk-share",
+    "label": "Natural killer cell fraction",
+    "definition": "The percentage assigned to natural killer cells in the blood population defined by a study.",
+    "apart": "A larger percentage can reflect a change in another population. It does not measure per-cell function or absolute cell number.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "mol.hbegf",
+    "label": "Heparin-binding EGF-like growth factor",
+    "definition": "A growth factor associated with epithelial movement and repair. Its precursor is anchored to a cell membrane and a soluble form can also signal.",
+    "apart": "An antibody perturbation in a cell culture cannot establish the amount, source or location of active growth factor in a wound.",
+    "type": "molecule or complex",
+    "aliases": [
+      "HB-EGF",
+      "HBEGF",
+      "HB EGF"
+    ]
+  },
+  {
+    "id": "mol.tgfb1",
+    "label": "Transforming growth factor beta 1",
+    "definition": "A signal with effects on cell movement, matrix responses and immune regulation. Its effect depends on the responding cells and tissue state.",
+    "apart": "A change in migration in a human cell assay cannot be generalized to net repair or scarring.",
+    "type": "molecule or complex",
+    "aliases": [
+      "TGF-β1",
+      "TGFB1",
+      "TGF-beta 1"
+    ]
+  },
+  {
+    "id": "mol.humanin",
+    "label": "Humanin",
+    "definition": "A short peptide associated with mitochondrial stress responses. Human macrophages can show increased immunoreactivity for humanin after uptake of dying cells.",
+    "apart": "Related peptides and several genomic sources complicate attribution. The RNA measurement and peptide detection provide separate evidence.",
+    "type": "molecule or complex",
+    "aliases": [
+      "MT-RNR2",
+      "HN peptide"
+    ]
+  },
+  {
+    "id": "read.migration",
+    "label": "Cell migration in culture",
+    "definition": "Movement of a cell population away from a defined starting area during observation.",
+    "apart": "A migration count can inform one step of repair. It does not establish closure or water retention by a living surface.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.skin-count",
+    "label": "Skin cell yield in culture",
+    "definition": "Number of keratinocytes or fibroblasts recovered under a specified culture condition.",
+    "apart": "A cell yield can change with division, loss or retrieval. A higher count does not demonstrate tissue regeneration.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.bcma-fluid",
+    "label": "Soluble BCMA",
+    "definition": "The extracellular form of the BCMA receptor detected in a fluid sample.",
+    "apart": "The measured concentration can change with cell number, expression and shedding. A surface measurement uses a different denominator.",
+    "type": "host measurement",
+    "aliases": [
+      "sBCMA"
+    ]
+  },
+  {
+    "id": "read.bcma-rna",
+    "label": "BCMA transcript relative to a reference transcript",
+    "definition": "Abundance of RNA encoding BCMA relative to the RNA chosen for normalization.",
+    "apart": "This ratio is distinct from the percentage of cells that bear a receptor or its amount in surrounding fluid.",
+    "type": "host measurement",
+    "aliases": []
   }
 ]

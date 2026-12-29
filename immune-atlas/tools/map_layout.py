@@ -71,16 +71,15 @@ class Router:
         self.occupied = {}
         self.ink = defaultdict(int)
         self.ports = set()
+        self.used_steps = set()
         # Several tracks between neighboring concepts, with a wider space at
         # region boundaries. Offsets let two edges enter a node independently.
         self.xs = sorted({x+offset for x, y in centers.values()
-                          for offset in (-155, -129, -104, -47, 0, 47, 104, 129, 155)}
-                         | {m*W+i for m in range(5) for i in (-25, 0, 25) if 0 < m*W+i < WIDTH})
+                          for offset in (-165, -153, -141, -129, -117, -104, -47, 0, 47, 104, 117, 129, 141, 153, 165)}
+                         | {m*W+i for m in range(5) for i in range(-26, 27, 13) if 0 < m*W+i < WIDTH})
         self.ys = sorted({y+offset for x, y in centers.values()
-                          for offset in (-108, -83, -58, -15, 0, 15, 58, 83, 108)}
-                         | {m*H+i for m in range(4) for i in (-24, -1, 20) if 0 < m*H+i < HEIGHT})
-        self.xs = sorted(set(self.xs))
-        self.ys = sorted(set(self.ys))
+                          for offset in (-108, -96, -83, -70, -58, -15, 0, 15, 58, 70, 83, 96, 108)}
+                         | {m*H+i for m in range(4) for i in range(-30, 31, 15) if 0 < m*H+i < HEIGHT})
         for rect in self.plates:
             self.reserve(rect, 0)
 
@@ -94,6 +93,13 @@ class Router:
     def mark(self, points):
         for (u, v), (x, y) in zip(points, points[1:]):
             self.tracks.append(((u, v), (x, y)))
+            # Reserve segments in both directions. Two lines can cross at a
+            # bend, but sharing even one lattice step obscures their identity.
+            if x == u or y == v:
+                grid = ([(x, r) for r in between(self.ys, min(v, y), max(v, y))] if x == u else
+                        [(c, y) for c in between(self.xs, min(u, x), max(u, x))])
+                for a, b in zip(grid, grid[1:]):
+                    self.used_steps.update(((a, b), (b, a)))
             for c in between(self.xs, min(u, x)-9, max(x, u)+9):
                 for r in between(self.ys, min(v, y)-8, max(y, v)+8):
                     if x == u:
@@ -140,7 +146,7 @@ class Router:
 
         def penalty(point, axis):
             ink = self.ink.get(point, 0)
-            return self.occupied.get(point, 0) + (420 if ink & axis else 48 if ink else 0)
+            return self.occupied.get(point, 0) + (1350 if ink & axis else 48 if ink else 0)
 
         for k, port in start.items():
             point, axis = k
@@ -162,6 +168,8 @@ class Router:
                     if value < best:
                         best, end = value, (k, port)
             for point, direction, d in self.steps[x, y]:
+                if (k[0], point) in self.used_steps:
+                    continue
                 step = d + (52 if direction != axis else 0) + penalty(point, direction)
                 push((point, direction), k, cost + step)
         if not end:
@@ -209,22 +217,19 @@ class Router:
                     for u, v in self.tracks:
                         left, right = sorted((u[0], v[0]))
                         top, bottom = sorted((u[1], v[1]))
-                        if overlap(rect, (left, top, right, bottom), 1):
-                            if u[0] == v[0] or u[1] == v[1]:
-                                cuts += 1
-                            elif abs(u[1]+(v[1]-u[1])*(c[0]-u[0])/(v[0]-u[0])-c[1]) < 24:
-                                cuts += 1
-                    options.append((score + move + cuts*125, c, rect))
-                    if options[-1][0] == 0:
+                        if overlap(rect, (left, top, right, bottom), 1) and cuts_box(u, v, rect):
+                            cuts += 1
+                    options.append((cuts, score + move, c, rect))
+                    if options[-1][:2] == (0, 0):
                         break
-                if options and options[-1][0] == 0:
+                if options and options[-1][:2] == (0, 0):
                     break
-            if options and options[-1][0] == 0:
+            if options and options[-1][:2] == (0, 0):
                 break
         if not options:
             raise ValueError(f"No room for a label of width {width} on {points}")
-        _, c, rect = min(options)
-        self.reserve(rect, 300)
+        _, _, c, rect = min(options)
+        self.reserve(rect, 2400)
         self.captions.append(rect)
         return c
 

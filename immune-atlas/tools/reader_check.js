@@ -124,6 +124,25 @@ function checkPages() {
   { // features
     for(const p of ["functions","clinical","coverage","host","pathogen","context","sources","registries","vocabulary","dictionary","inventory","questions","search"])jump(p);
     jump("coverage");
+    const comparisons=data.network.experiments;
+    const summary=$(".ex-coverage");
+    check(summary.scrollWidth<=summary.clientWidth+1,"experiment table overflow");
+    const coverageRows=all(".ex-coverage tbody tr");
+    check(coverageRows.length===families.length+1,"experimental coverage rows");
+    for(const [i,tr] of coverageRows.entries()){
+      const f=families[i]?.id;
+      const rows=comparisons.filter(x=>!f||x.family===f);
+      const listed=rows.flatMap(x=>x.results.map(r=>O.get(r.observation)));
+      const marked=unique(rows.flatMap(x=>x.links.filter(b=>b.fit!=="Related readout").map(b=>b.source+"~"+b.target)));
+      const values=[...tr.querySelectorAll("td")].map(td=>Number(td.textContent));
+      check(values[0]===rows.length && values[3]===listed.length && values[4]===unique(listed.map(o=>o.source)).length
+        && values[5]===marked.length,"wrong experimental coverage "+f);
+      for(const link of tr.querySelectorAll("a")){
+        const url=new URLSearchParams(link.hash.split("?")[1]);
+        check((url.get("family")||"")===(f||"") && hostEvidence.directory(url).rows.length===Number(link.textContent),
+          "wrong experiment filter "+link.hash);
+      }
+    }
     const reviewed=all("a[href*='?recheck=']").map(link=>[link.getAttribute("href").slice(1),link.textContent]);
     check(all(".review-panel").length===3 && reviewed.length>0,"evidence review");
     check(all(".review-panel a[href^='#q/']").length===data.verification.pairs.length,"original pairs");
@@ -304,6 +323,10 @@ async function checkExports() {
     expect(row.clinical_topics===outcomes.map(r=>r.topic).join(" ") &&
       row.topic_roles===outcomes.map(r=>r.topic+"="+r.role).join("|"),"topic and role "+i);
     expect(row.questions===relatedTo(o).map(q=>q.id).join(" "),'question '+i);
+    const x=data.network.experiments.find(x=>x.results.some(r=>r.observation===o.id));
+    expect(row.experiment_id===(x?.id||""),"experiment "+i);
+    const areas=unique([...relatedTo(o).map(q=>q.family),...(x?[x.family]:[])]);
+    expect(row.families===areas.join(" ")&&areas.length>0,"families "+i);
     expect(row.locator===o.locator && row.access===o.access,"access "+i);
     expect(row.corroboration===(o.corroboration||""),"supplementary evidence "+i);
     expect(row.recheck===(records.verification.labels[records.verification.records[o.id]]||""),"review "+i);
@@ -321,7 +344,7 @@ async function checkExports() {
  const subset=filtered.trim().split(/\r?\n/).slice(1).map(fromLine);
  const target=rows.filter(o=>o.arm==='PATHOGEN' && o.frame==="Course in diagnosed cases");
  expect(JSON.stringify(subset)===JSON.stringify(target) && subset.length>40, "incomplete filtered export");
- expect(headers.length===58,"export fields");
+ expect(headers.length===59,"export fields");
  route("#functions");
  return rows.length+" observations, "+headers.length+" fields, "+subset.length+" filtered rows";
 }

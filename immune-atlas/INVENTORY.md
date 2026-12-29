@@ -1,8 +1,8 @@
 # IKHIS · From the pilot to the current observations
 
-**Research draft · 2026-12-28 · v0.3.0**
+**Research draft · 2026-12-29 · v0.4.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -152,7 +152,7 @@ The left column identifies the earlier source and arm. The right column links to
 | <a id="p01-p9"></a>[P01-P9](https://pmc.ncbi.nlm.nih.gov/articles/PMC3223588/) · PATHOGEN | periodontal status | [PATHOGEN · Periodontal status and history of tooth loss](EVIDENCE.md#scn-exam) |
 | <a id="p01-p10"></a>[P01-P10](https://pubmed.ncbi.nlm.nih.gov/26261239/) · PATHOGEN | severe bacterial infection | [PATHOGEN · Severe bacterial illness by event and by person](EVIDENCE.md#french-adults) |
 | <a id="p01-p11"></a>[P01-P11](https://pubmed.ncbi.nlm.nih.gov/16584360/) · PATHOGEN | periodontal status | [PATHOGEN · Periodontal disease with a normal reported blood count](EVIDENCE.md#scn-dental) |
-| <a id="p01-c2"></a>[P01-C2](https://pubmed.ncbi.nlm.nih.gov/8704192/) · CONTEXT | marrow kinetics | [HOST · Estimated transit after the last division](EVIDENCE.md#marrow-transit) |
+| <a id="p01-c2"></a>[P01-C2](https://pubmed.ncbi.nlm.nih.gov/8704192/) · CONTEXT | marrow kinetics | [HOST · Estimated transit time after the last division](EVIDENCE.md#marrow-transit) |
 | <a id="p01-c3"></a>[P01-C3](https://pmc.ncbi.nlm.nih.gov/articles/PMC11251404/) · CONTEXT | infection score | [HOST · Daily time above the neutrophil threshold](EVIDENCE.md#whim-count)<br>[HOST · Daily time above the lymphocyte threshold](EVIDENCE.md#whim-lymph)<br>[PATHOGEN · Annualized infection rate](EVIDENCE.md#whim-episodes)<br>[PATHOGEN · Total infection score](EVIDENCE.md#whim-score) |
 
 ### P02

@@ -277,5 +277,96 @@ const networkFocus=(()=>{
     return {g,w,h:top,caption:what,page:start/step,pages:Math.ceil(count/step),
       range:(start+1)+"–"+(start+rows.length)+" of "+count};
   }
-  return {chain,comparison,neighbors,pair,records};
+  // Keep the twelve landmarks selectable when the filter panel occupies
+  // half a phone screen. Counts use contrasts and never imply sample size.
+  function families(counts,available,height) {
+    const tall=height>available*.96, cols=tall?3:4;
+    const w=Math.max(available,cols*103),cw=w/cols;
+    const dy=Math.min(151,Math.max(81,height*cols/12)), h=12/cols*dy;
+    let g="";
+    for(const r of regions.values()){
+      const x=((tall?r.row:r.col)+.5)*cw, y=((tall?r.col:r.row)+.5)*dy;
+      const n=counts.get(r.id)?.length||0;
+      const size=Math.min(16,Math.max(12,cw*.105)), lines=wrap(r.title,cw-8,size);
+      const c=n?"#"+r.color:muted;
+      const s=Math.min(.65,(dy-2.6*size-7)/126);
+      const center=y-size*1.24, right=x+s*68;
+      g+=target(r.id,r.title+" · "+total(n,"comparison"),
+        tile(x,y,cw-5,dy-5,n?"#fff":paper,"none",8)+
+        `<use href="#art-${r.id}" opacity="${n?1:.28}" transform="translate(${x-5} ${center}) scale(${s}) translate(-82 -63)"/>`+
+        `<circle cx="${right}" cy="${center-dy*.11}" r="11" fill="${c}" stroke="#fff" stroke-width="1.5"/>`+
+        words(right,center-dy*.11,[String(n)],12,"white")+
+        words(x,y+dy/2-size*1.43,lines,size,n?ink:muted));
+    }
+    return {g,w,h,caption:"Select a family to filter the comparisons"};
+  }
+
+  function measuredLinks(matches,markers,available,height,page) {
+    const wide=available>610, w=wide?Math.min(available-28,895):Math.max(420,available-5);
+    const step=wide?94:79, size=wide?17:14, side=w*.294, mid=w/2;
+    const count=Math.max(2,Math.floor((height-100)/step));
+    page=Math.min(page,Math.ceil(matches.length/count)-1);
+    const start=page*count, items=matches.slice(start,start+count);
+    const x=side+14, end=w-x;
+    let g="";
+    for(const [i,e] of items.entries()){
+      const y=step*(i+.5), tag=markers.get(key(e));
+      for(const [k,pos] of [[e.source,side/2+6],[e.target,w-side/2-6]]){
+        const ht=wrap(label(k),side-15,size).length*size*1.23+20;
+        g+=node(k,pos,y,side,ht,size);
+      }
+      g+=relation(e,`M${x} ${y}H${end}`,end,y,1,mid,y,end-x-12,wide?15:13);
+      g+=target(key(e),tag,tile(mid,y+17,end-x-6,23,"#ebf4f1","none",5)+
+        words(mid,y+17,[tag],wide?13:11.7,colorFor.HOST));
+    }
+    return {g,w,h:step*items.length,page,pages:Math.ceil(matches.length/count),
+      range:(start+1)+"–"+(start+items.length)+" of "+matches.length,caption:"Select a relationship for its exact measurements"};
+  }
+
+  // The fork encodes the study contrast independently of the biological
+  // arrows. Links on the full chart are highlighted only for mapped roles.
+  function experiment(x,available,height){
+    const wide=available>620, compact=height<407;
+    const w=wide?Math.min(available-30,866):Math.max(365,available-8);
+    const mid=w/2, gap=wide?56:25, side=mid-gap/2-10;
+    const size=wide?18:14, cap=wide?14:12, step=size*1.23;
+    const pad=compact?34:wide?54:43, space=compact?28:wide?78:48;
+    const top=12, names=[x.change,x.reference].map(s=>wrap(s,side-24,size));
+    const conditions=pad+step*Math.max(...names.map(t=>t.length));
+    const origin=top+conditions, junction=origin+space/2;
+    const resultWidth=wide?w*.78:w-48, lineX=(w-resultWidth)/2-13;
+    const cue={Higher:"↑",Lower:"↓",Earlier:"←",Faster:"→",Mixed:"↕",Inconclusive:"?"};
+    const center=[side/2+10,w-side/2-10];
+    let g="",y=origin+space;
+    for(const i of [0,1]){
+      const label=i?"Reference":"Condition";
+      g+=labeled(center[i],top+conditions/2,side,conditions,names[i],label,
+        i?muted:colorFor.HOST,i?"#fff":fillFor.HOST,size,cap);
+      g+=path(`M${center[i]} ${origin}V${junction}H${mid}`);
+    }
+    g+=path(`M${mid} ${junction}V${y}`)+porthole(mid,junction);
+    let prev=y;
+    for(const [i,r] of x.results.entries()){
+      const o=O.get(r.observation), rows=wrap(o.outcome,resultWidth-30,size);
+      const ht=pad+step*rows.length, cy=y+ht/2;
+      if(x.results.length>1){
+        const start=i?`M${lineX} ${prev}`:`M${mid} ${y}H${lineX}`;
+        g+=path(`${start}V${cy}H${lineX+13}`,grey,1.5,"4 3")+porthole(lineX,cy);
+      }
+      const direction=(cue[r.direction]?cue[r.direction]+"  ":"")+r.direction;
+      g+=labeled(mid,cy,resultWidth,ht,rows,direction,ink,"#fff",size,cap,
+        "o/"+o.id,o.outcome+" · "+r.direction);
+      prev=cy;
+      y+=ht+(compact?9:16);
+    }
+    const s=hostEvidence.source(x), title=sourceLabel(s);
+    const ref=title+"   ·   "+x.design;
+    const lines=wrap(ref,w-28,cap);
+    const sh=lines.length*cap*1.23+12;
+    g+=target("s/"+s.id,title,tile(mid,y+sh/2,w-20,sh,paper,"none",8)+
+      words(mid,y+sh/2,lines,cap,muted));
+    return {g,w,h:y+sh+8,caption:"Outcomes relative to the reference · Select a result for its study record"};
+  }
+
+  return {chain,comparison,experiment,families,measuredLinks,neighbors,pair,records};
 })();

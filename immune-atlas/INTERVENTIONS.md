@@ -1,8 +1,8 @@
 # IKHIS · Treatments, vaccines and other interventions
 
-**Research draft · 2026-12-28 · v0.3.0**
+**Research draft · 2026-12-29 · v0.4.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -232,7 +232,7 @@ The added treatment raised average CD4 counts. The trial found no clear improvem
   - Adults living with HIV in ESPRIT, median baseline CD4 count 457 cells/µL · Interleukin-2 plus antiretroviral therapy vs antiretroviral therapy alone
 - Population · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
 
-[All indexed observations](DICTIONARY.md#drug.il2) · 6 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.il2) · 9 HOST · 4 PATHOGEN · 0 context
 
 <a id="tx-drug.secukinumab"></a>
 ### Secukinumab
@@ -536,7 +536,7 @@ The vaccine comparison added rituximab to methotrexate. The registry compared pa
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 - IDSA · Supplementary Table 2, row 119 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.rituximab) · 13 HOST · 5 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.rituximab) · 14 HOST · 5 PATHOGEN · 0 context
 
 <a id="tx-pt.vedolizumab"></a>
 ### Vedolizumab (anti-α4β7 integrin)
@@ -947,7 +947,7 @@ Both series compared people before and after triple therapy. Improved clearance 
   - People aged at least 12 with cystic fibrosis at the University of Iowa receiving triple CFTR modulation for at least one year · Before versus after starting triple modulation
 - Population · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
 
-[All indexed observations](DICTIONARY.md#pt.cftr) · 5 HOST · 2 PATHOGEN · 2 context
+[All indexed observations](DICTIONARY.md#pt.cftr) · 7 HOST · 2 PATHOGEN · 2 context
 
 <a id="tx-drug.danicopan"></a>
 ### Danicopan
@@ -1659,7 +1659,7 @@ Participants received the same vaccine probe. The treatment comparison concerned
   - US adults with active rheumatoid arthritis and prior inadequate response or intolerance to TNF inhibition · Adding tocilizumab to methotrexate versus continuing methotrexate through week 8
 - **PATHOGEN** · No directly indexed observation in this edition.
 
-[All indexed observations](DICTIONARY.md#pt.tetanus) · 6 HOST · 0 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.tetanus) · 9 HOST · 0 PATHOGEN · 0 context
 
 <a id="tx-pt.toxoid"></a>
 ### Toxoid immunization
@@ -1670,7 +1670,7 @@ The study measured an early increase in circulating antibody-secreting cells aft
   - Recipients more than 180 days after allogeneic hematopoietic stem cell transplantation · Change after the first revaccination versus baseline
 - **PATHOGEN** · No directly indexed observation in this edition.
 
-[All indexed observations](DICTIONARY.md#pt.toxoid) · 15 HOST · 0 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.toxoid) · 17 HOST · 0 PATHOGEN · 0 context
 
 
 ## Other vaccines
@@ -1699,7 +1699,7 @@ The HIV cohort followed vaccine responders and nonresponders for new infection. 
   - US military HIV cohort participants without evidence of hepatitis B at initial assessment · Initial anti-HBs at or above 10 IU/L versus below that criterion
 - Population · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
-[All indexed observations](DICTIONARY.md#pt.hepatitis-b-vaccine) · 24 HOST · 14 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.hepatitis-b-vaccine) · 27 HOST · 14 PATHOGEN · 0 context
 
 <a id="tx-pt.hpv-vaccine"></a>
 ### Human papillomavirus vaccination
@@ -1824,7 +1824,7 @@ Two transplant trials tested an additional influenza vaccination using different
   - Adults with solid organ transplants in a University of Minnesota study during the 2023–2024 and 2024–2025 influenza seasons. · Symptom reports and confirmations after booster versus placebo
 - Population · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
-[All indexed observations](DICTIONARY.md#pt.booster) · 7 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.booster) · 14 HOST · 2 PATHOGEN · 0 context
 
 <a id="tx-pt.diagnostic-vaccine-challenge"></a>
 ### Diagnostic vaccine challenge

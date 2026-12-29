@@ -13,7 +13,9 @@
       "hm.absolute-neutrophil-count",
       "da.between-arm-difference",
       "cell.neutrophil",
-      "site.blood"
+      "site.blood",
+      "mol.csf3",
+      "fn.maintain-neutrophil-supply"
     ]
   },
   {

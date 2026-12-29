@@ -2,6 +2,7 @@
 
 import copy
 import itertools
+import json
 import sys
 import unittest
 from collections import Counter
@@ -10,6 +11,7 @@ from xml.etree import ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build  # noqa: E402
+import experiments  # noqa: E402
 import diagram  # noqa: E402
 import immune_network as network  # noqa: E402
 import map_layout as layout  # noqa: E402
@@ -41,7 +43,7 @@ class NetworkTests(unittest.TestCase):
     def test_scope_of_network(self):
         self.assertEqual(set(self.nodes), {k for k, v in self.terms.items() if v["type"] in network.BIOLOGY})
         self.assertEqual(Counter(network.BIOLOGY[self.terms[k]["type"]] for k in self.nodes),
-                         dict(function=75, molecule=91, cell=54, site=42))
+                         dict(function=76, molecule=111, cell=56, site=42))
         self.assertEqual(len(self.regions), 12)
         self.assertEqual(set(self.paths), set(self.links))
         self.assertEqual(set(self.centers), set(self.nodes))
@@ -51,7 +53,7 @@ class NetworkTests(unittest.TestCase):
 
     def test_link_types_and_connectivity(self):
         self.assertEqual(Counter(e["kind"] for e in self.links.values()),
-                         dict(action=145, restraint=7, context=163, observation=14))
+                         dict(action=203, restraint=11, context=173, observation=23))
         self.assertEqual(set(diagram.STYLES), network.KINDS)
         found = {next(iter(self.nodes))}
         while True:
@@ -61,7 +63,7 @@ class NetworkTests(unittest.TestCase):
             found.update(add)
         self.assertEqual(found, self.nodes.keys())
         self.assertEqual(sum(self.nodes[a]["family"] != self.nodes[b]["family"]
-                             for a, b in self.links), 54)
+                             for a, b in self.links), 90)
 
     def test_missing_repeated_and_unknown_endpoints(self):
         self.invalid(lambda g: g["nodes"].pop(), "every function")
@@ -108,6 +110,109 @@ class NetworkTests(unittest.TestCase):
         self.invalid(lambda g: g["paths"][0]["points"].reverse(), "existing biological link")
         self.invalid(lambda g: g["paths"][0]["points"].pop(), "short path")
         self.invalid(lambda g: g["paths"].pop(), "connected reading path")
+
+    def test_experiments_cover_each_family_and_keep_comparators_separate(self):
+        comparisons = self.net["experiments"]
+        self.assertEqual(Counter(x["group"] for x in comparisons),
+                         {"Controlled": 60, "Over time": 11, "Group comparison": 9, "Model reference": 1})
+        self.assertEqual({x["family"] for x in comparisons if x["group"] == "Controlled"}, self.regions.keys())
+        ids = [r["observation"] for x in comparisons for r in x["results"]]
+        self.assertEqual(len(ids), 115)
+        self.assertEqual(len(set(ids)), len(ids))
+        self.assertEqual(len({self.obs[k]["source"] for k in ids}), 59)
+        self.assertEqual({self.obs[k]["arm"] for k in ids}, {"HOST"})
+        for x in comparisons:
+            self.assertEqual(len({self.obs[r["observation"]]["source"] for r in x["results"]}), 1)
+        self.assertEqual({x["id"]: x["group"] for x in comparisons if x["id"] in
+                          {"node-blood", "il2-blood", "il6-iron", "clone-fates"}},
+                         {"node-blood": "Group comparison", "il2-blood": "Over time",
+                          "il6-iron": "Over time", "clone-fates": "Model reference"})
+
+    def test_direction_belongs_to_an_outcome_and_its_reference(self):
+        comparisons = {x["id"]: x for x in self.net["experiments"]}
+        for key, expected in [
+                ("csf-journey", {"marrow-transit": "Lower"}),
+                ("spleen-division", {"spleen-division": "Earlier"}),
+                ("clone-fates", {"clone-fates": "Higher"}),
+                ("bcma-compartments", {"bcma-surface": "Higher", "bcma-shed": "Lower"}),
+                ("position-release", {"granule-location": "Higher", "granule-surface": "No response detected"}),
+                ("april-alone", {"april-solo": "No clear difference"}),
+                ("april-mixture", {"april-support": "Higher"})]:
+            self.assertEqual({r["observation"]: r["direction"] for r in comparisons[key]["results"]}, expected)
+        self.assertIn("shuffled", comparisons["clone-fates"]["reference"])
+        self.assertIn("one state", self.obs["clone-fates"]["estimate"])
+        self.assertIn("Untreated", comparisons["csf-journey"]["reference"])
+        self.assertIn("6.4 days in untreated", self.obs["marrow-transit"]["estimate"])
+
+    def test_experiment_rejects_invalid_design_and_reused_measurements(self):
+        def change(mutate, message):
+            self.invalid(lambda g: mutate(g["experiments"][0]), message)
+
+        change(lambda x: x.update(reference=x["change"]), "identical groups")
+        change(lambda x: x.update(design="Within person"), "check comparison design")
+        change(lambda x: x["results"][0].update(observation="P01-P1"), "must identify a HOST")
+        change(lambda x: x["results"].append(x["results"][0]), "used more than once")
+        change(lambda x: x["results"].append(dict(observation="bcma-shed", direction="Lower")), "mixed studies")
+        change(lambda x: x["results"][0].update(direction="Beneficial"), "unknown direction")
+        change(lambda x: x["links"][0].update(observations=["bcma-surface"]), "invalid supporting results")
+        change(lambda x: x["links"][0].update(scope=" "), "missing scope")
+        change(lambda x: x["links"][0].update(source="mol.tslp"), "unknown, reversed or repeated link")
+        change(lambda x: x.update(see_also=["typo"]), "unknown question")
+
+    def test_nonexperimental_references_cannot_become_assigned_inputs(self):
+        for key, fit, message in [("clone-fates", "Response measured", "model reference"),
+                                  ("node-blood", "Input varied", "no assigned input")]:
+            def promote(g):
+                x = next(x for x in g["experiments"] if x["id"] == key)
+                x["links"][0]["fit"] = fit
+            self.invalid(promote, message)
+
+    def test_tags_and_related_readouts_do_not_create_evidence_markers(self):
+        grouped = experiments.by_link(self.net)
+        ranked = experiments.markers(self.net)
+        self.assertEqual(Counter(ranked.values()),
+                         {"Input varied": 42, "Response measured": 64, "Related readout": 50})
+        for k in ("cascade-epithelium", "pegasus-transfusion", "hlh-assays"):
+            self.assertFalse(any(k in b["observations"] for rows in grouped.values() for _, b in rows))
+        self.assertEqual([x["id"] for x, _ in grouped["cell.epithelium", "mol.tslp"]], ["epithelial-tslp"])
+        self.assertEqual(ranked["fn.release-granule", "mol.perforin"], "Related readout")
+        self.assertEqual({b["fit"] for _, b in grouped["cell.treg", "fn.regulatory"]}, experiments.FITS.keys())
+        self.assertEqual(ranked["mol.hladq", "cell.cd4"], "Input varied")
+        for g in self.drawing.findall(".//*[@class='m-caption']"):
+            pair = tuple(g.attrib["data-link"].split("~"))
+            role = ranked.get(pair)
+            self.assertEqual(g.get("data-evidence"), role)
+            self.assertEqual(g.find(SVG+"g/"+SVG+"path") is not None, role == "Input varied")
+            self.assertEqual(g.find(SVG+"g/"+SVG+"circle") is not None, role == "Response measured")
+            for _, b in grouped[pair]:
+                self.assertIn(b["scope"], g.find(SVG+"title").text)
+
+    def test_graph_preserves_exact_support_and_separates_related_questions(self):
+        vertices = dict(self.vertices)
+        actual = {(a, b): d for a, b, d in self.edges if d["relation"] in network.KINDS}
+        mapped = {(a, b): d["caption"] for a, b, d in self.edges if d["relation"] == "measurement"}
+        references = {(a, b) for a, b, d in self.edges if d["relation"] == "cross_reference"}
+        expected, questions = {}, set()
+        for x in self.net["experiments"]:
+            key = "experiment." + x["id"]
+            self.assertEqual(vertices[key]["reference"], x["reference"])
+            self.assertEqual(vertices[key]["comparator_type"], x["group"])
+            self.assertEqual(vertices[key]["condition"], x["change"])
+            self.assertEqual(vertices[key]["arm"], "HOST")
+            expected.update({(key, "result."+r["observation"]): r["direction"] for r in x["results"]})
+            questions.update((key, "question."+qid) for qid in x.get("see_also", []))
+        self.assertEqual(mapped, expected)
+        self.assertEqual(references, questions)
+        grouped = experiments.by_link(self.net)
+        self.assertEqual({k for k, d in actual.items() if "evidence_links" in d}, set(grouped))
+        for pair, items in grouped.items():
+            attrs = actual[pair]
+            self.assertEqual(json.loads(attrs["evidence_links"]), [
+                dict(experiment="experiment."+x["id"], fit=b["fit"], scope=b["scope"],
+                     results=["result."+i for i in b["observations"]]) for x, b in items])
+            for role in experiments.FITS:
+                self.assertEqual(attrs[role.lower().replace(" ", "_")].split(),
+                                 ["experiment."+x["id"] for x, b in items if b["fit"] == role])
 
     def test_overview_is_a_subset_of_the_detailed_graph(self):
         root = ET.fromstring(diagram.overview_sheet(self.data))
@@ -163,7 +268,7 @@ class NetworkTests(unittest.TestCase):
         nodes = graph.findall(GM+"node")
         ids = {v.attrib["id"] for v in nodes}
         self.assertEqual(len(nodes), len(ids))
-        self.assertEqual((len(ids), len(self.edges)), (4306, 18383))
+        self.assertEqual((len(ids), len(self.edges)), (4560, 19349))
         self.assertEqual(len(ids), len(self.vertices))
         self.assertEqual(len(graph.findall(GM+"edge")), len(self.edges))
         for e in graph.findall(GM+"edge"):
@@ -199,8 +304,9 @@ class NetworkTests(unittest.TestCase):
         lines = [(k, a, b) for k, (path, _) in self.paths.items() for a, b in zip(path, path[1:])]
         captions = []
         plates = {k: layout.rectangle(pt, 79.8, 27.7) for k, pt in self.centers.items()}
+        markers = experiments.markers(self.net)
         for k, (pts, center) in self.paths.items():
-            w = diagram.text_width(self.links[k]["verb"], 14)+6
+            w = diagram.caption_width(self.links[k], markers.get(k))+6
             box = layout.rectangle(center, w/2, 9)
             tip = layout.rectangle(pts[-1], 8, 8)
             for key, a, b in lines:

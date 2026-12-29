@@ -43,13 +43,16 @@ const main = document.querySelector("main");
 const lookup = document.querySelector("#lookup");
 const unique = a => [...new Set(a)];
 const setFor = (rows, field) => unique(rows.map(r => r[field])).sort();
-const relatedTo = o => entriesByObs.get(o.id);
+const relatedTo = o => entriesByObs.get(o.id)||[];
+const experimentByResult=new Map(data.network.experiments.flatMap(x=>x.results.map(r=>[r.observation,x])));
+const resultFamilies=o=>unique([...relatedTo(o).map(q=>q.family),experimentByResult.get(o.id)?.family].filter(Boolean));
+const inFamily=f=>observations.filter(o=>resultFamilies(o).includes(f));
 const members = q => q.observations.map(id => O.get(id));
 const total = (n, name) => `${n} ${name}${n === 1 ? "" : "s"}`;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c =>
   ({"&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"})[c]);
 const join = (rows, fn) => rows.map(fn).join("");
-const routes = [["network","Network"],["functions","Questions"],["host","HOST measurements"],["pathogen","PATHOGEN events"],
+const routes = [["network","Network"],["network/experiments","Experiments"],["functions","Questions"],["host","HOST measurements"],["pathogen","PATHOGEN events"],
   ["dictionary","Dictionary"],["sources","Sources"],["coverage","Coverage"]];
 const armName = {HOST:"HOST", PATHOGEN:"PATHOGEN", CONTEXT:"Context"};
 const paths = {
@@ -125,6 +128,7 @@ function reader(q) {
       </div>
       <h1>${esc(q.name)}</h1><p class="question">${esc(q.question)}</p>
       ${immuneMap.backlink("q/"+q.id)}
+      ${hostEvidence.links(hostEvidence.forQuestion(q),"Related HOST comparisons")}
       <div class="pair">${side(q,"HOST")}${side(q,"PATHOGEN")}</div>
       <section class="reading">
         <div class="read-head">${icon("join")}<h2>Reading the two arms</h2><span class="tag">${esc(q.link)}</span></div>
@@ -188,6 +192,7 @@ function observation(o, standalone=false) {
   return `<div class="observation ${o.arm}">
     <div class="finding"><b>${esc(o.estimate)}</b>${standalone ? plot(o) : ""}</div>
     <dl>${join(fields, ([label,value])=>`<dt>${label}</dt><dd>${esc(value)}</dd>`)}</dl>
+    ${standalone?hostEvidence.links(hostEvidence.forRecords([o]),"Experimental comparison"):""}
     ${studyInfo(o)}
     ${sourceNote(src,o.access,o.id)}
     <div class="identifiers"><a href="#o/${o.id}">Record · ${o.id}</a>
@@ -199,7 +204,7 @@ function observation(o, standalone=false) {
     ${join(followupByObs.get(o.id)||[],r=>`<a href="#followup/${r.id}">Follow-up · ${esc(r.name)}</a>`)}
     <span>Study · ${esc(o.study)}</span>${pick(o)}</div>
     ${chips(o.terms)}
-    <div class="backlinks"><span>Read in</span> ${join(relatedTo(o), q =>
+    <div class="backlinks"><span>Read in</span> ${experimentByResult.has(o.id)?`<a href="#network/experiment/${experimentByResult.get(o.id).id}">${esc(experimentByResult.get(o.id).title)} ${icon("arrow")}</a>`:""}${join(relatedTo(o), q =>
       `<a href="#q/${q.id}">${esc(q.name)} ${icon("arrow")}</a>`)}</div>
   </div>`;
 }
@@ -536,18 +541,19 @@ function coverage() {
     <div class="metrics">${join([[entries,"Questions"],[observations,"Observations"],[studies,"Sources"],[terms,"Terms"]],
       ([v,label])=>`<div><b>${v.length}</b>${label}</div>`)}</div>
     <h2>Where each arm contributes</h2>
-    <p>Counts below use distinct observations within each family. The same observation may inform several questions, so rows do not add up to the total. Each colored bar shows the composition of that row.</p>
+    <p>Counts include observations from questions and experiments. Each family counts a result once, even when it appears in both. Families can share a result. Each colored bar shows the composition of that row.</p>
     <div class="table-wrap"><table>
       <thead><tr><th scope="col">Family</th><th scope="col">Questions</th><th scope="col">HOST</th><th scope="col">Clinical</th><th scope="col">Context</th><th scope="col">Mix</th></tr></thead>
       <tbody>${join([...families,null], f=>{
         const q = f ? qs(f) : entries;
-        const rows = unique(q.flatMap(members));
+        const rows = f ? inFamily(f.id) : observations;
         const a = ["HOST","PATHOGEN","CONTEXT"].map(key=>count(rows,key));
         return `<tr><th scope="row">${f?`<a href="#family/${f.id}">${esc(f.name)}</a>`:"All unique"}</th>
           <td>${q.length}</td>${join(a,n=>`<td>${n}</td>`)}
           <td><div class="mix" aria-hidden="true">${join(a,n=>`<i style="flex:${n}"></i>`)}</div></td></tr>`;
       })}</tbody></table></div>
     <div class="legend">${join(["HOST","PATHOGEN","CONTEXT"],role)}</div>
+    ${hostEvidence.coverageTable()}
     <h2>What was observed clinically?</h2>
     <p><a href="#questions?clinicalScope=safety">${entries.filter(q=>["trial","safety"].includes(q.clinical_limit)).length} questions</a>
       draw their clinical evidence entirely from safety reports. Of those, <a href="#questions?clinicalScope=trial">${entries.filter(q=>q.clinical_limit==="trial").length} use trial adverse events alone</a>.

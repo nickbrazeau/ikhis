@@ -12,6 +12,8 @@ LOCK = EDITION / "SHA256SUMS"
 # The atlas reads these inherited records directly. The earlier projects keep
 # their own release decisions and do not otherwise form part of this snapshot.
 INHERITED = (
+    "AGENTS.md",
+    ".codex/agents/atlas_steward.toml",
     "research/BLUEPRINT.md",
     "research/PLAN.md",
     "research/pilot/data/term_sources.csv",

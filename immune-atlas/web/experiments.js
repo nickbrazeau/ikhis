@@ -1,0 +1,208 @@
+// The evidence layer is authored for each specific map link. A shared tag,
+// study or endpoint never assigns a measurement to the adjacent arrows.
+const hostEvidence=(()=>{
+  const net=data.network, all=net.experiments, X=byId(all);
+  const regions=byId(net.regions), nodes=byId(net.nodes);
+  const pair=b=>b.source+"~"+b.target;
+  const roles=["Input varied","Response measured","Related readout"];
+  const related=roles[2];
+  const support=grouped(all.flatMap(x=>x.links.map(b=>({x,b}))),({b})=>[pair(b)]);
+  for(const rows of support.values()) rows.sort((a,b)=>roles.indexOf(a.b.fit)-roles.indexOf(b.b.fit));
+  const measures=x=>x.results.map(r=>O.get(r.observation));
+  const source=x=>S.get(O.get(x.results[0].observation).source);
+  const forRecords=rows=>unique(rows.map(o=>experimentByResult.get(o.id)).filter(Boolean));
+  const forQuestion=q=>unique([...forRecords(members(q)),...all.filter(x=>x.see_also?.includes(q.id))]);
+  const forTerm=k=>all.filter(x=>x.links.some(b=>b.source===k||b.target===k));
+  const strongest=e=>support.get(pair(e))?.[0].b.fit;
+  const label=k=>nodes.get(k).name;
+  const more=(x,opts="")=>"#network/experiment/"+x.id+opts;
+  const familyLink=k=>"#network/experiments?family="+k;
+  const chip=fit=>`<span class="ex-fit" data-fit="${esc(fit)}">${esc(fit)}</span>`;
+  const badge=e=>strongest(e)?chip(strongest(e)):"";
+  const note=`<div class="ex-roles">
+      <p>${chip(roles[0])} Investigators changed this input and recorded a response.</p>
+      <p>${chip(roles[1])} The study measured a feature of this link. It may have varied a different input.</p>
+      <p>${chip(related)} This comparison helps interpret the link without testing it. It gets no marker on the chart.</p>
+      <p>A sequence of arrows does not show a combined effect. An unclear difference does not establish equivalence.</p></div>`;
+  const compare=x=>`<div class="ex-pair"><div><b>Condition</b>${esc(x.change)}</div>
+    <div><b>Reference</b>${esc(x.reference)}</div></div>`;
+  const meta=x=>`${esc(x.system)} · ${esc(x.design)}`;
+  const direction=r=>`<span class="ex-direction" data-outcome="${esc(r.direction)}">${esc(r.direction)}</span>`;
+  function compact(x,opts="") {
+    return `<a class="map-line ex-line" href="${esc(more(x,opts))}"><span>${esc(x.title)}
+      <small>${meta(x)} · ${esc(sourceLabel(source(x)))}</small></span>${icon("right")}</a>`;
+  }
+  function links(xs,title="Related experiments",max=3) {
+    if(!xs.length) return "";
+    return `<section class="ex-ref"><h3>${esc(title)} <span>${xs.length}</span></h3>
+      ${join(xs.slice(0,max),x=>compact(x))}
+      ${xs.length>max?`<details class="map-more"><summary>${xs.length-max} more</summary>${join(xs.slice(max),x=>compact(x))}</details>`:""}
+      </section>`;
+  }
+  function forEdge(e) {
+    const entries=support.get(pair(e))||[];
+    if(!entries.length) return `<p class="ex-empty">No HOST comparison has been mapped to this link yet.
+      <a href="${familyLink(nodes.get(e.source).family)}">Browse the family’s experiments</a></p>`;
+    return `<section class="ex-edge"><h3>HOST comparisons <span>${entries.length}</span></h3>${join(entries,({x,b})=>{
+      const selected=x.results.filter(r=>b.observations.includes(r.observation));
+      return `<article class="ex-match" data-role="${b.fit}">
+        ${chip(b.fit)} <strong>${esc(x.title)}</strong>
+        <div class="ex-meta">${meta(x)} · ${esc(sourceLabel(source(x)))}</div>
+        ${compare(x)}
+        ${join(selected,r=>{
+          const o=O.get(r.observation);
+          return `<a class="ex-measure" href="#network/o/${o.id}">${direction(r)} ${esc(o.outcome)} ${icon("right")}</a>
+            <p>${esc(o.estimate)}</p>`;
+        })}
+        <p class="ex-scope">${esc(b.scope)}</p>
+        <a class="ex-open" href="${more(x)}">Study, uncertainty and source ${icon("arrow")}</a></article>`;
+    })}</section>`;
+  }
+  const byGroup={
+    "Controlled":"A parallel control, paired control or assigned comparison group. Only randomized groups specify random allocation.",
+    "Over time":"An earlier time point is the reference. Even in a randomized study this estimate may concern a single arm.",
+    "Group comparison":"Groups, sites, cell subsets or target systems differ. Their other differences can contribute to the result.",
+    "Model reference":"The reference is a computed expectation. The researchers did not assign an intervention for this contrast."
+  };
+  const filters={
+    family:["Family","All families",Array.from(regions.values(),r=>[r.id,r.title]).sort((a,b)=>a[1].localeCompare(b[1]))],
+    group:["Comparison","All designs",Object.keys(byGroup).map(v=>[v,v])],
+    system:["Setting","All settings",setFor(all,"system").map(v=>[v,v])],
+    fit:["Link evidence","All roles",roles.map(v=>[v,v])]
+  };
+  function parse(params) {
+    const selected={};
+    for(const [field,[,,choices]] of Object.entries(filters)){
+      const value=params.get(field);
+      if(value && choices.some(([id])=>id===value))selected[field]=value;
+    }
+    if(params.get("unclear")==="1")selected.unclear="1";
+    return selected;
+  }
+  function query(state) {
+    const value=new URLSearchParams(Object.entries(state).filter(([,v])=>v)).toString();
+    return value?"?"+value:"";
+  }
+  function form(state) {
+    return `<form id="experiment-filters" aria-label="Filter experiments">
+      ${join(Object.entries(filters),([field,[title,any,choices]])=>`<label>${title}
+        <select name="${field}"><option value="">${any}</option>${join(choices,([value,label])=>
+          `<option value="${esc(value)}" ${value===state[field]?"selected":""}>${esc(label)}</option>`)}</select></label>`)}
+      <label class="ex-check"><input type="checkbox" name="unclear" value="1" ${state.unclear?"checked":""}> Null or inconclusive results</label>
+      </form>`;
+  }
+  const unclear=r=>["No clear difference","No response detected","Inconclusive"].includes(r.direction);
+  const matching=(x,state)=>x.links.filter(b=>(!state.fit||b.fit===state.fit) &&
+    (!state.unclear||x.results.some(r=>unclear(r)&&b.observations.includes(r.observation))));
+  function highlights(links) {
+    const measured=links.filter(b=>b.fit!==related);
+    const lines=unique(measured.map(pair));
+    const markers=new Map();
+    for(const b of measured) if(!markers.has(pair(b))||b.fit===roles[0])markers.set(pair(b),b.fit);
+    return {lines,markers,points:unique(measured.flatMap(b=>[b.source,b.target]))};
+  }
+  function directory(params) {
+    const state=parse(params), opts=query(state), family=state.family||"";
+    const rows=all.filter(x=>(!family||x.family===family) && (!state.group||x.group===state.group)
+      && (!state.system||x.system===state.system) && matching(x,state).length);
+    const lit=highlights(rows.flatMap(x=>matching(x,state)));
+    const counts=grouped(rows,x=>[x.family]);
+    const hits=total(rows.length,"comparison")+" · "+total(unique(rows.map(x=>source(x).id)).length,"report");
+    const highlightsText=lit.lines.length?total(lit.lines.length,"marked link"):
+      rows.length?"Related measurements only":"No marked links";
+    const title=family?regions.get(family).title+" experiments":"Human experiments";
+    const body=`${form(state)}<div class="ex-summary"><b aria-live="polite">${hits}</b>
+        ${opts?'<a href="#network/experiments">Reset</a>':""}</div>
+      <p class="map-note">${highlightsText}. ${state.group?byGroup[state.group]:"Repeat measurements can come from the same people."}</p>
+      <details class="map-more ex-help"><summary>What the markers mean</summary>${note}</details>
+      ${rows.length?join([...regions.values()].sort((a,b)=>a.id.localeCompare(b.id)),r=>{
+        const matches=counts.get(r.id)||[];
+        if(!matches.length)return "";
+        return `<div class="ex-list" data-family="${r.id}">${!family?
+          `<h3><a href="#network/experiments${esc(query({...state,family:r.id}))}">${esc(r.title)} ${icon("right")}</a><span>${matches.length}</span></h3>`:""}
+          ${join(matches,x=>compact(x,opts))}</div>`;
+      }):`<p class="ex-empty">No comparisons match these filters. <a href="#network/experiments">Show all experiments</a></p>`}
+      <p class="map-note">These selected comparisons are a subset of the <a href="#host">full HOST index</a>.</p>`;
+    return {title,kind:"HOST",family,body,...lit,counts,state,rows};
+  }
+  function detail(x,params,edges) {
+    const opts=query(parse(params)), records=measures(x), s=source(x);
+    const summary=highlights(x.links);
+    const body=`<a class="ex-back" href="#network/experiments${esc(opts)}">${icon("left")} ${opts?"Filtered comparisons":"All experiments"}</a>
+      <div class="ex-meta">${meta(x)} · ${esc(sourceLabel(s))}</div>
+      ${compare(x)}
+      <p class="map-note">${byGroup[x.group]}</p>
+      ${join(x.results,(r,i)=>{
+        const o=records[i];
+        return `<article class="ex-outcome">
+          <a class="ex-measure" href="#network/o/${o.id}">${direction(r)} ${esc(o.outcome)} ${icon("right")}</a>
+          <p>${esc(o.estimate)}</p>
+          ${plot(o)||`<p class="map-note">${esc(o.uncertainty)}</p>`}
+          <p class="ex-scope">${esc(o.qualification)}</p>
+          <dl class="map-result">${join([["Population",o.population],["Compartment",o.compartment],["Denominator",o.denominator],
+            ["Timing",o.window],["Source location",o.locator],["Access",o.access],["Subsequent check",o.corroboration]],
+            ([k,v])=>v?`<dt>${k}</dt><dd>${esc(v)}</dd>`:"")}</dl>
+          <a class="ex-open" href="#o/${o.id}">Full record · ${esc(o.id)} ${icon("arrow")}</a>
+        </article>`;
+      })}
+      ${records.length===2?`<a class="map-open-record" href="#compare/${records[0].id},${records[1].id}">Compare the two readouts ${icon("arrow")}</a>`:""}
+      <h3>What the map shows <span>${x.links.length}</span></h3>
+      ${summary.lines.length?"":'<p class="map-note">This comparison provides context only. No arrow is highlighted as a measured relationship.</p>'}
+      ${join(x.links,b=>{
+        const e=edges.get(pair(b));
+        return `<article class="ex-boundary">${chip(b.fit)}
+          <a class="ex-measure" href="#network/${pair(b)}">${esc(label(b.source))} <em>${esc(e.verb)}</em> ${esc(label(b.target))} ${icon("right")}</a>
+          <p>${esc(b.scope)}</p>
+          ${records.length>1?join(b.observations,k=>`<a class="ex-record" href="#network/o/${k}">${esc(O.get(k).outcome)}</a>`):""}
+        </article>`;
+      })}
+      <h3>Publication</h3>${sourceNote(s,unique(records.map(o=>o.access)).join(" · "))}
+      ${links(all.filter(a=>a!==x && source(a)===s),"In the same report")}
+      ${x.see_also?.length?`<h3>Related questions</h3><p class="map-note">The participants and endpoints can differ.</p>
+        ${join(x.see_also,k=>`<a class="map-line" href="#network/q/${k}">${esc(Q.get(k).name)} ${icon("right")}</a>`)}`:""}
+      <a class="ex-open" href="${familyLink(x.family)}">More from ${esc(regions.get(x.family).title)} ${icon("arrow")}</a>`;
+    return {...summary,title:x.title,body,kind:x.group,family:x.family,experiment:x};
+  }
+  function coverageTable(){
+    const rows=data.experiment_coverage, stats=rows.at(-1);
+    const nav=(n,state)=>n?`<a href="#network/experiments${esc(query(state))}">${n}</a>`:"0";
+    return `<h2>Human experiments</h2>
+      <p>The <a href="#network/experiments">comparison guide</a> covers ${stats.results} HOST results.
+      ${stats.standalone} stand alone and ${stats.results-stats.standalone} also appear in questions.
+      Select an underlined count to open those comparisons on the map.</p>
+      <div class="table-wrap ex-coverage"><table>
+        <thead><tr>${join(["Family","Comparisons","Controlled","Unclear","HOST results","Reports","Marked links"],
+          name=>`<th scope="col">${name==="Comparisons"?'<span class="ex-long">Comparisons</span><span class="ex-short">All</span>':name}</th>`)}</tr></thead>
+        <tbody>${join(rows,r=>{
+          const f={family:r.family};
+          return `<tr><th scope="row">${r.family?esc(F.get(r.family).name):"All distinct"}
+            <span class="ex-short">${r.results} results · ${r.reports} reports · ${r.marked} marked links</span></th>
+            <td>${nav(r.comparisons,f)}</td><td>${nav(r.controlled,{...f,group:"Controlled"})}</td>
+            <td>${nav(r.unclear,{...f,unclear:"1"})}</td><td>${r.results}</td><td>${r.reports}</td><td>${r.marked}</td></tr>`;
+        })}</tbody></table></div>
+      <p>Controlled includes paired and parallel controls and assigned groups. Unclear counts comparisons with a null or
+      inconclusive result. They can overlap. Marked links have a varied input or measured response in that selection.
+      Reports and links can appear in several families.</p>`;
+  }
+  function csv(){
+    const fields=["experiment_id","family","title","system","comparator_type","design","condition","reference",
+      "result_id","direction","outcome","estimate","uncertainty","population","denominator","timing",
+      "compartment","limit","study","source_id","source_url","access","locator","source_concept","target_concept","fit","scope"];
+    const rows=all.flatMap(x=>x.links.flatMap(b=>b.observations.map(k=>{
+      const o=O.get(k), r=x.results.find(v=>v.observation===k);
+      return [x.id,x.family,x.title,x.system,x.group,x.design,x.change,x.reference,
+        k,r.direction,o.outcome,o.estimate,o.uncertainty,o.population,o.denominator,o.window,
+        o.compartment,o.qualification,o.study,o.source,S.get(o.source).url,o.access,o.locator,b.source,b.target,b.fit,b.scope];
+    })));
+    return "\uFEFF"+[fields.join(","),...rows.map(r=>r.map(csvValue).join(","))].join("\r\n");
+  }
+  // Search all roles. A hit lets the reader inspect a comparison. Only the
+  // exact, reviewed matches above can highlight a link in the drawing.
+  for(const x of all){
+    const ks=unique(x.links.flatMap(b=>[b.source,b.target]));
+    searchText.set(x,fold([x.id,x.title,x.change,x.reference,x.design,x.system,x.group,address(source(x)),
+      termIndex(ks),...ks.map(label),...measures(x).map(o=>[o.id,o.outcome,o.study].join(" ")),
+      ...x.results.map(r=>r.direction)].join(" ")));
+  }
+  return {all,X,parse,query,support,links,badge,roles,note,forEdge,forTerm,forQuestion,forRecords,source,directory,detail,coverageTable,csv};
+})();

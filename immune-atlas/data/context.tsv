@@ -1972,3 +1972,93 @@ leap-uri-pooled	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	S
 leap-lri-pooled	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
 leap-ge-pooled	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
 palisade-viral	-	-	Clinical follow-up	Any infection	Trial adverse event	Viral	Therapy or care strategy	Randomized groups
+rar-precursors	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-
+rar-colonies	Cell or tissue assay	Clonal composition	Human cells or tissue	-	-	-	-	-
+cord-phenotype	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+cf-layer	Cell or tissue assay	Tissue structure	Human cells or tissue	-	-	-	-	-
+cf-particles	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+cilia-speed	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+cilia-range	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+surface-purines	Cell or tissue assay	Tissue structure	Human cells or tissue	-	-	-	-	-
+epithelial-tslp	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+mast-il13	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+mast-ccl2	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+urate-precursor	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+urate-rna	Cell or tissue assay	Gene expression	Human cells or tissue	-	-	-	-	-
+urate-alone	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+urate-processing	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+lymph-icam	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+lymph-selectin	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+lymph-passage	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+vascular-selectin	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+vascular-adhesion	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+il6-hepcidin	Physiology or tracer study	Soluble marker	Blood with paired assessment	-	-	-	-	-
+il6-iron	Physiology or tracer study	Soluble marker	Blood with paired assessment	-	-	-	-	-
+cd28-ligands	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+ctla-cd80	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+ctla-cd86	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+gluten-clones	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+gluten-block-division	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+gluten-block-signal	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+il21-stat	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+receptor-plasmablast	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+prdm-naive	Cell or tissue assay	Gene expression	Human cells or tissue	-	-	-	-	-
+prdm-memory	Cell or tissue assay	Gene expression	Human cells or tissue	-	-	-	-	-
+il21-naive-igm	Cell or tissue assay	Antibody amount or binding	Human cells or tissue	-	-	-	-	-
+il21-memory-igg	Cell or tissue assay	Antibody amount or binding	Human cells or tissue	-	-	-	-	-
+il21-memory-iga	Cell or tissue assay	Antibody amount or binding	Human cells or tissue	-	-	-	-	-
+tonsil-division	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+tonsil-ige	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+tonsil-igg4	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+clone-fates	Cell or tissue assay	Clonal composition	Human cells or tissue	-	-	-	-	-
+serum-c3	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+serum-macrophage	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+serum-monocyte	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+isolated-c1q	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+cr3-uptake	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+complex-terminal	Functional test on a sample	Soluble marker	Human cells or tissue	-	-	-	-	-
+complex-fc	Functional test on a sample	Cellular activity	Human cells or tissue	-	-	-	-	-
+granule-location	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+granule-surface	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+nk-cd107	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+nk-gzmb	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+nk-second-signal	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+melanoma-lysis	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+melanoma-cd107	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+melanoma-ifng	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+rituximab-surface	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+marrow-viability	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-
+marrow-output	Cell or tissue assay	Antibody amount or binding	Human cells or tissue	-	-	-	-	-
+marrow-contact	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-
+igg-cell-rate	Cell or tissue assay	Model or inferred quantity	Human cells or tissue	-	-	-	-	-
+april-solo	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+april-support	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+stromal-il6	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+booster-memory-b	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+booster-memory-t	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+booster-serum	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+toxoid-tetanus	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+toxoid-diphtheria	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+tdap-bcells	Vaccine probe	Cell abundance	Blood or serum	-	-	-	-	-
+tdap-plasma	Vaccine probe	Cell abundance	Blood or serum	-	-	-	-	-
+memory-ligands	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+memory-age	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+regulator-division	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+regulator-separation	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+il2-treg-share	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+il2-nk-share	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+il2-total-cd4	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+keratinocyte-count	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-
+keratinocyte-move	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+migration-hbegf	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+migration-tgfb1	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+fibro-shared	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-
+fibro-fluid	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-
+uptake-rna	Cell or tissue assay	Gene expression	Human cells or tissue	-	-	-	-	-
+uptake-peptide	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+skin-acidity	Noninfectious challenge	Organ function	Skin	-	-	-	-	-
+skin-environment	Noninfectious challenge	Organ function	Skin	-	-	-	-	-
+bcma-soluble	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+bcma-rna	Cell or tissue assay	Gene expression	Human cells or tissue	-	-	-	-	-
+bcma-shed	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+bcma-surface	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-

@@ -1,8 +1,8 @@
 # IKHIS · Sources and shared populations
 
-**Research draft · 2026-12-28 · v0.3.0**
+**Research draft · 2026-12-29 · v0.4.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -311,6 +311,17 @@ EU Clinical Trials Register · [EUDRACT-2009-011235-12](https://www.clinicaltria
 - Participant groups · Children and adolescents (registry baseline)
 - Reported setting · Multi-country
 - Registered studies · [NCT01061203](#reg-nct01061203) · [EUDRACT-2009-011235-12](#reg-eudract-2009-011235-12)
+
+<a id="17242164"></a>
+### Allakhverdi 2007 · 17242164
+
+**Thymic stromal lymphopoietin is released by human epithelial cells in response to microbes, trauma, or inflammation and potently activates mast cells.**
+
+J Exp Med · [PMID 17242164](https://pubmed.ncbi.nlm.nih.gov/17242164/) · [DOI](https://doi.org/10.1084/jem.20062211) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2118732/) · Article results and figures
+
+> Catalog note · The airway epithelial comparison and the mast cell comparisons are separate human experiments. The mast cells were derived from progenitors. The article does not follow individual patients from epithelial signaling to symptoms.
+
+- Study · PMID-17242164 · [TSLP in fluid from airway epithelial cells](EVIDENCE.md#epithelial-tslp) · [IL-13 secretion by human mast cells](EVIDENCE.md#mast-il13) · [CCL2 secretion by human mast cells](EVIDENCE.md#mast-ccl2)
 
 <a id="42999039"></a>
 ### Allegretti 2026 · 42999039
@@ -1307,6 +1318,17 @@ Sci Rep · [PMID 31324844](https://pubmed.ncbi.nlm.nih.gov/31324844/) · [DOI](h
 - Study · PMID-31324844 · [Release of inflammatory proteins according to the physical state of urate](EVIDENCE.md#urate-protein)
 - Participant groups · Adults (study description)
 
+<a id="27412076"></a>
+### Brown 2017 · 27412076
+
+**Antagonizing Retinoic Acid Receptors Increases Myeloid Cell Production by Cultured Human Hematopoietic Stem Cells.**
+
+Arch Immunol Ther Exp (Warsz) · [PMID 27412076](https://pubmed.ncbi.nlm.nih.gov/27412076/) · [DOI](https://doi.org/10.1007/s00005-016-0411-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5274652/) · Article results and figures
+
+> Catalog note · The human precursor comparisons in Figures 2 and 3 have different replicate structures. The separate cell-line experiments are outside this reading.
+
+- Study · PMID-27412076 · [Expansion of cells retaining a stem and progenitor phenotype](EVIDENCE.md#rar-precursors) · [Granulocyte and macrophage colony share](EVIDENCE.md#rar-colonies)
+
 <a id="35320592"></a>
 ### Bruce 2022 · 35320592
 
@@ -1333,6 +1355,17 @@ Hepatology · [PMID 35320592](https://pubmed.ncbi.nlm.nih.gov/35320592/) · [DOI
 PLoS One · [PMID 31613876](https://pubmed.ncbi.nlm.nih.gov/31613876/) · [DOI](https://doi.org/10.1371/journal.pone.0223264) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6793881/) · Article and tables
 
 - Study · PMID-31613876 · [Macrophage IgG receptor profile by organ](EVIDENCE.md#macrophage-sites) · [Hepatic IgG receptor staining outside macrophages](EVIDENCE.md#liver-signal)
+
+<a id="16203869"></a>
+### Bryceson 2005 · 16203869
+
+**Cytolytic granule polarization and degranulation controlled by different receptors in resting NK cells.**
+
+J Exp Med · [PMID 16203869](https://pubmed.ncbi.nlm.nih.gov/16203869/) · [DOI](https://doi.org/10.1084/jem.20051143) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2213171/) · Article results and figures
+
+> Catalog note · The measured cells were resting human NK cells. The opposing surface was a nonhuman model target. Results concern receptor signals in this assay. They do not describe a clinical treatment.
+
+- Study · PMID-16203869 · [Orientation of perforin-containing granules in NK cells](EVIDENCE.md#granule-location) · [Appearance of surface CD107a after ICAM-1 contact](EVIDENCE.md#granule-surface) · [Surface CD107a on resting NK cells with antibody-coated targets](EVIDENCE.md#nk-cd107) · [Extracellular granzyme B after NK cell contact](EVIDENCE.md#nk-gzmb) · [Fraction of CD56-dim NK cells exposing CD107a](EVIDENCE.md#nk-second-signal)
 
 <a id="22294731"></a>
 ### Bryceson 2012 · 22294731
@@ -1396,6 +1429,15 @@ J Clin Immunol · [PMID 39470951](https://pubmed.ncbi.nlm.nih.gov/39470951/) · 
 - Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Young Adult
+
+<a id="23757023"></a>
+### Button 2013 · 23757023
+
+**Mechanosensitive ATP release maintains proper mucus hydration of airways.**
+
+Sci Signal · [PMID 23757023](https://pubmed.ncbi.nlm.nih.gov/23757023/) · [DOI](https://doi.org/10.1126/scisignal.2003755) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3791865/) · Article results and figures
+
+- Study · PMID-23757023 · [Steady-state airway liquid height](EVIDENCE.md#surface-purines)
 
 <a id="17594285"></a>
 ### Byakika-Kibwika 2007 · 17594285
@@ -1822,6 +1864,37 @@ Lancet · [PMID 31522849](https://pubmed.ncbi.nlm.nih.gov/31522849/) · [DOI](ht
 - Reported setting · United States
 - PubMed age headings · Adolescent · Child
 - Registered studies · [NCT02103270](#reg-nct02103270)
+
+<a id="30992452"></a>
+### Chioccioli 2019 · 30992452
+
+**Phenotyping ciliary dynamics and coordination in response to CFTR-modulators in Cystic Fibrosis respiratory epithelial cells.**
+
+Nat Commun · [PMID 30992452](https://pubmed.ncbi.nlm.nih.gov/30992452/) · [DOI](https://doi.org/10.1038/s41467-019-09798-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6467870/) · Article results and figures
+
+- Study · PMID-30992452 · [Mean ciliary beat frequency](EVIDENCE.md#cilia-speed) · [Spatial extent of coordinated beating](EVIDENCE.md#cilia-range)
+
+<a id="35119226"></a>
+### Christophersen 2022 · 35119226
+
+**Phenotype-Based Isolation of Antigen-Specific CD4(+) T Cells in Autoimmunity: A Study of Celiac Disease.**
+
+Adv Sci (Weinh) · [PMID 35119226](https://pubmed.ncbi.nlm.nih.gov/35119226/) · [DOI](https://doi.org/10.1002/advs.202104766) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8981484/) · Article results and figures
+
+> Catalog note · The comparison concerns previously selected human T-cell clones. The number of surviving clones cannot serve as a participant count or estimate the frequency of responsive cells in an unselected biopsy.
+
+- Study · PMID-35119226 · [Proliferation in response to at least one of five gluten peptides](EVIDENCE.md#gluten-clones)
+
+<a id="27694988"></a>
+### Chung 2016 · 27694988
+
+**Monosodium urate crystal-induced pro-interleukin-1β production is post-transcriptionally regulated via the p38 signaling pathway in human monocytes.**
+
+Sci Rep · [PMID 27694988](https://pubmed.ncbi.nlm.nih.gov/27694988/) · [DOI](https://doi.org/10.1038/srep34533) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5046103/) · Article results and figures
+
+> Catalog note · The atlas separates intracellular precursor protein, transcript and extracellular protein. The text and Figure 1b describe the reference for the reported fold changes differently.
+
+- Study · PMID-27694988 · [Intracellular pro-IL-1β protein](EVIDENCE.md#urate-precursor) · [IL1B transcript in blood monocytes](EVIDENCE.md#urate-rna)
 
 <a id="29432648"></a>
 ### Cifuentes 2018 · 29432648
@@ -2683,6 +2756,17 @@ Transpl Int · [PMID 36353052](https://pubmed.ncbi.nlm.nih.gov/36353052/) · [DO
 - PubMed age headings · Middle Aged
 - Registered studies · [EUDRACT-2014-001372-66](#reg-eudract-2014-001372-66)
 
+<a id="24218138"></a>
+### Deenick 2013 · 24218138
+
+**Naive and memory human B cells have distinct requirements for STAT3 activation to differentiate into antibody-secreting plasma cells.**
+
+J Exp Med · [PMID 24218138](https://pubmed.ncbi.nlm.nih.gov/24218138/) · [DOI](https://doi.org/10.1084/jem.20130323) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3832925/) · Article results and figures
+
+> Catalog note · The selected panels cover separate human assays. The two signaling donors, the RNA comparisons, the secretion series and the receptor-deficient specimen are not a single followed cohort. Table 2 tests donor groups, not the effect of adding IL-21 within each group.
+
+- Study · PMID-24218138 · [Phosphorylated STAT3 in B-cell subsets](EVIDENCE.md#il21-stat) · [Acquisition of a plasmablast phenotype during IL-21 stimulation](EVIDENCE.md#receptor-plasmablast) · [PRDM1 RNA in naive B cells](EVIDENCE.md#prdm-naive) · [PRDM1 RNA in memory B cells](EVIDENCE.md#prdm-memory) · [IgM released by cultures starting with naive B cells](EVIDENCE.md#il21-naive-igm) · [IgG released by cultures starting with memory B cells](EVIDENCE.md#il21-memory-igg) · [IgA released by cultures starting with memory B cells](EVIDENCE.md#il21-memory-iga)
+
 <a id="36523681"></a>
 ### Defelice 2022 · 36523681
 
@@ -2827,6 +2911,28 @@ Vaccine · [PMID 26212007](https://pubmed.ncbi.nlm.nih.gov/26212007/) · [DOI](h
 - Reported setting · Canada and the United States
 - PubMed age headings · Aged · Aged, 80 and over
 - Registered studies · [NCT01427309](#reg-nct01427309)
+
+<a id="11390437"></a>
+### Dieckmann 2001 · 11390437
+
+**Ex vivo isolation and characterization of CD4(+)CD25(+) T cells with regulatory properties from human blood.**
+
+J Exp Med · [PMID 11390437](https://pubmed.ncbi.nlm.nih.gov/11390437/) · [DOI](https://doi.org/10.1084/jem.193.11.1303) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2193384/) · Article results and figures
+
+> Catalog note · The 2001 study selected a CD25-positive fraction of CD4 cells. This functional evidence predates current regulatory T-cell marker panels. The paper labels the plotted examples as representative experiments.
+
+- Study · PMID-11390437 · [Proliferation of responding CD4 cells](EVIDENCE.md#regulator-division) · [Suppression with the two populations separated](EVIDENCE.md#regulator-separation)
+
+<a id="38048459"></a>
+### Dijkstra 2023 · 38048459
+
+**Human anti-C1q autoantibodies bind specifically to solid-phase C1q and enhance phagocytosis but not complement activation.**
+
+Proc Natl Acad Sci U S A · [PMID 38048459](https://pubmed.ncbi.nlm.nih.gov/38048459/) · [DOI](https://doi.org/10.1073/pnas.2310666120) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10723154/) · Article results and figures
+
+> Catalog note · Only the human serum and protein comparisons in Figure 6B and D are included. These are surface assays. The deposited terminal complex and receptor binding came from separate measurements.
+
+- Study · PMID-38048459 · [C5b–9 deposited on antibody complexes](EVIDENCE.md#complex-terminal) · [Fc gamma receptor IIIa binding to antibody complexes](EVIDENCE.md#complex-fc)
 
 <a id="32887873"></a>
 ### Dimopoulos 2020 · 32887873
@@ -3002,6 +3108,17 @@ Front Immunol · [PMID 33488604](https://pubmed.ncbi.nlm.nih.gov/33488604/) · [
 - Participant groups · Adults (study description)
 - Reported setting · China
 - PubMed age headings · Adult · Middle Aged
+
+<a id="40013020"></a>
+### Douglas 2025 · 40013020
+
+**BOS-318 treatment enhances elexacaftor-tezacaftor-ivacaftor-mediated improvements in airway hydration and mucociliary transport.**
+
+ERJ Open Res · [PMID 40013020](https://pubmed.ncbi.nlm.nih.gov/40013020/) · [DOI](https://doi.org/10.1183/23120541.00445-2024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863070/) · Article results and figures
+
+> Catalog note · The atlas compares triple CFTR modulation with vehicle. Figure 2a and Figure 3a have different donor counts. Other treatment arms remain outside this comparison.
+
+- Study · PMID-40013020 · [Height of the liquid layer above airway cells](EVIDENCE.md#cf-layer) · [Speed of particles on the epithelial surface](EVIDENCE.md#cf-particles)
 
 <a id="27760554"></a>
 ### Drewry 2016 · 27760554
@@ -3308,6 +3425,20 @@ Am J Respir Crit Care Med · [PMID 28608756](https://pubmed.ncbi.nlm.nih.gov/286
 - Reported setting · United States
 - PubMed age headings · Adolescent · Child
 - Registered studies · [NCT01430403](#reg-nct01430403)
+
+<a id="42042773"></a>
+### Esser 2026 · 42042773
+
+**Flow Cytometric Assessment of Pertactin- and Tetanus Toxoid-Specific B-Cell Kinetics After Tdap Booster Vaccination in Healthy Adults.**
+
+Vaccines (Basel) · [PMID 42042773](https://pubmed.ncbi.nlm.nih.gov/42042773/) · [DOI](https://doi.org/10.3390/vaccines14040297) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13120655/) · Article results and figures
+
+> Catalog note · The study description supplies the registration and location. The public register entry could not be independently verified. Only the five adults sampled in 2022 are counted. The comparison is descriptive and includes several cell subsets and visits.
+
+- Study · EUDRACT-2016-002011-18-2022 · [Memory B cells binding a tetanus toxoid fragment](EVIDENCE.md#tdap-bcells) · [Plasma cells binding a tetanus toxoid fragment](EVIDENCE.md#tdap-plasma)
+- Participant groups · Adults (study description)
+- Reported setting · Netherlands
+- Registered studies · [EUDRACT-2016-002011-18](#reg-eudract-2016-002011-18)
 
 <a id="26517331"></a>
 ### Estrada 2016 · 26517331
@@ -3653,6 +3784,17 @@ Mult Scler · [PMID 23950550](https://pubmed.ncbi.nlm.nih.gov/23950550/) · [DOI
 - Participant groups · Adults (study description)
 - PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
 
+<a id="19864605"></a>
+### Fraser 2009 · 19864605
+
+**C1q differentially modulates phagocytosis and cytokine responses during ingestion of apoptotic cells by human monocytes, macrophages, and dendritic cells.**
+
+J Immunol · [PMID 19864605](https://pubmed.ncbi.nlm.nih.gov/19864605/) · [DOI](https://doi.org/10.4049/jimmunol.0902232) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2843563/) · Article results and figures
+
+> Catalog note · The target cells came from a human cell line. The ingesting cells were human monocytes or their derivatives. The paper uses several names for C3-derived material in the text and figure labels. The atlas retains the broader description of C3 deposition.
+
+- Study · PMID-19864605 · [C3-derived material on dying cells](EVIDENCE.md#serum-c3) · [Uptake of dying cells by macrophages after C1q restoration](EVIDENCE.md#serum-macrophage) · [Uptake by monocytes and immature dendritic cells after C1q restoration](EVIDENCE.md#serum-monocyte) · [Uptake in the presence of C1q alone](EVIDENCE.md#isolated-c1q)
+
 <a id="31558675"></a>
 ### Frerichs 2020 · 31558675
 
@@ -3671,6 +3813,17 @@ Haematologica · [PMID 31558675](https://pubmed.ncbi.nlm.nih.gov/31558675/) · [
 - Study · DARA-VACCINES · [Antibody response to pneumococcal vaccines](EVIDENCE.md#dara-probe) · [Hemagglutination inhibition reaching the study threshold for multiple vaccine components](EVIDENCE.md#dara-flu) · [Participants with infectious complications after entering the vaccination comparison](EVIDENCE.md#dara-vax-course) · [Meeting the antibody response criterion after type b Haemophilus influenzae vaccination](EVIDENCE.md#dara-hib)
 - Participant groups · Adults, Older adults (study description)
 - Registered studies · [NCT00574288](#reg-nct00574288) · [NCT02751255](#reg-nct02751255)
+
+<a id="34417258"></a>
+### Frick 2021 · 34417258
+
+**A high-affinity human TCR-like antibody detects celiac disease gluten peptide-MHC complexes and inhibits T cell activation.**
+
+Sci Immunol · [PMID 34417258](https://pubmed.ncbi.nlm.nih.gov/34417258/) · [DOI](https://doi.org/10.1126/sciimmunol.abg4925) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8670751/) · Article results and figures
+
+> Catalog note · Only the responses of patient-derived primary T-cell clones with an antigen-presenting cell line enter the atlas. The separate engineered reporter and animal experiments are outside the comparison.
+
+- Study · PMID-34417258 · [Proliferation of gluten-reactive T-cell clones](EVIDENCE.md#gluten-block-division) · [Interferon gamma from gluten-reactive T-cell clones](EVIDENCE.md#gluten-block-signal)
 
 <a id="35074903"></a>
 ### Friedman 2022 · 35074903
@@ -4179,6 +4332,17 @@ Clin Exp Immunol · [PMID 19302245](https://pubmed.ncbi.nlm.nih.gov/19302245/) �
 
 - Study · PMID-19302245 · [Phagocytosis of apoptotic material and contribution of classical pathway proteins](EVIDENCE.md#complement-uptake)
 
+<a id="19177137"></a>
+### Gunathilake 2009 · 19177137
+
+**pH-regulated mechanisms account for pigment-type differences in epidermal barrier function.**
+
+J Invest Dermatol · [PMID 19177137](https://pubmed.ncbi.nlm.nih.gov/19177137/) · [DOI](https://doi.org/10.1038/jid.2008.442) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2695842/) · Article results and figures
+
+> Catalog note · The text and Figure 7d report different times for the barrier measurements. This record preserves the agreement on direction and records the timing discrepancy. It does not compare people by pigmentation.
+
+- Study · PMID-19177137 · [Recovery of water retention after superficial barrier disruption](EVIDENCE.md#skin-acidity)
+
 <a id="30032978"></a>
 ### Gupta-Wright 2018 · 30032978
 
@@ -4490,6 +4654,20 @@ J Clin Med · [PMID 42074753](https://pubmed.ncbi.nlm.nih.gov/42074753/) · [DOI
 - Study · HILLEL-YAFFE-DIALYSIS · [Surface antibody after a recorded decline and vaccination](EVIDENCE.md#hillel-response) · [Regaining surface antibody with earlier core antibody present](EVIDENCE.md#hillel-core) · [New core antibody detection](EVIDENCE.md#hillel-new) · [New surface antigen among people with prior core antibody](EVIDENCE.md#hillel-antigen)
 - Participant groups · Adults (study description)
 - Reported setting · Israel
+
+<a id="31537547"></a>
+### He 2020 · 31537547
+
+**Efficacy and safety of low-dose IL-2 in the treatment of systemic lupus erythematosus: a randomised, double-blind, placebo-controlled trial.**
+
+Ann Rheum Dis · [PMID 31537547](https://pubmed.ncbi.nlm.nih.gov/31537547/) · [DOI](https://doi.org/10.1136/annrheumdis-2019-215396) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6937406/) · Article results and figures
+
+> Catalog note · Figure 3 refers to the randomized study of 60 participants. The article also describes a second study as observational, while the register calls it interventional. No result from the second study enters this comparison. The trial missed its week 12 primary clinical endpoint.
+
+- Study · NCT02465580 · [Regulatory T cells as a share of CD4 cells](EVIDENCE.md#il2-treg-share) · [Natural killer cell percentage in blood](EVIDENCE.md#il2-nk-share) · [Total CD4 percentage in blood](EVIDENCE.md#il2-total-cd4)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · China
+- Registered studies · [NCT02465580](#reg-nct02465580) · [NCT02932137](#reg-nct02932137)
 
 <a id="20678148"></a>
 ### Heil 2010 · 20678148
@@ -5147,6 +5325,17 @@ Front Immunol · [PMID 42292484](https://pubmed.ncbi.nlm.nih.gov/42292484/) · [
 - Reported setting · China
 - PubMed age headings · Adult · Aged · Middle Aged
 
+<a id="28700636"></a>
+### Jie 2017 · 28700636
+
+**Large-scale ex vivo generation of human neutrophils from cord blood CD34+ cells.**
+
+PLoS One · [PMID 28700636](https://pubmed.ncbi.nlm.nih.gov/28700636/) · [DOI](https://doi.org/10.1371/journal.pone.0180832) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5507460/) · Article results and figures
+
+> Catalog note · The atlas uses only the serial phenotype of the human cord blood cells in Figure 2. The other experimental systems in this report are outside the comparison.
+
+- Study · PMID-28700636 · [Share of cells positive for the granulocyte marker CD66b](EVIDENCE.md#cord-phenotype)
+
 <a id="7180463"></a>
 ### Johansen 1982 · 7180463
 
@@ -5157,6 +5346,17 @@ Acta Pathol Microbiol Immunol Scand C · [PMID 7180463](https://pubmed.ncbi.nlm.
 - Study · PMID-7180463 · [Serum antibody rise to the tested pneumococcal types](EVIDENCE.md#pneumo-binding) · [Functional comparison using type 3](EVIDENCE.md#pneumo-functional)
 - Participant groups · Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Middle Aged
+
+<a id="17116732"></a>
+### Johnson 2006 · 17116732
+
+**An inflammation-induced mechanism for leukocyte transmigration across lymphatic vessel endothelium.**
+
+J Exp Med · [PMID 17116732](https://pubmed.ncbi.nlm.nih.gov/17116732/) · [DOI](https://doi.org/10.1084/jem.20051759) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2118156/) · Article results and figures
+
+> Catalog note · Only the human lymphatic endothelial and dendritic cell experiments contribute results. The paper also contains animal work. Cell passage here runs from the tissue side toward a lymphatic lumen.
+
+- Study · PMID-17116732 · [Surface ICAM-1 on lymphatic endothelial cells](EVIDENCE.md#lymph-icam) · [Surface E-selectin on lymphatic endothelial cells](EVIDENCE.md#lymph-selectin) · [Dendritic cell passage across activated lymphatic endothelium](EVIDENCE.md#lymph-passage)
 
 <a id="19297346"></a>
 ### Jones 2010 · 19297346
@@ -5191,6 +5391,17 @@ J Clin Med · [PMID 43175153](https://pubmed.ncbi.nlm.nih.gov/43175153/) · [DOI
 - Study · DUBRAVA-MYELOMA · [People and episodes at two levels of severity](EVIDENCE.md#dub-people) · [Serious infections by time under observation](EVIDENCE.md#dub-periods) · [Attribution when myeloma progression and infection coincide](EVIDENCE.md#dub-deaths)
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · Croatia
+
+<a id="20662061"></a>
+### Joosten 2010 · 20662061
+
+**Engagement of fatty acids with Toll-like receptor 2 drives interleukin-1β production via the ASC/caspase 1 pathway in monosodium urate monohydrate crystal-induced gouty arthritis.**
+
+Arthritis Rheum · [PMID 20662061](https://pubmed.ncbi.nlm.nih.gov/20662061/) · [DOI](https://doi.org/10.1002/art.27667) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2970687/) · Article results and figures
+
+> Catalog note · Only the human blood cell panels contribute results. The species label in Figure 1A differs from the prose. The article’s genetic experiments in animals provide no direct human genetic comparison here.
+
+- Study · PMID-20662061 · [IL-1β release after urate crystals alone](EVIDENCE.md#urate-alone) · [Extracellular IL-1β during caspase-1 inhibition](EVIDENCE.md#urate-processing)
 
 <a id="7435511"></a>
 ### Joyce 1980 · 7435511
@@ -5435,7 +5646,7 @@ Lancet Infect Dis · [PMID 36354032](https://pubmed.ncbi.nlm.nih.gov/36354032/) 
 
 J Exp Med · [PMID 33538775](https://pubmed.ncbi.nlm.nih.gov/33538775/) · [DOI](https://doi.org/10.1084/jem.20201952) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7868796/) · Article results and figures
 
-- Study · PMID-33538775 · [Marginal zone and class-switched B cells during development](EVIDENCE.md#spleen-switch) · [B-cell proliferation according to tissue and subset](EVIDENCE.md#spleen-division)
+- Study · PMID-33538775 · [Marginal zone and class-switched B cells during development](EVIDENCE.md#spleen-switch) · [Onset of B-cell division by tissue and subset](EVIDENCE.md#spleen-division)
 - Participant groups · Infants and toddlers, Children and adolescents, Adults, Older adults (study description)
 - PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Middle Aged · Child · Child, Preschool · Infant · Infant, Newborn · Young Adult
 
@@ -5952,6 +6163,15 @@ AIDS · [PMID 19487908](https://pubmed.ncbi.nlm.nih.gov/19487908/) · [DOI](http
 - Reported setting · United States
 - PubMed age headings · Adult · Young Adult
 
+<a id="26065893"></a>
+### Laurent 2015 · 26065893
+
+**γ-Secretase directly sheds the survival receptor BCMA from plasma cells.**
+
+Nat Commun · [PMID 26065893](https://pubmed.ncbi.nlm.nih.gov/26065893/) · [DOI](https://doi.org/10.1038/ncomms8333) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4490565/) · Article results and figures
+
+- Study · PMID-26065893 · [Soluble BCMA during B-cell differentiation](EVIDENCE.md#bcma-soluble) · [BCMA transcript relative to PPIA RNA in activated B cells](EVIDENCE.md#bcma-rna) · [Soluble BCMA released into culture fluid](EVIDENCE.md#bcma-shed) · [BCMA on the surface of late plasmablasts](EVIDENCE.md#bcma-surface)
+
 <a id="25359291"></a>
 ### Laustsen 2014 · 25359291
 
@@ -5966,6 +6186,17 @@ Arthritis Res Ther · [PMID 25359291](https://pubmed.ncbi.nlm.nih.gov/25359291/)
 - Reported setting · Denmark
 - PubMed age headings · Adult · Aged · Middle Aged
 - Registered studies · [NCT00660647](#reg-nct00660647)
+
+<a id="32555211"></a>
+### Law 2020 · 32555211
+
+**The effects of environmental enrichment on skin barrier recovery in humans: a randomised trial.**
+
+Sci Rep · [PMID 32555211](https://pubmed.ncbi.nlm.nih.gov/32555211/) · [DOI](https://doi.org/10.1038/s41598-020-66687-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7299948/) · Article results and figures
+
+> Catalog note · The environmental comparison concerns short-term barrier function following superficial disruption. The arm-specific numbers used in the analysis differ from the randomized allocation.
+
+- Study · PMID-32555211 · [Percent recovery of water retention under different conditions](EVIDENCE.md#skin-environment)
 
 <a id="35028536"></a>
 ### Law 2022 · 35028536
@@ -6067,6 +6298,18 @@ Support Care Cancer · [PMID 31832822](https://pubmed.ncbi.nlm.nih.gov/31832822/
 - Participant groups · Adults (study description)
 - Reported setting · Hong Kong
 - PubMed age headings · Middle Aged
+
+<a id="35980826"></a>
+### Lee 2022 · 35980826
+
+**B cell-intrinsic changes with age do not impact antibody-secreting cell formation but delay B cell participation in the germinal centre reaction.**
+
+Aging Cell · [PMID 35980826](https://pubmed.ncbi.nlm.nih.gov/35980826/) · [DOI](https://doi.org/10.1111/acel.13692) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9470890/) · Article results and figures
+
+> Catalog note · Only the human B-cell experiments contribute here. The age comparison is observational within a stimulation study. The article also reports animal work.
+
+- Study · PMID-35980826 · [CD80 and CD86 on stimulated memory B cells](EVIDENCE.md#memory-ligands) · [Antibody amount relative to the number of secreting cells](EVIDENCE.md#memory-age)
+- Participant groups · Adults, Older adults (study description)
 
 <a id="38030318"></a>
 ### Lee 2023 · 38030318
@@ -6703,6 +6946,17 @@ BMC Immunol · [PMID 35778692](https://pubmed.ncbi.nlm.nih.gov/35778692/) · [DO
 - Study · PMID-35778692 · [Regulatory cells within and outside germinal centers](EVIDENCE.md#tfr-location) · [IgG secretion by B cells receiving helper T-cell support](EVIDENCE.md#tfr-igg)
 - Reported setting · South Africa
 
+<a id="22754765"></a>
+### Mahnke 2012 · 22754765
+
+**Human melanoma-specific CD8(+) T-cells from metastases are capable of antigen-specific degranulation and cytolysis directly ex vivo.**
+
+Oncoimmunology · [PMID 22754765](https://pubmed.ncbi.nlm.nih.gov/22754765/) · [DOI](https://doi.org/10.4161/onci.19856) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3382891/) · Article results and figures
+
+> Catalog note · Figure 2 and the Results distinguish the combined analysis of lysis from the modified assay alone. Target cell identity also changes in the comparison. No participant-level clinical effect is inferred.
+
+- Study · PMID-22754765 · [Specific lysis by tumor-reactive CD8 cells](EVIDENCE.md#melanoma-lysis) · [Surface CD107a on tumor-reactive CD8 cells](EVIDENCE.md#melanoma-cd107) · [Interferon gamma response in tumor-reactive CD8 cells](EVIDENCE.md#melanoma-ifng)
+
 <a id="31300819"></a>
 ### Maier 2020 · 31300819
 
@@ -6774,6 +7028,17 @@ Clin Infect Dis · [PMID 37738676](https://pubmed.ncbi.nlm.nih.gov/37738676/) ·
 - Participant groups · Adults (study description)
 - Reported setting · Switzerland
 - Registered studies · [NCT02538172](#reg-nct02538172)
+
+<a id="40877234"></a>
+### Maraux 2025 · 40877234
+
+**HUMANIN produced by human efferocytic macrophages promotes the resolution of inflammation.**
+
+Cell Death Dis · [PMID 40877234](https://pubmed.ncbi.nlm.nih.gov/40877234/) · [DOI](https://doi.org/10.1038/s41419-025-07909-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12394407/) · Article results and figures
+
+> Catalog note · Only the human macrophage observations are included. Several possible sources of humanin-like signal are described in the paper. Separate animal experiments cannot establish the effect of this peptide on human recovery.
+
+- Study · PMID-40877234 · [Abundance of the MT-RNR2 transcript](EVIDENCE.md#uptake-rna) · [Humanin-associated protein signal in macrophages](EVIDENCE.md#uptake-peptide)
 
 <a id="25537876"></a>
 ### Marciano 2015 · 25537876
@@ -7329,6 +7594,17 @@ Adv Ther · [PMID 37723356](https://pubmed.ncbi.nlm.nih.gov/37723356/) · [DOI](
 - PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Child · Middle Aged · Young Adult
 - Registered studies · [NCT03347279](#reg-nct03347279)
 
+<a id="29270201"></a>
+### Menéndez-Menéndez 2017 · 29270201
+
+**The role of bone marrow mononuclear cell-conditioned medium in the proliferation and migration of human dermal fibroblasts.**
+
+Cell Mol Biol Lett · [PMID 29270201](https://pubmed.ncbi.nlm.nih.gov/29270201/) · [DOI](https://doi.org/10.1186/s11658-017-0055-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5735620/) · Article results and figures
+
+> Catalog note · The atlas uses the two comparisons in the study’s standard atmosphere. Each panel has its own sample count. Neither comparison measures wound closure in a person.
+
+- Study · PMID-29270201 · [Dermal fibroblasts recovered after three days](EVIDENCE.md#fibro-shared) · [Dermal fibroblasts recovered after three days](EVIDENCE.md#fibro-fluid)
+
 <a id="33744356"></a>
 ### Merola 2021 · 33744356
 
@@ -7368,7 +7644,7 @@ J Allergy Clin Immunol · [PMID 41747871](https://pubmed.ncbi.nlm.nih.gov/417478
 
 J Exp Med · [PMID 9858517](https://pubmed.ncbi.nlm.nih.gov/9858517/) · [DOI](https://doi.org/10.1084/jem.188.12.2313) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2212421/) · Article and tables
 
-- Study · PMID-9858517 · [Deposition of a complement fragment on dying neutrophils](EVIDENCE.md#dying-coat) · [Macrophage uptake of dying human neutrophils or T cells](EVIDENCE.md#dying-uptake)
+- Study · PMID-9858517 · [Deposition of a complement fragment on dying neutrophils](EVIDENCE.md#dying-coat) · [Macrophage uptake of dying human neutrophils or T cells](EVIDENCE.md#dying-uptake) · [Macrophage uptake of apoptotic material in serum](EVIDENCE.md#cr3-uptake)
 
 <a id="6246177"></a>
 ### Meyers 1980 · 6246177
@@ -7849,6 +8125,17 @@ N Engl J Med · [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/) · [D
 - PubMed age headings · Adolescent · Child
 - Registered studies · [NCT02075203](#reg-nct02075203)
 
+<a id="15124018"></a>
+### Nemeth 2004 · 15124018
+
+**IL-6 mediates hypoferremia of inflammation by inducing the synthesis of the iron regulatory hormone hepcidin.**
+
+J Clin Invest · [PMID 15124018](https://pubmed.ncbi.nlm.nih.gov/15124018/) · [DOI](https://doi.org/10.1172/JCI20945) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC398432/) · Article results and figures
+
+> Catalog note · The human comparison in Figure 4 follows six volunteers over time. The separate oral iron series, liver experiments and animal comparisons are outside this selection.
+
+- Study · PMID-15124018 · [Urinary hepcidin after IL-6](EVIDENCE.md#il6-hepcidin) · [Serum iron and transferrin saturation after IL-6](EVIDENCE.md#il6-iron)
+
 <a id="nct00715104"></a>
 ### NeoACT · NCT00715104
 
@@ -7874,6 +8161,30 @@ PLoS One · [PMID 20442853](https://pubmed.ncbi.nlm.nih.gov/20442853/) · [DOI](
 - Participant groups · Infants and toddlers, Adults (study description)
 - Reported setting · Belgium
 - PubMed age headings · Adult · Child · Infant
+
+<a id="30209264"></a>
+### Nguyen 2018 · 30209264
+
+**Factors of the bone marrow microniche that support human plasma cell survival and immunoglobulin secretion.**
+
+Nat Commun · [PMID 30209264](https://pubmed.ncbi.nlm.nih.gov/30209264/) · [DOI](https://doi.org/10.1038/s41467-018-05853-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6135805/) · Article results and figures
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/30655540/) · A correction added a patent application to the competing interests disclosure. The notice reports no change to results or figures.
+
+> Catalog note · Functional survival is inferred from the frequency of cells secreting IgG. Recovery of secretion can change the number of detected cells without a corresponding change in viability.
+
+- Study · PMID-30209264 · [IgG-secreting cells with a single added factor](EVIDENCE.md#april-solo) · [IgG-secreting cells with APRIL added to stromal products](EVIDENCE.md#april-support) · [Recovery of cells with detectable IgG secretion during IL-6 neutralization](EVIDENCE.md#stromal-il6)
+
+<a id="40963623"></a>
+### Nguyen 2025 · 40963623
+
+**Maturation of human early-minted blood antibody-secreting cells is coupled with increased IgG secretion rates.**
+
+Front Immunol · [PMID 40963623](https://pubmed.ncbi.nlm.nih.gov/40963623/) · [DOI](https://doi.org/10.3389/fimmu.2025.1644102) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12439162/) · Article results and figures
+
+> Catalog note · The atlas uses the final journal publication. The earlier Research Square version is the same investigation. Figure 1c gives four independent experiments per time point. Bulk estimates depend on assumptions about survival and secretion.
+
+- Study · PMID-40963623 · [Estimated total IgG per secreting cell per day](EVIDENCE.md#igg-cell-rate)
 
 <a id="nct01818492"></a>
 ### NI-0501-04 · NCT01818492
@@ -8688,7 +8999,7 @@ Blood · [PMID 8704192](https://pubmed.ncbi.nlm.nih.gov/8704192/) · [DOI](https
 
 > Catalog note · The marrow transit curves use a subset. The full volunteer count also includes a separate skin-response group.
 
-- Study · PRICE1996-HEALTHY-GCSF · [Estimated transit after the last division](EVIDENCE.md#marrow-transit)
+- Study · PRICE1996-HEALTHY-GCSF · [Estimated transit time after the last division](EVIDENCE.md#marrow-transit)
 - Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Adult · Aged · Aged, 80 and over
 
@@ -10243,6 +10554,17 @@ EClinicalMedicine · [PMID 40547444](https://pubmed.ncbi.nlm.nih.gov/40547444/) 
 - Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 - Reported setting · Italy
 
+<a id="33488578"></a>
+### Soskic 2020 · 33488578
+
+**CD80 on Human T Cells Is Associated With FoxP3 Expression and Supports Treg Homeostasis.**
+
+Front Immunol · [PMID 33488578](https://pubmed.ncbi.nlm.nih.gov/33488578/) · [DOI](https://doi.org/10.3389/fimmu.2020.577655) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7820758/) · Article results and figures
+
+> Catalog note · The selected panels measure human T-cell surface expression. They do not quantify binding of purified receptors. Figure 2D contrasts two separate forms of stimulation.
+
+- Study · PMID-33488578 · [CD80 and CD86 on dividing CD4 cells](EVIDENCE.md#cd28-ligands) · [Divided CD4 cells positive for surface CD80](EVIDENCE.md#ctla-cd80) · [Divided CD4 cells positive for surface CD86](EVIDENCE.md#ctla-cd86)
+
 <a id="38904477"></a>
 ### Soumerai 2024 · 38904477
 
@@ -10571,6 +10893,28 @@ Hum Vaccin · [PMID 21892006](https://pubmed.ncbi.nlm.nih.gov/21892006/) · [DOI
 - Reported setting · Multi-country
 - PubMed age headings · Aged · Aged, 80 and over · Middle Aged
 
+<a id="19949084"></a>
+### Suárez 2010 · 19949084
+
+**Cutting edge: TNF-induced microRNAs regulate TNF-induced expression of E-selectin and intercellular adhesion molecule-1 on human endothelial cells: feedback control of inflammation.**
+
+J Immunol · [PMID 19949084](https://pubmed.ncbi.nlm.nih.gov/19949084/) · [DOI](https://doi.org/10.4049/jimmunol.0902369) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2797568/) · Article results and figures
+
+> Catalog note · Figures 2 and 4 report protein abundance and neutrophil adhesion separately. Technical replicates in one display cannot substitute for independent donors.
+
+- Study · PMID-19949084 · [Total endothelial E-selectin protein](EVIDENCE.md#vascular-selectin) · [Neutrophils attached to cultured vascular endothelium](EVIDENCE.md#vascular-adhesion)
+
+<a id="36639222"></a>
+### Swift 2023 · 36639222
+
+**Lineage tracing reveals fate bias and transcriptional memory in human B cells.**
+
+Life Sci Alliance · [PMID 36639222](https://pubmed.ncbi.nlm.nih.gov/36639222/) · [DOI](https://doi.org/10.26508/lsa.202201792) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9840405/) · Article results and figures
+
+> Catalog note · The comparison uses cultured human cells and a computational reference. A clone is inferred from shared features of immune receptor sequences. The reference does not represent an untreated population.
+
+- Study · PMID-36639222 · [Proportion of inferred clones occupying a single transcriptional state](EVIDENCE.md#clone-fates)
+
 <a id="34105315"></a>
 ### Sørup 2021 · 34105315
 
@@ -10841,7 +11185,7 @@ Nature · [PMID 32866963](https://pubmed.ncbi.nlm.nih.gov/32866963/) · [DOI](ht
 
 > Source note · Seven of eight volunteers contributed usable lymph node aspirates. The 2021 sequence reanalysis and 2024 extended follow-up use the same 2018 cohort.
 
-- Study · QIV-2018-NODE · [Detection of vaccine-binding germinal center B cells](EVIDENCE.md#node-binding) · [Shared clones between node B cells and early circulating plasmablasts](EVIDENCE.md#node-overlap)
+- Study · QIV-2018-NODE · [Detection of vaccine-binding germinal center B cells](EVIDENCE.md#node-binding) · [Share of node sequences clonally related to early circulating plasmablasts](EVIDENCE.md#node-overlap)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult
 
@@ -10918,6 +11262,17 @@ Center for Drug Evaluation and Research · [FDA-218276-IntegratedR](https://www.
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · Multi-country
 - Registered studies · [NCT04558918](#reg-nct04558918) · [NCT04820530](#reg-nct04820530)
+
+<a id="39777683"></a>
+### Uyar-Aydin 2025 · 39777683
+
+**Survival of Human Bone Marrow Plasma Cells In Vitro Depends on the Support of the Stromal Cells, PI3K, and Canonical NF-kappaB Signaling.**
+
+Eur J Immunol · [PMID 39777683](https://pubmed.ncbi.nlm.nih.gov/39777683/) · [DOI](https://doi.org/10.1002/eji.202451358) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11708448/) · Article results and figures
+
+> Catalog note · The study measured viable cells and immunoglobulins separately. The contact comparison in Figure 3A used fewer donors than the cultures in Figure 2.
+
+- Study · PMID-39777683 · [Live plasma cells recovered from the starting population](EVIDENCE.md#marrow-viability) · [IgG1, IgA and IgM in plasma cell culture fluid](EVIDENCE.md#marrow-output) · [Viable marrow plasma cells with or without physical separation](EVIDENCE.md#marrow-contact)
 
 <a id="nct01254630"></a>
 ### V212-011 · NCT01254630
@@ -11006,6 +11361,20 @@ J Allergy Clin Immunol · [PMID 28689794](https://pubmed.ncbi.nlm.nih.gov/286897
 - Reported setting · Multi-country
 - PubMed age headings · Child · Child, Preschool
 - Registered studies · [NCT01061203](#reg-nct01061203) · [EUDRACT-2009-011235-12](#reg-eudract-2009-011235-12)
+
+<a id="31087382"></a>
+### Van Damme 2019 · 31087382
+
+**Persistence of HBsAg-specific antibodies and immune memory two to three decades after hepatitis B vaccination in adults.**
+
+J Viral Hepat · [PMID 31087382](https://pubmed.ncbi.nlm.nih.gov/31087382/) · [DOI](https://doi.org/10.1111/jvh.13125) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6852111/) · Article results and figures
+
+> Catalog note · The register records 106 participants. The article describes 103 vaccinated adults and 101 in the protocol immunogenicity analysis. The two cellular panels in Figure 3 have separate visit-specific denominators.
+
+- Study · NCT02901951 · [Antigen-specific IgG secretion among memory B cells](EVIDENCE.md#booster-memory-b) · [CD4 cells meeting the antigen-specific activation criterion](EVIDENCE.md#booster-memory-t) · [Geometric mean antibody concentration against hepatitis B surface antigen](EVIDENCE.md#booster-serum)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT02901951](#reg-nct02901951)
 
 <a id="20803142"></a>
 ### van de Vosse 2011 · 20803142
@@ -11435,6 +11804,17 @@ Lancet · [PMID 21571150](https://pubmed.ncbi.nlm.nih.gov/21571150/) · [DOI](ht
 - PubMed age headings · Infant
 - Registered studies · [NCT00006400](#reg-nct00006400)
 
+<a id="22911722"></a>
+### Wang 2012 · 22911722
+
+**Enhanced keratinocyte proliferation and migration in co-culture with fibroblasts.**
+
+PLoS One · [PMID 22911722](https://pubmed.ncbi.nlm.nih.gov/22911722/) · [DOI](https://doi.org/10.1371/journal.pone.0040951) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3401236/) · Article results and figures
+
+> Catalog note · This study used human skin cells. Figure 2A counts recovered cells and Figure 7 counts cells that moved. Neither assay measures recovery in a patient.
+
+- Study · PMID-22911722 · [Keratinocytes recovered from the culture](EVIDENCE.md#keratinocyte-count) · [Number of keratinocytes moving beyond a starting area](EVIDENCE.md#keratinocyte-move) · [Keratinocyte movement during HB-EGF neutralization](EVIDENCE.md#migration-hbegf) · [Keratinocyte movement during TGF-β1 neutralization](EVIDENCE.md#migration-tgfb1)
+
 <a id="24352044"></a>
 ### Wang 2014 · 24352044
 
@@ -11532,6 +11912,20 @@ Vaccine · [PMID 23962535](https://pubmed.ncbi.nlm.nih.gov/23962535/) · [DOI](h
 - PubMed age headings · Adolescent · Adult · Child · Middle Aged · Young Adult
 - Registered studies · [NCT00505375](#reg-nct00505375)
 
+<a id="24349407"></a>
+### Weinberger 2013 · 24349407
+
+**Recall responses to tetanus and diphtheria vaccination are frequently insufficient in elderly persons.**
+
+PLoS One · [PMID 24349407](https://pubmed.ncbi.nlm.nih.gov/24349407/) · [DOI](https://doi.org/10.1371/journal.pone.0082967) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3859625/) · Article results and figures
+
+> Catalog note · The registration concerns the second vaccination. This report analyzes older returning participants, including 87 at the second baseline. The thresholds apply to measured sera at each visit.
+
+- Study · EUDRACT-2009-011742-26 · [Antibody to tetanus after the second study vaccination](EVIDENCE.md#toxoid-tetanus) · [Antibody to diphtheria after the second study vaccination](EVIDENCE.md#toxoid-diphtheria)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Austria
+- Registered studies · [EUDRACT-2009-011742-26](#reg-eudract-2009-011742-26)
+
 <a id="20498045"></a>
 ### Weiss 2010 · 20498045
 
@@ -11541,7 +11935,7 @@ Proc Natl Acad Sci U S A · [PMID 20498045](https://pubmed.ncbi.nlm.nih.gov/2049
 
 > Catalog note · Thirty-one participants treated with interleukin-2 contributed to different analyses. The phenotyping and functional figures have separate sample sizes.
 
-- Study · IL2-REGULATION · [Circulating CD4 cells expressing CD25](EVIDENCE.md#il2-marker) · [Effect of the expanded CD25-positive compartment on responder proliferation](EVIDENCE.md#il2-functional)
+- Study · IL2-REGULATION · [Circulating CD4 cells expressing CD25](EVIDENCE.md#il2-marker) · [Responder proliferation with and without the CD25-positive fraction](EVIDENCE.md#il2-functional)
 
 <a id="30247316"></a>
 ### Westall 2019 · 30247316
@@ -11771,6 +12165,17 @@ RMD Open · [PMID 35246470](https://pubmed.ncbi.nlm.nih.gov/35246470/) · [DOI](
 - Participant groups · Adults, Older adults (study description)
 - Registered studies · [NCT02049138](#reg-nct02049138)
 
+<a id="39201666"></a>
+### Wlodarczyk 2024 · 39201666
+
+**NK Cell Degranulation Triggered by Rituximab Identifies Potential Markers of Subpopulations with Enhanced Cytotoxicity toward Malignant B Cells.**
+
+Int J Mol Sci · [PMID 39201666](https://pubmed.ncbi.nlm.nih.gov/39201666/) · [DOI](https://doi.org/10.3390/ijms25168980) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11354239/) · Article results and figures
+
+> Catalog note · The atlas uses the six donor samples in Table 1 and the uncoated controls in Figure 4. The two gates in the table do not exhaust all events. The percentages were not rescaled.
+
+- Study · PMID-39201666 · [Surface CD107a after antibody-dependent target contact](EVIDENCE.md#rituximab-surface)
+
 <a id="11703350"></a>
 ### Wolf 2001 · 11703350
 
@@ -11849,6 +12254,17 @@ J Acquir Immune Defic Syndr · [PMID 15905732](https://pubmed.ncbi.nlm.nih.gov/1
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · Japan
 - PubMed age headings · Adult · Aged · Middle Aged
+
+<a id="32130409"></a>
+### Yang 2020 · 32130409
+
+**IL-21 is a broad negative regulator of IgE class switch recombination in mouse and human B cells.**
+
+J Exp Med · [PMID 32130409](https://pubmed.ncbi.nlm.nih.gov/32130409/) · [DOI](https://doi.org/10.1084/jem.20190472) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7201927/) · Article results and figures
+
+> Catalog note · Only Figure 7 on human tonsil cells contributes measurements. The rest of the article includes animal experiments. Total B-cell and naive B-cell panels have separate denominators.
+
+- Study · PMID-32130409 · [Division of total tonsil B cells](EVIDENCE.md#tonsil-division) · [Frequency of IgE-positive cells among IgD-negative cells](EVIDENCE.md#tonsil-ige) · [Frequency of IgG4-positive cells among IgD-negative cells](EVIDENCE.md#tonsil-igg4)
 
 <a id="41314664"></a>
 ### Yang 2025 · 41314664
@@ -14275,6 +14691,44 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 3 Months
 - Registry location summary · Multi-country
 - Linked reports · [40305711](#40305711)
+
+<a id="reg-nct02901951"></a>
+### [NCT02901951](https://clinicaltrials.gov/study/NCT02901951) · Immune memory after hepatitis B vaccination in adults
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 40 to 60 years
+- Registry location summary · Belgium and Canada
+- Linked reports · [31087382](#31087382)
+
+<a id="reg-eudract-2009-011742-26"></a>
+### [EUDRACT-2009-011742-26](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2009-011742-26) · Humoral and cellular responses after tetanus and diphtheria booster vaccination
+
+- Register · EU Clinical Trials Register
+- Age eligibility · 25 to 40 years or over 60 under separate prior vaccination criteria
+- Registry location summary · Austria
+- Linked reports · [24349407](#24349407)
+
+<a id="reg-eudract-2016-002011-18"></a>
+### [EUDRACT-2016-002011-18](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2016-002011-18) · Tdap booster and circulating immune cells in adults
+
+- Register · EU Clinical Trials Register
+- Linked reports · [42042773](#42042773)
+
+<a id="reg-nct02465580"></a>
+### [NCT02465580](https://clinicaltrials.gov/study/NCT02465580) · IL-2 treatment in systemic lupus erythematosus
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 to 65 years
+- Registry location summary · China
+- Linked reports · [31537547](#31537547)
+
+<a id="reg-nct02932137"></a>
+### [NCT02932137](https://clinicaltrials.gov/study/NCT02932137) · Additional IL-2 study in systemic lupus erythematosus
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 to 60 years
+- Registry location summary · China
+- Linked reports · [31537547](#31537547)
 
 <a id="pending"></a>
 ## Reports with an unresolved correction

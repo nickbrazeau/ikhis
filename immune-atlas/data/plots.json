@@ -1583,5 +1583,187 @@
       "8",
       "9"
     ]
+  },
+  "rar-colonies": {
+    "label": "Share of colonies · %",
+    "groups": [
+      "Broad antagonism",
+      "Control"
+    ],
+    "values": [
+      "56",
+      "93"
+    ]
+  },
+  "cf-layer": {
+    "label": "Mean height · µm",
+    "groups": [
+      "Triple therapy",
+      "Vehicle"
+    ],
+    "values": [
+      "15.21",
+      "8.48"
+    ]
+  },
+  "cf-particles": {
+    "label": "Mean speed · µm/s",
+    "groups": [
+      "Triple therapy",
+      "Vehicle"
+    ],
+    "values": [
+      "61.95",
+      "6.58"
+    ]
+  },
+  "mast-ccl2": {
+    "label": "CCL2 · pg/mL",
+    "groups": [
+      "With TSLP",
+      "Without TSLP"
+    ],
+    "values": [
+      "3912",
+      "3512"
+    ]
+  },
+  "il21-naive-igm": {
+    "label": "IgM · ng/mL",
+    "groups": [
+      "With IL-21",
+      "Ligand alone"
+    ],
+    "values": [
+      "14,640",
+      "2.0"
+    ]
+  },
+  "il21-memory-igg": {
+    "label": "IgG · ng/mL",
+    "groups": [
+      "With IL-21",
+      "Ligand alone"
+    ],
+    "values": [
+      "4202",
+      "6.1"
+    ]
+  },
+  "il21-memory-iga": {
+    "label": "IgA · ng/mL",
+    "groups": [
+      "With IL-21",
+      "Ligand alone"
+    ],
+    "values": [
+      "25,208",
+      "21.3"
+    ]
+  },
+  "nk-second-signal": {
+    "label": "CD107a positive · %",
+    "groups": [
+      "With second signal",
+      "Without"
+    ],
+    "values": [
+      "81",
+      "61"
+    ]
+  },
+  "igg-cell-rate": {
+    "label": "Estimated IgG · pg per cell per day",
+    "groups": [
+      "Day 0",
+      "Day 1",
+      "Day 3",
+      "Day 7"
+    ],
+    "values": [
+      "22",
+      "36",
+      "50",
+      "84"
+    ]
+  },
+  "booster-serum": {
+    "label": "Geometric mean · mIU/mL",
+    "groups": [
+      "Before",
+      "Day 7",
+      "Day 30"
+    ],
+    "values": [
+      "184.6",
+      "3840.0",
+      "48,999.1"
+    ]
+  },
+  "toxoid-tetanus": {
+    "label": "Geometric mean · IU/mL",
+    "groups": [
+      "Before",
+      "Week 4"
+    ],
+    "values": [
+      "1.229",
+      "7.518"
+    ]
+  },
+  "toxoid-diphtheria": {
+    "label": "Geometric mean · IU/mL",
+    "groups": [
+      "Before",
+      "Week 4"
+    ],
+    "values": [
+      "0.108",
+      "0.610"
+    ]
+  },
+  "il2-nk-share": {
+    "label": "NK cells · %",
+    "groups": [
+      "Baseline",
+      "Week 10"
+    ],
+    "values": [
+      "6.48",
+      "12.07"
+    ]
+  },
+  "fibro-shared": {
+    "label": "Mean fibroblast count",
+    "groups": [
+      "Exposed",
+      "Control"
+    ],
+    "values": [
+      "66,500",
+      "36,600"
+    ]
+  },
+  "fibro-fluid": {
+    "label": "Mean fibroblast count",
+    "groups": [
+      "Exposed",
+      "Control"
+    ],
+    "values": [
+      "56,500",
+      "34,300"
+    ]
+  },
+  "bcma-rna": {
+    "label": "BCMA relative to PPIA RNA · %",
+    "groups": [
+      "CD38 positive",
+      "CD38 negative"
+    ],
+    "values": [
+      "15.9",
+      "2.5"
+    ]
   }
 }

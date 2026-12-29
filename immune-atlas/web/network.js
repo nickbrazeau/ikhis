@@ -1,7 +1,7 @@
 // The graph and study reader share canonical identifiers. A mention in a
 // shared question must never generate a new biological interaction.
 const immuneMap = (() => {
-  const net=data.network;
+  const net=data.network, evidence=hostEvidence;
   const regions=byId(net.regions), nodes=byId(net.nodes), refs=byId(net.reading);
   const edgeKey=e=>e.source+"~"+e.target;
   const edges=new Map(net.links.map(e=>[edgeKey(e),e]));
@@ -36,6 +36,9 @@ const immuneMap = (() => {
   const color=id=>"#"+regions.get(id).color;
   const href=k=>"#network"+(k?"/"+k:"");
   function valid(k) {
+    k=k.split("?")[0];
+    if(k==="experiments")return true;
+    if(k.startsWith("experiment/"))return evidence.X.has(k.slice(11));
     if(k.startsWith("path/")){
       const parts=k.split("/"), p=walks.get(parts[1]);
       return !!p && (parts.length===2 || parts.length===3 && p.points.slice(1).some((_,i)=>String(i+1)===parts[2]));
@@ -45,7 +48,7 @@ const immuneMap = (() => {
       (k.startsWith("s/") && S.has(k.slice(2)));
   }
   const backlink=k=>`<a class="back-map" href="${href(k)}">${icon("join")} View in the network ${icon("arrow")}</a>`;
-  const go=k=>{ if(location.hash===href(k)) show(k); else location.hash=href(k); };
+  const go=k=>{ if(location.hash===href(k)) route(); else location.hash=href(k); };
   const linked=(k,text,cls="")=>`<a class="${cls}" href="${href(k)}">${esc(text)}</a>`;
   const dot=k=>`<i class="map-dot" style="--dot:${color(k)}"></i>`;
   const chip=k=>`<a class="map-chip" href="${href(k)}">${homeOf(k)?dot(homeOf(k)):""}${esc(netName(k))}</a>`;
@@ -57,7 +60,7 @@ const immuneMap = (() => {
   const edgeLabel=e=>[netName(e.source),e.verb,netName(e.target)].join(" ");
   function edgeLink(e){
     return `<a class="map-line map-relation" href="${href(edgeKey(e))}">
-      <span>${esc(netName(e.source))} <em>${esc(e.verb)} <b aria-label="${types[e.kind]}">${arrow[e.kind]}</b></em> ${esc(netName(e.target))}</span>${icon("right")}</a>`;
+      <span>${esc(netName(e.source))} <em>${esc(e.verb)} <b aria-label="${types[e.kind]}">${arrow[e.kind]}</b></em> ${esc(netName(e.target))} ${evidence.badge(e)}</span>${icon("right")}</a>`;
   }
   function limited(rows,item,count=5,unit="more"){
     return join(rows.slice(0,count),item)+(rows.length>count?
@@ -69,6 +72,7 @@ const immuneMap = (() => {
     const f=F.get(id), r=regions.get(id), qs=questions.get(id), ns=byRegion.get(id);
     const across=net.links.filter(e=>(homeOf(e.source)===id)!==(homeOf(e.target)===id));
     return `<p class="map-intro">${esc(f.capability)}.</p>
+      ${detailLink("network/experiments?family="+id,"Explore experiments in this family")}
       ${heading("Follow a path")}${walkLink(walks.get(id))}
       ${heading("Start with a human comparison")}${qLink(Q.get(r.example))}
       ${heading("Functions")}${cloud(ns.filter(n=>n.id.startsWith("fn.")).map(n=>n.id))}
@@ -81,6 +85,7 @@ const immuneMap = (() => {
     return `<p class="map-intro">${esc(t.definition)}</p>
       ${!nodes.has(k)?`<p class="map-note">${qs.length?"This term appears in study records. On the full map, the highlights show the functions indexed in those questions.":"This dictionary entry has no study result in this edition."}</p>`:""}
       ${t.apart?`<p class="map-note">${esc(t.apart)}</p>`:""}
+      ${evidence.links(evidence.forTerm(k),"Experiments on these links",2)}
       ${near.length?heading("Connections",near.length)+join(near,edgeLink):""}
       ${studyList(qs)}${tagList(rows)}
       ${detailLink("term/"+k,"Open dictionary entry")}`;
@@ -93,6 +98,7 @@ const immuneMap = (() => {
         <div><span aria-hidden="true">${arrow[e.kind]}</span> ${esc(e.verb)}</div>
         ${chip(e.target)}</div>
       <p class="map-intro">${esc(e.explanation)}</p>
+      ${evidence.forEdge(e)}
       ${reading.length?heading("Background reading")+join(reading,r=>`<p class="map-citation">${ext(r.url,r.topic)}<small>${esc(r.accession)}</small></p>`):""}
       ${both.length?heading("Results tagged with both concepts",both.length)+
         `<p class="map-note">The same record mentions both concepts. That alone does not test the relationship.</p>`+limited(both,oLink,3):""}
@@ -119,7 +125,8 @@ const immuneMap = (() => {
       ${join(seq,(s,i)=>`<a href="${href(jump+"/"+(i+1))}" title="${esc(edgeLabel(s))}" aria-label="Step ${i+1} · ${esc(edgeLabel(s))}" ${s===e?'aria-current="step"':""}>${i+1}</a>`)}</div>`;
     const content=`<p class="map-intro">${esc(p.reading)}</p>
       <ol class="map-sequence">${join(seq,(s,i)=>`<li><a href="${href(jump+"/"+(i+1))}">
-        <b>${i+1}</b><span>${esc(netName(s.source))} <em>${esc(s.verb)} ${arrow[s.kind]}</em> ${esc(netName(s.target))}</span>${icon("right")}</a></li>`)}</ol>
+        <b>${i+1}</b><span>${esc(netName(s.source))} <em>${esc(s.verb)} ${arrow[s.kind]}</em> ${esc(netName(s.target))} ${evidence.badge(s)}</span>${icon("right")}</a></li>`)}</ol>
+      ${detailLink("network/experiments?family="+id,"See the family’s experiments")}
       ${heading("A related human comparison")}${qLink(Q.get(r.example))}
       <p class="map-note">The comparison addresses part of this path. It does not test every step together.</p>`;
     return {title:p.title,kind:e?"Step "+step+" of "+seq.length:"Reading path",family:id,anchor:"",origin:"",
@@ -134,6 +141,7 @@ const immuneMap = (() => {
       <dl class="map-result">${join([["Comparison",o.contrast],["Population",o.population],
         ["Denominator",o.denominator],["Timing",o.window],["Limit",o.qualification],["Later check",o.corroboration]],([k,v])=>
           v?`<dt>${k}</dt><dd>${esc(v)}</dd>`:"")}</dl>
+      ${evidence.links(evidence.forRecords([o]),"Experimental comparison")}
       ${heading("Reported in")}
       ${linked("s/"+s.id,sourceLabel(s)+" · "+o.access)}
       <p class="map-note">${esc(o.locator)}</p>${sourceNote(s,o.access,o.id)}
@@ -145,6 +153,7 @@ const immuneMap = (() => {
     const rows=observationsBySource.get(s.id);
     return `${sourceNote(s)}
       ${detailLink("source/"+s.id,"Read the source record")}
+      ${evidence.links(evidence.forRecords(rows),"Experiments in this report")}
       ${heading("Study results",rows.length)}${limited(rows,oLink,10)}`;
   }
   function armNode(o) {
@@ -171,6 +180,7 @@ const immuneMap = (() => {
       ${sourceLimit(q)}
       ${detailLink("compare/"+a.id+","+b.id,"Compare the two measurements")}
       <p class="map-note">${esc(q.boundary)}</p>
+      ${evidence.links(evidence.forQuestion(q),"Related HOST comparisons")}
       ${examples.has(q.id)?heading("Related map links")+join(examples.get(q.id),edgeLink):""}
       ${heading("Concepts in this question")}${cloud(q.terms)}
       ${others.length?heading("More results",others.length)+limited(others,oLink):""}
@@ -181,6 +191,9 @@ const immuneMap = (() => {
       ${heading("Reading the diagram")}<div class="map-kinds">${legend()}</div>
       <p>Color identifies a concept’s home family. A filled label marks a function. The other symbols identify cells, molecules and tissues.</p>
       <p>${linked("paths","Follow one path per family")} to see each step and a related human comparison.</p>
+      ${heading("Experiments on the chart")}
+      <p>${linked("experiments","Explore human experiments")} by family, setting, comparison and endpoint. Each marker identifies the most specific comparison available for a link.</p>
+      ${evidence.note}
       ${heading("Two kinds of human evidence")}
       <p>${role("HOST")} Human studies measure responses such as changes in cell counts or antibody levels. Some assign an intervention. Others observe a response over time.</p>
       <p>${role("PATHOGEN")} Clinical studies record illness or infection outcomes in people with altered immunity. The groups and timing can differ between the two measurements.</p>
@@ -212,6 +225,7 @@ const immuneMap = (() => {
     add(k,edgeLabel(e),types[e.kind],e,captions.has(k)?[captions.get(k)]:[]);
     index.at(-1).text+=" "+fold(e.explanation);
   }
+  for(const x of evidence.all) add("experiment/"+x.id,x.title,"Experiment",x,[x.id]);
   for(const q of entries) add("q/"+q.id,q.name,"Human comparison",q,[q.id]);
   for(const s of studies) add("s/"+s.id,sourceLabel(s)+" · "+s.title,"Source",s,[s.id,"PMID "+s.id,s.pmc||"",s.doi||""]);
   for(const o of observations) add("o/"+o.id,o.outcome,armName[o.arm]+" result",o,[o.id]);
@@ -248,7 +262,7 @@ const immuneMap = (() => {
   const legend=()=>join(Object.keys(types),kind=>{
     const mark={action:"M21 3l7 5-7 5",restraint:"M27 2v12",context:"M22 8a3.5 3.5 0 1 0 7 0 3.5 3.5 0 0 0-7 0",observation:"M22 5h6v6h-6z"};
     return `<span><svg aria-hidden="true" viewBox="0 0 32 16"><path d="M2 8h${kind==="context"||kind==="observation"?20:25}" ${kind==="observation"?'stroke-dasharray="4 4"':""}/><path d="${mark[kind]}"/></svg>${types[kind]}</span>`;
-  });
+  })+`<span class="ex-fit" data-fit="Input varied">Input varied</span><span class="ex-fit" data-fit="Response measured">Response measured</span>`;
   const sheet=()=>document.querySelector("#network-sheet").content.querySelector("svg");
   const logo=document.querySelector("header .logo").outerHTML;
   const W=1540,H=1050,whole={x:0,y:0,w:W*4,h:H*3};
@@ -274,6 +288,7 @@ const immuneMap = (() => {
             <div id="map-files" hidden>
               <button type="button" data-map="poster">Wall chart <small>SVG</small></button>
               <button type="button" data-map="table">Relationships <small>CSV</small></button>
+              <button type="button" data-map="contrasts">Experiment links <small>CSV</small></button>
               <button type="button" data-download="json">Network and studies <small>JSON</small></button>
             </div>
           </div>
@@ -284,7 +299,7 @@ const immuneMap = (() => {
         <section class="map-field" aria-label="Immune relationships">
           <div class="map-tools">
             <div class="map-modes">
-              <a href="#network">Overview</a><a href="#network/full">Full <span>network</span></a><a href="#network/paths">Paths</a>
+              <a href="#network">Overview</a><a href="#network/full">Full <span>network</span></a><a href="#network/paths">Paths</a><a href="#network/experiments">Experiments</a>
             </div>
             <span id="map-context"></span>
             <span id="map-hover" aria-hidden="true" hidden></span>
@@ -359,11 +374,14 @@ const immuneMap = (() => {
     if(format==="poster"){
       body=new XMLSerializer().serializeToString(sheet());
       type="image/svg+xml"; name="network.svg";
+    } else if(format==="contrasts"){
+      body=evidence.csv(); type="text/csv"; name="experiment-links.csv";
     } else {
       const rows=net.links.map(e=>[e.source,netName(e.source),e.kind,e.verb,e.target,netName(e.target),e.explanation,
         e.reading.filter(k=>!k.startsWith("@")).map(k=>refs.get(k).url).join(" "),
-        e.reading.filter(k=>k.startsWith("@")).map(k=>k.slice(1)).join(" ")]);
-      body="\uFEFF"+["source_id,source,kind,relationship,target_id,target,explanation,reading_urls,related_questions",
+        e.reading.filter(k=>k.startsWith("@")).map(k=>k.slice(1)).join(" "),
+        ...evidence.roles.map(role=>(evidence.support.get(edgeKey(e))||[]).filter(({b})=>b.fit===role).map(({x})=>x.id).join(" "))]);
+      body="\uFEFF"+["source_id,source,kind,relationship,target_id,target,explanation,reading_urls,related_questions,input_varied,response_measured,related_readout",
         ...rows.map(r=>r.map(csvValue).join(","))].join("\r\n");
       type="text/csv";name="relationships.csv";
     }
@@ -374,12 +392,14 @@ const immuneMap = (() => {
     setTimeout(()=>URL.revokeObjectURL(a.href),1000);
   }
 
-  function choose(k){
+  function choose(k,params){
     const s={family:"",title:"",kind:"",body:"",points:[],lines:[],origin:"",anchor:""};
     if(!valid(k)){
       return {...s,kind:"Network",title:"Record unavailable",body:detailLink("network","Return to the map")};
     }
     if(!k || k==="full") return s;
+    if(k==="experiments") return {...s,...evidence.directory(params)};
+    if(k.startsWith("experiment/")) return {...s,...evidence.detail(evidence.X.get(k.slice(11)),params,edges)};
     if(k==="paths") return {...s,kind:"IKHIS",title:"Twelve paths through the network",body:pathIndex()};
     if(k.startsWith("path/")) return pathSelection(k);
     if(k==="guide") return {...s,kind:"IKHIS",title:"Reading the network",body:guide()};
@@ -416,9 +436,47 @@ const immuneMap = (() => {
       kind:o?armName[o.arm]+" result":"Source",body:`<p class="map-note">${note}</p>`+
         (o?resultPanel(o):sourcePanel(source)),points};
   }
+  // The overview keeps its original geography. In the experiment index its
+  // family labels count matching contrasts. Its connecting lines stay contextual.
+  function updateOverview(){
+    const counts=selection.counts;
+    for(const g of all(".m-area")){
+      const id=g.dataset.region, name=netName(id), n=counts?.get(id)?.length||0;
+      g.classList.toggle("ex-muted",!!counts&&!n);
+      g.setAttribute("aria-label",counts?name+" · "+total(n,"comparison"):name);
+      if(overview.contains(g)){
+        g.querySelector("text:last-of-type").textContent=counts?total(n,"comparison"):regions.get(id).examples;
+      }else{
+        let bubble=g.querySelector(".ex-count");
+        if(!bubble){
+          bubble=document.createElementNS(svg.namespaceURI,"g");
+          bubble.setAttribute("class","ex-count");
+          bubble.innerHTML=`<circle cx="30" cy="-24" r="12" fill="#155e5d" stroke="white" stroke-width="2"/>
+            <text x="30" y="-20" text-anchor="middle" font-size="12" font-weight="600" fill="white"></text>`;
+          g.append(bubble);
+        }
+        bubble.querySelector("text").textContent=n;
+      }
+    }
+  }
   function highlight(){
     const {points,lines,origin}=selection;
     for(const el of all(".lit,.origin")) el.classList.remove("lit","origin");
+    detail.classList.toggle("experiment-view",!!selection.markers);
+    for(const el of all(".m-caption[data-evidence]")){
+      const glyph=el.querySelector("g");
+      if(!glyph)continue;
+      const fit=selection.markers?selection.markers.get(el.dataset.link):el.dataset.evidence;
+      glyph.style.display=fit?"":"none";
+      if(!fit)continue;
+      // A selected response may share a link with a different study that
+      // varied its input. Use the selected comparison's role in this view.
+      if(fit!==glyph.dataset.fit){
+        glyph.dataset.fit=fit;
+        glyph.innerHTML=fit==="Input varied"?'<path d="M0 -6L6 0 0 6 -6 0Z" fill="#036860"/>':
+          '<circle r="4.5" fill="#fff" stroke="#13645f" stroke-width="2"/>';
+      }
+    }
     detail.classList.toggle("subdued",points.length>0);
     for(const k of points) byNode.get(k).classList.add("lit");
     if(origin) byNode.get(origin).classList.add("origin");
@@ -428,16 +486,21 @@ const immuneMap = (() => {
     }
     for(const k of unique(points.map(homeOf))) byHeader.get(k).classList.add("lit");
   }
-  function show(k){
+  function show(k,params=new URLSearchParams()){
     if(!shell) mount();
+    const activeFilter=k==="experiments" && document.activeElement?.closest("#experiment-filters")
+      ?document.activeElement.name:null;
     current=k;
     mode="";
     page=0;
     $("#map-pager").hidden=true;
-    selection=choose(k);
+    selection=choose(k,params);
     const {title,body,family,kind,anchor}=selection;
     const r=regions.get(family);
     shell.classList.toggle("map-paired",k.startsWith("q/"));
+    shell.classList.toggle("map-experiments",!!selection.counts);
+    shell.classList.toggle("map-experiment",!!selection.experiment);
+    updateOverview();
     shell.classList.toggle("map-picking",k==="paths");
     shell.classList.toggle("map-family",regions.has(k));
     $("#map-find").value="";
@@ -457,7 +520,9 @@ const immuneMap = (() => {
     pointers.clear();
     w=stage.clientWidth; h=stage.clientHeight;
     fit();
-    if(title) $("#map-reading").focus({preventScroll:true});
+    const control=activeFilter && $("#experiment-filters")?.elements.namedItem(activeFilter);
+    if(control) control.focus({preventScroll:true});
+    else if(title) $("#map-reading").focus({preventScroll:true});
     else main.focus({preventScroll:true});
     window.scrollTo(0,0);
   }
@@ -468,11 +533,13 @@ const immuneMap = (() => {
   function dismiss(){
     if(!$("#map-files").hidden) return files(false);
     if(!$("#map-options").hidden){ hideSuggestions();stage.focus();return; }
+    if(selection.experiment)return $(".ex-back").click();
+    if(selection.counts)return go(selection.state.family?"experiments"+evidence.query({...selection.state,family:""}):"");
     if(current.startsWith("path/"))return go("paths");
     go(selection.family && current!==selection.family ? selection.family : "");
   }
 
-  const overviewMode=()=>!current || current==="guide" || !valid(current) ||
+  const overviewMode=()=>!current || (selection.counts && !selection.family && mode!=="world") || current==="guide" || !valid(current) ||
     (current!=="full" && !selection.anchor && !selection.points.length);
   const portraitMode=()=>w/h<1.17 && w<880;
   const mapSize=()=>layer==="small"?mobileSize:layer==="local"?localBox:whole;
@@ -486,8 +553,10 @@ const immuneMap = (() => {
     }
     const dense=layer==="detail", focused=layer==="local";
     const toggle=$("[data-map=alternate]");
-    toggle.hidden=!(reachable() && selection.points.length);
+    toggle.hidden=!(reachable() && selection.points.length || selection.counts && selection.lines.length);
     toggle.textContent=focused?"On map":nodes.has(current)?"Neighbors":edges.has(current)||current.startsWith("path/")?"Close-up":"Study links";
+    if(selection.counts)toggle.textContent=dense?(selection.family?"Links":"Families"):"On map";
+    if(selection.experiment)toggle.textContent=focused?"On map":"Comparison";
     shell.classList.toggle("map-focused",focused);
     if(!focused) $("#map-pager").hidden=true;
     svg.setAttribute("aria-label",dense?"Detailed immune network":"Twelve immune families");
@@ -496,8 +565,10 @@ const immuneMap = (() => {
       "Select a family to zoom in or a connection to see what it means";
     const walking=current==="paths"||current.startsWith("path/");
     if(current==="paths") $("#map-tip").textContent="Select an illustration to follow its path";
+    if(selection.experiment && dense)$("#map-tip").textContent="Marked links show this comparison only · Select a link for all its studies";
+    if(selection.counts)$("#map-tip").textContent=dense?"Highlighted connections match your filters":"Select a family to filter the experiments";
     for(const mode of all(".map-modes a")) {
-      const selected=walking?mode.hash==="#network/paths":!focused && mode.hash===(dense?"#network/full":"#network");
+      const selected=selection.counts||selection.experiment?mode.hash==="#network/experiments":walking?mode.hash==="#network/paths":!focused && mode.hash===(dense?"#network/full":"#network");
       if(selected) mode.setAttribute("aria-current","true"); else mode.removeAttribute("aria-current");
     }
   }
@@ -510,12 +581,18 @@ const immuneMap = (() => {
   function fit(wholeRegion=false){
     transformed=false;
     const auto=reachable() && !nodes.has(current) && !edges.has(current);
+    if(selection.counts && mode!=="world" && (selection.family && selection.lines.length || w<617))return drawLocal();
     if(mode==="local" || auto && mode!=="world") return drawLocal();
     switchLayer(overviewMode()?(portraitMode()?"small":"overview"):"detail");
     w=stage.clientWidth;h=stage.clientHeight;
     let r=mapSize(), zoom=2.2;
     const {anchor,points,lines,origin}=selection;
-    if(anchor){
+    if(selection.counts && layer==="detail"){
+      if(selection.family){
+        const reg=regions.get(selection.family);
+        r={x:reg.col*W+67,y:reg.row*H+20,w:W-134,h:H-107};
+      }else if(points.length && points.length<18) r=bounds(points.map(k=>byNode.get(k)),65);
+    }else if(anchor){
       const reg=regions.get(anchor);
       r={x:reg.col*W+67,y:reg.row*H+20,w:W-134,h:H-107};
       if(!wholeRegion && w<720){
@@ -582,6 +659,7 @@ const immuneMap = (() => {
   function follow(el){
     const id=keyOf(el);
     if(current==="paths" && regions.has(id))return go("path/"+id);
+    if(selection.counts && regions.has(id))return go("experiments"+evidence.query({...selection.state,family:id}));
     if(current.startsWith("path/") && edges.has(id)){
       const p=walks.get(current.split("/")[1]);
       const step=segments(p).findIndex(e=>edgeKey(e)===id);
@@ -707,6 +785,11 @@ const immuneMap = (() => {
       choices.at(next===choices.length?0:next).focus();
     });
     form.addEventListener("focusout",e=>{if(e.relatedTarget && !form.contains(e.relatedTarget))hideSuggestions();});
+    shell.addEventListener("change",e=>{
+      if(!e.target.closest("#experiment-filters"))return;
+      const state=Object.fromEntries(new FormData(e.target.form));
+      go("experiments"+evidence.query(state));
+    });
     shell.addEventListener("pointerdown",e=>{
       if(!e.target.closest("#map-search")) hideSuggestions();
       if(!e.target.closest(".map-save")) files(false);
@@ -727,10 +810,10 @@ const immuneMap = (() => {
           if(next && !next.disabled)next.focus();
         }
         else if(key==="save") files($("#map-files").hidden);
-        else if(["poster","table"].includes(key)){ exportMap(key);files(false); }
+        else if(["poster","table","contrasts"].includes(key)){ exportMap(key);files(false); }
       }else if(link && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey &&
                link.getAttribute("href")===location.hash && link.hash.startsWith("#network")){
-        e.preventDefault();show(current);
+        e.preventDefault();route();
       }else if(e.target.closest("[data-download]")) files(false);
     });
     document.addEventListener("keydown",e=>{
@@ -797,11 +880,18 @@ const immuneMap = (() => {
   // Draw a close-up whenever a link would be too small to read. "On map"
   // returns to the exact same nodes in the full fixed-coordinate network.
   function reachable(){
-    return T.has(current) && (nodes.has(current)||results.has(current)) || edges.has(current) ||
+    return !!selection.experiment || T.has(current) && (nodes.has(current)||results.has(current)) || edges.has(current) ||
       /^(path|q|s|o)\//.test(current) && valid(current);
   }
   function closeup(){
     const id=current.slice(2);
+    if(selection.counts){
+      if(selection.family && selection.lines.length){
+        return networkFocus.measuredLinks(selection.lines.map(k=>edges.get(k)),selection.markers,w,$(".map-field").clientHeight,page);
+      }
+      return networkFocus.families(selection.counts,w,h);
+    }
+    if(selection.experiment)return networkFocus.experiment(selection.experiment,w,h);
     if(current.startsWith("path/")){
       const lines=selection.lines.map(k=>edges.get(k));
       return lines.length===1?networkFocus.pair(lines[0],w):networkFocus.chain(lines,w,h);
@@ -837,6 +927,10 @@ const immuneMap = (() => {
     draw();
   }
   function alternate(){
+    if(selection.counts){
+      mode=layer==="detail"?"":"world";
+      fit();return;
+    }
     mode=layer==="local"?"world":"local";
     fit();
   }

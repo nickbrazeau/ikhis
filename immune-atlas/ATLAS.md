@@ -1,16 +1,16 @@
 # IKHIS · Human immune atlas
 
-**Research draft · 2026-12-28 · v0.3.0**
+**Research draft · 2026-12-29 · v0.4.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 1973 observations · 887 source records · 1148 terms
+286 questions across 12 families · 2063 observations · 924 source records · 1194 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 887 source records, 8 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 924 source records, 8 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -155,6 +155,10 @@ The immediate filgrastim group had higher neutrophil counts and fewer infection-
 
 **What would change this reading?** Fewer subsequent events among participants with larger early count gains within each arm would strengthen the link, although severity could still affect both.
 
+Related HOST comparisons · [Circulating counts during growth factor treatment](EXPERIMENTS.md#csf-blood)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · DALE1993-SCN-RCT
 
 Follow-up · [Count and infection-related illness](FOLLOWUP.md#scn-groups)
@@ -248,7 +252,7 @@ Related questions · [Neutropenia over time](#neutropenia-course) · [Saliva and
 
 **HOST** — One model put median expected neutrophil lifespan across five volunteers at 5.41 days and median half-life at 3.75 days. A later model gave a half-life of about 19 hours. A separate eight-person series compared acute illness with convalescence. Another experiment tracked returning monocytes.
 
-Evidence · [Estimated mean time in circulation for each volunteer](EVIDENCE.md#turnover-mean) · [Blood neutrophil half-life](EVIDENCE.md#turnover-half) · [Estimated transit after the last division](EVIDENCE.md#marrow-transit) · [Order of monocyte return after a temporary fall](EVIDENCE.md#monocyte-return) · [Disappearance and estimated replacement of circulating neutrophils](EVIDENCE.md#lad2-kinetics) · [Neutrophil recruitment into a skin test site](EVIDENCE.md#lad2-skin) · [Tracer-based estimate of turnover during illness](EVIDENCE.md#neutrophil-acute-turnover)
+Evidence · [Estimated mean time in circulation for each volunteer](EVIDENCE.md#turnover-mean) · [Blood neutrophil half-life](EVIDENCE.md#turnover-half) · [Estimated transit time after the last division](EVIDENCE.md#marrow-transit) · [Order of monocyte return after a temporary fall](EVIDENCE.md#monocyte-return) · [Disappearance and estimated replacement of circulating neutrophils](EVIDENCE.md#lad2-kinetics) · [Neutrophil recruitment into a skin test site](EVIDENCE.md#lad2-skin) · [Tracer-based estimate of turnover during illness](EVIDENCE.md#neutrophil-acute-turnover)
 
 **PATHOGEN** — After severe injury, counts were available on three days in a cohort followed for sepsis. Its 917 patients had survived the first week. The study did not measure cell lifespan. The tracer series during bacterial infection began after illness onset.
 
@@ -264,6 +268,10 @@ Supporting context · [Circulating leukocyte counts after injury](EVIDENCE.md#in
 A modeled blood half-life in healthy volunteers cannot time the onset of sepsis among trauma survivors. Injury changes entry into blood as well as disappearance from it.
 
 **What would change this reading?** Evidence that the same turnover estimate holds during recovery from injury would narrow the population gap. The exclusion of early deaths would still matter.
+
+Related HOST comparisons · [Time from marrow to blood](EXPERIMENTS.md#csf-journey)
+
+Each experiment has its own participants, reference and limits.
 
 **Related observations** — A changing count can reflect entry, redistribution or loss. Tracer data help distinguish them but require assumptions about the size of the precursor pool and the delay before cells enter blood. These studies leave the relation between residence time and later illness open.
 
@@ -443,6 +451,10 @@ Time above a count threshold increased and the reported event rate fell. Both ly
 
 **What would change this reading?** An independently confirmed reduction in events when the two cell populations change differently would help separate their contributions.
 
+Related HOST comparisons · [Time above a circulating count threshold](EXPERIMENTS.md#cxcr4-count)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT03005327 · NCT03995108
 
 **Shared trial** — Cell availability can change through movement out of marrow. Comparing a rate with a severity-weighted score also shows how the definition of illness changes the answer.
@@ -462,7 +474,7 @@ Related questions · [Circulating neutrophils](#neutrophil-supply) · [Recruitme
 
 **HOST** — Tracer studies distinguish transit in marrow from survival in blood. With GM-CSF, three patients with refractory anemia showed earlier release. A lung cancer study found the usual release times but longer persistence in blood.
 
-Evidence · [Size and transit of the postmitotic pool](EVIDENCE.md#marrow-pool) · [Estimated transit after the last division](EVIDENCE.md#marrow-transit) · [First circulating labeled cells during G-CSF](EVIDENCE.md#marrow-emergence) · [Labeled granulocytes appearing in blood](EVIDENCE.md#marrow-anemia) · [Neutrophil release and peripheral half-life](EVIDENCE.md#marrow-lung) · [Transit after division during GM-CSF](EVIDENCE.md#marrow-gm) · [Neutrophils recovered from a skin chamber](EVIDENCE.md#marrow-gm-skin) · [Release, disappearance and marrow reserve](EVIDENCE.md#felty-marrow) · [Granulocyte production and mature cells in marrow](EVIDENCE.md#felty-toronto-marrow) · [Low total white count and low neutrophil count](EVIDENCE.md#felty-toronto-blood) · [Classification of granulocyte production after splenectomy](EVIDENCE.md#felty-toronto-paired)
+Evidence · [Size and transit of the postmitotic pool](EVIDENCE.md#marrow-pool) · [Estimated transit time after the last division](EVIDENCE.md#marrow-transit) · [First circulating labeled cells during G-CSF](EVIDENCE.md#marrow-emergence) · [Labeled granulocytes appearing in blood](EVIDENCE.md#marrow-anemia) · [Neutrophil release and peripheral half-life](EVIDENCE.md#marrow-lung) · [Transit after division during GM-CSF](EVIDENCE.md#marrow-gm) · [Neutrophils recovered from a skin chamber](EVIDENCE.md#marrow-gm-skin) · [Release, disappearance and marrow reserve](EVIDENCE.md#felty-marrow) · [Granulocyte production and mature cells in marrow](EVIDENCE.md#felty-toronto-marrow) · [Low total white count and low neutrophil count](EVIDENCE.md#felty-toronto-blood) · [Classification of granulocyte production after splenectomy](EVIDENCE.md#felty-toronto-paired)
 
 **PATHOGEN** — In Felty syndrome, the Toronto series found no clear relation between total white count and infection frequency or severity. Two prospective reports linked very low granulocyte counts to more infections. In early Scottish arthritis most low counts were mild and the rate comparison was inconclusive.
 
@@ -476,6 +488,10 @@ Evidence · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty
 Rapid release from marrow can coexist with rapid loss from blood. A skin measurement made after a history of illness may reflect preceding inflammation.
 
 **What would change this reading?** A consistent relation between measured release and subsequent local cell recovery would support a supply explanation more directly than a history of symptoms.
+
+Related HOST comparisons · [Time from marrow to blood](EXPERIMENTS.md#csf-journey) · [Following a changing granulocyte phenotype](EXPERIMENTS.md#cord-differentiation)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · JOYCE1980-FELTY · SIENKNECHT1977-FELTY
 
@@ -1217,6 +1233,10 @@ Clearance was measured over an hour in a treatment comparison. The Seattle study
 
 **What would change this reading?** The link would be stronger if earlier clearance measurements in the same children tracked independently diagnosed flares across routinely scheduled visits.
 
+Related HOST comparisons · [Clearance after two pretreatments](EXPERIMENTS.md#saline-clearance)
+
+Each experiment has its own participants, reference and limits.
+
 **Separate studies** — The same Seattle cohort yielded a clearer association with increased cough than with antibiotic-treated illness. A separate clinical trial counted exacerbations without requiring an infectious cause. None linked an individual’s mucus transport to viral detection.
 
 **Limits** — The designs differ in age, comparison and time. A positive sample can occur without symptoms. A flare may have several causes. Cystic fibrosis is included here for its inherited barrier physiology.
@@ -1288,6 +1308,10 @@ Supporting context · [Respiratory exacerbations in confirmed ciliary disease](E
 The transport test included referrals and inconclusive results. Most participants in the repeat sampling study reported a physician-confirmed diagnosis. Symptomatic visits can increase opportunities for detection.
 
 **What would change this reading?** A relationship between initial transport and findings at scheduled visits in confirmed cases would reduce dependence on referral and visit timing.
+
+Related HOST comparisons · [Faster beats across a smaller coordinated area](EXPERIMENTS.md#cilia-load)
+
+Each experiment has its own participants, reference and limits.
 
 **Separate studies** — These studies measure different parts of the clinical course. A test at referral describes transport. Repeated samples distinguish a single finding from persistence. A diary captures felt illness, including episodes that never prompted a visit.
 
@@ -1665,6 +1689,10 @@ The same program measured improved airway clearance and repeated negative cultur
 
 **What would change this reading?** Results from participants with both measurements and an unchanged type of sample throughout follow-up would reduce this source of detection bias.
 
+Related HOST comparisons · [Liquid height and particle movement](EXPERIMENTS.md#cf-bronchial) · [Signals that sustain the liquid layer](EXPERIMENTS.md#surface-purines)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT04038047
 
 **Shared cohort** — A physiological response can change which specimens people can provide. The resulting change in detection combines biological variation with a change in who and what was sampled.
@@ -1948,6 +1976,10 @@ Evidence · [Participants with at least one infectious adverse event](EVIDENCE.m
 The cell comparison distinguishes physical forms of urate. The gout trial records infections under treatment for inflammation. The clinical comparison cannot decide which form the cells sensed.
 
 **What would change this reading?** Agreement across existing assays that distinguish physical form and prior cell history would resolve more of that dispute than a change in overall infection frequency.
+
+Related HOST comparisons · [More precursor protein without a clear RNA increase](EXPERIMENTS.md#urate-stages) · [A different endpoint in mixed blood cells](EXPERIMENTS.md#urate-alone) · [Protein release during a change in processing](EXPERIMENTS.md#urate-processing)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT00819585
 
@@ -2455,6 +2487,10 @@ The 24-hour and 72-hour samples came from different skin sites in volunteers. In
 
 **What would change this reading?** Site-matched cell counts alongside separately adjudicated skin infections would reduce both ambiguities.
 
+Related HOST comparisons · [Cell numbers at two times after skin injury](EXPERIMENTS.md#blister-count) · [Surface contact and the limit of an adhesion assay](EXPERIMENTS.md#vascular-adhesion)
+
+Each experiment has its own participants, reference and limits.
+
 **Separate studies** — Blood abundance, movement in an assay and the number of cells present in a tissue are three separate observations. Each answers a different part of the recruitment question.
 
 **Limits** — The paired turnover and migration measurements are from one person with type II disease. Neither series of people with type I disease establishes the same relation or a standardized incidence.
@@ -2558,6 +2594,10 @@ Evidence · [Hospitalization for infection during follow-up](EVIDENCE.md#lupus-a
 The expression pattern concerns cell populations from eight donors. The clinical comparison concerns people with lupus whose other illnesses and care histories alter admission estimates.
 
 **What would change this reading?** Persistence of the cell-specific pattern across independent donors would support the cellular finding. A clinical link would still require measurements in the people followed.
+
+Related HOST comparisons · [Shared and cell-specific responses to interferon](EXPERIMENTS.md#ifnb-programs)
+
+Each experiment has its own participants, reference and limits.
 
 **Related observations** — A shared stimulus can produce both a common and a cell-specific transcriptional response. Patient-level outcomes have a different unit of analysis.
 
@@ -2879,6 +2919,10 @@ Effects on antibody secretion were measured in a laboratory comparison. Children
 
 **What would change this reading?** Functional measurements in the same tonsils, interpreted with age and surgical indication, would clarify whether the observed tissue architecture predicts secretion.
 
+Related HOST comparisons · [Antibody output with follicular regulatory cells](EXPERIMENTS.md#follicular-regulation)
+
+Each experiment has its own participants, reference and limits.
+
 **Related observations** — Images reveal structure. The cell comparison tests antibody secretion. In the surgical series, area differed between clinical groups even when internal zones remained visible.
 
 **Limits** — The laboratory comparison does not measure signaling in the children. The choice of comparison tissue matters because enlargement itself can accompany larger centers.
@@ -3117,6 +3161,10 @@ The challenge counted circulating cells before and after gluten. The registry be
 
 **What would change this reading?** An association between earlier cell changes and later healing in the same people would connect the stages before any interpretation of infection records.
 
+Related HOST comparisons · [Do selected intestinal T cells recognize the same peptides?](EXPERIMENTS.md#gluten-clones) · [Making a displayed gluten peptide less accessible](EXPERIMENTS.md#gluten-block)
+
+Each experiment has its own participants, reference and limits.
+
 **Separate studies** — The biopsy studies compare different populations and time windows. A link between disease diagnosis and events does not show that the measured degree of mucosal injury explains it.
 
 **Limits** — The national cohorts may share people. The challenge studied no infection endpoint, and the registers lack individual peptide-display measurements.
@@ -3150,6 +3198,10 @@ Supporting context · [Receptor overlap and antigen recognition in paired tissue
 Agreement concerned 39 test pairs from 15 people, several tested more than once. Ten people needed treatment for reactivation, while one developed disease.
 
 **What would change this reading?** Discordance classified once per person before a clinical event would show whether assay format changed the interpretation of that event.
+
+Related HOST comparisons · [Can skin cells support recall of a whole protein?](EXPERIMENTS.md#skin-recall) · [Recognition of externally supplied protein](EXPERIMENTS.md#skin-cross)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT02156479
 
@@ -3188,6 +3240,10 @@ Recognition appeared over time in volunteers. A separate postoperative trial cou
 **What would change this reading?** Evidence of baseline recognition with a more sensitive measurement would weaken the interpretation that all later responses represented new priming.
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
+Related HOST comparisons · [An unfamiliar protein with or without dendritic cells](EXPERIMENTS.md#dc-new-protein)
+
+Each experiment has its own participants, reference and limits.
 
 **Related observations** — An initially undetectable response followed by recognition of an unfamiliar antigen supports priming in this small experiment. Finding cells near lymphocytes supplies anatomical context but cannot establish which responses began there.
 
@@ -3407,6 +3463,10 @@ A vaccine response in volunteers and admission rates in matched treatment users 
 
 **What would change this reading?** A comparison with the same active treatment reference and measured baseline antibody would reduce two important differences between these studies.
 
+Related HOST comparisons · [T cells can also display the second signal’s ligands](EXPERIMENTS.md#cd28-ligands)
+
+Each experiment has its own participants, reference and limits.
+
 **Separate studies** — A smaller mean laboratory response and a lower clinical event rate against an active comparator can coexist because the reference groups and outcomes differ.
 
 **Limits** — A single exposure in volunteers does not reproduce chronic treatment. The clinical comparison lacks baseline vaccine measurements and an untreated disease cohort.
@@ -3470,6 +3530,10 @@ Evidence · [First positive SARS-CoV-2 PCR test after vaccination](EVIDENCE.md#c
 The small dual-assay comparison groups participants by vaccine. The much larger positive-test analysis groups them by therapy. Switching the grouping variable changes the question.
 
 **What would change this reading?** Later outcomes in all four paired response categories within vaccine and treatment groups would distinguish discordance from the reported absence of both responses.
+
+Related HOST comparisons · [Can skin cells support recall of a whole protein?](EXPERIMENTS.md#skin-recall)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · CLARITY-IBD
 
@@ -3547,7 +3611,7 @@ Tissue guide · [Thymus and splenic follicles](TISSUES.md#f06)
 
 After influenza vaccination, the overlap between early blood plasmablasts and lymph-node cells varied markedly across three people. The estimate also changed when the analysis was restricted to vaccine-binding cells. Later antibodies from one lineage showed stronger binding. A comparison across 13 lineages in two participants did not show a clear overall shift.
 
-Read the comparisons · [Shared clones between node B cells and early circulating plasmablasts](EVIDENCE.md#node-overlap) · [Antibody binding within a persisting clonal lineage](EVIDENCE.md#node-affinity) · [Binding strength across lineages measured by half-maximal binding concentration](EVIDENCE.md#node-all-lineages)
+Read the comparisons · [Share of node sequences clonally related to early circulating plasmablasts](EVIDENCE.md#node-overlap) · [Antibody binding within a persisting clonal lineage](EVIDENCE.md#node-affinity) · [Binding strength across lineages measured by half-maximal binding concentration](EVIDENCE.md#node-all-lineages)
 
 **A sequence can recur in a different state**
 
@@ -3614,7 +3678,7 @@ Start here · [Selection in a lymph node](#b-cell-selection) · Across families 
 
 **HOST** — In three volunteers, 12% to 88% of vaccine-binding B-cell sequences from nodes were related to early blood plasmablasts. The same research group found shared helper T-cell sequences in blood and node in one volunteer and none in two others.
 
-Evidence · [CD38 signal on germinal center follicular helper T cells](EVIDENCE.md#node-tfh) · [Detection of vaccine-binding germinal center B cells](EVIDENCE.md#node-binding) · [Shared clones between node B cells and early circulating plasmablasts](EVIDENCE.md#node-overlap) · [Persistence of antigen-specific germinal center B cells](EVIDENCE.md#node-persistence) · [Antibody binding within a persisting clonal lineage](EVIDENCE.md#node-affinity) · [Binding strength across lineages measured by half-maximal binding concentration](EVIDENCE.md#node-all-lineages) · [Lineages with measurable changes in antibody sequences over time](EVIDENCE.md#node-evolution) · [Germinal center helper T cells as a share of lymph node CD4 cells](EVIDENCE.md#node-two-years) · [Helper T-cell receptor groups shared across blood and node samples](EVIDENCE.md#node-t-overlap) · [Influenza-specific IgG-secreting cells in a blood memory B-cell assay](EVIDENCE.md#cvid-memory)
+Evidence · [CD38 signal on germinal center follicular helper T cells](EVIDENCE.md#node-tfh) · [Detection of vaccine-binding germinal center B cells](EVIDENCE.md#node-binding) · [Share of node sequences clonally related to early circulating plasmablasts](EVIDENCE.md#node-overlap) · [Persistence of antigen-specific germinal center B cells](EVIDENCE.md#node-persistence) · [Antibody binding within a persisting clonal lineage](EVIDENCE.md#node-affinity) · [Binding strength across lineages measured by half-maximal binding concentration](EVIDENCE.md#node-all-lineages) · [Lineages with measurable changes in antibody sequences over time](EVIDENCE.md#node-evolution) · [Germinal center helper T cells as a share of lymph node CD4 cells](EVIDENCE.md#node-two-years) · [Helper T-cell receptor groups shared across blood and node samples](EVIDENCE.md#node-t-overlap) · [Influenza-specific IgG-secreting cells in a blood memory B-cell assay](EVIDENCE.md#cvid-memory)
 
 **PATHOGEN** — In common variable immunodeficiency the fraction of poorly defined centers tracked a blood B-cell fraction. Two of ten nodes had detectable Epstein–Barr viral RNA without evident clinical infection at excision. No study here links a sampled clone to subsequent illness.
 
@@ -3624,12 +3688,16 @@ Supporting context · [Germinal center cells in a reference series](EVIDENCE.md#
 
 **Two results in detail** · Different study labels
 
-- **HOST** · [Shared clones between node B cells and early circulating plasmablasts](EVIDENCE.md#node-overlap) · [Turner 2020](SOURCES.md#32866963) · Article and tables
+- **HOST** · [Share of node sequences clonally related to early circulating plasmablasts](EVIDENCE.md#node-overlap) · [Turner 2020](SOURCES.md#32866963) · Article and tables
 - **PATHOGEN** · [Evidence of viral infection in sampled lymph nodes](EVIDENCE.md#node-cvid-detection) · [Unger 2014](SOURCES.md#24789743) · Article and table excerpts
 
 Blood and node sequences showed variable overlap in three vaccinated people. Viral RNA in two excised nodes from a different clinical population does not establish which cells would be visible in blood.
 
 **What would change this reading?** A consistent relation between the blood and tissue findings in paired samples from the clinical population would support extrapolation from the vaccine study.
+
+Related HOST comparisons · [Related B cells in a node and in blood after vaccination](EXPERIMENTS.md#node-blood)
+
+Each experiment has its own participants, reference and limits.
 
 **Related observations** — Blood captured part of a node response. Neither sequence overlap nor a blood count can describe the whole tissue.
 
@@ -3665,6 +3733,10 @@ One adult’s helper-cell fraction varied across vaccination visits. Children co
 
 **What would change this reading?** A difference that remained in children with comparable intervals since illness and in both surgical cohorts would reduce that concern.
 
+Related HOST comparisons · [Antibody output with follicular regulatory cells](EXPERIMENTS.md#follicular-regulation)
+
+Each experiment has its own participants, reference and limits.
+
 **Related observations** — Both cohorts found a lower germinal center helper fraction in the recurrent group. The first also found a lower germinal center B-cell fraction. The second B-cell comparison was inconclusive.
 
 **Limits** — The clinical history preceded the tissue sample. The series cannot show that these differences were present before illness. A second cohort under the same enrollment criteria shares the same potential selection bias.
@@ -3682,7 +3754,7 @@ Related questions · [Organization of a follicle](#follicular-contact) · [Selec
 
 **HOST** — In one vaccination study, only one participant with common variable immunodeficiency showed a plasmablast response. In another, some people had detectable antigen-specific memory responses at week eight but fewer did at week sixteen.
 
-Evidence · [Rise in circulating plasmablasts](EVIDENCE.md#cvid-blasts) · [Influenza-specific IgG-secreting cells in a blood memory B-cell assay](EVIDENCE.md#cvid-memory) · [Detection of vaccine-binding germinal center B cells](EVIDENCE.md#node-binding) · [Shared clones between node B cells and early circulating plasmablasts](EVIDENCE.md#node-overlap)
+Evidence · [Rise in circulating plasmablasts](EVIDENCE.md#cvid-blasts) · [Influenza-specific IgG-secreting cells in a blood memory B-cell assay](EVIDENCE.md#cvid-memory) · [Detection of vaccine-binding germinal center B cells](EVIDENCE.md#node-binding) · [Share of node sequences clonally related to early circulating plasmablasts](EVIDENCE.md#node-overlap)
 
 **PATHOGEN** — Biopsies from ten patients with enlarged nodes contained recognizable centers, yet eight had very few class-switched plasma cells. Detection of a virus in a node and detection in a respiratory swab during illness were measured in separate clinical series.
 
@@ -3698,6 +3770,10 @@ Supporting context · [Variation among germinal centers in one lymph node](EVIDE
 A low circulating response in the vaccine study and the fraction of positive swabs in another group use different units. A single person could contribute several swabs.
 
 **What would change this reading?** Matched node and blood findings together with illness counts per person over comparable observation time would test a connection across the three settings.
+
+Related HOST comparisons · [Related B cells in a node and in blood after vaccination](EXPERIMENTS.md#node-blood)
+
+Each experiment has its own participants, reference and limits.
 
 **Related observations** — The presence of a center does not determine how many antibody-secreting cells will appear in tissue or blood. Normal-looking and poorly defined centers could coexist in the same node.
 
@@ -3730,6 +3806,10 @@ Evidence · [Recurrent and respiratory infections](EVIDENCE.md#icos-infections) 
 The secretion assay tests T-cell help under specified conditions. The earlier respiratory histories describe two relatives within the series. Shared exposures could affect both histories.
 
 **What would change this reading?** Agreement between the functional readout and subsequent antibody production in unrelated participants would strengthen the inference beyond a family pattern.
+
+Related HOST comparisons · [Antibody output in the presence of helper cells](EXPERIMENTS.md#cell-help)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · CD4-SEVEN · ICOS-15
 
@@ -3926,7 +4006,7 @@ Related questions · [Tracking T-cell clones](#tracking-clones) · [From a cell 
 
 **HOST** — In three of four people with AID deficiency, the total memory B-cell percentage was in range. All four had low percentages of class-switched cells. In the separately described immunized subset, some later antibody responses reached the reference range despite a predominance of IgM.
 
-Evidence · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test) · [B-cell proliferation according to tissue and subset](EVIDENCE.md#spleen-division) · [Initial antibody response across the tested subset](EVIDENCE.md#switch-initial)
+Evidence · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test) · [Onset of B-cell division by tissue and subset](EVIDENCE.md#spleen-division) · [Initial antibody response across the tested subset](EVIDENCE.md#switch-initial)
 
 **PATHOGEN** — A Chinese CD40 ligand series recorded respiratory and severe illness. A separate international series described Pneumocystis at presentation and parasite detection in patients with and without liver involvement.
 
@@ -3942,6 +4022,10 @@ Supporting context · [Variation in blood memory B-cell subsets across the clini
 The 17 participants represent six diagnoses. The article summarizes immunization in only three groups. The clinical series describes several consequences of altered CD40 signaling. The percentage of memory B cells alone cannot explain those infection histories.
 
 **What would change this reading?** A comparison of class-specific responses among people with similar percentages of memory B cells would help distinguish overall frequency from the capacity to switch.
+
+Related HOST comparisons · [Where B cells come from changes the timing of division](EXPERIMENTS.md#spleen-division) · [More division with fewer IgE-positive cells](EXPERIMENTS.md#tonsil-classes) · [Does the result extend to IgG4?](EXPERIMENTS.md#tonsil-subclass)
+
+Each experiment has its own participants, reference and limits.
 
 **Separate studies** — The percentage of memory cells, total antibody activity and antibody class can differ. In one UNG case, IgM increased despite a low percentage of switched memory cells. The separate CD40 ligand histories cannot isolate the contribution of switching to illness.
 
@@ -4195,6 +4279,10 @@ The cellular groups already differed before dose three. Previous illness and rep
 
 **What would change this reading?** A relationship with the individual change after boosting among people with comparable baseline responses would support a contribution from the booster response itself.
 
+Related HOST comparisons · [Memory-cell recall and serum binding after vaccination](EXPERIMENTS.md#worker-recall)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · AIID-HEALTH-WORKERS
 
 Follow-up · [Before the booster and before the test report](FOLLOWUP.md#aiid-entry) · [Response at day 14 and later reported tests](FOLLOWUP.md#aiid-later) · [Antibody at day 14 and test reports during follow-up](FOLLOWUP.md#aiid-titer)
@@ -4347,6 +4435,10 @@ The cells came from controls while the serum came from patients. The admission c
 
 **What would change this reading?** Persistence of the uptake difference after accounting for disease activity would support a contribution from the serum beyond the current flare.
 
+Related HOST comparisons · [What changes when the rest of the serum is absent?](EXPERIMENTS.md#isolated-c1q)
+
+Each experiment has its own participants, reference and limits.
+
 **Related observations** — The serum comparison shows that the extracellular environment can influence the assay. The second study leaves room for differences retained by the cells in a selected patient group.
 
 **Limits** — The studies used different target material, preparations and disease states. Hospital contact, medications and underlying disease can influence clinical outcomes. These observations do not identify a route from debris uptake to infection.
@@ -4414,6 +4506,10 @@ Supporting context · [Macrophage IgG receptor profile by organ](EVIDENCE.md#mac
 The assay compares serum with its absence and therefore changes many components. The clinical survey collects histories in people with C1q deficiency without measuring uptake.
 
 **What would change this reading?** Evidence that similarly coated cells differed in actual uptake would challenge any inference based on the surface mark alone.
+
+Related HOST comparisons · [Uptake with and without serum](EXPERIMENTS.md#serum-uptake) · [Restoring the surface mark and restoring uptake](EXPERIMENTS.md#c1q-restored) · [Does receptor blockade change uptake in serum?](EXPERIMENTS.md#cr3-uptake)
+
+Each experiment has its own participants, reference and limits.
 
 **Separate studies** — A marker attached to a dying cell, its ingestion and the clinical presentation of a person with complement deficiency describe three distinct levels.
 
@@ -4638,7 +4734,7 @@ Related questions · [Splenic filtration](#splenic-filter) · [Size and function
 
 **HOST** — In BABY HUG, spleen volume poorly distinguished scan categories. Red cell inclusions tracked impaired uptake. In a separate Jamaican series, 11 of 12 children with a palpable spleen in a selected subgroup had no uptake on scanning.
 
-Evidence · [Worsening of qualitative splenic tracer uptake](EVIDENCE.md#baby-change) · [B-cell proliferation according to tissue and subset](EVIDENCE.md#spleen-division)
+Evidence · [Worsening of qualitative splenic tracer uptake](EVIDENCE.md#baby-change) · [Onset of B-cell division by tissue and subset](EVIDENCE.md#spleen-division)
 
 **PATHOGEN** — In BABY HUG, few sepsis or bacteremia episodes occurred. A Kingston cohort recorded eight severe episodes in seven children. Among 52 tested by age one, all four children with severe infection had an elevated pit count by that age.
 
@@ -4654,6 +4750,10 @@ Supporting context · [Spleen size and classification of tracer uptake](EVIDENCE
 The scan comparison used 144 infants with paired images. The episode counts concern all 193 assigned infants. A clinical event could precede the exit scan.
 
 **What would change this reading?** Illness after an earlier scan in the same children, classified by both size and functional uptake, would distinguish enlargement from preserved filtration.
+
+Related HOST comparisons · [Where B cells come from changes the timing of division](EXPERIMENTS.md#spleen-division)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT00006400
 
@@ -5345,6 +5445,10 @@ The referral study compared laboratory results with genetic categories in differ
 
 **What would change this reading?** A paired comparison in the 276 with all three results against a common genetic reference would show whether the differences persist.
 
+Related HOST comparisons · [Granules can move without a detectable release signal](EXPERIMENTS.md#position-release) · [The membrane marker and a released protein](EXPERIMENTS.md#nk-contents) · [A second contact signal changes the responding fraction](EXPERIMENTS.md#nk-second-signal) · [Recognition, secretion and damage in a melanoma assay](EXPERIMENTS.md#melanoma-readouts) · [An antibody-dependent marker varies among donors](EXPERIMENTS.md#rituximab-surface)
+
+Each experiment has its own participants, reference and limits.
+
 **Separate studies** — Storage, delivery and the final response of another cell are separable steps. The clinical series clarify why the timing of an infection matters.
 
 **Limits** — Current genetic categories and historical family-based classification differ. The clinical reports do not associate an individual functional test with a subsequent event.
@@ -5520,6 +5624,10 @@ The assay measured granule release in seven donors. The clinical trial added the
 **What would change this reading?** A similar difference for first events at equal follow-up and for recurrent events per unit time would reduce the influence of exposure duration.
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
+Related HOST comparisons · [An antibody and a granule marker in a myeloma assay](EXPERIMENTS.md#elo-surface)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT02655458
 
@@ -6609,6 +6717,10 @@ Higher binding at four weeks did not establish fewer infections. The second assa
 
 **What would change this reading?** Agreement with a clinical measure independent of antibody production, including people missing later blood samples, would reduce concern about ascertainment.
 
+Related HOST comparisons · [Binding and neutralizing activity across two visits](EXPERIMENTS.md#binding-activity)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · VROOM · ISRCTN11442263
 
 Follow-up · [Serology at two different visits](FOLLOWUP.md#mtx-groups)
@@ -7072,6 +7184,10 @@ Supporting context · [Distribution of antibody-secreting cell populations](EVID
 The clinical model uses day 84 antibody. The year-four and year-ten concentrations come from later samples. An association early on cannot explain the maintenance of antibody over a decade.
 
 **What would change this reading?** Later illness assessed after the corresponding late blood draw would test the relevance of persistence among those still followed.
+
+Related HOST comparisons · [Do surviving cells continue to secrete antibody?](EXPERIMENTS.md#marrow-support) · [Physical contact with the marrow environment](EXPERIMENTS.md#marrow-contact) · [How much IgG does each cell contribute?](EXPERIMENTS.md#igg-cell-rate) · [Removing an existing signal from stromal fluid](EXPERIMENTS.md#stromal-il6) · [One survival signal in isolation](EXPERIMENTS.md#april-alone) · [The same signal in a different environment](EXPERIMENTS.md#april-mixture)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT00226499 · VARICELLA-1991
 
@@ -7717,6 +7833,10 @@ Four of eight with CVID had a detectable blood response at week eight and one of
 
 > Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
+Related HOST comparisons · [Which cells appear in blood after a booster?](EXPERIMENTS.md#tdap-cells) · [Secretory capacity under the same stimulation](EXPERIMENTS.md#memory-age)
+
+Each experiment has its own participants, reference and limits.
+
 **Separate studies** — The studies distinguish an early wave of responding cells from persistence of a measurable response. A node sample and a circulating memory B-cell assay also interrogate different populations.
 
 **Limits** — The three experiments involve different participants and cell types. A low blood signal cannot rule out tissue memory. The diary population provides no direct test of whether the later response predicts illness.
@@ -7990,6 +8110,10 @@ Evidence · [Positive hepatitis B core antibody at the year 35 assessment](EVIDE
 The 91% estimate combines modeled persistence and recall. Only 180 people attended at year 41. The earlier 16 positive core results among 1,351 original responders included no documented symptomatic cases.
 
 **What would change this reading?** Tracking subsequent serologic and symptomatic outcomes in those with measured recall would distinguish direct follow-up from projection.
+
+Related HOST comparisons · [Three measures of recall decades after vaccination](EXPERIMENTS.md#booster-cells)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · ALASKA-HEPB
 
@@ -8801,7 +8925,7 @@ Read the comparisons · [Positive C. difficile nucleic acid test at presentation
 
 After interleukin-2 treatment, a selected naive-like fraction showed limited suppressive function. A broader CD25-positive fraction suppressed proliferation in a separate report. Two large trials found higher CD4 counts without a clear difference in opportunistic illness. The experiments show how the expanded cells differed but cannot explain the trial outcomes by themselves.
 
-Read the comparisons · [Suppressive activity of an expanded naive-like population](EVIDENCE.md#il2-selected) · [Effect of the expanded CD25-positive compartment on responder proliferation](EVIDENCE.md#il2-functional) · [Opportunistic disease alone in SILCAAT](EVIDENCE.md#silcaat-illness) · [Opportunistic disease alone in ESPRIT](EVIDENCE.md#esprit-illness)
+Read the comparisons · [Suppressive activity of an expanded naive-like population](EVIDENCE.md#il2-selected) · [Responder proliferation with and without the CD25-positive fraction](EVIDENCE.md#il2-functional) · [Opportunistic disease alone in SILCAAT](EVIDENCE.md#silcaat-illness) · [Opportunistic disease alone in ESPRIT](EVIDENCE.md#esprit-illness)
 
 **Who gets tested?**
 
@@ -9549,6 +9673,10 @@ Two siblings’ cells suppressed donor responses to some extent yet failed to su
 
 **What would change this reading?** Evidence distinguishing responder-cell resistance from impaired regulation in a broader group would clarify which function the assay measures.
 
+Related HOST comparisons · [Does suppression depend on the responder?](EXPERIMENTS.md#responder-origin) · [Can a selected CD4 population restrain division?](EXPERIMENTS.md#regulator-division) · [Separating regulatory cells from the responders](EXPERIMENTS.md#regulator-contact)
+
+Each experiment has its own participants, reference and limits.
+
 **Separate studies** — A marker can help identify cells without measuring what they accomplish. Separate observations are needed for autoimmune control and infection.
 
 **Limits** — The IPEX-like group has a different diagnostic basis. The international cohort may include people described in smaller reports. Individual suppression measurements were not linked to its infection outcomes.
@@ -10090,7 +10218,7 @@ Related questions · [Mast cells in chronic urticaria](#mast-cell-response) · [
 
 **HOST** — Increased counts coexisted with lower measured proliferation. One experiment found limited suppression in a selected naive-like population. A broader CD25-positive fraction showed suppressive activity in another study.
 
-Evidence · [Proliferation of CD4 cells during an increase in circulating counts](EVIDENCE.md#il2-proliferation) · [Circulating CD4 cells expressing CD25](EVIDENCE.md#il2-marker) · [Suppressive activity of an expanded naive-like population](EVIDENCE.md#il2-selected) · [Effect of the expanded CD25-positive compartment on responder proliferation](EVIDENCE.md#il2-functional) · [Average CD4 count difference in SILCAAT](EVIDENCE.md#silcaat-cd4) · [Average CD4 count difference in ESPRIT](EVIDENCE.md#esprit-cd4)
+Evidence · [Proliferation of CD4 cells during an increase in circulating counts](EVIDENCE.md#il2-proliferation) · [Circulating CD4 cells expressing CD25](EVIDENCE.md#il2-marker) · [Suppressive activity of an expanded naive-like population](EVIDENCE.md#il2-selected) · [Responder proliferation with and without the CD25-positive fraction](EVIDENCE.md#il2-functional) · [Average CD4 count difference in SILCAAT](EVIDENCE.md#silcaat-cd4) · [Average CD4 count difference in ESPRIT](EVIDENCE.md#esprit-cd4)
 
 **PATHOGEN** — SILCAAT and ESPRIT both found higher counts with additional interleukin-2. The intervals for opportunistic disease both included no difference. The case lists included cancers.
 
@@ -10104,6 +10232,10 @@ Evidence · [Opportunistic disease alone in SILCAAT](EVIDENCE.md#silcaat-illness
 The assigned groups differed by an average of 159 CD4 cells per microliter. The inconclusive opportunistic disease comparison included Hodgkin and non-Hodgkin lymphoma as well as infections. A larger count may include cells with different functions.
 
 **What would change this reading?** Functional measurements on the expanded subsets in these participants before clinical events would test whether composition helps explain the divergence.
+
+Related HOST comparisons · [Removing a marker-defined population](EXPERIMENTS.md#regulatory-removal) · [A change within a subset can be missed in the parent population](EXPERIMENTS.md#il2-blood)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · ESPRIT · SILCAAT
 
@@ -10229,6 +10361,10 @@ Oral surface coverage was nearly complete while deeper tissue was still healing.
 
 **What would change this reading?** Separate dates for closure, deeper recovery and clinically diagnosed infection in comparable wounds would clarify which stage the clinical history concerns.
 
+Related HOST comparisons · [Cell numbers at two times after skin injury](EXPERIMENTS.md#blister-count) · [Coverage of oral and skin wounds](EXPERIMENTS.md#wound-sites) · [Skin cell growth and movement in neighboring cultures](EXPERIMENTS.md#keratinocyte-contact) · [Keratinocyte movement during HB-EGF neutralization](EXPERIMENTS.md#migration-hbegf) · [Keratinocyte movement during TGF-β1 neutralization](EXPERIMENTS.md#migration-tgfb1)
+
+Each experiment has its own participants, reference and limits.
+
 **Related observations** — The time of surface closure, loss of a detectable expression difference and restoration of deeper tissue are different milestones. An age contrast within one site helps interpret the limits of a comparison across sites.
 
 **Limits** — The studies differ in tissue, age, wound type and selection. They cannot determine whether a molecular change or a cell count caused the observed difference in healing time.
@@ -10264,6 +10400,10 @@ Water loss declined more slowly during sepsis. Of 35 patients, 27 remained alive
 **What would change this reading?** Comparable measurements after discharge with early results for people who died would show how strongly continued hospitalization selected the later sample.
 
 > Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+
+Related HOST comparisons · [Does a covered wound already have a normal barrier?](EXPERIMENTS.md#skin-return) · [Surface conditions and the return of barrier function](EXPERIMENTS.md#skin-acidity) · [A randomized test of early barrier recovery](EXPERIMENTS.md#skin-environment)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · OULU-SKIN
 
@@ -10450,6 +10590,10 @@ In the volunteer study, fewer older donors’ phagocytes interacted with dying c
 **What would change this reading?** Observations of arrival and disappearance of cells in intact tissue would distinguish reduced recruitment from clearance of cells already present.
 
 > Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+
+Related HOST comparisons · [Cell numbers at two times after skin injury](EXPERIMENTS.md#blister-count) · [Attachment and internalization have different denominators](EXPERIMENTS.md#skin-uptake) · [Does a covered wound already have a normal barrier?](EXPERIMENTS.md#skin-return) · [What changes inside a macrophage after uptake?](EXPERIMENTS.md#uptake-state)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · OULU-SKIN
 

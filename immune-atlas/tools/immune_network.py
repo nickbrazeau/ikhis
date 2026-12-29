@@ -5,6 +5,8 @@ including results that appear in more than one question. No pairs are inferred b
 co-occurrence or by using a shared category as a causal intermediate.
 """
 import csv
+
+import experiments
 import re
 from collections import defaultdict
 from pathlib import Path
@@ -31,6 +33,7 @@ def collection():
         edge["reading"] = edge["reading"].split()
     for path in net["paths"]:
         path["points"] = path["points"].split()
+    net["experiments"] = experiments.load(ROOT / "data" / "experiments.json")
     return net
 
 
@@ -50,7 +53,9 @@ def unique(rows, f):
 
 def validate(data):
     net = data["network"]
-    for group in net.values():
+    for name, group in net.items():
+        if name == "experiments":
+            continue
         for row in group:
             require(all(isinstance(v, int) or v and str(v).strip() for v in row.values()),
                     f"Incomplete map record {row}")
@@ -97,6 +102,7 @@ def validate(data):
                 require(ref in reading, f"Missing map reading {ref}")
         if edge["kind"] == "observation":
             require(any(k.startswith("@") for k in refs), f"Missing study for {a}, {b}")
+    experiments.validate(net["experiments"], obs, nodes, links, regions, entries)
     paths = unique(net["paths"], lambda p: p["id"])
     require(paths.keys() == regions.keys(), "Each family needs a connected reading path")
     for k, path in paths.items():
@@ -154,12 +160,15 @@ def graph_records(data):
         points = path["points"]
         for number, pair in enumerate(zip(points, points[1:]), start=1):
             steps[pair].append(f'{path["id"]}/{number}')
+    support = experiments.by_link(net)
     for l in net["links"]:
         sources = [refs[k] for k in l["reading"] if not k.startswith("@")]
         examples = [k[1:] for k in l["reading"] if k.startswith("@")]
         edge(l["source"], l["target"], l["kind"], l["verb"], description=l["explanation"],
              readings=" ".join(sources), questions=" ".join(examples),
-             paths=" ".join(steps[l["source"], l["target"]]))
+             paths=" ".join(steps[l["source"], l["target"]]),
+             **experiments.annotations(support[l["source"], l["target"]]))
+    experiments.add_graph_records(net, vertex, edge)
     for q in data["entries"]:
         key = "question." + q["id"]
         vertex(key, q["name"], "question", detail=q["question"], region=q["family"])
@@ -199,7 +208,8 @@ def graphml(data):
     ET.SubElement(g, "desc").text = (
         "Arrows read subject to object. Only action and restraint describe a biological process. "
         "Other links describe context, measurements, comparisons or catalog membership. "
-        "The questions field points to examples. A study may measure only one endpoint.")
+        "The questions field points to examples. The evidence_links field gives the role, limits and exact "
+        "results of each HOST comparison for this particular link. A related readout is indirect.")
     for key, attrs in vertices:
         v = ET.SubElement(g, "node", id=key)
         for k, value in attrs.items():

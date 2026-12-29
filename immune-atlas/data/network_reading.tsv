@@ -52,3 +52,42 @@ tmemory	Memory T-cell populations	PMC8485749	https://pmc.ncbi.nlm.nih.gov/articl
 tolerance	Disease tolerance and tissue protection	PMC3564547	https://pmc.ncbi.nlm.nih.gov/articles/PMC3564547/
 trained	Longer-term changes in innate responses	PMC9575643	https://pmc.ncbi.nlm.nih.gov/articles/PMC9575643/
 treg	Regulatory T-cell functions	PMC10324551	https://pmc.ncbi.nlm.nih.gov/articles/PMC10324551/
+precursor-output	Cell expansion and lineage composition in human precursor cultures	PMC5274652	https://pmc.ncbi.nlm.nih.gov/articles/PMC5274652/
+cord-phenotype	Changes in granulocyte markers in human cord blood cells	PMC5507460	https://pmc.ncbi.nlm.nih.gov/articles/PMC5507460/
+bronchial-fluid	Liquid height and particle movement in bronchial cultures	PMC11863070	https://pmc.ncbi.nlm.nih.gov/articles/PMC11863070/
+cilia-motion	Ciliary motion as surface mucus disappears and returns	PMC6467870	https://pmc.ncbi.nlm.nih.gov/articles/PMC6467870/
+surface-purines	Extracellular purines and the depth of airway surface liquid	PMC3791865	https://pmc.ncbi.nlm.nih.gov/articles/PMC3791865/
+mast-signals	Epithelial TSLP and selective responses of human mast cells	PMC2118732	https://pmc.ncbi.nlm.nih.gov/articles/PMC2118732/
+urate-precursor	Intracellular IL-1β precursor and transcript after a crystal signal	PMC5046103	https://pmc.ncbi.nlm.nih.gov/articles/PMC5046103/
+urate-release	Extracellular IL-1β in human blood cell comparisons	PMC2970687	https://pmc.ncbi.nlm.nih.gov/articles/PMC2970687/
+lymph-adhesion	Human lymphatic endothelium and dendritic cell passage	PMC2118156	https://pmc.ncbi.nlm.nih.gov/articles/PMC2118156/
+vascular-binding	Endothelial adhesion proteins and neutrophil attachment	PMC2797568	https://pmc.ncbi.nlm.nih.gov/articles/PMC2797568/
+human-iron	Urinary hepcidin and circulating iron in six volunteers	PMC398432	https://pmc.ncbi.nlm.nih.gov/articles/PMC398432/
+cd80-tcell	CD28 signaling and expression of its ligands on activated T cells	PMC7820758	https://pmc.ncbi.nlm.nih.gov/articles/PMC7820758/
+gut-clone	Gluten-dependent proliferation in selected intestinal T-cell clones	PMC8981484	https://pmc.ncbi.nlm.nih.gov/articles/PMC8981484/
+gluten-complex	Recognition of a displayed gluten peptide by human T-cell clones	PMC8670751	https://pmc.ncbi.nlm.nih.gov/articles/PMC8670751/
+b-signals	Human naive and memory B-cell responses to IL-21	PMC3832925	https://pmc.ncbi.nlm.nih.gov/articles/PMC3832925/
+tonsil-isotypes	Human tonsil cell division and antibody class frequencies	PMC7201927	https://pmc.ncbi.nlm.nih.gov/articles/PMC7201927/
+b-lineages	Comparing the states of related B cells with shuffled clone labels	PMC9840405	https://pmc.ncbi.nlm.nih.gov/articles/PMC9840405/
+debris-receptors	Human macrophages and the receptors involved in uptake of dying cells	PMC2212421	https://pmc.ncbi.nlm.nih.gov/articles/PMC2212421/
+c1q-replaced	C3 deposition and uptake with and without serum C1q	PMC2843563	https://pmc.ncbi.nlm.nih.gov/articles/PMC2843563/
+c1q-complexes	Complement deposition and receptor binding on antibody complexes	PMC10723154	https://pmc.ncbi.nlm.nih.gov/articles/PMC10723154/
+nk-events	Direction and release of human natural killer cell granules	PMC2213171	https://pmc.ncbi.nlm.nih.gov/articles/PMC2213171/
+melanoma-readouts	T-cell recognition, secretion and lysis in a melanoma assay	PMC3382891	https://pmc.ncbi.nlm.nih.gov/articles/PMC3382891/
+nk-antibody	Antibody-dependent changes in a granule marker across donors	PMC11354239	https://pmc.ncbi.nlm.nih.gov/articles/PMC11354239/
+marrow-niche	Human marrow plasma cells with and without stromal contact	PMC11708448	https://pmc.ncbi.nlm.nih.gov/articles/PMC11708448/
+marrow-output	Measuring antibody output per secreting cell	PMC12439162	https://pmc.ncbi.nlm.nih.gov/articles/PMC12439162/
+marrow-support	Human blood cells in the presence of soluble stromal products	PMC6135805	https://pmc.ncbi.nlm.nih.gov/articles/PMC6135805/
+booster-cells	Memory B cells, CD4 responses and serum antibody after a vaccine probe	PMC6852111	https://pmc.ncbi.nlm.nih.gov/articles/PMC6852111/
+toxoid-recall	Two recall responses measured at the same booster visit	PMC3859625	https://pmc.ncbi.nlm.nih.gov/articles/PMC3859625/
+tdap-cells	Changing blood cell populations after a booster in five adults	PMC13120655	https://pmc.ncbi.nlm.nih.gov/articles/PMC13120655/
+memory-culture	Stimulated memory and naive B cells from younger and older adults	PMC9470890	https://pmc.ncbi.nlm.nih.gov/articles/PMC9470890/
+human-restraint	Proliferation and cell contact in human regulatory cell assays	PMC2193384	https://pmc.ncbi.nlm.nih.gov/articles/PMC2193384/
+il2-subsets	Blood cell fractions during a placebo-controlled IL-2 study	PMC6937406	https://pmc.ncbi.nlm.nih.gov/articles/PMC6937406/
+skin-pair	Cell contact, growth and movement in human skin cell comparisons	PMC3401236	https://pmc.ncbi.nlm.nih.gov/articles/PMC3401236/
+fibroblast-growth	Dermal fibroblast growth in response to marrow cell products	PMC5735620	https://pmc.ncbi.nlm.nih.gov/articles/PMC5735620/
+uptake-signals	Molecular changes in human macrophages after uptake of dying cells	PMC12394407	https://pmc.ncbi.nlm.nih.gov/articles/PMC12394407/
+skin-ph	Human forearm barrier recovery at skin sites with different surface pH	PMC2695842	https://pmc.ncbi.nlm.nih.gov/articles/PMC2695842/
+skin-control	Randomized comparison of environments during early barrier recovery	PMC7299948	https://pmc.ncbi.nlm.nih.gov/articles/PMC7299948/
+bcma-release	BCMA in human B-cell culture fluid and on the surface of late plasmablasts	PMC4490565	https://pmc.ncbi.nlm.nih.gov/articles/PMC4490565/
+bcma-marrow	Surface BCMA on marrow plasma cells in human samples, Figure 1A	PMC5995247	https://pmc.ncbi.nlm.nih.gov/articles/PMC5995247/

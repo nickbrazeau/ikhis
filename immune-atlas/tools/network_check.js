@@ -87,9 +87,81 @@ async function checkNetwork(){
     }
     check(!immuneMap.valid(key+"/"+p.points.length),"accepted a missing step");
   }
+  const same=(values,expected,label)=>check(values.length===expected.length &&
+    values.every(v=>expected.includes(v)) && unique(values).length===values.length,"wrong "+label);
+  const marked=bindings=>{
+    const expected=unique(bindings.filter(b=>b.fit!=="Related readout").map(edgeId));
+    same(all(".m-edge.lit").map(a=>a.dataset.link),expected,"highlighted evidence");
+    same(all(".m-caption g[data-fit]").filter(a=>a.style.display!=="none").map(a=>a.parentNode.dataset.link),
+      expected,"visible evidence markers");
+    for(const a of all(".m-caption.lit")){
+      const matches=bindings.filter(b=>edgeId(b)===a.dataset.link);
+      const fit=matches.some(b=>b.fit==="Input varied")?"Input varied":"Response measured";
+      check(a.querySelector("g").dataset.fit===fit,"role from another study on "+a.dataset.link);
+    }
+  };
+  const tests=net.experiments;
+  const verifyList=(params,selected,keep=()=>true)=>{
+    jump("experiments"+params);
+    const urls=all(".ex-line").map(a=>a.hash);
+    same(urls,selected.map(x=>"#network/experiment/"+x.id+params),"experiment list for "+params);
+    marked(selected.flatMap(x=>x.links.filter(b=>keep(b,x))));
+  };
+  const nullResult=r=>["No clear difference","No response detected","Inconclusive"].includes(r.direction);
+  verifyList("",tests);
+  check(all(".ex-list").length===12,"missing family in experiment index");
+  search("bcma-compartments","experiment/bcma-compartments");
+  verifyList("?group=Controlled",tests.filter(x=>x.group==="Controlled"));
+  verifyList("?group=Model+reference",tests.filter(x=>x.group==="Model reference"));
+  verifyList("?system=People",tests.filter(x=>x.system==="People"));
+  for(const role of ["Input varied","Response measured","Related readout"]){
+    verifyList("?fit="+role.replace(" ","+"),tests.filter(x=>x.links.some(b=>b.fit===role)),b=>b.fit===role);
+  }
+  verifyList("?unclear=1",tests.filter(x=>x.results.some(nullResult)),
+    (b,x)=>x.results.some(r=>nullResult(r)&&b.observations.includes(r.observation)));
+  verifyList("?group=Model+reference&fit=Input+varied",[]);
+  check(by(".ex-empty"),"missing no-results message");
+  for(const f of net.regions) verifyList("?family="+f.id,tests.filter(x=>x.family===f.id));
+  const field=by("#experiment-filters [name=group]");
+  field.focus();
+  verifyList("?family=F09&group=Controlled",tests.filter(x=>x.family==="F09"&&x.group==="Controlled"));
+  check(document.activeElement===by("#experiment-filters [name=group]"),"lost keyboard focus on filter");
+  jump("experiment/bcma-compartments?family=F09&group=Controlled");
+  check(by(".ex-back").hash==="#network/experiments?family=F09&group=Controlled","lost experiment filters");
+  check(!immuneMap.valid("experiment/unknown"),"accepted missing experiment");
+  for(const x of tests){
+    jump("experiment/"+x.id);
+    const text=by("#map-copy").textContent;
+    check(local() && [x.change,x.reference,x.design].every(v=>text.includes(v)),"incomplete comparison "+x.id);
+    const records=x.results.map(r=>O.get(r.observation));
+    contains(".map-local [data-target]",[...records.map(o=>"o/"+o.id),"s/"+records[0].source],x.id);
+    const cards=all(".ex-outcome");
+    check(cards.length===records.length,"wrong number of outcomes "+x.id);
+    records.forEach((o,i)=>{
+      check([o.estimate,o.uncertainty,o.locator,o.denominator,o.qualification,x.results[i].direction]
+        .every(v=>cards[i].textContent.includes(v)),"missing observation detail "+o.id);
+    });
+    for(const b of x.links){
+      check(text.includes(b.scope)&&by(".ex-boundary a[href='#network/"+edgeId(b)+"']"),"missing map scope "+x.id);
+    }
+    marked(x.links);
+    if(x.links.some(b=>b.fit!=="Related readout")){
+      toggle();
+      check(!local(),"missing map "+x.id);
+      marked(x.links);
+    } else check(by("[data-map=alternate]").hidden,"offered a measured link for context only "+x.id);
+  }
   for(const e of net.links){
     const id=edgeId(e);
     jump(id);
+    const matches=tests.flatMap(x=>x.links.filter(b=>edgeId(b)===id).map(b=>({x,b})));
+    check(all(".ex-match").length===matches.length,"wrong comparison count "+id);
+    for(const {x,b} of matches){
+      const card=by(".ex-open[href='#network/experiment/"+x.id+"']")?.closest(".ex-match");
+      check(card && card.dataset.role===b.fit && card.textContent.includes(b.scope),"wrong scope "+id+" "+x.id);
+      same([...card.querySelectorAll(".ex-measure")].map(a=>a.hash),b.observations.map(k=>"#network/o/"+k),
+        "outcome subset for "+x.id+" on "+id);
+    }
     check(by("#map-copy").textContent.includes(e.explanation),"missing explanation "+id);
     check(all(".m-node.lit").length===2 && all(".m-edge.lit").length===1,"wrong endpoints "+id);
     if(!local())toggle();
@@ -154,17 +226,45 @@ async function checkNetwork(){
   try{
     URL.createObjectURL=b=>{blob=b;return "blob:test";};
     HTMLAnchorElement.prototype.click=function(){saved.set(this.download,blob);};
-    for(const key of ["poster","table"])by("[data-map="+key+"]").click();
+    for(const key of ["poster","table","contrasts"])by("[data-map="+key+"]").click();
   }finally{URL.createObjectURL=create;HTMLAnchorElement.prototype.click=click;}
   const poster=new DOMParser().parseFromString(await saved.get("ikhis-network.svg").text(),"image/svg+xml");
   check(!poster.querySelector("parsererror") && poster.querySelectorAll(".m-node").length===net.nodes.length &&
     poster.querySelectorAll(".m-edge").length===net.links.length,"bad standalone SVG");
   const csv=await saved.get("ikhis-relationships.csv").text();
   check(csv.split("\r\n").length===net.links.length+1 && csv.includes("cftr") && !csv.includes("undefined"),"bad relationship CSV");
+  function rowsOf(text){
+    const [first,...lines]=text.trim().split("\r\n"), names=first.split(",");
+    check(unique(names).length===names.length,"duplicate CSV field name");
+    return lines.map(line=>{
+      const cells=[...line.matchAll(/"((?:""|[^"])*)"(?:,|$)/g)].map(m=>m[1].replaceAll('""','"'));
+      check(cells.length===names.length,"wrong number of CSV cells");
+      return Object.fromEntries(names.map((k,i)=>[k,cells[i]]));
+    });
+  }
+  const relations=rowsOf(csv);
+  const bindings=tests.flatMap(x=>x.links.map(b=>({x,b})));
+  for(const row of relations){
+    const here=bindings.filter(({b})=>b.source===row.source_id&&b.target===row.target_id);
+    for(const fit of ["Input varied","Response measured","Related readout"]){
+      const field=fit.toLowerCase().replace(" ","_");
+      same(row[field].split(" ").filter(Boolean),here.filter(t=>t.b.fit===fit).map(t=>t.x.id),"relationship CSV "+fit);
+    }
+  }
+  const associations=rowsOf(await saved.get("ikhis-experiment-links.csv").text());
+  const expected=bindings.flatMap(({x,b})=>b.observations.map(id=>({x,b,id})));
+  check(associations.length===expected.length,"wrong number of experiment exports");
+  associations.forEach((row,i)=>{
+    const {x,b,id}=expected[i], o=O.get(id);
+    check(row.experiment_id===x.id && row.result_id===id && row.fit===b.fit && row.scope===b.scope &&
+      row.condition===x.change && row.reference===x.reference && row.source_id===o.source &&
+      row.source_concept===b.source && row.target_concept===b.target && row.locator===o.locator &&
+      row.direction===x.results.find(r=>r.observation===id).direction,"wrong experiment export "+i);
+  });
   route("#functions");check(!document.body.classList.contains("map-open"),"reader did not remount");
   jump("");
   check(!errors.length,errors.join(" / "));
-  return keys.size+" network views, "+links.size+" links, search, keyboard and exports";
+  return keys.size+" network views, "+links.size+" links, "+tests.length+" experiments and "+associations.length+" exported matches, search and keyboard";
 }
 
 (async()=>{

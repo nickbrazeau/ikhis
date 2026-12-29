@@ -23,6 +23,66 @@ class AtlasTests(unittest.TestCase):
         cls.sources = build.index(cls.data["studies"])
         cls.terms = build.index(cls.data["terms"])
 
+    @unittest.skipUnless(sys.version_info >= (3, 11), "TOML parsing requires Python 3.11")
+    def test_project_instructions_name_the_reviewers_source_file(self):
+        import tomllib
+
+        project = build.ROOT.parent
+        brief = Path(".codex/agents/atlas_steward.toml")
+        instructions = build.read(project / "AGENTS.md")
+        self.assertIn("](" + brief.as_posix() + ")", instructions)
+        with (project / brief).open("rb") as source:
+            role = tomllib.load(source)
+        self.assertEqual(role["name"], brief.stem)
+        self.assertIn("read-only", role["developer_instructions"].lower())
+        self.assertTrue(role["description"].strip())
+
+    def test_standalone_host_results_have_a_family_without_claiming_a_clinical_pair(self):
+        comparisons = self.data["network"]["experiments"]
+        measured = {r["observation"] for x in comparisons for r in x["results"]}
+        questions = {k for q in self.entries.values() for k in q["observations"]}
+        self.assertEqual(measured | questions, self.obs.keys())
+        self.assertEqual((len(measured - questions), len(measured & questions)), (90, 25))
+        self.assertEqual({self.obs[k]["arm"] for k in measured - questions}, {"HOST"})
+        for f in self.data["families"]:
+            k = f["id"]
+            results = build.family_results(k, self.data)
+            expected = {i for q in self.entries.values() if q["family"] == k for i in q["observations"]}
+            expected.update(r["observation"] for x in comparisons if x["family"] == k for r in x["results"])
+            self.assertEqual(results, expected)
+
+    def test_experimental_coverage_uses_unique_reports_and_measured_links(self):
+        rows = self.data["experiment_coverage"]
+        self.assertEqual([row["family"] for row in rows[:-1]], [f["id"] for f in self.data["families"]])
+        self.assertEqual(rows[-1], dict(family="", comparisons=81, controlled=60, unclear=12,
+                                        results=115, standalone=90, reports=59, marked=106))
+        self.assertGreater(sum(r["reports"] for r in rows[:-1]), rows[-1]["reports"])
+        self.assertGreater(sum(r["marked"] for r in rows[:-1]), rows[-1]["marked"])
+        self.assertIn("| All distinct | 81 | 60 | 12 | 115 | 59 | 106 |", self.markdown["COVERAGE.md"])
+        self.assertIn("zero frequencies", self.obs["booster-memory-b"]["uncertainty"])
+        self.assertIn("single activation condition", self.obs["ipex-suppression"]["qualification"])
+
+    def test_experiment_guide_traces_every_result_to_its_source_and_map(self):
+        guide = self.markdown["EXPERIMENTS.md"]
+        ledger = self.markdown["EVIDENCE.md"]
+        for x in self.data["network"]["experiments"]:
+            body = guide.split(build.anchor(x["id"])+"\n### ", 1)[1].split('<a id="', 1)[0]
+            self.assertIn("index.html#network/experiment/"+x["id"], body)
+            for field in ("change", "reference"):
+                self.assertIn(build.md(x[field]), body)
+            for r in x["results"]:
+                k = r["observation"]
+                o = self.obs[k]
+                self.assertIn(f"**{r['direction']}** · " + build.link("EVIDENCE.md", k, o["outcome"]), body)
+                self.assertIn("SOURCES.md#"+o["source"].lower(), body)
+                for name in ("estimate", "uncertainty", "denominator", "locator", "qualification"):
+                    self.assertIn(build.md(o[name]), body)
+                record = ledger.split(build.anchor(k)+"\n", 1)[1].split('<a id="', 1)[0]
+                self.assertIn("EXPERIMENTS.md#"+x["id"], record)
+            for b in x["links"]:
+                self.assertIn("index.html#network/"+b["source"]+"~"+b["target"], body)
+                self.assertIn(build.md(b["scope"]), body)
+
     def test_committed_edition_matches_inputs(self):
         for name, content in {**self.markdown, "index.html": build.offline(self.data)}.items():
             with self.subTest(name=name):
@@ -551,8 +611,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_external_concepts_are_qualified(self):
         mapped = [t for t in self.terms.values() if t["mappings"]]
-        self.assertEqual(len(mapped), 387)
-        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 472)
+        self.assertEqual(len(mapped), 410)
+        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 514)
         for term in self.terms.values():
             if term["type"] in ("cell or cell state", "tissue or compartment"):
                 self.assertTrue(term["mappings"])
@@ -1612,13 +1672,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 1973, 887, 1148))
+                         (286, 2063, 924, 1194))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 912, "PATHOGEN": 933, "CONTEXT": 128})
+                         {"HOST": 1002, "PATHOGEN": 933, "CONTEXT": 128})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 8)
         self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 17)
-        self.assertEqual(len(self.data["registrations"]), 273)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 349)
+        self.assertEqual(len(self.data["registrations"]), 278)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 353)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):
@@ -1906,7 +1966,7 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("Table III", balistad["checks"][0]["label"])
 
     def test_population_counts_use_reports_and_reported_participants(self):
-        reports = build.family_sources("F02", self.entries, self.obs, self.sources)
+        reports = build.family_sources("F02", self.data, self.obs, self.sources)
         self.assertEqual(sum(r["id"] == "28296257" for r in reports), 1)
         self.assertEqual(len({s["id"] for s in reports}), len(reports))
         partial = [{"population_groups": ["Adults", "Older adults"], "study_setting": "Spain"},
@@ -1916,6 +1976,8 @@ class AtlasTests(unittest.TestCase):
         for k, f in build.index(self.data["families"]).items():
             distinct = {self.obs[i]["source"] for q in self.entries.values() if q["family"] == k
                         for i in q["observations"]}
+            distinct.update(self.obs[r["observation"]]["source"]
+                            for x in self.data["network"]["experiments"] if x["family"] == k for r in x["results"])
             self.assertIn(f"[{f['name']}](TISSUES.md#{k.lower()}) | {len(distinct)} |", text)
         self.assertIn(f"| All distinct reports | {len(self.sources)} |", text)
 

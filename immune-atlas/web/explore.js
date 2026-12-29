@@ -53,7 +53,7 @@ const populationGroups = ["Prenatal tissue","Pregnancy or postpartum","Infants a
   "Children and adolescents","Adults","Older adults"];
 const groupFilter = ["age","Participant groups",[...options(populationGroups),missing]];
 const reportFamilies = new Map(studies.map(s=>[s.id,new Set(
-  observationsBySource.get(s.id).flatMap(o=>relatedTo(o).map(q=>q.family)))]));
+  observationsBySource.get(s.id).flatMap(resultFamilies))]));
 const areaFilter = ["location","Reported study location",[...options(setFor(studies,"study_setting").filter(Boolean)),missing]];
 const sourceFilters = [groupFilter,areaFilter,
   ["registered","Registration link",[["yes","With a trial link"],["no","Without a trial link"]]]];
@@ -158,7 +158,7 @@ function matches(row,field,val,params) {
   if (field==="family" && Topics.get(row.id)===row) return topicRows(row).some(k=>relatedTo(O.get(k)).some(q=>q.family===val));
   if (field==="profile") return profileByObs.get(row.id)?.id===val;
   if (field==="family" && Profiles.get(row.id)===row) return row.observations.some(k=>relatedTo(O.get(k)).some(q=>q.family===val));
-  if (field==="family" && row.arm) return relatedTo(row).some(q=>q.family===val);
+  if (field==="family" && row.arm) return resultFamilies(row).includes(val);
   if (field==="family" && S.get(row.id)===row) return reportFamilies.get(row.id).has(val);
   if (field==="mapped") return hasPrior.has(row.id)===(val==="yes");
   if (field==="current") return hasEvidence.has(row.id)===(val==="yes");

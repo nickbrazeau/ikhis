@@ -8,6 +8,7 @@ from math import hypot, atan2, degrees
 from html import escape
 
 from immune_network import BIOLOGY
+import experiments
 import landmarks
 from map_layout import W, H, HEIGHT, WIDTH, position, layout, unit
 
@@ -148,12 +149,28 @@ def text_width(s, size, bold=False):
     return w * size * (1.04 if bold else 1)
 
 
+def caption_width(row, marker):
+    return text_width(row["verb"], 14) + (15 if marker in ("Input varied", "Response measured") else 0)
+
+
+def badge(marker, x, y, scale=1):
+    # Shape as well as color distinguishes the two roles in a monochrome print.
+    if marker == "Input varied":
+        content = '<path d="M0 -6L6 0 0 6 -6 0Z" fill="#036860"/>'
+    elif marker == "Response measured":
+        content = '<circle r="4.5" fill="#fff" stroke="#13645f" stroke-width="2"/>'
+    else:
+        return ""
+    return f'<g transform="translate({num(x)} {num(y)}) scale({num(scale)})">{content}</g>'
+
+
 def geometry(net):
     regions, nodes, links = indexes(net)
     centers = {k: position(regions[n["family"]], n) for k, n in nodes.items()}
     headers = [(r["col"]*W+86, r["row"]*H+37, r["col"]*W+W-86, r["row"]*H+135)
                for r in regions.values()]
-    pairs = tuple((k, round(text_width(row["verb"], 14))) for k, row in links.items())
+    markers = experiments.markers(net)
+    pairs = tuple((k, round(caption_width(row, markers.get(k)))) for k, row in links.items())
     return centers, layout(tuple(centers.items()), tuple(headers), pairs)
 
 
@@ -228,6 +245,9 @@ def detail(data):
     regions, nodes, links = indexes(net)
     terms = {t["id"]: t for t in data["terms"]}
     centers, routes = geometry(net)
+    matches = experiments.by_link(net)
+    markers = experiments.markers(net)
+    selections = Counter(x["family"] for x in net["experiments"])
     counts = Counter(e["family"] for e in data["entries"])
     groups, lines, captions, symbols = [], [], [], []
     for k, r in regions.items():
@@ -238,7 +258,7 @@ def detail(data):
         h += stamp(k, x+156, y+86, .82)
         h += word(x+239, y+86, r["title"], 39, color, True, True, "start")
         h += word(x+240, y+118, desc, 21, SUB, align="start")
-        h += word(x+W-122, y+82, k + '   /   ' + str(counts[k]) + ' QUESTIONS', 16,
+        h += word(x+W-122, y+82, f'{k}   /   {selections[k]} EXPERIMENTS   /   {counts[k]} QUESTIONS', 16,
                   color, True, align="end", letter_spacing=1)
         h += word(x+W-122, y+113, r["examples"], 19, SUB, align="end")
         groups.append(f'<g data-region="{k}" class="m-header">{h}</g>')
@@ -254,17 +274,25 @@ def detail(data):
         angle = degrees(atan2(v-points[-2][1], u-points[-2][0]))
         dash = f' stroke-dasharray="{STYLES[kind][0]}"' if STYLES[kind][0] else ""
         key = f'data-link="{a}~{b}"'
+        marker = markers.get((a, b))
+        support = "".join(f'\n{bnd["fit"]} · {x["title"]} — {bnd["scope"]}'
+                          for x, bnd in matches.get((a, b), []))
+        if marker:
+            key += f' data-evidence="{marker}"'
         tooltip = '<title>' + escape(nodes[a]["name"] + " · " + row["verb"] + " · " +
-                                       nodes[b]["name"] + " — " + row["explanation"]) + '</title>'
+                                       nodes[b]["name"] + " — " + row["explanation"] + support) + '</title>'
         casing = f'<path d="{d}" stroke="{PAPER}" stroke-width="{width+5.2}" fill="none"/>'
         lines.append(f'<g {key} class="m-edge{" between" if cross else ""}">'
                      + tooltip + casing + f'<path d="{d}" stroke="transparent" stroke-width="17" fill="none"/>'
                      + f'<path d="{d}" class="track" stroke="{stroke}" stroke-width="{width}" fill="none"{dash}/>'
                      + head(kind, u, v, angle, stroke) + '</g>')
-        w = text_width(row["verb"], 14)+10
+        w = caption_width(row, marker) + 10
+        stamp_svg = badge(marker, x-w/2+9, y)
         captions.append(f'<g {key} class="m-caption">' + tooltip
-                        + box(x-w/2, y-10, w, 20, PAPER, 5)
-                        + word(x, y+5, row["verb"], 14, color if cross or kind == "restraint" else SUB)
+                        + box(x-w/2, y-10, w, 20, "#e7f3ef" if stamp_svg else PAPER, 5)
+                        + stamp_svg
+                        + word(x+(7.5 if stamp_svg else 0), y+5, row["verb"], 14,
+                               color if cross or kind == "restraint" else SUB)
                         + '</g>')
     for k, n in nodes.items():
         color = "#"+regions[n["family"]]["color"]
@@ -313,7 +341,12 @@ def poster(data):
                 f'<g transform="translate(0 {top})">', detail(data), '</g>',
                 box(100, height-bottom+10, WIDTH-200, 2, RULE),
                 word(105, height-44, "IKHIS", 37, INK, True, True, "start"),
-                word(295, height-46, "Open the interactive network to follow a connection to its explanation, human measurements and clinical observations.",
+                badge("Input varied", 336, height-55, 2.2),
+                word(366, height-46, "Input varied", 26, INK, True, align="start"),
+                badge("Response measured", 638, height-55, 2.2),
+                word(670, height-46, "Response measured", 26, INK, True, align="start"),
+                word(1040, height-46, f'Open Experiments in the reader for {len(net["experiments"])} human comparisons. '
+                     'Markers describe what was studied. No marker is assigned for related measurements alone.',
                      24, SUB, align="start"),
                 word(WIDTH-105, height-46, f'Selected relationships    ·    Evidence edition {data["edition"]["version"]}'
                      f'    ·    {data["edition"]["date"]}', 24, SUB, align="end"), '</svg>'])

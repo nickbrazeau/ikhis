@@ -4,28 +4,46 @@
 
 ![Illustrated overview of connections among twelve families of human immunity.](overview.svg)
 
-Download [index.html](index.html) and open it locally. The map, definitions and human evidence work offline. Only external reading links need a connection. The full diagram contains 54 links between families. The overview highlights 19 of them.
+Download [index.html](index.html) and open it locally. The map, definitions and human evidence work offline. Only external reading links need a connection. The full diagram contains 90 links between families. The overview highlights 19 of them.
 
 ## Reading the map
 
 - **Overview** shows all twelve families. Select an illustration to zoom to a region or select a line to see its exact endpoints. A family name above the diagram opens its concepts and comparisons.
 - **Full network** shows every biological concept and labeled link. Drag to move. Scroll, pinch or use the zoom buttons. Hover over a connection or focus it with the keyboard to trace both endpoints. The fit button frames the selection. Select a concept to highlight its neighbors or a connection to read the explanation. Switch between the close-up and **On map** for context.
+- **Experiments** opens the [comparison index](index.html#network/experiments). Select a family, setting, comparison type or link role. The null and inconclusive filter keeps comparisons with an unclear result and marks only links to those outcomes. Select a comparison for both groups and its full set of outcomes. Choose **On map** to see just the supported links for that comparison.
 - **Paths** traces one example per family. Each step uses an existing link in the direction shown on the diagram. Select a step to inspect its sources and the limits of the comparison.
 - **Search** finds family names, concepts, aliases, relationships, questions, outcomes and publication identifiers. Press `/` to search, the arrow keys to pan, `+` or `−` to zoom, `Home` for the overview and `Escape` to close a selection. The browser’s Back button retraces selected items.
 - **Evidence** opens the study index. Choose **View in the network** on a question, result, source, term or chapter to return to its diagram.
 
 ### What the symbols mean
 
-Each concept has one home region for navigation. A color identifies that region. A function can act in several places. Filled labels identify functions. Outlined labels have a cell, molecule or tissue symbol. The main sheet includes all 75 functions, 54 cells or cell states, 91 molecules or complexes and 42 tissues or compartments in the current dictionary.
+Each concept has one home region for navigation. A color identifies that region. A function can act in several places. Filled labels identify functions. Outlined labels have a cell, molecule or tissue symbol. The main sheet includes all 76 functions, 56 cells or cell states, 111 molecules or complexes and 42 tissues or compartments in the current dictionary.
 
 | Mark | Count | How to read it |
 |---|---:|---|
-| Arrow | 145 | Read the verb from the subject to the object. An action can involve intermediate steps. |
-| Bar | 7 | The subject can restrain the activity shown at the bar. |
-| Open circle | 163 | Read the label for a location, a class, a component or another contextual relationship. |
-| Dashed line with a square | 14 | The label describes something measured or compared in a study. |
+| Arrow | 203 | Read the verb from the subject to the object. An action can involve intermediate steps. |
+| Bar | 11 | The subject can restrain the activity shown at the bar. |
+| Open circle at the end of a line | 173 | Read the label for a location, a class, a component or another contextual relationship. |
+| Dashed line with a square | 23 | The label describes something measured or compared in a study. |
 
 A crossing has no meaning unless the two lines end on a labeled concept. The diagram represents selected relationships. It makes no claim about the effect of following an entire path or the absence of an undrawn connection.
+
+### Experimental evidence beside a link
+
+The [experimental guide](EXPERIMENTS.md) connects **115 HOST results** from **59 publications** to **81 comparisons** across all twelve families. Of those results, 90 are new and stand alone. The other 25 also appear in existing questions. Each result retains one record even when it helps interpret several links.
+
+The marks beside the **label** tell you what investigators did. The symbol at the **end of the line** tells you how to read the relationship.
+
+| Beside the label | Links on the full map | Meaning |
+|---|---:|---|
+| Diamond | 42 | **Input varied.** Investigators changed the named input and recorded a relevant response. |
+| Hollow circle | 64 more | **Response measured.** The study assessed the response or feature. It may have changed a different input. |
+| No marker | 50 with related measurements only | **Related readout.** A nearby measurement helps interpretation without testing the stated relationship. |
+| No marker | 254 other links | No comparison has been assigned to this link in the guide. Background reading and study tags can still be available. |
+
+One link may have different roles in different studies. The full sheet gives priority to the diamond. Choosing a comparison shows only its own roles. The [surface and soluble BCMA comparison](EXPERIMENTS.md#bcma-compartments) shows why the measured subset matters. The [shuffled clone labels](EXPERIMENTS.md#clone-fates) supply a model reference and receive no marker.
+
+The guide groups 60 comparisons with controls, 11 with earlier measurements, nine between groups or cell subsets and one with a model reference. A control can be a parallel cell condition, a paired control or an assigned group. Only the randomized label specifies random allocation. An unclear difference or undetected response leaves uncertainty about equivalence. The markers describe what was examined and do not indicate effect size, certainty or clinical benefit.
 
 ### Where the human studies fit
 
@@ -35,16 +53,20 @@ The [relationship table](data/network_links.tsv) gives the subject, object, rela
 
 ### Graph data
 
-[GraphML](network.graphml) includes all 1,148 dictionary terms, 12 families, 286 questions, 1,973 observations and 887 source records. Filter edges by `relation` to select the desired view.
+[GraphML](network.graphml) includes all 1,194 dictionary terms, 12 families, 286 questions, 81 experimental comparisons, 2,063 observations and 924 source records. Filter edges by `relation` to select the desired view.
 
 | Relation | Meaning |
 |---|---|
-| `action`, `restraint`, `context`, `observation` | The 329 labeled links on the main sheet. The `paths` field gives family and step where applicable. |
-| `index`, `annotation` | A dictionary parent, a question’s family or topic, or a term tagged on a result. |
+| `action`, `restraint`, `context`, `observation` | The 410 labeled links on the main sheet. The `paths` field gives family and step where applicable. |
+| `index`, `annotation` | A dictionary parent, family membership, a question’s topic or a term tagged on a result. |
+| `measurement` | An `experiment.` vertex points to a `result.` vertex. The caption gives the direction for the condition relative to its reference. |
+| `cross_reference` | A reading suggestion from a comparison to a related question. The question’s participants and outcomes can differ. |
 | `evidence`, `source` | A question points to a result. A result points to the report containing it. |
 | `comparison` | The featured HOST result is listed first for reading. Use the label and description to assess timing. An illness can predate testing. |
 
-The combined graph has 4,306 vertices and 18,383 links. The 262 concepts on the main sheet form a single connected group when direction is ignored. The export retains 17 terms with no tagged observation, including 15 with no links. In the viewer, **Export** saves the poster as SVG, the relationships as CSV, or the full catalog as JSON. The observation filters in **Evidence** also support CSV export.
+On each biological link, `input_varied`, `response_measured` and `related_readout` list the applicable experiment vertex IDs. Parse `evidence_links` as JSON to recover the result IDs and scope of each match. A single comparison can include several results with different implications for that link.
+
+The combined graph has 4,560 vertices and 19,349 links. The 285 concepts on the main sheet form a single connected group when direction is ignored. The export retains 17 terms with no tagged observation, including 15 with no links. In the viewer, **Export** saves the poster as SVG, the full catalog as JSON or either of two CSVs. **Relationships** lists the 410 links and their comparison IDs by role. **Experiment links** has 259 rows, one per comparison, result and link combination. Join `result_id` to `id` in the **Evidence** CSV. Use `experiment_id` to group results and keep the existing `experiment` field for the study type. Count distinct IDs before summarizing observations or publications.
 
 To open just the diagram in R with igraph, run this from the repository root.
 
@@ -53,10 +75,10 @@ library(igraph)
 atlas <- read_graph("immune-atlas/network.graphml", format = "graphml")
 drawn <- c("action", "restraint", "context", "observation")
 network <- subgraph_from_edges(atlas, E(atlas)[relation %in% drawn], delete.vertices = TRUE)
-stopifnot(vcount(network) == 262, ecount(network) == 329, is_connected(network, mode = "weak"))
+stopifnot(vcount(network) == 285, ecount(network) == 410, is_connected(network, mode = "weak"))
 ```
 
-## Evidence edition 0.3.0 · 28 December 2026
+## Evidence edition 0.4.0 · 29 December 2026
 
 [Study questions](ATLAS.md) · [Evidence reference PDF](../output/pdf/IKHIS-human-immune-atlas.pdf) · [Dictionary](DICTIONARY.md) · [Coverage](COVERAGE.md) · [Blueprint](../research/BLUEPRINT.md)
 
@@ -66,6 +88,7 @@ In [severe chronic neutropenia](ATLAS.md#neutrophil-supply), the trial measured 
 
 | Start with | What to look for |
 |---|---|
+| [81 human comparisons](EXPERIMENTS.md) | Identify the reference, measurement and direction. Use the map to separate a varied input from a measured feature or neighboring result. |
 | [12 function families and 286 questions](ATLAS.md) | Read the family chapter, then the two selected results. Check how the proposed explanation could change. |
 | [12 worked comparisons](SYNTHESIS.md) | Compare study designs, shared sources of error, competing explanations and what remains when one source of evidence is removed. |
 | [Measurements](MEASURES.md) and [tissues](TISSUES.md) | Distinguish a circulating cell count, a response in sampled tissue and a functional test. |
@@ -84,7 +107,7 @@ The [blueprint](../research/BLUEPRINT.md) organizes the atlas by immune function
 - **PATHOGEN** records naturally occurring events during treatment or in people with inborn or acquired changes in immunity. Exposure can be natural even in a randomized treatment trial. Detection, illness, complications and recovery require different denominators.
 - **Context** includes supporting findings such as an unperturbed tissue comparison or a flare without a defined infection.
 
-The edition contains **1,973 distinct observations** (912 HOST, 933 PATHOGEN, 128 context), **887 source records** and **1,148 terms**. A result can appear in several questions. Several reports can describe one study, and study labels alone cannot establish independent cohorts. The 141 charts illustrate selected comparisons. Compare values within a chart and read the accompanying uncertainty.
+The edition contains **2,063 distinct observations** (1,002 HOST, 933 PATHOGEN, 128 context), **924 source records** and **1,194 terms**. A result can appear in several questions. Several reports can describe one study, and study labels alone cannot establish independent cohorts. The 157 charts illustrate selected comparisons. Compare values within a chart and read the accompanying uncertainty.
 
 All 286 questions include both arms. The main connection is a shared trial in 119 questions, a shared cohort in 47, separate studies in 42, related observations in 38, individual follow-up in 33 and overlapping trials in seven. A question can include additional comparisons. The highlighted pair has its own description of how the results relate.
 
@@ -106,12 +129,15 @@ The [historical index](INVENTORY.md) accounts for all 160 earlier records, inclu
 
 ## Editing the atlas
 
+The [Atlas Steward brief](../.codex/agents/atlas_steward.toml) defines the independent read-only review. Follow the [project instructions](../AGENTS.md) at the start of substantive work and again on the rebuilt edition. The steward reports gaps and checks previous findings. The author makes changes. Independent human review remains separate.
+
 Edit the inputs and regenerate the diagrams, reader, guides and PDFs together. Check for an existing result before adding a record. Reuse its identifier when only the interpretation changes. Give a distinct endpoint or time window its own record. Preserve uncertainty, discrepancies and study overlap.
 
 | Inputs | Contents |
 |---|---|
 | [Map regions](data/network_regions.tsv), [concepts](data/network_nodes.tsv), [overview](data/network_overview.tsv) | Family colors, short labels, positions and the selection of cross-family links. |
 | [Links](data/network_links.tsv), [reading](data/network_reading.tsv), [paths](data/network_paths.tsv) | Relationship descriptions, references, and ordered paths built from existing links. |
+| [Experiments](data/experiments.json) | One comparison from one publication with its condition, reference and HOST outcomes. Each link names only the relevant outcomes, their role and a short explanation. Optional `see_also` links do not change the question or its denominator. |
 | [Edition](data/edition.json), [chapters](data/chapters.json), [questions](data/entries.json), [selected comparisons](data/comparisons.json), [synthesis](data/synthesis.json) | Scope, family chapters, results linked to each question, paired readings and interpretation. |
 | [Observations](data/observations.json), [study details](data/studies.json), [registrations](data/registrations.tsv), [source context](data/source_context.tsv), [held reports](data/review.json) | Study, population, result, provenance and limitations. An observation can override its source’s default reading basis. |
 | [Observation context](data/context.tsv), [fields](data/context_fields.json), [clinical guide](data/clinical.json), [topics](data/events.json), [timing](data/followup.json) | Observation-level filters, clinical routes and comparisons over time. |
@@ -136,7 +162,7 @@ The [poster builder](tools/print_network.py) requires `rsvg-convert` from librsv
 
 The [evidence print builder](tools/print_atlas.py) also needs ReportLab and DejaVu Sans and Serif in regular and bold. The reference build used Python 3.12 and ReportLab 4.4.10. Supply `--font-dir` if needed. Use `python3 -I immune-atlas/tools/print_atlas.py` to write the PDF, or add `--check` to compare it byte for byte. A change in fonts or rendering dependencies can change those bytes.
 
-The [checksum manifest](SHA256SUMS) covers edition inputs, inherited source tables, tools, documentation, generated views and both PDFs. Verify it with the [lock checker](tools/lock.py) or `shasum -a 256 -c immune-atlas/SHA256SUMS`. Only regenerate the manifest with `--write` after reviewing changes and rebuilding all views. Checks establish reproducibility and internal consistency. Clinical interpretation requires separate review.
+The [checksum manifest](SHA256SUMS) covers edition inputs, the steward brief and project instructions, inherited source tables, tools, documentation, generated views and both PDFs. Verify it with the [lock checker](tools/lock.py) or `shasum -a 256 -c immune-atlas/SHA256SUMS`. Only regenerate the manifest with `--write` after reviewing changes and rebuilding all views. Checks establish reproducibility and internal consistency. Clinical interpretation requires separate review.
 
 The optional [agent name check](tools/check_agents.py) takes the original [IDSA Supplementary Table 2](https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/supplementary-table-2.xlsx) as a local workbook. [Edition metadata](data/edition.json) records the expected checksum. The comparison checks ingredient names and does not transfer a clinical judgment.
 

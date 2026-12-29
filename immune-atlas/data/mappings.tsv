@@ -471,3 +471,45 @@ state.urticaria	Concept	MONDO:0850230	chronic urticaria	2026-12-01	2026-12-27	-	
 state.vexas	Concept	MONDO:0026777	VEXAS syndrome	2026-12-01	2026-12-27	Use for the confirmed clinical syndrome. The registry denominator also includes people who were only suspected of having it.	-
 state.vitiligo	Concept	MONDO:0008661	vitiligo	2026-12-01	2026-12-27	-	-
 state.was	Concept	MONDO:0010518	Wiskott-Aldrich syndrome	2026-12-01	2026-12-27	The Italian registry also reported a distinct thrombocytopenia phenotype.	-
+mol.csf3	Encoding gene	HGNC:2438	CSF3	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P09919
+mol.csf3	Human protein	UniProtKB:P09919	Granulocyte colony-stimulating factor	Reviewed human record	2026-12-29	-	HGNC:2438
+mol.rara	Encoding gene	HGNC:9864	RARA	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P10276
+mol.rara	Human protein	UniProtKB:P10276	Retinoic acid receptor alpha	Reviewed human record	2026-12-29	-	HGNC:9864
+mol.il13	Encoding gene	HGNC:5973	IL13	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P35225
+mol.il13	Human protein	UniProtKB:P35225	Interleukin-13	Reviewed human record	2026-12-29	-	HGNC:5973
+mol.sele	Encoding gene	HGNC:10718	SELE	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P16581
+mol.sele	Human protein	UniProtKB:P16581	E-selectin	Reviewed human record	2026-12-29	-	HGNC:10718
+cell.endothelium	Concept	CL:0000115	endothelial cell	2026-12-22	2026-12-29	-	-
+mol.cd80	Encoding gene	HGNC:1700	CD80	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P33681
+mol.cd80	Human protein	UniProtKB:P33681	T-lymphocyte activation antigen CD80	Reviewed human record	2026-12-29	-	HGNC:1700
+mol.il21r	Encoding gene	HGNC:6006	IL21R	UniProtKB cross-reference	2026-12-29	-	UniProtKB:Q9HBE5
+mol.il21r	Human protein	UniProtKB:Q9HBE5	Interleukin-21 receptor	Reviewed human record	2026-12-29	-	HGNC:6006
+mol.stat3	Encoding gene	HGNC:11364	STAT3	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P40763
+mol.stat3	Human protein	UniProtKB:P40763	Signal transducer and activator of transcription 3	Reviewed human record	2026-12-29	-	HGNC:11364
+mol.cd40	Encoding gene	HGNC:11919	CD40	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P25942
+mol.cd40	Human protein	UniProtKB:P25942	Tumor necrosis factor receptor superfamily member 5	Reviewed human record	2026-12-29	-	HGNC:11919
+mol.prdm1	Encoding gene	HGNC:9346	PRDM1	UniProtKB cross-reference	2026-12-29	-	UniProtKB:O75626
+mol.prdm1	Human protein	UniProtKB:O75626	PR domain zinc finger protein 1	Reviewed human record	2026-12-29	-	HGNC:9346
+mol.cr3	Concept	GO:0034688	integrin alphaM-beta2 complex	2026-07-26	2026-12-29	-	-
+mol.gzmb	Encoding gene	HGNC:4709	GZMB	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P10144
+mol.gzmb	Human protein	UniProtKB:P10144	Granzyme B	Reviewed human record	2026-12-29	-	HGNC:4709
+mol.cd244	Encoding gene	HGNC:18171	CD244	UniProtKB cross-reference	2026-12-29	-	UniProtKB:Q9BZW8
+mol.cd244	Human protein	UniProtKB:Q9BZW8	Natural killer cell receptor 2B4	Reviewed human record	2026-12-29	-	HGNC:18171
+fn.polarize-granules	Broader category	GO:0007163	establishment or maintenance of cell polarity	2026-07-26	2026-12-29	The atlas specifies the direction of granules at a cell contact.	-
+cell.asc	Concept	CL:0000946	antibody secreting cell	2026-11-13	2026-12-29	-	-
+mol.sdc1	Encoding gene	HGNC:10658	SDC1	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P18827
+mol.sdc1	Human protein	UniProtKB:P18827	Syndecan-1	Reviewed human record	2026-12-29	-	HGNC:10658
+mol.april	Encoding gene	HGNC:11928	TNFSF13	UniProtKB cross-reference	2026-12-29	-	UniProtKB:O75888
+mol.april	Human protein	UniProtKB:O75888	Tumor necrosis factor ligand superfamily member 13	Reviewed human record	2026-12-29	-	HGNC:11928
+mol.bcma	Encoding gene	HGNC:11913	TNFRSF17	UniProtKB cross-reference	2026-12-29	-	UniProtKB:Q02223
+mol.bcma	Human protein	UniProtKB:Q02223	Tumor necrosis factor receptor superfamily member 17	Reviewed human record	2026-12-29	-	HGNC:11913
+mol.cd27	Encoding gene	HGNC:11922	CD27	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P26842
+mol.cd27	Human protein	UniProtKB:P26842	CD27 antigen	Reviewed human record	2026-12-29	-	HGNC:11922
+mol.il2ra	Encoding gene	HGNC:6008	IL2RA	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P01589
+mol.il2ra	Human protein	UniProtKB:P01589	Interleukin-2 receptor subunit alpha	Reviewed human record	2026-12-29	-	HGNC:6008
+mol.hbegf	Encoding gene	HGNC:3059	HBEGF	UniProtKB cross-reference	2026-12-29	-	UniProtKB:Q99075
+mol.hbegf	Human protein	UniProtKB:Q99075	Proheparin-binding EGF-like growth factor	Reviewed human record	2026-12-29	-	HGNC:3059
+mol.tgfb1	Encoding gene	HGNC:11766	TGFB1	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P01137
+mol.tgfb1	Human protein	UniProtKB:P01137	Transforming growth factor beta-1 proprotein	Reviewed human record	2026-12-29	-	HGNC:11766
+mol.humanin	Example gene	HGNC:7471	MT-RNR2	UniProtKB cross-reference	2026-12-29	The reference is mitochondrial humanin. The report also discusses humanin-like products from other loci. The assays do not uniquely resolve them.	UniProtKB:Q8IVG9
+mol.humanin	Example protein	UniProtKB:Q8IVG9	Humanin	Reviewed human record	2026-12-29	The reference is mitochondrial humanin. The report also discusses humanin-like products from other loci. The assays do not uniquely resolve them.	HGNC:7471

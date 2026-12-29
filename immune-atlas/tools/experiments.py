@@ -1,0 +1,154 @@
+"""Reviewed HOST contrasts. A result's tags never add evidence to a map link."""
+import json
+import re
+from collections import defaultdict
+
+# Group by the comparator of the specific estimate, even in a randomized trial.
+DESIGNS = {
+    "Controlled": ("Randomized groups", "Assigned groups", "Parallel conditions",
+                   "Paired samples", "Paired site controls"),
+    "Over time": ("Within person", "Within a trial arm", "Repeated sampling", "Before and after"),
+    "Group comparison": ("Cell subsets", "Nested subsets", "Donor groups", "Paired sites",
+                         "Different target systems"),
+    "Model reference": ("Matched model comparison",),
+}
+GROUP = {design: name for name, values in DESIGNS.items() for design in values}
+SYSTEMS = {"People", "Cell assays", "Human samples", "Human tissue"}
+DIRECTIONS = {"Higher", "Lower", "Earlier", "Faster", "Mixed", "No clear difference",
+              "Inconclusive", "Response detected", "No response detected"}
+FITS = {
+    "Input varied": "The investigators varied the named input and recorded a relevant response.",
+    "Response measured": "The study measured the indicated response or feature. It may have varied a different input.",
+    "Related readout": "A neighboring measurement helps interpret the link. It does not test the stated relationship.",
+}
+
+
+def load(path):
+    items = json.loads(path.read_text(encoding="utf-8"))
+    for x in items:
+        x["group"] = GROUP.get(x.get("design"), "Unknown")
+    return items
+
+
+def by_link(net):
+    pairs = defaultdict(list)
+    for x in net["experiments"]:
+        for link in x["links"]:
+            pairs[link["source"], link["target"]].append((x, link))
+    return pairs
+
+
+def markers(net):
+    """Most specific available comparison for display. A related readout gets no marker."""
+    return {key: next(fit for fit in FITS if any(b["fit"] == fit for _, b in items))
+            for key, items in by_link(net).items()}
+
+
+def validate(items, obs, nodes, links, families, entries):
+    ids, used, covered = set(), set(), set()
+
+    def check(valid, message):
+        if not valid:
+            raise ValueError(f"Experiment {key} · {message}")
+
+    for x in items:
+        key = x.get("id", "")
+        check(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", key) and key not in ids, "invalid or repeated ID")
+        ids.add(key)
+        check(x.get("family") in families, "unknown family")
+        covered.add(x["family"])
+        check(x.get("system") in SYSTEMS, "unknown human setting")
+        check(x.get("design") in GROUP and GROUP[x["design"]] == x.get("group"), "check comparison design")
+        check(all(isinstance(x.get(k), str) and x[k].strip() for k in ("title", "change", "reference"))
+              and x["change"].casefold().strip() != x["reference"].casefold().strip(), "missing or identical groups")
+        check(isinstance(x.get("results"), list) and x["results"], "missing results")
+        measures, reports = set(), set()
+        for row in x["results"]:
+            k = row.get("observation")
+            check(k in obs and obs[k]["arm"] == "HOST", f"{k} must identify a HOST observation")
+            check(k not in used, f"result {k} used more than once")
+            check(row.get("direction") in DIRECTIONS, f"unknown direction for {k}")
+            used.add(k)
+            measures.add(k)
+            reports.add((obs[k]["study"], obs[k]["source"]))
+        check(len(reports) == 1, "mixed studies or publications")
+        check(isinstance(x.get("links"), list) and x["links"], "missing map links")
+        pairs, mapped = set(), set()
+        for b in x["links"]:
+            pair = b.get("source"), b.get("target")
+            check(pair in links and pair not in pairs, f"unknown, reversed or repeated link {pair}")
+            pairs.add(pair)
+            check(b.get("fit") in FITS, f"unknown measurement role for {pair}")
+            check(isinstance(b.get("scope"), str) and b["scope"].strip(), f"missing scope for {pair}")
+            evidence = b.get("observations")
+            check(isinstance(evidence, list) and evidence and len(evidence) == len(set(evidence))
+                  and set(evidence) <= measures, f"invalid supporting results for {pair}")
+            check(x["group"] != "Model reference" or b["fit"] == "Related readout",
+                  "a model reference cannot establish a measured link")
+            check(b["fit"] != "Input varied" or x["group"] in {"Controlled", "Over time"},
+                  "no assigned input for this design")
+            for k in evidence:
+                tags = set(obs[k]["terms"]).intersection(pair)
+                check(len(tags) >= (1 if b["fit"] == "Related readout" else 2),
+                      f"check endpoint tags on {k} for {pair}")
+                mapped.add(k)
+        check(mapped == measures, "result without a map link")
+        # Optional reading suggestions do not put a new assay into the
+        # denominators, clinical linkage or featured pair of an older question.
+        refs = x.get("see_also", [])
+        check(isinstance(refs, list) and len(refs) == len(set(refs)), "invalid reading suggestions")
+        tagged = {t for k in measures for t in obs[k]["terms"] if t in nodes}
+        for qid in refs:
+            check(qid in entries, "unknown question")
+            q = entries[qid]
+            context = set(q["terms"]) | {t for i in q["observations"] for t in obs[i]["terms"]}
+            check(tagged & context, f"no biological concept shared with {qid}")
+        check(any(nodes[k]["family"] == x["family"] for pair in pairs for k in pair),
+              "no map endpoint in the assigned family")
+    if covered != set(families):
+        raise ValueError("Each map family needs a HOST comparison")
+
+
+def coverage(data, obs):
+    """Use the comparison's family, even for links crossing a regional boundary."""
+    assigned = {k for q in data["entries"] for k in q["observations"]}
+    unclear = {"No clear difference", "No response detected", "Inconclusive"}
+    out = []
+    for fid in [f["id"] for f in data["families"]] + [""]:
+        xs = [x for x in data["network"]["experiments"] if not fid or x["family"] == fid]
+        results = {r["observation"] for x in xs for r in x["results"]}
+        marked = {(b["source"], b["target"]) for x in xs for b in x["links"] if b["fit"] != "Related readout"}
+        out.append(dict(family=fid, comparisons=len(xs), results=len(results), standalone=len(results-assigned),
+                        reports=len({obs[k]["source"] for k in results}), marked=len(marked),
+                        controlled=sum(x["group"] == "Controlled" for x in xs),
+                        unclear=sum(any(r["direction"] in unclear for r in x["results"]) for x in xs)))
+    return out
+
+
+def add_graph_records(net, vertex, edge):
+    for x in net["experiments"]:
+        key = "experiment." + x["id"]
+        vertex(key, x["title"], "experiment", arm="HOST", region=x["family"], setting=x["system"],
+               design=x["design"], comparator_type=x["group"], condition=x["change"], reference=x["reference"])
+        edge(x["family"], key, "index", "includes experimental comparison")
+        for qid in x.get("see_also", []):
+            edge(key, "question." + qid, "cross_reference", "related question only")
+        for r in x["results"]:
+            edge(key, "result." + r["observation"], "measurement", r["direction"],
+                 direction="Condition relative to reference. Read the outcome and uncertainty before interpreting.")
+
+
+def annotations(items):
+    """Retain the exact result subset and rationale for each link without duplicating vertices."""
+    if not items:
+        return {}
+    ids = {role: [] for role in FITS}
+    matches = []
+    for x, b in items:
+        key = "experiment." + x["id"]
+        ids[b["fit"]].append(key)
+        matches.append(dict(experiment=key, fit=b["fit"], scope=b["scope"],
+                            results=["result." + k for k in b["observations"]]))
+    return dict(input_varied=" ".join(ids["Input varied"]), response_measured=" ".join(ids["Response measured"]),
+                related_readout=" ".join(ids["Related readout"]),
+                evidence_links=json.dumps(matches, ensure_ascii=False, separators=(",", ":")))

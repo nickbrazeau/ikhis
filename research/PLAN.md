@@ -2,6 +2,8 @@
 
 **Working plan for NFB · 25 December 2026 UTC · Method 2.1**
 
+**29 December 2026 · Atlas edition 0.4.0** adds [experimental comparisons](../immune-atlas/EXPERIMENTS.md) to the [human immune network](../immune-atlas/index.html). Start with a relationship and inspect the particular human result, its comparator and limits. The [Atlas Steward](../.codex/agents/atlas_steward.toml) checks that successive editions still serve the [blueprint](BLUEPRINT.md). Independent clinical and methods review remains pending.
+
 **27 December 2026 · Atlas edition 0.2.0** covers all twelve families in the [original function map](BLUEPRINT.md#the-first-function-map). Start with the [atlas](../immune-atlas/ATLAS.md), [clinical readings](../immune-atlas/CLINICAL.md), [dictionary](../immune-atlas/DICTIONARY.md) or [linked PDF](../output/pdf/IKHIS-human-immune-atlas.pdf). The [current scope](../immune-atlas/README.md) distinguishes this descriptive edition from the earlier review plan. Independent clinical and methods review remains pending.
 
 The [six-question rerun](pilot-v2/README.md) and [triangulation pilot](pilot-v3/README.md) retain their original decisions. The [triangulation protocol](triangulation/README.md) responds to the [executive review](EXECUTIVE_REVIEW_2026-12-25.md). The [worked examples](triangulation/PILOT.md) reuse the fixed evidence. The opening schedule and PDF below describe the original plan.

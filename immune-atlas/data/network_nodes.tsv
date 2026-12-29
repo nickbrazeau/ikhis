@@ -261,3 +261,26 @@ fn.disease-tolerance	F12	3	3	Disease tolerance
 mol.fabp2	F12	0	4	I-FABP
 site.alveoli	F12	2	4	Alveolar space
 site.lung	F12	3	4	Lung
+mol.csf3	F01	1	3	G-CSF
+mol.rara	F01	3	2	RARα
+mol.il13	F03	0	0	IL-13
+mol.sele	F04	3	0	E-selectin
+cell.endothelium	F04	4	4	Endothelial cell
+mol.cd80	F05	0	1	CD80
+mol.il21r	F06	2	3	IL-21R
+mol.stat3	F06	4	0	STAT3
+mol.cd40	F06	0	4	CD40
+mol.prdm1	F09	1	3	Blimp-1
+mol.cr3	F07	4	0	CR3
+mol.gzmb	F08	3	0	Granzyme B
+mol.cd244	F08	0	3	2B4
+fn.polarize-granules	F08	1	0	Granule orientation
+cell.asc	F09	0	4	Antibody-secreting cell
+mol.sdc1	F09	4	4	CD138
+mol.april	F10	0	1	APRIL
+mol.bcma	F10	0	4	BCMA
+mol.cd27	F10	2	1	CD27
+mol.il2ra	F11	0	3	CD25
+mol.hbegf	F12	1	4	HB-EGF
+mol.tgfb1	F12	3	1	TGF-β1
+mol.humanin	F12	4	4	Humanin
