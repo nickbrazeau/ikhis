@@ -1388,6 +1388,8 @@ def verification_md(data, questions, obs, studies):
     v = data["verification"]
     records, pairs, labels = v["records"], v["pairs"], v["labels"]
     counts = v["counts"]
+    later = [link("EVIDENCE.md", k, o["outcome"]) for k, o in obs.items()
+             if k not in records and o["access"] == "Abstract"]
     out = start(data, "IKHIS · Evidence review")
     out += [f"The [v{v['edition']} baseline](data/evidence_baseline.json) fixes the original "
             f"observations, highlighted comparisons and correction notices at commit `{v['commit']}`. "
@@ -1396,6 +1398,7 @@ def verification_md(data, questions, obs, studies):
             f"{counts['article']} were checked in an article or author manuscript and "
             f"{counts['additional']} have additional material. "
             f"Abstracts alone support the other {counts['abstract']}.", "",
+            *(["**Abstract-only results outside this baseline** · " + " · ".join(later), ""] if later else []),
             "Additional material includes individual tables, excerpts, registry results, author theses, "
             "meeting reports, regulatory assessments, reviews and plain language summaries. "
             "An author’s summary can check internal consistency. It supplies no independent replication. "
@@ -1486,12 +1489,12 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
             f"The [guide](EXPERIMENTS.md) follows {summary['results']} HOST results. "
             f"{summary['standalone']} appear only in experiments and "
             f"{summary['results'] - summary['standalone']} also appear in questions. "
-            "Each comparison has one family. A report or a marked link can appear in several families.", "",
+            "Each comparison has one family. An article, registry result or marked link can appear in several families.", "",
             "Controlled includes paired and parallel controls as well as assigned groups. "
             "Unclear counts comparisons with at least one null or inconclusive result. "
             "These columns can overlap. Marked links have a varied input or measured response in that selection. "
             "A related measurement alone earns no marker.", "",
-            "| Family | Comparisons | Controlled | Unclear | HOST results | Reports | Marked links |",
+            "| Family | Comparisons | Controlled | Unclear | HOST results | Source records | Marked links |",
             "|---|---:|---:|---:|---:|---:|---:|"]
     families = index(data["families"])
     for r in data["experiment_coverage"]:
@@ -1499,7 +1502,10 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
         label = link("EXPERIMENTS.md", fid, families[fid]["name"]) if fid else "All distinct"
         cells = [str(r[k]) for k in ("comparisons", "controlled", "unclear", "results", "reports", "marked")]
         out += ["| " + " | ".join([label, *cells]) + " |"]
-    out += ["", anchor("clinical-scope"), "## What was observed clinically?", "",
+    roles = experiments.path_roles(data["network"])
+    out += ["", f"On the [twelve reading paths](EXPERIMENTS.md#paths), {sum(map(bool, roles.values()))} "
+            f"of {len(roles)} distinct steps have a varied input or a measured response in a controlled comparison.",
+            "", anchor("clinical-scope"), "## What was observed clinically?", "",
             "These lists flag questions for which all clinical observations share a limitation. "
             "A mixed collection can still include adverse events or outcomes after diagnosis. "
             "Check [individual outcome roles](EVENTS.md) and [the sequence of measurements](FOLLOWUP.md)."]
@@ -1979,6 +1985,35 @@ def inventory_md(data, questions, obs):
     return out
 
 
+def paths_md(net, nodes, links):
+    roles = experiments.path_roles(net)
+    markers = experiments.markers(net)
+    counts = Counter(roles.values())
+    out = ["", anchor("paths"), "## Twelve paths through the evidence", "",
+           f"Across {len(roles)} distinct steps, controlled comparisons varied an input on {counts['Input varied']} "
+           f"and measured a response on {counts['Response measured']} more. A step shared by two paths counts "
+           "once in these totals. Controls apply to individual comparisons. A path is a guide to reading the "
+           "network and cannot establish a combined effect.", "",
+           "| Path | Steps with controls | Open two results | What to look for |", "|---|---:|---|---|"]
+    for p in experiments.path_readings(net):
+        fid = p["id"]
+        url = (f"index.html#compare/{p['first']},{p['second']}?link={p['source']}~{p['target']}"
+               f"&step={fid}/{p['step']}")
+        out.append(f"| [{fid} · {md(p['title'])}](index.html#network/path/{fid}) | "
+                   f"{p['controlled']} of {p['total']} | [{md(p['question'])}]({url}) | {md(p['reading'])} |")
+    out += ["", "### Steps without a controlled input or response", "",
+            "A related measurement alone cannot test the step, even when it has a control. "
+            "Other designs include measurements over time and comparisons between groups.", ""]
+    for (a, b), role in roles.items():
+        if not role:
+            label = f"{nodes[a]['name']} · {links[a, b]['verb']} · {nodes[b]['name']}"
+            fit = markers.get((a, b))
+            reason = ("No mapped comparison" if not fit else "Related measurement only"
+                      if fit == "Related readout" else f"{fit} in another design")
+            out.append(f"- [{md(label)}](index.html#network/{a}~{b}) · {reason}")
+    return out
+
+
 def experiments_md(data, obs, studies):
     net = data["network"]
     items = net["experiments"]
@@ -1989,7 +2024,7 @@ def experiments_md(data, obs, studies):
     roles = Counter(experiments.markers(net).values())
     out = start(data, "IKHIS · Human experiments on the map")
     out += [f"**{len(items)} comparisons · {len(outcomes)} HOST results · "
-            f"{len({o['source'] for o in outcomes})} publications**", "",
+            f"{len({o['source'] for o in outcomes})} source records**", "",
             "Each comparison specifies the condition and its reference. A single report can supply several "
             "measurements or comparisons. Multiple links to a measurement reuse that result. "
             "The counts do not measure independence or certainty.", "",
@@ -2007,13 +2042,15 @@ def experiments_md(data, obs, studies):
             f"{roles['Response measured']} further links with a measured response. "
             f"Another {roles['Related readout']} have related measurements only. A link can have several roles "
             "across studies. An unmarked link can have background references or tagged results. "
-            "See [coverage by family](COVERAGE.md#experiments) for reports, null results and marked links.", "",
+            "See [coverage by family](COVERAGE.md#experiments) for articles, registry results, null results and marked links. "
+            "Follow the [twelve paths](#paths) to read two results side by side.", "",
             "| Family | Comparisons | Controlled | HOST results |",
             "|---|---:|---:|---:|"]
     for fid, reg in sorted(regions.items()):
         xs = [x for x in items if x["family"] == fid]
         out.append(f'| {link("", fid, reg["title"])} | {len(xs)} | '
                    f'{sum(x["group"] == "Controlled" for x in xs)} | {sum(len(x["results"]) for x in xs)} |')
+    out += paths_md(net, nodes, links)
     for fid, reg in sorted(regions.items()):
         out += ["", anchor(fid), f"## {fid} · {reg['title']}", ""]
         for x in (x for x in items if x["family"] == fid):

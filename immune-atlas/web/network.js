@@ -29,7 +29,7 @@ const immuneMap = (() => {
   const familyOf=q=>keysOf(q).find(k=>homeOf(k)===q.family && k.startsWith("fn.")) || keysOf(q).find(k=>k.startsWith("fn."));
   const familyTitle=r=>esc(r.title);
   const byRegion=grouped(net.nodes,n=>[n.family]);
-  const arrow={action:"→",restraint:"⊣",context:"─○",observation:"┄□"};
+  const arrow=evidence.arrow;
   const types={action:"Action",restraint:"Restraint",context:"Structure or context",observation:"Study comparison"};
   const $=s=>main.querySelector(s);
   const all=s=>[...main.querySelectorAll(s)];
@@ -90,7 +90,7 @@ const immuneMap = (() => {
       ${studyList(qs)}${tagList(rows)}
       ${detailLink("term/"+k,"Open dictionary entry")}`;
   }
-  function edgePanel(e){
+  function edgePanel(e,step=""){
     const reading=e.reading.filter(k=>!k.startsWith("@")).map(k=>refs.get(k));
     const qs=e.reading.filter(k=>k.startsWith("@")).map(k=>Q.get(k.slice(1)));
     const {both,one}=recordsFor(e,qs);
@@ -98,7 +98,7 @@ const immuneMap = (() => {
         <div><span aria-hidden="true">${arrow[e.kind]}</span> ${esc(e.verb)}</div>
         ${chip(e.target)}</div>
       <p class="map-intro">${esc(e.explanation)}</p>
-      ${evidence.forEdge(e)}
+      ${evidence.forEdge(e,step)}
       ${reading.length?heading("Background reading")+join(reading,r=>`<p class="map-citation">${ext(r.url,r.topic)}<small>${esc(r.accession)}</small></p>`):""}
       ${both.length?heading("Results tagged with both concepts",both.length)+
         `<p class="map-note">The same record mentions both concepts. That alone does not test the relationship.</p>`+limited(both,oLink,3):""}
@@ -110,9 +110,16 @@ const immuneMap = (() => {
   const walks=byId(net.paths);
   const segments=p=>p.points.slice(1).map((b,i)=>edges.get(p.points[i]+"~"+b));
   const walkLink=p=>`<a class="map-line" href="${href("path/"+p.id)}"><span>${esc(p.title)}
-    <small>${dot(p.id)}${familyTitle(regions.get(p.id))} · ${total(p.points.length-1,"link")}</small></span>${icon("right")}</a>`;
+    <small>${dot(p.id)}${familyTitle(regions.get(p.id))} · ${segments(p).filter(evidence.controlled).length} of ${p.points.length-1} steps with controls</small></span>${icon("right")}</a>`;
   function pathIndex(){
-    return `<p class="map-intro">Follow a sequence of labeled relationships. Select a step to see its explanation and sources.</p>
+    const steps=evidence.pathEdges, withInput=steps.filter(e=>evidence.controlled(e)==="Input varied");
+    const withResponse=steps.filter(e=>evidence.controlled(e)==="Response measured");
+    const remaining=steps.filter(e=>!evidence.controlled(e));
+    return `<p class="map-intro">Follow a path to compare two results on one link. Select a step to see the evidence behind it.</p>
+      <p class="map-note">Across ${steps.length} distinct links, controlled studies varied an input on ${withInput.length} and measured a response on ${withResponse.length} more. Shared steps count once.</p>
+      ${remaining.length?`<details class="map-more"><summary>${remaining.length} steps without a controlled input or response</summary>
+        ${join(remaining,e=>`<a class="map-line" href="${href(edgeKey(e))}"><span>${esc(edgeLabel(e))}<small>${evidence.stepLabel(e)}</small></span>${icon("right")}</a>`)}
+      </details>`:""}
       ${join(net.regions,r=>walkLink(walks.get(r.id)))}
       <p class="map-note">Each path is a reading guide. It cannot establish the combined effect of several steps in a person.</p>`;
   }
@@ -125,13 +132,15 @@ const immuneMap = (() => {
       ${join(seq,(s,i)=>`<a href="${href(jump+"/"+(i+1))}" title="${esc(edgeLabel(s))}" aria-label="Step ${i+1} · ${esc(edgeLabel(s))}" ${s===e?'aria-current="step"':""}>${i+1}</a>`)}</div>`;
     const content=`<p class="map-intro">${esc(p.reading)}</p>
       <ol class="map-sequence">${join(seq,(s,i)=>`<li><a href="${href(jump+"/"+(i+1))}">
-        <b>${i+1}</b><span>${esc(netName(s.source))} <em>${esc(s.verb)} ${arrow[s.kind]}</em> ${esc(netName(s.target))} ${evidence.badge(s)}</span>${icon("right")}</a></li>`)}</ol>
+        <b>${i+1}</b><span>${esc(netName(s.source))} <em>${esc(s.verb)} ${arrow[s.kind]}</em> ${esc(netName(s.target))} ${evidence.stepBadge(s)}</span>${icon("right")}</a></li>`)}</ol>
+      ${evidence.exampleLink(p)}
+      <p class="map-note">With control means the input or response was compared against a paired or parallel control or an assigned group. Other designs include changes over time. A related result alone cannot test the step.</p>
       ${detailLink("network/experiments?family="+id,"See the family’s experiments")}
       ${heading("A related human comparison")}${qLink(Q.get(r.example))}
       <p class="map-note">The comparison addresses part of this path. It does not test every step together.</p>`;
     return {title:p.title,kind:e?"Step "+step+" of "+seq.length:"Reading path",family:id,anchor:"",origin:"",
       points:e?[e.source,e.target]:p.points,lines:view.map(edgeKey),
-      body:tabs+(e?edgePanel(e):content)+detailLink("network/paths","All twelve paths")};
+      body:tabs+(e?edgePanel(e,id+"/"+step):content)+detailLink("network/paths","All twelve paths")};
   }
 
   function resultPanel(o) {
@@ -190,7 +199,7 @@ const immuneMap = (() => {
     return `<p class="map-intro">Select a family, then a connection to see what it means. Each line describes one relationship. Following several arrows does not establish a clinical effect.</p>
       ${heading("Reading the diagram")}<div class="map-kinds">${legend()}</div>
       <p>Color identifies a concept’s home family. A filled label marks a function. The other symbols identify cells, molecules and tissues.</p>
-      <p>${linked("paths","Follow one path per family")} to see each step and a related human comparison.</p>
+      <p>${linked("paths","Follow one path per family")} to check which steps have controls. Each path includes a question about two results. Choose Compare results on any link with several readings to view them side by side.</p>
       ${heading("Experiments on the chart")}
       <p>${linked("experiments","Explore human experiments")} by family, setting, comparison and endpoint. Each marker identifies the most specific comparison available for a link.</p>
       ${evidence.note}
@@ -265,7 +274,8 @@ const immuneMap = (() => {
   })+`<span class="ex-fit" data-fit="Input varied">Input varied</span><span class="ex-fit" data-fit="Response measured">Response measured</span>`;
   const sheet=()=>document.querySelector("#network-sheet").content.querySelector("svg");
   const logo=document.querySelector("header .logo").outerHTML;
-  const W=1540,H=1050,whole={x:0,y:0,w:W*4,h:H*3};
+  const grid=sheet().querySelector(".detailed").dataset;
+  const W=Number(grid.regionWidth),H=Number(grid.regionHeight),whole={x:0,y:0,w:W*4,h:H*3};
   const mobileSize={x:0,y:0,w:390,h:594};
   let shell,stage,svg,observer,session,layer="",current="",selection,frameId;
   let cx=0,cy=0,scale=1,w=1,h=1,transformed=false;
@@ -380,8 +390,9 @@ const immuneMap = (() => {
       const rows=net.links.map(e=>[e.source,netName(e.source),e.kind,e.verb,e.target,netName(e.target),e.explanation,
         e.reading.filter(k=>!k.startsWith("@")).map(k=>refs.get(k).url).join(" "),
         e.reading.filter(k=>k.startsWith("@")).map(k=>k.slice(1)).join(" "),
-        ...evidence.roles.map(role=>(evidence.support.get(edgeKey(e))||[]).filter(({b})=>b.fit===role).map(({x})=>x.id).join(" "))]);
-      body="\uFEFF"+["source_id,source,kind,relationship,target_id,target,explanation,reading_urls,related_questions,input_varied,response_measured,related_readout",
+        ...evidence.roles.map(role=>(evidence.support.get(edgeKey(e))||[]).filter(({b})=>b.fit===role).map(({x})=>x.id).join(" ")),
+        evidence.controlled(e)||"",evidence.stepNames(e).join(" ")]);
+      body="\uFEFF"+["source_id,source,kind,relationship,target_id,target,explanation,reading_urls,related_questions,input_varied,response_measured,related_readout,controlled_role,path_steps",
         ...rows.map(r=>r.map(csvValue).join(","))].join("\r\n");
       type="text/csv";name="relationships.csv";
     }

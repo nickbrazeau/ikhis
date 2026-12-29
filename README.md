@@ -2,7 +2,7 @@
 
 **[Interactive network](immune-atlas/index.html)** · **[One-page poster](output/pdf/IKHIS-immune-network.pdf)** · [Scalable diagram](immune-atlas/network.svg) · [GraphML](immune-atlas/network.graphml)
 
-The atlas connects **285 immune concepts** through **410 labeled relationships** across **12 families**. Choose a family to zoom in, select a line to read what it means, or follow one of twelve paths from a biological process to a human study.
+The atlas connects **298 immune concepts** through **481 labeled relationships** across **12 families**. Choose a family to zoom in, select a line to read what it means, or follow one of twelve paths from a biological process to a human study.
 
 [![Twelve illustrated immune families connected by nineteen examples from the full network.](immune-atlas/overview.svg)](immune-atlas/network.svg)
 
@@ -10,19 +10,21 @@ Download [index.html](immune-atlas/index.html) and open it in a browser. The ent
 
 ## Human experiments on the map
 
-Choose **Experiments** in the [offline reader](immune-atlas/index.html#network/experiments) or browse the [study guide](immune-atlas/EXPERIMENTS.md). It follows **81 comparisons** from 59 publications across all twelve families. Each comparison shows the condition, the reference and the measurements. A diamond beside a label means investigators varied an input. A hollow circle beside a label means they measured a response. A nearby measurement alone earns neither mark.
+Choose **Experiments** in the [offline reader](immune-atlas/index.html#network/experiments) or browse the [study guide](immune-atlas/EXPERIMENTS.md). It connects **165 comparisons** to **250 human measurements** from 105 source records across all twelve families. A diamond beside a label means investigators varied an input. A hollow circle means they measured a response. A related measurement alone earns neither mark.
 
-Try [surface and soluble BCMA](immune-atlas/EXPERIMENTS.md#bcma-compartments). The two measurements moved in opposite directions. Select either one to see which cells or sample it describes and what remains uncertain. The [comparison with a shuffled reference](immune-atlas/EXPERIMENTS.md#clone-fates) illustrates why some studies provide context without lighting up an arrow.
+Try [how airways move mucus](immune-atlas/index.html#network/path/F02). Choose **Compare two results** to see how often the cilia beat and how fast the mucus moved in the same cultures. On [the B-cell path](immune-atlas/index.html#network/path/F06), compare the largest clone with the clones that grew in relative frequency. Each pair includes the reference group, sample size, uncertainty and a route back to the diagram.
 
-## Evidence behind the map · 0.4.0 · 29 December 2026
+Across the [twelve paths](immune-atlas/index.html#network/paths), 33 of 38 distinct steps have a controlled comparison that varied the input or measured a response. The [five open steps](immune-atlas/EXPERIMENTS.md#steps-without-a-controlled-input-or-response) show what the evidence can currently say. A control for one measurement cannot establish an entire pathway.
+
+## Evidence behind the map · 0.5.0 · 29 December 2026
 
 [Study questions](immune-atlas/ATLAS.md) · [Dictionary](immune-atlas/DICTIONARY.md) · [Evidence reference PDF](output/pdf/IKHIS-human-immune-atlas.pdf) · [Map key, scope and rebuild](immune-atlas/README.md)
 
 The [12 function families](research/BLUEPRINT.md#the-first-function-map) cover **286 questions**. Each puts a measured human response beside a clinical observation. The [worked comparisons](immune-atlas/SYNTHESIS.md) examine one question per family. The [follow-up guide](immune-atlas/FOLLOWUP.md) shows when a study actually linked a measurement and an outcome in the same people.
 
-The [coverage report](immune-atlas/COVERAGE.md) accounts for 2,063 distinct observations, 924 source records and 1,194 dictionary terms. A report can contribute to several questions. The same participants can appear in multiple reports.
+The [coverage report](immune-atlas/COVERAGE.md) accounts for 2,183 distinct observations, 962 source records and 1,230 dictionary terms. This edition adds 120 HOST observations. The clinical observations and 286 question pairs are unchanged. A report can contribute to several questions. The same participants can appear in multiple reports.
 
-The [evidence review](immune-atlas/VERIFICATION.md) follows the 245 observations that relied on abstracts in edition 0.2.0. We checked 75 in articles or author manuscripts. Additional material supports 153 more, sometimes only part of a result. This includes checks against the authors’ own plain language summaries. The remaining 17 still rely on abstracts. The review tracks the same 14 highlighted pairs and explains which uncertainties persist.
+The [evidence review](immune-atlas/VERIFICATION.md) follows the 245 observations that relied on abstracts in edition 0.2.0. We checked 75 in articles or author manuscripts. Additional material supports 153 more, sometimes only part of a result. This includes checks against the authors’ own plain language summaries. The remaining 17 still rely on abstracts. One later HOST observation also relies on an abstract, bringing the current total to 18.
 
 | Start with | Example |
 |---|---|

@@ -7,6 +7,7 @@ co-occurrence or by using a shared category as a causal intermediate.
 import csv
 
 import experiments
+from map_layout import COLUMNS, MAX_ROWS
 import re
 from collections import defaultdict
 from pathlib import Path
@@ -25,7 +26,8 @@ def read_table(name):
 
 
 def collection():
-    net = {name: read_table(name) for name in ("nodes", "regions", "links", "overview", "reading", "paths")}
+    net = {name: read_table(name) for name in
+           ("nodes", "regions", "links", "overview", "reading", "paths", "path_examples")}
     for row in net["nodes"] + net["regions"]:
         for field in ("col", "row"):
             row[field] = int(row[field])
@@ -75,7 +77,7 @@ def validate(data):
         require(entries.get(r["example"], {}).get("family") == key, f"Wrong example for {key}")
     unique(net["nodes"], lambda v: (v["family"], v["col"], v["row"]))
     for k, v in nodes.items():
-        require(v["family"] in regions and 0 <= v["col"] < 5 and 0 <= v["row"] < 5,
+        require(v["family"] in regions and 0 <= v["col"] < COLUMNS and 0 <= v["row"] < MAX_ROWS,
                 f"Bad map position for {k}")
     for k, r in reading.items():
         a = r["accession"]
@@ -113,6 +115,15 @@ def validate(data):
                     f"Path {k} must follow an existing biological link {a}, {b}")
         example = entries[regions[k]["example"]]
         require(set(example["terms"]) & set(points), f"Unrelated path example {k}")
+    pairs = unique(net["path_examples"], lambda p: p["id"])
+    require(pairs.keys() == paths.keys(), "Each path needs a HOST example")
+    support = experiments.by_link(net)
+    for k, row in pairs.items():
+        key = row["source"], row["target"]
+        require(key in experiments.steps(paths[k]), f"HOST example outside path {k}")
+        available = {oid for _, binding in support[key] for oid in binding["observations"]}
+        ids = {row["first"], row["second"]}
+        require(len(ids) == 2 and ids <= available, f"HOST example needs two distinct results on step {k}")
     overview = unique(net["overview"], lambda v: (v["source"], v["target"]))
     macro = defaultdict(set)
     for pair in overview:
@@ -161,13 +172,17 @@ def graph_records(data):
         for number, pair in enumerate(zip(points, points[1:]), start=1):
             steps[pair].append(f'{path["id"]}/{number}')
     support = experiments.by_link(net)
+    pairs = defaultdict(list)
+    for row in net["path_examples"]:
+        pairs[row["source"], row["target"]].append(row)
     for l in net["links"]:
+        key = l["source"], l["target"]
         sources = [refs[k] for k in l["reading"] if not k.startswith("@")]
         examples = [k[1:] for k in l["reading"] if k.startswith("@")]
         edge(l["source"], l["target"], l["kind"], l["verb"], description=l["explanation"],
              readings=" ".join(sources), questions=" ".join(examples),
-             paths=" ".join(steps[l["source"], l["target"]]),
-             **experiments.annotations(support[l["source"], l["target"]]))
+             paths=" ".join(steps[key]),
+             **experiments.annotations(support[key]), **experiments.example_fields(pairs[key]))
     experiments.add_graph_records(net, vertex, edge)
     for q in data["entries"]:
         key = "question." + q["id"]

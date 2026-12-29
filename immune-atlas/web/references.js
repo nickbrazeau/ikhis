@@ -39,7 +39,52 @@ function selectedReading(q, comparing=false) {
   </section>`;
 }
 
-function comparison(keys) {
+// Only validated map selections reach this view. A general two-record
+// comparison can still span unrelated arrows or either arm.
+function linkResults(link,relation) {
+  const {items,rows,back,url,title}=link;
+  const [a,b]=items, same=a.x===b.x;
+  const citation=o=>S.get(o.source).access==="Registry results"?"Registry results · "+o.source:sourceLabel(S.get(o.source));
+  // On small screens a time point or comparison group at the end of a long
+  // outcome may be clipped. Lead with the short role for similar names.
+  const starts=o=>o.outcome.slice(0,20).toLowerCase();
+  const names=grouped(rows,v=>[starts(v.o)]);
+  const option=o=>(names.get(starts(o)).length>1?o.role+" · ":"")+o.outcome+" · "+citation(o)+" · "+o.id;
+  const picker=({o},i)=>`<label>Result ${i+1}
+    <select data-side="${i}" title="${esc(option(o))}">${join(rows,v=>`<option value="${v.o.id}"${v.o===o?" selected":""}${v===items[1-i]?" disabled":""}>${esc(option(v.o))}</option>`)}</select></label>`;
+  const summary=({x,b,o,r},i)=>`<section class="ex-result HOST" data-observation="${o.id}">
+    <div class="ex-result-label">${i+1} · ${esc(citation(o))} <span>${esc(x.design)}</span></div>
+    <h2><a href="#o/${o.id}">${esc(o.outcome)}${icon("right")}</a></h2>
+    <p class="ex-specific">${esc(o.contrast)}</p>
+    <p class="ex-find">${hostEvidence.direction(r)} ${esc(o.estimate)}</p>
+    <p class="ex-interval">${esc(o.uncertainty)}</p>
+    <p class="ex-direct">${hostEvidence.chip(b.fit)} ${esc(b.scope)}</p>
+    <a class="ex-story" href="#network/experiment/${x.id}">${esc(x.title)} ${icon("arrow")}</a>
+  </section>`;
+  const fields=[["Limits","qualification"],["Population","population"],["Denominator","denominator"],
+    ["Measured in","compartment"],["Time window","window"],["Design","design"],["Study label","study"],
+    ["Source location","locator"]];
+  if(items.some(v=>v.o.corroboration))fields.push(["Subsequent check","corroboration"]);
+  return `<div class="page comparison link-results">
+    <div class="between"><a class="return" href="${esc(back)}">${icon("left")} Return to this link</a>
+      <a class="chip" data-swap href="${esc(url([b.o.id,a.o.id]))}">Swap results</a></div>
+    ${sectionHead("Human experiments · "+total(rows.length,"result")+" on this link",title)}
+    <div class="ex-pickers pair" data-link="${link.key}">${join(items,picker)}</div>
+    ${link.example?`<div class="ex-insight"><strong>${esc(link.example.question)}</strong> ${esc(link.example.reading)}</div>`:""}
+    <p class="ex-relation" role="status">${same?"Two outcomes from one comparison. Check the denominator for each.":esc(relation)}
+      Directions refer to the named reference in each result.</p>
+    <div class="pair ex-summaries">${join(items,summary)}</div>
+    ${join(fields,([name,key])=>`<section class="compare-field"><h3>${name}</h3><div class="pair">
+      ${join(items,({o},i)=>`<div><small>${i+1} · ${esc(o.role)}</small>${esc(o[key]||"—")}</div>`)}</div></section>`)}
+    <h2>${a.o.source===b.o.source?"Shared source":"Sources"}</h2>
+    ${a.o.source===b.o.source && a.o.access===b.o.access && !S.get(a.o.source).checks?.some(c=>c.results)?
+      sourceNote(S.get(a.o.source),a.o.access):
+      `<div class="pair">${join(items,({o})=>sourceNote(S.get(o.source),o.access,o.id))}</div>`}
+    <a class="return" href="${esc(back)}">${icon("left")} Return to this link</a>
+  </div>`;
+}
+
+function comparison(keys,link=null) {
   const readings=entries.filter(q=>keys.includes(q.focus.host) && keys.includes(q.focus.clinical));
   const rows=getObs(keys);
   const [a,b]=rows, left=S.get(a.source), right=S.get(b.source);
@@ -47,11 +92,13 @@ function comparison(keys) {
   const traces=followup.filter(r=>keys.includes(r.measurement) && keys.includes(r.clinical));
   const overlap=studyGroup(a).some(id=>studyGroup(b).includes(id));
   const reg=left.registrations.filter(k=>right.registrations.includes(k));
-  const relation=direct?"Both observations share a study label. Check which participants contributed to each result.":
+  const relation=direct?(left===right?"Both observations share a study label and a source. Check which participants contributed to each result.":
+    "Two sources use the same study label. Check the analysis groups before treating the results as independent."):
     overlap?"A pooled or follow-up report identifies an overlapping study. Do not add these groups.":
     left===right?"One report contains both observations under different study labels. Check the populations separately.":
     reg.length?"The reports share a registration. This alone cannot establish participant overlap.":
     "These records have different study labels. Participant overlap or independence may still be unknown.";
+  if(link)return linkResults(link,relation);
   const fields=[["Clinical or experimental setting",o=>o.setting],["Population",o=>o.population],["Comparison",o=>o.contrast],
     ["Denominator",o=>o.denominator],["Observation period",o=>o.window],["Measured in",o=>o.compartment],
     ["Design",o=>o.design],["Result",o=>o.estimate],["Uncertainty",o=>o.uncertainty],["Limits",o=>o.qualification],

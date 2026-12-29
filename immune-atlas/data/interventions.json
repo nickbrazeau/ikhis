@@ -1382,5 +1382,19 @@
     "host_role": "Regimen comparison",
     "clinical": "wash-symptoms",
     "clinical_role": "Regimen comparison"
+  },
+  {
+    "id": "pt.mepolizumab",
+    "group": "Signals between cells",
+    "note": "A randomized comparison in mild asthma measured cell numbers. A second report used biopsies from the same study. A separate challenge study followed selected responders.",
+    "host": "il5-airway",
+    "host_role": "Direct comparison"
+  },
+  {
+    "id": "pt.selnoflast",
+    "group": "Signals between cells",
+    "note": "An exploratory comparison in ulcerative colitis assessed the response in stimulated blood, plasma markers and tissue. These measurements cannot establish clinical efficacy.",
+    "host": "selno-blood",
+    "host_role": "Direct comparison"
   }
 ]

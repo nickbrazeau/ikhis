@@ -8,6 +8,47 @@ const hostEvidence=(()=>{
   const related=roles[2];
   const support=grouped(all.flatMap(x=>x.links.map(b=>({x,b}))),({b})=>[pair(b)]);
   for(const rows of support.values()) rows.sort((a,b)=>roles.indexOf(a.b.fit)-roles.indexOf(b.b.fit));
+  const edges=new Map(net.links.map(e=>[pair(e),e]));
+  const steps=net.paths.flatMap(p=>p.points.slice(1).map((target,i)=>({
+    source:p.points[i],target,step:p.id+"/"+(i+1)
+  })));
+  const stepsByLink=grouped(steps,e=>[pair(e)]);
+  const stepNames=e=>(stepsByLink.get(pair(e))||[]).map(v=>v.step);
+  const pathEdges=[...stepsByLink.keys()].map(k=>edges.get(k));
+  const examples=byId(net.path_examples);
+  const arrow={action:"→",restraint:"⊣",context:"─○",observation:"┄□"};
+  const controlled=e=>support.get(pair(e))?.find(({x,b})=>x.group==="Controlled"&&b.fit!==related)?.b.fit;
+  const stepLabel=e=>controlled(e)?"With control":
+    !strongest(e)?"No comparison":strongest(e)===related?"Related only":"Other design";
+  const stepBadge=e=>{
+    const fit=controlled(e)||strongest(e);
+    return `<span class="ex-step">${fit?chip(fit):""}${fit===related?"":`<small>${stepLabel(e)}</small>`}</span>`;
+  };
+  function exampleLink(p){
+    const row=examples.get(p.id), step=p.points.indexOf(row.source)+1;
+    const ids=[row.first,row.second];
+    const link=linkedPair(pair(row),ids,p.id+"/"+step);
+    return `<a class="ex-example" href="${esc(link.url(ids))}"><span>Compare two results · Step ${step} ${icon("arrow")}</span>
+      ${esc(row.question)}</a>`;
+  }
+  // An arrow can reference only part of a comparison. Keep that exact subset
+  // for the picker, deep links and the per-result scope in the reader.
+  const choices=new Map([...support].map(([key,items])=>[key,
+    items.flatMap(({x,b})=>b.observations.map(k=>({
+      x,b,o:O.get(k),r:x.results.find(r=>r.observation===k)
+    })))
+  ]));
+  function linkedPair(key,ids,step="") {
+    const rows=choices.get(key);
+    if(!rows || ids.length!==2 || ids[0]===ids[1])return null;
+    const items=ids.map(id=>rows.find(v=>v.o.id===id));
+    if(!items.every(Boolean))return null;
+    const e=edges.get(key), origin=stepNames(e).includes(step)?step:"";
+    const url=keys=>pairUrl(keys)+"?link="+key+(origin?"&step="+origin:"");
+    const example=net.path_examples.find(r=>pair(r)===key && ids.includes(r.first) && ids.includes(r.second));
+    return {key,items,rows,url,example,back:"#network/"+(origin?"path/"+origin:key),
+      title:label(e.source)+" "+arrow[e.kind]+" "+label(e.target)};
+  }
   const measures=x=>x.results.map(r=>O.get(r.observation));
   const source=x=>S.get(O.get(x.results[0].observation).source);
   const forRecords=rows=>unique(rows.map(o=>experimentByResult.get(o.id)).filter(Boolean));
@@ -39,11 +80,19 @@ const hostEvidence=(()=>{
       ${xs.length>max?`<details class="map-more"><summary>${xs.length-max} more</summary>${join(xs.slice(max),x=>compact(x))}</details>`:""}
       </section>`;
   }
-  function forEdge(e) {
+  function forEdge(e,step="") {
     const entries=support.get(pair(e))||[];
     if(!entries.length) return `<p class="ex-empty">No HOST comparison has been mapped to this link yet.
       <a href="${familyLink(nodes.get(e.source).family)}">Browse the family’s experiments</a></p>`;
-    return `<section class="ex-edge"><h3>HOST comparisons <span>${entries.length}</span></h3>${join(entries,({x,b})=>{
+    const rows=choices.get(pair(e)), example=net.path_examples.find(r=>pair(r)===pair(e));
+    // Prefer two views of the same study when available. Never pool them.
+    const other=rows.slice(1).find(v=>v.o.study===rows[0].o.study)||rows[1];
+    const ids=example?[example.first,example.second]:other?[rows[0].o.id,other.o.id]:[];
+    const link=linkedPair(pair(e),ids,step);
+    return `<section class="ex-edge"><h3>HOST comparisons <span>${entries.length}</span></h3>
+      ${link?`<a class="ex-compare" href="${esc(link.url(ids))}"><span>Compare results
+        <small>${rows.length===2?"Both results on this link":"Choose two of "+rows.length+" on this link"}</small></span>${icon("arrow")}</a>`:""}
+      ${join(entries,({x,b})=>{
       const selected=x.results.filter(r=>b.observations.includes(r.observation));
       return `<article class="ex-match" data-role="${b.fit}">
         ${chip(b.fit)} <strong>${esc(x.title)}</strong>
@@ -59,7 +108,7 @@ const hostEvidence=(()=>{
     })}</section>`;
   }
   const byGroup={
-    "Controlled":"A parallel control, paired control or assigned comparison group. Only randomized groups specify random allocation.",
+    "Controlled":"A parallel control, paired control or assigned comparison group. Randomized groups and randomized crossover studies specify random allocation.",
     "Over time":"An earlier time point is the reference. Even in a randomized study this estimate may concern a single arm.",
     "Group comparison":"Groups, sites, cell subsets or target systems differ. Their other differences can contribute to the result.",
     "Model reference":"The reference is a computed expectation. The researchers did not assign an intervention for this contrast."
@@ -107,7 +156,7 @@ const hostEvidence=(()=>{
       && (!state.system||x.system===state.system) && matching(x,state).length);
     const lit=highlights(rows.flatMap(x=>matching(x,state)));
     const counts=grouped(rows,x=>[x.family]);
-    const hits=total(rows.length,"comparison")+" · "+total(unique(rows.map(x=>source(x).id)).length,"report");
+    const hits=total(rows.length,"comparison")+" · "+total(unique(rows.map(x=>source(x).id)).length,"source record");
     const highlightsText=lit.lines.length?total(lit.lines.length,"marked link"):
       rows.length?"Related measurements only":"No marked links";
     const title=family?regions.get(family).title+" experiments":"Human experiments";
@@ -156,8 +205,9 @@ const hostEvidence=(()=>{
           ${records.length>1?join(b.observations,k=>`<a class="ex-record" href="#network/o/${k}">${esc(O.get(k).outcome)}</a>`):""}
         </article>`;
       })}
-      <h3>Publication</h3>${sourceNote(s,unique(records.map(o=>o.access)).join(" · "))}
-      ${links(all.filter(a=>a!==x && source(a)===s),"In the same report")}
+      <h3>Source record</h3>${sourceNote(s,unique(records.map(o=>o.access)).join(" · "))}
+      ${links(all.filter(a=>a!==x && source(a)===s),"From the same source")}
+      ${links(all.filter(a=>source(a)!==s && O.get(a.results[0].observation).study===records[0].study),"Same study label, other sources")}
       ${x.see_also?.length?`<h3>Related questions</h3><p class="map-note">The participants and endpoints can differ.</p>
         ${join(x.see_also,k=>`<a class="map-line" href="#network/q/${k}">${esc(Q.get(k).name)} ${icon("right")}</a>`)}`:""}
       <a class="ex-open" href="${familyLink(x.family)}">More from ${esc(regions.get(x.family).title)} ${icon("arrow")}</a>`;
@@ -171,28 +221,34 @@ const hostEvidence=(()=>{
       ${stats.standalone} stand alone and ${stats.results-stats.standalone} also appear in questions.
       Select an underlined count to open those comparisons on the map.</p>
       <div class="table-wrap ex-coverage"><table>
-        <thead><tr>${join(["Family","Comparisons","Controlled","Unclear","HOST results","Reports","Marked links"],
+        <thead><tr>${join(["Family","Comparisons","Controlled","Unclear","HOST results","Sources","Marked links"],
           name=>`<th scope="col">${name==="Comparisons"?'<span class="ex-long">Comparisons</span><span class="ex-short">All</span>':name}</th>`)}</tr></thead>
         <tbody>${join(rows,r=>{
           const f={family:r.family};
           return `<tr><th scope="row">${r.family?esc(F.get(r.family).name):"All distinct"}
-            <span class="ex-short">${r.results} results · ${r.reports} reports · ${r.marked} marked links</span></th>
+            <span class="ex-short">${r.results} results · ${r.reports} sources · ${r.marked} marked links</span></th>
             <td>${nav(r.comparisons,f)}</td><td>${nav(r.controlled,{...f,group:"Controlled"})}</td>
             <td>${nav(r.unclear,{...f,unclear:"1"})}</td><td>${r.results}</td><td>${r.reports}</td><td>${r.marked}</td></tr>`;
         })}</tbody></table></div>
       <p>Controlled includes paired and parallel controls and assigned groups. Unclear counts comparisons with a null or
       inconclusive result. They can overlap. Marked links have a varied input or measured response in that selection.
-      Reports and links can appear in several families.</p>`;
+      Source records include articles and trial registry results. Sources and links can appear in several families.</p>
+      <p>On the <a href="#network/paths">twelve reading paths</a>, ${pathEdges.filter(controlled).length} of ${pathEdges.length}
+      distinct steps have a varied input or a measured response in a controlled comparison.
+      Each path includes two results to read together.</p>`;
   }
   function csv(){
     const fields=["experiment_id","family","title","system","comparator_type","design","condition","reference",
       "result_id","direction","outcome","estimate","uncertainty","population","denominator","timing",
-      "compartment","limit","study","source_id","source_url","access","locator","source_concept","target_concept","fit","scope"];
+      "compartment","limit","study","source_id","source_url","access","locator","source_concept","target_concept","fit","scope",
+      "path_steps","path_examples"];
     const rows=all.flatMap(x=>x.links.flatMap(b=>b.observations.map(k=>{
       const o=O.get(k), r=x.results.find(v=>v.observation===k);
       return [x.id,x.family,x.title,x.system,x.group,x.design,x.change,x.reference,
         k,r.direction,o.outcome,o.estimate,o.uncertainty,o.population,o.denominator,o.window,
-        o.compartment,o.qualification,o.study,o.source,S.get(o.source).url,o.access,o.locator,b.source,b.target,b.fit,b.scope];
+        o.compartment,o.qualification,o.study,o.source,S.get(o.source).url,o.access,o.locator,b.source,b.target,b.fit,b.scope,
+        stepNames(b).join(" "),
+        net.path_examples.filter(a=>pair(a)===pair(b)&&(a.first===k||a.second===k)).map(a=>a.id).join(" ")];
     })));
     return "\uFEFF"+[fields.join(","),...rows.map(r=>r.map(csvValue).join(","))].join("\r\n");
   }
@@ -204,5 +260,6 @@ const hostEvidence=(()=>{
       termIndex(ks),...ks.map(label),...measures(x).map(o=>[o.id,o.outcome,o.study].join(" ")),
       ...x.results.map(r=>r.direction)].join(" ")));
   }
-  return {all,X,parse,query,support,links,badge,roles,note,forEdge,forTerm,forQuestion,forRecords,source,directory,detail,coverageTable,csv};
+  return {all,X,parse,query,support,links,badge,roles,note,forEdge,forTerm,forQuestion,forRecords,source,directory,detail,
+    coverageTable,csv,linkedPair,chip,direction,arrow,controlled,stepLabel,stepBadge,exampleLink,pathEdges,stepNames};
 })();

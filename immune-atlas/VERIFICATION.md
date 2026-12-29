@@ -1,6 +1,6 @@
 # IKHIS · Evidence review
 
-**Research draft · 2026-12-29 · v0.4.0**
+**Research draft · 2026-12-29 · v0.5.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -9,6 +9,8 @@ Selected human studies. Independent clinical review is pending. This edition is 
 The [v0.2.0 baseline](data/evidence_baseline.json) fixes the original observations, highlighted comparisons and correction notices at commit `527ec5e3a28338a1ba3d51426d575810016cf2a6`. New results cannot replace an earlier estimate in these counts.
 
 Of 245 observations previously supported by abstracts alone, 75 were checked in an article or author manuscript and 153 have additional material. Abstracts alone support the other 17.
+
+**Abstract-only results outside this baseline** · [Increase in regulatory cells as a percentage of CD4 cells](EVIDENCE.md#df-il2-share)
 
 Additional material includes individual tables, excerpts, registry results, author theses, meeting reports, regulatory assessments, reviews and plain language summaries. An author’s summary can check internal consistency. It supplies no independent replication. The linked record identifies what each source supports. Some exact estimates or intervals in this group appear only in the abstract. A denominator or baseline table alone cannot confirm an effect. These categories describe access. Study design, precision, potential bias and clinical relevance still require judgment.
 

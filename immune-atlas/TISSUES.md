@@ -1,6 +1,6 @@
 # IKHIS · Cells and tissues
 
-**Research draft · 2026-12-29 · v0.4.0**
+**Research draft · 2026-12-29 · v0.5.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -271,47 +271,49 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar space](DICTIONARY.md#site.alveoli) | 2 | 2 | 2 |
-| [Bone marrow](DICTIONARY.md#site.marrow) | 26 | 0 | 4 |
-| [Bronchial mucosa](DICTIONARY.md#site.bronchial) | 15 | 0 | 0 |
+| [Bone marrow](DICTIONARY.md#site.marrow) | 27 | 0 | 4 |
+| [Bronchial mucosa](DICTIONARY.md#site.bronchial) | 26 | 0 | 0 |
+| [Bronchial reticular basement membrane](DICTIONARY.md#site.airway-matrix) | 3 | 0 | 0 |
 | [Cerebrospinal fluid](DICTIONARY.md#site.csf) | 4 | 3 | 0 |
-| [Colon](DICTIONARY.md#site.colon) | 8 | 1 | 2 |
+| [Colon](DICTIONARY.md#site.colon) | 10 | 1 | 2 |
 | [Decidua](DICTIONARY.md#site.decidua) | 1 | 0 | 3 |
 | [Dermis](DICTIONARY.md#site.dermis) | 5 | 0 | 1 |
 | [Draining lymph node](DICTIONARY.md#site.node) | 16 | 0 | 4 |
-| [Epidermis](DICTIONARY.md#site.epidermis) | 20 | 0 | 1 |
+| [Epidermis](DICTIONARY.md#site.epidermis) | 26 | 0 | 1 |
 | [Femoral head marrow](DICTIONARY.md#site.femur) | 0 | 0 | 1 |
-| [Germinal center](DICTIONARY.md#site.gc) | 17 | 1 | 11 |
+| [Germinal center](DICTIONARY.md#site.gc) | 21 | 1 | 11 |
 | [Human milk](DICTIONARY.md#site.milk) | 2 | 1 | 0 |
 | [Intestinal crypt](DICTIONARY.md#site.crypt) | 0 | 0 | 1 |
 | [Intestinal mucosa](DICTIONARY.md#site.intestine) | 20 | 19 | 12 |
 | [Jejunum](DICTIONARY.md#site.jejunum) | 0 | 0 | 3 |
 | [Kidney](DICTIONARY.md#site.kidney) | 3 | 6 | 0 |
 | [Liver](DICTIONARY.md#site.liver) | 2 | 2 | 4 |
-| [Lung](DICTIONARY.md#site.lung) | 8 | 11 | 4 |
+| [Lung](DICTIONARY.md#site.lung) | 15 | 11 | 4 |
 | [Lymph node](DICTIONARY.md#site.lymph-node) | 2 | 1 | 3 |
 | [Lymphatic vessel](DICTIONARY.md#site.lymphatic) | 4 | 0 | 0 |
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
-| [Motile airway cilia](DICTIONARY.md#site.cilia) | 4 | 0 | 1 |
-| [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 7 | 0 | 3 |
+| [Motile airway cilia](DICTIONARY.md#site.cilia) | 9 | 0 | 1 |
+| [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 15 | 0 | 3 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 13 | 14 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 285 | 34 | 35 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 318 | 34 | 35 |
+| [Phagosome](DICTIONARY.md#site.phagosome) | 1 | 0 | 0 |
 | [Placenta](DICTIONARY.md#site.placenta) | 7 | 0 | 1 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
-| [Respiratory tract](DICTIONARY.md#site.airway) | 21 | 78 | 9 |
+| [Respiratory tract](DICTIONARY.md#site.airway) | 38 | 78 | 9 |
 | [Saliva](DICTIONARY.md#site.saliva) | 6 | 1 | 0 |
-| [Skin](DICTIONARY.md#site.skin) | 84 | 29 | 11 |
+| [Skin](DICTIONARY.md#site.skin) | 97 | 29 | 11 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 1 | 1 | 2 |
-| [Spleen](DICTIONARY.md#site.spleen) | 11 | 13 | 9 |
+| [Spleen](DICTIONARY.md#site.spleen) | 15 | 13 | 9 |
 | [Splenic marginal zone](DICTIONARY.md#site.splenic-marginal) | 1 | 0 | 1 |
 | [Splenic red pulp](DICTIONARY.md#site.red-pulp) | 0 | 0 | 1 |
-| [Synovial membrane of a joint](DICTIONARY.md#site.synovium) | 7 | 0 | 0 |
+| [Synovial membrane of a joint](DICTIONARY.md#site.synovium) | 10 | 0 | 0 |
 | [Tendon sheath](DICTIONARY.md#site.tendon-sheath) | 3 | 0 | 0 |
 | [Thymic cortex](DICTIONARY.md#site.thymic-cortex) | 0 | 0 | 2 |
 | [Thymic medulla](DICTIONARY.md#site.thymic-medulla) | 0 | 0 | 2 |
 | [Thymus](DICTIONARY.md#site.thymus) | 9 | 6 | 3 |
-| [Tonsil](DICTIONARY.md#site.tonsil) | 6 | 2 | 7 |
-| [Umbilical cord blood](DICTIONARY.md#site.cord) | 7 | 7 | 0 |
-| [Wound edge](DICTIONARY.md#site.edge) | 1 | 0 | 0 |
+| [Tonsil](DICTIONARY.md#site.tonsil) | 16 | 2 | 7 |
+| [Umbilical cord blood](DICTIONARY.md#site.cord) | 10 | 7 | 0 |
+| [Wound edge](DICTIONARY.md#site.edge) | 2 | 0 | 0 |
 
 <a id="cells"></a>
 ## All cell types
@@ -321,57 +323,58 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar macrophage](DICTIONARY.md#cell.alveolar) | 2 | 2 | 2 |
-| [Antibody-secreting cell](DICTIONARY.md#cell.asc) | 7 | 0 | 0 |
-| [B cell](DICTIONARY.md#cell.b) | 65 | 2 | 11 |
+| [Antibody-secreting cell](DICTIONARY.md#cell.asc) | 13 | 0 | 0 |
+| [B cell](DICTIONARY.md#cell.b) | 78 | 2 | 11 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR natural killer cell](DICTIONARY.md#cell.carnk) | 8 | 3 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 7 | 0 |
-| [CD4 T cell](DICTIONARY.md#cell.cd4) | 79 | 11 | 10 |
-| [CD8 T cell](DICTIONARY.md#cell.cd8) | 25 | 4 | 5 |
+| [CD4 T cell](DICTIONARY.md#cell.cd4) | 88 | 11 | 10 |
+| [CD8 T cell](DICTIONARY.md#cell.cd8) | 34 | 4 | 5 |
 | [Central memory T cell](DICTIONARY.md#cell.tcm) | 2 | 1 | 0 |
 | [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 4 | 0 | 0 |
-| [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) | 6 | 1 | 0 |
+| [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) | 12 | 1 | 0 |
 | [Decidual natural killer cell](DICTIONARY.md#cell.dnk) | 1 | 0 | 3 |
-| [Dendritic cell](DICTIONARY.md#cell.dc) | 17 | 1 | 3 |
+| [Dendritic cell](DICTIONARY.md#cell.dc) | 21 | 1 | 3 |
 | [Effector memory T cell](DICTIONARY.md#cell.tem) | 3 | 0 | 1 |
-| [Endothelial cell](DICTIONARY.md#cell.endothelium) | 5 | 0 | 0 |
-| [Eosinophil](DICTIONARY.md#cell.eosinophil) | 10 | 1 | 0 |
-| [Epithelial cell](DICTIONARY.md#cell.epithelium) | 16 | 0 | 3 |
-| [Fibroblast](DICTIONARY.md#cell.fibroblast) | 7 | 0 | 0 |
+| [Endothelial cell](DICTIONARY.md#cell.endothelium) | 12 | 0 | 0 |
+| [Eosinophil](DICTIONARY.md#cell.eosinophil) | 19 | 1 | 0 |
+| [Epithelial cell](DICTIONARY.md#cell.epithelium) | 21 | 0 | 3 |
+| [Fibroblast](DICTIONARY.md#cell.fibroblast) | 11 | 0 | 0 |
 | [Follicular dendritic cell](DICTIONARY.md#cell.fdc) | 0 | 0 | 1 |
 | [Follicular helper T cell](DICTIONARY.md#cell.tfh) | 9 | 0 | 7 |
 | [Follicular regulatory T cell](DICTIONARY.md#cell.tfr) | 1 | 0 | 1 |
 | [Gamma delta T cell](DICTIONARY.md#cell.gd) | 0 | 0 | 1 |
+| [Germinal center B cell](DICTIONARY.md#cell.gc-b) | 9 | 0 | 0 |
 | [Goblet cell](DICTIONARY.md#cell.goblet) | 0 | 0 | 1 |
-| [Hematopoietic stem and progenitor cells](DICTIONARY.md#cell.hspc) | 3 | 0 | 1 |
+| [Hematopoietic stem and progenitor cells](DICTIONARY.md#cell.hspc) | 11 | 0 | 1 |
 | [Innate lymphoid cell](DICTIONARY.md#cell.ilc) | 0 | 0 | 1 |
-| [Keratinocyte](DICTIONARY.md#cell.keratinocyte) | 7 | 0 | 1 |
+| [Keratinocyte](DICTIONARY.md#cell.keratinocyte) | 9 | 0 | 1 |
 | [Kupffer cell](DICTIONARY.md#cell.kupffer) | 0 | 0 | 2 |
 | [Langerhans cell](DICTIONARY.md#cell.langerhans) | 3 | 0 | 2 |
 | [Long-lived plasma cell](DICTIONARY.md#cell.llpc) | 1 | 0 | 0 |
-| [Macrophage](DICTIONARY.md#cell.macrophage) | 19 | 2 | 2 |
+| [Macrophage](DICTIONARY.md#cell.macrophage) | 20 | 2 | 2 |
 | [Marginal zone B cell](DICTIONARY.md#cell.mzb) | 1 | 0 | 1 |
 | [Mast cell](DICTIONARY.md#cell.mast) | 6 | 1 | 0 |
 | [Melanocyte](DICTIONARY.md#cell.melanocyte) | 1 | 0 | 0 |
-| [Memory B cell](DICTIONARY.md#cell.memory-b) | 29 | 6 | 8 |
+| [Memory B cell](DICTIONARY.md#cell.memory-b) | 41 | 6 | 8 |
 | [Memory T cell](DICTIONARY.md#cell.memory-t) | 0 | 0 | 2 |
-| [Monocyte](DICTIONARY.md#cell.monocyte) | 24 | 4 | 5 |
-| [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 2 | 0 | 2 |
+| [Monocyte](DICTIONARY.md#cell.monocyte) | 26 | 4 | 5 |
+| [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 5 | 0 | 2 |
 | [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) | 1 | 1 | 1 |
-| [Naive B cell](DICTIONARY.md#cell.naive-b) | 9 | 0 | 0 |
-| [Naive T cell](DICTIONARY.md#cell.naive) | 12 | 0 | 2 |
-| [Natural killer cell](DICTIONARY.md#cell.nk) | 37 | 6 | 3 |
-| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 72 | 14 | 6 |
+| [Naive B cell](DICTIONARY.md#cell.naive-b) | 14 | 0 | 0 |
+| [Naive T cell](DICTIONARY.md#cell.naive) | 14 | 0 | 2 |
+| [Natural killer cell](DICTIONARY.md#cell.nk) | 38 | 6 | 3 |
+| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 86 | 14 | 6 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
-| [Phagocyte](DICTIONARY.md#cell.phagocyte) | 7 | 0 | 0 |
-| [Plasma cell](DICTIONARY.md#cell.plasma) | 12 | 0 | 4 |
-| [Plasmablast](DICTIONARY.md#cell.plasmablast) | 14 | 0 | 1 |
+| [Phagocyte](DICTIONARY.md#cell.phagocyte) | 11 | 0 | 0 |
+| [Plasma cell](DICTIONARY.md#cell.plasma) | 17 | 0 | 4 |
+| [Plasmablast](DICTIONARY.md#cell.plasmablast) | 15 | 0 | 1 |
 | [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) | 4 | 0 | 4 |
-| [Professional antigen-presenting cell](DICTIONARY.md#cell.apc) | 1 | 0 | 0 |
-| [Red blood cell](DICTIONARY.md#cell.red) | 20 | 0 | 0 |
-| [Regulatory T cell](DICTIONARY.md#cell.treg) | 13 | 7 | 7 |
+| [Professional antigen-presenting cell](DICTIONARY.md#cell.apc) | 3 | 0 | 0 |
+| [Red blood cell](DICTIONARY.md#cell.red) | 24 | 0 | 0 |
+| [Regulatory T cell](DICTIONARY.md#cell.treg) | 17 | 7 | 7 |
 | [Stromal cell](DICTIONARY.md#cell.stromal) | 5 | 0 | 2 |
-| [T cell](DICTIONARY.md#cell.t) | 31 | 2 | 8 |
+| [T cell](DICTIONARY.md#cell.t) | 33 | 2 | 8 |
 | [Thymic epithelial cell](DICTIONARY.md#cell.tec) | 0 | 0 | 1 |
 | [Thymocyte](DICTIONARY.md#cell.thymocyte) | 0 | 0 | 1 |
 | [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) | 5 | 0 | 3 |

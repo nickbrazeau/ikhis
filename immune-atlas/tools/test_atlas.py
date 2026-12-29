@@ -42,7 +42,7 @@ class AtlasTests(unittest.TestCase):
         measured = {r["observation"] for x in comparisons for r in x["results"]}
         questions = {k for q in self.entries.values() for k in q["observations"]}
         self.assertEqual(measured | questions, self.obs.keys())
-        self.assertEqual((len(measured - questions), len(measured & questions)), (90, 25))
+        self.assertEqual((len(measured - questions), len(measured & questions)), (210, 40))
         self.assertEqual({self.obs[k]["arm"] for k in measured - questions}, {"HOST"})
         for f in self.data["families"]:
             k = f["id"]
@@ -54,13 +54,57 @@ class AtlasTests(unittest.TestCase):
     def test_experimental_coverage_uses_unique_reports_and_measured_links(self):
         rows = self.data["experiment_coverage"]
         self.assertEqual([row["family"] for row in rows[:-1]], [f["id"] for f in self.data["families"]])
-        self.assertEqual(rows[-1], dict(family="", comparisons=81, controlled=60, unclear=12,
-                                        results=115, standalone=90, reports=59, marked=106))
+        self.assertEqual(rows[-1], dict(family="", comparisons=165, controlled=123, unclear=39,
+                                        results=250, standalone=210, reports=105, marked=205))
         self.assertGreater(sum(r["reports"] for r in rows[:-1]), rows[-1]["reports"])
         self.assertGreater(sum(r["marked"] for r in rows[:-1]), rows[-1]["marked"])
-        self.assertIn("| All distinct | 81 | 60 | 12 | 115 | 59 | 106 |", self.markdown["COVERAGE.md"])
+        self.assertIn("| All distinct | 165 | 123 | 39 | 250 | 105 | 205 |", self.markdown["COVERAGE.md"])
         self.assertIn("zero frequencies", self.obs["booster-memory-b"]["uncertainty"])
         self.assertIn("single activation condition", self.obs["ipex-suppression"]["qualification"])
+
+    def test_path_pairs_have_exact_result_and_step_addresses(self):
+        guide = self.markdown["EXPERIMENTS.md"]
+        net = self.data["network"]
+        for r in build.experiments.path_readings(net):
+            url = (f"index.html#compare/{r['first']},{r['second']}?link={r['source']}~{r['target']}"
+                   f"&step={r['id']}/{r['step']}")
+            self.assertIn(f"[{build.md(r['question'])}]({url}) | {build.md(r['reading'])}", guide)
+        self.assertIn("33 of 38 distinct steps", self.markdown["COVERAGE.md"])
+        self.assertIn("105 source records", guide)
+
+    def test_host_examples_keep_the_analysis_population_and_readout_distinct(self):
+        assigned, treated = (self.obs[k] for k in ("cord-expanded-anc", "cord-expanded-treated"))
+        self.assertEqual(assigned["study"], treated["study"])
+        self.assertNotEqual(assigned["source"], treated["source"])
+        self.assertIn("62 vs 63 assigned", assigned["denominator"])
+        self.assertIn("52 omidubicel and 56 standard", treated["denominator"])
+        self.assertIn("48 versus 48", self.obs["arterial-3m-il6"]["denominator"])
+        self.assertIn("13 versus 14", self.obs["arterial-12m-il6"]["denominator"])
+        self.assertIn("13 clonal lineages from two participants", self.obs["node-all-lineages"]["denominator"])
+        self.assertIn("0.2123", self.obs["node-all-lineages"]["uncertainty"])
+        self.assertIn("Two of three", self.obs["mart-perforin"]["denominator"])
+        self.assertIn("Three healthy donors", self.obs["mart-damage"]["denominator"])
+        for k in ("foot-division", "foot-closure"):
+            self.assertIn("One selected fibroblast strain", self.obs[k]["denominator"])
+        self.assertEqual(self.obs["df-il2-share"]["study"], self.obs["df-il2-count"]["study"])
+        self.assertNotEqual(self.obs["df-il2-share"]["role"], self.obs["df-il2-count"]["role"])
+
+    def test_experimental_examples_preserve_shared_groups_and_subset_denominators(self):
+        o = self.obs
+        self.assertEqual(o["menc-crm-tt"]["study"], o["menc-tt-control"]["study"])
+        self.assertIn("57 versus 34 children", o["menc-crm-tt"]["denominator"])
+        self.assertIn("34 versus 21 children", o["menc-tt-control"]["denominator"])
+        self.assertIn("Six adults", o["flu-clone-count"]["denominator"])
+        self.assertEqual(self.data["plots"]["flu-clone-count"]["values"], ["27", "12", "5", "3", "3", "2"])
+        self.assertIn("1.05%", o["flu-largest"]["estimate"])
+        self.assertIn("0.78%", o["flu-largest"]["estimate"])
+        self.assertIn("cells assigned to expanding clones", o["flu-clone-states"]["denominator"])
+        self.assertEqual(o["fhl-lysis"]["study"], o["fhl-granules"]["study"])
+        self.assertIn("24 controls", o["fhl-lysis"]["denominator"])
+        self.assertIn("four healthy controls", o["fhl-granules"]["denominator"])
+        self.assertIn("Control SD 1.15", o["fhl-granules"]["uncertainty"])
+        self.assertIn("46 older and 20", o["priming-age"]["denominator"])
+        self.assertIn("representative panel", o["priming-subsets"]["denominator"])
 
     def test_experiment_guide_traces_every_result_to_its_source_and_map(self):
         guide = self.markdown["EXPERIMENTS.md"]
@@ -611,8 +655,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_external_concepts_are_qualified(self):
         mapped = [t for t in self.terms.values() if t["mappings"]]
-        self.assertEqual(len(mapped), 410)
-        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 514)
+        self.assertEqual(len(mapped), 423)
+        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 535)
         for term in self.terms.values():
             if term["type"] in ("cell or cell state", "tissue or compartment"):
                 self.assertTrue(term["mappings"])
@@ -670,9 +714,13 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(len(review["pairs"]), 14)
         self.assertEqual(sum(len(r["original"]) for r in review["pairs"]), 22)
         self.assertEqual(Counter(review["records"].values()), review["counts"])
+        # Keep additions separate from the frozen review population and account for both.
+        abstracts = {k for k, o in self.obs.items() if o["access"] == "Abstract"}
         self.assertEqual({k for k, grade in review["records"].items() if grade == "abstract"},
-                         {k for k, o in self.obs.items() if o["access"] == "Abstract"})
+                         abstracts & review["records"].keys())
+        self.assertEqual(abstracts - review["records"].keys(), {"df-il2-share"})
         text = self.markdown["VERIFICATION.md"]
+        self.assertIn("(EVIDENCE.md#df-il2-share)", text)
         for source, ids in prior["abstracts"].items():
             for k in ids:
                 self.assertEqual(self.obs[k]["source"], source)
@@ -1672,13 +1720,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 2063, 924, 1194))
+                         (286, 2183, 962, 1230))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 1002, "PATHOGEN": 933, "CONTEXT": 128})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 8)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 17)
-        self.assertEqual(len(self.data["registrations"]), 278)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 353)
+                         {"HOST": 1122, "PATHOGEN": 933, "CONTEXT": 128})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 9)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 18)
+        self.assertEqual(len(self.data["registrations"]), 289)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 364)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):

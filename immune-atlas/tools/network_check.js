@@ -68,6 +68,13 @@ async function checkNetwork(){
   check(vb()===whole,"fit to sheet");
   jump("guide");
   jump("paths");
+  const bindings=net.experiments.flatMap(x=>x.links.map(b=>({x,b})));
+  const stepNames=b=>net.paths.flatMap(p=>p.points.flatMap((k,i)=>k===b.target && i>0 &&
+    p.points[i-1]===b.source?[p.id+"/"+i]:[]));
+  const control=matches=>["Input varied","Response measured"].find(role=>
+    matches.some(({x,b})=>x.group==="Controlled" && b.fit===role))||"";
+  const gaps=net.links.filter(e=>stepNames(e).length && !control(bindings.filter(({b})=>edgeId(e)===edgeId(b))));
+  for(const e of gaps)check(by("details a[href='#network/"+edgeId(e)+"']"),"missing step without control "+edgeId(e));
   for(const r of net.regions) {
     jump(r.id);
     jump("region/"+r.id);
@@ -77,6 +84,17 @@ async function checkNetwork(){
     jump(key);
     check(by("#map-reading").textContent.includes(p.reading),"path reading "+r.id);
     contains(".map-local [data-target]",p.points,"path "+r.id);
+    const row=net.path_examples.find(a=>a.id===p.id), example=by(".ex-example");
+    const keyPair=row.first+","+row.second+"?link="+edgeId(row)+"&step="+stepNames(row).find(k=>k.startsWith(p.id+"/"));
+    check(example.hash==="#compare/"+keyPair && example.textContent.includes(row.question),"path example "+r.id);
+    check(all(".map-local .step-status").length===p.points.length-1,"missing step controls "+p.id);
+    for(let i=1;i<p.points.length;i++){
+      const k=p.points[i-1]+"~"+p.points[i], matches=bindings.filter(({b})=>edgeId(b)===k);
+      const label=control(matches)?"With control":!matches.length?"No comparison":
+        matches.every(({b})=>b.fit==="Related readout")?"Related only":"Other design";
+      check(by(".map-local [data-target='"+k+"'] .step-status")?.textContent.trim()===label,
+        "wrong control on "+p.id+" step "+i);
+    }
     check(by("#map-copy a[href='#network/q/"+r.example+"']"),"path question "+r.id);
     toggle();
     check(!local() && all(".m-edge.lit").length===p.points.length-1,"path on map "+r.id);
@@ -156,6 +174,15 @@ async function checkNetwork(){
     jump(id);
     const matches=tests.flatMap(x=>x.links.filter(b=>edgeId(b)===id).map(b=>({x,b})));
     check(all(".ex-match").length===matches.length,"wrong comparison count "+id);
+    const exact=matches.flatMap(({b})=>b.observations), compare=by(".ex-compare");
+    check(Boolean(compare)===(exact.length>=2),"wrong comparison availability "+id);
+    if(compare){
+      const [parts,query]=compare.hash.slice(9).split("?");
+      const k=new URLSearchParams(query).get("link");
+      check(k===id,"wrong comparison link "+id);
+      const pair=hostEvidence.linkedPair(k,parts.split(","));
+      same(pair.rows.map(v=>v.o.id),exact,"result options "+id);
+    }
     for(const {x,b} of matches){
       const card=by(".ex-open[href='#network/experiment/"+x.id+"']")?.closest(".ex-match");
       check(card && card.dataset.role===b.fit && card.textContent.includes(b.scope),"wrong scope "+id+" "+x.id);
@@ -214,7 +241,7 @@ async function checkNetwork(){
   jump("da.cqtl");
   check(!all(".m-node.lit").length && by("#map-copy").textContent.includes("no study result"),"unused term");
   for(const hash of links){
-    const [prefix,key]=hash.slice(1).split("/");
+    const [prefix,key]=hash.slice(1).split("?")[0].split("/");
     if(prefix==="network")check(immuneMap.valid(hash.slice(9)),"dead map link "+hash);
     else if(prefix==="compare")check(key.split(",").every(k=>O.has(k)),"bad comparison "+hash);
     else if(key)check(({q:Q,o:O,term:T,source:S,family:F,followup:Followup})[prefix]?.has(key),"dead reader link "+hash);
@@ -243,9 +270,10 @@ async function checkNetwork(){
     });
   }
   const relations=rowsOf(csv);
-  const bindings=tests.flatMap(x=>x.links.map(b=>({x,b})));
   for(const row of relations){
     const here=bindings.filter(({b})=>b.source===row.source_id&&b.target===row.target_id);
+    check(row.controlled_role===control(here),"wrong controlled role "+row.source_id);
+    check(row.path_steps===stepNames({source:row.source_id,target:row.target_id}).join(" "),"wrong path metadata");
     for(const fit of ["Input varied","Response measured","Related readout"]){
       const field=fit.toLowerCase().replace(" ","_");
       same(row[field].split(" ").filter(Boolean),here.filter(t=>t.b.fit===fit).map(t=>t.x.id),"relationship CSV "+fit);
@@ -256,6 +284,9 @@ async function checkNetwork(){
   check(associations.length===expected.length,"wrong number of experiment exports");
   associations.forEach((row,i)=>{
     const {x,b,id}=expected[i], o=O.get(id);
+    const examples=net.path_examples.filter(r=>edgeId(r)===edgeId(b) && [r.first,r.second].includes(id));
+    check(row.path_steps===stepNames(b).join(" ") && row.path_examples===examples.map(r=>r.id).join(" "),
+      "wrong path example "+id);
     check(row.experiment_id===x.id && row.result_id===id && row.fit===b.fit && row.scope===b.scope &&
       row.condition===x.change && row.reference===x.reference && row.source_id===o.source &&
       row.source_concept===b.source && row.target_concept===b.target && row.locator===o.locator &&

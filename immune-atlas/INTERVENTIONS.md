@@ -1,12 +1,12 @@
 # IKHIS · Treatments, vaccines and other interventions
 
-**Research draft · 2026-12-29 · v0.4.0**
+**Research draft · 2026-12-29 · v0.5.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 153 interventions. 135 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 155 interventions. 135 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -27,7 +27,7 @@ The atlas has named entries matching **42 of 234 agents** in [IDSA 2026, Part 1,
 
 ## Find an intervention
 
-- **Signals between cells** — [Adalimumab](#tx-drug.adalimumab) · [Anakinra](#tx-drug.anakinra) · [Anti-TNF therapy](#tx-pt.anti-tnf-therapy) · [Belimumab](#tx-drug.belimumab) · [Bimekizumab](#tx-drug.bimekizumab) · [Canakinumab](#tx-drug.canakinumab) · [Dupilumab (anti-IL-4 receptor α)](#tx-pt.dupilumab) · [Emapalumab](#tx-drug.emapalumab) · [Etanercept](#tx-drug.etanercept) · [Infliximab](#tx-drug.infliximab) · [Interferon beta-1a](#tx-drug.ifnb1a) · [Interferon gamma blockade](#tx-pt.interferon-gamma-blockade) · [Interferon gamma therapy](#tx-drug.ifng) · [Interleukin-2 as a treatment](#tx-drug.il2) · [Secukinumab](#tx-drug.secukinumab) · [Targeted immunomodulatory drug](#tx-pt.targeted-immunomodulator) · [Tezepelumab](#tx-drug.tezepelumab) · [Tocilizumab](#tx-drug.tocilizumab) · [Tralokinumab (anti-IL-13)](#tx-pt.tralokinumab) · [Ustekinumab (anti-IL-12/23)](#tx-pt.ustekinumab)
+- **Signals between cells** — [Adalimumab](#tx-drug.adalimumab) · [Anakinra](#tx-drug.anakinra) · [Anti-TNF therapy](#tx-pt.anti-tnf-therapy) · [Belimumab](#tx-drug.belimumab) · [Bimekizumab](#tx-drug.bimekizumab) · [Canakinumab](#tx-drug.canakinumab) · [Dupilumab (anti-IL-4 receptor α)](#tx-pt.dupilumab) · [Emapalumab](#tx-drug.emapalumab) · [Etanercept](#tx-drug.etanercept) · [Infliximab](#tx-drug.infliximab) · [Interferon beta-1a](#tx-drug.ifnb1a) · [Interferon gamma blockade](#tx-pt.interferon-gamma-blockade) · [Interferon gamma therapy](#tx-drug.ifng) · [Interleukin-2 as a treatment](#tx-drug.il2) · [Secukinumab](#tx-drug.secukinumab) · [Targeted immunomodulatory drug](#tx-pt.targeted-immunomodulator) · [Tezepelumab](#tx-drug.tezepelumab) · [Tocilizumab](#tx-drug.tocilizumab) · [Tralokinumab (anti-IL-13)](#tx-pt.tralokinumab) · [Ustekinumab (anti-IL-12/23)](#tx-pt.ustekinumab) · [Mepolizumab](#tx-pt.mepolizumab) · [Selnoflast](#tx-pt.selnoflast)
 - **Cell activation, numbers and movement** — [Abatacept](#tx-drug.abatacept) · [Alemtuzumab](#tx-drug.alemtuzumab) · [Barzolvolimab](#tx-drug.barzolvolimab) · [Belatacept](#tx-drug.belatacept) · [Daratumumab](#tx-drug.daratumumab) · [Elotuzumab](#tx-drug.elotuzumab) · [Fingolimod](#tx-drug.fingolimod) · [Immune checkpoint inhibitor therapy](#tx-pt.checkpoint) · [Ipilimumab](#tx-drug.ipilimumab) · [Isatuximab](#tx-drug.isatuximab) · [Litifilimab](#tx-drug.litifilimab) · [Mavorixafor (CXCR4 antagonist)](#tx-pt.mavorixafor) · [Nivolumab](#tx-drug.nivolumab) · [Ocrelizumab](#tx-drug.ocrelizumab) · [Plerixafor](#tx-drug.plerixafor) · [Rituximab](#tx-drug.rituximab) · [Vedolizumab (anti-α4β7 integrin)](#tx-pt.vedolizumab)
 - **Drugs acting within cells** — [Abrocitinib](#tx-drug.abrocitinib) · [Acalabrutinib](#tx-drug.acalabrutinib) · [Azacitidine](#tx-drug.azacitidine) · [Baricitinib](#tx-drug.baricitinib) · [Ciclosporin](#tx-drug.ciclosporin) · [Conventional systemic immunosuppressant](#tx-pt.conventional-systemic-immunosuppressant) · [Everolimus](#tx-drug.everolimus) · [Hydroxyurea](#tx-drug.hydroxyurea) · [Ibrutinib](#tx-drug.ibrutinib) · [Janus kinase inhibitor](#tx-pt.jak-inhibitor) · [Lenalidomide](#tx-drug.lenalidomide) · [Methotrexate treatment](#tx-pt.methotrexate) · [Mycophenolate mofetil](#tx-drug.mmf) · [Mycophenolic acid](#tx-drug.mpa) · [Oral ruxolitinib](#tx-drug.ruxolitinib) · [Sirolimus](#tx-drug.sirolimus) · [Tacrolimus](#tx-drug.tacrolimus) · [Tofacitinib](#tx-drug.tofacitinib) · [Upadacitinib](#tx-drug.upadacitinib) · [Venetoclax](#tx-drug.venetoclax)
 - **Steroids and skin treatments** — [Dexamethasone](#tx-drug.dexamethasone) · [Methylprednisolone](#tx-drug.methylprednisolone) · [Prednisone](#tx-drug.prednisone) · [Systemic glucocorticoid therapy](#tx-pt.systemic-steroid) · [Topical corticosteroid](#tx-pt.topical-corticosteroid) · [Topical pimecrolimus](#tx-pt.pimecrolimus) · [Topical ruxolitinib](#tx-drug.rux-cream)
@@ -55,7 +55,7 @@ In ulcerative colitis, the trial measured biopsy remission and recorded one seri
 - Population · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 - IDSA · Supplementary Table 2, row 60 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.adalimumab) · 21 HOST · 9 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.adalimumab) · 22 HOST · 9 PATHOGEN · 0 context
 
 <a id="tx-drug.anakinra"></a>
 ### Anakinra
@@ -124,7 +124,7 @@ The trial randomized initial responders to continue or withdraw therapy. The saf
 - Population · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 - IDSA · Supplementary Table 2, row 15 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.canakinumab) · 7 HOST · 14 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.canakinumab) · 11 HOST · 14 PATHOGEN · 0 context
 
 <a id="tx-pt.dupilumab"></a>
 ### Dupilumab (anti-IL-4 receptor α)
@@ -232,7 +232,7 @@ The added treatment raised average CD4 counts. The trial found no clear improvem
   - Adults living with HIV in ESPRIT, median baseline CD4 count 457 cells/µL · Interleukin-2 plus antiretroviral therapy vs antiretroviral therapy alone
 - Population · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
 
-[All indexed observations](DICTIONARY.md#drug.il2) · 9 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.il2) · 11 HOST · 4 PATHOGEN · 0 context
 
 <a id="tx-drug.secukinumab"></a>
 ### Secukinumab
@@ -315,6 +315,28 @@ This active comparison in Crohn’s disease recorded few serious infections. Rem
 - IDSA · Supplementary Table 2, row 37 (ingredient name)
 
 [All indexed observations](DICTIONARY.md#pt.ustekinumab) · 7 HOST · 5 PATHOGEN · 0 context
+
+<a id="tx-pt.mepolizumab"></a>
+### Mepolizumab
+
+A randomized comparison in mild asthma measured cell numbers. A second report used biopsies from the same study. A separate challenge study followed selected responders.
+
+- **HOST** · Direct comparison · [Airway tissue eosinophils](EVIDENCE.md#il5-airway) · FLOOD-PAGE-MILD
+  - Participants with mild asthma in a 20-week trial · Mepolizumab versus placebo, comparing change from baseline
+- **PATHOGEN** · No directly indexed observation in this edition.
+
+[All indexed observations](DICTIONARY.md#pt.mepolizumab) · 12 HOST · 0 PATHOGEN · 0 context
+
+<a id="tx-pt.selnoflast"></a>
+### Selnoflast
+
+An exploratory comparison in ulcerative colitis assessed the response in stimulated blood, plasma markers and tissue. These measurements cannot establish clinical efficacy.
+
+- **HOST** · Direct comparison · [IL-1β release in a whole-blood assay](EVIDENCE.md#selno-blood) · ISRCTN16847938
+  - Adults with moderate to severe active ulcerative colitis at a single German center · Change during selnoflast versus placebo, each relative to its own baseline
+- **PATHOGEN** · No directly indexed observation in this edition.
+
+[All indexed observations](DICTIONARY.md#pt.selnoflast) · 5 HOST · 0 PATHOGEN · 0 context
 
 
 ## Cell activation, numbers and movement
@@ -852,7 +874,7 @@ The biomarker analysis used a subset of hospitalized patients. Its day-seven fin
   - Hospitalized patients in Brazil with suspected COVID-19. Infection confirmed by molecular testing in 81.3% of the analysis population. · Methylprednisolone versus placebo
 - Population · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
-[All indexed observations](DICTIONARY.md#drug.methylprednisolone) · 5 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.methylprednisolone) · 7 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-drug.prednisone"></a>
 ### Prednisone
@@ -1191,7 +1213,7 @@ The assigned groups yielded different numbers of testable skin samples. The proc
   - Adults with resected stage IIIB or IIIC melanoma in MIND-DC · Dendritic cell therapy versus placebo after surgery
 - Population · [Cellular immunotherapy for melanoma and prostate cancer](SETTINGS.md#cell-product)
 
-[All indexed observations](DICTIONARY.md#pt.dc-immunotherapy) · 7 HOST · 1 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.dc-immunotherapy) · 9 HOST · 1 PATHOGEN · 0 context
 
 <a id="tx-pt.marne-cel"></a>
 ### Marnetegragene autotemcel
@@ -1519,7 +1541,7 @@ The trial in adults with HIV distinguished responses to individual vaccine compo
   - Adults living with HIV in the Johannesburg vaccine trial · Inactivated influenza vaccine vs saline
 - Population · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
-[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 66 HOST · 30 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 69 HOST · 30 PATHOGEN · 1 context
 
 
 ## Vaccines against bacterial disease
@@ -1587,7 +1609,7 @@ A study of recall measured children after priming. The surveillance series began
   - People with laboratory-confirmed group C meningococcal disease in England and Wales who were eligible for vaccination · Vaccination status among confirmed cases
 - Population · [Longer observation after vaccination](SETTINGS.md#vaccine-time)
 
-[All indexed observations](DICTIONARY.md#pt.menc) · 2 HOST · 1 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.menc) · 6 HOST · 1 PATHOGEN · 1 context
 
 <a id="tx-pt.meningococcal"></a>
 ### Meningococcal vaccination
@@ -1659,7 +1681,7 @@ Participants received the same vaccine probe. The treatment comparison concerned
   - US adults with active rheumatoid arthritis and prior inadequate response or intolerance to TNF inhibition · Adding tocilizumab to methotrexate versus continuing methotrexate through week 8
 - **PATHOGEN** · No directly indexed observation in this edition.
 
-[All indexed observations](DICTIONARY.md#pt.tetanus) · 9 HOST · 0 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.tetanus) · 13 HOST · 0 PATHOGEN · 0 context
 
 <a id="tx-pt.toxoid"></a>
 ### Toxoid immunization
@@ -1868,7 +1890,7 @@ Investigators used a sterile local challenge to relate earlier phagocyte counts 
   - Healthy volunteers aged 18–40 and over 65 years · Number of mononuclear phagocytes at 24 hours versus subsequent change in neutrophils
 - **PATHOGEN** · No directly indexed observation in this edition.
 
-[All indexed observations](DICTIONARY.md#pt.cantharidin-blister-challenge) · 7 HOST · 0 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.cantharidin-blister-challenge) · 14 HOST · 0 PATHOGEN · 0 context
 
 <a id="tx-drug.pilocarpine"></a>
 ### Pilocarpine
@@ -1890,7 +1912,7 @@ Investigators used an unfamiliar antigen to distinguish a new response from reca
   - People with active rheumatoid arthritis taking methotrexate · Rituximab plus methotrexate versus methotrexate alone
 - **PATHOGEN** · No directly indexed observation in this edition.
 
-[All indexed observations](DICTIONARY.md#pt.new-antigen-vaccination) · 4 HOST · 0 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.new-antigen-vaccination) · 6 HOST · 0 PATHOGEN · 0 context
 
 
 ## Allergen exposure and nutrition
@@ -1945,7 +1967,7 @@ The trial evaluated allergic responses directly. Nasopharyngitis was a separate 
   - Children aged 5–12 with grass pollen rhinoconjunctivitis and no asthma at entry in the European GAP trial · Grass pollen immunotherapy tablet vs placebo
 - Population · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
-[All indexed observations](DICTIONARY.md#pt.grass) · 7 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.grass) · 11 HOST · 2 PATHOGEN · 0 context
 
 <a id="tx-pt.mite-allergen"></a>
 ### House dust mite allergen immunotherapy

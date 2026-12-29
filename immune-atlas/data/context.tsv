@@ -2062,3 +2062,123 @@ bcma-soluble	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
 bcma-rna	Cell or tissue assay	Gene expression	Human cells or tissue	-	-	-	-	-
 bcma-shed	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
 bcma-surface	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+pbsc-yield	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-
+pbsc-shape	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+pbsc-cd34	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+tpo-yield	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-
+tpo-shape	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+bronchial-beats	Cell or tissue assay	Cellular activity	Airway	-	-	-	-	-
+bronchial-motion	Cell or tissue assay	Movement or uptake	Airway	-	-	-	-	-
+bronchial-thermal	Cell or tissue assay	Movement or uptake	Airway	-	-	-	-	-
+bronchial-load-beat	Cell or tissue assay	Cellular activity	Airway	-	-	-	-	-
+bronchial-load-speed	Cell or tissue assay	Movement or uptake	Airway	-	-	-	-	-
+healthy-central	Physiology or tracer study	Organ function	Lung	-	-	-	-	-
+healthy-whole	Physiology or tracer study	Organ function	Lung	-	-	-	-	-
+healthy-later	Physiology or tracer study	Organ function	Lung	-	-	-	-	-
+cf-early	Physiology or tracer study	Organ function	Lung	-	-	-	-	-
+cf-later	Physiology or tracer study	Organ function	Lung	-	-	-	-	-
+dry-clearance-one	Assigned treatment or comparison	Organ function	Lung	-	-	-	-	-
+dry-clearance-two	Assigned treatment or comparison	Organ function	Lung	-	-	-	-	-
+arterial-3m-crp	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+arterial-3m-il6	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+arterial-12m-crp	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+arterial-12m-il6	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+nasal-il5	Noninfectious challenge	Soluble marker	Airway	-	-	-	-	-
+nasal-cxcl8	Noninfectious challenge	Soluble marker	Airway	-	-	-	-	-
+nasal-ccl11	Noninfectious challenge	Soluble marker	Airway	-	-	-	-	-
+nasal-nss	Noninfectious challenge	Symptoms or reactivity	Airway	-	-	-	-	-
+gout-urate-alone	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+il5-airway	Assigned treatment or comparison	Cell abundance	Airway	-	-	-	-	-
+il5-marrow	Assigned treatment or comparison	Cell abundance	Bone marrow	-	-	-	-	-
+il5-blood	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+eos-higher	Noninfectious challenge	Cell abundance	Airway	-	-	-	-	-
+eos-lower	Noninfectious challenge	Cell abundance	Airway	-	-	-	-	-
+il5-fluid	Assigned treatment or comparison	Cell abundance	Airway	-	-	-	-	-
+il5-deposits	Assigned treatment or comparison	Tissue structure	Airway	-	-	-	-	-
+flowless-adhesion	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+flowless-transit	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+stroma-neutrophils	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+stroma-lymphocytes	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+icam-passage	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+stiff-passage	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+stiff-icam	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+skin-tnf-pmn	Noninfectious challenge	Cell abundance	Skin	-	-	-	-	-
+skin-steroid-pmn	Noninfectious challenge	Cell abundance	Skin	-	-	-	-	-
+skin-steroid-eos	Noninfectious challenge	Cell abundance	Skin	-	-	-	-	-
+birch-present	Cell or tissue assay	Response classification	Human cells or tissue	-	-	-	-	-
+birch-range	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+birch-division	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+klh-division	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+klh-spots	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+tonsil-memory	Cell or tissue assay	Cell state or expression	Tonsil	-	-	-	-	-
+tonsil-plasma	Cell or tissue assay	Cell state or expression	Tonsil	-	-	-	-	-
+tonsil-igg	Cell or tissue assay	Antibody amount or binding	Tonsil	-	-	-	-	-
+tonsil-late	Cell or tissue assay	Cell state or expression	Tonsil	-	-	-	-	-
+spleen-rhd-total	Cell or tissue assay	Movement or uptake	Spleen	-	-	-	-	-
+spleen-rhd-share	Cell or tissue assay	Cell abundance	Spleen	-	-	-	-	-
+spleen-gpa-total	Cell or tissue assay	Movement or uptake	Spleen	-	-	-	-	-
+spleen-gpa-share	Cell or tissue assay	Cell abundance	Spleen	-	-	-	-	-
+particle-ph	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+chiang-tcr	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+chiang-nk	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+mart-perforin	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+mart-granzyme	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+mart-damage	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+grass-new-ige	Assigned treatment or comparison	Antibody amount or binding	Blood or serum	-	-	-	-	-
+grass-new-igg4	Assigned treatment or comparison	Antibody amount or binding	Blood or serum	-	-	-	-	-
+grass-new-block	Assigned treatment or comparison	Antibody activity	Blood or serum	-	-	-	-	-
+grass-eye	Noninfectious challenge	Symptoms or reactivity	Whole person	-	-	-	-	-
+tt-booster-cells	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+tt-donor-screen	Cell or tissue assay	Response classification	Blood or serum	-	-	-	-	-
+tt-memory-count	Cell or tissue assay	Cell abundance	Blood or serum	-	-	-	-	-
+tt-plasma-igg	Cell or tissue assay	Antibody amount or binding	Blood or serum	-	-	-	-	-
+late-cd40-memory	Cell or tissue assay	Cell state or expression	Tonsil	-	-	-	-	-
+late-cd40-naive	Cell or tissue assay	Cell state or expression	Tonsil	-	-	-	-	-
+cd40-ig	Cell or tissue assay	Antibody amount or binding	Tonsil	-	-	-	-	-
+origin-iga	Cell or tissue assay	Antibody amount or binding	Tonsil	-	-	-	-	-
+origin-igg	Cell or tissue assay	Antibody amount or binding	Tonsil	-	-	-	-	-
+origin-igm	Cell or tissue assay	Antibody amount or binding	Tonsil	-	-	-	-	-
+foxp3-rna	Cell or tissue assay	Gene expression	Human cells or tissue	-	-	-	-	-
+foxp3-blot	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+foxp3-neg-rna	Cell or tissue assay	Gene expression	Human cells or tissue	-	-	-	-	-
+foxp3-neg-blot	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+df-il2-share	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+df-il2-count	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+joint-tnf	Cell or tissue assay	Soluble marker	Joint	-	-	-	-	-
+joint-il1	Cell or tissue assay	Soluble marker	Joint	-	-	-	-	-
+joint-il6	Cell or tissue assay	Soluble marker	Joint	-	-	-	-	-
+dress-closure	Assigned treatment or comparison	Tissue structure	Skin	-	-	-	-	-
+dress-water	Assigned treatment or comparison	Organ function	Skin	-	-	-	-	-
+paired-area	Noninfectious challenge	Tissue structure	Skin	-	-	-	-	-
+paired-water	Noninfectious challenge	Organ function	Skin	-	-	-	-	-
+foot-division	Cell or tissue assay	Cellular activity	Skin	-	-	-	-	-
+foot-closure	Cell or tissue assay	Tissue structure	Skin	-	-	-	-	-
+airway-tgfb-rna	Assigned treatment or comparison	Gene expression	Airway	-	-	-	-	-
+airway-tgfb-protein	Assigned treatment or comparison	Soluble marker	Airway	-	-	-	-	-
+matrix-tenascin	Assigned treatment or comparison	Tissue structure	Airway	-	-	-	-	-
+matrix-lumican	Assigned treatment or comparison	Tissue structure	Airway	-	-	-	-	-
+matrix-procollagen	Assigned treatment or comparison	Tissue structure	Airway	-	-	-	-	-
+blister-dry-24	Noninfectious challenge	Tissue structure	Skin	-	-	-	-	-
+blister-share-24	Noninfectious challenge	Cell abundance	Skin	-	-	-	-	-
+blister-dry-72	Noninfectious challenge	Tissue structure	Skin	-	-	-	-	-
+blister-share-72	Noninfectious challenge	Cell abundance	Skin	-	-	-	-	-
+local-il13-concentration	Noninfectious challenge	Soluble marker	Airway	-	-	-	-	-
+local-il13-amount	Noninfectious challenge	Soluble marker	Airway	-	-	-	-	-
+local-il31-concentration	Noninfectious challenge	Soluble marker	Airway	-	-	-	-	-
+local-il31-amount	Noninfectious challenge	Soluble marker	Airway	-	-	-	-	-
+menc-six-day	Vaccine probe	Cell abundance	Blood or serum	-	-	-	-	-
+menc-crm-tt	Vaccine probe	Cell abundance	Blood or serum	-	-	-	-	-
+menc-tt-control	Vaccine probe	Cell abundance	Blood or serum	-	-	-	-	-
+menc-crm-control	Vaccine probe	Cell abundance	Blood or serum	-	-	-	-	-
+selno-blood	Assigned treatment or comparison	Cellular activity	Blood or serum	-	-	-	-	-
+selno-plasma	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+selno-crp	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+selno-signature	Assigned treatment or comparison	Gene expression	Intestine	-	-	-	-	-
+selno-neutrophils	Assigned treatment or comparison	Cell abundance	Intestine	-	-	-	-	-
+flu-clone-count	Vaccine probe	Clonal composition	Blood or serum	-	-	-	-	-
+flu-largest	Vaccine probe	Clonal composition	Blood or serum	-	-	-	-	-
+flu-clone-states	Vaccine probe	Clonal composition	Blood or serum	-	-	-	-	-
+fhl-lysis	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+fhl-granules	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+priming-age	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-
+priming-subsets	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-

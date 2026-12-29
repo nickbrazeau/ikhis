@@ -513,3 +513,24 @@ mol.tgfb1	Encoding gene	HGNC:11766	TGFB1	UniProtKB cross-reference	2026-12-29	-	
 mol.tgfb1	Human protein	UniProtKB:P01137	Transforming growth factor beta-1 proprotein	Reviewed human record	2026-12-29	-	HGNC:11766
 mol.humanin	Example gene	HGNC:7471	MT-RNR2	UniProtKB cross-reference	2026-12-29	The reference is mitochondrial humanin. The report also discusses humanin-like products from other loci. The assays do not uniquely resolve them.	UniProtKB:Q8IVG9
 mol.humanin	Example protein	UniProtKB:Q8IVG9	Humanin	Reviewed human record	2026-12-29	The reference is mitochondrial humanin. The report also discusses humanin-like products from other loci. The assays do not uniquely resolve them.	HGNC:7471
+mol.il4	Encoding gene	HGNC:6014	IL4	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P05112
+mol.il4	Human protein	UniProtKB:P05112	Interleukin-4	Reviewed human record	2026-12-29	-	HGNC:6014
+mol.cd34	Encoding gene	HGNC:1662	CD34	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P28906
+mol.cd34	Human protein	UniProtKB:P28906	Hematopoietic progenitor cell antigen CD34	Reviewed human record	2026-12-29	-	HGNC:1662
+mol.thpo	Encoding gene	HGNC:11795	THPO	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P40225
+mol.thpo	Human protein	UniProtKB:P40225	Thrombopoietin	Reviewed human record	2026-12-29	-	HGNC:11795
+mol.il5	Encoding gene	HGNC:6016	IL5	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P05113
+mol.il5	Human protein	UniProtKB:P05113	Interleukin-5	Reviewed human record	2026-12-29	-	HGNC:6016
+mol.ccl11	Encoding gene	HGNC:10610	CCL11	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P51671
+mol.ccl11	Human protein	UniProtKB:P51671	Eotaxin	Reviewed human record	2026-12-29	-	HGNC:10610
+mol.cxcl8	Encoding gene	HGNC:6025	CXCL8	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P10145
+mol.cxcl8	Human protein	UniProtKB:P10145	Interleukin-8	Reviewed human record	2026-12-29	-	HGNC:6025
+site.phagosome	Concept	GO:0045335	phagocytic vesicle	QuickGO term record	2026-12-29	-	-
+cell.gc-b	Concept	CL:0000844	germinal center B cell	Cell Ontology via OLS	2026-12-29	-	-
+fn.affinity-maturation	Concept	GO:0002344	B cell affinity maturation	QuickGO term record	2026-12-29	-	-
+fn.block-ige	Related process	GO:0003823	antigen binding	QuickGO term record	2026-12-29	The assay asks how much a binding interaction is inhibited. The ontology term describes binding itself.	-
+site.airway-matrix	Broader category	GO:0031012	extracellular matrix	QuickGO term record	2026-12-29	The bronchial reticular layer is one site of extracellular matrix. The reference includes other layers and tissues.	-
+mol.il31	Encoding gene	HGNC:19372	IL31	UniProtKB cross-reference	2026-12-29	-	UniProtKB:Q6EBC2
+mol.il31	Human protein	UniProtKB:Q6EBC2	Interleukin-31	Reviewed human record	2026-12-29	-	HGNC:19372
+mol.nlrp3	Encoding gene	HGNC:16400	NLRP3	UniProtKB cross-reference	2026-12-29	-	UniProtKB:Q96P20
+mol.nlrp3	Human protein	UniProtKB:Q96P20	NACHT, LRR and PYD domains-containing protein 3	Reviewed human record	2026-12-29	-	HGNC:16400

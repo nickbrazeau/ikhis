@@ -5,11 +5,11 @@ from collections import defaultdict
 
 # Group by the comparator of the specific estimate, even in a randomized trial.
 DESIGNS = {
-    "Controlled": ("Randomized groups", "Assigned groups", "Parallel conditions",
+    "Controlled": ("Randomized groups", "Randomized crossover", "Assigned groups", "Parallel conditions",
                    "Paired samples", "Paired site controls"),
     "Over time": ("Within person", "Within a trial arm", "Repeated sampling", "Before and after"),
     "Group comparison": ("Cell subsets", "Nested subsets", "Donor groups", "Paired sites",
-                         "Different target systems"),
+                         "Different target systems", "Groups as treated"),
     "Model reference": ("Matched model comparison",),
 }
 GROUP = {design: name for name, values in DESIGNS.items() for design in values}
@@ -42,6 +42,37 @@ def markers(net):
     """Most specific available comparison for display. A related readout gets no marker."""
     return {key: next(fit for fit in FITS if any(b["fit"] == fit for _, b in items))
             for key, items in by_link(net).items()}
+
+
+def controlled_role(items):
+    """Use the design and role of the same binding. A nearby control cannot qualify."""
+    roles = {b["fit"] for x, b in items if x["group"] == "Controlled"}
+    return next((r for r in ("Input varied", "Response measured") if r in roles), "")
+
+
+def steps(path):
+    return list(zip(path["points"], path["points"][1:]))
+
+
+def path_roles(net):
+    """A step may be used in two paths. Count each directed link once."""
+    support = by_link(net)
+    return {k: controlled_role(support[k]) for p in net["paths"] for k in steps(p)}
+
+
+def path_readings(net):
+    """Join each example to its numbered step, keeping the exact role of each result."""
+    support = by_link(net)
+    pairs = {p["id"]: p for p in net["path_examples"]}
+    roles = path_roles(net)
+    for path in net["paths"]:
+        pairs_on_path = steps(path)
+        row = pairs[path["id"]]
+        key = row["source"], row["target"]
+        fits = {oid: b["fit"] for _, b in support[key] for oid in b["observations"]}
+        yield dict(row, title=path["title"], step=pairs_on_path.index(key)+1,
+                   controlled=sum(bool(roles[k]) for k in pairs_on_path), total=len(pairs_on_path),
+                   results=[(row[k], fits[row[k]]) for k in ("first", "second")])
 
 
 def validate(items, obs, nodes, links, families, entries):
@@ -138,6 +169,15 @@ def add_graph_records(net, vertex, edge):
                  direction="Condition relative to reference. Read the outcome and uncertainty before interpreting.")
 
 
+def example_fields(pairs):
+    """Examples annotate existing links without creating edges between results."""
+    if not pairs:
+        return {}
+    examples = [dict(family=p["id"], question=p["question"], reading=p["reading"],
+                     results=["result."+p[k] for k in ("first", "second")]) for p in pairs]
+    return dict(path_examples=json.dumps(examples, ensure_ascii=False, separators=(",", ":")))
+
+
 def annotations(items):
     """Retain the exact result subset and rationale for each link without duplicating vertices."""
     if not items:
@@ -149,6 +189,7 @@ def annotations(items):
         ids[b["fit"]].append(key)
         matches.append(dict(experiment=key, fit=b["fit"], scope=b["scope"],
                             results=["result." + k for k in b["observations"]]))
-    return dict(input_varied=" ".join(ids["Input varied"]), response_measured=" ".join(ids["Response measured"]),
+    return dict(controlled_role=controlled_role(items),
+                input_varied=" ".join(ids["Input varied"]), response_measured=" ".join(ids["Response measured"]),
                 related_readout=" ".join(ids["Related readout"]),
                 evidence_links=json.dumps(matches, ensure_ascii=False, separators=(",", ":")))

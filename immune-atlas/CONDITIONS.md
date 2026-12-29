@@ -1,6 +1,6 @@
 # IKHIS · Inborn immune disorders and acquired phenocopies
 
-**Research draft · 2026-12-29 · v0.4.0**
+**Research draft · 2026-12-29 · v0.5.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -211,7 +211,7 @@ Failure to restrain inflammation, altered killing by immune cells and antibodies
 - PATHOGEN · [Identified infection at onset and significant illness during therapy](EVIDENCE.md#hlh-timing) · PMID-11595993
 - Population · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
-[All indexed observations](DICTIONARY.md#state.hlh) · 2 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#state.hlh) · 4 HOST · 4 PATHOGEN · 0 context
 
 <a id="dx-state.ipex"></a>
 ### IPEX syndrome

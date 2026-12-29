@@ -579,9 +579,11 @@ class Book:
         overview.gap(10)
         reports = {self.O[k]["source"] for k in self.experiment_for}
         overview.para(f"{len(self.experiments)} selected comparisons cover {len(self.experiment_for)} results "
-                      f"from {len(reports)} reports. Multiple results can come from the same people. "
-                      "A study reference can be reused across related links.", SANS, 9.65, SUB)
+                      f"from {len(reports)} source records. Multiple results can come from the same people. "
+                      "A study reference can be reused across related links.", SANS, 9.65, SUB, after=8)
+        overview.line("path-examples", "Explore two results on each of the twelve paths", BOLD, 9.6, GREEN)
         self.store(overview)
+        self.path_examples(section, net, names, verbs)
         for fid, f in self.F.items():
             items = []
             for x in self.experiments.values():
@@ -623,7 +625,8 @@ class Book:
                     p.para(b["scope"], SANS, 9.2, after=4.5)
                 src = self.S[self.O[x["results"][0]["observation"]]["source"]]
                 note = "   ·   See source note" if src.get("notice") or src.get("catalog_note") else ""
-                p.line("s." + src["id"], f"{src['author']}   ·   {src['year']}   /   {src['journal']}   /   "
+                who = "   ·   ".join(filter(None, (src["author"], src["year"])))
+                p.line("s." + src["id"], f"{who}   /   {src['journal']}   /   "
                        f"{src['id']}   ·   {src['access']}{note}", BOLD, 8.65, GREEN, after=0)
                 items.append((x["id"], p))
 
@@ -633,6 +636,32 @@ class Book:
 
             self.pack(section, items, heading, lambda a, b: fid + "   /   " + f["name"],
                       separation=18, max_gap=55)
+
+    def path_examples(self, section, net, names, verbs):
+        items = []
+        for row in build.experiments.path_readings(net):
+            p = Panel()
+            p.rule(GREEN, 1, 2)
+            p.gap(4)
+            a, b = row["source"], row["target"]
+            p.tag(f"{row['id']}   /   Step {row['step']}   /   {names[a]}  ·  {verbs[a, b]}  ·  {names[b]}")
+            p.para(row["question"], SERIF, 13.8, after=4)
+            p.para(row["reading"], SANS, 9.65, after=6)
+            for k, fit in row["results"]:
+                p.line("o." + k, f"{self.obs_codes[k]}    {fit}   /   {self.O[k]['outcome']}",
+                       SANS, 9.3, GREEN, after=2)
+            items.append((row["id"], p))
+
+        def heading(page):
+            page.mark("path-examples", "Two results on each path", 1)
+            roles = build.experiments.path_roles(net)
+            page.heading("Reading paths", "Compare two results on a link",
+                         f"Controlled comparisons varied an input or measured a response on "
+                         f"{sum(map(bool, roles.values()))} of {len(roles)} distinct steps. These examples "
+                         "include related measurements that leave the step untested. Follow each E number "
+                         "to check the groups and the uncertainty.")
+
+        self.pack(section, items, heading, lambda a, b: f"Reading paths   /   {a} to {b}", separation=12)
 
     def worked_example(self):
         p = Page("Reader’s guide", "How to read a question")
@@ -1631,6 +1660,9 @@ class Book:
                   f"Of the original {n} abstract-only observations, we checked {counts['article']} in "
                   f"articles or author manuscripts. Another {counts['additional']} have additional "
                   f"supporting material. Abstracts alone support the other {counts['abstract']}.")
+        for k, o in self.O.items():
+            if k not in review["records"] and o["access"] == "Abstract":
+                p.line("o." + k, "Abstract only, outside the baseline   /   " + o["outcome"], SANS, 9, GREEN)
         p.gap(9)
         xs = (260, 335, 425, WIDTH)
         p.at(0, p.h, "Family", BOLD, 8.6, SUB)

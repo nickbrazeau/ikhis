@@ -36,11 +36,67 @@
 .ex-fit[data-fit="Related readout"] { color:#52646a; }
 .ex-fit[data-fit="Related readout"]::before { border:none; border-top:2px dotted #728184; border-radius:0; height:1px; }
 .ex-fit[data-fit="Related readout"], .ex-direction[data-outcome="Inconclusive"] { font-weight:500; }
-.map-relation .ex-fit,.map-sequence .ex-fit { display:flex; margin-top:5px; }
+.map-relation .ex-fit { display:flex; margin-top:5px; }
+.ex-step { display:flex; gap:3px 10px; flex-wrap:wrap; align-items:center; margin-top:5px; }
+.ex-step small { font-size:12px; font-weight:400; color:var(--sub); }
+.ex-example,.ex-insight { display:block; margin:18px 0; padding:14px 16px; background:#e9f4ef; border-radius:7px; }
+#map-copy .ex-example { color:var(--ink); line-height:1.4; font-weight:600; }
+#map-copy .ex-example:hover { background:#d9ede5; }
+.ex-example span { display:flex; align-items:center; justify-content:space-between; color:var(--teal); font-size:13px; margin-bottom:4px; }
+.ex-example svg { width:16px; height:16px; }
+.ex-insight strong { display:block; margin-bottom:3px; color:var(--teal); }
 .ex-ref { margin:10px 0 22px; }
 .ex-ref h3 { display:flex; justify-content:space-between; align-items:center; font:600 15px/1.4 var(--sans); }
 .ex-ref h3 span { font-size:13px; color:var(--sub); }
 .ex-ref .map-line { display:flex; align-items:center; }
+.ex-compare {
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  border-radius:7px; padding:11px 14px; margin:0 0 14px;
+  background:var(--teal); color:white; font-weight:600; line-height:1.4;
+}
+#map-copy .ex-compare, #map-copy .ex-compare:hover { color:white; }
+#map-copy .ex-compare small { display:block; margin-top:2px; color:#d5eee9; }
+.ex-compare:hover { background:#15554e; }
+.ex-compare svg { width:19px; flex:none; }
+.link-results { overflow-wrap:anywhere; }
+.link-results .heading { margin-bottom:21px; }
+.link-results .between { flex-wrap:wrap; }
+.ex-pickers label { color:var(--teal); font-size:13px; font-weight:600; min-width:0; }
+.ex-pickers select {
+  display:block; width:100%; min-width:0; margin-top:4px; padding:9px 26px 9px 9px;
+  text-overflow:ellipsis; color:var(--ink); background:#fffefa; border:1px solid #a6bdb4;
+  border-radius:5px; font-size:15px; font-weight:500;
+}
+.ex-relation { margin:18px 0; padding-left:13px; border-left:3px solid #91bcb2; font-size:15px; color:#425960; }
+.ex-result {
+  display:flex; flex-direction:column; min-width:0; padding:19px 22px;
+  background:#fffefa; border:1px solid var(--line); border-top:3px solid #26736c; border-radius:8px;
+}
+.ex-result+.ex-result { border-top-color:#ab7031; }
+.ex-result-label { display:flex; flex-wrap:wrap; gap:4px 12px; justify-content:space-between; font-size:13px; font-weight:600; }
+.ex-result-label span { color:var(--sub); font-weight:400; }
+.link-results .ex-result h2 { margin:12px 0 8px; font-size:24px; }
+.ex-result h2 a { color:var(--ink); display:flex; gap:6px; align-items:baseline; justify-content:space-between; }
+.ex-result h2 a svg { flex:none; }
+.ex-specific,.ex-interval { font-size:14px; color:var(--sub); }
+.link-results .ex-specific { margin-bottom:0; }
+.ex-find { font-size:17px; font-variant-numeric:tabular-nums; padding-top:12px; border-top:1px solid var(--line); }
+.ex-direct { background:var(--soft); padding:10px 12px; font-size:14px; margin-bottom:12px; border-radius:5px; }
+.ex-direct .ex-fit { display:flex; margin-bottom:4px; }
+.ex-story { margin-top:auto; font-size:14px; font-weight:600; }
+.ex-summaries { margin:16px 0 10px; }
+.link-results .return:last-child { margin-top:28px; }
+@media(max-width:740px) {
+  .link-results h1 { font-size:clamp(26px,7.3vw,36px); }
+  .ex-pickers { gap:10px; }
+  .ex-pickers select { font-size:16px; }
+  .ex-result { padding:15px; }
+  .link-results .ex-result h2 { font-size:22px; }
+}
+@media print {
+  .link-results .between,.ex-pickers,.link-results .return { display:none; }
+  .ex-result { break-inside:avoid; }
+}
 .ex-open,.ex-back,.ex-summary,.ex-list h3 a { display:flex; gap:6px; align-items:center; }
 .ex-open,.ex-back { width:fit-content; font-weight:600; font-size:13px; margin-top:12px; }
 .ex-open svg,.ex-measure svg,.ex-ref svg,.ex-back svg,.ex-list h3 svg { height:15px; width:15px; }

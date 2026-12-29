@@ -33,8 +33,18 @@ function route(fragment=location.hash) {
   else if (path==="pilot" && (!key || Pilot.has(key))) main.innerHTML=pilotPage(Pilot.get(key));
   else if (path==="archive" && H.has(key)) main.innerHTML=archivePage(H.get(key));
   else if (path==="compare" && key.split(",").length===2 && unique(key.split(",")).length===2 && key.split(",").every(k=>O.has(k))) {
-    selected.splice(0,selected.length,...key.split(","));
-    main.innerHTML=comparison(selected);
+    const ids=key.split(","), link=hostEvidence.linkedPair(params.get("link"),ids,params.get("step")||"");
+    // Exploring a map link must not replace a pair already in the reader's tray.
+    if(!link)selected.splice(0,selected.length,...ids);
+    const side=link && document.activeElement?.dataset.side;
+    const swapped=link && document.activeElement?.hasAttribute("data-swap");
+    main.innerHTML=comparison(ids,link);
+    if(side || swapped){
+      syncSelection();
+      document.title=link.title+" · IKHIS";
+      main.querySelector(swapped?"[data-swap]":`[data-side="${side}"]`).focus({preventScroll:true});
+      return;
+    }
   } else if (obs) {
     main.innerHTML = `<div class="page narrow">
       <a class="return" href="#${obs.arm.toLowerCase()}">${icon("left")} ${armName[obs.arm]} index</a>
@@ -123,6 +133,13 @@ document.addEventListener("click",event=>{
 });
 document.addEventListener("change",e=>{
   if (e.target.matches("[data-switch]")) location.hash="q/"+e.target.value;
+  if (e.target.matches("[data-side]")) {
+    const form=e.target.closest(".ex-pickers");
+    const ids=Array.from(form.querySelectorAll("select"),field=>field.value);
+    const current=new URLSearchParams(location.hash.split("?")[1]);
+    const link=hostEvidence.linkedPair(form.dataset.link,ids,current.get("step")||"");
+    if(link)location.hash=link.url(ids);
+  }
 });
 lookup.onsubmit = ev=>{
   ev.preventDefault();

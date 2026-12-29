@@ -1,16 +1,16 @@
 # IKHIS · Human immune atlas
 
-**Research draft · 2026-12-29 · v0.4.0**
+**Research draft · 2026-12-29 · v0.5.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 2063 observations · 924 source records · 1194 terms
+286 questions across 12 families · 2183 observations · 962 source records · 1230 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 924 source records, 8 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 962 source records, 9 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -155,7 +155,7 @@ The immediate filgrastim group had higher neutrophil counts and fewer infection-
 
 **What would change this reading?** Fewer subsequent events among participants with larger early count gains within each arm would strengthen the link, although severity could still affect both.
 
-Related HOST comparisons · [Circulating counts during growth factor treatment](EXPERIMENTS.md#csf-blood)
+Related HOST comparisons · [Circulating counts during growth factor treatment](EXPERIMENTS.md#csf-blood) · [Marrow maturation within the randomized trial](EXPERIMENTS.md#dale-marrow)
 
 Each experiment has its own participants, reference and limits.
 
@@ -879,6 +879,10 @@ The trial reports recovery after transplant by assigned group. The infection tot
 
 **What would change this reading?** Results accounting for the four nonrecipients and separating first infections by assignment would show how much reliance on recipient follow-up matters.
 
+Related HOST comparisons · [Does the number of cord units change recovery?](EXPERIMENTS.md#cord-units)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT00412360
 
 **Shared trial** — The number of cells entering a graft, the time to recover a blood count and the ability to control illness describe three different stages.
@@ -915,6 +919,10 @@ The graft comparison favored earlier recovery and fewer first events. The grafts
 
 > The scope of a published correction remains unverified for PMID 7510813.
 
+Related HOST comparisons · [Cord blood and recovery by trial assignment](EXPERIMENTS.md#cord-assigned) · [The same trial grouped by the graft received](EXPERIMENTS.md#cord-received) · [When did a blood count recover after a graft?](EXPERIMENTS.md#marrow-recovery)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT02730299 · PMID-19639030 · PMID-7510813
 
 **Shared trial** — Count recovery, febrile illness and a documented infection measure different stages of recovery. Even within a trial, the clinical analysis may include a different set of participants.
@@ -948,6 +956,10 @@ Evidence · [Cumulative incidence of the first qualifying infection](EVIDENCE.md
 The first trial timed recovery of donor neutrophils. In the prevention trial, 21 people needed a change in treatment before engraftment and 19 had a proven or probable infection by day 100. These windows differ, and the investigators did not say how many people appear in both counts.
 
 **What would change this reading?** The fraction of switches accompanied by a confirmed episode under a common case definition would clarify what the clinical endpoint captures.
+
+Related HOST comparisons · [Cord blood and recovery by trial assignment](EXPERIMENTS.md#cord-assigned) · [The same trial grouped by the graft received](EXPERIMENTS.md#cord-received)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT02730299 · PMID-26392095
 
@@ -1977,7 +1989,7 @@ The cell comparison distinguishes physical forms of urate. The gout trial record
 
 **What would change this reading?** Agreement across existing assays that distinguish physical form and prior cell history would resolve more of that dispute than a change in overall infection frequency.
 
-Related HOST comparisons · [More precursor protein without a clear RNA increase](EXPERIMENTS.md#urate-stages) · [A different endpoint in mixed blood cells](EXPERIMENTS.md#urate-alone) · [Protein release during a change in processing](EXPERIMENTS.md#urate-processing)
+Related HOST comparisons · [Did the form of urate matter for all the proteins?](EXPERIMENTS.md#urate-panel) · [More precursor protein without a clear RNA increase](EXPERIMENTS.md#urate-stages) · [A different endpoint in mixed blood cells](EXPERIMENTS.md#urate-alone) · [Protein release during a change in processing](EXPERIMENTS.md#urate-processing)
 
 Each experiment has its own participants, reference and limits.
 
@@ -3241,7 +3253,7 @@ Recognition appeared over time in volunteers. A separate postoperative trial cou
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
-Related HOST comparisons · [An unfamiliar protein with or without dendritic cells](EXPERIMENTS.md#dc-new-protein)
+Related HOST comparisons · [An unfamiliar protein with or without dendritic cells](EXPERIMENTS.md#dc-new-protein) · [A different dendritic cell comparison for a new antigen](EXPERIMENTS.md#klh-maturity) · [Did the CD8 response differ with donor age?](EXPERIMENTS.md#priming-age) · [Which starting CD8 population gave a detectable response?](EXPERIMENTS.md#priming-subsets)
 
 Each experiment has its own participants, reference and limits.
 
@@ -3695,7 +3707,7 @@ Blood and node sequences showed variable overlap in three vaccinated people. Vir
 
 **What would change this reading?** A consistent relation between the blood and tissue findings in paired samples from the clinical population would support extrapolation from the vaccine study.
 
-Related HOST comparisons · [Related B cells in a node and in blood after vaccination](EXPERIMENTS.md#node-blood)
+Related HOST comparisons · [Were responding B cells found in the sampled nodes?](EXPERIMENTS.md#node-early) · [Related B cells in a node and in blood after vaccination](EXPERIMENTS.md#node-blood) · [Did antigen-specific cells remain detectable?](EXPERIMENTS.md#node-late) · [A closer look at one B-cell lineage](EXPERIMENTS.md#node-lineage) · [Did the example hold across the sampled lineages?](EXPERIMENTS.md#node-lineages) · [Did the largest B-cell clone expand after vaccination?](EXPERIMENTS.md#vaccine-clones) · [Which cell states appeared within expanding clones?](EXPERIMENTS.md#vaccine-clone-states)
 
 Each experiment has its own participants, reference and limits.
 
@@ -3771,7 +3783,7 @@ A low circulating response in the vaccine study and the fraction of positive swa
 
 **What would change this reading?** Matched node and blood findings together with illness counts per person over comparable observation time would test a connection across the three settings.
 
-Related HOST comparisons · [Related B cells in a node and in blood after vaccination](EXPERIMENTS.md#node-blood)
+Related HOST comparisons · [Were responding B cells found in the sampled nodes?](EXPERIMENTS.md#node-early) · [Related B cells in a node and in blood after vaccination](EXPERIMENTS.md#node-blood)
 
 Each experiment has its own participants, reference and limits.
 
@@ -5445,7 +5457,7 @@ The referral study compared laboratory results with genetic categories in differ
 
 **What would change this reading?** A paired comparison in the 276 with all three results against a common genetic reference would show whether the differences persist.
 
-Related HOST comparisons · [Granules can move without a detectable release signal](EXPERIMENTS.md#position-release) · [The membrane marker and a released protein](EXPERIMENTS.md#nk-contents) · [A second contact signal changes the responding fraction](EXPERIMENTS.md#nk-second-signal) · [Recognition, secretion and damage in a melanoma assay](EXPERIMENTS.md#melanoma-readouts) · [An antibody-dependent marker varies among donors](EXPERIMENTS.md#rituximab-surface)
+Related HOST comparisons · [Granules can move without a detectable release signal](EXPERIMENTS.md#position-release) · [The membrane marker and a released protein](EXPERIMENTS.md#nk-contents) · [A second contact signal changes the responding fraction](EXPERIMENTS.md#nk-second-signal) · [Recognition, secretion and damage in a melanoma assay](EXPERIMENTS.md#melanoma-readouts) · [An antibody-dependent marker varies among donors](EXPERIMENTS.md#rituximab-surface) · [Can T cells release granules while causing little target damage?](EXPERIMENTS.md#fhl-separate-assays)
 
 Each experiment has its own participants, reference and limits.
 
@@ -7149,6 +7161,10 @@ The milk activity measurement at six months came at or after the end of 24 weeks
 
 **What would change this reading?** Earlier paired milk and cord measurements with interval-specific infant illness and feeding history would help distinguish these routes.
 
+Related HOST comparisons · [Binding in milk and a separate activity test](EXPERIMENTS.md#milk-binding)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT00142389
 
 **Shared trial** — Following both mother and infant distinguishes an immune measurement in milk from illness in the child. Each contrast carries different causal information.
@@ -7833,7 +7849,7 @@ Four of eight with CVID had a detectable blood response at week eight and one of
 
 > Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
-Related HOST comparisons · [Which cells appear in blood after a booster?](EXPERIMENTS.md#tdap-cells) · [Secretory capacity under the same stimulation](EXPERIMENTS.md#memory-age)
+Related HOST comparisons · [Did antigen-specific cells remain detectable?](EXPERIMENTS.md#node-late) · [Which cells appear in blood after a booster?](EXPERIMENTS.md#tdap-cells) · [Secretory capacity under the same stimulation](EXPERIMENTS.md#memory-age)
 
 Each experiment has its own participants, reference and limits.
 
@@ -8152,6 +8168,10 @@ Supporting context · [Avidity in acute samples and bactericidal activity during
 Adolescent antibody results came from a separate group. Surveillance counted earlier vaccination among cases. In the clinical substudy the higher activity during recovery could reflect a response to the illness itself.
 
 **What would change this reading?** Stored results from before illness in those same patients would distinguish preexisting activity from the response detected after onset.
+
+Related HOST comparisons · [Did the early memory response differ after priming?](EXPERIMENTS.md#menc-six-day) · [Same number of doses, different carrier vaccines](EXPERIMENTS.md#menc-crm-tt) · [How did adjustment for multiple comparisons affect the interpretation?](EXPERIMENTS.md#menc-tt-control) · [How different were the previously unprimed children at one month?](EXPERIMENTS.md#menc-crm-control)
+
+Each experiment has its own participants, reference and limits.
 
 Follow-up · [Antibody measurement after meningococcal disease](FOLLOWUP.md#menc-after)
 
@@ -9567,6 +9587,10 @@ A year after stopping, the nasal symptom contrast was imprecise. Nasopharyngitis
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
+Related HOST comparisons · [Does more specific IgE mean less blocking?](EXPERIMENTS.md#grass-competition) · [Which participants needed more allergen to react?](EXPERIMENTS.md#grass-eye)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT01061203
 
 **Shared trial** — Children in GAP had differences in serum antibodies and skin testing two years after treatment. In the adult study a persistent immune response did not guarantee a difference on nasal challenge. The pediatric safety table does not isolate the period after withdrawal.
@@ -9634,6 +9658,10 @@ Evidence · [Children with reported nasopharyngitis](EVIDENCE.md#matic-nose) · 
 The blocking result describes 243 children in two countries. The safety table describes 1,458 children and a reporting period that began before the final blood test. The two summaries do not show whether the same children had both findings.
 
 **What would change this reading?** A comparison of independently assessed respiratory illness after the blood measurement, with the sampled children identified, could test whether the two outcomes are related.
+
+Related HOST comparisons · [More allergen-specific antibody and more competition](EXPERIMENTS.md#mite-competition)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT04145219
 
@@ -10233,7 +10261,7 @@ The assigned groups differed by an average of 159 CD4 cells per microliter. The 
 
 **What would change this reading?** Functional measurements on the expanded subsets in these participants before clinical events would test whether composition helps explain the divergence.
 
-Related HOST comparisons · [Removing a marker-defined population](EXPERIMENTS.md#regulatory-removal) · [A change within a subset can be missed in the parent population](EXPERIMENTS.md#il2-blood)
+Related HOST comparisons · [Removing a marker-defined population](EXPERIMENTS.md#regulatory-removal) · [A change within a subset can be missed in the parent population](EXPERIMENTS.md#il2-blood) · [Does the RNA change have a protein counterpart?](EXPERIMENTS.md#foxp3-high) · [Regulatory cells as a share of CD4 cells](EXPERIMENTS.md#df-il2-share) · [Did the circulating count also rise?](EXPERIMENTS.md#df-il2-count)
 
 Each experiment has its own participants, reference and limits.
 
@@ -10361,7 +10389,7 @@ Oral surface coverage was nearly complete while deeper tissue was still healing.
 
 **What would change this reading?** Separate dates for closure, deeper recovery and clinically diagnosed infection in comparable wounds would clarify which stage the clinical history concerns.
 
-Related HOST comparisons · [Cell numbers at two times after skin injury](EXPERIMENTS.md#blister-count) · [Coverage of oral and skin wounds](EXPERIMENTS.md#wound-sites) · [Skin cell growth and movement in neighboring cultures](EXPERIMENTS.md#keratinocyte-contact) · [Keratinocyte movement during HB-EGF neutralization](EXPERIMENTS.md#migration-hbegf) · [Keratinocyte movement during TGF-β1 neutralization](EXPERIMENTS.md#migration-tgfb1)
+Related HOST comparisons · [Cell numbers at two times after skin injury](EXPERIMENTS.md#blister-count) · [Coverage of oral and skin wounds](EXPERIMENTS.md#wound-sites) · [Skin cell growth and movement in neighboring cultures](EXPERIMENTS.md#keratinocyte-contact) · [Keratinocyte movement during HB-EGF neutralization](EXPERIMENTS.md#migration-hbegf) · [Keratinocyte movement during TGF-β1 neutralization](EXPERIMENTS.md#migration-tgfb1) · [Closure and water loss after a burn](EXPERIMENTS.md#burn-cover) · [Can early wound area and water loss diverge?](EXPERIMENTS.md#paired-wounds)
 
 Each experiment has its own participants, reference and limits.
 
@@ -10401,7 +10429,7 @@ Water loss declined more slowly during sepsis. Of 35 patients, 27 remained alive
 
 > Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
-Related HOST comparisons · [Does a covered wound already have a normal barrier?](EXPERIMENTS.md#skin-return) · [Surface conditions and the return of barrier function](EXPERIMENTS.md#skin-acidity) · [A randomized test of early barrier recovery](EXPERIMENTS.md#skin-environment)
+Related HOST comparisons · [Does a covered wound already have a normal barrier?](EXPERIMENTS.md#skin-return) · [Surface conditions and the return of barrier function](EXPERIMENTS.md#skin-acidity) · [A randomized test of early barrier recovery](EXPERIMENTS.md#skin-environment) · [Closure and water loss after a burn](EXPERIMENTS.md#burn-cover) · [Can early wound area and water loss diverge?](EXPERIMENTS.md#paired-wounds)
 
 Each experiment has its own participants, reference and limits.
 

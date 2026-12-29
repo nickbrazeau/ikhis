@@ -51,7 +51,7 @@ const networkFocus=(()=>{
   function porthole(x,y){
     return `<circle cx="${x}" cy="${y}" r="3" fill="${paper}" stroke="${grey}" stroke-width="1.6"/>`;
   }
-  function relation(e,d,x,y,dir,cx,cy,maxWidth,size){
+  function relation(e,d,x,y,dir,cx,cy,maxWidth,size,onPath=false){
     const c=e.kind==="context"||e.kind==="observation"?muted:tone(e.source);
     const dash=e.kind==="observation"?"6 5":"";
     const markers={action:'<path d="M-8 -5L0 0L-8 5"/>',restraint:'<path d="M0 -7V7"/>',
@@ -60,8 +60,10 @@ const networkFocus=(()=>{
     const lines=wrap(e.verb,maxWidth,size);
     const ty=cy-8-lines.length*size*.59;
     const hit=tile(cx,ty,maxWidth,lines.length*size*1.22+14,"transparent","none",5);
-    return target(key(e),[label(e.source),e.verb,label(e.target)].join(" "),
-      path(d,"transparent",19)+path(d,c,2,dash)+mark+hit+words(cx,ty,lines,size,c));
+    const name=[label(e.source),e.verb,label(e.target)].join(" ");
+    return target(key(e),name+(onPath?" · "+hostEvidence.stepLabel(e):""),
+      path(d,"transparent",19)+path(d,c,2,dash)+mark+hit+words(cx,ty,lines,size,c)+
+      (onPath?stepStatus(e,cx,cy+18):""));
   }
   const armLabel=o=>({HOST:"HOST",PATHOGEN:"PATHOGEN",CONTEXT:"Context"})[o.arm];
   function labeled(x,y,w,h,rows,caption,color,fill,size,cap=12,k="",title=""){
@@ -187,6 +189,11 @@ const networkFocus=(()=>{
   }
 
 
+  function stepStatus(e,x,y){
+    const c=hostEvidence.controlled(e);
+    return `<g class="step-status">${tile(x,y,110,22,c?"#dcefe7":"#f4e9d9","none",6)}
+      ${words(x,y,[hostEvidence.stepLabel(e)],12,c?"#12594e":"#784321")}</g>`;
+  }
   function chain(links,available,height){
     const ids=[links[0].source,...links.map(e=>e.target)];
     const vertical=available<600 || height>available*.95;
@@ -202,9 +209,9 @@ const networkFocus=(()=>{
         const head=e.kind==="context"?'M-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0':
           e.kind==="restraint"?"M-7 0H7":"M-4 -6L0 0L4 -6";
         const mark=`<g transform="translate(${mid} ${b})">${path(head,c,2.1)}</g>`;
-        const hit=tile(mid+72,(a+b)/2,164,b-a+6,"transparent","none");
-        g+=target(key(e),e.verb,hit+path(`M${mid} ${a}V${b}`,c,2)+mark+
-          words(mid+81,(a+b)/2,[e.verb],height>460?14:12.5,c));
+        const hit=tile(mid,(a+b)/2,wd,b-a+6,"transparent","none");
+        g+=target(key(e),e.verb+" · "+hostEvidence.stepLabel(e),hit+path(`M${mid} ${a}V${b}`,c,2)+mark+
+          words(mid+85,(a+b)/2,[e.verb],height>460?14:12.5,c)+stepStatus(e,mid-85,(a+b)/2));
       }
       return {g,w,h,caption:"Select a step to inspect its meaning"};
     }
@@ -224,14 +231,15 @@ const networkFocus=(()=>{
       const [x,y]=centers[i],[ex,ey]=centers[i+1];
       if(y===ey){
         const d=Math.sign(ex-x), a=x+d*(wd/2+6), b=ex-d*(wd/2+6);
-        g+=relation(e,`M${a} ${y}H${b}`,b,y,d,(a+b)/2,y,Math.abs(b-a)-10,15);
+        g+=relation(e,`M${a} ${y}H${b}`,b,y,d,(a+b)/2,y,Math.abs(b-a)-10,15,true);
       }else{
         const a=y+hh/2+6,b=ey-hh/2-6,c=tone(e.source);
         const head=e.kind==="context"?"M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0":
           e.kind==="restraint"?"M-8 0H8":"M-5 -8L0 0L5 -8";
         const mark=`<g transform="translate(${x} ${b})">${path(head,c,2.3)}</g>`;
-        g+=target(key(e),e.verb,path(`M${x} ${a}V${b}`,c,2)+mark+
-          tile(x-82,(a+b)/2,170,45,"transparent","none")+words(x-86,(a+b)/2,[e.verb],15,c));
+        g+=target(key(e),e.verb+" · "+hostEvidence.stepLabel(e),path(`M${x} ${a}V${b}`,c,2)+mark+
+          tile(x-82,(a+b)/2,170,52,"transparent","none")+words(x-86,(a+b)/2-11,[e.verb],15,c)+
+          stepStatus(e,x-86,(a+b)/2+12));
       }
     }
     return {g,w,h:top*2+dy,caption:"Select a step to inspect its meaning"};

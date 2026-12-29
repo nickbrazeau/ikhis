@@ -485,6 +485,7 @@ function evidenceReview() {
   const v=data.verification;
   const keys=Object.keys(v.labels), arms=["HOST","PATHOGEN","CONTEXT"];
   const records=Object.entries(v.records);
+  const later=observations.filter(o=>!v.records[o.id] && o.access==="Abstract");
   const limited=v.pairs.filter(r=>r.remaining.length);
   const total=v.pairs.flatMap(r=>r.original).length, remaining=limited.flatMap(r=>r.remaining).length;
   const tableHead=(labels)=>`<thead><tr>${join(labels,s=>`<th scope="col">${esc(s)}</th>`)}</tr></thead>`;
@@ -496,6 +497,7 @@ function evidenceReview() {
     <p>We revisited the same ${records.length} observations that previously relied on abstracts alone.
     We checked ${v.counts.article} observations in articles or author manuscripts. Another ${v.counts.additional}
     have additional supporting material. Abstracts alone support the other ${v.counts.abstract}.</p>
+    ${later.length?`<p>Abstract-only results outside this baseline · ${later.map(o=>`<a href="#o/${o.id}">${esc(o.outcome)}</a>`).join(" · ")}</p>`:""}
     <p>Additional material includes excerpts, tables, registry results, theses, meeting reports, reviews and plain language summaries.
     A summary of the same study can check internal consistency. It supplies no independent replication.
     Some exact estimates or intervals in this group appear only in the abstract.

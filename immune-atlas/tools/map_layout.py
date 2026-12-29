@@ -10,16 +10,25 @@ from functools import lru_cache
 from heapq import heappop, heappush
 from math import hypot
 
-W, H = 1540, 1050
+W, H = 1540, 1216
 WIDTH, HEIGHT = 4 * W, 3 * H
+COLUMNS, MAX_ROWS = 5, 6
 DX, DY = 282, 166
 LEFT, TOP = 206, 235
 HALF_W, HALF_H = 79, 28
 HORIZONTAL, VERTICAL = 1, 2
+# Keep ports apart from the diagonal links that enter at ±56.
+VERTICAL_PORTS = (0, 21, -21, 42, -42)
 
 
-def position(r, n):
-    return (r["col"] * W + LEFT + n["col"] * DX, r["row"] * H + TOP + n["row"] * DY)
+def positions(regions, nodes):
+    """Share one lattice across regions so neighboring tracks stay well separated."""
+    centers = {}
+    for key, node in nodes.items():
+        region = regions[node["family"]]
+        centers[key] = (region["col"] * W + LEFT + node["col"] * DX,
+                        region["row"] * H + TOP + node["row"] * DY)
+    return centers
 
 
 def unit(a, b):
@@ -75,7 +84,8 @@ class Router:
         # Several tracks between neighboring concepts, with a wider space at
         # region boundaries. Offsets let two edges enter a node independently.
         self.xs = sorted({x+offset for x, y in centers.values()
-                          for offset in (-165, -153, -141, -129, -117, -104, -47, 0, 47, 104, 117, 129, 141, 153, 165)}
+                          for offset in (-165, -153, -141, -129, -117, -104, -94, *VERTICAL_PORTS,
+                                         94, 104, 117, 129, 141, 153, 165)}
                          | {m*W+i for m in range(5) for i in range(-26, 27, 13) if 0 < m*W+i < WIDTH})
         self.ys = sorted({y+offset for x, y in centers.values()
                           for offset in (-108, -96, -83, -70, -58, -15, 0, 15, 58, 70, 83, 96, 108)}
@@ -125,8 +135,8 @@ class Router:
         x, y = point
         for sign in (1, -1):
             for off in (0, 15, -15):
-                yield ((x+104*sign, y+off), HORIZONTAL), (x+83*sign, y+off)
-            for off in (0, 47, -47):
+                yield ((x+94*sign, y+off), HORIZONTAL), (x+83*sign, y+off)
+            for off in VERTICAL_PORTS:
                 yield ((x+off, y+58*sign), VERTICAL), (x+off, y+33*sign)
 
     def route(self, a, b):
@@ -141,7 +151,7 @@ class Router:
             (x, y), axis = k
             costs[k], prev[k] = cost, parent
             # Lower bound on the remaining distance to any port.
-            remain = max(0, abs(tx-x)-104) + max(0, abs(ty-y)-58)
+            remain = max(0, abs(tx-x)-94) + max(0, abs(ty-y)-58)
             heappush(queue, (cost+remain, cost, k))
 
         def penalty(point, axis):
@@ -150,8 +160,8 @@ class Router:
 
         for k, port in start.items():
             point, axis = k
-            if point in self.steps:
-                push(k, None, penalty(point, axis) + (2000 if port in self.ports else 0))
+            if point in self.steps and port not in self.ports:
+                push(k, None, penalty(point, axis))
         best = float("inf")
         end = None
         while queue:
@@ -163,8 +173,8 @@ class Router:
             (x, y), axis = k
             for terminal_axis in (HORIZONTAL, VERTICAL):
                 port = to.get(((x, y), terminal_axis))
-                if port:
-                    value = cost + (2000 if port in self.ports else 0) + (52 if axis != terminal_axis else 0)
+                if port and port not in self.ports:
+                    value = cost + (52 if axis != terminal_axis else 0)
                     if value < best:
                         best, end = value, (k, port)
             for point, direction, d in self.steps[x, y]:
@@ -185,7 +195,7 @@ class Router:
         self.ports.update((points[0], points[-1]))
         return points
 
-    def label(self, points, width):
+    def label(self, points, width, *, reflow=False):
         """Reserve a horizontal name, avoiding all node labels and earlier verbs."""
         options = []
         w = width + 11
@@ -197,7 +207,13 @@ class Router:
             horiz = not dy
             room = w if horiz else 32
             base = max(0, room+25-length) * 3 + i*3
-            for f in (.50, .34, .66, .20, .80, .10, .90):
+            fractions = (.50, .34, .66, .20, .80, .10, .90)
+            if reflow:
+                # Search from the midpoint outwards when an intervening line
+                # leaves a gap between the normal candidate positions.
+                fractions = (.5 + sign * d / length for d in range(0, int(length/2), 3)
+                             for sign in (1, -1))
+            for f in fractions:
                 x, y = round(a[0]+dx*f), round(a[1]+dy*f)
                 if not .49 <= f <= .51 and length*min(f, 1-f) < room*.50 + 10:
                     continue
@@ -220,18 +236,16 @@ class Router:
                         if overlap(rect, (left, top, right, bottom), 1) and cuts_box(u, v, rect):
                             cuts += 1
                     options.append((cuts, score + move, c, rect))
-                    if options[-1][:2] == (0, 0):
-                        break
-                if options and options[-1][:2] == (0, 0):
-                    break
-            if options and options[-1][:2] == (0, 0):
-                break
+                    if (reflow and not cuts) or options[-1][:2] == (0, 0):
+                        return self.place(c, rect)
         if not options:
             raise ValueError(f"No room for a label of width {width} on {points}")
-        _, _, c, rect = min(options)
-        self.reserve(rect, 2400)
+        return self.place(*min(options)[2:])
+
+    def place(self, center, rect):
+        self.reserve(rect, 9000)
         self.captions.append(rect)
-        return c
+        return center
 
 
 @lru_cache(maxsize=4)
@@ -265,7 +279,7 @@ def layout(coordinates, headers, pairs):
         if any(k != key and cuts_box(a, b, rect) for k, a, b in all_tracks):
             router.tracks = [(a, b) for k, a, b in all_tracks if k != key]
             router.captions[i] = (0, 0, 0, 0)
-            routes[key] = points, router.label(points, widths[key])
+            routes[key] = points, router.label(points, widths[key], reflow=True)
             router.captions[i] = router.captions.pop()
     return routes
 

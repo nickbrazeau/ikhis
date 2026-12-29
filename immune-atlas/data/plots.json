@@ -1765,5 +1765,246 @@
       "15.9",
       "2.5"
     ]
+  },
+  "bronchial-load-beat": {
+    "label": "Beat frequency (Hz)",
+    "groups": [
+      "Higher mucin",
+      "Lower mucin"
+    ],
+    "values": [
+      "10.1",
+      "12.4"
+    ]
+  },
+  "healthy-central": {
+    "label": "Average clearance (%)",
+    "groups": [
+      "After saline",
+      "Baseline"
+    ],
+    "values": [
+      "15.5",
+      "8.6"
+    ]
+  },
+  "healthy-whole": {
+    "label": "Average clearance (%)",
+    "groups": [
+      "After saline",
+      "Baseline"
+    ],
+    "values": [
+      "13.1",
+      "9.7"
+    ]
+  },
+  "healthy-later": {
+    "label": "Average clearance (%)",
+    "groups": [
+      "Four hours",
+      "Baseline"
+    ],
+    "values": [
+      "12.0",
+      "16.1"
+    ]
+  },
+  "cf-early": {
+    "label": "Average clearance (%)",
+    "groups": [
+      "15 minutes",
+      "Baseline"
+    ],
+    "values": [
+      "18.90",
+      "13.77"
+    ]
+  },
+  "cf-later": {
+    "label": "Average clearance (%)",
+    "groups": [
+      "Four hours",
+      "Baseline"
+    ],
+    "values": [
+      "21.81",
+      "13.77"
+    ]
+  },
+  "eos-higher": {
+    "label": "Median share of recovered cells (%)",
+    "groups": [
+      "After treatment",
+      "Before treatment"
+    ],
+    "values": [
+      "31",
+      "73"
+    ]
+  },
+  "eos-lower": {
+    "label": "Median share of recovered cells (%)",
+    "groups": [
+      "After treatment",
+      "Before treatment"
+    ],
+    "values": [
+      "5",
+      "24"
+    ]
+  },
+  "stiff-passage": {
+    "label": "Crossed (%)",
+    "groups": [
+      "Stiffest",
+      "Softest"
+    ],
+    "values": [
+      "91",
+      "51"
+    ]
+  },
+  "birch-present": {
+    "label": "Donors with fragments (of 10)",
+    "groups": [
+      "Modified",
+      "Unmodified"
+    ],
+    "values": [
+      "10",
+      "8"
+    ]
+  },
+  "birch-range": {
+    "label": "Mean variants per donor",
+    "groups": [
+      "Modified",
+      "Unmodified"
+    ],
+    "values": [
+      "21.5",
+      "3"
+    ]
+  },
+  "node-all-lineages": {
+    "label": "Median binding concentration (µg/mL)",
+    "groups": [
+      "Early",
+      "Late"
+    ],
+    "values": [
+      "0.06",
+      "0.02"
+    ]
+  },
+  "spleen-rhd-share": {
+    "label": "Monocyte share (%)",
+    "groups": [
+      "Anti-RhD",
+      "Uncoated"
+    ],
+    "values": [
+      "34",
+      "4"
+    ]
+  },
+  "tt-booster-cells": {
+    "label": "Donors with signal (of 11)",
+    "groups": [
+      "After",
+      "Before"
+    ],
+    "values": [
+      "8",
+      "0"
+    ]
+  },
+  "late-cd40-memory": {
+    "label": "Mean plasma cell phenotype (%)",
+    "groups": [
+      "Continued ligand",
+      "Ligand blocked"
+    ],
+    "values": [
+      "23.8",
+      "62.4"
+    ]
+  },
+  "late-cd40-naive": {
+    "label": "Mean plasma cell phenotype (%)",
+    "groups": [
+      "Continued ligand",
+      "Ligand blocked"
+    ],
+    "values": [
+      "3.7",
+      "16.4"
+    ]
+  },
+  "joint-tnf": {
+    "label": "Mean TNF (pg/mL)",
+    "groups": [
+      "IL-10 blockade",
+      "Isotype"
+    ],
+    "values": [
+      "2,236",
+      "1,168"
+    ]
+  },
+  "joint-il1": {
+    "label": "Mean IL-1β (pg/mL)",
+    "groups": [
+      "IL-10 blockade",
+      "Isotype"
+    ],
+    "values": [
+      "2,899",
+      "1,542"
+    ]
+  },
+  "joint-il6": {
+    "label": "Mean IL-6 (ng/mL)",
+    "groups": [
+      "IL-10 blockade",
+      "Isotype"
+    ],
+    "values": [
+      "160",
+      "142"
+    ]
+  },
+  "flu-clone-count": {
+    "label": "Expanding clones per person",
+    "groups": [
+      "Y1",
+      "Y2",
+      "Y3",
+      "O1",
+      "O2",
+      "O3"
+    ],
+    "values": [
+      "27",
+      "12",
+      "5",
+      "3",
+      "3",
+      "2"
+    ]
+  },
+  "priming-subsets": {
+    "label": "Probe binding in one example (%)",
+    "groups": [
+      "Naive",
+      "Memory",
+      "Total"
+    ],
+    "values": [
+      "1.2",
+      "0",
+      "2"
+    ]
   }
 }

@@ -257,6 +257,43 @@ function checkPages() {
     check($(".comparison").innerText.includes("share a study label"),"same study denied");
     check($('.comparison').innerText.includes("6.10 vs 0.21"),"no result");
     check(queue.hidden,"compare queue visible");
+    const tray=selected.join(","), net=data.network;
+    for(const [key,rows] of hostEvidence.support){
+      const ids=rows.flatMap(({b})=>b.observations);
+      if(ids.length<2)continue;
+      jump("compare/"+ids.slice(0,2).join(",")+"?link="+key);
+      const options=all("[data-side='0'] option");
+      const prefixes=new Set(options.map(o=>o.textContent.slice(0,20).toLowerCase()));
+      check(options.length===ids.length && prefixes.size===ids.length,"ambiguous short choices "+key);
+      check(options.every(o=>o.textContent.includes(O.get(o.value).outcome)),"missing outcome "+key);
+    }
+    for(const r of net.path_examples){
+      const step=r.id+"/"+(net.paths.find(p=>p.id===r.id).points.indexOf(r.source)+1);
+      const pair=r.source+"~"+r.target, suffix="?link="+pair+"&step="+step;
+      const ids=[r.first,r.second], bindings=net.experiments.flatMap(x=>x.links).filter(b=>b.source===r.source&&b.target===r.target);
+      const choices=bindings.flatMap(b=>b.observations).sort().join(",");
+      jump("compare/"+ids.join(",")+suffix);
+      check(selected.join(",")===tray && queue.hidden,"lost tray "+r.id);
+      check($(".ex-insight").textContent.includes(r.reading) && $(".return").hash==="#network/path/"+step,"lost path "+r.id);
+      check(all(".ex-result").length===2 && all(".ex-pickers select").length===2,"missing linked comparison "+r.id);
+      all(".ex-result").forEach((box,i)=>{
+        const id=ids[i], b=bindings.find(b=>b.observations.includes(id)), field=$("[data-side='"+i+"']");
+        check(box.dataset.observation===id && box.innerText.includes(b.scope) &&
+          box.querySelector(".ex-fit").dataset.fit===b.fit && box.innerText.includes(O.get(id).estimate),"bad fit "+id);
+        check(field.value===id && [...field.options].map(o=>o.value).sort().join(",")===choices &&
+          [...field.options].every(o=>o.disabled===(o.value===ids[1-i])),"bad choices "+id);
+      });
+      jump($("[data-swap]").hash.slice(1));
+      check($(".ex-result").dataset.observation===r.second && $(".ex-insight").textContent.includes(r.reading),
+        "swap lost its reading "+r.id);
+    }
+    jump("compare/cord-expanded-anc,cord-expanded-treated?link=cell.hspc~fn.maintain-neutrophil-supply&step=F04/2");
+    check(!$(".ex-insight") && $(".return").hash==="#network/cell.hspc~fn.maintain-neutrophil-supply",
+      "unrelated example or step");
+    check($(".ex-relation").textContent.includes("same study label") &&
+      $(".ex-result").textContent.includes("Registry results"),"missed shared study or registry");
+    jump("compare/cf-layer,cf-particles?link=site.cilia~fn.clear-surfaces");
+    check(!$(".link-results") && $(".comparison"),"attached a sibling result to the wrong arrow");
     selected.splice(0);
     const extract=csvRows(observations);
     check(extract.split("\r\n").length===observations.length+1 && !extract.includes("[object Object]"),"CSV");

@@ -10,7 +10,7 @@ from html import escape
 from immune_network import BIOLOGY
 import experiments
 import landmarks
-from map_layout import W, H, HEIGHT, WIDTH, position, layout, unit
+from map_layout import W, H, HEIGHT, WIDTH, positions, layout, unit
 
 SANS = "Arial, Helvetica, sans-serif"
 SERIF = "Georgia, Times New Roman, serif"
@@ -80,7 +80,7 @@ def indexes(net):
 def overview(net):
     """Summarize inter-region biology using only links that have detailed counterparts."""
     regions, nodes, links = indexes(net)
-    centers = {k: (W/4 * (r["col"] + .5), H/4 * r["row"] + 105) for k, r in regions.items()}
+    centers = {k: (W/4 * (r["col"] + .5), H/4 * r["row"] + H/8-20) for k, r in regions.items()}
     items = []
     for e in net["overview"]:
         a, b = e["source"], e["target"]
@@ -164,10 +164,15 @@ def badge(marker, x, y, scale=1):
     return f'<g transform="translate({num(x)} {num(y)}) scale({num(scale)})">{content}</g>'
 
 
+# Keep the vertical lanes outside each heading open for cross-family
+# connections. The full-width heading and its hit area share one inset.
+HEADER_INSET = 116
+
+
 def geometry(net):
     regions, nodes, links = indexes(net)
-    centers = {k: position(regions[n["family"]], n) for k, n in nodes.items()}
-    headers = [(r["col"]*W+86, r["row"]*H+37, r["col"]*W+W-86, r["row"]*H+135)
+    centers = positions(regions, nodes)
+    headers = [(r["col"]*W+HEADER_INSET, r["row"]*H+37, (r["col"]+1)*W-HEADER_INSET, r["row"]*H+135)
                for r in regions.values()]
     markers = experiments.markers(net)
     pairs = tuple((k, round(caption_width(row, markers.get(k)))) for k, row in links.items())
@@ -254,13 +259,13 @@ def detail(data):
         x, y = r["col"]*W, r["row"]*H
         color = "#"+r["color"]
         desc = next(f["capability"] for f in data["families"] if f["id"] == k)
-        h = box(x+90, y+43, W-180, 88, "transparent", 16)
-        h += stamp(k, x+156, y+86, .82)
+        h = box(x+HEADER_INSET, y+43, W-2*HEADER_INSET, 88, "transparent", 16)
+        h += stamp(k, x+173, y+86, .82)
         h += word(x+239, y+86, r["title"], 39, color, True, True, "start")
         h += word(x+240, y+118, desc, 21, SUB, align="start")
-        h += word(x+W-122, y+82, f'{k}   /   {selections[k]} EXPERIMENTS   /   {counts[k]} QUESTIONS', 16,
+        h += word(x+W-136, y+82, f'{k}   /   {selections[k]} EXPERIMENTS   /   {counts[k]} QUESTIONS', 16,
                   color, True, align="end", letter_spacing=1)
-        h += word(x+W-122, y+113, r["examples"], 19, SUB, align="end")
+        h += word(x+W-136, y+113, r["examples"], 19, SUB, align="end")
         groups.append(f'<g data-region="{k}" class="m-header">{h}</g>')
     for (a, b), row in links.items():
         source, target = nodes[a]["family"], nodes[b]["family"]
@@ -299,7 +304,8 @@ def detail(data):
         term = terms[k]
         symbols.append(shape(n, *centers[k], BIOLOGY[term["type"]], color,
                              term["label"] + " · " + term["definition"]))
-    return '<g class="detailed">' + "\n".join(groups+lines+captions+symbols) + '</g>'
+    return (f'<g class="detailed" data-region-width="{W}" data-region-height="{H}">'
+            + "\n".join(groups+lines+captions+symbols) + '</g>')
 
 
 def poster(data):

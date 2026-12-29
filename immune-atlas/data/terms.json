@@ -779,8 +779,8 @@
   {
     "id": "drug.il2",
     "label": "Interleukin-2 as a treatment",
-    "definition": "An externally supplied cytokine studied here for its effect on circulating lymphocytes in adults taking antiretroviral therapy.",
-    "apart": "A pharmacologic increase in circulating CD4 cells is different from the association between natural count recovery and prognosis.",
+    "definition": "An externally supplied cytokine studied for its effects on circulating lymphocytes in several clinical settings, including antiviral therapy and autoimmunity.",
+    "apart": "The number of CD4 cells, the regulatory fraction within that population and a clinical outcome are separate measures.",
     "type": "perturbation",
     "aliases": [
       "IL-2",
@@ -2152,8 +2152,8 @@
   {
     "id": "site.cord",
     "label": "Umbilical cord blood",
-    "definition": "Blood obtained from the fetal circulation at delivery. Studies compare it with maternal serum or later infant samples.",
-    "apart": "A concentration at birth cannot establish how long a response persists.",
+    "definition": "Blood from the fetal circulation collected at delivery. Studies can measure antibodies in it or use it as a source of blood-forming cells for transplantation.",
+    "apart": "Antibody concentration at birth and blood-cell recovery in a graft recipient concern different people and different functions.",
     "type": "tissue or compartment",
     "aliases": []
   },
@@ -9171,6 +9171,331 @@
     "label": "BCMA transcript relative to a reference transcript",
     "definition": "Abundance of RNA encoding BCMA relative to the RNA chosen for normalization.",
     "apart": "This ratio is distinct from the percentage of cells that bear a receptor or its amount in surrounding fluid.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "mol.il4",
+    "label": "Interleukin-4",
+    "definition": "A cytokine that helps shape how lymphocytes develop and which antibody classes some B cells produce.",
+    "apart": "An IL-4 concentration does not identify which cells responded or establish that an antibody class changed.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IL-4"
+    ]
+  },
+  {
+    "id": "read.plasma-phenotype",
+    "label": "Plasma cell phenotype in a B-cell culture",
+    "definition": "The fraction of a specified cell population with a combination of markers characteristic of plasma cells.",
+    "apart": "A marker combination can suggest a secretory state. Antibody output and survival require separate measurements.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "mol.cd34",
+    "label": "CD34",
+    "definition": "A surface protein used to identify and enrich populations that include blood-forming stem and progenitor cells.",
+    "apart": "CD34-positive cells are heterogeneous. A change in staining alone cannot establish the capacity to reconstitute blood formation.",
+    "type": "molecule or complex",
+    "aliases": []
+  },
+  {
+    "id": "mol.thpo",
+    "label": "Thrombopoietin",
+    "definition": "A growth factor that supports blood-forming progenitors and platelet development.",
+    "apart": "Changes in the yield or appearance of cultured cells are distinct from platelet recovery in a person.",
+    "type": "molecule or complex",
+    "aliases": [
+      "TPO"
+    ]
+  },
+  {
+    "id": "mol.il5",
+    "label": "Interleukin-5",
+    "definition": "A cytokine involved in the development and survival of eosinophils.",
+    "apart": "The concentration of IL-5, the number of eosinophils in a tissue and allergic symptoms can change differently.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IL-5"
+    ]
+  },
+  {
+    "id": "mol.ccl11",
+    "label": "Eotaxin-1",
+    "definition": "A chemokine associated with recruitment of eosinophils to tissue.",
+    "apart": "A local concentration does not identify the producing cell or measure the number of cells entering the tissue.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CCL11",
+      "Eotaxin"
+    ]
+  },
+  {
+    "id": "mol.cxcl8",
+    "label": "Interleukin-8",
+    "definition": "A chemokine that can attract neutrophils. Its concentration can be measured in local fluid or in material released by cultured cells.",
+    "apart": "Detection in fluid cannot establish which cells produced the signal or show that neutrophils moved in response.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IL-8",
+      "CXCL8"
+    ]
+  },
+  {
+    "id": "site.phagosome",
+    "label": "Phagosome",
+    "definition": "The membrane-enclosed compartment formed when a cell engulfs a particle. Its chemistry can change after uptake.",
+    "apart": "Uptake creates the compartment. Subsequent acidification and degradation of the material inside it are separate events.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Phagocytic vesicle"
+    ]
+  },
+  {
+    "id": "cell.gc-b",
+    "label": "Germinal center B cell",
+    "definition": "A B cell participating in a germinal center response, where related cells can divide, diversify and undergo selection.",
+    "apart": "Finding a related cell in blood does not show which cell came first or whether a given clone later persisted.",
+    "type": "cell or cell state",
+    "aliases": [
+      "GC B cell",
+      "Germinal centre B cell"
+    ]
+  },
+  {
+    "id": "fn.affinity-maturation",
+    "label": "Improve antibody affinity during a B-cell response",
+    "definition": "Changes in antibody genes and selection among B cells can lead to stronger binding by later members of a lineage.",
+    "apart": "A later sample may contain a different mixture of lineages. A binding signal at one concentration cannot establish affinity maturation.",
+    "type": "function",
+    "aliases": [
+      "Affinity maturation"
+    ],
+    "parent": "F06"
+  },
+  {
+    "id": "read.neutrophil-shape",
+    "label": "Neutrophil maturation by cell shape",
+    "definition": "Appearance of features such as a lobed nucleus and granules as neutrophils mature in a blood-cell culture.",
+    "apart": "Morphology can identify stages in a mixed culture. It cannot establish mature function, descent from a particular precursor or recovery of the blood count.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.tracer-clearance",
+    "label": "Airway particle clearance",
+    "definition": "The percentage of a deposited tracer removed from a specified lung region, at a time point or averaged over a stated interval.",
+    "apart": "Check the region, deposition pattern and start of imaging. The percentage cleared by a time point and the mean of the preceding measurements are different quantities.",
+    "type": "host measurement",
+    "aliases": [
+      "Mucociliary clearance by scintigraphy"
+    ]
+  },
+  {
+    "id": "pt.mepolizumab",
+    "label": "Mepolizumab",
+    "definition": "An antibody that binds IL-5. Studies of its effects have measured eosinophils in blood, marrow, airway tissue and airway fluid.",
+    "apart": "Different compartments have different cell pools. A decrease in a blood count cannot be assumed to predict the magnitude of a tissue response.",
+    "type": "perturbation",
+    "aliases": [
+      "Anti-IL-5 antibody"
+    ]
+  },
+  {
+    "id": "read.tissue-eos",
+    "label": "Eosinophil abundance outside blood",
+    "definition": "A count or fraction of eosinophils in a defined tissue or sampled fluid. The tissue, volume or other cells in the denominator are part of the result.",
+    "apart": "A count in airway tissue, a fraction in airway washings and an absolute blood count are different measurements.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.airway-granule",
+    "label": "Bronchial granule protein staining",
+    "definition": "The intensity of staining for eosinophil major basic protein in a bronchial biopsy. The antibody used in this measurement can detect protein outside intact cells.",
+    "apart": "Counting positively stained cells and measuring all staining can give different results when protein remains in tissue after release.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.blister-density",
+    "label": "Cell concentration in blister fluid",
+    "definition": "Number of cells of a specified type per unit volume of recovered fluid. Changes can be reported on a logarithmic scale.",
+    "apart": "Concentration, the fraction of all cells and the total number in a blister can change differently. None measures the traffic of individual cells.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.peptide-cargo",
+    "label": "Peptides recovered with HLA",
+    "definition": "Fragments of a protein identified among molecules carried by an HLA preparation from specified cells.",
+    "apart": "The number of distinct peptide lengths is different from the abundance of a particular peptide, its location on the cell surface and the response of a T cell.",
+    "type": "host measurement",
+    "aliases": [
+      "HLA-associated peptides"
+    ]
+  },
+  {
+    "id": "read.phagosome-ph",
+    "label": "Phagosomal pH",
+    "definition": "Acidity inside the compartment that encloses a particle after uptake. A lower pH indicates greater acidity.",
+    "apart": "This property of the compartment does not count ingested particles or show whether their contents were degraded.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.uptake-mix",
+    "label": "Composition of the phagocytic fraction",
+    "definition": "The percentage of all cells containing the test material that belong to a particular cell type.",
+    "apart": "The denominator is the cells that took up material. The percentage of all cells of a type that took up material asks the reverse question.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.perforin-release",
+    "label": "Extracellular perforin",
+    "definition": "Perforin protein detected in the fluid around cells in a laboratory comparison.",
+    "apart": "A bulk concentration gives no count of release events. It cannot show which target cells received the protein or whether they died.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "fn.block-ige",
+    "label": "Interfere with allergen binding by IgE",
+    "definition": "Reduce the interaction between an allergen and IgE or the binding of their complexes under a defined test. Some studies measure how much of this activity is present in serum.",
+    "apart": "A change in the amount of IgG4 cannot establish how much blocking it caused. A serum test alone cannot establish tolerance when a person encounters the allergen.",
+    "type": "function",
+    "aliases": [
+      "Allergen blocking activity"
+    ],
+    "parent": "F11"
+  },
+  {
+    "id": "read.eye-threshold",
+    "label": "Conjunctival allergen response threshold",
+    "definition": "The level of allergen exposure at which a prespecified eye reaction appears in a study. A higher threshold means that more exposure was needed.",
+    "apart": "A change in this test during treatment does not demonstrate lasting tolerance or predict symptoms during a pollen season.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.recall-positive",
+    "label": "Detectable antibody recall in culture",
+    "definition": "Number of donor samples that meet a defined response rule for secretion of antibody recognizing a previously encountered antigen.",
+    "apart": "This is a donor-level classification. It differs from the number of spots in a well, the antibody concentration in blood and the number of memory cells.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.memory-count",
+    "label": "Memory B cells per million blood cells",
+    "definition": "Number of cells meeting a memory B-cell definition per million blood mononuclear cells analyzed.",
+    "apart": "This count depends on the composition of the blood sample. It is distinct from the fraction among B cells and from a count per volume of blood.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.treg-count",
+    "label": "Absolute regulatory T-cell count",
+    "definition": "The number of cells meeting a study’s regulatory T-cell definition per unit of blood.",
+    "apart": "A count can change along with the regulatory fraction or move in a different direction if the parent population also changes.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.relative-wound",
+    "label": "Remaining wound area",
+    "definition": "The unclosed area at a follow-up visit relative to its area at the start.",
+    "apart": "A smaller area at one visit need not imply a shorter time to full closure or a lower rate of water loss.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "site.airway-matrix",
+    "label": "Bronchial reticular basement membrane",
+    "definition": "A layer of extracellular material beneath the lining of a bronchus. Biopsies can show the distribution of individual matrix proteins here.",
+    "apart": "The thickness and staining density of a particular protein are distinct from overall wall thickness, airflow and symptoms.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Bronchial subepithelial matrix"
+    ]
+  },
+  {
+    "id": "read.airway-matrix",
+    "label": "Matrix protein staining in airway tissue",
+    "definition": "A tissue measure combining the thickness and density of staining for one matrix protein under the bronchial lining.",
+    "apart": "It does not establish that a change in matrix caused a change in airway mechanics or symptoms.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.lavage-signal",
+    "label": "Protein concentration in airway washings",
+    "definition": "A soluble protein measured in fluid recovered from a lung segment. The amount of fluid recovered can affect the measured concentration.",
+    "apart": "A lavage concentration does not establish the cellular source or the amount deposited in tissue.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.blister-resolved",
+    "label": "Blister resolution by fluid recovery",
+    "definition": "A local study classification in which a blister has no fluid left to sample at a specified visit.",
+    "apart": "A blister that ruptured accidentally can be missing from analysis. A resolved blister does not establish closure of the surface or complete removal of inflammatory cells.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "mol.il31",
+    "label": "Interleukin-31",
+    "definition": "A cytokine involved in allergic inflammation and itch. Studies of nasal allergy have measured it alongside other local mediators.",
+    "apart": "Detection in a nasal sample cannot locate the cells that produced it or establish the cause of itching.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IL-31"
+    ]
+  },
+  {
+    "id": "read.nasal-amount",
+    "label": "Amount of protein in a nasal sample",
+    "definition": "The total mass of one protein recovered in a sample of nasal secretion.",
+    "apart": "A concentration also depends on fluid volume. Neither number alone specifies the rate at which cells released the protein.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "mol.nlrp3",
+    "label": "NLRP3",
+    "definition": "A sensor protein that can form part of an inflammasome. This complex contributes to the processing of inflammatory cytokines.",
+    "apart": "Measuring the NLRP3 protein alone cannot establish that the complex has assembled. Other sensors can participate in different inflammasomes.",
+    "type": "molecule or complex",
+    "aliases": [
+      "Cryopyrin"
+    ]
+  },
+  {
+    "id": "pt.selnoflast",
+    "label": "Selnoflast",
+    "definition": "An investigational inhibitor of NLRP3 studied in people with active ulcerative colitis.",
+    "apart": "A response measured in a blood assay can differ from a tissue response in the same trial.",
+    "type": "perturbation",
+    "aliases": [
+      "RO7486967"
+    ]
+  },
+  {
+    "id": "read.il1-program",
+    "label": "IL-1 response signature in colon tissue",
+    "definition": "An aggregate change in expression of a specified set of IL-1-responsive genes measured in a biopsy.",
+    "apart": "This transcriptional response is an indirect indicator. It does not quantify active IL-1β protein in the tissue.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.clones-expanded",
+    "label": "Number of expanding clones",
+    "definition": "Count of receptor-defined cell families that increase in relative frequency enough to pass a study’s test between samples.",
+    "apart": "A large clone at a single visit may have been large before. The count also depends on sampling depth and the test used.",
     "type": "host measurement",
     "aliases": []
   }
